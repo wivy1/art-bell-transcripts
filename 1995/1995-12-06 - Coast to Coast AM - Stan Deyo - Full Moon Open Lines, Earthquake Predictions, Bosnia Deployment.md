@@ -110,7 +110,7 @@ I don't feel that way.
 You don't feel that way?
 
 [00:26:35] Art Bell:  
-No, I don't. I I know that you know. I have guests on. Gordon is not necessarily one of them. But I had a guest, for example, on Dreamland this last week, and Moira Timms, and she and I disagreed very much on. She took the same tack you are. The changes are good, and she kind of slides by what it's going to mean in terms of human lives. Now, if what Gordon Michael Scallion predicts here should come true, it would be horrible. He's talking about a completion in the first major cycle, and I've talked to him a lot, so I know. Of eight-point earthquakes, one probably to come soon in the Indian Ocean area, one to come in South America or Mexico, and then I would guess one to come on the U.S. West Coast.
+No, I don't. I know that you know. I have guests on. Gordon is not necessarily one of them. But I had a guest, for example, on Dreamland this last week, and Moira Timms, and she and I disagreed very much on. She took the same tack you are. The changes are good, and she kind of slides by what it's going to mean in terms of human lives. Now, if what Gordon Michael Scallion predicts here should come true, it would be horrible. He's talking about a completion in the first major cycle, and I've talked to him a lot, so I know. Of eight-point earthquakes, one probably to come soon in the Indian Ocean area, one to come in South America or Mexico, and then I would guess one to come on the U.S. West Coast.
 
 [00:27:34] Caller 2:  
 Yeah.
@@ -278,7 +278,7 @@ So
 Definitely, something's going on, man.
 
 [00:39:32] Art Bell:  
-Yeah, I I appreciate the call. The jet stream is out of kilter, no question about it. That's why the Alaskans are not getting their snow. It's why the people in the Northwest are facing flood conditions. Wildcard line, you're on the air. Hi.
+Yeah, I appreciate the call. The jet stream is out of kilter, no question about it. That's why the Alaskans are not getting their snow. It's why the people in the Northwest are facing flood conditions. Wildcard line, you're on the air. Hi.
 
 [00:39:50] Caller 6 (Steve):  
 Hi, Art. How are you doing today?
@@ -482,7 +482,7 @@ You only have one rabbit?
 Yeah. Just this is one great big jackalope out here.
 
 [00:52:12] Art Bell:  
-I have I have herds of rabbits. I appreciate your call, sir. But here in where I am in Brum, and I don't want to really say where I am in the valley, but I have I have herds of rabbits. I don't have a rabbit. I don't have two rabbits or five or ten or fifty or even a hundred. I have herds of rabbits. I mean, so many rabbits that you know that rabbit-killing virus down in Australia. I'd have to think real hard. I mean, if I had a vial of that in my hand, I I don't suppose I would do it because I would really wouldn't want to commit rabbit genocide. But I'll tell you this: I I would I would think really hard. I mean, I would hold that little vial of purple goop in my hand. I would say, I probably I I you know somebody sent me a fax and I guess I agree. I wouldn't do it. I really wouldn't do it. But I would think about it. We'll be right back. East of the Rockies, you're on the air. Hello.
+I have I have herds of rabbits. I appreciate your call, sir. But here in where I am in Brum, and I don't want to really say where I am in the valley, but I have I have herds of rabbits. I don't have a rabbit. I don't have two rabbits or five or ten or fifty or even a hundred. I have herds of rabbits. I mean, so many rabbits that you know that rabbit-killing virus down in Australia. I'd have to think real hard. I mean, if I had a vial of that in my hand, I don't suppose I would do it because I would really wouldn't want to commit rabbit genocide. But I'll tell you this: I I would I would think really hard. I mean, I would hold that little vial of purple goop in my hand. I would say, I probably I I you know somebody sent me a fax and I guess I agree. I wouldn't do it. I really wouldn't do it. But I would think about it. We'll be right back. East of the Rockies, you're on the air. Hello.
 
 [00:53:24] Caller 9 (Rob):  
 Yes, my name is Rob. I'm calling you from Charlotte, North Carolina.
@@ -1528,7 +1528,7 @@ Yeah.
 That's a wonderful lesson. Where are you going with this?
 
 [01:52:19] Caller 26:  
-Well, that how on earth can anyone criticize Mr. Roosevelt? They say he he should have went in before the war, and then he they say he should have never gotten involved. Suppose, but but if that that was a just war. There any was any war on the face of the earth? If we didn't get involved,
+Well, that how on earth can anyone criticize Mr. Roosevelt? They say he should have went in before the war, and then he they say he should have never gotten involved. Suppose, but but if that that was a just war. There any was any war on the face of the earth? If we didn't get involved,
 
 [01:52:34] Art Bell:  
 Ma'am. All right, thank you. Look, I don't know why you're trying to set up a debate about that. We've got a debate going on right now. I mean, we're dispatching American men and women by the tens of thousands, by the tens of thousands, to Bosnia. So we don't need to review and rehash, except as history serves us to remember all the wars of the past and whether or not Roosevelt knew the Japanese were coming and all the rest of all that baloney that people still talk about. We've got real flesh and blood headed over to Bosnia right now. Sorry to say, God, we're making such a mistake. This is really a mistake. You better believe I support our troops, but the policy-it's a big mistake. And to go over there and say we're going to spend one year and we're not going to arm the Bosnians, then we're going to leave. I don't know where this guy is coming from. Wildcard line, you're on the air. Hi.
@@ -1780,7 +1780,7 @@ Yeah. Wow. You know, I sent you a fax what about a week ago, but just before the
 Yes, you did.
 
 [02:08:12] Stan Deyo:  
-Since that time, about 40% of them have converted to action. like Gordon Michael, I I try to say to folks, look, if you're in one of the areas that I say look out, you got about a one in three, one in four, maybe better chance that it will actually hit in the next four days. Be prepared. That's the best I can do. But what I've come across here in the last few days since I made that announcement is some information from a guy. I'll have to fax it to you later about what people should do before an earthquake or volcano occurs in their area, what people should do during one in various buildings or locations that they might be in, and what people should do after the disaster if they survive it.
+Since that time, about 40% of them have converted to action. like Gordon Michael, I try to say to folks, look, if you're in one of the areas that I say look out, you got about a one in three, one in four, maybe better chance that it will actually hit in the next four days. Be prepared. That's the best I can do. But what I've come across here in the last few days since I made that announcement is some information from a guy. I'll have to fax it to you later about what people should do before an earthquake or volcano occurs in their area, what people should do during one in various buildings or locations that they might be in, and what people should do after the disaster if they survive it.
 
 [02:08:54] Art Bell:  
 Right.
@@ -1876,7 +1876,7 @@ In the northeastern Pacific Ocean, off the Oregon-Washington coast, there've bee
 This
 
 [02:13:44] Stan Deyo:  
-Report was filed with the Prime Minister of this country and with various politicians of this country, and their responses were all recorded. And to a man, they all said, " No, not interested. Don't want to report it. Don't want to back it." Now, two years later, we're seeing evidence of crustal activity that would indicate something like this is in the go. If the Earth is contracting, then possibly these deep sea vents are becoming more active. And what I'm seeing here is an upwelling of a super vent. I I don't know how to how to tell you except I think that that's a good guess.
+Report was filed with the Prime Minister of this country and with various politicians of this country, and their responses were all recorded. And to a man, they all said, " No, not interested. Don't want to report it. Don't want to back it." Now, two years later, we're seeing evidence of crustal activity that would indicate something like this is in the go. If the Earth is contracting, then possibly these deep sea vents are becoming more active. And what I'm seeing here is an upwelling of a super vent. I don't know how to how to tell you except I think that that's a good guess.
 
 [02:14:18] Art Bell:  
 Stan, you mentioned the Indian Ocean area. Yep. That would be the next location if I'm following Scallion's predictions accurately. That would be the next location for a likely eight-point quake. You're
@@ -1894,13 +1894,13 @@ Just a second. I'm just pulling up today's map.
 Okay. Because that is where we would look for the next action. Would be somewhere in the Indian Ocean, probably.
 
 [02:14:50] Stan Deyo:  
-A heat zone is developing underneath that welling I was telling you about. There's a a a temperature inversion, a drop just north of there, surrounding that, and a heat inversion going up the other way, starting right where that bubble was, slightly to the left of it. That means that there could be quake activity building there. It's not too serious yet. It's not. It's not a big one. South America, holy cow! Boy, look down the east, southeast coast. That's Argentina. On the right side, the east side of it is lighting up, but I don't see any dark areas, so it may not convert yet. California, Baja California has a white spot indicating a temperature rise off the tip of it, and to the west, about 600 miles, a tight zone. North of that, up to San Francisco, is a cooling, indicating that there is pressure between the two. Probably Los Angeles is where the conversion could take place. Also, another one off Oregon, a hot hotspot building, cooling down. Sorry, that's off off Washington. Down at Oregon, it's a hotspot, right on land, and then slightly south and west of that is a cool spot indicator. Might be some minor quakes up there shortly.
+A heat zone is developing underneath that welling I was telling you about. There's a temperature inversion, a drop just north of there, surrounding that, and a heat inversion going up the other way, starting right where that bubble was, slightly to the left of it. That means that there could be quake activity building there. It's not too serious yet. It's not. It's not a big one. South America, holy cow! Boy, look down the east, southeast coast. That's Argentina. On the right side, the east side of it is lighting up, but I don't see any dark areas, so it may not convert yet. California, Baja California has a white spot indicating a temperature rise off the tip of it, and to the west, about 600 miles, a tight zone. North of that, up to San Francisco, is a cooling, indicating that there is pressure between the two. Probably Los Angeles is where the conversion could take place. Also, another one off Oregon, a hot hotspot building, cooling down. Sorry, that's off off Washington. Down at Oregon, it's a hotspot, right on land, and then slightly south and west of that is a cool spot indicator. Might be some minor quakes up there shortly.
 
 [02:15:58] Art Bell:  
 Okay, Stan. I know I don't have you for a long time. I would like to ask you how can people see what you're seeing.
 
 [02:16:06] Stan Deyo:  
-Well, on my web page is a good place place to start. I I have the addresses on there of the U.S. Naval databases that I use. You can just click on your web page and it takes you there.
+Well, on my web page is a good place place to start. I have the addresses on there of the U.S. Naval databases that I use. You can just click on your web page and it takes you there.
 
 [02:16:19] Art Bell:  
 Okay, there's now there's now a link between my web page, I understand, and yours. Correct.
@@ -2170,7 +2170,7 @@ Oh, no question about it. And following
 Each other, it was the most marvelous thing.
 
 [02:27:42] Art Bell:  
-I know. I well, all right. Thank you very much. Yes, I oh yes, I saw it. I saw the reentry, and it was the gosh darnedest thing I ever saw. It was a purple. I I didn't see the two of them. I saw the reentry of the shuttle, and it was a an orange streak that went I would guess oh twenty degrees, ten or twenty degrees, fifteen or twenty, I'll say, above the horizon, which came west to east, and it was awesome. That thing just was trucking. It began as a bright star in the in in the west, and then began to streak across the horizon. I didn't hear the sonic boom, but it was clear as can be here in the high desert, as it so frequently is, and it was beautiful. West of the Rockies, you're on the air. Hello.
+I know. I well, all right. Thank you very much. Yes, I oh yes, I saw it. I saw the reentry, and it was the gosh darnedest thing I ever saw. It was a purple. I didn't see the two of them. I saw the reentry of the shuttle, and it was a an orange streak that went I would guess oh twenty degrees, ten or twenty degrees, fifteen or twenty, I'll say, above the horizon, which came west to east, and it was awesome. That thing just was trucking. It began as a bright star in the in in the west, and then began to streak across the horizon. I didn't hear the sonic boom, but it was clear as can be here in the high desert, as it so frequently is, and it was beautiful. West of the Rockies, you're on the air. Hello.
 
 [02:28:35] Caller 34 (John):  
 Yes, Mr. Bell.

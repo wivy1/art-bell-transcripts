@@ -848,7 +848,7 @@ Well, these are the standard tactics. The first, the first line of defense is to
 Ah, that's right.
 
 [01:09:27] Michael Cremo:  
-And then, and then, if that doesn't work, then you get the heavier kinds of suppression. I think we have to look and see what would happen in the case of communism, for example. Right up to the last minute, they were in charge. They were still in charge, but there was so much going on underground and around the sides that eventually the, the system collapsed, even though right up to the last minute-
+And then, and then, if that doesn't work, then you get the heavier kinds of suppression. I think we have to look and see what would happen in the case of communism, for example. Right up to the last minute, they were in charge. They were still in charge, but there was so much going on underground and around the sides that eventually the system collapsed, even though right up to the last minute-
 
 [01:09:57] Art Bell:  
 So you're saying traditional science, traditional science will collapse the way communism did, all at once, nearly with no warning. [unclear: Jum] boom, the fences come down. Is that right?
@@ -1273,7 +1273,7 @@ Well, but there is, according to Michael Cremo, right, Michael?
 [01:34:25] Michael Cremo:  
 Oh, that's you know, we were talking about that human skeleton found in the coal mine in Macoupin County, Illinois. We got in touch with the Illinois Geological Survey and we asked them, "Well, how old is the coal in that mine?" And it's over, you know, it's 300 million years old. So we do have, you know, skeletons going back that far.
 
-And as far as these similarities with other creatures, that might just be a, a good design process where you start with a template and then you simply modify it to get different creatures rather than building each one up from scratch. I think that's a very common thing in engineering and software, computer software. You don't try to invent the wheel every time, but you start with some template or model and vary it slightly. So you might expect to find, if, if you do have, say, as the ancient Sanskrit writings say, 400,000 types of human beings.
+And as far as these similarities with other creatures, that might just be a good design process where you start with a template and then you simply modify it to get different creatures rather than building each one up from scratch. I think that's a very common thing in engineering and software, computer software. You don't try to invent the wheel every time, but you start with some template or model and vary it slightly. So you might expect to find, if, if you do have, say, as the ancient Sanskrit writings say, 400,000 types of human beings.
 
 [01:35:33] Art Bell:  
 So we, we would simply then, in essence, be the Rembrandt work of some greater intelligence, some extraterrestrial intelligence. We would have been the final grand work to date of that intelligence. Correct?

@@ -1614,7 +1614,7 @@ It is certain. Unpaid work.
 Yep.
 
 [01:15:45] Caller 20 (Gary):  
-That goes into maintaining the work, the, the fabric of society. Just because you wouldn't be working for a wage, doesn't mean you wouldn't be working for your own psychic satisfaction. There are people out there who just would like collect garbage and would collect garbage. There are other people who would.
+That goes into maintaining the work, the fabric of society. Just because you wouldn't be working for a wage, doesn't mean you wouldn't be working for your own psychic satisfaction. There are people out there who just would like collect garbage and would collect garbage. There are other people who would.
 
 [01:16:02] Art Bell:  
 Well, it goes to the very heart of the whole idea of capitalism, the investment and use of capital, and maybe even directly to the heart of it. In other words, Mexicans, Central Americans, South Americans, we could have factories, we could have production, we could have workers, and we could have basically American ownership. And there could indeed be a lot of people ending up just making a lot of money off the sweat of the brow of other people elsewhere.
@@ -1873,7 +1873,7 @@ Well, but at least it would be logical,
 Right? Well, it'd be fun.
 
 [01:31:14] Art Bell:  
-Well, I don't know about that, but but it would be logical. I mean, do you think it would put up with a $5 trillion debt?
+Well, I don't know about that, but it would be logical. I mean, do you think it would put up with a $5 trillion debt?
 
 [01:31:21] Caller 23 (Susan):  
 Yeah, yeah, I see what you mean.
@@ -3243,7 +3243,7 @@ I have listened to a lot of them.
 I don't. Yeah, I don't. I never did embrace this one-worldism business.
 
 [02:24:36] Caller 37:  
-Right. Well, you know, not a hundred percent, but you, you just, you know. I mean, I listen to you. I appreciate your show. You have a lot of good people calling. You have some good comments, but you've, you've just gotten a little tighter, Art. That's all. But you're still, you know, we still listen to you. We dig your show.
+Right. Well, you know, not a hundred percent, but you, you just, you know. I mean, I listen to you. I appreciate your show. You have a lot of good people calling. You have some good comments, but you've just gotten a little tighter, Art. That's all. But you're still, you know, we still listen to you. We dig your show.
 
 [02:24:55] Art Bell:  
 All right. Thank you.
@@ -3315,7 +3315,7 @@ I don't know. I've heard reports from astronomy professors that were interviewed
 He was kind of a talking astronomical head on
 
 [02:30:01] Caller 38 (Ron):  
-The right. Yeah, he he just offered you know his knowledge on meteors and such, but he really didn't witness it. But the whole thing it was it's so spectacular. I mean, it just really lit up the sky.
+The right. Yeah, he just offered you know his knowledge on meteors and such, but he really didn't witness it. But the whole thing it was it's so spectacular. I mean, it just really lit up the sky.
 
 [02:30:16] Art Bell:  
 Well, if it was that big, I'm not saying it didn't burn up, but if it was that big, there's a good chance it didn't burn up, and I haven't heard anybody yet say they found a crash site. So maybe the sucker landed.

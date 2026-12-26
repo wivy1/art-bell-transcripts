@@ -428,7 +428,7 @@ Right.
 And they're teaching you to respond without thinking to orders. In other words, you get an order, you just do it. You don't think about it. You just do it, and that's what they're. That's what boot camp's all about.
 
 [00:50:07] Jim Sparks:  
-Well, it's very similar. And see, I didn't even have any understanding of that, and but it was to to break you down, and it did. It did just that, and it again.
+Well, it's very similar. And see, I didn't even have any understanding of that, and but it was to break you down, and it did. It did just that, and it again.
 
 [00:50:21] Art Bell:  
 What kind of methods? How did they do what they did?
@@ -1059,7 +1059,7 @@ Sure. I haven't. When was last time I talked to Doug? I guess it was about five,
 Close to me actually. So, so Doug, Doug will back up what you say. I mean, this is so incredible. The whole thing is so incredible to find somebody that was actually on the craft with you. My God! It's cool, isn't it?
 
 [02:28:46] Jim Sparks:  
-And and and so, but I let this thing flower. So I was being really tight lipped about it because I didn't want to say I know who you are. Blah blah blah blah blah. I mean, these are the things I just learned over the years, like dealing with these guys and dealing when I say them and and all these things that unfolded. And I would watch and I would listen. I would see. And he he was there to film something kind of tied in or not really related to the UFO phenomenon. And if you ever want to talk to him, sometimes I'd rather him put it in his words.
+And and and so, but I let this thing flower. So I was being really tight lipped about it because I didn't want to say I know who you are. Blah blah blah blah blah. I mean, these are the things I just learned over the years, like dealing with these guys and dealing when I say them and and all these things that unfolded. And I would watch and I would listen. I would see. And he was there to film something kind of tied in or not really related to the UFO phenomenon. And if you ever want to talk to him, sometimes I'd rather him put it in his words.
 
 [02:29:19] Art Bell:  
 Yes, I do.
@@ -1241,7 +1241,7 @@ Hi, Annie.
 I was wondering, have you had any family members abducted, parents, or any relatives? And I did have two questions. The second one was, why do they say tell no one? They threaten family members. They threaten people not to say anything, but yet they've told you that your voice will be heard.
 
 [02:47:41] Jim Sparks:  
-Addressing the first question regarding family members, Annie, in in the in the early years, they couldn't have been any more reverse of accepting anything like that could be possible. As the years went on, and my, particularly my mother, started opening up about experiences that she had had, and she only opened up. Now my mom passed away a couple of years ago, but a couple of years before she passed away, she finally opened up to. And this is just human nature. It's like people need backup before because they're afraid to say anything. They don't want people think they're crazy or or and things of that nature. But she opened up and and started describing things that had happened to her, and I knew what they were because she was describing gurnies, and she didn't quite know. My mom was the old Italian, old-fashioned type. She never learned how to drive, and she was just pleased just being in the house and taking care of the family, and that was
+Addressing the first question regarding family members, Annie, in in the in the early years, they couldn't have been any more reverse of accepting anything like that could be possible. As the years went on, and my, particularly my mother, started opening up about experiences that she had had, and she only opened up. Now my mom passed away a couple of years ago, but a couple of years before she passed away, she finally opened up to. And this is just human nature. It's like people need backup before because they're afraid to say anything. They don't want people think they're crazy or or and things of that nature. But she opened up and started describing things that had happened to her, and I knew what they were because she was describing gurnies, and she didn't quite know. My mom was the old Italian, old-fashioned type. She never learned how to drive, and she was just pleased just being in the house and taking care of the family, and that was
 
 [02:48:57] Art Bell:  
 Okay. So she had been abducted.
@@ -1292,7 +1292,7 @@ They came to the door the first time, and I even went to the FBI to try and shak
 Okay. Well, they came to the door and said what?
 
 [02:51:11] Jim Sparks:  
-They said you have to stop talking about it. And I was that's first words out of their mouth. You have to stop talking about it. And I looked at them, and I really did this. I was about to tell you, because I was again a little stronger, more full of you know vinegar so to speak, and and I kept my mouth shut. And if you don't stop talking about it, and you don't keep it to yourself, and these were the guys that were sitting in the car following me around. They finally came to the door. They may affect your family, and so that got me so angry that I I jumped across or leaped across the porch with my hands forward and just put my hands around part of one of their neck and shoulder and and pushed them into the side of the porch and like and I was just so enraged because now what you're threatening I'm going through all of this stuff and now you got the nerve to threaten my family and I was squeezing the guys mostly his shoulder and they stayed 100% and was so eerie art 100% and totally calm the other one didn't do anything I'm holding this guy up against the wall. I know my face must have been red, purple, and green with anger at that point, with all the frustration. And but what made me scared was not because they were there and doing that. Was like they just weren't responding to it. Like you think they would like throw me down or do something like that.
+They said you have to stop talking about it. And I was that's first words out of their mouth. You have to stop talking about it. And I looked at them, and I really did this. I was about to tell you, because I was again a little stronger, more full of you know vinegar so to speak, and I kept my mouth shut. And if you don't stop talking about it, and you don't keep it to yourself, and these were the guys that were sitting in the car following me around. They finally came to the door. They may affect your family, and so that got me so angry that I I jumped across or leaped across the porch with my hands forward and just put my hands around part of one of their neck and shoulder and and pushed them into the side of the porch and like and I was just so enraged because now what you're threatening I'm going through all of this stuff and now you got the nerve to threaten my family and I was squeezing the guys mostly his shoulder and they stayed 100% and was so eerie art 100% and totally calm the other one didn't do anything I'm holding this guy up against the wall. I know my face must have been red, purple, and green with anger at that point, with all the frustration. And but what made me scared was not because they were there and doing that. Was like they just weren't responding to it. Like you think they would like throw me down or do something like that.
 
 [02:52:47] Art Bell:  
 Yeah, that's odd. You'd think they'd take the opportunity to become violent.
@@ -1307,7 +1307,7 @@ For you went
 To the FBI.
 
 [02:53:16] Jim Sparks:  
-I did, and they followed me right straight over there. That was in Houston. I went into the office, and the way the office was set up over there, and I don't know if it's still the same now, but I can describe it. It was fenced, and I went. I parked inside the fenced area, and their car sat outside the fenced area, so they didn't even like budge from the FBI. They just sat out there in their car, and and then I made some not nice gestures at them as I was going up the steps to the front door, like I got you now. I thought I did.
+I did, and they followed me right straight over there. That was in Houston. I went into the office, and the way the office was set up over there, and I don't know if it's still the same now, but I can describe it. It was fenced, and I went. I parked inside the fenced area, and their car sat outside the fenced area, so they didn't even like budge from the FBI. They just sat out there in their car, and then I made some not nice gestures at them as I was going up the steps to the front door, like I got you now. I thought I did.
 
 [02:53:50] Art Bell:  
 So you got in. You got into the FBI building, and no doubt were given an appointment with an agent. Yeah. God, Jim, what did you say?

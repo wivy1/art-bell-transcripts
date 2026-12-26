@@ -260,7 +260,7 @@ I'm curious, George. Since you've been such a mainline journalist for so many ye
 Well, there was some trepidation going in, but I think they had enough confidence in me to know that I would treat it seriously and fairly, and and so they were very supportive. It's my other colleagues in journalism that didn't seem to care for us covering this. It's interesting. I've been - I've been chastised on an ongoing basis. It's really never stopped by - mainly by the newspapers, but other TV and radio stations here in Las Vegas as well. They just can't seem to stand the fact that someone would take this stuff seriously. So they have a lot of fun at my expense.
 
 [00:17:35] Art Bell:  
-I know. I experienced the very same thing since I do a regular weekday show, and I've always let it just sort of run off my back like water off a duck's back. And I I hope you've managed to do the same thing.
+I know. I experienced the very same thing since I do a regular weekday show, and I've always let it just sort of run off my back like water off a duck's back. And I hope you've managed to do the same thing.
 
 [00:17:48] George Knapp:  
 Oh, of course. And a lot of it comes with the territory. You're in the public eye, so you can expect to take some shots. The problem, the thing that bothers me about it is that most of the people taking the shots have never given done a whit of research into the topic, they haven't even driven down the road to Area 51 to check out what might be going on there. They have no idea of the breadth and depth of information that's available in the field for anyone who wants to take the trouble to look at it.
@@ -283,13 +283,13 @@ And unfair too.
 Yes, I thought so at the time. I was absolutely ballistic, but I'm feeling better about it now.
 
 [00:19:06] George Knapp:  
-So it's weird that you know the people that really have no knowledge of the field at all automatically decide that anyone who's involved in it is nuts. And and although there is a certain nut quotient in UFO research, there's a lot of serious people that take it that that do a good job and do good research.
+So it's weird that you know the people that really have no knowledge of the field at all automatically decide that anyone who's involved in it is nuts. And although there is a certain nut quotient in UFO research, there's a lot of serious people that take it that that do a good job and do good research.
 
 [00:19:23] Art Bell:  
 Well, I think the answer is, and those who criticize and write these cartoons might bear in mind, they're easy shots to take, you know. And I and I'm I think we're beginning to get to the point where the public sees them as that many times.
 
 [00:19:40] George Knapp:  
-Well, I hope so. You know, there was - there was one that I did a series here in in Las Vegas on alleged alien abductions, and the the paper just really ripped me anew. And they had - the headline was something about they were kidnapped, emphasis on the nap by aliens, and they dubbed me the Grand Mullah in the Church of Stratospheric Proctology.
+Well, I hope so. You know, there was - there was one that I did a series here in in Las Vegas on alleged alien abductions, and the paper just really ripped me anew. And they had - the headline was something about they were kidnapped, emphasis on the nap by aliens, and they dubbed me the Grand Mullah in the Church of Stratospheric Proctology.
 
 [00:20:02] Art Bell:  
 Oh my God!
@@ -383,7 +383,7 @@ Are we useful idiots for the cover-up? In a way, I wonder about that myself. In 
 [00:32:22] George Knapp:  
 Exactly. You know, it's almost UFO overload these days. You've got shows like Sightings and Encounters and Unsolved Mysteries. You've got The X-Files. You've got the tabloid shows that do it. You've got a lot of radio shows, yours being the preeminent one that discusses these topics. And it and there's so much going on in the field, you can't possibly keep up with it.
 
-Even somebody like Linda or myself, who who do it almost on a full time basis, in that sense, it allows the government to stay off the hook. And I worry that the the public, which the general public, gets so much of this stuff that they they look at it like the movie of the week. "Well, that was interesting. Now let's see what Letterman is doing." You know, switch the channel.
+Even somebody like Linda or myself, who who do it almost on a full time basis, in that sense, it allows the government to stay off the hook. And I worry that the public, which the general public, gets so much of this stuff that they they look at it like the movie of the week. "Well, that was interesting. Now let's see what Letterman is doing." You know, switch the channel.
 
 [00:33:03] Art Bell:  
 Or if finally NBC one night comes on and there's a big story about a landing, you know, something really substantial. Maybe people won't even be all that- I mean, of course, it would be a big story, but not the story it once was. It's as though we're almost ready for it, isn't it?
@@ -449,7 +449,7 @@ Yeah.
 They had what they thought was airborne, human-killing Ebola virus out in Reston, Virginia. They didn't tell the public one damn word. I mean, this is something that could have conceivably spread across and killed everybody, or 90% of the people in this country, had it been real, and it almost was. And they didn't say one word. And and if there is a matter of national security, national health, national concern, I can't think of a bigger one than that. And they didn't tell us until long after the events.
 
 [00:41:57] George Knapp:  
-Well, it's a military mentality that's, you know, been perpetuated since the beginning of the Cold War, maybe even before that. They regard us as not needing to know, and and it's manifested itself in a lot of different ways over the years.
+Well, it's a military mentality that's, you know, been perpetuated since the beginning of the Cold War, maybe even before that. They regard us as not needing to know, and it's manifested itself in a lot of different ways over the years.
 
 [00:42:14] Art Bell:  
 Well, you know, in in some ways I understand that. I mean, in other words, even though the Cold War is supposedly over, it's not exactly, and we are developing new aircraft. And how do you react if I were to say, well, we've got to have an area like Area 51 or an area like it, someplace where we do our secret testing? How do you react to a statement like that?
@@ -490,7 +490,7 @@ Back when Area 2000 was going on, and I was trekking between Las Vegas and Pahru
 
 It didn't fly, George. It wasn't flying. Flight takes speed, you know, for aerodynamic lift. This thing floated above us, just silently, about 150 feet. And George, we stood there and we watched it float out across the Pahrump Valley. And you know, the hairs on the back of my neck were standing up. It's the only sighting I've had.
 
-Then, the next week, some lady sent me a a newspaper clipping from the Pahrump paper saying that a number of people had seen this craft, but that Nellis Air Force Base said, well, there was a secret mission which did overfly the Pahrump Valley. This was in the paper, and that it was a C-130 aircraft. What an insult! I've flown in C-130s. They're noisy as hell, George. It would have rattled my teeth at 150 feet. This was no C-130, and that story was an insult.
+Then, the next week, some lady sent me a newspaper clipping from the Pahrump paper saying that a number of people had seen this craft, but that Nellis Air Force Base said, well, there was a secret mission which did overfly the Pahrump Valley. This was in the paper, and that it was a C-130 aircraft. What an insult! I've flown in C-130s. They're noisy as hell, George. It would have rattled my teeth at 150 feet. This was no C-130, and that story was an insult.
 
 [00:47:30] George Knapp:  
 Well, I've heard similar stories about nearly identical craft from all over the world. Belgians were seeing that. Russians have seen that triangular craft. The Hudson Valley in New York area has seen that triangular craft. I was in Alabama a year and a half ago. I have witnesses on videotape who have described the same thing floating along, completely silent, huge craft.
@@ -632,7 +632,7 @@ It sure was, and it was one hell of an address in Ohio too. Familiar with Richar
 [00:59:07] George Knapp:  
 I sure am. In fact, I was at a conference in Los Angeles yesterday at which Mr. Hoagland was speaking, and and some of the stuff that he's doing right now about the Clementine mission to take photos of the moon is absolutely amazing. Someone has leaked some of those photos to Hoagland, which indicate clear artificial structures on the moon. Where it's going to go, I don't know. I think the work that he's done about Mars is very important. It's very dramatic, and although it has has caused a tidal wave in UFO circles, it doesn't seem to have gone too much further out of that.
 
-It's a similar story with our Russian material. You know, documented proof from a world power, a world government, saying that UFOs are real and they're they're here and they're not ours and they're not the the Russians and and it doesn't seem to make much of an impact outside this little universe of ufology.
+It's a similar story with our Russian material. You know, documented proof from a world power, a world government, saying that UFOs are real and they're here and they're not ours and they're not the the Russians and and it doesn't seem to make much of an impact outside this little universe of ufology.
 
 [00:59:59] Art Bell:  
 It is true. Richard did a story, as you know. He thinks there are some very tall, crystalline-like structures on the moon, and he did a story about the disappearance of one of our satellites. And he believes that it collided as it was coming down with one of these structures. And his technical explanation of the way the signal disappeared almost demanded that what he suggested occurred - the way the signal disappeared. Have you heard him describe that?
@@ -696,7 +696,7 @@ And I didn't- I told my son. I said, "I'm not going to call the police. What for
 All right. Well, it's a good question, George. How many people who see things like this do you think report them? Percentage-wise, I wonder how many actually get reported to any agency.
 
 [01:02:53] George Knapp:  
-I have I have statistics on that. You know, it's a it's an odd dichotomy. 90% of UFO sightings are misidentifications of explainable phenomena, but it's also true that nine out of ten sightings aren't reported at all, and it's easy to understand why. If you call the police in in almost any town, and I'm a big fan of police, but if you call the police, they'll keep you on the line long enough to find out if you're crazy. But they don't take the the report seriously.
+I have I have statistics on that. You know, it's a it's an odd dichotomy. 90% of UFO sightings are misidentifications of explainable phenomena, but it's also true that nine out of ten sightings aren't reported at all, and it's easy to understand why. If you call the police in in almost any town, and I'm a big fan of police, but if you call the police, they'll keep you on the line long enough to find out if you're crazy. But they don't take the report seriously.
 
 The same is true of the military. If you call a base like Nellis, they say we're not interested. They'll even give out a UFO hotline number to send send people down the road. It's interesting that Nellis here in Nevada has never had a UFO sighting, according to a spokesperson that I interviewed.
 
@@ -764,7 +764,7 @@ Well, this is before. This was when they still said they didn't even exist at To
 Well, that's probably it. Could be it.
 
 [01:04:52] Caller 4 (Ed):  
-Could be. You know, I I was observing them when they didn't exist, but I was just wondering where Area 51 was.
+Could be. You know, I was observing them when they didn't exist, but I was just wondering where Area 51 was.
 
 [01:04:59] George Knapp:  
 It's on the other side of the of the test site range. It's east east of Tonopah.

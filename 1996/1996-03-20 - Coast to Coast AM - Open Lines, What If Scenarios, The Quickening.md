@@ -267,7 +267,7 @@ And all of the injustice. I think the crime is part of the quickening. I mean, i
 Well, here's what I want to say. We have always had crime since man has been walking about on earth. After tossed out of Eden, we've had crime of varying kinds. But today's crime is palpably different. In other words, and I love this example. Maybe I wouldn't say love. It's a good analogy. There was a day when robbers would walk into a convenience store, hold a gun on a guy, take what's in the cash register, and get out of there. Today, they walk in, take what's in the cash register, and shoot the guy who's got his hands up and leave?
 
 [00:38:16] Caller 4 (Daryl):  
-That's it, and and I wonder why they do it. I like you know. I think that it's part of the quickening that the reason we're having like the ring of fires going crazy and and like volcanoes going off and stuff.
+That's it, and I wonder why they do it. I like you know. I think that it's part of the quickening that the reason we're having like the ring of fires going crazy and and like volcanoes going off and stuff.
 
 [00:38:30] Art Bell:  
 Mother Earth.
@@ -330,7 +330,7 @@ Yes,
 And he says that that's a bunch of baloney. Anything that we knew about marijuana before 1989 is out the window.
 
 [00:40:25] Art Bell:  
-All right, I I absolutely disagree with you, and the tar's and the things that would damage your lungs, compare cigarette to joint, make marijuana more damaging. Now, arguably, people smoke fewer joints than they do cigarettes. Or else the whole society would be stoned all the time. But don't mislead yourself. It may well be that hemp has a lot of good commercial uses, or that we should even decriminalize the smoking of marijuana. But do not dilute yourself into thinking it's nature's wonder drug. It isn't. Everything of that sort you do has an effect. We'll be back.
+All right, I absolutely disagree with you, and the tar's and the things that would damage your lungs, compare cigarette to joint, make marijuana more damaging. Now, arguably, people smoke fewer joints than they do cigarettes. Or else the whole society would be stoned all the time. But don't mislead yourself. It may well be that hemp has a lot of good commercial uses, or that we should even decriminalize the smoking of marijuana. But do not dilute yourself into thinking it's nature's wonder drug. It isn't. Everything of that sort you do has an effect. We'll be back.
 
 [00:41:56] Art Bell:  
 Good morning, across this great globe of ours. I guess I've got to say that the great globe, and it is a great globe. I'm Art Bell, and I'm going to kind of run over what we're talking about very quickly in a moment for those of you who join us at this hour. Art, it's bad enough that I lose sleep because of your show, but now you've got my 14-year-old son hooked. Would you please tell Cameron to go to sleep? Love your show, Terry, listening to KVI in Seattle. Cameron, turn off that radio and go to bed now. I said, turn it off, Cameron. Now. 
@@ -2296,7 +2296,7 @@ Hi, Bill.
 You went off the air here about an hour and fifteen minutes ago, and I only caught the last half hour. And did I hear you correctly to say that Richard Hoagland won't be covered by TV?
 
 [02:40:10] Art Bell:  
-Well, there's going to be some television there, certainly, but but we don't think at this moment C-SPAN is going to cover it, but it might. You know, plans could change at the last moment. We just don't know.
+Well, there's going to be some television there, certainly, but we don't think at this moment C-SPAN is going to cover it, but it might. You know, plans could change at the last moment. We just don't know.
 
 [02:40:22] Caller 36 (Bill):  
 Well, let me throw an idea by you, just for future reference. I have a client and a very dear friend who is extremely big in international television networking, kind of a William Paley type.
@@ -2485,7 +2485,7 @@ And I really want your book, but every time I call, they want a credit card numb
 Well, you can send a check.
 
 [02:45:31] Caller 38:  
-Well, I I would like to know the number where I could send the check.
+Well, I would like to know the number where I could send the check.
 
 [02:45:36] Art Bell:  
 Well, they'll give you that. Oh. If you call that eight hundred number and say, " Give me the address where I can send the check?

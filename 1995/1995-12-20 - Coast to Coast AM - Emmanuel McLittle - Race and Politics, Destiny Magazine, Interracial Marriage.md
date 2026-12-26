@@ -60,7 +60,7 @@ Well, my dad was slung steel at Ford Motor Company's Rouge plant in Dearborn, Mi
 A good job.
 
 [00:07:10] Emmanuel McLittle:  
-Yeah, pretty good job. He was not around psychologically. Provided little support in terms of growing, wondering, and developing young men. Six of my brothers, and as I said earlier, I found frequent and comfortable escape watching things like Bonanza on TV that took me to another place, and and I think that was the genesis of my later years finding particular enjoyment, not doing some of the things that some of my friends would do. I enjoyed a ride eighty miles away into the country, and I enjoyed the hills and the quiet and the cow poop and the sense of serenity that I found, and it never left me. And when I was able to decide what I was going to do in terms of where I was going to live, I found a place called Selma, Oregon, that provides a similar scenery and a similar feel to what I found very comfortable at six years old.
+Yeah, pretty good job. He was not around psychologically. Provided little support in terms of growing, wondering, and developing young men. Six of my brothers, and as I said earlier, I found frequent and comfortable escape watching things like Bonanza on TV that took me to another place, and I think that was the genesis of my later years finding particular enjoyment, not doing some of the things that some of my friends would do. I enjoyed a ride eighty miles away into the country, and I enjoyed the hills and the quiet and the cow poop and the sense of serenity that I found, and it never left me. And when I was able to decide what I was going to do in terms of where I was going to live, I found a place called Selma, Oregon, that provides a similar scenery and a similar feel to what I found very comfortable at six years old.
 
 [00:08:19] Art Bell:  
 When when you were watching Bonanza?
@@ -356,7 +356,7 @@ Now you think that was a big part of the huge
 Factor. In other words, she should have never been with him. And nobody knows how O.J. Simpson and his wife got together. But the story is, she chased him. She she demanded to have him. She took him away from his beautiful black wife and family. You see, and this is the kind of thing that you you cannot get an individual to speak about in an honest sense.
 
 [00:40:16] Art Bell:  
-Well, I I would say okay, but that happens in the white community. I mean, a lot of wives out there who have had their husbands taken away by members of the same sex.
+Well, I would say okay, but that happens in the white community. I mean, a lot of wives out there who have had their husbands taken away by members of the same sex.
 
 [00:40:25] Emmanuel McLittle:  
 Not a lot.
@@ -631,7 +631,7 @@ I don't know anything. I don't know anything about all of that. A wise man, a wi
 But you're not operating on a natural ability. You're operating on what you learned, learned behavior. And if you want to go back to something natural, seek what prophets had, seek what Moses taught, and you ain't going to be able to find it unless you unless you look at the Quran and you'll find human beings have not changed since the time of Adam, since the time of Noah, well, we
 
 [01:03:03] Emmanuel McLittle:  
-We definitely disagree on where we ought to look for truth. But we, you are from my old country, and I'm happy to talk to you. And I I think that I'd like to get to some of the my enemies Art Bell is looking for in Detroit.
+We definitely disagree on where we ought to look for truth. But we, you are from my old country, and I'm happy to talk to you. And I think that I'd like to get to some of the my enemies Art Bell is looking for in Detroit.
 
 [01:03:23] Caller 1:  
 Who is enemy?
@@ -733,7 +733,7 @@ Self-destructed.
 Yes, and you know, had you any idea that that you were going to somehow break out of the mold or get away from Detroit in a way which which allowed yourself to be free thinking? You know, it it was almost impossible to do it there. So I can understand where you come from by going to Oregon. You know.
 
 [01:12:37] Emmanuel McLittle:  
-Well, I didn't come to Oregon right away. I have gradually moved, and I I wasn't leaving blacks. I was leaving pathology that I observed from my front porch. The crime, the hell, the stealing, the kinds of things that no individual, regardless of color, wants to live around. And let me tell you, one of the most threatening things, it seems to me, one of the most threatening things, especially to white liberals, is a black who's free thinking.
+Well, I didn't come to Oregon right away. I have gradually moved, and I wasn't leaving blacks. I was leaving pathology that I observed from my front porch. The crime, the hell, the stealing, the kinds of things that no individual, regardless of color, wants to live around. And let me tell you, one of the most threatening things, it seems to me, one of the most threatening things, especially to white liberals, is a black who's free thinking.
 
 [01:13:15] Caller 2:  
 That's right.
@@ -1060,7 +1060,7 @@ No. But I understand. But don't you feel? Let me tell you that that I have an 18
 Yes,
 
 [01:24:07] Caller 4:  
-And you know, marriage in at its best is is work, and I think that's true regardless of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
+And you know, marriage in at its best is is work, and I think that's true regardless of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
 
 [01:25:02] Unknown Speaker 4:  
 Yeah.
@@ -1075,7 +1075,7 @@ All right, ma'am.
 Thank you. Let me let me just say one other thing. Had you married a man of your own race, you may have been forced to deal with unresolved conflicts with your dad.
 
 [01:25:22] Caller 4:  
-Oh well, okay. I I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in in some of your responses, and and I, you know, I was I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
+Oh well, okay. I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in in some of your responses, and and I, you know, I was I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
 
 [01:25:46] Emmanuel McLittle:  
 The best of luck to you, lady.
@@ -1084,7 +1084,7 @@ The best of luck to you, lady.
 Thank you, sir. Thank you.
 
 [01:25:49] Art Bell:  
-You're welcome. So there are differences, and to some degree, Emanuel, I I find you also overreactive to some of this. You know, overreacting to somebody.
+You're welcome. So there are differences, and to some degree, Emanuel, I find you also overreactive to some of this. You know, overreacting to somebody.
 
 [01:26:02] Emmanuel McLittle:  
 How so? How so? Overreactive. I simply see what I see, and I say what I see, and that's fine. And I'm not a nice guy. I say what I see. I'm a real free thinker. I hope to make friends with Art Bell, but I'm going to say exactly what I see coming out of Art Bell. Well, just as I would, the guy that I stand in back of in the grocery store, I'll probably be a little more friendly.
@@ -1924,7 +1924,7 @@ I found myself easily, without strain, on your side. You're undeniably right wit
 Yeah,
 
 [02:22:31] Art Bell:  
-I I agree with all that, Emanuel. The only place that you and I differ is in how we are to get ultimately to where the racial differences don't matter. And I think that means a mixing of the races. And you don't. I mean, that's
+I agree with all that, Emanuel. The only place that you and I differ is in how we are to get ultimately to where the racial differences don't matter. And I think that means a mixing of the races. And you don't. I mean, that's
 
 [02:22:49] Emmanuel McLittle:  
 Yes.
@@ -2103,7 +2103,7 @@ I understand that, but you're saying if he had never left his first wife, this n
 What? I'm trying to get something across. More than leave his first wife, work, understand, persevere through that time that's difficult for every couple. That's what needs to have happened with O.J., Emanuel, and many millions of us. Something happens, and I characterize that. I marked the time when I said, "When the sex gets customary," and I was no different than most other people. I married my wife at a very young age because simply she was a beautiful woman, an 18-year-old beautiful woman, and that was the one reason. She was also a very very nice person inside, but I didn't discover that for 10 years.
 
 [02:29:08] Art Bell:  
-Well, that's no different than many other people, and and what my argument with you has been all night, is that that can be the very same situation with a black man and a white woman, white woman black man, or brown or any other color, Asian, whatever. These same forces come to bear, and same reasons for initial marriage, and then same same.
+Well, that's no different than many other people, and what my argument with you has been all night, is that that can be the very same situation with a black man and a white woman, white woman black man, or brown or any other color, Asian, whatever. These same forces come to bear, and same reasons for initial marriage, and then same same.
 
 [02:29:33] Emmanuel McLittle:  
 I say with an added complication.
@@ -2148,7 +2148,7 @@ Yes,
 Called understanding, common sense that has been ripped from the psyche of most Americans. Not by somebody who did it by accident.
 
 [02:30:59] Caller 16 (LaFrance):  
-I agree. I totally agree with what you're saying. And but I I well what what I have to contain myself with Art is that he tries to rip you apart only because only because he he disagrees and and it but it bothers him vehemently on perhaps something that he's dealing with himself
+I agree. I totally agree with what you're saying. And but I I well what what I have to contain myself with Art is that he tries to rip you apart only because only because he disagrees and and it but it bothers him vehemently on perhaps something that he's dealing with himself
 
 [02:31:24] Emmanuel McLittle:  
 And this is the reason that even you when you make contact with people in your life that disagree with you don't get too upset. You don't know the reasons that they disagree, and you don't know. For an example, if you sit down and talk to a white man, are you black?
@@ -2220,7 +2220,7 @@ Wait a minute, sir. You asked him how he felt. Let him answer.
 Okay.
 
 [02:36:31] Emmanuel McLittle:  
-Didn't help us very much. You've heard me say several times that there comes a period when difficulty and all of the fantasies that we went into the decision to select some of our mates is stripped away. Nine, ten, twelve years for some people, a difficulty arises that is painful, confusing, and sometimes puts in us a flight-or-fight response. And usually we run away from a pain that we don't want to face. It is exactly the pain that we need to face that gives us a boost into that second layer of maturity that is in everyone if we would just stay. And there are other things in life that does it, you know, basic training. There's a lot of things that does it, but one thing for sure that does the most for men and women to reach this level of maturity and perceptiveness is weathering that storm. And and if I've done anything right in my life, is I'm married to my wife for 28 years, February 16th, and it has been stormy, but recently there is a friendship growing that I wouldn't exchange for anything.
+Didn't help us very much. You've heard me say several times that there comes a period when difficulty and all of the fantasies that we went into the decision to select some of our mates is stripped away. Nine, ten, twelve years for some people, a difficulty arises that is painful, confusing, and sometimes puts in us a flight-or-fight response. And usually we run away from a pain that we don't want to face. It is exactly the pain that we need to face that gives us a boost into that second layer of maturity that is in everyone if we would just stay. And there are other things in life that does it, you know, basic training. There's a lot of things that does it, but one thing for sure that does the most for men and women to reach this level of maturity and perceptiveness is weathering that storm. And if I've done anything right in my life, is I'm married to my wife for 28 years, February 16th, and it has been stormy, but recently there is a friendship growing that I wouldn't exchange for anything.
 
 [02:37:50] Caller 17 (Ed):  
 Well, that's really refreshing. You know, you listen to all the talk shows, you listen to these psychologists that come on the air. The attitude is basically, if you got a problem, then ditch the guy. You know,

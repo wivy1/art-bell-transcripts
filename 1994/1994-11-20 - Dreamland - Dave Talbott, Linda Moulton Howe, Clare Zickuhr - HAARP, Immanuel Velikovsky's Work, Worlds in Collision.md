@@ -401,7 +401,7 @@ What would Earth have been like, Dave, with Saturn in that position?
 [00:52:12] Dave Talbott:  
 Well, I'm not able to address myself the dynamic issues or the meteorological issues from any scientific vantage point. I can only talk about the apparent themes of a collective recollection. Now, the recollection is it was an age before seasons. It was an age before cosmic cycles. There was no clear distinction of day and night. 
 
-So I have supposed that we were part of a primitive planetary system in which we were moving through some diffused gaseous envelope, perhaps extending out from Saturn, and so that we were not experiencing the normal cosmic cycles. There was more of a greenhouse effect, perhaps, and and that general diffusion of light tended to subdue the normal clear distinction between day and night. But in a subsequent period, that that idyllic setting on planet Earth is is ruptured.
+So I have supposed that we were part of a primitive planetary system in which we were moving through some diffused gaseous envelope, perhaps extending out from Saturn, and so that we were not experiencing the normal cosmic cycles. There was more of a greenhouse effect, perhaps, and that general diffusion of light tended to subdue the normal clear distinction between day and night. But in a subsequent period, that that idyllic setting on planet Earth is is ruptured.
 
 [00:53:11] Art Bell:  
 Well, you suggest idyllic, but by today's ecological standards, under those conditions, life as we know it might not even be possible.
@@ -512,7 +512,7 @@ I believe that configuration can be reconstructed down to a surprising level of 
 
 It's just that we've tried to interpret that story by reference to our sky today, and none of the story or none of the aspects of the story make any sense in reference to our sky today.
 
-Now, Sitchin is really coming from a completely different vantage point, and I and I really don't have an opinion other than this. I do feel that his approach to Mesopotamian gods that I did observe in a and I cannot recall the name of this particular book. I did feel that he was not representing the context in which those figures are actually presented in historical sources. He was not representing those contexts properly, but but beyond that, I don't have anything anything to observe on that.
+Now, Sitchin is really coming from a completely different vantage point, and I and I really don't have an opinion other than this. I do feel that his approach to Mesopotamian gods that I did observe in a and I cannot recall the name of this particular book. I did feel that he was not representing the context in which those figures are actually presented in historical sources. He was not representing those contexts properly, but beyond that, I don't have anything anything to observe on that.
 
 [01:03:08] Caller 3:  
 Well, his theory is that he got this information by decoding ancient records way way back, maybe 30,000 years ago.
@@ -545,7 +545,7 @@ Yes.
 All right.
 
 [01:04:41] Dave Talbott:  
-No, I think actually there is to the contrary evidence that he he worked through a systematic set of findings to draw his conclusions.
+No, I think actually there is to the contrary evidence that he worked through a systematic set of findings to draw his conclusions.
 
 [01:04:53] Art Bell:  
 So the answer is no.
@@ -666,7 +666,7 @@ And it would be so big, it would be visible from the to the north, even from the
 [01:09:35] Dave Talbott:  
 No, no, I'm saying that they wouldn't have seen it from the southern hemisphere. The accounts, the mythology, the symbolism would have originated in that hemisphere where it was visible, but there was apparently substantial migration southward of those images and symbols.
 
-For example, at Cusco, in, I think, in Peru, the, the temple to the former superior sun god has an opening to the north, which was noted by Zelia Nuttall in her pioneering work on the origins of civilization, and she claimed that that myth of the former polar luminary was carried southward. In other words, the myth originated in the northern hemisphere. That's very interesting. This is why we, we have such extraordinary parallels in the myths of this ancient sun god, the cultural hero, and so on, from Alaska to Peru.
+For example, at Cusco, in, I think, in Peru, the temple to the former superior sun god has an opening to the north, which was noted by Zelia Nuttall in her pioneering work on the origins of civilization, and she claimed that that myth of the former polar luminary was carried southward. In other words, the myth originated in the northern hemisphere. That's very interesting. This is why we, we have such extraordinary parallels in the myths of this ancient sun god, the cultural hero, and so on, from Alaska to Peru.
 
 [01:10:39] Caller 7 (Andrew):  
 Is this the same then Venus perturbation that Velikovsky talks about in 1500 BC, associated with the Jewish people leaving Egypt and the polar shift that caused the Red Sea to split and the amount of carbon dioxide in the air leading to the creation of manna? Carbon- what he considered to be a reaction between lightning and the carbon in the sky. Could you elaborate?
@@ -922,7 +922,7 @@ The first expressions of the religions were intimately tied to these great mythi
 Well, what would be the best example you could give us of of that tracing some of the modern religions?
 
 [01:25:38] Dave Talbott:  
-Well, let's just take the ancient Egyptians because they are so ancient and they're so well expressive of the origins of civilization and the profound orientation to the sky. The original sun god, Atum-Ra, is remembered as as having presided over a golden age. He is remembered as the prototype of kings in the sky, organizing a celestial kingdom that became the model, the exemplary kingdom in the sky that was the model for the kingdom on earth. But that figure eventually fades into the background. The end of the the age of Atum- Atum-Ra really is characterized by overwhelming catastrophes and wars of the gods.
+Well, let's just take the ancient Egyptians because they are so ancient and they're so well expressive of the origins of civilization and the profound orientation to the sky. The original sun god, Atum-Ra, is remembered as as having presided over a golden age. He is remembered as the prototype of kings in the sky, organizing a celestial kingdom that became the model, the exemplary kingdom in the sky that was the model for the kingdom on earth. But that figure eventually fades into the background. The end of the age of Atum- Atum-Ra really is characterized by overwhelming catastrophes and wars of the gods.
 
 Now that myth is really universal. You see the same thing in the age of Cronos, for example, which is remembered as the golden age. And Cronos was the prototype of kings in the sky. The end of the age of Cronos meant the birth of catastrophe, the wars of the gods, the clash of the Titans, and so on. Well, Cronos was, of course, the Greek name of the planet Saturn.
 
@@ -941,7 +941,7 @@ Oh yeah.
 That's a good point.
 
 [01:27:29] Dave Talbott:  
-Oh yes. And and now there was a there was, of course, a pervasive myth across India of the ancient central light of heaven, Brahma. Brahma was remembered as the light which achieved the center and and rose and sat no more, and presided over a a golden age.
+Oh yes. And and now there was a there was, of course, a pervasive myth across India of the ancient central light of heaven, Brahma. Brahma was remembered as the light which achieved the center and and rose and sat no more, and presided over a golden age.
 
 Now that age of perfection ended in a sweeping catastrophe, and it's really a myth that corresponds perfectly with the myths of other ages, with the myths of golden ages around the world.
 
@@ -1124,7 +1124,7 @@ Have you seen Generations yet?
 No, not yet.
 
 [01:44:18] Dave Talbott:  
-Well, Art, he just mentioned the concept of alignment, and and there is an ancient mythical concept that is very crucial here, and it's fundamental to the entire reconstruction that I'm offering, and that is the myth of the Great Conjunction. The the myth is that the planets stood in line during the mythical Golden Age.
+Well, Art, he just mentioned the concept of alignment, and and there is an ancient mythical concept that is very crucial here, and it's fundamental to the entire reconstruction that I'm offering, and that is the myth of the Great Conjunction. The myth is that the planets stood in line during the mythical Golden Age.
 
 There was an alignment or conjunction of planets of a different sort than we see today. Today it's a very tentative and ephemeral alignment, and very remote from us. But the planetary system that I am proposing we experienced so dramatically just a few thousand years ago involved a sustained conjunction of Saturn and Jupiter. The two bodies were moving on synchronous orbit, so we could not even see Jupiter.
 
@@ -1212,7 +1212,7 @@ Yes.
 I was wanting to ask him what- well, what was the significance of the sun then? What did the sun itself serve as?
 
 [01:49:47] Dave Talbott:  
-Well, I don't have any doubt that the sun was present, but it wasn't the subject of the myths. What the myths were focused on was an evolving, spectacular configuration in the sky. It was immense. It was extremely close to the Earth. It was catastrophic. The fate of man hung in the the balance.
+Well, I don't have any doubt that the sun was present, but it wasn't the subject of the myths. What the myths were focused on was an evolving, spectacular configuration in the sky. It was immense. It was extremely close to the Earth. It was catastrophic. The fate of man hung in the balance.
 
 The the reason why I say the body we call sun was there is that that configuration of planets involved a spectacular crescent on Saturn. Now, as the Earth was, as the axis of the Earth was turning, that crescent revolved visually around the polar center, and that gave the ancient daily cycle, the relationship of that crescent to the archaic cycle of day and night, is very clearly established.
 

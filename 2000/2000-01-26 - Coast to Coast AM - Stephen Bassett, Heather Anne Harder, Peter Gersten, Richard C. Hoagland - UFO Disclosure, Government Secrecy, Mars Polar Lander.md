@@ -32,7 +32,7 @@ So when we get to the part of this night where Richard is going to be on, we wil
 It's an Associated Press story. It goes on to say, similar cases have been reported in China and Brazil, with even bigger pieces of ice. Brace yourself. One being 440 pounds, said the phenomena is indeed very unusual, and they can't really explain it. But yeah, they're saying it, you know, it came out of the.
 
 [00:08:30] Art Bell:  
-Well, here, here, one professor at Madrid's autonomous university questioned how ice could form in the atmosphere because that layer has very little moisture. Good point. And here, an Italian workman has just been hit on the head by a lump of ice weighing about 2 pounds, which fell out of the sky just yesterday. Twenty-four year old man, not seriously hurt. Luckily, he was wearing two hats. Now, I guess if you were a workman, you would wear a hard hat. He was wearing two hats. It's a quote from a doctor in Italy. Indeed, another one-a lump of ice the size of a pumpkin-landed in central Milan, Italy yesterday, hitting a car. Weighed 11 pounds. No, no, this is a second one, eleven pounder that landed on a golf course near Rome. So, ice falleth from the heavens all over the place. Is there somebody out there breaking open seals? What's going on? What in the world world is going on. So anyway, in a moment we'll be back and we will continue. Coming shortly, a disclosure two thousand. Now one more thing. This is really interesting. I think it's really interesting. As you know, we had a telephone outage. I was harping on this last night, right? We had a telephone outage, and it seems that some Sprint equipment went belly up, or somebody turned a breaker off, is what it said. I think. Anyway, Sprint made a report to the Federal Communications Commission, which included some pretty wild stuff. We've got it up on my website now, you can see it, including an admission about the existence apparently of Area 51. I mean, that was one of the areas down by the outage. It took out Parma, it took out a part of Las Vegas, I guess, and and military base Area 51, which of course, as you know, does not exist. But they put it in there. They put it up on the FCC page. We talked about it. We put a copy of it up, a link to the the government site where it was. Then Sprint wrote a letter yesterday asking to have it taken off
+Well, here, here, one professor at Madrid's autonomous university questioned how ice could form in the atmosphere because that layer has very little moisture. Good point. And here, an Italian workman has just been hit on the head by a lump of ice weighing about 2 pounds, which fell out of the sky just yesterday. Twenty-four year old man, not seriously hurt. Luckily, he was wearing two hats. Now, I guess if you were a workman, you would wear a hard hat. He was wearing two hats. It's a quote from a doctor in Italy. Indeed, another one-a lump of ice the size of a pumpkin-landed in central Milan, Italy yesterday, hitting a car. Weighed 11 pounds. No, no, this is a second one, eleven pounder that landed on a golf course near Rome. So, ice falleth from the heavens all over the place. Is there somebody out there breaking open seals? What's going on? What in the world world is going on. So anyway, in a moment we'll be back and we will continue. Coming shortly, a disclosure two thousand. Now one more thing. This is really interesting. I think it's really interesting. As you know, we had a telephone outage. I was harping on this last night, right? We had a telephone outage, and it seems that some Sprint equipment went belly up, or somebody turned a breaker off, is what it said. I think. Anyway, Sprint made a report to the Federal Communications Commission, which included some pretty wild stuff. We've got it up on my website now, you can see it, including an admission about the existence apparently of Area 51. I mean, that was one of the areas down by the outage. It took out Parma, it took out a part of Las Vegas, I guess, and and military base Area 51, which of course, as you know, does not exist. But they put it in there. They put it up on the FCC page. We talked about it. We put a copy of it up, a link to the government site where it was. Then Sprint wrote a letter yesterday asking to have it taken off
 
 [00:10:59] Art Bell:  
 The government site, and they put that up on the government site. So we we put that letter up. Then last night, after most of you would have left me, or I would have left most of you in the last hour, we lost phone service again for about 13 minutes, all phone and internet service went down like somebody like a knife, a hot knife through butter. And in view of the fact that we were discussing all of this last night, I find that a little curious, frankly. I wonder if somebody said, " Boy, enough of him," and threw the switch. Now I believe in coincidence, but not that much.
@@ -569,7 +569,7 @@ Now, I happen to think that John McCain has some pretty interesting ideas and de
 So do I.
 
 [01:04:50] Richard C. Hoagland:  
-And should go the distance, but not if he's not going to level. And and one of the questions you might pitch to McCain is simply, Senator, you expect us to believe you are the reform candidate? You are going to come in and clean house, and you are going to reform a system which is in bad need of repair. If we can't trust you to be honest on the simple question, what flew over Phoenix where 10,000 people saw it, and you did not even call for any minimal investigation. How can we trust you on any of your other positions in your run for the presidency? And I guarantee you that one question will get headlines in the Washington Post.
+And should go the distance, but not if he's not going to level. And one of the questions you might pitch to McCain is simply, Senator, you expect us to believe you are the reform candidate? You are going to come in and clean house, and you are going to reform a system which is in bad need of repair. If we can't trust you to be honest on the simple question, what flew over Phoenix where 10,000 people saw it, and you did not even call for any minimal investigation. How can we trust you on any of your other positions in your run for the presidency? And I guarantee you that one question will get headlines in the Washington Post.
 
 [01:05:28] Art Bell:  
 Well, we've got the audience that'll do it. I guarantee that it'll be interesting to see what occurs. I poor Senator McCain has enough troubles right now, though, as you well know, he's involved in this big, stupid brouhaha about abortion and what he would do or not do with his daughter.
@@ -599,7 +599,7 @@ No, it was directly between letters that were exchanged between her office and h
 I really like McCain. He's he's. They say he's got a temper. That was a big wrap. I kind of like a guy myself with a temper. A little bit of a temper'd be nice for a change. I just I think that you know I mean here's a guy who was tortured as a POW. I I just I I think he's hardened. I think he's real, and I guess we can ask him these questions. It's going to be hard for him, and he's kind of suffering now under a bit of an attack as it is. But yeah, I'd like to hear the question.
 
 [01:08:59] Richard C. Hoagland:  
-Well, he can only rise to the challenge. Remember, if McCain is not willing to be honest with the American people on something that he knows, it's not like this is five states away and has nothing to do with him. The Phoenix Lights situation and what happened with ten thousand voters and the constituency was right in his backyard, and as their representative, as their senior senator in Congress, he he owed them something more than an answer to Frances that I you know asked the Air Force and there's nothing there. You know, end of discussion.
+Well, he can only rise to the challenge. Remember, if McCain is not willing to be honest with the American people on something that he knows, it's not like this is five states away and has nothing to do with him. The Phoenix Lights situation and what happened with ten thousand voters and the constituency was right in his backyard, and as their representative, as their senior senator in Congress, he owed them something more than an answer to Frances that I you know asked the Air Force and there's nothing there. You know, end of discussion.
 
 [01:09:30] Stephen Bassett:  
 At least he didn't put on a have one of his staff put on an ET mask and trot him out in front of a microphone as the governor did. Again, that's the old days. I mean, I think it's time for the politicians, the people who want our votes and our money to go and serve us, supposedly in Washington. It's time they got to realize that that those days are over, and that we expect straight answers, we expect honest answers, and we're going to keep asking them and bugging them until they give it to us.
@@ -698,7 +698,7 @@ But even all that given, again, I said, well, I'm really serious about this audi
 By the way, Steve, you've missed only one. We only have nine questions. We need a tenth.
 
 [01:20:05] Stephen Bassett:  
-Oh, there's going to be more. This list will probably expand to thirty or forty questions over the next 30 days. I expect people to be emailing in suggestions to be more added. But but the thing is that the questions are crafted. They're not just casual. There are a lot of questions you could ask about this subject that would be so easy to blow off that it would be gone and over and gone in a second. Sure, they've got to be questions that really force them to address a grounded, reality-based issue. You know, Corso did exist. He wrote a book. He's dead, but the book's still here. That kind of thing. He was a real player.
+Oh, there's going to be more. This list will probably expand to thirty or forty questions over the next 30 days. I expect people to be emailing in suggestions to be more added. But the thing is that the questions are crafted. They're not just casual. There are a lot of questions you could ask about this subject that would be so easy to blow off that it would be gone and over and gone in a second. Sure, they've got to be questions that really force them to address a grounded, reality-based issue. You know, Corso did exist. He wrote a book. He's dead, but the book's still here. That kind of thing. He was a real player.
 
 [01:20:38] Richard C. Hoagland:  
 He was a real member of the of the intelligence establishment. He was an advisor to President Eisenhower. And it's no shame to get up and read the question. Sure, they start
@@ -990,7 +990,7 @@ Sure. Now let me let me go back to one other point. When you say NASA, remember 
 All right, so you believe it's about to happen. Stephen is lobbying for it to happen, but Peter Gersten, he's in court. Peter, the quiet one here, batting his head against the wall, and he actually doesn't think it's going to happen. So, an obvious question for Peter is: Peter, if you don't think disclosure is going to occur, why are you consistently going into court battles that you will not win?
 
 [01:45:30] Peter Gersten:  
-I don't think disclosure is going to occur voluntarily. I think possibly through the judicial process, we can cause something to occur that might not ordinarily occur if we can open the door a little bit through a hearing, through calling witnesses, presenting evidence, possibly we can create a result that wouldn't ordinarily occur through, say, congressional hearings or or the political process.
+I don't think disclosure is going to occur voluntarily. I think possibly through the judicial process, we can cause something to occur that might not ordinarily occur if we can open the door a little bit through a hearing, through calling witnesses, presenting evidence, possibly we can create a result that wouldn't ordinarily occur through, say, congressional hearings or the political process.
 
 [01:45:59] Richard C. Hoagland:  
 Well, let me give you one example, specifically on NASA and this film. You you try to subpoena or you demand through FOIA all documents relating to what went on between NASA and Disney relating to this film.
@@ -1008,7 +1008,7 @@ Absolutely. Thank you.
 Subject to the Freedom of Information Act,
 
 [01:46:29] Stephen Bassett:  
-And and possibly, and this is where it gets interesting. If it's possible to use NASA's relationship with JPL as a basis to try to get at JPL documents with respect to the last three Mars missions, and particularly the one that filmed Cydonia, that could be very intriguing. And I would encourage you to do it. One reason being that the public is a little less sympathetic to FOIs at the Defense Department, Army, intelligence agencies, because they sort of know that well, you know, we have to have our secrets and we all keep them safe. NASA is a civilian, supposedly space agency doing science, and I think they'd be much more supportive of efforts to get information about extremely interesting stuff. And and upset if if you get the same kind of stonewalling that you're getting from the agent and military agencies. know, I would certainly encourage you to to come up with some some good, cleverly done FOIAs targeting NASA and, if possible, JPL.
+And and possibly, and this is where it gets interesting. If it's possible to use NASA's relationship with JPL as a basis to try to get at JPL documents with respect to the last three Mars missions, and particularly the one that filmed Cydonia, that could be very intriguing. And I would encourage you to do it. One reason being that the public is a little less sympathetic to FOIs at the Defense Department, Army, intelligence agencies, because they sort of know that well, you know, we have to have our secrets and we all keep them safe. NASA is a civilian, supposedly space agency doing science, and I think they'd be much more supportive of efforts to get information about extremely interesting stuff. And and upset if if you get the same kind of stonewalling that you're getting from the agent and military agencies. know, I would certainly encourage you to come up with some some good, cleverly done FOIAs targeting NASA and, if possible, JPL.
 
 [01:47:25] Richard C. Hoagland:  
 Well, NASA, go ahead, Peter.
@@ -1155,7 +1155,7 @@ The same kind you got on your roof if you're still not bugged in the cable and y
 Sure, I've got one.
 
 [01:58:24] Richard C. Hoagland:  
-There are a few records still equipped to to listen to UHF transmissions or noise or signals coming from outer space. One of them is the big 250 foot antenna at Jodrell Bank in England. Another one is the antenna at Arecibo,
+There are a few records still equipped to listen to UHF transmissions or noise or signals coming from outer space. One of them is the big 250 foot antenna at Jodrell Bank in England. Another one is the antenna at Arecibo,
 
 [01:58:40] Art Bell:  
 Right?
@@ -1531,7 +1531,7 @@ Yeah, but my point is, why would they allow from a from a budget point of view, 
 Because you're dealing with a secret rogue group. You're not dealing with official policy. I have said from the beginning that this is being done by a handful of people who are in positions to give orders and no one questions, and the left hand does not know what the right hand is doing.
 
 [02:18:08] Art Bell:  
-I know, but they're threatening the goose that lays the golden egg and the $160 million golden egg. If if the funding is cut, they can't play games anymore, can they?
+I know, but they're threatening the goose that lays the golden egg and the $160 million golden egg. If the funding is cut, they can't play games anymore, can they?
 
 [02:18:17] Richard C. Hoagland:  
 Well, but maybe there that's not their only source of funding, and maybe NASA is been a false front town from their perspective. Maybe they want NASA to die, as we said, you know, on our last appearance. There's a lot of ifs here that we cannot begin to speculate about because we have no data. What we do have data as of this evening is that after two efforts that were detected apparently on December 18th and January 4th, the same guy Ivan Linscott persevered and his team through apparently heard a successful signal on UHF this afternoon.
@@ -1945,7 +1945,7 @@ To not look at Venus.
 Now, what do you mean by that?
 
 [02:39:06] Caller 3 (Larry):  
-It's like they they get everyone to to go to the mission to Mars to.
+It's like they they get everyone to go to the mission to Mars to.
 
 [02:39:12] Art Bell:  
 Oh, I see. Oh, I see. All right. Why all the diversions? Why all of the concentration on Mars? Well, the obvious answer is it's closer.
@@ -1992,7 +1992,7 @@ If if we are correct and it's sitting safe and sound at Cydonia, then there's no
 One one possibility. But let's for a second assume what they're saying is true-that it's down about where it was supposed to be, but it's tipped over, you know, down on the side of a mountain, or in a crevice, or whatever in the hell. What can they send on UHF to try and resurrect the mission?
 
 [02:42:14] Richard C. Hoagland:  
-Well, remember they sent the commands to to have the UHF system fire back.
+Well, remember they sent the commands to have the UHF system fire back.
 
 [02:42:19] Art Bell:  
 Correct.

@@ -55,7 +55,7 @@ Hello.
 Yeah, three or four things I'd like to talk about. First off, I don't think the terrorists got a stiff enough sentence. I think they should have gotten the death penalty. I hope the crime bill adds the death penalty for any terrorists that come here and kill Americans in the future.
 
 [00:20:59] Art Bell:  
-Well, there is though it was a federal crime, and and I suppose technically they might have received it. I know there's no death penalty in New York.
+Well, there is though it was a federal crime, and I suppose technically they might have received it. I know there's no death penalty in New York.
 
 [00:21:07] Caller 1:  
 I know, but if if the crime bill establishes a death penalty for any foreign terrorists that come to America, the United States America, and kill Americans, then that would take precedence over what New York has.
@@ -178,7 +178,7 @@ Yes, and lowered gently to the ground.
 And your father witnessed that?
 
 [00:25:14] Caller 2:  
-He did not. He saw me get hit, and I'm not sure if he he noticed how far I flew or anything like that. And he didn't see, you know, any any physical being at all. But after I was laying on the ground on my back, then this, and I'll call him a guy. I mean, you know, but he held my head in his lap.
+He did not. He saw me get hit, and I'm not sure if he noticed how far I flew or anything like that. And he didn't see, you know, any any physical being at all. But after I was laying on the ground on my back, then this, and I'll call him a guy. I mean, you know, but he held my head in his lap.
 
 [00:25:39] Art Bell:  
 It was a guy angel.
@@ -1140,7 +1140,7 @@ And I hadn't heard anybody comment about it.
 Well, that's because it hasn't happened yet. Yes, we've been aware of the ongoing dialogue and the fact that he was probably going to have to plead guilty to at least one felony and all the rest of it, but it has still not happened.
 
 [01:16:27] Caller 14:  
-Uh huh. Okay. And on Angels, I have a story. I know you're not going to believe, but it is true. About eight months before George Bush went to got out of office, he was visited by an angel, and my pastor had talked about across the pulpit after our church affiliation had their general conference. And the first time George Bush saw the angel, he didn't know who it was, and I guess he just kind of thought he was dreaming. He went back to sleep, and then I don't know how long had passed, but the angel had woke him up again, and he asked him who he was, and he he told him that he had a message from him to him, and that he was an angel and everything, and he told him not to interfere with any plans having to do with Israel going back, you know, just and he immediately got on the phone with our superintendent of our church affiliation because at that time he was besides Billy Graham was the second spiritual advisor for George Bush.
+Uh huh. Okay. And on Angels, I have a story. I know you're not going to believe, but it is true. About eight months before George Bush went to got out of office, he was visited by an angel, and my pastor had talked about across the pulpit after our church affiliation had their general conference. And the first time George Bush saw the angel, he didn't know who it was, and I guess he just kind of thought he was dreaming. He went back to sleep, and then I don't know how long had passed, but the angel had woke him up again, and he asked him who he was, and he told him that he had a message from him to him, and that he was an angel and everything, and he told him not to interfere with any plans having to do with Israel going back, you know, just and he immediately got on the phone with our superintendent of our church affiliation because at that time he was besides Billy Graham was the second spiritual advisor for George Bush.
 
 [01:18:11] Art Bell:  
 Who did George Bush reportedly tell all this to?
@@ -1194,7 +1194,7 @@ It's a matter of time.
 I know.
 
 [01:19:37] Caller 15:  
-Called you to give you some information. This comes from some guy running named Toss Papalino around the 79th district out here in California. Yes. Said some things about Hillary Clinton's deal on firearms, something called AMMP, the Alternative, what is it? Alternative Manufacturing Program designed for Colt to change them from manufacturing firearms to blue jeans. And also firearms renewal program. That means registration of all firearms per year on a you know paying a, a certain amount of tax on each weapon to continue to own
+Called you to give you some information. This comes from some guy running named Toss Papalino around the 79th district out here in California. Yes. Said some things about Hillary Clinton's deal on firearms, something called AMMP, the Alternative, what is it? Alternative Manufacturing Program designed for Colt to change them from manufacturing firearms to blue jeans. And also firearms renewal program. That means registration of all firearms per year on a you know paying a certain amount of tax on each weapon to continue to own
 
 [01:20:27] Art Bell:  
 Figures. Yeah,
@@ -1218,7 +1218,7 @@ But he still got title to that property
 Well I don't know about that they they may have legally taken that or perhaps there will be a trial about exactly that. I'm sure it's going to go to court.
 
 [01:21:08] Caller 15:  
-Ah, boy! I tell you, I hope so, and I hope he he gets triple damages for what they've done to him.
+Ah, boy! I tell you, I hope so, and I hope he gets triple damages for what they've done to him.
 
 [01:21:14] Art Bell:  
 All right, sir. Thank you. Well, a lot of it will hang on whether he really illegally withheld paying his income taxes. That's the only aspect of it. I would choose not to do that. I do pay my taxes, and you've got to remember that when somebody doesn't, you end up or I end up paying more.
@@ -1466,7 +1466,7 @@ Did he?
 Yeah, and this guy has all kind of all. He's quoting a lot of people, and he's here. There's a lot of books out there with.
 
 [01:36:50] Art Bell:  
-Well, I'm sure that Haiti is a drop-off point, a a transshipment point for cocaine. I I doubt there's any. I I don't argue that with you.
+Well, I'm sure that Haiti is a drop-off point, a transshipment point for cocaine. I I doubt there's any. I I don't argue that with you.
 
 [01:37:00] Caller 18 (Bob):  
 He he said there's a ton of cocaine coming into America, every month.
@@ -1666,7 +1666,7 @@ And and you know, to speak of him not as a talk show host but just as a person,
 Right?
 
 [01:45:05] Caller 21 (Tony):  
-I have done volunteer work for him and have met him personally on a couple of occasions. I think that he he probably fits a description which is socially liberal but fiscally conservative. For example, his idea of the flat tax.
+I have done volunteer work for him and have met him personally on a couple of occasions. I think that he probably fits a description which is socially liberal but fiscally conservative. For example, his idea of the flat tax.
 
 [01:45:18] Art Bell:  
 Yes.
@@ -2069,7 +2069,7 @@ Well, I hope that's true, but believe me, it is not true. Well, you should see r
 Yeah, I can believe it. I guess
 
 [01:58:36] Art Bell:  
-I I read them and I say to myself nobody could be that bad.
+I read them and I say to myself nobody could be that bad.
 
 [01:58:40] Caller 25 (Ron):  
 Well, I think maybe, too, people oftentimes, just because you don't disagree with somebody doesn't necessarily mean you agree with them, but they interpret it as you agreeing with them.
@@ -2725,7 +2725,7 @@ Of course,
 We can't question that aspect of it.
 
 [02:33:03] Art Bell:  
-I I think that arguing about this one scene is not really productive. I think that the overall tape that she she had was devastating. I think that what happened at Waco was devastating, and I'm sorry. There's a great dispute about this one scene because.
+I think that arguing about this one scene is not really productive. I think that the overall tape that she she had was devastating. I think that what happened at Waco was devastating, and I'm sorry. There's a great dispute about this one scene because.
 
 [02:33:19] Caller 31:  
 Right. Well, can I make a suggestion for yourself and anybody else out there who is listening that has the tape? Is that I'm sure for you yourself, being in broadcasting as many years as you have, you probably know somebody who works at a TV station or a production facility, and if there's anybody out there who would like to call their local TV stations or whatever and see if they can go down and take a look at it for themselves, that might at least for themselves.

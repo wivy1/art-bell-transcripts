@@ -1154,7 +1154,7 @@ That's correct.
 Yeah, so that's in you. I mean-
 
 [01:19:11] Caller 16:  
-But not just me. It's in I believe, and I believe that there are many good people out there. I believe that that the the people that are good that want to just stay and be peaceful are very very much outnumbered by those whom
+But not just me. It's in I believe, and I believe that there are many good people out there. I believe that that the people that are good that want to just stay and be peaceful are very very much outnumbered by those whom
 
 [01:19:24] Art Bell:  
 Well, like you.
@@ -2490,7 +2490,7 @@ And several years ago, when my sister was a student there, there was a serial ra
 You know, I think I certainly remember that. Yes.
 
 [02:19:19] Caller 33:  
-And after they apprehended this animal, one of the psychology professors at the college gave his class an assignment, and the the assignment was to survey several thousand male students of varying ages, and they were asked one question: If you were certain you wouldn't have to go to jail, would you commit rape? And approximately 90% of them said yes. Many of them even offered up, "I've already got the girl picked out."
+And after they apprehended this animal, one of the psychology professors at the college gave his class an assignment, and the assignment was to survey several thousand male students of varying ages, and they were asked one question: If you were certain you wouldn't have to go to jail, would you commit rape? And approximately 90% of them said yes. Many of them even offered up, "I've already got the girl picked out."
 
 [02:19:50] Art Bell:  
 Really, really.

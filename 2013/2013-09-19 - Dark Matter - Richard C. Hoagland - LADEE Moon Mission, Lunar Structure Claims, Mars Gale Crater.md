@@ -705,7 +705,7 @@ Yeah, I'm right here. Sorry. Okay.
 Yeah, I said I'm going for the "it was us a long time ago" at best idea.
 
 [00:44:42] Richard C. Hoagland:  
-It's not current us or the Russians for a simple reason. It's all in shattered ruins. It's incredibly old. Given that nothing happens on the moon except under very long time scales, basically micrometeorite erosion-that's that's it. Right. There's no earthquakes. There's no atmosphere. There's no hurricanes. No storms. No, no nothing except micro meteorite abrasion and big and small rocks occasionally falling from the sky. All the shattered holes and disorganized stuff you see is because it's really been battered to hell. We can say hell on Sirius now, right?
+It's not current us or the Russians for a simple reason. It's all in shattered ruins. It's incredibly old. Given that nothing happens on the moon except under very long time scales, basically micrometeorite erosion-that's it. Right. There's no earthquakes. There's no atmosphere. There's no hurricanes. No storms. No, no nothing except micro meteorite abrasion and big and small rocks occasionally falling from the sky. All the shattered holes and disorganized stuff you see is because it's really been battered to hell. We can say hell on Sirius now, right?
 
 [00:45:23] Art Bell:  
 Oh yes.

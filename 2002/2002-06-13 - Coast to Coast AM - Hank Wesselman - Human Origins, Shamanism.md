@@ -39,7 +39,7 @@ Art.
 Yes.
 
 [00:20:36] Caller 1:  
-Yeah. This is almost a godsend just to be able to speak to you. I mean, I'm not a real long time listener. It's been like maybe about seven months. I had a friend you know he he sort of turned me on, and he said you need to listen to this guy because you're crazy. And I said no, I'm not. But I've been listening to you, and you just
+Yeah. This is almost a godsend just to be able to speak to you. I mean, I'm not a real long time listener. It's been like maybe about seven months. I had a friend you know he sort of turned me on, and he said you need to listen to this guy because you're crazy. And I said no, I'm not. But I've been listening to you, and you just
 
 [00:20:57] Art Bell:  
 Don't don't super. Don't rule that out. We have we have crazy people listening. There's no doubt about it, but you know they're welcome. They're absolutely welcome.
@@ -328,7 +328,7 @@ Yes.
 Could you? Could you? Sometime it would be great to have people talk about your book, your books, who have read your books.
 
 [00:29:03] Art Bell:  
-Well, the whole concept. All right, sir. The whole concept of The Source is that there is one, or the source's conclusion is is that there is one single thing that would actually and will eventually account for all things that are paranormal. One source of all of this, and and we're just seeing many variations of the same thing. I think that may be absolutely true. West of the Rockies, you're on the air. Hello.
+Well, the whole concept. All right, sir. The whole concept of The Source is that there is one, or the source's conclusion is is that there is one single thing that would actually and will eventually account for all things that are paranormal. One source of all of this, and we're just seeing many variations of the same thing. I think that may be absolutely true. West of the Rockies, you're on the air. Hello.
 
 [00:29:39] Caller 4:  
 Hello.
@@ -1846,7 +1846,7 @@ Actually patriotic. Yes. Yes.
 And you know history reveals that players of the military game can kill men, women, and children with boundless enthusiasm. I mean,
 
 [01:57:25] Art Bell:  
-What's going on in the Middle East? I know, I know, but there's also this other piece of history that says says very strongly that those who don't protect themselves get dead. And I'm at the national level. I'm talking now at the national level. I mean, if you invite invasion, If you invite some enemy of yours to to come on in and take what's around, they're gonna do it.
+What's going on in the Middle East? I know, I know, but there's also this other piece of history that says says very strongly that those who don't protect themselves get dead. And I'm at the national level. I'm talking now at the national level. I mean, if you invite invasion, If you invite some enemy of yours to come on in and take what's around, they're gonna do it.
 
 [01:57:56] Hank Wesselman:  
 That's it.

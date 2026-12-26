@@ -268,7 +268,7 @@ The man, the Moon and all those craters are indeed obviously impacts, but the Mo
 
 And it turns out that we have on Earth today that we can measure and observe 28 impacts still in existence - of course, eroded and corroded and covered over by growth and so forth. But 28 major impacts. Major impact is between 1 and 100 miles in diameter.
 
-Now, when we talk about the average piece of space junk that's between, you know, something between one and ten, we pick the arbitrary number five miles in diameter. A five-mile-diameter piece of space junk with an average velocity of just under 50,000 miles per hour crashing into planet Earth would indeed cause a, a meteor impact about 100 miles in diameter.
+Now, when we talk about the average piece of space junk that's between, you know, something between one and ten, we pick the arbitrary number five miles in diameter. A five-mile-diameter piece of space junk with an average velocity of just under 50,000 miles per hour crashing into planet Earth would indeed cause a meteor impact about 100 miles in diameter.
 
 It would throw up so much dust and debris that we would immediately go into a new ice age. Certainly, sunlight would be blocked out, and, and if animals and, and humans didn't die immediately from the shock, from the quake, from the inhalation of dust, one would certainly think that food growing would be extraordinarily difficult, if not impossible, for some length of time, probably years. But would throw us immediately into an ice age.
 
@@ -596,7 +596,7 @@ No, it wasn't connected to prophecy. It was connected to good weather and to a n
 
 But because there may be no place on earth that's safe, if we had time to talk about earthquakes later, we'd see that California may be the safest place in the entire country to withstand a major earthquake because they're due within the whole country. But California has earthquake standards and some, some provisions set up and a mindset that will probably help to handle it. And every mile underground, the telephone company has a ten-foot loop of wire to pick up, to allow for, you know, movement of ground and so forth without breaking down communications. So the earthquake, the major earthquake we're looking for in California, will not be a pleasant one, but any place else in the country would probably be considerably more devastating.
 
-So, the, the bottom line here is simply that prophecy is something which I keep threading through the things we're doing, and, and I think it's very significant because it shows that some of these things may not be out of left field, but been foretold for centuries. And when we look at the Great Pyramid, we will find that the Great Pyramid is probably - and I say probably loosely - it's almost definitely the most incredible prophetic message ever left on the planet.
+So, the bottom line here is simply that prophecy is something which I keep threading through the things we're doing, and, and I think it's very significant because it shows that some of these things may not be out of left field, but been foretold for centuries. And when we look at the Great Pyramid, we will find that the Great Pyramid is probably - and I say probably loosely - it's almost definitely the most incredible prophetic message ever left on the planet.
 
 [00:55:21] Art Bell:  
 Ever left on the planet? Left, left by whom, John?
@@ -1281,7 +1281,7 @@ All right. Do you find any math that coincides with those events?
 [01:44:37] John Zajac:  
 I see no, nothing that coincides except the Ark of the Covenant's dimensions are exactly easily divisible by the dimensions of the King's Chamber, in other words, the chamber multiple is the Ark of the Covenant [unclear: chamber] multiplied by a constant.
 
-Also, the, the only thing that I know with regard to the Ten Commandments is that there are three granite blocks that they could not carve through and had to carve around to get past the ascending passage, is believed to have come from the same mount because of the very unique red granite that the Ten Commandment tablets were carved in. But you can't absolutely prove that, but it does test against minerals extremely well.
+Also, the only thing that I know with regard to the Ten Commandments is that there are three granite blocks that they could not carve through and had to carve around to get past the ascending passage, is believed to have come from the same mount because of the very unique red granite that the Ten Commandment tablets were carved in. But you can't absolutely prove that, but it does test against minerals extremely well.
 
 [01:45:12] Art Bell:  
 All right. On the toll-free line, you're on the air with John Zajac. Hi.
@@ -1563,7 +1563,7 @@ Hi. While we're talking about the asteroids and so forth, how big a piece would 
 [01:59:09] John Zajac:  
 Well, well, good point. I'm not sure how much the hot stuff would come out, but surely in, in sizes that we're talking about, somewhere between two and five miles in diameter, we would probably move the Earth off its course somewhat. We would probably shake it off its axis. We would probably create a wobble.
 
-Aside from the earthquakes and the tidal waves, which would be over 300 feet high and circumvent the, the globe several times. By the way, 300-foot wave would probably climb 1,000-foot mountains without any difficulty. Aside from all of that, you know, it would certainly cause eruptions worldwide and certainly a lot of hot stuff coming out from where the impact was. But it would do other things too, like, like, like, like knock it off its axis, push it off its orbit, like create dust and debris.
+Aside from the earthquakes and the tidal waves, which would be over 300 feet high and circumvent the globe several times. By the way, 300-foot wave would probably climb 1,000-foot mountains without any difficulty. Aside from all of that, you know, it would certainly cause eruptions worldwide and certainly a lot of hot stuff coming out from where the impact was. But it would do other things too, like, like, like, like knock it off its axis, push it off its orbit, like create dust and debris.
 
 It, it would be - well, at the very beginning of the program was that, well, something like, you know, a catastrophe. Well, let me tell you, the world's recorded history has never, never, never seen one like this. It can't possibly imagine all the ramification and destruction of what we call planet Earth and our society due to it.
 

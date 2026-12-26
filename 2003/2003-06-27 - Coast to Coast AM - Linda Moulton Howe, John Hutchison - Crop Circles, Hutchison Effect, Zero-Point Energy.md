@@ -1912,10 +1912,10 @@ I think he must be on vacation. I haven't gotten an email.
 No answer yet, huh?
 
 [02:01:48] John Hutchison:  
-No, not in the last while. I sent him some other emails, other topics, but this kind of thing has to be highly respected, energy-wise, and also politically too, because if it's going to be taken over to to Mount Sinai or something like that.
+No, not in the last while. I sent him some other emails, other topics, but this kind of thing has to be highly respected, energy-wise, and also politically too, because if it's going to be taken over to Mount Sinai or something like that.
 
 [02:02:06] Art Bell:  
-And that is what is going to happen. You're you're telling me now you're going to be part of this Ark project and that it's going to Sinai.
+And that is what is going to happen. You're telling me now you're going to be part of this Ark project and that it's going to Sinai.
 
 [02:02:13] John Hutchison:  
 Mm-hmm.
@@ -1969,7 +1969,7 @@ Plenty of those, and all kinds of religious reaction of all sorts. That'd be wil
 Yeah, and that's something I really don't want to bring that kind of energy towards me.
 
 [02:04:00] Art Bell:  
-How are you in the in the real world, one in which you're forced to live, John? Eventually, you're going to have to make some bucks out of all of this. Either that, or it's time for a second career. You've got to either figure out a way to to pay off, or you know you're going to just sort of fade away, and there's not going to be any future for you. So you got to figure out a way to make this pay off. You need what investors, people to have a demonstration, become believers, and then support you.
+How are you in the in the real world, one in which you're forced to live, John? Eventually, you're going to have to make some bucks out of all of this. Either that, or it's time for a second career. You've got to either figure out a way to pay off, or you know you're going to just sort of fade away, and there's not going to be any future for you. So you got to figure out a way to make this pay off. You need what investors, people to have a demonstration, become believers, and then support you.
 
 [02:04:32] John Hutchison:  
 What? I've always seemed to have angels that come along, and I never really, you know, I. To me, it's I may fade away. So what? I mean, we all fade away in time.
@@ -2811,7 +2811,7 @@ You would
 Absolutely.
 
 [02:41:48] Art Bell:  
-I said, "He's unbelievable." That's that's the important question. And if you if you really would, then maybe such a thing would work. Who knows? I must admit I still have some doubts. I'm intrigued because I know there's something to this. I just don't know how much yet. I know there's something here because I've observed it myself.
+I said, "He's unbelievable." That's the important question. And if you if you really would, then maybe such a thing would work. Who knows? I must admit I still have some doubts. I'm intrigued because I know there's something to this. I just don't know how much yet. I know there's something here because I've observed it myself.
 
 [02:42:07] Caller 8 (Michael):  
 Well, I talked to Dean Radin two and a half years ago when he was on with Mike Siegel. He's a very serious scientist, as you know. You've talked to him.
@@ -2901,7 +2901,7 @@ But you've got to imagine one or two things are true, John. One that he's piled 
 Well, Art, I remember another story I think was brought up by George Noory about some time traveler that went back in time and in a cylinder, and he was crushed, and there would appear to be old photographs from the 30s or something like that.
 
 [02:48:17] Art Bell:  
-A lot of weird stories. Another one floating around about a guy who made zillions of dollars in the market, and the the authorities at the Securities and Exchange Commission were investigating him, and he said he was a time traveler. All kinds of weird stories. Listen, my friend, we are out of time already.
+A lot of weird stories. Another one floating around about a guy who made zillions of dollars in the market, and the authorities at the Securities and Exchange Commission were investigating him, and he said he was a time traveler. All kinds of weird stories. Listen, my friend, we are out of time already.
 
 It's been a pleasure having you on. I'm glad you told your story. I hope it comes to fruition.
 

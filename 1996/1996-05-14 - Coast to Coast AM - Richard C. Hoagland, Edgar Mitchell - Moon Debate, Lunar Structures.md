@@ -671,7 +671,7 @@ Exactly. In other words, in other words, if you slam a rock into the water, a wa
 Now let me dispose of that.
 
 [01:15:26] Richard C. Hoagland:  
-It's a good idea, but no cigar, because because in order for that to freeze and to remain visible, the physics of the impact would have to be totally different. I mentioned the laboratory data and whatever, and Ed and I are in total agreement. That really cannot explain what we're seeing.
+It's a good idea, but no cigar, because in order for that to freeze and to remain visible, the physics of the impact would have to be totally different. I mentioned the laboratory data and whatever, and Ed and I are in total agreement. That really cannot explain what we're seeing.
 
 [01:15:47] Art Bell:  
 All right.

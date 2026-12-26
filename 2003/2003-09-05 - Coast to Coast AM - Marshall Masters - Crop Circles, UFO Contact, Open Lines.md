@@ -83,7 +83,7 @@ Absolutely. And this was something that I was waiting for a continuation of the 
 The Crabwood formation having sent what message do you feel?
 
 [00:05:36] Marshall Masters:  
-I think that the Crabwood formation had a spiritual message. It had a single word sentence in all upper caps: "Believe." I think it was telling us that they're they're trying to tell us in this message that some difficult times are ahead, that we've got some friends out there, but that there are also some other people who are not trustworthy, and what they're doing is they're offering false promises. To be careful of those people, and then also the message says conduit closing ends with a comma, which implies a continuation. And so this had happened in the middle of August of last year, and it represented a sequence of events over a three-year period of time, which I detail in the article, where you have elements of communication building one upon the other.
+I think that the Crabwood formation had a spiritual message. It had a single word sentence in all upper caps: "Believe." I think it was telling us that they're trying to tell us in this message that some difficult times are ahead, that we've got some friends out there, but that there are also some other people who are not trustworthy, and what they're doing is they're offering false promises. To be careful of those people, and then also the message says conduit closing ends with a comma, which implies a continuation. And so this had happened in the middle of August of last year, and it represented a sequence of events over a three-year period of time, which I detail in the article, where you have elements of communication building one upon the other.
 
 [00:06:29] Art Bell:  
 So, like Paul Harvey, you were waiting for the rest of the story.
@@ -266,7 +266,7 @@ But if somebody sends me a message and the only message is believe, oh my, what 
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:22] Art Bell:  
-Here I am. I find this music very mysterious and reassuring. My guest is Marshall Masters. He worked for CNN, but not now. He's into crop circles, and he wrote. Despite the fact that he he said he didn't really have any thoughts on what it was all about, he wrote the following. In the final analysis, I believe that we've been denied another important crop circle message as the early season trends in England were showing a build up to something significant. What could that message have been? Who knows. But whoever they were, I do not believe they simply wanted to ask us, "So how's the weather?" Rather, I think perhaps they may have wanted to explain the why of our intemperate weather, which, by the way, claimed over eleven thousand heat deaths in France, as well as a lot more. So, in a moment, we'll specifically ask about this.
+Here I am. I find this music very mysterious and reassuring. My guest is Marshall Masters. He worked for CNN, but not now. He's into crop circles, and he wrote. Despite the fact that he said he didn't really have any thoughts on what it was all about, he wrote the following. In the final analysis, I believe that we've been denied another important crop circle message as the early season trends in England were showing a build up to something significant. What could that message have been? Who knows. But whoever they were, I do not believe they simply wanted to ask us, "So how's the weather?" Rather, I think perhaps they may have wanted to explain the why of our intemperate weather, which, by the way, claimed over eleven thousand heat deaths in France, as well as a lot more. So, in a moment, we'll specifically ask about this.
 
 [00:24:20] Art Bell:  
 For the last several years, I've been absolutely convinced that our weather is undergoing a profound change. I don't wonder about it anymore. I know it is, and obviously, Marshall, you had some reason to believe that the weather, or the changes in it, or what's going on right now, may have been some part of the message. Is that correct?
@@ -689,7 +689,7 @@ Of the bag. At any rate.
 All right.
 
 [00:56:40] Caller 4:  
-So I'm flashing my light on on the beach. I see a penguin, an Arctic penguin, in San Francisco. I thought it was a shorebird with a broken wing. I look at it. It's a penguin. It swims out to the water like a penguin does. It does its penguin thing. I said, "Wow." Okay, so that's that's two very strange anomalies in one night.
+So I'm flashing my light on on the beach. I see a penguin, an Arctic penguin, in San Francisco. I thought it was a shorebird with a broken wing. I look at it. It's a penguin. It swims out to the water like a penguin does. It does its penguin thing. I said, "Wow." Okay, so that's two very strange anomalies in one night.
 
 [00:57:01] Art Bell:  
 Why would you imagine an arctic penguin would be there?
@@ -986,7 +986,7 @@ It must be difficult to be. We're kind of stuck in a certain crooks place where 
 Well, you know, there's quite a bit of information indicate that our military actually shoots at UFOs. Now, you've got to think about that. Really, I mean, how good of an how good an idea is it to be you know, lighting one off toward one of them?
 
 [01:11:08] Caller 7:  
-Yeah, there's no telling what the what the end result could be about that. You know. well, I don't want to go. I recently, though, the last guy that called, or actually the guy that called three three back, he he was talking about his contact experience and everything.
+Yeah, there's no telling what the what the end result could be about that. You know. well, I don't want to go. I recently, though, the last guy that called, or actually the guy that called three three back, he was talking about his contact experience and everything.
 
 [01:11:28] Art Bell:  
 Yes.
@@ -2851,7 +2851,7 @@ Well, I can't get into that right now, but I am involved with that.
 Ah, you're involved.
 
 [02:42:30] Caller 34 (Michael):  
-Oh yes, yes, and that's why that's why I wanted you to to talk to Tom Danheiser, who has my number, because by October the seventh, you're going to see a dramatic breakthrough in the world.
+Oh yes, yes, and that's why that's why I wanted you to talk to Tom Danheiser, who has my number, because by October the seventh, you're going to see a dramatic breakthrough in the world.
 
 [02:42:46] Art Bell:  
 All right, we're marking that one down on the calendar, October seventh. Dramatic breakthrough in the Middle East, west of the Rockies. You're on the air. Hello.

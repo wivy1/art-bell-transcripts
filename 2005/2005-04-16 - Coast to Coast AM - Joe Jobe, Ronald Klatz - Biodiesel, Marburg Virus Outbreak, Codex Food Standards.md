@@ -620,7 +620,7 @@ Doctor, hold on. Doctor Ronald Klatz is my guest, and we're discussing once agai
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:21] Art Bell:  
-The new strain of Marburg, nearly nearly 100% fatal, and it's a disease that virtually causes you to disintegrate, gets rid of the clotting factor in your blood, and then disintegrates your organs, and you bleed to death. Everywhere, it's horrible, and it appears to be a new strain in Africa, a particularly deadly strain. We'll be right back with Dr. Klatz. Here's a question. Once again, Dr. Ronald Klatz. Dr. Klatz, I think I said pretty dramatically. You know, I cannot fathom. I in my wildest dreams, I can't fathom how something like this could get sent out worldwide in a test kit. First of all, it would take so much of the virus; it would have to be an awful lot of the virus in the first place. I mean, you know, I'm sure we keep samples of deadly viruses around on a routine basis. In fact, I know we do. Even the 1918 is held somewhere or another. But but do we manufacture gigantic amounts of it enough to send out to labs all around the world?
+The new strain of Marburg, nearly nearly 100% fatal, and it's a disease that virtually causes you to disintegrate, gets rid of the clotting factor in your blood, and then disintegrates your organs, and you bleed to death. Everywhere, it's horrible, and it appears to be a new strain in Africa, a particularly deadly strain. We'll be right back with Dr. Klatz. Here's a question. Once again, Dr. Ronald Klatz. Dr. Klatz, I think I said pretty dramatically. You know, I cannot fathom. I in my wildest dreams, I can't fathom how something like this could get sent out worldwide in a test kit. First of all, it would take so much of the virus; it would have to be an awful lot of the virus in the first place. I mean, you know, I'm sure we keep samples of deadly viruses around on a routine basis. In fact, I know we do. Even the 1918 is held somewhere or another. But do we manufacture gigantic amounts of it enough to send out to labs all around the world?
 
 [01:08:44] Ronald Klatz:  
 Well, apparently so. And you know, this is not an innocuous virus either. This is not you know a heavy containment virus. I believe it's a bio level two, but it still is a pathogenic virus. So I mean, it wasn't like it just you know it was just sitting around the lab somewhere.
@@ -1005,7 +1005,7 @@ Why would they have such strong suspicions? We get story after story after story
 Maybe somebody knows something more than I do.
 
 [01:37:22] Art Bell:  
-God, it's so easy to to read between your careful lines. Regarding what you you believe and what you think, I mean, you're obviously very suspicious about what's going on, aren't you?
+God, it's so easy to read between your careful lines. Regarding what you you believe and what you think, I mean, you're obviously very suspicious about what's going on, aren't you?
 
 [01:37:39] Ronald Klatz:  
 Well, we we live in we live in dangerous times, Art, and it doesn't make me feel comfortable. And and and I just wonder if it really needs to be that way. And certainly, there's no clear answers out there, and you know, so all you're left with is speculation. But you know, signs point towards not as rosy and as promising a future as we could expect as as you know as as as I thought the world would be just you know five years ago.
@@ -1110,7 +1110,7 @@ Okay,
 That's a good point.
 
 [01:44:23] Ronald Klatz:  
-And now we're refining the technology to to make it more targeted. Stem cells have been successful in reversing brain damage and stroke. Are being used experimentally in Alzheimer's disease. The results aren't quite in yet, but it looks promising. There are reports of people who have been paralyzed with spinal cord injuries, very severe transections or crush injuries of the spinal cord, who have gotten some or, in a couple of reported cases, most of their Sensation and some of their function back in their limbs.
+And now we're refining the technology to make it more targeted. Stem cells have been successful in reversing brain damage and stroke. Are being used experimentally in Alzheimer's disease. The results aren't quite in yet, but it looks promising. There are reports of people who have been paralyzed with spinal cord injuries, very severe transections or crush injuries of the spinal cord, who have gotten some or, in a couple of reported cases, most of their Sensation and some of their function back in their limbs.
 
 [01:45:05] Art Bell:  
 A question, doctor: Are these stem cells just raw stem cells, ununchanged stem cells that are what injected or into a human or a a dog, whatever, or what? What are we talking about here?
@@ -1729,7 +1729,7 @@ Well, wait a minute. You're saying there is a way. There
 Are ways to get indications, but there is not. I don't think there is an absolute 100% way to say yes. This this occurred by the hand of man, or this occurred by nature. There are things that make you suspicious if you see sequences that don't occur within nature.
 
 [02:28:15] Art Bell:  
-All right. Let's take the AIDS virus for example. There are so many suspicious things about that. It was discussed at a congressional or a Senate hearing. There's, you know, that's that's well known that such a virus could be constructed prior to its emergence. I might add. Yeah. But another
+All right. Let's take the AIDS virus for example. There are so many suspicious things about that. It was discussed at a congressional or a Senate hearing. There's, you know, that's well known that such a virus could be constructed prior to its emergence. I might add. Yeah. But another
 
 [02:28:37] Ronald Klatz:  
 Thing that makes you go,

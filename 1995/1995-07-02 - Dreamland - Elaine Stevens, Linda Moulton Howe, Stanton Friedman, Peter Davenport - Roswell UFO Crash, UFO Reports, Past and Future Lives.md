@@ -401,7 +401,7 @@ Exactly.
 If you spent a very long time with a person, many sessions, you're telling me it would be possible.
 
 [00:41:11] Elaine Stevens:  
-Yes. Think of what happens to prisoners of war. Think of the, the way their minds are altered, and or anyone who becomes a prisoner, the Hearst woman, you know,
+Yes. Think of what happens to prisoners of war. Think of the way their minds are altered, and or anyone who becomes a prisoner, the Hearst woman, you know,
 
 [00:41:23] Art Bell:  
 Patty Hearst,
@@ -413,7 +413,7 @@ Yeah, yeah, Patty Hearst, when she was held captive, I think
 They call it the Stockholm syndrome.
 
 [00:41:29] Elaine Stevens:  
-Exactly, exactly, and so the mind is a, a very, very powerful tool, and we can use it as either healer or slayer, and each of us has to take responsibility for how we direct it, and hopefully we do not fall in the hands of someone that operates at such a low level.
+Exactly, exactly, and so the mind is a very, very powerful tool, and we can use it as either healer or slayer, and each of us has to take responsibility for how we direct it, and hopefully we do not fall in the hands of someone that operates at such a low level.
 
 [00:41:52] Art Bell:  
 Are there many people in your field, or even any? And I certainly don't want names. Thanks. Who you would consider to be less than ethical in in the way they practice?
@@ -501,13 +501,13 @@ Would the revelation that beings exist from any other place in the universe shat
 Well, I think that we're far more flexible than we're given credit for, and thousands upon thousands of people are having contact, and they're not thrown into a tizzy. As a matter of fact, they're very powerful, strong people to have that kind of knowledge and be able to function in a world that chooses, for the most part, not to believe that.
 
 [00:47:52] Art Bell:  
-Well, you know, Elaine, I I listen to you, and you sound so sure of yourself, and you've talked to so many people, and I do shows like this all the time. And this gives people out there opportunities to take potshots at me, which they do all the time.
+Well, you know, Elaine, I listen to you, and you sound so sure of yourself, and you've talked to so many people, and I do shows like this all the time. And this gives people out there opportunities to take potshots at me, which they do all the time.
 
 [00:48:09] Art Bell:  
 If I were a pincushion, I'd be full. That's okay. I don't mind. What do you run into? Are you criticized for working in these, even for a hypnotherapist, sort of different areas?
 
 [00:48:24] Elaine Stevens:  
-Well, I've gotten used to it. Consider the fact that the first work I did and was drawn to as a hypnotist was to work with exploring past lives. I've gotten. I've been. I don't know. Sort of ridiculed or looked down upon. People have been disdainful with my personal belief system and how I conduct my life, and that's fine. I I work from my own belief system, and that sustains me. I really don't care what other people think.
+Well, I've gotten used to it. Consider the fact that the first work I did and was drawn to as a hypnotist was to work with exploring past lives. I've gotten. I've been. I don't know. Sort of ridiculed or looked down upon. People have been disdainful with my personal belief system and how I conduct my life, and that's fine. I work from my own belief system, and that sustains me. I really don't care what other people think.
 
 If each of us needs to create whatever belief system works for us, and if we differ, we're going to differ. That's okay. We can agree to disagree. I no longer get into Mexican standoffs with people and and going to fight them to the death over it. I don't care if people believe they've lived past lives or not. The second chapter in my book is titled "I Think I Made That Up."
 
@@ -539,7 +539,7 @@ All right.
 Elaine, what is the best evidence that you've run into personally? I mean, this is- I know of no greater question for humankind, and that is whether our soul lives on once these physical bodies end, whether there really is more or not. It's a pretty big question, Elaine. You must have answered it for yourself.
 
 [00:50:06] Elaine Stevens:  
-Yes, I think I've done probably thousands of regressions at this point, and in every past life regression that I conduct, I always at the end of the session direct the person to the last day of their life, and and then to what happens beyond that last day.
+Yes, I think I've done probably thousands of regressions at this point, and in every past life regression that I conduct, I always at the end of the session direct the person to the last day of their life, and then to what happens beyond that last day.
 
 And first off, our culture is frightened to death of death. We fear death as though we're not going to- if we get scared enough, we won't have to do it.
 
@@ -863,7 +863,7 @@ And I think that consciousness can be changed and raised, and the future can, in
 Yes. So then, why is the answer to my previous question no? In other words, I would have thought, given our present course, unless you're telling us you know for sure there's going to be a change, there is disaster ahead of one sort or another- social or earth changes or economic or whatever- and so why have you not found a hint of this from those people, those future lives you've looked at?
 
 [01:06:39] Elaine Stevens:  
-Well, I I have never directed a group to a time before like 2300, and because you have to consider that while we are part of the mass of men, we are part of a collective consciousness, if you will. We are also individuals, and
+Well, I have never directed a group to a time before like 2300, and because you have to consider that while we are part of the mass of men, we are part of a collective consciousness, if you will. We are also individuals, and
 
 [01:06:59] Art Bell:  
 Okay, but at 2300, you see a very controlled life, but you you do see a life, and you said you see not all of those future lives at all on this planet.
@@ -1251,7 +1251,7 @@ Right. Well, anyway, does all this take this lightly, Art?
 I understand. Does this come, sir? Does this come to a point? Do you have a question for her?
 
 [01:28:38] Caller 4:  
-What does she feel about the idea of, like I said, the the conscious versus the physical entity, and yet we're in turmoil. I mean, the physical entity. Like I said, we live a DNA trait versus the complex and the confusion that we're subconsciously see. This is where I can't put it together. How this soul comes.
+What does she feel about the idea of, like I said, the conscious versus the physical entity, and yet we're in turmoil. I mean, the physical entity. Like I said, we live a DNA trait versus the complex and the confusion that we're subconsciously see. This is where I can't put it together. How this soul comes.
 
 [01:29:03] Art Bell:  
 Well, if you can't put it together, then then we're having a hard time getting it. I'm not clear on the question. Are you Elaine?
@@ -1501,7 +1501,7 @@ That is interesting.
 Of all the past lives, who would ever think of anything like that?
 
 [01:40:43] Art Bell:  
-Yeah, well, you're absolutely right. I I have one question for you about this life. Are you married?
+Yeah, well, you're absolutely right. I have one question for you about this life. Are you married?
 
 [01:40:48] Caller 6:  
 I used to be married.
@@ -1513,7 +1513,7 @@ Used to be married.
 All right. All right. One other thing you were talking about in reference to the light. There's two very good books and one man who you would be, be great to have a guest on, which is Carlos Castaneda, which talk he talked exactly about what you're talking about.
 
 [01:41:04] Art Bell:  
-Yeah, oh yes, I've I've read him, of course.
+Yeah, oh yes, I've read him, of course.
 
 [01:41:06] Caller 6:  
 And if you read if you read it, then did you read The Fire from Within?
@@ -1656,7 +1656,7 @@ Well, all right. Is, would you advise the average person who's having an average
 [01:51:11] Elaine Stevens:  
 Well, I think so because if we're just having an ordinary life, as you say, and we're just sort of rocking along, I personally would like to know that there is more to me than the fact that I went to the grocery store this afternoon and got food for the barbecue and that I did all these mundane things. 
 
-I I hope to think that there are dimensions to me that I need to explore and I need to expand my creative abilities and I need to expand my mind in as many ways as I can. We get kind of locked into that mundane stuff, and that's dangerous.
+I hope to think that there are dimensions to me that I need to explore and I need to expand my creative abilities and I need to expand my mind in as many ways as I can. We get kind of locked into that mundane stuff, and that's dangerous.
 
 [01:51:48] Art Bell:  
 Okay, east of the Rockies, you're on the air with Elaine Stevens. Good evening.
@@ -1771,7 +1771,7 @@ What if Elaine took me back to that moment when I crashed in my hang glider, whi
 Oh!
 
 [01:56:13] Art Bell:  
-And oh, ooh is right. So if Elaine took me back to that moment and I I relived that experience, would I relive that pain?
+And oh, ooh is right. So if Elaine took me back to that moment and I relived that experience, would I relive that pain?
 
 [01:56:20] Elaine Stevens:  
 No.

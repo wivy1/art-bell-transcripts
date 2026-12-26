@@ -620,7 +620,7 @@ Houston,
 Yes, sir. Yes, you are the scariest, coolest, scariest person I ever heard. You open up the show saying you could care less that your phone was tapped, and then you said, " No,
 
 [00:45:59] Art Bell:  
-No, I from a personal point of view, I I don't give a rat's patootie, right? I really don't. But however, there is this thing about our Constitution and Bill of Rights, and you know the Fourth Amendment kind of that Fourth Amendment thing, First Amendment, and rest of them. So from that point of view, it's important, I think. Personally, I don't care.
+No, I from a personal point of view, I don't give a rat's patootie, right? I really don't. But however, there is this thing about our Constitution and Bill of Rights, and you know the Fourth Amendment kind of that Fourth Amendment thing, First Amendment, and rest of them. So from that point of view, it's important, I think. Personally, I don't care.
 
 [00:46:21] Caller 9:  
 Right about the aliens, the the aliens visiting our planet are basically the way I'm not going to say you, but how Christians are offended about aliens.
@@ -1210,7 +1210,7 @@ I disagree with you completely. Even if it is, gold is an inappropriate investme
 It is inappropriate to put all of your money in, but so is any investment.
 
 [01:08:47] Caller 17:  
-Well, that's true. If you want to have a few gold coins to to carry around in your pocket to make you feel good, that's fine. But to to even put more than about 5% of any individual's portfolio in precious metals is just simply not a good idea.
+Well, that's true. If you want to have a few gold coins to carry around in your pocket to make you feel good, that's fine. But to even put more than about 5% of any individual's portfolio in precious metals is just simply not a good idea.
 
 [01:09:03] Art Bell:  
 I don't. I don't disagree with you. 5, 10%, somewhere in there. That's about it. Just sort of a hedge. It doesn't hurt.
@@ -1870,7 +1870,7 @@ Right. But you see, that's not right.
 Oh.
 
 [01:31:12] Caller 25:  
-Because I I could go very slowly as long as I have the correct acceleration.
+Because I could go very slowly as long as I have the correct acceleration.
 
 [01:31:17] Art Bell:  
 Well, that that would be true. I mean, you could slowly drift up and drift up and keep going slowly.
@@ -2258,7 +2258,7 @@ Oh, he was just going about his way. Like I said, he only had one moving violati
 But after he wrote the letter to the editor, he had four.
 
 [01:45:10] Caller 29:  
-Oh, he he said they were. I mean, he was absolutely positive.
+Oh, he said they were. I mean, he was absolutely positive.
 
 [01:45:14] Art Bell:  
 Well, would you write a letter to the editor and sign your real name to Bob, complaining about the police?
@@ -2462,7 +2462,7 @@ All right.
 All right. Thank you.
 
 [01:53:34] Art Bell:  
-Thank you, and I'll look forward to that. Yes, I I wanted to see that. I sat there, and it was sort of a little interesting, but you know, it's kind of would the people in the front all move toward the back, please, and you know that kind of thing, and fill out forms, and we're handing out these forms, and you can only watch that so long, so I missed the good part. Wildcard line, you're on the air.
+Thank you, and I'll look forward to that. Yes, I wanted to see that. I sat there, and it was sort of a little interesting, but you know, it's kind of would the people in the front all move toward the back, please, and you know that kind of thing, and fill out forms, and we're handing out these forms, and you can only watch that so long, so I missed the good part. Wildcard line, you're on the air.
 
 [01:53:54] Caller 33 (Charlie Liberal):  
 Hi. It's Charlie, liberal in California. Let me tell you something. A, I don't think you're the Antichrist. I want you to know that right off the bat. And B, let me tell all these alien nuts out there. Let me just tell you something. If I were an alien, and I'm serious, if I were an alien, the Earth is the last place I'd want to settle. A, you've got some highly developed, well, semi highly developed primate dominating a middle aged star that lacks a lot of the natural minerals that it had just a few million years ago. It's not well, yes, not a good planet.
@@ -2489,7 +2489,7 @@ That's true.
 So, why do you think that an alien would not necessarily think of us as a cow?
 
 [01:55:02] Caller 33 (Charlie Liberal):  
-Actually, you have you have a reasonable point there. I know a lot of the religious people might not like that, but but what you're saying in that sense is true, and that and that humans may not, even though we are the highest life form on the planet right now, it doesn't necessarily mean that we're a very high life form.
+Actually, you have you have a reasonable point there. I know a lot of the religious people might not like that, but what you're saying in that sense is true, and that and that humans may not, even though we are the highest life form on the planet right now, it doesn't necessarily mean that we're a very high life form.
 
 [01:55:18] Art Bell:  
 To a fully evolved life form, we might be as the ants are to us.
@@ -2528,7 +2528,7 @@ Charlie, there's been so damn much attrition with the Democrats lately. You're l
 Well, a, there's the the Republicans right now are are no longer concerned about whether they're going to win the presidency or not. They're worried about whether they're going to keep control of Congress. Well, you are. The bottom line.
 
 [01:57:33] Art Bell:  
-You are. Yeah, you are right about that. Thanks, Charles. He's right about that. The campaign right now is going so poorly. I mean, I I couldn't script it to go any more poorly for Bob Dole. The latest today is that Bob Dole will now no longer seek to reverse the assault weapons ban. He's given up on that one. So there you are, and he weakly says, "Well, a bunch of those guns are now available anyway." So he will not attempt to reverse that that ban. You know, by the time they're done, that is Bill Clinton stealing what few ideas Bob Dole has had, and Bob Dole compromising toward the left. There's going to be absolutely no difference whatsoever between those two guys, except their age. That's going to be all that's left.
+You are. Yeah, you are right about that. Thanks, Charles. He's right about that. The campaign right now is going so poorly. I mean, I couldn't script it to go any more poorly for Bob Dole. The latest today is that Bob Dole will now no longer seek to reverse the assault weapons ban. He's given up on that one. So there you are, and he weakly says, "Well, a bunch of those guns are now available anyway." So he will not attempt to reverse that that ban. You know, by the time they're done, that is Bill Clinton stealing what few ideas Bob Dole has had, and Bob Dole compromising toward the left. There's going to be absolutely no difference whatsoever between those two guys, except their age. That's going to be all that's left.
 
 [02:00:27] Art Bell:  
 West of the Rockies, you're on the air. Hi.
@@ -3160,7 +3160,7 @@ This is Greg in Dallas.
 Hi, Greg.
 
 [02:16:55] Caller 41 (Greg):  
-I just wanted to say I love the show. I I happen to be here with a couple other guys here at AudioNet.
+I just wanted to say I love the show. I happen to be here with a couple other guys here at AudioNet.
 
 [02:17:03] Art Bell:  
 Oh, no kidding.
@@ -3371,13 +3371,13 @@ And in fact, he lives not too far from where you are. And that was many years ag
 Right.
 
 [02:21:50] Caller 43:  
-He was in a parking lot, getting out of a low-slung car of some kind, and he he as he grabbed the roof of the car, stood up, and looked up. There was this craft above the parking lot, huge a huge thing. And what was significant about it, as he told the story, was time seemed to to be suspended in some way. And it was not just the fact that it was very clear in his memory. The craft was like many of the crafts that have been described in your program before, and there was a figure he was able to remember looking, sort of looking at him. But as the craft went away silently, it was the same phenomenon that time was suspended in some way. It wasn't just the fact that it was silent and moved away quickly; that time itself was the dimension of time somehow was altered. And the unusual, the other unusual thing was this happened in the space of he estimates fifteen twenty seconds. There was another individual about thirty feet away. Excuse me.
+He was in a parking lot, getting out of a low-slung car of some kind, and he he as he grabbed the roof of the car, stood up, and looked up. There was this craft above the parking lot, huge a huge thing. And what was significant about it, as he told the story, was time seemed to be suspended in some way. And it was not just the fact that it was very clear in his memory. The craft was like many of the crafts that have been described in your program before, and there was a figure he was able to remember looking, sort of looking at him. But as the craft went away silently, it was the same phenomenon that time was suspended in some way. It wasn't just the fact that it was silent and moved away quickly; that time itself was the dimension of time somehow was altered. And the unusual, the other unusual thing was this happened in the space of he estimates fifteen twenty seconds. There was another individual about thirty feet away. Excuse me.
 
 [02:23:03] Art Bell:  
 How could he know that if time was distorted?
 
 [02:23:06] Caller 43:  
-Well, he he was saying that what seemed to be 15 or 20 seconds.
+Well, he was saying that what seemed to be 15 or 20 seconds.
 
 [02:23:12] Art Bell:  
 Oh, I see.
@@ -4079,7 +4079,7 @@ My perky little mind is Well, let's see. Where's my list? Here's my list. Oh, gu
 Guns in the ATF mess.
 
 [02:52:05] Caller 54 (Valerie):  
-Well, if a cop decides to to invite himself into your house and you're cleaning your weapon in the state of Washington.
+Well, if a cop decides to invite himself into your house and you're cleaning your weapon in the state of Washington.
 
 [02:52:11] Art Bell:  
 Yes.
@@ -4154,7 +4154,7 @@ So they charged them with having sixteen guns.
 Sixteen guns plus, he had two that were whole.
 
 [02:53:42] Art Bell:  
-I I find that a little hard. So that'd be a total of eighteen, right?
+I find that a little hard. So that'd be a total of eighteen, right?
 
 [02:53:45] Caller 54 (Valerie):  
 Yeah, yeah. I didn't believe him at first either until he brought in another friend of his and verified it.

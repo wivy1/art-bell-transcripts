@@ -321,7 +321,7 @@ Okay, but Mike, before we go on again, you haven't really exactly answered my qu
 [00:27:10] Mike:  
 I, I do not really know. Jayna is still employed by the news channel. The story isn't completely over. We're kind of looking for a finish to the story. We, we like a resolve. The big question in our mind is, once this is resolved, with a yes, it could be him, or yes, we've arrested him, or yes, we've cleared him, we've questioned him, then it's over. It can go either way.
 
-We're still kind of in the, the hanging stages as far as her personal reasons, or maybe it's the news channel reasons. I'm not in, you know, I'm not in the decision-making part as to her personal or
+We're still kind of in the hanging stages as far as her personal reasons, or maybe it's the news channel reasons. I'm not in, you know, I'm not in the decision-making part as to her personal or
 
 [00:27:46] Art Bell:  
 All right.
@@ -440,7 +440,7 @@ All right. So finally, it is beginning to break.
 Yes, sir.
 
 [00:34:41] Art Bell:  
-It sure did break slowly, Mike, very interesting, and I wonder if some of the same forces are at work here in the media as are at work, or I suspected were at work in the FBI's hesitation to go ahead and arrest this man, and that is the, the media's reluctance to, in effect, say, "Oops." Follow me? I
+It sure did break slowly, Mike, very interesting, and I wonder if some of the same forces are at work here in the media as are at work, or I suspected were at work in the FBI's hesitation to go ahead and arrest this man, and that is the media's reluctance to, in effect, say, "Oops." Follow me? I
 
 [00:35:09] Mike:  
 Follow you. I, the, the, you know, I- all I can say from my experience in this is it takes, it takes a lot of nerve. It takes both from an individual all the way up to news channel, news station. You know, KFOR-TV in Oklahoma City, the NBC affiliate, just swept number one across the board in Oklahoma, in the Oklahoma City market, so they're number one without a question, and, and with definite, you know, definition in their number one standing.
@@ -999,7 +999,7 @@ Well, Mike, there have been a lot of people who have been after me with the same
 Let me try this question, Mike. What is your opinion of the bomb, of the bomb or bombs theories? In other words, two blasts 10 seconds apart, Bob from Roswell, New Mexico. Have you touched on that aspect of it at all?
 
 [01:13:14] Mike:  
-To be honest with you, Art, I I haven't even wanted to go that aspect, for this simple reason: we're we're not doing the investigation to find out you know the the details of it. We're just wanting to you know there is a missing at least you know it was reported the FBI's reported their latest report was they're looking for three to five individuals is what they last reported here in Oklahoma City, and you know one of them being this John Doe No. 2, which you know that's the only track we're going on, Art. We're not going anywhere else.
+To be honest with you, Art, I haven't even wanted to go that aspect, for this simple reason: we're we're not doing the investigation to find out you know the details of it. We're just wanting to you know there is a missing at least you know it was reported the FBI's reported their latest report was they're looking for three to five individuals is what they last reported here in Oklahoma City, and you know one of them being this John Doe No. 2, which you know that's the only track we're going on, Art. We're not going anywhere else.
 
 [01:13:46] Art Bell:  
 All right, so the audience then would be well advised to confine their questions to you, to your investigation of who you'd believe to be John Doe No. 2, which is a totally non-trivial matter considering what we think we know about him. Wild Card Line two. You're on the air with Mike. Hi.
@@ -1079,7 +1079,7 @@ And I, I commend you for standing on that. And then I all of a sudden think I do
 [01:19:09] Mike:  
 No, sir. They'd have to be going on our word, and and there's been so much disinformation and misinformation out there from, you know, you know everything out there already that you know has been reported.
 
-This, that, and the other, and you know there was the problem with the the big report on arrests soon to be made out in eastern Oklahoma in a religious cult area of Elohim City, and that was all over the press. And there's just been so much misinformation out there. I personally, I believe they're just kind of getting a little skeptical and just watching what goes. You know, I don't blame them for that.
+This, that, and the other, and you know there was the problem with the big report on arrests soon to be made out in eastern Oklahoma in a religious cult area of Elohim City, and that was all over the press. And there's just been so much misinformation out there. I personally, I believe they're just kind of getting a little skeptical and just watching what goes. You know, I don't blame them for that.
 
 [01:19:42] Art Bell:  
 All right. Let's see. East of the Rockies, you're on the air with Mike. Good morning.
@@ -1205,7 +1205,7 @@ We're the only media, or their Channel Four is the only media in town that knows
 I know, I know, but Channel Four is saying so, and you're here this morning saying so.
 
 [01:26:22] Mike:  
-Well, here's- let me, let me- let's put it this way, Art. If I I assume you know we have him under surveillance. I assume if this guy packs up and wants to drive out and leave, I can assure you that if my investigators or myself sees that, there's going to be plenty of phone calls made to people to try to put a quick hiatus on it if it happens.
+Well, here's- let me, let me- let's put it this way, Art. If I assume you know we have him under surveillance. I assume if this guy packs up and wants to drive out and leave, I can assure you that if my investigators or myself sees that, there's going to be plenty of phone calls made to people to try to put a quick hiatus on it if it happens.
 
 [01:26:45] Art Bell:  
 And in fact, of course, if he's under surveillance by the FBI, obviously if he tried to flee, they too be on him like, like, like-
@@ -1373,7 +1373,7 @@ Can't. I can't talk.
 No, no comment on that. Okay, no comment at all. All right. I'm going to repeat the question I asked earlier, as best as you can explain it. Why is Jayna refusing- Jayna refusing interviews?
 
 [01:44:51] Mike:  
-No one says she's refusing them. I think it comes down to a question of, you know, you get so many people wanting something, and it's in until people really know your motives and what the heck's going on. Everybody's apprehensive, you know. This- if this turns out to- no matter what happens here on our investigation, this is still the the biggest crime story, you know, that there is right now. And it's terrible, and it's the biggest story around, and everybody and their dog that's involved in media wants this story.
+No one says she's refusing them. I think it comes down to a question of, you know, you get so many people wanting something, and it's in until people really know your motives and what the heck's going on. Everybody's apprehensive, you know. This- if this turns out to- no matter what happens here on our investigation, this is still the biggest crime story, you know, that there is right now. And it's terrible, and it's the biggest story around, and everybody and their dog that's involved in media wants this story.
 
 [01:45:21] Art Bell:  
 You're right, and I'm glad to be getting it this morning, Mike. East of the Rockies, you're on the air with Mike. Hello.
@@ -1521,7 +1521,7 @@ We're aware of that. Correct. That hasn't crossed our mind.
 Would that end up being a million for Jayna and a million for Mike?
 
 [01:55:22] Mike:  
-Actually, I I wouldn't even fantasize. My luck never goes that way. But I would tell you, Art, we have discussed you know if that possibility? And we've already if we would get anything out of it, we've already decided that we would split it evenly amongst the witnesses that came forward. Period, and that would be that.
+Actually, I wouldn't even fantasize. My luck never goes that way. But I would tell you, Art, we have discussed you know if that possibility? And we've already if we would get anything out of it, we've already decided that we would split it evenly amongst the witnesses that came forward. Period, and that would be that.
 
 [01:55:41] Art Bell:  
 Uh huh. There might be some. Have you already? Have you have you made the witnesses aware of that?
@@ -2025,7 +2025,7 @@ Ask a couple of questions. What are they, Lloyd?
 Well, are you absolutely sure? I mean, are you convinced that Mike is who he says he is?
 
 [02:24:03] Art Bell:  
-I have no way of knowing absolutely for certain that he is who he says he is. So the answer is no. I I have no way of knowing. My definite impression is that he is who he says he is. Is that a fair answer to the question for you?
+I have no way of knowing absolutely for certain that he is who he says he is. So the answer is no. I have no way of knowing. My definite impression is that he is who he says he is. Is that a fair answer to the question for you?
 
 [02:24:23] Caller 19 (Lloyd):  
 Okay, on that one, and one other one. I know there's no way for you to.
@@ -2202,7 +2202,7 @@ Great. I have one more question about your bulletin board, and that is on. You s
 That's right. It's called Mars.exe. It's a very short file.
 
 [02:31:57] Caller 23 (Tim):  
-Okay, and I I had a friend download. He's very impressed on your bulletin board. board," I said. " It's one of the best he's ever seen."
+Okay, and I had a friend download. He's very impressed on your bulletin board. board," I said. " It's one of the best he's ever seen."
 
 [02:32:04] Art Bell:  
 Oh, it's very good. Yes.

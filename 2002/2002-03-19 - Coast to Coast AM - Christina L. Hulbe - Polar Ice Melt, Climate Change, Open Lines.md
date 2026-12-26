@@ -438,7 +438,7 @@ You know, climatologists that I listen to are getting more and more confident al
 Still, the models, even though more sophisticated, cannot yet explain the delta in temperatures, the rise, particular rise that appears to be causing this trouble in the Antarctic right now.
 
 [00:55:40] Christina L. Hulbe:  
-That's true. That's true. So one of the problems we have with Antarctica is that the model resolution, the ability to to resolve the geography and some of the details of Antarctica, is not very good yet.
+That's true. That's true. So one of the problems we have with Antarctica is that the model resolution, the ability to resolve the geography and some of the details of Antarctica, is not very good yet.
 
 [00:55:57] Art Bell:  
 Are you willing to hazard even a guess about the physics that might be involved in doing that?
@@ -837,7 +837,7 @@ Yeah, as you said earlier, if you're a Canadian, you may be looking forward to.
 Yeah, you're thinking wheat futures.
 
 [01:43:12] Art Bell:  
-Wheat futures. Well, it's an amazing thing to to be alive at a time when when all of this is occurring, and.
+Wheat futures. Well, it's an amazing thing to be alive at a time when when all of this is occurring, and.
 
 [01:43:22] Christina L. Hulbe:  
 Yeah, and and something that folds into that is trying to make wise decisions. Is trying to be an informed consumer of the scientific information and making choices accordingly.
@@ -1684,7 +1684,7 @@ I love shortwave.
 And give them a ring.
 
 [02:36:24] Art Bell:  
-All right, thank you. Yeah, I love shortwave. It's a lot of fun. Over the years, we have considered shortwave several times. As a matter of fact, we went to Russia and actually talked to the Russians. You know, a lot of their old Radio Moscow transmitters in some of the satellite countries are sort of available, as it were, and we almost made a deal with the Russians, but and we actually went to the Ministry of Telecommunications. Actually, I think it was the Directorate of Telecommunications at that time. It was kind of a freaky experience, and we sat in this big, long. There was this big long oak table, and we all sat down. And the director, and we did get to speak to the big guy. You know, he sat at one end, and he kind of looked like Boris Yeltsin. And I think I made a very early crack about Boris Yeltsin. That didn't go over very well at all. I I learned he was not a fan of Boris Yeltsin, nor the fact that communism had taken a big fall, he he wasn't a fan of that at all, and that sort of soured the conversation right from the beginning. But I I made some favorable crack at that time about Boris Yeltsin, and you should have seen his face. A wild card line, you're on the air. Hello.
+All right, thank you. Yeah, I love shortwave. It's a lot of fun. Over the years, we have considered shortwave several times. As a matter of fact, we went to Russia and actually talked to the Russians. You know, a lot of their old Radio Moscow transmitters in some of the satellite countries are sort of available, as it were, and we almost made a deal with the Russians, but and we actually went to the Ministry of Telecommunications. Actually, I think it was the Directorate of Telecommunications at that time. It was kind of a freaky experience, and we sat in this big, long. There was this big long oak table, and we all sat down. And the director, and we did get to speak to the big guy. You know, he sat at one end, and he kind of looked like Boris Yeltsin. And I think I made a very early crack about Boris Yeltsin. That didn't go over very well at all. I I learned he was not a fan of Boris Yeltsin, nor the fact that communism had taken a big fall, he wasn't a fan of that at all, and that sort of soured the conversation right from the beginning. But I I made some favorable crack at that time about Boris Yeltsin, and you should have seen his face. A wild card line, you're on the air. Hello.
 
 [02:37:50] Caller 27 (Kent):  
 Good morning, Art.

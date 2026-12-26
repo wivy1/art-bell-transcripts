@@ -43,13 +43,13 @@ Right
 By attacking the infrastructure targets such as communications, electronics, electrical grids, transportation systems-you have the ability to really apply force in some unique ways.
 
 [00:06:55] Art Bell:  
-I notice that the the little bit I read on you here, or quite a bit it really was, suggests that they are defensive, non-lethal weapons. Wouldn't non-lethal weapons of the sort you're discussing, the latter sort, be really either defensive or offensive, depending on what you were trying to do?
+I notice that the little bit I read on you here, or quite a bit it really was, suggests that they are defensive, non-lethal weapons. Wouldn't non-lethal weapons of the sort you're discussing, the latter sort, be really either defensive or offensive, depending on what you were trying to do?
 
 [00:07:17] John B. Alexander:  
 Oh, absolutely. We can use these weapons across the entire spectrum of force, which means all the way up to strategic warfare. By definition, the United States normally prefers to think of itself as being in a defensive role, even when you're using weapons offensively.
 
 [00:07:37] Art Bell:  
-Do you think that's a a politically accurate statement or just a politically correct statement?
+Do you think that's a politically accurate statement or just a politically correct statement?
 
 [00:07:43] John B. Alexander:  
 Well, I think that the whole concept of national defense is in the process of changing, and that what we are going to go through is a change from national defense, where we were talking about the actual survival of our country and others, to a period of national security, which I think is something that's drastically different. But I think it's the political realities of the future.
@@ -79,16 +79,16 @@ Yes.
 So I'm sure you've heard of information warfare-the ideas of using computer viruses to bring down systems. You can create havoc with them in this day and age.
 
 [00:11:01] Art Bell:  
-Perhaps you can help me out here. I understand that during the the war with Iraq, prior to it's fairly public knowledge, I believe that prior to the the first air assault, we somehow infected their air defense system computers with a virus and totally screwed it up. Is there? Can you verify that?
+Perhaps you can help me out here. I understand that during the war with Iraq, prior to it's fairly public knowledge, I believe that prior to the first air assault, we somehow infected their air defense system computers with a virus and totally screwed it up. Is there? Can you verify that?
 
 [00:11:28] John B. Alexander:  
-I I do not have any information that would support that. I believe the the way we took them out was the good old fashioned way: rockets.
+I do not have any information that would support that. I believe the way we took them out was the good old fashioned way: rockets.
 
 [00:11:38] Art Bell:  
 Okay.
 
 [00:11:39] John B. Alexander:  
-Now you remember that the the first strikes going in there were with stealth aircraft, and so one of the big problems that they had, of course, was they literally couldn't see them.
+Now you remember that the first strikes going in there were with stealth aircraft, and so one of the big problems that they had, of course, was they literally couldn't see them.
 
 [00:11:51] Art Bell:  
 Ah, yeah, they were firing all over the place. It certainly is true, firing blindly and not hitting much, but an occasional bird, I suppose.
@@ -103,7 +103,7 @@ We did that conventionally, and then, as far as you know, there is no truth to t
 No, I've heard several rumors about various kinds of computer attacks that were supposed to be done. There was another one that their air defense missiles supposedly had a reverse switch in things they had bought from the French. But again, I've seen nothing hard that would substantiate that.
 
 [00:12:29] Art Bell:  
-All right, doctor. When you first began presenting the the concept or the idea of non lethal warfare, you're talking to the guys who have practiced nothing but lethal warfare, breaking things and killing people. How well did they accept Your your idea of disabling the enemy without without killing.
+All right, doctor. When you first began presenting the concept or the idea of non lethal warfare, you're talking to the guys who have practiced nothing but lethal warfare, breaking things and killing people. How well did they accept Your your idea of disabling the enemy without without killing.
 
 [00:12:52] John B. Alexander:  
 Well, in reality, quite mixed, and I think the mixture tended to be based on level of responsibility. If I talked to guys whose responsibility was to take the next hill and get there with all of their troops alive,
@@ -151,7 +151,7 @@ Rubber bullets, that kind of thing.
 Well, many of them are rubber. There's other substances. Sometimes wood. Sometimes they have something called the rag or the rotating airfoil grenade, which is a like cloth that are expanding, but there's still sufficient impact. There are things, tasers, and now air taser that can be you know electrical shock to individuals. The sticky foams that you're familiar with, which is actually a fairly complex substance, so it's been around for a while, developed for something quite different. All the way up to information warfare, which we really felt spun off on its own and has taken on a life of its own independently. A lot of these things have psychological implications in convincing people that they really don't want to do the kinds of things that you're trying to stop them from doing-rioting or attacking, sniping, whatever that might be.
 
 [00:17:24] Art Bell:  
-Well, let's let's consider the Iraq War, since it is history. What kinds of informational warfare did we use against the the enemy soldiers, said to number in the half million range, before the attacks really began?
+Well, let's let's consider the Iraq War, since it is history. What kinds of informational warfare did we use against the enemy soldiers, said to number in the half million range, before the attacks really began?
 
 [00:17:40] John B. Alexander:  
 Well, in the in Desert Storm, probably the biggest thing we did there was psychological operations, and as we saw, they turned out to be extremely effective. If you remember the pictures of tens of thousands of people surrendering-I mean, even surrendering to drones and to aid workers and anybody-they they could quit,
@@ -219,7 +219,7 @@ Yes, the Gulf War syndrome, of course, is making the press, and I think we've go
 Well, that's true. In other words, the inoculations they receive - that sort of thing - sure could be. Again, though, let us return to the original premise. Any country, your choice, so it's non-political. If we wanted to disable their infrastructure, what kind of weapon could do that without killing?
 
 [00:25:55] John B. Alexander:  
-Well, of course, the the whole series of information warfare, i.e., putting viruses in virtually every nation, even in the developing countries, their economic systems, their transportation systems, air traffic control, communication systems are all run by computers,
+Well, of course, the whole series of information warfare, i.e., putting viruses in virtually every nation, even in the developing countries, their economic systems, their transportation systems, air traffic control, communication systems are all run by computers,
 
 [00:26:17] Art Bell:  
 Well, that's true.
@@ -285,7 +285,7 @@ Absolutely.
 So how vulnerable are we?
 
 [00:32:43] John B. Alexander:  
-Tremendously. And the the problem that you run into here is a question of how much security do you want, and how much of your civil rights are you willing to trade off to obtain that?
+Tremendously. And the problem that you run into here is a question of how much security do you want, and how much of your civil rights are you willing to trade off to obtain that?
 
 [00:32:57] Art Bell:  
 Mm-hmm. If I had a large weapon capable of pulsing, even if it was pretty good size. If I could get it somewhere near the Pentagon or an important computer record center, I could do some very, very serious damage. Then would that would make the conventional truck bomb look like a firecracker?
@@ -303,7 +303,7 @@ Well, did you read Debt of Honor?
 I know.
 
 [00:34:17] John B. Alexander:  
-That Tom Clancy's book, and that's based on the premise that a a virus, in that case, a Trojan horse, was left on Wall Street, and time to to collapse it would be very very serious. We had those problems, you know, during the bombing in the trade center. They actually took out the not the New York Stock Exchange, but one of the major international exchanges was there, and it went down for hours. It certainly disrupted interrupted things not only then, but it developed a lack of confidence in our ability to protect the system.
+That Tom Clancy's book, and that's based on the premise that a virus, in that case, a Trojan horse, was left on Wall Street, and time to collapse it would be very very serious. We had those problems, you know, during the bombing in the trade center. They actually took out the not the New York Stock Exchange, but one of the major international exchanges was there, and it went down for hours. It certainly disrupted interrupted things not only then, but it developed a lack of confidence in our ability to protect the system.
 
 [00:35:00] Art Bell:  
 Let me tell you, Doctor, it took me off the air. The audio feed that goes from here to Oregon and then back to the East Coast was routed through there, and we were off the air for quite some number of hours before they got everything rerouted. affected a very great deal of communications.
@@ -321,7 +321,7 @@ No, my estimation is that this was strictly a political gesture, and that the re
 Do you expect us to suffer more at the hands of the terrorists in in the next number of years?
 
 [00:36:22] John B. Alexander:  
-In my estimation, yes. I think terrorism is going to be a very cost effective way if you're an adversary. I think that Desert Storm was tremendously effective, but it also sent a message around the world that if you want to to test us, you don't do it head to head.
+In my estimation, yes. I think terrorism is going to be a very cost effective way if you're an adversary. I think that Desert Storm was tremendously effective, but it also sent a message around the world that if you want to test us, you don't do it head to head.
 
 [00:36:45] Art Bell:  
 Do you have any information on how far Saddam has come since the war, with regard to rebuilding, restructuring, lessons learned, and what he might have in mind?
@@ -359,7 +359,7 @@ I am very, very interested in lasers, and I'm also very interested in whether th
 [00:43:42] Art Bell:  
 My guest is Doctor John Alexander. He's generally known as the father of non-lethal weapons in the world, in the West, which means the world because we lead the world in this kind of technology. And in a moment, we are going to discuss lasers. All right, I guess I better get this on the air from Hawaii. "Art, for your many, many fans in Hawaii, and I've had a lot of faxes. KHVH has gone off the air in Honolulu in the middle of your program for the past two nights. They're going to do it again tonight. I suspect smart bell fans have been surrounding the station with burning torches, threatening to torch it. Well, tonight the station read a statement apologizing for cutting off your program, begging our indulgence. They explain they're having transmitter adjustments to make. With your many years in radio, could you please explain to your Hawaii fans why it is necessary to shut the whole station down for three nights in a row to work on the transmitter? I have refrained from making a nasty call myself, but I'm sure the poor folks at K H have gotten an awful earful. Aloha."
 
-Yeah, sure I can look. Radio stations are complex electronic mechanisms that include transmitters and links and microwave and all the rest of it. And occasionally, it is necessary to do electronic maintenance lest there be a failure. Sometimes that will require several days in a row of shutting off in the middle of the night. Sometimes they replace transmitters. Sometimes they clean them out. Sometimes they do antenna work. Indulge them because that is what keeps it on the air the rest of the time, so douse your torches, folks, and thank them for carrying the program, and please indulge them with respect to the the electronic work they've got to do, and do not call them and make nasty calls. They are doing this so that in the end, it will be more dependable. Take it easy there in Hawaii. Back now to Dr. John Alexander, considered to be the father the father of non-lethal weapons, I guess, in the world, and a doctor. We were about to talk about lasers, and I am particularly interested in lasers. I've got a little bitty one that I got from one of my sponsors, C. Crane Company, and my cats love it. You know, I just-it's a little dot that races around the room, and the cats chase it, thinking that you know it's a little red bug. I suspect there may be more to lasers than amusing cats.
+Yeah, sure I can look. Radio stations are complex electronic mechanisms that include transmitters and links and microwave and all the rest of it. And occasionally, it is necessary to do electronic maintenance lest there be a failure. Sometimes that will require several days in a row of shutting off in the middle of the night. Sometimes they replace transmitters. Sometimes they clean them out. Sometimes they do antenna work. Indulge them because that is what keeps it on the air the rest of the time, so douse your torches, folks, and thank them for carrying the program, and please indulge them with respect to the electronic work they've got to do, and do not call them and make nasty calls. They are doing this so that in the end, it will be more dependable. Take it easy there in Hawaii. Back now to Dr. John Alexander, considered to be the father the father of non-lethal weapons, I guess, in the world, and a doctor. We were about to talk about lasers, and I am particularly interested in lasers. I've got a little bitty one that I got from one of my sponsors, C. Crane Company, and my cats love it. You know, I just-it's a little dot that races around the room, and the cats chase it, thinking that you know it's a little red bug. I suspect there may be more to lasers than amusing cats.
 
 [00:46:55] John B. Alexander:  
 Well, there are, but actually, the little red dot turns out to be very effective. But lasers, of course, are a very, very broad topic, and have brought conferences on whether or not we should have lasers on the battlefield. There are those who would ban them altogether, which I think is ridiculous. But nonetheless, you do have people who would take that position, the fear, of course, is that lasers are going to be used as blinding systems. Ah. And one of the things I always say that eyeballs and testicles are emotional issues. We don't listen to a lot of facts when we talk about them.
@@ -398,7 +398,7 @@ And it was banned. They had to come up with a higher power one that had more sta
 Well, who set up these rules? As a matter of interest, I mean, where do they come from?
 
 [00:50:11] John B. Alexander:  
-Oh well, we've had conferences and treaties have been set up by all the Western nations. Red Cross is deeply involved. Of course, now the UN. Before that, the earlier organizations, and we have a whole series of things called the laws of land warfare that have been agreed to. Many of them came out after World War One, of course. The the whole issue on chemical weapons because of the appearance of what we saw from mustard gas that we used in trench warfare. Then, you know, we have the problem now that, and this occurred in Waco, of course, where there are agents that you can use against our own civilian populations that cannot be used in war.
+Oh well, we've had conferences and treaties have been set up by all the Western nations. Red Cross is deeply involved. Of course, now the UN. Before that, the earlier organizations, and we have a whole series of things called the laws of land warfare that have been agreed to. Many of them came out after World War One, of course. The whole issue on chemical weapons because of the appearance of what we saw from mustard gas that we used in trench warfare. Then, you know, we have the problem now that, and this occurred in Waco, of course, where there are agents that you can use against our own civilian populations that cannot be used in war.
 
 [00:50:59] Art Bell:  
 Yes, yes, that's true. Back to lasers for a moment. There were reports, substantial reports, toward the end of the Cold War, of several of our pilots and or co-pilots being blinded by lasers in aircraft. Are you aware of those reports?
@@ -410,7 +410,7 @@ Well, yes, and as you remember, just a little over a year ago, we had that happe
 Huh. You know, I was not aware of that. What happened?
 
 [00:51:35] John B. Alexander:  
-Oh, remember the the lasers that were on the downtown hotels that were flashing around the sky?
+Oh, remember the lasers that were on the downtown hotels that were flashing around the sky?
 
 [00:51:41] Art Bell:  
 Oh yes.
@@ -446,7 +446,7 @@ And it turns out there's a lot of reasons to transit a no-fly zone. I won't go i
 Of course. That would have been an alternative prior to the rocket, right? Do you have any thoughts on TWA Flight 800? Everybody is at a complete standstill with regard to any real cause of what brought that airplane down. There have been a lot of suggestions, and that's really all they are. There have been some pretty wild ones as well. Have you looked at that at all?
 
 [00:54:33] John B. Alexander:  
-No, I I have a guess there, but it's no better than anybody else's. I come down on the side of a very unfortunate accident.
+No, I have a guess there, but it's no better than anybody else's. I come down on the side of a very unfortunate accident.
 
 [00:54:43] Art Bell:  
 Do you buy the conventional explanation? They're leaning toward the heated air conditioning units causing some.
@@ -455,7 +455,7 @@ Do you buy the conventional explanation? They're leaning toward the heated air c
 I'm not sure what specific unit, but my guess is that you you talked before about fuel air. That's basically what you're talking about is a fuel air explosion set off by something. But again, I I like to get into any detail because I do not have any more knowledge than and probably less than many other people listening.
 
 [00:55:18] Art Bell:  
-All right. Lasers again. Lasers. I understand that it would be possible to pulse a laser from space, a satellite, to build up a a pulse, and and Would it be possible to use a laser with any effectiveness, or microwave radiation, with any effectiveness from space to Earth?
+All right. Lasers again. Lasers. I understand that it would be possible to pulse a laser from space, a satellite, to build up a pulse, and and Would it be possible to use a laser with any effectiveness, or microwave radiation, with any effectiveness from space to Earth?
 
 [00:55:47] John B. Alexander:  
 I think the best bet for space-based systems, or even high-altitude systems, are things like missile defense. And the idea is not to try and burn holes through the atmosphere. What you were alluding to before is exactly right. Atmosphere causes big problems. The lower you get, the more power it takes, and the more potential is to dissipate the energy. However, if you're firing laterally, say against ICBMs that are being launched-it's probably going to be effective in those areas. There was a model that was done looking at airborne lasers. You know, the Airborne Laser Lab that the Air Force now has.
@@ -497,7 +497,7 @@ Well, it is true, isn't it, that a kinetic weapon, in other words, something tha
 That's correct.
 
 [01:00:15] Art Bell:  
-So that is a cheap way to to stop something of that sort.
+So that is a cheap way to stop something of that sort.
 
 [01:00:20] John B. Alexander:  
 The issue with all directed energy systems is that we have spent decades and tens to hundreds of millions of dollars in developing them. They were promoted with very very high promise, and the promise has not been fulfilled. There have been advances, but they have never met the spectacular performance that the early advocates were promising.
@@ -527,7 +527,7 @@ Quite a bit. Quite a different topic from where we are.
 I want to discuss a bit, of course.
 
 [01:05:17] John B. Alexander:  
-I know Ed very well. Remote viewing is obviously the ability to obtain data at a distance, and sometimes it works very well. From my perspective, there are some serious signal to noise problems. By that I mean, sometimes you can get excellent signal. Other times you get things that most viewers believe are accurate, and they turned out not to be terribly accurate. But the the biggest issue is sometimes it works, and sometimes it works quite well. Other times it doesn't work very well at all.
+I know Ed very well. Remote viewing is obviously the ability to obtain data at a distance, and sometimes it works very well. From my perspective, there are some serious signal to noise problems. By that I mean, sometimes you can get excellent signal. Other times you get things that most viewers believe are accurate, and they turned out not to be terribly accurate. But the biggest issue is sometimes it works, and sometimes it works quite well. Other times it doesn't work very well at all.
 
 [01:06:03] Art Bell:  
 Are you familiar with the work of Ed Dames specifically? You said you know him.
@@ -605,7 +605,7 @@ Now one of the major problems we had there were snipers, and what would happen i
 I recall that.
 
 [01:14:03] John B. Alexander:  
-One of the things that was done with a laser out of Kirtland Air Force Base was being able to bring in a a laser spot, and it's much like what you've seen in the movie. You talked about the red dot before having the cat around. Remember in the movies you have the prison riots and the red dot goes on the guy's chest, they go, "Oh, you mean me?"
+One of the things that was done with a laser out of Kirtland Air Force Base was being able to bring in a laser spot, and it's much like what you've seen in the movie. You talked about the red dot before having the cat around. Remember in the movies you have the prison riots and the red dot goes on the guy's chest, they go, "Oh, you mean me?"
 
 [01:14:26] Art Bell:  
 Yeah.
@@ -703,13 +703,13 @@ Okay, we're going to make the turn. The the particular one that I'm pretty sure 
 Wow!
 
 [01:29:10] John B. Alexander:  
-The individual, to show you how enthused he was, he put it down and said, "I wish that hadn't happened." And fortunately, we were sequestered and were able to kind of put him back together before he went home. Learned afterwards that he tried it again on his own and was able to do it once more, and then said, "That's enough." Want to stress? I had a quick talk with Penn Jillette here this week, who decided not to talk anymore. You know him, of Penn and Teller, who are real naysayers, of course. The individuals involved are strictly naive. They had, they didn't even know they were coming to do, you know, that they would be involved in these sorts of things. Had no expectation of it happening. Certainly, no trickery involved. Contrary to popular statements, we have had magicians. I I had Doug Henning over at the house, and other magicians have looked at it. Happens. It's like remote viewing. It works sometimes.
+The individual, to show you how enthused he was, he put it down and said, "I wish that hadn't happened." And fortunately, we were sequestered and were able to kind of put him back together before he went home. Learned afterwards that he tried it again on his own and was able to do it once more, and then said, "That's enough." Want to stress? I had a quick talk with Penn Jillette here this week, who decided not to talk anymore. You know him, of Penn and Teller, who are real naysayers, of course. The individuals involved are strictly naive. They had, they didn't even know they were coming to do, you know, that they would be involved in these sorts of things. Had no expectation of it happening. Certainly, no trickery involved. Contrary to popular statements, we have had magicians. I had Doug Henning over at the house, and other magicians have looked at it. Happens. It's like remote viewing. It works sometimes.
 
 [01:30:20] Art Bell:  
 But the fact that it works at all, even sometimes, has got to be a source of intense fascination for those who would turn it into or wish to turn it into some kind of weapon.
 
 [01:30:33] John B. Alexander:  
-The the answer to that is not really. It's fairly mixed. There's still a substantial number of people who said it can't be, therefore it isn't. I have told this story to people who look at me and just say, crap! You know you're lying, and say, well, that's one possibility. However, as I said, in this case, we had about thirty highly qualified observers, and it wasn't a demonstration for people. It happened to one of them. There is, of course, the giggle factor. That's real. There are, you know, the things that happened with, particularly General Stubblebine over it. Certainly, led people who were tacitly supportive to stay out of the line of fire.
+The answer to that is not really. It's fairly mixed. There's still a substantial number of people who said it can't be, therefore it isn't. I have told this story to people who look at me and just say, crap! You know you're lying, and say, well, that's one possibility. However, as I said, in this case, we had about thirty highly qualified observers, and it wasn't a demonstration for people. It happened to one of them. There is, of course, the giggle factor. That's real. There are, you know, the things that happened with, particularly General Stubblebine over it. Certainly, led people who were tacitly supportive to stay out of the line of fire.
 
 [01:31:31] Art Bell:  
 Yeah, I don't blame them. First time caller line. You're on the air with Dr. John Alexander. Hi.
@@ -889,7 +889,7 @@ I, I think we do. I think that is something Americans would do a lot better to k
 What is that? Where is that going to lead for us? That egocentric attitude on our part, which I agree with you, we certainly have. I've done a great deal of travel, and that'll pull it out of you quickly. But should this continue, what will it eventually lead to?
 
 [01:51:22] John B. Alexander:  
-Well, I think it tends to lead towards a sense of isolationism, and we see that continually. Another piece of this is our very short-term focus, be it in business, economics, in government. We expect immediate fixes to short-term problems, and I think the the problems of the world today are terribly complex. I don't think we understand yet the implications of the population explosion, I don't think we understand what is happening in the world as far as social structures. We are watching already the devolution of many nation states, such as former Soviet Union, former Yugoslavia. You see these happening in Africa, just all over the world. You see organizations breaking up. And in my estimation, what you're going to see in the future are social structures that align along belief system as opposed to geography. And I don't think we understand the impact of other people's belief systems Nearly well enough.
+Well, I think it tends to lead towards a sense of isolationism, and we see that continually. Another piece of this is our very short-term focus, be it in business, economics, in government. We expect immediate fixes to short-term problems, and I think the problems of the world today are terribly complex. I don't think we understand yet the implications of the population explosion, I don't think we understand what is happening in the world as far as social structures. We are watching already the devolution of many nation states, such as former Soviet Union, former Yugoslavia. You see these happening in Africa, just all over the world. You see organizations breaking up. And in my estimation, what you're going to see in the future are social structures that align along belief system as opposed to geography. And I don't think we understand the impact of other people's belief systems Nearly well enough.
 
 [01:52:43] Art Bell:  
 Well, I've had occasion to do some interesting travel in the last few years. I went into Communist China, up into Canton, some other areas, and I think the American people, if they really realize economically what was going on in China right now, scare the hell out of them. They don't have the slightest idea of the scale of economic activity that's gearing up in China right now. No idea at all. Yeah,
@@ -937,7 +937,7 @@ I was a shotgunner at that time, and we used the non-lethal ammunition. But the 
 All right, it's a good point, Doctor. He says that they had them, but the chain of command was reluctant to use them. Is that a problem with non-lethal weapons?
 
 [01:55:19] John B. Alexander:  
-Well, he's pointed. I think what's one of the critical issues: having the weapons and having effective ones are only a small part of the puzzle. You've got to have doctrine, like how are you going to use them, and then you've also got to go and have a training program wherein people are trained on the programs. I've had I had calls from CINCLANT literally the week before they left saying, "What kind of weapons can you give us?" Now he's obviously come in a little bit later. The answer is nothing. When you know when you're about to embark on a potential invasion, that is not the time to be introducing new weapons systems. Another issue that's involved, I think, this is a chain of command issue, is a matter of confidence. We understand bullets. We've been using bullets for centuries, so we understand the effects. We understand it very very well. The weapons that we're talking about now are not as well understood, and so there's going to be a learning curve within the the chain of command, starting with a grunt, and they're probably some of the most important people. Is that they have confidence that if they use a particular weapon, such as a bullet or a flashbang or whatever, it's going to work, and what kind of effects it's going to be. That also gets back to being a training issue.
+Well, he's pointed. I think what's one of the critical issues: having the weapons and having effective ones are only a small part of the puzzle. You've got to have doctrine, like how are you going to use them, and then you've also got to go and have a training program wherein people are trained on the programs. I've had I had calls from CINCLANT literally the week before they left saying, "What kind of weapons can you give us?" Now he's obviously come in a little bit later. The answer is nothing. When you know when you're about to embark on a potential invasion, that is not the time to be introducing new weapons systems. Another issue that's involved, I think, this is a chain of command issue, is a matter of confidence. We understand bullets. We've been using bullets for centuries, so we understand the effects. We understand it very very well. The weapons that we're talking about now are not as well understood, and so there's going to be a learning curve within the chain of command, starting with a grunt, and they're probably some of the most important people. Is that they have confidence that if they use a particular weapon, such as a bullet or a flashbang or whatever, it's going to work, and what kind of effects it's going to be. That also gets back to being a training issue.
 
 [01:56:47] Art Bell:  
 That's where I was going. So it's got to be introduced at the training level, not when we're about to have an invasion.
@@ -1015,7 +1015,7 @@ Your conversation a few minutes ago very interesting. I'm a public school teache
 Sure. Sure. Oh, go ahead, Doctor.
 
 [02:02:22] John B. Alexander:  
-Well, two types of things. A natural remote viewer, McMoneagle, who had come into the program, who had experiences, and just it indicates somebody whom with whom you don't have to start with basic training and teaching them how to do it. What Ed Dames talks about and what evolved for a while in the program was something that Ingo Swann developed, where they set up a very sophisticated and hardcore training program, wherein you could take somebody who is not a natural and teach them how to acquire these skills. So the natural is somebody who just does it on their own. There's quite a controversy inside the the community as to whether naturals or trained people were better, and I'll let that argument rage.
+Well, two types of things. A natural remote viewer, McMoneagle, who had come into the program, who had experiences, and just it indicates somebody whom with whom you don't have to start with basic training and teaching them how to do it. What Ed Dames talks about and what evolved for a while in the program was something that Ingo Swann developed, where they set up a very sophisticated and hardcore training program, wherein you could take somebody who is not a natural and teach them how to acquire these skills. So the natural is somebody who just does it on their own. There's quite a controversy inside the community as to whether naturals or trained people were better, and I'll let that argument rage.
 
 [02:03:23] Art Bell:  
 Doctor, do you feel qualified? Now I'm going to have Ed Dames on. He's going to be coming on, as a matter of fact, on the 30th. Says he's got a big announcement.
@@ -1072,7 +1072,7 @@ Will, Will, Will. Thank you. Yes, Doctor. We're approaching the top of the hour,
 Yeah, can you come up in the break just for a second?
 
 [02:06:35] Art Bell:  
-I I shall do that. We'll be right back.
+I shall do that. We'll be right back.
 
 [02:08:18] Art Bell:  
 My guest is Dr. John Alexander, generally known as the father of non-lethal weapons, and we'll get back to him in a moment. And we're beginning to go all over the map, and that is what occurs when you open the lines, and that's just fine. That's what we're going to do. I've got a fax here from Major Ed Dames relating to John Alexander, and I will read that in a moment. All right, the following is from Ed Dames. Just came in. It says, "Dear Art, although John is a very spooky guy, that's what he calls you, a John. He is certifiably trustable. You have my word of honor. It seems, if it seems, that he is skirting issues. It is only because he is plugged into very classified issues. He will not lie to you. Again, my word of honor. Compare martial arts. Once you use a certain technique, the enemy or potential enemy will be on guard for the unique technique that you used. So certain techniques must be kept under wraps." And I guess that would be true. You said earlier there was about 5% of what you know that you could not talk about. If you were able to talk about that 5%, would I be surprised, shocked, horrified? What word would you use?
@@ -1177,7 +1177,7 @@ Well, I'm glad.
 For Doctor Alexander, I'm actually the director of covert activities for Penn and Teller, and I I heard you mention Penn Jillette earlier, and and and I just wanted to clarify exactly what that was about.
 
 [02:17:54] John B. Alexander:  
-Oh, they were here this past week. I went to see them Sunday. I actually gave them my car. I talked to Penn after the show. He he greets everybody leaving, or anybody who wants to talk to him. And so I asked if they would if they wanted to talk sometime. I would agree that it would be very interesting discussion. His response was that he would have to check it with Randi first. I assured him that Randi would know who I am.
+Oh, they were here this past week. I went to see them Sunday. I actually gave them my car. I talked to Penn after the show. He greets everybody leaving, or anybody who wants to talk to him. And so I asked if they would if they wanted to talk sometime. I would agree that it would be very interesting discussion. His response was that he would have to check it with Randi first. I assured him that Randi would know who I am.
 
 [02:18:23] Caller 8:  
 Uh huh.
@@ -1186,7 +1186,7 @@ Uh huh.
 And of course, when I said, "Oh, you mean the Amazing," he said, "I would die for Randi."
 
 [02:18:29] Caller 8:  
-Oh, you're that guy. Yes, I heard about you. Now they're obviously very very skeptical people, and and I just wanted to find out what what that was about and and make sure that there was no hint of them even recognizing the possibility of remote viewing or.
+Oh, you're that guy. Yes, I heard about you. Now they're obviously very very skeptical people, and I just wanted to find out what what that was about and and make sure that there was no hint of them even recognizing the possibility of remote viewing or.
 
 [02:18:50] John B. Alexander:  
 Well, what I want to talk to them about is the incident that we discussed some time ago, and that would be my challenge Randi, and by the way, his challenge is nonsense. It's absolutely unwinnable. Now, if you ever read the fine print in it, but I want to see them. We're not the magician, but a naive subject, i.e., a person that has no connection to them whatsoever, picks it up and has these spectacular spontaneous events happen again. I want to emphasize that happen sometimes. Does not happen all the time, but I've seen it happen too frequently without magicians around and without people of any motivation to be fraudulent and under close scrutiny.
@@ -1198,13 +1198,13 @@ All right, I'm not sure the general public understands what the two of you are t
 You got me. Why don't you explain it?
 
 [02:19:55] John B. Alexander:  
-Randi has been putting together. I don't know what it's up to. It started out as a $10,000 challenge to anybody who could produce a psychic event, and I think they're now up in excess of $500,000 with backers that are pledged from other other groups that are supposedly give him will give him the money. The problem is, I have not seen the actual writing for some time. But he had sent he sent me a letter once that said if I just read his book, I'd be saved, and in that he had a copy of the the challenge. And the challenge is written in such. I mean, it it in of itself is a magician's trick. I mean, it's no win.
+Randi has been putting together. I don't know what it's up to. It started out as a $10,000 challenge to anybody who could produce a psychic event, and I think they're now up in excess of $500,000 with backers that are pledged from other other groups that are supposedly give him will give him the money. The problem is, I have not seen the actual writing for some time. But he had sent he sent me a letter once that said if I just read his book, I'd be saved, and in that he had a copy of the challenge. And the challenge is written in such. I mean, it it in of itself is a magician's trick. I mean, it's no win.
 
 [02:20:42] Caller 8:  
 I see.
 
 [02:20:43] Art Bell:  
-All right. Thank you, and thank you, caller. So, in other words, you're saying that it's impossible to meet the the the criterion that you set down.
+All right. Thank you, and thank you, caller. So, in other words, you're saying that it's impossible to meet the criterion that you set down.
 
 [02:20:56] John B. Alexander:  
 No, absolutely. He has people that do pre screening. They own all of the data. They don't have to release the data. I believe he's been seen at incidents before that he can't explain, and he just leaves. I know there are people who want to take him up, and the money is getting high enough. I don't personally see that as a useful venture at all.
@@ -1219,7 +1219,7 @@ Yes. Good morning, General and Doctor Doctor and Art. It's Bob from Pocatello.
 Yes, Bob.
 
 [02:21:42] Caller 9 (Bob):  
-Yes, sir. You know, the black research it was being conducted by the National Reconnaissance Office under the National Security Agency, which is probably gets about as black as you can get. I mean, it follows up On some of the observations in the book *The Body Electric* by Dr. Becker of the VA, and he expressed concern on secret naval experimentation following up on the principles of the Soviet Lita machine. That is, you know, and separate two RF carriers at the whole body or brain cage resonance. You separate those two carriers by 10 to 15 hertz, which you know the brain delta waves. You induce sleep. And he spoke of a whole autotram of people being put to sleep by relatively low power. And he was concerned because they were also experimentation at sinus heart rhythm frequencies, in which case they were able to get some effect there, and in audio modulation, of course, a neurophone operates on these principles. So, getting test subjects to hear voices in their heads, you know, if a person doesn't say there might not be a political overview of this, and of course, I I understand that we we have to understand what a potential enemy might be able to do, but but looking at the possibilities of HAARP, and I think, and I think you're stonewalling this person that called before the break and talking to Art during the break is indicative there that I mean this might be one of those classified areas, but I think the general public has a right to know that the you know that there are capabilities in this area, and and be warned, don't you?
+Yes, sir. You know, the black research it was being conducted by the National Reconnaissance Office under the National Security Agency, which is probably gets about as black as you can get. I mean, it follows up On some of the observations in the book *The Body Electric* by Dr. Becker of the VA, and he expressed concern on secret naval experimentation following up on the principles of the Soviet Lita machine. That is, you know, and separate two RF carriers at the whole body or brain cage resonance. You separate those two carriers by 10 to 15 hertz, which you know the brain delta waves. You induce sleep. And he spoke of a whole autotram of people being put to sleep by relatively low power. And he was concerned because they were also experimentation at sinus heart rhythm frequencies, in which case they were able to get some effect there, and in audio modulation, of course, a neurophone operates on these principles. So, getting test subjects to hear voices in their heads, you know, if a person doesn't say there might not be a political overview of this, and of course, I understand that we we have to understand what a potential enemy might be able to do, but looking at the possibilities of HAARP, and I think, and I think you're stonewalling this person that called before the break and talking to Art during the break is indicative there that I mean this might be one of those classified areas, but I think the general public has a right to know that the you know that there are capabilities in this area, and and be warned, don't you?
 
 [02:23:34] Art Bell:  
 All right. Are you stonewalling, Doctor?
@@ -1234,7 +1234,7 @@ All right.
 Well, I did hear. Let me answer at least as I understood it, because I heard him talk about the Lyda device, which was brought out back in the bad old days of the Cold War, and looked at it and did look like it had some capabilities. That was used in the Soviet Union as a, I believe, part of a medical therapy. Actually, people were sitting in front of it and they saw low-level effects. I frankly, I think that's Ross Adey who is the one who did the work on that, and I have not heard any any more on it in almost a decade.
 
 [02:24:29] Art Bell:  
-All right, and then he he suggested that you were stonewalling about HAARP, and that had you had told me the real stuff during the break.
+All right, and then he suggested that you were stonewalling about HAARP, and that had you had told me the real stuff during the break.
 
 [02:24:40] John B. Alexander:  
 Oh no, that's not. We discussed practical things like how long are we going to do this? And no, HAARP is not something that I have been actively involved in at all.
@@ -1261,7 +1261,7 @@ Yes, it's Pete in Chicago.
 Yes, Pete.
 
 [02:25:33] Caller 10 (Pete):  
-Ah, yeah, I enjoy your show, there, Art. Very interesting. I I tried to get through the other night when you had Wayne Green on.
+Ah, yeah, I enjoy your show, there, Art. Very interesting. I tried to get through the other night when you had Wayne Green on.
 
 [02:25:39] Art Bell:  
 Yes.
@@ -1568,7 +1568,7 @@ Ethan in San Diego.
 Yes, sir.
 
 [02:45:37] Caller 16 (Ethan):  
-Yeah, I was wondering about the the doctor would think about the people. What is it? The Nazis basically disappearing over to Latin America right after World War II. As far as the Soviet Union shipping them over there for basically mind control experiments with drugs and the like, they did with the Jews and the rest of that in the concentration camps in 1945 to 62, 300,000 people in Colombia were murdered at the rate of 48 people a day for 17 years and the like. And the counterculture, anti-establishment drug culture, getting started during the Korean War with the beatniks and the hippies with harder drugs like LSD.
+Yeah, I was wondering about the doctor would think about the people. What is it? The Nazis basically disappearing over to Latin America right after World War II. As far as the Soviet Union shipping them over there for basically mind control experiments with drugs and the like, they did with the Jews and the rest of that in the concentration camps in 1945 to 62, 300,000 people in Colombia were murdered at the rate of 48 people a day for 17 years and the like. And the counterculture, anti-establishment drug culture, getting started during the Korean War with the beatniks and the hippies with harder drugs like LSD.
 
 [02:46:18] Art Bell:  
 All right, what the center of your question is: the Nazis did work, I believe, on mind control. Many of them did go out of South America after the war. Did that technology continue? Are we using it today? Mind control.
@@ -1781,7 +1781,7 @@ I've never heard anybody suggest you could actually move through a black hole. I
 Well, theoretical, but actually going back to the hypothesis that that Einstein had made prior to a black hole actually ever having been discovered, and I'm surprised that you hadn't heard of the concept of a spinning or rotating singularity, because under the under the theories that Einstein had had set forth, you're actually talking about, or it's hinted at, that you would move into an alternate universe while traversing time at the same time.
 
 [03:02:33] Art Bell:  
-All right. Well, it's entirely possible. Thank you. I I have no idea. I am not your basic time travel expert. I'm not sure there any that anybody is. Mr. Gibbs, lately. By the way, I guess people are beginning to receive the time travel catalog because I've got a copy of it here. I've got a copy from Stephen Gibbs, the time travel catalog, shows a little diagram of his device, the hyperdimensional resonator. Operation procedures, the STM spacetime modulator, and an order form at the back. So it is, you know, I've got a fax copy of it here, but here it is the time travel catalog. So I guess people are beginning to receive them. Let me know, east of the Rockies. You're on the air. Hello,
+All right. Well, it's entirely possible. Thank you. I have no idea. I am not your basic time travel expert. I'm not sure there any that anybody is. Mr. Gibbs, lately. By the way, I guess people are beginning to receive the time travel catalog because I've got a copy of it here. I've got a copy from Stephen Gibbs, the time travel catalog, shows a little diagram of his device, the hyperdimensional resonator. Operation procedures, the STM spacetime modulator, and an order form at the back. So it is, you know, I've got a fax copy of it here, but here it is the time travel catalog. So I guess people are beginning to receive them. Let me know, east of the Rockies. You're on the air. Hello,
 
 [03:03:29] Caller 20 (Bill):  
 Art.
@@ -2183,7 +2183,7 @@ Okay, because you can't find it here in the United States. It's kind of it's it'
 Are you aware of this man's disappearance?
 
 [03:16:52] Caller 23 (Sandy):  
-No, no. I just heard you tonight talking about it, and I had I had read the English book Alternative Three, and then when I went to England, I was looking for it because you can't find it here in the United States, and I didn't find it. It was out of print, and so then when I was in Spain, I picked up a Spanish copy, and I've been trying to. I was thinking I would just translate it, you know, because it's really interesting, and it talks about the people who disappear, especially scientists. It's talking about the the whole reason that it was written is because this show in England was doing a documentary on the what they call the escape of the mind.
+No, no. I just heard you tonight talking about it, and I had I had read the English book Alternative Three, and then when I went to England, I was looking for it because you can't find it here in the United States, and I didn't find it. It was out of print, and so then when I was in Spain, I picked up a Spanish copy, and I've been trying to. I was thinking I would just translate it, you know, because it's really interesting, and it talks about the people who disappear, especially scientists. It's talking about the whole reason that it was written is because this show in England was doing a documentary on the what they call the escape of the mind.
 
 [03:17:35] Art Bell:  
 There are a lot of scientists that have disappeared, and this is under very unusual conditions. huh. Have you? How old are you?

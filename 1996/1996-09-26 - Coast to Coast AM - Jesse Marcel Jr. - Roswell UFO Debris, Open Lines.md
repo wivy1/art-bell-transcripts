@@ -77,7 +77,7 @@ Well, you know, as I remember, there was about three types of this debris. There
 On the ends, could you tell whether they had been broken off, burned off? Was the debris Obviously, fire damage or crash damaged.
 
 [00:06:47] Jesse Marcel Jr.:  
-You know, I I really don't recall whether the the ends were cleanly cut or whether they were fractured. You know, it's just didn't make an impression on me. The biggest impression was the writing on it.
+You know, I I really don't recall whether the ends were cleanly cut or whether they were fractured. You know, it's just didn't make an impression on me. The biggest impression was the writing on it.
 
 [00:06:59] Art Bell:  
 Okay, you mentioned some dark material.
@@ -134,7 +134,7 @@ Yeah. No. My feeling was that this was only a small part of what was out
 There. Okay. Did you, when your father then, how long? What once he left, did he gather up all the material? Did he leave some with you? I seem to recall in the movie that some had been left with you.
 
 [00:08:47] Jesse Marcel Jr.:  
-Well, that was just part of the movie. No, he gathered it all up and we put it back in the boxes and back of the forty-two Buick, and then he he left for the airbase, and I went back to bed, and that was the end of that.
+Well, that was just part of the movie. No, he gathered it all up and we put it back in the boxes and back of the forty-two Buick, and then he left for the airbase, and I went back to bed, and that was the end of that.
 
 [00:09:00] Art Bell:  
 And that was the end of that.
@@ -176,7 +176,7 @@ Yeah, I've tried many, many times, and you know, you can just get so much water 
 That's
 
 [00:11:05] Jesse Marcel Jr.:  
-Right. Out of a turnip, and you know, because I guess one problem is I saw this for a total of maybe 15 or 20 minutes. know, tops about 50 years ago, and the only reason I remember any of it at all is because it was such an unusual event. You know, the material itself had a very unusual characteristic, and and that's the only reason I remember this happening at all.
+Right. Out of a turnip, and you know, because I guess one problem is I saw this for a total of maybe 15 or 20 minutes. know, tops about 50 years ago, and the only reason I remember any of it at all is because it was such an unusual event. You know, the material itself had a very unusual characteristic, and that's the only reason I remember this happening at all.
 
 [00:11:27] Art Bell:  
 All right, in the movie, and that's my only reference other than books. They talked about the foil foil material, and it it almost looked magical, as though it you would crumple it and it would just suddenly return to shape.
@@ -287,7 +287,7 @@ Yeah.
 What were your father's qualifications? In other words, would he have known what he was saying?
 
 [00:17:12] Jesse Marcel Jr.:  
-Well, you know, he was a base intelligence officer, so I assume he would know what he was talking about. You know, now he was, you know, in on aircraft accidents investigations, and certainly flew enough during the war to know what what radar targets and things like that would have been. And as a matter of fact, he went to radar school to to learn about different types of radar targets and kites and so forth. So he knew, you know, he had training to delineate the difference between what we saw and and what the Air Force says we saw.
+Well, you know, he was a base intelligence officer, so I assume he would know what he was talking about. You know, now he was, you know, in on aircraft accidents investigations, and certainly flew enough during the war to know what what radar targets and things like that would have been. And as a matter of fact, he went to radar school to learn about different types of radar targets and kites and so forth. So he knew, you know, he had training to delineate the difference between what we saw and and what the Air Force says we saw.
 
 [00:17:45] Art Bell:  
 So that was a man who would have known exactly what he was seeing.
@@ -383,7 +383,7 @@ Did he ever tell you how many had had been involved in that cleanup?
 No, I'm not sure he knew.
 
 [00:20:46] Art Bell:  
-You know, the movie showed looked like 100 GIs out there crawling across the the land.
+You know, the movie showed looked like 100 GIs out there crawling across the land.
 
 [00:20:52] Jesse Marcel Jr.:  
 Yeah.
@@ -410,7 +410,7 @@ You know, I have no knowledge of when it actually hurt occurred.
 Okay. Do you recall people talking about having seen anything in the days, or months, or even years that followed that crashed?
 
 [00:23:52] Jesse Marcel Jr.:  
-Oh, not not offhand. You know, of course, there's always the scattered flying saucer report, a UFO. There's always those, but I don't recall anything specifically as pertain to to the Roswell event itself.
+Oh, not not offhand. You know, of course, there's always the scattered flying saucer report, a UFO. There's always those, but I don't recall anything specifically as pertain to the Roswell event itself.
 
 [00:24:07] Art Bell:  
 All right, sir. Do you remember the movie, the recent movie about Roswell?
@@ -476,7 +476,7 @@ I want to say yes.
 If I'm thinking of myself as your dad, and if I had found one thing, and and apparently when your dad came home, was he really excited?
 
 [00:27:18] Jesse Marcel Jr.:  
-Yeah, that I do recall. He was excited, and obviously you know he was excited enough to to go a little bit out of his way to go by the house and wake us up. So yes, he was enthusiastic over this thing.
+Yeah, that I do recall. He was excited, and obviously you know he was excited enough to go a little bit out of his way to go by the house and wake us up. So yes, he was enthusiastic over this thing.
 
 [00:27:31] Art Bell:  
 Okay, well if he had that level of enthusiasm, and then they gave him no doubt some very stern talk about look, this never happened,
@@ -599,7 +599,7 @@ Oh, they they said it was a tape. As a matter of fact, I got a call from one of 
 Okay, can you remember the beam when you held the beam in your hand and you looked at the writing? Was it indented into the material the beam was made of? Was there an indentation that created this, or was it paint as it were painted on?
 
 [00:34:16] Jesse Marcel Jr.:  
-You know, I I do know it was kind of like a purple, violet, metallic hue, and it was written inside the the length of this beam, and I don't recall really whether it was had texture, it looked like it would have. And maybe I ran my fingernail across it. I don't really know whether I did that or not. I don't want to remember something that didn't happen.
+You know, I I do know it was kind of like a purple, violet, metallic hue, and it was written inside the length of this beam, and I don't recall really whether it was had texture, it looked like it would have. And maybe I ran my fingernail across it. I don't really know whether I did that or not. I don't want to remember something that didn't happen.
 
 [00:34:40] Art Bell:  
 Right. Right. Have you ever considered? And I'm sure you've been asked to undergo some sort of regressive hypnosis to try and dredge. You know, it is I think possible to bring details from the human mind.
@@ -665,19 +665,19 @@ Yes.
 Have you gone to any of them?
 
 [00:37:08] Jesse Marcel Jr.:  
-Yeah, I go to an occasional one and just kind of just regurgitate what I've already done today. You know, just this evening, just kind of go over details, and I like to fold into my little talk or presentation the fact is that there's life elsewhere. I like to talk about the the planetary systems that they're now describing and finding, and how the stuff of life is built is all over out there. So we're obviously not by ourselves.
+Yeah, I go to an occasional one and just kind of just regurgitate what I've already done today. You know, just this evening, just kind of go over details, and I like to fold into my little talk or presentation the fact is that there's life elsewhere. I like to talk about the planetary systems that they're now describing and finding, and how the stuff of life is built is all over out there. So we're obviously not by ourselves.
 
 [00:37:39] Art Bell:  
 Every new thing we find, every new discovery, leads clearly in the direction of life. Mars, Europa, new planets. Yeah, and that's
 
 [00:37:49] Jesse Marcel Jr.:  
-That little Martian meteorite may drive the the nail the final nail in the coffin of those who say there's no life elsewhere.
+That little Martian meteorite may drive the nail the final nail in the coffin of those who say there's no life elsewhere.
 
 [00:37:55] Art Bell:  
 Were you surprised the other day when you heard the Clinton administration has scratched plans for a manned trip to Mars? They're talking now about sending robots.
 
 [00:38:05] Jesse Marcel Jr.:  
-Well, you know, robotic exploration can be very effective too, and certainly a lot more cost effective. And it's certainly not as glamorous as sending a man to Mars, which we will do one of these days. But but if we get there first, just with robotic exploration, so be it, because that can yield extremely valuable information too.
+Well, you know, robotic exploration can be very effective too, and certainly a lot more cost effective. And it's certainly not as glamorous as sending a man to Mars, which we will do one of these days. But if we get there first, just with robotic exploration, so be it, because that can yield extremely valuable information too.
 
 [00:38:27] Art Bell:  
 Have you looked at some of the research done by the likes of Richard C. Hoagland, the monuments of Mars, the face on Mars, so forth and so on?
@@ -698,7 +698,7 @@ So you're really almost a firm believer then, aren't you?
 I am absolutely a firm believer.
 
 [00:39:24] Art Bell:  
-How do you now remember your dad as just a a very good father and family man?
+How do you now remember your dad as just a very good father and family man?
 
 [00:39:30] Jesse Marcel Jr.:  
 Well, you know, as time goes on, you tend to remember the good things and forget the bad things. And yes, I remember him very warmly now, and I certainly miss his presence.
@@ -776,7 +776,7 @@ Oh, I didn't. I didn't witness it.
 You didn't witness it. Well, what I really do appreciate is you're coming on here and telling us what you did witness, and now I know, and now everybody else knows, Doctor. It has been a distinct pleasure. I know you've got a very very long day coming up.
 
 [00:42:19] Jesse Marcel Jr.:  
-It is, unfortunately. I would love to continue this for hours, but unfortunately, the the hour grows late, and early morning hours are coming up to me right now. So,
+It is, unfortunately. I would love to continue this for hours, but unfortunately, the hour grows late, and early morning hours are coming up to me right now. So,
 
 [00:42:31] Art Bell:  
 Doctor Marcel, thank you.
@@ -1267,7 +1267,7 @@ I have a couple of questions.
 Okay.
 
 [01:17:39] Caller 9 (Nathan):  
-You mentioned about the tones the other day, and I had gotten off work late. I missed the the latter part of that conversation. What exactly were those tones that you were talking about?
+You mentioned about the tones the other day, and I had gotten off work late. I missed the latter part of that conversation. What exactly were those tones that you were talking about?
 
 [01:17:48] Art Bell:  
 Well, they you didn't hear the show?
@@ -1426,7 +1426,7 @@ Well, you probably need to go back and rewatch it, sir. Okay. Better.
 The question I call better.
 
 [01:22:06] Art Bell:  
-Anyway, it doesn't much matter, does it? Well, not either way. Yeah, he had it coming. Yeah, and either way, I put myself in that position, and it's an interesting question. That is to say, hold on the line for a second, sir. What it would take for you to kill? You ever thought about that? I thought about that today when I watched Polyclass's father take what I could not have. I could not have taken that. Of course, they got him out of there very quickly because they knew that if he'd had an opportunity to kill the guy, and I would have too. I can tell you right now because I really have sat down and I thought about it. If somebody killed a member of my family, I would not. If I had the opportunity to settle matters myself before the the police settled them, I would do that, and I'd let a jury of my peers decide my fate. And if it meant jail or worse, then so be it. If somebody broke into my house with intent on doing me harm, I would have no compunction at all about blowing them away. None. And and I can assure you, if I were in a situation as Mister Class had been in, if I could have put my hands around the guy's neck and choked the life out of him, I would have done it. Go ahead, sir.
+Anyway, it doesn't much matter, does it? Well, not either way. Yeah, he had it coming. Yeah, and either way, I put myself in that position, and it's an interesting question. That is to say, hold on the line for a second, sir. What it would take for you to kill? You ever thought about that? I thought about that today when I watched Polyclass's father take what I could not have. I could not have taken that. Of course, they got him out of there very quickly because they knew that if he'd had an opportunity to kill the guy, and I would have too. I can tell you right now because I really have sat down and I thought about it. If somebody killed a member of my family, I would not. If I had the opportunity to settle matters myself before the police settled them, I would do that, and I'd let a jury of my peers decide my fate. And if it meant jail or worse, then so be it. If somebody broke into my house with intent on doing me harm, I would have no compunction at all about blowing them away. None. And and I can assure you, if I were in a situation as Mister Class had been in, if I could have put my hands around the guy's neck and choked the life out of him, I would have done it. Go ahead, sir.
 
 [01:23:23] Caller 11:  
 Okay, you talking about the? You had your earlier interview with the man about the pieces from the crash.
@@ -1468,7 +1468,7 @@ All right.
 All right,
 
 [01:24:10] Art Bell:  
-Thank you. We're talking about the recollections, I believe accurate and honest, of a young man who saw his father come home with what Doctor Marcel firmly today believes were pieces of an extraterrestrial craft, described calmly and as best he was able to recall. By the way, for those of you who did not hear it, and have seen the movie, no, I asked him about the material. You know, that supposedly crumpled and then opened right back up again, and Dr. Marcel recalls no such material, and did not personally attempt to do that, and did not see anybody else who did it. So, short of the movie, which I'm disinclined to to buy, I mean, I think it was had took some dramatic license. After all, they suggested that Dr. Marcel had a piece that he kept, which he did not. So it is possible that that supposed material that crumpled really never was, and that may be urban legend, myth, ufology myth, or something. At any rate, there you are. It was a very interesting, honest, open interview. We'll be right back.
+Thank you. We're talking about the recollections, I believe accurate and honest, of a young man who saw his father come home with what Doctor Marcel firmly today believes were pieces of an extraterrestrial craft, described calmly and as best he was able to recall. By the way, for those of you who did not hear it, and have seen the movie, no, I asked him about the material. You know, that supposedly crumpled and then opened right back up again, and Dr. Marcel recalls no such material, and did not personally attempt to do that, and did not see anybody else who did it. So, short of the movie, which I'm disinclined to buy, I mean, I think it was had took some dramatic license. After all, they suggested that Dr. Marcel had a piece that he kept, which he did not. So it is possible that that supposed material that crumpled really never was, and that may be urban legend, myth, ufology myth, or something. At any rate, there you are. It was a very interesting, honest, open interview. We'll be right back.
 
 [01:26:59] Unknown Speaker 1:  
 You're
@@ -1759,7 +1759,7 @@ That. I think I read that in the paper somewhere.
 He's an interesting character, and what I have heard of Levitt is not necessarily all bad. He is a very traditional Russian, and said to be fairly honest and not typical of a lot of Russians.
 
 [01:38:54] Caller 13 (Tim):  
-I know you're coming up on a break here. I just have one quick, one more thing to add. That on the the other night I was watching the Tonight Show. I think it was either Tonight Show or Conan O'Brien, and they had Dan Aykroyd on, and he was talking about the Chupacabra.
+I know you're coming up on a break here. I just have one quick, one more thing to add. That on the other night I was watching the Tonight Show. I think it was either Tonight Show or Conan O'Brien, and they had Dan Aykroyd on, and he was talking about the Chupacabra.
 
 [01:39:07] Art Bell:  
 Really?
@@ -1819,7 +1819,7 @@ Out of coral. Yeah, I saw that on In Search of. I don't remember the name either
 Right
 
 [01:40:19] Caller 14:  
-And he he he somehow got this stuff to. I mean, some people said that he actually had this stuff levitating. I mean, it was it was some amazing stuff.
+And he somehow got this stuff to. I mean, some people said that he actually had this stuff levitating. I mean, it was it was some amazing stuff.
 
 [01:40:28] Art Bell:  
 Well, maybe he built the blocks in place. Anybody consider that? That's been suggested about the pyramids as well. If you could not carry or move the blocks, and nobody today can figure out how they did That, Maybe they built them literally poured them in place.
@@ -2193,7 +2193,7 @@ It's not. In fact, I did. You know, I read like the messages and see. Dr. Jonath
 Yes.
 
 [01:56:36] Caller 18:  
-And they really cover like all aspects of whatever habit that you're trying to to conquer.
+And they really cover like all aspects of whatever habit that you're trying to conquer.
 
 [01:56:42] Art Bell:  
 Mm-hmm.
@@ -2448,7 +2448,7 @@ Uh-huh.
 So that could be.
 
 [02:06:59] Caller 22 (Paul):  
-And yeah, and the the guest that you had on seems to. Well, every time that I had the the episodes, there's always been a a demon or or something dark that was poking at me or trying to get at me. So I was very skeptical about some of the the explanation that he gave.
+And yeah, and the the guest that you had on seems to. Well, every time that I had the episodes, there's always been a demon or or something dark that was poking at me or trying to get at me. So I was very skeptical about some of the the explanation that he gave.
 
 [02:07:21] Art Bell:  
 Well, an awful lot of people, sir, came on and verified exactly what it was that he said. If you listen carefully, an awful lot of people came on and verified, and I've had I don't know a million faxes and emails, people that have experienced it, people who said thank you. You know, I thought I was the only one, that kind of thing. First time caller line, you're on the air. Hello, hello. Turn your radio off.
@@ -2469,7 +2469,7 @@ Yes, sir.
 Man, still, you had that strange automated telephone thing. Did you figure out what that was?
 
 [02:07:57] Art Bell:  
-Well, I'm working on the the idea of an alarm system right now, but no, it's not settled yet.
+Well, I'm working on the idea of an alarm system right now, but no, it's not settled yet.
 
 [02:08:03] Caller 23:  
 No problem. Well, I heard the sound yesterday, on, and if it's the same one, you can find out. Unfortunately, I don't have the telephone number here for you, but I'm sure I can get it to you. U.S. Naval Observatory has a time telephone number to call.
@@ -2721,7 +2721,7 @@ Yeah, that's a good idea. Or well, your son is bigger than you. I saw the pictur
 Yeah, he's gigantic.
 
 [02:20:18] Caller 26 (Mark):  
-Yeah, he is. But anyway, apparently there there hasn't been like an adult down there, you know. Well, I guess about 30 years before the you know the Six Day War or whatever it was, some British people like bribed the guard there and actually went down in there, and the the Caliph of that town at the time found out about it and like concreted over the the opening. He used to be able to go down there, but there are stories like people have seen you know Abraham's wife ghost down there and things like that. Pretty strange.
+Yeah, he is. But anyway, apparently there there hasn't been like an adult down there, you know. Well, I guess about 30 years before the you know the Six Day War or whatever it was, some British people like bribed the guard there and actually went down in there, and the the Caliph of that town at the time found out about it and like concreted over the opening. He used to be able to go down there, but there are stories like people have seen you know Abraham's wife ghost down there and things like that. Pretty strange.
 
 [02:20:51] Art Bell:  
 I'll check it out. Thank you. There, you know, most of the world, the rest of the world, and Americans don't necessarily realize this until you do some traveling. but in most parts of the world, bribery is the norm. And when you want to get something and get somewhere and get something done, you bribe. I mean, that's all there is to it. In most of the rest of the world, South America, Asia, especially in Asia, and in certainly in Eastern Europe, that is absolutely true. Russia, China, most of the rest of the world operates on bribe. I know it's a horrible thing to have to contemplate, but it really is quite true. You can bribe your way into about anything. East of the Rockies, you're on the air.
@@ -2760,7 +2760,7 @@ I am I am suspicious of that.
 Yeah, they're going to do sort of like the X-Files. He said.
 
 [02:22:32] Art Bell:  
-Yeah, I see. All right. Well, thank you. I I am suspicious of that reenactments. I I could envision, for example, a reenactment of the the Roswell mystery, but why would that necessarily be any more accurate or reliable than anybody else's example? The the interview we did in the first hour tonight, I think, is as close to hearing what really happened as you're going to hear. That was Jesse Marcel Jr. And he told us what he really saw, and what he didn't see, and unfortunately, when you do reenactments and you're doing something for dramatic value, you know, as in a television show, you're under pressure to make it interesting. And I'm sorry, and I no reflection on Dan Aykroyd, and I'm sure that it will come out just fine. But there's you know there's pressure to make it look better than it it was, and if even the movie Roswell, which even Jesse Marcel said was fairly faithful, found it necessary to put twists in the story, the the un the unfolding foil which Jesse never saw, the piece which Jesse supposedly took or kept, which in real life he did not. And it's a little difficult to separate myth from reality. And when you're doing things in reenactments, it's I think too tempting for people in the TV industry to include things that ought not be. First time caller line, you're on the air. Hi.
+Yeah, I see. All right. Well, thank you. I I am suspicious of that reenactments. I I could envision, for example, a reenactment of the the Roswell mystery, but why would that necessarily be any more accurate or reliable than anybody else's example? The interview we did in the first hour tonight, I think, is as close to hearing what really happened as you're going to hear. That was Jesse Marcel Jr. And he told us what he really saw, and what he didn't see, and unfortunately, when you do reenactments and you're doing something for dramatic value, you know, as in a television show, you're under pressure to make it interesting. And I'm sorry, and I no reflection on Dan Aykroyd, and I'm sure that it will come out just fine. But there's you know there's pressure to make it look better than it it was, and if even the movie Roswell, which even Jesse Marcel said was fairly faithful, found it necessary to put twists in the story, the the un the unfolding foil which Jesse never saw, the piece which Jesse supposedly took or kept, which in real life he did not. And it's a little difficult to separate myth from reality. And when you're doing things in reenactments, it's I think too tempting for people in the TV industry to include things that ought not be. First time caller line, you're on the air. Hi.
 
 [02:24:19] Caller 28:  
 Hi. Yeah. About the chupacabra.
@@ -3099,7 +3099,7 @@ If he did, the newspaper did not pick up on it. They they left a description of 
 Dumb reporters.
 
 [02:41:31] Caller 31 (Corky):  
-But this thing left scratch marks on his deck, and they published a picture which is not very clear. This light chased the entity under his cars in the driveway, and he noticed that the the antennas on the cars were vibrating back and forth. A neighbor saw this light, so he had a witness. So he woke up his wife and children, and and they they got up and they viewed all of this, and it went on until daylight begun to dawn, and they went back to bed. Later, they got up, and the husband, about nine a.m., thought, you know, everything was cool, everything was over. So he took off to the hardware store, and after he left the house, it started all over again. And the wife, she went and pulled back the curtains in the den, and this thing, this entity, was standing on the deck, Looking Back at her. Subsequently, they called the state highway patrol and the local police. They all investigated, and a local Nashville TV station, CBS affiliate, went up and did a story. Incidentally, they treated it seriously. They did not use it as I understand. And the fellow has said since that if he had known what he knows now, he would never have allowed the media on his property. He's, of course, being called a kook at work and going through the, the usual aftermath that people seem to go through. But he had two large dogs, which slept right in the yard through the whole thing.
+But this thing left scratch marks on his deck, and they published a picture which is not very clear. This light chased the entity under his cars in the driveway, and he noticed that the antennas on the cars were vibrating back and forth. A neighbor saw this light, so he had a witness. So he woke up his wife and children, and and they they got up and they viewed all of this, and it went on until daylight begun to dawn, and they went back to bed. Later, they got up, and the husband, about nine a.m., thought, you know, everything was cool, everything was over. So he took off to the hardware store, and after he left the house, it started all over again. And the wife, she went and pulled back the curtains in the den, and this thing, this entity, was standing on the deck, Looking Back at her. Subsequently, they called the state highway patrol and the local police. They all investigated, and a local Nashville TV station, CBS affiliate, went up and did a story. Incidentally, they treated it seriously. They did not use it as I understand. And the fellow has said since that if he had known what he knows now, he would never have allowed the media on his property. He's, of course, being called a kook at work and going through the usual aftermath that people seem to go through. But he had two large dogs, which slept right in the yard through the whole thing.
 
 [02:43:04] Art Bell:  
 Really?
@@ -3180,7 +3180,7 @@ The other thing is, I have a big dish, and I was doing some surfing yesterday, a
 Feeds are called
 
 [02:45:46] Caller 32:  
-Right. And there was a show that I watched yesterday afternoon that was kind of interesting. And I wish I could remember the fellow's name that they were doing the show on. On English fellow that is studying, you know, like the the underground, oh, caverns and or the you know all the tunnels and stuff underneath the pyramids.
+Right. And there was a show that I watched yesterday afternoon that was kind of interesting. And I wish I could remember the fellow's name that they were doing the show on. On English fellow that is studying, you know, like the underground, oh, caverns and or the you know all the tunnels and stuff underneath the pyramids.
 
 [02:46:12] Art Bell:  
 Yes,
@@ -3198,7 +3198,7 @@ No, no, it was another.
 Okay.
 
 [02:46:20] Caller 32:  
-Another name I hadn't heard of before. But the fellow that's doing the show, do you know the name of the guy that is? Because I don't know. I'm a I'm a blind person, so I couldn't read the credits. Do you know the fellow that is the the guy that plays Al on Home Improvement? Do you know who I'm talking about?
+Another name I hadn't heard of before. But the fellow that's doing the show, do you know the name of the guy that is? Because I don't know. I'm a I'm a blind person, so I couldn't read the credits. Do you know the fellow that is the guy that plays Al on Home Improvement? Do you know who I'm talking about?
 
 [02:46:39] Art Bell:  
 I don't watch it, but I know who you're talking about.

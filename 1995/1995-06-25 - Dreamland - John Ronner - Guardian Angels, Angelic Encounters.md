@@ -142,7 +142,7 @@ Mm-hmm.
 Or may we? We just may simply never ever prove it one way or the other.
 
 [00:13:24] John Ronner:  
-Yeah, that's possible. I think that if proof comes, it could come either way, and there's there are indications that that it is coming both ways. I mean, there are developments in science itself that are seriously undermining the materialist philosophy, the idea that the physical is all there is. And and by the way, I call it a philosophy. I didn't call it a science.
+Yeah, that's possible. I think that if proof comes, it could come either way, and there's there are indications that that it is coming both ways. I mean, there are developments in science itself that are seriously undermining the materialist philosophy, the idea that the physical is all there is. And by the way, I call it a philosophy. I didn't call it a science.
 
 [00:13:43] Art Bell:  
 Yes, sir.

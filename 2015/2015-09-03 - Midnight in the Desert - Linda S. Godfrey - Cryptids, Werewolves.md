@@ -236,7 +236,7 @@ Yeah, and you know, I do get. I mean, I've been at this now for 23 years, and I 
 All right, you know, obviously some of these things are out there. The question I have, I guess, is what I ask a lot of Bigfoot researchers, and that is, how do they stay, for the most part, hidden? How do they stay away from human beings? We are so, or are we? I mean, there are a lot of open areas left, and I need to keep that in mind. But but you know, civilization has spread, concrete has spread. It must be harder for them.
 
 [00:35:26] Linda S. Godfrey:  
-Yeah, I agree, and that always is one of the very most germane questions. It's one thing that has led me to kind of reconsider my position on both of these being totally natural animals, because as we do start moving more and more into the interiors of all these giant national forests and state parks that people never really got into so much before, but but it's becoming much more of a popular pastime, and people are out there looking. People are much more aware of all these types of things. Some are carrying guns. Some are using drones. You'd think that, and trail cams have been invented. You know, we've got trail cams everywhere.
+Yeah, I agree, and that always is one of the very most germane questions. It's one thing that has led me to kind of reconsider my position on both of these being totally natural animals, because as we do start moving more and more into the interiors of all these giant national forests and state parks that people never really got into so much before, but it's becoming much more of a popular pastime, and people are out there looking. People are much more aware of all these types of things. Some are carrying guns. Some are using drones. You'd think that, and trail cams have been invented. You know, we've got trail cams everywhere.
 
 [00:36:12] Art Bell:  
 That's right.
@@ -263,7 +263,7 @@ Okay, other than a guy named Bugs who I'm still worried for, who claims he shot 
 Mm-hmm.
 
 [00:38:13] Art Bell:  
-I don't know of any. I don't know of any reports of any of these animals being shot and then being put on display. So I, again, this is something I ask Bigfoot investigators, but it seems almost as though these things cannot be shot, and and that leads one back toward the paranormal explanation. What what do you think?
+I don't know of any. I don't know of any reports of any of these animals being shot and then being put on display. So I, again, this is something I ask Bigfoot investigators, but it seems almost as though these things cannot be shot, and that leads one back toward the paranormal explanation. What what do you think?
 
 [00:38:38] Linda S. Godfrey:  
 Right, it's inexplicable. I have a number of reports of people who ended up emptying automatic rounds into both Bigfoot and the Dog Man.
@@ -1364,7 +1364,7 @@ Into a werewolf.
 Into a werewolf. And killing people.
 
 [02:09:45] Caller 11 (James):  
-Yeah, and so he he was killed. They shoved a rock in his mouth, and there's a cemetery called Woolyberger Cemetery. After that, it's not Willie, it's Wooly. Wooly, I'm sorry.
+Yeah, and so he was killed. They shoved a rock in his mouth, and there's a cemetery called Woolyberger Cemetery. After that, it's not Willie, it's Wooly. Wooly, I'm sorry.
 
 [02:09:56] Linda S. Godfrey:  
 What is it? What is that near? Do you mind my asking?

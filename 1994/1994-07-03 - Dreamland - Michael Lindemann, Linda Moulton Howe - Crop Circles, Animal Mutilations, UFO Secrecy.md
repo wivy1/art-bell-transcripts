@@ -363,7 +363,7 @@ Yes, I agree. I- the, the black helicopters or the incidents of unmarked helicop
 
 Now, there should be- if we understand anything at all about alien propulsion, it seems to me that one thing that we're aware of is that there are very very strong and probably characteristic microwave signatures associated with low-level UFO activity. We have lots of evidence that that's the case. Indeed, that may be directly involved in the creation of crop circles. That- it remains to be proven, but it's a possibility.
 
-In the case of the mutilations, if indeed a UFO must come close to the ground for a period of time in order that this event be be perpetrated, as it were, it is possible that that very peculiar and powerful microwave signature would be traceable. And indeed, since we know that these events occur in concentrations, and quite often, for reasons unknown, near major military bases- For example, the, the, the wave of things that have happened in northern Alabama happens to be rather close to the Huntsville area, which is an absolute military hotbed, of course, a major center for NASA as well. So we see, for again reasons unknown, that this happens a lot in areas where it would be feasible for the black helicopters to be to be scrambled in short order and to go see what's going on.
+In the case of the mutilations, if indeed a UFO must come close to the ground for a period of time in order that this event be be perpetrated, as it were, it is possible that that very peculiar and powerful microwave signature would be traceable. And indeed, since we know that these events occur in concentrations, and quite often, for reasons unknown, near major military bases- For example, the wave of things that have happened in northern Alabama happens to be rather close to the Huntsville area, which is an absolute military hotbed, of course, a major center for NASA as well. So we see, for again reasons unknown, that this happens a lot in areas where it would be feasible for the black helicopters to be to be scrambled in short order and to go see what's going on.
 
 [00:37:57] Art Bell:  
 Wow.
@@ -408,7 +408,7 @@ Now, way back in the '60s, a guy named Erich von Däniken said, you know, he thi
 
 Now, we should say too that these others do not appear to be a single group. There seem to have been- this may have been a crossroads, you know, for this part of the galaxy. From what we know, we hear stories to the effect that this is a fascinating planet because it is replete with so many different life forms that that is somewhat of an anomaly in that respect. Well, I don't know if any of that is true. It's an interesting idea.
 
-The, the idea- the, the fact is, however, that there are all over the world incidences of what we what we call out-of-place artifacts and also out-of-place knowledge. For example, why is it that the Sumerians 5,000 or 6,000 years ago knew the precise dimensions and and structure of the solar system? This is something that we didn't know. We didn't know about the planet Pluto, for example, until 1930. We didn't know about Uranus and Neptune until the latter part of the 19th century. And yet the Sumerians knew these planets. They knew their size. They knew their color. They knew how long it took for these planets to go around the sun. This is a fascinating fact. They wrote it all down, so we know it's true. They even had diagrams.
+The, the idea- the, the fact is, however, that there are all over the world incidences of what we what we call out-of-place artifacts and also out-of-place knowledge. For example, why is it that the Sumerians 5,000 or 6,000 years ago knew the precise dimensions and structure of the solar system? This is something that we didn't know. We didn't know about the planet Pluto, for example, until 1930. We didn't know about Uranus and Neptune until the latter part of the 19th century. And yet the Sumerians knew these planets. They knew their size. They knew their color. They knew how long it took for these planets to go around the sun. This is a fascinating fact. They wrote it all down, so we know it's true. They even had diagrams.
 
 [00:41:40] Art Bell:  
 Michael, it argues two possibilities, really, it seems to me: one that we were visited long ago and given these technologies, or two - and I have a number of guests that have said this recently - that it's possible that there are periodic polar shifts, and that man on this planet comes and goes, and that there may have been prior civilizations.
@@ -782,7 +782,7 @@ Okay, and Mr. Bell, could you please also say your P.O. box number on the air?
 All right, I'll give I'll give my address out. Michael, we've only got just a very few seconds before the break. Red mercury, do you know what that is?
 
 [01:11:33] Michael Lindemann:  
-Frankly, I I hate to sound stupid, but I don't know about red mercury.
+Frankly, I hate to sound stupid, but I don't know about red mercury.
 
 [01:11:37] Art Bell:  
 Sorry, caller.
@@ -822,7 +822,7 @@ Yes, I am. I want to make a quick comment before you pick up the phone there. Th
 All,
 
 [01:14:06] Michael Lindemann:  
-And I can't honestly, I really can't satisfy the caller's inquiry directly because I really have to confess ignorance as to the the real details of the red mercury problem.
+And I can't honestly, I really can't satisfy the caller's inquiry directly because I really have to confess ignorance as to the real details of the red mercury problem.
 
 But I will say, generally speaking, that we have to be very careful when we when we congratulate ourselves on getting past the Cold War. We're not anywhere near out of the woods yet, and I think this is really what the red mercury scare is about: that there is a great deal of illicit nuclear material floating around, a lot of it missing from the former Soviet states, and even a lot of it missing from our own nuclear situation.
 
@@ -986,7 +986,7 @@ Now, that again, I come back to this concept. We're talking now. We're way out o
 I'll tell you something, Michael. A hundred years ago, we'd burn you for that.
 
 [01:25:53] Michael Lindemann:  
-Yes, yes, indeed. And you know, a hundred years from now, well, they might burn us for that. They might. We are facing a very - there's, there's a very serious religious challenge here, Art.
+Yes, yes, indeed. And you know, a hundred years from now, well, they might burn us for that. They might. We are facing a very - there's a very serious religious challenge here, Art.
 
 [01:26:03] Art Bell:  
 All right, there are also a million calls, Michael. We've got to get to them. On the wild card line, you're on the air with Michael Lindemann. Hi.
@@ -1773,7 +1773,7 @@ I see. Anyway, do you have a question?
 [02:11:57] Caller 21:  
 You're a special entity. I don't have a question so much as I'm just in total awe of what's going on. Most of my experiences are spiritual in nature, and gosh, this is - this opens up a whole new area of bewilderment to me.
 
-What can we expect in the future? I mean, is this the, the strange goings-on in the sky that we're not supposed to look at that described in the Bible, or what?
+What can we expect in the future? I mean, is this the strange goings-on in the sky that we're not supposed to look at that described in the Bible, or what?
 
 [02:12:21] Art Bell:  
 All right, there is a good question.

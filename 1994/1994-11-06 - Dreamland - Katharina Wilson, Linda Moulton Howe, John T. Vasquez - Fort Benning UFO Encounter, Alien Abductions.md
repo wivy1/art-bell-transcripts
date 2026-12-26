@@ -472,7 +472,7 @@ Hi.
 Hi. All right. So, you you think that there's some sort of genetic motive, some sort of genetic motive behind all they are doing with human abduction? Is that correct?
 
 [00:43:06] Katharina Wilson:  
-Well, not just genetic motive. I think I may have left some of your listeners hanging. I was going to say I feel as if I've been told why they're creating these children, but I haven't been allowed to remember it consciously. I think that there is some holding back of information by the the aliens themselves for whatever their purposes are.
+Well, not just genetic motive. I think I may have left some of your listeners hanging. I was going to say I feel as if I've been told why they're creating these children, but I haven't been allowed to remember it consciously. I think that there is some holding back of information by the aliens themselves for whatever their purposes are.
 
 But besides the genetic factor, I think that, or maybe because of the genetic factor and the creation of these other beings, babies, beings. I think we, you know, have to look at the other, the type of psychological testing they're doing with abductees, the other types of physiological tests, and perhaps hindrances of, you know, maybe creating problems with people, severe medical problems with people, and perhaps even curing other problems. You know, some people report being healed of problems that they used to have prior to their experiences or an experience.
 
@@ -1006,9 +1006,9 @@ Yeah.
 When?
 
 [01:21:17] Katharina Wilson:  
-I believe there is a- a particular being. I- my- my experiences. I believe it's a Type One Gray. I've described this type of being as a mind prober, mind controller, and before I realized who they were, they would terrify me because their presence was just so very alien, so different from anything I've experienced. Once I realized who they were and what they look like, and that they weren't going to harm me, I was no longer afraid of them. And so when I felt that presence, you know, it didn't. I wasn't. I didn't fear it.
+I believe there is a particular being. I- my- my experiences. I believe it's a Type One Gray. I've described this type of being as a mind prober, mind controller, and before I realized who they were, they would terrify me because their presence was just so very alien, so different from anything I've experienced. Once I realized who they were and what they look like, and that they weren't going to harm me, I was no longer afraid of them. And so when I felt that presence, you know, it didn't. I wasn't. I didn't fear it.
 
-Now there is there is another time. The- the part of my experience is- when you read my book, you'll realize that the actual leaving my bed is the part that terrifies me the most because you are literally placed in a different space.
+Now there is there is another time. The part of my experience is- when you read my book, you'll realize that the actual leaving my bed is the part that terrifies me the most because you are literally placed in a different space.
 
 [01:22:18] Art Bell:  
 Leaving not just your bed, really, but your body as well.
@@ -1098,7 +1098,7 @@ Well, I think something is is going to happen. Yeah. Whether it's a man-made cat
 
 So I mean I I kind of you know back back when I really didn't know anything about abductions except that I was involved and oh my God you know I got to figure this out. My first thought back in 1987 or early '88- I remember it was in this different house. It was early '88. Was, "Well, gee, this must be what the rapture is all about." You know, how else can you get human bodies off the planet without any trace? You know, you beam them up. So, and I, you know, I hate that phrase. It's so Star Trek-y. But you know, when you can move bodies in white light and blue light, when you can move physical objects and change physical objects and change the molecular structure of people and objects, which apparently these beings can do, you know, that's to me that you know, back in 1988, I thought, well, that would explain the rapture, that scenario.
 
-And with all the different pieces of information that people are getting and the the different forms that's coming through, whether it be a classical, you know, abduction experiencer case or channeled information, we're all getting a piece of this, this puzzle, whatever you want to call it, and it leads everybody. I mean, it's all leading to the direction that some big event is going to happen. I'm not going to say it's going to happen in the year 2000, but it- you know, I think it's going to happen in my lifetime. I'm 34 years old, and I think that in my lifetime, I'm going to see a heck of a lot more changes than what I've seen so far.
+And with all the different pieces of information that people are getting and the different forms that's coming through, whether it be a classical, you know, abduction experiencer case or channeled information, we're all getting a piece of this, this puzzle, whatever you want to call it, and it leads everybody. I mean, it's all leading to the direction that some big event is going to happen. I'm not going to say it's going to happen in the year 2000, but it- you know, I think it's going to happen in my lifetime. I'm 34 years old, and I think that in my lifetime, I'm going to see a heck of a lot more changes than what I've seen so far.
 
 [01:28:56] Art Bell:  
 All right, Katharina, on the toll-free line, you are on the air. Good evening.
@@ -1151,7 +1151,7 @@ Really?
 [01:32:53] Katharina Wilson:  
 And so she thought, well, that's odd. But my mother just was one of those women that didn't question doctors. I don't know how many women really questioned doctors 30, 40 years ago.
 
-So a few. Oh, I can't remember. One or two months later, you know, she goes back thinking she's pregnant. He examines her, and she is pregnant, and and she's well into her pregnancy. I think she was again about three months pregnant.
+So a few. Oh, I can't remember. One or two months later, you know, she goes back thinking she's pregnant. He examines her, and she is pregnant, and she's well into her pregnancy. I think she was again about three months pregnant.
 
 [01:33:25] Art Bell:  
 That is odd.
@@ -1219,7 +1219,7 @@ Yeah. Yeah.
 Wow.
 
 [01:35:26] Katharina Wilson:  
-Yeah, and there's not a day that goes by that I don't think about those children, and and my fantasy about that, if anybody wants to know, is that one day I'll open my door and they're going to be standing there, and they're going to live with me. You know, that I'm going to be able to be with them, or at least one of them.
+Yeah, and there's not a day that goes by that I don't think about those children, and my fantasy about that, if anybody wants to know, is that one day I'll open my door and they're going to be standing there, and they're going to live with me. You know, that I'm going to be able to be with them, or at least one of them.
 
 [01:35:41] Art Bell:  
 All right. Listen, on the toll-free line, you're on the air with Katharina Wilson. Hi.

@@ -371,7 +371,7 @@ It's made me aware that you know, I've got a sign in my kitchen that says, "I lo
 Mm-hmm.
 
 [00:28:28] Frances Emma Barwood:  
-And I think you know, government has gotten too much power, and people are too afraid of things. I mean, I have been warned by so many people like just watch your back. And one pilot said to me, watch your six. Well, I didn't know what a six was until another pilot explained it to me. And you know, it's really sad to feel that way because the people are supposed to be the bosses, and somewhere along the line it has totally reversed. But it's reversed all the way to where the city is supposed to be the main power, the the state the secondary, and the federal the third, and the people are over all of that, and it's totally reversed where the federal government is, you know, on top of everything and total power and over everybody else, and it's just
+And I think you know, government has gotten too much power, and people are too afraid of things. I mean, I have been warned by so many people like just watch your back. And one pilot said to me, watch your six. Well, I didn't know what a six was until another pilot explained it to me. And you know, it's really sad to feel that way because the people are supposed to be the bosses, and somewhere along the line it has totally reversed. But it's reversed all the way to where the city is supposed to be the main power, the state the secondary, and the federal the third, and the people are over all of that, and it's totally reversed where the federal government is, you know, on top of everything and total power and over everybody else, and it's just
 
 [00:29:18] Art Bell:  
 Frances. I've been warned a million times to don't talk about this or don't talk about this. Don't open this up, or you're going to be history. And I've ceased caring. You know, I too.
@@ -443,7 +443,7 @@ Now there's something else that went on at that night, and that's where a lot of
 Flares do not block out the stars.
 
 [00:36:03] Frances Emma Barwood:  
-No, no, and there were so many people that actually caught sight of a shape. That you know, there's no doubt to me because of all the phone calls that this was something. To me, it was a huge stealth bomber from what they described. But the the pilots that called me and the ex-military and one very prominent person in Phoenix, they all said the same thing: was that when they first saw it, they thought that it was a plane formation coming.
+No, no, and there were so many people that actually caught sight of a shape. That you know, there's no doubt to me because of all the phone calls that this was something. To me, it was a huge stealth bomber from what they described. But the pilots that called me and the ex-military and one very prominent person in Phoenix, they all said the same thing: was that when they first saw it, they thought that it was a plane formation coming.
 
 [00:36:38] Art Bell:  
 Right.
@@ -1215,7 +1215,7 @@ Not even that.
 Not even that.
 
 [01:18:33] Art Bell:  
-And that's just-it's-it's such a puzzle to me, Frances. Truly, it is. and again, I go back to this: if it's not a threat business, then what have we got the Air Force for? If they're not supposed-if something that large is hovering over a major population center, and they don't even go to check it out, then what good are they?
+And that's just-it's such a puzzle to me, Frances. Truly, it is. and again, I go back to this: if it's not a threat business, then what have we got the Air Force for? If they're not supposed-if something that large is hovering over a major population center, and they don't even go to check it out, then what good are they?
 
 [01:18:51] Frances Emma Barwood:  
 Well, and you know, I wish they'd have a little more faith in in human beings. You know, if they're if it is something that they are doing, and they tell us, hey, we're doing it, fine, that's it. If it's something from somewhere else, and they say, you know, this is something from somewhere else, you know, people would be some people would be a little upset, but you know, eventually they find it out anyway. And so, you know, why why hide things?
@@ -1524,7 +1524,7 @@ Yes, that would be Courage Under Fire.
 Thank you, thank you, thank you. I just saw it about a week and a half ago, and my God, that was a good movie.
 
 [01:53:33] Caller 14:  
-Yeah, it's kind of timely. You don't hear much about women pilots, right? Just on the subject of the emaciated models, I don't mean to to nitpick. I apologize, but it's heroin chic, not chick.
+Yeah, it's kind of timely. You don't hear much about women pilots, right? Just on the subject of the emaciated models, I don't mean to nitpick. I apologize, but it's heroin chic, not chick.
 
 [01:53:50] Art Bell:  
 Yeah, thank you. I always screw that up. Heroin chic. All right. Well, it's not though, in my eyes. In other words, before heroin became chic, models still looked the same way to me. They always look looked emaciated to me.
@@ -3100,7 +3100,7 @@ Yes. Very serious. It went on for hours.
 Holy cow!
 
 [03:08:43] Art Bell:  
-It was hovering over a major U.S. city. Phoenix is a major U.S. city by any measure, and and this poor city council lady, all she did was go to the city council and ask that there be some sort of investigation, and you know the usual has happened to her.
+It was hovering over a major U.S. city. Phoenix is a major U.S. city by any measure, and this poor city council lady, all she did was go to the city council and ask that there be some sort of investigation, and you know the usual has happened to her.
 
 [03:09:02] Caller 30 (Morris):  
 Right. Huh. So now, see, that amazes me because if as many people supposedly has seen has seen this, excuse me, and have the proof—

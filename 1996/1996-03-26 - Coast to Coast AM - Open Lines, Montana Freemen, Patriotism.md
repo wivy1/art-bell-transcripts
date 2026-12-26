@@ -908,7 +908,7 @@ We received a letter about three weeks ago,
 And
 
 [01:14:40] Caller 13:  
-He you know kind of said something about how they've all just been planning something. You know, he's always been talking about how there's a plan, there's some kind of plan that's gonna that's gonna set us all straight. You know, and never really talks too much about what he's dealing into. I don't I don't really know what goes on up there. He he came back about three months ago. He's been he headed out to wherever he went with these guys about six months ago,
+He you know kind of said something about how they've all just been planning something. You know, he's always been talking about how there's a plan, there's some kind of plan that's gonna that's gonna set us all straight. You know, and never really talks too much about what he's dealing into. I don't I don't really know what goes on up there. He came back about three months ago. He's been he headed out to wherever he went with these guys about six months ago,
 
 [01:15:09] Art Bell:  
 And
@@ -1115,7 +1115,7 @@ Well, I'm on a less liberal note. On a more something, maybe I can be a little c
 Oh, it's a cool idea. So, in other words, if I need some money, I could create the Bank of Art Bell and then write write checks.
 
 [01:31:20] Caller 16 (Anson):  
-Because they don't understand why, like their farms will start to go down, the prices you know go up, whatever. They can't make enough money on their ranches, and then so they go in to get loans, and they get their loans. They default, and the government ends up taking away part of the ranches and things. And it kind of confuses them. They start to get, you know, pretty upset about this. And they, so they just, I think they get in their minds that if anybody can just make up a bank, you know, if the banks can just do this to them, then they don't have to go through those banks. They'll make up their own bank. So they decide, well, I have a bank, you know, and it's based on my potato crop this year, and this potato crop's worth about, you know, $300. So that's how much I have in my bank, and and I can write a check out on that.
+Because they don't understand why, like their farms will start to go down, the prices you know go up, whatever. They can't make enough money on their ranches, and then so they go in to get loans, and they get their loans. They default, and the government ends up taking away part of the ranches and things. And it kind of confuses them. They start to get, you know, pretty upset about this. And they, so they just, I think they get in their minds that if anybody can just make up a bank, you know, if the banks can just do this to them, then they don't have to go through those banks. They'll make up their own bank. So they decide, well, I have a bank, you know, and it's based on my potato crop this year, and this potato crop's worth about, you know, $300. So that's how much I have in my bank, and I can write a check out on that.
 
 [01:31:57] Art Bell:  
 Interesting.
@@ -2265,7 +2265,7 @@ No, no, that isn't the way it works. I'm doing a. I'm not saying this is the way
 I know you are.
 
 [02:21:18] Caller 24 (Bob):  
-And no, it's not. I cut off. Whatever. I'm not trying to zing you. I'm trying to educate the the public here because Art has brought out something really that that hurts him too. Here's the key.
+And no, it's not. I cut off. Whatever. I'm not trying to zing you. I'm trying to educate the public here because Art has brought out something really that that hurts him too. Here's the key.
 
 [02:21:29] Caller 25 (Jim):  
 Who's going to pay for Iraq, man?
@@ -2684,7 +2684,7 @@ Yeah, me, my wife made somebody really happy up there. Is you know, you in the b
 Oh, yes.
 
 [02:40:36] Caller 28:  
-She gave somebody the the photocopy of it because you signed your picture for
+She gave somebody the photocopy of it because you signed your picture for
 
 [02:40:40] Art Bell:  
 Oh, that was nice.

@@ -257,7 +257,7 @@ Prove prove the film authentic.
 If I, if I get, if I get Ray on the show, you would say I ought to press him on who who did the filming.
 
 [00:14:34] Kevin Randle:  
-We, we - this is critical. We have got to have the photographer clearly. If if the film is authentic, the government knows who he is. How many photographers could they have had?
+We, we - this is critical. We have got to have the photographer clearly. If the film is authentic, the government knows who he is. How many photographers could they have had?
 
 [00:14:43] Art Bell:  
 That's right.
@@ -419,7 +419,7 @@ Or general or or some kind of you know Patrick Henry.
 Same problem channeling.
 
 [00:26:18] James R. Lewis:  
-Yes, and but I think if you look at what the association of past life therapies and research, I think that's what they're called. The evidence they produce is that most most of the people who they regress turn out to be you know just Joe the farmer or barmaid or or somebody, and their evidence is a lot more more convincing to me than a lot of the the flashier kinds of things, and I think that I mean I guess I tend to believe in reincarnation and-
+Yes, and but I think if you look at what the association of past life therapies and research, I think that's what they're called. The evidence they produce is that most most of the people who they regress turn out to be you know just Joe the farmer or barmaid or or somebody, and their evidence is a lot more more convincing to me than a lot of the flashier kinds of things, and I think that I mean I guess I tend to believe in reincarnation and-
 
 [00:26:58] Art Bell:  
 Okay, then my question stands. Or then you agree with me. People say conscious will that we continue. To me, a continuation, and maybe it's just not enough enough depth of understanding on my part, but a continuation would entail a continuation of conscious awareness as we now understand it, and that doesn't seem to fit into the reincarnation philosophy.
@@ -493,7 +493,7 @@ Yeah.
 Now, what's happening there is that is that part of the road toward a reincarnated state? Do you believe, or
 
 [00:30:51] James R. Lewis:  
-Well, no. I mean, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a a foretaste of what will happen when you when you finally actually do die. And and again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a in a heaven world.
+Well, no. I mean, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a foretaste of what will happen when you when you finally actually do die. And and again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a in a heaven world.
 
 [00:31:26] Art Bell:  
 Okay. Well, from the stories we get, there seems to be consciousness during this whole process.
@@ -511,7 +511,7 @@ Well, to tell you what I believe, I believe that when I die,
 Yes,
 
 [00:32:25] James R. Lewis:  
-I will go, you know, into a realm of light and communicate with people I knew from the past. I will still be in a state of full consciousness or or even fuller consciousness there, and interact and communicate with people and in a in a kind of in a spiritual realm that's a a highly refined state that I really don't. I really don't know what what what my what I will see or anything like that.
+I will go, you know, into a realm of light and communicate with people I knew from the past. I will still be in a state of full consciousness or or even fuller consciousness there, and interact and communicate with people and in a in a kind of in a spiritual realm that's a highly refined state that I really don't. I really don't know what what what my what I will see or anything like that.
 
 [00:33:08] Art Bell:  
 Well, you no doubt have interviewed people who have seen things. Stand by just one moment, Doctor. We'll be right back to you. We're speaking with Dr. James R. Lewis, who has written along with other things, the Encyclopedia of Afterlife Beliefs and Phenomena. Let's look very carefully into all of this. Right back.
@@ -569,7 +569,7 @@ So that whether whether one whether one wants to believe in in a devil doing tha
 The ethics of somebody else, one would think that everybody would strive for life, and that holding, grabbing, and holding life, even if it happened to be in somebody else's body, might be argued as ethical. I don't know.
 
 [00:37:04] James R. Lewis:  
-Well, I mean, if if you were starving and there was a little child next to you and you took their food away, you know, so that you could live, you might say that that there's a higher ethic that requires you to do that. But I don't think that our ordinary-
+Well, I mean, if you were starving and there was a little child next to you and you took their food away, you know, so that you could live, you might say that that there's a higher ethic that requires you to do that. But I don't think that our ordinary-
 
 [00:37:20] Art Bell:  
 That's true.
@@ -975,7 +975,7 @@ You know what? That might sell better than just say no. Doctor, stay right there
 [01:11:08] Art Bell:  
 Here I am, and my guest is Doctor James R. Lewis. A lot of you, I bet, didn't know I was involved in Buddhism, but I was, and you're about to find out about it. Stay tuned.
 
-You also don't know that a bill has been introduced into the Senate, an actual Senate bill requiring the Treasury Department to replace our existing greenback with a new funny money, kind of colored money. I'm not looking forward to it. But there's more to the bill than just that. It will create a money used inside the the country, and another money that you use outside the country.
+You also don't know that a bill has been introduced into the Senate, an actual Senate bill requiring the Treasury Department to replace our existing greenback with a new funny money, kind of colored money. I'm not looking forward to it. But there's more to the bill than just that. It will create a money used inside the country, and another money that you use outside the country.
 
 Now, traditionally, two-tiered money systems have been created so that you might devalue the domestic currency while holding the value of the international currency up. Tada!
 
@@ -1203,7 +1203,7 @@ Great. I want to ask you, ask the doctor. Well, actually, I want to give a story
 
 One night, I'm sitting there watching TV, and it's about three o'clock in the morning, and a commercial comes on, and so I turn my head to ignore the commercial, you know, and I look out into the other room, and it was dark in the other room, and then coming past my door was a spirit, you know, and it was it was it was darker than the room was, so it had a complete outline, and it had like a Holocaust, Holocaust, cost robe on where it completely covered the head up, and you could see the face, the the facial features on it, but and you could see the robe, and then and it was floating a couple, you know, say four or five inches off the ground, and was floating just going in a straight line past the door.
 
-And then the, the very next day, I went over to to with this friend of mine over to this other guy's house who he introduced me to, and this guy starts telling me about this book called Urantia, and I was- I want to ask the doctor first of all, you know, he's familiar with people seeing this type of ghost. I mean, you know the Holocaust robe is kind of strange because I always picture the ghost as being a white figure floating up by the ceiling, not something you know floating on the floor, you know, darker than the room was.
+And then the very next day, I went over to to with this friend of mine over to this other guy's house who he introduced me to, and this guy starts telling me about this book called Urantia, and I was- I want to ask the doctor first of all, you know, he's familiar with people seeing this type of ghost. I mean, you know the Holocaust robe is kind of strange because I always picture the ghost as being a white figure floating up by the ceiling, not something you know floating on the floor, you know, darker than the room was.
 
 [01:27:15] Art Bell:  
 It is. It is an interesting line, Doctor. People who see entities or ghosts or spirits are there. Do you find that as you study cases like that, that they say their expectations are met of what that entity ought to look like, or that it was completely outside what they could have even imagined? It's an important question.

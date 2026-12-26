@@ -437,7 +437,7 @@ But what if I told you Father had absolutely nothing to do with that choice?
 Well, then I'd- I'd wonder, I'd wonder, wonder, David. I really would, because I would think that that would be the realm of, you know, the person that does see over those things.
 
 [00:43:25] David Scott:  
-He- see, the- the wonderful thing is that he's given us free choice. He's given us the right to choose whatever it is we want to do with our lives here. If we choose to do no unwise things, if we choose to be a mass murderer or to live in a unmoral- immoral way of life, we essentially will become such a person that will only feel comfortable and only be able to exist in a certain realm.
+He- see, the wonderful thing is that he's given us free choice. He's given us the right to choose whatever it is we want to do with our lives here. If we choose to do no unwise things, if we choose to be a mass murderer or to live in a unmoral- immoral way of life, we essentially will become such a person that will only feel comfortable and only be able to exist in a certain realm.
 
 On the other hand, if we live our life in forgiveness and we continually strive to serve and we continually seek to know the truth, then that- we're going to be in an entirely different existence, solely based on what we, what the desires of our heart is.
 
@@ -548,7 +548,7 @@ They're here?
 [00:49:43] David Scott:  
 Yeah, "Dad, they're here." And his dad would say, "Who's here, Roger? Who's there?" And old Roger would say, "They're there. They're- they're here now." And he closed his eyes and went back to sleep. And shortly thereafter, he died.
 
-So yes, I do know that. See, as one becomes closer to dissolution or to death, the- the thinner the veil becomes, and the more that you're going to be able to, you see, your- your spirit is partly here and it's partly there, and sooner or later, it's just going to just float out of the body and be taken onto wherever it goes after it's died or after death.
+So yes, I do know that. See, as one becomes closer to dissolution or to death, the thinner the veil becomes, and the more that you're going to be able to, you see, your- your spirit is partly here and it's partly there, and sooner or later, it's just going to just float out of the body and be taken onto wherever it goes after it's died or after death.
 
 [00:50:26] Art Bell:  
 Let's explore for a second near-death experiences because- which I guess we're doing. There was a show on that I can't shake from my mind, and I- now I can't even recall what program it was. It may have been 60 Minutes or, you know, 20/20 or program like that. And they interviewed a doctor who had for years been getting near-death experiences in the operating room.
@@ -1397,7 +1397,7 @@ But you know, no, you're not. Go right ahead if you'd like.
 [01:45:19] Caller 16 (Martin):  
 Sure. I actually- it was about 15 years ago, and I won't get into details, but I actually- I was gone for several minutes. My wife called the ambulance. Neighbors came, and I was out of my body, looking down on them at the time, and watched my body turn ghost white, and them frantically trying to revive me, and the ambulance pulled up in the front. I could hear the ambulance drivers talking as they came up the steps, and I was up, hovering. I would say about ten feet above my- my body, around the ceiling. That was my vantage point.
 
-To answer your question about why they didn't see the- the light that the doctor put up, the neon sign.
+To answer your question about why they didn't see the light that the doctor put up, the neon sign.
 
 [01:46:11] Art Bell:  
 Yes.

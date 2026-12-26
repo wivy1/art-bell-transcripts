@@ -1551,7 +1551,7 @@ I don't need. I don't need basically a black hole to do this. So.
 You know, they're getting ready to try to create a black hole at CERN. You have any thoughts on what might happen when they do?
 
 [01:45:07] Michael Marcum:  
-Well, they're going to be basically. I'm with everybody else. Like as far as all the other physicists, as far as that goes, they'll they'll be so small they'll evaporate almost immediately.
+Well, they're going to be basically. I'm with everybody else. Like as far as all the other physicists, as far as that goes, they'll be so small they'll evaporate almost immediately.
 
 [01:45:16] Art Bell:  
 I hope you're right. I really hope that's what happens.

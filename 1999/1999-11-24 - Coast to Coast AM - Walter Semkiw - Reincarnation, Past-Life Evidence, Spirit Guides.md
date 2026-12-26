@@ -357,7 +357,7 @@ Oh yeah, that's right.
 He knew how to exactly do what he had to do.
 
 [00:34:02] Caller 4 (Eric):  
-But that's not all. The quick thinking of the air traffic control personnel directed him to an abandoned because he couldn't make it to to Winnipeg Airport, where I am.
+But that's not all. The quick thinking of the air traffic control personnel directed him to an abandoned because he couldn't make it to Winnipeg Airport, where I am.
 
 [00:34:10] Art Bell:  
 Yeah,
@@ -387,7 +387,7 @@ Oh, I remember the day when it happened.
 And then I got a million newspaper stories faxed to me, so I know it's absolutely true.
 
 [00:35:06] Caller 4 (Eric):  
-But they're saying that once they, they without the auxiliary power, there's this ram turbine that you use to to give you at least minimal control of the air surfaces, and if he had turned on the auxiliary power, it would have given control on the flaps. And without it, it probably would have had his flaps locked upwards.
+But they're saying that once they, they without the auxiliary power, there's this ram turbine that you use to give you at least minimal control of the air surfaces, and if he had turned on the auxiliary power, it would have given control on the flaps. And without it, it probably would have had his flaps locked upwards.
 
 [00:35:26] Art Bell:  
 I understand. Yeah, I understand. They made a movie, and I really would like to get a copy of that movie.
@@ -838,7 +838,7 @@ Hello, and by the way, if I could just mention that the bottom line conclusions 
 Well, then, Doctor, here's what I would ask: Why are the people then of these various religions, which have cross-pollinated in effect religiously, so ardently still bent on killing each other because of the differences?
 
 [01:11:53] Walter Semkiw:  
-Yeah. Well, that's a very good question, and you know, it really goes to the whole issue of spiritual evolution of a person, and and I kind of explained this in the book, which is called Astrology for Regular People. But the way that I see it is, we all come into Earth lives to learn and grow, and essentially to become more powerful. And the first step is to develop a strong ego. And and when we first come into life, we don't have a strong ego. When we first start our cycles on Earth, we don't have a strong ego. We have to build it. And then after, it's only after we have a really strong ego and sense of identity that we can start questioning who we really are. That's when people in the beginning, when people are building egos, they focus on what makes them unique. They buy expensive cars or whatever, and they think I am this car. You know, what establishes my identity is the things I own.
+Yeah. Well, that's a very good question, and you know, it really goes to the whole issue of spiritual evolution of a person, and I kind of explained this in the book, which is called Astrology for Regular People. But the way that I see it is, we all come into Earth lives to learn and grow, and essentially to become more powerful. And the first step is to develop a strong ego. And when we first come into life, we don't have a strong ego. When we first start our cycles on Earth, we don't have a strong ego. We have to build it. And then after, it's only after we have a really strong ego and sense of identity that we can start questioning who we really are. That's when people in the beginning, when people are building egos, they focus on what makes them unique. They buy expensive cars or whatever, and they think I am this car. You know, what establishes my identity is the things I own.
 
 [01:13:07] Art Bell:  
 Well, that's because we all watch television and we see the guy with the cool car gets the cool girl.
@@ -892,9 +892,9 @@ Well, I think there's several reasons for it. One, I think that and and another 
 Are we like marionettes?
 
 [01:18:28] Walter Semkiw:  
-No, but see the whole beauty of it is we still have free will, and that's that kind of goes back to what I was saying about the whole point of earth life is it's the proof of the pudding. We have free will to act out, and and by doing so, we really see who we are.
+No, but see the whole beauty of it is we still have free will, and that's that kind of goes back to what I was saying about the whole point of earth life is it's the proof of the pudding. We have free will to act out, and by doing so, we really see who we are.
 
-It's kind of a simple example. I mean, everybody knows the Ten Commandments, and if everybody followed the Ten Commandments, it would be a pretty nice world. But but many people don't.
+It's kind of a simple example. I mean, everybody knows the Ten Commandments, and if everybody followed the Ten Commandments, it would be a pretty nice world. But many people don't.
 
 [01:18:55] Art Bell:  
 I'm laughing because one night I did a survey of my audience. I don't think it's ever been done on radio before, and I asked people to call in and say, "Tell me how many of the Ten Commandments they have broken." And some people went away and reviewed the Ten Commandments, not recalling them all. But the average at the end of the day, and I had a few tens, by the way, but the average was about six at the end of the day.
@@ -918,7 +918,7 @@ Yeah, it seems like there's like a spiritual genetic code, and there's like a im
 Yeah, but the physical the physical similarities that have caused you to become a believer beyond any question that to me is amazing. I mean, how did you, other than obviously the research on yourself, you began researching others?
 
 [01:21:32] Walter Semkiw:  
-Yeah, oh well, no, it's a group of fifty that that I have, and I have portraits of these people from before and photographs of them now side by side, and the physical resemblances are amazing, and and the family groups. I have whole families that are back together again, and I have four or five families that are back together again. I'll give you one of the more spectacular examples. In the prior lifetime, I knew a fellow who was career military, and he married a widow, and they had a couple kids. Well, in this lifetime, he's career military again. He married his wife when she was young, you know, and and so he married the same woman.
+Yeah, oh well, no, it's a group of fifty that that I have, and I have portraits of these people from before and photographs of them now side by side, and the physical resemblances are amazing, and and the family groups. I have whole families that are back together again, and I have four or five families that are back together again. I'll give you one of the more spectacular examples. In the prior lifetime, I knew a fellow who was career military, and he married a widow, and they had a couple kids. Well, in this lifetime, he's career military again. He married his wife when she was young, you know, and so he married the same woman.
 
 [01:22:19] Art Bell:  
 Right.
@@ -951,7 +951,7 @@ And so it's like all these interconnections that you know it's too much to be co
 But going back to what I said earlier, you're suggesting that your karmic sentence-probably a poor word to use-the karmic life you may have to live may include living with the screaming, screeching bitch of an ex-wife that you divorced.
 
 [01:23:51] Walter Semkiw:  
-Well, let me give you the specific example of what's happened in my life, and it kind of illustrates also the reason about why we can't remember who we were, and and basically when I met the person that I had married, it was really an unusual situation where I was just visiting Chicago for a weekend. I was already living in California, and we met kind of on a blind date, and we fell in love like instantly, and and that's how karmic relationships happen. You know, it's like they defy all logic.
+Well, let me give you the specific example of what's happened in my life, and it kind of illustrates also the reason about why we can't remember who we were, and and basically when I met the person that I had married, it was really an unusual situation where I was just visiting Chicago for a weekend. I was already living in California, and we met kind of on a blind date, and we fell in love like instantly, and that's how karmic relationships happen. You know, it's like they defy all logic.
 
 [01:24:28] Art Bell:  
 I know.
@@ -969,7 +969,7 @@ And and by the way, one thing I'd like to mention too is that's where the Buddhi
 Right.
 
 [01:25:18] Walter Semkiw:  
-And so, really, desire is a key tool of karma. And and if you even think about it, the people who you know try to seek enlightenment, that's because they desire enlightenment.
+And so, really, desire is a key tool of karma. And if you even think about it, the people who you know try to seek enlightenment, that's because they desire enlightenment.
 
 [01:25:29] Art Bell:  
 Desire-that's really an interesting line. Desire is a key tool of karma.
@@ -1092,7 +1092,7 @@ And basically, when I was married, I told you before that you know we we instant
 Right?
 
 [01:38:17] Walter Semkiw:  
-And it was extremely painful. And then finally, I just realized this isn't working, and I finally was the one who decided to get out of the marriage. And and as I had mentioned, I didn't get into this past life research until after my divorce. Well, when I started to do the past life research, I realized that my ex wife was my son in the past in the past lifetime.
+And it was extremely painful. And then finally, I just realized this isn't working, and I finally was the one who decided to get out of the marriage. And as I had mentioned, I didn't get into this past life research until after my divorce. Well, when I started to do the past life research, I realized that my ex wife was my son in the past in the past lifetime.
 
 [01:38:44] Art Bell:  
 What?
@@ -1127,7 +1127,7 @@ I'm getting involved in a relationship now where it's again a karmic thing becau
 Right.
 
 [01:39:47] Walter Semkiw:  
-And her name is Nadia. And if she's listening, I love you. But basically, we both know who we were in that lifetime. We were engaged in that other, in another lifetime, for three years, and we really loved each other. But we didn't end up getting married. But I was, see, I wasn't able to know about my ex-wife who she was because I had to suffer, and I never would have suffered if I knew what was going on. If I knew that this marriage was supposed to be limited to seven years, if I knew that we were just going through karma and and it's going to end, I would never have suffered.
+And her name is Nadia. And if she's listening, I love you. But basically, we both know who we were in that lifetime. We were engaged in that other, in another lifetime, for three years, and we really loved each other. But we didn't end up getting married. But I was, see, I wasn't able to know about my ex-wife who she was because I had to suffer, and I never would have suffered if I knew what was going on. If I knew that this marriage was supposed to be limited to seven years, if I knew that we were just going through karma and it's going to end, I would never have suffered.
 
 [01:40:31] Art Bell:  
 In other words, you would never have married her. You'd have said, I don't need this.
@@ -1411,7 +1411,7 @@ Well, I mean that stuff is real, and if you ever doubt that there's life after d
 Oh, he's been on the show three or four times now. Yeah, he is amazing. Yes,
 
 [02:05:04] Walter Semkiw:  
-I mean he basically can communicate messages from deceased relatives to living relatives, and it's obvious the messages have such impact on the the living relatives that you know what he's you know communicating
+I mean he basically can communicate messages from deceased relatives to living relatives, and it's obvious the messages have such impact on the living relatives that you know what he's you know communicating
 
 [02:05:20] Art Bell:  
 Has to be true yeah
@@ -1462,7 +1462,7 @@ Pluto.
 Pluto,
 
 [02:07:36] Walter Semkiw:  
-And it's available also through bookstores. Though at this point in time, I don't think most of the big chains stock it. You'd have to go in and and ask them to order it.
+And it's available also through bookstores. Though at this point in time, I don't think most of the big chains stock it. You'd have to go in and ask them to order it.
 
 [02:07:47] Art Bell:  
 A lot of people that listen to me are very computer oriented, so they're very likely to go either to your website or `amazon.com`, one of the two.
@@ -1555,7 +1555,7 @@ I think that's how it works, and and again, I have no way to prove it, but intui
 My cats would like them.
 
 [02:16:53] Walter Semkiw:  
-Yeah, they're tasty. But but it's interesting because some of the people in my karmic group are really into birds too, and it's almost like bird people stick together, and then there's your you know mammal people. That's right.
+Yeah, they're tasty. But it's interesting because some of the people in my karmic group are really into birds too, and it's almost like bird people stick together, and then there's your you know mammal people. That's right.
 
 [02:17:09] Art Bell:  
 That's right. I was at one time in birds into birds. I had I had parrots. I had grays. I had all kinds of birds, and they're really interesting. Matter of fact, listen, we've got a few people waiting to talk to you. So let
@@ -1702,7 +1702,7 @@ But they're human beings, and they can make mistakes.
 Now, yep. Is there anywhere in the Bible that kind of yep refers to it that they don't touch on or?
 
 [02:24:18] Art Bell:  
-Well, you know what, sir, it's in the Bible if you look for it. Okay. But but what the doctor is talking about is the vote that set the church on its doctrine course that it remains on today. And and by the way, I understand that the vote that reincarnation lost by one vote.
+Well, you know what, sir, it's in the Bible if you look for it. Okay. But but what the doctor is talking about is the vote that set the church on its doctrine course that it remains on today. And by the way, I understand that the vote that reincarnation lost by one vote.
 
 [02:24:37] Caller 9 (Steve):  
 Oh Lord.

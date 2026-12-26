@@ -17,7 +17,7 @@ Anyway, it's certainly good to have you on the program, Don. I've heard so much 
 Thank you. Nice to be with you.
 
 [00:01:30] Art Bell:  
-I I guess first tell us how you got into the business of the business you're in, publishing a newsletter and doing that sort of thing. How'd you get to this, Don?
+I guess first tell us how you got into the business of the business you're in, publishing a newsletter and doing that sort of thing. How'd you get to this, Don?
 
 [00:01:42] Don McAlvany:  
 Oh, gosh, it's a long story. Back in the '60s, I did some undercover work for a couple of intelligence agencies and penetrated some communist fronts. And this was back when I was actually at the University of Texas. Got out of the University of Texas, started doing lectures on communism and socialism wherever I could. Went to Wall Street in 1967, and have been in the investment business almost every aspect of the investment business since that time. Started going down to South Africa because I was involved with South African gold stocks in the middle '70s, and ultimately went down there about 35 times. 
@@ -128,7 +128,7 @@ What do they mean? They mean the new king.
 Okay.
 
 [00:14:28] Don McAlvany:  
-Now, the old Soviet Empire was intentionally dismantled. It wasn't working. It was creaking. It was it was totally disorganized. So they wanted to reorganize and purge from top to bottom. And and so the idea was Gorbachev's task was to come in and dismantle. It didn't fall apart spontaneously. Dismantle the old Soviet Empire, but a new Russian Federation, communist federation, is being put together in its place, and it is being assembled as we speak, and it'll become very obvious to people after one of the hardliners, probably Zhirinovsky, not necessarily, but, and I would say most likely Zhirinovsky. But when the hardliners come to power, people will begin to see the form and substance of this thing. The new Russian Federation.
+Now, the old Soviet Empire was intentionally dismantled. It wasn't working. It was creaking. It was it was totally disorganized. So they wanted to reorganize and purge from top to bottom. And so the idea was Gorbachev's task was to come in and dismantle. It didn't fall apart spontaneously. Dismantle the old Soviet Empire, but a new Russian Federation, communist federation, is being put together in its place, and it is being assembled as we speak, and it'll become very obvious to people after one of the hardliners, probably Zhirinovsky, not necessarily, but, and I would say most likely Zhirinovsky. But when the hardliners come to power, people will begin to see the form and substance of this thing. The new Russian Federation.
 
 Remember, long live the new king. The new Russian Federation will include Russia. It may include Afghanistan. It will probably include India. It will include the new axis that Russia is putting together right now in the Middle East, which will include Iraq, Iran, Syria, Ethiopia, Sudan, radical Sudan now is under radical Islamic government, Libya, Yemen, the Marxist-Leninist Republic of South Africa. South Africa was handed by the world powers was handed over to the communists on April 27 of this year, and maybe we can come back and talk about that because that's probably the most critical loss to the West since the loss of China. China will be part of the new federation, Vietnam, South- North Korea, and so forth.
 
@@ -150,7 +150,7 @@ They understand America will be largely disarmed. We are being disarmed. The Cli
 Much, how much is the process accelerating with Clinton?
 
 [00:19:15] Don McAlvany:  
-Oh, incredibly, incredibly, it was accelerating incredibly with George Bush. But you understand there, there's not as much difference between a George Bush and a Bill Clinton as people would suppose. They both were socialists. They both were liberals. They both were members of Trilateral Commission, the Council on Foreign Relations, the Bilderbergers, and the Club of Rome, they're both globalists. They, like Gorbachev and Yeltsin and whoever follows, take orders from people that are far above them, and and so this thing really begins to accelerate under George Bush, who who believed, of course, in his New World Order, which he talked about hundreds of times.
+Oh, incredibly, incredibly, it was accelerating incredibly with George Bush. But you understand there, there's not as much difference between a George Bush and a Bill Clinton as people would suppose. They both were socialists. They both were liberals. They both were members of Trilateral Commission, the Council on Foreign Relations, the Bilderbergers, and the Club of Rome, they're both globalists. They, like Gorbachev and Yeltsin and whoever follows, take orders from people that are far above them, and so this thing really begins to accelerate under George Bush, who who believed, of course, in his New World Order, which he talked about hundreds of times.
 
 [00:19:50] Art Bell:  
 Yes.
@@ -291,7 +291,7 @@ It will give you more information than going to a movie, and so the price is rig
 So if you can come and join us, I would really encourage you to do so. You'll get a lot of information, get a lot of product information as to things you can do. I always go back with you know with trunks full of stuff from this thing because you know there's just a lot of good preparedness type stuff there.
 
 [00:37:25] Art Bell:  
-All right, quickly to the crime bill, if we can. I I want to give you my take on it. Newt Gingrich, Bob Dole, failure of leadership there. Six defectors from the Republican Party. Other people, Don, in arguing in framing the argument against the crime bill, I think almost themselves have committed a crime.
+All right, quickly to the crime bill, if we can. I want to give you my take on it. Newt Gingrich, Bob Dole, failure of leadership there. Six defectors from the Republican Party. Other people, Don, in arguing in framing the argument against the crime bill, I think almost themselves have committed a crime.
 
 Instead of framing it as a Second Amendment issue, instead of framing it as a challenge to one of our basic rights in the Bill of Rights, they framed it- Rush Limbaugh did the same thing- as a question of pork. You know, too much pork. Everybody was afraid to even open their mouth. Gingrich in interviews wouldn't even open his mouth about the assault rifle ban. A Dole didn't talk about it. Limbaugh didn't talk about it. Nobody talked about it. They framed the issue as one of pork.
 
@@ -501,7 +501,7 @@ Yes.
 [00:58:08] Don McAlvany:  
 I go into a lot of details about urban self-sufficiency. If you got to live in the city, what you do, you know, number one, if you could live in the country, if you could live in a small rural town, you're going to be much better off in the coming convulsions.
 
-If you think about the Russian Revolution, the people who lived way out in the hinterland and the countryside were the ones who much better chance of surviving, so I talk about country living versus urban self-sufficiency, and there's some things you can do if you live in the city. Homeschooling - they're, they're trying to destroy kids' minds in the public schools. They're trying to mold them for the New World Order. Homeschooling is, is a great new movement. You got a million kids that have punched a major loophole in the educational monopoly that the political left has had.
+If you think about the Russian Revolution, the people who lived way out in the hinterland and the countryside were the ones who much better chance of surviving, so I talk about country living versus urban self-sufficiency, and there's some things you can do if you live in the city. Homeschooling - they're trying to destroy kids' minds in the public schools. They're trying to mold them for the New World Order. Homeschooling is, is a great new movement. You got a million kids that have punched a major loophole in the educational monopoly that the political left has had.
 
 [00:58:53] Art Bell:  
 Are they going to be able to stop it?
@@ -602,7 +602,7 @@ If you could get out of- now, I'm speaking to a lot of people in a lot of cities
 [01:10:06] Don McAlvany:  
 Yeah, I I certainly would. Let me tell you what I did a few years ago. I had a I had my precious metals company and my in my publishing company in Denver. I really began to get nervous. I mean, the crime, the gang warfare, the you know, it was just you know, it was getting bad. And as you know, 90% of Americans live in major cities, and that's where the the New World Order is going to try to control them. It's going to be easier to bottle up and control people in the cities. Much harder in the countryside.
 
-So I bit the bullet and I moved about 50 miles out of Denver. I moved out in the country. I wasn't that far out. I commuted. It took me about forty-five minutes to an hour, depending on traffic, to get into town. I drive kind of fast, and and and. But we we got 10 acres. I cut my I cut my real estate buster my mortgage payment by probably 60% because real estate was cheaper in the country, and I got a smaller house. I didn't need as big a house, so I I still had a mortgage, but I you know I cut it way down. You know, my kids were able to get horses. When I lived in town, I couldn't let my kids play in the front yard because they kidnapped people and and stuff. So that was a great step.
+So I bit the bullet and I moved about 50 miles out of Denver. I moved out in the country. I wasn't that far out. I commuted. It took me about forty-five minutes to an hour, depending on traffic, to get into town. I drive kind of fast, and and and. But we we got 10 acres. I cut my I cut my real estate buster my mortgage payment by probably 60% because real estate was cheaper in the country, and I got a smaller house. I didn't need as big a house, so I still had a mortgage, but I you know I cut it way down. You know, my kids were able to get horses. When I lived in town, I couldn't let my kids play in the front yard because they kidnapped people and and stuff. So that was a great step.
 
 And anybody anybody who says, well, I got I got I work in downtown Las Vegas or Portland, Oregon or Dallas, or whatever, and I, you know, and I can't give up my job. Okay, I understand. If you can't, you probably could, but people think they can't, and because they're in their comfort zone, they don't want to move out. Fine, but you could still move an hour away, and you could take the effort to commute in. You can listen to tapes on the radio.
 
@@ -668,7 +668,7 @@ Yeah, by the way, on this score, back very quickly to guns. There is at some poi
 [01:18:49] Don McAlvany:  
 We'll lose. We'll lose because right now they are packing the Supreme Court. I believe- how many is it?- two he's already put on the Supreme Court, right? And they're leftist, of course. You don't think Bill Clinton would put anything else but leftist on?
 
-And George Bush didn't do a lot better, with the exception of the who's the black man? What's his name? The black black Supreme Court justice. I think he's pretty good, but the others are not. The fact the fact is that just as Roosevelt packed the Supreme Court with leftist, so is Bill Clinton doing the same thing? And I think we're going to have more and more rulings going against us. So I I wouldn't hope for the courts.
+And George Bush didn't do a lot better, with the exception of the who's the black man? What's his name? The black black Supreme Court justice. I think he's pretty good, but the others are not. The fact the fact is that just as Roosevelt packed the Supreme Court with leftist, so is Bill Clinton doing the same thing? And I think we're going to have more and more rulings going against us. So I wouldn't hope for the courts.
 
 [01:19:26] Art Bell:  
 So you're not anxious for a test?
@@ -792,7 +792,7 @@ All right, listen to this. It's a fax that just came in. I want your comments on
 Just cleared my fax machine from the Militia of Montana. It says within the free zone to all Washington citizens: Re: search and seizure. We have received information from National Guard members that there was a briefing during the week of the 22 August 1994, in which members of the Washington National Guard who are stationed in the western side of the state are are to be deployed to a town on the eastern side of the state for the purpose of house-to-house search and seizure within two weeks of the briefing date. The special emphasis was also made for the unit to create a conflict with civilian militias that are now being formed. The unit also consists of 30 to 40% UN troops. Again, this information came from within the unit. If and when we find out the exact location, we will notify you. Also, these types of reports cannot be confirmed until it happens, which, of course, we do not want. Comments?
 
 [01:33:24] Don McAlvany:  
-Yeah, I see a lot of faxes like that, and I think that some end up being accurate and good information, and some don't. We do live in a period of wars and rumors of wars, and so yeah, you know, basically, I I make note of those things, I I file them, I watch them, and then I see if they can be confirmed from other sources and indeed you'll know in a few weeks if this is true.
+Yeah, I see a lot of faxes like that, and I think that some end up being accurate and good information, and some don't. We do live in a period of wars and rumors of wars, and so yeah, you know, basically, I make note of those things, I file them, I watch them, and then I see if they can be confirmed from other sources and indeed you'll know in a few weeks if this is true.
 
 Let me tell you why it's not off the wall, though. Whether this particular communiqué is accurate, conceptually it's not off the wall. We know that they went in for warrantless searches in the public housing projects in Chicago earlier this year.
 
@@ -822,7 +822,7 @@ Friends of mine in the police, but who have good intelligence contacts with nava
 
 Ultimately, the National Guard and local police won't be enough if they start doing this all over. They will have to use the U.S. military.
 
-I'm sure you're aware of the the questionnaire that was circulated to the Marines at 29 Palms, California, in which they asked the the Marines if they would if they would consider attacking their own people. The question, the exact question was that there were a whole series of questions in this questionnaire. I said one of them was they asked, "I would swear to the following code: I'm a United Nations fighting person. I serve in the forces which maintain world peace and every nation's way of life. I'm preparing to give my life in their defense." When you like your son to sign that, the government. The next question: U.S. government declares a ban on. And you have five potential answers: strongly agree, agree, neutral, disagree, strongly disagree. Okay.
+I'm sure you're aware of the questionnaire that was circulated to the Marines at 29 Palms, California, in which they asked the the Marines if they would if they would consider attacking their own people. The question, the exact question was that there were a whole series of questions in this questionnaire. I said one of them was they asked, "I would swear to the following code: I'm a United Nations fighting person. I serve in the forces which maintain world peace and every nation's way of life. I'm preparing to give my life in their defense." When you like your son to sign that, the government. The next question: U.S. government declares a ban on. And you have five potential answers: strongly agree, agree, neutral, disagree, strongly disagree. Okay.
 
 The last, next two last questions: For the U.S. government declares a ban on possession, sale, transportation, and transfer of all non-sporting firearms. A thirty-day amnesty period is permitted for these firearms to be turned over to local authorities. At the end of this period, a number of citizens' groups refuse to turn over their firearms, considering the following statement: "I would fire upon U.S. citizens who refuse or resist confiscation of firearms banned by the U.S. government." Okay.
 

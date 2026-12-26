@@ -116,7 +116,7 @@ And I also have a background in the space sciences as well as the ocean sciences
 Oh my, you're right down our alley, then. Just about everything we talk about here.
 
 [00:07:31] Gregg Braden:  
-Well, I believe this-the backgrounds for me are-it's-it's allowed me, afforded me a language with which to address these mysteries with a vast and varied group of audiences, and we can go in to the language of 20th century science and very quickly describe the phenomenon without going into a lot of the nebulous terminology that so many texts and a lot of people are using today.
+Well, I believe this-the backgrounds for me are-it's allowed me, afforded me a language with which to address these mysteries with a vast and varied group of audiences, and we can go in to the language of 20th century science and very quickly describe the phenomenon without going into a lot of the nebulous terminology that so many texts and a lot of people are using today.
 
 [00:08:04] Art Bell:  
 Okay.

@@ -3054,7 +3054,7 @@ Okay, we take that movie. There, we had the aliens coming down dressed like us, 
 Right.
 
 [03:09:24] Stan Deyo:  
-That whole series was designed to tell you the same thing. Beware that those coming to help you and to be nice to you, and if you remember in the series, people who were against the aliens who were helping us, you know, the friendly alien, were hunted down, were put in prison, or killed because they were saying, "Look out! It's a trick! It's a trick!" And that's that's where I'm going to be. I'm going to be in the resistance, saying, "It is a trick. Do not be deceived. There is one greater to come."
+That whole series was designed to tell you the same thing. Beware that those coming to help you and to be nice to you, and if you remember in the series, people who were against the aliens who were helping us, you know, the friendly alien, were hunted down, were put in prison, or killed because they were saying, "Look out! It's a trick! It's a trick!" And that's where I'm going to be. I'm going to be in the resistance, saying, "It is a trick. Do not be deceived. There is one greater to come."
 
 [03:09:48] Art Bell:  
 I don't know if you know. I don't know that I can believe all that, Stan. But I can certainly believe.

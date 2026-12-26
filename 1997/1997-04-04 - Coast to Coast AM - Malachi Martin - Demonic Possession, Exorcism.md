@@ -716,7 +716,7 @@ That's right, but then you see habits habits form, and it gradually became appar
 Ah ha!
 
 [01:01:44] Malachi Martin:  
-It it was a funny thing, and we had one psychologist with us right through all that, and he's still practicing psychiatry, but he has modified his entire process. He no longer he he works pro bono now completely, because he went through such a searing experience with the whole thing. But he was right through it all, and he he he performed the post operative, as it were, therapy to the person because once they come out of that, and once they don't know what happened, usually they don't know what happened.
+It it was a funny thing, and we had one psychologist with us right through all that, and he's still practicing psychiatry, but he has modified his entire process. He no longer he he works pro bono now completely, because he went through such a searing experience with the whole thing. But he was right through it all, and he performed the post operative, as it were, therapy to the person because once they come out of that, and once they don't know what happened, usually they don't know what happened.
 
 [01:02:19] Art Bell:  
 It's just sort of like the last year and a half was a big blank.
@@ -776,7 +776,7 @@ Yes, because then then he has your mind. Then he can attract you, and you haven'
 And the symptoms-they're all gone.
 
 [01:07:37] Malachi Martin:  
-They're all gone. Complete. The demon has departed. And the the psychologist we've had present registers everything: heartbeat and pulse and everything else. And they say there's a dramatic change in all those things that takes place at that moment of resolution. But it's chiefly what always struck them was this sudden transformation of the person from being an ugly, distorted, misshapen face and tortured, and with filthy language and sometimes filthy smells and filthy cold atmosphere or stinky hot atmosphere, all suddenly over. like as if the storm was over and the sun was rising, and in an upland scene, and God is in heaven and all is right with the world. To use the words of Robert Browning.
+They're all gone. Complete. The demon has departed. And the psychologist we've had present registers everything: heartbeat and pulse and everything else. And they say there's a dramatic change in all those things that takes place at that moment of resolution. But it's chiefly what always struck them was this sudden transformation of the person from being an ugly, distorted, misshapen face and tortured, and with filthy language and sometimes filthy smells and filthy cold atmosphere or stinky hot atmosphere, all suddenly over. like as if the storm was over and the sun was rising, and in an upland scene, and God is in heaven and all is right with the world. To use the words of Robert Browning.
 
 [01:08:25] Art Bell:  
 All right, Father, let us move then to the why. I'm sure that any person so possessed, at some point, would ask you or the exorcist, "Why me?"
@@ -1187,7 +1187,7 @@ Is that it's become politicized. It's become it's become a political football.
 It has, yes.
 
 [01:41:34] Malachi Martin:  
-And that therefore obfuscates the moral issues at stake, and it involves vested interests, including money. But I'm not broaching the whole question of abortion by that. I'm just saying that the the intrusion of government into my private life is unwarranted, and it is a sign of the decadence of our democracy if the government starts entering there,
+And that therefore obfuscates the moral issues at stake, and it involves vested interests, including money. But I'm not broaching the whole question of abortion by that. I'm just saying that the intrusion of government into my private life is unwarranted, and it is a sign of the decadence of our democracy if the government starts entering there,
 
 [01:42:01] Art Bell:  
 And then is this where the church and the state should be separate?
@@ -1217,7 +1217,7 @@ Or in the private life of individuals.
 All right. Is that a view that if you were to express it now at the Vatican would be frowned upon?
 
 [01:43:44] Malachi Martin:  
-By some, yes, but not by, not by the significant people. Thank God. On that point, the significant people would say, yes, that is the ideal. Whether people achieve that is something. But I'll tell you this much: Christ must abhor. He abhors a lot of things, I think, that are bad. But one thing he must abhor are is politicking clergy, a politicking priest. He was put to death by them, and he died. He he paid the price for that. And politicsing clergy, politicsing prelates, have been the cause of so much misery for Christians, for Catholics,
+By some, yes, but not by, not by the significant people. Thank God. On that point, the significant people would say, yes, that is the ideal. Whether people achieve that is something. But I'll tell you this much: Christ must abhor. He abhors a lot of things, I think, that are bad. But one thing he must abhor are is politicking clergy, a politicking priest. He was put to death by them, and he died. He paid the price for that. And politicsing clergy, politicsing prelates, have been the cause of so much misery for Christians, for Catholics,
 
 [01:44:26] Art Bell:  
 Yes,

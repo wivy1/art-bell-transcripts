@@ -708,7 +708,7 @@ I'm going to read you a little note I pulled here. Scientists have long question
 Uh huh.
 
 [00:53:34] Lori Toye:  
-They've estimated that the tide was higher than 13,000 feet above normal because because it pulled all the water to the equator. When this moon crashed into the Earth, the oceans receded to the poles and raised the ancient plateau city 12,500 feet, and formed Lake Titicaca.
+They've estimated that the tide was higher than 13,000 feet above normal because it pulled all the water to the equator. When this moon crashed into the Earth, the oceans receded to the poles and raised the ancient plateau city 12,500 feet, and formed Lake Titicaca.
 
 [00:53:55] Art Bell:  
 Do you believe we will have a polar shift?
@@ -784,7 +784,7 @@ I have one comment, one question. I did not hear the first hour. One comment is 
 All right, that's a good one. Is that part of the equation, Lori?
 
 [00:56:06] Lori Toye:  
-Thermonuclear war. I'm sure it plays a major portion in all of this. And you know, when you're working with prophecies, a lot of times we don't understand what they meant until they actually happen. And I think that in looking at prophecies, when you get like a prophetic statement, and you're you're analyzing it and you're looking at, oh gosh, what does this mean? Usually, sometimes you have to wait for it to happen before you even understand it that it has happened.
+Thermonuclear war. I'm sure it plays a major portion in all of this. And you know, when you're working with prophecies, a lot of times we don't understand what they meant until they actually happen. And I think that in looking at prophecies, when you get like a prophetic statement, and you're analyzing it and you're looking at, oh gosh, what does this mean? Usually, sometimes you have to wait for it to happen before you even understand it that it has happened.
 
 But that is contained in some of the prophecies of our world prophecies. We have a world map coming out this spring.
 
@@ -1148,7 +1148,7 @@ All right, sir. Thank you, Lori. Do a lot of people experience prophecy? Do you 
 [01:16:14] Lori Toye:  
 Thousands of them do thousands? And in the course of time, I've worked with this for six years, which is really just a small amount of time. We get letters in every day. People talking about the same experiences I've had, either dreams, visions, out-of-body experience, something given to them in meditation, very much as this man shared with us.
 
-This is a very common thing, and I think where we're at now in terms of evolution or science is that we're just starting to tap into the full potential of what we are, of what we carry within us, and and we're always calling it quote unquote psychic, or we're we're always labeling and putting it into that area when when.
+This is a very common thing, and I think where we're at now in terms of evolution or science is that we're just starting to tap into the full potential of what we are, of what we carry within us, and and we're always calling it quote unquote psychic, or we're always labeling and putting it into that area when when.
 
 [01:17:05] Art Bell:  
 You think it's a natural function.
@@ -1205,7 +1205,7 @@ And and did you ever read or hear of Josephus who wrote the history of the Jews?
 I'm not familiar with that work. No.
 
 [01:19:51] Caller 10:  
-Well, he he said that there were three religious sects over there: the Sadducees, the Pharisees, and the Essenes. He cursed the Sadducees and the Pharisees, and he said beware of their doctrine. Now the doctrine of the Sadducees and the Pharisees was that they believed that man was in charge of his own fate.
+Well, he said that there were three religious sects over there: the Sadducees, the Pharisees, and the Essenes. He cursed the Sadducees and the Pharisees, and he said beware of their doctrine. Now the doctrine of the Sadducees and the Pharisees was that they believed that man was in charge of his own fate.
 
 [01:20:11] Art Bell:  
 Very similar to what you're saying, Lori.

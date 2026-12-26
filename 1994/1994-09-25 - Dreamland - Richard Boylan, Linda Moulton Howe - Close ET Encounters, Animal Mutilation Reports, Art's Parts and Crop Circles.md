@@ -242,7 +242,7 @@ If anybody still needs to be convinced, the second thing is that I think what is
 
 Well, one of the things you can do is first of all get people used to the idea that the government has been lying to them about UFOs. In this silly dispatch they put out a couple Fridays ago- conditions people by saying, "We lied for the last 47 years, but here, here's a better version of what actually happened."
 
-Number two, by putting such an absurd, almost identical, false explanation for the the saucer retrieval and the and the dead extraterrestrial body retrievals out, they are to the average person beginning to make it very clear that not only has the government lied, but that the government has not been doing a very good job of covering up this with believable alternatives. And it's sort of like the story of how you boil a frog. You just increase the water temperature one degree at a time, and by the time you reach boiling point, the frog doesn't care, because what's one more degree?
+Number two, by putting such an absurd, almost identical, false explanation for the saucer retrieval and the and the dead extraterrestrial body retrievals out, they are to the average person beginning to make it very clear that not only has the government lied, but that the government has not been doing a very good job of covering up this with believable alternatives. And it's sort of like the story of how you boil a frog. You just increase the water temperature one degree at a time, and by the time you reach boiling point, the frog doesn't care, because what's one more degree?
 
 [00:27:48] Art Bell:  
 Yeah.
@@ -276,7 +276,7 @@ Here's as stark as I can put it. The UFO cover-up is the largest single and long
 Well, that's stark enough. Listen, before we leave Roswell, which we will, you said there was a second crash. What can you tell us about that?
 
 [00:30:46] Richard Boylan:  
-Not a whole lot. This individual did not go into more detail. I I kind of put two and two together with what Randle and Schmitt and Stan Friedman have been researching about rumors of a second craft that went down more or less on the Plains of San Agustin near Datil, where we now have the National Radio Astronomy Observatory, the largest complex of radio deep space listening dishes in the world, and sending dishes. That's another story. And that there are conflicting reports about said craft, but there are some indications that people saw some activity out that way. All I'm saying is that this CIA official, who had nothing to gain by pumping additional data in my head, volunteered this up when he was trying to infiltrate into my research group.
+Not a whole lot. This individual did not go into more detail. I kind of put two and two together with what Randle and Schmitt and Stan Friedman have been researching about rumors of a second craft that went down more or less on the Plains of San Agustin near Datil, where we now have the National Radio Astronomy Observatory, the largest complex of radio deep space listening dishes in the world, and sending dishes. That's another story. And that there are conflicting reports about said craft, but there are some indications that people saw some activity out that way. All I'm saying is that this CIA official, who had nothing to gain by pumping additional data in my head, volunteered this up when he was trying to infiltrate into my research group.
 
 [00:31:52] Art Bell:  
 Infiltrate?
@@ -643,7 +643,7 @@ Yeah.
 [01:07:28] Richard Boylan:  
 Yeah, that's similar to what I've seen at Area 51 and at the Northrop Aerospace plant near Lancaster, where the U.S. manufactures its own copycat saucers,
 
-I I was up at a national forest fire lookout station with binoculars up by Bowman Lake, looking at Beale. Oh, last must been six months ago, and I saw several lighted vehicles in the sky hovering near Beale, lit up like Christmas tree with different-colored lights, and drifting ever so slowly up towards those slightly rising hills to the east of Beale's main tarmac, but hovering there mostly. I don't know if this matches up to anything with what you saw.
+I was up at a national forest fire lookout station with binoculars up by Bowman Lake, looking at Beale. Oh, last must been six months ago, and I saw several lighted vehicles in the sky hovering near Beale, lit up like Christmas tree with different-colored lights, and drifting ever so slowly up towards those slightly rising hills to the east of Beale's main tarmac, but hovering there mostly. I don't know if this matches up to anything with what you saw.
 
 [01:08:24] Art Bell:  
 Well, he's gone now, but it certainly sounds similar. The entire vehicle lit up.
@@ -677,7 +677,7 @@ Well, that, that was all right. That was kind of a composite question. I was sim
 [01:10:31] Richard Boylan:  
 All I can tell you is from my, my research and from unimpeachable sources that I am in contact with. That's a little tricky question. There's no doubt that they are here making, in the sense that extraterrestrials are making physical and intense telepathic communication contacts with human beings every day in great numbers. My own personal estimate, based on my work and Robert Durant's research and the Roper poll, which I think it exaggerates the count. I've broken it by a factor of four down. But using kind of a composite of those sources, I estimated that there are 3,000 extraterrestrial contacts a day going on in the United States alone per day. Per day, and, and certainly the rest of the world is having its own fair share as well.
 
-Now, in addition to not all of these are physical showing up where a person is pulled to the side of the road and gets out of the car and meets an individual, or somebody pops up in their bedroom. Some of these are mental contacts where intense amounts of information are dumped in their head during telepathic communications, often during the, the night hours.
+Now, in addition to not all of these are physical showing up where a person is pulled to the side of the road and gets out of the car and meets an individual, or somebody pops up in their bedroom. Some of these are mental contacts where intense amounts of information are dumped in their head during telepathic communications, often during the night hours.
 
 Now, in addition to this, there are extraterrestrials who repeated reports use cloaking, or to put it more specifically, disguise their appearance by a kind of mind projection of a visualization of themselves as a rather ordinary-looking human being, so that when they walk by you, what you see is an ordinary fellow human being dressed conventionally walking by you, but it's actually an extraterrestrial who is convincing your mind that you're seeing a human instead of ET's actual more odd appearance.
 
@@ -767,7 +767,7 @@ Yeah, it's a good question, Doctor. Extraterrestrial, transdimensional, visitors
 [01:19:25] Richard Boylan:  
 Well, I use- I prefer the term extraterrestrial because we have the best evidence for that. The ETs have said that they're from other planets. They've shown a number of experiencers when either in mental communications where they find the individual in their car or their bedroom or wherever, or on board craft. They've shown them their home planet. In one case, a golden-looking place; in another place, a desert kind of planet. They've shown their home star system. In one case, one race said to one experiencer that we come from four light years away. That's certainly not the only place they're coming from. So it's pretty clear that the ETs see themselves as coming from different star systems.
 
-Now, I do not take particular issue with either the transdimensional nor the time travel explanations. I don't think those are alternative in the sense that they're they're you know from our future or from our past, and and that they're just Earthlings that have evolved and let's say and come from the future. Because you know the ETs indicate that they come from other planet sources.
+Now, I do not take particular issue with either the transdimensional nor the time travel explanations. I don't think those are alternative in the sense that they're you know from our future or from our past, and and that they're just Earthlings that have evolved and let's say and come from the future. Because you know the ETs indicate that they come from other planet sources.
 
 [01:20:38] Art Bell:  
 Plus, with plus with the description you gave us, there would be some pretty nifty tricks of evolution ahead.
@@ -902,7 +902,7 @@ I didn't know that.
 [01:38:04] Richard Boylan:  
 To help with the storyline there. Certainly, that the CIA has admitted in recent years that they have plenty of assets within the media and the film industry would certainly be part of that.
 
-As to the announcement, I think that is upcoming. A, a source, who's a former Air Force intelligence officer within the Aviary, says that the government is expecting an alien landing in the United States Southwest in the springtime of this coming year, within a few miles of federal public land. And the source claims that world leaders, including U.S. President, will be involved and presumably present for the landing. And that later in the year, there will be a further series of landings that will get publicity, possibly newspaper or even television photographic coverage worldwide. Now, I always have to be a little cautious with this kind of a source because the potential for disinformation is there. And yet, the source has been pretty much on the money in the past. Let's say, for the sake of argument, that this leak is accurate, that the government is operating from the perception that they don't have any longer than next springtime before it pops out in the open.
+As to the announcement, I think that is upcoming. A source, who's a former Air Force intelligence officer within the Aviary, says that the government is expecting an alien landing in the United States Southwest in the springtime of this coming year, within a few miles of federal public land. And the source claims that world leaders, including U.S. President, will be involved and presumably present for the landing. And that later in the year, there will be a further series of landings that will get publicity, possibly newspaper or even television photographic coverage worldwide. Now, I always have to be a little cautious with this kind of a source because the potential for disinformation is there. And yet, the source has been pretty much on the money in the past. Let's say, for the sake of argument, that this leak is accurate, that the government is operating from the perception that they don't have any longer than next springtime before it pops out in the open.
 
 [01:39:36] Art Bell:  
 Right.
@@ -1088,7 +1088,7 @@ Sure.
 [01:51:41] Richard Boylan:  
 My answer tends to be all of the above, at least in a minimalist sense. Clearly the ETs have told us repeatedly and shown that they are from other star systems. To get here from other star systems involves exceeding the speed of light, and clearly is transdimensional travel. So, at least in that minimalist sense, they are from other dimensions.
 
-Given the fact that time is not a standard across the galaxy, but is contingent on the, the space-time fabric, it's almost guaranteed that the time the ETs are operating from in their home planet and the time we're operating from are not one and the same, and that therefore, almost by definition, they have to be from at least partially in our future past and simultaneity would be very difficult to accomplish.
+Given the fact that time is not a standard across the galaxy, but is contingent on the space-time fabric, it's almost guaranteed that the time the ETs are operating from in their home planet and the time we're operating from are not one and the same, and that therefore, almost by definition, they have to be from at least partially in our future past and simultaneity would be very difficult to accomplish.
 
 [01:52:36] Art Bell:  
 All right, very quickly. Time for one last, I think, wild card line. You're on the air with Dr. Richard Boylan.
@@ -1102,7 +1102,7 @@ But but to what end? I mean, as you look, Brzezinski's book Between Two Ages, it
 All right, sir, I'm afraid we're going to have to hold it there. I appreciate the question. It really concerns crop circles, and of course, Linda had an incredible piece at the beginning about regarding the videotape and the formation of a crop circle in about a second, they've got that on videotape. Doctor, any comments on crop circles and the possibility of origin?
 
 [01:54:10] Richard Boylan:  
-Well, obviously, whoever is laying down the crop circles is using extreme high technology. I I could imagine that the U.S. may have back engineered that technology to a level to affect crops from space, but I cannot imagine the U.S. military using the very subtle and spiritual lifts and uplifting messages that appear to be embedded both physically and mentally in the in the crop circle. That is just not the military mind at work. It appears to be the artistry and high intelligence of a highly developed civilization, and not government issues. Pre-contact communication. That's my best read on it.
+Well, obviously, whoever is laying down the crop circles is using extreme high technology. I could imagine that the U.S. may have back engineered that technology to a level to affect crops from space, but I cannot imagine the U.S. military using the very subtle and spiritual lifts and uplifting messages that appear to be embedded both physically and mentally in the in the crop circle. That is just not the military mind at work. It appears to be the artistry and high intelligence of a highly developed civilization, and not government issues. Pre-contact communication. That's my best read on it.
 
 [01:54:53] Art Bell:  
 Doctor, you- It has been an absolute pleasure, and as I said earlier, it's been one heavy show, my friend. Thank you, and we will have you back on again.

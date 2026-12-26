@@ -176,7 +176,7 @@ Let me quickly. I need the station, George. We'll be right back. Good evening, e
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:24:49] Art Bell:  
-Good evening from Las Vegas. We will in a bit have the lines open. You'll be able to ask George Knapp a question. He's a a man who has, in a way, sacrificed a mainstream career to begin looking into something that all of you, I know, find fascinating: the world of UFOs. And toward that end, George, are you still there?
+Good evening from Las Vegas. We will in a bit have the lines open. You'll be able to ask George Knapp a question. He's a man who has, in a way, sacrificed a mainstream career to begin looking into something that all of you, I know, find fascinating: the world of UFOs. And toward that end, George, are you still there?
 
 [00:25:15] George Knapp:  
 Certainly.
@@ -203,7 +203,7 @@ Well, I think Bob is telling the truth. Now, whether that is absolute truth-that
 
 But I know that the story that Bob told me the first time I met him is the same story he's telling today. A lot of it checks out. Now there are gaps. There's no question about it. Things which cannot be documented. There are things in his story which do not make sense. But there are- there is too much information, too much circumstantial, too much corroborative information about what he has said that checks out to simply dismiss it.
 
-I guess the the fun thing, the cool thing to say in UFO circles these days is that it's all some sort of a disinformation plot, and a lot of people believe that Bob is part of that plot. I can tell you flat out, categorically, that that is not the case. Bob may have been used to some extent, but I believe that he is telling the truth about what he saw out there. That's basically the bottom line.
+I guess the fun thing, the cool thing to say in UFO circles these days is that it's all some sort of a disinformation plot, and a lot of people believe that Bob is part of that plot. I can tell you flat out, categorically, that that is not the case. Bob may have been used to some extent, but I believe that he is telling the truth about what he saw out there. That's basically the bottom line.
 
 [00:28:04] Art Bell:  
 How are the publications, the various UFO publications, treating the Lazar story?
@@ -782,7 +782,7 @@ I have never been approached to make a documentary on it. I did include a segmen
 
 I suspect it's like a lot of other UFO cases. Billy Meier might have been onto something, was getting some genuine information, had some genuine contact, started drawing attention, and drew the attention of intelligence agencies or others who wanted to discredit him.
 
-We heard over and over again the story about a a model that was found in a barn. I don't know that anyone has actually ever seen that model, but you heard that story over and over again.
+We heard over and over again the story about a model that was found in a barn. I don't know that anyone has actually ever seen that model, but you heard that story over and over again.
 
 [01:17:45] Caller 6:  
 Well, both are the defectors from the group, and how can one man create all those four or five different variations of UFOs? Plus, he had in those days 8mm footage. I mean, the man is honest, of course. The nuts gonna fly into UFO researchers' space when the time comes because the million-dollar myth is not going to go away, and eventually a worldwide distribution of this information will come forward.

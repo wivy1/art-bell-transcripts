@@ -161,7 +161,7 @@ You bet.
 I don't think that's asking too much. We're asking who he met with, when he met with him, and where they met. We're not asking even to divulge all the information. Although I think that's going to come out someday. And you know, there people said, well, aren't other presidents that that you've worked with? Haven't they tried to keep things secret? The answer is absolutely yes. I've worked with a lot of them, but once I understand why they keep try to keep things close to their chest. But once they've been discovered, they just give the stuff up. But not here. There's something more than meets the eye here. I do not understand this,
 
 [00:21:38] Art Bell:  
-Senator. We all know what politics is, and you know, you get down to Nevada's votes, and they became, as you pointed out, really important. So they came here and they made a they told lie. Have you ever been put in a position yourself, and you know, in a fight for re-election, where it came down to something like that? I mean, just having to tell somebody a boldface lie to to get the last few votes.
+Senator. We all know what politics is, and you know, you get down to Nevada's votes, and they became, as you pointed out, really important. So they came here and they made a they told lie. Have you ever been put in a position yourself, and you know, in a fight for re-election, where it came down to something like that? I mean, just having to tell somebody a boldface lie to get the last few votes.
 
 [00:22:03] Harry Reid:  
 Yeah, you can't do that. Now there are times when you don't, when a person doesn't ask the right question. You know, you don't volunteer things that may not be in your interest. But you never lie. You never hide the truth. You know, I think that that people Ronald Reagan as an example. There are a lot of things I disagreed with him politically, but I always felt that he was a person who told it the way it was.
@@ -1686,7 +1686,7 @@ No, no.
 You haven't.
 
 [01:52:00] Caller 5 (John):  
-I have. See, he he also has a bunch of other experiments that he's worked on, like homemade light bulbs.
+I have. See, he also has a bunch of other experiments that he's worked on, like homemade light bulbs.
 
 [01:52:05] Art Bell:  
 Right.
@@ -2083,7 +2083,7 @@ You bet.
 I don't think that's asking too much. We're asking who he met with, when he met with him, and where they met. We're not asking even to divulge all the information, although I think that's going to come out someday. And you know, we there people said, well, aren't other presidents that that you've worked with? Haven't they tried to keep things secret? The answer is absolutely yes. I've worked with a lot of them, but once I understand why they keep try to things keep things close to their chest. But once they've been discovered, they just give the stuff up. But not here. There's something more than meets the eye here. I do not understand this,
 
 [02:24:41] Art Bell:  
-Senator. We all know what politics is, and you get down to Nevada's votes, and they became, as you pointed out, really important. So they came here and they made a, they told a lie. Have you ever been put in a position yourself, and you know, in a fight for re-election, where it came down to something like that? I mean, just having to tell somebody a bold-faced lie to to get the last few votes.
+Senator. We all know what politics is, and you get down to Nevada's votes, and they became, as you pointed out, really important. So they came here and they made a, they told a lie. Have you ever been put in a position yourself, and you know, in a fight for re-election, where it came down to something like that? I mean, just having to tell somebody a bold-faced lie to get the last few votes.
 
 [02:25:07] Harry Reid:  
 Yeah, you can't do that. Now, there are times when you don't, when a person doesn't ask the right question, you know, you don't volunteer things, volunteer things that may not be in your interest. But you never lie. You never hide the truth. You know, I think that that people, Ronald Reagan, as an example, there are a lot of things I disagreed with him politically, but I always felt that he was a person who told it the way it was.
@@ -2247,7 +2247,7 @@ One last question, switching topics a little bit, the soft money thing. It's goi
 I think that there are a lot of people who, with reluctance, supported this, voted for it, and certainly the president said that he doesn't like the bill very much, but he's going to sign it. Are hoping that the courts will knock it out. I hope they get a real surprise there. In the early part of last century, Congress passed a law that said you could not use corporate money in federal elections, and that went on until about 12 years ago when the United States Supreme Court said that well, you can't use money in federal elections, but you can give the money to state parties and they can do with that money whatever they want. So take for example the state of Nevada in 1998. There was less than two million people in the state of Nevada. John Ensign spent $10 million. Harry Reid spent $10 million, and there was about $3 million in independent expenditures.
 
 [02:43:10] Harry Reid:  
-I think that's a little heavy. I think that's a little too much money. I think that those kinds of large money that come from those corporations are corrupting. I think that that doesn't mean everyone is corrupted, but it's corrupting when people give these huge sums of money, $250,000, $100,000, $50,000. it is corrupting, and and I think that the federal courts and the Supreme Court, I hope that they recognize that. I think that if if that, in other words, free speech mean that the more money you have, the freer your speech is. I don't think that's the way our country was set up.
+I think that's a little heavy. I think that's a little too much money. I think that those kinds of large money that come from those corporations are corrupting. I think that that doesn't mean everyone is corrupted, but it's corrupting when people give these huge sums of money, $250,000, $100,000, $50,000. it is corrupting, and I think that the federal courts and the Supreme Court, I hope that they recognize that. I think that if if that, in other words, free speech mean that the more money you have, the freer your speech is. I don't think that's the way our country was set up.
 
 [02:43:45] Art Bell:  
 No, but that is sometimes the way it seems like it works.

@@ -2701,7 +2701,7 @@ Well, that's the yeah, but that is the. How do you know? How do you know that he
 Well, based on Clinton, the way he's just based on following him the last few months, I sincerely doubt that he's gotten anything.
 
 [02:14:41] Art Bell:  
-God, I wish I wish I wish that you would not have taken that approach, because I I am almost forced to agree that's a possibility. Sad, but it is a possibility.
+God, I wish I wish I wish that you would not have taken that approach, because I am almost forced to agree that's a possibility. Sad, but it is a possibility.
 
 [02:14:50] Caller 30:  
 I mean I hate I hate to say that about, but I believe Clinton's a one term president, and I hope the Republicans get their act together because if they don't do an incompetent job of campaigning, like in 1992, they could get it back.

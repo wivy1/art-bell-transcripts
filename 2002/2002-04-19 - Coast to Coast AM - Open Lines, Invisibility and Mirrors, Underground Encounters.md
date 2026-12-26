@@ -1123,7 +1123,7 @@ That's incredible. That's incredible. That's right. I had forgotten entirely abo
 That's right. Now think about it. With all those cameras, I mean, isn't that an amazing thing? We could go back. I'm quite sure we can get some stock footage. Look at it. It would be really interesting to see right when he boom appears right there.
 
 [01:19:07] Art Bell:  
-You see it all. You've got a good point. If the cameras were on that part of the crowd, it would be very interesting to examine it frame by frame and see if suddenly in the crowd, past the lines where he should have been, and all the people protecting the president, he he just suddenly sort of pops into a frame. a frame. Yeah, I wonder if anybody's actually gone back and studied that.
+You see it all. You've got a good point. If the cameras were on that part of the crowd, it would be very interesting to examine it frame by frame and see if suddenly in the crowd, past the lines where he should have been, and all the people protecting the president, he just suddenly sort of pops into a frame. a frame. Yeah, I wonder if anybody's actually gone back and studied that.
 
 [01:19:34] Caller 11 (Tom):  
 That's really cool. Yeah, maybe somebody who has can call in and check it out. Another thing you were talking about is the mirrors and with crossing over, contacting people.
@@ -2422,7 +2422,7 @@ Hi. How you doing? This is Jeremy from St. Louis, listening to you on KTRS.
 Yes. Oh, the monster in the Midwest there.
 
 [02:33:09] Caller 28 (Jeremy):  
-Yes. Old man George Noory. We all love him here. Yes, sir. Anyway, I just had a couple quick stories. One caller brought this memory back to me. I guess I was about 13 or 14. I was at home. I went to the bathroom, and it was it was probably late afternoon. It I had the light off in the bathroom, so it was it's kind of a dark, a dim natural light was coming in. I stopped at the mirror. I was just kind of struck by the look of the light, and I don't know why, but I just stopped and decided to stare at myself in the mirror. I mean, I hadn't heard anything about mirrors before. This was a while back, and and about a minute or two into it, I was literally, just kind of paralyzed-not truly paralyzed, but just really transfixed. And I was looking into my eyes, and I just saw, just like that previous gentleman said, just a whole flurry of just face after face after face. It was.
+Yes. Old man George Noory. We all love him here. Yes, sir. Anyway, I just had a couple quick stories. One caller brought this memory back to me. I guess I was about 13 or 14. I was at home. I went to the bathroom, and it was it was probably late afternoon. It I had the light off in the bathroom, so it was it's kind of a dark, a dim natural light was coming in. I stopped at the mirror. I was just kind of struck by the look of the light, and I don't know why, but I just stopped and decided to stare at myself in the mirror. I mean, I hadn't heard anything about mirrors before. This was a while back, and about a minute or two into it, I was literally, just kind of paralyzed-not truly paralyzed, but just really transfixed. And I was looking into my eyes, and I just saw, just like that previous gentleman said, just a whole flurry of just face after face after face. It was.
 
 [02:34:05] Art Bell:  
 What faces that you recognized or not?
@@ -3123,7 +3123,7 @@ That? Well, I I know firsthand of that because what we were instructed to do aga
 Right.
 
 [03:13:50] Caller 31 (Mark):  
-And the best we could do was go on size and approximate it to to the closest known aircraft, which which basically this thing was close to our own F-14. If you want to get a physical dimension of what this thing size wise. So what we rigged it for was enough lift to get that weight. We had thrusted away a lot of the silt mud from the from the vehicle still had a section, probably about eight foot, that was trapped or under a depth. It was more of an angle to it. So when we rigged it to bring it up rear first, use the best language I can. We were going to try to lift the rear end up and bring this thing up on an angle and and try to keep everything intact and go.
+And the best we could do was go on size and approximate it to to the closest known aircraft, which which basically this thing was close to our own F-14. If you want to get a physical dimension of what this thing size wise. So what we rigged it for was enough lift to get that weight. We had thrusted away a lot of the silt mud from the from the vehicle still had a section, probably about eight foot, that was trapped or under a depth. It was more of an angle to it. So when we rigged it to bring it up rear first, use the best language I can. We were going to try to lift the rear end up and bring this thing up on an angle and try to keep everything intact and go.
 
 [03:14:38] Art Bell:  
 Yes, sir.

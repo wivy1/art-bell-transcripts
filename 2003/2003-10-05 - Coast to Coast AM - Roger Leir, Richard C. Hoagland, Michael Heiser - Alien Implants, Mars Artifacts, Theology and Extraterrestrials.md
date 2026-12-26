@@ -1430,7 +1430,7 @@ Yes.
 That he could drop a few bombshells if he were to so choose.
 
 [01:20:51] Art Bell:  
-Maybe it is. Yes, obviously he he might well have knowledge of the edge, at least of that kind of a black op. he might, and might he use it in campaign type rhetoric? Well, yeah, he might, you know. Well, look at
+Maybe it is. Yes, obviously he might well have knowledge of the edge, at least of that kind of a black op. he might, and might he use it in campaign type rhetoric? Well, yeah, he might, you know. Well, look at
 
 [01:21:08] Richard C. Hoagland:  
 California. Anything is fair in campaigns now, right?
@@ -1694,7 +1694,7 @@ Again, I don't see a theological problem with that either. If we're all related,
 Hold on now, hold on, you guys, one at a time.
 
 [01:38:58] Michael Heiser:  
-Okay. If we're all related, then that speaks to common origin, which in a theistic model, and again theologians have been here and done that. In a theistic model, that's what you would expect. You would expect God to have created both, and you would expect there to be similarity. You would expect there to be relationship. You know, using the family metaphor. Again, you know, this is nothing new in the realm of theology, but but the jump that's being made is the displacement of a common creator for both, in sort of from from like an umbrella creation to a sort of lineal. I create you, then you create something else, and then he creates something else. That's where the logical disconnect is.
+Okay. If we're all related, then that speaks to common origin, which in a theistic model, and again theologians have been here and done that. In a theistic model, that's what you would expect. You would expect God to have created both, and you would expect there to be similarity. You would expect there to be relationship. You know, using the family metaphor. Again, you know, this is nothing new in the realm of theology, but the jump that's being made is the displacement of a common creator for both, in sort of from from like an umbrella creation to a sort of lineal. I create you, then you create something else, and then he creates something else. That's where the logical disconnect is.
 
 [01:39:43] Art Bell:  
 Okay, well, but here, here's see where I've got a problem. If there's a relationship, then what about that whole big important part of Genesis, where you know the world got created, and then man, and then Adam and Eve, and then all the, you know, it's so specific in the way it all occurred that if it turns out we were seeded from Mars, that's a really big problem.
@@ -1835,7 +1835,7 @@ You hit him right in the nose with, "Look, everything you believe may be incorre
 Incorrectly interpreted. That was my out. That we're not talking about there not being God, and there not being a plan. We're just talking that we're not smart enough to really have figured it out yet, and we need more data, and that data is on Mars.
 
 [01:45:32] Michael Heiser:  
-See, Art, Art, the purpose of the conference is to do just what Richard described. Okay, in front of people, it is to confront the church with, you know, what I think is good work that needs to be pursued and followed, and we all know that you know Richard's work is going to get criticized. It's been criticized; people don't like it, whatever. But it's something that I think should be looked at. And on the other hand, just as Richard's trying to you know educate, we'll just say the the lay naturalist or materialist public, even though his audience is much wider than that, as he just described. I'm what I'm saying to to the church side of this is look, you know, you need to think more broadly than this because scripture.
+See, Art, Art, the purpose of the conference is to do just what Richard described. Okay, in front of people, it is to confront the church with, you know, what I think is good work that needs to be pursued and followed, and we all know that you know Richard's work is going to get criticized. It's been criticized; people don't like it, whatever. But it's something that I think should be looked at. And on the other hand, just as Richard's trying to you know educate, we'll just say the the lay naturalist or materialist public, even though his audience is much wider than that, as he just described. I'm what I'm saying to the church side of this is look, you know, you need to think more broadly than this because scripture.
 
 [01:46:20] Art Bell:  
 I tell you what, Mike, I'm going to have to ask you. I'm going to have to ask you to hold on. We're here at the bottom there. We'll come back and we'll resume with God, Man, and ET. From the high desert in the middle of the night, this is Coast to Coast AM.
@@ -1853,7 +1853,7 @@ Skies
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:54] Art Bell:  
-Want to take a ride? Maybe go where somewhere else. Someone else has actually gone before. I wonder if that's the kind of ride it would be if we went to Mars. God, man, and ET. Richard C. Hoagland and Mike Heiser are here. By the way, Mike, I don't mean to to cut you short on your interpretations of why the you know what's written in Genesis may have an alternative meaning. I simply think if this panel God, Man, and E.T. is to be effective, it has to deal with what people believe, and probably won't have a chance to teach them something else. And Richard R.G. in Rockville, Maryland says, " Why is C.B.N. receptive to Richard H. Because they put a human face on God and Satan. Why not Mars too? In other words, it's still they're still just saying, sure, God could do something of that magnitude. That's Man, you know, and they're pretty pretty.
+Want to take a ride? Maybe go where somewhere else. Someone else has actually gone before. I wonder if that's the kind of ride it would be if we went to Mars. God, man, and ET. Richard C. Hoagland and Mike Heiser are here. By the way, Mike, I don't mean to cut you short on your interpretations of why the you know what's written in Genesis may have an alternative meaning. I simply think if this panel God, Man, and E.T. is to be effective, it has to deal with what people believe, and probably won't have a chance to teach them something else. And Richard R.G. in Rockville, Maryland says, " Why is C.B.N. receptive to Richard H. Because they put a human face on God and Satan. Why not Mars too? In other words, it's still they're still just saying, sure, God could do something of that magnitude. That's Man, you know, and they're pretty pretty.
 
 [01:50:06] Richard C. Hoagland:  
 But isn't that what we've been saying for a while now that the data indicates that Cydonia and Mars is somehow part of the family, the human family, and this is what with all this evidence. See, look, when Mike and I met and actually did this panel at Roswell, it was clear to me from the discussions we had with the religious and theological people that we met there, some pretty neat people, that this is an issue whose whose time has come. In fact, it's well overdue. We have now assembled a body of evidence, apart from the whole E.T. UFO question, which stands still. We've got official government imagery, which even blows Art Bell's mind.
@@ -2578,7 +2578,7 @@ That doesn't the fact that there is a non-negotiable does not damage the pursuit
 No,
 
 [02:35:02] Michael Heiser:  
-But to to say yes. No, the the are onto something, and this matters.
+But to say yes. No, the the are onto something, and this matters.
 
 [02:35:06] Art Bell:  
 But the larger issue here is not whether Richard is precisely right or wrong. It's even a larger issue. It's well, there probably are aliens, and if their presence-if...

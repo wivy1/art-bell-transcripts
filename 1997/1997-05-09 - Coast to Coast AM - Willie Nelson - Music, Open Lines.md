@@ -628,7 +628,7 @@ One last, I guess. This is for my audience. We talk about a lot of weird things 
 Yeah, I sure do.
 
 [00:47:10] Art Bell:  
-When Jimmy Carter ran for office, Willie, he he he said to the American people as a campaign promise, that when he got in office, he'd tell them everything there was to know about UFOs.
+When Jimmy Carter ran for office, Willie, he said to the American people as a campaign promise, that when he got in office, he'd tell them everything there was to know about UFOs.
 
 [00:47:19] Willie Nelson:  
 Yeah,
@@ -936,7 +936,7 @@ And my other question for you was, how do I get a job driving your tour bus?
 Now, there's a threatening little remark for a guy who listens to my program.
 
 [00:57:09] Willie Nelson:  
-Yeah, well, you know, the the driver of this bus is a guy named Gator, and first of all, you'd have to you'd have to whip
+Yeah, well, you know, the driver of this bus is a guy named Gator, and first of all, you'd have to you'd have to whip
 
 [00:57:20] Caller 4 (Dave):  
 Him.
@@ -1832,7 +1832,7 @@ What What is your sense of the pulse of America? Where do you think we are as a 
 Oh, that's a good question.
 
 [01:30:29] Willie Nelson:  
-Well, I'm a positive thinker, so naturally, I'm thinking that the fact that you and I and are and the people who called in tonight have the ability to be here tonight and and say what we're thinking and to have it being heard by millions of people all over the world. To me, that's a positive sign because if enough of us get out there thinking and talking positively, then you know the Berlin Wall fell. So, what's next?
+Well, I'm a positive thinker, so naturally, I'm thinking that the fact that you and I and are and the people who called in tonight have the ability to be here tonight and say what we're thinking and to have it being heard by millions of people all over the world. To me, that's a positive sign because if enough of us get out there thinking and talking positively, then you know the Berlin Wall fell. So, what's next?
 
 [01:30:58] Art Bell:  
 What I find is that the older I get, the easier it seems like it is for me to say what I really feel, without caring. In other words, just to say what I feel, and and and and that's kind of recent for me. Like in the last decade or something, I sort of began to change and not care, and and so I just started saying exactly what I felt without regard for the consequences. And I'm sure you've become a little. You ever listen to Barry Goldwater?
@@ -1969,7 +1969,7 @@ Well, personally, I feel like that if everybody gets out and votes against the p
 [01:38:44] Willie Nelson:  
 Yeah.
 
-To me, that's the the way to do it. Once it gets to the point where you feel like you have to arm yourself and and fight, then it's too late anyway. Because look at China. Look, you can't beat a tank. I don't care how mad you are or how big your shotgun is. You can't outshoot that tank.
+To me, that's the way to do it. Once it gets to the point where you feel like you have to arm yourself and fight, then it's too late anyway. Because look at China. Look, you can't beat a tank. I don't care how mad you are or how big your shotgun is. You can't outshoot that tank.
 
 [01:39:06] Art Bell:  
 That's right.
@@ -1978,7 +1978,7 @@ That's right.
 So once it gets to the point where our government is more well armed than we are, we're screwed anyway. So you better figure out a way to vote them out because you can't whip them.
 
 [01:39:16] Art Bell:  
-Yeah, and more and more people are getting apathetic. They're getting the feeling that they can't change anything, and they're getting cynical. Willie, even I'm getting a little cynical sometimes about politics, and and that turns them away from voting. And it just seems like some kind of vicious cycle, and it's beginning to spawn these people with guns.
+Yeah, and more and more people are getting apathetic. They're getting the feeling that they can't change anything, and they're getting cynical. Willie, even I'm getting a little cynical sometimes about politics, and that turns them away from voting. And it just seems like some kind of vicious cycle, and it's beginning to spawn these people with guns.
 
 [01:39:37] Willie Nelson:  
 I know it, and like Catch Twenty Two, you're damned if you do and you're damned if you don't. But I still believe that there is a peaceful solution. There's got to be because

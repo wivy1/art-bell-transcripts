@@ -322,7 +322,7 @@ I don't think I've ever heard of him.
 Right.
 
 [00:41:02] Caller 6 (Steve):  
-But I just thought I'd let everybody know that. I'm gonna. I was. I I just found out about it today. Are you going to go? Oh yes, I am definitely.
+But I just thought I'd let everybody know that. I'm gonna. I was. I just found out about it today. Are you going to go? Oh yes, I am definitely.
 
 [00:41:11] Art Bell:  
 The Great Plains UFO Conference.
@@ -370,7 +370,7 @@ Yeah.
 Is that anything like true grit?
 
 [00:54:28] Caller 7 (Josh):  
-No. No. It's a. It's some sort of state of mind. I I work with a guy, and he he told me about this today. It was kind of eerie because what it is is I didn't get the whole gist of the whole thing, you know. But it's a state of mind where you control what you do really well, you know, so you do things really well.
+No. No. It's a. It's some sort of state of mind. I work with a guy, and he told me about this today. It was kind of eerie because what it is is I didn't get the whole gist of the whole thing, you know. But it's a state of mind where you control what you do really well, you know, so you do things really well.
 
 [00:54:46] Art Bell:  
 Yeah,
@@ -619,7 +619,7 @@ Rather personal, you know, and and and without getting pornographic, rather pers
 All right. Well, look. From what I read, this letter that I read from the internet, it seemed quite clear that the seduction was occurring to to obtain that person's soul, and that that that that was the trade off.
 
 [01:03:48] Caller 11 (Wade):  
-Ah, I I don't have a soul. I I had a soul up to March sixth.
+Ah, I don't have a soul. I had a soul up to March sixth.
 
 [01:03:55] Art Bell:  
 Oh, you so you're saying
@@ -709,7 +709,7 @@ Uh huh. I believe that.
 When you die, that electromagnetic field is released from your vessel. Housed within that energy is the essence of your soul. Your essence. Whether you are recycled into the vast electromagnetic field created by the core of the Earth, whether you escape the Earth and you go to the solar system, the center of electromagnetic energy in our solar system, and you're not going to believe this, but this is true. Jupiter has a great effect in this realm.
 
 [01:11:20] Art Bell:  
-Well, what what we're asking here, obviously, is and and I appreciate that definition. I I don't necessarily disbelieve that. But are you able to interfere with that transition, and in effect, take that energy or that essence from a person?
+Well, what what we're asking here, obviously, is and and I appreciate that definition. I don't necessarily disbelieve that. But are you able to interfere with that transition, and in effect, take that energy or that essence from a person?
 
 [01:11:37] Caller 12:  
 Absolutely, 100%. You can actually feed on this energy. It is a massive energy. It affects computer systems. It affects electrical circuitry. It affects the photoelectric cells in streetlights. It affects psychological behavior in humans.
@@ -1987,7 +1987,7 @@ But this is something not to even mess around with, though.
 I'm not messing around with it. You did.
 
 [02:03:09] Caller 24:  
-Yeah, I did, and I I know what it does. And it's not a lot of people go into it for the game of it. It's not
+Yeah, I did, and I know what it does. And it's not a lot of people go into it for the game of it. It's not
 
 [02:03:20] Art Bell:  
 A game. It's not a game.
@@ -2620,7 +2620,7 @@ What do you mean?
 Well, if you, if you talk like you did in the 1750s, nobody will think you're a normal person. Oh,
 
 [02:26:14] Art Bell:  
-oh! I see. So you're addressing the guy who called up and said that he he just didn't buy the way people were were talking.
+oh! I see. So you're addressing the guy who called up and said that he just didn't buy the way people were were talking.
 
 [02:26:21] Caller 34 (Chris):  
 Yeah.
@@ -2980,7 +2980,7 @@ No, no. What I think was in the back of my mind was to talk him into giving me a
 Uh huh. A little RX.
 
 [02:43:38] Caller 38:  
-Yeah, and so he he became nervous. I didn't realize why, and he left the room.
+Yeah, and so he became nervous. I didn't realize why, and he left the room.
 
 [02:43:44] Art Bell:  
 I understand.
@@ -3699,7 +3699,7 @@ I think they are. Yeah. Also, I had a kind of a problem with his head, the beard
 Head. Yes.
 
 [03:18:19] Caller 51 (Phil):  
-If if it's Mary Magdalene, supposed to be her head, represents her head. What he said, yeah. I I don't quite follow the beard.
+If if it's Mary Magdalene, supposed to be her head, represents her head. What he said, yeah. I don't quite follow the beard.
 
 [03:18:28] Art Bell:  
 Well, it's a good point and one that I am not prepared to discuss at the moment. or don't dare. I look, there's a lot of things he said I wouldn't dare discuss. I wouldn't dare say, and I don't. I dare say I don't believe. All right, but I aired it, as I air many things. This program is designed to be an open forum, and sometimes it's one thing, sometimes it's another, many different things on many different nights. If you've not learned that yet, art, what a show! There are some incredibly creative people out there. I don't envy your job on nights like this. Well, I do. It's when I have fun. One parting line. Sounds like your wife is also a night owl, as you are. I also love the night, but I know I'm not a vampire. That's for sure. Anyway, I envy you and wish my wife loved the night also. Signed, not a vampire, just another old person suffering from a severe lack of melatonin. Well, glad to have you along. Whatever the case is, sir. West of the Rockies, you're on the air.
@@ -3813,7 +3813,7 @@ Because we couldn't it.
 No, I'm sorry. I have not heard, and I did not see it myself.
 
 [03:21:56] Caller 54:  
-Well, listen. I enjoyed all your shows tonight. Was a bit creepy, but I guess you have to take the good with the bad. I I really appreciate all the callers that come in with some really interesting, intelligent things that aren't on speed.
+Well, listen. I enjoyed all your shows tonight. Was a bit creepy, but I guess you have to take the good with the bad. I really appreciate all the callers that come in with some really interesting, intelligent things that aren't on speed.
 
 [03:22:08] Art Bell:  
 It was. There you go. I do too. And all I've got time to say is good night, America.

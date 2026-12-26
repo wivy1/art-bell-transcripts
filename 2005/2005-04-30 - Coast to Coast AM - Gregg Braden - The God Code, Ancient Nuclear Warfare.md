@@ -263,7 +263,7 @@ Listening to you on WABC. Of course, you're number one here.
 Man, I'll tell you the ratings were incredible.
 
 [00:31:32] Caller 5 (Tom):  
-Listen, let me tell you real quick. We had the-I won't mention the-the talk show host who was on in your spot last year.
+Listen, let me tell you real quick. We had the-I won't mention the talk show host who was on in your spot last year.
 
 [00:31:41] Art Bell:  
 Yes.

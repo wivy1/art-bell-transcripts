@@ -686,7 +686,7 @@ No, they, they seemed to be stills. I was, you know, I was not sitting down look
 Well, maybe the door then is beginning to crack open. Bob, do you think that this film, ultimately, when all of it is out, will be strong enough to crack the door open and begin to make the American people, the people of the world, realize there may be something to all this?
 
 [00:36:35] Bob Shell:  
-Honestly, I doubt it, because because the confirmed skeptic is not going to be convinced if one of these creatures walks up and offers a six-fingered handshake.
+Honestly, I doubt it, because the confirmed skeptic is not going to be convinced if one of these creatures walks up and offers a six-fingered handshake.
 
 [00:36:47] Art Bell:  
 Yeah.
@@ -1188,7 +1188,7 @@ There's a good possibility that can be done. You know, people like the FBI have 
 Oh, you do.
 
 [01:11:48] Bob Shell:  
-Right. In the first autopsy, there is a, a notepad or something that's held up to the camera that has- it has written on it, "Autopsy performed by Dr. Detlev Bronk."
+Right. In the first autopsy, there is a notepad or something that's held up to the camera that has- it has written on it, "Autopsy performed by Dr. Detlev Bronk."
 
 [01:12:02] Art Bell:  
 Say the name again, please.
@@ -2500,13 +2500,13 @@ Maybe not that much. What about the terrain on the islands? If you get that much
 [02:31:43] Lee Carle:  
 Well, I'm going to use the figure here. I'm sure some purists will correct me, but it's 1,585 feet above sea level is the highest point. That's mountain top, and the water comes down through those areas that have been kind of set aside so that it takes it down to the sea.
 
-And in the old days, the, the water would run off. But remember, there's been a lot of construction. Things have changed, so some flooding does take place and some erosion. But for the most part, people who build homes on the side of the hills have taken that into consideration, and by and large, those homes have remained pretty solid.
+And in the old days, the water would run off. But remember, there's been a lot of construction. Things have changed, so some flooding does take place and some erosion. But for the most part, people who build homes on the side of the hills have taken that into consideration, and by and large, those homes have remained pretty solid.
 
 [02:32:19] Art Bell:  
 But anybody obviously in a mobile home or a flimsy structure had better get to a shelter.
 
 [02:32:25] Lee Carle:  
-I think that's what the- what the, the government is saying. Governor Schneider and the rest of the people of VITEMA are telling people. For instance, I have a directive here. Commissioner of the Department of Property and Procurement, Alvin Davis, directs all drivers of special education vehicles to report to the department's motor pool on St. Thomas and St. Croix. Department of Public Works on St. John immediately. Education food service workers are asked to report to work, and a long list of items of that nature, so that those people would be available.
+I think that's what the- what the government is saying. Governor Schneider and the rest of the people of VITEMA are telling people. For instance, I have a directive here. Commissioner of the Department of Property and Procurement, Alvin Davis, directs all drivers of special education vehicles to report to the department's motor pool on St. Thomas and St. Croix. Department of Public Works on St. John immediately. Education food service workers are asked to report to work, and a long list of items of that nature, so that those people would be available.
 
 We have a long list too of shelters that are available. Most of them are in schools, some large school complexes, such as Saint Anne's Church and Assembly of God, Nisky Moravian, Charlotte Amalie High School, and Saint Croix Central High School, and a number of locations there, two are, of course, set aside for these shelters.
 
@@ -3125,7 +3125,7 @@ Okay, they had a technical problem. They were going to carry it at ten o'clock S
 Okay, that is the information I got from the guy when I called him last night.
 
 [03:02:40] Art Bell:  
-Well, I I talked to the owner of the station, sir. He called me on Sunday, just before Dreamland, or before I was, you know, due to go on with a live Dreamland, and he said, "Art, I'm sorry, we've got a terrible technical problem, and we guarantee we'll get you on next week."
+Well, I talked to the owner of the station, sir. He called me on Sunday, just before Dreamland, or before I was, you know, due to go on with a live Dreamland, and he said, "Art, I'm sorry, we've got a terrible technical problem, and we guarantee we'll get you on next week."
 
 [03:03:01] Caller 26:  
 That's great. That's great.
@@ -3377,7 +3377,7 @@ Rubber for houses. I remember that. I forget the context.
 Yeah, because it would be earthquake resistant.
 
 [03:10:53] Art Bell:  
-Oh, that's right. Yeah, that's right. Yeah. Actually. Some some some new form of very pliable. Well, I said rubber. I I know that sounds silly, but something that would move back and forth if it had to.
+Oh, that's right. Yeah, that's right. Yeah. Actually. Some some some new form of very pliable. Well, I said rubber. I know that sounds silly, but something that would move back and forth if it had to.
 
 [03:11:06] Caller 28 (Dwayne):  
 Right. Well, actually, they're already doing that in Japan.
@@ -3455,7 +3455,7 @@ Yes.
 Did Bob Shell say that this photographer was involved in Manhattan Project and specifically the Trinity bomb explosion?
 
 [03:12:58] Art Bell:  
-I don't think so. No. We didn't go into a lot. He he said that this photographer had given him a lot of information, which has caused him now to file Freedom of Information Acts, trying to pry some more out. But so he said he knew a lot about the photographer that he couldn't air just yet.
+I don't think so. No. We didn't go into a lot. He said that this photographer had given him a lot of information, which has caused him now to file Freedom of Information Acts, trying to pry some more out. But so he said he knew a lot about the photographer that he couldn't air just yet.
 
 [03:13:21] Caller 29 (Ed):  
 Okay,

@@ -437,7 +437,7 @@ All right. So then, maybe they're closer to actually just monitoring what we're 
 [00:38:30] Budd Hopkins:  
 Well, they seem to be monitoring it, but they seem to be taking material from us and taking from us with as little disruption as possible. It would seem, as little deliberate disruption. The involuntary disruptions, the side effects of what they're doing, are truly horrendous. I don't think they understand the terror and the confusion, the self doubt, and the family disorders and dysfunctions and so on that follow in the wake of what they've been doing over these years, but I don't see that those are intended results.
 
-So they are taking from us our genetic material and our DNA, our particular genetic makeup, because it seems, and this is the the basic theme of my book, Intruders.
+So they are taking from us our genetic material and our DNA, our particular genetic makeup, because it seems, and this is the basic theme of my book, Intruders.
 
 And really, this has been replicated and is accepted by virtually all abduction researchers that I know of. They are picking people up in childhood and picking them up again at intervals throughout their lives as objects of study, and they seem to be taking sperm and ovum samples and genetic material in what is apparently an attempt to create a mixture of themselves and ourselves, a hybrid being, and quite along with that, they seem extremely interested in understanding our emotions, our thoughts, our feelings about one another, our sense of relationship with one another, love we feel for one another, for our children, and so forth. All of those wonderful human things they seem to lack, and they seem to be very anxious upon to acquire them.
 
@@ -913,7 +913,7 @@ And how likely are they right now? How likely do you think that they are?
 All right, thank you. That's a question about the credibility of Al Bielek.
 
 [01:09:07] Budd Hopkins:  
-Yes, well, that's a hard question for me to answer because I'm not as familiar with it as I should be. I'm aware of it. I know that he has devoted a lot of time to writing about it, lecturing about it, and I would I would prefer to just let this one kind of dangle. I I don't like to step out and pontificate in areas that I'm not as sure as my knowledge and information as I should be. All right, well, let's let this one go.
+Yes, well, that's a hard question for me to answer because I'm not as familiar with it as I should be. I'm aware of it. I know that he has devoted a lot of time to writing about it, lecturing about it, and I would I would prefer to just let this one kind of dangle. I don't like to step out and pontificate in areas that I'm not as sure as my knowledge and information as I should be. All right, well, let's let this one go.
 
 [01:09:34] Art Bell:  
 All right, let's go away from Al Bielek though, and let me ask you about the Philadelphia Experiment. Did something, in your view, but happen?
@@ -1660,7 +1660,7 @@ Yes.
 [01:54:37] Caller 17 (Brian):  
 Okay. Now, and of course, we enter into these discussions. You have levels of credibility and proof that really work along a mathematical scale. Like the more you can really prove, the less you really find out. So, I would, as a preliminary statement, you might want to listen more to the uncredible or the you know people you might be able to really discredit their information because they smoke and they drink and that kind of thing.
 
-Anyway, I I have this thing in my nose, and it's like I always wondered what it was, and I've got these things in my ears too, but they're really small. They seem organic, and I didn't know what it was. Maybe like some kind of a calcium deposit or something, but I don't know. And you know, it's for me, it's not a scary thing because that's kind of me in a way.
+Anyway, I have this thing in my nose, and it's like I always wondered what it was, and I've got these things in my ears too, but they're really small. They seem organic, and I didn't know what it was. Maybe like some kind of a calcium deposit or something, but I don't know. And you know, it's for me, it's not a scary thing because that's kind of me in a way.
 
 [01:55:28] Budd Hopkins:  
 Well, have you had them? I mean, how how do you know they're there?

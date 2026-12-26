@@ -1947,7 +1947,7 @@ Well, the problem with that is, of course, everybody has the opportunity to vote
 Well, I think that's because basically they're not getting the word out enough. If C-SPAN, for instance, would carry the Libertarian Party, which I'm a member of, and a few of the others, let's say if they decided that they were going to do that three times a day, every day, for the last two weeks until the election, to where people would get a chance. I believe that if the American people knew that it was out there, they're smart enough. I believe that they can count past two.
 
 [01:43:40] Art Bell:  
-Well, first of all, it takes a hell of a lot more than C-SPAN. C-SPAN is the political junkie's place, but that's that's all. The average American person doesn't ever see C-SPAN, sir. They see NBC, CBS, ABC, Fox. That's what they see.
+Well, first of all, it takes a hell of a lot more than C-SPAN. C-SPAN is the political junkie's place, but that's all. The average American person doesn't ever see C-SPAN, sir. They see NBC, CBS, ABC, Fox. That's what they see.
 
 [01:44:01] Caller 30 (Gordon):  
 Well, I understand that, but I still believe in Harry Browne, and I believe in his message. I think he has the right message concerning drugs too, because of the fact that if if drugs are illegal, then the price inflated to where it's like 25 times the amount it would normally be. Most people are not drug addicts.
@@ -2043,7 +2043,7 @@ No, they're not because unfortunately we still live in a racist society. And eit
 Well, that might be debatable. I don't look at Saint Petersburg this morning.
 
 [01:52:13] Caller 31 (Charlie Liberal):  
-But certain certainly, and there's a black lady out with a book where she could, and she owned a one of those office supply companies, and she had to actually get a white guy to go around to different companies to to get her to get to get them to loan her money. It goes to show you that that element is still there.
+But certain certainly, and there's a black lady out with a book where she could, and she owned a one of those office supply companies, and she had to actually get a white guy to go around to different companies to get her to get to get them to loan her money. It goes to show you that that element is still there.
 
 [01:52:33] Art Bell:  
 Yeah, there is still racism. All right, thank you, Charlie. There is still racism. There is absolutely no question about it. But there are people on both sides of the political spectrum using that that horrible, mutilated, mutated human condition for their own political purposes, both from the right and from the left. Charlie, first time caller line, you're on the air. Hello. Going once, going twice, gone. Wild card line, you're on the air. Hi.
@@ -2720,7 +2720,7 @@ Hello. Hello. Yes, Art?
 Yes, that's me. All right.
 
 [02:18:13] Caller 40:  
-All right. I'm a truck driver. I listen to your show every night. I hope the reception's decent here. great show. Every time I listen to Ed Dames, I I get worried about things, and then he starts talking talking about remote viewing, people on Mars and things on Mars, and I discount everything. but then this thing with the biological stuff and the deformed babies and and what have you, it's really scary. had, I think, the right idea with the frogs too. That that that could possibly be that airborne. That this stuff got airborne, and it's doing that to them.
+All right. I'm a truck driver. I listen to your show every night. I hope the reception's decent here. great show. Every time I listen to Ed Dames, I get worried about things, and then he starts talking talking about remote viewing, people on Mars and things on Mars, and I discount everything. but then this thing with the biological stuff and the deformed babies and and what have you, it's really scary. had, I think, the right idea with the frogs too. That that that could possibly be that airborne. That this stuff got airborne, and it's doing that to them.
 
 [02:18:55] Art Bell:  
 It was a reasonable scenario.
@@ -3109,7 +3109,7 @@ Hello.
 Hi. Why don't we sometime have a program where we go down down those paths in ideas and thoughts and talk instead of just shutting the door? You know, the drugs and the border thing about Harry Browne. Well,
 
 [02:35:09] Art Bell:  
-Well, yeah, but see, dear, there's. I like everything else about Harry Browne. So, what else do you want to talk about? I I would vote for the guy if it weren't for those two very important critical items.
+Well, yeah, but see, dear, there's. I like everything else about Harry Browne. So, what else do you want to talk about? I would vote for the guy if it weren't for those two very important critical items.
 
 [02:35:20] Caller 46:  
 Maybe you could have him on again, and we could just talk about those two, you know, more in depth.
@@ -3710,7 +3710,7 @@ Yeah.
 We
 
 [02:50:50] Art Bell:  
-We scooped it up, put it in a coffee can, and we're going to have a service. No, he hasn't done it yet. I I don't know. I haven't heard from him. I've been trying to contact him. I can't find him.
+We scooped it up, put it in a coffee can, and we're going to have a service. No, he hasn't done it yet. I don't know. I haven't heard from him. I've been trying to contact him. I can't find him.
 
 [02:51:02] Caller 51:  
 On a totally different subject.

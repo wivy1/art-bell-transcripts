@@ -251,7 +251,7 @@ Right.
 That's all I really want to know. What do you have to say about that?
 
 [00:38:24] Caller 6:  
-Well, he he thinks it is.
+Well, he thinks it is.
 
 [00:38:29] Art Bell:  
 And that everything just stops at 2012 because time ends.
@@ -356,7 +356,7 @@ Well, I I have been a psychiatric nurse for 10 years, and then when I was in my 
 A lot of the movies I've seen about women in the FBI, of course, they they you know they do a lot of comedy on that subject. But the women really have kind of a tough way to go. Was that true when you got in?
 
 [00:50:31] Candice DeLong:  
-In the beginning, in the I would I would say the first from from 1980 to 1990, there was a lot of not a lot, but there was a certain amount of funny business. And and when I first started, there were a number of male agents both at the FBI Academy and then in Chicago where I was assigned that just would not only not work with a woman agent, wouldn't even say good morning.
+In the beginning, in the I would I would say the first from from 1980 to 1990, there was a lot of not a lot, but there was a certain amount of funny business. And when I first started, there were a number of male agents both at the FBI Academy and then in Chicago where I was assigned that just would not only not work with a woman agent, wouldn't even say good morning.
 
 [00:50:58] Art Bell:  
 Does it have to do? just with the fact. This is going to get real heavy, real fast. I can tell that you know just the fact that you're female, or does it have to do with the fact that there are men who believe that a woman without the same amount of upper body strength, without the same testosterone-driven instincts, you can yell at me when you're ready. That that a woman like that can't keep your back, you know, can't watch your back, and so therefore, as a partner, is more likely to get killed. I'm putting it bluntly.
@@ -451,7 +451,7 @@ And it would have been very helpful had I been able to find out that yes, Theodo
 Well, that's but still, Candice, that's a in connection with a specific investigation and the investigation of a specific individual, totally understandable. But expanded to a nationwide program of monitoring what's getting checked out from the library.
 
 [00:55:48] Candice DeLong:  
-Well, this is what I was getting at. I was unable to to to find anything out because one of the things I learned is that for about at least the last 20 years, when you take out a book, it is the the library-it's private information. I would have to have a subpoena to find out the library and say what has Art Bell checked out.
+Well, this is what I was getting at. I was unable to find anything out because one of the things I learned is that for about at least the last 20 years, when you take out a book, it is the the library-it's private information. I would have to have a subpoena to find out the library and say what has Art Bell checked out.
 
 [00:56:13] Art Bell:  
 Really,
@@ -499,7 +499,7 @@ There's no record that of it having been checked out. Once you return a book, th
 So there aren't any flags. I mean, if somebody was going to a library and they were checking out a lot of books on how to build a bomb, for example, you're telling me there wouldn't be any flag issued as long as they return the books on time?
 
 [00:57:25] Candice DeLong:  
-Well, if there is, it's something new, and it would have to be in cooperation with libraries, and and that would really surprise me.
+Well, if there is, it's something new, and it would have to be in cooperation with libraries, and that would really surprise me.
 
 [00:57:33] Art Bell:  
 That's what this story sounds like, though.
@@ -556,7 +556,7 @@ Art, you're never going to see that.
 You don't think so, huh?
 
 [01:00:27] Candice DeLong:  
-You there would have to be another 9/11 before anything like that would even be considered, and as a result of the investigation, it would have to really show that the the event could have been prevented if the FBI had been able to see who was reading what. Well, you know, I just don't think you're going to see
+You there would have to be another 9/11 before anything like that would even be considered, and as a result of the investigation, it would have to really show that the event could have been prevented if the FBI had been able to see who was reading what. Well, you know, I just don't think you're going to see
 
 [01:00:44] Art Bell:  
 Okay, well, but having said that, Candice, you know what you know what Echelon is, right?
@@ -736,7 +736,7 @@ Listened,
 Listened, maybe we could have stopped this.
 
 [01:17:40] Art Bell:  
-But I mean, to get to the point in that position to to to leak it, to be that so frustrated with your own bureaucracy that you leak it to the press-that's that's like way over the top.
+But I mean, to get to the point in that position to leak it, to be that so frustrated with your own bureaucracy that you leak it to the press-that's like way over the top.
 
 [01:17:52] Candice DeLong:  
 It's way over the top, but 9/11 was way over the top. We've never been attacked before, and 3,000 people died. I think it was just something that was that these memos got leaked somehow. You know, let me tell you how the memos might not have been leaked. Somebody might have picked up a phone. Somebody that knew what happened. Somebody maybe not even an agent, but somebody a close friend or relative of an agent that knew.
@@ -1742,7 +1742,7 @@ Well, right, but they had to pick a moment. I mean, they weren't going to do it.
 Well, it's a good question, Candice. Would they, if they hit us again, would they be going too far with all those repercussions that would close their opportunity for warfare down? Would that would that stop them from hitting us again?
 
 [02:44:48] Candice DeLong:  
-I don't. I think that this gentleman has thought of some things that perhaps the terrorists haven't. You know, you're right. It's not in the terrorist's best interest to hit us hard again. However, let's not forget that when Congress voted whether or not to go to war, every single one of them-liberal and conservative, Democrat and Republican-with the exception of one lone dissenting vote-voted to go get them. And there was no ifs, ands, or buts. I don't really think the terrorists have thought all of these things through. And if we stop all student visas and and and kick everybody out of the country that we think doesn't belong here, they're still going to find that's not going to bother them. They're still going to find another way to to infiltrate and to get in. Look at this, Jose Padilla. I hate to you know beat a drum here, but here's an American, born and bred in America, raised on the streets of Chicago, and he was recruited. That's how they'll do it.
+I don't. I think that this gentleman has thought of some things that perhaps the terrorists haven't. You know, you're right. It's not in the terrorist's best interest to hit us hard again. However, let's not forget that when Congress voted whether or not to go to war, every single one of them-liberal and conservative, Democrat and Republican-with the exception of one lone dissenting vote-voted to go get them. And there was no ifs, ands, or buts. I don't really think the terrorists have thought all of these things through. And if we stop all student visas and and and kick everybody out of the country that we think doesn't belong here, they're still going to find that's not going to bother them. They're still going to find another way to infiltrate and to get in. Look at this, Jose Padilla. I hate to you know beat a drum here, but here's an American, born and bred in America, raised on the streets of Chicago, and he was recruited. That's how they'll do it.
 
 [02:45:55] Art Bell:  
 First time caller line, you're on the air with Candice DeLong. Good morning. Hello.

@@ -36,7 +36,7 @@ Sure.
 And that got me into an electronic school, which is one of the best things that has happened to me in my lifetime. I don't know. I think this is probably the only time in history that the government has ever done anything right. But the electronic school that the Navy had was superb. And from there, we had a lecture one day about how much fun it was in a submarine when I was in that electronic school. So I volunteered for submarines and spent the rest of the war in a submarine and had a lot of exciting adventures. And
 
 [00:03:49] Art Bell:  
-I've always wanted to ask about that. If I can stop you for a second, what is it like in a submarine? It seems claustrophobic. It seems dangerous. When I watch movies that have to do with subs, it always shows them going down near crush depth, and you know the sounds coming from the sides of the the hull and so forth.
+I've always wanted to ask about that. If I can stop you for a second, what is it like in a submarine? It seems claustrophobic. It seems dangerous. When I watch movies that have to do with subs, it always shows them going down near crush depth, and you know the sounds coming from the sides of the hull and so forth.
 
 [00:04:09] Wayne Green:  
 Yeah, we've done that.
@@ -51,7 +51,7 @@ We we we came near to getting crushed at one time when the bow plane got stuck. 
 Nevertheless, they noticed that you had fired them.
 
 [00:04:43] Wayne Green:  
-Oh yes, they knew where they came from, and they started. And the the subchaser cut out after it, and we went just as fast as we could on the surface. But they were catching up with us, so we dove. And since we'd been going all ahead flank, the bow plane stuck, and I found out about it because my job was to run through the control room into the forward torpedo room up in forward end of the submarine, and lower the sound heads, and then go back up into the conning tower and operate the sound equipment. So as I was running through the control room, I heard the man on the bow plane say, "The bow planes are stuck. I can't get them off. Full dive." And I knew that wasn't a good situation. And so as I kept on running, I got up to the forward torpedo room, and I yelled at them up there to get off the torpedoes for a minute and get a pry bar and pry that, pry the bow plane planes loose. So they quick ran over there and pried them loose. We were in what was called a 300-foot submarine. That was it was designed to be safe to 300 foot depth. Well, we were going down around 400 feet by the time this happened, and everything was beginning to creak. And we got down to about 470 feet before we were going back up again. But if I hadn't just serendipitously happened to be running through and hear the problem, we wouldn't have made it.
+Oh yes, they knew where they came from, and they started. And the subchaser cut out after it, and we went just as fast as we could on the surface. But they were catching up with us, so we dove. And since we'd been going all ahead flank, the bow plane stuck, and I found out about it because my job was to run through the control room into the forward torpedo room up in forward end of the submarine, and lower the sound heads, and then go back up into the conning tower and operate the sound equipment. So as I was running through the control room, I heard the man on the bow plane say, "The bow planes are stuck. I can't get them off. Full dive." And I knew that wasn't a good situation. And so as I kept on running, I got up to the forward torpedo room, and I yelled at them up there to get off the torpedoes for a minute and get a pry bar and pry that, pry the bow plane planes loose. So they quick ran over there and pried them loose. We were in what was called a 300-foot submarine. That was it was designed to be safe to 300 foot depth. Well, we were going down around 400 feet by the time this happened, and everything was beginning to creak. And we got down to about 470 feet before we were going back up again. But if I hadn't just serendipitously happened to be running through and hear the problem, we wouldn't have made it.
 
 [00:06:25] Art Bell:  
 So the movies are not wrong.
@@ -678,7 +678,7 @@ Will it actually? Is it claimed?
 What it says. Here's what I say. This is written by Dr. William Lane. I said Lane makes a very convincing case for shark cartilage being able to cure just about any cancer, as well as arthritis, psoriasis, and macular degeneration. As with any other non-pharmaceutical remedies, the medical industry has been fighting this as quackery. Lane points out how reactionary the industry is, despite endless claims for the Heimlich maneuver for choking victims. The American Red Cross refused to accept it for 10 years, continuing to endorse back slapping, which causes the stuck object to be even tighter stuck in the throat. The money in the trillion-dollar medical industry, the most profitable industry in the U.S. is in drugs, which can be patented. So, if an illness isn't to be cured with a drug, there is no organization to research to proposed cure. Well, you ask, how about the National Cancer Institute? Surely they'll check out any proposed cancer cure, right? Wrong. Oh, it turns out that the NCI quote does not deal in cures for cancer, but only in the mechanisms of cancer. Unquote. That's from NCI. Maybe that helps explain why so many reported cancer cures have been completely ignored by the NCI. And since about 50% of us are going to have a personal brush with cancer at some time in our lives, maybe we need to better educate ourselves and depend less religiously on our doctors.
 
 [00:45:45] Art Bell:  
-Is this something that you would do only after you have become aware that you have some sort of cancer, or as a a preventative measure?
+Is this something that you would do only after you have become aware that you have some sort of cancer, or as a preventative measure?
 
 [00:45:56] Wayne Green:  
 I would recommend it as a preventative. Why? Why wait? Why wait? I said, for heaven's sake, read the book. It could save your life.
@@ -830,7 +830,7 @@ Ah.
 Arthritis, etc.
 
 [00:58:29] Art Bell:  
-Well, yeah, I suppose the the cellular genetic makeup would be present in that material.
+Well, yeah, I suppose the cellular genetic makeup would be present in that material.
 
 [00:58:36] Wayne Green:  
 Well, what happens is that your tooth is a whole bunch of very small long cavities the way it's designed. Right. And when it is a dead tooth, then these germs live in there and gradually seep into your system. And he's got very good documentation on this.
@@ -1235,7 +1235,7 @@ Sure.
 How much success, anecdotally, is so far claimed with respect to AIDS in that machine? Wayne?
 
 [01:21:39] Wayne Green:  
-Well, the the the main information I have on that is from Beck, who of reports from laboratories of people who were tested before and after? And what kind of numbers? I don't think they're having very many failures. Do you know what kind of numbers we're talking about? Hundreds, hundreds, anecdotally, albeit, but hundreds. Right.
+Well, the main information I have on that is from Beck, who of reports from laboratories of people who were tested before and after? And what kind of numbers? I don't think they're having very many failures. Do you know what kind of numbers we're talking about? Hundreds, hundreds, anecdotally, albeit, but hundreds. Right.
 
 [01:22:05] Art Bell:  
 All right, Wayne, hang in there. We'll be right back. My guest is Wayne Green. You're listening to the American CBC Radio Network. Stay right there.
@@ -2103,7 +2103,7 @@ Right. So it's very expensive. Well, I'm not
 Sure. And look at for both of you. Let me add something. I've got a fax here that says number one, there has been no proof that shark cartilage does anything for cancer. Number two, it is beginning to result in a terrible shortage of sharks.
 
 [02:09:43] Caller 9:  
-No. No. None of those true. Part the the studies Dr. Lane originally had done in Puerto Rico because it was the only place he could find where the doctors were willing to actually do the studies. In fact, I have the study. And what he did was he took the sickest people that were the closest to death. That those were the only people that the Cuban government would allow them to work with. They gave them 30 to 60 grams a day of shark cartilage, and several recovered completely. A couple did die, but the majority of them did recover and show no signs of. right,
+No. No. None of those true. Part the studies Dr. Lane originally had done in Puerto Rico because it was the only place he could find where the doctors were willing to actually do the studies. In fact, I have the study. And what he did was he took the sickest people that were the closest to death. That those were the only people that the Cuban government would allow them to work with. They gave them 30 to 60 grams a day of shark cartilage, and several recovered completely. A couple did die, but the majority of them did recover and show no signs of. right,
 
 [02:10:30] Art Bell:  
 So you you both agree then that there is benefit?
@@ -2211,7 +2211,7 @@ Yep. Well, no, the list of the stuff that I have is free. That's a free- a 12-pa
 Oh, really? It's free. So what do they do? Send a self-addressed, stamped envelope like this?
 
 [02:15:32] Wayne Green:  
-Oh, just send me a call in on the on the eight hundred number or drop me a line, and I'll send you the booklet. All right. Twelve page booklet listing all of the different things that I have. Because I've got reprints of my editorials, and I have a book of my World War II submarine adventures, a 96-page book, and I have a a couple of books of my travels on the expeditions and so forth and things like that. And oh, one of a ham a hunting safari is in the works, and I'll have that out shortly. Where three of us went over to Africa and shot everything that moved, and had a wonderful trip over there. That I got into that because of a ham and heena talked me into it. He was the communication elite.
+Oh, just send me a call in on the on the eight hundred number or drop me a line, and I'll send you the booklet. All right. Twelve page booklet listing all of the different things that I have. Because I've got reprints of my editorials, and I have a book of my World War II submarine adventures, a 96-page book, and I have a couple of books of my travels on the expeditions and so forth and things like that. And oh, one of a ham a hunting safari is in the works, and I'll have that out shortly. Where three of us went over to Africa and shot everything that moved, and had a wonderful trip over there. That I got into that because of a ham and heena talked me into it. He was the communication elite.
 
 [02:16:24] Art Bell:  
 All right, so anyway, the list is a freebie.
@@ -2259,7 +2259,7 @@ Hi. I'm Mike from San Antonio, Texas.
 Yes, sir.
 
 [02:17:29] Caller 12 (Mike):  
-Back in January of 1959, Martin Marietta Corporation had a an electric system for nuclear auxiliary power. These polonium-210 these in transit satellites, and they produce 2,900 watt hours of electricity over 280 days. The thing was only four and three quarter inches diameter and five and a half inches high. Now they also use something called strontium titanate melting point was beyond 3,000 degrees Fahrenheit. Now, serious, you mentioned Mr. Green mentioned a guy in Japan. He he had something that was used one watt that was.
+Back in January of 1959, Martin Marietta Corporation had a an electric system for nuclear auxiliary power. These polonium-210 these in transit satellites, and they produce 2,900 watt hours of electricity over 280 days. The thing was only four and three quarter inches diameter and five and a half inches high. Now they also use something called strontium titanate melting point was beyond 3,000 degrees Fahrenheit. Now, serious, you mentioned Mr. Green mentioned a guy in Japan. He had something that was used one watt that was.
 
 [02:18:12] Wayne Green:  
 Well, that's America. That's Jim Patterson down in Sarasota, Florida. And it's known as Clean Energy Technology Incorporated, CETI. And they put on demonstration at the Power Show in Los Angeles, a unit that was required one watt of drive and was giving 1,000 watts of heat. Measured by a calorimeter, right there.
@@ -2639,7 +2639,7 @@ Yes, sir.
 Yeah, I had a quick thing about colloidal minerals, Wayne. I've seen so much controversy over where the best source of these things is.
 
 [02:33:38] Wayne Green:  
-I haven't found it yet either. I'm suspicious of some of them because they don't take out the toxic minerals, and I I I know you need to have about ninety minerals, and I don't know a good source yet.
+I haven't found it yet either. I'm suspicious of some of them because they don't take out the toxic minerals, and I know you need to have about ninety minerals, and I don't know a good source yet.
 
 [02:33:57] Caller 17:  
 A dark colloidal rock. They claim to be ground up ancient vegetation.
@@ -2921,7 +2921,7 @@ No, no, this is an anomaly. But every time there's an anomaly, we say, "How in t
 Yeah.
 
 [02:47:27] Wayne Green:  
-By the way, any number of cases. Well, down in the Amazon, the natives, whenever they get bit by a snake, take a wire from the from their spark plug or their boat and zap themselves with it, and it counteracts the the poison. And the the pilots that fly down there have a little generator that generates a high voltage for in case of snake bite.
+By the way, any number of cases. Well, down in the Amazon, the natives, whenever they get bit by a snake, take a wire from the from their spark plug or their boat and zap themselves with it, and it counteracts the poison. And the pilots that fly down there have a little generator that generates a high voltage for in case of snake bite.
 
 [02:47:57] Art Bell:  
 That's amazing. And again, that goes really back to your device in a way.

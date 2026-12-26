@@ -140,7 +140,7 @@ So your next move was to try and figure out where you could get. You needed high
 Yep.
 
 [00:08:29] Art Bell:  
-And the way I recall it, you needed transformers to to step up the the regular voltage that comes to your house.
+And the way I recall it, you needed transformers to step up the regular voltage that comes to your house.
 
 [00:08:38] Mike Marcum:  
 Yeah. The main.
@@ -2976,7 +2976,7 @@ Oh, as far as the magnetic field.
 Yeah. Well, and the high voltage. Yeah.
 
 [01:49:22] Mike Marcum:  
-Well, like I said, if I use the if I use like the the tube, like the one less the tube within a tube deal.
+Well, like I said, if I use the if I use like the tube, like the one less the tube within a tube deal.
 
 [01:49:31] Art Bell:  
 Yeah.

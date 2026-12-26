@@ -111,7 +111,7 @@ Uh huh.
 And how can a man and a man leave their families, come together, and become one flesh? If you if you attribute your your you know this is the reason why I believe there's so many divorces is because God is not in that marriage. There is something. It's like the mortar between the two bricks. Now, how can that spiritual coming together of a man and a woman that bring their self to become one flesh. How can that possibly even begin to happen between a man and a man and a woman and a woman? And you know, I have a warning about this. And you mark my word. I feel like you know how much more can in in something like this that God has created that man continuously being evil or governments passing laws to slap you know slap him in the face, the creator of this nation, continuously slapping in the face without some type of judgment happening like another pestilence besides AIDS. You watch it. You mark my word.
 
 [00:30:42] Art Bell:  
-All right. Well, I I believe your word. I believe your word, ma'am. However, I don't think that your argument would hold up in court. They will look at this legally, not morally, not from a religious point of view. I don't think that would be admissible. They will look at this legally, and you suggested it is a bond, a religious bond, and a bond with God. And I would not argue that concept with you. I simply would not know how to argue that concept in court. Sadly, maybe some of you would, and I'm certainly willing to listen, but when you said it is a religious ceremony and a bond with God, you did not answer my question about the civil contract aspect of it. In other words, you can go to any justice of the peace and have a in essence a civil contract. That's what it is. And they're asking why should the state not be forced to provide the civil contract for any two people who want it? And I'm not saying I'm in favor of it. Far from. I am simply asking the legal question that the highest court in Hawaii is asking the state, and I have no idea how they're going to answer it. First time caller line, you're on the air. Hi. Hello there. No, you're not. Wild card line, you're on the air. Good morning.
+All right. Well, I believe your word. I believe your word, ma'am. However, I don't think that your argument would hold up in court. They will look at this legally, not morally, not from a religious point of view. I don't think that would be admissible. They will look at this legally, and you suggested it is a bond, a religious bond, and a bond with God. And I would not argue that concept with you. I simply would not know how to argue that concept in court. Sadly, maybe some of you would, and I'm certainly willing to listen, but when you said it is a religious ceremony and a bond with God, you did not answer my question about the civil contract aspect of it. In other words, you can go to any justice of the peace and have a in essence a civil contract. That's what it is. And they're asking why should the state not be forced to provide the civil contract for any two people who want it? And I'm not saying I'm in favor of it. Far from. I am simply asking the legal question that the highest court in Hawaii is asking the state, and I have no idea how they're going to answer it. First time caller line, you're on the air. Hi. Hello there. No, you're not. Wild card line, you're on the air. Good morning.
 
 [00:32:25] Caller 3 (Zeke):  
 Hi, how are you, Art?
@@ -312,7 +312,7 @@ Well,
 Barrel through that mess. You probably didn't see them.
 
 [00:49:03] Art Bell:  
-Well, I I try and go through every fax I get. What was the the gist of it?
+Well, I try and go through every fax I get. What was the the gist of it?
 
 [00:49:08] Caller 6 (Denise):  
 Ah, there was a lot of that machine gibberish on the top. It was from a researcher in Colorado and one in England.
@@ -499,7 +499,7 @@ No, it wasn't that good. I saw it in the movie theater.
 Okay. I like your show. It's a lot of fun to listen to, and it's kind of funny to hear people talking about all the stuff that's going on with the satellites and stuff who have no clue about it.
 
 [00:55:29] Art Bell:  
-Well, it's different, you know. We try and do a different talk show. There's there's plenty of talk shows up there. If you wanna go up there and listen to talk shows that do nothing but talk about politics until your ears bleed. Yeah,
+Well, it's different, you know. We try and do a different talk show. There's plenty of talk shows up there. If you wanna go up there and listen to talk shows that do nothing but talk about politics until your ears bleed. Yeah,
 
 [00:55:40] Unknown Speaker 2:  
 Well,
@@ -542,7 +542,7 @@ Hello. Hi. Is this Art?
 Yes. Good guess.
 
 [01:02:06] Caller 9:  
-I I have a little dedication for you. I've been trying to get through to you for over a year.
+I have a little dedication for you. I've been trying to get through to you for over a year.
 
 [01:02:15] Art Bell:  
 Oh my!
@@ -563,7 +563,7 @@ That'd be wonderful.
 Okay, because I really enjoy your show, and like I said, you turned me into an insomniac. I don't never go to sleep before three.
 
 [01:03:12] Art Bell:  
-All right, dear. Well, listen. Thank you. I I never know what to say to such things. I I I never. Sometimes I feel like I'd apologize. Turned you into an insomniac. It's not a good thing. But then, on the other hand, I appreciate your being here. So, if you have learned to sleep during the day, I do that, and I must say, lately I've been sleeping very soundly. Of course, it's been a little invasive to my body. Things have been happening to me. You would think, wouldn't you, that somebody that generally stays at home, works at home, lives at home would be safe. Not me. First time caller line, you're on the air. Hello.
+All right, dear. Well, listen. Thank you. I never know what to say to such things. I I I never. Sometimes I feel like I'd apologize. Turned you into an insomniac. It's not a good thing. But then, on the other hand, I appreciate your being here. So, if you have learned to sleep during the day, I do that, and I must say, lately I've been sleeping very soundly. Of course, it's been a little invasive to my body. Things have been happening to me. You would think, wouldn't you, that somebody that generally stays at home, works at home, lives at home would be safe. Not me. First time caller line, you're on the air. Hello.
 
 [01:03:58] Caller 10 (Mike):  
 Hi, Art Bell.
@@ -1077,7 +1077,7 @@ I do think we should be out of each other's lives, you know.
 All right, all right, all right, all right, all right. We'll leave that one. What about three people who want to get married?
 
 [01:27:58] Caller 17 (Anson):  
-Right on. No, bring them to me. No, that's that's up to people to. You know, that's their own choice. As a matter of fact, there's a lot of studies that prove that polygamy is a lot better for raising children. That actually, the average people who go into polygamy have much higher IQs than the average citizen. It's a better atmosphere for raising and being with children. The there's no breakdown of morals there. I think that Christianity's kind of embedded this fear of you know the sex that goes on, but that's just our morbid fascination. You know, that's not. You just have to leave people alone. You have to let them choose their course in life and let them live life and live our own lives and stay out of people's personal, very personal love affairs. So then, comes down to bringing in mental retarded children because because of genetic defects. I that's a that's a really tough one. I mean, there's maybe there's a line that that society just has to say you cannot do this to someone. You know, you you're a brother and sister. You need help. We can't hurt your love affair, but we cannot interfere. We can't condone a marriage that may bring someone into the world that won't have as good a chance as at living as the rest of us. Well,
+Right on. No, bring them to me. No, that's that's up to people to. You know, that's their own choice. As a matter of fact, there's a lot of studies that prove that polygamy is a lot better for raising children. That actually, the average people who go into polygamy have much higher IQs than the average citizen. It's a better atmosphere for raising and being with children. The there's no breakdown of morals there. I think that Christianity's kind of embedded this fear of you know the sex that goes on, but that's just our morbid fascination. You know, that's not. You just have to leave people alone. You have to let them choose their course in life and let them live life and live our own lives and stay out of people's personal, very personal love affairs. So then, comes down to bringing in mental retarded children because of genetic defects. I that's a that's a really tough one. I mean, there's maybe there's a line that that society just has to say you cannot do this to someone. You know, you you're a brother and sister. You need help. We can't hurt your love affair, but we cannot interfere. We can't condone a marriage that may bring someone into the world that won't have as good a chance as at living as the rest of us. Well,
 
 [01:29:07] Art Bell:  
 One could argue that a homosexual union that would then adopt would provide a home that would psychologically, in some way, harm that child?
@@ -1924,7 +1924,7 @@ Well, the homosexual would make the same argument with regard to their ability t
 Right. Well,
 
 [02:05:16] Art Bell:  
-In other words, you don't have to be for it or agree with it, but they should be free to do it and and undergo the same civil ceremony that Mitch might.
+In other words, you don't have to be for it or agree with it, but they should be free to do it and undergo the same civil ceremony that Mitch might.
 
 [02:05:25] Caller 23 (Mitch):  
 You know, in legal debate, they do have grounds to stand on as far as the minority versus the majority argument. But as it stands at as of this moment, the majority is still ruling on issues of this type, and we say as a society we are not willing to confer. The it isn't see it isn't just the.
@@ -2158,7 +2158,7 @@ What About them? I guess I don't understand.
 Well, I'm going with your premise here. Right. And I'm asking, what about the heterosexual couple that raises a child that turns out to kill others or do something awful? If if
 
 [02:13:20] Caller 26 (Tim):  
-I don't I don't think I don't think anybody's raising the child to I mean intentionally to kill somebody. If I mean if you can obviously show that I I guess I don't see the point there. I don't.
+I don't I don't think I don't think anybody's raising the child to I mean intentionally to kill somebody. If I mean if you can obviously show that I guess I don't see the point there. I don't.
 
 [02:13:32] Art Bell:  
 Well, all right. Listen, I've got to run. I'm sorry, but the point I think I do see. At least I I saw your premise, and you just couldn't figure out a way to answer what I said. You were suggesting that the burden of proof be on those who raise a child, and I was saying, well then, okay, fine. What about the heterosexuals who raise a child that doesn't turn out well? What should happen to them? We'll be back.
@@ -2327,7 +2327,7 @@ I about twice its normal size. All right, thank you very much.
 Talk to you later.
 
 [02:21:03] Art Bell:  
-Take care. Yeah, I got savaged. That's a good word for it. Savaged. And were it not for the modern miracle of penicillin, antibiotics, I'd probably be history right now, or at least my right arm would be. Oh, I I got mauled. No question about it. All right. Let me take a second out and do a couple things here, get my mind back together, and back to the phones we go. It has been a very, very interesting evening. East of the Rockies, you're on the air. Hello.
+Take care. Yeah, I got savaged. That's a good word for it. Savaged. And were it not for the modern miracle of penicillin, antibiotics, I'd probably be history right now, or at least my right arm would be. Oh, I got mauled. No question about it. All right. Let me take a second out and do a couple things here, get my mind back together, and back to the phones we go. It has been a very, very interesting evening. East of the Rockies, you're on the air. Hello.
 
 [02:21:53] Caller 28:  
 Yeah, you talk. You talk about these homosexuals. Where
@@ -2343,7 +2343,7 @@ I know what you're saying. I'm not sure if it's true. I think it certainly is po
 
 Now, that was once true, and maybe still to some degree is, of mixed marriages. Those children, though to a much lesser degree in today's society, were once up against some pretty damn tough odds. You know, the half black child or the half brown or whatever, they were against some pretty tough odds. There's no question about it. Now society has changed. It's come a long way, baby, as the commercial says. But still, to some degree, that child has a rough time in school. That child has a rough time in life. 
 
-With regard to a homosexual marriage and the the union, and then the child that would be not produced but nurtured in such a relationship, I would think that child would face a very difficult road. I think that is a fair statement. A wildcard line, you're on the air. Hello.
+With regard to a homosexual marriage and the union, and then the child that would be not produced but nurtured in such a relationship, I would think that child would face a very difficult road. I think that is a fair statement. A wildcard line, you're on the air. Hello.
 
 [02:24:10] Caller 29 (Mike):  
 Hello, Art. Good morning.
@@ -2388,7 +2388,7 @@ You know, in anything, and and either a male and a male or female and a female c
 In the strictest sense, yes, correct.
 
 [02:25:30] Caller 29 (Mike):  
-Okay and then the other thing I thought was sort of somewhat amusing was they keep saying well I can love anybody I want if I want to love another man or I want you know or if you know another woman wants to love the woman well before you love anyone you have to love yourself and you have to accept yourself and part of accepting yourself is your sexuality and if you have a quality in you that's worth passing to someone else then then you would want if you have that value it would seem to me and I think anybody with any logic that you would find a person of the opposite sex to take whatever those little nuts of value that you see in yourself and pass them on in procreation, and and so I I find that when they're saying, well, I can love anybody, it's not. And and here's another thing.
+Okay and then the other thing I thought was sort of somewhat amusing was they keep saying well I can love anybody I want if I want to love another man or I want you know or if you know another woman wants to love the woman well before you love anyone you have to love yourself and you have to accept yourself and part of accepting yourself is your sexuality and if you have a quality in you that's worth passing to someone else then then you would want if you have that value it would seem to me and I think anybody with any logic that you would find a person of the opposite sex to take whatever those little nuts of value that you see in yourself and pass them on in procreation, and and so I find that when they're saying, well, I can love anybody, it's not. And and here's another thing.
 
 [02:26:22] Art Bell:  
 In what way would such a relationship be different than a heterosexual relationship in which a decision is made not to have any children?
@@ -2439,7 +2439,7 @@ Yes, sir.
 We're being made to accept this. This is not normal. It is, it is, and it usually comes from emotional focus where somebody found something either with a woman or with their with their parents that they they focused on, and life and maturity went and passed them up while they focused on this thing.
 
 [02:29:43] Art Bell:  
-All right. Look, I I appreciate your call, but I'm not sure that I entirely agree with you, and I think that the evidence is still not in. Period. On homosexuality, is it a mental illness? I don't know. Is there a physical difference that defines homosexuality? I don't know. There are studies out there right now that would lean towards saying that there is a physical difference, but they are controversial. They are not proven. We don't know one way or the other yet, medically, scientifically. Maybe we never will. I don't know. But I'm unwilling to make the judgment that it is a mental illness, and that the only change in definition has come as a result of political pressure. That's just not true. Some of it is scientific inquiry, and the last word on all of that is simply not in yet. That is the scientific truth. 
+All right. Look, I appreciate your call, but I'm not sure that I entirely agree with you, and I think that the evidence is still not in. Period. On homosexuality, is it a mental illness? I don't know. Is there a physical difference that defines homosexuality? I don't know. There are studies out there right now that would lean towards saying that there is a physical difference, but they are controversial. They are not proven. We don't know one way or the other yet, medically, scientifically. Maybe we never will. I don't know. But I'm unwilling to make the judgment that it is a mental illness, and that the only change in definition has come as a result of political pressure. That's just not true. Some of it is scientific inquiry, and the last word on all of that is simply not in yet. That is the scientific truth. 
 
 Now I realize there are moral, ethical, societal arguments that you can make, and that's fine. But the last word, the final word, is not yet in. It certainly is in the minds of those who know what they believe and have faith in. And I wouldn't even begin to try to argue with that. With that, east of the Rockies, you're on the air. Hello.
 

@@ -226,7 +226,7 @@ Well, if you kill a frog,
 Not me.
 
 [00:11:39] Art Bell:  
-I like them. If if anybody kills a frog by stopping its heart, then they could kill a human being in the same manner.
+I like them. If anybody kills a frog by stopping its heart, then they could kill a human being in the same manner.
 
 [00:11:47] Beverly Jaegers:  
 I suppose.

@@ -637,7 +637,7 @@ First of all, I'd like to say that the Protestant Freemasons were augmented by t
 Well, it seems. It seems to me, and Jordan, you might want to comment on this. If you've got enough secret societies, all in some way in competition with each other, or trying to attain power or influence or whatever you do with secret societies, that the end result would be a kind of a chaotic mess. Mess, anyway. So instead of some conspiracy that's doing something specific, they're all in contention and we have chaos.
 
 [00:55:48] Jordan Maxwell:  
-Well, I, you know, my answer to that is I'm not saying that there is one overall, all-encompassing conspiratorial apparatus over the world. However, that is not foreign to Christianity because Christianity- all Christians will understand and remember that the Scripture says the whole world is lying in the power of the wicked one, that there is a demonic force behind the the governments in the in the world that we know today.
+Well, I, you know, my answer to that is I'm not saying that there is one overall, all-encompassing conspiratorial apparatus over the world. However, that is not foreign to Christianity because Christianity- all Christians will understand and remember that the Scripture says the whole world is lying in the power of the wicked one, that there is a demonic force behind the governments in the in the world that we know today.
 
 The Apostle Paul, it was Paulinus' New Testament theology that said that we are at war, not with flesh and blood, but with principalities and and secret societies and powers behind the throne, spiritual entities. So the whole idea of secret societies and even one great order of secret society operating in the world is not foreign to Christianity.
 

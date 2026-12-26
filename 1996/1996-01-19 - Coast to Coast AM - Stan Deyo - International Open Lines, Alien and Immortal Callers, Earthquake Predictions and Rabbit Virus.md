@@ -12,7 +12,7 @@ During the last, oh, I don't know, forty-five minutes to hour of the show yester
 [00:09:39] Art Bell:  
 How would you characterize that statement? Guess you could try and make that argument. It seems poor timing to make that argument after after what just occurred to that village and the women and children and everybody else. I mean, they just massively, frontally attacked and leveled that village without respect to the hostages, without a whole lot of negotiation. They did not wait nearly so long as our government did at Waco. And so Bill Clinton's response is, " Well, they're fundamentally a democracy, so we've got to give them latitude in going after these terrorists." It's a weird world, huh?
 
-Big story on NBC about the baby boomers, and I always pay attention to these because I'm a boomer, sort of, on the on the cusp of the boom. 1945, middle of the year. 78 million baby, kaboomers out there. Maybe that's a better name. Worried now very much about their golden years with good cause because they may not be so golden. One baby boomer turns 50 every 7.5 seconds. 10,000 a day. And you know what? What a surprise, huh? They are not ready for retirement. Many, with no retirement money at all. none. They have borrowed, they have spent, they are in debt. They are the generation which once said and practiced their " live for today" slogan. The only problem is they had their fun then, and now today is over, and tomorrow is almost here. And it is a very interesting story in a lot of ways. In other words, where, how do you, what are your expectations? Do you think that that you're going to be comfortable in retirement? Are you beginning to get scared? You know, if you're in your 50s and you're not beginning to get ahead a little bit, you're going to live to be an average 76. something or another years of age. So you've got about 13, 15 years that you're going to have to make it without a regular income. Are you ready for that? I have a feeling that's what shapes a lot of political opinion in this country. And when you're making money, you obviously pretty much want to keep it, or as much of it as you can. Now, when the boomers get to the point where they're at the end of their work life and they're ready for the the golden years. Go on fishing, only they can't go fishing because they can't even afford a pole and a little little bit of fishing line and a hook and sinker. Because they're sunk. So what do you think? And be honest with me. Are you ready now for retirement, or can you see that by the time you're going to retire, you're going to be comfortable? Company pensions, the social security system, a little iffy. And so, if those don't come through for you, have you saved money? Have you invested wisely? Do you have a nice little nest egg put away? Are you going to be able to live? I don't know. It's a big, big problem for the baby boomers. I'm one of them.
+Big story on NBC about the baby boomers, and I always pay attention to these because I'm a boomer, sort of, on the on the cusp of the boom. 1945, middle of the year. 78 million baby, kaboomers out there. Maybe that's a better name. Worried now very much about their golden years with good cause because they may not be so golden. One baby boomer turns 50 every 7.5 seconds. 10,000 a day. And you know what? What a surprise, huh? They are not ready for retirement. Many, with no retirement money at all. none. They have borrowed, they have spent, they are in debt. They are the generation which once said and practiced their " live for today" slogan. The only problem is they had their fun then, and now today is over, and tomorrow is almost here. And it is a very interesting story in a lot of ways. In other words, where, how do you, what are your expectations? Do you think that that you're going to be comfortable in retirement? Are you beginning to get scared? You know, if you're in your 50s and you're not beginning to get ahead a little bit, you're going to live to be an average 76. something or another years of age. So you've got about 13, 15 years that you're going to have to make it without a regular income. Are you ready for that? I have a feeling that's what shapes a lot of political opinion in this country. And when you're making money, you obviously pretty much want to keep it, or as much of it as you can. Now, when the boomers get to the point where they're at the end of their work life and they're ready for the golden years. Go on fishing, only they can't go fishing because they can't even afford a pole and a little little bit of fishing line and a hook and sinker. Because they're sunk. So what do you think? And be honest with me. Are you ready now for retirement, or can you see that by the time you're going to retire, you're going to be comfortable? Company pensions, the social security system, a little iffy. And so, if those don't come through for you, have you saved money? Have you invested wisely? Do you have a nice little nest egg put away? Are you going to be able to live? I don't know. It's a big, big problem for the baby boomers. I'm one of them.
 
 Now, you want to talk about intriguing, speculating, speculative, inviting news? This is it. The Galileo probe survived in Jupiter's atmosphere for one hour, but in that hour, we got a hell of a lot of data, And apparently, the scientists have already interpreted much of this data. And what NBC said is that NASA says the information from Galileo that we have gathered about Jupiter's atmosphere may force-I'm quoting now-may force a reevaluation of how the solar system was formed. Oh, that's a very nontrivial thing to say. I wonder how far out on a limb they're going to go. But the information is that hot. It may force a reevaluation of how the solar system was formed in the first place. The information is due to be released tomorrow. So, what do you think? What do you think they might have discovered on Jupiter? An intriguing planet, anyway. That would lead us away from our present scientific ideas of the formation of the universe. Now, this is a very, very non-trivial thing for them to come out and say something that strong. What do you think they mean? There was no big bang. There was no solid mass and void, and then explosion. And what do they mean? A more trivial aspect of the formation of the universe-nothing really trivial about it, in an awful lot of ways. So, so I don't know. But I think we'll stop there. And I've got some more. I've got Bosnia seems on track for now. Spring, I believe, will tell the tale. If there's going to be trouble in Bosnia, it will not come for the most part until the spring. Anyway, I think I'll get the phone lines open.
 
@@ -343,7 +343,7 @@ Ah, that doesn't mean that we cannot make scientific progress.
 Well, I can understand.
 
 [00:38:58] Art Bell:  
-But yeah, I I do sort of agree with that general assessment. We mess around, and then it's kind of like this thing in Australia where the scientists wanted to kill the rabbits, right? So they had a little island, they had an experiment, got loose. Now it's killing rabbits all over Australia. Now there are people talking about a jumping host, and it seems like when we mess with Mother Nature, yeah, she comes back and kicks us in the butt.
+But yeah, I do sort of agree with that general assessment. We mess around, and then it's kind of like this thing in Australia where the scientists wanted to kill the rabbits, right? So they had a little island, they had an experiment, got loose. Now it's killing rabbits all over Australia. Now there are people talking about a jumping host, and it seems like when we mess with Mother Nature, yeah, she comes back and kicks us in the butt.
 
 [00:39:21] Caller 4 (Rick):  
 Yep, I can relate. Well, and thanks for the call, and have a good show.
@@ -428,7 +428,7 @@ And this, you want a little more interesting fodder? Art first. It was on Nightl
 From the Arctic Circle.
 
 [00:52:24] Art Bell:  
-You're you're at the Arctic Circle.
+You're at the Arctic Circle.
 
 [00:52:26] Caller 6:  
 Well, we're 56 miles from the Arctic Circle, from Echo Bay Mines, in three hundred and fifty miles north of Yellowknife, Canada.
@@ -653,7 +653,7 @@ Ah, that's funny. A lot of Americans go to Mexico to have fun.
 Ah, not so many nowadays. Not as I used to, you know, twenty, thirty years ago.
 
 [01:00:02] Art Bell:  
-Tell me something. I I visited Mazatlan, as you may have heard if you listen. Yeah, I was there about six months ago. And the people I talked to in Mazatlan felt that a revolution would come in Mexico. That it was probably inevitable. What are your feelings about that?
+Tell me something. I visited Mazatlan, as you may have heard if you listen. Yeah, I was there about six months ago. And the people I talked to in Mazatlan felt that a revolution would come in Mexico. That it was probably inevitable. What are your feelings about that?
 
 [01:00:23] Caller 7 (Jim):  
 It's quite a question. I've been living in Mexico for about 35 years now. The situation isn't really very good. I would say that at least 50% of Mexicans are in a very, very poor situation, close to starvation. It's pretty bad, but Mexicans are sort of a noble type, you know. They're not a fighting type. If this was Europe or Argentinos, I mean, something probably would be done about it. The big problem here is the two problems actually: ignorance and corruption. You know, ignorance allows corruption, and that's the way it goes.
@@ -1286,7 +1286,7 @@ Yeah, I would. You know, it would be in the class of a VLCC, a very large crude 
 All right, I've got to move on here, but I want to know how did you lose it or how did it disappear or?
 
 [01:27:59] Caller 10 (John):  
-Well, it the the target remained on the radar for about 20 minutes as we were you know continuing to track west and and then it just you know faded out or disappeared. I don't know whether the thing submerged or went off somewhere, but in any case, we didn't pick it up on the radar. And you know we turn around and go back and and we we do a sort of zigzag transect all along that area, and we didn't encounter anything like that again.
+Well, it the the target remained on the radar for about 20 minutes as we were you know continuing to track west and then it just you know faded out or disappeared. I don't know whether the thing submerged or went off somewhere, but in any case, we didn't pick it up on the radar. And you know we turn around and go back and and we we do a sort of zigzag transect all along that area, and we didn't encounter anything like that again.
 
 [01:28:30] Art Bell:  
 Well, sounds
@@ -2525,7 +2525,7 @@ And she didn't look a day older the last time I saw her.
 I wonder what number of husband you were.
 
 [02:25:57] Caller 20:  
-I have no idea. I think I was. He told me number two, but I I kind of doubt that.
+I have no idea. I think I was. He told me number two, but I kind of doubt that.
 
 [02:26:04] Art Bell:  
 She may.
@@ -2573,7 +2573,7 @@ Oh, come on, now! I mean, after all those years, and she still looks the same. H
 Well, the only time I thought about it, we we would go to carnival, you know, where they guess your weight and your age. She will always mystify him with her age, and I'm a big man, and I will always mystify him with my weight because I they guess me 185, I'm 210.
 
 [02:27:16] Art Bell:  
-All right, sir. Well, I I appreciate the call. That's a that's kind of an intriguing story. I don't know why, but I believe it. See, there's something to this immortality business. I don't know what, but something to it. First, Noah, on our immortal slash alien line, you're on the air.
+All right, sir. Well, I appreciate the call. That's a that's kind of an intriguing story. I don't know why, but I believe it. See, there's something to this immortality business. I don't know what, but something to it. First, Noah, on our immortal slash alien line, you're on the air.
 
 [02:27:35] Caller 21:  
 Hi there. How you doing?
@@ -2850,7 +2850,7 @@ Oh. I I hope I'm not one of the Stephens thought to be out coming to get everybo
 Well, maybe you're not. Maybe you are, but but certainly we couldn't expect you to admit it if you were. So what's the point of even asking? I guess.
 
 [02:34:15] Caller 23 (Stephen):  
-Okay. All right. Let's see. Well, boy, I I have so much to tell you. One thing I wanted to ask you was what is the how do you get onto the IRC chat channel?
+Okay. All right. Let's see. Well, boy, I have so much to tell you. One thing I wanted to ask you was what is the how do you get onto the IRC chat channel?
 
 [02:34:33] Art Bell:  
 I'm sorry you asked that. There is somebody will call and they will give you the address. I don't happen to have it handy. There is a chat channel ongoing on the internet when I'm on the air, talking about my show, probably blasting me from here to Kingdom Come. Who knows?
@@ -3075,7 +3075,7 @@ This afternoon at let's see, it was 10.4 degrees south and 78.8 degrees west, 35
 Nevertheless, it it bears listening. Watching.
 
 [02:43:19] Art Bell:  
-Yes, sir. I I would say it sure does. That's not good. So,
+Yes, sir. I would say it sure does. That's not good. So,
 
 [02:43:24] Caller 27 (Tim):  
 Quick question. Years ago, did you ever interview Vladimir Pozner?
@@ -3288,7 +3288,7 @@ Hello.
 And I was calling about your book signing.
 
 [02:49:20] Art Bell:  
-Oh yes. I I can tell you a little more tonight.
+Oh yes. I can tell you a little more tonight.
 
 [02:49:24] Caller 30 (Scott):  
 Okay.
@@ -3300,7 +3300,7 @@ It's going to be at the Portland Convention Center.
 Uh huh.
 
 [02:49:29] Art Bell:  
-It's going to be, and I already gave the date. Huh. and I I can't tell you yet the time, but Portland Convention Center is going to be the place.
+It's going to be, and I already gave the date. Huh. and I can't tell you yet the time, but Portland Convention Center is going to be the place.
 
 [02:49:40] Caller 30 (Scott):  
 Okay, it just happens to be my birthday, and I was wondering: are you going to be selling books at the book signing?
@@ -3566,7 +3566,7 @@ Yes, they did, and Art, it was harder to explain it to friends and business part
 You have any idea what made you immortal?
 
 [03:01:23] Caller 32 (Gabriella):  
-I I don't. That's the part that I I I want to. I'm trying to learn more about. I as I said before, I went into some sort of journey. I can I know that my soul or whatever it was in me went on a personal journey of some sort, and I came back with a message of some sorts. I I really can't say, but I can tell you that there are other beings out there, and they're that are like myself.
+I I don't. That's the part that I I I want to. I'm trying to learn more about. I as I said before, I went into some sort of journey. I can I know that my soul or whatever it was in me went on a personal journey of some sort, and I came back with a message of some sorts. I really can't say, but I can tell you that there are other beings out there, and they're that are like myself.
 
 [03:01:46] Art Bell:  
 I'm told that,
@@ -3668,7 +3668,7 @@ Figure.
 Kind of a-I don't know-sort of a mystical name.
 
 [03:04:38] Caller 32 (Gabriella):  
-Yeah, it is. It's-I like my name, but I was. Well, I-I was I was going to say I was planning on flying into Portland from where I am to see you, but I I don't know if I'll do that. And now I just broadcasted over you.
+Yeah, it is. It's-I like my name, but I was. Well, I-I was I was going to say I was planning on flying into Portland from where I am to see you, but I don't know if I'll do that. And now I just broadcasted over you.
 
 [03:04:52] Art Bell:  
 Now I'm going to be watching. I'm going to be watching for a 22 year old now.
@@ -3680,7 +3680,7 @@ Well, I'm sure you'll have plenty of 22-year-olds.
 Yeah, so that's regardless. You'll probably pass, and I'll meet you, and I'll just never know.
 
 [03:05:04] Caller 32 (Gabriella):  
-Yep, that's true. You may I may be there, but see the ones whoever these beings are, the one destroys others like us are. Can we can see each other? There's just something about the way we look to each other, or I when I see these people or whatever they are, I know instantly. I know that I have to get away, and they know that they have to come after me. So I I don't know if I'll do that now, but.
+Yep, that's true. You may I may be there, but see the ones whoever these beings are, the one destroys others like us are. Can we can see each other? There's just something about the way we look to each other, or I when I see these people or whatever they are, I know instantly. I know that I have to get away, and they know that they have to come after me. So I don't know if I'll do that now, but.
 
 [03:05:30] Unknown Speaker 11:  
 Right.

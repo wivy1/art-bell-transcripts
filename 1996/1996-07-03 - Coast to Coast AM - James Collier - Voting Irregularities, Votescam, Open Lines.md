@@ -24,7 +24,7 @@ I don't know who did that. 1970.
 I just took a guess. Yeah, 1970. James, everybody wants to think that their vote counts. I vote. I'm a registered voter, and I go down and do my duty, and I somehow feel that it really does count. Is it really true that it doesn't?
 
 [00:04:04] James Collier:  
-In most of the country, it does not count, and it's really I always hate saying that because it's the birthright of American people, and it's like kicking the pins out from under people when you say that. But the thing is, what I've been around the country. I just got back from a week long, ten day tour of Florida. Just got back two days ago. Spoke down there, and I'm going up to California in a week, and people from across this country know what I'm saying is true, and you know the people getting on the Art Bell show. When you're a writer out there, you've really got to to rise to the top. I mean, I know because the Victoria House Press has been trying to get me on, and so I suspect that so many people must have called you that you said, "Let's take a shot at this guy." So, yeah, something's happening out there.
+In most of the country, it does not count, and it's really I always hate saying that because it's the birthright of American people, and it's like kicking the pins out from under people when you say that. But the thing is, what I've been around the country. I just got back from a week long, ten day tour of Florida. Just got back two days ago. Spoke down there, and I'm going up to California in a week, and people from across this country know what I'm saying is true, and you know the people getting on the Art Bell show. When you're a writer out there, you've really got to rise to the top. I mean, I know because the Victoria House Press has been trying to get me on, and so I suspect that so many people must have called you that you said, "Let's take a shot at this guy." So, yeah, something's happening out there.
 
 [00:04:54] Art Bell:  
 Well, yes, it is, and yes, a lot of people have contacted me, and I've always not scoffed at it, but been in doubt about it. I guess I'm a little, I guess I'm naive. Anyway, we'll find out whether I'm naive or not. I've always sort of felt that, basically, you know, I know about the dead people voting in Chicago and that kind of thing, but beyond that, I thought basically our voting was honest.
@@ -33,7 +33,7 @@ Well, yes, it is, and yes, a lot of people have contacted me, and I've always no
 Well, now in on in June 25th of this year, Trevor Armbrister wrote an article for Reader's Digest saying elections are rigged in the United States, and I talked to Trevor almost a year before he wrote that article and told him all about Votescam, but he left it out of the article. And Ronnie Dugger, who was the publisher or editor of the Texas Observer, one of the top freelance investigative reporters in the country, has written articles for the New York Times op-ed page. The editorial pages won't touch the story, saying elections are rigged in America, and people from states around this country are suing. It's a it's a scandal what's going on out there.
 
 [00:06:09] Art Bell:  
-All right, how's it going on? In other words, when I go down locally here and vote, I I get my ballot, I go over, I mark my ballot, I hand my ballot ballot back. Where does my vote get changed?
+All right, how's it going on? In other words, when I go down locally here and vote, I get my ballot, I go over, I mark my ballot, I hand my ballot ballot back. Where does my vote get changed?
 
 [00:06:24] James Collier:  
 All right, let me start at the beginning so I can get some predicate here for people. All right, it started in 1970. You read that? Ken and I had a book contract with the Dell Publishing Company to write a book called "Running Through the System: Ballots, Not Bullets," and it was based on the idea that there was revolution, war in the streets, the Chicago Seven, Tom Hayden was a friend of mine. I grew up with him. Went to high school with him, and I knew what he was going through then. And we were publishing a paper called the Daily Planet, which was a national underground or alternative press paper of the time.
@@ -75,7 +75,7 @@ Now
 Let me. And the book is an adventure story of what we found.
 
 [00:10:22] Art Bell:  
-All right, James, I I need to understand. You're suggesting that what was reported by the television networks had no relationship, or they were using some sort of weird little polling place to report what had happened, and that is not at all what happened. Now, how do you prove that is in reality not what happened?
+All right, James, I need to understand. You're suggesting that what was reported by the television networks had no relationship, or they were using some sort of weird little polling place to report what had happened, and that is not at all what happened. Now, how do you prove that is in reality not what happened?
 
 [00:10:41] James Collier:  
 Right. Well, the TV stations were saying we're not getting actual results from the courthouse. The computer has broken down,
@@ -212,7 +212,7 @@ Stealing them all, and then went up to Broward County and stole them all. Went u
 Well, what what did you do? Walk in like the burglars at Watergate and rifle drawers and safes, or how'd you get them?
 
 [00:16:50] James Collier:  
-We did that in in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the organized crime bureau, and the and the cop there, Sergeant Blue Walter Blue, he he takes us into the lab and he he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
+We did that in in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the organized crime bureau, and the and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
 
 [00:17:43] Art Bell:  
 And
@@ -473,7 +473,7 @@ All right, now let's get up one more step here to 1982, when the Republican Nati
 Right.
 
 [00:30:37] James Collier:  
-So we were told that the League of Women Voters were up in this bunker-like building in Dade County, called the data processing center out on Krome Road for you guys listening down there, and it's in the in the middle of the Everglades. Nobody could get out there, and that they these they were punching thousands of holes in the vote card. So we got a video camera and we followed the vote card from seven o'clock at night down to where it got counted, and it's no longer counted in the precinct. They they take them out of there now. The vote card, this is the computer ballot across America. Now, what I'm telling you, I want to find if anyone can refute this. Call up Art and say, yeah, it's not true in my area. The the computer ballot goes home to precinct captains' homes anywhere up to two weeks ahead of the election. Your vote is in some private partisan citizen's hand. Not only that, duplicate copies are given to them. So, let's say they have a thousand ballots; they're given two thousand ballots.
+So we were told that the League of Women Voters were up in this bunker-like building in Dade County, called the data processing center out on Krome Road for you guys listening down there, and it's in the in the middle of the Everglades. Nobody could get out there, and that they these they were punching thousands of holes in the vote card. So we got a video camera and we followed the vote card from seven o'clock at night down to where it got counted, and it's no longer counted in the precinct. They they take them out of there now. The vote card, this is the computer ballot across America. Now, what I'm telling you, I want to find if anyone can refute this. Call up Art and say, yeah, it's not true in my area. The computer ballot goes home to precinct captains' homes anywhere up to two weeks ahead of the election. Your vote is in some private partisan citizen's hand. Not only that, duplicate copies are given to them. So, let's say they have a thousand ballots; they're given two thousand ballots.
 
 [00:31:44] Art Bell:  
 Why?
@@ -820,7 +820,7 @@ Yeah, this is Tom from Nevada.
 Hi, Tom.
 
 [00:56:04] Caller 1 (Tom):  
-And I've met Mr. Collier before. I think he he knows who I am.
+And I've met Mr. Collier before. I think he knows who I am.
 
 [00:56:08] James Collier:  
 Yes.
@@ -1201,7 +1201,7 @@ No. And in Kansas, Dole they didn't have a primary because they took a poll and 
 Yeah. Anyhow, like I said earlier, you talked about what Buchanan would do after Iowa, and then you kind of just glossed over it.
 
 [01:12:27] James Collier:  
-No, I said what he did. I said he went and he won in New Hampshire with the ad that he took out in the paper. It's on his page for people who have the internet, and and then he he went off with his tail between his legs after that. And believe me, people have gone after him for this. And I put forth a proposition that when they had the meeting down in Dallas with Ross Perot and everybody was there from Pat and Republicans and Democrats that the done deals were done there and Pat was told he wasn't going to win but he could go out and make noise.
+No, I said what he did. I said he went and he won in New Hampshire with the ad that he took out in the paper. It's on his page for people who have the internet, and and then he went off with his tail between his legs after that. And believe me, people have gone after him for this. And I put forth a proposition that when they had the meeting down in Dallas with Ross Perot and everybody was there from Pat and Republicans and Democrats that the done deals were done there and Pat was told he wasn't going to win but he could go out and make noise.
 
 [01:12:59] Caller 6:  
 Yeah,
@@ -1363,10 +1363,10 @@ Sir all the elections are honest
 Well
 
 [01:16:27] Caller 8:  
-I I don't know about that making money off of it, and elections are honest. The people are honest. There's too many people in the line of chain counting these ballots for one honest person to say, "Whoa, wait a minute! There's something wrong here."
+I don't know about that making money off of it, and elections are honest. The people are honest. There's too many people in the line of chain counting these ballots for one honest person to say, "Whoa, wait a minute! There's something wrong here."
 
 [01:16:43] James Collier:  
-I appreciate what you're saying, but you are India, Israel, and and Great Britain all are democracies that use paper ballots only, just like you do. But the rest of this country uses computers. So to say all people are honest, I I appreciate your godliness there, but they're not. Well,
+I appreciate what you're saying, but you are India, Israel, and and Great Britain all are democracies that use paper ballots only, just like you do. But the rest of this country uses computers. So to say all people are honest, I appreciate your godliness there, but they're not. Well,
 
 [01:17:00] Art Bell:  
 I'm not. I'm really not going for either broad brush statement. I don't think they're all rigged. I don't think they're all honest.
@@ -1663,7 +1663,7 @@ No, one was talking paper ballots.
 I'm sorry, but both of them said they're square. You agreed with both of them, and the first four callers were people you knew.
 
 [01:26:36] Art Bell:  
-Well, I I think that he agreed with the first caller until he found out more about that particular process. The second caller down in Houston, I think he agreed with fully.
+Well, I think that he agreed with the first caller until he found out more about that particular process. The second caller down in Houston, I think he agreed with fully.
 
 [01:26:47] Caller 12:  
 Well, you had two precinct callers.
@@ -1855,7 +1855,7 @@ Them in at a little opening in a warehouse.
 Right. Or they're on a back street in Downey, California. The the the anyway, Jackie, I said, do you put header cards in front of the deck of cards before you read it in that ballot multiplexer? And she says, yes. Well, header cards tell the computer how to read the deck, the cards that come after. Right. And so that's across America. you people will videotape that header cards being put in front of your vote cards, and those header cards' only purpose is to tell it how to read what comes next.
 
 [01:33:10] Art Bell:  
-All right, all right, ma'am. Thank you. I I don't know how to react to what I'm hearing. It's disturbing. It's upsetting. I hope to hell it's not true, and I hope a bunch of people go out and follow the election process this next election. And I suspect they will. West of the Rockies, you're on the air with James Collier. Hi.
+All right, all right, ma'am. Thank you. I don't know how to react to what I'm hearing. It's disturbing. It's upsetting. I hope to hell it's not true, and I hope a bunch of people go out and follow the election process this next election. And I suspect they will. West of the Rockies, you're on the air with James Collier. Hi.
 
 [01:33:30] Caller 15:  
 Yeah, I'm calling from the Monterey Peninsula. I heard that the state of Nevada has passed or is passing a law that you can't bring cameras in because it will intimidate the workers. What do you know about that?
@@ -1864,7 +1864,7 @@ Yeah, I'm calling from the Monterey Peninsula. I heard that the state of Nevada 
 I don't know anything about it. The guy who would know is the guy named Tom, and I guess he doesn't want me to give him his last name, but everybody goes to him there.
 
 [01:33:48] Caller 15:  
-I have a question about here. We had a primary. There was a Republican running against another Republican. The guy was furious because he knew he he should win, Yet his opponent was consistently ahead because the station that was doing the live coverage was using the Secretary of State's office in Sacramento, where you know the main print. All the stuff was supposed to go up there, but nothing was happening. I called the local register. I found that the guy was winning two to one. He was relieved, of course, but what was going on there
+I have a question about here. We had a primary. There was a Republican running against another Republican. The guy was furious because he knew he should win, Yet his opponent was consistently ahead because the station that was doing the live coverage was using the Secretary of State's office in Sacramento, where you know the main print. All the stuff was supposed to go up there, but nothing was happening. I called the local register. I found that the guy was winning two to one. He was relieved, of course, but what was going on there
 
 [01:34:17] James Collier:  
 In the state of California? A group out of Irvine, California, called DMF. I don't remember what DMF stands for. It's a company. I did three hours on Pacifica Radio there out of L.A. the last in '92, and we tracked it down then with the Jon Rappoport. And DMF runs the elections for the state of California.
@@ -1909,7 +1909,7 @@ I want to tell you a story about New Orleans.
 All right.
 
 [01:35:49] James Collier:  
-And on December third, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, seventy years old councilman in in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. Forty one years old, and and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His nephew Anthony Giambelluca was found with a bullet in his head.
+And on December third, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, seventy years old councilman in in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. Forty one years old, and and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His nephew Anthony Giambelluca was found with a bullet in his head.
 
 [01:36:52] Art Bell:  
 Well, you know,
@@ -2303,7 +2303,7 @@ Terribly. There's a whole report in there and done by scientific a university ho
 Do you think about the current polling showing Clinton somewhere between fifteen and seventeen points ahead?
 
 [01:53:59] James Collier:  
-I I don't know because I tell you Dole is such a wuss that it's probably true. I mean, I don't think they have to rig that election, but I don't know. I have no idea. East of the one who would have won would have been Buchanan, and they know it.
+I don't know because I tell you Dole is such a wuss that it's probably true. I mean, I don't think they have to rig that election, but I don't know. I have no idea. East of the one who would have won would have been Buchanan, and they know it.
 
 [01:54:13] Art Bell:  
 All right, east of the Rockies, you're on the air with James Collier. Hello.
@@ -2505,7 +2505,7 @@ Well, that may have been true in Florida. In fact, it may have been true in Cali
 All destroyed. No records.
 
 [02:14:51] Caller 25 (Harry):  
-Yeah, it was at that time. It would have been very simple to to rig the this particular election because.
+Yeah, it was at that time. It would have been very simple to rig the this particular election because.
 
 [02:14:59] Art Bell:  
 Well, I don't want you know Americans. I think are very much the way I am. They don't want to believe it. Don't want to believe it. I don't know that I do believe it. I believe that some goes on. We all know that. Whether it goes on to the degree charged in vote fraud or not, I hope not. I pray not. I assume that many of you will be electrified to the degree you'll grab a video camera and you will follow your election process next time, and so we will glean more west of the Rockies. You're on the air. Hi.
@@ -2517,7 +2517,7 @@ Hello, Art. Hello, John from Reno.
 Okay, turn your radio off, please.
 
 [02:15:39] Caller 26 (John):  
-All righty. Thank you. Well, I got on faster than I thought. I I was in and out of the conversation with the gentleman that was on your guest.
+All righty. Thank you. Well, I got on faster than I thought. I was in and out of the conversation with the gentleman that was on your guest.
 
 [02:15:49] Art Bell:  
 Yes,
@@ -2541,7 +2541,7 @@ And that is not from a conservative group. That is the liberals. They're the one
 Yeah.
 
 [02:16:57] Caller 26 (John):  
-And the IRS is completely out of control. Look at our school systems. I could probably list a thousand things, and how even liberals can look in the mirror and say what they believe is has any credibility is is beyond my wildest imagination, and at 18 years old, I I registered to vote as a Democrat, and it wasn't until I officially changed parties that when Clinton ran for president.
+And the IRS is completely out of control. Look at our school systems. I could probably list a thousand things, and how even liberals can look in the mirror and say what they believe is has any credibility is is beyond my wildest imagination, and at 18 years old, I registered to vote as a Democrat, and it wasn't until I officially changed parties that when Clinton ran for president.
 
 [02:17:32] Art Bell:  
 When when you grew up.
@@ -2770,7 +2770,7 @@ Yeah, Arthur Harry in Phoenix, we got cut off about 20 minutes ago, just as you 
 Oh yes, sorry to hear that.
 
 [02:27:14] Caller 25 (Harry):  
-Yeah. Anyway, to continue our conversation, I have a theory on why the media seem to be so uniformly opposed to letting the people know anything about this vote fraud situation. I think it's probably much the same idea as what's behind the the Brookings report from years ago about letting people know about UFOs and alien visitations. The the civil disorder that would follow a general knowledge of the perversion of our
+Yeah. Anyway, to continue our conversation, I have a theory on why the media seem to be so uniformly opposed to letting the people know anything about this vote fraud situation. I think it's probably much the same idea as what's behind the the Brookings report from years ago about letting people know about UFOs and alien visitations. The civil disorder that would follow a general knowledge of the perversion of our
 
 [02:27:41] Art Bell:  
 You're damn right sacred ballot. Yeah, it'd be very severe. That's why those are very, very serious allegations, sir. Yes, I appreciate the call. I don't know which part of it or how much of it I buy. I buy some of it. I don't buy all of it. Maybe my mind doesn't want to let me buy all of it. This is still America, and I just, I just don't want to believe it's going on. I think that's a natural reaction, most Americans. So, we will look into it. East of the Rockies, you're on the air. Good morning.
@@ -2860,7 +2860,7 @@ Well, I'll tell you what happened with the recent election is just a little shor
 I don't want to believe that. I just don't want to believe that.
 
 [02:33:12] Caller 31:  
-I I love the way you use the English language. It is so interesting. You never use the same word twice in a sentence, and even the whole night. Sometimes I think, is he ever going to say that word again?
+I love the way you use the English language. It is so interesting. You never use the same word twice in a sentence, and even the whole night. Sometimes I think, is he ever going to say that word again?
 
 [02:33:25] Art Bell:  
 I wonder how I do that.
@@ -2968,7 +2968,7 @@ Yeah, I think so.
 Well, there are. There's a lot of missing children. How do we know they're not digested in Sasquatch's hairy belly?
 
 [02:36:48] Caller 32:  
-Yeah, well, you know, I I believe I've heard that even no one had even actually seen a gorilla before the early twentieth century.
+Yeah, well, you know, I believe I've heard that even no one had even actually seen a gorilla before the early twentieth century.
 
 [02:36:57] Art Bell:  
 Is that right?
@@ -3169,7 +3169,7 @@ Well, I don't know if fair is the right word.
 Okay, how about only only your word of honor?
 
 [02:43:56] Art Bell:  
-My word of honor. Well, all right. So I I will put out the word. How do you sneak into a premiere? Legally. Legal, legal. Well, oh, legally.
+My word of honor. Well, all right. So I will put out the word. How do you sneak into a premiere? Legally. Legal, legal. Well, oh, legally.
 
 [02:44:06] Caller 34:  
 Yes, I want to make sure everyone knows I'm there. That way, I won't get any trouble.
@@ -3529,7 +3529,7 @@ Yeah, that's what I said.
 I heard it, but I just had to tell you that that that is the definition of an oxymoron.
 
 [02:54:57] Art Bell:  
-I know mutually. I know, but but I I stand with the question: if we were to learn that that had been rigged in favor of democracy or reforms, that makes no sense. Well, that's not. That's an oxymoron. Well, it may, but it makes sense at the CIA. Oh well, I don't want to get into that one. But you know, I'm right.
+I know mutually. I know, but but I stand with the question: if we were to learn that that had been rigged in favor of democracy or reforms, that makes no sense. Well, that's not. That's an oxymoron. Well, it may, but it makes sense at the CIA. Oh well, I don't want to get into that one. But you know, I'm right.
 
 [02:55:20] Caller 40:  
 Right about what?
@@ -3549,7 +3549,7 @@ Okay, but anyway, I just wanted to make that point. Oh,
 [02:55:36] Art Bell:  
 Well, I'm glad you made it. But I stand by what I said: rigged in favor of democracy. Actually, reforms. They call it democracy. I don't know. Going to Russia, we'll see. Telling you, you know, when you go to Russia, they make you take three visa pictures, not two, like any other normal country in the world, but three.
 
-You know what I've got? A very good old friend of mine who used to call the program many, many years ago. That many of you who have listened to this program for a long time will remember. His name was Tom, and he called from Mount Shasta. Tom has passed away. He was a good friend. Tom worked in Army Intelligence, and he had a lot of good old type buddies in intelligence. And one day, Tom called me up and said, " Art, I want you to send me a picture of yourself and your wife." I didn't know why. Sent them off as requested, and passport type pictures. And you know what? I got back. I got KGB IDs, real honest to God. Somehow, our intelligence community got these KGB IDs. I mean, real KGB IDs, blank. And so he took the photographs and sent them off to whoever it was, his buddy in intelligence. And what came back to me, were these real KGB IDs. I've got them, and I don't know what to do with them. I I don't have the slightest idea what to do with them. And I was wondering whether it would be a good idea to take them along with me into Russia when I go. Somehow, I don't think so. But it sure would be fun, wouldn't it, to whip that sucker out on a Russian? You know, get away from me, sucker! Look at this. I'd be in jail forever over there. So would my wife. I think we'll be right back.
+You know what I've got? A very good old friend of mine who used to call the program many, many years ago. That many of you who have listened to this program for a long time will remember. His name was Tom, and he called from Mount Shasta. Tom has passed away. He was a good friend. Tom worked in Army Intelligence, and he had a lot of good old type buddies in intelligence. And one day, Tom called me up and said, " Art, I want you to send me a picture of yourself and your wife." I didn't know why. Sent them off as requested, and passport type pictures. And you know what? I got back. I got KGB IDs, real honest to God. Somehow, our intelligence community got these KGB IDs. I mean, real KGB IDs, blank. And so he took the photographs and sent them off to whoever it was, his buddy in intelligence. And what came back to me, were these real KGB IDs. I've got them, and I don't know what to do with them. I don't have the slightest idea what to do with them. And I was wondering whether it would be a good idea to take them along with me into Russia when I go. Somehow, I don't think so. But it sure would be fun, wouldn't it, to whip that sucker out on a Russian? You know, get away from me, sucker! Look at this. I'd be in jail forever over there. So would my wife. I think we'll be right back.
 
 [02:58:15] Art Bell:  
 Morning, everybody. This is my mental get it back together song.

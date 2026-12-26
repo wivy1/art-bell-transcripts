@@ -110,7 +110,7 @@ Exactly. But
 All right. So Travis, here's where you come in. Might I ask you, Travis, what made you get out of that truck?
 
 [00:04:29] Travis Walton:  
-Well, you know, Allen Dalis said later that he thought that it looked like I was just drawn to this thing, like I was just being compelled. You know that you know that I was transfixed in some way. But you know, my own feeling was that I was just going to miss a chance to see this thing up close, and and that it'd be gone before I even got up there. And I was kind of scared about what I was doing. But you know, this was really alarming the guys, and they were yelling at me to get away from there. And at the time, I was kind of getting a kick out of that at first.
+Well, you know, Allen Dalis said later that he thought that it looked like I was just drawn to this thing, like I was just being compelled. You know that you know that I was transfixed in some way. But you know, my own feeling was that I was just going to miss a chance to see this thing up close, and that it'd be gone before I even got up there. And I was kind of scared about what I was doing. But you know, this was really alarming the guys, and they were yelling at me to get away from there. And at the time, I was kind of getting a kick out of that at first.
 
 [00:04:56] Art Bell:  
 In other words, here you were doing something that they they weren't going to do, and they were afraid. All right. So you walked toward it. Do you remember what you were thinking during that time? In other words, do you have conscious memory of going toward it?
@@ -134,7 +134,7 @@ Well, it was a really strange kind of a sound. You know, the closer I got to it,
 You you were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
 
 [00:06:16] Travis Walton:  
-I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't it didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know, all of us saw the same thing, and we, you know, we described the same object. But when it when it moved like that, I I was really scared, and you know, I jumped for cover. Right, right when that happened, I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there. And you know, tension was really building. I was I was pretty scared, and I I made up my mind to make a run for it. And when I when I raised up, I just felt this shock go through my body. It was just kind of a like a tingling sort of a feeling.
+I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't it didn't hurt my eyes to look at it, and I could see the surface of it was was very shiny and very very smooth, and you know there was there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know, all of us saw the same thing, and we, you know, we described the same object. But when it when it moved like that, I was really scared, and you know, I jumped for cover. Right, right when that happened, I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there. And you know, tension was really building. I was I was pretty scared, and I made up my mind to make a run for it. And when I when I raised up, I just felt this shock go through my body. It was just kind of a like a tingling sort of a feeling.
 
 [00:07:24] Art Bell:  
 Well, everybody's had electrical shocks, or yeah, it was kind of like that, was it?
@@ -146,7 +146,7 @@ Yeah, but you know, it also felt like I'd been hit too. You know, I you ever bee
 Yeah, kaboom. Yeah,
 
 [00:07:45] Travis Walton:  
-And you know that was the feeling. But anyway, what the guys in the truck described, which I didn't actually see because I I lost consciousness.
+And you know that was the feeling. But anyway, what the guys in the truck described, which I didn't actually see because I lost consciousness.
 
 [00:07:54] Art Bell:  
 Okay, that's the end of your conscious memory there. So something hit you, Mike. You were in the truck along with the other four, right?
@@ -188,7 +188,7 @@ Oh, thank you.
 And it should it shows Travis being struck, his arms outstretched, with this beam of whatever it was, and you actually and others actually saw Travis fly through the air.
 
 [00:09:48] Mike Rogers:  
-Yeah, as I turned my glance back back towards him, he I caught him like just right, barely after this thing hit him because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion that gone off in front of him, and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air there. I mean, he he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he and he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
+Yeah, as I turned my glance back back towards him, he I caught him like just right, barely after this thing hit him because he was still like lit up, and and he and he was blown backwards. It was like a like an explosion that gone off in front of him, and blew him backwards, and he was flying through the air with his arms outstretched. And I could tell that he was unconscious, flying through the air there. I mean, he wasn't wiggling his arms like to catch his balance or like that. He was just limp. I mean, he flew through the air like like he wasn't conscious at all. And he and he landed on the ground without breaking his fall at all. He just landed sort of to one side and mostly on his back, and he just bounced off the ground.
 
 [00:10:27] Art Bell:  
 All right. Well, at this point, you've probably got the engine going and you're ready to get the hell out of there, I assume.
@@ -200,7 +200,7 @@ Right, the engine was going, and just as soon as I saw him hit the ground, I mea
 Did you think Travis was dead?
 
 [00:10:50] Mike Rogers:  
-I I knew that he was unconscious. I didn't know that he was dead, but it certainly looked like a heck of a blast. I mean, it really jolted him. I mean, it was very, it was a very hard shock that he took took, and just the way he shot backwards in the air there, the concussion. You know, I I felt maybe he was dead. Yes.
+I knew that he was unconscious. I didn't know that he was dead, but it certainly looked like a heck of a blast. I mean, it really jolted him. I mean, it was very, it was a very hard shock that he took took, and just the way he shot backwards in the air there, the concussion. You know, I felt maybe he was dead. Yes.
 
 [00:11:09] Art Bell:  
 All right. So you apply pedal to metal. You take off out of there. Meanwhile, people are probably looking back. Do you have any idea what that object was doing?
@@ -242,7 +242,7 @@ It wasn't either one. It was it was extremely hectic. I mean, much of what some 
 Sure.
 
 [00:14:09] Mike Rogers:  
-You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was it was horrifying, and and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It it was it was terrifying and and perplexing, and and our conversation was very agitated, and and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Ken, I think, brought it up first. One of us, me or Ken, that that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him, and that that idea wasn't floating too well right there.
+You know, you're out there in the woods, and the first time you've ever seen anything like this, especially at 100 feet away, you know, and then you see your friend get blasted by this thing, you know, and we had we couldn't we didn't know what to make of it. All we knew is it was it was horrifying, and and we just we didn't know what the thing was. We didn't know what happened to Travis. We didn't know what was going to happen next. It it was it was terrifying and and perplexing, and and our conversation was very agitated, and and it took us quite a while, several minutes, for us to calm down and start becoming coherent enough to actually make sense with each other. And when we did, we were able to finally, you know, Ken, I think, brought it up first. One of us, me or Ken, that that you know we left Travis back there. We need to go go back and get him. It looked like it hurt him. It could have killed him, and that that idea wasn't floating too well right there.
 
 [00:15:00] Art Bell:  
 What kind of a boss were you? I mean, were you the absolute word of the group, the leader of the group, or sort of the loose leader of the group?
@@ -251,7 +251,7 @@ What kind of a boss were you? I mean, were you the absolute word of the group, t
 Well, I'm probably in between there.
 
 [00:15:13] Travis Walton:  
-Yeah, I'd say Mike was, you know, a leader where he needed to be, and and he let things go where it needed to be. You know, he wasn't a bossy boss,
+Yeah, I'd say Mike was, you know, a leader where he needed to be, and he let things go where it needed to be. You know, he wasn't a bossy boss,
 
 [00:15:22] Mike Rogers:  
 But I was stern but but easygoing.
@@ -302,7 +302,7 @@ Was. Well, you know, in the early going, that was the case, and the script was a
 I see. All right. So anyway, there you were all in the truck. You got back to the scene. You knew where Travis, roughly where his body, where you had last seen it. So obviously you rushed over there.
 
 [00:18:10] Mike Rogers:  
-Yeah, there was there was a little concern right at first as we're driving back into the into it exactly which little clearing it was because there was like three in a row and it turned out to be the very last one or the first one we'd come into from the other direction, and and what ascertained the exact location was the fact that with the flashlight I was able to find Travis's tracks, his heel print there on the side of the road where he jumped out and I could see them intermittently through the sticky pine needles laying on the ground there.
+Yeah, there was there was a little concern right at first as we're driving back into the into it exactly which little clearing it was because there was like three in a row and it turned out to be the very last one or the first one we'd come into from the other direction, and what ascertained the exact location was the fact that with the flashlight I was able to find Travis's tracks, his heel print there on the side of the road where he jumped out and I could see them intermittently through the sticky pine needles laying on the ground there.
 
 [00:18:37] Art Bell:  
 So you knew you were in the right place.
@@ -371,7 +371,7 @@ Well, I can imagine. Now, there there might have been some reason for it. In oth
 Well, well, there had been a number of incidents over the previous months. You know, we weren't all close buddies. We were just coworkers.
 
 [00:26:54] Mike Rogers:  
-Right, and Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate, but Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was against everybody, and at one time or another, in fact, I'd even had a fist fight with him earlier that year over some over a problem. But you know, the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If I would have been one of the sheriffs or or anybody else looking on at this thing from the outside and not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still hard, and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we think happened, but we had no way of proving it. And so, by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up. And every time it did, we were you know more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll do it. And the following Monday, the after the fourth day of searching was concluded, that was on a Sunday. And then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert. And he was right there, and we all came, and we weren't late, like in the movie showed us, we were late. We weren't late. We were we were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled. His test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was, and he walked out.
+Right, and Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate, but Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was against everybody, and at one time or another, in fact, I'd even had a fist fight with him earlier that year over some over a problem. But you know, the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If I would have been one of the sheriffs or anybody else looking on at this thing from the outside and not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still hard, and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we think happened, but we had no way of proving it. And so, by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up. And every time it did, we were you know more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll do it. And the following Monday, the after the fourth day of searching was concluded, that was on a Sunday. And then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert. And he was right there, and we all came, and we weren't late, like in the movie showed us, we were late. We weren't late. We were we were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled. His test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was, and he walked out.
 
 [00:28:52] Art Bell:  
 Well, also they said what they did get was so full of spikes that you couldn't tell whether he was he he would would not register the truth or a lie. It was just all over the place, so they they couldn't figure out.
@@ -452,7 +452,7 @@ Well, when I first came to, it was kind of gradual. I was in and out. There was 
 Sure.
 
 [00:32:09] Travis Walton:  
-But I was in a lot of pain and kind of in and out. And and I at first I didn't remember anything. I didn't know where I was, and then I I remembered approaching that object in the woods, and and then I was thinking that maybe I'd been hurt somehow, and had been taken to to a hospital. So for a while there, I was thinking I was in a hospital because you know I was all this pain, and I there was a light above me, and I could hear the sounds of movement around me, and I was I was you know it just it just hurt so bad. I
+But I was in a lot of pain and kind of in and out. And and I at first I didn't remember anything. I didn't know where I was, and then I remembered approaching that object in the woods, and then I was thinking that maybe I'd been hurt somehow, and had been taken to to a hospital. So for a while there, I was thinking I was in a hospital because you know I was all this pain, and I there was a light above me, and I could hear the sounds of movement around me, and I was I was you know it just it just hurt so bad. I
 
 [00:32:44] Art Bell:  
 Did it feel like you were in a bed?
@@ -506,7 +506,7 @@ It was. It seemed hot. I was having trouble breathing. I was struggling to catch
 And what kind of object
 
 [00:35:04] Travis Walton:  
-Across? Well, it was just a. I couldn't see all of it. It was just sort of like 4, 5 inches thick, and it sort of curved in the general curvature of my chest, but as soon as I saw these these the faces of these things, I just flipped out and I jumped up or jumped. It's kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I I sort of staggered back, huh, away from them.
+Across? Well, it was just a. I couldn't see all of it. It was just sort of like 4, 5 inches thick, and it sort of curved in the general curvature of my chest, but as soon as I saw these these the faces of these things, I just flipped out and I jumped up or jumped. It's kind of an exaggeration. I was so weak. I knocked them back, which was more of a push, and I got to a sitting position. This thing fell off of me, and I sort of staggered back, huh, away from them.
 
 [00:35:40] Art Bell:  
 Sure,
@@ -566,7 +566,7 @@ Yeah, I surmised that to that point. You know, that was likely the case.
 Did you detect any difference in gravity? Any difference in atmosphere? Any difference? Did you get a sense of movement? Any reason to know you were on a moving vehicle?
 
 [00:38:17] Travis Walton:  
-No, I never got any sense of movement. But you know, I I was continually weak the whole time. I had trouble moving. Right. I felt like I wasn't strong enough. That may have had something to do with gravity. I don't know about that. May have been some physiological condition.
+No, I never got any sense of movement. But you know, I was continually weak the whole time. I had trouble moving. Right. I felt like I wasn't strong enough. That may have had something to do with gravity. I don't know about that. May have been some physiological condition.
 
 [00:38:33] Art Bell:  
 Sure.
@@ -614,7 +614,7 @@ To Travis Walton, Post Office Box 1072, Snowflake, Arizona. That's a neat name. 
 Well, you know, it's kind of hard to explain the incredible fear. You know, I was not the kind of a person to scare easily, you know, and to me, I even puzzle over why I was that terrified. I was practically out of my mind with fear, and I, you know, I I can't really, you know, yeah, to a certain extent, you can understand, but you know, there there was more there, and I can't really put my finger on it, but I was just desperate to find a way out any way I could.
 
 [00:44:37] Art Bell:  
-No, look, I I do understand. I think it would be wet your pants kind of fear myself. I mean, just so totally alien, no pun intended, that you would you'd you'd be out of your mind.
+No, look, I do understand. I think it would be wet your pants kind of fear myself. I mean, just so totally alien, no pun intended, that you would you'd you'd be out of your mind.
 
 [00:44:49] Travis Walton:  
 Yeah. Well, I came to a to a room eventually, a short distance, and looking in, it was empty except for this large chair, small chair. But on the opposite side of the room, there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and and the darkening effect diminished, and moved forward and increased, and I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. And figured out pretty quick, you know, that this could be was a projection or a map or some kind of a thing. It might even be where where I was at. You know, I didn't know. But
@@ -679,15 +679,15 @@ Of course.
 [00:48:08] Travis Walton:  
 And so I resolved to not tamper with that anymore.
 
-I I went to see if I could open the door. What I took to be doorways, and I didn't really find a button or a knob or any way to open it. I tried to to look through the crack. I couldn't detect any light coming through or even any air coming. I was considering pushing more buttons, when something caught my attention, probably a change in light or maybe a sound from the doorway, and I saw what I took right away to be a human being standing in the door, a man standing there with a helmet on his head, and I ran up to him and just started, you know, yelling all these questions, and he didn't respond to me. But
+I went to see if I could open the door. What I took to be doorways, and I didn't really find a button or a knob or any way to open it. I tried to to look through the crack. I couldn't detect any light coming through or even any air coming. I was considering pushing more buttons, when something caught my attention, probably a change in light or maybe a sound from the doorway, and I saw what I took right away to be a human being standing in the door, a man standing there with a helmet on his head, and I ran up to him and just started, you know, yelling all these questions, and he didn't respond to me. But
 
 [00:49:13] Art Bell:  
 Where am I? Who the hell are you?
 
 [00:49:14] Travis Walton:  
-Yeah. Where? Yeah. Sure. What are these things in here? You know, get me out of here, kind of a basically, it was just babbling really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me or maybe couldn't speak because of that. So when he wanted to take me with him and took me by the arm and led me out of there. I went with him, you know. I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, which I you know take to be some kind of an airlock thing, to the left. And when we got outside of that, at this point, we were inside of a a large room, a huge domed or curved ceiling room.
+Yeah. Where? Yeah. Sure. What are these things in here? You know, get me out of here, kind of a basically, it was just babbling really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me or maybe couldn't speak because of that. So when he wanted to take me with him and took me by the arm and led me out of there. I went with him, you know. I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, which I you know take to be some kind of an airlock thing, to the left. And when we got outside of that, at this point, we were inside of a large room, a huge domed or curved ceiling room.
 
-It was very much easier to breathe outside there. The the air was much fresher. and cooler, and the light was brighter, and it was a lot like sunlight in a way. Anyway, he took me down the ramp onto the floor below, and I tried to look around because there were the other other craft, disc-shaped object, large ones inside of here that were sort of sort of different than the one we came out of. But he just hurried me on out of this room, and you know, while we were moving quickly, I didn't-I keep trying to ask questions, but He he took me down this hallway, out out of this room, down a hallway to another room, and there were some people in there who looked, they were dressed like him,
+It was very much easier to breathe outside there. The air was much fresher. and cooler, and the light was brighter, and it was a lot like sunlight in a way. Anyway, he took me down the ramp onto the floor below, and I tried to look around because there were the other other craft, disc-shaped object, large ones inside of here that were sort of sort of different than the one we came out of. But he just hurried me on out of this room, and you know, while we were moving quickly, I didn't-I keep trying to ask questions, but He he took me down this hallway, out out of this room, down a hallway to another room, and there were some people in there who looked, they were dressed like him,
 
 [00:51:12] Art Bell:  
 Right?
@@ -731,7 +731,7 @@ Yeah.
 And and just a couple hours of conscious recollection during that time.
 
 [00:53:35] Travis Walton:  
-So you know, later that night, I was when when I was finally reunited with my family. I thought it was the same night, but I I learned how much time had gone by, and it was quite a shock.
+So you know, later that night, I was when when I was finally reunited with my family. I thought it was the same night, but I learned how much time had gone by, and it was quite a shock.
 
 [00:53:48] Art Bell:  
 I bet. All right, you found yourself on the ground. So what did you do?
@@ -767,7 +767,7 @@ Not true.
 Not true. Dramatic license, I guess. So anyway, you had clothes on, and you got up. I take it eventually wobbled up and and made your way where?
 
 [00:54:29] Travis Walton:  
-Down into the town. You know, I I recognized the stretch of road. I saw some lights down below of the town, and I just you know with my last ounce of strength just ran down into there and called my family.
+Down into the town. You know, I recognized the stretch of road. I saw some lights down below of the town, and I just you know with my last ounce of strength just ran down into there and called my family.
 
 [00:54:42] Art Bell:  
 Called your family. All right, Mike. At this point, when did you hear that? Guess what, Travis was back.
@@ -800,7 +800,7 @@ Yeah, some of the guys, you know, would rather just forget about it. I guess.
 Well, I can understand that reaction, and they're probably tired of being bugged by the media and all the rest of it. All right, look, there is new information to be told, and I guess it is. Was it Mr. Black? Who was Mr. Black?
 
 [00:56:54] Mike Rogers:  
-Jerry Black is one of Philip Klass's associates, so to speak. at least he used to be. He approached Tracy Tormé, the screenwriter for this movie, right at the time they got into making the movie, or right before they actually started shooting the film. And his whole purpose was to get Tracy to drop the project, to forget it. He his initial approach to Tracy was that this thing's a hoax. Phil Klass has proved it to be a hoax, and and he wanted to know why Tracy would even bother with it. And that was, you know, he was a skeptic. He was a total skeptic. And
+Jerry Black is one of Philip Klass's associates, so to speak. at least he used to be. He approached Tracy Tormé, the screenwriter for this movie, right at the time they got into making the movie, or right before they actually started shooting the film. And his whole purpose was to get Tracy to drop the project, to forget it. He his initial approach to Tracy was that this thing's a hoax. Phil Klass has proved it to be a hoax, and he wanted to know why Tracy would even bother with it. And that was, you know, he was a skeptic. He was a total skeptic. And
 
 [00:57:29] Art Bell:  
 Well, Phil Klass is probably one of the biggest debunkers around. There's no question about it. So he was in the Klass camp.
@@ -812,7 +812,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 Ah, so well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [00:58:22] Mike Rogers:  
-That's right. He did talk us into it. He talked he talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going, and then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow, you know?
+That's right. He did talk us into it. He talked he talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going, and then he then he wanted me to take one, and I and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow, you know?
 
 [00:58:52] Art Bell:  
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
@@ -830,7 +830,7 @@ We literally had nothing to gain and everything to lose unless we were telling t
 Do you think at that point, he wanted to blow away the movie? In other words, he wanted to put you guys through a second line. No,
 
 [01:00:05] Travis Walton:  
-You know what I think he wanted at that time. He wanted answers. You know, he he had learned enough about digging into this with a new investigation to know that all the things that he'd been thinking before weren't accurate, and so to just put the final degree on his on his investigation, he just wanted to close close out with that.
+You know what I think he wanted at that time. He wanted answers. You know, he had learned enough about digging into this with a new investigation to know that all the things that he'd been thinking before weren't accurate, and so to just put the final degree on his on his investigation, he just wanted to close close out with that.
 
 [01:00:27] Art Bell:  
 So at this point, he was beginning to break with Phil Klass and saying, "Come on, folks, there's more to this than than you're saying."
@@ -1094,7 +1094,7 @@ Yeah, and the change is just abrupt. You can just see it. You know, here's the g
 All right. Well, both of you have been working in timber, sort of the timber industry, cutting trees down. I take it that you've talked to some people, experts, about how this could be.
 
 [01:14:14] Mike Rogers:  
-Well, I actually I've tried. For instance, Stanton Friedman. I I asked him specifically if he'd come and help conduct an investigation on this, and he declined. He said that he was too busy, and I haven't. There's other people that I've talked to that gave me various excuses. I haven't been able to find anybody yet of the right type of people. I already know what we would hear from Forest Service personnel because they know that thinning and logging produces increased growth. Of course, now their figures and what they know isn't anything like this. Not anywhere near this drastic. But I'm certain that anybody who didn't particularly believe in UFOs would would definitely come up with a natural answer for this.
+Well, I actually I've tried. For instance, Stanton Friedman. I asked him specifically if he'd come and help conduct an investigation on this, and he declined. He said that he was too busy, and I haven't. There's other people that I've talked to that gave me various excuses. I haven't been able to find anybody yet of the right type of people. I already know what we would hear from Forest Service personnel because they know that thinning and logging produces increased growth. Of course, now their figures and what they know isn't anything like this. Not anywhere near this drastic. But I'm certain that anybody who didn't particularly believe in UFOs would would definitely come up with a natural answer for this.
 
 [01:14:56] Travis Walton:  
 And I have to say, I don't know what that would be, Mike, because you know it only happened to the trees right where the exactly close to where the trees were sampled
@@ -1193,13 +1193,13 @@ Well, no one's ever going to get him to agree to something like that. No way. He
 Well, I mean, after the second lie detector test, even his own guy took off and and left the Klass camp. Now, what does Klass say about all of this?
 
 [01:22:07] Travis Walton:  
-Well, I don't really care. You know, he he spoke about me and dragged my name through the mud for years and years and years and years, and all I've come out and to do is is to speak the correct version of things and and just let the chips fall where they may. I I don't have any intention of even you know caring what he has to say.
+Well, I don't really care. You know, he spoke about me and dragged my name through the mud for years and years and years and years, and all I've come out and to do is is to speak the correct version of things and and just let the chips fall where they may. I don't have any intention of even you know caring what he has to say.
 
 [01:22:27] Art Bell:  
 All right, Travis. This is probably a tough one, but I'm going to try it anyway. You know, as as you told us the whole story, and then we talked about the hypnotic regression. I noticed that as we got to that part of the missing time, even now, even here, even in this conversation, your voice began to lilt. You began to not be particularly responsive. In other words, there's still something there. And Mike, I'll just ask you, Mike. Do you think Travis knows some stuff about that time, consciously or even subconsciously, that he's just not going to tell us about?
 
 [01:23:13] Mike Rogers:  
-Oh, he he won't tell me, but I I feel there is.
+Oh, he won't tell me, but I feel there is.
 
 [01:23:18] Travis Walton:  
 Well, you know, come on. Nah, there's nothing to say.
@@ -1232,13 +1232,13 @@ Yeah, more than once by people that I feel represented probably a government age
 All right, Travis. Somebody else wants to know what sense of these creatures, the two types, did you have? Did you have any sense that they were not wanting to harm you? In other words, trying to relax you, or did you think they were demonic or evil? What sense did you have?
 
 [01:25:27] Travis Walton:  
-Well, you know, I guess I would have to describe two separate impressions. One would be the one that I had right when I was encountering them, and the other one would be one that I have now after time to reflect and you know adjust better to to the experience, the emotion of it. At the time, the human beings appeared to be rescuers to me, and I was very reassured, you know, by their their by their form, the similarity to myself, and the alien-looking creatures were. It was just so traumatic to me that you know I I viewed them at the time as the most monstrous, hideously formidable thing that I'd ever encountered in my life. But now, you know, in looking back, you know, I have to ask this question: What what actual hard evidence do I have to regard these things as, as hostile?
+Well, you know, I guess I would have to describe two separate impressions. One would be the one that I had right when I was encountering them, and the other one would be one that I have now after time to reflect and you know adjust better to to the experience, the emotion of it. At the time, the human beings appeared to be rescuers to me, and I was very reassured, you know, by their their by their form, the similarity to myself, and the alien-looking creatures were. It was just so traumatic to me that you know I viewed them at the time as the most monstrous, hideously formidable thing that I'd ever encountered in my life. But now, you know, in looking back, you know, I have to ask this question: What what actual hard evidence do I have to regard these things as, as hostile?
 
 [01:26:29] Art Bell:  
 Right.
 
 [01:26:29] Travis Walton:  
-And you know, I I can't come up with anything better than the fact that I was, it was the trauma of seeing them at the time, combined all simultaneously with this, with this pain I was feeling, with this feeling of suffocation, of claustrophobia, of being trapped, and just the suddenness of it all, you know, and you know, being unable to breathe gives one a panic kind of feeling that just just doesn't go away.
+And you know, I can't come up with anything better than the fact that I was, it was the trauma of seeing them at the time, combined all simultaneously with this, with this pain I was feeling, with this feeling of suffocation, of claustrophobia, of being trapped, and just the suddenness of it all, you know, and you know, being unable to breathe gives one a panic kind of feeling that just just doesn't go away.
 
 [01:26:55] Art Bell:  
 Yes, indeed. My wife is an asthmatic, and that's exactly what sets in and worsens it. Is a panic, when you can't breathe. There is absolute panic. You pushed one of these creatures, so they had physical form, didn't they?
@@ -1394,7 +1394,7 @@ I'm sure. Have you two begun to figure that there is more to this whole UFO thin
 Yeah, and I think that some of these things may come out.
 
 [01:35:08] Art Bell:  
-Oh, you have reason to believe there may be sort of a a magic day when somebody say from the government comes forward and says, "Okay, we do know more than we've told. Here it is."
+Oh, you have reason to believe there may be sort of a magic day when somebody say from the government comes forward and says, "Okay, we do know more than we've told. Here it is."
 
 [01:35:22] Travis Walton:  
 Well, we've uncovered some leads, and people are uncovering bits, pieces of evidence all the time.

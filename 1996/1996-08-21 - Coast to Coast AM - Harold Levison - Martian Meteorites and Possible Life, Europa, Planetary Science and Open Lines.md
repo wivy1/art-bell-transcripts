@@ -2656,7 +2656,7 @@ what what bit of media? What bit of media? Now, hold on a sec. Hold on. Let me f
 The prime example. Earth. Look look in any fashion magazine. Look at specific ads for certain manufacturers of clothing. Look at the models. They look like heroin addicts. We're crying out loud.
 
 [03:25:33] Art Bell:  
-Oh, all right. Well, thank you for the call, but I'm not buying into that at all. From Nagoya or any other part of the world. Now, what are you trying to say? They're thin. They look like they're they're using. Models have always been thin. The camera adds a good 10 pounds, maybe more. And so I refuse to believe that the message, in in some subliminal way, goes out to our youngsters that these people look good and thin, so they must be using cocaine. So that therefore I am going to use cocaine so I can look like that. If that's the best connection you can offer, I say, no way, no way. The the reason people are using drugs is the same reason they've been using drugs forever, because people think they make them feel good, because people want to escape reality, for whatever personal reason, they're using them, and the media may have some influence, but the obscure kind of influence you're talking about, I don't think so. Has there been a barrage of media showing youngsters using cocaine? No. No. In fact, I don't even think I could cite an example. People would be outraged. West of the Rockies, you're on the air.
+Oh, all right. Well, thank you for the call, but I'm not buying into that at all. From Nagoya or any other part of the world. Now, what are you trying to say? They're thin. They look like they're they're using. Models have always been thin. The camera adds a good 10 pounds, maybe more. And so I refuse to believe that the message, in in some subliminal way, goes out to our youngsters that these people look good and thin, so they must be using cocaine. So that therefore I am going to use cocaine so I can look like that. If that's the best connection you can offer, I say, no way, no way. The reason people are using drugs is the same reason they've been using drugs forever, because people think they make them feel good, because people want to escape reality, for whatever personal reason, they're using them, and the media may have some influence, but the obscure kind of influence you're talking about, I don't think so. Has there been a barrage of media showing youngsters using cocaine? No. No. In fact, I don't even think I could cite an example. People would be outraged. West of the Rockies, you're on the air.
 
 [03:26:52] Caller 26:  
 Hi. I was just curious if there's any place that you're not number one.
@@ -2827,7 +2827,7 @@ Huh.
 And just even looking down at the city of Hue, which we flew over, I had very mixed emotions. You know.
 
 [03:30:59] Caller 28:  
-Yes. Yes. I I got to go there just before it fell, and I used to go visit my father a month at a time when I went to you know Bangkok, Thailand. It's a very beautiful country, but you know, like I said, I love America, and I'm glad you're back. And I'm just happy to hear that I don't have to hear the reruns anymore.
+Yes. Yes. I got to go there just before it fell, and I used to go visit my father a month at a time when I went to you know Bangkok, Thailand. It's a very beautiful country, but you know, like I said, I love America, and I'm glad you're back. And I'm just happy to hear that I don't have to hear the reruns anymore.
 
 [03:31:18] Art Bell:  
 All right, thank you very much, hon.
@@ -2932,7 +2932,7 @@ well, I think the major benefit from decriminalizing marijuana would be to separ
 a different with that that remark because I know very few people that have fried brains from smoking pot.
 
 [03:33:58] Art Bell:  
-Well, that's what I just said. You misheard me. I said we need to tell the truth about marijuana and separate it from the other drugs because now you know a kid will smoke a, a little bit of pot. He'll say, " Gee, that didn't hurt me," and then it makes it so easy for him to go on and say, " Well, then they're lying about crack too," and and try crack. You see what I'm saying?
+Well, that's what I just said. You misheard me. I said we need to tell the truth about marijuana and separate it from the other drugs because now you know a kid will smoke a little bit of pot. He'll say, " Gee, that didn't hurt me," and then it makes it so easy for him to go on and say, " Well, then they're lying about crack too," and and try crack. You see what I'm saying?
 
 [03:34:20] Caller 30:  
 Yeah, I

@@ -44,7 +44,7 @@ But but starting at the beginning, as you asked, I must say I've never asked for
 Why? Why did - why were you curious? Was it a constituent?
 
 [00:04:44] Steven Schiff:  
-Well, I received - this goes back now to the end of 1993, and I started receiving letters from inside of New Mexico, and some from outside about the Roswell incident. Now, I've lived - I'm, I'm originally from Chicago, but I've lived in New Mexico and Albuquerque for over 26 years, so I've heard of the Roswell incident.
+Well, I received - this goes back now to the end of 1993, and I started receiving letters from inside of New Mexico, and some from outside about the Roswell incident. Now, I've lived - I'm originally from Chicago, but I've lived in New Mexico and Albuquerque for over 26 years, so I've heard of the Roswell incident.
 
 And again, as you said, for listeners who might not be familiar with it, the Roswell incident was 1947, and there, there is, there are two things that are not in dispute about it. Maybe only two things. The first is something crashed in 1947 near Roswell, and Roswell is located in southeast New Mexico.
 
@@ -350,7 +350,7 @@ Sure.
 [00:26:11] Steven Schiff:  
 Or particularly, I have a military background in another life, and the GAO reported that those records had been destroyed, and they said that they that they were destroyed without proper authority. Now, without proper authority means the military can't tell you who destroyed them or why.
 
-The military's response on that is essentially that other records were destroyed too. In other words, the the military can't offer any explanation as to why these messages don't exist. But they said, "Well, the 1950 year outgoing messages from Roswell Army Air Field have were also destroyed, and they were also destroyed without proper entries being made as to who destroyed them and under what authority."
+The military's response on that is essentially that other records were destroyed too. In other words, the military can't offer any explanation as to why these messages don't exist. But they said, "Well, the 1950 year outgoing messages from Roswell Army Air Field have were also destroyed, and they were also destroyed without proper entries being made as to who destroyed them and under what authority."
 
 [00:27:00] Art Bell:  
 What authority would it normally take to destroy, to order a destruction?
@@ -376,7 +376,7 @@ I too have a military background, and so I'll ask you this: How likely or how un
 [00:28:21] Steven Schiff:  
 Well, the I I can't really say. This goes back before my military career. The the GAO estimated after talking with the Air Force archivists that the records were in fact destroyed over 40 years ago. The records were probably destroyed, you know, before they said about 1956. So we don't know exactly when. So I don't know how common it was to be destroying records that perhaps shouldn't have been destroyed more than 40 years ago. A major problem, of course, is since the GAO has estimated that they were destroyed decades ago, they have really suggested no way of going further into this. I mean, it's not as if I can just call somebody into a congressional hearing and say, "Why did you destroy these day before yesterday?" It appears that they were destroyed decades ago, and we don't have an answer.
 
-The Air Force implies that the destruction of records during this era was common. The only example they cite was Roswell for the year 1950, but they they and in fact the batches were in the records were destroyed from late 46 to early 49, and then the Air Force says 1950 was destroyed, and that's their explanation. And I I simply am unable to take it any further.
+The Air Force implies that the destruction of records during this era was common. The only example they cite was Roswell for the year 1950, but they they and in fact the batches were in the records were destroyed from late 46 to early 49, and then the Air Force says 1950 was destroyed, and that's their explanation. And I simply am unable to take it any further.
 
 [00:29:34] Art Bell:  
 So you're stuck at this point.
@@ -390,7 +390,7 @@ And time after time, I saw the report. They came back and said no.
 [00:29:55] Steven Schiff:  
 It's my understanding by those who've studied this incident far more than I have that, for example, the Central Intelligence Agency, which says in this report that they have no records on Roswell, was never point blank asked and responded in the past, and so that would be an accomplishment. As for example, the Federal Bureau of Investigation was asked point blank, "Do they have anything?" and and they have not. You know, they have their response, and there was essentially they say no, except that they did recognize the teletype I referred to a moment ago.
 
-I think probably the the most important accomplishment was going back here to the fact that the Air Force acknowledged this wasn't a weather balloon, and it it didn't take a rocket scientist, as they say, to to come to to that conclusion, but that was the first time that the military has said it wasn't what we've been saying for almost 50 years.
+I think probably the most important accomplishment was going back here to the fact that the Air Force acknowledged this wasn't a weather balloon, and it it didn't take a rocket scientist, as they say, to to come to to that conclusion, but that was the first time that the military has said it wasn't what we've been saying for almost 50 years.
 
 [00:30:52] Art Bell:  
 All right. Well, there is a survey out, just breaking news this morning, that about three out of four people do not trust the government. You are part of the government, so in behalf of the government, how do you respond to that? I mean, Roswell is a perfect situation that fits right into the mold, and we could go through the years and come forward to Waco today. And three out of four Americans don't trust the government. Should we believe this story, in your opinion, about the destroyed records?
@@ -544,7 +544,7 @@ Anyway, this is what the this is what the film shows, and once again, it's like 
 Sure.
 
 [00:41:10] Steven Schiff:  
-But anyway, it it again they proceeded to be be doing an autopsy in this alien and removing certain organs and examining them, and I I only have one conclusion at this time. If if this was a hoax, it it took some degree of planning. In other words, this was not a matter of two people having too much to drink at a party and saying, "Let's pull out the video cam,
+But anyway, it it again they proceeded to be be doing an autopsy in this alien and removing certain organs and examining them, and I only have one conclusion at this time. If if this was a hoax, it it took some degree of planning. In other words, this was not a matter of two people having too much to drink at a party and saying, "Let's pull out the video cam,
 
 [00:41:33] Art Bell:  
 That's right.
@@ -634,7 +634,7 @@ Hard to imagine he wouldn't be.
 [00:46:34] Steven Schiff:  
 I say, assuming this is true, I'm not sure what the what the exactly the why that's a negative, why that why that's an accusation. The White House has talked about, excuse me, not the White House, but the witnesses have been testifying about. The president has been asked to be kept continually informed, as if to say the president listened, or you know, the information got to the president, and he just stoically sat there, and said nothing at all about it.
 
-So the the witnesses confirm that the White House made an individual request to people keep the president directly informed, and there are witnesses who did that without going through the attorney general. Webb Hubbell, who, who's of course a former person, was a personal associate of the president, and later became briefly, I think, the number three person at the Justice Department, said he would call the White House, not necessarily talk to the president directly, but call the White House and tell them what was what was going on. So I'm not altogether sure how different what Congressman Zeliff is saying is from what the White House is saying.
+So the witnesses confirm that the White House made an individual request to people keep the president directly informed, and there are witnesses who did that without going through the attorney general. Webb Hubbell, who, who's of course a former person, was a personal associate of the president, and later became briefly, I think, the number three person at the Justice Department, said he would call the White House, not necessarily talk to the president directly, but call the White House and tell them what was what was going on. So I'm not altogether sure how different what Congressman Zeliff is saying is from what the White House is saying.
 
 Now, the Attorney General will testify in person
 
@@ -788,7 +788,7 @@ In other words, what I think is starting to come out of the hearings is that the
 Against. I understand all advice of people who knew about cults.
 
 [01:00:23] Steven Schiff:  
-Well, they got mixed advice on it. I would say this: the question is, when they briefed the attorney general, did they eliminate the the the possible counter counter scenarios of David Koresh coming out because they didn't believe it, or did they explain everything? In other words, when they went to Janet Reno, did they just say, "Well, there's no hope for anything, any kind of peaceful surrender"? Therefore, we've got to just do something here, without ever telling the attorney general all of the all of the possibilities.
+Well, they got mixed advice on it. I would say this: the question is, when they briefed the attorney general, did they eliminate the possible counter counter scenarios of David Koresh coming out because they didn't believe it, or did they explain everything? In other words, when they went to Janet Reno, did they just say, "Well, there's no hope for anything, any kind of peaceful surrender"? Therefore, we've got to just do something here, without ever telling the attorney general all of the all of the possibilities.
 
 It seems to me that they had an obligation to explain all of the possibilities, even if they didn't believe that David Koresh would come out. I think they had an obligation to tell the attorney general what was going on, and I hope, among other things, we'll find out tomorrow if that was done.
 
@@ -804,7 +804,7 @@ I can only assume that the Attorney General meant based upon the information I w
 Yeah,
 
 [01:02:16] Steven Schiff:  
-It seems that way. But later this morning, we will hear the testimony. If if I can talk about Waco a little bit more here, I want to say that once again, once again, the main purpose of the hearings is people can get their own information and make their own decision. I've come to some conclusions, but that doesn't mean that I think everybody should come to the same conclusion I have because they're free to listen to the same testimony.
+It seems that way. But later this morning, we will hear the testimony. If I can talk about Waco a little bit more here, I want to say that once again, once again, the main purpose of the hearings is people can get their own information and make their own decision. I've come to some conclusions, but that doesn't mean that I think everybody should come to the same conclusion I have because they're free to listen to the same testimony.
 
 [01:02:43] Art Bell:  
 Well, do you care? Do you care to tell us what you-
@@ -852,7 +852,7 @@ And just one example that demonstrates that is that they got military-type train
 That's the only reason to violate Posse Comitatus, as I understand.
 
 [01:07:03] Steven Schiff:  
-I I don't know that I would say this violates the Posse Comitatus Act in training, but military policy was that this unit's purpose was this headquarters' purpose, actually called Joint Task Force Six. Its purpose was to to be involved in anti-drug efforts. The Bureau of Alcohol, Tobacco, and Firearms wanted military training for their agents, so they simply told the military, "This is a drug operation." It was never a drug operation. The search warrant and arrest warrant were always for firearms violations.
+I don't know that I would say this violates the Posse Comitatus Act in training, but military policy was that this unit's purpose was this headquarters' purpose, actually called Joint Task Force Six. Its purpose was to to be involved in anti-drug efforts. The Bureau of Alcohol, Tobacco, and Firearms wanted military training for their agents, so they simply told the military, "This is a drug operation." It was never a drug operation. The search warrant and arrest warrant were always for firearms violations.
 
 Now I conclude from that that BATF misrepresented its mission to the military because it was the only way they could get this training, at least at least without having to reimburse the government for it, the military that is. And it's evidence that, by gosh, the only plan they had seriously in mind was they were going to charge up the hill and have a press conference. And that is a far graver situation, combined especially with, I think, a great deal of ineptness at the Treasury Department in its supervisory responsibility over this agency, which all goes a lot farther than whether supervisors in the field should have called it off at some point. So that's an issue too.
 
@@ -963,7 +963,7 @@ I was wondering, Congressman Schiff, if you saw the FBI agent today's testimony 
 Well, all right, that that's quite a bit to handle right there. Let's hold it there. The testimony of the FBI agent who said he saw somebody lighting a fire.
 
 [01:16:51] Steven Schiff:  
-I may be, I may be, I may be misrecollecting. I don't, I don't remember being that absolute about it. But the testimony does appear to be that the fire started inside, and the most reasoned then conclusion is that it was it was it was deliberately set inside. I I I think that's the preponderance of the evidence. I I just have not quite ruled out the possibility that since electricity was cut off and there are lanterns all over, and this massive assault started on the compound just a few minutes after one vehicle went forward, other another possibility. But I agree that's the that's where the majority of evidence certainly certainly lies. With respect to Roger Altman's memo, You raise a very good point about what what were the alternatives and what were the risks.
+I may be, I may be, I may be misrecollecting. I don't, I don't remember being that absolute about it. But the testimony does appear to be that the fire started inside, and the most reasoned then conclusion is that it was it was it was deliberately set inside. I think that's the preponderance of the evidence. I just have not quite ruled out the possibility that since electricity was cut off and there are lanterns all over, and this massive assault started on the compound just a few minutes after one vehicle went forward, other another possibility. But I agree that's the that's where the majority of evidence certainly certainly lies. With respect to Roger Altman's memo, You raise a very good point about what what were the alternatives and what were the risks.
 
 I think that that frankly the attorney general had risks under any possible decision that were made. My point about the memo was when you get that, do you throw it away or do you put your number two person in your department, who started this whole situation - now, they're not just bystanders - into touch with the Justice Department? I'm saying that the Treasury Secretary of the Treasury should have passed on the memo to the Attorney General. If the Attorney General wanted to then discount it in her responsibility to make a decision here, then that I think she had the authority to do it, but to just stop it.
 
@@ -1033,7 +1033,7 @@ At ten.
 And at ten, that's right. And I found her testimony believable. But the point is, why was it there? David Koresh was not being investigated by the Bureau of Alcohol, Tobacco, and Firearms for child rape, outrageous as that offense is. The BATF was investigating him and was putting together this search warrant and this raid for firearms violation, and I believe that testimony was introduced, and particularly with no effort made to conceal the child's identity, which is normally the case in a child abuse trial. I think to dominate the media, and and it worked like like a charm. I'm sorry the media was so predictable, but the headlines.
 
 [01:23:36] Art Bell:  
-Actually, I thought it started the several days before that, the day before the hearings began, or actually the Friday night before they began. NBC did a big show on Waco that I thought, in balance, was quite pro-government, and so there was a big media drive and a very. I I must actually, in a way, compliment the Democrats for getting that young lady up there from a public relations point of view, did exactly what they wanted to do.
+Actually, I thought it started the several days before that, the day before the hearings began, or actually the Friday night before they began. NBC did a big show on Waco that I thought, in balance, was quite pro-government, and so there was a big media drive and a very. I must actually, in a way, compliment the Democrats for getting that young lady up there from a public relations point of view, did exactly what they wanted to do.
 
 [01:24:02] Steven Schiff:  
 The headlines in a certain Washington paper that's supposed to be a respectable paper, the front-page headlines talked about David Koresh's lust.
@@ -1074,7 +1074,7 @@ Well, you know, the bottom line for the children was it couldn't have been much 
 Well, our government and our people in America are splitting. Will Wac- Will the Waco hearings? Will all the rest of this bring us any closer? Will we be any closer when it's over? Do you guess it's calling for a supposition? But
 
 [01:26:55] Steven Schiff:  
-I don't think the hearings will necessarily change anyone's view. I can tell you all of us doing these hearings are getting a great deal of mail and phone calls, and I think people's basically preconception about whatever it might be about Waco will stay the same. I think, though, that that the Congress has shown that if there is a subject of immense interest in the public and and of legitimate concern, that we're going to make sure that everything possible comes out.
+I don't think the hearings will necessarily change anyone's view. I can tell you all of us doing these hearings are getting a great deal of mail and phone calls, and I think people's basically preconception about whatever it might be about Waco will stay the same. I think, though, that that the Congress has shown that if there is a subject of immense interest in the public and of legitimate concern, that we're going to make sure that everything possible comes out.
 
 [01:27:23] Art Bell:  
 Congressman, we've got to hold it there. We're out of time, and you've got to go to bed. You've got a big day coming up.
@@ -1127,7 +1127,7 @@ I personally take the first view. It's the same reason I oppose any return to so
 
 Last week, House Speaker Newt Gingrich said he thinks Vincent Foster did not commit suicide. Quite a thing to say, which means, of course, he thinks Vince Foster was murdered. So you have to imagine he imagines a cover-up. Let me tell you what William Safire of The New York Times said over the weekend on Meet the Press. Thought it was good. He said, Vince Foster's suicide was related to Whitewater. The files on that were taken the night Vince Foster, in quotes, committed suicide. If he did, something is being hidden, or not. But nobody ever says this. This is the question. Quoting William Safire, quote: "Did Governor Clinton take a bribe? Then, did he, as president, obstruct the investigation into it?" End quote. That's a damn good question. Do you believe our president took a bribe? And did he then further obstruct the investigation into that, but Safire went on to say exactly what I told you last week. This won't, he said, or will not lead to impeachment. The Republicans want Bill Clinton there to run against. Both of these, if true, would be horrible indictments of everything that we are and think we believe we are.
 
-And as Congressman Schiff said, let people laugh. You know there are a lot of people out there who ridicule his efforts to, you know, try to find out what really went on at Roswell. And any time you mention UFOs or any of the rest of it, it makes it easy for the the talking heads out there to laugh and say, "Oh, isn't that ridiculous?" and all the rest of it. But as he pointed out, we do have this thing called the First Amendment, and he believes, and I believe, the American people have the right to know whether it concerns Roswell or Waco or Whitewater and the Vince Foster death. We've got a right to know.
+And as Congressman Schiff said, let people laugh. You know there are a lot of people out there who ridicule his efforts to, you know, try to find out what really went on at Roswell. And any time you mention UFOs or any of the rest of it, it makes it easy for the talking heads out there to laugh and say, "Oh, isn't that ridiculous?" and all the rest of it. But as he pointed out, we do have this thing called the First Amendment, and he believes, and I believe, the American people have the right to know whether it concerns Roswell or Waco or Whitewater and the Vince Foster death. We've got a right to know.
 
 But look at what this story is saying. It's saying that there is something here. William Safire saying, "Yes, this is very serious," and the question is whether the president of the United States took a bribe, then obstructed the investigation into that. If he did, that's an impeachable offense, clearly impeachable. But then Safire is going on to say, "But there's not going to be any impeachment because the Republicans want him there to run against." My God, that's an, it's really a terrible indictment when you consider it, of of both possibilities, isn't it? One that we've got a president that committed a cover-up, the allegation that would be equivalent to, or even greater than, in importance, what Richard Nixon did. But we're not going to do anything about it because we're worried that he'd be impeached, or he'd have to resign and go back to Arkansas or wherever it is that he would go, and it wouldn't be used because the Republicans want to win the election. Now that's pretty damning, no matter which way you look at it.
 
@@ -1681,7 +1681,7 @@ She was also told that there was a high likelihood that those kids were being mo
 
 Just because David Koresh decided to commit suicide, he shot some of those kids in the back of the head. By the way, there were bullet holes in their skulls. It's proven now. Even the Republicans admit that he started the fire in three different places on the inside. So the government's aggression did not start that fire, which resulted in the deaths of 90 people. And she's going to prove that today.
 
-And as far as this false accusation, Mr. Zeliff, whatever his name is, has absolutely no proof that Bill Clinton made that decision. He was informed of what was going on. Yes, but he said from the very beginning he left the decision in the proper hands of the Attorney General because that's where the jurisdiction lies. And it's all going to be proven. The Republicans have found nothing that they can hang Reno or Clinton on, and they're upset. They're frustrated, so they're, they're reaching for stars. They're speculating, and it's not going to sell with American people.
+And as far as this false accusation, Mr. Zeliff, whatever his name is, has absolutely no proof that Bill Clinton made that decision. He was informed of what was going on. Yes, but he said from the very beginning he left the decision in the proper hands of the Attorney General because that's where the jurisdiction lies. And it's all going to be proven. The Republicans have found nothing that they can hang Reno or Clinton on, and they're upset. They're frustrated, so they're reaching for stars. They're speculating, and it's not going to sell with American people.
 
 [02:15:08] Caller 14 (Peter):  
 Okay, Doc Democrat, I give you, I give you all that. Now let me give you a quick retort, and I'll let you go. First of all, your specious remark, 'it's all going to be proven.' Who are you to say, as God-given right to ask to say, it's all going to be proven? Are you up there in judgment of what's going to be proven ahead of time?
@@ -1692,7 +1692,7 @@ No, but sir, I, I, I watch everything very closely.
 [02:15:29] Caller 14 (Peter):  
 My turn, Mr. Doc Democrat. My turn right now.
 
-And as far as the the bullets in the in the kid's head, you ask some of those ATF members where it is. How come it is that they got for souvenirs? I want America to know this- for souvenirs in their possession. It was asked to retrieve from them, their own department at ATF, the skulls of these kids. That is an atrocity. That is an absolute atrocity.
+And as far as the bullets in the in the kid's head, you ask some of those ATF members where it is. How come it is that they got for souvenirs? I want America to know this- for souvenirs in their possession. It was asked to retrieve from them, their own department at ATF, the skulls of these kids. That is an atrocity. That is an absolute atrocity.
 
 And let me remind you one last thing: as a Vietnam veteran, you have no knowledge, no knowledge whatsoever about CS gas. You have no knowledge.
 
@@ -1718,7 +1718,7 @@ To you people.
 You people are a closet Nazi, just like my kindred. A closet Nazi. Thank you very much, Art Bell. I cannot stomach this son of a bitch any longer.
 
 [02:16:40] Art Bell:  
-All right. Well, I guess that ends the debate there. Well, I guess that could be expected. I wonder if that's a preview of what we're going to get a little later today on Capitol Hill, maybe without some of the, the epithets. We'll have to wait and see.
+All right. Well, I guess that ends the debate there. Well, I guess that could be expected. I wonder if that's a preview of what we're going to get a little later today on Capitol Hill, maybe without some of the epithets. We'll have to wait and see.
 
 Art, regarding Waco hearings, I had high hopes that these so-called hearings would divulge the truth to the American people. Ha! I should have known that all we'd see was a superficial kangaroo court session. The Democrat Party likes to remind us of the Watergate cover-up, but I don't recall any people dying in Watergate. But people did go to prison over it. So there you are. That's Ray in Bellingham, Washington. Was some nice, nice words that would be too self-serving for me to read. So there's a lot going on. A lot going on in the news right now.
 
@@ -1792,7 +1792,7 @@ Well, the truth would go a long way toward that. If somehow, out of the hearings
 See, that's that's the big problem that most people don't understand. It doesn't make any difference if you're Republican or Democrat. Nobody wants to make the government seem like the whole thing's falling apart, you know, to hell in a handbasket.
 
 [02:22:04] Art Bell:  
-Exactly. I I appreciate your call. Where are you?
+Exactly. I appreciate your call. Where are you?
 
 [02:22:08] Caller 16:  
 Peoria, Illinois.
@@ -1894,7 +1894,7 @@ And it was neat to be able to talk to you.
 [02:25:17] Art Bell:  
 Well, thank you. Thank you for the call. And call again. Take care.
 
-Yes, this program, no matter what anybody says, kind of rocks and rolls all over the place, and whether it's Scallion, or Congressman Schiff, or the weather, and I I do have a lot to say, by the way, about the weather.
+Yes, this program, no matter what anybody says, kind of rocks and rolls all over the place, and whether it's Scallion, or Congressman Schiff, or the weather, and I do have a lot to say, by the way, about the weather.
 
 I am convinced that we are undergoing a change. I realize that anything in any given year can occur, but it has been too hot. There have been too many deaths. The weather is showing us patterns that I believe are unusual and represent a change. I've got a lot of people faxing me about this. I'm going to pick out a couple of people who study the weather, and I think I'm going to have them on as guests. This is CBC.
 
@@ -1929,7 +1929,7 @@ No, I'm not sure about that. I, I would suspect you are correct. I remember runn
 [02:29:53] Caller 18 (Libertarian Nationalist):  
 Yeah, well, it it teared my eyes up a little bit, but I didn't feel any discomfort or any throat constriction, or it affected different people differently, but I think the administration is putting out that line with a complicit media that this is tear gas when, in fact, it's not the CS gas.
 
-Art, I haven't seen any of the the hearings, but from what I've heard, the the Republicans haven't exactly been going for the jugular.
+Art, I haven't seen any of the hearings, but from what I've heard, the the Republicans haven't exactly been going for the jugular.
 
 [02:30:22] Art Bell:  
 Well, well, I would say that's accurate. Yes, but the jugular is up toward the upper part of the body.
@@ -1956,7 +1956,7 @@ What do you think?
 As I understand it, though, in this in this hearing, can't the the Republicans circumvent that? Isn't there another procedure for calling for a special prosecutor?
 
 [02:31:07] Art Bell:  
-Well, I suppose there could be. If you'll recall back to the Nixon years, that was done. But I I doubt that it's going to come to that. I think, though, you're going to see some going for the jugular today in the hearing. So don't miss it. They beginning, I think, at seven o'clock Pacific time.
+Well, I suppose there could be. If you'll recall back to the Nixon years, that was done. But I doubt that it's going to come to that. I think, though, you're going to see some going for the jugular today in the hearing. So don't miss it. They beginning, I think, at seven o'clock Pacific time.
 
 [02:31:31] Caller 18 (Libertarian Nationalist):  
 Well, very good. I hope Doc Democrat is bitterly disappointed.
@@ -2033,7 +2033,7 @@ I didn't.
 Actually, it was actually it was an outtake from the movie. Yeah. It really wasn't in the movie, but it was from an outtake. Ignore that one. I'm talking about the ones that are said to be real. What did you think of those?
 
 [02:33:25] Caller 19 (Josh):  
-Well, I don't know. The head was quite contradictory to what I've seen before. The triangular head and all that. I I didn't notice the eyes very much. I couldn't tell what they looked like.
+Well, I don't know. The head was quite contradictory to what I've seen before. The triangular head and all that. I didn't notice the eyes very much. I couldn't tell what they looked like.
 
 [02:33:40] Art Bell:  
 You couldn't?
@@ -2244,7 +2244,7 @@ Oh.
 And I, I don't. I, I like Bob Dole, but he's the wrong man to run against Clinton.
 
 [02:40:24] Caller 22:  
-That's true, and the problem with Bob Dole is right now he's talking about how he presents leadership is his main goal, and he's running the Senate, and he's not getting enough of the Republican contract through. Too much of it's getting bogged down, and he he comes across looking very weak in that leadership role that he presently has. So I think he should stop wasting time bashing Hollywood and start trying to get through some of these Republican ideas that sailed through the House under Newt Gingrich.
+That's true, and the problem with Bob Dole is right now he's talking about how he presents leadership is his main goal, and he's running the Senate, and he's not getting enough of the Republican contract through. Too much of it's getting bogged down, and he comes across looking very weak in that leadership role that he presently has. So I think he should stop wasting time bashing Hollywood and start trying to get through some of these Republican ideas that sailed through the House under Newt Gingrich.
 
 [02:40:55] Art Bell:  
 All right, sir. Thank you. I don't blame all that on Bob Dole. Look, it is the traditional role of the Senate to go slow. Bob Dole is arguably no better. No matter what he does, he is not going to get the majority of the contract through. It's just not going to happen. Or if it happens, it's going to happen very slowly, and a good portion of it is going to suffer the veto pen of the president. I know all that, and I'm not saying that Bob Dole is not a good candidate because of that.
@@ -2564,7 +2564,7 @@ One thing that really bothers me, and and I haven't heard anybody really comment
 I know, but even even whether whether you're talking about allegations of child abuse or you're talking about possible weapons violations, none of it, none of it justifies all the people killed.
 
 [03:01:27] Caller 27:  
-Not a thing. That's that's the point, and I do not agree with David Koresh. I I don't know him well enough to disagree. All I know is the way our government handled it was, in my opinion, very improper. They're using cop outs, very cheap cop outs that the Republicans seem to be allowing them to get away with, which I don't understand. Being a Republican myself, a moderate to conservative person, I'm very disappointed in the whole process. I don't really truly understand what's going on here. If there was no intention of ever getting to the truth, they should not have put the American people through this, allowing them to believe that the truth was going to come out. Now I listened to you prior to the hearing starting, and you were a man that sounded very excited that now America is going to know the truth. I shared that same feeling, Art. I thought it's time, but as we've watched the hearings, it's one of the largest farces I've seen pulled on the American people. And even though I am a moderate conservative Republican, I am so disappoint- disappointed in the actions of most of the Republicans involved that I don't see what hopes they have for next year, as far as another sweep such as we had in-
+Not a thing. That's that's the point, and I do not agree with David Koresh. I don't know him well enough to disagree. All I know is the way our government handled it was, in my opinion, very improper. They're using cop outs, very cheap cop outs that the Republicans seem to be allowing them to get away with, which I don't understand. Being a Republican myself, a moderate to conservative person, I'm very disappointed in the whole process. I don't really truly understand what's going on here. If there was no intention of ever getting to the truth, they should not have put the American people through this, allowing them to believe that the truth was going to come out. Now I listened to you prior to the hearing starting, and you were a man that sounded very excited that now America is going to know the truth. I shared that same feeling, Art. I thought it's time, but as we've watched the hearings, it's one of the largest farces I've seen pulled on the American people. And even though I am a moderate conservative Republican, I am so disappoint- disappointed in the actions of most of the Republicans involved that I don't see what hopes they have for next year, as far as another sweep such as we had in-
 
 [03:02:56] Art Bell:  
 You know, I'm starting- Thank you. I'm starting to care a lot less about them, the Republican hopes, the Democrat hopes, than I am for America. Is that a non-partisan expression for you, or what? I have hopes too, and I share a lot of conservative ideology, but I'm frankly scared to death of where we're headed right now. I really mean that. Scares the hell out of me.

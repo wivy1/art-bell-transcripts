@@ -72,7 +72,7 @@ Yes, and about a 12-foot offset. That's pretty darn impressive. That was almost 
 So a 25-mile earth crack.
 
 [00:11:33] Jim Berkland:  
-12 feet. 12 feet. Up to 15 feet at one place. I have I've seen both numbers. Wow. Went right through Lava Lake, and apparently, as you fly over it, it's very impressive because it's not just one clean break; it's just an anastomosing series of cracks, and it's similar to, to the Landers quake, except this was on the next fault over, from all of the about four quakes, Emerson Lake, and, yeah, about the four of them. Well, yeah,
+12 feet. 12 feet. Up to 15 feet at one place. I have I've seen both numbers. Wow. Went right through Lava Lake, and apparently, as you fly over it, it's very impressive because it's not just one clean break; it's just an anastomosing series of cracks, and it's similar to the Landers quake, except this was on the next fault over, from all of the about four quakes, Emerson Lake, and, yeah, about the four of them. Well, yeah,
 
 [00:12:03] Art Bell:  
 this is the other thing I want to know. When when the quake occurred, shortly thereafter, they were saying, "Oh, this is an aftershock to." I forgot. I think they said the Landers quake or something,
@@ -282,7 +282,7 @@ The electronic glitches in electronic equipment.
 Huh.
 
 [00:25:10] Jim Berkland:  
-He he said there was no north-south component, which really surprised him. He said this was east-west, and west there's nothing much going on, so he was afraid it was east of us, and east of him. And he said this could be a killer. I understand one camping lady did die of a heart attack.
+He said there was no north-south component, which really surprised him. He said this was east-west, and west there's nothing much going on, so he was afraid it was east of us, and east of him. And he said this could be a killer. I understand one camping lady did die of a heart attack.
 
 [00:25:27] Art Bell:  
 Oh, I had not heard that. Yeah. Otherwise, though, of course, amazingly, really amazingly, except for those very small towns right near the epicenter, the damage was really minimal. The loss of life, minimal. One is always bad, but I mean, after all, for a seven-point earthquake, it's almost unheard of.

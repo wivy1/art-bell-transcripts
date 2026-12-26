@@ -346,7 +346,7 @@ The Dead Sea Scrolls have always fascinated me. But what's your take on it? Are 
 I guess what I'm saying is that the Catholic Church isn't the kindest for centuries, and has been known. I mean, they did an assassination of the esteemed people and stole all their literature, and that's how.
 
 [00:33:59] George Noory:  
-Well, no, I'm I'm Catholic, and I'm sure a lot of other people are Catholic, and but with every religion, since the beginning of mankind, you have had religions taking advantage of people for their own self righteous means. There's no doubt about religions have had problems, and you know you know there's been talk about about the banking system throughout the church and everything else, and I'm not telling anybody anything they haven't already heard or read about. But you know, every religion, every religion has had some of its own evil involved in it. Thanks for the call, Elizabeth. Let's move on to the wild card caller, Flagstaff, Arizona.
+Well, no, I'm Catholic, and I'm sure a lot of other people are Catholic, and but with every religion, since the beginning of mankind, you have had religions taking advantage of people for their own self righteous means. There's no doubt about religions have had problems, and you know you know there's been talk about about the banking system throughout the church and everything else, and I'm not telling anybody anything they haven't already heard or read about. But you know, every religion, every religion has had some of its own evil involved in it. Thanks for the call, Elizabeth. Let's move on to the wild card caller, Flagstaff, Arizona.
 
 Austin, you're on Coast to Coast. Hi, Austin.
 

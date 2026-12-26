@@ -668,7 +668,7 @@ All right. All right, and that's not what you're doing. This is from the Akashic
 Yes, and when we're doing a reading with someone, or we're sitting down with someone, we're actually working with their guides as well as ours. We have different guides that we work with. As we elevate in consciousness, we do attract higher and higher level beings. At least that's what we believe.
 
 [00:57:05] Art Bell:  
-When did you turn from doing individual readings for people, which I don't do on the air, to to doing, for example, predictions for the coming millennium? Well,
+When did you turn from doing individual readings for people, which I don't do on the air, to doing, for example, predictions for the coming millennium? Well,
 
 [00:57:21] Unknown Speaker 7:  
 We have been predicting things like earthquakes and different natural events and disasters for a while. We were involved in the Northridge earthquake, which was huge. So ever since then, we've kept an earthquake file. And since we're coming up on the millennium, we thought, well, let's try this. Let's see about doing prophecies for the millennium. And it's amazing the information that we've gotten through. It's pretty pretty interesting. Actually, we were just doing some preparation work for your show a couple days ago, and we got the information in about the Egypt air crash and the exact number of people that would die the very day that it happened. A day, you know, actually the day before the crash. So it was quite amazing. We weren't expecting to pull something in that would happen that.
@@ -2762,7 +2762,7 @@ This is Paul from Wisconsin.
 Paul from Wisconsin.
 
 [02:32:38] Caller 37 (Paul):  
-Yes. I unfortunately do not have internet, and I was wondering if you could tell me what supposedly is going to happen on November seventh, to to the best of your knowledge.
+Yes. I unfortunately do not have internet, and I was wondering if you could tell me what supposedly is going to happen on November seventh, to the best of your knowledge.
 
 [02:32:52] Art Bell:  
 All I can tell you is that there is a big rumor that something is going to fall from the sky. three somethings actually, will fall from the sky on November 7th. But as far as I know, it is only that, a rumor.
@@ -2858,7 +2858,7 @@ Okay.
 And I was just wanting. I don't know how long I'm going to get my cell phone to work. I'm going to be going into a dead area, but I was wondering if they could update us on Rodney and Everett, the guy that captured the spirit.
 
 [02:41:01] Art Bell:  
-Okay. Well, I'll I say I'll say what I can. I had a lot of echo there too. The last I heard, the spirit is loose. There is no update from the program you heard, unless you had not heard the the last portion of it, in which Rodney was released, and apparently has moved on to wherever spirits move on to. That was the only update. Rodney is gone. Wildcard line, you're on the air. Hello.
+Okay. Well, I'll I say I'll say what I can. I had a lot of echo there too. The last I heard, the spirit is loose. There is no update from the program you heard, unless you had not heard the last portion of it, in which Rodney was released, and apparently has moved on to wherever spirits move on to. That was the only update. Rodney is gone. Wildcard line, you're on the air. Hello.
 
 [02:41:35] Caller 40 (Mike):  
 Hi, this is the Mike from Elk Grove Village. Listen to me on W T A M, Cincinnati, and then I switch over to W J T W M T T J M. I'm not sure. W

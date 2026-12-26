@@ -1440,7 +1440,7 @@ And I'd like to ask a couple questions. One is, what is the difference between h
 [01:21:25] Louis Turi:  
 Very good, very good. What happened is, you see, I was born in the same village that Nostradamus in the south of France, and before they turned his house into a museum, I was lucky enough to go and look and study his- his type of astrology.
 
-Remember, for all- all the people out there who are using Nostradamus' work to do predictions, you know, it's- it's a difficult situation here. You have to take the 15th-century French, change it into our French. Then you have to speak our local dialect called the Provençal. And most of all, you have to do the astrology used to do, which is divine astrology.
+Remember, for all- all the people out there who are using Nostradamus' work to do predictions, you know, it's a difficult situation here. You have to take the 15th-century French, change it into our French. Then you have to speak our local dialect called the Provençal. And most of all, you have to do the astrology used to do, which is divine astrology.
 
 So that's the one I use. That's the one I master. That's the one I have- have a specific program made by Halloran Software in LA. I'm the only one who does this, and I teach it. And I also not only my classes with my students here in Phoenix, but also by mail and videotapes.
 

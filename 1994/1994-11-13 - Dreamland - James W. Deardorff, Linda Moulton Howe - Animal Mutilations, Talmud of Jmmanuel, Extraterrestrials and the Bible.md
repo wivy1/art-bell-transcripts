@@ -682,7 +682,7 @@ I've been listening to some of the comments made by Jim Deardorff.
 Yes.
 
 [00:53:40] Caller 1 (Emily):  
-Huh. I, I need to mention or preface that I I am a parapsychologist, a ufologist, and a contactee, and I do need to say that his research, in my estimation, is is not foreign to me. I really accept the fact that Jesus is an alien. In fact, I would go so far as to say that Mother Mary may have been a abductee who may have been implanted with a-
+Huh. I, I need to mention or preface that I am a parapsychologist, a ufologist, and a contactee, and I do need to say that his research, in my estimation, is is not foreign to me. I really accept the fact that Jesus is an alien. In fact, I would go so far as to say that Mother Mary may have been a abductee who may have been implanted with a-
 
 [00:54:21] Art Bell:  
 Listen. Even even abductees have to turn their radios off when they get on the air. So.
@@ -806,7 +806,7 @@ All right. Or as the baby is actually born into the world. Of course, it is a ve
 That's right.
 
 [01:01:31] Art Bell:  
-And so you're you're a little unclear from this work when when that occurs.
+And so you're a little unclear from this work when when that occurs.
 
 [01:01:38] James W. Deardorff:  
 Well, we wouldn't be able to trust anything we heard anyhow, unless we could check it out for ourselves. And we have no device that will test for the presence or absence of a spirit.
@@ -1000,7 +1000,7 @@ Hi, Joe.
 Good show you got tonight, and I'd just like to ask your guest one question, and that is if he is familiar with the book Holy Blood, Holy Grail.
 
 [01:15:14] James W. Deardorff:  
-Yes, I've I've read that. I have that book.
+Yes, I've read that. I have that book.
 
 [01:15:17] Caller 7 (Joe):  
 And what is your response to that? And I'll hang up and listen.
@@ -1252,7 +1252,7 @@ Hi. I'm calling from Seattle.
 Seattle. Yes.
 
 [01:30:33] Caller 10:  
-I was wondering, maybe you covered this a little bit. Why this occurred just this one time so long ago, and is the second coming that some people think is going to occur going to be another kind of alien human mutation, and and what the reason behind these two, if there is going to be a second one, these two things happening is.
+I was wondering, maybe you covered this a little bit. Why this occurred just this one time so long ago, and is the second coming that some people think is going to occur going to be another kind of alien human mutation, and what the reason behind these two, if there is going to be a second one, these two things happening is.
 
 [01:30:54] Art Bell:  
 All right.

@@ -245,7 +245,7 @@ Information clearly is power.
 There's no question about it.
 
 [00:39:28] Caller 4 (Fred):  
-Sure, sure. I think essentially, you know, the more you have, the more of it you want to have. And I think the more of it, it's just like anything else. Power corrupts. And I think that you know one tends to think that the more of it I have, that I don't need anything else. That I I can do anything I want to do, and I think that in and of itself is dangerous. I think it's also an assertion of self. You know, I just think that you know it basically causes separation. I think it's almost I think it can almost be attributed there's maybe a similarity to that, and maybe I was going to go so far as make another biblical analogy, like the apple. You know, you will be like God, and I do believe there's something to that, and I think maybe the fear that I think some people make sense in it is that there is something there's something wrong with it when it gets out of control. I think people do idolize and worship it. I really do. I think they may not be aware that they do that, but I think a lot of people do worship technology.
+Sure, sure. I think essentially, you know, the more you have, the more of it you want to have. And I think the more of it, it's just like anything else. Power corrupts. And I think that you know one tends to think that the more of it I have, that I don't need anything else. That I can do anything I want to do, and I think that in and of itself is dangerous. I think it's also an assertion of self. You know, I just think that you know it basically causes separation. I think it's almost I think it can almost be attributed there's maybe a similarity to that, and maybe I was going to go so far as make another biblical analogy, like the apple. You know, you will be like God, and I do believe there's something to that, and I think maybe the fear that I think some people make sense in it is that there is something there's something wrong with it when it gets out of control. I think people do idolize and worship it. I really do. I think they may not be aware that they do that, but I think a lot of people do worship technology.
 
 [00:40:38] Art Bell:  
 That's quite an accusation, and I'll think it over. I appreciate your call, sir. I don't think I worship technology. I enjoy it. I plunge myself into it, but worship, no. Technology and all it brings to me. There's no confusion between that and deity or God. So I, I think I reject that. I'm very thoughtful about the implications of technology, but I think I reject the argument that I worship it or that anybody does. Oh, maybe somebody does, but technology is but man's doings. I mean, we're the ones bringing it. And if God didn't want us to bring technology to the world, then why is He allowing us to do it? One might ask. Free will, one might answer. Anyway, we'll be right back.
@@ -1023,7 +1023,7 @@ Okay.
 You can find the people who who will do it.
 
 [01:24:25] Caller 13 (Mike):  
-Now I can tell you this for fact. This is what I I believe firmly. Okay, myself.
+Now I can tell you this for fact. This is what I believe firmly. Okay, myself.
 
 [01:24:30] Art Bell:  
 Well, let us differentiate between what you're calling art. Let me tell you a fact, and then let me tell you what I believe is a fact. These are different.
@@ -1348,7 +1348,7 @@ I think this is the future. I feel perfectly comfortable with it, and I think yo
 Thank you.
 
 [01:38:44] Caller 17 (Chet):  
-The second thing is I I am getting my first cat in five years tomorrow since my divorce, which is going to keep me company because I used to work at a zoo and worked with snow leopards and tigers and elephants, and that was a job I thought you would have enjoyed.
+The second thing is I am getting my first cat in five years tomorrow since my divorce, which is going to keep me company because I used to work at a zoo and worked with snow leopards and tigers and elephants, and that was a job I thought you would have enjoyed.
 
 [01:39:00] Art Bell:  
 One thing about your cat.
@@ -2340,7 +2340,7 @@ The Billings report?
 I think that was the name of it. About the UFO guidelines from the late fifties or something.
 
 [02:19:03] Art Bell:  
-Anyways, the statement. You certainly got me confused. I I don't know what you're talking about.
+Anyways, the statement. You certainly got me confused. I don't know what you're talking about.
 
 [02:19:08] Caller 30 (John):  
 No, the statement says they should keep it under wraps. What was the name of that?
@@ -2349,7 +2349,7 @@ No, the statement says they should keep it under wraps. What was the name of tha
 Oh, you mean that civilization would be, destroyed by knowledge of a superior alien race?
 
 [02:19:20] Caller 30 (John):  
-Yeah. Well, I I just want to say, first of all, things almost 40 years old. Things have changed a little bit. Not only would a flying saucer have to land, or. CNN would have to cover it in full, and you know there'd have to be a lot of covers for people to believe it as well.
+Yeah. Well, I just want to say, first of all, things almost 40 years old. Things have changed a little bit. Not only would a flying saucer have to land, or. CNN would have to cover it in full, and you know there'd have to be a lot of covers for people to believe it as well.
 
 [02:19:39] Art Bell:  
 That's probably true. And even even then, look, sir, CNN, well, it wasn't around then. All the networks covered man's going to the moon. Remember that?
@@ -2599,7 +2599,7 @@ Thank you.
 Just bought the book, The Art of Talk. Read it, liked it, and keep up the good work.
 
 [02:26:54] Art Bell:  
-Thank you, my friend. Take care. Well, it was a good, bluntly honest book. The repercussions for me for writing that book are going to continue forever. Tell you right now. So many people, so unhappy with me. But let me give you a piece of advice. They say that everybody's got one good book in them. Isn't that what they say? The old expression. Well, that was my one good book. But if you ever get a chance to write yours, do yourself a favor. And I, I went into a great quandary about my book. How should I write it? Should I tell the truth or should I sort of gloss over some things? Let's put it that way. And I decided I was going to tell the truth. nothing but the truth, and some people totally, utterly freaked out. You know, I'm not an angel. I I wrote the truth, and as a matter of fact, one lady, I think I told you this last week. One lady sent my book back to me, and she said this would never stay on a Christian's coffee table. Well, it's the only one that anybody ever sent back, and then somebody said, why don't you donate it to the local public library? And I think that's exactly what I'm going to do. I'm going to donate it to the Perump Library. That's what. As a matter of fact, maybe we'll get that done in the next couple of days. Get it over there to the library. But she did send it back. Now, look, if you want a copy of my book, you can get it, and/or my audio book. I did the voice for my own audio book. It was like I had to relive the whole thing. The number to call to order the book, you can get it on the internet. Actually, order it there, or call 1-800-864-7991. It is called The Art of Talk, and you really will enjoy it. 1-800-864-7991. Just prepare yourself for the absolute truth. That's all. Be shocked, not. It's the bottom of the hour. We're going to break here. We'll be right back with more.
+Thank you, my friend. Take care. Well, it was a good, bluntly honest book. The repercussions for me for writing that book are going to continue forever. Tell you right now. So many people, so unhappy with me. But let me give you a piece of advice. They say that everybody's got one good book in them. Isn't that what they say? The old expression. Well, that was my one good book. But if you ever get a chance to write yours, do yourself a favor. And I, I went into a great quandary about my book. How should I write it? Should I tell the truth or should I sort of gloss over some things? Let's put it that way. And I decided I was going to tell the truth. nothing but the truth, and some people totally, utterly freaked out. You know, I'm not an angel. I wrote the truth, and as a matter of fact, one lady, I think I told you this last week. One lady sent my book back to me, and she said this would never stay on a Christian's coffee table. Well, it's the only one that anybody ever sent back, and then somebody said, why don't you donate it to the local public library? And I think that's exactly what I'm going to do. I'm going to donate it to the Perump Library. That's what. As a matter of fact, maybe we'll get that done in the next couple of days. Get it over there to the library. But she did send it back. Now, look, if you want a copy of my book, you can get it, and/or my audio book. I did the voice for my own audio book. It was like I had to relive the whole thing. The number to call to order the book, you can get it on the internet. Actually, order it there, or call 1-800-864-7991. It is called The Art of Talk, and you really will enjoy it. 1-800-864-7991. Just prepare yourself for the absolute truth. That's all. Be shocked, not. It's the bottom of the hour. We're going to break here. We'll be right back with more.
 
 [02:30:33] Art Bell:  
 Good morning, everybody. I'm Art Bell, and by the way, if you can hear us way out there somewhere, we do have an international number up and running and available for you. I could find that number, what you do is you get hold of the AT&T operator in whatever country you happen to be in. And why can't I ever find what I want to find? I keep losing things. Well, anyway, I'll dig it out. We do have an international line. I just don't happen to have the number handy because I've got so much stuff up here. Ah, here it is. You get hold of the AT&T USA direct access number for your country, and then call us. Dial that, and then call 800-893-0903, that's 800-893-0903. And HARP, the acronym HARP is High Frequency Active Oral Research Project. Thank you. But you know, when you think about it, it is not a hyphenated. High frequency is not a hyphenated word. Therefore, it ought to be actually the HF A A R P. Huh? HF A A R P. But that sounds more like a senior citizens organization. West of the Rockies, you're on the air. Hello.
@@ -2611,7 +2611,7 @@ Hi. All right. I had a couple comments about the technology and how you've been 
 No, you heard a guy on here a little while ago, didn't you?
 
 [02:32:19] Caller 34:  
-Yeah, it's kind of frightening. Some people have some real strange ideas. I I don't ascribe to that. I I think technology. It was. It does do good things, and I think where it does have a problem is that it is not done equally. I don't want to give up running water and indoor toilets and being able to cook at ease, but so many people in the world have none of these things. We have such high technology, and yet large portions of the world go without running water, toilets, the electricity that would make life better. And technology should be making life better instead of creating such anger.
+Yeah, it's kind of frightening. Some people have some real strange ideas. I don't ascribe to that. I I think technology. It was. It does do good things, and I think where it does have a problem is that it is not done equally. I don't want to give up running water and indoor toilets and being able to cook at ease, but so many people in the world have none of these things. We have such high technology, and yet large portions of the world go without running water, toilets, the electricity that would make life better. And technology should be making life better instead of creating such anger.
 
 [02:32:58] Art Bell:  
 Well, then why why are things going so socially to hell in this country, where we have just about everybody has running water and electricity and the basics and a lot more, frankly, and yet things are sliding downhill. How come?
@@ -2629,10 +2629,10 @@ About the violence.
 No electricity. Well, I am because we're measuring technological advance with respect to social retreat.
 
 [02:33:32] Caller 34:  
-Well, to answer that question, then I would think is the fact that people don't get to know each other anymore. As an individual, even as a woman, I don't need. I I can work and make my own money. I can create my own environment. I can pay my own rent. Any individual can do that. At one time in history and society, people were interneeded each other very much. Now we've gotten where we don't get to know people, so whatever fears we have, we don't we don't have them dissipated by people discussing them. And people are alone and afraid. And so the best way to make yourself safe is say, "I'm safe in here, and it's bad out there." That's my look at it.
+Well, to answer that question, then I would think is the fact that people don't get to know each other anymore. As an individual, even as a woman, I don't need. I can work and make my own money. I can create my own environment. I can pay my own rent. Any individual can do that. At one time in history and society, people were interneeded each other very much. Now we've gotten where we don't get to know people, so whatever fears we have, we don't we don't have them dissipated by people discussing them. And people are alone and afraid. And so the best way to make yourself safe is say, "I'm safe in here, and it's bad out there." That's my look at it.
 
 [02:34:10] Art Bell:  
-Fair enough. I I thank you for the call. But I'm not sure how we soften the effects of technology and retain our social structure. I mean, that's really really an interesting question. How do we do that? How do we soften the negative effects of technology, or even cause it to enhance our social interaction rather than detract from it? That's a really good question. And would it be fun to ask the Unabomber that? What do you think he would say? Probably. Hey, Art, has the package arrived yet? First-time caller line. You're on the air.
+Fair enough. I thank you for the call. But I'm not sure how we soften the effects of technology and retain our social structure. I mean, that's really really an interesting question. How do we do that? How do we soften the negative effects of technology, or even cause it to enhance our social interaction rather than detract from it? That's a really good question. And would it be fun to ask the Unabomber that? What do you think he would say? Probably. Hey, Art, has the package arrived yet? First-time caller line. You're on the air.
 
 [02:34:55] Caller 35:  
 Hey, great, Art. My hat's off to you.
@@ -2673,7 +2673,7 @@ The author of Angels.
 Don't play this,
 
 [02:35:45] Caller 35:  
-Right? And I heard him while he was on your show, and and he's very informed, and you know he's the son of a U.S. representative.
+Right? And I heard him while he was on your show, and he's very informed, and you know he's the son of a U.S. representative.
 
 [02:35:54] Art Bell:  
 Yes,
@@ -2738,7 +2738,7 @@ That's the name of my book.
 Yeah, but it also refers to your show because more than you being Art Bell, your show is a good representation of what talk radio should be.
 
 [02:38:10] Art Bell:  
-Thank you. I I do believe that. Just open lines and whatever happens, happens.
+Thank you. I do believe that. Just open lines and whatever happens, happens.
 
 [02:38:15] Caller 36 (Dave):  
 Yeah,
@@ -2873,7 +2873,7 @@ No, they're not.
 They certainly are. Some some of the well, look, maybe you are an expert, but there are people I won't mention their names who are on the radio, do radio shows, and and instruct people and have little programs about how not to pay taxes. They've been in jail. The experts.
 
 [02:42:52] Caller 37 (Rita):  
-Well, I I know that I've seen enough evidence that of people that have done this.
+Well, I know that I've seen enough evidence that of people that have done this.
 
 [02:42:57] Art Bell:  
 Yeah.

@@ -41,7 +41,7 @@ Backmasking, that's correct. And I had some of my kids were playing these record
 Sure.
 
 [00:07:34] David John Oates:  
-You know, I'm sure all of us had that same thought. And however, I've got a fairly good ear for audio. I'm an I'm an amateur radio operator. I've been fiddling around with electronics for most of my life. And and I put a tape in the tape player and ran it back. And much to my shock, I heard what I thought was the very clear message. And there was no superimposed soundtrack. And what was happening was it was the the backward phrase was occurring purely by the way the forward phrase was put together. In other words, by the way the the phonetics and the syllables were sung forwards, was sung in such a peculiar fashion that it caused a complete intelligent sentence backwards.
+You know, I'm sure all of us had that same thought. And however, I've got a fairly good ear for audio. I'm an I'm an amateur radio operator. I've been fiddling around with electronics for most of my life. And I put a tape in the tape player and ran it back. And much to my shock, I heard what I thought was the very clear message. And there was no superimposed soundtrack. And what was happening was it was the backward phrase was occurring purely by the way the forward phrase was put together. In other words, by the way the the phonetics and the syllables were sung forwards, was sung in such a peculiar fashion that it caused a complete intelligent sentence backwards.
 
 [00:08:22] Art Bell:  
 That is very interesting. In other words, that was real backmasking, or or is it? I guess real back backmasking in the sense that it was not actually played backwards. You know, there have been a number of groups. I think the Beatles did it, didn't they?
@@ -83,7 +83,7 @@ Any attempt to process or compress the sound actually clips the top of the rever
 Well, what I found absolutely fascinating that we hit on in the last show, when you're listening to reverse speech, you'll go along and you'll hear a lot of mumbo jumbo that doesn't mean anything. When you get to a reverse speech item that really is reverse speech, there is a kind of a. How did you describe it last time? A sort of a.
 
 [00:11:26] David John Oates:  
-Well, it's a sing-song tone. There's there's a distinct tonal shift. Is the words I generally use the the gibberish has has has a monotone tone to it. Then there's a split second gap just before the reversal occurs, and the tonality shifts very dramatically, and it and it takes on this sing-song melodious tone for the entire duration of the reversal. And when the reversal finishes, the gibberish slots back to the normal monotone tone. And when I'm teaching my classes, that's one of the very first things I teach my students to look for is what's that tonal shift, and you can feel it too. You can actually, you can feel it on a fairly deep level, and a lot of my students will know there's reversal there simply by the shift in tonality, but still not yet had their ears trained enough yet to pull out what that reversal means.
+Well, it's a sing-song tone. There's a distinct tonal shift. Is the words I generally use the the gibberish has has has a monotone tone to it. Then there's a split second gap just before the reversal occurs, and the tonality shifts very dramatically, and it and it takes on this sing-song melodious tone for the entire duration of the reversal. And when the reversal finishes, the gibberish slots back to the normal monotone tone. And when I'm teaching my classes, that's one of the very first things I teach my students to look for is what's that tonal shift, and you can feel it too. You can actually, you can feel it on a fairly deep level, and a lot of my students will know there's reversal there simply by the shift in tonality, but still not yet had their ears trained enough yet to pull out what that reversal means.
 
 [00:12:18] Art Bell:  
 In the last program we did, I began to hear that, and when you said that, it was like a light bulb going off. Yeah, right. It is different as you listen through reverse speech. It's totally different. All of a sudden, boom! It jumps out at you, and okay, the audience should now know that reverse speech reveals not what you're consciously thinking necessarily, but what you're unconsciously thinking. And and David, you've said you've said, in reverse speech, if a person in forward has told the truth, reverse speech when you find it will tend to confirm that truth. But if they have lied, it will reveal the lie.
@@ -490,7 +490,7 @@ Yeah.
 And again, the same, the very same sound. Now, the audience ought to know when you're listening to reverse speech. Generally, you just get a bunch of gibberish that doesn't have that ethereal sound to it. And and when you stumble into a reversal, there is that ethereal sound.
 
 [00:37:49] David John Oates:  
-Correct, correct. Well, listen. Let me move on to another one in speech then, okay? You'd better hear this one. I'm just I wasn't planning planning on playing this one, but let's pull it up anyway. And oh, I just saw another one. Kids, I should play you too. But I'm just loading this file up now. This is a client. This is from a client session, and I need to say that any client sessions I play, I have full permission to play these examples, okay? And this is a client of mine who has just finished the the entire session process, okay? And I'm and I'm asking for his reaction.
+Correct, correct. Well, listen. Let me move on to another one in speech then, okay? You'd better hear this one. I'm just I wasn't planning planning on playing this one, but let's pull it up anyway. And oh, I just saw another one. Kids, I should play you too. But I'm just loading this file up now. This is a client. This is from a client session, and I need to say that any client sessions I play, I have full permission to play these examples, okay? And this is a client of mine who has just finished the entire session process, okay? And I'm and I'm asking for his reaction.
 
 [00:38:23] Art Bell:  
 David, wait.
@@ -754,7 +754,7 @@ Oh, absolutely. This will change the whole state of civilization. I mean, our en
 I know it, David. But you know, have you ever been in an encounter group where everybody swears? Maybe they don't do it, but they for the most part they do to tell the absolute truth. These things end up in fistfights.
 
 [00:52:12] David John Oates:  
-Oh, absolutely, they do. We, you know, like it or not, the day of truth has now a arrived, and we better learn to to deal with it fast, or the whole world will degenerate into fist fistfights. This is a this is a technology with just monumental ramifications. We now must be honest.
+Oh, absolutely, they do. We, you know, like it or not, the day of truth has now a arrived, and we better learn to deal with it fast, or the whole world will degenerate into fist fistfights. This is a this is a technology with just monumental ramifications. We now must be honest.
 
 [00:52:36] Art Bell:  
 All right, let's hear some more on Mr. Clinton.
@@ -784,7 +784,7 @@ Bob's silence. Bob's silence. Deserve Bob's silence. Bob's silence.
 All right. Fairly clear. All right. It's fairly clear, but and I could hear that. But you know what I noticed about that particular clip is that there were not a lot, lot of high frequency range in it, and I think I guess I would ask you, does the clipping of the high frequency range cause you a problem in reversals?
 
 [00:54:03] David John Oates:  
-Yes, it definitely does. Reverse speech is very much a tonal language. It comes from the right brain hemisphere, and the right brain hemisphere is very emotional in nature. And it's the tonality. It's as the speech becomes more emotionally expressive, as the tonality varies, the reversals get clearer and clearer and clearer. And one way for the politicians to to actually reduce their reversals is to talk in a very monotone voice. And if they use speech speech processing or speech, you know, or some form of speech processing or scrambling, they could they could actually reduce reversals down to bare minimum. So there is a there is a way to get out of it. But as soon as they get emotional, as soon as they get passionate, they're in big trouble.
+Yes, it definitely does. Reverse speech is very much a tonal language. It comes from the right brain hemisphere, and the right brain hemisphere is very emotional in nature. And it's the tonality. It's as the speech becomes more emotionally expressive, as the tonality varies, the reversals get clearer and clearer and clearer. And one way for the politicians to actually reduce their reversals is to talk in a very monotone voice. And if they use speech speech processing or speech, you know, or some form of speech processing or scrambling, they could they could actually reduce reversals down to bare minimum. So there is a there is a way to get out of it. But as soon as they get emotional, as soon as they get passionate, they're in big trouble.
 
 [00:54:49] Art Bell:  
 What do you think you could do with this, David?
@@ -1910,7 +1910,7 @@ Oh, totally, completely.
 Employers recording employees.
 
 [01:41:25] David John Oates:  
-The ethical problems are vast. I don't pretend to have the answer to that. I mean, I really don't. I can see Congress and law courts going berserk. Absolutely. It's the the ethical problems are just endless. I am, you know, I have a fairly strict code of ethics in my training class for my students.
+The ethical problems are vast. I don't pretend to have the answer to that. I mean, I really don't. I can see Congress and law courts going berserk. Absolutely. It's the ethical problems are just endless. I am, you know, I have a fairly strict code of ethics in my training class for my students.
 
 [01:41:45] Art Bell:  
 Attorneys using it to break down witnesses on the stand, as you talked about earlier.

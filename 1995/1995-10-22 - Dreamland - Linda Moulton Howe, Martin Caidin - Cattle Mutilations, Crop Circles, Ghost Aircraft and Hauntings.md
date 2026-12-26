@@ -268,7 +268,7 @@ Right.
 And my wife is also a premier flight attendant for American Airlines, so I get into a lot of these airplanes. Now, the girl was down in the galley, alone, and looked up at the mirror and saw the reflection of the dead pilot. Which and she had never seen his face before, but she recognized him from photographs. And he looked at her and said, "This aircraft or this type of aircraft will never again crash," which is a pretty hard statement to make, and even harder to believe because many crashes are out of our hands completely. But she went upstairs and refused ever to come back down again, into the galley. Now that's what happened with this one particular airplane. You were told this by your friend for one reason. He knew you. If you had been a stranger or a newsman per se, without knowing him, I assure you he never would have spoken to you about this.
 
 [00:27:18] Art Bell:  
-Oh, and he he asked me. I'm not going to be able to reveal his name until he until he retires.
+Oh, and he asked me. I'm not going to be able to reveal his name until he until he retires.
 
 [00:27:24] Martin Caidin:  
 All right. Many of the pilots simply will not talk to newsmen because newsmen are insufferably bad in their reporting.
@@ -832,7 +832,7 @@ Look, Art, you flew in the Air Force, right?
 Correct.
 
 [01:16:33] Martin Caidin:  
-You remember a name of a man who won the Medal of Honor? Oh hell, his father. He he he he won the Medal of Honor by making a suicide dive into a Japanese battleship.
+You remember a name of a man who won the Medal of Honor? Oh hell, his father. He won the Medal of Honor by making a suicide dive into a Japanese battleship.
 
 [01:16:49] Art Bell:  
 I'm sorry, I don't.

@@ -210,7 +210,7 @@ Yeah, there was there was a creep meter, and creep meters are they measure the s
 Sure,
 
 [00:15:14] Charles Watson:  
-I mean a centimeter surge really isn't a whole lot, but but what happened was is there was something like 17 centimeters that surged during a brief two to three week period down near South Fremont someplace. I forget exactly where, but it was oh something like 2,000% over normal, and people got kind of concerned. There, one one report said that a utility line a a water water line was fractured during this surge.
+I mean a centimeter surge really isn't a whole lot, but what happened was is there was something like 17 centimeters that surged during a brief two to three week period down near South Fremont someplace. I forget exactly where, but it was oh something like 2,000% over normal, and people got kind of concerned. There, one one report said that a utility line a a water water line was fractured during this surge.
 
 [00:15:47] Art Bell:  
 That, that's nothing. People feel though, because
@@ -612,7 +612,7 @@ Yeah, if they if they'd like to get a fax, they can call us at 1-800-852-2960 an
 All right.
 
 [00:38:29] Charles Watson:  
-They can go visit our web page at `www.seismo-watch.com`, and they can leave me or our group a a message that they'd like to receive these these bulletins.
+They can go visit our web page at `www.seismo-watch.com`, and they can leave me or our group a message that they'd like to receive these these bulletins.
 
 [00:38:44] Art Bell:  
 All right, but I really really really love your fax service. I mean, I get boom, an earthquake occurs, and I've got a nice a drawing of the world geography shows me just where it is and all the information about it. That's 1-800-852-2960. Right. That's
@@ -1818,7 +1818,7 @@ Hey, surprised to get through to you. You only rang three times this time.
 Well, you can get lucky.
 
 [01:48:35] Caller 18:  
-Got a comment about the the white supremacist Christians.
+Got a comment about the white supremacist Christians.
 
 I was born and raised in the South and have a strong reason to believe that my father was a Klan member. And it gives me cold chills when you laugh at the idea because I don't know if you realize it, but most of your Klan members, in historically and currently, are Christians who believe that they're chosen by God to clean the country up.
 
@@ -2589,7 +2589,7 @@ But that can't really be a science either. That's never exact. I mean, to some, 
 Well, yes, they have a great degree of accuracy. And
 
 [02:21:56] Caller 27:  
-So I don't understand why they pick on Pepsi Togar when that went completely unnoticed, where his is a much more, they're you know, the consequences to his prophecy or prediction, even though I mean I believe that the environment is in grave danger and everything, but just the way he said, no, there's no chance. It was like, you know, what I think. I think he he bought a bunch of property in New Zealand, and when everybody makes their exodus, he's going to sell it all to them at high prices, and he's going to buy up all the property in Beverly Hills.
+So I don't understand why they pick on Pepsi Togar when that went completely unnoticed, where his is a much more, they're you know, the consequences to his prophecy or prediction, even though I mean I believe that the environment is in grave danger and everything, but just the way he said, no, there's no chance. It was like, you know, what I think. I think he bought a bunch of property in New Zealand, and when everybody makes their exodus, he's going to sell it all to them at high prices, and he's going to buy up all the property in Beverly Hills.
 
 [02:22:26] Art Bell:  
 Well, maybe you're right.
@@ -3448,7 +3448,7 @@ There there are degrees of dignity, and I I guess I don't want to go too far wit
 
 So, my take on this is that it is your life. It is my life, and I can tell you this: no government would stand in my way if I decided that I was going to take my life. And I'm certainly not here telling you I am. But if I decided I was going to, no government has a right to step in my way. That's my take on it. So, in some ways, Kevorkian is a hero. I certainly don't want what Kevorkian is doing to become the way it is done. There needs to be structure. There needs to be several doctors that concur. There needs to be, eventually, and Kevorkian even agrees with this. There needs to be a lot of safeguards in place, so that we don't begin to get murders, convenient dispossessions of the of the older and no longer enjoyed, you know that sort of thing, and that's the slippery slope that you've got to worry about. 
 
-But as a general rule, I believe that it is our life, your life, my life, and I don't want anybody, not the government, not anybody else, telling me what to do with it. And when the pain and suffering has gone on and the the hospital expense long enough.
+But as a general rule, I believe that it is our life, your life, my life, and I don't want anybody, not the government, not anybody else, telling me what to do with it. And when the pain and suffering has gone on and the hospital expense long enough.
 
 I've got more on this in a moment.
 

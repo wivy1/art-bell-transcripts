@@ -296,7 +296,7 @@ I armed myself. I went back, got my hat. That was the first experience that that
 Did you ever observe any of the goings on of the sort that that Lawrence is telling us about?
 
 [00:12:29] Sonny Nestor:  
-Well, he he showed me two nights of videos in one night. If you understand that, he showed me two videotapes of a lengthy time when he was retiring.
+Well, he showed me two nights of videos in one night. If you understand that, he showed me two videotapes of a lengthy time when he was retiring.
 
 [00:12:41] Art Bell:  
 Yes.
@@ -494,7 +494,7 @@ This thing had the capabilities of inflicting pain on you, like feel like a char
 Yes.
 
 [00:24:23] Lawrence Notts:  
-And I'd found out what it had been doing to me, and I told my mother how to break it if it got a hold of you to shine a bright flashlight over it. Couldn't take it, and it released its hold on you. So I told her, and she thought it was. She kept her bright flashlight in the bed with her, and one night it did, and she had to use the flashlight. That felt like it was going to tear all the bones out of her leg, and and she shined the flashlight on it, and it backed off. Which that's a pattern I've been using on using bright light against it to try to fight the thing with, because ain't a whole lot you can do though, monkey from hell like that to discourage it.
+And I'd found out what it had been doing to me, and I told my mother how to break it if it got a hold of you to shine a bright flashlight over it. Couldn't take it, and it released its hold on you. So I told her, and she thought it was. She kept her bright flashlight in the bed with her, and one night it did, and she had to use the flashlight. That felt like it was going to tear all the bones out of her leg, and she shined the flashlight on it, and it backed off. Which that's a pattern I've been using on using bright light against it to try to fight the thing with, because ain't a whole lot you can do though, monkey from hell like that to discourage it.
 
 [00:25:05] Art Bell:  
 And that's when she left.
@@ -611,7 +611,7 @@ Scratching the bed you're on.
 Yeah, scratching it and scratching the wall beside it. That's usually I got pretty good nerves around it, but that frightens me.
 
 [00:29:58] Art Bell:  
-Yeah, have they ever left physical evidence of what they've done, other than what you have on videotape, which is really something? You're to be commended for doing. What what drove you, by the way, to finally do that to to set up videotape?
+Yeah, have they ever left physical evidence of what they've done, other than what you have on videotape, which is really something? You're to be commended for doing. What what drove you, by the way, to finally do that to set up videotape?
 
 [00:30:12] Lawrence Notts:  
 Well, everyone, everyone that talked to around, not everyone, but the majority of people I talked to thought I was losing my mind. I was losing. I needed my medicine changed.
@@ -809,7 +809,7 @@ So in other words, it's not just Indian land. There's Indian. It's Indian burial
 Yeah.
 
 [00:46:35] Lawrence Notts:  
-Oh, my. My family showed me where the my uncle did it. I heard off of where the grave Indian graveyard was, and his back in his recollection, they was the people that owned the land. He he bought it off of some other people that owned the land a couple generations down. But them guys, there was some boys in that family, and they went and dug them Indian graves up, and there was about four out of six of them died in a mental institution.
+Oh, my. My family showed me where the my uncle did it. I heard off of where the grave Indian graveyard was, and his back in his recollection, they was the people that owned the land. He bought it off of some other people that owned the land a couple generations down. But them guys, there was some boys in that family, and they went and dug them Indian graves up, and there was about four out of six of them died in a mental institution.
 
 [00:47:09] Art Bell:  
 Four of the six who dug who dug these graves up on that land.
@@ -1157,7 +1157,7 @@ Right, I heard that.
 But it's a lot worse than that, apparently, because it's burial ground, and he said kids dug up Native American bodies. So, oh man, how do you get out of this one?
 
 [01:06:24] Katia Romanoff:  
-Yeah, his my advice to him, and I get this from my my half brother was listening to the program with me. He's got Native American blood in him. He said he needs to get a shaman, a Native American medicine man, to make peace with these entities, to offer a bridge. The red man doesn't trust the white man, for obvious reasons, and a shaman could provide a bridge. He's trying to deal with it in the only frame he has, which is Christianity, and that's a very valid frame of reference. But it's not enough. He needs to to deal with them on their own terms and make peace.
+Yeah, his my advice to him, and I get this from my my half brother was listening to the program with me. He's got Native American blood in him. He said he needs to get a shaman, a Native American medicine man, to make peace with these entities, to offer a bridge. The red man doesn't trust the white man, for obvious reasons, and a shaman could provide a bridge. He's trying to deal with it in the only frame he has, which is Christianity, and that's a very valid frame of reference. But it's not enough. He needs to deal with them on their own terms and make peace.
 
 [01:07:07] Art Bell:  
 When something as serious as grave robbing occurs,
@@ -1307,7 +1307,7 @@ Yes.
 He needs to replant. It's not that difficult to replant.
 
 [01:15:42] Art Bell:  
-Well, you heard him say he took a truck in there. Really cleaned the whole mess up that he he admitted it was a big mess. Cleaned it up and put a memorial up there, saying it was a burial ground. The whole thing.
+Well, you heard him say he took a truck in there. Really cleaned the whole mess up that he admitted it was a big mess. Cleaned it up and put a memorial up there, saying it was a burial ground. The whole thing.
 
 [01:15:55] Katia Romanoff:  
 That must not have been enough to appease them, though.
@@ -1763,7 +1763,7 @@ Are they still going on?
 Yes. May I ask you how many instances of what I have just described to you you've heard of before? Is it is it rare or common or what?
 
 [01:49:05] Katia Romanoff:  
-It's neither rare nor common. Somewhere in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to to see how many have experienced it. Just two weeks ago, I I had a similar report. Really? Yeah. And I thought, Wow.
+It's neither rare nor common. Somewhere in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to see how many have experienced it. Just two weeks ago, I I had a similar report. Really? Yeah. And I thought, Wow.
 
 [01:49:28] Art Bell:  
 Now, now I'm not a dream researcher, but I have never heard of this before. You know, until it happened to me, I'd not heard of it or any reports of it, or I'd never had anything about it on my show either. With people saying this was happening to them, I've never had that.
@@ -2978,7 +2978,7 @@ All right. Okay. So.
 Aren't you beginning to get concerned a little? Yeah.
 
 [03:08:39] Caller 9 (Wolfe):  
-Exactly. I, yeah, I've wanted to tell somebody for some time there. Anyways, so I, I go along, and I push a little bit further, a little further, and I'm like right over the the lights now, eh, of the front of the truck, eh, and you know,
+Exactly. I, yeah, I've wanted to tell somebody for some time there. Anyways, so I, I go along, and I push a little bit further, a little further, and I'm like right over the lights now, eh, of the front of the truck, eh, and you know,
 
 [03:08:56] Art Bell:  
 Any any further than that, and the truck is going to go thumping over you.

@@ -41,10 +41,10 @@ And take this also as a simple statement. many years ago, many years ago now, I,
 It's not funny. It's not interesting. That's I find that very curious. I really do, even more than any of the Dracula and the Frankenstein films.
 
 [00:09:30] Art Bell:  
-Even more than the the the the movies with Alien, where monsters are popping out of people's bellies and all sorts of horrible things. Yes, and I think the reason is because I viewed the Exorcist as real.
+Even more than the movies with Alien, where monsters are popping out of people's bellies and all sorts of horrible things. Yes, and I think the reason is because I viewed the Exorcist as real.
 
 [00:09:43] Malachi Martin:  
-Yes, I think so, and it did touch on a chord-the existence of a demon, which could, on occasion, inhabit the body of some other human of some human being. I think that might be the element. And to set also that particular picture was set in in Washington, real lifetime Washington, you know, and you had real live-looking characters undergoing these horrible contortions and distortions. So I suppose it did. The fact is, Art, the fact is that at the back of our consciousness, at the back of our consciousness, at least in-I was going to say in the West, but then I I know it's the same in India, the same in China, the same in Japan and in Latin America, at the back of our consciousness, there's always a fear of the evil one.
+Yes, I think so, and it did touch on a chord-the existence of a demon, which could, on occasion, inhabit the body of some other human of some human being. I think that might be the element. And to set also that particular picture was set in in Washington, real lifetime Washington, you know, and you had real live-looking characters undergoing these horrible contortions and distortions. So I suppose it did. The fact is, Art, the fact is that at the back of our consciousness, at the back of our consciousness, at least in-I was going to say in the West, but then I know it's the same in India, the same in China, the same in Japan and in Latin America, at the back of our consciousness, there's always a fear of the evil one.
 
 [00:10:39] Art Bell:  
 Yes. Well, there may be a reason for that. The evil one. Now, let me start there by asking you: Is there a difference?
@@ -68,7 +68,7 @@ That's the idea. That they are all fallen angels. The idea is that once upon a t
 What was the purpose of that rebellion, Doctor?
 
 [00:12:43] Malachi Martin:  
-The purpose of the rebellion was simply the ambition of one spirit, Lucifer, the son of the dawn. That's what his name means, the light bearer or the son of the dawn, who said, "I will not serve; I will be equal to God." And he was opposed by one spirit, who said, "Who is like unto God?" And that's the name of Michael, Micael, who is like unto God. And there was this supposedly this huge battle between the spirits, and the demons lost, and Michael and those fighting for God won. And forever, the fallen angels, those who rebelled, are condemned to hell and condemned to to be evil and to promote evil amongst human beings.
+The purpose of the rebellion was simply the ambition of one spirit, Lucifer, the son of the dawn. That's what his name means, the light bearer or the son of the dawn, who said, "I will not serve; I will be equal to God." And he was opposed by one spirit, who said, "Who is like unto God?" And that's the name of Michael, Micael, who is like unto God. And there was this supposedly this huge battle between the spirits, and the demons lost, and Michael and those fighting for God won. And forever, the fallen angels, those who rebelled, are condemned to hell and condemned to be evil and to promote evil amongst human beings.
 
 [00:13:35] Art Bell:  
 How do we human beings fit into the picture? It's almost as though the war is over, human beings.
@@ -86,7 +86,7 @@ I was thirty-three. Thirty-three. Thirty-three, and it it that was in 1954.
 And when did you first encounter, as a young priest? How did you encounter anybody who was possessed? I know you have done. How many exorcisms have you done?
 
 [00:14:56] Malachi Martin:  
-I've done thousands of minor exorcisms, And about a couple of hundred major ones. Major ones, in duration and in intensity, are difficult, very difficult, and there there are far fewer than the thousands of exorcisms you do every year. Exorcisms against various ailments, like for instance persecution, a complex where you're really being obsessed by a devil or a demon, or alcoholism, or or or or or it says the human ills. The the list is enormous. Now I first of all came across it in Cairo. That was the first time that I assisted at an exorcism. Cairo,
+I've done thousands of minor exorcisms, And about a couple of hundred major ones. Major ones, in duration and in intensity, are difficult, very difficult, and there there are far fewer than the thousands of exorcisms you do every year. Exorcisms against various ailments, like for instance persecution, a complex where you're really being obsessed by a devil or a demon, or alcoholism, or or or or or it says the human ills. The list is enormous. Now I first of all came across it in Cairo. That was the first time that I assisted at an exorcism. Cairo,
 
 [00:15:45] Art Bell:  
 Egypt.
@@ -140,7 +140,7 @@ My experience would say about 80%.
 Then I would. Then I would also ask. You said examined by two psychiatrists who do not necessarily believe in God.
 
 [00:20:19] Malachi Martin:  
-That's right. Generally, generally, I have always tried to use the the services and the skills of psychiatrists who will tell you I'm an atheist. You know, I I really don't believe in practically in God.
+That's right. Generally, generally, I have always tried to use the services and the skills of psychiatrists who will tell you I'm an atheist. You know, I really don't believe in practically in God.
 
 [00:20:32] Art Bell:  
 Really.
@@ -314,7 +314,7 @@ Sure, sure. Then, by the way, there's a thing because we're touching a sacred co
 Yes, sir.
 
 [00:39:34] Malachi Martin:  
-I'm firmly convinced from the evidence that, and the the evidence by reputable scientists, these are not crackpots. They're men who have engaged in Nobel Prize activities in chemistry and in physiology and economics, and they can point out the effect of radiation on the human frame, especially on those parts of the brain that deal with moral and ethical judgment. And so, it's a bit frightening because it means that the rise in criminality, the distinct rise in criminality, recidivism, constant crime and doing and horrible crimes with no reason at all, but simply cruelty, is some deformation of nature in itself. And I'm afraid it's on the increase, not on the decrease.
+I'm firmly convinced from the evidence that, and the evidence by reputable scientists, these are not crackpots. They're men who have engaged in Nobel Prize activities in chemistry and in physiology and economics, and they can point out the effect of radiation on the human frame, especially on those parts of the brain that deal with moral and ethical judgment. And so, it's a bit frightening because it means that the rise in criminality, the distinct rise in criminality, recidivism, constant crime and doing and horrible crimes with no reason at all, but simply cruelty, is some deformation of nature in itself. And I'm afraid it's on the increase, not on the decrease.
 
 [00:40:33] Art Bell:  
 Is it reasonable to ask you what, when a human being is possessed by a demon, what is the purpose of the possession of an individual?
@@ -332,7 +332,7 @@ Well, usually, are to be more accurate, it's a fight between the will of the exo
 Well, I, I guess I meant before you or somebody like yourself has met up with this possessed individual. Yes. As the process of takeover is underway. Yes. Is it a fight between the person's? Yes. Yes. Yes,
 
 [00:42:23] Malachi Martin:  
-It is between the person's will and the demon intending to possess. Usually, the the the the the the tendency or the the attempt to possess is through deception. For instance, I we have in the northeast corner of America since 1975, we've had a huge increase in the following type of possession: a young man, say thirty something, forty something. A young woman will come and say, " Look, when I was in college, when I was studying, when I took up a residence as a doctor, a lawyer, wherever it was, I made a pact with the devil. I needed money. I needed a position, and I asked him to help me, and he did. But he took over my will and my mind. Now I want to get rid of it. How do I get rid of it?
+It is between the person's will and the demon intending to possess. Usually, the tendency or the attempt to possess is through deception. For instance, I we have in the northeast corner of America since 1975, we've had a huge increase in the following type of possession: a young man, say thirty something, forty something. A young woman will come and say, " Look, when I was in college, when I was studying, when I took up a residence as a doctor, a lawyer, wherever it was, I made a pact with the devil. I needed money. I needed a position, and I asked him to help me, and he did. But he took over my will and my mind. Now I want to get rid of it. How do I get rid of it?
 
 [00:43:09] Art Bell:  
 Well,
@@ -353,7 +353,7 @@ Are there cases in which a possession is not obvious?
 Yes, there are.
 
 [00:43:46] Art Bell:  
-I would imagine there are many where the the spirit has simply won, and is in firm control. I would think that the people who come to you are those who are sort of in the middle of a giant battle.
+I would imagine there are many where the spirit has simply won, and is in firm control. I would think that the people who come to you are those who are sort of in the middle of a giant battle.
 
 [00:43:58] Malachi Martin:  
 That's right. When you find some, you know the typical things of somebody throwing themselves on the ground or cursing and spitting and protesting and defecating, urinating, and all sorts of protest. What they're doing is protesting, saying, " Help me!
@@ -538,7 +538,7 @@ Would a Catholic priest perform an exorcism on a non-Catholic?
 Yes, he would, and we do. We do. Now it's much more difficult because you can't call on their faith. Except faith, they generally emerge from an exorcism, a successful exorcism, with tremendous faith in God, not necessarily Catholic faith, but faith in God.
 
 [01:15:33] Art Bell:  
-Speaking for the the layman, there are many people walking around listening right now who are no doubt scared to death because at one time or another in their life they have probably, in a moment of despair, or a moment of need, said I'll I'd make a pact with the devil if I could just have so and so. And and they're probably thinking at this moment. There's a pretty good chance they may be possessed.
+Speaking for the layman, there are many people walking around listening right now who are no doubt scared to death because at one time or another in their life they have probably, in a moment of despair, or a moment of need, said I'll I'd make a pact with the devil if I could just have so and so. And and they're probably thinking at this moment. There's a pretty good chance they may be possessed.
 
 [01:15:59] Malachi Martin:  
 You can't be possessed without knowing it, and you can't be possessed against your will. You may wish all day and all night for the devil to come and sign a pact with you, as it were, a Faustian thing, principle like Mephistopheles in the play of Goethe. But it can't happen without your knowing it and without you willing it fully, finally, fully, bit by bit by bit, so that you needn't be afraid that you're possessed and you don't know it. No, no, no, that that doesn't happen.
@@ -634,7 +634,7 @@ The old originally came over on the Mayflower kind of American families.
 That sort of business, yes. That sort of business, yes. It's a murky story and has never been written up properly, mainly because, well, it concerns family genealogies, you know, and it's hard to write that up and get it published, and then what's the point? But you come across generational possession and harassment possession too in such families, such old old families, whether they're Dutch Reformed or whether they're Puritan or whatever.
 
 [01:23:08] Art Bell:  
-I suppose getting it in print, one reason might be the the truth, Doctor. All right, I I meant to ask you about an actual exorcism. When we come back, go ahead and relax. We will do that then.
+I suppose getting it in print, one reason might be the truth, Doctor. All right, I meant to ask you about an actual exorcism. When we come back, go ahead and relax. We will do that then.
 
 [01:23:18] Malachi Martin:  
 Okay.
@@ -670,7 +670,7 @@ And everything, all the portals are loosened. You have diarrhoea. You vomit beca
 So it's not for the weak of heart.
 
 [01:33:21] Malachi Martin:  
-No, no, no, it's not. And I'll describe in a moment exactly what is the repellent part about it. But so I was asked to assist, so I did, and apparently my I was I had a very strong constitution, still have, and and I hadn't got that effect. It had a it had a disgusting effect. It always has. That was the first time. It was a very sticky exorcism. In general, if you want to understand what an exorcism is like and what's really the essence, the difficulty, the the horror, you must imagine, say, a common scene. It's a room. It's always within a room, within a house. It's in a room. There's none of walls, no nails, no pictures, nothing that can move. if the windows are there, they're barred, which shatters. You don't have glass around the place that can be shattered. All of this is prepared. All this is prepared, and we have the person in question is either violent or not. Most times, not violent to begin with, and there's either a bed, an iron bed, or a chair, or whatever. There's a you have no table, but people you have an exorcist with an assistant, and he has an assistant there. The assistant is a priest, and then he has several other people, usually men dressed in in clothes that can take a lot of hardware, and they carry everything in their hands. They have to have a candle, and they have to have holy water, and they have to have the priest's a prayer book, etc. Now, here's the point. I said before that people go and undergo a psychiatric examination, undergo a medical examination, and finally, people say, "Okay, let's try exorcism." And I said that within the first 20 minutes, you know it's a real case of possession, and then you're into it, and you can't withdraw, can't simply say, "Okay, boys, let's break up and see each other next Monday." You can't do that. Once you started, you've got to finish it,
+No, no, no, it's not. And I'll describe in a moment exactly what is the repellent part about it. But so I was asked to assist, so I did, and apparently my I was I had a very strong constitution, still have, and and I hadn't got that effect. It had a it had a disgusting effect. It always has. That was the first time. It was a very sticky exorcism. In general, if you want to understand what an exorcism is like and what's really the essence, the difficulty, the horror, you must imagine, say, a common scene. It's a room. It's always within a room, within a house. It's in a room. There's none of walls, no nails, no pictures, nothing that can move. if the windows are there, they're barred, which shatters. You don't have glass around the place that can be shattered. All of this is prepared. All this is prepared, and we have the person in question is either violent or not. Most times, not violent to begin with, and there's either a bed, an iron bed, or a chair, or whatever. There's a you have no table, but people you have an exorcist with an assistant, and he has an assistant there. The assistant is a priest, and then he has several other people, usually men dressed in in clothes that can take a lot of hardware, and they carry everything in their hands. They have to have a candle, and they have to have holy water, and they have to have the priest's a prayer book, etc. Now, here's the point. I said before that people go and undergo a psychiatric examination, undergo a medical examination, and finally, people say, "Okay, let's try exorcism." And I said that within the first 20 minutes, you know it's a real case of possession, and then you're into it, and you can't withdraw, can't simply say, "Okay, boys, let's break up and see each other next Monday." You can't do that. Once you started, you've got to finish it,
 
 [01:35:31] Art Bell:  
 Or else what? Why?
@@ -682,13 +682,13 @@ Or else you are pursued by that demon.
 You are pursued. The exorcist.
 
 [01:35:39] Malachi Martin:  
-That's right, and everybody in that room has troubles, and the troubles can be can be extraordinary. I mean, I've seen assistants trying to hold somebody down and dropping the person and looking at each other because the the person, the possessed person, starts telling the telling one man the other man did to his wife.
+That's right, and everybody in that room has troubles, and the troubles can be can be extraordinary. I mean, I've seen assistants trying to hold somebody down and dropping the person and looking at each other because the person, the possessed person, starts telling the telling one man the other man did to his wife.
 
 [01:36:02] Art Bell:  
 Oh boy!
 
 [01:36:03] Malachi Martin:  
-Yes, yes, we've been through that too, and sometimes it's a lie, sometimes it's true, sometimes it's an exaggeration. Anyway, but after the first 20 minutes, what happens in that 20 minutes? The following happens. Now, the temperature of the room may change. There may be a horrible smell. There may not be a horrible smell. All those are incidental things, the olfactory experience or the the heat and the cold experience. But here's the the the real point. At a certain moment, if it's really an exorcism, and if we are in the presence of a possessing spirit or a threatening spirit, demon, everybody in the room, the priest and his assistant and the assistants, they, they know. And I, I can only call on some some experiences of people listening to me, and you yourself are. You know, there's something in the room that wants you dead, but dead, dead, dead. I mean, I've only been twice in my life threatened with real death, but really threatened once was in Czechoslovakia, and once was in America. And it's a horrible feeling knowing that unless something happens, you are going to die now.
+Yes, yes, we've been through that too, and sometimes it's a lie, sometimes it's true, sometimes it's an exaggeration. Anyway, but after the first 20 minutes, what happens in that 20 minutes? The following happens. Now, the temperature of the room may change. There may be a horrible smell. There may not be a horrible smell. All those are incidental things, the olfactory experience or the heat and the cold experience. But here's the real point. At a certain moment, if it's really an exorcism, and if we are in the presence of a possessing spirit or a threatening spirit, demon, everybody in the room, the priest and his assistant and the assistants, they, they know. And I, I can only call on some some experiences of people listening to me, and you yourself are. You know, there's something in the room that wants you dead, but dead, dead, dead. I mean, I've only been twice in my life threatened with real death, but really threatened once was in Czechoslovakia, and once was in America. And it's a horrible feeling knowing that unless something happens, you are going to die now.
 
 [01:37:18] Art Bell:  
 Yes,
@@ -730,7 +730,7 @@ That's right.
 You you don't sit by a bed and attempt yourself, not knowing what you're doing, to say say a nice little prayer that this spirit will leave the body.
 
 [01:40:18] Malachi Martin:  
-You you can do that if you want to, and it's okay to do it, and it does relieve the pressure and the tension, but but but but. But it does not. It does not dispossess a possessing spirit. It does not. For that you need authority, and this is the difficulty that Buddhists and Jews and non-Catholics sometimes come to us and say we've been trying exorcism and it doesn't work. And one would laugh if it weren't so pathetic at times, because there must have the. It's only the authority of Christ can get rid of the can get rid of the spirit, and that's what takes place. And then that can be long or short. It can be a long game of cat and mouse, trying to trap the demon, trying to get it to to conceal. And then it lapses into complete thuds or violence.
+You you can do that if you want to, and it's okay to do it, and it does relieve the pressure and the tension, but but but but. But it does not. It does not dispossess a possessing spirit. It does not. For that you need authority, and this is the difficulty that Buddhists and Jews and non-Catholics sometimes come to us and say we've been trying exorcism and it doesn't work. And one would laugh if it weren't so pathetic at times, because there must have the. It's only the authority of Christ can get rid of the can get rid of the spirit, and that's what takes place. And then that can be long or short. It can be a long game of cat and mouse, trying to trap the demon, trying to get it to conceal. And then it lapses into complete thuds or violence.
 
 [01:41:08] Art Bell:  
 Doctor, we hear of successes at the end. The story usually ends well. Are there failures? Are there times?
@@ -853,7 +853,7 @@ It is. It is odd.
 And so, if you are told to go to hell to get out of here, I don't want anything to do with you. Which I can imagine more than not, you might be told. Then, then, what do you do?
 
 [01:49:26] Malachi Martin:  
-What? If you go away and you pray, but you see, for instance, if I go into the greengrocer and I find the milk he's supplying me is rotten, and I say, "Listen, this milk is smells highly," he says, "Listen, buddy, get the hell out of here." That's that's one way. That that merely means stop bothering me. But if somebody tells you, in the way that, it does happen now and again to an exorcist, please, go to hell. Because that's where I'm going. I want to be with the prince, and I'm quoting a, a certain case to you. Then it chills your bones, because you know you're up against somebody perfectly possessed, who just is waiting to die and go home, to his master.
+What? If you go away and you pray, but you see, for instance, if I go into the greengrocer and I find the milk he's supplying me is rotten, and I say, "Listen, this milk is smells highly," he says, "Listen, buddy, get the hell out of here." That's one way. That that merely means stop bothering me. But if somebody tells you, in the way that, it does happen now and again to an exorcist, please, go to hell. Because that's where I'm going. I want to be with the prince, and I'm quoting a certain case to you. Then it chills your bones, because you know you're up against somebody perfectly possessed, who just is waiting to die and go home, to his master.
 
 [01:50:12] Art Bell:  
 Have you ever wondered, doctor, about your own heart, about your own constitution, going into one of these?
@@ -871,7 +871,7 @@ As we all shall.
 So even today, if you encountered it, you would you would still do it.
 
 [01:51:03] Malachi Martin:  
-Oh yes, I would. Oh yes, I would. Because the the commiseration, the human compassion, and the pity that the Holy Spirit puts in your heart impels you, because they are miserable and they make appeals to you. Unless they're completely possessed.
+Oh yes, I would. Oh yes, I would. Because the commiseration, the human compassion, and the pity that the Holy Spirit puts in your heart impels you, because they are miserable and they make appeals to you. Unless they're completely possessed.
 
 [01:51:21] Art Bell:  
 Doctor, doctor, hold tight, relax, and I can use a moment of relaxation as well, and we'll be right back to you. My guest is Doctor Malachi Martin. This is CBC.
@@ -937,7 +937,7 @@ Yeah,
 I do not know Eva. I don't don't work. I love San Francisco. I've been there several times in my life. I'd love to live there.
 
 [02:09:25] Caller 1 (Eva):  
-Don't don't bother. I I don't choose to be here.
+Don't don't bother. I don't choose to be here.
 
 [02:09:29] Malachi Martin:  
 I know. I know. Well, that that's what happens with most of us. Our place of living is imposed on us. But in any case, you have to apply to the local bishop for an exorcist.
@@ -1039,7 +1039,7 @@ I yeah.
 It was accurate.
 
 [02:12:24] Caller 1 (Eva):  
-Yes, and I I didn't follow it up. I had it's really taken me close to a year too to to be comfortable with actually saying that.
+Yes, and I didn't follow it up. I had it's really taken me close to a year too to to be comfortable with actually saying that.
 
 [02:12:32] Malachi Martin:  
 I know, Eva. I would be wary if I were you of any freelancer in this whole matter.
@@ -1207,7 +1207,7 @@ For your subscription to the After Dark newsletter. Call now 1-888-727-5505. Tha
 Back now to Doctor Malachi Martin in Manhattan. Doctor, in your second set of tapes concerning the storm and inside the Vatican, you had pointed out that we are going to be chastised. This is from a gentleman in Beaumont, Texas. That we're going to be chastised. You said it can't be mitigated. There will be catastrophes, calamities, natural disasters. Great sections of humanity will be leveled. This is part of the third secret of Fatima in 1917, July 13th. But you implied this would be more in the distant future than in the deserted vineyard. You said very clearly, this will occur. You believe in the next three or four years. Yes, yes.
 
 [02:31:55] Malachi Martin:  
-The time seems to be foreshortened as regards the what they call the chastisements, these punishments that are going to come upon us, and they indeed are starting in a remote fashion. But I expect them. I expect them. One can always be wrong. In spite of my reputation, I'm not a prophet. Art, but I expect them between now and 2000, but not definitive, not the end of the world, not the coming of Antichrist, not the the final judgment, not the rapture.
+The time seems to be foreshortened as regards the what they call the chastisements, these punishments that are going to come upon us, and they indeed are starting in a remote fashion. But I expect them. I expect them. One can always be wrong. In spite of my reputation, I'm not a prophet. Art, but I expect them between now and 2000, but not definitive, not the end of the world, not the coming of Antichrist, not the final judgment, not the rapture.
 
 [02:32:29] Art Bell:  
 A great change. A great change, however.
@@ -1447,7 +1447,7 @@ That's right. He must therefore have been granted the authority of Christ Jesus.
 Doctor, there was a recent movie. I don't know if you're a moviegoer. It was called, I think, in its final version, prophecy. Its working title during production was God's Army. Ah. It was with Christopher Walken. Are you aware at all of that movie?
 
 [02:42:56] Malachi Martin:  
-I I know I heard about it, but I didn't see it. I don't go to movies very much.
+I know I heard about it, but I didn't see it. I don't go to movies very much.
 
 [02:43:01] Art Bell:  
 It basically imagined a second great war between heaven and hell.
@@ -1465,7 +1465,7 @@ Yes, there is going to be one final clash, one final clash, and we're on our way
 How close to it do you think we are?
 
 [02:43:33] Malachi Martin:  
-Of course, Art. You and I know, as sensible men, it's very hazardous to to guess at timings. Yes. The one thing that's difficult are dates and times and hours and places. But, but, given what is happening to the nations, given the existence now of the new world order as a fact of life and not a theory and not a plan for the future, and given the the rising, see, are very disturbing things happening, men and women, negative things. We are approaching a point when something has to give, and it would seem to be on a global level, and would seem to finally involve spirit, morals, ethics. Finally, the final battle. So, what time? Well, I think that we're going to enter in these remaining years of this century. We're entering a period of severe chastisements, severe hardships throughout the the cosmos, throughout our Earth, and I think that into the new century, the the 21st century, we're heading for a lot of confrontations And ending up in a short time with that final battle,
+Of course, Art. You and I know, as sensible men, it's very hazardous to guess at timings. Yes. The one thing that's difficult are dates and times and hours and places. But, but, given what is happening to the nations, given the existence now of the new world order as a fact of life and not a theory and not a plan for the future, and given the rising, see, are very disturbing things happening, men and women, negative things. We are approaching a point when something has to give, and it would seem to be on a global level, and would seem to finally involve spirit, morals, ethics. Finally, the final battle. So, what time? Well, I think that we're going to enter in these remaining years of this century. We're entering a period of severe chastisements, severe hardships throughout the cosmos, throughout our Earth, and I think that into the new century, the the 21st century, we're heading for a lot of confrontations And ending up in a short time with that final battle,
 
 [02:45:05] Art Bell:  
 Doctor. With changes, Earth changes with things that will occur. It seems so unfair because when these changes begin, clearly those in third world nations, underdeveloped nations, will suffer and die at a disproportionate rate.
@@ -1480,7 +1480,7 @@ Yes,
 With our post-colonial mind, we still say that, Art, you know. And I remember always making my British friends uncomfortable by referring to them as native British, but there was no thing of the native British. Only the natives were only in Africa, but the British at that time, anyway. But the suffering may be more intense in what we call civilization. Maybe much more intense because we are more dependent. I mean, look, think what would happen to New York if the water supply is cut off and the electricity and the gas.
 
 [02:46:37] Art Bell:  
-Oh yes, oh that's that's obvious, very clear. What has been your toughest, your hardest exorcism, as you look back?
+Oh yes, oh that's obvious, very clear. What has been your toughest, your hardest exorcism, as you look back?
 
 [02:46:49] Malachi Martin:  
 It was in the Bronx, New York, in 1983, and it was a young priest.
@@ -1501,7 +1501,7 @@ No, no, no, no, no, no. He yielded piece by piece by piece.
 Oh,
 
 [02:47:31] Malachi Martin:  
-Because it's never sudden. It's never sudden. It's just a little bit here and a little bit there. And he yielded to temptation. It wasn't sexual temptation either. It was pride and arrogance. And then this mystery of choice comes in the selectivity. As I say, I said before earlier in the broadcast. There's no profile. We try to create a profile. There's none. Some of them who some men who are very naughty are not possessed. Some men who are possessed are not very nasty in their lives. They're not crooks. They're not evil in that sense, but they are possessed. So, but why he yielded? God only knows. It's free will, of course. But it was a very distressing thing, and involved a lot of people. Involved his whole family. Involved his whole parish. Involved the local bishop. Wow. And was very distressing. And he he he emerged from it, but he succumbed after a short time. He he died. He died. He was he was cured. He was he was saved, but he died, and he came out of it, utterly white. And he was a young man with a big shock of red hair, and a young man, he was a young priest, but the rot had started very early on in his family. He had never told anybody anything about it, and it was the most distressing thing I've been through. It really was the most distressing one.
+Because it's never sudden. It's never sudden. It's just a little bit here and a little bit there. And he yielded to temptation. It wasn't sexual temptation either. It was pride and arrogance. And then this mystery of choice comes in the selectivity. As I say, I said before earlier in the broadcast. There's no profile. We try to create a profile. There's none. Some of them who some men who are very naughty are not possessed. Some men who are possessed are not very nasty in their lives. They're not crooks. They're not evil in that sense, but they are possessed. So, but why he yielded? God only knows. It's free will, of course. But it was a very distressing thing, and involved a lot of people. Involved his whole family. Involved his whole parish. Involved the local bishop. Wow. And was very distressing. And he emerged from it, but he succumbed after a short time. He he died. He died. He was he was cured. He was he was saved, but he died, and he came out of it, utterly white. And he was a young man with a big shock of red hair, and a young man, he was a young priest, but the rot had started very early on in his family. He had never told anybody anything about it, and it was the most distressing thing I've been through. It really was the most distressing one.
 
 [02:49:00] Art Bell:  
 How did you come out of it?
@@ -1843,7 +1843,7 @@ It looks like she could be possessed?
 It could be that she could be infested. Yeah.
 
 [03:16:59] Caller 7 (Rita):  
-Yeah, because you know, I've talked to a priest. I'm Catholic, and I've talked to a priest, and they think I'm crazy. What I see is I can't get her to open up or to be this way in front of anybody. But it's like the sheep that is the the wolf that's under the sheepskin.
+Yeah, because you know, I've talked to a priest. I'm Catholic, and I've talked to a priest, and they think I'm crazy. What I see is I can't get her to open up or to be this way in front of anybody. But it's like the sheep that is the wolf that's under the sheepskin.
 
 [03:17:18] Malachi Martin:  
 Yeah, I know. And you're being very much more accurate than you know in describing it. You must find a good priest.
@@ -1948,7 +1948,7 @@ And as abrasive characters, because they're frustrated beyond belief.
 All right, you answered that in a very straightforward way, Doctor. stand by. We'll be back to you shortly. Doctor Malachi Martin is in Manhattan. Wherever you are, don't move. We'll be right back from the high desert. I'm Art Bell, and this is CBC.
 
 [03:28:08] Art Bell:  
-Once again, here I am. My guest is Doctor Malachi Martin in Manhattan, up very late at this hour, and we'll get right back to him. Mars is coming. That's right, everybody. It's really coming. Mars is about to be this coming summer, it's about to be closer to Earth than it's been in fifty thousand years. Your view of Mars through a high-class deep space telescope is going to be the best view there's been in fifty thousand years. This is not to be missed, and so we have for you this wonderful big classic telescope. This is the monster of them all, folks. Comes on a tripod with an equatorial mount. It's absolutely the best scope for the the money and deep space stargazing, planet hunting, and visiting real close up with Mars. What an opportunity! It's at `forthenightsky.com`. That's f o r the `nightsky.com`. And aside from just that event, worth seeing once in a lifetime. Getting a telescope for you and your family will begin to change your outlook on a lot of things in life. About who we are and where we are with reference to everything else that's out there. It's very educational as well as fun. The number, if you'd like to order for Christmas, is one eight hundred three nine four three three zero seven. At forthenightsky dot com on the web. That's f o r the nightsky dot com on the web. Or one eight hundred three nine four three three zero seven.
+Once again, here I am. My guest is Doctor Malachi Martin in Manhattan, up very late at this hour, and we'll get right back to him. Mars is coming. That's right, everybody. It's really coming. Mars is about to be this coming summer, it's about to be closer to Earth than it's been in fifty thousand years. Your view of Mars through a high-class deep space telescope is going to be the best view there's been in fifty thousand years. This is not to be missed, and so we have for you this wonderful big classic telescope. This is the monster of them all, folks. Comes on a tripod with an equatorial mount. It's absolutely the best scope for the money and deep space stargazing, planet hunting, and visiting real close up with Mars. What an opportunity! It's at `forthenightsky.com`. That's f o r the `nightsky.com`. And aside from just that event, worth seeing once in a lifetime. Getting a telescope for you and your family will begin to change your outlook on a lot of things in life. About who we are and where we are with reference to everything else that's out there. It's very educational as well as fun. The number, if you'd like to order for Christmas, is one eight hundred three nine four three three zero seven. At forthenightsky dot com on the web. That's f o r the nightsky dot com on the web. Or one eight hundred three nine four three three zero seven.
 
 [03:31:03] Art Bell:  
 All right, I'm sort of sorting through the faxes and questions that I'm getting. Dr. Martin, another one I want you to listen to here. Sure. Dr. Martin, I went to Brophy College Prep in Phoenix, the premier Jesuit high school in Arizona. Yes. Since I've left there, I've been tormented by a will that is other than my own. I've been forced to commit acts that I would never have dreamed possible myself. I have no control over them. I want to do otherwise, but I can't stop. I feel I've been violated spiritually. I've had my mind and will taken over by other spirits. I know I have felt a force in me driving me to do other than I want to do. I am not a Jesuit. I am more or less of the new spirituality that's out there. I feel I have been tormented by demons and have been possessed. I need to know how I can stop it. I want to have faith, and I'm but I'm scared. I believe each individual holds God within himself, but I'm so afraid of losing control to these others again that I can't hold any faith at all. What can I do?
@@ -2014,7 +2014,7 @@ I'm not all current with it. I don't know how far they've got. I don't know real
 Would you be surprised if there is something very ancient found there?
 
 [03:34:15] Malachi Martin:  
-No, no, no, no. See, the the soil of Egypt and of Palestine in general preserves things because it's dry. And I'm convinced that one of these days we're going to find the most extraordinary things, like, for instance, a copy of the Bible coming from pre-exilic times-that is, before the Babylonian captivity. That's about 580 BC. Which would be tremendous to find.
+No, no, no, no. See, the soil of Egypt and of Palestine in general preserves things because it's dry. And I'm convinced that one of these days we're going to find the most extraordinary things, like, for instance, a copy of the Bible coming from pre-exilic times-that is, before the Babylonian captivity. That's about 580 BC. Which would be tremendous to find.
 
 [03:34:42] Art Bell:  
 And if we if we did, what would you imagine might be within that would cast doubt on much of what we believe?
@@ -2296,7 +2296,7 @@ I mentioned that once. That middle plateau is the plateau on which evil spirits 
 No, I believe that as well. I believe that as well. But it is real, isn't it?
 
 [03:49:47] Malachi Martin:  
-Oh, chief is. It's real. That's the difficulty about it. It is real. And I I know people who teach it.
+Oh, chief is. It's real. That's the difficulty about it. It is real. And I know people who teach it.
 
 [03:49:56] Art Bell:  
 So do I.
@@ -2305,7 +2305,7 @@ So do I.
 Yeah. But not for me. Thank you very much. I I'm a coward. I run. I really do. Art. I have nothing to do with it. I want to stay with the devils, not with the angels.
 
 [03:50:09] Art Bell:  
-You know, cir circling back. You again. I I can't get it out of my mind. There are these people who have comfortably made a deal and are living with this deal.
+You know, cir circling back. You again. I can't get it out of my mind. There are these people who have comfortably made a deal and are living with this deal.
 
 [03:50:17] Malachi Martin:  
 Oh yes, oh yes, and they they expect to go home to Satan.

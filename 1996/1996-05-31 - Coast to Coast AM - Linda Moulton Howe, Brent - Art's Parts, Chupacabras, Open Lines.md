@@ -32,7 +32,7 @@ And that his grandfather was sent to the crash site just after the incident was 
 Maybe we better qualify without giving his name, of course, or where he is. The level of of academic. What am I trying to say?
 
 [00:07:02] Linda Moulton Howe:  
-Well, he he has said that we could at least describe him as a professor in a major midwestern university with some of the lab facilities that we have been using to look at some of this material, and he has helped me and some of the other people investigating this phenomena for the last six or seven years. It's
+Well, he has said that we could at least describe him as a professor in a major midwestern university with some of the lab facilities that we have been using to look at some of this material, and he has helped me and some of the other people investigating this phenomena for the last six or seven years. It's
 
 [00:07:29] Art Bell:  
 So. so in other words, I guess what I was getting at is he is well qualified to be doing what he's doing.
@@ -218,7 +218,7 @@ That's right.
 Just can't be.
 
 [00:22:23] Linda Moulton Howe:  
-And the the various possibilities have included the suggestion that We might have some kind of an isotope in there of aluminum, although aluminum is supposed to have really only essentially one major isotope. It would be very unusual if they do some kind of a mass spectrometry test and they look at the isotopes. And if an extraordinary number of neutrons were found, which is an atom is made up of protons and neutrons sort of at its central core and spinning around, or now in quantum physics they say in all places at once are different electrons per element. And if an extraordinary number of neutrons are found, which is what relates to isotope measurement. We will definitely be in unknown territory that could prove that we have something not known to earth sciences. But until those kinds of tests are done, we are still holding pieces that are essentially aluminum with these unusual properties. Now, when we jump to the new pieces that were sent to you,
+And the various possibilities have included the suggestion that We might have some kind of an isotope in there of aluminum, although aluminum is supposed to have really only essentially one major isotope. It would be very unusual if they do some kind of a mass spectrometry test and they look at the isotopes. And if an extraordinary number of neutrons were found, which is an atom is made up of protons and neutrons sort of at its central core and spinning around, or now in quantum physics they say in all places at once are different electrons per element. And if an extraordinary number of neutrons are found, which is what relates to isotope measurement. We will definitely be in unknown territory that could prove that we have something not known to earth sciences. But until those kinds of tests are done, we are still holding pieces that are essentially aluminum with these unusual properties. Now, when we jump to the new pieces that were sent to you,
 
 [00:23:39] Art Bell:  
 All right. Well, jumping. Let me tell everybody. We received a second letter. I did with more parts. This time, the man suggested didn't suggest said that these were the last things his grandfather had given him. That it was purportedly from the outside or the skin? I think that's right of the spacecraft. Correct, Linda.
@@ -683,7 +683,7 @@ Theoretical.
 Could you take aluminum and change the density from what it should be and increase it one point six times?
 
 [01:16:20] Brent:  
-No, I don't know of any process that can do that. Like I said, the the high energy rate forming might do it, but there's a extreme difficulty in removing the heat from the material and keeping it dense.
+No, I don't know of any process that can do that. Like I said, the high energy rate forming might do it, but there's a extreme difficulty in removing the heat from the material and keeping it dense.
 
 [01:16:35] Linda Moulton Howe:  
 So, when you say you might be able to reproduce some of this, do you mean the bismuth magnesium layering?
@@ -707,7 +707,7 @@ Well, there may have been 40 years ago for an ablative shield for spacecraft nos
 All right. Well, whatever all of this is, the early thoughts were that somebody was hoaxing us and just sending us a bunch of junkyard stuff. It isn't that, is it?
 
 [01:18:23] Brent:  
-No, no, not not your not your aluminum samples, and certainly the the other sample with the bismuth and magnesium has been an interesting history in itself.
+No, no, not not your not your aluminum samples, and certainly the other sample with the bismuth and magnesium has been an interesting history in itself.
 
 [01:18:35] Linda Moulton Howe:  
 And it sounds like that would be consistent, where the source wrote in his letter that it was found as the undercoating on the craft, and it appeared at least if the source is correct as a coating to the disc. Then what you're describing, for whatever reasons, it might have been used as a protective shield in some part of this craft.

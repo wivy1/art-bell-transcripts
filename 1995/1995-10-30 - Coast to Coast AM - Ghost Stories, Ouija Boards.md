@@ -60,7 +60,7 @@ To sort of set the mood for you, I am not going to be fooling around with weird 
 
 Brace yourself. If you've got a cat on your lap, get it off now. I'm telling you, this is the sound sent to me by Linda Moulton Howe, the sound of Sasquatch. Now, how'd you like to hear that sound out in the middle of the night somewhere? So if I use any sound effects, it'll be this and one other, and that's it. And that's because they are said to be the real thing, which is what I want from you this morning.
 
-The real thing. If you've got a ghost story and you can tell it well, then I encourage you to pick up the telephone. And I guess I better cover the the phone business right now, and then we'll go to the lines.
+The real thing. If you've got a ghost story and you can tell it well, then I encourage you to pick up the telephone. And I guess I better cover the phone business right now, and then we'll go to the lines.
 
 All right. Here it is. If you have never called this program before, call. Feel free to call our first time caller line. It is area code 702-727-1222, 702-727-1222, or you may wish instead to try what we call the wild card lines. Area code 702-727-1295, 702-727-1295. Toll-free from west of the Rockies, anywhere west of the Rockies, it's 1-800-618-8255, 1-800-618-8255. East of the Rockies, anywhere east of the Rockies, toll-free, it's 1-800-825-5033, 1-800-825-5033. Now here's the trick: let them ring until they're answered. If you have not been picked up, they'll cut you off. The phone company does that. We don't. Pick it up, redial, try again. Persistence is power, and eventually you will get through. So let us begin. The night is yours. Ghost to Ghost AM is on the air, and you will be the first caller, first time callers. Area 702-727-1222. We don't take last names on the air.
 
@@ -2187,7 +2187,7 @@ Yeah, I'm sure you do. Especially with all the phone calls you get, and who know
 You're absolutely right. Yes. Don't remind me, please.
 
 [02:23:45] Caller 22 (Cameron):  
-I won't. Well, at any rate, I'm standing there, and all of a sudden I feel these hands on my shoulder, and I knew I I just knew that it was my dad, and I could feel him standing there, putting his hands on my shoulder, going, "It's all right, son. You got to grow up." And I could hear this little voice, and I swear to God, I it was right through the music. I even remember the song was playing was was "White Rabbit", and I heard this voice say, "It's okay. It's just okay." And then I felt this light behind me, and he went, and he just leapt, and it kind of brought me.
+I won't. Well, at any rate, I'm standing there, and all of a sudden I feel these hands on my shoulder, and I knew I just knew that it was my dad, and I could feel him standing there, putting his hands on my shoulder, going, "It's all right, son. You got to grow up." And I could hear this little voice, and I swear to God, I it was right through the music. I even remember the song was playing was was "White Rabbit", and I heard this voice say, "It's okay. It's just okay." And then I felt this light behind me, and he went, and he just leapt, and it kind of brought me.
 
 You know, I've been listening to you talk about this God thing. It you know, how would God let Himself be known? And I and you know, I after that moment, I kind of think that we just know if God was to come here, if we're these humans, we just know it was Him. We wouldn't have to.
 

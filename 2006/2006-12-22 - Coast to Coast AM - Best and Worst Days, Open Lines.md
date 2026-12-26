@@ -936,7 +936,7 @@ Have you got me, Art?
 I've got you.
 
 [01:53:39] Caller 19 (Joe):  
-My cousin and his two daughters who live next door. He is just coming home to get them. His daughters, which are home alone, they all gather together and go to my cousin's, my other cousin, which is his brother's house, who has a cellar. So I realize that their safety and sound was with him and their safety. So I get my video camera out and I'm filming this thing drop out of the sky within a quarter mile of my home, and as I watched it later on, was kind of tickled with myself with just the adrenaline rush and and I'm just laughing to myself, thinking I knew this was going to happen today. I knew it. I knew it. Fortunately, it went the opposite direction of my home, went through a local airport, destroyed airplanes and hangars and so on, and ended up chasing the storm for the rest of the day. Got home that night and my wife was so apologetic for not listening to me, and she said from now on, if you've got a hunch like this, then I'm definitely going to pay attention to what you say.
+My cousin and his two daughters who live next door. He is just coming home to get them. His daughters, which are home alone, they all gather together and go to my cousin's, my other cousin, which is his brother's house, who has a cellar. So I realize that their safety and sound was with him and their safety. So I get my video camera out and I'm filming this thing drop out of the sky within a quarter mile of my home, and as I watched it later on, was kind of tickled with myself with just the adrenaline rush and I'm just laughing to myself, thinking I knew this was going to happen today. I knew it. I knew it. Fortunately, it went the opposite direction of my home, went through a local airport, destroyed airplanes and hangars and so on, and ended up chasing the storm for the rest of the day. Got home that night and my wife was so apologetic for not listening to me, and she said from now on, if you've got a hunch like this, then I'm definitely going to pay attention to what you say.
 
 [01:54:40] Art Bell:  
 Okay, well that's what we call it a hunch or a feeling in the pit of our stomach. I don't know. Just those, whatever words you want to put to it. You, if you're listening to yourself, you will know that something is going to happen, and in that case, it means get prepared, or as I said, maybe just stay home, just cancel whatever plans you had, and it's a wonderful way to avoid what otherwise will turn out to be very tragic indeed. On the international line from Canada, Stan, you're on the air.
@@ -1344,7 +1344,7 @@ You reap what you sow. And
 I guess that's true.
 
 [02:37:24] Caller 33 (Bill):  
-You know, he he got it all right.
+You know, he got it all right.
 
 [02:37:29] Art Bell:  
 But well, as you get older, I predict that you will retract that feeling. Bad as he may have been, well, maybe not. Who knows? Very quickly, Melanie in Oklahoma. You don't have a lot of time, Melanie. It's going to have to be real quick.

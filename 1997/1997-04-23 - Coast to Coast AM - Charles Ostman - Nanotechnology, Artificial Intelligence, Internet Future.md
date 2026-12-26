@@ -191,7 +191,7 @@ That's exactly right. If one at TortaShe Reed, Gartner Group, or all the profess
 Talk about a rough business.
 
 [00:22:49] Charles Ostman:  
-It's a very rough business. So the way to accommodate that requirement, I mean, the business, the house of cards is going to collapse on itself. So the the answer is to have machines that evolve, that are soft, that are in a sense gelware, as opposed to being hardware and/or software. They are gelware. You have a gel.
+It's a very rough business. So the way to accommodate that requirement, I mean, the business, the house of cards is going to collapse on itself. So the answer is to have machines that evolve, that are soft, that are in a sense gelware, as opposed to being hardware and/or software. They are gelware. You have a gel.
 
 [00:23:09] Art Bell:  
 Wait a minute, stop. Gelware.
@@ -961,7 +961,7 @@ Hello.
 Yes, my question was that. listening to Charles, he he said when we when we get to a certain point, we come to ground zero. My question is this: with human adaptability and the way that humans adapt to new situations and whatnot, what do you see the next step if we do reach a level of to a point where where it becomes so chaotic that we can't understand it, yet we adapt to it and and we meld?
 
 [01:29:02] Charles Ostman:  
-Yeah, no, I see what you're going for. I the the woman who first came on talking about separation and clashes. This could be one of those separation strata. In other words, it per like Gibson's Blade Runner or something. You have this kind of street level of everybody just rushing around trying to survive, and it's this really strange world. We've got sort of organic nanotech on demand, as for synthetic organisms running around, and all those kind of sort of garden variety stuff as as common as buying a loaf of bread. And in fact, that in my mind is in fact will how how it will play out. I think synthetic organisms and bio bots and quasi organic entities are going to become as common as something you buy at the hardware store. That to me is like the first well, that's what's being done now. I mean, if you want to talk about if somebody's spending money to do X, that's where it's going. But to to get back to your question, if we have to go to the scenario where okay, you've got this ever more fluidic kind of quasi chaotic socioeconomic system substrate where there's no permanence in anything and everything is always in a state of flux, there would be a layer above that where that would be sort of like the grid of order, if you will, and who would occupy that grid of order? Would it be the autonomous, geographically defined nation state of today? No, I don't think
+Yeah, no, I see what you're going for. I the the woman who first came on talking about separation and clashes. This could be one of those separation strata. In other words, it per like Gibson's Blade Runner or something. You have this kind of street level of everybody just rushing around trying to survive, and it's this really strange world. We've got sort of organic nanotech on demand, as for synthetic organisms running around, and all those kind of sort of garden variety stuff as as common as buying a loaf of bread. And in fact, that in my mind is in fact will how how it will play out. I think synthetic organisms and bio bots and quasi organic entities are going to become as common as something you buy at the hardware store. That to me is like the first well, that's what's being done now. I mean, if you want to talk about if somebody's spending money to do X, that's where it's going. But to get back to your question, if we have to go to the scenario where okay, you've got this ever more fluidic kind of quasi chaotic socioeconomic system substrate where there's no permanence in anything and everything is always in a state of flux, there would be a layer above that where that would be sort of like the grid of order, if you will, and who would occupy that grid of order? Would it be the autonomous, geographically defined nation state of today? No, I don't think
 
 [01:30:13] Art Bell:  
 So. Here's
@@ -1408,7 +1408,7 @@ Yeah. The thing is, the two things really struck me about this discussion tonigh
 Yeah.
 
 [01:50:28] Caller 9 (JC):  
-Well, and how quickly that happens. I mean, the beginning of the hour, I think the first question was, you know, how do we control this? Who, if and how do we regulate it? And very quickly we were into, you know, the replicators on Star Trek. And I can, you know, it's easy to understand why that happens. But it seems to me that like there's got to be some way for us as the users of this to to to find a way to to control it.
+Well, and how quickly that happens. I mean, the beginning of the hour, I think the first question was, you know, how do we control this? Who, if and how do we regulate it? And very quickly we were into, you know, the replicators on Star Trek. And I can, you know, it's easy to understand why that happens. But it seems to me that like there's got to be some way for us as the users of this to find a way to control it.
 
 [01:50:59] Art Bell:  
 All right, that that is the genesis then of the question. And is there really a way, or once you begin to go down this path, Ah, Charles? Yeah,
@@ -1723,7 +1723,7 @@ Art. Good morning, Charles. Good morning. This is Pat from Burbank, California.
 Okay.
 
 [02:08:03] Caller 11 (Pat):  
-I have a very profound abstracting question. I understand fully what you're talking about, and we're talking. We're starting from the bottom to build up, and with some ideas of what we can do with this technology, and and from there we figure out more things what we can do. Let's start from the top down. I think as a human race, which hasn't caught up morally or socially with the technology,
+I have a very profound abstracting question. I understand fully what you're talking about, and we're talking. We're starting from the bottom to build up, and with some ideas of what we can do with this technology, and from there we figure out more things what we can do. Let's start from the top down. I think as a human race, which hasn't caught up morally or socially with the technology,
 
 [02:08:27] Charles Ostman:  
 I agree with you.
@@ -1735,7 +1735,7 @@ I think that we have to start asking ourselves, in a universal sense, what does 
 Scattered around its space? I have an answer for you.
 
 [02:08:39] Caller 11 (Pat):  
-And okay, and with this abstract, let me finish. the The idea of starting, okay, what is the main thing that we, as the cosmos, becoming conscious of itself, looking back at itself, what do we need to to do with this technology based on where we need to go to, and then back engineer what our capabilities are on a molecular and atomic level, to give us some sort of meaning in that sense. In other words, give us guidance to go towards something.
+And okay, and with this abstract, let me finish. the The idea of starting, okay, what is the main thing that we, as the cosmos, becoming conscious of itself, looking back at itself, what do we need to do with this technology based on where we need to go to, and then back engineer what our capabilities are on a molecular and atomic level, to give us some sort of meaning in that sense. In other words, give us guidance to go towards something.
 
 [02:09:08] Charles Ostman:  
 I have spent many hours pondering this very question. And Martel. So here here here is an answer that I'm going to offer, just me, Charles, the guy saying this is what I thought of, and I have a friend of mine who's kind of my counterpart, and we're developing these self-evolving machines, so we're going through a lot of this kind of organization.
@@ -1945,7 +1945,7 @@ Coming in the future, sometime when we can get this whole thing more together, y
 Is that possible, Charles?
 
 [02:28:07] Charles Ostman:  
-Well, this is what Storrs Hall's thing was all about. Storrs Hall, I'm sorry. He he has this thing called the foglet theory, and he has this whole paradigm. These little nano mechanical gadgets are like dust particles themselves. They just drift around, and they're designed to sort of like encounter something and neutralize it. It could be microbes, it could be dust particles, it could be any number of things. That these foglets are sort of designed to encounter and then in some way make them less harmful than they currently are. He also, of course, has gone into quite a bit of theoretical concepts about how to have foglets that assemble on cue to a macro object that can sort of, you know, in a benign way do something neutralize something else that's undesirable. Nobody has done this yet, but at least the thinking has gone in that direction.
+Well, this is what Storrs Hall's thing was all about. Storrs Hall, I'm sorry. He has this thing called the foglet theory, and he has this whole paradigm. These little nano mechanical gadgets are like dust particles themselves. They just drift around, and they're designed to sort of like encounter something and neutralize it. It could be microbes, it could be dust particles, it could be any number of things. That these foglets are sort of designed to encounter and then in some way make them less harmful than they currently are. He also, of course, has gone into quite a bit of theoretical concepts about how to have foglets that assemble on cue to a macro object that can sort of, you know, in a benign way do something neutralize something else that's undesirable. Nobody has done this yet, but at least the thinking has gone in that direction.
 
 [02:28:54] Art Bell:  
 The only problem with that, of course, and the thing that worries me is, here it is, ladies and gentlemen, the rug that eats food that gets spilled, little particles and dust and all the rest of it. But then somehow, 10 years later, something horribly goes wrong with the rug and it kills every living thing on it.
@@ -2242,7 +2242,7 @@ Sure.
 Okay. Well, it goes with the other callers. Well, the one part is what I believe is that if Charles wasn't doing this and the people with Charles, there would be the other people and everybody's looking at the bad things. Well, they could use those bad things against If you look at the part where you call me,
 
 [02:45:01] Charles Ostman:  
-Yeah, no, I follow that we're saying, and I think that the folks that I hang around with or try to hang around if possible are the benign side, if you want to call it that. I can say to the, on behalf of the woman who was ranting and raving, yeah, there is a really dark side out there. I completely understand this, and and what made it so sad was that she was so blinded by that sense that she was completely incapable of trying to sort out that there are individual human beings that God help us all, at least a handful of them in there, who do see that we have to correctly manage this arena that we're about to be thrust into. Otherwise, all bets are off. And so for all you know, I try to encourage as many people as possible who might take an interest in some of this to become informed. Underline the word informed participant.
+Yeah, no, I follow that we're saying, and I think that the folks that I hang around with or try to hang around if possible are the benign side, if you want to call it that. I can say to the, on behalf of the woman who was ranting and raving, yeah, there is a really dark side out there. I completely understand this, and what made it so sad was that she was so blinded by that sense that she was completely incapable of trying to sort out that there are individual human beings that God help us all, at least a handful of them in there, who do see that we have to correctly manage this arena that we're about to be thrust into. Otherwise, all bets are off. And so for all you know, I try to encourage as many people as possible who might take an interest in some of this to become informed. Underline the word informed participant.
 
 [02:45:51] Caller 18 (Joe):  
 Oh, Don. My other comment was, well, it's just sort of in defense or whatever of what I believe that pretty much everything. And I don't mean this to offend anybody, but even religion, you know, can be scary.

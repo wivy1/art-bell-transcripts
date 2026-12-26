@@ -100,7 +100,7 @@ What lodge it belongs to, and what degree, what degree mason it might have been?
 Well, it'd be first degree probably, being so young. But it's already gone through the resurrection.
 
 [00:30:55] Art Bell:  
-Well, I I really don't know what you would call that, except an outright miracle.
+Well, I really don't know what you would call that, except an outright miracle.
 
 [00:31:00] Caller 2:  
 Oh, it certainly is. Did you hear about that woman, though? I saw it on one of these tabloid programs. Her baby had died and was dead for about 45 minutes, and they came back and it was breathing and it was alive. It had brain damage.
@@ -283,7 +283,7 @@ But
 That might be it-a musical gene. I'm
 
 [00:35:44] Caller 4 (Michael):  
-Sure. Well, you know, but but what comes down to is like, I watch people almost try to destroy themselves, and and it's part of the quickening. It's part of like a like where like all this comes down to like you know they they don't understand what's really happening in the world right now, and I try to explain this to them because. Do
+Sure. Well, you know, but but what comes down to is like, I watch people almost try to destroy themselves, and it's part of the quickening. It's part of like a like where like all this comes down to like you know they they don't understand what's really happening in the world right now, and I try to explain this to them because. Do
 
 [00:36:05] Art Bell:  
 You understand what's happening?
@@ -520,7 +520,7 @@ Did you hear the letter?
 Yeah, I heard the letter. Yeah, yeah. I mean, the guy just-I read the book about him. Read a couple books, and the guy-I think he's got more luck than anybody I've ever come across. His campaigners, and when they're doing when he's campaigning, all the things that would come up, and they was they said to him, like James Carville said to him, you know, I mean, what are you doing? You're killing yourself. All these things that are coming up, and he just kind of brushes them aside and just says, you know, it'll take care of itself. And
 
 [00:52:42] Art Bell:  
-Yep, James Carville. I'm glad you brought his name up. Thank you. Did anybody happen to see Meet the Press two weeks ago Sunday? It featured James Carville and Mary Matalin. She is the Republican strategist. He is the Bill Clinton strategist. They are married, and they sat there and they they both responded with due deference to the other, but you could see Carville cringing, you know, at what Matalin would say. You've got to kind of wonder what kind of home life they have, whether they discuss politics at home. I mean, these are two absolutely rabid ideological beings who somehow found love through it all. You know, but there's got to come a time. I mean, there are so many radical differences between the two that you could almost imagine dishes flying, chandeliers crashing. I mean, the home life. I I wonder if they pull it off at home. They didn't really ask them about it. They should have, because it's what I was sitting there wondering as they were trying to answer these questions. Matalin cringing. Anyway, it was entertaining. Wildcard line, you're on the air. Hello.
+Yep, James Carville. I'm glad you brought his name up. Thank you. Did anybody happen to see Meet the Press two weeks ago Sunday? It featured James Carville and Mary Matalin. She is the Republican strategist. He is the Bill Clinton strategist. They are married, and they sat there and they they both responded with due deference to the other, but you could see Carville cringing, you know, at what Matalin would say. You've got to kind of wonder what kind of home life they have, whether they discuss politics at home. I mean, these are two absolutely rabid ideological beings who somehow found love through it all. You know, but there's got to come a time. I mean, there are so many radical differences between the two that you could almost imagine dishes flying, chandeliers crashing. I mean, the home life. I wonder if they pull it off at home. They didn't really ask them about it. They should have, because it's what I was sitting there wondering as they were trying to answer these questions. Matalin cringing. Anyway, it was entertaining. Wildcard line, you're on the air. Hello.
 
 [00:54:05] Caller 9 (Bob):  
 Hello, Art.
@@ -945,7 +945,7 @@ Well, I sort of cut off a lot of people, sir. We only have so much time on the a
 Yeah, but she wasn't on that long.
 
 [01:13:19] Art Bell:  
-If you were sitting here, then you could have left left her on. I I know about the deep, and so do most people in America now. The deep ethnic differences, and what I pointed out after of all, was that we are, if anything, going over there, and we're saying we're making it one country, and we're not. We're standing in between the warring parties, and the Serbs are going to have to leave Sarajevo, and other people are going to have to leave, and it's all going to be divided off neatly into the respective ethnic areas.
+If you were sitting here, then you could have left left her on. I know about the deep, and so do most people in America now. The deep ethnic differences, and what I pointed out after of all, was that we are, if anything, going over there, and we're saying we're making it one country, and we're not. We're standing in between the warring parties, and the Serbs are going to have to leave Sarajevo, and other people are going to have to leave, and it's all going to be divided off neatly into the respective ethnic areas.
 
 [01:13:51] Caller 13 (John):  
 Well, I realize that, but the point is that that you seem to spend more time talking to people who do not have an intimate knowledge of what's going on over there. That call up about their sort of Americanized views of what's going on, with very little knowledge. I just thought it might have been interesting to hear a little bit more from her, who is more intimately involved? Well,
@@ -1014,7 +1014,7 @@ Yeah, Art. Yes. Did you hear about what Clinton did when he signed the accords o
 Well, I don't see how he can do that. We're having a big fight with China with regard to intellectual rights right now, and the GATT treaty that was signed protects intellectual copyrights and so forth. So I can't imagine how he could do that.
 
 [01:19:25] Caller 16:  
-Well, he just did it, and in my opinion, if I'm interpreting this thing correctly, and I hope I'm not, if my interpretation is correctly I think the transfer of money will be in maybe in the trillions, not in the billions, in the trillions. You know, I I can't conceive the way it's worded. I can't figure out what they're trying to say. Did you read it?
+Well, he just did it, and in my opinion, if I'm interpreting this thing correctly, and I hope I'm not, if my interpretation is correctly I think the transfer of money will be in maybe in the trillions, not in the billions, in the trillions. You know, I can't conceive the way it's worded. I can't figure out what they're trying to say. Did you read it?
 
 [01:19:52] Art Bell:  
 No.
@@ -1041,7 +1041,7 @@ Think.
 I don't.
 
 [01:20:17] Art Bell:  
-I hope. I I will find out about it and we'll talk about it.
+I hope. I will find out about it and we'll talk about it.
 
 [01:20:20] Caller 16:  
 Okay.
@@ -1113,7 +1113,7 @@ Well, then he also is disobeying a lawful order and ought to be court-martialed.
 Well, that's where where we disagree because I believe it could set
 
 [01:22:32] Art Bell:  
-A precedent. Well, but see, but I'm right and you're wrong, sir. I I appreciate your call. It is not the way to change an order you don't like. The way to do that is to get rid of the treaty. Ah, I'm sorry. I was in the military. In the military, you obey lawful orders. We'll be back.
+A precedent. Well, but see, but I'm right and you're wrong, sir. I appreciate your call. It is not the way to change an order you don't like. The way to do that is to get rid of the treaty. Ah, I'm sorry. I was in the military. In the military, you obey lawful orders. We'll be back.
 
 [01:24:39] Art Bell:  
 Top of the morning, everybody. Good to be here. Now, 241 affiliates strong, all across this great country and actually way beyond. Amazing, huh? Rejoined by an affiliate that once left us, KUGR in Green River, Wyoming. Another new affiliate coming in Colorado Springs, big one too. I'll be telling you more about that. Totaling 241 now is really getting big out there, isn't it? All right, now let me begin this hour. I guess with an ad in a way. You know, we're going to Bosnia. As a matter of fact, late news is that more troops than we have admitted are already in Bosnia. The BBC is talking about that. I told you. I told you. The BBC and other European shortwave stations will give you news that you will not get by omission here in the country. If you really want to know what the hell's going on, you've got to get short wave. Bosnia, of course. Schwartzkopf on Bosnia says we, you know, since Desert Storm, we have reduced our total military forces by about 30%. It's almost one third, you know. And he said, trouble is, if we get involved more and more in Bosnia, and then the jerk in North Korea comes across the DMZ, we could be in trouble. Or if Saddam decides he's going to kick up his heels, we could be in trouble. In other words, we might not have enough. service people to cover everything at once. That is sage advice from a general who knows what he's doing. I read at the beginning of the program, and if you didn't hear it, I'm sorry. The president's full letter, the one he wrote when he evaded service in Vietnam. If you are able to get a repeat of the first hour of this program, I suggest you listen very carefully to it because it is very revealing of the convenient, elastic morality of the man who now sends people to do that which he would not do. That is not a trivial matter. So we're talking obviously about Bosnia. I mean, it's unavoidable. That's one thing, and the other is the baby in Kalamazoo, Michigan. It is the most remarkable, incredible, good, cool Christmas story. It's more than that. I, I really don't know what you would call this, and you tell me what you would call it. Kalamazoo, Michigan, yesterday, aired on CNN at nine o'clock. A mother, pregnant, her baby, 16 weeks premature, stillbirth. The child comes out purple, no life signs, dead, totally purple. I mean, totally almost a purple to black color of the skin. No brain waves, no heartbeat, no breathing. In Kalamazoo, they have a program that after the doctors have done their heroic best and a child has been declared dead, they allow the mother to hold the dead child for good reason. I mean, you know, psychological reasons. It allows a bonding. It allows the mother to know that which now she will never know again, and come to terms with her child's death. It is a very sensitive, reasonable program. This child had been dead for three and one quarter hours, and the mother was in this grieving bonding process with it. I said three and a quarter hours. When suddenly it began gasping for breath, the doctors and the nurses were right there. They about fell over. They grabbed the child, put it on life support, and as far as I know at this hour, they they of course have no way of knowing about brain damage right now, but nearly as they know at this hour, the child continues to live. I said three and a quarter hours. That is not amazing. It's beyond amazing. It is a miracle. That is is the word I care. That is the word I attach to that. I don't know what you would call it, but you're welcome to call it whatever you want. You try and explain it, Mister Bell. Regarding the baby on the CNN report who had been pronounced dead three and a half hours later resumed breathing. I'm sure there will be many explanations and theories posed trying to explain the reason. As you said, this is a miracle. And because most people feel uncomfortable with miracles, this will probably be filed away simply to be forgotten. Not by me. There will be, as you say, sir, many people who will simply file this away and try to forget it because they cannot explain it. Can you? Any of you have a good scientific explanation for reanimation after three and a half hours? Anybody out there want to take a shot at that one? and this, all right. Even though the White House numbers are running four to one against troops going to Bosnia, this is still a near-guaranteed win for Bill Clinton. When the troops get there, one of two things is going to happen. One, the peace will be held, no troops killed. Bill Clinton looks like a genius, yes, or two, troops begin to drop like flies. There is a public outcry, and Bill will come up with the following quote: "You have spoken, and I have listened. I today am ordering our peacekeeping troops home since there is no peace to keep." And then, boom, his popularity numbers will skyrocket just in time for the election. I think this may turn out to be a win-win situation either way for Bill. And I like this. I had a caller call up earlier, a man who said we're firing rockets off constantly to the east. I believe he said, and that is slowly slowing the Earth. Dear Art, regarding the retro rocket caller, I think the old laugh-in line is appropriate. Very interesting, but stupid. About the baby, do you remember your own question about the proof of God? As always, a great show, Crazy Jim. He signs it in Milwaukee, and this, dear Art. Scientists are vastly concerned about the hazards of slowing the Earth's rotation to walking speed by the incessant eastward outbound rockets. Therefore, they launch an equal number of rockets to the west as well. But what I'm afraid of are their north to south outbound rocket launches. Think about that. It's from New Orleans, I think. No, no, Columbus, Georgia. The professor he calls himself in Columbus, Georgia. So that gives you a little bit of a hint of what we're talking about this morning. The book signing offer is now over. You can still get my book for Christmas if you would like. And they have a service now that will get it to you, like in two days or something. You know, if you want to get it next day or whatever, you can order my book that way. On my first time caller line, you're on the air.
@@ -1197,7 +1197,7 @@ How you doing, bud?
 I do.
 
 [01:37:00] Caller 19:  
-Okay. Now let me. I I don't care about Clinton and.
+Okay. Now let me. I don't care about Clinton and.
 
 [01:37:04] Art Bell:  
 You don't care about Clinton. You don't care about the president of the U.S.
@@ -1689,7 +1689,7 @@ Yeah.
 I'm. I do. confounded about.
 
 [01:54:01] Art Bell:  
-I mean, this miracle baby. I you know what I think it is. I think people are so blown by it that they don't know what to say, and I I really do believe that's it. I I have no problem with it. I can sit here and speculate to death about it. I love this kind of story. I mean, reanimation after three and a half hours.
+I mean, this miracle baby. I you know what I think it is. I think people are so blown by it that they don't know what to say, and I really do believe that's it. I have no problem with it. I can sit here and speculate to death about it. I love this kind of story. I mean, reanimation after three and a half hours.
 
 [01:54:17] Caller 24:  
 I know it's a miracle. Yep. But people were more interested and responded to the lady with the dead bird.
@@ -1953,7 +1953,7 @@ I did it for about six or seven minutes. And what I did is, and I, you know, I r
 Understand it. You know, there's there aren't a lot of idiots out there.
 
 [02:02:17] Art Bell:  
-And and you know, it was at a high rate of speed too, and so I I really I don't want to talk about it anymore, but I I did it. I'm telling you, I did it. Disbelieve it if you want. I don't care.
+And and you know, it was at a high rate of speed too, and so I I really I don't want to talk about it anymore, but I did it. I'm telling you, I did it. Disbelieve it if you want. I don't care.
 
 [02:02:29] Caller 26 (Mike):  
 No, I'm not disbelieving. I just want to know the distance of that that you actually did it for.
@@ -2253,13 +2253,13 @@ This is a miracle. It truly is. Hi, kid. What's going on?
 Well, on me at the moment, I'm and
 
 [02:18:48] Caller 32 (Judy):  
-On. Well, I'm really, I'm really glad that you put on the air the earthquake and volcanic activities because I always get a really panicky feeling, and and I've never figured out what it was. But when I, since I started listening to your show about a year ago, I started correlating my feelings with
+On. Well, I'm really, I'm really glad that you put on the air the earthquake and volcanic activities because I always get a really panicky feeling, and I've never figured out what it was. But when I, since I started listening to your show about a year ago, I started correlating my feelings with
 
 [02:19:08] Art Bell:  
 What's going on.
 
 [02:19:09] Caller 32 (Judy):  
-Yeah, that's great. And I don't know, since I I don't get you past five o'clock.
+Yeah, that's great. And I don't know, since I don't get you past five o'clock.
 
 [02:19:15] Art Bell:  
 Where are you? Where? Where? When?
@@ -2322,7 +2322,7 @@ Already mutated, eh?
 Exactly. I mean, who would ever say?
 
 [02:20:13] Art Bell:  
-Yeah, I I really do think the killer rabbit virus. Much as I dislike rabbits, I think that it's a bad idea. And I think one of these times, one of these things is going to turn around and bite humanity in the butt. You don't mess around with Mother Nature.
+Yeah, I really do think the killer rabbit virus. Much as I dislike rabbits, I think that it's a bad idea. And I think one of these times, one of these things is going to turn around and bite humanity in the butt. You don't mess around with Mother Nature.
 
 [02:20:27] Caller 32 (Judy):  
 Well, yeah. I mean, who's to say that the AIDS virus and the Ebola virus isn't the same way? I mean, look at killer bees. They started in as an experiment.
@@ -2613,7 +2613,7 @@ Really?
 And and it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe ten minutes or so because I happened to be at a party that that some managers were throwing.
 
 [02:30:31] Art Bell:  
-There are certain things you remember all your life. I I once got to kiss Olivia Newton-John.
+There are certain things you remember all your life. I once got to kiss Olivia Newton-John.
 
 [02:30:36] Caller 34 (Mike):  
 No kidding.

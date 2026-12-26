@@ -1300,7 +1300,7 @@ Bozeman, Montana. Welcome to the program.
 Hi, thank you. I'm really concerned about that Linda Thompson thing. Also, another thing I'm really concerned with are all of the UN troops that are coming in to the different states. I've had.
 
 [01:01:53] Art Bell:  
-Do you know? I have yet to see my first UN troop. I I know they're here, and I when I was in the Air Force, I used to train with them, but I have not seen this big influx. Where are they in Montana?
+Do you know? I have yet to see my first UN troop. I know they're here, and I when I was in the Air Force, I used to train with them, but I have not seen this big influx. Where are they in Montana?
 
 [01:02:03] Caller 18 (Kamala):  
 Well, they've been seen. We had a couple of days ago. There were there was between Billings and Livingston seen, not by me personally, but by some friends of mine. 35 missile loading cranes for loading vehicles with UN attached to them. We've got pictures of tanks that are sitting on the railroad on rail cars with UN marked on them.
@@ -2137,7 +2137,7 @@ What is chaos in moderation? It's like my radio program.
 [01:35:09] Caller 29 (Max):  
 Absolutely. Absolutely. Controlled chaos and controlled entropy. I think those are two of the greatest tools you could ever have.
 
-And boy, do we need it these days. I mean, one of the Discordian's first law is imposition of order equals escalation of chaos. And boy, I I seem to see it happening everywhere. The more the people in charge try to get a handle on things,
+And boy, do we need it these days. I mean, one of the Discordian's first law is imposition of order equals escalation of chaos. And boy, I seem to see it happening everywhere. The more the people in charge try to get a handle on things,
 
 [01:35:33] Art Bell:  
 Well, maybe it's the other way around.

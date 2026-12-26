@@ -148,7 +148,7 @@ That is not easily done. A gravity field is something which is a matter, which i
 It is, however, directly locked to the magnetic field and the electric field effects, and in a very strange way, there is a direct interrelationship by the propagation rate. As I recall now, and my physics is a little rusty, in terms of c, which is the postulated speed of light as we measure here on Earth, the magnetic field will propagate at about 0.6 c. The gravity field propagates at the rate of two c, according to what I remember of this, and you have a peculiar relationship.
 
 [00:12:52] Art Bell:  
-I I know that there have been there's been talk lately, Al, of gravity emissions or waves from stars that have exploded, that sort of thing. There's even a theory the Israeli scientists have that a gravity wave, and which I guess would be a gravity field, wiped out the dinosaurs. There's a lot of serious scientists talking about that now.
+I know that there have been there's been talk lately, Al, of gravity emissions or waves from stars that have exploded, that sort of thing. There's even a theory the Israeli scientists have that a gravity wave, and which I guess would be a gravity field, wiped out the dinosaurs. There's a lot of serious scientists talking about that now.
 
 [00:13:20] Al Bielek:  
 Well, that particular one I hadn't heard, but I wouldn't doubt that that would be a consideration.
@@ -871,7 +871,7 @@ And then. Like you were looking through a hot field that was moving.
 Okay.
 
 [00:58:09] Al Bielek:  
-And then you saw this rotating field effect, which was sort of like a beam of light, and and all of a sudden the whole thing just sort of faded out.
+And then you saw this rotating field effect, which was sort of like a beam of light, and all of a sudden the whole thing just sort of faded out.
 
 [00:58:22] Art Bell:  
 And I assume on radar as well.
@@ -1425,7 +1425,7 @@ Alive.
 They were still alive, but dying. When you consider that their bodies, flesh and blood, was intermingled with the steel of the decks, there's nothing you can do for them. God, it's a horrible death.
 
 [01:35:02] Art Bell:  
-I I wonder how long. It's a gruesome question to ask, but I wonder how long it takes a person. People that are literally chopped in half live for some period of time. So
+I wonder how long. It's a gruesome question to ask, but I wonder how long it takes a person. People that are literally chopped in half live for some period of time. So
 
 [01:35:15] Al Bielek:  
 Yes.

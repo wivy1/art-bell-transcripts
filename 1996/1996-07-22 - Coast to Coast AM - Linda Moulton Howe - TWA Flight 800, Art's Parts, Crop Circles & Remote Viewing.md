@@ -700,7 +700,7 @@ Ah, I know you got Cornell on, so I know you've been getting my email.
 Ah, it is true.
 
 [00:56:04] Caller 8:  
-I also would like to to get Orson Scott Card.
+I also would like to get Orson Scott Card.
 
 [00:56:09] Art Bell:  
 Oh, I would love to get Orson Scott Card.
@@ -2039,7 +2039,7 @@ Really, that would be. Do you think you might have him back too sometime? If pos
 He's in Africa now. Yeah, but I think we probably did the defining show with Graham while he was in this country, so you'll get to hear that one again.
 
 [01:50:35] Caller 27 (Dylan):  
-I'd like to. I'd be interested to to make sure, find out what's going on with the chambers.
+I'd like to. I'd be interested to make sure, find out what's going on with the chambers.
 
 [01:50:40] Art Bell:  
 Well, that's what we're going to find out shortly. As a matter of fact, folks, we will probably take both of the Hancock shows and combine them into one five-hour Graham Hancock spectacular. We might do that. I'm just, you know, I'm giving you hints of what might occur while I'm gone east of the Rockies? You're on the air. Hello.
@@ -3800,7 +3800,7 @@ In fact, I tried it a couple of times myself.
 Huh. I don't have one,
 
 [03:01:22] Art Bell:  
-But do you know what I've heard? I've heard that if you put little, you know, on on the magnets that that actually levitate. If you put a little tiny anything on the edges of it evenly, kind of like a balanced tire, and and you have a fan or a very slight breeze running, yeah, you can keep it levitating for days. That's true. Yeah,
+But do you know what I've heard? I've heard that if you put little, you know, on on the magnets that that actually levitate. If you put a little tiny anything on the edges of it evenly, kind of like a balanced tire, and you have a fan or a very slight breeze running, yeah, you can keep it levitating for days. That's true. Yeah,
 
 [03:01:45] Caller 52 (Dan):  
 And I think, well, I just you know, my postulation, but it, leave on without, it's based on the theory of chaos, you know.
@@ -3809,7 +3809,7 @@ And I think, well, I just you know, my postulation, but it, leave on without, it
 No, I didn't. No, I did not know that.
 
 [03:01:58] Caller 52 (Dan):  
-Yeah, and if you can align all those magnets on both sides, you know, to to where you have either a positive or a negative,
+Yeah, and if you can align all those magnets on both sides, you know, to where you have either a positive or a negative,
 
 [03:02:07] Art Bell:  
 Right,
@@ -4136,7 +4136,7 @@ Well, it finally cooled off and got back down to its third day of you know gets 
 It's actually been very unusually hot in the Bay Area.
 
 [03:14:04] Caller 59 (Russ):  
-Yeah, we broke a few records, but but we can always count on it cooling down before too long.
+Yeah, we broke a few records, but we can always count on it cooling down before too long.
 
 [03:14:09] Art Bell:  
 Well, listen, I hate to say this, but you have come on at the end moment. The program is about over.

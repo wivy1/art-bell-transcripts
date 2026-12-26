@@ -59,7 +59,7 @@ Yeah, it was a good guess. I mean, a pretty good guess or intuition.
 Uh huh. And that really is the same sort of thing in intuition.
 
 [00:13:26] Ed Dames:  
-It's simply remote viewing is disciplined. attention management. We gather our information from the collective unconscious, from the global mind, if you will, and it's very, very rigorously disciplined attention management. And it is a skill. It's not an experience. It's a, it's a, a rigorous skill. Very easy to do against easy targets and very easily teachable, but difficult against complex targets. If any, if for those of your listeners who have access to the internet, they would like more information. Psi Tech has a brand new website up now, and they can they can download some more information.
+It's simply remote viewing is disciplined. attention management. We gather our information from the collective unconscious, from the global mind, if you will, and it's very, very rigorously disciplined attention management. And it is a skill. It's not an experience. It's a, it's a rigorous skill. Very easy to do against easy targets and very easily teachable, but difficult against complex targets. If any, if for those of your listeners who have access to the internet, they would like more information. Psi Tech has a brand new website up now, and they can they can download some more information.
 
 [00:14:07] Art Bell:  
 We've got a link up there for you tonight on my website. A lot of people are used to going there. If you go there, you'll see Major Dames link to his. It's brand new, huh?
@@ -425,13 +425,13 @@ It can be done, Art. It can be done. I I am not. Look at the position I'm in. Th
 I I don't know. I I don't have that answer. I I I I kind of think you're right. In a way, it's going to eventually put you out of business.
 
 [00:46:43] Ed Dames:  
-It's a world without secrets eventually, and not everyone's going to want to commit to to learning. Some people will just want want to take the introductory module and say, "Oh my God, it works," and leave it at that. Others will want to do the full blown home study course, the four tapes set, and and move on. And others will want to turn this into a vocation, as as my employees have.
+It's a world without secrets eventually, and not everyone's going to want to commit to learning. Some people will just want want to take the introductory module and say, "Oh my God, it works," and leave it at that. Others will want to do the full blown home study course, the four tapes set, and and move on. And others will want to turn this into a vocation, as as my employees have.
 
 [00:47:04] Art Bell:  
 I'm sure all the other remote viewers out there are going. Oh my God, what's he doing?
 
 [00:47:13] Ed Dames:  
-I think it's a very exciting thing. It's a little bit scary, but it's exciting. And and when you see the tapes, when you're seeing neurosurgeons and young adults, teenagers, and and children doing this, it sort of puts things in perspective. At any rate, if if people are interested in these tapes, I can give you an eight hundred number or or the website address again, and we can talk more later in the program about these.
+I think it's a very exciting thing. It's a little bit scary, but it's exciting. And and when you see the tapes, when you're seeing neurosurgeons and young adults, teenagers, and and children doing this, it sort of puts things in perspective. At any rate, if people are interested in these tapes, I can give you an eight hundred number or or the website address again, and we can talk more later in the program about these.
 
 [00:47:42] Art Bell:  
 All right. What is the eight hundred number?
@@ -496,7 +496,7 @@ Right.
 Well, I am not saying that Shramek's photograph was a fraud at all, and as a matter of fact, there's quite a bit of evidence that it is what it was. Now, whether it was a star, which astronomers say, or not, I I don't know. I have no way of knowing.
 
 [00:53:08] Ed Dames:  
-Well, it is a piece of cake for a Psi Tech team. It's just a piece of cake for Psi Tech to to or any of the people that are trained in the home study course, for goodness sake, to to put a circle around a target like that, and they'll be taught how to properly target and cue in in the home study course, and to stay in technical remote viewing structure. That is to go right by the rules, right by the book, and they'll be able to discern exactly what the nature of that target is. What Courtney did was to take. It's essentially he. It's still a tantism. It would be like discovering an airliner, and using it as a snowblower or a ground taxi, never knowing what he could do or knowing how to fly it.
+Well, it is a piece of cake for a Psi Tech team. It's just a piece of cake for Psi Tech to to or any of the people that are trained in the home study course, for goodness sake, to put a circle around a target like that, and they'll be taught how to properly target and cue in in the home study course, and to stay in technical remote viewing structure. That is to go right by the rules, right by the book, and they'll be able to discern exactly what the nature of that target is. What Courtney did was to take. It's essentially he. It's still a tantism. It would be like discovering an airliner, and using it as a snowblower or a ground taxi, never knowing what he could do or knowing how to fly it.
 
 [00:53:55] Art Bell:  
 So, with respect to the remote viewing part of it, Courtney made his error in your view because he abandoned all of the the protocols that you taught. Plain and simple.
@@ -592,7 +592,7 @@ Art Bell is taking calls on the wild card line at seven o two seven two seven on
 Folks, we're about to get to the rather grim segment here, and so I really am serious. If this kind of material bothers you, then please turn your radio off. If children are present, please get them out of the room. We are going to talk about some future events that are going to be very disturbing. And Ed, over the programs that we have done together, you have predicted that the environment, the environmental problems, are going to worsen and quickly. At one point, you said something I'll never forget: the jet stream is going to come down on deck. And I'll be damned if over the last six months I've not heard-I don't know how many weathermen say, "Look out for high winds, a hundred, a hundred and thirty miles an hour." And either prior to or after the event, they've said the jet stream literally has been coming down low, almost on the ground. That's what they've been saying. In front of me, from the Oregonian, on the 29th. Another story about frogs. Scientists still have no idea what's going on with the frogs. Here it says biologists are alarmed. They consider frogs a kind of early warning system for planet Earth. And in fact, all over the place now, deformed frogs are everywhere. Extra legs, eyes in the wrong places, gross deformities beginning to occur. This you also called. So, where are we? Somehow this all relates. You said to Hale-Bopp.
 
 [01:02:57] Ed Dames:  
-Those things don't relate to Hale-Bopp. There, there are. But I want to to set the stage to talk about the effects of something that is associated with Hale-Bopp.
+Those things don't relate to Hale-Bopp. There, there are. But I want to set the stage to talk about the effects of something that is associated with Hale-Bopp.
 
 [01:03:12] Art Bell:  
 All right.
@@ -724,7 +724,7 @@ Did an interesting thing as a remote viewer. You know, I've mentioned before to 
 Sure.
 
 [01:13:34] Ed Dames:  
-And generally speaking, there were a few things here and there that I need to to work on. But as I leave the planet when I die, I have one regret. I see something that I can't change, and that's the Earth. We've trashed the Earth, and I'm equally responsible for doing that. And there's nothing I can do to change it. And so when I leave this planet, this world, I leave that idea behind that I trashed the Earth, and I'm partially responsible for doing that.
+And generally speaking, there were a few things here and there that I need to work on. But as I leave the planet when I die, I have one regret. I see something that I can't change, and that's the Earth. We've trashed the Earth, and I'm equally responsible for doing that. And there's nothing I can do to change it. And so when I leave this planet, this world, I leave that idea behind that I trashed the Earth, and I'm partially responsible for doing that.
 
 [01:14:02] Art Bell:  
 Is this irreversible?
@@ -742,7 +742,7 @@ Now, luckily, luckily it does not attack phytoplankton in the ocean. Otherwise, 
 Will some survive?
 
 [01:15:02] Ed Dames:  
-Yes, there will be some people survive. So what I, especially in developed countries where we have where we have some wealth, but as as food stocks go down, you're going to find some hard times, and the streets will be increasingly unsafe. Much less products on the shelves, and we're going to need to protect food crops. We're going to need to to look at technologies that isolate growing plants from airborne particulate matter. That's not a hard technology to do. Thank goodness, it isn't. It doesn't mean that it has to be closed system.
+Yes, there will be some people survive. So what I, especially in developed countries where we have where we have some wealth, but as as food stocks go down, you're going to find some hard times, and the streets will be increasingly unsafe. Much less products on the shelves, and we're going to need to protect food crops. We're going to need to look at technologies that isolate growing plants from airborne particulate matter. That's not a hard technology to do. Thank goodness, it isn't. It doesn't mean that it has to be closed system.
 
 [01:15:38] Art Bell:  
 What are we talking about?
@@ -784,7 +784,7 @@ They're not they're not human. That's all. That's about as as much as I can say 
 They're not human. I remember you predicting Ed a spiritual event, some massive event that would affect everybody. I guess Wormwood, if that's what it is, would qualify.
 
 [01:16:55] Ed Dames:  
-No, that's not it. It's something. This pathogen appears to run its course in about three years, and essentially, it it either becomes dormant or it's engineered to to live out its lifespan the same way our lives are. We we have a clock inside, and when the time's up, it's up. So humans are alive then, Earth seems to be seems to be replanted, and I won't go into that right now. We just we don't have a lot of indication what's happening there.
+No, that's not it. It's something. This pathogen appears to run its course in about three years, and essentially, it it either becomes dormant or it's engineered to live out its lifespan the same way our lives are. We we have a clock inside, and when the time's up, it's up. So humans are alive then, Earth seems to be seems to be replanted, and I won't go into that right now. We just we don't have a lot of indication what's happening there.
 
 [01:17:23] Art Bell:  
 Do you know offhand how many of us get plowed under?
@@ -844,10 +844,10 @@ The religious people will definitely view this as wormwood.
 I think so, particularly the the Catholic Church.
 
 [01:20:02] Art Bell:  
-You really just are going to set a lot of people off here, Ed. What do you? I guess we ought to talk a little bit about what the individual should do to prepare, and I mean really at the individual level, Ed, a lot of us can't go out and and create our own personal greenhouse. We can't move underground easily.
+You really just are going to set a lot of people off here, Ed. What do you? I guess we ought to talk a little bit about what the individual should do to prepare, and I mean really at the individual level, Ed, a lot of us can't go out and create our own personal greenhouse. We can't move underground easily.
 
 [01:20:24] Ed Dames:  
-I think, Art, my best guess at this juncture is, especially beginning about a year from now, is to start planning on how to stockpile food, because I think this thing is going to run its course, possibly two or three years. But stockpiling food is not good enough. We're going to have to look at technologies to to isolate food crops. And I think there are corporations that you know that should start getting involved here, or even individuals. If we grow, if we plastic plastic aquarium. Aquaria type of habitats that are sealed to grow crops. That kind of thing will work, but you know, really, it's not going to happen because this is just so bizarre and it is so off the wall. It's going to be hard to be believable until Africa gets hit and acts as a warning, and then technology will scramble to start putting things in place.
+I think, Art, my best guess at this juncture is, especially beginning about a year from now, is to start planning on how to stockpile food, because I think this thing is going to run its course, possibly two or three years. But stockpiling food is not good enough. We're going to have to look at technologies to isolate food crops. And I think there are corporations that you know that should start getting involved here, or even individuals. If we grow, if we plastic plastic aquarium. Aquaria type of habitats that are sealed to grow crops. That kind of thing will work, but you know, really, it's not going to happen because this is just so bizarre and it is so off the wall. It's going to be hard to be believable until Africa gets hit and acts as a warning, and then technology will scramble to start putting things in place.
 
 [01:21:23] Art Bell:  
 All right, Ed, hold it right there. Major Ed Dames is my guest. This is the CBC network.
@@ -865,7 +865,7 @@ I don't have the answer to that question. All bets are off mid next year. I mean
 You know, it's interesting, Ed. All the things that you said in past shows-babies dying, the jet stream coming to the ground, the environment worsening rapidly-all of these things fit into what you're now saying, which is, check me if I'm wrong. But Comet Hale-Bopp has, in some way, attached to it a hollow sphere.
 
 [01:26:10] Ed Dames:  
-A actually, it's a cylinder filled with very solid spheres. These spheres appear to to disintegrate. They they appear. It looks as if it would be meteoroids or a meteor shower coming in the Earth, but they essentially think of the use the analogy of dissolving in the atmosphere as they hit the atmosphere. There really doesn't seem to be an impact per se, but they come in a swath over equatorial Africa, dissolve in the atmosphere, and in it are... We actually have some pretty good sketches of these particular spore-like things. They look like diatoms with spikes on them, little sticky spikes.
+A actually, it's a cylinder filled with very solid spheres. These spheres appear to disintegrate. They they appear. It looks as if it would be meteoroids or a meteor shower coming in the Earth, but they essentially think of the use the analogy of dissolving in the atmosphere as they hit the atmosphere. There really doesn't seem to be an impact per se, but they come in a swath over equatorial Africa, dissolve in the atmosphere, and in it are... We actually have some pretty good sketches of these particular spore-like things. They look like diatoms with spikes on them, little sticky spikes.
 
 [01:26:49] Art Bell:  
 We will perceive it as a meteor shower due to the debris from Hale-Bopp. Correct.
@@ -1069,7 +1069,7 @@ I want to comment that they're not connected historically, and in the collective
 When did you find this?
 
 [01:48:10] Ed Dames:  
-A year ago. As the event becomes very strong, it starts to to infiltrate or or dribble down into the collective unconscious. Mostly when people sleep and in dreams, we just do it for a living and and get it and specifically. But but people people are going to become aware of it as the event starts getting as we start getting closer to the event. And in one sense, it's already there. It's already happening, but it's happening a couple of years from now.
+A year ago. As the event becomes very strong, it starts to infiltrate or or dribble down into the collective unconscious. Mostly when people sleep and in dreams, we just do it for a living and and get it and specifically. But but people people are going to become aware of it as the event starts getting as we start getting closer to the event. And in one sense, it's already there. It's already happening, but it's happening a couple of years from now.
 
 [01:48:44] Art Bell:  
 So you found it a year ago. When were you sure enough, finally, to do what you did tonight?
@@ -1081,7 +1081,7 @@ About two and a half or three weeks ago.
 How much of a problem was it for your viewers to look at this? I mean, I just, you know, here you are offering a tape for people to be able to learn how to remote view, and that's got to be some kind of horrible thing to remote view. What's going to occur, even if somewhere down line, some year, it turns out to be okay for those who are left, it's got to be something horrible to see.
 
 [01:49:24] Ed Dames:  
-It is. It is very horrible to see. But wouldn't it be more horrible to to deny the information to people so that and and and so they would not be able to survive, and be lacking that information. So in the there are many people out there who who of course consider this a bunch a a crock.
+It is. It is very horrible to see. But wouldn't it be more horrible to deny the information to people so that and and and so they would not be able to survive, and be lacking that information. So in the there are many people out there who who of course consider this a bunch a a crock.
 
 [01:49:45] Art Bell:  
 I know.
@@ -1240,7 +1240,7 @@ Okay, I got a problem. For I'm 75 years old, and I have studied this remote view
 No, sir.
 
 [01:56:55] Caller 3:  
-Uh huh. It shows what afterlife is like. it. This doctor had his wife die. He was not necessarily a religious person or anything like that. People got him to go to to this woman and and what do they call him? The hell do they call us?
+Uh huh. It shows what afterlife is like. it. This doctor had his wife die. He was not necessarily a religious person or anything like that. People got him to go to this woman and and what do they call him? The hell do they call us?
 
 [01:57:23] Art Bell:  
 Remote viewing?
@@ -1282,7 +1282,7 @@ Your soul departs. Your mind is like a cocoon that's shucked off by... It's what
 All right,
 
 [01:59:24] Ed Dames:  
-And then mind dissipates like an electromagnetic cloud. Think of a software program in a computer. Maybe you have a neural network that and thinks it's alive. If you pull the plug on the computer, the neural network may panic. If there's a a machine allegory to panic, and that's kind of like your mind, but your soul goes away because you get a new mind somewhere else.
+And then mind dissipates like an electromagnetic cloud. Think of a software program in a computer. Maybe you have a neural network that and thinks it's alive. If you pull the plug on the computer, the neural network may panic. If there's a machine allegory to panic, and that's kind of like your mind, but your soul goes away because you get a new mind somewhere else.
 
 [01:59:44] Art Bell:  
 Well, while we're on the subject, Ed, I put something very interesting on my website. There was a study, a medical documented study done in 1907, that had only been to me into a lot of others, myth and rumor, but it's on my website now. The the physician who did it documented any number of human cases, and he weighed these people as they were actually dying.
@@ -1342,7 +1342,7 @@ If we're dealing with large-scale events, especially geophysical events like ear
 Because they stand out.
 
 [02:05:13] Ed Dames:  
-Because they're so big, there are. It's an event that's already in progress. The beginning of the event is now. The window of that event is already here. But for if there are a lot of personal decisions to be made, for instance, the next presidential election or something like that, then we we we can't even get close until just prior to the event because you have so many individual decisions at work, and those individual decisions, despite what people think, don't affect geophysical changes. I know in the in out there in a lot of the new age community, I don't use that term disparagingly. I used to. I am one now. There, people think that there are tulpas or thought forms that can go out and a mass thought can influence geophysical activity, but that does not appear to be the case. And even if it could, we're not united enough as as as individuals, groups, and nations to to find out. And
+Because they're so big, there are. It's an event that's already in progress. The beginning of the event is now. The window of that event is already here. But for if there are a lot of personal decisions to be made, for instance, the next presidential election or something like that, then we we we can't even get close until just prior to the event because you have so many individual decisions at work, and those individual decisions, despite what people think, don't affect geophysical changes. I know in the in out there in a lot of the new age community, I don't use that term disparagingly. I used to. I am one now. There, people think that there are tulpas or thought forms that can go out and a mass thought can influence geophysical activity, but that does not appear to be the case. And even if it could, we're not united enough as as as individuals, groups, and nations to find out. And
 
 [02:06:12] Art Bell:  
 Here's somebody with a good logical question: If enough people became convinced what you're suggesting about the comet and the plant pathogen are true, we do have, after all, a space program and NASA. Would there not be something they could do about it?
@@ -1654,7 +1654,7 @@ I'm still awake. I have a couple of administrative notes. One with regard to the
 Yes.
 
 [02:23:07] Ed Dames:  
-What Schnabel fails to mention is his affiliation with the CIA. He worked in engineering at the DDO. the Deputy Director for Operations, for two years, and he he attempted to not only debunk remote viewing, but he's part of the damage control effort that the CIA has as a result of this coming public this 15% accuracy rate, that kind of thing. So I wanted your listeners to know that although the book is still the history is well written, it's part of a damage control effort. And when Jim took the course with Psi Tech, he did very well as a trainee, and he was very angry that it worked, and because he set out to debunk it, and it was very difficult for him to do that. In fact, he couldn't, and he became quite a good remote viewer, but nevertheless left angry.
+What Schnabel fails to mention is his affiliation with the CIA. He worked in engineering at the DDO. the Deputy Director for Operations, for two years, and he attempted to not only debunk remote viewing, but he's part of the damage control effort that the CIA has as a result of this coming public this 15% accuracy rate, that kind of thing. So I wanted your listeners to know that although the book is still the history is well written, it's part of a damage control effort. And when Jim took the course with Psi Tech, he did very well as a trainee, and he was very angry that it worked, and because he set out to debunk it, and it was very difficult for him to do that. In fact, he couldn't, and he became quite a good remote viewer, but nevertheless left angry.
 
 [02:24:02] Art Bell:  
 How many of your students come to you as skeptics?
@@ -1678,7 +1678,7 @@ We picked up the gauntlet and let him know, and all the people in CSICOP know. B
 Right.
 
 [02:25:07] Ed Dames:  
-When they found that the Psi Tech accepted the challenge and and they pulled out.
+When they found that the Psi Tech accepted the challenge and they pulled out.
 
 [02:25:12] Art Bell:  
 When did you officially accept it?
@@ -1921,7 +1921,7 @@ No, not Sergeant. That's a big demotion. He's Major Ed Dames.
 Major Ed Dames. When 80% of the population dies, now would... You guys were talking about these nuclear plants and stuff. Who would keep those up in order for the rest of the population?
 
 [02:32:54] Ed Dames:  
-Nobody. And in fact, in Bulgaria right now, they're breaking. Cooling rods are breaking. So if you can expect some mini Chernobyls any day, the the old reactors in Bulgaria and and places around
+Nobody. And in fact, in Bulgaria right now, they're breaking. Cooling rods are breaking. So if you can expect some mini Chernobyls any day, the old reactors in Bulgaria and and places around
 
 [02:33:08] Art Bell:  
 Cooling. Wait a minute, wait a minute. Slow up. Cooling rods are breaking.
@@ -2248,7 +2248,7 @@ Oh, sorry, I am so sorry. I should know better. I listen to you religiously, and
 Yeah.
 
 [02:53:42] Caller 21:  
-And this is without any type of tissue sampling being done. This is without anything other than that, which is so absurd considering where we have gone, technologically speaking, on a medical level and the advancements that we've been able to, the things that we are consuming in our body. All we have to do is look at it, you know, push it around a little bit and sniff it. It's amazing. Anyway, one of the main reasons that I'm calling, other than what I've just mentioned, is that I had a dealing with the federal government, and it was very, very scary. And it was involving these parasites. I have two twins that are diabetic from infancy, and it is non-congenital. This also goes along with what Major Dames has said in regards to the milk supply. We believe that there was a crossing over in my milk of which they absorbed a chemical that led to the breakdown of the, I was the Langerhans cells in the pancreas, which is basically the symptoms of diabetes. The one child that readily breastfed, he succumbed to the to the disease 13 months prior to the other child. That when just like an animal, when I would put him to the breast and he he was extremely hungry, he would look up at me. This is from small infancy, very angry, and he would refuse the breast even though he was very hungry. He sensed something in the milk. Now he didn't succumb to the disease for another year, although he did breastfeed. I was able to. I have a Baoshan little microscope in my home, and without going in getting very verbose because I know time is of the essence. Make a long story short, I detected in the pork supply now sixty minutes, and one of the other nationwide news programs has chastised the meat manufacturing industry in Northern California.
+And this is without any type of tissue sampling being done. This is without anything other than that, which is so absurd considering where we have gone, technologically speaking, on a medical level and the advancements that we've been able to, the things that we are consuming in our body. All we have to do is look at it, you know, push it around a little bit and sniff it. It's amazing. Anyway, one of the main reasons that I'm calling, other than what I've just mentioned, is that I had a dealing with the federal government, and it was very, very scary. And it was involving these parasites. I have two twins that are diabetic from infancy, and it is non-congenital. This also goes along with what Major Dames has said in regards to the milk supply. We believe that there was a crossing over in my milk of which they absorbed a chemical that led to the breakdown of the, I was the Langerhans cells in the pancreas, which is basically the symptoms of diabetes. The one child that readily breastfed, he succumbed to the to the disease 13 months prior to the other child. That when just like an animal, when I would put him to the breast and he was extremely hungry, he would look up at me. This is from small infancy, very angry, and he would refuse the breast even though he was very hungry. He sensed something in the milk. Now he didn't succumb to the disease for another year, although he did breastfeed. I was able to. I have a Baoshan little microscope in my home, and without going in getting very verbose because I know time is of the essence. Make a long story short, I detected in the pork supply now sixty minutes, and one of the other nationwide news programs has chastised the meat manufacturing industry in Northern California.
 
 [02:55:22] Art Bell:  
 All right, well let's let's hold it right there. Ed, has it begun this business with the the milk and the babies?
@@ -2260,7 +2260,7 @@ Art, I personally think that if you eat meat, you're crazy. If it's meat and pou
 Well, she really is right. You know about the inspection process. For the most part, it's touch and smell, and that's it.
 
 [02:55:57] Ed Dames:  
-There's there's quite the technology is available. As a former biophysics guy, and I'll tell you, it's quite easy to make detectors these days to to to sample, but it's expensive and it's time time-consuming. It eats up a lot of time in the packaging process, and therefore it's not used. It would up the price of the product by at least five times.
+There's there's quite the technology is available. As a former biophysics guy, and I'll tell you, it's quite easy to make detectors these days to sample, but it's expensive and it's time time-consuming. It eats up a lot of time in the packaging process, and therefore it's not used. It would up the price of the product by at least five times.
 
 [02:56:22] Art Bell:  
 The the baby's dying, though, Ed. When will we begin to significantly see that start to occur?
@@ -2347,7 +2347,7 @@ Thank you.
 That's a really sad thing to consider.
 
 [03:00:16] Ed Dames:  
-It wasn't only sad to consider, Art. Think of me as a seventeen-year-old. I was in the army from the time I was seventeen to forty-one, with a you know four-year break to to go to a university, and having served my country, I refused to believe that that anything like this could happen. I didn't want to believe it, but as a remote viewer, there it was, and there was no way. There was unequivocally that there was there was something that was fired from within the vehicle, and that means that it had to be put there.
+It wasn't only sad to consider, Art. Think of me as a seventeen-year-old. I was in the army from the time I was seventeen to forty-one, with a you know four-year break to go to a university, and having served my country, I refused to believe that that anything like this could happen. I didn't want to believe it, but as a remote viewer, there it was, and there was no way. There was unequivocally that there was there was something that was fired from within the vehicle, and that means that it had to be put there.
 
 [03:00:46] Art Bell:  
 A lot of my innocence is gone too. There really was a day, Ed, when I believed everything the FBI. If the FBI would come to a podium, make an announcement, boy, I'll tell you, it was good as gold for me. And I don't know exactly when that day stopped, but it was sometime after the assassination. That changed America. That was a real turning point in America for a lot of people. Whether you believe in a conspiracy or not, JFK's murder, assassination, was a turning point, wasn't it?
@@ -2380,7 +2380,7 @@ Let me let me answer the question about the Schnabel book first. Okay. Jim Schna
 All right, on the Courtney Brown book.
 
 [03:05:50] Ed Dames:  
-Courtney's book-I think the first part of the book was is pretty is fairly accurate in terms of vignettes. It's accurate because I was Courtney's monitor in addition to being his trainer, but it fell apart after that because for other reasons that I really don't want to get into again. He he took it away on his own after that.
+Courtney's book-I think the first part of the book was is pretty is fairly accurate in terms of vignettes. It's accurate because I was Courtney's monitor in addition to being his trainer, but it fell apart after that because for other reasons that I really don't want to get into again. He took it away on his own after that.
 
 [03:06:13] Art Bell:  
 All right. Okay.
@@ -2608,7 +2608,7 @@ So basically, if if we're ready to survive where we are, and if our instinct tel
 Don't worry about the mortgage. Worry about eating,
 
 [03:17:05] Ed Dames:  
-And don't worry about your instinct. You know, use use these training courses, specifically to to to research the idea of a sanctuary and those kinds of survival conditions, effective survival conditions for yourself and your family.
+And don't worry about your instinct. You know, use use these training courses, specifically to research the idea of a sanctuary and those kinds of survival conditions, effective survival conditions for yourself and your family.
 
 [03:17:22] Caller 27:  
 Well, it's been real strange because over the past few years, my family's been telling me I'm crazy because I have had a picture in my mind of where I needed to be, where we needed to be to survive. I didn't know survive what, but I've had a very distinct picture, and I've spent the last many years creating that place. I want you to know, though, I did order your tapes as soon as I heard the as soon as I heard the announcement tonight.
@@ -2682,7 +2682,7 @@ Okay, this is Lisa in Colorado.
 Right. Go ahead.
 
 [03:20:51] Caller 29 (Lisa):  
-Yes. Well, this may sound strange, however, I find this kind of a relief to hear what Major Dames has been talking about tonight. I'm 44 now. Since I was 10, I've had a picture of the end of the millennium that people would be going bonkers, that people would be killed for food, and just widespread insanity. And to actually have some kind of confirmation of that gives me something to to work on. And along with this picture, I had, I felt this need for people to remain solid, to you know be kind of a rock, you know maintain sanity, and so this this strengthens my resolve.
+Yes. Well, this may sound strange, however, I find this kind of a relief to hear what Major Dames has been talking about tonight. I'm 44 now. Since I was 10, I've had a picture of the end of the millennium that people would be going bonkers, that people would be killed for food, and just widespread insanity. And to actually have some kind of confirmation of that gives me something to work on. And along with this picture, I had, I felt this need for people to remain solid, to you know be kind of a rock, you know maintain sanity, and so this this strengthens my resolve.
 
 [03:21:53] Ed Dames:  
 Now you need to do something, and that's to find like-minded people, people like yourself.

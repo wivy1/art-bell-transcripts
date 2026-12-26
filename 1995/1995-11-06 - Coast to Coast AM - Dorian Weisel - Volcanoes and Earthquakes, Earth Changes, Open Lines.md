@@ -488,7 +488,7 @@ And the light got very bright. Now, I have a background in in my college educati
 Okay, we've got to wrap this up. Yeah.
 
 [00:29:34] Caller 4 (Jeff):  
-Anyway, so I and and this blinding light came out of my hand, and he he was gone. The devil was gone, and I woke up, and the half of my there was a full moon outside, so about half my room was lit up, and the other half was in complete darkness. The complete darkness, it was so deep you couldn't see an inch through it, and I got very very afraid. I could feel a presence in the room, and so I started praying fervently, and over about a period of about five minutes, the the darkness faded away, and it was light, and I could feel that the presence was gone.
+Anyway, so I and and this blinding light came out of my hand, and he was gone. The devil was gone, and I woke up, and the half of my there was a full moon outside, so about half my room was lit up, and the other half was in complete darkness. The complete darkness, it was so deep you couldn't see an inch through it, and I got very very afraid. I could feel a presence in the room, and so I started praying fervently, and over about a period of about five minutes, the the darkness faded away, and it was light, and I could feel that the presence was gone.
 
 [00:30:07] Art Bell:  
 Excellent, excellent story, Doctor. Thank you very much. The only thing I wonder, and I'm sure at times you wonder too, is you did, after all, make it through medical school. You are, after all, now making a very lucrative living in a private practice. Do you sometimes wonder? I wonder whether, in a weaker moment, you did make some kind of deal. Maybe not. Wildcard line, you're on the air. Hello.
@@ -971,7 +971,7 @@ Yes,
 Makes people count him.
 
 [01:09:51] Art Bell:  
-Yes, I know that. But see, he he does not even pretend to speak the lingo.
+Yes, I know that. But see, he does not even pretend to speak the lingo.
 
 [01:09:56] Dorian Weisel:  
 And more power to him. That keeps him clean.
@@ -1010,7 +1010,7 @@ I did not go to the government officially. I went to individuals that were.
 No, I understand. Scientists,
 
 [01:12:30] Dorian Weisel:  
-Environment, educational, and scientific, and and in the U.S. Geological Survey, and you know, ask them to review these ideas. I am able to interpret. You know, when he calls it wrong, in a sense, you know, on details, it's obvious that he's just trying to fill in the gaps. But he has a very clear picture, and and he shouldn't even have to try to clear and fill in the gaps. He's just got a wonderfully clear picture. I.
+Environment, educational, and scientific, and and in the U.S. Geological Survey, and you know, ask them to review these ideas. I am able to interpret. You know, when he calls it wrong, in a sense, you know, on details, it's obvious that he's just trying to fill in the gaps. But he has a very clear picture, and he shouldn't even have to try to clear and fill in the gaps. He's just got a wonderfully clear picture. I.
 
 [01:12:58] Art Bell:  
 How did they come back to you? In other words, these scientists at first they pooh-poohed it. Then you say within a week they came back, and how did they approach you when they came back? I mean, in other words,
@@ -1458,7 +1458,7 @@ Aloha. Hey, I'd like to know if what I would call a maximum major magma shift wo
 Or or Nevada?
 
 [01:53:37] Dorian Weisel:  
-Yeah, it depends which way those waves come from. But we are in a very very volatile environment relative to the ocean just leaping up and flapping us around. Even in our own cells here, we have the islands fall apart catastrophically when they do give up and have like we have evidence of tidal waves that have washed up onto Molokai, up to twelve hundred, fifteen hundred feet in elevation from catastrophic collapses of the Big Island in the last hundred thousand years. But as far as the the idea of California falling into the water, I think you might consider that the water is going to come up a considerable amount, as well as these changes relative to the geologic structure, the breaking off of. But at the same time, we have this other phenomenon that's occurring right now, and it is very very dramatic, and that is that the ice shelves in in the Antarctic are breaking off. The Larsen ice shelf is breaking up.
+Yeah, it depends which way those waves come from. But we are in a very very volatile environment relative to the ocean just leaping up and flapping us around. Even in our own cells here, we have the islands fall apart catastrophically when they do give up and have like we have evidence of tidal waves that have washed up onto Molokai, up to twelve hundred, fifteen hundred feet in elevation from catastrophic collapses of the Big Island in the last hundred thousand years. But as far as the idea of California falling into the water, I think you might consider that the water is going to come up a considerable amount, as well as these changes relative to the geologic structure, the breaking off of. But at the same time, we have this other phenomenon that's occurring right now, and it is very very dramatic, and that is that the ice shelves in in the Antarctic are breaking off. The Larsen ice shelf is breaking up.
 
 [01:54:39] Art Bell:  
 True, it's true. I tell you, it's true. I saw an Associated Press article that backs up exactly what you just said.
@@ -2199,7 +2199,7 @@ Hi.
 I'm here in Portland, sitting just a few tens of feet above sea level, while you're comfortably at 4,000 feet. Got it. With the melting icebergs. Yep. From a little while back. Now, actually, with the melting icebergs, that doesn't cause concern to me here at a few tens of feet above sea level, as the as the icebergs melt, that's not going to change sea level. They're already displacing the mass of water equal to their weight.
 
 [02:40:17] Dorian Weisel:  
-Yeah, I tried to think that out, and I you know, is what is it, forty to one or something? When we're talking about it's above below water level and above, and and like all I could come up with was these numbers that these people are talking about has to equate to that above sea level issue, and but I still haven't thought it out entirely. There is, if for those who who at the same time want to conjure this up and think about it and and justify it with scientific data, you know, I really suggest going on the net because because there's an awful lot of stuff out there about that that is just people's published material, etcetera, rather than my my off the wall thoughts. But is for those who want to follow this and maybe find another puzzle to what they've been exposed to through Gordon, I would suggest that there's a man named Hank Wesselman who wrote a book called Spiritwalker that is just segues into it incredibly, and it's about experiences 5,000 years hence from now, and it is incredibly tied to the Hawaiian people in an odd sense. But the the the what this man by being able to go forward in time and have an experience through another life, another person alive 5,000 years ago, came back with just segues perfectly all into all of this.
+Yeah, I tried to think that out, and I you know, is what is it, forty to one or something? When we're talking about it's above below water level and above, and and like all I could come up with was these numbers that these people are talking about has to equate to that above sea level issue, and but I still haven't thought it out entirely. There is, if for those who who at the same time want to conjure this up and think about it and and justify it with scientific data, you know, I really suggest going on the net because there's an awful lot of stuff out there about that that is just people's published material, etcetera, rather than my my off the wall thoughts. But is for those who want to follow this and maybe find another puzzle to what they've been exposed to through Gordon, I would suggest that there's a man named Hank Wesselman who wrote a book called Spiritwalker that is just segues into it incredibly, and it's about experiences 5,000 years hence from now, and it is incredibly tied to the Hawaiian people in an odd sense. But the the the what this man by being able to go forward in time and have an experience through another life, another person alive 5,000 years ago, came back with just segues perfectly all into all of this.
 
 [02:41:39] Art Bell:  
 All right, here's another one. Did you happen to hear Stan Deyo on my show?

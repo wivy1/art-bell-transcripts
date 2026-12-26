@@ -83,7 +83,7 @@ One young man asked me, he said, Leo, do you think there's a cover-up? And I sai
 Academically, just toying with the idea for a moment, if there is a cover up, let us assume for the sake of this discussion there is. Do you think that it is a widespread piece of information within our government or tightly held, even from presidents? What have you? What do you think about that?
 
 [00:11:59] R. Leo Sprinkle:  
-I don't know myself, but people I trust, who are closer to the, the compartmentalization, claim that it's much more like a shadow government or much more like
+I don't know myself, but people I trust, who are closer to the compartmentalization, claim that it's much more like a shadow government or much more like
 
 [00:12:12] Art Bell:  
 You lean toward that
@@ -164,10 +164,10 @@ Did you have any private conversations that would confirm that for you with him?
 No, we talked briefly as we were in makeup before the show, but it was more about the program and about things that were going on. But I, I know from people who knew him personally. I worked with one woman who was a UFO contactee who later worked with him as a graduate student, and the impression I had, although I can't confirm it, was that he knew more than he was talking about in terms of ET presence.
 
 [00:22:39] Art Bell:  
-Well, you know, in the last few years, he went through a kind of an interesting metamorphosis. He he began to change his publicly stated views, and if you read between the lines, or even not so between the lines in The Demon-Haunted World, he he was obviously beginning to change as he as he became.
+Well, you know, in the last few years, he went through a kind of an interesting metamorphosis. He began to change his publicly stated views, and if you read between the lines, or even not so between the lines in The Demon-Haunted World, he he was obviously beginning to change as he as he became.
 
 [00:23:01] R. Leo Sprinkle:  
-And then the movie that he and his wife wrote, of course, showed what his game had been earlier, and the game that so many physical scientists and governmental officials play is that we can't. depend upon psychological and psychic information. We can only depend upon physical evidence. And since there's no physical evidence, then we have nothing to show. And to me, that game is slowly changing, recognizing that people intuitively, psychically, know information as well as physically sensing and interpreting physical evidence. So I hope that that game will shift to the point where we can rely both on physical and mystical procedures in which we look at what we call reality. If if we do that, then of course the UFO game will be up as far as these people are concerned, because hiding the physical evidence and then claiming there is no physical evidence is one way to play the game. But I think it's a it's a childish way of trying to keep people ignorant.
+And then the movie that he and his wife wrote, of course, showed what his game had been earlier, and the game that so many physical scientists and governmental officials play is that we can't. depend upon psychological and psychic information. We can only depend upon physical evidence. And since there's no physical evidence, then we have nothing to show. And to me, that game is slowly changing, recognizing that people intuitively, psychically, know information as well as physically sensing and interpreting physical evidence. So I hope that that game will shift to the point where we can rely both on physical and mystical procedures in which we look at what we call reality. If we do that, then of course the UFO game will be up as far as these people are concerned, because hiding the physical evidence and then claiming there is no physical evidence is one way to play the game. But I think it's a it's a childish way of trying to keep people ignorant.
 
 [00:24:12] Art Bell:  
 Hiding the physical evidence. What's the best? I I hold on to some physical evidence myself, Professor, and have had it for quite some time. It's material that nobody can explain, nobody can duplicate. Really, an interesting material. How much more physical evidence is out there?
@@ -230,7 +230,7 @@ Yes, although there are also conventional physicists like Dr. Hal Puthoff and ot
 Would that be like a quantum computer? Development of a quantum computer, something along those lines.
 
 [00:30:49] R. Leo Sprinkle:  
-It could well be, and I I just regret that I don't have the capacity to understand it. But but he's applied many of his theories along with others in Physical Review and the other conventional literature for physicists. So it's potential which I think someday engineers as well as physicists will be able to realize.
+It could well be, and I I just regret that I don't have the capacity to understand it. But he's applied many of his theories along with others in Physical Review and the other conventional literature for physicists. So it's potential which I think someday engineers as well as physicists will be able to realize.
 
 [00:31:19] Art Bell:  
 I want to tell you something, Doctor, and you're the one that I I think it would be proper for me to tell. And maybe you can help me out here. I am going to in June I'll be 55 years old.
@@ -269,7 +269,7 @@ Yes, everything,
 I mean, future or past or or present.
 
 [00:34:06] Art Bell:  
-Ah, it's in different times, but that's all. It's like I'm dropped into it, wherever it is, whenever it is. I'm dropped into it, and and everything is as it should be.
+Ah, it's in different times, but that's all. It's like I'm dropped into it, wherever it is, whenever it is. I'm dropped into it, and everything is as it should be.
 
 [00:34:17] R. Leo Sprinkle:  
 I've worked with some people, and then I've read recounts from others who have dreamed experiences, and then later on began to realize that they were dreaming about either what they consider to be a future life or what they consider to be a past life, and some people have investigated past lives and have found evidence to support what they uncovered in their visions and their dreams.
@@ -604,7 +604,7 @@ Wouldn't that be a kick?
 Yeah, wouldn't that be a kick? I because there were people who said there were certain absolutes that would occur, that there were embedded chips and you know and electric company stuff and certain things were inevitable and yet they didn't happen.
 
 [01:12:08] R. Leo Sprinkle:  
-Right. That's the interesting thing about prediction and prophecy. Some people have pointed out that prediction is an intellectual exercise and prophecy is an emotional exercise. It's meant to change our behavior. You know, the mother who says, "Watch out, kid! If you don't hold onto the handlebars of your bicycle, you'll fall off. You'll hit your head. Your eyeball will roll out. It'll go down in the ocean into the sea, and a fish will eat it." Well, mother, mother isn't prophesying that. She's trying to prevent it, and so she wants the child to change his behavior. In the same way, so many prophecies seem to be horrendous, and yet the attempt is to to change behavior. I recall when I was in the service, the sergeants would yell at us, "Pay attention, man! This may save your life in Korea," and all of the terrible things that we were told might happen. We were supposed to pay attention so they wouldn't happen.
+Right. That's the interesting thing about prediction and prophecy. Some people have pointed out that prediction is an intellectual exercise and prophecy is an emotional exercise. It's meant to change our behavior. You know, the mother who says, "Watch out, kid! If you don't hold onto the handlebars of your bicycle, you'll fall off. You'll hit your head. Your eyeball will roll out. It'll go down in the ocean into the sea, and a fish will eat it." Well, mother, mother isn't prophesying that. She's trying to prevent it, and so she wants the child to change his behavior. In the same way, so many prophecies seem to be horrendous, and yet the attempt is to change behavior. I recall when I was in the service, the sergeants would yell at us, "Pay attention, man! This may save your life in Korea," and all of the terrible things that we were told might happen. We were supposed to pay attention so they wouldn't happen.
 
 [01:13:02] Art Bell:  
 I was told exactly the same thing. Said it was about Vietnam when I was in Lakeland.
@@ -885,7 +885,7 @@ Listen, my dad was a colonel in the Air Force, retired out of Bergstrom Air Forc
 Yes.
 
 [01:30:29] Caller 3 (Jeff Waller):  
-And my comment is, a couple of times, I actually had an occasion to speak with him. On occasion, actually, only one time, actually, he actually divulges these these this information to me. But in one occasion, he was as a fighter pilot instructor, he was observing his squadron on the deck at of at a Nevada Nellis Air Force Base, I believe, and he observed an object come upon his wingtip. And these are things he told me. And only after I asked him, after knowledge of, I actually had to ask him under these questions, he he told me that he saw these things come upon his wingtip one time, and it followed him for five to seven minutes. He was on the deck in a T-33. This thing took off at a 45 degree angle, accelerated at a speed that he estimated in in excess of 10,000 miles an hour, made a right angle turn in the atmosphere at that rate of speed, of course, he did everything he could as he told me to keep him flying into a mountain, and landed it and went immediately to ops. He told me he was debriefed. He made no bones about it. The fact that the they recorded the information, it was a an instructional flight, and all the information was sent on to the powers that be. And on another occasion, after this, of course, I was born in '60, and this was late '50s, and I was born in '60, and he was he was on at the Pentagon, and he had an occasion to to to get to know one of the women in Project Blue Book at the Pentagon, at the actual office in the Pentagon, which and was quite alarming to to understand that there were only five or eight or nine people involved in that actual project directly,
+And my comment is, a couple of times, I actually had an occasion to speak with him. On occasion, actually, only one time, actually, he actually divulges these these this information to me. But in one occasion, he was as a fighter pilot instructor, he was observing his squadron on the deck at of at a Nevada Nellis Air Force Base, I believe, and he observed an object come upon his wingtip. And these are things he told me. And only after I asked him, after knowledge of, I actually had to ask him under these questions, he told me that he saw these things come upon his wingtip one time, and it followed him for five to seven minutes. He was on the deck in a T-33. This thing took off at a 45 degree angle, accelerated at a speed that he estimated in in excess of 10,000 miles an hour, made a right angle turn in the atmosphere at that rate of speed, of course, he did everything he could as he told me to keep him flying into a mountain, and landed it and went immediately to ops. He told me he was debriefed. He made no bones about it. The fact that the they recorded the information, it was a an instructional flight, and all the information was sent on to the powers that be. And on another occasion, after this, of course, I was born in '60, and this was late '50s, and I was born in '60, and he was he was on at the Pentagon, and he had an occasion to to to get to know one of the women in Project Blue Book at the Pentagon, at the actual office in the Pentagon, which and was quite alarming to understand that there were only five or eight or nine people involved in that actual project directly,
 
 [01:32:24] Caller 3 (Jeff Waller):  
 And one of the people was a woman who was the secretary, and he kind of humorously took her out on occasion and on occasion got her kind of tipsy at the officers' club, and the only time I ever saw my dad's goosebumps raise on his arms was when he told me what he what she said after after she got a little bit drunk, and she told him, Bob, all I do is shred papers, and you would freak out if I told you what I read and shred.
@@ -1176,7 +1176,7 @@ If it's on `Amazon.com`, we've got a link to it right now. So that's one way you
 Soul samples, personal explorations in reincarnation and UFO experiences, and my office address is one zero five South Fourth Street in Laramie, Wyoming eight two zero seven zero.
 
 [01:53:29] Art Bell:  
-Okay, there are going to be a lot of people. You're going to get a lot of feedback from this program, Professor. No question about it. So it takes a while. I take it to to respond. Do you do you still accept? I don't know if patience is the right word.
+Okay, there are going to be a lot of people. You're going to get a lot of feedback from this program, Professor. No question about it. So it takes a while. I take it to respond. Do you do you still accept? I don't know if patience is the right word.
 
 [01:53:47] R. Leo Sprinkle:  
 I call them clients.
@@ -1401,7 +1401,7 @@ Well, because like Friday you wasn't in, and Monday.
 Oh, you mean I'm not on on Monday? That's right. Well, there's a reason, Fat Sir. I'm not on Mondays and Fridays. I'm on Tuesday, Wednesday, and Thursday.
 
 [02:09:24] Caller 10:  
-Well, my roommate, he's a a very diehard fan of yours, and he says hi. His name's Richard.
+Well, my roommate, he's a very diehard fan of yours, and he says hi. His name's Richard.
 
 [02:09:29] Art Bell:  
 Hello, Richard.

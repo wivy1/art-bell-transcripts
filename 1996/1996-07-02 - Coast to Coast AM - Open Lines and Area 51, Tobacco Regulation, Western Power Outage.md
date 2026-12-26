@@ -316,7 +316,7 @@ Yes, it was a boy and a girl, and I mean to tell you, it was really a bloody, bl
 Yeah.
 
 [00:34:38] Caller 5 (Pat):  
-They were punching each other, and the little boy was bleeding, and and it showed today the parents in court, and they didn't even want to look, and it was just just something terrible. And I only live two miles away from Warren.
+They were punching each other, and the little boy was bleeding, and it showed today the parents in court, and they didn't even want to look, and it was just just something terrible. And I only live two miles away from Warren.
 
 [00:34:57] Art Bell:  
 Do you really?
@@ -524,7 +524,7 @@ Oh, that's correct.
 Yes. And there's no place like that I've ever seen. Any place I've been. But anyway, I think that speaking for myself, I'm just the average Joe, and I can't see the Dole doing anything and it's like the Republican Party says he's like a little baby says I want to be president, and and he got the nomination, and we don't even know who his running mate's going to be, and he seems disoriented. He's got rid of his advisers two or three times already, and Bill Clinton can keep doing all these things wrong, and it's like we don't have any hope for you know for anything. I feel like we're all. I feel like I don't have a choice in anything, and there's there's no candidate worthy right now, and I don't know.
 
 [00:50:52] Art Bell:  
-I think your complaint, sir, is entirely a valid one. I do. I too feel there is no choice, and and people continually ask me why I'm disenchanted with politics. Why am I disenchanted? I just I'm bored with it. I see no hope. I have no hope. I suppose the country will survive another four years with Bill Clinton. You know, we'll still be here. So maybe that's hope. We have survived so far the Clinton presidency. Nothing really horrible has happened, and my hope for the next four years is identical. Please, O Lord, let there not be a major foreign policy crisis. Let the country chug along in neutral with the economy staying reasonable, and maybe it'll all be okay. What do you think, Wildcard Line? You're on the air. Hello.
+I think your complaint, sir, is entirely a valid one. I do. I too feel there is no choice, and people continually ask me why I'm disenchanted with politics. Why am I disenchanted? I just I'm bored with it. I see no hope. I have no hope. I suppose the country will survive another four years with Bill Clinton. You know, we'll still be here. So maybe that's hope. We have survived so far the Clinton presidency. Nothing really horrible has happened, and my hope for the next four years is identical. Please, O Lord, let there not be a major foreign policy crisis. Let the country chug along in neutral with the economy staying reasonable, and maybe it'll all be okay. What do you think, Wildcard Line? You're on the air. Hello.
 
 [00:51:55] Caller 9:  
 Hi, Art.
@@ -607,7 +607,7 @@ It you know has have gotten hardly any press or in the mainstream press.
 But to me, to me, sir, it is part of the same group of publications, videotapes, and all the rest of it that I'm sorry has been helpful in the long run to the Clinton administration because it has so numbed people, so numbed them that when a real problem came along, the FBI files people didn't even notice.
 
 [00:55:40] Caller 10:  
-Well, I would just urge people if they want to to just have a look at it for themselves and make up their own mind. It's available from Shapolsky Publishers. Yep, it's still out there. It's available and.
+Well, I would just urge people if they want to just have a look at it for themselves and make up their own mind. It's available from Shapolsky Publishers. Yep, it's still out there. It's available and.
 
 [00:55:50] Art Bell:  
 All right, sir. I appreciate the call. Thank you. I think people know where to get it. It's been talked about on talk radio extensively. As a matter of fact, I had Terry Reed on many years. I think, as I said yesterday, and I stand by it, that the American people are absolutely numb. That everything but the kitchen sink has been thrown at Bill Clinton, so much so that it's like the party that cried wolf. Now that we've got something serious, people are not paying attention. So in a kind of a weird, twisted, backward way, all of this has ended up helping Bill Clinton.
@@ -1714,13 +1714,13 @@ I know.
 [01:52:23] Caller 32 (James):  
 Politically based, and they just don't want to believe it anymore. And like you said before, the. economy's good, people are working, and I think people do vote their pocketbook.
 
-And unless we go into some kind of a a deep recession between now and November, which is pretty unlikely,
+And unless we go into some kind of a deep recession between now and November, which is pretty unlikely,
 
 [01:52:41] Art Bell:  
 I'm not going to wish for that.
 
 [01:52:42] Caller 32 (James):  
-I think Clinton has definitely got this one locked up. Unless he he totally does something just so outrageous that that people just can't overlook it.
+I think Clinton has definitely got this one locked up. Unless he totally does something just so outrageous that that people just can't overlook it.
 
 [01:52:53] Art Bell:  
 I agree.
@@ -1998,7 +1998,7 @@ Well, it will be immediate politics. It will be immediate democracy. When they c
 The internet is not a way to vote.
 
 [02:07:53] Caller 38 (Tom):  
-Oh no, it isn't. But the thing is that I have a feeling that the politicians are really just human beings, and they want to do a good job. But they're stuck, you know. And and if people let them know really what they want, you know, they'll respond. Let
+Oh no, it isn't. But the thing is that I have a feeling that the politicians are really just human beings, and they want to do a good job. But they're stuck, you know. And if people let them know really what they want, you know, they'll respond. Let
 
 [02:08:14] Art Bell:  
 Me ask you a question. What percentage of the time do you think Bob Dole lies?
@@ -2461,7 +2461,7 @@ The music belonged to you. I'm not supposed to have it.
 Oh, I see. Like that.
 
 [02:23:27] Caller 45 (Barb):  
-Oh, he he was absolutely furious. I haven't listened to them since.
+Oh, he was absolutely furious. I haven't listened to them since.
 
 Because you played it all the time, and I kept him sort of sleeping and not roaming around the house at night with it.
 

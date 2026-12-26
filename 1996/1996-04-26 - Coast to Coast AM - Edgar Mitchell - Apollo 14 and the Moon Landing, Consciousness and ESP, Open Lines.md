@@ -657,7 +657,7 @@ Hi. I've got some insights about this six-year-old.
 All right.
 
 [00:50:33] Caller 14 (Janine):  
-Yeah, I was flipping through the channels on my day off and looking at some of the the morning time cartoons that are on, and it always seems to be the good guys and the bad guys and the one that comes and saves the day, and and I was just really appalled at you know it's okay to you know to kill you know there's all I
+Yeah, I was flipping through the channels on my day off and looking at some of the morning time cartoons that are on, and it always seems to be the good guys and the bad guys and the one that comes and saves the day, and and I was just really appalled at you know it's okay to you know to kill you know there's all I
 
 [00:50:55] Art Bell:  
 Don't Janine I don't think it was TV. How old are you?
@@ -936,7 +936,7 @@ You already covered it.
 He just called you a demon and hung up?
 
 [01:08:28] Art Bell:  
-No, he he kept calling me a demon for at least three minutes. The devil's mouthpiece. The devil's toe jam.
+No, he kept calling me a demon for at least three minutes. The devil's mouthpiece. The devil's toe jam.
 
 [01:08:37] Caller 20:  
 What did he say before that to make you?
@@ -1016,7 +1016,7 @@ All right. Well, so the cartoons, you know, Road Runner and otherwise, didn't af
 Okay.
 
 [01:10:06] Art Bell:  
-I never murdered. Well, I did put a big shovel mark in the middle of my sister's nose, but I I never murdered anybody, and you didn't, and I don't think the average person did. So, I think it's controversial. I do think television has some effect, but I don't think it's turned our youngsters in the last decade into murderers.
+I never murdered. Well, I did put a big shovel mark in the middle of my sister's nose, but I never murdered anybody, and you didn't, and I don't think the average person did. So, I think it's controversial. I do think television has some effect, but I don't think it's turned our youngsters in the last decade into murderers.
 
 [01:10:27] Caller 21 (Dave):  
 Well, the reason I bring that up is because I lived with a woman who had a child who used to watch the He-Man cartoon. Are you familiar with that?
@@ -2417,7 +2417,7 @@ Indeed, glad the affiliates hanging on there.
 Bless them, Doctor Mitchell. You in the course of the interview there, well. the zero point. Well, Mr. Hoagland referred to it as the hyperdimensional physics, etc. Is that I have well, knowing a member of the space program for many years now, not going into great detail, is that the spiritual. To be quite honest here, if you gentlemen would like to expound, especially yourself, Dr. Mitchell, Mr. Bell, you're quite up there as well. Is that what I have been somewhat educated to? Is the spiritual, the truly the spiritual endeavor, is something that we are truly expounding upon here, and the scientific is truly just a just a well a tad of a notch below that in a way, so to speak.
 
 [03:15:23] Art Bell:  
-I'm not sure that I fully understand the nature of that question. I think he's saying, do you hold the spiritual above the the scientific in terms of eventual answers?
+I'm not sure that I fully understand the nature of that question. I think he's saying, do you hold the spiritual above the scientific in terms of eventual answers?
 
 [03:15:34] Edgar Mitchell:  
 No, as a matter of fact, the thesis here is that we're in a natural universe, and that by and large it is explainable and knowable, and that if it is not, that will show up too. But so far, it seems to be explainable and knowable, and certainly what we call the spiritual is an intimate, personal part of our existence, but I don't find it never-never land, supernatural, anything any more hierarchically above or below. I don't use those terms above, below, and in a hierarchical sense. It just is, and it's a part of the universe that we experience. And our hope is to understand it better.

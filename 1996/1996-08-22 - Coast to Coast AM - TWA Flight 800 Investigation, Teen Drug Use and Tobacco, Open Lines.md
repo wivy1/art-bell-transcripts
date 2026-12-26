@@ -877,7 +877,7 @@ How do you fit in?
 How do I fit in? Because they talk to me along other paths, like that. If they like, if they need help, if if they know that they're in troubles with the drugs, like that, you know, and they want to stop, they talk to me, and I counsel them and try to
 
 [01:17:08] Art Bell:  
-Try to help them. That that's very interesting. I I really appreciate your call, sir. But I I get maybe things have changed, maybe they've changed, but I remember when I was younger, and I think I, you know, I missed a lot of it because I went into the military service, boosh, into the military service. So I missed a lot of it. But what I do recall is that there were people who did drugs, and they ran with people who did drugs, and there were people who didn't do drugs, and they ran with people who didn't do drugs, and rarely, if ever, did the two mix. They just didn't mix. Now maybe that's different, and I, I can certainly allow for that. I would like to hear from others. but generally the two two groups did not enjoy each other's company, and there was a very sharp dividing line between those involved in the drug culture and those not. A very sharp dividing line. East of the Rockies, you're on the air. Hello.
+Try to help them. That that's very interesting. I really appreciate your call, sir. But I I get maybe things have changed, maybe they've changed, but I remember when I was younger, and I think I, you know, I missed a lot of it because I went into the military service, boosh, into the military service. So I missed a lot of it. But what I do recall is that there were people who did drugs, and they ran with people who did drugs, and there were people who didn't do drugs, and they ran with people who didn't do drugs, and rarely, if ever, did the two mix. They just didn't mix. Now maybe that's different, and I, I can certainly allow for that. I would like to hear from others. but generally the two two groups did not enjoy each other's company, and there was a very sharp dividing line between those involved in the drug culture and those not. A very sharp dividing line. East of the Rockies, you're on the air. Hello.
 
 [01:18:19] Caller 14:  
 Well, hello, Art.
@@ -922,7 +922,7 @@ Yeah. Roll your own. Roll your own. I think it's almost time to start doing that
 Yeah.
 
 [01:19:16] Caller 14:  
-But your other caller had hit it right on the head too with the idea about the the high school. When I went to high school, it was easier to go out and buy a bag of marijuana than it was to to buy a buy a six pack of beer. you know, and it's. I think it's going to come down to that too. A lot more kids are going to start smoking if they if they go and if they go and make this a prescription only thing.
+But your other caller had hit it right on the head too with the idea about the the high school. When I went to high school, it was easier to go out and buy a bag of marijuana than it was to buy a buy a six pack of beer. you know, and it's. I think it's going to come down to that too. A lot more kids are going to start smoking if they if they go and if they go and make this a prescription only thing.
 
 [01:19:39] Art Bell:  
 Think of it. If they do that, even you know, rolling papers that were traditionally used generally for rolling joints, marijuana, they would be completely illegal because once once tobacco is in essence illegal without prescription, then there is no reason at all. There's no reason at all then to have them.
@@ -1129,7 +1129,7 @@ So what? So what are people mailing letters to people in the Houston area based 
 Well, if the police department wants to operate on any level of integrity, perhaps they should consider either changing the name or changing the emblem. Changing the name of the city or changing the emblem on the car.
 
 [01:36:20] Art Bell:  
-Well, all right, thank you. I I don't see that as any big deal one way or the other. So what if it says Space City? It's just a little variation on " to serve and protect." I mean, it's sort of a city type. We're proud to be a part of the the NASA genre. So what's the big deal? And I don't see how that mixes in or has anything to do with. In fact, I I don't even know where that guy was coming from. East of the Rockies, you're on the air. Hi.
+Well, all right, thank you. I don't see that as any big deal one way or the other. So what if it says Space City? It's just a little variation on " to serve and protect." I mean, it's sort of a city type. We're proud to be a part of the the NASA genre. So what's the big deal? And I don't see how that mixes in or has anything to do with. In fact, I I don't even know where that guy was coming from. East of the Rockies, you're on the air. Hi.
 
 [01:36:51] Caller 17 (Debbie):  
 Hi.
@@ -1684,7 +1684,7 @@ I agree with you a hundred percent. The use of drugs for recreational purposes i
 Well,
 
 [02:14:48] Caller 24 (BJ):  
-I I think we need to deal with it as a health issue.
+I think we need to deal with it as a health issue.
 
 [02:14:52] Art Bell:  
 All right. Well, I appreciate your call, and I will reflect on what you said. It is a health issue, but it is also more than that. And the reason that it's a criminal issue is because we have decided as a society that rampant drug use will surely ruin our society. And our government probably has one legitimate charge, maybe two, that we could discuss. One is the common defense of our nation, and the other is the health and welfare of the people to which it administers. And I am convinced. Let me repeat. I am convinced that cheap legal drugs would lead to a quick, complete deterioration of the health and welfare of the people of this country, the productivity of this country, and it would it would represent it would it would virtually condone. I'm telling you right now. Just try and imagine a world where cocaine, good strong crack cocaine, would be available for oh I don't know what do you say ten fifteen bucks a gram. Try and imagine what would happen. Right now we've got people, and I've used this as an example because I've heard it many times. There are women who sell their bodies and their babies to get more crack cocaine. It is that strong a habit. It is that addicting. Now, if women will do that to get more cocaine, imagine what they would do and and how they would consume if all the limits were lifted, if the price fell, the availability rose, society's rules, laws, and mores were changed so that virtually it was said to be okay. What do you think would happen? What do you think would happen to our society? So why do we have laws against it? Society has them to protect society, to protect the process of civilization. And as I just said, you look around the world a little bit, and for example, in Europe now, Scandinavia, you will find drug laws have recently, within the last couple of years, tightened. Why? Because there was rampant abuse going on. That's why. Wildcard line, you're on the air. Hello.
@@ -1822,7 +1822,7 @@ Well, maybe all of they know hasn't come out yet.
 Maybe, but that that that isn't my point, sir. You you said. so that because it would damage Clinton. So let's say we know that it was a bomb or a missile, which we seem to now. How would that damage Clinton?
 
 [02:24:11] Caller 27:  
-A lack of perseverance against bombers, the failure of the FAA to to take safety precautions against the bombers, which is true. The the the.
+A lack of perseverance against bombers, the failure of the FAA to take safety precautions against the bombers, which is true. The the the.
 
 [02:24:29] Art Bell:  
 What is it you would have the FAA do about a missile?
@@ -1843,7 +1843,7 @@ Just as a matter of interest, let's say that it took you three hours, and they d
 Just to stop a missile, but it might have been a bomb.
 
 [02:25:19] Art Bell:  
-Well, it might have been. I think you're going down some strange roads there. Sorry, I'm beginning to lean toward the missile scenario number one. That doesn't mean there should not be increased airport security, but I'll tell you right now, it's pretty heavy at the moment. I just traveled. You can't imagine what the security was like at Heathrow. They searched nearly everything. They had many, many, many levels of security. It's getting to be a very expensive, very difficult process for the airline companies. Very, very difficult, and it may stop. It may not stop. What what what occurred? So I no, I I tend not to think that all of this would have landed in Mr. Clinton's lap had the news that it was a bomb or a missile. been out during the Republican convention. I don't think I buy that. Wildcard line, you're on the air.
+Well, it might have been. I think you're going down some strange roads there. Sorry, I'm beginning to lean toward the missile scenario number one. That doesn't mean there should not be increased airport security, but I'll tell you right now, it's pretty heavy at the moment. I just traveled. You can't imagine what the security was like at Heathrow. They searched nearly everything. They had many, many, many levels of security. It's getting to be a very expensive, very difficult process for the airline companies. Very, very difficult, and it may stop. It may not stop. What what what occurred? So I no, I tend not to think that all of this would have landed in Mr. Clinton's lap had the news that it was a bomb or a missile. been out during the Republican convention. I don't think I buy that. Wildcard line, you're on the air.
 
 [02:26:20] Caller 28:  
 Hello, Art. Hi. Hi. I'm glad to get a hold of you.
@@ -1969,7 +1969,7 @@ Fine.
 Good. Listen, I tell you, this whole drug legalization thing just kind of blows my mind because you know I've been on Vicodin, I've been on morphine, I've been on Demerol, I've been on Percodan, you know, because you know I actually needed them. They were prescribed by a doctor. Sure. The only thing that they really did for me was made me tired, you know, and I actually stopped taking them because they didn't do anything, you know, because the only thing because I couldn't get anything done.
 
 [02:30:52] Art Bell:  
-Well, let me tell you, I I share that view with you. I had some dental work done, extensive dental work done, and for it I received some Percodan, and so I know what Percodan does. I took it. It provides a kind of a high. It provides a kind of a low. It provides very little, in my opinion, in the way of pain relief.
+Well, let me tell you, I share that view with you. I had some dental work done, extensive dental work done, and for it I received some Percodan, and so I know what Percodan does. I took it. It provides a kind of a high. It provides a kind of a low. It provides very little, in my opinion, in the way of pain relief.
 
 [02:31:14] Caller 29 (Joel):  
 Yeah.
@@ -2017,7 +2017,7 @@ What do you know?
 Well, 25 years of research. I know there's drugs in roots and barks, stems and flowers and leaves, and they're good medicine. And I think some drugs that are illegal now should be made available by prescription, especially the mind-altering drugs like LSD, peyote, and mushrooms.
 
 [02:34:26] Art Bell:  
-Why would you make them available, and to what to what end? Generally, prescription drugs are made available to people in order to treat ailments or to to lessen pain. And so, how would you fit that in?
+Why would you make them available, and to what to what end? Generally, prescription drugs are made available to people in order to treat ailments or to lessen pain. And so, how would you fit that in?
 
 [02:34:40] Caller 30 (Chief Full of Reality and Humor):  
 Well, mind expanding drugs help eliminate illusions that people have and help them see propaganda that they've been programmed with.

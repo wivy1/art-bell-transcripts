@@ -50,7 +50,7 @@ That's the end application.
 We'll get to that. But what the hell is it?
 
 [00:01:19] Richard C. Hoagland:  
-Well, hyperdimensional physics is actually a hundred years old in terms of the current terrestrial civilization. The founder of modern physics, James Clerk Maxwell, who was a physicist working in England about 150 years ago, a little over 100 years ago, who was a a brilliant and wide spectrum kind of person.
+Well, hyperdimensional physics is actually a hundred years old in terms of the current terrestrial civilization. The founder of modern physics, James Clerk Maxwell, who was a physicist working in England about 150 years ago, a little over 100 years ago, who was a brilliant and wide spectrum kind of person.
 
 I'll tell you how wide a spectrum guy he was. He was primarily interested in electromagnetism, electricity, things like this. But in his spare time, he also observed Saturn through a telescope, and was the one to correctly propose that the spectral effects seen in the telescope were caused by a ring of separate particles, not a solid ring, but trillions and trillions of separate little bits of junk orbiting Saturn in a plane of particles.
 
@@ -76,7 +76,7 @@ Yes.
 [00:04:07] Richard C. Hoagland:  
 Anyway, Maxwell, it turned out, had developed the first unified field theory of the world, of the universe, and it was a multi-dimensional unified field theory because he claimed, and his mathematics seems to prove, in the way that science can only prove something, which is to make predictions and see if they come true.
 
-His equations basically said that the the forces behind electromagnetism, you know things like moving current in a wire, generators, radio waves, whatever, that these in fact have their start, their beginning, their origin in dimensions that are unseen to three-dimensional reality, geometric dimensions, which are unavailable to human senses until we die. Because part of what is not known about Maxwell is that he was also a metaphysician. Maxwell wrote poetry, and we've got some. And some night I will read to you on the air some of Maxwell. This physicist, this this so-called sterile Victorian physicist, some of his poetry - it sounds like some of the most wondrous New Age-inspired intuitions about what happens when we go somewhere after we leave this mortal coil. Ever wonder where the term " mortal coil" came from?
+His equations basically said that the forces behind electromagnetism, you know things like moving current in a wire, generators, radio waves, whatever, that these in fact have their start, their beginning, their origin in dimensions that are unseen to three-dimensional reality, geometric dimensions, which are unavailable to human senses until we die. Because part of what is not known about Maxwell is that he was also a metaphysician. Maxwell wrote poetry, and we've got some. And some night I will read to you on the air some of Maxwell. This physicist, this this so-called sterile Victorian physicist, some of his poetry - it sounds like some of the most wondrous New Age-inspired intuitions about what happens when we go somewhere after we leave this mortal coil. Ever wonder where the term " mortal coil" came from?
 
 [00:05:35] Art Bell:  
 Not until now.

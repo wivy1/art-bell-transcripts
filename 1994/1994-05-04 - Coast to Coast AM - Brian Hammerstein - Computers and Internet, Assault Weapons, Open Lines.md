@@ -328,7 +328,7 @@ If you get a PC, you're really lucky because you can get those fourteen point fo
 How did all this happen? I mean, I I paid that much or more maybe for a three hundred baud modem way back when, and now, I guess that's just technology, huh?
 
 [00:29:34] Brian Hammerstein:  
-Well, that's an interesting question, Art. The reason why the prices keep coming down is because when you buy a piece of hardware, you're not really paying for the materials because all you hold in your hand when you take that printed circuit card in your hand, you're just holding some some metal, some plastic, and some sand for the silicon. What you're paying for is the cost of the engineers of the human capital that was used to design that piece of hardware. Yeah, the know-how that's amortized over a period of time. So once the the product has been out for three years, all of its design costs have been paid for by all the sales, and and therefore it can be sold very cheaply.
+Well, that's an interesting question, Art. The reason why the prices keep coming down is because when you buy a piece of hardware, you're not really paying for the materials because all you hold in your hand when you take that printed circuit card in your hand, you're just holding some some metal, some plastic, and some sand for the silicon. What you're paying for is the cost of the engineers of the human capital that was used to design that piece of hardware. Yeah, the know-how that's amortized over a period of time. So once the product has been out for three years, all of its design costs have been paid for by all the sales, and and therefore it can be sold very cheaply.
 
 [00:30:13] Art Bell:  
 Can a person learn enough about computers, Brian, in a year or two if you're diligent to perhaps even get into a business that would begin to sustain you at home? Could that be done?
@@ -2420,7 +2420,7 @@ Yeah. The other couple a couple other things I wanted to comment on. What was it
 Yes.
 
 [02:08:59] Caller 31 (The Hawk):  
-The person that set that up-it's-it's got to be a publicity ploy, or somebody's gone off their nut.
+The person that set that up-it's got to be a publicity ploy, or somebody's gone off their nut.
 
 [02:09:08] Art Bell:  
 Well, I guess I-I take the same rough view of it. I don't think it's a good idea.

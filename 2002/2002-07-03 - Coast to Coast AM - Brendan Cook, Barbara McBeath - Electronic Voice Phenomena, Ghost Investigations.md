@@ -1757,7 +1757,7 @@ And there was no interactive aspect to it.
 No, there was no talking at the time.
 
 [01:47:50] Art Bell:  
-Now, here's what you would expect to hear in a prison: something like "Get me out of here," and that you. All right, let's see. God, I hear it all right. There's no question. Get me out of here. Now you'd expect to hear that in a prison, wouldn't you? One more time. Listen very carefully, folks. Well, there it is. And I assume that you all believe the the context of that to to be clearly what it obviously is, and that is someone's in prison. They want to get the hell out of there, and they're still not out of there. Right?
+Now, here's what you would expect to hear in a prison: something like "Get me out of here," and that you. All right, let's see. God, I hear it all right. There's no question. Get me out of here. Now you'd expect to hear that in a prison, wouldn't you? One more time. Listen very carefully, folks. Well, there it is. And I assume that you all believe the the context of that to be clearly what it obviously is, and that is someone's in prison. They want to get the hell out of there, and they're still not out of there. Right?
 
 [01:48:38] Barbara McBeath:  
 Still not out of there.

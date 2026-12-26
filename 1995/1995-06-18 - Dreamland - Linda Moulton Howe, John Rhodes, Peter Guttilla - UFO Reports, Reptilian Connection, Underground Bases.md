@@ -369,7 +369,7 @@ It is a little bit of something to overcome. But one thing is, I've realized thr
 All right, what, what is it that you believe is down there, John?
 
 [00:32:41] John Rhodes:  
-Well, when I started thinking about the one question that really started narrowing me into my field of research was which was primarily getting into the reptilian area, which is I started questioning as to why is it that the majority of contactees who meet the Nords and who meet these other wonderful beings from Craft are told that they have a they have some sort of a non-interference clause where they're not allowed to interfere with us. Yet at the same time, through that contact, there was a form of interference, but not on the scale of which the grays. What you see now is the grays, the four-foot, four-and-a-half-foot-tall, you know, standard gray, which is the alien with the the large black eyes and the thin extremities and the large head.
+Well, when I started thinking about the one question that really started narrowing me into my field of research was which was primarily getting into the reptilian area, which is I started questioning as to why is it that the majority of contactees who meet the Nords and who meet these other wonderful beings from Craft are told that they have a they have some sort of a non-interference clause where they're not allowed to interfere with us. Yet at the same time, through that contact, there was a form of interference, but not on the scale of which the grays. What you see now is the grays, the four-foot, four-and-a-half-foot-tall, you know, standard gray, which is the alien with the large black eyes and the thin extremities and the large head.
 
 Why is it that they, along with less frequent but still reports of contacts with them and the reptilian beings, who have been reportedly been the ones giving them orders or commanding them? Why is it that these two particular species have repeatedly been talked about in the field? What gives them the right, where others do not have the right, to interfere with us, even when they're talking about doing the experiments with people on craft that they do?
 
@@ -429,7 +429,7 @@ Right, and through their own faith in God, they think that once they are bitten,
 Right.
 
 [00:38:05] John Rhodes:  
-But yes, the the serpent actually exemplifies both the positive and negative religious implications.
+But yes, the serpent actually exemplifies both the positive and negative religious implications.
 
 We look at first of all that the the Japanese and the Chinese revere the serpent or the snake as and the dragon as being something very benevolent, while at the same time we're told through our own religions that the being who stood in the Garden of Eden, and remember, it was the only reference in the Holy Bible that that we could even talk to animals was that of a reptilian, and this reptilian was smart enough to start teaching us.
 
@@ -551,7 +551,7 @@ Well, you can't avoid it. I believe that if they've been here for longer than we
 So the argument then is, are they the creators or is there a creator beyond? And the impression I get from you is you believe there is a creator beyond.
 
 [00:51:19] John Rhodes:  
-Oh, I I definitely believe that. Just as the laboratory rat might turn to us and look over the edge of the cage and say, "Are you it?"
+Oh, I definitely believe that. Just as the laboratory rat might turn to us and look over the edge of the cage and say, "Are you it?"
 
 [00:51:28] John Rhodes:  
 Right.
@@ -562,7 +562,7 @@ Yes.
 [00:51:30] John Rhodes:  
 And anyway, when I to get around to the connection that we have between these beings, I started looking into a book called The Dragons of Eden, written by a very intelligent man called Carl Sagan. And in Carl Sagan's book, he theorizes on the evolution of human intelligence, and in that book he refers to a gentleman by the name of Paul MacLean, who's a neuroanatomist. And Paul MacLean has said, through his own research and investigations, that the most ancient part of the human brain is called the R complex, and the R stands for reptilian because we share this same configuration of matter with reptiles, and it is the most ancient part of the human brain that rests above the spinal cord. The neocortex and the limbic system are built around it. In other words, they're adaptations to this very ancient part of the brain.
 
-Well, if you believe in the the regular creation theory, which we, or the evolutionary theory, which we came from a pond as fish and waddled up on the surface, and we evolved from there. That would make sense because it would if we would see the connections with ourselves and reptiles.
+Well, if you believe in the regular creation theory, which we, or the evolutionary theory, which we came from a pond as fish and waddled up on the surface, and we evolved from there. That would make sense because it would if we would see the connections with ourselves and reptiles.
 
 [00:52:42] Art Bell:  
 All right. Well, thankfully, there there appears no further connection. For I feel no draw to go out by my porch light where there's lots of bugs, you know, and thrust my tongue out and grab a few of them.
@@ -645,7 +645,7 @@ All right, this is from Sean in Yucca Valley. Then I'm going to give out the num
 
 All right. "I have often heard a claim there is only a 2% difference between humans and chimpanzees' genetic material. This seems to argue against any human reptilian melding. Would you please ask John to comment on the point?"
 
-In other words, as we look at genetic connection, I think the the facts are is correct. There's a very close relationship to chimpanzees.
+In other words, as we look at genetic connection, I think the facts are is correct. There's a very close relationship to chimpanzees.
 
 [01:01:33] John Rhodes:  
 Oh, absolutely.
@@ -654,7 +654,7 @@ Oh, absolutely.
 But genetically not so close to reptilians.
 
 [01:01:38] John Rhodes:  
-Well, like I said, the connection is definitely there to reptilians. I'm not saying the primary connection or the most evidentiary one is, or the most dominant connection is. I do believe, like the caller had or had called in or faxed in, that yes, there is a high degree of connection with regular mammals like the the primitive apes.
+Well, like I said, the connection is definitely there to reptilians. I'm not saying the primary connection or the most evidentiary one is, or the most dominant connection is. I do believe, like the caller had or had called in or faxed in, that yes, there is a high degree of connection with regular mammals like the primitive apes.
 
 However, the most it appears to be that the most dormant form of a connection that we have, coming from the archaic part of the of the brain, is that of a reptilian. So, which came first, the chicken or the egg? Which came first, the monkey or the reptile? So when you're talking about, I guess you could say, Paul MacLean says that the he's been able to excise excise like laboratory rats parts of their brain or laboratory animals parts of their R-complex, and what he's realized is that that R-complex dominates our social our behavior patterns as far as hierarchy, territoriality, ritualism, and aggressive behavior. And this is how he was able to find that out.
 
@@ -671,7 +671,7 @@ All right, John. Let me quickly give out the numbers and we'll take some calls. 
 
 Gee. First-time caller line area code 702-727-1222. The wild card line. Several of those available. Area code 702-727-1295. Toll free west of the Rockies. It's 1-800-618-8255. East of the Rockies. It's 1-800-825-5033.
 
-One, just one other quick thing, John. Then we'll pick up some calls. The the natural magnetic material that you say surrounds our brain,
+One, just one other quick thing, John. Then we'll pick up some calls. The natural magnetic material that you say surrounds our brain,
 
 [01:04:07] John Rhodes:  
 Right?

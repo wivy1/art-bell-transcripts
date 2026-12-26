@@ -464,7 +464,7 @@ Yeah, all good questions. It has exhibited a tolerance for absolute fresh water 
 It can it can live in in freshwater.
 
 [00:46:32] Rodney Barker:  
-Yeah, it can live in it, but but it seems to like the best a mixture of the salt and the fresh.
+Yeah, it can live in it, but it seems to like the best a mixture of the salt and the fresh.
 
 [00:46:37] Art Bell:  
 All right. Now, the thinking is, the theory, ladies and gentlemen, is that this horrible thing has been waiting like a time bomb for millions of years in the water at the at the bottom. Yeah, yeah, in sediment. In sediment, and that all of the pollution that we've been putting into our waters, particularly in North Carolina, has caused this thing to suddenly come alive. Right. Is is that a?
@@ -482,7 +482,7 @@ Good morning. This is Mario from Virginia Beach, Virginia. I have the Albemarle 
 And
 
 [00:47:41] Caller 1 (Mario):  
-Have been adjacent to it for over 39 years of my life. The old timers can tell you some of the same things that have happened with fish kills years ago in regards to if we don't have a lot of rain to push a lot of sediments out and cycle the earth like it's supposed to be. I believe if you do some core samples, you'll find out that this parasite has been around for quite some time. It's just because of certain environmental aspects of runoff and things are probably inspiring it to to dominate more and come out, flourish it.
+Have been adjacent to it for over 39 years of my life. The old timers can tell you some of the same things that have happened with fish kills years ago in regards to if we don't have a lot of rain to push a lot of sediments out and cycle the earth like it's supposed to be. I believe if you do some core samples, you'll find out that this parasite has been around for quite some time. It's just because of certain environmental aspects of runoff and things are probably inspiring it to dominate more and come out, flourish it.
 
 [00:48:15] Art Bell:  
 Caller, I'm going to ask a question of you. How aware of this story were you there near North Carolina before tonight?
@@ -833,7 +833,7 @@ Thousands.
 The soil conservation people were running around telling people to keep away from the river, away from the fish, because they were rotting and it would get you sick and all that stuff. But considering it was so close to my house, you know, I was wondering what the heck is going on with all the smell down there. I went to take a look, and I saw fish with the same kinds of signs and symptoms as what I've seen on the TV, the sores and stuff like that. There were kids that during that same time frame had been down river playing around in the water, and they had come down with meningitis. One of which was 17 years old, football star, no problems whatsoever health wise, who died from it. You know, just boom, out of the clear blue, no no rhyme, no reason. The health officials blew it off, and they would not admit. Even when we called the CDC to say, look, are we in danger? Are we having an outbreak? What's going on? The people down there, up to and including Dr. David Satcher, the director, who I personally talked to about this, would not tell us anything. Just blew us off and said, "Oh, there's nothing to it," which is typical of the downplaying of the usual government bureaucracy. You know.
 
 [01:19:41] Art Bell:  
-All right. Thank you. I have got to somehow impress the audience with the the urgency of this. 110 physicians from North Carolina wrote a letter to our vice president. That's 110 doctors in North Carolina. Would you read it one more time, please?
+All right. Thank you. I have got to somehow impress the audience with the urgency of this. 110 physicians from North Carolina wrote a letter to our vice president. That's 110 doctors in North Carolina. Would you read it one more time, please?
 
 [01:20:00] Rodney Barker:  
 Certainly will. Let me just say before I do, Art, that it's really amazing when you do something like this. The different stories you hear from people who have encountered something similar, whether it's this organism or not, but I mean, who are frustrated by what has happened to the environment and the lack of response on the part of public health officials. This letter is to dear Vice President Gore. It's from physicians of Craven County, North Carolina, and surrounding areas. It reads: Physicians are usually notoriously uninvolved in political or environmental issues. An environmental issue is now, however, threatening the people of our community in New Bern, North Carolina, and nearby. As doctors, we feel the need to speak out as advocates of our patients to protect them from the possible health risk, which in this case involves exposure to our coastal waters. The pollution in our rivers has caused an overgrowth of several organisms, one known as *Vasturia*, implicated not only in fish kills, but mammalian neurologic dysfunction, and it goes on. It calls upon Vice President Al Gore to come in to support the governor. To me, it's a stunning rebuke to the public health system in North Carolina that they are going above them outside the state, appealing to Vice President Al Gore for help.

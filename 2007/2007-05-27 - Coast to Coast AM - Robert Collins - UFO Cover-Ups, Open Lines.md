@@ -285,7 +285,7 @@ Again, again, I agree with you completely. The hitch there, of course, is gettin
 Yes, good evening, Mister Bell. Thank you so much for taking my call. I do believe that that was very excellent. His suggestions about Bigfoot and how to exit Iraq. I do believe that if we went back to the way they were covering Vietnam and show each and every one of those coffins. Yeah, I know. Come back, and we'll say, "Oh no, we got to relive that nightmare." Myself, I'm retired Air Force, so I'm totally supporting those troops 100 because when I was nine years old, we were getting letters from a classmate's brother who was in the trenches in country, writing by burning the midnight oil and writing letters, and just we totally supported them. We loved that guy.
 
 [00:29:02] Art Bell:  
-I think just about sir, just about everybody. You don't hear anybody who doesn't support the troops. That's just plain anti-American. Everybody supports the troops. It is important to draw a line between supporting the troops and supporting the the fact of the war itself. Actually, I'm pretty close to supporting both at this point. I thought it was foolish prior to our going in. I certainly I I didn't support it, and those of you who are longtime listeners know that. But we're there now, and I really do believe that we are fighting an enemy that ultimately, perhaps not right away, but ultimately, given a free hand to take Iraq and turn it again into something awful, would then sponsor across the seas as many people to kill Americans as they could muster. I don't think a whole lot of doubt about that, and you really should keep that in mind before saying we should just pack up and go away. Wildcard line, you're on the air. Hello.
+I think just about sir, just about everybody. You don't hear anybody who doesn't support the troops. That's just plain anti-American. Everybody supports the troops. It is important to draw a line between supporting the troops and supporting the fact of the war itself. Actually, I'm pretty close to supporting both at this point. I thought it was foolish prior to our going in. I certainly I I didn't support it, and those of you who are longtime listeners know that. But we're there now, and I really do believe that we are fighting an enemy that ultimately, perhaps not right away, but ultimately, given a free hand to take Iraq and turn it again into something awful, would then sponsor across the seas as many people to kill Americans as they could muster. I don't think a whole lot of doubt about that, and you really should keep that in mind before saying we should just pack up and go away. Wildcard line, you're on the air. Hello.
 
 [00:30:11] Caller 8 (John):  
 Hello.
@@ -507,7 +507,7 @@ Typical. You're right. Typical oval, oval-looking shape, disc-shaped kind of obj
 My God, you know that's kind of like taking a high-powered pistol and pumping six shots into somebody in front of you and having them smile at you. Yeah. Oh, oh, oh. I mean, what, what, Robert? If you know, was the authorizing rationale to fire at something like this in the first place? Many of us have wondered about this. I mean, presumably something oval-shaped, defying gravity, having come light years to get here, probably wouldn't be something you want to shoot at. Mostly.
 
 [00:45:34] Robert Collins:  
-Well, I don't know the mentality of the people who made that decision. I don't. I don't know how much they knew about what the Air Force knew, starting from 1947, that period in 1959, right? I don't know who the the bureaucrats were in the Pentagon that said, "Yeah, go ahead and try it." Maybe they just want to see how their new weapon systems work would affect these these UFOs.
+Well, I don't know the mentality of the people who made that decision. I don't. I don't know how much they knew about what the Air Force knew, starting from 1947, that period in 1959, right? I don't know who the bureaucrats were in the Pentagon that said, "Yeah, go ahead and try it." Maybe they just want to see how their new weapon systems work would affect these these UFOs.
 
 [00:46:00] Art Bell:  
 Remember, UFOs are not a threat to national security.
@@ -1092,7 +1092,7 @@ That's correct, as far as we know.
 How much do you know now, Robert? I'm right out here. You may be near Wright-Patt, but I'm just around the corner from Area 51, just over the mountain from me here. And I'd be very interested in how much you know about Area 51. How compartmentalized the whole thing is.
 
 [01:14:16] Robert Collins:  
-All I know about Area 51 is what's what the sources report, what's in the book, what Kit Green has told me. Kit Green said he was out there, but he never saw any UFOs. Gene Lakes was the chief of security there up to 1996, and he knows Kit Green. But Kit didn't have the access to to go to the places that this stuff was kept. And even if you work at Area 51, you're extremely compartmentalized. They wear color-coded badges, and they're separated by containment areas. So unless you have the access, you won't see anything that's out of the unusual,
+All I know about Area 51 is what's what the sources report, what's in the book, what Kit Green has told me. Kit Green said he was out there, but he never saw any UFOs. Gene Lakes was the chief of security there up to 1996, and he knows Kit Green. But Kit didn't have the access to go to the places that this stuff was kept. And even if you work at Area 51, you're extremely compartmentalized. They wear color-coded badges, and they're separated by containment areas. So unless you have the access, you won't see anything that's out of the unusual,
 
 [01:15:00] Art Bell:  
 Then how do you know anything out of the unusual is there?
@@ -1128,7 +1128,7 @@ Yeah, got severely burned by the radiation from that thing. That was supposedly 
 Okay, so you actually know though how the anti-gravity systems work.
 
 [01:16:51] Robert Collins:  
-Well, this goes back to the the latest in what's going on in the world of physics, and then what the sources are telling me, and I compare what the sources are telling me with what's going on in physics. And right now, the source they're saying that superconducting capacitors or superconducting currents, and the superconducting currents are used for deep space and superconducting capacitor configurations are used for the atmospheres of planets.
+Well, this goes back to the latest in what's going on in the world of physics, and then what the sources are telling me, and I compare what the sources are telling me with what's going on in physics. And right now, the source they're saying that superconducting capacitors or superconducting currents, and the superconducting currents are used for deep space and superconducting capacitor configurations are used for the atmospheres of planets.
 
 [01:17:21] Art Bell:  
 Okay, to maneuver in atmosphere.

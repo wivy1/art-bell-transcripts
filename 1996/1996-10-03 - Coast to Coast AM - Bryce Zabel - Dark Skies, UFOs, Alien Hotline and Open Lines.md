@@ -80,7 +80,7 @@ Yeah. So you know, the journalism was my my, you know, first foray into having t
 So you're going to encourage a million people to give it all up and go to Hollywood, and that just doesn't happen, does it?
 
 [00:12:13] Bryce Zabel:  
-No, it really doesn't, and you know I I think it's very unusual, and I certainly have had a hard time. I thought at the time, well, this is pretty cool. You just write a script and they make a TV series out of it, and they send you residual checks. But I was disabused of that over the years. So I'm, for example, getting Dark Skies on in the the in you know at the quality level that it's at right now is really a dream for me.
+No, it really doesn't, and you know I think it's very unusual, and I certainly have had a hard time. I thought at the time, well, this is pretty cool. You just write a script and they make a TV series out of it, and they send you residual checks. But I was disabused of that over the years. So I'm, for example, getting Dark Skies on in the the in you know at the quality level that it's at right now is really a dream for me.
 
 [00:12:37] Art Bell:  
 When you guys walked in the door at NBC and they said, okay, what have you got? And you said, well, we've got this thing on UFOs.
@@ -92,7 +92,7 @@ Sure.
 What kind of reception did you get? Well,
 
 [00:12:47] Bryce Zabel:  
-I got to tell you, we-that's kind of normally how you might sell a TV series. But everything about getting Dark Skies on the air has been a little different than what normally is the procedure. For example, when Brent and I decided to do this, one of my greatest concerns was that if we just simply went in and pitched kind of a cool UFO story, somebody could dismiss it by saying, "Well, that's really a terrific story, but you can never come up with five years worth of stories for it." So Brent and I decided to work very hard to answer that objection. So we literally arced out five seasons worth of stories, wrote a timeline that went from seventy-five million BC to the year two thousand and eight, and packaged it all up in this ultra classified briefing book. So by the time we actually and of course we sent that around to well actually Jeff Sagansky at Sony picked up on it right away and by the time we got to the the various networks we knew we had a pretty hot property.
+I got to tell you, we-that's kind of normally how you might sell a TV series. But everything about getting Dark Skies on the air has been a little different than what normally is the procedure. For example, when Brent and I decided to do this, one of my greatest concerns was that if we just simply went in and pitched kind of a cool UFO story, somebody could dismiss it by saying, "Well, that's really a terrific story, but you can never come up with five years worth of stories for it." So Brent and I decided to work very hard to answer that objection. So we literally arced out five seasons worth of stories, wrote a timeline that went from seventy-five million BC to the year two thousand and eight, and packaged it all up in this ultra classified briefing book. So by the time we actually and of course we sent that around to well actually Jeff Sagansky at Sony picked up on it right away and by the time we got to the various networks we knew we had a pretty hot property.
 
 [00:13:45] Art Bell:  
 Wait a minute, five five seasons in one book?
@@ -149,7 +149,7 @@ You? That well, last last week. Last week.
 And somebody on the internet's wondering whether you went and talked to Dr. Marcel or even Jesse Marcel before his death, and in getting any approval for the series or any help?
 
 [00:16:31] Bryce Zabel:  
-I wish that I well. The answer is no. Didn't talk to either of those people. I wish that I had been able to talk to Jesse Marcel before his death. And and you know we simply there's lots of material out about what Jesse Marcel's story was, and I've certainly read accounts of what his son has had to say. And of course, in Dark Skies, we we go one step beyond even what perhaps the the theories or the accounts told. So we came up with our own interpretation of Roswell that was even you know more strikingly different than what indeed the account currently is.
+I wish that I well. The answer is no. Didn't talk to either of those people. I wish that I had been able to talk to Jesse Marcel before his death. And and you know we simply there's lots of material out about what Jesse Marcel's story was, and I've certainly read accounts of what his son has had to say. And of course, in Dark Skies, we we go one step beyond even what perhaps the theories or the accounts told. So we came up with our own interpretation of Roswell that was even you know more strikingly different than what indeed the account currently is.
 
 [00:17:09] Art Bell:  
 Indeed, I've got to ask this. Sure. There, you remember back to, *Close Encounters of the Third Kind* and the warm, fuzzy little alien.
@@ -326,7 +326,7 @@ Single sentry protecting the truth and all that kind of thing, and then I did ki
 All right, here's a fax. Would love to say, I want to say I love Dark Skies. Think it's the best thing I've seen on TV for years. Was wondering how much of the show is based in fact. Also, where did you come up with the idea for the ganglion? I follow UFO reports. I'm an amateur ufologist. I found it absolutely fascinating. Was blown away by the idea of parasites controlling the greys.
 
 [00:31:20] Bryce Zabel:  
-Well, that is the you know for everyone who says, well, that's the same old thing, seen it before. I don't think anyone has actually said that the the ganglion which is controlling the greys is now seeping into the human population, which I think is at least a a pretty provocative new idea in the whole thing. That you know we can talk about the ganglions, you know, later. What was the first part of that question on the fax?
+Well, that is the you know for everyone who says, well, that's the same old thing, seen it before. I don't think anyone has actually said that the ganglion which is controlling the greys is now seeping into the human population, which I think is at least a pretty provocative new idea in the whole thing. That you know we can talk about the ganglions, you know, later. What was the first part of that question on the fax?
 
 [00:31:45] Art Bell:  
 Ah, how much of the show is based?
@@ -350,13 +350,13 @@ Exactly. They were, and that's how we portrayed them. The story that Betty told,
 There will be those who will charge you're muddying the waters, disinformation, taking a seed of truth and building a mountain of disinformation that's going to do damage to the to ufology.
 
 [00:33:11] Bryce Zabel:  
-Well, I I don't know that anybody can go do damage to ufology at this point, and you know I think that the the whole business has to kind of pull itself up by the bootstraps, and there are some people out there really trying to do it. You know, although it is interesting because I have been asked by people, well, are you worried that if you actually go forward with this show that you know someone will try to shut you down or or you feel threatened in any way?
+Well, I don't know that anybody can go do damage to ufology at this point, and you know I think that the whole business has to kind of pull itself up by the bootstraps, and there are some people out there really trying to do it. You know, although it is interesting because I have been asked by people, well, are you worried that if you actually go forward with this show that you know someone will try to shut you down or or you feel threatened in any way?
 
 [00:33:35] Art Bell:  
 Sure.
 
 [00:33:36] Bryce Zabel:  
-And my feeling, and although this could change because I you know we're just getting started, I don't know how things are going to shake down, but my feeling has always been that to the people that are actually in charge of this cover-up, they probably look at Dark Skies and say, "Well, you know, it's just more adding to the mix, and for every person it causes to get riled, it'll confuse somebody else." So I suppose there is that that element to the whole thing. On the other hand, I I think that any program that can gain a wide audience, or at least a very significant audience, and that challenges them to think about what really might be going on, and to discuss at the water cooler at work on Monday when they come back to work the ideas and concepts floated in, say, Dark Skies. Sure, I think that's all to the good. I'm happy to be doing that.
+And my feeling, and although this could change because I you know we're just getting started, I don't know how things are going to shake down, but my feeling has always been that to the people that are actually in charge of this cover-up, they probably look at Dark Skies and say, "Well, you know, it's just more adding to the mix, and for every person it causes to get riled, it'll confuse somebody else." So I suppose there is that that element to the whole thing. On the other hand, I think that any program that can gain a wide audience, or at least a very significant audience, and that challenges them to think about what really might be going on, and to discuss at the water cooler at work on Monday when they come back to work the ideas and concepts floated in, say, Dark Skies. Sure, I think that's all to the good. I'm happy to be doing that.
 
 [00:34:26] Art Bell:  
 What made you decide to begin with Roswell, just an obvious starting point.
@@ -410,7 +410,7 @@ Oh, the. I'm sorry. On the Roswell situation, what we tried to do, just for thos
 That's right.
 
 [00:36:36] Bryce Zabel:  
-That they came and presented us with what amounted to a surrender ultimatum, and that we shot at them and and took a chunk out of it, and that's why it dropped into the New Mexico desert. So your question is, was do I have any basis to to allege that Harry Truman was at Roswell?
+That they came and presented us with what amounted to a surrender ultimatum, and that we shot at them and and took a chunk out of it, and that's why it dropped into the New Mexico desert. So your question is, was do I have any basis to allege that Harry Truman was at Roswell?
 
 [00:36:54] Art Bell:  
 That's right.
@@ -431,7 +431,7 @@ The most successful series, Star Trek, a good example. Yes. Evolved, and I was a
 Yes, absolutely.
 
 [00:38:12] Bryce Zabel:  
-Well, evolution of Dark Skies is built into the series concept. I think that may well. Let me put it this way, Art: every single TV series that's ever existed has to evolve, and we had evolved and will evolve. All series have to evolve because you keep doing it every week, and that's a lot of material that you've got to fill, and you've got to let things happen, and then actors come and go, they get older. Evolution is natural. A lot of times, though, people fight the evolution, they fight the the changes. What Dark Skies has done instead is we have created a format, a framework where growth of characters, evolution of concept, is is built into it. And I got to tell you, there may be some also some people out there, you know, who are saying, well, you know, listen, this isn't the way it is. I'm not interested, or you know, I'm not buying into the story as you're currently telling it. All I can say to everybody who's listening is just stay tuned. There are going to be changeups, and just as we shifted the paradigm to go back into the past, we reserve the right to shift the paradigm at any moment to create the most intriguing, interesting series that we can possibly do.
+Well, evolution of Dark Skies is built into the series concept. I think that may well. Let me put it this way, Art: every single TV series that's ever existed has to evolve, and we had evolved and will evolve. All series have to evolve because you keep doing it every week, and that's a lot of material that you've got to fill, and you've got to let things happen, and then actors come and go, they get older. Evolution is natural. A lot of times, though, people fight the evolution, they fight the changes. What Dark Skies has done instead is we have created a format, a framework where growth of characters, evolution of concept, is is built into it. And I got to tell you, there may be some also some people out there, you know, who are saying, well, you know, listen, this isn't the way it is. I'm not interested, or you know, I'm not buying into the story as you're currently telling it. All I can say to everybody who's listening is just stay tuned. There are going to be changeups, and just as we shifted the paradigm to go back into the past, we reserve the right to shift the paradigm at any moment to create the most intriguing, interesting series that we can possibly do.
 
 [00:39:28] Art Bell:  
 Well, I'll tell you why I enjoyed it because I understood, really, from the beginning that it was going to be entertainment, and so I sat down and I certainly was entertained. As a matter of fact, you remember Alien,
@@ -440,7 +440,7 @@ Well, I'll tell you why I enjoyed it because I understood, really, from the begi
 Sure,
 
 [00:39:41] Art Bell:  
-Of course, and I assume that the the ganglion scene with the ganglion coming out of that guy's brain must have come to some degree from that because it did to my stomach exactly the same thing, maybe even more out of the head. Oh man!
+Of course, and I assume that the ganglion scene with the ganglion coming out of that guy's brain must have come to some degree from that because it did to my stomach exactly the same thing, maybe even more out of the head. Oh man!
 
 [00:39:57] Bryce Zabel:  
 Well, the ganglion, you know, there's a couple of things about the ganglion. First of all, the ganglion is as much a metaphor as a real, you know, real thing. In other words, there are some people who say, "Well, there aren't." I think one of your questions earlier was, "Look real to me." What's that?
@@ -671,7 +671,7 @@ Now, of course, if I were to use that on the show, it would probably not rise to
 Is that really take the scene or some of the scenes with the ganglions very, very expensive to do?
 
 [00:51:36] Bryce Zabel:  
-Well, they're very time consuming because the the ganglion scene that's in the the pilot, for example, took the better part of two full days to shoot. Had it been a feature, I'm sure they would have shot on it for two weeks. But this is TV, and we shot for two days, and it involved puppets. It involved, you know, well, it involved different kinds of puppets. And in some cases, this stuff requires computer-generated effects and post and sound design, and and there's all kinds of little tricks you do to make it make it work. And you know that the rule of thumb in in doing these effects is that if you have to hold it together with chewing gum and baling wire for the five seconds that you need the shot, that's all that matters. It just needs to look good in that one moment.
+Well, they're very time consuming because the ganglion scene that's in the pilot, for example, took the better part of two full days to shoot. Had it been a feature, I'm sure they would have shot on it for two weeks. But this is TV, and we shot for two days, and it involved puppets. It involved, you know, well, it involved different kinds of puppets. And in some cases, this stuff requires computer-generated effects and post and sound design, and and there's all kinds of little tricks you do to make it make it work. And you know that the rule of thumb in in doing these effects is that if you have to hold it together with chewing gum and baling wire for the five seconds that you need the shot, that's all that matters. It just needs to look good in that one moment.
 
 [00:52:21] Art Bell:  
 That's right.
@@ -749,7 +749,7 @@ Tim in Denver, Colorado. A few quick comments, and I'll get off the line. First 
 Thank you very much.
 
 [00:56:22] Caller 5 (Tim):  
-And second of all, I like the JFK movie feel, the the faction type of feel that the show has. And third of all, try not to get out of the '60s too fast. I enjoy the '60s area, and also when you get into the '70s, I hope you can work in the UFO influence on disco music.
+And second of all, I like the JFK movie feel, the faction type of feel that the show has. And third of all, try not to get out of the '60s too fast. I enjoy the '60s area, and also when you get into the '70s, I hope you can work in the UFO influence on disco music.
 
 [00:56:48] Bryce Zabel:  
 You know, you are not the first person, my friend, to bring up the disco connection. So we could hardly miss that out. Well, you know, you're right about the '60s. We are not going. We're moving on a collision course with New Year's Eve, 1999, for what will amount to, let's see, if this is we're coming up on New Year's of ninety six. So, and three years from now, we'll be arriving there. So that's our time frame. We plan to spend this season in sixty four, sixty five, and potentially getting into sixty six, and then next season we we plan to do basically the late sixties through the end of Watergate.
@@ -761,7 +761,7 @@ Terrific. Well, and I know unfortunately ratings has a great deal to do with the
 That's a very good, very good point. And while we're on the subject of ratings, how's it doing?
 
 [00:57:52] Bryce Zabel:  
-I think very, very well. I think NBC is as happy as they they could be. You know, and the numbers that the ratings that you know, right now, the entire American public is involved in the ratings game. They print it every week, and everybody follows it like they follow the stock market. And if you look at the the overall ratings, you'll see that Dark Skies, I think, was sixtieth on its out of 118 shows, something like that.
+I think very, very well. I think NBC is as happy as they they could be. You know, and the numbers that the ratings that you know, right now, the entire American public is involved in the ratings game. They print it every week, and everybody follows it like they follow the stock market. And if you look at the overall ratings, you'll see that Dark Skies, I think, was sixtieth on its out of 118 shows, something like that.
 
 [00:58:14] Art Bell:  
 And in its timeslot?
@@ -791,7 +791,7 @@ Well, so far, you know, it seems to be that way. And I also you know think that.
 Well, as you move through the years, I think the caller made a very good point about the music. You're already utilizing it, aren't you, at every opportunity to sort of date the time along with the cars and everything else, you have to.
 
 [01:00:02] Bryce Zabel:  
-There's just nothing better art than music to to set the time, and and one of the great, powerful things that Dark Skies can do to try to invoke its its time place is to is to use music, and also just our our our set decoration, the the clothes. We've got the cool sunglasses, the cool hairstyles, the cool cars, and I think that that the totality of it, all the newscast, the the this the milieu that we create every week is is at least taking you to a place that for those of you who lived in the '60s, you haven't been there for a while, and for those of us, you know, for other people who weren't, you know, conscious, I guess, in the '60s, it gives them a chance to to go there and for the first time.
+There's just nothing better art than music to set the time, and and one of the great, powerful things that Dark Skies can do to try to invoke its its time place is to is to use music, and also just our our our set decoration, the the clothes. We've got the cool sunglasses, the cool hairstyles, the cool cars, and I think that that the totality of it, all the newscast, the the this the milieu that we create every week is is at least taking you to a place that for those of you who lived in the '60s, you haven't been there for a while, and for those of us, you know, for other people who weren't, you know, conscious, I guess, in the '60s, it gives them a chance to to go there and for the first time.
 
 [01:00:45] Art Bell:  
 What about mini skirts?
@@ -812,7 +812,7 @@ That was in the '60s, right?
 You bet.
 
 [01:00:57] Art Bell:  
-Mini skirts and yes, I I use music all the time, Bryce. Hold tight. We're going to use a little of it right now to get out of here. Very good. And we'll be right back. Bryce Zabel is my guest, executive producer of Dark Skies. If you have questions, we've got answers. Stay right there.
+Mini skirts and yes, I use music all the time, Bryce. Hold tight. We're going to use a little of it right now to get out of here. Very good. And we'll be right back. Bryce Zabel is my guest, executive producer of Dark Skies. If you have questions, we've got answers. Stay right there.
 
 [01:01:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
@@ -869,7 +869,7 @@ And a couple of questions, Bryce. You mentioned that you were a TV journalist. G
 Really?
 
 [01:05:21] Bryce Zabel:  
-That's quite true. I I did the the weather for a couple of years, off and on, up up in Eugene. Even took a crack at it in Arizona. Is this somebody that I know from that that time? I
+That's quite true. I did the the weather for a couple of years, off and on, up up in Eugene. Even took a crack at it in Arizona. Is this somebody that I know from that that time? I
 
 [01:05:33] Caller 6 (Jim):  
 I think you do. Yes.
@@ -941,7 +941,7 @@ Hopefully, a little bit. Right now, we're having trouble meeting our exact budge
 Hey, listen. You mentioned you worked on the Superman thing. Sure. Any reaction to the recent news that Superman is marrying Lois Lane? Is that a mistake?
 
 [01:10:13] Bryce Zabel:  
-Well, you know, in in the world of television, there is a sort of a phrase that you you you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent in the comic books have had for over 60 years. Exactly. Is it a mistake? I don't think it's a mistake because you have to grow or die in this business, and and they're simply doing with their characters what I think that we've, you know, are we're planning to do, which is to let people grow up and change. And Superman, by the way, is no longer quite the character that all of us grew up with. I mean, he's got long hair now, and he he gets angry, and he you know he has a whole lot of human like foibles for an alien from Krypton.
+Well, you know, in in the world of television, there is a sort of a phrase that you you you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent in the comic books have had for over 60 years. Exactly. Is it a mistake? I don't think it's a mistake because you have to grow or die in this business, and and they're simply doing with their characters what I think that we've, you know, are we're planning to do, which is to let people grow up and change. And Superman, by the way, is no longer quite the character that all of us grew up with. I mean, he's got long hair now, and he gets angry, and he you know he has a whole lot of human like foibles for an alien from Krypton.
 
 [01:11:03] Art Bell:  
 I mean, domestic abuse for Lois would be a horror.
@@ -1124,7 +1124,7 @@ California.
 California, all right. Bryce, what about God? You know, she mentioned God. Will the series, in any way, touch on a creative force?
 
 [01:18:28] Bryce Zabel:  
-I think you can't do a series about another life form that is perceived as a hostile one to ours, and not get involved with what is God and is God God to everybody, and I think these are all issues. And in fact, I must tell you, we're doing an episode that takes place during the Alaska earthquake, where it's about it's about faith and whether you you know what you believe in and so forth, and is quite interesting. The issue you raise, listen, I don't have any great answers to the the ultimate mystery of the universe, but I think that you cannot do a show of this level without looking square in the eye of the idea of a creator and coming up with at least some take on it. So we'll give it a shot.
+I think you can't do a series about another life form that is perceived as a hostile one to ours, and not get involved with what is God and is God God to everybody, and I think these are all issues. And in fact, I must tell you, we're doing an episode that takes place during the Alaska earthquake, where it's about it's about faith and whether you you know what you believe in and so forth, and is quite interesting. The issue you raise, listen, I don't have any great answers to the ultimate mystery of the universe, but I think that you cannot do a show of this level without looking square in the eye of the idea of a creator and coming up with at least some take on it. So we'll give it a shot.
 
 [01:19:17] Art Bell:  
 Will you play with the concept that those aliens created us?
@@ -1160,7 +1160,7 @@ Did you maintain a chain of, you know, of possession on these things? That
 Very careful one. Yes. Oh, a very careful one, Bryce.
 
 [01:21:15] Bryce Zabel:  
-Well, you're doing very important work. If you're, if if you're able to, I mean, let's face it, that's the the thing we've all been waiting for is somebody to have something that is irrefutable. And if that day can come sooner than later, I'd be, I'd be happy for it.
+Well, you're doing very important work. If you're, if if you're able to, I mean, let's face it, that's the thing we've all been waiting for is somebody to have something that is irrefutable. And if that day can come sooner than later, I'd be, I'd be happy for it.
 
 [01:21:30] Art Bell:  
 There are a few things right now, even I can't talk about that relate to this of late. And there's some big stuff coming. That's all I can say. And that's a little bit of a teaser. Listen, Bryce, we're at the end of the hour. Do you want to do one more?
@@ -1190,7 +1190,7 @@ Well, I'll tell you one thing. I'm enjoying is I'm loving how this the word gang
 Oh, I'm sure you do. I'm telling you, it was a it was it was one of the you've almost got to turn away from the TV screen moments.
 
 [01:24:43] Bryce Zabel:  
-You know, we were all wondering, and I'm still wondering, because they haven't tested this thing to death yet. Although I'm sure they will. You always sort of start a TV series and say, well, what do I think the audience wants? What can I give them that'll be fun and make this a worthwhile, you know, experience to watch? And the the whole ganglion thing may or may not be. I mean, I know I've already, you know, on the internet seen that some people are appalled by it and some people love it. That's right. I guess that's where we are.
+You know, we were all wondering, and I'm still wondering, because they haven't tested this thing to death yet. Although I'm sure they will. You always sort of start a TV series and say, well, what do I think the audience wants? What can I give them that'll be fun and make this a worthwhile, you know, experience to watch? And the whole ganglion thing may or may not be. I mean, I know I've already, you know, on the internet seen that some people are appalled by it and some people love it. That's right. I guess that's where we are.
 
 [01:25:16] Art Bell:  
 No, that's exactly right. Some people are appalled by it, and it was slightly appalling in one way. In a very
@@ -1322,7 +1322,7 @@ So that's how much we to start with, you know, the best material for the fans.
 What about a general comment, Bryce? In I've been doing this sort of thing for many, many, many years. This show for about thirteen, dealing with these kinds of topics. But in the last two years, it has absolutely gone nuts! Absolutely gone nuts! Not just Dark Skies, but so many other series and reports, and the whole genre has exploded. And here you are at just the right time with Dark Skies. Do you agree with that?
 
 [01:32:05] Bryce Zabel:  
-Well, I do think that the time is is certainly right for it. I think a couple of trends are kind of cresting right now. We are harvesting in the nineties a distrust of the government that that was begun, basically going back even before the Kennedy assassination to you know the the the fact that there were LSD experiments the CIA was doing to the fact that
+Well, I do think that the time is is certainly right for it. I think a couple of trends are kind of cresting right now. We are harvesting in the nineties a distrust of the government that that was begun, basically going back even before the Kennedy assassination to you know the fact that there were LSD experiments the CIA was doing to the fact that
 
 [01:32:29] Art Bell:  
 Look they were feeding plutonium to people they
@@ -1433,7 +1433,7 @@ El Paso, Texas.
 All right.
 
 [01:36:42] Caller 12:  
-And I wanted to ask if you're going to be if Dark Skies will be tied in with the Pretender series because I noticed in their pilot episode the the main character figured out or pretended to be Oswald and he said that he couldn't do it there had to be another Gunner.
+And I wanted to ask if you're going to be if Dark Skies will be tied in with the Pretender series because I noticed in their pilot episode the main character figured out or pretended to be Oswald and he said that he couldn't do it there had to be another Gunner.
 
 [01:37:00] Bryce Zabel:  
 Sure, I saw that. Well, it's funny seeing that. We well we were joking the other day that about that. I it was just I guess ideas are in the air and I guess they were going in the same area. Is your question as to whether we would have any formal tie-in with these people?
@@ -1460,7 +1460,7 @@ Which could be kind of fun, I think, for people.
 All right, let me ask you, Bryce. Are there any plans to do an X-Files crossover?
 
 [01:38:08] Bryce Zabel:  
-I don't think. First of all, I don't even know Chris Carter, and I I doubt that on any creative level we'd even you know the fans would even want to see that. But I think that there are so many practical impossibilities. We're produced by different production companies and we're on different networks. X-Files tried to do a crossover with Picket Fences, I think, a season or two ago, and they were able to do that only, I think, because they're both produced by Fox Television.
+I don't think. First of all, I don't even know Chris Carter, and I doubt that on any creative level we'd even you know the fans would even want to see that. But I think that there are so many practical impossibilities. We're produced by different production companies and we're on different networks. X-Files tried to do a crossover with Picket Fences, I think, a season or two ago, and they were able to do that only, I think, because they're both produced by Fox Television.
 
 [01:38:37] Art Bell:  
 All right, west of the Rockies, you're on the air with Bryce Zabel. Where are you, please?
@@ -1646,7 +1646,7 @@ Yeah, it was like a piece of gold.
 Oh right, yes, he found he literally found a gold plate in the crop circle that had the hive glyph. That is what we call it, which was also the the that is the symbol of what will come to be known as singularity, and we'll explain that in future episodes.
 
 [01:48:35] Caller 15 (Al):  
-Oh okay, and the and the two comments were well. I don't mean to sound like a bad guy here, but in the second episode, I believe it was when the when when the the military parade was supposed to be taking place during Kennedy's funeral? I guess I guess part of the parade was some military planes flying overhead, and then the Air Force one, and I guess it showed that it was a seven forty-seven.
+Oh okay, and the and the two comments were well. I don't mean to sound like a bad guy here, but in the second episode, I believe it was when the when when the military parade was supposed to be taking place during Kennedy's funeral? I guess I guess part of the parade was some military planes flying overhead, and then the Air Force one, and I guess it showed that it was a seven forty-seven.
 
 [01:49:03] Bryce Zabel:  
 I believe we said it was a seven zero seven.
@@ -1790,7 +1790,7 @@ You know me in TV.
 Listen, I
 
 [01:54:44] Bryce Zabel:  
-I we would be, you know, if if Art would not take offense, I I would think that at some day we would love to have some influential person broadcasting out of the the Nevada desert and make a character out of that.
+I we would be, you know, if if Art would not take offense, I would think that at some day we would love to have some influential person broadcasting out of the the Nevada desert and make a character out of that.
 
 [01:55:00] Art Bell:  
 And
@@ -1961,13 +1961,13 @@ Oh, it's it was it was amazing. And you know, I grew up in the country in Canada
 This-I know-I was told it nearly turned the sky to day.
 
 [02:00:08] Caller 19:  
-Well, to to see an object like that above a city as bright as Los Angeles, it tells you something about. I thought it went down in the Hollywood Hills. I even, I even, I even stopped two groups of LAPD officers and said, "Man, did you guys get any reports on something coming down? Because this thing was big."
+Well, to see an object like that above a city as bright as Los Angeles, it tells you something about. I thought it went down in the Hollywood Hills. I even, I even, I even stopped two groups of LAPD officers and said, "Man, did you guys get any reports on something coming down? Because this thing was big."
 
 [02:00:23] Art Bell:  
 Right.
 
 [02:00:24] Caller 19:  
-You know, I I don't know what what you're hearing about green lights though, because this thing was a fireball.
+You know, I don't know what what you're hearing about green lights though, because this thing was a fireball.
 
 [02:00:28] Art Bell:  
 Fireball, yeah, green fireballs. What a lot of people have said. Well, no, it may depend though. An
@@ -2030,7 +2030,7 @@ Good night. Get some sleep. Bryce Zabel from Dark Skies. Our skies have been rat
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 this is the CBC Radio Network
 
 [02:03:17] Art Bell:  
-It is indeed and on this Friday morning if you're hearing this in replay over the weekend know that on this Friday morning something came crashing to Earth experts say a flash of light that lit up the north eastern western sky may have been a dying satellite or they say a chunk of space rock and I'm going to expand on what AP says here people from San Francisco to New Mexico to as far north as Alaska reported seeing a mysterious greenish-yellow flash shortly before nine o'clock last night. Witnesses say it lasted only seconds, but a lot of people say it turned night to day. An astronomer at Griffith Park Observatory says the flash probably was caused by space debris burning up as it entered the atmosphere. John Mosley says this is probably the biggest flash they've seen in over two years. He says the meteor was probably a crumbly piece of asteroid or possibly a fragment of a comet. But Frank O'Donnell, a spokesman for NASA's Jet Propulsion Lab in Pasadena, says it also might have been a falling satellite. Nobody seems inclined to go beyond that. I don't think they know what it was. Do you, Sean and Phil, up at KKOH, have been keeping me informed? Thank you, two, up there. Other news, less interesting. Secretary Perry is defending the new Bosnian force, the 5,000 Americans going over to go where others have gone before, where our president said they would not be after the 20th of December. In the Middle East, everything is tense and does not look good. Netanyahu. excuse me, is saying don't lose hope to the Palestinians. I would say it doesn't look good for Mr. Clinton. It does look good. His lead, presently at least 13 and a third percentage points over Bob Dole, so his lead is widening. A Bob Dole took a blast at Clinton policies, suggesting his foreign policy is rudderless and illusionary. A defense lawyer's in the Oklahoma bombing case have concluded arguments in a hearing in Denver aimed at deciding whether suspects Timothy McVeigh and Terry Nichols will get or not get separate trials. The TWA 800 crash people are now getting down to using sonar to detect little tiny pieces of aircraft. They've got most of the big stuff up, and they still have no answers. A CNN report today says that German astronomers have confirmed there is a huge get this a huge black hole at the center of the Milky Way galaxy. Astronomers have always wondered what might be at the center of our galaxy. Even current astronomy books show this. I guess this means that the matter, stars, and planets in our galaxy, are being slowly sucked into the center, and we have no idea what happens when they enter the black hole. I would think our sun and Earth will one day enter it. Sounds like fun. That's from Gary in Eugene with a strange sense of fun. Regarding the Major Dames's appearance, he appeared last night on Inside Edition. Said he is 100% certain sabotage was not the cause of the crash of Flight 800. Said he believes the explosion was not caused by a hydraulic pump. That possible cause has been talked about in the news for the last four weeks now, so there you've got it. Ed Dames was on Inside Edition, and maybe he got the shows mixed up. I don't know. The volcano in Iceland continues to belch; the ice flow there continues to melt. This is getting very serious, and we will see where this leads. Otherwise, folks, coming up in a moment, we're going to have nothing but open lines throughout the the rest of the night time. And I know a lot of you would like to tell us what it is you saw and where you saw it. The Associated Press needs to expand, obviously, the area where this was seen and was it an asteroid, a comet, a piece of one of them, a returning a piece of space junk, or could it have been something else? Open lines now, east of the Rockies. You're on the air. Hi.
+It is indeed and on this Friday morning if you're hearing this in replay over the weekend know that on this Friday morning something came crashing to Earth experts say a flash of light that lit up the north eastern western sky may have been a dying satellite or they say a chunk of space rock and I'm going to expand on what AP says here people from San Francisco to New Mexico to as far north as Alaska reported seeing a mysterious greenish-yellow flash shortly before nine o'clock last night. Witnesses say it lasted only seconds, but a lot of people say it turned night to day. An astronomer at Griffith Park Observatory says the flash probably was caused by space debris burning up as it entered the atmosphere. John Mosley says this is probably the biggest flash they've seen in over two years. He says the meteor was probably a crumbly piece of asteroid or possibly a fragment of a comet. But Frank O'Donnell, a spokesman for NASA's Jet Propulsion Lab in Pasadena, says it also might have been a falling satellite. Nobody seems inclined to go beyond that. I don't think they know what it was. Do you, Sean and Phil, up at KKOH, have been keeping me informed? Thank you, two, up there. Other news, less interesting. Secretary Perry is defending the new Bosnian force, the 5,000 Americans going over to go where others have gone before, where our president said they would not be after the 20th of December. In the Middle East, everything is tense and does not look good. Netanyahu. excuse me, is saying don't lose hope to the Palestinians. I would say it doesn't look good for Mr. Clinton. It does look good. His lead, presently at least 13 and a third percentage points over Bob Dole, so his lead is widening. A Bob Dole took a blast at Clinton policies, suggesting his foreign policy is rudderless and illusionary. A defense lawyer's in the Oklahoma bombing case have concluded arguments in a hearing in Denver aimed at deciding whether suspects Timothy McVeigh and Terry Nichols will get or not get separate trials. The TWA 800 crash people are now getting down to using sonar to detect little tiny pieces of aircraft. They've got most of the big stuff up, and they still have no answers. A CNN report today says that German astronomers have confirmed there is a huge get this a huge black hole at the center of the Milky Way galaxy. Astronomers have always wondered what might be at the center of our galaxy. Even current astronomy books show this. I guess this means that the matter, stars, and planets in our galaxy, are being slowly sucked into the center, and we have no idea what happens when they enter the black hole. I would think our sun and Earth will one day enter it. Sounds like fun. That's from Gary in Eugene with a strange sense of fun. Regarding the Major Dames's appearance, he appeared last night on Inside Edition. Said he is 100% certain sabotage was not the cause of the crash of Flight 800. Said he believes the explosion was not caused by a hydraulic pump. That possible cause has been talked about in the news for the last four weeks now, so there you've got it. Ed Dames was on Inside Edition, and maybe he got the shows mixed up. I don't know. The volcano in Iceland continues to belch; the ice flow there continues to melt. This is getting very serious, and we will see where this leads. Otherwise, folks, coming up in a moment, we're going to have nothing but open lines throughout the rest of the night time. And I know a lot of you would like to tell us what it is you saw and where you saw it. The Associated Press needs to expand, obviously, the area where this was seen and was it an asteroid, a comet, a piece of one of them, a returning a piece of space junk, or could it have been something else? Open lines now, east of the Rockies. You're on the air. Hi.
 
 [02:08:32] Caller 20 (Brian):  
 Yes, you know it is so hard. It's Brian in Monroe. It is getting so hard to get a hold of you now that you're growing and expanding everywhere.
@@ -2681,7 +2681,7 @@ Yes,
 And we were so scared. What would happen was this: as we were staring at it for about a half a minute, it all of a sudden, like off of gravity, just just it didn't even leave a streak or nothing. It just took off to the right of us so quick that as if it were as if it were going off of gravity.
 
 [02:30:35] Art Bell:  
-All right, sir. Well, I I do appreciate the story, but there's nowhere we can go with that. I've almost stopped taking I saw UFO story back in the 70s. Now, when you're working on something that is current, like tonight's story, that's one thing. When you know there's a million UFO stories. I mean, literally millions, actually. And short of photographic evidence, which even then you've got to wonder about, physical evidence, which is great, abduction accounts. I don't know where you go just by taking. I saw a UFO kind of story. I so many people. I in fact, you know, I'd be willing to bet a third of the people in this country have seen a UFO. That's just a a wag. A wild kind of guess. So lights in the sky, I don't know. You take the reports. Where do you go with them? Collectively, it means something. Collectively, it's important. Ah, individually, it's more stories about lights. It's zoomed about very quickly. East of the Rockies, you're on the air. Hi,
+All right, sir. Well, I do appreciate the story, but there's nowhere we can go with that. I've almost stopped taking I saw UFO story back in the 70s. Now, when you're working on something that is current, like tonight's story, that's one thing. When you know there's a million UFO stories. I mean, literally millions, actually. And short of photographic evidence, which even then you've got to wonder about, physical evidence, which is great, abduction accounts. I don't know where you go just by taking. I saw a UFO kind of story. I so many people. I in fact, you know, I'd be willing to bet a third of the people in this country have seen a UFO. That's just a wag. A wild kind of guess. So lights in the sky, I don't know. You take the reports. Where do you go with them? Collectively, it means something. Collectively, it's important. Ah, individually, it's more stories about lights. It's zoomed about very quickly. East of the Rockies, you're on the air. Hi,
 
 [02:31:53] Caller 30 (Tim):  
 Mr. Bell.
@@ -2750,13 +2750,13 @@ How's your wife doing?
 Much better, thank you.
 
 [02:34:09] Caller 31 (Tim):  
-That's good. Hey, I I wanted to voice my opinion on the airplane crash.
+That's good. Hey, I wanted to voice my opinion on the airplane crash.
 
 [02:34:14] Art Bell:  
 Yes.
 
 [02:34:15] Caller 31 (Tim):  
-And I I was watching a set of procedures on Nova, where they had the same thing where the the the I think it's F I forget FAA was going through the procedures, and they found out through the flight computers that it was a came down to one single wire that was loose in the control panels, in the instruments.
+And I was watching a set of procedures on Nova, where they had the same thing where the the the I think it's F I forget FAA was going through the procedures, and they found out through the flight computers that it was a came down to one single wire that was loose in the control panels, in the instruments.
 
 [02:34:41] Art Bell:  
 In what crash is that, sir?
@@ -2789,7 +2789,7 @@ No news there. As a matter of fact, news as strange as this crash is, is strange
 By the way, Art, if that guy yesterday was an immortal frog, I'm an immortal chupacabra.
 
 [02:35:47] Art Bell:  
-Well, I I sense that when you called.
+Well, I sense that when you called.
 
 [02:35:49] Caller 31 (Tim):  
 I know, my fangs kind of click on the phone there.
@@ -2891,7 +2891,7 @@ Well, the AP story says shortly before nine o'clock last night. So yeah, sure, i
 That fits in perfectly.
 
 [02:39:37] Art Bell:  
-Yes, it does. I I appreciate the call, sir. Thank you on the report. You see, they don't quite have it together yet. This was seen over a far, far wider area. I've got reports from New Mexico, now all the way to Alaska, and that's a lot different than just to the Bay Area. I wonder if anybody up in the Seattle area got to see it. East of the Rockies, you're on the air. Hi.
+Yes, it does. I appreciate the call, sir. Thank you on the report. You see, they don't quite have it together yet. This was seen over a far, far wider area. I've got reports from New Mexico, now all the way to Alaska, and that's a lot different than just to the Bay Area. I wonder if anybody up in the Seattle area got to see it. East of the Rockies, you're on the air. Hi.
 
 [02:40:03] Caller 35:  
 Well, a pleasant good morning to you from Oklahoma.
@@ -2996,7 +2996,7 @@ And throughout your history, your writings have talked about what you call angel
 Yes.
 
 [02:45:41] Caller 36 (Sasha):  
-We would like you to know that we have been with you and you have not been alone. But we've come to bridge the the gap between your development as a spiritual being, and be able to bridge the dimensional jump that you're going to have to do in the next couple years.
+We would like you to know that we have been with you and you have not been alone. But we've come to bridge the gap between your development as a spiritual being, and be able to bridge the dimensional jump that you're going to have to do in the next couple years.
 
 [02:45:56] Art Bell:  
 Well, you've got a hell of a job on your hands.
@@ -3095,7 +3095,7 @@ Obviously, thank you.
 All right,
 
 [02:48:58] Art Bell:  
-Take care. Yeah, obviously they were wrong. Simple as that. Obviously, many of you have seen it all the way to the state of Alaska. That is possible. Now I guess we gotta bear in mind what the the alien said a few moments ago. Six separate landings. On my alien line, you are on the air. Hello.
+Take care. Yeah, obviously they were wrong. Simple as that. Obviously, many of you have seen it all the way to the state of Alaska. That is possible. Now I guess we gotta bear in mind what the alien said a few moments ago. Six separate landings. On my alien line, you are on the air. Hello.
 
 [02:49:20] Caller 38:  
 Yes, you are Lebtra.
@@ -3266,7 +3266,7 @@ No, but I saw a.
 Mike.
 
 [02:53:23] Caller 40 (Mike):  
-I I saw a green fireball.
+I saw a green fireball.
 
 [02:53:25] Art Bell:  
 This isn't Mike. Mike. Mike. Mike. Mike. This is my alien line. You're violating the integrity of my alien line.
@@ -3323,7 +3323,7 @@ Yeah,
 I didn't approach it that way. I just sat down and thought it was going to be an entertainment show, and that's what it was.
 
 [02:55:15] Caller 41 (Dan):  
-Yeah, it was, and I thought that the the acting was better than what you usually see on UFO shows.
+Yeah, it was, and I thought that the acting was better than what you usually see on UFO shows.
 
 [02:55:22] Art Bell:  
 I quite agree.
@@ -3446,7 +3446,7 @@ Unless the umpires go out on strike Friday, which is the great hope.
 Yeah. Well, I'm calling from St. Louis, so actually, the way things are going for us, I hope that doesn't happen. We're Contenders right now. By the way, I wanted to say that my comment this evening that the extraterrestrial-I think that humanity has a destiny in the stars in the future. But I don't think that I think that first that we have to definitely get our act together here on Earth.
 
 [02:58:09] Art Bell:  
-Wouldn't it be wouldn't it be sad if with so much up there? And I live here in the desert. Somebody said you can almost see the Milky Way. I see the entire Milky Way from one side of the sky to the the other. That's how bright it is. And to have all those gazillions of stars up there with gazillions of planets going around them, and to be limited here on the third rock from the sun, would be very sad. So someday, if not in my lifetime, I surely hope human beings do go to the stars.
+Wouldn't it be wouldn't it be sad if with so much up there? And I live here in the desert. Somebody said you can almost see the Milky Way. I see the entire Milky Way from one side of the sky to the other. That's how bright it is. And to have all those gazillions of stars up there with gazillions of planets going around them, and to be limited here on the third rock from the sun, would be very sad. So someday, if not in my lifetime, I surely hope human beings do go to the stars.
 
 [02:58:39] Caller 43:  
 Well, I think we will. I think my Christian faith leads me to believe that that's exactly why God has done what He's done for humanity-to show humanity the right way. Part, I think, part of the reason that our technology is limited right now and that we haven't yet actually gone beyond is because we have things that we have to straighten out here on Earth first.
@@ -3650,7 +3650,7 @@ Well, I'm here to write my philosophies about Earth and life.
 In other words, you're going to write about us. About your observations of us.
 
 [03:05:45] Caller 48:  
-Yes, I'm only half Earther. Half my spirit comes from another planet. I I broke into the heavenly archives of my planet and fell asleep with a book on Earth on my chest under a tree. Really? And I ended up here in the body of this guy.
+Yes, I'm only half Earther. Half my spirit comes from another planet. I broke into the heavenly archives of my planet and fell asleep with a book on Earth on my chest under a tree. Really? And I ended up here in the body of this guy.
 
 [03:06:01] Caller 48:  
 I can't get home.
@@ -3824,7 +3824,7 @@ Yes. Because it is still, it hasn't been totally proved.
 Slightly controversial.
 
 [03:10:43] Caller 50:  
-Right. But recently there has been. Okay, take the the recent discovery of the Mars rock.
+Right. But recently there has been. Okay, take the recent discovery of the Mars rock.
 
 [03:10:52] Art Bell:  
 Yes.
@@ -3848,7 +3848,7 @@ You're correct. I take, pardon me for that, but in any event, it's reasonable to
 Yes.
 
 [03:11:35] Caller 50:  
-I have to think that if we wanted to believe that these beings exist below the Antarctic, as Bernard described it, there's a tunnel of some sorts that goes from the pole to, you know, below below the the crust, I suppose.
+I have to think that if we wanted to believe that these beings exist below the Antarctic, as Bernard described it, there's a tunnel of some sorts that goes from the pole to, you know, below below the crust, I suppose.
 
 [03:12:01] Art Bell:  
 Yes, but again, why have they not come up?
@@ -3899,7 +3899,7 @@ Yes.
 That in any area known to us on the surface of the Earth, they would they would not be able. The Earth wouldn't hold them up if there was a weight per cubic centimeter so great.
 
 [03:13:13] Art Bell:  
-Well, that that certainly all right, sir. I I appreciate your call. That explains why they would not come up. It would be very uncomfortable for them up here. Very uncomfortable indeed. So they stay down there in the area they know best, in their little tight body world. On my alien line, you're on the air.
+Well, that that certainly all right, sir. I appreciate your call. That explains why they would not come up. It would be very uncomfortable for them up here. Very uncomfortable indeed. So they stay down there in the area they know best, in their little tight body world. On my alien line, you're on the air.
 
 [03:13:32] Caller 51:  
 Hello, Art Bell.
@@ -3980,7 +3980,7 @@ Hello, this is Nisa, awake in Las Vegas.
 Well, how are you doing?
 
 [03:16:47] Caller 52 (Nisa):  
-I'm doing fine. I got a a green light story for you, but it's a twenty year old one.
+I'm doing fine. I got a green light story for you, but it's a twenty year old one.
 
 [03:16:52] Art Bell:  
 Twenty year old one?

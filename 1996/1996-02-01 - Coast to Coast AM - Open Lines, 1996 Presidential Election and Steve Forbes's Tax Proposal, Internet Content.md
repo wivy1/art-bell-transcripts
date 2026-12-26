@@ -14,7 +14,7 @@ Train derailed, carrying hazardous. You ever notice? Inevitably, Murphy's Law: a
 
 Big breaking news about AIDS. And I always take this with a bit of caution because there have been so many times. But this does seem to be substantial. NBC did an in-depth report on it last night. A new class of drugs are working, called protease inhibitors. They will join six approved drugs used for AIDS now, sharply reducing the level of the virus in the body. Now, this may be a breakthrough, and it may be that this group, along with what else they're using, will be able to allow people with AIDS to live relatively normal lives. AIDS hotlines are going nuts. FDA expects rapid approval now. Of course, they don't know about all the side effects because they have not been able to test very long. But they're not going to hold it back. They're going to let it go, and we shall see, but that is certainly good news. And I guess everybody wants to, you know, know about it. A million Americans infected with the virus. The commander of U.S. naval, make that NATO forces, I guess some naval in Bosnia, is promising swift retaliation against snipers in Sarajevo. Says anyone who takes shots at any NATO peacekeeping troops had better be fast and be clad in bulletproof stuff, because we will attack without warning. And I keep wondering, you know, there are three million landmines in Bosnia, and as our American soldiers lose feet and legs as a result of them. Who are we going to attack? Clinton and the French president Jacques Chirac are talking. They're meeting in Washington, agreeing on the future of NATO and on efforts to achieve a total nuclear test ban. Yeah, we ought to be talking to the French about that, huh? Congress has passed a measure to ensure Social Security checks to go out to 43 million, so you don't have to worry by March 1st. But the bill temporarily increases the debt limit and was very narrowly tailored. Does not remove the threat of U.S. default on March 1st. Can you imagine that if we default on that? That'd shake up the whole world. Were we to default? 
 
-The big bombshell news is Bob Dole is in big trouble. And now this was to me predictable. I am not surprised. There is a new poll in New Hampshire. You're not going to believe this. Showing Steve Forbes. God, we might get a president named Steve. Steve Forbes is nine points ahead of Bob Dole in New Hampshire, and rapidly closing the gap in Iowa. Steve Forbes may be a runaway. Slowly, we're finding out more and more about him, and the more I hear, the more I like. Senate Majority Leader Bob Dole dismisses the significance of a new poll, says his rival Forbes has taken a solid lead in the key primary state of New Hampshire. Says we're not going to worry about polls; we're just going to win the race. Dole told reporters after a campaign appearance in Nashua. Bad news for him, and I, you know, I feel sorry for Bob Dole. I actually feel sorry for Bob Dole because he's a good man. He's just not the right man, and he's going to be denied, I believe, the nomination. And it's because, well, because of all the things I've been telling you about Bob Dole, my perception apparently is not much different than a lot of other Republicans out there, and that is that he can't beat the president. And you just don't give somebody the nomination, sort of as a rite of passage, you know, because Bob Dole has been there so long, because he has earned it, because he's been the minority, and then the majority leader in the Senate. It's not supposed to be automatic. It's not supposed to be, you know, we don't have a. It's not a kingdom we've got here. There is not a succession to the throne. And up until Forbes came along, it was kind of like that's what we were going to have a succession to the throne, or the the seat next to the throne. I don't know.
+The big bombshell news is Bob Dole is in big trouble. And now this was to me predictable. I am not surprised. There is a new poll in New Hampshire. You're not going to believe this. Showing Steve Forbes. God, we might get a president named Steve. Steve Forbes is nine points ahead of Bob Dole in New Hampshire, and rapidly closing the gap in Iowa. Steve Forbes may be a runaway. Slowly, we're finding out more and more about him, and the more I hear, the more I like. Senate Majority Leader Bob Dole dismisses the significance of a new poll, says his rival Forbes has taken a solid lead in the key primary state of New Hampshire. Says we're not going to worry about polls; we're just going to win the race. Dole told reporters after a campaign appearance in Nashua. Bad news for him, and I, you know, I feel sorry for Bob Dole. I actually feel sorry for Bob Dole because he's a good man. He's just not the right man, and he's going to be denied, I believe, the nomination. And it's because, well, because of all the things I've been telling you about Bob Dole, my perception apparently is not much different than a lot of other Republicans out there, and that is that he can't beat the president. And you just don't give somebody the nomination, sort of as a rite of passage, you know, because Bob Dole has been there so long, because he has earned it, because he's been the minority, and then the majority leader in the Senate. It's not supposed to be automatic. It's not supposed to be, you know, we don't have a. It's not a kingdom we've got here. There is not a succession to the throne. And up until Forbes came along, it was kind of like that's what we were going to have a succession to the throne, or the seat next to the throne. I don't know.
 
 Art, regarding the... This is a fax. Now we're off into fax country here. Regarding the Kassebaum-Kennedy healthcare bill and its provision to force insurers to accept pre-existing conditions, could this be an attempt at driving insurers out of the health insurance biz, so the government can take over our healthcare industry? Get ready, America. I think we're getting ready for another government takeover of one seventh of the nation's economy. God help us, Julie from Brighton, Colorado.
 
@@ -296,7 +296,7 @@ Yeah. Well, I just I had a funny story. I wanted to let you know about it. I'm o
 What was it?
 
 [00:30:56] Caller 3 (Joe):  
-Well, the the local sports team was down in Dallas, and they were doing coverage of the Green Bay Packers from Texas Stadium, and they had kind of a dual split screen broadcast of the people down in Texas Stadium and and the anchors back in Milwaukee,
+Well, the local sports team was down in Dallas, and they were doing coverage of the Green Bay Packers from Texas Stadium, and they had kind of a dual split screen broadcast of the people down in Texas Stadium and and the anchors back in Milwaukee,
 
 [00:31:14] Art Bell:  
 Right?
@@ -406,7 +406,7 @@ Yes, I I had something very strange happen to me today. I went to the doctor for
 Did somebody drive a nail in your ear?
 
 [00:35:01] Caller 4 (Catherine):  
-Not at all. That's why I couldn't figure it out, and I was so angry because it frightened me. You know, I I felt intimidated. I said, you know, I'm not really young. I'm a senior, you know. And I said, "Why does he want to give me, you know, these these shots?"
+Not at all. That's why I couldn't figure it out, and I was so angry because it frightened me. You know, I felt intimidated. I said, you know, I'm not really young. I'm a senior, you know. And I said, "Why does he want to give me, you know, these these shots?"
 
 [00:35:18] Art Bell:  
 Yes.
@@ -454,7 +454,7 @@ Right.
 Well, I got sick of it, and finally, I said to one doctor one time, "Excuse me, doctor." You know, he was writing up the X-ray order. I said, "Listen, I've had a lot of X-rays. I'm beginning to be concerned. I really don't think I want to get X-rayed again." And he stopped cold. And he looked at me and he said, "You know, you're right." I said, "I am." He said, "Yeah, we don't really need to do this," and canceled it.
 
 [00:36:20] Caller 4 (Catherine):  
-We yeah, we have a right to refuse, you know, and I refused today. I definitely did not want that shot because I don't feel that my my day and age, I need a tetanus shot because I was afraid it would give me a tetanus. You know, it would give me the lockjaw, whatever diphtheria, whatever they wanted to give me. I just feel, you know, I heard one someone on your show one night say that he he lived a healthier life and never got a cold or anything because he didn't get.
+We yeah, we have a right to refuse, you know, and I refused today. I definitely did not want that shot because I don't feel that my my day and age, I need a tetanus shot because I was afraid it would give me a tetanus. You know, it would give me the lockjaw, whatever diphtheria, whatever they wanted to give me. I just feel, you know, I heard one someone on your show one night say that he lived a healthier life and never got a cold or anything because he didn't get.
 
 [00:36:44] Art Bell:  
 Well, he may be absolutely right. You may be right to have refused the tetanus shot. On the other hand, in two or three days, you may begin drooling and die a terrible twitching death.
@@ -666,7 +666,7 @@ That he might win about Bob Dole.
 Yeah, no, no, no, about Clinton.
 
 [00:46:06] Art Bell:  
-Oh, Clinton. Yeah, he he might win. Do I really think so? Oh, I do. He's more likely to win than not. It has nothing to do with intelligence. It has to do with Clinton being the ultimate politician. Now, don't go by yourself.
+Oh, Clinton. Yeah, he might win. Do I really think so? Oh, I do. He's more likely to win than not. It has nothing to do with intelligence. It has to do with Clinton being the ultimate politician. Now, don't go by yourself.
 
 [00:46:20] Caller 6:  
 Well, yeah, I think
@@ -720,7 +720,7 @@ Okay.
 I think the only one I read a couple books about Bill Clinton, and I tell you the guy is very very lucky. His campaigners couldn't believe how much, how many times he almost shot himself in the foot by all these things that would come up.
 
 [00:50:24] Art Bell:  
-He he has a way of rebounding. I mean, he gets down in the dumps. It looks like it's the end, and that's why they call him the comeback kid.
+He has a way of rebounding. I mean, he gets down in the dumps. It looks like it's the end, and that's why they call him the comeback kid.
 
 [00:50:32] Caller 7:  
 Yep, I think people vote for him. They think he's strong, a leader. He's young, and they think that he's that he's like another Kennedy. And Kennedy got a lot of votes because he was good looking, and you know the wife and all that. And and another thing, Art, in the after markets, gold is up $6.
@@ -942,7 +942,7 @@ They're dying by the millions.
 It's amazing.
 
 [00:58:29] Art Bell:  
-I know. I appreciate your call, sir. Thank you. They're dying by the millions in Australia. It is a designer virus. It was on an island off Australia, and they thought nothing can go wrong. We will simply test it on this island. But of course, it got out, and when it did, and the rabbits began dying by the millions, at first the Aussies clapped, and yelled and screamed because they've got a plague of rabbits, and they were really happy. Now it may well be that they're beginning to get a little worried, because because all the rabbits may die. Before they do, they may pass this on to another host, and it is a form of hemorrhagic fever related in some way to Ebola. Same family, same idea: dissolving organs, that kind of thing. And one of these days, we're going to do something we're going to be very sorry for. It may not be this day, but one of these days, east of the Rockies, you're on the air. Hi.
+I know. I appreciate your call, sir. Thank you. They're dying by the millions in Australia. It is a designer virus. It was on an island off Australia, and they thought nothing can go wrong. We will simply test it on this island. But of course, it got out, and when it did, and the rabbits began dying by the millions, at first the Aussies clapped, and yelled and screamed because they've got a plague of rabbits, and they were really happy. Now it may well be that they're beginning to get a little worried, because all the rabbits may die. Before they do, they may pass this on to another host, and it is a form of hemorrhagic fever related in some way to Ebola. Same family, same idea: dissolving organs, that kind of thing. And one of these days, we're going to do something we're going to be very sorry for. It may not be this day, but one of these days, east of the Rockies, you're on the air. Hi.
 
 [00:59:38] Caller 10 (Forrest):  
 Hello, Art. This is Forrest in Lexington, Kentucky.
@@ -1460,7 +1460,7 @@ Koppel was trying to say, “Oh, what do you know about Bosnia? What do you know
 Sure,
 
 [01:24:39] Caller 15 (Tony):  
-You know, and so he he has an idea of what's going on, just you know, beside money. You know, and I don't like the idea of the way they're attacking him because he's a rich person. This is a capitalist country. You know, everybody has a right to, to earn as much as they can and go with it. And it's not right for for.
+You know, and so he has an idea of what's going on, just you know, beside money. You know, and I don't like the idea of the way they're attacking him because he's a rich person. This is a capitalist country. You know, everybody has a right to, to earn as much as they can and go with it. And it's not right for for.
 
 [01:24:58] Art Bell:  
 But there is there is it. Yes, wait, wait, wait, wait, wait, wait, wait, wait, wait. There is a valid question to be asked, and I'm dealing with it myself, trying to.
@@ -2306,7 +2306,7 @@ We we don't have a lot. You
 Don't need it,
 
 [01:49:29] Art Bell:  
-Do you? No, we don't need it here. But as for your area, well, well, he's gone. As for other areas, I'm against it. You know, it's not moral. I I think you people really ought to think about this before you indulge it, before you allow it to occur in your area. Who knows what kind of stuff it might bring with it. Think of how it might erode your morals to have gambling in your area. There's only one place where gambling ought to be, and that's in Nevada. They ought to even outlaw New Jersey, as far as I'm concerned. You see, here in Nevada, we have no income tax, state income tax. You know why? Because of gambling. Because of all the Californians and all the rest of you that come into Nevada. And leave with us sufficient revenue, so the state does not have to reach into our pockets.
+Do you? No, we don't need it here. But as for your area, well, well, he's gone. As for other areas, I'm against it. You know, it's not moral. I think you people really ought to think about this before you indulge it, before you allow it to occur in your area. Who knows what kind of stuff it might bring with it. Think of how it might erode your morals to have gambling in your area. There's only one place where gambling ought to be, and that's in Nevada. They ought to even outlaw New Jersey, as far as I'm concerned. You see, here in Nevada, we have no income tax, state income tax. You know why? Because of gambling. Because of all the Californians and all the rest of you that come into Nevada. And leave with us sufficient revenue, so the state does not have to reach into our pockets.
 
 And so, as far as I'm concerned, in every other place but here, it's immoral, and wrong, and should be outlawed. Shouldn't be on the rivers. Shouldn't have it on the Native American reservations. I am against gambling anywhere in America, but right here, where it works very well. Thank you. You asked. We'll be back.
 
@@ -3406,7 +3406,7 @@ But but our country is not a mixture of different cultures.
 Well, it does not distribute nor should it pornography to children.
 
 [02:49:05] Caller 35:  
-Well, a parent can go into a 7-Eleven and buy a Playboy and do what they want with it. And I I think that the situation with the net, you know, a lot of times you look for parallels in other non-network areas. If something's illegal in physical mail, then maybe you shouldn't do it on the net either. By the same token.
+Well, a parent can go into a 7-Eleven and buy a Playboy and do what they want with it. And I think that the situation with the net, you know, a lot of times you look for parallels in other non-network areas. If something's illegal in physical mail, then maybe you shouldn't do it on the net either. By the same token.
 
 [02:49:23] Art Bell:  
 Well, a lot of things that are totally illegal in in physical mail are being done on the net, and you know it.
@@ -3595,7 +3595,7 @@ Yeah, the parent, you know, the and and there are some kids. I mean, like kids l
 Exactly. All right. Why do we have a movie rating system? Why do we not allow children to go into X-rated movies?
 
 [02:57:56] Caller 37 (Mark):  
-Well, it's the same reason why we wouldn't want them getting passed on either either arbitrarily going into one of the areas on the net that that has it. So if they know how to to download it, exactly, it just comes up arbitrarily. Or the other problem that they're having, which I I have a real problem with as well is people who distribute it knowingly on the net.
+Well, it's the same reason why we wouldn't want them getting passed on either either arbitrarily going into one of the areas on the net that that has it. So if they know how to to download it, exactly, it just comes up arbitrarily. Or the other problem that they're having, which I have a real problem with as well is people who distribute it knowingly on the net.
 
 [02:58:19] Art Bell:  
 Right.
@@ -3643,7 +3643,7 @@ And and so
 What they do that on telephone now.
 
 [03:00:16] Caller 37 (Mark):  
-Well, I I know I heard you talking about that the other day. It's true. The thing about it is is that most of the the people on the net what they they really look at this as is is a further erosion of privacy, and and for not really a good reason because like there's only been in the last 10 years something like about eighty five successfully prosecuted cases against people who've actually been surveil had surveillance on them through
+Well, I know I heard you talking about that the other day. It's true. The thing about it is is that most of the people on the net what they they really look at this as is is a further erosion of privacy, and and for not really a good reason because like there's only been in the last 10 years something like about eighty five successfully prosecuted cases against people who've actually been surveil had surveillance on them through
 
 [03:00:49] Art Bell:  
 Wiretaps

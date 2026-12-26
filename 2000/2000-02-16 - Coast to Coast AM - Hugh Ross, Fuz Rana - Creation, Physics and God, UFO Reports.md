@@ -164,7 +164,7 @@ That would be correct, but it'd also be correct to say that that word has alread
 All right, doctor. With that thought, hold on. We'll try and re-establish phone connections with Dr. Rana during the break, and we'll be right back. Dr. Hugh Ross is my guest. This is Coast to Coast AM.
 
 [00:19:55] Art Bell:  
-That's that's it. All right. Good morning, everybody. Or good, yeah, most of you, I guess, morning by this time.
+That's it. All right. Good morning, everybody. Or good, yeah, most of you, I guess, morning by this time.
 
 [00:20:01] Art Bell:  
 The majority of you out there, anyway. Doctor Hugh Ross and Doctor Fuz Rana of an organization called Reasons to Believe, known worldwide, are my guests. We've got them both on the line now, and we will continue in a moment.
@@ -969,7 +969,7 @@ So how do you reconcile that? In other words, if we were moving toward the final
 Signs not work that way.
 
 [01:50:11] Hugh Ross:  
-Well, I'm not claiming that conditions have become as bad as they are in the days before the flood, I'm just saying that there's a trend in that direction. If you look at the the murder rate, in terms of discounting abortions and saying, "Gee, murder's actually gone down." Yes. Well, the baby boomers have gotten older. I mean, the truth is most murders are committed by young men, and we don't have the same proportion of young men in the population that we had ten, twenty years ago.
+Well, I'm not claiming that conditions have become as bad as they are in the days before the flood, I'm just saying that there's a trend in that direction. If you look at the murder rate, in terms of discounting abortions and saying, "Gee, murder's actually gone down." Yes. Well, the baby boomers have gotten older. I mean, the truth is most murders are committed by young men, and we don't have the same proportion of young men in the population that we had ten, twenty years ago.
 
 [01:50:40] Art Bell:  
 One category of murder, though, that is not down, is children killing children. A phenomena that is is just plain inexplicable. The tragedy in Colorado and so many other places. It's impossible to comprehend why children would slaughter slaughter other children and then take their lives as though their own life meant absolutely.
@@ -1152,7 +1152,7 @@ Sure,
 [02:07:33] Art Bell:  
 Claims to believe that.
 
-Let me give you a good person-specific argument, and and see how you deal with this. I do. I'm sure you're well aware of the reputation of this program. I do a lot of shows on ufology. I do a lot of shows on ghosts. I'm going to do one of them next week, and when I do shows like that, I get overwhelming numbers of people who will call with stories, not just frightening stories, gentlemen, but very loving stories. So many people who have seen their partners die, leave the physical existence, and yet have been contacted by them later, and nothing negative, nothing evil. Generally, a very soothing message that all is all right, and there is a hereafter, and and on and on and on and on. I would assume you would deny any such communication as being authentic.
+Let me give you a good person-specific argument, and see how you deal with this. I do. I'm sure you're well aware of the reputation of this program. I do a lot of shows on ufology. I do a lot of shows on ghosts. I'm going to do one of them next week, and when I do shows like that, I get overwhelming numbers of people who will call with stories, not just frightening stories, gentlemen, but very loving stories. So many people who have seen their partners die, leave the physical existence, and yet have been contacted by them later, and nothing negative, nothing evil. Generally, a very soothing message that all is all right, and there is a hereafter, and and on and on and on and on. I would assume you would deny any such communication as being authentic.
 
 [02:08:39] Hugh Ross:  
 Well, I would agree that a lot of that is psychologically induced, but there's also warning in the Bible that angels, pardon me, that Satan and his demons will appear as angels of light. So I mean, after all, their motive is to deceive us.

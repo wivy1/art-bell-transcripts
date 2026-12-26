@@ -209,10 +209,10 @@ Something big is going on here, and they've still got the whole area sealed off.
 They closed the school, but it reopened. And most of the, a lot of the parents, I don't know what percentage, but they did not send their kids back to school because there were no answers. And they, some of them, just took their kids out of school so they would homeschool them.
 
 [00:12:44] Art Bell:  
-I I don't blame them. I don't blame them. I would too. And so the paramedics got sick. The people who then even came in contact with their clothing got sick.
+I don't blame them. I don't blame them. I would too. And so the paramedics got sick. The people who then even came in contact with their clothing got sick.
 
 [00:12:58] Joyce Murphy:  
-Who came in contact with the children? Who treated the children? They got sick. And they had so many, they had to, you know, take them to different places. I don't know that area, but I imagine one hospital would be about right, you know, for the size town. I think it is. And so when they got all of the emergency cases they could handle, well, then they started going to the the emergency medical centers and places like that, you know, nearby ones. And
+Who came in contact with the children? Who treated the children? They got sick. And they had so many, they had to, you know, take them to different places. I don't know that area, but I imagine one hospital would be about right, you know, for the size town. I think it is. And so when they got all of the emergency cases they could handle, well, then they started going to the emergency medical centers and places like that, you know, nearby ones. And
 
 [00:13:26] Art Bell:  
 Joyce, this, you know, this doesn't make sense in the sense that this should have been in the national media, absolutely. Anytime school children en masse are affected like this, that's a big story, and I don't know how they could keep that quiet.
@@ -571,7 +571,7 @@ I mean, there could be some sort of group psychological thing, but now that they
 Are why do why we don't get it very easily here? I have to go to RealAudio.
 
 [00:29:19] Art Bell:  
-I see. There's a U.S. Title Code 50 that allows the U.S. government with something like 30 days' notification to experiment chemically or biologically on American citizens. And I'm not saying that's what this was because I have no way of knowing. It's just a wild guess. And then there's of course the the question of the UFO as well.
+I see. There's a U.S. Title Code 50 that allows the U.S. government with something like 30 days' notification to experiment chemically or biologically on American citizens. And I'm not saying that's what this was because I have no way of knowing. It's just a wild guess. And then there's of course the question of the UFO as well.
 
 [00:29:46] Joyce Murphy:  
 Yeah. There's one more suggestion too that I've had since I've sort of been discussing this. Back in the '50s or '40s, or somewhere way back there, and the school, I think, was pretty old, maybe built in the '50s, according to my source,
@@ -1463,7 +1463,7 @@ Right, I know it's speculation, but.
 No,
 
 [01:20:44] Caller 11 (Charlie):  
-You're correct. I mean, you know, if there is if that is going on, maybe you you will be wanting to look at where the guinea pigs are going to be, and then that's where the the experimenters are going to be too.
+You're correct. I mean, you know, if there is if that is going on, maybe you you will be wanting to look at where the guinea pigs are going to be, and then that's where the experimenters are going to be too.
 
 [01:20:55] Art Bell:  
 I sure would like to talk to a doctor in Jasper.
@@ -1807,7 +1807,7 @@ Derailed, derailed, and they had sabotage. They feel it was sabotage. They didn'
 All right.
 
 [01:41:09] Caller 16 (Jim):  
-And caused it to to derail. And there was aerial footage of the incident.
+And caused it to derail. And there was aerial footage of the incident.
 
 [01:41:13] Art Bell:  
 Really? And then there were crew members missing.
@@ -3560,7 +3560,7 @@ There's no there's there's proof of it, but they're not going to let it out. If 
 Yeah, but I mean, what are you basing it on?
 
 [03:01:35] Caller 42 (Italian Stallion):  
-Just because of the the the news lately about how these fighter aircraft are coming out of nowhere and brushing against, you know.
+Just because of the news lately about how these fighter aircraft are coming out of nowhere and brushing against, you know.
 
 [03:01:43] Art Bell:  
 Yeah, but what does that have to do with the shoot down of a civilian plane?

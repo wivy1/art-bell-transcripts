@@ -1124,7 +1124,7 @@ God, that's sad.
 Uh, Department of Energy to make a statement that any university that does any cold fusion research cannot get any federal funds for anything else they're doing, and so on, so forth. So it's pretty well stopped research in that field for a while. But they have, you know, they've got billions or trillions of dollars to lose if this comes about. Look what happened to the mainframe computer, and then to the mini computer when the microcomputer came along.
 
 [01:32:16] Art Bell:  
-Yeah, but nobody, nobody squished it. I mean, it's it's out.
+Yeah, but nobody, nobody squished it. I mean, it's out.
 
 [01:32:21] Wayne Green:  
 That's right. It that surprised them. And when when the mini computer came out, the mainframe people laughed at it and said, you know, nobody will want those. Yeah. And the next thing you know, the mainframe people were out of business, except for IBM. And then when the microcomputer came along, the mini computer industry laughed at it and said those are just toys; they're never going to amount to anything. And I was publishing the main magazines in the field, and I couldn't get the heads-I couldn't get Olsen, I couldn't get Wang, and Data General, and so forth-to pay any attention to these microcomputers. And of course, they're all out of business.

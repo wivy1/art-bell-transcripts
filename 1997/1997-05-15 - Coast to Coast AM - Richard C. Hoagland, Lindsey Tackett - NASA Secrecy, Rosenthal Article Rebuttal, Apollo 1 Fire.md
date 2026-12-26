@@ -336,7 +336,7 @@ As a result of the way the media has really been yanking us around, and when you
 Sure.
 
 [00:41:09] Caller 4 (Mike):  
-And and what I feel is that is that not only does Santa Claus exist, but he's really not such a nice guy, and doesn't really care about the boys and girls, and he's got like this little group of shadow elves that are ready to ruin your life if you try to say that he really doesn't exist. But I certainly appreciate the work that both of you are doing and causing us to think and use our minds, and it's just really a pleasure to hear you every night and and and run these ideas around in our heads. It can get so tedious with the working with the sleepers and the normals that we all work around every day and that we live around, and it's just really a pleasure to to have.
+And and what I feel is that is that not only does Santa Claus exist, but he's really not such a nice guy, and doesn't really care about the boys and girls, and he's got like this little group of shadow elves that are ready to ruin your life if you try to say that he really doesn't exist. But I certainly appreciate the work that both of you are doing and causing us to think and use our minds, and it's just really a pleasure to hear you every night and and and run these ideas around in our heads. It can get so tedious with the working with the sleepers and the normals that we all work around every day and that we live around, and it's just really a pleasure to have.
 
 [00:41:51] Richard C. Hoagland:  
 Well, remember what my motto is.
@@ -480,7 +480,7 @@ This afternoon. Oh, actually, yesterday. Now, afternoon.
 All right.
 
 [00:56:31] Lindsey Tackett:  
-And I didn't. I didn't. I didn't call him per se because I didn't have his. I didn't even know who wrote the article because I was hearing bits and pieces from your show, and then I forgot his name. So I went to on on America Online. I went to your website, and then I went to Richard's website, and then I saw his name, Harry Harry F. Rosenthal, and then I wrote his name down. Then I called up the science writer at the Washington Post, and lo and behold, his booth, or whatever it's set up, was right next to to Harry's. So wait, wait,
+And I didn't. I didn't. I didn't call him per se because I didn't have his. I didn't even know who wrote the article because I was hearing bits and pieces from your show, and then I forgot his name. So I went to on on America Online. I went to your website, and then I went to Richard's website, and then I saw his name, Harry Harry F. Rosenthal, and then I wrote his name down. Then I called up the science writer at the Washington Post, and lo and behold, his booth, or whatever it's set up, was right next to Harry's. So wait, wait,
 
 [00:57:01] Art Bell:  
 Lindsey,
@@ -507,7 +507,7 @@ Right. At the Washington bureau, it
 Is. Yeah, it would. It would be the Washington bureau
 
 [00:57:16] Lindsey Tackett:  
-Of AP. Okay, sorry. But I called that, and and the science writer for the AP at the Washington bureau. I had his number from the AP here in Cleveland, Ohio, and I didn't expect to get anywhere. I mean, I just expected to to talk with him, and then he'd brush me off because who am I? I'm Lindsey Tackett, 20 years old. Who am I? But but lo and behold, he he sang like a canary. I mean, he just.
+Of AP. Okay, sorry. But I called that, and and the science writer for the AP at the Washington bureau. I had his number from the AP here in Cleveland, Ohio, and I didn't expect to get anywhere. I mean, I just expected to talk with him, and then he'd brush me off because who am I? I'm Lindsey Tackett, 20 years old. Who am I? But but lo and behold, he sang like a canary. I mean, he just.
 
 [00:57:40] Art Bell:  
 So you got Mr. Rosenthal on the phone.
@@ -531,7 +531,7 @@ He was telling me things, Richard, that I my jaw was dropping. I couldn't believ
 Well, all right, relate those things.
 
 [00:58:21] Lindsey Tackett:  
-All right. Well, it first started out. I was I wanted to have some clarification with regard to to what he had said or one of the faxes. That's how it got started. I asked Harry, why would you, why did you have, to me the worst faxes that you could possibly have, against number one, against Richard C. Hoagland, and against the Hale-Bopp comet and NASA, whatever the heck they're doing. And then it came to that one at the very bottom, you know, the last fax, the
+All right. Well, it first started out. I was I wanted to have some clarification with regard to what he had said or one of the faxes. That's how it got started. I asked Harry, why would you, why did you have, to me the worst faxes that you could possibly have, against number one, against Richard C. Hoagland, and against the Hale-Bopp comet and NASA, whatever the heck they're doing. And then it came to that one at the very bottom, you know, the last fax, the
 
 [00:58:55] Richard C. Hoagland:  
 One about me wanting. Oh, exactly. To get images of Applewhite arriving.
@@ -555,7 +555,7 @@ That you. That's right. He asked. His exact words were, I wanted, I wanted the a
 His language translating to the most irate.
 
 [00:59:38] Lindsey Tackett:  
-Right. And and then I I said you got you mean to tell me that you got twenty four but you only printed six or have a mini? And he said, well maybe it was about twenty. And those and those were his exact words. And I mean, as as the thirty minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the the screaming wackos and all that stuff he didn't want it in that way but but he those were his in essence what he was saying he wanted
+Right. And and then I I said you got you mean to tell me that you got twenty four but you only printed six or have a mini? And he said, well maybe it was about twenty. And those and those were his exact words. And I mean, as as the thirty minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the screaming wackos and all that stuff he didn't want it in that way but but he those were his in essence what he was saying he wanted
 
 [01:00:27] Richard C. Hoagland:  
 Well what were his precise words if you can remember
@@ -573,7 +573,7 @@ He? Yes, he did. And then, and how
 Did Mitchell's name enter the conversation? Really?
 
 [01:00:51] Lindsey Tackett:  
-Well, now as time was progressing, I was starting to ask him about other things to try to get his opinion whether or not he was a clean cut journalist or whether he he let his own opinions inocede and and contaminate or well in certain sense contaminate his story. And the fact of the matter is, it was getting to the point where I was almost I was literally about to cry and become sick. Here is a major journalist who was saying things like calling like dismissing Richard C. Hoagland totally out of his mind. And one of his exact words when I asked him about the two NASA people and and there is so much to cover, but I'm trying to say as much as possible. Sorry,
+Well, now as time was progressing, I was starting to ask him about other things to try to get his opinion whether or not he was a clean cut journalist or whether he let his own opinions inocede and and contaminate or well in certain sense contaminate his story. And the fact of the matter is, it was getting to the point where I was almost I was literally about to cry and become sick. Here is a major journalist who was saying things like calling like dismissing Richard C. Hoagland totally out of his mind. And one of his exact words when I asked him about the two NASA people and and there is so much to cover, but I'm trying to say as much as possible. Sorry,
 
 [01:01:32] Art Bell:  
 Take your time.
@@ -642,7 +642,7 @@ Yes, sir.
 With our eight experts that we had in addition to myself, and if I if I am hearing you correctly, is extremely negative impression of me, his name calling, Hoagland's a charlatan, etc., stemmed from his not being able to see the data we laid out in that two hour press conference with our eight other experts. Is that correct?
 
 [01:07:04] Lindsey Tackett:  
-Not even wanting to see it. I mean, the man, you know, maybe you, maybe I'm just, maybe I'm just special or something, or maybe I don't know what it is, but but he he was just so down upon upon all of your work and and all sorts of things. He he doesn't believe that there's anything wrong with NASA. There's no conspiracy. There's no UFOs. There's no this. There's no that. And yet when I was throwing evidence to him, or even-
+Not even wanting to see it. I mean, the man, you know, maybe you, maybe I'm just, maybe I'm just special or something, or maybe I don't know what it is, but but he was just so down upon upon all of your work and and all sorts of things. He doesn't believe that there's anything wrong with NASA. There's no conspiracy. There's no UFOs. There's no this. There's no that. And yet when I was throwing evidence to him, or even-
 
 [01:07:31] Richard C. Hoagland:  
 Why does he have a bee in his bonnet about me personally? This is what I'm very intrigued with because I've never done anything to Harry Rosenthal. In fact, I've never singled out any individual by name in NASA or have I? Have you ever heard me ever mention anyone by name?
@@ -726,7 +726,7 @@ I do know that he was an astronaut. Right. Who who was at one point on the fast 
 That's right. I'll be damned! I didn't know that. So anyway, what did Mr. Rosenthal have to have to say about Gordon Cooper?
 
 [01:11:16] Lindsey Tackett:  
-Well, I I mentioned his experiences and and and I said, well and and this is where it started to get violent. Not you know not violent, violent, but he started to to show his weakness, withholding his composure, not Richard. he he said, let me use exact words here. I mentioned well well if you don't like Dr. Mitchell, Mr. Mr. Rosen Rosenthal, then what about Gordon Cooper? What do you have against Gordon Cooper? And then there were little chuckles after he said Gordon Cooper, and but there wasn't the guffaws it was with Dr. Mitchell, and he said well well what what does Dr. What does Edgar I mean Gordon Cooper have to do with anything? And I said well you don't know about his was it the UN? Did he go to the UN and talk about?
+Well, I I mentioned his experiences and and and I said, well and and this is where it started to get violent. Not you know not violent, violent, but he started to show his weakness, withholding his composure, not Richard. he he said, let me use exact words here. I mentioned well well if you don't like Dr. Mitchell, Mr. Mr. Rosen Rosenthal, then what about Gordon Cooper? What do you have against Gordon Cooper? And then there were little chuckles after he said Gordon Cooper, and but there wasn't the guffaws it was with Dr. Mitchell, and he said well well what what does Dr. What does Edgar I mean Gordon Cooper have to do with anything? And I said well you don't know about his was it the UN? Did he go to the UN and talk about?
 
 [01:12:01] Richard C. Hoagland:  
 Yes.
@@ -756,7 +756,7 @@ Right, Savage and Villard. I didn't use their names because I didn't know their 
 What he wanted was the very worst tirades, the nut sounding cases. That's right. People were talking about the people trailing hellbop and all the rest. And wanting
 
 [01:14:35] Lindsey Tackett:  
-To take violent action and all that business. And I I just I couldn't believe it. This man is supposed to not even report, but he's supposed to not even put a slant on it. He's supposed to take both. Remember the good old days when people would call, well say Richard C. Hoagland for example, a reporter would call you if he's going to use your name or whatever, and make sure that that he had both sides of Right. This man, not he didn't. He not only did not have both sides of the story, he didn't even have the full story of NASA because he didn't he didn't know anything about. And then I asked him about astronaut O'Neill, and and that's when that was nearing the end of the conversation because I was I was getting him into a corner that that he didn't that he didn't want to be in because all these and I and I asked him well if you don't believe me, Mr. Rosenthal, then I said I said then you then you can do your homework and you can go and check it out for yourself, and and there's a lot more that I've skipped, but that's pretty much how it ended. And then I said, well thank you for your time, and and I hope that eventually you can come to to understand that there's more than NASA's side to to the story, and that's what fair journalism is all about, and that's how it pretty much ended.
+To take violent action and all that business. And I I just I couldn't believe it. This man is supposed to not even report, but he's supposed to not even put a slant on it. He's supposed to take both. Remember the good old days when people would call, well say Richard C. Hoagland for example, a reporter would call you if he's going to use your name or whatever, and make sure that that he had both sides of Right. This man, not he didn't. He not only did not have both sides of the story, he didn't even have the full story of NASA because he didn't he didn't know anything about. And then I asked him about astronaut O'Neill, and and that's when that was nearing the end of the conversation because I was I was getting him into a corner that that he didn't that he didn't want to be in because all these and I and I asked him well if you don't believe me, Mr. Rosenthal, then I said I said then you then you can do your homework and you can go and check it out for yourself, and and there's a lot more that I've skipped, but that's pretty much how it ended. And then I said, well thank you for your time, and and I hope that eventually you can come to understand that there's more than NASA's side to the story, and that's what fair journalism is all about, and that's how it pretty much ended.
 
 [01:15:58] Art Bell:  
 So, the long and short of it is, he wanted a specific set of faxes so that he could tell a story in a in a very specific way, not not a story objectively written.
@@ -780,7 +780,7 @@ You're right. You're absolutely right, Richard. And and I, I...
 Did you, did you ever get a feeling for why he has it in for this investigation? Why he apparently has a personal peek regarding me?
 
 [01:17:24] Lindsey Tackett:  
-A peek? I asked him about the monuments of Mars and the Sphinx of Mars and the DNA pyramid. I asked him about all this, and and I forgot exactly how I worded it. But he he just came back and said it's all bunk. There's nothing to it. Richard doesn't have any. The scientists are all they're working for nothing, or something along those lines. It just seemed like
+A peek? I asked him about the monuments of Mars and the Sphinx of Mars and the DNA pyramid. I asked him about all this, and I forgot exactly how I worded it. But he just came back and said it's all bunk. There's nothing to it. Richard doesn't have any. The scientists are all they're working for nothing, or something along those lines. It just seemed like
 
 [01:17:46] Richard C. Hoagland:  
 They're working for nothing. What does that mean?
@@ -843,7 +843,7 @@ That's called yellow press, and I used those exact words on him, and that's when
 Yes.
 
 [01:22:13] Lindsey Tackett:  
-And she taught me very well in in the ways and forays and mores of journalism. You are not supposed to to to slant your article. If you do slant your article, that's when you begin to get into all these tabloids and all that business and jabberwocky, and that's when you begin to get into yellow press journalism. You are supposed to report the fact as as as they all represent it. And that when what he did was the NASA facts result, and Richard was not report the fact. He reported what he wanted to write. Well, now
+And she taught me very well in in the ways and forays and mores of journalism. You are not supposed to slant your article. If you do slant your article, that's when you begin to get into all these tabloids and all that business and jabberwocky, and that's when you begin to get into yellow press journalism. You are supposed to report the fact as as as they all represent it. And that when what he did was the NASA facts result, and Richard was not report the fact. He reported what he wanted to write. Well, now
 
 [01:22:50] Richard C. Hoagland:  
 This raises a very interesting question.
@@ -1286,7 +1286,7 @@ Yeah, this is a calling from Spokane, Washington.
 Yes, sir.
 
 [02:02:26] Caller 5:  
-Hey, there was another fire in the Apollo shortly afterwards. The son of a very good friend of mine that I taught at college with for years died in the fire. He was working as an young engineer, working to find out, try to find out what the cause of this was, and he told Dennis, his dad, over the phone earlier that he thought that this was a combination of pure oxygen and one of the chemicals that were coming out of the strap type seats. He was getting married on that Saturday afternoon, so he said he was going down in the morning to set some of this stuff up for this experiment. When he did it, he well, he he was in the capsule. It burned burned him completely almost. Then he said almost beyond recognition, a spontaneous fire. So there was another fire in an Apollo in an Apollo capsule with one of the people that was trying to figure out what this was. His name was [unclear: Dennis Muslin Jr.] Are you familiar with this at all, Richard?
+Hey, there was another fire in the Apollo shortly afterwards. The son of a very good friend of mine that I taught at college with for years died in the fire. He was working as an young engineer, working to find out, try to find out what the cause of this was, and he told Dennis, his dad, over the phone earlier that he thought that this was a combination of pure oxygen and one of the chemicals that were coming out of the strap type seats. He was getting married on that Saturday afternoon, so he said he was going down in the morning to set some of this stuff up for this experiment. When he did it, he well, he was in the capsule. It burned burned him completely almost. Then he said almost beyond recognition, a spontaneous fire. So there was another fire in an Apollo in an Apollo capsule with one of the people that was trying to figure out what this was. His name was [unclear: Dennis Muslin Jr.] Are you familiar with this at all, Richard?
 
 [02:03:20] Richard C. Hoagland:  
 No, I'm not.
@@ -1493,7 +1493,7 @@ Exactly.
 But it isn't soundbite journalism, and it's not soundbite science. This is the process, and the reason that I was so intrigued with last night's reaction is that I heard an awful lot of Americans who have lived through this experience with us here at Enterprise, and they felt affronted by Mister. Rosenthal's slap in the face, because they participated, sometimes excruciatingly, in the journey.
 
 [02:14:31] Art Bell:  
-Yes, buddy. It's it's. Thank you, caller Richard. It's more important than that. It's more important than slams at you or slams at me. And actually, in this article, there was not a slam at me. I it simply identified my program, Heaven's Gate. There they slam me. What does bother me is agenda-driven editorial-type information presented as news when it is not. And that is dangerous. It's dangerous to the democracy that we claim to to have.
+Yes, buddy. It's it's. Thank you, caller Richard. It's more important than that. It's more important than slams at you or slams at me. And actually, in this article, there was not a slam at me. I it simply identified my program, Heaven's Gate. There they slam me. What does bother me is agenda-driven editorial-type information presented as news when it is not. And that is dangerous. It's dangerous to the democracy that we claim to have.
 
 [02:15:07] Richard C. Hoagland:  
 Well, if you stand back and you you try to look at this objectively, what do we have? We have an agency, a government agency, that according to the First Amendment is getting a number of communications from citizens, from taxpayers, from

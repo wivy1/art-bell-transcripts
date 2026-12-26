@@ -476,7 +476,7 @@ All right, hybrids, hybrids, hybrids. If they're living among us now, any infere
 Well,
 
 [00:54:49] Budd Hopkins:  
-In one of the cases I deal with in Sight Unseen, there seems to be a kind of nurturing of a human abductee over a long period of time. A man who lived, an apparent hybrid, who lived with a family, and in a sense, it would certainly seem was negotiating the abductions of that child with the abductees and taking the child to an abduction site and so forth. And there seems to be a kind of studying of the behavior of human beings too, which they seem to be trying to learn by getting very very close to the texture of real life. But again, some of these things are hard to to ascertain. But it seems to be definitely going on.
+In one of the cases I deal with in Sight Unseen, there seems to be a kind of nurturing of a human abductee over a long period of time. A man who lived, an apparent hybrid, who lived with a family, and in a sense, it would certainly seem was negotiating the abductions of that child with the abductees and taking the child to an abduction site and so forth. And there seems to be a kind of studying of the behavior of human beings too, which they seem to be trying to learn by getting very very close to the texture of real life. But again, some of these things are hard to ascertain. But it seems to be definitely going on.
 
 [00:55:43] Art Bell:  
 We are now several years down line from when I first interviewed both of you, and so many many abductions have now occurred. Do either one of you have any doubts about the phenomena itself?
@@ -500,7 +500,7 @@ Well, I I think Dave, I think that's such so much the subject of both your books
 Hey, look back, back during the days when we were getting the little warm and fuzzy ET, Dave Dave was the only guy stepping forward, saying, "Hey, one moment, please." But perhaps so. But these may not be friends of ours, and everybody ought to just sort of slow up here a little bit. And I found that pretty brave at the time.
 
 [00:58:44] David Jacobs:  
-Well, or foolhardy, one of the two. But but the fact is that that I wish I could get evidence of touchy feely benevolent beings. That that would make my life a lot easier. I'll tell you that, and and I could I could sleep a lot easier at night too. But in fact, I just don't get that, and and I and and and I never have to tell you the truth. Not not in the way that that other people do anyway, and and so I my evidence has been has been very very strictly controlled. That is to say, I'm extremely careful in in how I gather my evidence, and I'm very careful in my questioning, and I'm very conservative, and I don't accept at face value what people say automatically, whether it's good, bad, or indifferent. And I'm always waiting for verification from others. And I've been managed to get some controls together, so that when people do tell me what's going on with them, I can have a certain amount of assurance that that that they're they're that they're on the right track, and that and that there's a certain amount of believability in them. Now, having said that, the question is, you know, what's the what's the deal with hybrids? well, you know, Budd, I remember, Budd. If I may, if I may talk about you in the third person, even though you're right there, you called me up in 1984, I think it was, or maybe it was 85, and you told me you had this most amazing case, most amazing case that you'd ever heard. How they, this woman was abducted, and they they showed her a bizarre looking baby, and the baby sort of looked half human and and half alien, and they and they wanted her to to feed the baby, put the baby up to her breast, and I and I remember thinking I have never heard anything so off the wall and so bizarre in my life, and to even mention the word baby in the context of UFOs and abductions just didn't make any sense whatsoever, and I think that was sort of the beginning, the early parts of your discovery of the of this reproductive aspect of the of the abduction phenomenon.
+Well, or foolhardy, one of the two. But but the fact is that that I wish I could get evidence of touchy feely benevolent beings. That that would make my life a lot easier. I'll tell you that, and and I could I could sleep a lot easier at night too. But in fact, I just don't get that, and and I and and and I never have to tell you the truth. Not not in the way that that other people do anyway, and and so I my evidence has been has been very very strictly controlled. That is to say, I'm extremely careful in in how I gather my evidence, and I'm very careful in my questioning, and I'm very conservative, and I don't accept at face value what people say automatically, whether it's good, bad, or indifferent. And I'm always waiting for verification from others. And I've been managed to get some controls together, so that when people do tell me what's going on with them, I can have a certain amount of assurance that that that they're they're that they're on the right track, and that and that there's a certain amount of believability in them. Now, having said that, the question is, you know, what's the what's the deal with hybrids? well, you know, Budd, I remember, Budd. If I may, if I may talk about you in the third person, even though you're right there, you called me up in 1984, I think it was, or maybe it was 85, and you told me you had this most amazing case, most amazing case that you'd ever heard. How they, this woman was abducted, and they they showed her a bizarre looking baby, and the baby sort of looked half human and and half alien, and they and they wanted her to feed the baby, put the baby up to her breast, and I and I remember thinking I have never heard anything so off the wall and so bizarre in my life, and to even mention the word baby in the context of UFOs and abductions just didn't make any sense whatsoever, and I think that was sort of the beginning, the early parts of your discovery of the of this reproductive aspect of the of the abduction phenomenon.
 
 [01:00:59] Art Bell:  
 Maybe maybe it would be worthwhile asking Budd to re-relate that story.
@@ -548,7 +548,7 @@ Yes.
 So, do these hybrids? Do you believe either one of you these hybrids know what they are? Are they being instructed? Are they? What do they know?
 
 [01:06:58] Budd Hopkins:  
-Well, well, just in terms of some of the material covered in the book, that's a very good question to to know exactly what they know about their own origin and physical makeup. We don't really know that, but there is some reason to believe that they're a little bit conflicted on that issue as to exactly who or what they are.
+Well, well, just in terms of some of the material covered in the book, that's a very good question to know exactly what they know about their own origin and physical makeup. We don't really know that, but there is some reason to believe that they're a little bit conflicted on that issue as to exactly who or what they are.
 
 [01:07:19] Art Bell:  
 Do you do have either one of you interviewed anybody who claims to be a hybrid or that you suspect of being a hybrid?
@@ -566,7 +566,7 @@ Well, her her her she was very very strange person and who didn't know certain b
 Yes
 
 [01:08:47] David Jacobs:  
-And my own research has has led to to the conclusion that what we're going to be seeing is is a lot more of what Budd has described and and that this ultimately might be a program of integration into the society by the hybrids and not necessarily by the aliens, but but almost certainly by the hybrid. So at least that's that's where the evidence seems to.
+And my own research has has led to the conclusion that what we're going to be seeing is is a lot more of what Budd has described and and that this ultimately might be a program of integration into the society by the hybrids and not necessarily by the aliens, but but almost certainly by the hybrid. So at least that's that's where the evidence seems to.
 
 [01:09:15] Art Bell:  
 But they would they would be serving... Wouldn't it be logical to presume they would be serving the aliens' purpose, whatever that might be?
@@ -820,7 +820,7 @@ Does it suddenly become darker when you do hypnosis? Do you find?
 Yeah, sometimes no, sometimes yes, but but but for sure it becomes different. And so and the problem then is that when people stake everything on their conscious memories, there they might be a little bit on on thin ice, and they and I just advise people just to be real careful because what you remember is one thing, but if we do, you know, with competent hypnosis, it might turn out not to be exactly as you remember it, and in fact, it might turn out to be a lot stranger, which it usually does.
 
 [01:31:40] Art Bell:  
-Well, with the technological level that human beings have right now, we know enough about genetics to know where that science is going. So then, if if your model is that the people that are taking, doing these abductions are far ahead of us in these sciences, which by extension they would be, then the things that they could do with bodily fluids and the other things that are taken, the reproductive organs that are studied, well, there's no limit, is there?
+Well, with the technological level that human beings have right now, we know enough about genetics to know where that science is going. So then, if your model is that the people that are taking, doing these abductions are far ahead of us in these sciences, which by extension they would be, then the things that they could do with bodily fluids and the other things that are taken, the reproductive organs that are studied, well, there's no limit, is there?
 
 [01:32:10] David Jacobs:  
 You know, that's exactly right. They can they can pretty much do any damn thing they want. but it also begs this bizarre question. And the question is, if they're taking people's sperm and taking people's eggs, which is known about since since Antônio Villas Boas back in 1957, if they're doing that, then why don't they just you know take a couple thousand eggs from each woman, and they would you know and they would need all the eggs that they they would ever have. They would just take the follicles and they could mature the eggs in vitro. And and you know once you get a couple of gallons of sperm around,
@@ -835,7 +835,7 @@ You could you could make a whole lot of babies with a couple of gallons of sperm
 All right, give me an example from any abduction case you care to call back to memory of something that follows a chain of logic. In what way? Describe it to me.
 
 [01:33:23] David Jacobs:  
-Well, you know, I'll go back to this call that that Hopkins gave me back in 1983 when he when he he told me this amazing story about how they had this this woman saw this strange baby and they had her put this baby up to the baby's breast. And this was one of my favorite stories because at that time in 1983 or 84, whenever was, I mean, this this was we were just beginning to learn about this subject and we really didn't know much about it at all, and I remember thinking this is the just the strangest most bizarre thing I ever I ever heard in my life and I I said about I said you know did she tell them that when they told her to put the baby up to her breast to feed the baby that this this can't be done she's not pregnant she's not lactating she just can't feed the baby that's not how human beings work, and he said well yes she did she said that she couldn't feed the baby but they forced her to put the baby up to her breast anyway
+Well, you know, I'll go back to this call that that Hopkins gave me back in 1983 when he when he told me this amazing story about how they had this this woman saw this strange baby and they had her put this baby up to the baby's breast. And this was one of my favorite stories because at that time in 1983 or 84, whenever was, I mean, this this was we were just beginning to learn about this subject and we really didn't know much about it at all, and I remember thinking this is the just the strangest most bizarre thing I ever I ever heard in my life and I I said about I said you know did she tell them that when they told her to put the baby up to her breast to feed the baby that this this can't be done she's not pregnant she's not lactating she just can't feed the baby that's not how human beings work, and he said well yes she did she said that she couldn't feed the baby but they forced her to put the baby up to her breast anyway
 
 [01:34:18] Art Bell:  
 Yeah
@@ -913,7 +913,7 @@ Yes. So so the point is, is that these? I think a lot of these feelings are simp
 Well, that's why I I asked with regard to this rosy future and things being better and this wonderful feeling that people describe. I talk to them, I hear it all the time. How can we be sure if they can impart one feeling, you know, the strong maternal get over where you are and who's looking at you feeling? Go ahead and feed that baby. That's pretty good. Then, then why not impart the future is going to be wonderful? But you know, it might not be our future that's wonderful. It might be theirs.
 
 [01:41:04] David Jacobs:  
-Yeah, exactly. And that's and that's what a lot of people feel that that the future is going to be wonderful, but they're sort of confused about for who and for what and all that. But but there's there's something else, and that is that there's another procedure here that that I might as well just kind of strictly address, and that is an extremely effective procedure, both effective and affective. It accomplishes what it needs to do, and it has tremendous influence on people as well. That is to say that there's an egg taking procedure, and virtually all women go through this at one time or another. Even women, obviously, with hysterectomies and and having people have their ovaries removed, since they're abductees for all their lives. Before that, they've had these experiences, so they've all had it one way or another. And they take eggs in a specific way; it's usually intravaginally and all that. But in fact, they can stimulate sexual sexual arousal, and we've heard this many many many many times, much to the abductees embarrassment, and this and this goes all the way up to to peak arousal, so to speak, to the peak moment
+Yeah, exactly. And that's and that's what a lot of people feel that that the future is going to be wonderful, but they're sort of confused about for who and for what and all that. But but there's there's something else, and that is that there's another procedure here that that I might as well just kind of strictly address, and that is an extremely effective procedure, both effective and affective. It accomplishes what it needs to do, and it has tremendous influence on people as well. That is to say that there's an egg taking procedure, and virtually all women go through this at one time or another. Even women, obviously, with hysterectomies and and having people have their ovaries removed, since they're abductees for all their lives. Before that, they've had these experiences, so they've all had it one way or another. And they take eggs in a specific way; it's usually intravaginally and all that. But in fact, they can stimulate sexual sexual arousal, and we've heard this many many many many times, much to the abductees embarrassment, and this and this goes all the way up to peak arousal, so to speak, to the peak moment
 
 [01:42:15] Art Bell:  
 To climax, yeah,
@@ -985,7 +985,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 Once upon a time when you were nine, I wonder if you remember in even your wildest dreams, it just sort of fit right in there. Doctor David Jacobs is my guest. We're talking about abductions of human beings, the very strange things that are being done to them, and maybe, maybe why. Guarantee you one thing: you'll never hear a discussion of this sort on the major networks, at least until some of those hybrids begin to get to be made network vice presidents or something. David, I've got a sort of a little fast blast I want to read here from K. and Birmingham, Alabama, who says, " Art, you know, the first place I'd look for any answers would be hybrids from history, the past history. The answer I keep coming back to is the account of the fallen angels recorded in the Bible, compelling evidence, in my opinion. The reason, the reason, is a case of good versus evil. Well, you know, inevitably, David, we're going to get to people with the Bible and God, and when you start talking about aliens and reproduction and manipulating human beings and hybrids, and that's creation, David, of a kind. It's like creation, and you know, people are threatened because of their religious beliefs.
 
 [01:49:58] David Jacobs:  
-Right, and and and the major religions are are big enough to to incorporate these kinds of events into them somewhere along the line, and but but actually, there's a way of looking at this that's a little bit different, and one of the ways of doing it is to is to ask the question: Is how long have abductions been going on?
+Right, and and and the major religions are are big enough to incorporate these kinds of events into them somewhere along the line, and but but actually, there's a way of looking at this that's a little bit different, and one of the ways of doing it is to is to ask the question: Is how long have abductions been going on?
 
 [01:50:19] Art Bell:  
 How long have they been going on?
@@ -1033,7 +1033,7 @@ Well, it it mirrors the society. It's just exactly the same.
 It does.
 
 [01:51:56] David Jacobs:  
-Yeah, it it it mirrors the society. Now, one one would assume that it wouldn't because because people who are gay oftentimes don't have biological children, although oftentimes they do. So there would be a slowing down in that area.
+Yeah, it it it mirrors the society. Now, one one would assume that it wouldn't because people who are gay oftentimes don't have biological children, although oftentimes they do. So there would be a slowing down in that area.
 
 [01:52:10] Art Bell:  
 Although they would be every bit as physically able, physiologically able as we would.
@@ -1081,7 +1081,7 @@ And but still, it's obviously very sketchy. But we see, I've seen hybrids in fai
 Suppose somebody were to conclude, Doctor, that what's going on now with the abductions is just perhaps modifying or righting some wrong with regard to the original creation.
 
 [01:56:16] David Jacobs:  
-Well, it's possible, you know, if we could get into their minds more, with that, it might be true. Maybe they're just genetically changing us to become, you know, more like them in some way, so that they we would be more perfect in their eyes. This is all their agenda. Once again, it's not ours. But you know what I think is happening, which which is also disturbing to me, is that if this in fact is an integration program, the point is is that these beings have have abilities and skills that that we do not have, and they have abilities to to do things with their minds and and and with their technology that that we just can't do, and that automatically makes us into second-class citizens, and there's a built-in inequality that I I I don't I don't look forward to, to tell you the truth. And so it's not just integrating into the society, it's integrating into the society on their terms. And when when when Budd Hopkins was and I were talking, we were sort of talking about how how they're physically interested in in people, and and they do this procedure and that procedure, and some of the things they don't do. And one of the interesting things that I found over the years is that they they appear to have no interest whatsoever in anything that is political or economic or social, or religious, or anything like that. There's nothing, no interest in human institutions, no interest in how humans lead their lives on an intellectual level.
+Well, it's possible, you know, if we could get into their minds more, with that, it might be true. Maybe they're just genetically changing us to become, you know, more like them in some way, so that they we would be more perfect in their eyes. This is all their agenda. Once again, it's not ours. But you know what I think is happening, which which is also disturbing to me, is that if this in fact is an integration program, the point is is that these beings have have abilities and skills that that we do not have, and they have abilities to do things with their minds and and and with their technology that that we just can't do, and that automatically makes us into second-class citizens, and there's a built-in inequality that I I I don't I don't look forward to, to tell you the truth. And so it's not just integrating into the society, it's integrating into the society on their terms. And when when when Budd Hopkins was and I were talking, we were sort of talking about how how they're physically interested in in people, and and they do this procedure and that procedure, and some of the things they don't do. And one of the interesting things that I found over the years is that they they appear to have no interest whatsoever in anything that is political or economic or social, or religious, or anything like that. There's nothing, no interest in human institutions, no interest in how humans lead their lives on an intellectual level.
 
 [01:57:55] Art Bell:  
 That's fascinating. So if they have no interest in any of that, what do they have an interest in?
@@ -1099,7 +1099,7 @@ It seems that, from what from what I can extrapolate, and I may be wrong about t
 I sure hope people are listening very carefully to what you're saying because the traditional view is they're here to help us, they're benign, they're wonderful, the future is going to be great. Listen very carefully, folks, to what Dr. Jacobs is saying. They don't care about our institutions, they don't care about politics, they don't care about our social lives. So think about that. What does that mean? Exactly what he just said. That probably that won't be part of well our future when we get there, and we must be well on our way. Do you see? Let's presume for a second all of this is correct, Doctor, and they are not our friends, and they're about to change everything we know. And well, I don't know if we love politics, you know, but everything we sort of our way of being, that all that is going to change. Is there any way to stop it?
 
 [01:59:33] David Jacobs:  
-This is this is an area where not enough talented people have have thought about and put their minds together and and try to figure out a way to stop it. Now the problem is this that this is a global phenomenon, and the amount of people who are being abducted around the world is just fantastic.
+This is this is an area where not enough talented people have have thought about and put their minds together and try to figure out a way to stop it. Now the problem is this that this is a global phenomenon, and the amount of people who are being abducted around the world is just fantastic.
 
 [01:59:52] Art Bell:  
 Dude, what's our best guess? What do we think?
@@ -1117,7 +1117,7 @@ About three hundred million, and growing.
 And that would be about the size of the population of the U.S.
 
 [02:00:09] David Jacobs:  
-Yeah, now supposing that I'm wrong by a factor of you know 50% or so, you're still dealing with tremendous numbers of people, and as I said, growing all the time, which means that they have invested a tremendous amount of energy and and resources into this phenomenon. So so this is this is a a very very very important event for them, and certainly obviously for us. And this and the abduction phenomenon continues night and day, day after day, you know, year after year, and and doesn't seem to be abated, and Art, I've already forgotten the first part of your question.
+Yeah, now supposing that I'm wrong by a factor of you know 50% or so, you're still dealing with tremendous numbers of people, and as I said, growing all the time, which means that they have invested a tremendous amount of energy and and resources into this phenomenon. So so this is this is a very very very important event for them, and certainly obviously for us. And this and the abduction phenomenon continues night and day, day after day, you know, year after year, and and doesn't seem to be abated, and Art, I've already forgotten the first part of your question.
 
 [02:00:48] Art Bell:  
 Do you do you do you think our military is aware of this ongoing process?
@@ -1159,7 +1159,7 @@ And even then, it becomes tremendously difficult because it can happen at any ti
 Oh, really?
 
 [02:05:00] David Jacobs:  
-Yes, and that stopped it. That stopped it. That was that was a zero abduction event. That and and the but it aborted it is what it did because when she began to be abducted, they realized what she had done, and they refused to take her. And we know that they will not take people in these with these kinds of situations. And I won't go into it, but but you've got to be sort of normal.
+Yes, and that stopped it. That stopped it. That was that was a zero abduction event. That and and the but it aborted it is what it did because when she began to be abducted, they realized what she had done, and they refused to take her. And we know that they will not take people in these with these kinds of situations. And I won't go into it, but you've got to be sort of normal.
 
 [02:05:24] Art Bell:  
 Well, so they took one look at her, and they said, "We're out of here."
@@ -1303,7 +1303,7 @@ Right, and and the question then is is I sure I can scream from the top of my lu
 Well, there's the question for you. Let's address that. It's a little more narrow, but it's an interesting question. If that you know you laid down some timelines for us. How frequently it's happening, the way it multiplies, and the number of years that you think it's been going on, based on all of that, is it too too late?
 
 [02:20:25] David Jacobs:  
-Well, I, to tell you the truth, I think it is, and it's the reason is I think it's too well. You know, I don't know. Let's put it this way. I really don't know, and and I tend to think of you know in absolutes sometimes, but I really don't know. However, it's not just that it's that that we're late getting started. It's that the program is already well established, and we are dealing with a very advanced technology, and we are dealing with a very advanced physiological being, as opposed to just you know beings who figured out.
+Well, I, to tell you the truth, I think it is, and it's the reason is I think it's too well. You know, I don't know. Let's put it this way. I really don't know, and I tend to think of you know in absolutes sometimes, but I really don't know. However, it's not just that it's that that we're late getting started. It's that the program is already well established, and we are dealing with a very advanced technology, and we are dealing with a very advanced physiological being, as opposed to just you know beings who figured out.
 
 [02:21:04] Art Bell:  
 Oh, I'm so glad you said that because another person fast blasted: "Look, Art, as these hybrids get older, as they mature, some of them are going to get ill. Some of them, for various reasons, are going to go to a doctor. Aren't doctors going to begin to notice a physical change that they can't explain?"
@@ -1321,7 +1321,7 @@ Right, and that's an excellent question. And what you're dealing with here prima
 But trained trained trained very carefully to think in a certain way, they would dismiss any oddity of the pattern. They wouldn't be concerned with that. They'd be concerned with patching it up. I mean,
 
 [02:24:02] David Jacobs:  
-They're patching it up, but they'd also be concerned with look at this. This is the weirdest thing I've never seen anything like this. And they might even call in some associates to take a look at it. It's just the weirdest thing. But what they don't know is that other doctors have seen the same thing and have not written it up. And and so they're unaware that what they what they're looking at in fact is a pattern of scarring or a pattern of and just sort of fill in the blank here you know for what ectopias present with, but a pattern of this kind of anomaly that other doctors are seeing too, and they don't realize it's a pattern. They just think it's unique. That's what we see in physicians, for example, anomalous ovarian scarring, which is which is very common with abductees, because sometimes they'll use instruments to go directly into the ovary and take out follicles, and this causes scarring, and and it can lead to sterility, because one of the ovaries might might be too encrusted with scar scar tissue to release the an egg, and and this causes obviously awful problems in a person's life, and and doctors will say, you know, I've never seen scarring like this before. It's just amazing, not knowing that many other doctors have all seen the same scarring and all do the same thing.
+They're patching it up, but they'd also be concerned with look at this. This is the weirdest thing I've never seen anything like this. And they might even call in some associates to take a look at it. It's just the weirdest thing. But what they don't know is that other doctors have seen the same thing and have not written it up. And and so they're unaware that what they what they're looking at in fact is a pattern of scarring or a pattern of and just sort of fill in the blank here you know for what ectopias present with, but a pattern of this kind of anomaly that other doctors are seeing too, and they don't realize it's a pattern. They just think it's unique. That's what we see in physicians, for example, anomalous ovarian scarring, which is which is very common with abductees, because sometimes they'll use instruments to go directly into the ovary and take out follicles, and this causes scarring, and it can lead to sterility, because one of the ovaries might might be too encrusted with scar scar tissue to release the an egg, and and this causes obviously awful problems in a person's life, and and doctors will say, you know, I've never seen scarring like this before. It's just amazing, not knowing that many other doctors have all seen the same scarring and all do the same thing.
 
 [02:25:15] Art Bell:  
 Another thing with medical professionals, they know, and so do police departments, that rapes are incredibly underreported. They they more of them occur than they even hear about. I refer now to the police, for example, medical professionals. People just don't report rapes. Do you think that abductions probably fall into the same category that an awful lot of time somebody is either going to doubt their own sanity or their the social pressure is going to keep them from reporting it that they're incredibly underreported.
@@ -1495,7 +1495,7 @@ And he came right up to where I was, and I was frozen. I couldn't get up, and I 
 Well, so far it's like every slasher movie I've ever seen, you know.
 
 [02:36:20] Caller 1 (Peggy):  
-Well, he he came at me with those big scissors and shoved them right into my face and put them put the point right by my third eye and snapped them shut.
+Well, he came at me with those big scissors and shoved them right into my face and put them put the point right by my third eye and snapped them shut.
 
 [02:36:32] Art Bell:  
 Oh!
@@ -1585,7 +1585,7 @@ My father was an international pilot for American Airlines.
 Yes.
 
 [02:38:56] Caller 2 (Mary):  
-During, and and he he flew during the Roswell incident.
+During, and and he flew during the Roswell incident.
 
 [02:39:02] Art Bell:  
 Oh yes.
@@ -1609,7 +1609,7 @@ Yes.
 Mm hmm.
 
 [02:39:33] Caller 2 (Mary):  
-And and so what we did was we we took the dogs that we kept in the garage and and started putting them in the house when Dad was gone on flights.
+And and so what we did was we we took the dogs that we kept in the garage and started putting them in the house when Dad was gone on flights.
 
 [02:39:44] Art Bell:  
 Mm then your abduction-you were abducted,
@@ -1645,7 +1645,7 @@ And Constance Clear was my therapist. She is a known abductee therapist.
 There's obviously a lot you don't want to share in public. Is that correct?
 
 [02:40:41] Caller 2 (Mary):  
-Well, it's like I've programmed. I've been programmed that if I share it, that that I'll hurt myself. That's the way I was programmed. But I had to work through therapy to be able to to get through that.
+Well, it's like I've programmed. I've been programmed that if I share it, that that I'll hurt myself. That's the way I was programmed. But I had to work through therapy to be able to get through that.
 
 [02:40:55] Art Bell:  
 But but but you did say there's a lot, or I guess I read between the lines. Obviously, there was a lot you didn't want to talk about, or couldn't talk about still.
@@ -1759,7 +1759,7 @@ And he just goes on with his life, spreading the good news.
 So
 
 [02:45:50] Caller 2 (Mary):  
-It so I I feel like I've been chosen. I I feel like I've been chosen to bring out what's going on, just like you've been chosen, Art, and just like Budd Hopkins and Whitley Strieber, and all of us have been chosen to to be the messengers of what's going on. So
+It so I I feel like I've been chosen. I I feel like I've been chosen to bring out what's going on, just like you've been chosen, Art, and just like Budd Hopkins and Whitley Strieber, and all of us have been chosen to be the messengers of what's going on. So
 
 [02:46:07] Art Bell:  
 Well, all right, let me try you out. Let's let's try you out on this one then, if you really feel that way. David Jacobs is fairly alone in thinking that this might not be so good for us, you know, as in humanity, that the plans and the objectives they have for us and for human the human race might not be so good. What do you think?

@@ -479,10 +479,10 @@ Yes,
 They're occurring all over the world. And the analysis done on the wheat in these crop circles shows that there is a molecular change that can only be duplicated in the laboratory by microwaving, you can actually take wheat, break it off, microwave it, put it in microwave oven, cook it, and you get similar molecular changes as what they find in these crop circles. Now, now that that leads to an obvious question about somebody with some sort of satellite up there.
 
 [00:37:07] David Kagan:  
-Yes, I am so glad you brought this subject up, Mr. Bell. The, if you remember, of course, Sunstroke, the novel, the first chapter begins with a crop field that is devastated by the microwave beam. And yes, I I do firmly believe that tests of a solar power satellite concept that have been going on these last few years by the United States, by Japan, by Russia, and by France in space orbital tests may very well be responsible for these crop circles, since they have these crop circles have mysteriously appeared and are in in great profusion just during this this last decade,
+Yes, I am so glad you brought this subject up, Mr. Bell. The, if you remember, of course, Sunstroke, the novel, the first chapter begins with a crop field that is devastated by the microwave beam. And yes, I do firmly believe that tests of a solar power satellite concept that have been going on these last few years by the United States, by Japan, by Russia, and by France in space orbital tests may very well be responsible for these crop circles, since they have these crop circles have mysteriously appeared and are in in great profusion just during this this last decade,
 
 [00:37:50] Art Bell:  
-Without ever anybody being caught out there making them. And and besides, a board and a chain do not create the molecular changes that microwave do. So
+Without ever anybody being caught out there making them. And besides, a board and a chain do not create the molecular changes that microwave do. So
 
 [00:38:00] David Kagan:  
 That's right.
@@ -683,7 +683,7 @@ So he was shopping you.
 Well,
 
 [00:56:33] Art Bell:  
-He was coming down, and and he wanted to talk to you about a movie.
+He was coming down, and he wanted to talk to you about a movie.
 
 [00:56:36] David Kagan:  
 He was in town, from what he told me, he was in town to meet with the director of the Arizona Film Commission to help out with some shootings, some local shootings for Under Siege Two.
@@ -833,7 +833,7 @@ I'm glad you asked that question, Mr. Bell, because as I mentioned earlier in th
 Sure.
 
 [01:08:59] David Kagan:  
-And now I've been there at night on an inspection tour of their T-38, the trainer jets, I've been called in to do some troubleshooting, do some ultrasonic testing, and during the nighttime hours, I've been fortunate enough to observe their large, very large array of radar units. And at night, the elements glow. They glow an ionized gaseous blue color because the the air around them are- is ionized.
+And now I've been there at night on an inspection tour of their T-38, the trainer jets, I've been called in to do some troubleshooting, do some ultrasonic testing, and during the nighttime hours, I've been fortunate enough to observe their large, very large array of radar units. And at night, the elements glow. They glow an ionized gaseous blue color because the air around them are- is ionized.
 
 [01:09:31] Art Bell:  
 Is ionized. Yes.
@@ -1172,7 +1172,7 @@ You're referring to if this satellite were to be orbiting. That's
 Correct.
 
 [01:36:12] Art Bell:  
-Or, you know, for all we know, they have some. Do what do we have up there now? Do you do you have any access to information that says? I mean, I I have firm suspicions, David, that there are satellites in orbit carrying things that we don't even want to know about.
+Or, you know, for all we know, they have some. Do what do we have up there now? Do you do you have any access to information that says? I mean, I have firm suspicions, David, that there are satellites in orbit carrying things that we don't even want to know about.
 
 [01:36:30] David Kagan:  
 That's right. We don't want to know about, and we can't know about, except to a certain extent. I do have some contacts in aerospace. I do know what's going on at this time, and yes, there are a number, a number, of blacked out military payloads that have been lofted into orbit over these many years since the space shuttle has been in operation since 1981.
@@ -1229,7 +1229,7 @@ But when you're trying to blaze this thing through the atmosphere, then then all
 Correct. Atmospheric attenuation and loss of signal through something very simply called the inverse square law in physics. These all come to play to decrease the efficiency of a space to Earth transmission beam of microwaves. However, the only way to get around this these natural barriers is what the U.S. is considering and will be building an enormous version of this these the point to point microwave generation in space. An enormous version, the one we're talking about tonight, 3 miles wide, six miles long.
 
 [01:39:31] Art Bell:  
-Okay. The the only other law I know of that comes to play here is one that I've been familiar with ever since I began playing with electronics, and that's that was written by a guy named Murphy.
+Okay. The only other law I know of that comes to play here is one that I've been familiar with ever since I began playing with electronics, and that's that was written by a guy named Murphy.
 
 [01:39:43] David Kagan:  
 Yes, sir. Yes, sir. Murphy's law will always come into play. I love Murphy's law.
@@ -1322,7 +1322,7 @@ Yes. Well, that's right. However, that's not why I'm calling.
 That's that's quite all
 
 [01:47:08] Caller 4:  
-Right. I'll say that for another night. I I stayed up to call because I was involved in this project in the early 1980s.
+Right. I'll say that for another night. I stayed up to call because I was involved in this project in the early 1980s.
 
 [01:47:17] Art Bell:  
 Oh,
@@ -1385,7 +1385,7 @@ All right. First, hold on. Stop there, David. Do you agree with that premise reg
 Well, unfortunately, there's too much that's been documented on chlorofluorocarbons and their presence for these last 100 years. Their presence up in the stratosphere, and their interaction with ozone molecules has been greatly documented by the government, by NASA, by the National Oceanic and Atmospheric Administration, and by the European Ozone Stratospheric Experiment that was conducted two years ago,
 
 [01:51:42] Art Bell:  
-Caller, I I do think he's correct about that. I believe they've done the measurements many times over now. So, I too have always been in some doubt about CFCs and destruction of the ozone and all the rest of it. But it's pretty well documented.
+Caller, I do think he's correct about that. I believe they've done the measurements many times over now. So, I too have always been in some doubt about CFCs and destruction of the ozone and all the rest of it. But it's pretty well documented.
 
 [01:51:57] David Kagan:  
 Yes, that is the course of affairs. It there's too much. There's too much written on the subject. There's been too many studies. There's been too many hundreds of billions of dollars spent on studies by numerous governments across the country to dispute it at this time.
@@ -3186,7 +3186,7 @@ Okay, well, just every night.
 But I'm just saying, you know, I've never accidentally peed on the toilet seat and you know gone whoops the next morning when I woke up and realized what happened. I've never ever forgotten to put the toilet seat up. You know, I just don't understand how they can do that.
 
 [03:17:53] Art Bell:  
-I I have never fallen in. I I would say that never. And and I guess it can be done if you stagger in totally asleep. I can imagine it could occur.
+I I have never fallen in. I would say that never. And and I guess it can be done if you stagger in totally asleep. I can imagine it could occur.
 
 [03:18:03] Caller 26 (Mike):  
 You'd have to be pretty asleep, I imagine.

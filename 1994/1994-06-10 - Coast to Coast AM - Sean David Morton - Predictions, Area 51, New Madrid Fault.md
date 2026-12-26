@@ -106,7 +106,7 @@ Well, we're working on a great fraud case right now for Encounters. There was a 
 Really?
 
 [00:13:14] Sean David Morton:  
-The alien falls down off the roof. Oh my! They bring the alien body in the house. The women are screaming. The men go out to get the truck to rescue everybody. The the men disappear. The alien disappears. I mean, it was it was great.
+The alien falls down off the roof. Oh my! They bring the alien body in the house. The women are screaming. The men go out to get the truck to rescue everybody. The men disappear. The alien disappears. I mean, it was it was great.
 
 [00:13:29] Art Bell:  
 I've never even heard about this.
@@ -510,7 +510,7 @@ What you're seeing now, and specifically with the last lunar eclipse that we had
 Brother, remember you've got a lot of people in St. Louis listening to you right now, and all across that fault line.
 
 [00:50:57] Sean David Morton:  
-Okay, well let me tell them. see, my work, and we didn't really talk about this much in the beginning. I publish a newsletter called the Delphi Associates Newsletter, and in the Delphi Associates Newsletter, which I started last year, I began it because, and this is, I know this sounds kind of odd because of the work that I've done with Area 51 and the writing that I've done, but I'd worked as a as a sensitive for a long time. I'd worked with the Los Angeles Police Department under something they called Unit Nine. Here, as far as you know, whenever they have a case they can't solve, there were a group of psychics that actually worked for them. I guess psychics sort of a has kind of a bad reputation now, but but as a sensitive, I was predicting these events.
+Okay, well let me tell them. see, my work, and we didn't really talk about this much in the beginning. I publish a newsletter called the Delphi Associates Newsletter, and in the Delphi Associates Newsletter, which I started last year, I began it because, and this is, I know this sounds kind of odd because of the work that I've done with Area 51 and the writing that I've done, but I'd worked as a as a sensitive for a long time. I'd worked with the Los Angeles Police Department under something they called Unit Nine. Here, as far as you know, whenever they have a case they can't solve, there were a group of psychics that actually worked for them. I guess psychics sort of a has kind of a bad reputation now, but as a sensitive, I was predicting these events.
 
 I was tuning in using a Tibetan meditation technique to tune into the planet, and I would then get pockets of energy that would then come up from out of the earth.
 
@@ -1131,7 +1131,7 @@ And he's working on another book called I think the Book of OM. And he's just he
 Well, thanks so much for the information. I'm sure the UFO community someday will have to give him the respect. I mean, they really dumped on him for the last twenty years, but his day will come.
 
 [01:45:16] Sean David Morton:  
-Well, he's he suffered a lot of blows in the UFO community here because because of a disagreement that he had with MUFON many years ago. MUFON had contracts signed to represent the Billy Meier case, or was going to sign contracts to represent Billy in the United States. Those contracts, because of rights disagreements between Billy and a number of American investigators, fell through.
+Well, he's he suffered a lot of blows in the UFO community here because of a disagreement that he had with MUFON many years ago. MUFON had contracts signed to represent the Billy Meier case, or was going to sign contracts to represent Billy in the United States. Those contracts, because of rights disagreements between Billy and a number of American investigators, fell through.
 
 [01:45:38] Art Bell:  
 All right, gentlemen, we've got to hold it there. Fritz, thanks for the call from Phoenix, and Sean, hold tight. We'll be right back to you. This is Coast to Coast AM coming to you from the High Desert. I'm Art Bell.
@@ -1752,7 +1752,7 @@ Nevertheless, with a lot of what you're saying, a hundred years ago, we'd have b
 [02:16:03] Sean David Morton:  
 This is true. This is true because I also believe in reincarnation, and I also believe in certain spiritual concepts which are still found in the Great Pyramid, which are still found in the original text. And I believe that that much of modern Christianity was was corrupted by the Roman Catholic Church when many of the New Testament scriptures were rewritten. When anybody who disagreed with the church was killed for many thousands of years. Well, for the last two thousand year epic. We've been under a lot of imprisonment by a lot of theos, a lot of theology that simply just doesn't work because it's not in tune with the first five books of the Old Testament and the original initial Mosaic code. And I know exactly what that what that gentleman's saying.
 
-And I asked the exact same questions when I got interested in the Billy Meier case to begin with. I was the first one to notice that Semyaza was the leader of the fallen angels in in the Book of Enoch, and it made me very suspicious of everything that was going on. Made me certainly want to double check what's happening. And I'm not saying that Billy Meier knows everything. I'm not saying the Pleiadians know everything. My biggest beef with that entire case is the fact the Pleiadian state they won't help us. They they give Billy Meier future information and he locks it up at a vault in Switzerland. And then every time one of his predictions come through, he he marches it out, saying, " Look, I locked it up on the vault on this day. See, I'm right, but I'm not going to tell you what's going to happen." And the Pleiadians have basically said, " Look, you guys are on your own. We're not going to, we won't. If this world gets destroyed, we're not going to lift a finger to help you one way or the other. So tough. You're you made your bed. Now you're going to have to lie in it."
+And I asked the exact same questions when I got interested in the Billy Meier case to begin with. I was the first one to notice that Semyaza was the leader of the fallen angels in in the Book of Enoch, and it made me very suspicious of everything that was going on. Made me certainly want to double check what's happening. And I'm not saying that Billy Meier knows everything. I'm not saying the Pleiadians know everything. My biggest beef with that entire case is the fact the Pleiadian state they won't help us. They they give Billy Meier future information and he locks it up at a vault in Switzerland. And then every time one of his predictions come through, he marches it out, saying, " Look, I locked it up on the vault on this day. See, I'm right, but I'm not going to tell you what's going to happen." And the Pleiadians have basically said, " Look, you guys are on your own. We're not going to, we won't. If this world gets destroyed, we're not going to lift a finger to help you one way or the other. So tough. You're you made your bed. Now you're going to have to lie in it."
 
 [02:17:35] Art Bell:  
 All right. On the wildcard line, you're on the air with Sean Morton. Hi.
@@ -2206,7 +2206,7 @@ Well, my advice would be, yeah, that you that as I said, you should go where the
 Would you advise people get out of the cities?
 
 [02:51:52] Sean David Morton:  
-It would. I don't think they have to do it right away. I mean, I'm trying to. I'm trying to point out that there are going to be a number of events that will occur as triggers. You know, of course, my my ultimately suggestion would be is to get to a place where where you have access to water, access to land, and a place to grow food, and eventually one way or the other, people are going to come start coming out of the cities as they are now, and begin to grow food and begin to form primarily physical, social, and spiritual communities, and those who get out of the cities first and begin to form those communities first, they will notice that many, many other people will also begin to come out of the cities and and follow their example.
+It would. I don't think they have to do it right away. I mean, I'm trying to. I'm trying to point out that there are going to be a number of events that will occur as triggers. You know, of course, my my ultimately suggestion would be is to get to a place where where you have access to water, access to land, and a place to grow food, and eventually one way or the other, people are going to come start coming out of the cities as they are now, and begin to grow food and begin to form primarily physical, social, and spiritual communities, and those who get out of the cities first and begin to form those communities first, they will notice that many, many other people will also begin to come out of the cities and follow their example.
 
 [02:52:39] Art Bell:  
 All right, on the first time caller line, you're on the air with Sean Morton.
@@ -2791,7 +2791,7 @@ I wish harm to no one. This was simply a warning. That was why we had the guts t
 Right.
 
 [03:20:46] Sean David Morton:  
-And that was what I. And that was what we did as citizens and and basically people who were concerned about it.
+And that was what I. And that was what we did as citizens and basically people who were concerned about it.
 
 [03:20:51] Art Bell:  
 All right. Toll free line, you're on the air with Sean Morton.

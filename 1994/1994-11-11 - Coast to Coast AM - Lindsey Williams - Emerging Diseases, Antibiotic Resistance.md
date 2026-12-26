@@ -149,7 +149,7 @@ You would.
 With everything I have seen, unless people go to natural substances to put that in remission. After all, it's an immune system problem. So, what would you build? Don't tear down the immune system. Build the immune system.
 
 [00:13:26] Art Bell:  
-Well, I believe with AZT, the patient generally gets a temporary lift in T cell count, and and then it quickly, following that, takes a very steep dive. He attributes the lift in the T cell count to the immune system battling once very hard back, and that that lifts the number of T cells, and then the immune system begins quick death.
+Well, I believe with AZT, the patient generally gets a temporary lift in T cell count, and then it quickly, following that, takes a very steep dive. He attributes the lift in the T cell count to the immune system battling once very hard back, and that that lifts the number of T cells, and then the immune system begins quick death.
 
 [00:13:51] Lindsey Williams:  
 Oh, positively, because no drug, no what should we say, chemical substance falling to the body is going to build that immune system if it's an immune deficiency.
@@ -1074,7 +1074,7 @@ Well, I didn't go to my regular dentist.
 Okay.
 
 [01:35:51] Caller 8 (Ron):  
-I I had to leave him totally because he said the same thing to me that your dentist said to you.
+I had to leave him totally because he said the same thing to me that your dentist said to you.
 
 [01:35:56] Art Bell:  
 Okay.
@@ -1107,7 +1107,7 @@ Lindsey, why would we not think that it would be a sort of psychological placebo
 Well, I think we each individual is their own best doctor by knowing yourself and knowing your, you know,
 
 [01:36:56] Art Bell:  
-Right. That's that's okay, sir. That's a fair question, Lindsey. The question goes to you, though.
+Right. That's okay, sir. That's a fair question, Lindsey. The question goes to you, though.
 
 [01:37:02] Lindsey Williams:  
 Because a dentist who knows the issues, many of whom have written books on this subject, know the chemical makeup of the body and how that mercury is affecting it, even into the brain. And when you read after some of these doctors, they say it positively is not a psychological thing at all. It is for real a chemical process that takes place in the body that is affecting them to cause that.
@@ -1375,7 +1375,7 @@ Right?
 But they would not give it to them unless they would sign a certain statement. And I'm digging through here trying to find that statement. And when a person reads it, they realize quickly that if they didn't think something was wrong with it, they would have never asked to do it. Right?
 
 [01:54:35] Art Bell:  
-Well, again, again, Lindsey, I, I question that a little bit because I know what a litigious society we are right now, and you know people have to protect themselves, and and I guess the argument would be made that maybe the swine flu shot doesn't work well for everybody. Maybe there are some side effects for some people, but generally it is more positive they would argue than it is negative. I guess you you would take issue with them on that, but sometimes there are side effects to almost any medicine, and because people sue you these days, you've got to get those kinds of statements.
+Well, again, again, Lindsey, I, I question that a little bit because I know what a litigious society we are right now, and you know people have to protect themselves, and I guess the argument would be made that maybe the swine flu shot doesn't work well for everybody. Maybe there are some side effects for some people, but generally it is more positive they would argue than it is negative. I guess you you would take issue with them on that, but sometimes there are side effects to almost any medicine, and because people sue you these days, you've got to get those kinds of statements.
 
 [01:55:11] Lindsey Williams:  
 Yes, and I would always say agree with your- listen to your doctor. I would never say do anything contrary to your doctor. He knows your system best. But there's a book written by Stan Malmstrom. He's out of Utah, and it's on vaccinations. And in his book, he says, in the past few years, we've found numerous reports have been in the media and medical magazines, emphasizing the negative reaction to drugs and vaccinations. A prime example is the DPT shot that seems to be the primary cause of crib death, spinal meningitis, brain damage, and other problems in infants. And this is in copyrighted book form.

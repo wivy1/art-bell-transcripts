@@ -1006,7 +1006,7 @@ Yes.
 It's get it is so large right now. It is so huge. Ultraviolet radiation from the sun is what's melting the polar caps, and it is so large right now. It's declassified. They won't even let you see the new images of how large these holes are now.
 
 [01:28:29] Art Bell:  
-Yeah, I can tell you this, sir. I I talk to people on a regular basis in New Zealand, and particularly in Australia. And there, you know, this is just not widely known by the American people. But there, by law, by law, the children have to wear things, you know, hats, something to cover their head. In other words, the the radiation is so severe right now that by law they have to wear something to cover their heads, because that kind of unchecked radiation causes cancer. East of the Rockies, you're on the air. Good morning.
+Yeah, I can tell you this, sir. I I talk to people on a regular basis in New Zealand, and particularly in Australia. And there, you know, this is just not widely known by the American people. But there, by law, by law, the children have to wear things, you know, hats, something to cover their head. In other words, the radiation is so severe right now that by law they have to wear something to cover their heads, because that kind of unchecked radiation causes cancer. East of the Rockies, you're on the air. Good morning.
 
 [01:29:07] Caller 4 (Rick):  
 Good morning, Art. Rick from Kennebunk, Maine.
@@ -1567,7 +1567,7 @@ Oh, as I said, a third of the world's water could become contaminated. All life 
 And the other warning. And the other warning, sir.
 
 [01:57:41] Caller 13:  
-Another one is we need to to be enlightened and stop killing our own race. We are humans, and regardless of what country you come from or what color your skin is, we live on the same planet, and it'd be really wise for us not to destroy ourselves. Which is kind of simplistic, but for some reason we have a hard time doing it.
+Another one is we need to be enlightened and stop killing our own race. We are humans, and regardless of what country you come from or what color your skin is, we live on the same planet, and it'd be really wise for us not to destroy ourselves. Which is kind of simplistic, but for some reason we have a hard time doing it.
 
 [01:58:03] Art Bell:  
 That's true, isn't it? All right, all right. Thank you very much. He really is right about that, isn't he? It seems very simplistic and duh, right? Don't destroy yourself, and yet we have constructed weapons fully capable of doing the job. It's my understanding many, many times over. So you you know you'd be bombing the ashes, which means we absolutely have the ability to destroy ourselves, and he's right. It seems basic, doesn't it? To intelligent life in the universe, don't kill each other. Don't kill each other. But I believe the United States leads the pack of arms manufacturers and sellers. Right? Aren't we about head of that list? East of the Rockies, you're on the air.

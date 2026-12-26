@@ -2026,7 +2026,7 @@ Yes, there's apparently.
 I want to remember that.
 
 [02:42:01] Chuck Missler:  
-The great mystery. The great mystery. When you really get into it, is that he cares that much about us that we're worth the trouble? Because he's gone through an incredible amount of trouble to redeem us. He he he wrote a love letter to us that was written in blood on a wooden cross 2,000 years ago, and the whole biblical scenario from Genesis through Revelation is really an amplification of the implications of extremes to which he's gone to to to redeem us from the predicament that we ourselves have gotten ourselves into. But we are, if the biblical the biblical perspective, we're the
+The great mystery. The great mystery. When you really get into it, is that he cares that much about us that we're worth the trouble? Because he's gone through an incredible amount of trouble to redeem us. He wrote a love letter to us that was written in blood on a wooden cross 2,000 years ago, and the whole biblical scenario from Genesis through Revelation is really an amplification of the implications of extremes to which he's gone to to to redeem us from the predicament that we ourselves have gotten ourselves into. But we are, if the biblical the biblical perspective, we're the
 
 [02:42:38] Art Bell:  
 it is a predicament that he provided.
@@ -2074,7 +2074,7 @@ it's fairly modern times since they've had access. So look at all those souls th
 It's a very serious issue.
 
 [02:44:47] Mark Eastman:  
-Yeah. Paul the Apostle dealt with that in the book of Romans, where he said that creation testifies of the existence of God, and we don't know the answer to that question from a biblical perspective of what what happens to the person who's never heard of Christ and and the redemption through his crucifixion and resurrection. But we do know this: that God loves us and that He is fair, and that He has provided a a way of salvation through through redemption in Christ, and that this whole UFO ET thing we believe is supernatural beings manifesting that are trying deceive people and to try to get them to go away from the truth revealed in the Word, which, as Chuck said, you can demonstrate had its origin from outside of our time domain. It's the only book on the earth. By the way, you can do that.
+Yeah. Paul the Apostle dealt with that in the book of Romans, where he said that creation testifies of the existence of God, and we don't know the answer to that question from a biblical perspective of what what happens to the person who's never heard of Christ and and the redemption through his crucifixion and resurrection. But we do know this: that God loves us and that He is fair, and that He has provided a way of salvation through through redemption in Christ, and that this whole UFO ET thing we believe is supernatural beings manifesting that are trying deceive people and to try to get them to go away from the truth revealed in the Word, which, as Chuck said, you can demonstrate had its origin from outside of our time domain. It's the only book on the earth. By the way, you can do that.
 
 [02:45:32] Art Bell:  
 All right. My guess is lots of people have lots of questions. Top of the hour. Can you both hold on?

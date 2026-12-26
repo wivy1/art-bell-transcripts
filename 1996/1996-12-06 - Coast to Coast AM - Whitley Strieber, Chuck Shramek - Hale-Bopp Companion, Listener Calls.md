@@ -32,10 +32,10 @@ Actually, yeah.
 Chuck. Yeah. I guess it's been a long, tough odyssey for you.
 
 [00:00:36] Chuck Shramek:  
-Well, it has. You know, it was at first. I went through a a week there of nobody believing me, and I was kind of dangling out there alone. But
+Well, it has. You know, it was at first. I went through a week there of nobody believing me, and I was kind of dangling out there alone. But
 
 [00:00:48] Whitley Strieber:  
-I know the feeling, Chuck. I I was in that position about 10 years ago, very unexpectedly, and I did not know it took courage. I I didn't know that would be needed. It was very surprising to me at the time.
+I know the feeling, Chuck. I was in that position about 10 years ago, very unexpectedly, and I did not know it took courage. I didn't know that would be needed. It was very surprising to me at the time.
 
 [00:01:00] Chuck Shramek:  
 Yeah, and like you, Whitley, I have a son, 18 years old now, and
@@ -154,7 +154,7 @@ The comet?
 Yeah. Oddly,
 
 [00:07:35] Chuck Shramek:  
-That's another odd aspect of my story, Whitley. And and I I was so driven to get out there night after night after night. I mean, for months I was out there. And it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter. That's right. I know the twenty minutes or so in that picture was taken.
+That's another odd aspect of my story, Whitley. And and I was so driven to get out there night after night after night. I mean, for months I was out there. And it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter. That's right. I know the twenty minutes or so in that picture was taken.
 
 [00:08:03] Whitley Strieber:  
 Yeah.
@@ -190,13 +190,13 @@ Greenwich. And early in the week, you'll be interested to know, Chuck. They admi
 Quite cheerfully. Oh, yes, we're aware of that, and we're looking into it. Was the phrase? I guess you could say, at a pinch, that the man was simply saying they were aware of the story. But I don't think so. The way the conversation ran, it was clear that they were aware of the object, no matter what they may say in retrospect. At the time I first talked to them, they were aware of the object. In my opinion, that's what I was being told.
 
 [00:09:32] Chuck Shramek:  
-It's interesting to to see the backtracking done, and of course I read your comments, Whitley, on the Japanese observatory.
+It's interesting to see the backtracking done, and of course I read your comments, Whitley, on the Japanese observatory.
 
 [00:09:40] Art Bell:  
 Yes, yes,
 
 [00:09:41] Chuck Shramek:  
-And that odd shuffle. So there's something going on, and and you know, I followed the web. I I sensed back in May that there's stuff going on here because the good pictures started disappearing.
+And that odd shuffle. So there's something going on, and and you know, I followed the web. I sensed back in May that there's stuff going on here because the good pictures started disappearing.
 
 [00:09:53] Unknown Speaker 1:  
 Yeah,
@@ -262,7 +262,7 @@ So it's getting to the point where we've got photographs from at least half a do
 Some kind of sane response from the astronomical community, rather than what we've gotten so far, which is is not been adequate.
 
 [00:13:30] Chuck Shramek:  
-I think combined. You know, in my mind, the the other major factor. I smelled a cover up before any of this started, and was was wondering and wondering aloud, where are the good pictures?
+I think combined. You know, in my mind, the other major factor. I smelled a cover up before any of this started, and was was wondering and wondering aloud, where are the good pictures?
 
 [00:13:42] Whitley Strieber:  
 And even for example, the Hubble has imaged this a number of times. They're supposed to have imaged it in 1996, but practically nothing has been released.
@@ -286,7 +286,7 @@ Well, from a layman's point of view, it doesn't look like a Hubble image at all.
 How are you holding up, Chuck? A lot of people don't know it, but even your career was in some jeopardy.
 
 [00:14:46] Chuck Shramek:  
-Well, that was the rumors, but the the truth when I got back and talked to all the all the parties involved face to face is no, I'm fine.
+Well, that was the rumors, but the truth when I got back and talked to all the all the parties involved face to face is no, I'm fine.
 
 [00:14:54] Art Bell:  
 It's okay.
@@ -400,7 +400,7 @@ Thank you. I wanted to ask you, Whitley, and also Art. First of all, I wanted to
 You're not alone in that. In two ways, a lot of people on Mount Shasta, and in the past year, many more people having conscious encounters than before.
 
 [00:24:01] Caller 2 (Meadow Sweet):  
-It's amazing how how difficult it has been for me to find like people to to speak with about this that have had personal experiences themselves. So it's been a real personal growth, and I'm writing a book because I channel with them currently also, and I've seen them physically and felt them physically. I will be explaining everything in my book.
+It's amazing how how difficult it has been for me to find like people to speak with about this that have had personal experiences themselves. So it's been a real personal growth, and I'm writing a book because I channel with them currently also, and I've seen them physically and felt them physically. I will be explaining everything in my book.
 
 [00:24:28] Art Bell:  
 All right. Well, we'll look forward to that. I guess a lot of people who have these kinds of experiences, as you did, Whitley, feel compelled to relate them. I mean, you yeah, you did it. You wrote a book.
@@ -433,7 +433,7 @@ Great fear. Now, Professor Brown, same deal. He's tenured. They might try to get
 No, but she's more fragile, and I think that that's a that's a whole different
 
 [00:26:31] Art Bell:  
-Situation. Yeah, I I do too. But but the three of us we can speak out without without great fear. Now, if you're inside, if you're an astronomer, and you speak out, you're risking everything.
+Situation. Yeah, I do too. But but the three of us we can speak out without without great fear. Now, if you're inside, if you're an astronomer, and you speak out, you're risking everything.
 
 [00:26:42] Whitley Strieber:  
 You're risking your career, and a man who has been trained in astronomy, what is he going to do with his life if he can't do astronomy? The answer is he's going to flip hamburgers. I mean, it's really it's a it's a tough call because those guys have a long way to fall if they're pushed out of the nest. Really do they? Really do
@@ -484,7 +484,7 @@ This is Mark from Illinois on Satcom.
 Yes, sir.
 
 [00:30:19] Caller 4 (Mark):  
-I have two quick things. With the fear of stirring the story up, I'll bet the the astronomical debunkers won't, Doug and Davis in the media.
+I have two quick things. With the fear of stirring the story up, I'll bet the astronomical debunkers won't, Doug and Davis in the media.
 
 [00:30:29] Art Bell:  
 Uh, you wanna-
@@ -526,7 +526,7 @@ Yeah, well, the last the last best one was 1950 Worlds in Collision.
 Yes,
 
 [00:32:53] Caller 4 (Mark):  
-And he discusses he researched this time frame of 1500 BC where there was worldwide catastrophes. That's when Moses led the Hebrews out of Egypt. And an unknown story. I mean, a thing that's really been kept quiet is like eight out of ten Hebrews died, and the rabbis sort of kept that quiet. You know, they didn't want the the sword of God destroyed. Eight out of. Well-
+And he discusses he researched this time frame of 1500 BC where there was worldwide catastrophes. That's when Moses led the Hebrews out of Egypt. And an unknown story. I mean, a thing that's really been kept quiet is like eight out of ten Hebrews died, and the rabbis sort of kept that quiet. You know, they didn't want the sword of God destroyed. Eight out of. Well-
 
 [00:33:19] Whitley Strieber:  
 It's also the time when the Minoan civilization was destroyed by a catastrophe.
@@ -553,7 +553,7 @@ Hi.
 How are you? I'd like to. Question I have is: There's been a lot of talk of the frequency that the signals have been received on, and I would like to know. I would really like to know what those are.
 
 [00:34:07] Art Bell:  
-Oh, that makes three of us. Now, let me give you what I've got. And I've, Whitley, I've got something I haven't told you about. I've got, I've got an audio signal, submitted by a ham, and I'm, I'm not sure what to do with it. I'm not sure what it is, and it was received in the K band area. So I'll just let that sit. And I I don't know what you may have, but what I've heard is K band.
+Oh, that makes three of us. Now, let me give you what I've got. And I've, Whitley, I've got something I haven't told you about. I've got, I've got an audio signal, submitted by a ham, and I'm, I'm not sure what to do with it. I'm not sure what it is, and it was received in the K band area. So I'll just let that sit. And I don't know what you may have, but what I've heard is K band.
 
 [00:34:41] Whitley Strieber:  
 Well, if it's in the K band area, and other hams begin to pick up the same signal, then we've got something.
@@ -604,10 +604,10 @@ Yeah.
 Whitley and I are both in possession of a photograph and knowledge about the university. Are we going to release this now? No. The answer is we've decided not to on the pleadings of an awful lot of people. But eventually, we definitely will, and at least I definitely will. And I assume you, you too, Whitley.
 
 [00:37:15] Whitley Strieber:  
-Oh sure. If if it appears that the that the system has failed the public completely, and that the man has has been compelled or has decided that that he must remain forever silent, then of course we will.
+Oh sure. If it appears that the that the system has failed the public completely, and that the man has has been compelled or has decided that that he must remain forever silent, then of course we will.
 
 [00:37:31] Art Bell:  
-And I, I'm not sure when that is. I mean, the the tendency is to want to pin a date on it and say, all right, if it isn't done by, you know, next Friday, we're going to release this data.
+And I, I'm not sure when that is. I mean, the tendency is to want to pin a date on it and say, all right, if it isn't done by, you know, next Friday, we're going to release this data.
 
 [00:37:42] Whitley Strieber:  
 But I think that if we present the amateur data in a credible manner to the science to the professional community, and it still remains silent, and the debunking becomes obviously irrational, then that's when it's time.
@@ -637,7 +637,7 @@ It's not a question I can answer, but it's very intriguing. I mean, you mean you
 Yeah.
 
 [00:40:39] Whitley Strieber:  
-Well, you know the interesting thing about that is this: there are two things that are probably true. Probably Hale-Bopp did did pass at that time, and there was an upheaval on this planet at that time that was profound, that changed civilization very very deeply, that brought an end to the archaic age. The Minoan Empire collapsed. The the pre classical I've forgotten the name of it. The empire in Greece collapsed. There were upheavals all over the Middle East. The the there were upheavals in Egypt. All over the world, there were weather anomalies and dramatic changes. There was a the volcano at Santorini in in the central eastern Mediterranean blew off at that time. It was, in other words, an interesting period like ours, with the difference that it was characterized by a great deal of natural upheaval, which has not been true of our period so far. Although there's been a fair amount of it, it hasn't been as as dramatically aggressive, affecting civilization as it as it was then. We don't really know what the significance of this is now. There's no evidence that the presence of the comet will have any effect on Earth at all. It's going to be as Ivan spoke about earlier tonight, quite far away, 122 million miles, even farther away than the sun at its closest approach. So, what could it possibly do? Maybe we'll escape this time.
+Well, you know the interesting thing about that is this: there are two things that are probably true. Probably Hale-Bopp did did pass at that time, and there was an upheaval on this planet at that time that was profound, that changed civilization very very deeply, that brought an end to the archaic age. The Minoan Empire collapsed. The pre classical I've forgotten the name of it. The empire in Greece collapsed. There were upheavals all over the Middle East. The the there were upheavals in Egypt. All over the world, there were weather anomalies and dramatic changes. There was a the volcano at Santorini in in the central eastern Mediterranean blew off at that time. It was, in other words, an interesting period like ours, with the difference that it was characterized by a great deal of natural upheaval, which has not been true of our period so far. Although there's been a fair amount of it, it hasn't been as as dramatically aggressive, affecting civilization as it as it was then. We don't really know what the significance of this is now. There's no evidence that the presence of the comet will have any effect on Earth at all. It's going to be as Ivan spoke about earlier tonight, quite far away, 122 million miles, even farther away than the sun at its closest approach. So, what could it possibly do? Maybe we'll escape this time.
 
 [00:42:38] Art Bell:  
 Whitley, somebody just sent me another photograph. This is a very, very good apparent Hubble photograph, Whitley. It shows it shows the comet very clearly, and it shows something very, very much like Chuck Shramek's picture. Now I have no reference on when this was taken, but it's awfully good. I'll get it up on the web. Oh my.
@@ -655,7 +655,7 @@ Oh sure. You do absolutely. You can it can be sent to my AOL address, which is a
 I do the same thing. It's getting a little difficult.
 
 [00:43:35] Whitley Strieber:  
-It is hard, but but I also respond to questions placed on the questions for Whitley Bulletin Board in my website, which is www.strieber.com. Don't get upset if you don't get a response. Just bear in mind that I'm there and I'm trying.
+It is hard, but I also respond to questions placed on the questions for Whitley Bulletin Board in my website, which is www.strieber.com. Don't get upset if you don't get a response. Just bear in mind that I'm there and I'm trying.
 
 [00:43:51] Art Bell:  
 All right, we. I'm going to forward this to you as we speak. I don't know if you're capable of getting on a computer while you're on the air.
@@ -739,10 +739,10 @@ Like to make a comment and ask Whitley a question, kind of a little bit off the 
 Yes,
 
 [00:48:16] Caller 8 (Michael):  
-And I I really think that I think instead of talking about a time frame of a week or so if this astrophysicist does come forth, I think maybe we could think in terms of maybe a month or two, even more, whatever it takes. And I also agree with an earlier caller who said that we really don't need the verification of any of these astrophysicists to know what we what seems to be taking place.
+And I really think that I think instead of talking about a time frame of a week or so if this astrophysicist does come forth, I think maybe we could think in terms of maybe a month or two, even more, whatever it takes. And I also agree with an earlier caller who said that we really don't need the verification of any of these astrophysicists to know what we what seems to be taking place.
 
 [00:48:38] Art Bell:  
-Yeah, I meant to comment on that. I I agree with that.
+Yeah, I meant to comment on that. I agree with that.
 
 [00:48:41] Caller 8 (Michael):  
 Yeah, I just I think that I think I've been interested in this as Hoagland says, the anomalous phenomenology, now since junior high school. I'm 40 years old, and I think a few more weeks or even months won't hurt. The comet's got what five months before we'll see it. I think we have a little while to wait.
@@ -763,7 +763,7 @@ No, I don't know the precise dates. I know it's about to go away now.
 Yeah,
 
 [00:49:30] Art Bell:  
-And it's going to be very frustrating. So here we are, stuck with all this. Caller, I appreciate that. I I do agree with the premise that we don't necessarily need these people that don't want to have anything to do with speaking out publicly. It can be done elsewise, and I think you've commented on that as well, Whitley.
+And it's going to be very frustrating. So here we are, stuck with all this. Caller, I appreciate that. I do agree with the premise that we don't necessarily need these people that don't want to have anything to do with speaking out publicly. It can be done elsewise, and I think you've commented on that as well, Whitley.
 
 [00:49:49] Whitley Strieber:  
 But but what we mustn't let the scientific community do is hide its head in the sand and abandon this. They would like to just pretend it isn't there, and that's what they they do a lot.
@@ -958,7 +958,7 @@ History is replete with scientific jumps with discoveries. Yeah, that have been 
 Yes. Yeah. You're right. That's correct. It's a very mixed bag, and it appears that the communities is right now a lot of different areas of the scientific community are up against data that fundamentally challenge their their their paradigms as Einstein's data, to a degree, did challenge some very fundamental paradigms at that time, but not as completely as as some of this some of the natural observations that appear to be being made now. So it's a it's a slightly different picture right now than it was then.
 
 [01:07:04] Caller 12:  
-All right, caller. I I am. I also I think like this information is like very important for just like you know the regular people out there to to at least be exposed to. Pretty much, I mean, we should know what's going on. I really hate to hear all these things about scientists like kind of keeping it down low and you know you're not. Well, it's not ready to be released to the public.
+All right, caller. I I am. I also I think like this information is like very important for just like you know the regular people out there to at least be exposed to. Pretty much, I mean, we should know what's going on. I really hate to hear all these things about scientists like kind of keeping it down low and you know you're not. Well, it's not ready to be released to the public.
 
 [01:07:34] Art Bell:  
 All right. Well, I don't. I don't think that they're doing this in some great conspiratorial way.

@@ -172,7 +172,7 @@ Mm-hmm. Good.
 Yeah, I was just wondering if you'd heard about the sort of progress that's been made with RF tagging. That's like the replacement to barcodes.
 
 [00:33:03] Art Bell:  
-I, you know what? I just recently heard that there is a, there's this new thing, folks. Instead of barcodes, which we get now on products in stores that can be read, and and then of course there's a magnetic thing, so that if you walk out of the store and it hasn't been swiped, they get you, right? So now there's this new RF tagging thing. This gentleman is talking about. That's a virtual little teeny weeny RF transmitter. So it would potentially allow stores to track what you have purchased, even past getting out in the parking lot. How they profile you home? Yeah, you mean that, right?
+I, you know what? I just recently heard that there is a, there's this new thing, folks. Instead of barcodes, which we get now on products in stores that can be read, and then of course there's a magnetic thing, so that if you walk out of the store and it hasn't been swiped, they get you, right? So now there's this new RF tagging thing. This gentleman is talking about. That's a virtual little teeny weeny RF transmitter. So it would potentially allow stores to track what you have purchased, even past getting out in the parking lot. How they profile you home? Yeah, you mean that, right?
 
 [00:33:41] Caller 3 (Jeff):  
 That's the one.
@@ -309,7 +309,7 @@ I mean, I don't know. I asked the same question before the war. I said, I'm not.
 Well, you know, I hate to say this, but it's almost like America's like becoming a terrorist nation, while the government-I should say, not the people, but the government-well, in a matter of speaking. You
 
 [00:40:49] Art Bell:  
-Know, from the perspective, perhaps, of somebody in Iraq, that might be true. I'm sure I don't look at it that way. However, I really do question our motivation. It seems to me the only reason that you risk the life of your citizens, your young men and women, is if your nation is in prime danger. You know, if if somebody's threatening you, somebody has attacked you, and you can't pin nine one one on them, so that one didn't work, and and and it doesn't look like they had weapons of mass destruction. We haven't found them yet, anyway, and even if they do, they weren't poised to use them on us. And so, you know, I'm not clear about why we did it. There wasn't enough of an immediate threat to to toss American lives into the pot.
+Know, from the perspective, perhaps, of somebody in Iraq, that might be true. I'm sure I don't look at it that way. However, I really do question our motivation. It seems to me the only reason that you risk the life of your citizens, your young men and women, is if your nation is in prime danger. You know, if if somebody's threatening you, somebody has attacked you, and you can't pin nine one one on them, so that one didn't work, and and and it doesn't look like they had weapons of mass destruction. We haven't found them yet, anyway, and even if they do, they weren't poised to use them on us. And so, you know, I'm not clear about why we did it. There wasn't enough of an immediate threat to toss American lives into the pot.
 
 [00:41:34] Caller 5 (Max):  
 Well, you know, I'm starting to see this, and I hate to say this, but George Bush Jr. is starting to look a little more and more like Hitler.
@@ -557,7 +557,7 @@ And I mean, it took probably forty-five minutes to an hour to two hours, possibl
 And then once they once they got through.
 
 [00:58:25] James McCanney:  
-Once they got through, they had no control electronics to to control the surge that came down, and and it poof they drained the ionosphere. Down the grid system, it came.
+Once they got through, they had no control electronics to control the surge that came down, and and it poof they drained the ionosphere. Down the grid system, it came.
 
 [00:58:41] Art Bell:  
 So, they hooked up the ionosphere directly to the power grid, if if only for a moment, and poof.
@@ -569,7 +569,7 @@ And yeah, poof. And you have to account for the energy once again, just like our
 May I ask you this? Since you seem to know so much about what they were doing, what was their stated goal? In other words, what were they trying to do when they shut down the Northeast?
 
 [00:59:06] James McCanney:  
-Well, there's two ideas. One is that they didn't know what they were doing, and they did it out of out of ignorance, and the other is that they did it on purpose to, to then make all the claims that we have a deficient power grid system and we have to soak the public for all this money. So there's two ways of looking at it, and I myself, that's more of a political issue, so I can't really determine why someone would do that. But be that as it may.
+Well, there's two ideas. One is that they didn't know what they were doing, and they did it out of out of ignorance, and the other is that they did it on purpose to then make all the claims that we have a deficient power grid system and we have to soak the public for all this money. So there's two ways of looking at it, and I myself, that's more of a political issue, so I can't really determine why someone would do that. But be that as it may.
 
 [00:59:41] Art Bell:  
 But I mean, you don't. Are you stating you believe that was their intent? That was their motive.
@@ -695,7 +695,7 @@ Right, right. If they were a modern army, but in fact, that's actually seen as o
 Well, you know the Chinese, the Russians too, made a lot of strange claims. For example, and maybe you have some background on this. The Russians claimed that when they were having these awful fires in Southeast Asia, the Russians made the claim that they could create a cyclone, and that the cyclone would put the fires out. And the Russians said, " We will do that one time as a demonstration, free of charge. But the next time, it will cost you money. Would you like us to do it? And I think the Indonesians said no, thank you. But but the Russians made that claim in that way. Would you like us to do it? Do you think such technology might conceivably exist?
 
 [01:11:29] James McCanney:  
-Actually, yes. And the situation is the just as with the situation in the Northeast, if you can find a way to to basically provide a path to the ionosphere, you can drain the energy. And one of the other parts of all my theoretical work regarding weather is that this is electrically driven. The tornadoes, cyclones, hurricanes are in fact driven by electrical currents from the ionosphere, sprites and elves and these other electrical phenomena that you see above clouds, is actually just part of the electrical current powering these systems.
+Actually, yes. And the situation is the just as with the situation in the Northeast, if you can find a way to basically provide a path to the ionosphere, you can drain the energy. And one of the other parts of all my theoretical work regarding weather is that this is electrically driven. The tornadoes, cyclones, hurricanes are in fact driven by electrical currents from the ionosphere, sprites and elves and these other electrical phenomena that you see above clouds, is actually just part of the electrical current powering these systems.
 
 [01:12:13] Art Bell:  
 They haven't known about sprites too long. These are these vertical, sort of really weird, like lightning bolts that go right up through the ionosphere, and they're seen by spacecraft, right?
@@ -767,7 +767,7 @@ All right. Let me see if I've got this right. You would have balloons tethered i
 To buoys that then are grounded.
 
 [01:17:52] Art Bell:  
-I'm sorry, balloons that that would be in the air. That would be tethered to to buoys.
+I'm sorry, balloons that that would be in the air. That would be tethered to buoys.
 
 [01:17:56] James McCanney:  
 Yes.
@@ -812,7 +812,7 @@ And how do you form two hurricanes across the same path? Didn't you just use tha
 That's a very good point. I've often wondered about that myself. Doesn't the energy essentially get used up as the hurricane passes and have one pass in exactly the same place? It was very odd.
 
 [01:20:56] James McCanney:  
-Yeah, and just not more than a day later. It wasn't like two weeks later. It was a couple days, but but the simple calculation is that the energy of evaporation, and of course the ocean is slightly cooler when that hurricane passes, and that's because this air is rushing over it, sucking off the warmer water, so it leaves it cooler. But that's not the energy that drives the hurricane. We're talking, you know, as far as energy equation, there's no balance at all. Nowhere near the energy to provide that hurricane with the energy it needs to be a hurricane.
+Yeah, and just not more than a day later. It wasn't like two weeks later. It was a couple days, but the simple calculation is that the energy of evaporation, and of course the ocean is slightly cooler when that hurricane passes, and that's because this air is rushing over it, sucking off the warmer water, so it leaves it cooler. But that's not the energy that drives the hurricane. We're talking, you know, as far as energy equation, there's no balance at all. Nowhere near the energy to provide that hurricane with the energy it needs to be a hurricane.
 
 [01:21:35] Art Bell:  
 Does the fact that the physics involved is as you suggest, and not as traditional meteorologists suggest account for the lack of accuracy of their predictions. In other words, they've never been able to get science right of weather. Now I know it's going to irritate the hell out of a lot of people, but I mean they really haven't. They get it wrong a lot.
@@ -1570,7 +1570,7 @@ It would take it would have taken us about 20 days. Now, if you spend that amoun
 All right, but what is what is but what is the assumption that that oil got deposited here or created a condition that made the oil here? What do you say?
 
 [02:22:55] James McCanney:  
-No, the the hydrocarbons form just like the water forms in a comet tail from hydrogen and oxygen that's freely floating in the
+No, the hydrocarbons form just like the water forms in a comet tail from hydrogen and oxygen that's freely floating in the
 
 [02:23:03] Art Bell:  
 Yes
@@ -1674,7 +1674,7 @@ Well, I wouldn't want to be near one, but actually, it is a like gasoline. It it
 Well, it's so light that it escapes from every pore.
 
 [02:26:48] Art Bell:  
-Yeah, I'd be inclined not to try that test myself. However, surely his first point was a pretty good one that absolutely you could use that energy to to drive that process, couldn't you?
+Yeah, I'd be inclined not to try that test myself. However, surely his first point was a pretty good one that absolutely you could use that energy to drive that process, couldn't you?
 
 [02:27:02] James McCanney:  
 Right,

@@ -1325,7 +1325,7 @@ That's right.
 Yeah, I, I don't know. I just- there's something about the gal. I mean, she, she seems to be, you know, wholesome farm, farm kind of girl.
 
 [01:12:55] Art Bell:  
-Yeah, that's, that's it. Midwestern farm girl.
+Yeah, that's it. Midwestern farm girl.
 
 [01:12:59] Caller 17 (Coyote):  
 And, and, you know, definitely, you know, Bill's type, obviously. But he, he got in trouble.
@@ -1533,7 +1533,7 @@ Another show on, so he can't hear the repeat.
 [01:18:00] Art Bell:  
 I see. All right. Well, thank you very much. I'm sorry, but he says he's got a picture of the building, with detail down to the windows, and he's able to actually look through the structure. He says he's got a picture of that. I haven't seen it.
 
-And again, I say to you, sir, you are the one, in my estimation, with the closed mind, in, in the sense that you have made up your mind without a presentation of evidence. You have- you're, you're very closed-minded about any other point of view, and you don't listen to new evidence because your mind is already made up. I, I really, truly don't suffer that, that disability. As I look at these issues, I hold an open mind on both sides.
+And again, I say to you, sir, you are the one, in my estimation, with the closed mind, in, in the sense that you have made up your mind without a presentation of evidence. You have- you're very closed-minded about any other point of view, and you don't listen to new evidence because your mind is already made up. I, I really, truly don't suffer that, that disability. As I look at these issues, I hold an open mind on both sides.
 
 First-time caller line, you're on the air. Hi.
 
@@ -1708,7 +1708,7 @@ Good morning, everybody. This is Coast to Coast AM. It's talk radio as it comes 
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:27:11] Art Bell:  
-Boy, is it ever! Hi, everybody. I'm Art Bell. Welcome to the program. For those stations joining us at this hour, I will update the news that we've been talking about. Of course, of course, the Paula Jones interview on Primetime Live with Sam Donaldson has been one great center of attention, and basically that boils down to: was she the little country gal she seemed to be, and by the way, which I I buy her to be, or was she doing a great job of acting, and is she out to get the president? So we'll continue with that and the discussion about Korea and the day's happenings with the peanut farmer in the North Korean capital talking to the president and seemingly getting concessions that amount to nearly peace in our time. So we'll get back to all that, but right now, back to a caller who has kindly waited through the newscast. And would you reintroduce yourself, please?
+Boy, is it ever! Hi, everybody. I'm Art Bell. Welcome to the program. For those stations joining us at this hour, I will update the news that we've been talking about. Of course, of course, the Paula Jones interview on Primetime Live with Sam Donaldson has been one great center of attention, and basically that boils down to: was she the little country gal she seemed to be, and by the way, which I buy her to be, or was she doing a great job of acting, and is she out to get the president? So we'll continue with that and the discussion about Korea and the day's happenings with the peanut farmer in the North Korean capital talking to the president and seemingly getting concessions that amount to nearly peace in our time. So we'll get back to all that, but right now, back to a caller who has kindly waited through the newscast. And would you reintroduce yourself, please?
 
 [01:28:07] Don Ecker:  
 Sure, Art. This is Don Ecker. I'm the director of research for UFO Magazine, which is published out of Los Angeles.
@@ -1750,7 +1750,7 @@ Yes, I do.
 Okay, I have Stan McDaniel, Professor Stan McDaniel, who had worked with Hoagland with the McDaniel Report.
 
 [01:30:31] Art Bell:  
-Yes, I I interviewed him just a couple of weeks ago, as a matter of fact.
+Yes, I interviewed him just a couple of weeks ago, as a matter of fact.
 
 [01:30:34] Don Ecker:  
 Right. Well, he's going to be talking about some of these lunar photos in the Clementine mission, and it's going to be interesting to get his feedback. But he also believes that this has to have independent verification. You know, if we can prove something like this, this will go a long step in showing the American public that there have been tremendous amounts of anomalies. But
@@ -1900,7 +1900,7 @@ Thank you.
 You bet, Art. And I sent you a letter tonight, and I wish you a happy birthday.
 
 [01:36:13] Art Bell:  
-Thank you. I'll look forward to that. Take care. Somebody wrote me the following fax regarding birthdays. Less popular alternatives to the conventional greeting "Happy Birthday." One. So, what do you think of the horseless carriage? Two. Why do you have all those stripes on your forehead? And my favorite, he says, three. Holy mackerel! Hi, I thought you were dead. That's from Breen Marie in San Francisco. Dear Art, here's another one. Paula had a very good dress and acting consultant for her appearance. Gone was the heavy makeup, tight dress, sexually promiscuous woman. Her brother-in-law described, and her earlier pictures showed. She played the part of the innocent little country girl quite well. She's one more weapon in the Cliff Jackson, Floyd Brown, Nichols, American Spectator anti-Clinton crusade. R Valley, a San Diego, is it Val or Valley? Val, I guess. Ah, and on and on. I'm getting a lot of faxes on the on the Paula Jones appearance, and of course that is the question: Is she? She did a good job, and I bought it. But then again, I admit I buy these things all the time. I I buy it when a woman cries. I melt. I don't know what to do. And a lot of guys are that way. So my assessment of her as I thought she was honest, but it could be a flawed assessment. I admit that. And I have yet to hear any women call up. Come on, gals, call up. What did you? I think it's important. What did the gals think of Paula Jones? Was it all a big act? Only you gals could really see through
+Thank you. I'll look forward to that. Take care. Somebody wrote me the following fax regarding birthdays. Less popular alternatives to the conventional greeting "Happy Birthday." One. So, what do you think of the horseless carriage? Two. Why do you have all those stripes on your forehead? And my favorite, he says, three. Holy mackerel! Hi, I thought you were dead. That's from Breen Marie in San Francisco. Dear Art, here's another one. Paula had a very good dress and acting consultant for her appearance. Gone was the heavy makeup, tight dress, sexually promiscuous woman. Her brother-in-law described, and her earlier pictures showed. She played the part of the innocent little country girl quite well. She's one more weapon in the Cliff Jackson, Floyd Brown, Nichols, American Spectator anti-Clinton crusade. R Valley, a San Diego, is it Val or Valley? Val, I guess. Ah, and on and on. I'm getting a lot of faxes on the on the Paula Jones appearance, and of course that is the question: Is she? She did a good job, and I bought it. But then again, I admit I buy these things all the time. I buy it when a woman cries. I melt. I don't know what to do. And a lot of guys are that way. So my assessment of her as I thought she was honest, but it could be a flawed assessment. I admit that. And I have yet to hear any women call up. Come on, gals, call up. What did you? I think it's important. What did the gals think of Paula Jones? Was it all a big act? Only you gals could really see through
 
 [01:38:40] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -2032,7 +2032,7 @@ Yes,
 but anyhow, I think President Clinton is doing an outstanding job. You know, you guys keep criticizing that you know Carter shouldn't have been a Jimmy Carter was the wrong guy to send over to North Korea and everything else. He's doing an outstanding job. You're criticizing the economy.
 
 [01:44:06] Art Bell:  
-No, what what I have said, Doc. Thank you for the call. Is that Warren Christopher would have been the right guy to send over? I don't know where you come up with this losing face business. I really don't. You're all wrong anyway, Doc. They, I think that clearly, if you look at this, if we jump on it, we are being duped. Look at what they're doing, folks. They're saying we withdraw from the international regime. We're going to kick out your inspectors, and we're going to disconnect your equipment. Well, that isn't what we're supposed to be negotiating about in the first place. It's a it's a a reactor refueling that took place previously. We want them to explain what they did with the plutonium that we know they have. What do you think they're doing with that plutonium? making cute little piles of plutonium. Well, they're making bombs with that plutonium. That's what they're doing, and what they're doing right now is what they've been doing right along. They're stalling, and this is another very artful stall. They say they're going to take something away. They say, "Gee, if we just keep talking at a high level, we're going to give these things back and let your inspectors stay and the cameras stay." So then, what they achieve out of this is another stall. That's what this is. Peace in our time. Yeah, peace in our time. Yes, sure. Let's do that. Let's just bring the Nobel Prize forward and give it to Jimmy Carter now. Why wait? On the toll-free line, you're on the air. Hello.
+No, what what I have said, Doc. Thank you for the call. Is that Warren Christopher would have been the right guy to send over? I don't know where you come up with this losing face business. I really don't. You're all wrong anyway, Doc. They, I think that clearly, if you look at this, if we jump on it, we are being duped. Look at what they're doing, folks. They're saying we withdraw from the international regime. We're going to kick out your inspectors, and we're going to disconnect your equipment. Well, that isn't what we're supposed to be negotiating about in the first place. It's a it's a reactor refueling that took place previously. We want them to explain what they did with the plutonium that we know they have. What do you think they're doing with that plutonium? making cute little piles of plutonium. Well, they're making bombs with that plutonium. That's what they're doing, and what they're doing right now is what they've been doing right along. They're stalling, and this is another very artful stall. They say they're going to take something away. They say, "Gee, if we just keep talking at a high level, we're going to give these things back and let your inspectors stay and the cameras stay." So then, what they achieve out of this is another stall. That's what this is. Peace in our time. Yeah, peace in our time. Yes, sure. Let's do that. Let's just bring the Nobel Prize forward and give it to Jimmy Carter now. Why wait? On the toll-free line, you're on the air. Hello.
 
 [01:45:51] Caller 24 (Marilyn):  
 Hi. You wanted a woman to call up.
@@ -2335,7 +2335,7 @@ Ah, no.
 Ah, too bad.
 
 [01:57:31] Caller 27 (Stephen):  
-Yeah. But I I don't know if President Clinton's guilty or not, 'cause 'cause
+Yeah. But I don't know if President Clinton's guilty or not, 'cause 'cause
 
 [01:57:39] Art Bell:  
 Do you do you think O.J. Simpson's guilty?
@@ -2344,7 +2344,7 @@ Do you do you think O.J. Simpson's guilty?
 Yeah, 'cause they have all the evidence stacked up on him.
 
 [01:57:46] Art Bell:  
-Well, I I wonder what you'd be saying if you'd have seen Paula Jones, sweet little country girl Paula Jones.
+Well, I wonder what you'd be saying if you'd have seen Paula Jones, sweet little country girl Paula Jones.
 
 [01:57:53] Caller 27 (Stephen):  
 Yeah. Well, I don't like Bill Clinton much

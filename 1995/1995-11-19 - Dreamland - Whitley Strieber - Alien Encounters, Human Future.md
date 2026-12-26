@@ -17,7 +17,7 @@ I said that?
 He he said that you had said that to him, and possibly you've forgotten it, or possibly it was never said. But I wanted to ask.
 
 [00:03:50] Whitley Strieber:  
-Who knows? I mean, I've said a lot of things in this in this lifetime. I wouldn't say I haven't said that, but at the same time, I I don't know quite what the context of it would have been. I don't remember the conversation. I had some conversations with John, though, so it's possible, I guess.
+Who knows? I mean, I've said a lot of things in this in this lifetime. I wouldn't say I haven't said that, but at the same time, I don't know quite what the context of it would have been. I don't remember the conversation. I had some conversations with John, though, so it's possible, I guess.
 
 [00:04:04] Art Bell:  
 Interesting.
@@ -261,7 +261,7 @@ I have no idea. I never think about that kind of stuff. I quit worrying about wh
 Well, that's what I was going to ask. You mean an actual physical sneezing, eyes running?
 
 [00:26:23] Whitley Strieber:  
-Oh, absolutely. I mean, it woke me up out of sleep. Eyes burning, swollen, nearly closed. Unable to breathe. Both nostrils closed. Sneezing like crazy, and and at the point where it felt like the sneezes were going to blow out my eardrums because everything else was sealed up. 
+Oh, absolutely. I mean, it woke me up out of sleep. Eyes burning, swollen, nearly closed. Unable to breathe. Both nostrils closed. Sneezing like crazy, and at the point where it felt like the sneezes were going to blow out my eardrums because everything else was sealed up. 
 
 And I staggered off into the bathroom to get a get a antihistamine, and and then went to bed in another room because I did not want to bother my wife with all of this all of this noise. I mean, that was really. I sounded like a backfiring truck. I lay down on the bed. A second later, I saw one of these familiar faces peering in the doorway of the room, and I thought, " Well, that's a surprise." And what then happened was that I was plunged forward. The whole book, Secret School, is about moving through time and about experiences. And you'll find if you talk to people who are inside the witness experience a lot recently, everybody in the whole experience is beginning to realize that they have moved through time, they can move through time, they've been taken back and forth in time. And so, people outside who aren't on the witness hotline, so to speak, or in the witness underground, wouldn't know this. But in fact we are. This is what we're really beginning to deal with now.
 
@@ -356,7 +356,7 @@ Same vision, different words. We're coming. We're getting somewhere, and I am no
 Well, having said all that, there are people like Scallion, as you know, who predict earth changes that they too say could be very positive out on the other end. But along the way, all that shaking is going to cause a lot of human misery. So. Well,
 
 [00:36:05] Whitley Strieber:  
-I I brought the word shaking into it for obvious reasons. We're not going there without misery.
+I brought the word shaking into it for obvious reasons. We're not going there without misery.
 
 You go down the birth canal. Yeah. It can't be fun. Let's face it.
 
@@ -385,7 +385,7 @@ Yeah, that's right. But I think that
 You sound just like him.
 
 [00:37:26] Whitley Strieber:  
-Well, yeah, I think I think that that you do get a a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has made an evolutionary leap so great that it is extraterrestrial and hyperphysical and this earth is simply a staging point
+Well, yeah, I think I think that that you do get a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has made an evolutionary leap so great that it is extraterrestrial and hyperphysical and this earth is simply a staging point
 
 [00:38:17] Whitley Strieber:  
 For a.
@@ -772,7 +772,7 @@ I had an experience when I was about 13. I was abducted, and and as you know, yo
 I went through a period of that years ago. Yeah, I looked into that some years ago to write a novel about it.
 
 [01:09:14] Caller 4 (John):  
-Right, and I found that it really enhanced the experience, and I I was able to cut off.
+Right, and I found that it really enhanced the experience, and I was able to cut off.
 
 [01:09:20] Whitley Strieber:  
 What do you mean?
@@ -977,7 +977,7 @@ Oh, okay. I can tell you what I've seen.
 I've seen the grays in two forms. One is. I've also seen other blonde beings that were that had very strange kind of empty faces and were shorter. I have seen. been close to human-like beings who were about three and a half feet tall, whom I at first took to be children, but weren't obviously children. When I got more clear about what they were, the one time I saw one of them up close, I thought it was a child sitting under a tree in the woods behind my old house in New York. And I walked up to him, thinking he was smoking a cigarette. He had something between his fingers. When I leaned over, I saw obviously that I was dealing with something very, very strange. And he opened his mouth and growled and scared the hell out of me and ran away.
 
 [01:25:25] Art Bell:  
-I didn't do it, Whitley. I I ask all the researchers I talk to, what's most likely that they're visitors from our future, or visitors from elsewhere, and the most frequent answer I get is probably both.
+I didn't do it, Whitley. I ask all the researchers I talk to, what's most likely that they're visitors from our future, or visitors from elsewhere, and the most frequent answer I get is probably both.
 
 [01:25:40] Whitley Strieber:  
 Well, I'll tell you what I think they are. In in just to sum it up quickly, there are some of them are from elsewhere, some of them are born and raised here, but essentially from non-human, of non-human origin. Some of them are from our future, human and non-human. Some of them are from our past, human and non-human. Our own dead are involved in this and are actively participating. What's happening is huge. It's massive.

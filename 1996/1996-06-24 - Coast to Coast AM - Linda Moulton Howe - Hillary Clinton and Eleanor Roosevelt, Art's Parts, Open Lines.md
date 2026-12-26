@@ -2032,7 +2032,7 @@ And I just wanted to shed a little bit of light on the subject you were talking 
 Oh yes, the honeybees.
 
 [01:49:47] Caller 35 (Rich):  
-I don't want to put myself off as an expert. I'm a new beekeeper, and excuse me, I want to speak a little bit to the issue of, you know, what's kind of going on with the bees and the population being wiped out somewhere around the mid-'80s. You've got a a a a mite, which is believed to come from Europe,
+I don't want to put myself off as an expert. I'm a new beekeeper, and excuse me, I want to speak a little bit to the issue of, you know, what's kind of going on with the bees and the population being wiped out somewhere around the mid-'80s. You've got a mite, which is believed to come from Europe,
 
 [01:50:15] Art Bell:  
 Right?
@@ -2077,7 +2077,7 @@ Yes. But in the meantime, aren't honeybees responsible for a great deal of the p
 Yes, they are. And you know, this is just my personal theory, but I would blame some of this on beekeepers. There is these strips. There are chemical strip that you can put on your hive. A lot of beekeepers don't do this. A lot of the beekeepers that've been in the business for years have kind of poo-pooed the mites and have brought this down. And also, my own personal theory is that you have migratory beekeepers that will bring bees and drop them off in almond orchards, apple orchards. A lot of these guys drop their beehives off and ignore them.
 
 [01:52:57] Art Bell:  
-All right. Well, thank you. I still, I'm more interested at this point in the effect of 80% less pollination. Generally, if we have 80% less pollination by honeybees, even at current figures, what will that do? What effect will that have? I don't know enough about it to to know, but I'm sure somebody out there does. East of the Rockies, you're on the air.
+All right. Well, thank you. I still, I'm more interested at this point in the effect of 80% less pollination. Generally, if we have 80% less pollination by honeybees, even at current figures, what will that do? What effect will that have? I don't know enough about it to know, but I'm sure somebody out there does. East of the Rockies, you're on the air.
 
 [01:53:26] Caller 36 (Ed):  
 Hi, Art.
@@ -3051,7 +3051,7 @@ At any rate, the next time you talk to Edgar Mitchell, if you think of it and ar
 I will do so.
 
 [02:25:44] Caller 54 (Sandy):  
-I doubt that he'll say anything negative of her because he he said in his discussion with Richard Hoagland that he she was a close personal friend, and I think that he has a very high opinion of her.
+I doubt that he'll say anything negative of her because he said in his discussion with Richard Hoagland that he she was a close personal friend, and I think that he has a very high opinion of her.
 
 [02:25:55] Art Bell:  
 I am not that upset about it. I don't care who the first lady talks to.

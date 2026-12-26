@@ -710,7 +710,7 @@ Moira, I think that you and I look at the same things and see them perhaps somew
 Yes.
 
 [01:10:58] Art Bell:  
-I don't overly worry about it, but I feel it. I note it, and and that's about as far as I go with it. Otherwise,
+I don't overly worry about it, but I feel it. I note it, and that's about as far as I go with it. Otherwise,
 
 [01:11:05] Moira Timms:  
 I. You know what? I work in part time in a metaphysical bookshop, and so I do get a lot of frightened people in that want solace, want answers, and I see how sometimes a news item can be like a match to paper with certain people, and so I'm really aware of that. But I watch the science too, and I try and ground my information. I just was choosing to speak about the other end of the spectrum right now. Could I just say something like a P.S. to what the last caller brought up?

@@ -944,7 +944,7 @@ Again, my book, Bringing the War Home, has a chapter, an entire chapter on remed
 In other words, the old the what is it? The strongest shall survive, or whatever it is that saying is going to be absolutely true, right?
 
 [01:36:44] William Thomas:  
-Is absolutely true, and yet this isn't a a survival of the fittest jungle scenario. It's a rebuilding immune systems that have been trashed by industrial pollutants and particularly. But in the but in the big one, stress.
+Is absolutely true, and yet this isn't a survival of the fittest jungle scenario. It's a rebuilding immune systems that have been trashed by industrial pollutants and particularly. But in the but in the big one, stress.
 
 [01:37:00] Art Bell:  
 In the end, in the end, though, William.

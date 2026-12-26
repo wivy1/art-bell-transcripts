@@ -319,7 +319,7 @@ Well, do you really believe that that's a coincidence? I kind of whether you cal
 To me, it does.
 
 [00:36:10] Caller 3:  
-Yeah. Okay, then. Well, I'm a fan, and keep up the good work. I love your metaphysical stuff without it being, you know, real heavy. It's just an, an adventure, an exploration, and I love it.
+Yeah. Okay, then. Well, I'm a fan, and keep up the good work. I love your metaphysical stuff without it being, you know, real heavy. It's just an adventure, an exploration, and I love it.
 
 [00:36:23] Art Bell:  
 Thank you. Take care. It's when it's there, and I, I say again, I would really love to get some reaction from some of you who saw these towers of whatever they were, the dust, the energy, the particles, the magic, and the literal birth of a star. To me, it looked like a sort of a giant tree with branches, and then at the end of them, these globules being thrown off that are stars. The birth of stars. Amazing stuff to be able to see in our lifetime. Just amazing. West of the Rockies, you're on the air. Hi.
@@ -656,7 +656,7 @@ Okay. Anyway, you do a great show.
 Well, it's eclectic.
 
 [00:54:11] Caller 8:  
-And well, I I got to ask you one quick question. All right. You mentioned Howard Sterns. Yes. Who I can't really stand myself either. What is your opinion of Don Imus?
+And well, I got to ask you one quick question. All right. You mentioned Howard Sterns. Yes. Who I can't really stand myself either. What is your opinion of Don Imus?
 
 [00:54:25] Art Bell:  
 Don Imus is also somewhat irreverent, not like Stern, and he's funny. You know, he's funny. Even Stern, frankly, is funny. But Stern, I mean, you, you can imagine. I'm in a little farming town. All right. Well,
@@ -1156,7 +1156,7 @@ Back in the fifties.
 Yes, yes. Anyways, I just find it all just totally, totally 100 fascinating, and I think that the argument is there for me to convince my wife that it's finally in time to get a computer so that we can get involved and get on the internet and and and start. Well,
 
 [01:18:41] Art Bell:  
-You're right about that. I I absolutely love it, sir. I listen. I've got a screw. Thank you. And so, very quickly, I'll give you my email address. I guess I had to do that, huh? It is Art Art Bell, no spaces, just A R T B E L L at aol dot com. Very simple, Art Bell at aol dot com. If you want to get into our news group, I can tell you how to do it on AOL. You internet people will know how to do it with various other providers. On AOL, you just go keyword news groups. When you get in there, hit expert add, expert add, and put in alt dot fan dash. Oops, let me begin again. Alt dot fan dot art dash in the middle b e l l. Easy as that. Alt dot fan dot art dash in the middle b e l l. Like the phone company. Sorry to be associated with such a name. Cutting people off.
+You're right about that. I absolutely love it, sir. I listen. I've got a screw. Thank you. And so, very quickly, I'll give you my email address. I guess I had to do that, huh? It is Art Art Bell, no spaces, just A R T B E L L at aol dot com. Very simple, Art Bell at aol dot com. If you want to get into our news group, I can tell you how to do it on AOL. You internet people will know how to do it with various other providers. On AOL, you just go keyword news groups. When you get in there, hit expert add, expert add, and put in alt dot fan dash. Oops, let me begin again. Alt dot fan dot art dash in the middle b e l l. Easy as that. Alt dot fan dot art dash in the middle b e l l. Like the phone company. Sorry to be associated with such a name. Cutting people off.
 
 [01:20:21] Art Bell:  
 And east of the Rockies, you're on the air. Good morning.
@@ -2133,7 +2133,7 @@ Right, right. But I, I guess it's puzzling what what would be the motivation to 
 Well, did you- do you- Well, yeah, but did you read? Have you ever read the actual contents of the note?
 
 [02:24:51] Caller 24:  
-I've I've heard about it.
+I've heard about it.
 
 [02:24:53] Art Bell:  
 When it first, I'll tell you what what I said when it first came out. I said, you know, this reads like it came out of the White House press office. You know.
@@ -2875,7 +2875,7 @@ But not not, not the pictures. I mean, I'm talking about the pictures.
 Yeah, even to some degree there, because there, there is continuing photography showing that tank continuing to pull back and showing clearly an item on it burning.
 
 [03:05:38] Caller 32:  
-That was a computerized digital enhancement. The, the actual video that she had was analog video, which can't...
+That was a computerized digital enhancement. The actual video that she had was analog video, which can't...
 
 [03:05:45] Art Bell:  
 Well, the reason you can't get anybody interested is because Linda Thompson hurt herself.

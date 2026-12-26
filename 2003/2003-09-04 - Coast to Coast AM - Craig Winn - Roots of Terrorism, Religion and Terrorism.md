@@ -392,7 +392,7 @@ Well, in the business world, Art, you've got a really a runaway train. You've ha
 Is this is this a new perversion of capitalism or has it you know has it always been this way?
 
 [00:50:53] Craig Winn:  
-It's gotten progressively worse, and the the interrelationship between the accountants, the lawyers, and the investment bankers, corporate boards, and and professional managers is is incestuous and it is and it is extraordinarily corrupt and and as an investor in public companies you really ought to be very careful because the only source of information for example is the is the analysts from the investment banking firm and almost all of them got their job by getting good grades in school none of them have a clue as to how to manage a business and the accountants that keep score can tell you how many trees are in the forest but they can't tell you if any of those trees are alive or not
+It's gotten progressively worse, and the interrelationship between the accountants, the lawyers, and the investment bankers, corporate boards, and and professional managers is is incestuous and it is and it is extraordinarily corrupt and and as an investor in public companies you really ought to be very careful because the only source of information for example is the is the analysts from the investment banking firm and almost all of them got their job by getting good grades in school none of them have a clue as to how to manage a business and the accountants that keep score can tell you how many trees are in the forest but they can't tell you if any of those trees are alive or not
 
 [00:51:39] Art Bell:  
 Now is this a view that you held prior to your Vapor billion, or did this come to you after the slide?
@@ -884,7 +884,7 @@ Meaning, if a religious leader calls for a jihad, you are an immediate soldier, 
 Yes, like what the Prophet Muhammad said, is that if any, this is the direct quote out of the Islamic Hadith or Sunnah. If any Islamic leader calls for jihad, you must go forth immediately.
 
 [01:35:03] Art Bell:  
-So you're you're saying that then a call for jihad is like a declaration of war.
+So you're saying that then a call for jihad is like a declaration of war.
 
 [01:35:08] Craig Winn:  
 That is correct.
@@ -1010,7 +1010,7 @@ Correct.
 Gee, what could be the reason? Well, maybe you just stated it you just you think we did the right thing and did it the wrong way or something no no no yeah but we do have control of the oil fields there right
 
 [01:42:25] Craig Winn:  
-We we do and and unfortunately we are not redirecting the the money intelligently no I I think what we did in in Iran was Iraq was was totally wrong in fact a lot of the reason I wrote *Tea with Terrorists* is I was convinced that we would behave this way in fact everything that I predicted that would go wrong in *Tea with Terrorists*, in Afghanistan, in Iraq, is going wrong. And I, I wanted to, to write a book and then speak out on why we shouldn't do this before we did it. You know, it's one thing to come out now and say we shouldn't be there because we're they're killing us and it's a Vietnam no-win scenario. It's an entirely different thing to explain the half a dozen reasons why this was a no-win game before we did it. And yes, I believe that we should not have gone. And it's not because I'm not pro-military. I think that the military is a very fine institution.
+We we do and and unfortunately we are not redirecting the money intelligently no I I think what we did in in Iran was Iraq was was totally wrong in fact a lot of the reason I wrote *Tea with Terrorists* is I was convinced that we would behave this way in fact everything that I predicted that would go wrong in *Tea with Terrorists*, in Afghanistan, in Iraq, is going wrong. And I, I wanted to, to write a book and then speak out on why we shouldn't do this before we did it. You know, it's one thing to come out now and say we shouldn't be there because we're they're killing us and it's a Vietnam no-win scenario. It's an entirely different thing to explain the half a dozen reasons why this was a no-win game before we did it. And yes, I believe that we should not have gone. And it's not because I'm not pro-military. I think that the military is a very fine institution.
 
 [01:43:19] Art Bell:  
 It is,

@@ -764,13 +764,13 @@ I you know I watch the trial daily. I think the prosecution is in gigantic troub
 Well, I've been I've been paying a lot of attention to it, and I just don't think that the prosecution did the homework very well on this thing. It I think they've blown it. I think it's their own fault.
 
 [01:24:10] Art Bell:  
-You know what? I really don't. I I lay the blame more on the LAPD than I do on the talent or the lack of it of the prosecution. Marcia Clark, much as I bitch about her, is actually a damn effective prosecutor. She's very very good at what she does. It's just that she's been ambushed in some cases by her own witnesses. Mark Fuhrman being the latest.
+You know what? I really don't. I lay the blame more on the LAPD than I do on the talent or the lack of it of the prosecution. Marcia Clark, much as I bitch about her, is actually a damn effective prosecutor. She's very very good at what she does. It's just that she's been ambushed in some cases by her own witnesses. Mark Fuhrman being the latest.
 
 [01:24:42] Caller 14:  
-I agree with you, but I I think that the research wasn't done. Naturally, that should have been done by the. Well,
+I agree with you, but I think that the research wasn't done. Naturally, that should have been done by the. Well,
 
 [01:24:49] Art Bell:  
-I I don't think Mark Fuhrman told them about the tapes. Do you?
+I don't think Mark Fuhrman told them about the tapes. Do you?
 
 [01:24:53] Caller 14:  
 No.
@@ -1026,7 +1026,7 @@ Okay, I know I want to get back on my subject. The reason why is because I'm rea
 That's fair answer. All right, back to what you were saying.
 
 [01:48:40] Caller 18:  
-My story is the master's house catches on fire on the plantation, and and the field Negroes are out in the field slaving around to the to the water buckets, and the house Negro, which which is what a a black conservative person is, is running around the house saying, "Massa, our house is burning," and that's the fallacy of trying to be a black conservative and not either either being of the philosophy somewhere around Farrakhan or of Jesse Jackson, and I'm somewhere in between. And the reason why I think Farrakhan makes some of the inflammatory statements he does, and I'll get in trouble for this with a lot of Muslims, is because I think most political leaders say things that they know that they know in their hearts aren't true to rally support, and I think a lot of the anti-Jewish things he says is because he's getting money from some of the people in the Middle East, and so of course he has to you know follow that line.
+My story is the master's house catches on fire on the plantation, and and the field Negroes are out in the field slaving around to the to the water buckets, and the house Negro, which which is what a black conservative person is, is running around the house saying, "Massa, our house is burning," and that's the fallacy of trying to be a black conservative and not either either being of the philosophy somewhere around Farrakhan or of Jesse Jackson, and I'm somewhere in between. And the reason why I think Farrakhan makes some of the inflammatory statements he does, and I'll get in trouble for this with a lot of Muslims, is because I think most political leaders say things that they know that they know in their hearts aren't true to rally support, and I think a lot of the anti-Jewish things he says is because he's getting money from some of the people in the Middle East, and so of course he has to you know follow that line.
 
 [01:49:35] Art Bell:  
 Well, I'll tell you, I sure would love to have you on if I can get him on.
@@ -2189,7 +2189,7 @@ Right.
 And your 16-bit virus protection programs don't work with Windows 95.
 
 [02:49:47] Art Bell:  
-Yeah, now I've heard that. Thank you for that virus protection. You know, I I once had a virus in my computer, Michelangelo. Actually, I've had it in there twice. And the present DOS system. I know a lot of eyes are glazing over out there, but this is a big event. Windows 95. The present DOS system, 6.2 or 2.2, whatever you've got has MSAV, which is a wonderfully effective virus eliminator. And I've heard people say, "Well, there is no virus protection in Windows 95." So if you do a lot of telecommunicating, you might have reason to be concerned. Now I don't know whether that's true or not, but that's second person who told me that. See, that makes me vacillate again. Do you see why I'm worried? Who wants a virus? Not me. Wildcard line, you're on the air.
+Yeah, now I've heard that. Thank you for that virus protection. You know, I once had a virus in my computer, Michelangelo. Actually, I've had it in there twice. And the present DOS system. I know a lot of eyes are glazing over out there, but this is a big event. Windows 95. The present DOS system, 6.2 or 2.2, whatever you've got has MSAV, which is a wonderfully effective virus eliminator. And I've heard people say, "Well, there is no virus protection in Windows 95." So if you do a lot of telecommunicating, you might have reason to be concerned. Now I don't know whether that's true or not, but that's second person who told me that. See, that makes me vacillate again. Do you see why I'm worried? Who wants a virus? Not me. Wildcard line, you're on the air.
 
 [02:50:40] Caller 37:  
 Radio Free America.
@@ -2279,7 +2279,7 @@ Recognize your card, huh?
 So I would recommend that people check out beforehand that they can get Windows 95 drivers for the equipment.
 
 [02:53:55] Art Bell:  
-Well. it's it'll be interesting to see how many people have the same exact problem. They supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank you, thank you very much for the call, sir. Thanks. A little problem. I'm going to put that one down. I too have a video card that gives me 16 million colors. You know, two megs of video RAM. And I know I'm kind of being chicken, but I'm one of those who I'm so happy with what I've got now that it's hard to imagine I I could be happier. My computers are running at the moment. You know, you get very angry at them, and it has not always been this way, but they're running very well. And so there's the old saying, "Don't fix it if it ain't broken," right? Well, it ain't broken. Nevertheless, the temptation to fix it remains. Windows 95 line, you're on the air.
+Well. it's it'll be interesting to see how many people have the same exact problem. They supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank you, thank you very much for the call, sir. Thanks. A little problem. I'm going to put that one down. I too have a video card that gives me 16 million colors. You know, two megs of video RAM. And I know I'm kind of being chicken, but I'm one of those who I'm so happy with what I've got now that it's hard to imagine I could be happier. My computers are running at the moment. You know, you get very angry at them, and it has not always been this way, but they're running very well. And so there's the old saying, "Don't fix it if it ain't broken," right? Well, it ain't broken. Nevertheless, the temptation to fix it remains. Windows 95 line, you're on the air.
 
 [02:54:59] Caller 39:  
 Hi, Art.
@@ -2465,7 +2465,7 @@ No, yeah, eight megs in both both computers, and I've got a 540 hard drive on bo
 Yeah, you'd be right.
 
 [03:02:45] Art Bell:  
-So, you know, I've got all I need, but I still I I can't, you know, I linger over the click continue, and I I can't make my finger do it.
+So, you know, I've got all I need, but I still I I can't, you know, I linger over the click continue, and I can't make my finger do it.
 
 [03:02:57] Caller 41 (Jim):  
 It just takes a while for the bugs to work out after it's been released to open.
@@ -2783,7 +2783,7 @@ Can you use the old DOS MSAV? Will it do you any good with Windows 95?
 It'll catch the viruses which it knows about today. The one thing with virus software in general is that virus software you always have to constantly upgrade it anyway because unfortunately there's jerks in the computer world who want to damage your machines for some kicks. I don't understand why, but that way. So that's with it there too. I mean, even under DOS, Windows 3.1.
 
 [03:14:49] Art Bell:  
-All right, sir. Listen, I I really appreciate the call. Thank you. That's obviously somebody on the inside. I've got a couple things I've got to do here. This has been fun. It's really tempting. You never know what I'll do when I get off the air here. You never know. I'm kind of hyped up about it.
+All right, sir. Listen, I really appreciate the call. Thank you. That's obviously somebody on the inside. I've got a couple things I've got to do here. This has been fun. It's really tempting. You never know what I'll do when I get off the air here. You never know. I'm kind of hyped up about it.
 
 [03:15:17] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -2837,7 +2837,7 @@ Well, that is indeed a new discovery because I had not heard that.
 Yeah, you know they can measure the magnetic resonances of whatever you're thinking about, apparently. Mm-hmm. And they put people in there and have them think about different things, and they can measure which parts of the brain are being used. And apparently they've got most of it all mapped.
 
 [03:16:24] Art Bell:  
-Well, that's news to me. Certainly news to me. And when did they manage to map the part that gives people special powers like precognition? I I hadn't heard that either.
+Well, that's news to me. Certainly news to me. And when did they manage to map the part that gives people special powers like precognition? I hadn't heard that either.
 
 [03:16:35] Caller 46 (Chris):  
 That well, you got me there.

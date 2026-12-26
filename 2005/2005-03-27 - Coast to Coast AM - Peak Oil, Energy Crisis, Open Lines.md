@@ -1030,7 +1030,7 @@ Oh, not good.
 Oh no, we would be in a deep depression.
 
 [01:18:40] Caller 14:  
-Oh yeah. Well, you know, we'd have to change some things, like go back to paper bags, and you know stuff like that, but you know Steven Greer has really-he's-he's got contacts, and from what he says,
+Oh yeah. Well, you know, we'd have to change some things, like go back to paper bags, and you know stuff like that, but you know Steven Greer has really-he's got contacts, and from what he says,
 
 [01:18:54] Art Bell:  
 I know. But that's the trouble, sir. So far, I really-I-I nobody has more respect for Steven Greer than myself, but I've hosted him on the show now for years, and he has been in search of the Holy Grail of energy, whether it has something to do or not with some sort of alien technology or some just some new technology that somebody in their basement has invented. He's been talking to people. He's had leads. He's been hot. He's been cold. He's had leads that have fallen apart. He's come on the show so excited he could hardly speak, and then been disappointed, and the Holy Grail has not yet appeared. International line, you're on the air. From where are you calling, please? If I push the button. Now you're on the air. Hello.
@@ -2759,7 +2759,7 @@ military-industrial complex was what he warned against.
 Yeah, and I think that these draconian beasts that have been conjuring up our and distorting our politics for the last several decades, and creating wars and strife and stuff, are the problem. If you took a few percent of your black project funding, you could build new refineries. You could fund fuel subsidies and technology for green energy. You could help everybody with the amount of money that those guys consume, free and clear of any congressional it seems discretion. And I really think
 
 [02:49:08] Art Bell:  
-Well, that's a pretty interesting comment to to contemplate. How many of the rest of you think that if we diverted some of that black money, you know, the money that goes for the very secret projects, that my God, there'd be a panacea of energy if we just took the money that went into those black projects and all those neat airplanes that we have and develop at Area 51 and elsewhere. Why the world would be a better place with energy to spare? I don't think so, but I do think a project, a Manhattan-like project, to begin to mitigate what's coming is in order. And I'm wondering day by day by day, when is it going to be announced? When is somebody going to show us the kind of leadership we know we need? Because this is coming. International Line, you're on the air. Hello.
+Well, that's a pretty interesting comment to contemplate. How many of the rest of you think that if we diverted some of that black money, you know, the money that goes for the very secret projects, that my God, there'd be a panacea of energy if we just took the money that went into those black projects and all those neat airplanes that we have and develop at Area 51 and elsewhere. Why the world would be a better place with energy to spare? I don't think so, but I do think a project, a Manhattan-like project, to begin to mitigate what's coming is in order. And I'm wondering day by day by day, when is it going to be announced? When is somebody going to show us the kind of leadership we know we need? Because this is coming. International Line, you're on the air. Hello.
 
 [02:50:01] Caller 35 (Mackenzie):  
 Hello.

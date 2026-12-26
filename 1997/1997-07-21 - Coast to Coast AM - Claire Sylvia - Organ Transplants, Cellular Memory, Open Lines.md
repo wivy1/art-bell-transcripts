@@ -2773,7 +2773,7 @@ I came to Hong Kong on June 25th to see the handover, and was there during all o
 Well, that's wonderful. Let me tell you what my impressions were when I was there. I it was amazing to me to sit and watch the highway and to watch all of the trucks and all of the commerce going back and forth. I was shocked at the amount of commerce going back and forth. Have you also noticed that?
 
 [02:50:05] Caller 36 (Betty Story):  
-In fact, I spent most of the afternoon today taping from my hotel window because I overlooked the border check, and I could watch the trucks going up over the hills in the New Territories. Yes. And of course, watching them come back, and they're simply-it's-it's like a train, almost. They're so close to each other, and it's just continual. It never stops.
+In fact, I spent most of the afternoon today taping from my hotel window because I overlooked the border check, and I could watch the trucks going up over the hills in the New Territories. Yes. And of course, watching them come back, and they're simply-it's like a train, almost. They're so close to each other, and it's just continual. It never stops.
 
 [02:50:29] Art Bell:  
 Well, when I came back from China, I was very chastened. I-I-I was almost afraid because I realized what China is going to be, and I think most Americans have no idea, unless they've been over there, what the world is facing as far as China's growth is concerned. Eventually, they will probably lead the world. Would you agree with that?

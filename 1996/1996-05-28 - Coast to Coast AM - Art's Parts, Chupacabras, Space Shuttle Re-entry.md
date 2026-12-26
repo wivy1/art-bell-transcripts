@@ -235,10 +235,10 @@ Huh.
 And I was allowed to make a phone call to my ex-wife. I spoke to her briefly for about two to three minutes, and then she cut me off. But it was basically I was trying to get her to let me talk to the children, and she he hawed around and she says, " Well, we're going to have to run up by our court system here. So call back in two days. And when I made that attempt, the FBI would not let me do it. They felt that it would be detrimental to their ongoing negotiations.
 
 [00:31:47] Art Bell:  
-All right. Well, when some negotiators went in, namely Bo Gritz, he he came out very discouraged, thinking it was probably going to end violently, and base and basically saying that he also had the impression that there were some, at least ten or possibly ten, inside that compound slash farmhouse, whatever it is, who were being held against their will. Do you have anything on that?
+All right. Well, when some negotiators went in, namely Bo Gritz, he came out very discouraged, thinking it was probably going to end violently, and base and basically saying that he also had the impression that there were some, at least ten or possibly ten, inside that compound slash farmhouse, whatever it is, who were being held against their will. Do you have anything on that?
 
 [00:32:14] Caller 3 (Steve):  
-When you say against your will, I think it's more through they're being more intimidated to stay in, more than physically held in. I I think I read where O'Grady said that at one point my ex-wife said that she thought maybe she ought to come out, and then she was immediately surrounded by several, all and a few the others, and reminding her of the oath she. Of the oath and stuff like that. Yeah. And I think I think when they're saying they're in there against their will, I believe it's through more through intimidation than than actually being physically forced to stay in there.
+When you say against your will, I think it's more through they're being more intimidated to stay in, more than physically held in. I think I read where O'Grady said that at one point my ex-wife said that she thought maybe she ought to come out, and then she was immediately surrounded by several, all and a few the others, and reminding her of the oath she. Of the oath and stuff like that. Yeah. And I think I think when they're saying they're in there against their will, I believe it's through more through intimidation than than actually being physically forced to stay in there.
 
 [00:32:54] Art Bell:  
 Okay. Well, the late news is the FBI has generators on the premises. They're all hooked up. they're ready to cut off power, which will cut off running water and a lot of other things, satellite and the rest of it. Do you think? I mean, what's your view? You're closer to this than I am. Is this going to end peacefully? Do you think? Are they going to finally come out if the FBI waits long enough, or is it going to end violently?
@@ -1116,7 +1116,7 @@ Thank you.
 And keep up the good work.
 
 [01:14:56] Art Bell:  
-All right, take care. This program you will determine as time goes on, is kind of a mishmash of many, many things. Does not, except when there's good reason to do it, concentrate on politics. Actually, there's pretty good reason to concentrate on it this morning, because whether or not you believe that this is going to lead to the president, this whole Whitewater thing, the perception of wrongdoing or connection to wrongdoing is absolutely, totally inescapable. The perception is there; the seed is planted. Kenneth Starr will continue to water the seed and try and make it grow into a full-blown scandal, and so with the convictions in Little Rock, as a matter of fact, a lot of people were surprised. Senator D'Amato, one of them, he he went on CNN last night. He he expressed shock. He thought there was going to be vindication for McDougal and company, and there was not. There was instead conviction, even of the governor of Arkansas. Now, does this connect directly, like the knee bone to the thigh bone? In other words, to the president? No, it doesn't. But there is a loose connection. There is a perception. Birds of a feather fly. You know, you know how that goes. East of the Rockies, you're on the air.
+All right, take care. This program you will determine as time goes on, is kind of a mishmash of many, many things. Does not, except when there's good reason to do it, concentrate on politics. Actually, there's pretty good reason to concentrate on it this morning, because whether or not you believe that this is going to lead to the president, this whole Whitewater thing, the perception of wrongdoing or connection to wrongdoing is absolutely, totally inescapable. The perception is there; the seed is planted. Kenneth Starr will continue to water the seed and try and make it grow into a full-blown scandal, and so with the convictions in Little Rock, as a matter of fact, a lot of people were surprised. Senator D'Amato, one of them, he went on CNN last night. He expressed shock. He thought there was going to be vindication for McDougal and company, and there was not. There was instead conviction, even of the governor of Arkansas. Now, does this connect directly, like the knee bone to the thigh bone? In other words, to the president? No, it doesn't. But there is a loose connection. There is a perception. Birds of a feather fly. You know, you know how that goes. East of the Rockies, you're on the air.
 
 [01:16:33] Caller 20 (Bob):  
 Yes, Bob from Houston.
@@ -3641,7 +3641,7 @@ Well, I
 And I think it's further delineated by the fact that you know the militia movement is is distancing itself from you know the the Justus Township people.
 
 [03:09:15] Art Bell:  
-Well, it seems to be now, but it it certainly was not in the beginning. I I appreciate your comments, and to some degree, you're correct. And I am glad that the militia movement is waking up, and I think the longer this goes on, the more facts that are known about the Freeman, the less danger there is. So I think the FBI, in a way, is right to have waited, and to have allowed the news and the media to catch up with what these freemen really are all, what they're all about. How it occurred: had the FBI moved quickly, there would not have been an education out there, and there would have been a lot of militia movements. It would have, sort of, as a reactionary thing, responded and gone to the rescue of the freemen, and there would have been real trouble. So, time is on the side of peace, in my opinion. On my shuttle reporting line, you're on the air.
+Well, it seems to be now, but it it certainly was not in the beginning. I appreciate your comments, and to some degree, you're correct. And I am glad that the militia movement is waking up, and I think the longer this goes on, the more facts that are known about the Freeman, the less danger there is. So I think the FBI, in a way, is right to have waited, and to have allowed the news and the media to catch up with what these freemen really are all, what they're all about. How it occurred: had the FBI moved quickly, there would not have been an education out there, and there would have been a lot of militia movements. It would have, sort of, as a reactionary thing, responded and gone to the rescue of the freemen, and there would have been real trouble. So, time is on the side of peace, in my opinion. On my shuttle reporting line, you're on the air.
 
 [03:10:20] Caller 58:  
 Hi, Art. How are you?
@@ -3858,10 +3858,10 @@ Yeah, and
 Because I we've talked to too many pathologists through Linda Moulton Howe, who have documented what this thing has done, and it's not dogs.
 
 [03:14:21] Caller 60 (Lance):  
-Yeah. Okay. Well, I sent you that article. Plus, also, I I believe I heard you mention one time that you were a hang glider.
+Yeah. Okay. Well, I sent you that article. Plus, also, I believe I heard you mention one time that you were a hang glider.
 
 [03:14:29] Art Bell:  
-Well, I I have done some hang gliding, yes, and broke my arm in the process.
+Well, I have done some hang gliding, yes, and broke my arm in the process.
 
 [03:14:34] Caller 60 (Lance):  
 Oh, crashed and burned, huh?
@@ -3903,7 +3903,7 @@ Well for one thing I'm not sure it's an end I just I I know that events are quic
 Do you think this in any way coincides with what a lot of Christians have thought about the coming of the Lord or the rapture the end the end of the world or if it somehow relates to it it's just a curiosity with me as a Christian. Something that's fascinated me.
 
 [03:16:34] Art Bell:  
-It could be that. It could be that. But I, you know, as an article of faith, I don't necessarily believe that. It it could be that could be what it's leading to. I I don't know.
+It could be that. It could be that. But I, you know, as an article of faith, I don't necessarily believe that. It it could be that could be what it's leading to. I don't know.
 
 [03:16:44] Caller 61 (Kevin):  
 But I'd ask you in in closing, what do you think that that you know? I'm 32 years old, and you're a lot older than I. What do you think has led us to where we are now? And if so, if is there anything we can do to change it, or are we somehow destined somehow to be participants in this one way or the other?

@@ -133,7 +133,7 @@ Well, Art, you sound kind of like I did back in 1973 or 74 down here when I real
 Well, you are, and I should tell the audience, an author. You have written something called the Cosmic Conspiracy and the Vindicator Scrolls. What are those books?
 
 [00:24:21] Stan Deyo:  
-Well, the the first book I wrote 18 years ago as kind of life insurance. I I name names, and they've never ever come back on me. I've talked about Teller, Maxfield, Sir John Williams, a lot of them that were involved in my particular intelligence group in the cover up, and I wrote that book so that they would know that I was prepared to tell that much, and would go further if they didn't get off my back, and so we came to a stalemate for 18 years. Now a lot of those guys are not even in power anymore, or if they are, they're they're not quite as strong as they used to be, and so I think it's probably time to say more.
+Well, the the first book I wrote 18 years ago as kind of life insurance. I name names, and they've never ever come back on me. I've talked about Teller, Maxfield, Sir John Williams, a lot of them that were involved in my particular intelligence group in the cover up, and I wrote that book so that they would know that I was prepared to tell that much, and would go further if they didn't get off my back, and so we came to a stalemate for 18 years. Now a lot of those guys are not even in power anymore, or if they are, they're they're not quite as strong as they used to be, and so I think it's probably time to say more.
 
 [00:25:00] Art Bell:  
 Well, okay, I would like you to be able to use your own words and tell us what you know exists and where it is. In other words, tell us as much as you can. And would you view yourself as putting yourself in danger right now by doing this?
@@ -163,7 +163,7 @@ The ones that I that I actually designed and drew papers up for the aeronautical
 I've talked with so many people about magnetic fields. It has been a lifelong fascination for me. I'm going to jump away ahead here because we're going to have to come back to the technical part. I'm going to jump ahead and ask you about one of the paragraphs you sent me in the email, and it is: I encourage you in your search for the truth in these matters, but I caution you to ask yourself: What do you do when you find out? Will you like the answer? Will you wish you had not found out? Why? Why? What did you mean by that? And please explain.
 
 [00:29:43] Stan Deyo:  
-Well, Art, there are some things that I do know about what is happening that are going. Once you find them out, and I I think you will, and a lot of other folks, you are going to find yourself very threatened in your lifestyle. Very threatened. So much so that you may wish you hadn't found out. I mean, you might just rather have lived in blissful ignorance rather than worry about what the implications of it are.
+Well, Art, there are some things that I do know about what is happening that are going. Once you find them out, and I think you will, and a lot of other folks, you are going to find yourself very threatened in your lifestyle. Very threatened. So much so that you may wish you hadn't found out. I mean, you might just rather have lived in blissful ignorance rather than worry about what the implications of it are.
 
 [00:30:13] Art Bell:  
 You know, Stan, you sound very much like somebody else that I've interviewed many times and who is a good friend of mine named John Lear. Do you know where or?
@@ -172,7 +172,7 @@ You know, Stan, you sound very much like somebody else that I've interviewed man
 John, I've never. I've talked to John a couple times on the phone, but I've never met him.
 
 [00:30:27] Art Bell:  
-Well, he he says much the same kind of thing, Stan. That you really ought to perhaps live your life day to day, enjoy your life, and there are some things that you'd be better off not knowing, and that is in essence what you are saying.
+Well, he says much the same kind of thing, Stan. That you really ought to perhaps live your life day to day, enjoy your life, and there are some things that you'd be better off not knowing, and that is in essence what you are saying.
 
 [00:30:41] Stan Deyo:  
 Yes,
@@ -181,7 +181,7 @@ Yes,
 I want to know these things, Stan.
 
 [00:30:44] Stan Deyo:  
-I appreciate that. I'm I as as I as I said to you, my concern is that the in in kind of good civic duty, some of the things that we might discuss, my might move some of your audience to do things that they shouldn't. I mean, like silly things like stockpiling, hoarding, and dropping out. And I I wouldn't want that to happen. This is it's difficult for me to figure out how to say it.
+I appreciate that. I'm I as as I as I said to you, my concern is that the in in kind of good civic duty, some of the things that we might discuss, my might move some of your audience to do things that they shouldn't. I mean, like silly things like stockpiling, hoarding, and dropping out. And I wouldn't want that to happen. This is it's difficult for me to figure out how to say it.
 
 [00:31:15] Art Bell:  
 All right, I let me put your mind at ease. I cannot imagine anything you would say that would be more startling than some of the things John Lear has said or some of the things Gordon Michael Scallion has said regarding Earth changes.
@@ -682,7 +682,7 @@ Yes, I have.
 The adjunct question would be, you know, Thomas Saine's dealings with France the Gulf War, getting nuclear reactors. Do you think he understands the relationship of Southern France and in Jerusalem, and has some insights into technologies that we may not want him to know?
 
 [01:14:30] Stan Deyo:  
-Actually, I'll probably get a hand slap for this, but I think so. I know that he he thought Hitler hung the moon. He studied everything about him, including his esoteric scientist. So yes, I think he does.
+Actually, I'll probably get a hand slap for this, but I think so. I know that he thought Hitler hung the moon. He studied everything about him, including his esoteric scientist. So yes, I think he does.
 
 [01:14:41] Art Bell:  
 All right, first time caller line. You are
@@ -703,7 +703,7 @@ Yes, I agree with Norio.
 Huh. And I wanted, I wanted you to address specifically the relationship of the government's involvement with what might be that particular aspect first, and then second, whether there is a dual aspect to the otherworldliness of the situation. And I'll just listen to it on the phone. Thanks. On the radio.
 
 [01:15:30] Stan Deyo:  
-Okay, thank you. If I understand correctly what you said, the the government's participation in this is a very confusing one at the moment. It is comprised of a lot of people of differing philosophies from the biblical aspect. There are a lot of us, including Norio, I think, that are seeing that the prophecies which speak of Babylon, the new Babylon of this age, does include the United States, if not particularly target the United States as the Babylon of this age, which is not a good thing because it tells people who are members of that community of Babylon to get out of it so they are not afflicted by the same judgments that are going to strike that land. Now, again, this is interpreting prophecy and code from a long time ago. We may be wrong, but that is where we're heading. That government, our government, U.S. government, may actually be in charge of the new Babylon, the confusion of this age. So, the second question, Art, can you remember the second question?
+Okay, thank you. If I understand correctly what you said, the government's participation in this is a very confusing one at the moment. It is comprised of a lot of people of differing philosophies from the biblical aspect. There are a lot of us, including Norio, I think, that are seeing that the prophecies which speak of Babylon, the new Babylon of this age, does include the United States, if not particularly target the United States as the Babylon of this age, which is not a good thing because it tells people who are members of that community of Babylon to get out of it so they are not afflicted by the same judgments that are going to strike that land. Now, again, this is interpreting prophecy and code from a long time ago. We may be wrong, but that is where we're heading. That government, our government, U.S. government, may actually be in charge of the new Babylon, the confusion of this age. So, the second question, Art, can you remember the second question?
 
 [01:16:29] Art Bell:  
 No, I'm sorry. I certainly can't.
@@ -748,7 +748,7 @@ Well, I think it has. I mean, there have been a lot of people, like Professor Ja
 Well, all right. So, how come you're not worried about being aced?
 
 [01:18:07] Stan Deyo:  
-I was in the beginning. I certainly I ran in this country when I broke with my controllers, and you know, grew a beard and used a couple of you know somewhat clever techniques to hide for a few months until I figured out how I was going to fight them. And then I came out and I published names. I I named names without any question about it. I named names and places and people, and to this day, I've never heard from them. They've gone to ground and tucked their tail between their legs because they don't want any publicity.
+I was in the beginning. I certainly I ran in this country when I broke with my controllers, and you know, grew a beard and used a couple of you know somewhat clever techniques to hide for a few months until I figured out how I was going to fight them. And then I came out and I published names. I named names without any question about it. I named names and places and people, and to this day, I've never heard from them. They've gone to ground and tucked their tail between their legs because they don't want any publicity.
 
 [01:18:33] Art Bell:  
 So, in other words, in other words, they figured once it's out, the best road is to leave you alone.
@@ -787,7 +787,7 @@ Certainly, I would advise you to enjoy your life and your families. But on the o
 In other words, that that's that's the best thing to look forward to because the the cataclysm that's coming is coming.
 
 [01:21:02] Stan Deyo:  
-There are things we haven't even begun to discuss about new money systems and things that I I know are in place and about to be put down on us across the planet that are again biblical prophecy and that is not a natural disaster. That's a man made catastrophe. There's just so many things that make it unbearable if you don't have a life after this. There's not a lot to look forward to.
+There are things we haven't even begun to discuss about new money systems and things that I know are in place and about to be put down on us across the planet that are again biblical prophecy and that is not a natural disaster. That's a man made catastrophe. There's just so many things that make it unbearable if you don't have a life after this. There's not a lot to look forward to.
 
 [01:21:28] Art Bell:  
 Okay, we're about out of time, Stan. Internet addresses are very difficult. Give it one more time.
@@ -1060,7 +1060,7 @@ Good morning. I'm calling from Houston.
 Yes, sir.
 
 [01:38:06] Caller 12:  
-My question is this: Is there anything that will correct the fact that the the ozone is depleting? Is there anything we can do? Will it ever get done? Are we just going to head on on the same course that we're we're having, where we're just going to deplete it entirely?
+My question is this: Is there anything that will correct the fact that the ozone is depleting? Is there anything we can do? Will it ever get done? Are we just going to head on on the same course that we're having, where we're just going to deplete it entirely?
 
 [01:38:24] Art Bell:  
 That's a tough question for a guy in the air conditioning business. You want go go ahead, Pat.
@@ -1928,7 +1928,7 @@ Well, no. Well, yes. No. The answer is the answer is yes and no. In other words,
 Huh. There's kind of a middle territory. The more more affiliates you have, then the greater a an ad rate you can charge for those people that advertise, right? Because you're reaching a bigger audience.
 
 [02:44:04] Caller 26 (Italian Stallion):  
-I see. Because and I think you're really great. I've been listening to you many years, but you know, I mean, and I think you know you're doing really a great job and everything, but but we have more commercials for one though, I think the commercials are just getting to the point where we're only hearing about 15 minutes of you, and the rest commercials. You know, I mean.
+I see. Because and I think you're really great. I've been listening to you many years, but you know, I mean, and I think you know you're doing really a great job and everything, but we have more commercials for one though, I think the commercials are just getting to the point where we're only hearing about 15 minutes of you, and the rest commercials. You know, I mean.
 
 [02:44:23] Art Bell:  
 Well, it's not what I did this morning. Was I spread the commercials? Uh huh. I spread the commercials from the beginning of the show because I had, you know, I mean, I was sitting talking to a guy in Australia forever.

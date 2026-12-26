@@ -452,7 +452,7 @@ Right.
 So I just thought I would mention that. That that's another source.
 
 [00:53:01] Prudence Calabrese:  
-That's correct. Yeah, and many amateur astronomers have have noted all sorts of anomalies with Hale-Bopp, as far as the corona, the path, objects near Hale-Bopp. Now, we haven't done a scientific astronomical study on Hale-Bopp at the Farsight Institute. So all the most of those stories are just really anecdotal evidence. But but these photographs that we have here, you know, are are are they're just irrefutable. It's just there. It's not a star.
+That's correct. Yeah, and many amateur astronomers have have noted all sorts of anomalies with Hale-Bopp, as far as the corona, the path, objects near Hale-Bopp. Now, we haven't done a scientific astronomical study on Hale-Bopp at the Farsight Institute. So all the most of those stories are just really anecdotal evidence. But these photographs that we have here, you know, are are are they're just irrefutable. It's just there. It's not a star.
 
 [00:53:32] Art Bell:  
 No.
@@ -634,7 +634,7 @@ Back now to Prudence Calabrese. Prudence, are you there?
 I'm here, Art.
 
 [01:03:12] Art Bell:  
-Good. She is in Atlanta, and I'm going to give you a little bit of raw reaction that we're getting from the audience. Okay. For example, Art, we at the IR, the Art Bell IRC channel, are all just about saying this must be definitely a hoax, simply because of the moral necessity of showing the photographs on the net, grossly outweighing the need for one man's reputation. If this were me, I would with no question post these and show the world the proof of the existence of others. If not, this will just become another Roswell. Let's address that. Number one, what are the moral imperatives? This is very serious information, Prudence, and what are the moral imperatives? Is this man's reputation more important than getting this out right away? I've got the photographs. You've got them. Professor Brown has got them. Just about everybody's got them, and and we're not releasing them. So we really need to address that. Where are the moral imperatives?
+Good. She is in Atlanta, and I'm going to give you a little bit of raw reaction that we're getting from the audience. Okay. For example, Art, we at the IR, the Art Bell IRC channel, are all just about saying this must be definitely a hoax, simply because of the moral necessity of showing the photographs on the net, grossly outweighing the need for one man's reputation. If this were me, I would with no question post these and show the world the proof of the existence of others. If not, this will just become another Roswell. Let's address that. Number one, what are the moral imperatives? This is very serious information, Prudence, and what are the moral imperatives? Is this man's reputation more important than getting this out right away? I've got the photographs. You've got them. Professor Brown has got them. Just about everybody's got them, and we're not releasing them. So we really need to address that. Where are the moral imperatives?
 
 [01:04:17] Prudence Calabrese:  
 Well, it's always a tough call to make, and it's something that journalists, for example, have to do all the time because they have all sorts of sources that that are secret that they do not disclose because of what could potentially happen to the source. But sometimes a journalist will come up with a piece of information from a source that he or she doesn't want to disclose, and they feel that this information is so important that they need to put it out there right away. No matter what.
@@ -679,10 +679,10 @@ But
 I can't answer that at this time.
 
 [01:07:12] Art Bell:  
-All right. One other thing the audience should know, and I I believe that I'm on firm ground here, but this astronomer has agreed, has he not, to come on this program either immediately prior to or after the news conference that he plans to hold next week, is that correct?
+All right. One other thing the audience should know, and I believe that I'm on firm ground here, but this astronomer has agreed, has he not, to come on this program either immediately prior to or after the news conference that he plans to hold next week, is that correct?
 
 [01:07:31] Prudence Calabrese:  
-He has given an indication that he would be willing to do that. He, after he was contacted by us, asking if he or anyone he knows has seen any abnormalities with Hale-Bopp, it caused him to look further at the data that he's collected and things that he had been hearing through the rumor mill. And and as a result, he's started collecting all this data that shows that there is something clearly there. And he is actually quite quite grateful that this was brought to his attention. And so he he said that he would be willing to speak on the show after or perhaps before his conference, depending on what he and his colleagues decide to do.
+He has given an indication that he would be willing to do that. He, after he was contacted by us, asking if he or anyone he knows has seen any abnormalities with Hale-Bopp, it caused him to look further at the data that he's collected and things that he had been hearing through the rumor mill. And as a result, he's started collecting all this data that shows that there is something clearly there. And he is actually quite quite grateful that this was brought to his attention. And so he said that he would be willing to speak on the show after or perhaps before his conference, depending on what he and his colleagues decide to do.
 
 [01:08:17] Art Bell:  
 All right. If you were to advise him now, if you were to give him advice, with this story breaking and Prudence, it's not going to last very long.
@@ -805,7 +805,7 @@ Relation to the Earth, and at that at that point, you know, Hale-Bopp is still s
 123 million miles. Correct.
 
 [01:13:49] Prudence Calabrese:  
-Exactly. That that we wouldn't we we would be able to see it visually, but but it wouldn't have that kind of effect on Earth. Now, we don't know if this object is going to disappear. it it sometimes is seen, sometimes it isn't seen. We we don't know if it's going to change its course all of a sudden and go somewhere else, or if it's going to come closer. and we we don't understand the complete nature of this object. It could be something that that breaks apart into multiple pieces as well. There are just so many unknowns that it it is just impossible to predict what this thing is going to do.
+Exactly. That that we wouldn't we we would be able to see it visually, but it wouldn't have that kind of effect on Earth. Now, we don't know if this object is going to disappear. it it sometimes is seen, sometimes it isn't seen. We we don't know if it's going to change its course all of a sudden and go somewhere else, or if it's going to come closer. and we we don't understand the complete nature of this object. It could be something that that breaks apart into multiple pieces as well. There are just so many unknowns that it it is just impossible to predict what this thing is going to do.
 
 [01:14:32] Art Bell:  
 All right, you are also a trained remote viewer. Aside from your scientific background, you're a trained remote viewer. Are you comfortable that this object has benign intentions?
@@ -820,7 +820,7 @@ So this seems to fit what a lot of other people are coming up with as well.
 All right, are there any observed anomalies with Hale-Bopp itself? If you disregard the behavior of the object with it for just a second, does Hale-Bopp otherwise appear to be the normal, fairly normal comet that it is, or are there anomalies associated with the comet itself?
 
 [01:16:01] Prudence Calabrese:  
-Now that's a good question because that that's a a question that's difficult to answer. Now every comet has its own personality, really, and it's in its own little strange quirks in behavior. And Hale-Bopp has certainly had had plenty of those. People have observed different chunks coming off the nucleus. People have observed the the corona shrinking and then growing. Back in areas before the sun would have been working on on it, so so there's been some some strange anomalies there. There have been some reported anomalies as far as the path of Hale-Bopp, which seems to indicate that there it could be under the gravitational influence of some larger object at certain times. But these are this this all this evidence is is still pretty slim with what's been released.
+Now that's a good question because that that's a question that's difficult to answer. Now every comet has its own personality, really, and it's in its own little strange quirks in behavior. And Hale-Bopp has certainly had had plenty of those. People have observed different chunks coming off the nucleus. People have observed the the corona shrinking and then growing. Back in areas before the sun would have been working on on it, so so there's been some some strange anomalies there. There have been some reported anomalies as far as the path of Hale-Bopp, which seems to indicate that there it could be under the gravitational influence of some larger object at certain times. But these are this this all this evidence is is still pretty slim with what's been released.
 
 [01:16:56] Art Bell:  
 Did Hale-Bopp have a corona before it should have? Now comets, I'm not an astronomer, but my understanding is, coronas come from pieces of the comet, literally boiling off as they near the sun. Isn't that?
@@ -928,10 +928,10 @@ Oh well, we've been interested in remote viewing and and on all sorts of things 
 And for Professor Brown.
 
 [01:26:26] Prudence Calabrese:  
-And for Professor Brown, I I admire him very much for coming forward with this information, really with the entire remote viewing, and then with Cosmic Voyage that that he has, because that that put his career on the line, and and so far it's been okay. Emory University, thankfully has has a a reputation for allowing all sorts of academic inquiry, so he's so far he's been doing okay. Although there's been a lot a lot of we've received a lot of flack for some of the information we've put out, but we're standing by our remote viewing results, and just expecting that in the in the end, in the future, that those results will speak for themselves.
+And for Professor Brown, I admire him very much for coming forward with this information, really with the entire remote viewing, and then with Cosmic Voyage that that he has, because that that put his career on the line, and and so far it's been okay. Emory University, thankfully has has a a reputation for allowing all sorts of academic inquiry, so he's so far he's been doing okay. Although there's been a lot a lot of we've received a lot of flack for some of the information we've put out, but we're standing by our remote viewing results, and just expecting that in the in the end, in the future, that those results will speak for themselves.
 
 [01:27:10] Art Bell:  
-All right. I want my audience to understand. I do not have the name of this professor. I want to level with my audience. I I know the university,
+All right. I want my audience to understand. I do not have the name of this professor. I want to level with my audience. I know the university,
 
 [01:27:21] Prudence Calabrese:  
 Right?
@@ -1006,7 +1006,7 @@ In dealing with that, we all did. Yeah, you bet.
 I bet you did. And so I have a lot of respect for you on that level. And I, you know, it's just a matter of reassuring your listeners on that, I believe. And that's just what I really want to touch base with you guys on.
 
 [01:30:30] Prudence Calabrese:  
-All right. And Jeff, one thing that I'd like to to bring up is that there have been rumors that other other people also have some type of confirmation that there is an object out there, and we're hoping that that this is going to give them enough courage to, at the very least, pass their information on to someone who's willing to come forward with the information. So
+All right. And Jeff, one thing that I'd like to bring up is that there have been rumors that other other people also have some type of confirmation that there is an object out there, and we're hoping that that this is going to give them enough courage to, at the very least, pass their information on to someone who's willing to come forward with the information. So
 
 [01:30:56] Caller 1 (Jeff):  
 Yeah, well, if this information is all correct, I think it's a it's a wonderful thing. I really do. I have no fear, and I think people need to be relieved of their fear.
@@ -1090,7 +1090,7 @@ That's Absolutely, because the comet will be completely visible to the naked eye
 What kind of reaction do you expect from a lot of the astronomical community now, Prudence?
 
 [01:36:31] Prudence Calabrese:  
-Right now, I I fully expect at least in this interim period before people step forward with their information, I expect a lot of disbelief out in the open, at any rate, and a lot of people saying that this cannot possibly be true. That they themselves haven't seen this. That they themselves haven't heard about this. But there will be some people that really won't say anything at all, and and these will be the people that that that know what's going on.
+Right now, I fully expect at least in this interim period before people step forward with their information, I expect a lot of disbelief out in the open, at any rate, and a lot of people saying that this cannot possibly be true. That they themselves haven't seen this. That they themselves haven't heard about this. But there will be some people that really won't say anything at all, and these will be the people that that that know what's going on.
 
 [01:37:06] Art Bell:  
 All right. I've got the photographs. I'm not an astronomer. I'm not good at interpreting what I see. Clearly, the comet, the corona are visible. The object behind Hale-Bopp is clearly visible, almost meshed or I'm not sure how to put this, but the the light from the object is so bright that it seems to be actually almost overcoming the light from Hale-Bopp itself-is that a good assessment?
@@ -1231,7 +1231,7 @@ Also, the comet is supposed to be coming close to Earth in the beginning of Apri
 Oh, these are both very good questions. Yes. All right. So in April, what will our sky look like? In all likelihood, Prudence,
 
 [01:44:54] Prudence Calabrese:  
-You'll be able to see Hale-Bopp, and it should be very visible to to just about anybody, and if this object traveling with it were to maintain its present brightness, you would you would see it. It would be very bright in the sky, and it would appear almost as a another sun. Not not quite that bright, but there would be a very large luminous object with the comet. You may not even be able to see the comet.
+You'll be able to see Hale-Bopp, and it should be very visible to just about anybody, and if this object traveling with it were to maintain its present brightness, you would you would see it. It would be very bright in the sky, and it would appear almost as a another sun. Not not quite that bright, but there would be a very large luminous object with the comet. You may not even be able to see the comet.
 
 [01:45:26] Art Bell:  
 Would it be brighter than the moon?
@@ -1315,7 +1315,7 @@ Absolutely.
 Okay, then the question then is begged: Why are you coming forward? You can only answer for yourself. I know, but why are you coming forward now? If those are the consequences.
 
 [01:50:33] Prudence Calabrese:  
-I don't think that those need to be the consequences. I think that the government really doesn't understand the the stamina and the and the courage of its own people. I I believe that the beings operating this object are not hostile, and that they're coming to to bring something to us that we need, and that, and sure. There, when whenever there isn't a big event or an announcement, there will be chaos. But I believe that that after the initial shock, that people will come to accept it. I mean, people have had to accept all sorts of things throughout human history, and I believe that this will really be no different. That there will be an initial shock, but then people will bounce back.
+I don't think that those need to be the consequences. I think that the government really doesn't understand the the stamina and the and the courage of its own people. I believe that the beings operating this object are not hostile, and that they're coming to bring something to us that we need, and that, and sure. There, when whenever there isn't a big event or an announcement, there will be chaos. But I believe that that after the initial shock, that people will come to accept it. I mean, people have had to accept all sorts of things throughout human history, and I believe that this will really be no different. That there will be an initial shock, but then people will bounce back.
 
 [01:51:24] Art Bell:  
 All right. On balance, then, as far as you're concerned, more important to know than not know.
@@ -1350,7 +1350,7 @@ Well, I'll be faced with my own decision. Each one of us that now possesses thes
 Okay, Prudence.
 
 [01:52:29] Prudence Calabrese:  
-Yeah, yeah, absolutely. At this point, we at the Farsight Institute have have given our word that we would not release any of his information while he's in the process of collecting more data and analyzing it. And and he thought that that would take around a week to do until he he thought that that would be the point at which he would feel comfortable. Okay. And we'll be continuing to talk with him. And he may, if he decides to wait longer, he may decide to release the photograph. We're really not sure at this point.
+Yeah, yeah, absolutely. At this point, we at the Farsight Institute have have given our word that we would not release any of his information while he's in the process of collecting more data and analyzing it. And and he thought that that would take around a week to do until he thought that that would be the point at which he would feel comfortable. Okay. And we'll be continuing to talk with him. And he may, if he decides to wait longer, he may decide to release the photograph. We're really not sure at this point.
 
 [01:53:04] Caller 7:  
 Okay. And my second question is, calling. I'm calling from Nebraska, Kearney, or we're in the middle of the of the United States. What part of the sky will we be able to see the comet in April?
@@ -1389,7 +1389,7 @@ And in her findings, I found them very similar to your previous show that you ha
 Oh, that's a very good question, Prudence. Is that accurate? Is the remote viewing data that you have showing that there is an overwhelming lack of emotion, or what?
 
 [01:54:35] Prudence Calabrese:  
-Well, the target for these sessions was the object itself, and not the intelligence behind it, because we weren't sure what this object was when we targeted it, and and so when you target an object, you're going to be focusing on the object itself. Now, if we had targeted the being, then we would have probably gotten whatever emotions that they're carrying. But the object itself, if it's a mechanical structure of some sort, to have a lack of emotion would would make sense.
+Well, the target for these sessions was the object itself, and not the intelligence behind it, because we weren't sure what this object was when we targeted it, and so when you target an object, you're going to be focusing on the object itself. Now, if we had targeted the being, then we would have probably gotten whatever emotions that they're carrying. But the object itself, if it's a mechanical structure of some sort, to have a lack of emotion would would make sense.
 
 [01:55:10] Caller 8 (Chris):  
 Okay. Well, I just read the reports and on the website, and also listened, and it said that it was it was like in a matrix of thoughts, and that it was not just an object; it also had a a sentience to it, but that it lacked emotion. But anyway, another point I was going to make is that two things. First off, is that it seems to be going to uncover some type of the truth here, or has knowledge that it wants to reveal?
@@ -1398,7 +1398,7 @@ Okay. Well, I just read the reports and on the website, and also listened, and i
 Right.
 
 [01:55:37] Caller 8 (Chris):  
-And another thing is that it's you say it emits light, and as time goes by, terms are forgotten what they mean. But but one term I wanted to let people know about is apocalypse means to uncover or expose the truth. That's the actual meaning, and the Latin root or what Lucifer means in Latin is light bearer, and that's pretty much all the points that I wanted to make.
+And another thing is that it's you say it emits light, and as time goes by, terms are forgotten what they mean. But one term I wanted to let people know about is apocalypse means to uncover or expose the truth. That's the actual meaning, and the Latin root or what Lucifer means in Latin is light bearer, and that's pretty much all the points that I wanted to make.
 
 [01:56:02] Art Bell:  
 All right, caller, I have one question for you before we cut you loose here.
@@ -1533,7 +1533,7 @@ No, no, no. I've never communicated directly with him. I thought about doing it,
 All right. Well, this is also worth saying for the sake of the audience, Whitley, who's probably they're all sitting back saying, "Oh, come on, Whitley." When you first heard about this astronomer, you began an immediate investigation on your own, separate, separate from before you would go public on something like this. Obviously, and you confirmed you know who this astronomer is.
 
 [02:08:28] Whitley Strieber:  
-Yeah, he exists, all right. And I think that his data is probably really pretty good. I'd be surprised if if this data was was proved conclusively to be incorrect. I think there's reason to expect that even if the community of astronomers or the space scientists at NASA or somebody like that who might have a vested interest throw up a lot of flack about this, the fact remains is, it's real and the public, us, we can react to it in a sane manner. Even if that unfortunately doesn't happen in the, in the scientific culture. Only I must tell you that, I the scientific culture has been changing a lot just as in recent years. People are are not stupid. They wake. They know something's going on out there, and even even people within the sciences are well aware of that, and they see the sort of orchestrated denial that takes place, and they just a lot of people, who I would never have expected would be getting into contact with me, have been calling me, writing me, or coming up to me at conferences and things, and. they're you know they're interested that they realize there's something on going on here, and I think now that this is probably going to cause the the pendulum to really swing because a lot of scientists are going to just say to themselves, well, listen, we're we can't go on ignoring this data here. This is this is a mistake, and we've got to change things. And and I think that probably there's going to be a groundswell of interest as soon as this data gets out, as long as it's presented in a very coherent way.
+Yeah, he exists, all right. And I think that his data is probably really pretty good. I'd be surprised if if this data was was proved conclusively to be incorrect. I think there's reason to expect that even if the community of astronomers or the space scientists at NASA or somebody like that who might have a vested interest throw up a lot of flack about this, the fact remains is, it's real and the public, us, we can react to it in a sane manner. Even if that unfortunately doesn't happen in the, in the scientific culture. Only I must tell you that, I the scientific culture has been changing a lot just as in recent years. People are are not stupid. They wake. They know something's going on out there, and even even people within the sciences are well aware of that, and they see the sort of orchestrated denial that takes place, and they just a lot of people, who I would never have expected would be getting into contact with me, have been calling me, writing me, or coming up to me at conferences and things, and. they're you know they're interested that they realize there's something on going on here, and I think now that this is probably going to cause the the pendulum to really swing because a lot of scientists are going to just say to themselves, well, listen, we're we can't go on ignoring this data here. This is this is a mistake, and we've got to change things. And I think that probably there's going to be a groundswell of interest as soon as this data gets out, as long as it's presented in a very coherent way.
 
 [02:10:20] Art Bell:  
 So number one, you know who the astronomer is. You know the university at which he teaches,
@@ -1557,13 +1557,13 @@ Well, there has to be a press conference. I think. I think he's morally obligate
 Well, all right. That's the question. Now, you and I had a conversation early in the day, Whitley. We've all got our necks out a little on this one, or a lot. And if a week goes by, or a week and a half, or two weeks, or whatever, and there's no news conference, and for whatever his reasons he's decided not to go public, will you?
 
 [02:12:12] Whitley Strieber:  
-Well, I think I'll cross that bridge when I come to it. My inclination would be that that it would be, in a larger moral sense, necessary to to do that.
+Well, I think I'll cross that bridge when I come to it. My inclination would be that that it would be, in a larger moral sense, necessary to do that.
 
 [02:12:27] Art Bell:  
 I agree.
 
 [02:12:28] Whitley Strieber:  
-I don't think that I don't think that we have a right to hide this from the public. And if he he needs to get his ducks in a row, that's that's fine. But at the same time, this is arguably the single most important piece of information, an event in human history, and it's time to quit playing games with it, and for the intelligence community to quit playing these silly, childish games of keeping it secret.
+I don't think that I don't think that we have a right to hide this from the public. And if he needs to get his ducks in a row, that's that's fine. But at the same time, this is arguably the single most important piece of information, an event in human history, and it's time to quit playing games with it, and for the intelligence community to quit playing these silly, childish games of keeping it secret.
 
 [02:12:58] Art Bell:  
 Any doubt in your mind, but that the government is well aware of this object.
@@ -1590,7 +1590,7 @@ Precisely.
 So it's got to have a low mass. One of the guys looked at this, said to me, you know, in the context of this, looking at these two objects, this is some kind of an assemblage here. this is something that's structured. Someone's the two things are together. The spaceship. It's not just the object. Isn't just following the comet. The comet is part of the whole system. And what the comet actually is, and and and and and may be doing, or what the whole thing may be doing, we don't know. Like another man said to me, well, what if it's a creature?
 
 [02:16:04] Whitley Strieber:  
-I mean, we don't know what it may be. It's a a single creature, like one of the listeners early on suggested that possibility. Another one said, well, Lucifer, the bringer of light, and I think that people in the fundamentalist Christian community will have a lot of trouble with this object for that reason.
+I mean, we don't know what it may be. It's a single creature, like one of the listeners early on suggested that possibility. Another one said, well, Lucifer, the bringer of light, and I think that people in the fundamentalist Christian community will have a lot of trouble with this object for that reason.
 
 [02:16:26] Art Bell:  
 I know. What is your take on it now, Professor Brown, and Prudence both seem to feel that it is entirely benign, beneficial to us, coming to help us. You and I have had private conversations. Yeah. Might as well air these. Yeah. I'm not altogether sure that is the case. I'm not a remote viewer, and even you have wondered, though you think it's benign, there's a little area of wonder, isn't there, about whether it may not be.
@@ -1710,7 +1710,7 @@ We don't know. First of all, we don't know what the object is. It could be a sta
 How about your sense, Whitley? Your personal sense? We talked on the phone privately before the program. We both express the same sense, strong sense that something big is about to happen.
 
 [02:34:21] Whitley Strieber:  
-Yeah, I have in all of my experience from the very first. There's been this what I call the sense of incipience, the feeling that something's about to to break, and I learned to just live with it because it didn't ever nothing ever broke. You know, I'd wait and it didn't break, and so I'd keep waiting. But this time is different. There are things building in too many different areas. For example, before this all started, I received a clear communication from the visitors through Raven Dana, a friend in Cleveland who's been mentioned in my books and has had a lot of close encounters. Very, she's a real adept at close encounter. She's quite good at it, and she said this message was. And the I won't go into the details because it's not necessary. But there were reasons why I believed. For example, I was at Mass, and I will tell a little bit of this. I think the listeners are owed that. I was at Mass, and I had a very powerful feeling of the presence of the Grays. I often pray for them. I mean, because if they're bad, they need it, and if they're good, they'll like it. So
+Yeah, I have in all of my experience from the very first. There's been this what I call the sense of incipience, the feeling that something's about to break, and I learned to just live with it because it didn't ever nothing ever broke. You know, I'd wait and it didn't break, and so I'd keep waiting. But this time is different. There are things building in too many different areas. For example, before this all started, I received a clear communication from the visitors through Raven Dana, a friend in Cleveland who's been mentioned in my books and has had a lot of close encounters. Very, she's a real adept at close encounter. She's quite good at it, and she said this message was. And the I won't go into the details because it's not necessary. But there were reasons why I believed. For example, I was at Mass, and I will tell a little bit of this. I think the listeners are owed that. I was at Mass, and I had a very powerful feeling of the presence of the Grays. I often pray for them. I mean, because if they're bad, they need it, and if they're good, they'll like it. So
 
 [02:35:30] Art Bell:  
 If they're bad, we need it.
@@ -1899,7 +1899,7 @@ Oh, well, good.
 I had an experience that lured me towards your books. I had a light, a strobe light that took control of me and gave me paralysis. Can you give me some insight on that? And why aren't you talking about the benevolent side of the aliens?
 
 [02:52:30] Whitley Strieber:  
-Well, I think I am talking about the benevolent side, really. I mean, I don't, I don't want to ignore the the other side of it, but at the same time, like my new book, The Secret School, is it's called The Secret School: Preparation for Contact. Why it happens to be coming out at the same time this object is coming in, I don't know. But I mean, sometimes you think that this whole thing is kind of already woven together by somebody. But what it's about is about the positive side of the the experience, which is the part of becoming a companion to them, and also therefore for mankind to become a cosmic being, to begin to learn to to use the part of our mind that lives outside of time, and to really wake up into a newer, into a new, much more potent and much more alive level of humanity. It's ironic in a way that the book is about about returning to the to the innocence of childhood and taking the wisdom of the adult with you, so that you can see see with an adult's wisdom, but the open eyes of a child. That apparently is the stance that they're looking for as we come into closer contact with them. And there's nothing negative about that. It's a terribly positive thing, I think.
+Well, I think I am talking about the benevolent side, really. I mean, I don't, I don't want to ignore the other side of it, but at the same time, like my new book, The Secret School, is it's called The Secret School: Preparation for Contact. Why it happens to be coming out at the same time this object is coming in, I don't know. But I mean, sometimes you think that this whole thing is kind of already woven together by somebody. But what it's about is about the positive side of the the experience, which is the part of becoming a companion to them, and also therefore for mankind to become a cosmic being, to begin to learn to use the part of our mind that lives outside of time, and to really wake up into a newer, into a new, much more potent and much more alive level of humanity. It's ironic in a way that the book is about about returning to the to the innocence of childhood and taking the wisdom of the adult with you, so that you can see see with an adult's wisdom, but the open eyes of a child. That apparently is the stance that they're looking for as we come into closer contact with them. And there's nothing negative about that. It's a terribly positive thing, I think.
 
 [02:53:56] Art Bell:  
 Right, Whitley, you know who this astronomer is. If you were able to talk to him, and at some point, no doubt you're going to be able to, and I'm sure you've been tempted to try, and were to give him advice at this point, with what we've already done, how would you advise him?
@@ -1923,7 +1923,7 @@ He has an overwhelming moral obligation to present his data to the public. I thi
 If he doesn't, Whitley, then the the moral obligation is going to shift to yourself, myself, Courtney and Prudence.
 
 [02:57:00] Whitley Strieber:  
-Think at that point we have to present the data as best we can, and and hope that the scientific community wakes up to its obligation before God and man, which is quite clear and quite overwhelming.
+Think at that point we have to present the data as best we can, and hope that the scientific community wakes up to its obligation before God and man, which is quite clear and quite overwhelming.
 
 [02:57:16] Art Bell:  
 All right, first time caller line, you're on the air with Whitley Strieber. Hello.
@@ -1965,7 +1965,7 @@ I feel exactly the same way. I think that the moral imperative is overwhelming. 
 It can't slip through the cracks.
 
 [03:02:06] Whitley Strieber:  
-It can't. No, no, no. It can't slip through the cracks because even if it amounts to no more than this thing making an extraordinary display across space as as as it moves behind the Hale-Bopp comet on some unimaginable errand that it's engaged in that has nothing to do with us. Nevertheless, mankind can grow tremendously by acknowledging that it's there. I'm hoping that our meditation will enable us to get as much out of this experience as possible, and that even then, if it was on some errand that had nothing to do with us, it might at least leave us a few a few glimmers to to add to our own store of consciousness.
+It can't. No, no, no. It can't slip through the cracks because even if it amounts to no more than this thing making an extraordinary display across space as as as it moves behind the Hale-Bopp comet on some unimaginable errand that it's engaged in that has nothing to do with us. Nevertheless, mankind can grow tremendously by acknowledging that it's there. I'm hoping that our meditation will enable us to get as much out of this experience as possible, and that even then, if it was on some errand that had nothing to do with us, it might at least leave us a few a few glimmers to add to our own store of consciousness.
 
 [03:02:53] Art Bell:  
 All right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell. Good evening.
@@ -1986,7 +1986,7 @@ Well, I'm used to that.
 Oh yeah, I mean, you know, and I'll come in say, oh, you never believe what I heard on Art Bell, and it's like, oh brother, here we go again. Yeah. But if I were in your position, and I, you know, I would definitely go public. And if I were a head of a nation, if I were president of the United States, I would certainly go to the people and say, this is the time, you know, get ready, folks. You're know yourself. but I have a question for Art and Whitley. All right, Art, I want to know if out of all this, has Ed Dames said anything, or has he been contacted about it?
 
 [03:03:56] Art Bell:  
-All right, nary a word from Ed yet, but I I rather suspect we will hear from him.
+All right, nary a word from Ed yet, but I rather suspect we will hear from him.
 
 [03:04:01] Caller 13 (David):  
 Okay.
@@ -2043,7 +2043,7 @@ Well, we've only got time for a couple, so pick out the important ones.
 I'll do my best. starting first, there's a whole bunch of stuff preparing to happen. I think you know it just as well as everybody else listening here does. And I myself, I'm kind of fearful about what modern society is going to do when they get a hold of all this information and it starts being known and broadcasted around most of the major forms of media. I was hoping that maybe somehow through you and your ability to transmit over the airways, could come up with a, I don't know, maybe a a guiding force, you know, some place where people could could contact each other and come up with a plan on what to do when this all hits the fan.
 
 [03:07:33] Art Bell:  
-Well, you know, I I don't know what's going to happen now. It may well be that Whitley, myself, Professor Brown, Prudence may all be strung up publicly, and I'm
+Well, you know, I don't know what's going to happen now. It may well be that Whitley, myself, Professor Brown, Prudence may all be strung up publicly, and I'm
 
 [03:07:46] Caller 14 (Andy):  
 Sure that you will.
@@ -2226,7 +2226,7 @@ We have no idea if it's connected.
 Oh, I see.
 
 [03:15:38] Whitley Strieber:  
-Okay. The object the object is coming in from deep space behind the Hale-Bopp comet. It's substantially larger than the Earth, perhaps as much as four times larger. It is luminescent in the sense that it is shining from within, from energy within it. We don't think it has a very high mass content because the Hale-Bopp comet is not reacting to it as if it had a lot of gravity. But but obviously the comet is reacting to it to to some degree. We feel from the fact that there are radio signals and apparently light flashes coming from it that that it may be and probably is under intelligent intelligent control. Theoretically, it may be hollow, and people are speculating that this may be the the mothership of all motherships. Obviously, and. the same time that this is drawing closer, the number of UFO sightings around the world is rising astronomically. And what we're all sitting here doing is trying to figure out how do we respond. And my time is about up with y'all. And I want to remind you again about this meditation.
+Okay. The object the object is coming in from deep space behind the Hale-Bopp comet. It's substantially larger than the Earth, perhaps as much as four times larger. It is luminescent in the sense that it is shining from within, from energy within it. We don't think it has a very high mass content because the Hale-Bopp comet is not reacting to it as if it had a lot of gravity. But obviously the comet is reacting to it to some degree. We feel from the fact that there are radio signals and apparently light flashes coming from it that that it may be and probably is under intelligent intelligent control. Theoretically, it may be hollow, and people are speculating that this may be the the mothership of all motherships. Obviously, and. the same time that this is drawing closer, the number of UFO sightings around the world is rising astronomically. And what we're all sitting here doing is trying to figure out how do we respond. And my time is about up with y'all. And I want to remind you again about this meditation.
 
 [03:16:51] Art Bell:  
 Right.

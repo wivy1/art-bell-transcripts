@@ -773,7 +773,7 @@ Well, actually, I personally have not. There is a physicist again by the name of
 That's a good point.
 
 [01:21:42] T. Lee Baumann:  
-And what Schroeder came to synthesize was the fact that with that being the case, that you couldn't base the days of Genesis upon just the typical Earth day. He developed what he calls universal days, and he he develops it based upon a mathematical premise, which is somewhat complex, and I don't honestly think your listeners would be very interested. But he has a mathematical and scientific rationale for defining his universal days, and when he does, it brings together the Genesis story and science completely. It is just an incredible melding of science.
+And what Schroeder came to synthesize was the fact that with that being the case, that you couldn't base the days of Genesis upon just the typical Earth day. He developed what he calls universal days, and he develops it based upon a mathematical premise, which is somewhat complex, and I don't honestly think your listeners would be very interested. But he has a mathematical and scientific rationale for defining his universal days, and when he does, it brings together the Genesis story and science completely. It is just an incredible melding of science.
 
 [01:22:30] Art Bell:  
 May I ask this? Were his universal days linear? Were they linear, or were they not linear? In other words, was each day of a was it of a specific time, or were there differing spans of what we would call time for each one of these days?
@@ -962,7 +962,7 @@ If first of all, you have to understand that time slows or even stops at light s
 Right.
 
 [01:36:20] T. Lee Baumann:  
-So, from that standpoint, you can actually say that Twin A has traveled into Twin B's future. True. Some would argue that that's a form of time travel, and others would not. But but that is definitely possible, and I think it's just a matter of time before that occurs.
+So, from that standpoint, you can actually say that Twin A has traveled into Twin B's future. True. Some would argue that that's a form of time travel, and others would not. But that is definitely possible, and I think it's just a matter of time before that occurs.
 
 [01:36:41] Art Bell:  
 Without a doubt. What about the other kind of time travel, where? some type of warp or folding is accomplished here on Earth via some sort of machine,

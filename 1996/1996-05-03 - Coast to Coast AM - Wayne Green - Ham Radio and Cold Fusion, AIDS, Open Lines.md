@@ -224,13 +224,13 @@ Oh, sure.
 Yeah. How many times has the subscription base of 73 been up and down and up and down?
 
 [00:25:09] Wayne Green:  
-Oh, golly, it goes up and down all the time, and I I just don't pay much attention to that. Unfortunately, I have a very weak point in my character, and that is I'm not money driven, and I just don't really care how much money we're making. The idea is to have enough to do things and get and make things happen.
+Oh, golly, it goes up and down all the time, and I just don't pay much attention to that. Unfortunately, I have a very weak point in my character, and that is I'm not money driven, and I just don't really care how much money we're making. The idea is to have enough to do things and get and make things happen.
 
 [00:25:28] Art Bell:  
 Yeah. How come you're not king of cellular?
 
 [00:25:31] Wayne Green:  
-Well, I I help make it happen, and that's my satisfaction. I'm not the king of compact discs either, but I help make that revolution happen too by starting a compact disc magazine just almost as soon as the first compact discs came out, known as CD Review, and of course it's one of the largest music magazines in the country.
+Well, I help make it happen, and that's my satisfaction. I'm not the king of compact discs either, but I help make that revolution happen too by starting a compact disc magazine just almost as soon as the first compact discs came out, known as CD Review, and of course it's one of the largest music magazines in the country.
 
 [00:25:53] Art Bell:  
 Well, how come you get all these things launched, and yet you don't get a piece of them? Seems like you ought to be getting a piece.
@@ -1691,7 +1691,7 @@ That sounds fascinating. For what it's worth, this is purely anecdotal. But I ha
 Wow!
 
 [01:38:35] Caller 1:  
-And they said the the power source was completely self contained in there, and and I don't know how it could be any type of battery. It would have to be something like a Patterson device.
+And they said the power source was completely self contained in there, and and I don't know how it could be any type of battery. It would have to be something like a Patterson device.
 
 [01:38:45] Wayne Green:  
 Well, I don't know what that is, but I have heard about it from my good friend John Campbell. I don't know if you've ever, if you remember him in Analog magazine.
@@ -2288,7 +2288,7 @@ Neutrons.
 All right, and how do you? Okay, now pause. How do you answer that, Wayne?
 
 [01:58:16] Wayne Green:  
-I I say that it does not generate those neutrons. Do the calculations. Run the numbers. I know. I have published very scientific articles on this with all of the calculations. It doesn't matter where you publish it. If you're proving just exactly how this works, you could publish it in a rag that is.
+I say that it does not generate those neutrons. Do the calculations. Run the numbers. I know. I have published very scientific articles on this with all of the calculations. It doesn't matter where you publish it. If you're proving just exactly how this works, you could publish it in a rag that is.
 
 [01:58:35] Art Bell:  
 Look, look, look! Caller, caller!
@@ -2420,7 +2420,7 @@ I have not.
 By golly, read it, and you will be drinking eight glasses of water a day for the rest of your life, at least. I guarantee it.
 
 [02:03:41] Art Bell:  
-I have. I've begun to drink a lot more water, Wayne. I think it's good for people, and you know, I I love my groundwater here.
+I have. I've begun to drink a lot more water, Wayne. I think it's good for people, and you know, I love my groundwater here.
 
 [02:03:48] Wayne Green:  
 Mm-hmm.
@@ -3103,7 +3103,7 @@ Yeah, that that makes sense to me. The money does, but I'm looking at maybe some
 Huh.
 
 [02:26:52] Caller 16:  
-I'm trying to look at what maybe the big picture would be. I know they're they're you know gearing up the nation for all the little things that they're pulling, kind of like you did with your your Rockwell materials. I know the other night you mentioned that someone asked you if you were going to definitely tell us the results from this lab. And
+I'm trying to look at what maybe the big picture would be. I know they're you know gearing up the nation for all the little things that they're pulling, kind of like you did with your your Rockwell materials. I know the other night you mentioned that someone asked you if you were going to definitely tell us the results from this lab. And
 
 [02:27:10] Art Bell:  
 Yes, I am definitely going to tell the results. What's happened, Wayne? You wouldn't know about this. Somebody anonymously from Charleston, South Carolina, sent me materials supposedly gathered by their grandfather at Roswell. So I have alleged Roswell materials. I've got them off, getting them tested in a lab right now, and we'll see what happens. I I have no idea whether I've got junk or treasure. We'll find out. But that that is what the lady was referring to, west of the Rockies, you're on the air with Wayne Green. Hello.
@@ -3343,7 +3343,7 @@ All right. Thank you very much.
 Is that it?
 
 [02:34:30] Caller 23 (Steve):  
-My question for you, Mister Green, is about the moon thing and everything. I mean, you you explain a little bit here and there, but basically, you keep coming back to, "Well, why don't you read the book?" Right. I'm sorry, sir. I'm listening to a radio, and I I drive a truck for a living. I okay. You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book. All right.
+My question for you, Mister Green, is about the moon thing and everything. I mean, you you explain a little bit here and there, but basically, you keep coming back to, "Well, why don't you read the book?" Right. I'm sorry, sir. I'm listening to a radio, and I drive a truck for a living. I okay. You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book. All right.
 
 [02:35:01] Wayne Green:  
 Okay. Well, yes, because that that would be the topic for a couple of hours. There's the matter of the sun's heat. Cold does not radiate. You know how a thermos bottle works. and therefore we have this sun's heat because they're there on the moon only in the daytime, and you have to have an enormous cooling system to keep them from boiling. Number two, the solar flares and the solar wind, which cause our aurora, we're protected by the Van Allen belt. As soon as you get out of there, you have a thousand to a million times more radiation than the body can stand, and it takes an estimated six feet of lead to protect you from that. And they didn't have that on any of our trips out there. There's no, let's see now. There's no mention whatever at any time of these astronauts seeing the stars, and yet that's the one thing that's going to really jump out at you once you're outside there. Then there's a matter of the spacesuit pressure. It takes at least five or six pounds per square inch to keep the body from falling apart. And yet, if you have five or six pounds per square inch over our atmospheric pressure, you have something like a football which doesn't bend. And those suits should look like Michelin men. Then you have the matter of navigation, where they were able to pinpoint navigate over an enormous distance with almost no corrections, which is almost impossible. Then you have the 1967, when this whole thing first got going, and we had 11 astronauts die under strange circumstances, all in one year. Some of them reputed to be causing trouble and maybe blowing the whistle on this. So the book goes through all of these things in great detail.
@@ -3412,7 +3412,7 @@ You got them all answered.
 I got them all answered.
 
 [02:39:08] Art Bell:  
-I can't make that same claim. I I get an immense amount of mail, and I try to answer what I can, but it's just it's off into the realm of nearly impossible now.
+I can't make that same claim. I get an immense amount of mail, and I try to answer what I can, but it's just it's off into the realm of nearly impossible now.
 
 [02:39:18] Wayne Green:  
 Well, you probably got a lot more than twenty five hundred-
@@ -3811,7 +3811,7 @@ And
 Can you imagine? Can you imagine what would be attached to that?
 
 [02:55:45] Caller 30:  
-Yeah, I could just imagine. But I was I was so scared that I I was out. Actually, we got. I was driving a lowrider pickup, so I stopped just before the snow.
+Yeah, I could just imagine. But I was I was so scared that I was out. Actually, we got. I was driving a lowrider pickup, so I stopped just before the snow.
 
 [02:55:58] Art Bell:  
 Yeah,
@@ -4015,7 +4015,7 @@ Broadcast. Well, we're working on that right now. Funny. You are. sure.
 Okay, is there any channel? You have any idea where where you'll be?
 
 [03:04:35] Art Bell:  
-I do, but I I can't say.
+I do, but I can't say.
 
 [03:04:37] Caller 33 (Mike):  
 Oh, rat.
@@ -4087,7 +4087,7 @@ Right?
 And and I don't know if people in other areas do that, but it's particularly hot here. But also, they've got a gadget where when you're hitting the accelerator to go forward, there's one that you can put on that cuts out the air conditioning and other. In other words, it'll blow cold air, but the compressor's not on to cut it so the engine will will not have a you know a strain on it.
 
 [03:06:34] Art Bell:  
-Yes, all right, thank you. I yeah, I don't know a lot about that, but I know it depends. I remember I used to drive some automatics. I I don't like automatics. Every, as a matter of fact, every car I ever owned that had an automatic transmission had trouble. And I can remember bands slipping. You remember that, folks? Bands slipping-it's awful. And inevitably, they get into trouble. I like a standard. Just give me a good old standard transmission. Besides, I like I like shifting gears. I like that. I don't know why. I just I do. I like shifting gears. It gives me more of a feeling of the road and of what I'm doing. I like it. West of the Rockies, you're on the air. Whoops, would have been. Instead, wildcard line, you're on the air. Good morning.
+Yes, all right, thank you. I yeah, I don't know a lot about that, but I know it depends. I remember I used to drive some automatics. I don't like automatics. Every, as a matter of fact, every car I ever owned that had an automatic transmission had trouble. And I can remember bands slipping. You remember that, folks? Bands slipping-it's awful. And inevitably, they get into trouble. I like a standard. Just give me a good old standard transmission. Besides, I like I like shifting gears. I like that. I don't know why. I just I do. I like shifting gears. It gives me more of a feeling of the road and of what I'm doing. I like it. West of the Rockies, you're on the air. Whoops, would have been. Instead, wildcard line, you're on the air. Good morning.
 
 [03:07:22] Caller 35 (Charlie):  
 Hello, this is Charlie from California.
@@ -4108,7 +4108,7 @@ Yes. If that happens in the second half of his presidency, to say we don't have 
 Oh, I do.
 
 [03:08:05] Caller 35 (Charlie):  
-Oh, come on. He didn't. He he shrugged the deficit. Ronald Reagan increased it. He had no major, you know, foreign policy problems. The man is a great president.
+Oh, come on. He didn't. He shrugged the deficit. Ronald Reagan increased it. He had no major, you know, foreign policy problems. The man is a great president.
 
 [03:08:18] Art Bell:  
 Well, I'll give you this, Charlie. He has not yet had any serious problems. What he has endeavored to do in the foreign policy arena has pretty much worked. The economy right now is going pretty well. Unemployment's down. Gas taxes are going to be repealed. That one will go for the Republicans. And minimum wage may go up. All of that's good. And generally, when the economy is good, presidents get reelected.
@@ -4246,7 +4246,7 @@ Oh, no kidding.
 And I haven't had a chance to read it yet.
 
 [03:17:07] Art Bell:  
-Well, I I hope you enjoy it.
+Well, I hope you enjoy it.
 
 [03:17:09] Caller 38:  
 Oh, I'm sure I will. Your program has been great. Try and catch it as often as I can, and wanted to talk to you a little bit about zero point energy.

@@ -1539,7 +1539,7 @@ Yes.
 I would look at it logically. Most people know the government probably uses this stuff. Anybody intelligent knows because some of it may be true, some of it may not be true.
 
 [01:03:43] Art Bell:  
-Well, if they haven't experimented with advanced, they're they're derelict.
+Well, if they haven't experimented with advanced, they're derelict.
 
 [01:03:48] Vance Davis:  
 Exactly, and Russia does it openly. We just don't do it openly because, quote, the normal public doesn't necessarily believe in a lot of this.

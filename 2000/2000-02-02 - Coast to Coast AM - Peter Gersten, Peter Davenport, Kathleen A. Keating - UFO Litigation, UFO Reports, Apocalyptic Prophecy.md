@@ -291,7 +291,7 @@ Not me though, and not me. All right, hold on, Peter, Peter Davenport, and somet
 [00:18:14] Art Bell:  
 This is a group, ABBA, that you know I love. There is news about ABBA tonight. You know, they just turned down $1 billion, $1 billion to get together and have a world tour, and I congratulate them. You know why? Because they're never, ever going to be this good. And maybe they, maybe just maybe they want to be remembered as this good. And they were absolutely one of the best. So Abba turning down $1 billion to get together, proving I guess that money ain't everything. Not all the time, and not for everybody. How about that? 
 
-By the way, for those of you wanting in the press, wanting to contact Peter Gersten, I know there's going to be a lot of press activity about this. I use that same number, but between nine and five, please. That same phone number to get hold of Peter Gersten: 480, 480, 609, 9120. During business hours, please. So we're just breaking the ice all over the place. Sorry for the pun, but that's that's it. Peter Gersten with his foot through the door in the courtroom against the feds versus the feds, and now Peter Davenport with the ice in Missouri. That, well, we don't know. That's just it. We don't know. We don't know what happened. Peter, there's there's more. I got a report and I said I should fax this to you, and you already knew about it. You were a step ahead of me, but it looked like an important report to me. Something about a triangle and a couple little girls. Do you know anything about that?
+By the way, for those of you wanting in the press, wanting to contact Peter Gersten, I know there's going to be a lot of press activity about this. I use that same number, but between nine and five, please. That same phone number to get hold of Peter Gersten: 480, 480, 609, 9120. During business hours, please. So we're just breaking the ice all over the place. Sorry for the pun, but that's it. Peter Gersten with his foot through the door in the courtroom against the feds versus the feds, and now Peter Davenport with the ice in Missouri. That, well, we don't know. That's just it. We don't know. We don't know what happened. Peter, there's more. I got a report and I said I should fax this to you, and you already knew about it. You were a step ahead of me, but it looked like an important report to me. Something about a triangle and a couple little girls. Do you know anything about that?
 
 [00:20:33] Peter Davenport:  
 Yeah,
@@ -552,7 +552,7 @@ You know, I was thinking when I was hearing all that news of what Father Malachi
 Yes.
 
 [00:40:53] Kathleen A. Keating:  
-And I know he he held his breath with that because he figured that we were headed for some real rough times if what he thought they were really were, if you know what I mean. And I think you're going to see that. I think you mentioned a crack in the wall, Art.
+And I know he held his breath with that because he figured that we were headed for some real rough times if what he thought they were really were, if you know what I mean. And I think you're going to see that. I think you mentioned a crack in the wall, Art.
 
 [00:41:08] Art Bell:  
 Yes.
@@ -1090,7 +1090,7 @@ Yeah, and and then I ran it by. He said, you know, we talked to another colleagu
 What did Father say?
 
 [01:05:41] Kathleen A. Keating:  
-Well, he he he didn't disagree.
+Well, he didn't disagree.
 
 [01:05:50] Art Bell:  
 Nothing more than a high.
@@ -1308,7 +1308,7 @@ Let me just say that I recognized him as the person who people have said is the 
 Is that power being felt in the world now, at every level, from the lowly the talk show host to the world leader to the president of the United States, the leader of Russia, whoever that is today?
 
 [01:21:29] Kathleen A. Keating:  
-I think so. I think you're seeing that people have, through their lifestyles or whatever, have somewhat absorbed the Antichrist's DNA, so to speak. And I think that it's altered our own DNA to the point that that you're seeing world leaders getting involved with things. When I did some interviews with this antichrist, supposed antichrist people, he they claimed that the man is in constant touch with world leaders, and in some cases, on a daily basis, he's he's influencing policy, he's goading some leaders into wars. You've got a mess in Chechnya. You're going to see a bigger mess in Europe. More and more countries are going to start getting involved, and the signs are there that the that this entity is doing something.
+I think so. I think you're seeing that people have, through their lifestyles or whatever, have somewhat absorbed the Antichrist's DNA, so to speak. And I think that it's altered our own DNA to the point that that you're seeing world leaders getting involved with things. When I did some interviews with this antichrist, supposed antichrist people, he they claimed that the man is in constant touch with world leaders, and in some cases, on a daily basis, he's influencing policy, he's goading some leaders into wars. You've got a mess in Chechnya. You're going to see a bigger mess in Europe. More and more countries are going to start getting involved, and the signs are there that the that this entity is doing something.
 
 [01:22:29] Art Bell:  
 Is he? precipitating a situation at which our destruction will occur by our own hand?
@@ -1398,7 +1398,7 @@ That's the only way it's supposed to happen.
 How could a coup happen?
 
 [01:25:49] Kathleen A. Keating:  
-They are trying to force the Holy Father out, either through retirement because of his incapacitation, that he supposedly can't do his job. And you can see by his health and how he how he comes across that he he looks like a feather to blow him over.
+They are trying to force the Holy Father out, either through retirement because of his incapacitation, that he supposedly can't do his job. And you can see by his health and how he how he comes across that he looks like a feather to blow him over.
 
 [01:26:07] Art Bell:  
 Yeah.
@@ -2410,7 +2410,7 @@ Well, he's saying that if we can either bring it on or forestall it, then we are
 Well, we've promoted ourselves as God, surely.
 
 [02:25:41] Caller 8:  
-We are not God. We are not God. We are part of a larger organism. That's I see it more of a scientific type thing. I believe we're all interconnected. Like, I mean, how many how many Catholic priests have said, you know, I I was out in the forest and I heard it speak to me, as compared to say a Native American shaman. I mean, I believe we got to get more spiritual and less less idolization. I mean, we're worshiping idols, and if personally the way I see it, if there truly was a God, he he wouldn't care how we worshiped. He wouldn't care that we went to church every Sunday. I think he'd be more concerned with how we lead our lives and how we try and contribute to a greater good. I I just
+We are not God. We are not God. We are part of a larger organism. That's I see it more of a scientific type thing. I believe we're all interconnected. Like, I mean, how many how many Catholic priests have said, you know, I I was out in the forest and I heard it speak to me, as compared to say a Native American shaman. I mean, I believe we got to get more spiritual and less less idolization. I mean, we're worshiping idols, and if personally the way I see it, if there truly was a God, he wouldn't care how we worshiped. He wouldn't care that we went to church every Sunday. I think he'd be more concerned with how we lead our lives and how we try and contribute to a greater good. I I just
 
 [02:26:28] Art Bell:  
 I I do agree with that. But I mean, very strict dogma says all kinds of things about what will happen to you if you're not baptized. What will happen to you if you don't believe specifically and you know accept Christ and all the rest of it? You know, you're not going there. You're going there.

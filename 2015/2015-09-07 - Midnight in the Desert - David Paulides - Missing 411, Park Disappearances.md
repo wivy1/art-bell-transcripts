@@ -307,7 +307,7 @@ Sure, but if there's ever any inclination that that person had a mental illness 
 Okay, well, not all suicide is irrational necessarily. I mean, that's subjective. But you know, if you've got something wrong with you, then of course it's a likelihood. Another another thing that occurred to me that I want to ask you about is the possibility, and I haven't actually heard the details of any of these cases yet, and I want to do that. But does any of this lead you to the conclusion that we could be dealing with a serial killer or even a series of serial killers?
 
 [00:30:02] David Paulides:  
-So, if I could just back up a little bit, when when you talk about people who want to commit suicide, there's large numbers in the books that I write about that are very young children, and and so that issue of suicide or voluntary disappearance is kind of washed away. And if you remember that, if you just stick to those profile points I gave you, no scent. They bring in professional trackers. There's no track that they can find. The people doesn't the people don't call for help. It's like they have vanished completely. There there is no track to follow. There is no scent. Sometimes the canines will walk in a circle and lay down. Sometimes they look at the trail and they just don't want anything to do with it.
+So, if I could just back up a little bit, when when you talk about people who want to commit suicide, there's large numbers in the books that I write about that are very young children, and so that issue of suicide or voluntary disappearance is kind of washed away. And if you remember that, if you just stick to those profile points I gave you, no scent. They bring in professional trackers. There's no track that they can find. The people doesn't the people don't call for help. It's like they have vanished completely. There there is no track to follow. There is no scent. Sometimes the canines will walk in a circle and lay down. Sometimes they look at the trail and they just don't want anything to do with it.
 
 [00:30:50] Art Bell:  
 No, David, I'm with you. I mean, everything you've laid down leads me toward the paranormal. I'm trying to sort of back up and see if there's any other thing that might make sense. You know, a serial killer, of course, doesn't make sense, and there would be scents, and there would be tracks, and there would be a lot of things. So, you know, I'm with you. I'm just reaching,
@@ -469,7 +469,7 @@ Nothing.
 I don't see how that can be.
 
 [00:46:48] David Paulides:  
-Well, he he walked off on a trail. Was supposedly going to go check on something. Reports said that it was late in the afternoon. People saw him leave. He left. They went and searched the area later. They found nothing.
+Well, he walked off on a trail. Was supposedly going to go check on something. Reports said that it was late in the afternoon. People saw him leave. He left. They went and searched the area later. They found nothing.
 
 [00:47:07] Art Bell:  
 Yeah. That that is. It's just not within my realm of understanding. To I'm going to have to try and process this. All right. David Paulides is my guest. We've got a bit of a break coming up while I think all this over. Missing people missing in national parks across America. People missing, not just in. Well, he or she wandered off, and that was that. Well, actually, it is that. But there's no trace. There's no scent. There's no bones. There's no autopsy. Or in the few cases there is, then. a cause of death is apparently many times not found. So David, welcome back. Somebody asks that you tell a story or tell me about some little girl who was actually fed berries by a wolf. Hello.
@@ -767,7 +767,7 @@ Hi, Art. Can you hear me? Okay.
 I hear you.
 
 [01:23:08] Caller 1 (Debbie):  
-Hi, this is Debbie in Arlington. Hi, David. I'm enjoying the program tonight. Thank you for taking my call. I have a couple of questions. It kind of came to my mind. I was thinking about a case that has been going around on Facebook, and a young man came up missing in Antonio, Colorado, and he was from Chattanooga, Tennessee. And the feds were brought in on this case, and he he went missing back in the mountains back there. He was at a dude ranch and came up missing, and he was with two friends. He was only 19.
+Hi, this is Debbie in Arlington. Hi, David. I'm enjoying the program tonight. Thank you for taking my call. I have a couple of questions. It kind of came to my mind. I was thinking about a case that has been going around on Facebook, and a young man came up missing in Antonio, Colorado, and he was from Chattanooga, Tennessee. And the feds were brought in on this case, and he went missing back in the mountains back there. He was at a dude ranch and came up missing, and he was with two friends. He was only 19.
 
 [01:23:43] Art Bell:  
 Okay.
@@ -830,7 +830,7 @@ Right?
 I have more than probably two or three dozen cases of two-year-old, three-year-old, four-year-old kids that disappeared and were found thousands of feet uphill from where they disappeared from, or many, many miles from the location they disappeared from. So, the idea that these kids got from A to B on their own-yeah-once you read the facts, it's impossible.
 
 [01:27:31] Art Bell:  
-Impossible is a word, and that's that's what keeps drawing people back. I think too, including me, to the paranormal aspect of this because there's no rational explanation. Otherwise, none. I mean, there simply isn't. These kids can't do that.
+Impossible is a word, and that's what keeps drawing people back. I think too, including me, to the paranormal aspect of this because there's no rational explanation. Otherwise, none. I mean, there simply isn't. These kids can't do that.
 
 [01:27:52] David Paulides:  
 Well, there's a Survivorman, Les Stroud. He's read the books. We actually interviewed him for the trailer for our movie.
@@ -1117,7 +1117,7 @@ And I only know the Martin family, and I know the Martins didn't know anybody in
 Right,
 
 [01:56:59] David Paulides:  
-And say, "Hey, I'm a Special Forces person. I'm going to tell you flatly that the Green Berets will go nowhere in the United States to search for anybody. That's not what we do. That's not what we're trained to do. And that that never happened. Now, we may have been there, but we weren't searching for somebody that was missing." I've I've had these emails like probably ten times in the last five years.
+And say, "Hey, I'm a Special Forces person. I'm going to tell you flatly that the Green Berets will go nowhere in the United States to search for anybody. That's not what we do. That's not what we're trained to do. And that that never happened. Now, we may have been there, but we weren't searching for somebody that was missing." I've had these emails like probably ten times in the last five years.
 
 [01:57:21] Art Bell:  
 Well, maybe on paper somebody had to put down that they were there for a different reason, if you follow me. In other words, in some higher military hierarchy, another reason was officially put on paper. Because, well, they don't search for people, but in fact, that's what they were doing. David, hold on.

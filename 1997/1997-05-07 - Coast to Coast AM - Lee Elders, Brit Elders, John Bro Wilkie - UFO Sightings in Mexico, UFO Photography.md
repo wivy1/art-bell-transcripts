@@ -278,7 +278,7 @@ Having concluded that something was being seen by Meier.
 And not only that, Art, but we had metal specimens that IBM analyzed. We had sound recordings that Groton, Connecticut, analyzed.
 
 [00:29:35] Art Bell:  
-All right, one at a time. The the metal. I knew that there was metal involved in the Meyer case. What did they conclude about the metal?
+All right, one at a time. The metal. I knew that there was metal involved in the Meyer case. What did they conclude about the metal?
 
 [00:29:44] Lee Elders:  
 Well, Dr. Vogel with IBM used a scanning electron microscope to look inside the metal. Now we had taken the metal to the University of Arizona to a famous metallurgist there who chopped, hacked, and burned it? Okay, like they normally do.

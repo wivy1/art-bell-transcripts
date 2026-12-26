@@ -370,7 +370,7 @@ Well, there is no future. You go into a black void. Is where you end up.
 Ah.
 
 [00:23:31] Fred Bell:  
-You see what I mean? But I I actually was able to do that, and it was it it caused me to have a new respect for life, basically. But in
+You see what I mean? But I actually was able to do that, and it was it it caused me to have a new respect for life, basically. But in
 
 [00:23:40] Art Bell:  
 Other words, there is not a future in in this timeline until we create it.
@@ -414,13 +414,13 @@ Well, yeah, you know, you got to understand now. When you say I built something 
 No, I'm with you. So yeah,
 
 [00:25:15] Fred Bell:  
-So I built it in the backyard, and it was pretty large. It was about about twenty feet tall, and because it had to have a large acceleration tube in the center of it, you had we had to get a lot of a lot of energy going in the center of it, and and what I did is I used a trick that I learned in laser research because I do an awful lot of work at the present with lasers, and lasers are in effect demonstrating interdimensional time travel in their operation. The way they create a photon from the astral energies to the physical plane, bringing coherent light down here, because the astral energies would be a coherent light source. Like for example, if you were to hold a prism in the in the sunlight, you're going to get seven colors from it.
+So I built it in the backyard, and it was pretty large. It was about about twenty feet tall, and because it had to have a large acceleration tube in the center of it, you had we had to get a lot of a lot of energy going in the center of it, and what I did is I used a trick that I learned in laser research because I do an awful lot of work at the present with lasers, and lasers are in effect demonstrating interdimensional time travel in their operation. The way they create a photon from the astral energies to the physical plane, bringing coherent light down here, because the astral energies would be a coherent light source. Like for example, if you were to hold a prism in the in the sunlight, you're going to get seven colors from it.
 
 [00:25:57] Art Bell:  
 Right.
 
 [00:25:58] Fred Bell:  
-So what we have to do is put a mass, a tremendous mass, into those seven colors, and then that that mass then has to influence anything that's around it. In this case, the the being that would be transmuting would be alongside the the what we call a cancel column, and what we did is accelerate energy to a very high degree, a rate, speed back and forth
+So what we have to do is put a mass, a tremendous mass, into those seven colors, and then that that mass then has to influence anything that's around it. In this case, the being that would be transmuting would be alongside the the what we call a cancel column, and what we did is accelerate energy to a very high degree, a rate, speed back and forth
 
 [00:26:24] Art Bell:  
 Through what means? Through what means?
@@ -504,7 +504,7 @@ Okay. So now these what these are going to do is these are going to one capacito
 Yes.
 
 [00:29:59] Fred Bell:  
-Yeah, it has to do with propulsion systems, also. But but basically, what we're doing is we're moving matter, and we're going to put a charge on these different on these capacitors.
+Yeah, it has to do with propulsion systems, also. But basically, what we're doing is we're moving matter, and we're going to put a charge on these different on these capacitors.
 
 [00:30:11] Art Bell:  
 Doctor, what you're describing sounds an awful lot like what Bob Lazar and others, or very close to what Bob Lazar and others have described as propulsion systems for things they worked at on at Area 51. Right.
@@ -516,7 +516,7 @@ Right. I understand.
 Is there a similarity?
 
 [00:30:31] Fred Bell:  
-There is a similarity. I I was in that work. I used to work in those different government facilities. I worked. I was a consultant, so I've seen. I've been around the block in that area. But basically, what I'm trying to create here now with these capacitors is a Mobius effect. This these off the I'm going to get a charge. These two rings are going to be spinning in opposite directions, creating a million volts.
+There is a similarity. I was in that work. I used to work in those different government facilities. I worked. I was a consultant, so I've seen. I've been around the block in that area. But basically, what I'm trying to create here now with these capacitors is a Mobius effect. This these off the I'm going to get a charge. These two rings are going to be spinning in opposite directions, creating a million volts.
 
 [00:30:53] Art Bell:  
 Right.
@@ -612,7 +612,7 @@ Because we're they on a hill.
 Sure.
 
 [00:35:01] Fred Bell:  
-The car wasn't moving. The car had stopped. It had two headlights, and and one of the headlights, the photon beam coming out of the headlights were a little bitty spot. In other words, it wasn't a solid beam like you would see coming out of a car headlight because we were moving up in in higher energy. We were moving up towards the speed of light in energy now, not traveling physically, but in energy. So the photon beam we were matching its speed, so you could see speckle lines. And the left side of the headlight it was like a bunch of white spots hitting the street, and the right side of the headlight hadn't even hit the street yet. That was the interesting thing that happened.
+The car wasn't moving. The car had stopped. It had two headlights, and one of the headlights, the photon beam coming out of the headlights were a little bitty spot. In other words, it wasn't a solid beam like you would see coming out of a car headlight because we were moving up in in higher energy. We were moving up towards the speed of light in energy now, not traveling physically, but in energy. So the photon beam we were matching its speed, so you could see speckle lines. And the left side of the headlight it was like a bunch of white spots hitting the street, and the right side of the headlight hadn't even hit the street yet. That was the interesting thing that happened.
 
 [00:35:41] Art Bell:  
 Wow!
@@ -711,7 +711,7 @@ Hello.
 All right, let me before we go on to the Philadelphia Experiment. Let me ask you: Do you have any photographs of this incredible machine that you built?
 
 [00:42:58] Fred Bell:  
-I only had. I have some pictures of it that I I took when I was first building it. I didn't want a lot of photographs of it getting out. However, I have some excellent drawings now in this new book I'm working on that fully describes it. And somewhere I had a videotape of it. I loaned it to NBC and they lost it.
+I only had. I have some pictures of it that I took when I was first building it. I didn't want a lot of photographs of it getting out. However, I have some excellent drawings now in this new book I'm working on that fully describes it. And somewhere I had a videotape of it. I loaned it to NBC and they lost it.
 
 [00:43:18] Art Bell:  
 And they lost it.
@@ -801,7 +801,7 @@ Right.
 Do you know about that?
 
 [00:46:30] Fred Bell:  
-No, because I I worked on at the University of Michigan afterward, where we began to explore the coils. We forget the ship. Where we were at was forget the ship. Let's start putting these coils. And so we had a in there in the Randolph Laboratory, which is an underground lab that I worked in. We had a synchrotron, a betatron, and a cyclotron, three big atom smashing toys. So what we did is we hooked up their power supply outputs, which would be Bev output, billion electron volt output, and we took these billions of volts of elect output and we hooked it into what are called General Electric pyrrol capacitors. So we had huge amounts of current available with very very high voltages. I mean you should have seen the arrangement we had literally capacitors going down hallways, all hooked in parallel and series, huge, you know, three big atomic smashers disengaged because all we wanted was their power supplies. Looked at these things.
+No, because I worked on at the University of Michigan afterward, where we began to explore the coils. We forget the ship. Where we were at was forget the ship. Let's start putting these coils. And so we had a in there in the Randolph Laboratory, which is an underground lab that I worked in. We had a synchrotron, a betatron, and a cyclotron, three big atom smashing toys. So what we did is we hooked up their power supply outputs, which would be Bev output, billion electron volt output, and we took these billions of volts of elect output and we hooked it into what are called General Electric pyrrol capacitors. So we had huge amounts of current available with very very high voltages. I mean you should have seen the arrangement we had literally capacitors going down hallways, all hooked in parallel and series, huge, you know, three big atomic smashers disengaged because all we wanted was their power supplies. Looked at these things.
 
 [00:47:27] Art Bell:  
 When was this?
@@ -843,7 +843,7 @@ Yeah, he still exists today, believe it or not.
 Huh.
 
 [00:48:43] Fred Bell:  
-And and so we were we were destroying these destroying these coils in these sealed rooms, basically vaporizing them into another dimension. That's what we were that's what we started doing in there. The only thing I could figure out I didn't have the whole scope of the experiment in my eyes, but while I was involved with it, because I was working with that and another thing called the pinch effect, which was very similar. The pinch effect evolved from that, and and and and that later on became cold fusion, what we call it in science today, is cold fusion. So out of our research, a whole bunch of things, different kinds of experiments began to take place. And then I, in my career, in my lifespan, I went and explored some of these other things. So I I I got off into all these side technologies, which were equally as fascinating and all involving time. So I mean, I just was doing a lot of stuff. The pinch effect. We one of the experiments we did with that, for example, was send shock waves down a tube to duplicate the shock wave from an atomic explosion and how it destroyed, you know, buildings and matter and things like that. That was one thing. Another, of course, was cold fusion, where you sustain the temperature of the sun, surface of the sun, inside of a tube held in place by a very powerful magnetic field, like we just described in the Philadelphia experiment. And that see, because when when you start when you start working with these fields, you start compressing, you know, energy down, you know, into it creates a in space. You know, for example, if a sun starts to die, it supernovas it explodes or it collapses.
+And and so we were we were destroying these destroying these coils in these sealed rooms, basically vaporizing them into another dimension. That's what we were that's what we started doing in there. The only thing I could figure out I didn't have the whole scope of the experiment in my eyes, but while I was involved with it, because I was working with that and another thing called the pinch effect, which was very similar. The pinch effect evolved from that, and and and and that later on became cold fusion, what we call it in science today, is cold fusion. So out of our research, a whole bunch of things, different kinds of experiments began to take place. And then I, in my career, in my lifespan, I went and explored some of these other things. So I got off into all these side technologies, which were equally as fascinating and all involving time. So I mean, I just was doing a lot of stuff. The pinch effect. We one of the experiments we did with that, for example, was send shock waves down a tube to duplicate the shock wave from an atomic explosion and how it destroyed, you know, buildings and matter and things like that. That was one thing. Another, of course, was cold fusion, where you sustain the temperature of the sun, surface of the sun, inside of a tube held in place by a very powerful magnetic field, like we just described in the Philadelphia experiment. And that see, because when when you start when you start working with these fields, you start compressing, you know, energy down, you know, into it creates a in space. You know, for example, if a sun starts to die, it supernovas it explodes or it collapses.
 
 [00:50:16] Art Bell:  
 Right.
@@ -885,7 +885,7 @@ I was a spacecraft. The final job that I had was spacecraft checkout engineer, m
 What are you trying to do now? I mean, what is your current?
 
 [00:52:40] Fred Bell:  
-My current thing now is to I'm involved with several things. Number one, reverse the aging process in DNA, get rid of the effects of radiation in the human body. I formulate super nutritional vitamin formulas for I've done them for over seventy five different companies. I'm and making a and work and making the world a better place to live in. I'm not a full throttle right now on time travel and and and and hyperspace travel because we need to take care of our planet right now. So I'm using my expertise in environmental issues. I I spent 15 years with the National Health Federation lecturing all over the country on the environment, and I helped start some of the big rainforest things that are going on. I do fundraisers for charities sometimes. I do all kinds of stuff, you know. I produce music, you know. We use what's called Pleiadian sound technology, where we change consciousness with music. For example, you know how there's all these lawsuits going on. These bands go out and they create a music sound, and a kid hears the sound and goes out and kills somebody. You've heard of that, right?
+My current thing now is to I'm involved with several things. Number one, reverse the aging process in DNA, get rid of the effects of radiation in the human body. I formulate super nutritional vitamin formulas for I've done them for over seventy five different companies. I'm and making a and work and making the world a better place to live in. I'm not a full throttle right now on time travel and and and and hyperspace travel because we need to take care of our planet right now. So I'm using my expertise in environmental issues. I spent 15 years with the National Health Federation lecturing all over the country on the environment, and I helped start some of the big rainforest things that are going on. I do fundraisers for charities sometimes. I do all kinds of stuff, you know. I produce music, you know. We use what's called Pleiadian sound technology, where we change consciousness with music. For example, you know how there's all these lawsuits going on. These bands go out and they create a music sound, and a kid hears the sound and goes out and kills somebody. You've heard of that, right?
 
 [00:53:46] Art Bell:  
 Yes.
@@ -927,7 +927,7 @@ No, what what they do, what they do is you know they they open the the laser ene
 You're really quite lucky you didn't fry yourself alive
 
 [00:56:35] Fred Bell:  
-You're telling well I have some kind of a mission here I don't know what it is yet but I you know I used to race motorcycles and cars and I should have been dead by now by the the things that I did in my life I just had no fear you know I just I had no fear with this thing here until I realized later what I'd done then I was kind of thought about it I mean if I'd ever stepped out of this thing when it was charged up I'd have been fried you know
+You're telling well I have some kind of a mission here I don't know what it is yet but I you know I used to race motorcycles and cars and I should have been dead by now by the things that I did in my life I just had no fear you know I just I had no fear with this thing here until I realized later what I'd done then I was kind of thought about it I mean if I'd ever stepped out of this thing when it was charged up I'd have been fried you know
 
 [00:56:57] Art Bell:  
 Fried instantly
@@ -1017,7 +1017,7 @@ No, my friend is Glenn. Glenn Bell. He's another. He's one of my cousins.
 Yeah, friend of yours. Yeah,
 
 [01:00:09] Fred Bell:  
-Cousin. I was. He has a big ranch down there in San Diego. He he grows fruit and gives it away. You know, vegetables. He gives it away to charity. He's quite a humanitarian. He's retired, of course, with Taco Bell money. But you know, we're not a crazy family. Well, you're a Bell. You should know. Look at you.
+Cousin. I was. He has a big ranch down there in San Diego. He grows fruit and gives it away. You know, vegetables. He gives it away to charity. He's quite a humanitarian. He's retired, of course, with Taco Bell money. But you know, we're not a crazy family. Well, you're a Bell. You should know. Look at you.
 
 [01:00:26] Art Bell:  
 Yeah, but I don't think we're related.
@@ -1548,7 +1548,7 @@ Yeah, yeah, yeah. That figures.
 Oh, what do you mean, "that figures"?
 
 [01:34:17] Art Bell:  
-Well, I I mean it figures. You like people who are pretty far out, and I kind of do too. But I'm going to remain thoughtful about the doctor for a while.
+Well, I mean it figures. You like people who are pretty far out, and I kind of do too. But I'm going to remain thoughtful about the doctor for a while.
 
 [01:34:27] Caller 8:  
 So much to say.
@@ -1782,7 +1782,7 @@ He didn't sound crazy at all, Art. Really, a little maybe on the fringe, but we'
 Well, I live on the fringe. I don't have a problem with that.
 
 [01:39:10] Caller 9 (Tim):  
-Yeah, but I I hope you give him give him another try here. I hope we hear from him again and
+Yeah, but I hope you give him give him another try here. I hope we hear from him again and
 
 [01:39:19] Art Bell:  
 Interesting guy. Yeah,
@@ -1800,7 +1800,7 @@ Right.
 So I don't think he could have confirmed or denied what Ed Dames had to say. But listen, Tim, one more time, I want to give you a chance. You're in Denver, and you've got a club there, devoted to this program.
 
 [01:39:59] Caller 9 (Tim):  
-Right. It's not it's not devoted to you personally. Sorry. That's good. It's devoted to to the show, and and it's kind of an extension. It gives people an opportunity to to get together and discuss the topics and the guests that you have on the show.
+Right. It's not it's not devoted to you personally. Sorry. That's good. It's devoted to the show, and and it's kind of an extension. It gives people an opportunity to get together and discuss the topics and the guests that you have on the show.
 
 [01:40:14] Art Bell:  
 That's good. I wouldn't want it devoted to me.
@@ -2039,7 +2039,7 @@ I agree. I mean, they all seem to be moving in the same kind of direction. Defin
 I really would love to hear more stuff on Steven Gibbs. I've I know you, me, and other callers in the past have been asking a little bit about him.
 
 [01:58:51] Art Bell:  
-Well, I I also would like to solicit. Thank you. Right now, anybody else who's got a good guest for me on the subject of time travel, I'm definitely stuck on this. I know it's a soft spot right here in the middle of my head. Time travel. I am absolutely fascinated by it, and I really do think it winds into Tesla technology, winds into the technology used during the so-called Philadelphia experiment, and the propulsion technology that so many people talk about. And I know this is going to fly over a lot of heads out there, but I'm telling you, somewhere there is somebody working on a time machine with today's technology, and I am bound and determined to find them. So if you know of a person like that, fax me at area code seven o two seven two seven eight four nine nine, or send me email at art bell at aol dot com, Art Bell at aol dot com. Try and provide a phone number. West of the Rockies, you're on the air.
+Well, I also would like to solicit. Thank you. Right now, anybody else who's got a good guest for me on the subject of time travel, I'm definitely stuck on this. I know it's a soft spot right here in the middle of my head. Time travel. I am absolutely fascinated by it, and I really do think it winds into Tesla technology, winds into the technology used during the so-called Philadelphia experiment, and the propulsion technology that so many people talk about. And I know this is going to fly over a lot of heads out there, but I'm telling you, somewhere there is somebody working on a time machine with today's technology, and I am bound and determined to find them. So if you know of a person like that, fax me at area code seven o two seven two seven eight four nine nine, or send me email at art bell at aol dot com, Art Bell at aol dot com. Try and provide a phone number. West of the Rockies, you're on the air.
 
 [02:00:10] Caller 13 (David):  
 Art?
@@ -2452,7 +2452,7 @@ Probably isn't going to work. Yeah.
 I see.
 
 [02:14:14] Caller 17 (Kate):  
-Did you hear on the news about that about that guy in Europe? And he he is a history teacher. Well, actually, what happened was there was this cave in Europe, and they found this these bones.
+Did you hear on the news about that about that guy in Europe? And he is a history teacher. Well, actually, what happened was there was this cave in Europe, and they found this these bones.
 
 [02:14:26] Art Bell:  
 Yeah.
@@ -3091,7 +3091,7 @@ Part time, yeah.
 So you listen when you're on the road?
 
 [02:35:25] Caller 31:  
-Yes. Yeah, I drive a snowcat out to the wilderness and then hop in that and and do my thing. I was actually out there when you played your Yeti yell, and you're right. You don't want to be in the middle of nowhere.
+Yes. Yeah, I drive a snowcat out to the wilderness and then hop in that and do my thing. I was actually out there when you played your Yeti yell, and you're right. You don't want to be in the middle of nowhere.
 
 [02:35:38] Art Bell:  
 No, you don't. Thank you. First time caller line, you're on the air. Hi.
@@ -3661,7 +3661,7 @@ Yeah, I've been watching it for oh, better than a week now, and I got my telesco
 Well, I found that a pair of binoculars or a lower magnification. monocular is better than a telescope, actually.
 
 [03:00:04] Caller 50 (Gary):  
-Well, yeah, I do have a pair of binoculars. They're not too powerful. I, I do they, they give a better view of vision. I agree. Yeah, I'm, I'm a trucker. You can tell. I don't listen to a lot of music when I do. It's country music, but I'm, I listen to you probably 95% of the time at night. So.
+Well, yeah, I do have a pair of binoculars. They're not too powerful. I, I do they, they give a better view of vision. I agree. Yeah, I'm a trucker. You can tell. I don't listen to a lot of music when I do. It's country music, but I'm, I listen to you probably 95% of the time at night. So.
 
 [03:00:22] Art Bell:  
 Well, I appreciate the call, and I appreciate the support. There's another trucker. that's what I've been telling people for years and years. And it be true. Wildcard line, you're on the air. Hi.
@@ -3691,7 +3691,7 @@ You want to be the original.
 Yeah.
 
 [03:00:52] Caller 51:  
-Yeah. I I have something to say about earthquakes. I feel that there's going to be one within the next month. With all the rain that we had.
+Yeah. I have something to say about earthquakes. I feel that there's going to be one within the next month. With all the rain that we had.
 
 [03:01:03] Art Bell:  
 Yes.

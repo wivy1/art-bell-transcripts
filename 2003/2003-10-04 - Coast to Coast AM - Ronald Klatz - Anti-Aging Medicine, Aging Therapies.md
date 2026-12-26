@@ -215,7 +215,7 @@ Oh well, that's because we have a delay system here, and your responsibility as 
 Okay, I didn't know it's that delayed. Well, I heard a caller say that he knew somebody that used to jump on a trampoline and then stay up in the air.
 
 [00:39:14] Art Bell:  
-Well, he he was relating the fact that I had some. You know what? It might have even been a caller, not a guest. Somebody who said they could do
+Well, he was relating the fact that I had some. You know what? It might have even been a caller, not a guest. Somebody who said they could do
 
 [00:39:23] Caller 5:  
 That. That's what I meant.
@@ -257,7 +257,7 @@ Oh, I'm 50 years old.
 I don't remember. I mean, I know I tried it again right after that, but I I am not sure if I did that again, expecting it to happen. I don't.
 
 [00:40:49] Art Bell:  
-Well, you just never know what might be possible in this world. But but I appreciate that because you're one of many people to say that. I gotta scoot.
+Well, you just never know what might be possible in this world. But I appreciate that because you're one of many people to say that. I gotta scoot.
 
 [00:40:57] Caller 5:  
 Okay.
@@ -615,7 +615,7 @@ But it could be someday, couldn't it?
 It could be someday. It's not like Doctor Jekyll and Mister Hyde. When I say, when you say using experimental substances, you know, in anti-aging medicine, something experimental has been around, in our opinion, for about 20 or 30 years. Nobody's using things that are just coming out of laboratory that have never been tried on animals or people before.
 
 [01:03:43] Art Bell:  
-Sure, sure, but I mean, what? right. Well, hold on. We'll we'll get back to this in a second. Dr. Ronald Klatz is my guest. Oh, what's coming? You're not going to believe it. He'll talk about what may be possible during our lifetimes. You know, so if you can make it to a certain age, then maybe, maybe you've got it made.
+Sure, sure, but I mean, what? right. Well, hold on. We'll get back to this in a second. Dr. Ronald Klatz is my guest. Oh, what's coming? You're not going to believe it. He'll talk about what may be possible during our lifetimes. You know, so if you can make it to a certain age, then maybe, maybe you've got it made.
 
 [01:04:04] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505.
@@ -710,7 +710,7 @@ Reverse certain forms of it today, but in the future, I believe we're going to b
 You know, this is probably a stupid question, but there have been stories and fiction throughout you know all of mankind's ability to write about such things of magic elixirs of things that people may have once discovered of people who may have lived much longer than they let on that sort of thing that there might be a secret thing that people in Hollywood who can afford it consume I don't know you know a million rumors out there
 
 [01:15:19] Ronald Klatz:  
-Well I think they're talking I think the the movie that talked about that was Death Becomes Her and they were talking about a magic elixir and that had an awful lot of an awful lot of parallels with research in human growth hormone
+Well I think they're talking I think the movie that talked about that was Death Becomes Her and they were talking about a magic elixir and that had an awful lot of an awful lot of parallels with research in human growth hormone
 
 [01:15:33] Art Bell:  
 Oh did it really
@@ -1020,7 +1020,7 @@ Yes,
 [01:32:34] Ronald Klatz:  
 You could essentially, and very, you know, with a high degree of probability, transplant your head from an old from your old diseased decrepit body onto a brand new fresh body.
 
-And if the circulation is all intact, and if you have a a brand new immune system, brand new heart, brand new lungs, everything else,
+And if the circulation is all intact, and if you have a brand new immune system, brand new heart, brand new lungs, everything else,
 
 [01:32:56] Art Bell:  
 Yes,
@@ -2088,7 +2088,7 @@ You know, Art, I did too, and that's why I completely changed my career path and
 Well, we've built it, and it's happening, and it's happening in spite of, not because of, the limited support that is out there for anti-aging medicine, and you know, even the American Academy of Anti-Aging Medicine, our society, even though we have 12,500 members, we've trained 30,000 doctors. We're still really a bootstrap operation, and our website `www.worldhealth.net` number one in the space. But even that doesn't generate income. We're a nonprofit organization. We really are nonprofit.
 
 [02:36:19] Art Bell:  
-Well, maybe there is the possibility, though, that more people like this, much as I know you cannot conceive of it, really do exist. I mean, they really don't mind, or they say they don't mind dying, and and so maybe there really are a lot of people with that mindset more than I understand that you could imagine.
+Well, maybe there is the possibility, though, that more people like this, much as I know you cannot conceive of it, really do exist. I mean, they really don't mind, or they say they don't mind dying, and so maybe there really are a lot of people with that mindset more than I understand that you could imagine.
 
 [02:36:38] Ronald Klatz:  
 Well, you maybe you're right, but I just don't believe it. I don't think people really look forward to the to the golden years, and want arthritis, or want macular degeneration, or want Alzheimer's disease, or want all the things that are heir to old age.

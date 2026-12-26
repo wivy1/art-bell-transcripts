@@ -286,7 +286,7 @@ But
 Bye. First time caller line, you're on the air. Good morning. I think we missed them. A wild card line, you're on the air. Hello.
 
 [00:22:13] Caller 6 (Charlie Liberal):  
-Charlie, liberal in California. First of all, the - the guy who made the point that someone breaking the laws the way these individuals did would be punished a lot worse than in Mexico. Well, he's absolutely right in that point. There's no, there's no question about that.
+Charlie, liberal in California. First of all, the guy who made the point that someone breaking the laws the way these individuals did would be punished a lot worse than in Mexico. Well, he's absolutely right in that point. There's no, there's no question about that.
 
 [00:22:32] Art Bell:  
 Yeah.
@@ -493,7 +493,7 @@ Good morning, Mr. Bell. This is a socialist from Kansas City.
 I can barely hear you.
 
 [00:42:35] Caller 9:  
-This is a socialist from Kansas City. I I got that. Yes. I thought I'd never disagree with Charlie on anything.
+This is a socialist from Kansas City. I got that. Yes. I thought I'd never disagree with Charlie on anything.
 
 [00:42:42] Art Bell:  
 Oh, you disagree with him?
@@ -633,7 +633,7 @@ Ah, normally American people is I like him very much. Is because it is a very di
 You like - you - you do like American people?
 
 [00:47:29] Caller 10:  
-Yes, I I do like American people. Just like here, the Philippines.
+Yes, I do like American people. Just like here, the Philippines.
 
 [00:47:34] Art Bell:  
 Well, now let me ask you about something. There are many military bases there in the Philippines that are now that that are now gone because the Filipino people didn't no no longer wanted them. They wanted them gone. How do you how do you feel about that?
@@ -876,7 +876,7 @@ I know there is. And somebody, I got a fax. While we're on the subject, before y
 No, that's for sure because if you know if it's not controlled, you don't know what you're going to get. And you, you know, as I said, being a peace officer in the state of Texas, there are quite a few crimes that are committed by illegal aliens that come in. That's not saying that all illegal aliens are bad. I know that the people down there in Mexico are are pretty well suppressed as far as economically speaking as being able to make a living to support their families. The biggest majority of them that come up here when they do come up, they they pool their money together and send it back home. Right, you know, to give their families. I can understand that, you know, giving their families a better living. But I do think that it should be controlled to the extent that we're we know where they're at and what's going on, and that they're not being taken advantage of while they're here. Also,
 
 [01:12:57] Art Bell:  
-Precisely. I I appreciate your call, sir. That's right. I see no hypocrisy at all in this position. In other words, we can allow people in and should allow people in, and do have labor in this country that is fulfilled by people from Mexico and elsewhere. There's nothing wrong with that. But we also have a right to know who's coming and who's going and why they're here and where they are when they're here. There's nothing wrong with that, and there is no hypocrisy between those positions, at least not as far as I can see. And there are certainly laws on the books, though they may not be enforced, with regard to employers. Rather stiff laws, I might add, since the insane, great, whatever it was-the you remember when we took everybody and said everybody who's here now is suddenly a citizen? Remember that? But everybody after this will not be able to be employed, and so on. Well, that didn't work out too well, did it? East of the Rockies, you're on the air. Hi.
+Precisely. I appreciate your call, sir. That's right. I see no hypocrisy at all in this position. In other words, we can allow people in and should allow people in, and do have labor in this country that is fulfilled by people from Mexico and elsewhere. There's nothing wrong with that. But we also have a right to know who's coming and who's going and why they're here and where they are when they're here. There's nothing wrong with that, and there is no hypocrisy between those positions, at least not as far as I can see. And there are certainly laws on the books, though they may not be enforced, with regard to employers. Rather stiff laws, I might add, since the insane, great, whatever it was-the you remember when we took everybody and said everybody who's here now is suddenly a citizen? Remember that? But everybody after this will not be able to be employed, and so on. Well, that didn't work out too well, did it? East of the Rockies, you're on the air. Hi.
 
 [01:13:57] Caller 13 (Chris):  
 Good morning, Mr. Bell. It's a pleasure to finally get through and speak to you. This is Chris in Nashville.
@@ -1440,7 +1440,7 @@ Yes.
 On the bodies of all the gray gray skin, large eyed aliens.
 
 [01:40:05] Caller 19 (Scott):  
-Well, I I don't believe in that actually.
+Well, I don't believe in that actually.
 
 [01:40:09] Caller 19 (Scott):  
 Huh. But well, what I have is very believable. And I thought with all your coverage of the the Richard C. Hoagland stuff.
@@ -1500,7 +1500,7 @@ All right.
 Absolutely.
 
 [01:41:43] Art Bell:  
-Thank you very much. There's a man who claims he has created an anti-gravity craft at scale - a scale model. Wow. Cool. I, you know, I have a feeling that people are doing these things. That's really excellent. I've had a feeling that there are people out there privately experimenting, and you just never really know what you might run into. Isn't it odd that I happened to talk to Madman earlier? Madman was working on a interdimensional or time machine. He's not sure which, and he almost fried himself alive. I talked to his parole officer. It's a whole big story. You really ought to call and order the Madman interview and hear it. It is a remarkable interview. And during the interview, his parole officer called, and you see, he stole these transformers - borrowed these transformers, actually stole, and had to do a little time for that. But he he was prepared to move from the scale model, which he had developed, of this machine, to a full working model, which he was going to walk through. So I was glad to hear from him earlier tonight. Anyway, we'll be right back.
+Thank you very much. There's a man who claims he has created an anti-gravity craft at scale - a scale model. Wow. Cool. I, you know, I have a feeling that people are doing these things. That's really excellent. I've had a feeling that there are people out there privately experimenting, and you just never really know what you might run into. Isn't it odd that I happened to talk to Madman earlier? Madman was working on a interdimensional or time machine. He's not sure which, and he almost fried himself alive. I talked to his parole officer. It's a whole big story. You really ought to call and order the Madman interview and hear it. It is a remarkable interview. And during the interview, his parole officer called, and you see, he stole these transformers - borrowed these transformers, actually stole, and had to do a little time for that. But he was prepared to move from the scale model, which he had developed, of this machine, to a full working model, which he was going to walk through. So I was glad to hear from him earlier tonight. Anyway, we'll be right back.
 
 [01:46:04] Art Bell:  
 East of the Rockies, you're on the air.
@@ -1859,7 +1859,7 @@ Thanks for the call.
 Thank you,
 
 [02:16:47] Art Bell:  
-Sir. See you later. You know, my favorite country singer is Crystal Gayle. I went to see Crystal Gayle at Caesars. Boy, she has got hair. I'm a fan of long hair. Crystal Gayle has definite hair. So you know, I I should be careful what I say because there is really quite a bit of country music that I like. Probably my taste runs more toward country pop, you know, but but there there really is some country music. But "Dropkick Me Through the Goalposts of Life." West of the Rockies, you're on the air. Hello.
+Sir. See you later. You know, my favorite country singer is Crystal Gayle. I went to see Crystal Gayle at Caesars. Boy, she has got hair. I'm a fan of long hair. Crystal Gayle has definite hair. So you know, I should be careful what I say because there is really quite a bit of country music that I like. Probably my taste runs more toward country pop, you know, but but there there really is some country music. But "Dropkick Me Through the Goalposts of Life." West of the Rockies, you're on the air. Hello.
 
 [02:17:33] Caller 24:  
 Well, good morning, Art.
@@ -2198,7 +2198,7 @@ That's what I'd recommend if you can get it up. Yeah.
 Yeah. Well, on the top of a roof. What do you, what do you think about about a foot off the top of the roof or 2 feet or?
 
 [02:36:20] Art Bell:  
-Well, in general, the higher you can get, the better. But but anything at all is better than say a whip antenna. Yeah. If
+Well, in general, the higher you can get, the better. But anything at all is better than say a whip antenna. Yeah. If
 
 [02:36:29] Caller 28 (Rod):  
 You no, oh no, that's what I mean because right now I got Have you heard of ever heard of a Hallicrafters radio back in 1960?
@@ -2249,13 +2249,13 @@ I bought it at a garage sale with a D one hundred and four microphone.
 Now the CB police will get you.
 
 [02:37:25] Caller 28 (Rod):  
-Oh well, I sold it. I I bought it for like 45 bucks. Sold it some guy channel CB channel eleven for he gave me 125 bucks for it. It kept the tuner kept. You know what happened to me was between the tuner and the.
+Oh well, I sold it. I bought it for like 45 bucks. Sold it some guy channel CB channel eleven for he gave me 125 bucks for it. It kept the tuner kept. You know what happened to me was between the tuner and the.
 
 [02:37:40] Art Bell:  
 You had to pay a windfall tax profit on that.
 
 [02:37:43] Caller 28 (Rod):  
-Yeah, and you know what it is? You got the the transmitter frequency and your tuner frequency, and I I used to drink too much, and I'd be talking on channel nineteen and listening on like channel twenty two, and it caused some major problems.
+Yeah, and you know what it is? You got the the transmitter frequency and your tuner frequency, and I used to drink too much, and I'd be talking on channel nineteen and listening on like channel twenty two, and it caused some major problems.
 
 [02:37:59] Art Bell:  
 Yeah, I know a lot of people like you. Yes, I do. You can listen to the CB band and hear people like that all the time.
@@ -2354,7 +2354,7 @@ All right.
 And I also have one more question. At the beginning of the last hour, what was the name? What Cusco CD was that on?
 
 [02:40:10] Art Bell:  
-I don't know. I don't know. I'm sorry, but I I just grab bumper music from a great pile here. There's no order to it, and I can't remember what I played. So. All right.
+I don't know. I don't know. I'm sorry, but I just grab bumper music from a great pile here. There's no order to it, and I can't remember what I played. So. All right.
 
 [02:40:20] Caller 29 (Brad):  
 Well, thanks a lot, Art Bell. Right.
@@ -2405,7 +2405,7 @@ All I'm saying is that we can control who comes and goes.
 Exactly. That the the word illegal keeps the difference between the conservatives and the liberals. I think, and we have to maintain that concept of law.
 
 [02:44:06] Art Bell:  
-Yes, I I quite agree. I'm going to have to leave the line, though. There's something horribly wrong with your phone, sir. Yes, I did misspeak, and I didn't even bother responding to Doc Barry, who jumped on it and said, "Double hypocrisy." Now we need people who will come from Mexico and do jobs here that others will not do, and it need not - they need not be illegal. They can be legal. We can have a program that allows them in, and we can know who comes and goes. What's the matter with that concept? West of the Rockies, you're on the air. Hello. Hello there. Goodbye. Wildcard line, you're on the air. Good morning.
+Yes, I quite agree. I'm going to have to leave the line, though. There's something horribly wrong with your phone, sir. Yes, I did misspeak, and I didn't even bother responding to Doc Barry, who jumped on it and said, "Double hypocrisy." Now we need people who will come from Mexico and do jobs here that others will not do, and it need not - they need not be illegal. They can be legal. We can have a program that allows them in, and we can know who comes and goes. What's the matter with that concept? West of the Rockies, you're on the air. Hello. Hello there. Goodbye. Wildcard line, you're on the air. Good morning.
 
 [02:44:52] Caller 30 (Bill):  
 Art, this is Bill in Portland. Good morning.

@@ -704,7 +704,7 @@ Well, the entire definition of productivity is would likely change, wouldn't it?
 Absolutely, absolutely. And by productivity, I mean I mean things which would be creative designs, new designs of nanotech itself, other types of other types of creativity. I think creativity is is going to last. I'm I think that the technology this is going to give us in terms of spaceflight, which isn't something we've talked about much tonight.
 
 [00:53:32] Art Bell:  
-No, and let's get to that in just one second. I I do want to welcome again because I think they joined in the third hour. KSYG in Little Rock, Arkansas. If you're just catching us, this is the third of three hours, and to get the whole show, you'd want to give your station there in Little Rock a call. Just one joining Little Rock, joining 150 other affiliates. This is Dreamland. It is a program dedicated to discussions about things that, as I say in my little piece at the beginning of the program, are not so easily or neatly put in a box. And nanotechnology definitely is in that category. So all I can tell you is, let your mind rest, listen carefully, and open up and receive what we're sending because this is very important stuff.
+No, and let's get to that in just one second. I do want to welcome again because I think they joined in the third hour. KSYG in Little Rock, Arkansas. If you're just catching us, this is the third of three hours, and to get the whole show, you'd want to give your station there in Little Rock a call. Just one joining Little Rock, joining 150 other affiliates. This is Dreamland. It is a program dedicated to discussions about things that, as I say in my little piece at the beginning of the program, are not so easily or neatly put in a box. And nanotechnology definitely is in that category. So all I can tell you is, let your mind rest, listen carefully, and open up and receive what we're sending because this is very important stuff.
 
 [00:54:22] Art Bell:  
 You don't have to put up with it. What am I talking about? Hard, foul water. That's right. Hard water gets into everything, fouls it up. You know what I mean? The white, scaly stuff. The
@@ -782,7 +782,7 @@ Mm-hmm. Well, and that's a very that's also a very interesting point.
 Yes, and
 
 [00:59:59] Elton Elliott:  
-It it it this entire thing, you know, it it you when you talk about creating when you talk about creating life, and one of the concerns that I have, and I I come from a background, my parents were very very Christian, so I come from a very strong Christian background.
+It it it this entire thing, you know, it it you when you talk about creating when you talk about creating life, and one of the concerns that I have, and I come from a background, my parents were very very Christian, so I come from a very strong Christian background.
 
 [01:00:17] Art Bell:  
 Then you must be challenged by just all over the place.
@@ -871,7 +871,7 @@ Basically. My comment. Look, it's more of a general comment on humanity and how 
 [01:06:04] Elton Elliott:  
 Yes.
 
-Well, I'll tell you something. The the the the original mission of Sandia, of course, was to you know was to was to essentially monitor nuclear weapons.
+Well, I'll tell you something. The original mission of Sandia, of course, was to you know was to was to essentially monitor nuclear weapons.
 
 [01:06:14] Art Bell:  
 Yes.
@@ -1075,7 +1075,7 @@ And active shields would be ways of small molecular machines that would simply k
 Isn't this off into God's country?
 
 [01:16:33] Elton Elliott:  
-Well, I I thought about that when Mr. Osborn you know when when he said he didn't want to touch theology.
+Well, I thought about that when Mr. Osborn you know when when he said he didn't want to touch theology.
 
 [01:16:41] Art Bell:  
 Yeah, I mean it is after all creation.
@@ -1210,7 +1210,7 @@ And they've now discovered a way to circumvent this. Once again, directly from t
 Well, I posed a question with my guest last week, and I'll hit you with the same one. And this is probably a crude example, but it's one I could think of. There are people with disconnected tissue, so that what their eye sees is not transmitted to their brain. Now, you might be able to take somebody who is blind and have them see.
 
 [01:30:16] Elton Elliott:  
-You might be able to take somebody who is blind and have them see. I think you would be able to do all sorts of all sorts of other things. But but consider for a moment, we tend to operate with a few exceptions of peak capacity. Our minds tend to operate at a certain speed. Okay, we're presented with with some information, and some of us are faster than others at correlating that information. Imagine if you had human beings capable of correlating information at the speed of a computer.
+You might be able to take somebody who is blind and have them see. I think you would be able to do all sorts of all sorts of other things. But consider for a moment, we tend to operate with a few exceptions of peak capacity. Our minds tend to operate at a certain speed. Okay, we're presented with with some information, and some of us are faster than others at correlating that information. Imagine if you had human beings capable of correlating information at the speed of a computer.
 
 [01:30:44] Art Bell:  
 Then you have a super race.

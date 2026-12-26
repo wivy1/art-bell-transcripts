@@ -1206,7 +1206,7 @@ Her phone didn't exist anymore.
 Oh my goodness.
 
 [01:54:08] Art Bell:  
-You know, I I called to make the final arrangements, and that's right. And her phone didn't exist. So you tell me.
+You know, I called to make the final arrangements, and that's right. And her phone didn't exist. So you tell me.
 
 [01:54:13] Caller 17:  
 Oh, well, you know, I just don't know, but I just I didn't get to hear all of it, and all these years I've wondered.
@@ -2831,7 +2831,7 @@ Oh yes, I've had him on myself.
 And he was talking about Linda Thompson.
 
 [02:55:38] Art Bell:  
-Yes, I I have their position paper on Linda Thompson, and they feel as I do that it is very dangerous, and they have advised their members of exactly that fact, and they have a whole position paper on Linda Thompson. So there you go.
+Yes, I have their position paper on Linda Thompson, and they feel as I do that it is very dangerous, and they have advised their members of exactly that fact, and they have a whole position paper on Linda Thompson. So there you go.
 
 [02:55:56] Caller 37:  
 Yeah, he even thought maybe she worked for the government.

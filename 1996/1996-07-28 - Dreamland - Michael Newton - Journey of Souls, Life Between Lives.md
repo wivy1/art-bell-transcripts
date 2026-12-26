@@ -26,7 +26,7 @@ Well, it was a long road. My colleagues, my traditional colleagues, who who occa
 Yes.
 
 [00:02:33] Michael Newton:  
-And frankly, I'm I don't want to say I came kicking and screaming into this, but I I did not. I was not someone who did past life regression in terms of the kinds of things that that are in these books that many of your listeners have read. And people would come to me and ask if I would do this for them, and I would imperiously say, " Well, no, I'm terribly sorry. I you know I'm a traditional kind of psychotherapist. I don't do that sort of thing. I work with your childhood traumas, but you know I'm just not involved with with with this kind of thing that you're you're asking me to do.”
+And frankly, I'm I don't want to say I came kicking and screaming into this, but I did not. I was not someone who did past life regression in terms of the kinds of things that that are in these books that many of your listeners have read. And people would come to me and ask if I would do this for them, and I would imperiously say, " Well, no, I'm terribly sorry. I you know I'm a traditional kind of psychotherapist. I don't do that sort of thing. I work with your childhood traumas, but you know I'm just not involved with with with this kind of thing that you're you're asking me to do.”
 
 [00:03:09] Art Bell:  
 At this point, restricting childhood traumas to the ones in this life.
@@ -47,7 +47,7 @@ So I felt that I could work with that, and we we could deal with some of those e
 Yes, doctor, it must have raised even being a doubter. It must have raised the hairs on the back of your neck to suddenly, yeah,
 
 [00:04:50] Michael Newton:  
-It did, and that's a very excellent way to describe it, Art. That's exactly what it did. I said, "My God, have I entered this field almost without knowing it?" And I know something of history. And when he when he explained about his division, I asked him, you know, to tell me about his particular division, what battle he was fighting in, and so forth. And he was so deadly accurate, you know, that from that case, I had to realize that there was something to this that I had been ignoring, but I must tell you this, Art, to to kind of close out your question. It was a number of years before a case that was rather similar in terms of someone who went in very deep, very quickly introduced me to the spirit world. This was a whole separate form of technique that I had to learn to get into the spirit world.
+It did, and that's a very excellent way to describe it, Art. That's exactly what it did. I said, "My God, have I entered this field almost without knowing it?" And I know something of history. And when he when he explained about his division, I asked him, you know, to tell me about his particular division, what battle he was fighting in, and so forth. And he was so deadly accurate, you know, that from that case, I had to realize that there was something to this that I had been ignoring, but I must tell you this, Art, to kind of close out your question. It was a number of years before a case that was rather similar in terms of someone who went in very deep, very quickly introduced me to the spirit world. This was a whole separate form of technique that I had to learn to get into the spirit world.
 
 [00:05:39] Art Bell:  
 There
@@ -89,7 +89,7 @@ That's a good generalization. You know, Art, you're getting into the area of evi
 Absolutely.
 
 [00:09:31] Michael Newton:  
-I mean, you can say, well, wait a minute, Charlie Manson killed fewer people. Therefore, is this young man from Kentucky more evil? Well, no, because the intent, the premeditation, wasn't there. So there, we have to make a delineation because all of us engage in wrongdoing in all sorts of ways in our lives. So this aspect of punishment comes in, and we can talk about that little later in terms of karma and so on. But I would just like to to just add this one thing at this point in terms of abnormal human behavior. I've found that less competent, less experienced souls that are married to a human mind which has, for example, abnormal brain chemistry or a lot of trauma in terms of their emotional development, are less proficient in handling the dark side of the human mind. So that in fact their imperfections are more magnified because they're not as experienced as souls. So that's another variable we need to consider.
+I mean, you can say, well, wait a minute, Charlie Manson killed fewer people. Therefore, is this young man from Kentucky more evil? Well, no, because the intent, the premeditation, wasn't there. So there, we have to make a delineation because all of us engage in wrongdoing in all sorts of ways in our lives. So this aspect of punishment comes in, and we can talk about that little later in terms of karma and so on. But I would just like to just add this one thing at this point in terms of abnormal human behavior. I've found that less competent, less experienced souls that are married to a human mind which has, for example, abnormal brain chemistry or a lot of trauma in terms of their emotional development, are less proficient in handling the dark side of the human mind. So that in fact their imperfections are more magnified because they're not as experienced as souls. So that's another variable we need to consider.
 
 [00:10:40] Art Bell:  
 Is there any way to know how many incarnations one, on average, would experience before one would expect a decision, self, or otherwise, to in effect graduate?
@@ -173,7 +173,7 @@ They would. And mind you, I have. Let me give you an example that we can put our
 Yes.
 
 [00:17:42] Michael Newton:  
-An awful lot of people died in in Europe at the hands of the guards at places like Dachau and Auschwitz and so forth Now, I've had a chance to interview those that that were interned and those who escaped and those who avoided detection and didn't go in the camps when all their relatives did there were karmic reasons why they were not supposed to die in that camp that the rest of their relatives went to, or that they that they were supposed to survive in the camp when the others died. So, you know, we have free will and self determination, but there is a general plan for us. And I don't, you know, I don't want our listeners to to think that there is not a general plan of destiny. There is, but our free will, you know, we're caught in the stream of cause and effects and events in our lives.
+An awful lot of people died in in Europe at the hands of the guards at places like Dachau and Auschwitz and so forth Now, I've had a chance to interview those that that were interned and those who escaped and those who avoided detection and didn't go in the camps when all their relatives did there were karmic reasons why they were not supposed to die in that camp that the rest of their relatives went to, or that they that they were supposed to survive in the camp when the others died. So, you know, we have free will and self determination, but there is a general plan for us. And I don't, you know, I don't want our listeners to think that there is not a general plan of destiny. There is, but our free will, you know, we're caught in the stream of cause and effects and events in our lives.
 
 [00:18:29] Art Bell:  
 You talked about the Holocaust.
@@ -191,7 +191,7 @@ Yeah.
 Would it would would you then conclude that they knew they were going to die?
 
 [00:18:46] Michael Newton:  
-That would be very presumptuous of me to say. I may have suspicions that some of them did. Others felt, though, from the history that I've read of this era, that in fact, if they were complaisant, the Germans would treat them with mercy. But if they resisted, they would be immediately killed. So it's another variable, Art, that would be difficult for us to to analyze unless unless we knew the circumstances of the commandants of the camps or the individuals went to time and place and those kinds of things.
+That would be very presumptuous of me to say. I may have suspicions that some of them did. Others felt, though, from the history that I've read of this era, that in fact, if they were complaisant, the Germans would treat them with mercy. But if they resisted, they would be immediately killed. So it's another variable, Art, that would be difficult for us to analyze unless unless we knew the circumstances of the commandants of the camps or the individuals went to time and place and those kinds of things.
 
 [00:19:17] Art Bell:  
 All right, doctor, hold it right there. We are indeed in a very difficult area. But then again, that's why we're here. Break at the top of the hour. This is Dreamland. We'll be right back. All right, he's not the one with the apple, but here he is again, Doctor Michael Newton. Doctor Newton, welcome back.
@@ -251,19 +251,19 @@ But for the average subject, as they pass out of their bodies, it's a sense of r
 Just died. So much documentation there that it's hard for me to believe the scientific community has not yet begun to really truly embrace it.
 
 [00:23:52] Michael Newton:  
-It is hard. I I know there are medical doctors who who believe it. I can tell you that I've been associated with a number of hospice workers, they will tell you that the appearance of that body at the moment of death from the previous moment of life is a very definitive change to the eye. I mean, they can they they claim they can actually see it. And ask someone whose whose husband has just died, for example, if she doesn't feel the soul of her husband in the room.
+It is hard. I know there are medical doctors who who believe it. I can tell you that I've been associated with a number of hospice workers, they will tell you that the appearance of that body at the moment of death from the previous moment of life is a very definitive change to the eye. I mean, they can they they claim they can actually see it. And ask someone whose whose husband has just died, for example, if she doesn't feel the soul of her husband in the room.
 
 [00:24:23] Art Bell:  
 Doctor, there's no question. I interviewed Dannion Brinkley. I'm sure you know his name, and he does as his life's work. He does hospice work, and he says basically exactly what you have just said.
 
 [00:24:38] Michael Newton:  
-Well, I I believe it very strongly. I've heard it so many thousands of times from people. I'd like to add something more, though, to to to this particular discussion. What happens to people who are grieving very severely at the moment of death? They're perhaps they're ill prepared. Maybe it was an automobile accident or whatever.
+Well, I believe it very strongly. I've heard it so many thousands of times from people. I'd like to add something more, though, to this particular discussion. What happens to people who are grieving very severely at the moment of death? They're perhaps they're ill prepared. Maybe it was an automobile accident or whatever.
 
 [00:24:59] Art Bell:  
 Yes.
 
 [00:24:59] Michael Newton:  
-Is that the soul has difficulty in those first few days, few hours, few days, even weeks, with reaching the loved one left behind because there is so much grief that mind is closed. But in the weeks and the months ahead, the soul is able, in various ways, to get through to that individual to to comfort them in the way that they feel that they can best serve the person that they've left behind.
+Is that the soul has difficulty in those first few days, few hours, few days, even weeks, with reaching the loved one left behind because there is so much grief that mind is closed. But in the weeks and the months ahead, the soul is able, in various ways, to get through to that individual to comfort them in the way that they feel that they can best serve the person that they've left behind.
 
 [00:25:29] Art Bell:  
 Sometimes, in almost seemingly material ways, or something in between, and is is that what we call a ghost?
@@ -310,7 +310,7 @@ Yeah, I suppose that would be a good explanation.
 All right, I was honored to interview Dr. Monroe Robert Monroe of the Monroe Institute before he passed on, on, and there are similarities between his research and what you talk of regarding the beginning soul, intermediate, advanced. How close do you think your work is to that of Dr. Monroe's?
 
 [00:30:58] Michael Newton:  
-Well, I, I really, I'm not sure because I like to put it this way, Art. I have my truths based on my research, and I want to say that very oftentimes I'm asked about other people's work, and it goes far afield. I mean, you've asked a very specific question, but I'm also asked, you know, do I believe light forms from the Pleiades are among us? Do I believe in alien abductions and all these things? And I have to tell people, my audiences, when I talk to them about my work, that I I am so pragmatic that unless I've done the research, you know, I really don't want to comment on the work of others.
+Well, I, I really, I'm not sure because I like to put it this way, Art. I have my truths based on my research, and I want to say that very oftentimes I'm asked about other people's work, and it goes far afield. I mean, you've asked a very specific question, but I'm also asked, you know, do I believe light forms from the Pleiades are among us? Do I believe in alien abductions and all these things? And I have to tell people, my audiences, when I talk to them about my work, that I am so pragmatic that unless I've done the research, you know, I really don't want to comment on the work of others.
 
 [00:31:39] Art Bell:  
 Fine, let let me then ask you specifically about your research in your regressive therapy with patients. Have you ever regressed anybody into what is apparently a non-human form?
@@ -496,7 +496,7 @@ But they are here for the duration. I don't want to take away from the fact that
 All right, this sort of comes out of nowhere, and I, if I could remember the source, I would quote it. Maybe you have heard something about it, or maybe the rumor exists in your field of research. There have been a number of scientists who have actually measured at the moment of death about a three-ounce reduction in weight. Are you familiar with that story, urban legend, or I don't know what it is?
 
 [00:48:44] Michael Newton:  
-I've seen it in print, and I find it, you know, very interesting. It's a physiological kind of thing that you know is way out of my field, but I I don't see why it may not have some validity. If, for example, we do our forms of light energy, it is possible that upon leaving the human body, we make it infinitesimally, fractionally lighter. I mean, it's possible. I I can't speak to the issue because it's not my field, and and I'm really not qualified to to respond on it. But this is just a gut feeling I have about it, Art.
+I've seen it in print, and I find it, you know, very interesting. It's a physiological kind of thing that you know is way out of my field, but I don't see why it may not have some validity. If, for example, we do our forms of light energy, it is possible that upon leaving the human body, we make it infinitesimally, fractionally lighter. I mean, it's possible. I can't speak to the issue because it's not my field, and and I'm really not qualified to respond on it. But this is just a gut feeling I have about it, Art.
 
 [00:49:22] Art Bell:  
 All right, you've seen it in print as well.
@@ -589,7 +589,7 @@ Oh. The soul self would it ever choose suicide to learn something, or perhaps be
 The idea of suicide is really not. Certainly, it's a part of what we may experience in our destiny. But usually, I find that souls who have committed suicide in past lives, the first thing they say is, "I can't use this expletive on the air," but it's you know, "Oh darn, what have I done?" Because they know that they're probably going to have to go back and relive the lesson all over again in another body, in another time and place. it's counterproductive. Aside from all the grief that you leave behind you when someone does commit suicide, in terms of loved ones who who feel almost cheated because they they wanted to work you know with an individual harder perhaps who who committed suicide and they weren't given that chance. There's this whole karmic concept, not punishment, mind you, but that they just have to come and do the lesson over.
 
 [00:56:41] Art Bell:  
-All right, doctor, very good answer, but let me give you a harder form of the question. We've all had these discussions, I presume, with our loved ones. I have with my wife, and I once told her, you know, if I had a fatal disease, different issue. It is, but I I want to raise it.
+All right, doctor, very good answer, but let me give you a harder form of the question. We've all had these discussions, I presume, with our loved ones. I have with my wife, and I once told her, you know, if I had a fatal disease, different issue. It is, but I want to raise it.
 
 [00:56:59] Michael Newton:  
 Let's talk about it.
@@ -832,7 +832,7 @@ About that? You mean a physical harm or torture of the soul or something over th
 Same kind of torture goes back onto you.
 
 [01:11:49] Art Bell:  
-I I follow you. Is it is it that direct?
+I follow you. Is it is it that direct?
 
 [01:11:52] Michael Newton:  
 No, it is not at all. Hollywood loves to shock and scare people, and the kind of thing it involves torture is not something that's really part of spiritual life at all. I pointed out earlier on the show that if you have committed wrongdoing against someone, very oftentimes you may come back as a victim in your next life, undergoing the same kinds of distress and trauma that you perpetrated on someone else, perhaps in a different form because you're in a different body, but you have volunteered to do so in order to learn that lesson. So we talked a little earlier on the show about that particular issue, but as far as torture and that kind of thing, no, that's that's not something that's a part of spiritual life.

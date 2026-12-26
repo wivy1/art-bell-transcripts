@@ -1846,7 +1846,7 @@ This happened in California about the early 1990s in a high desert area near Vic
 Sure.
 
 [01:25:48] Caller 50 (Cindy):  
-And so on this particular day, we had argued in the morning before he went to work. When it was time for him to come back from work, I was sitting in my truck and and I dozed off. And then the sound of his truck coming woke me up. And so I, you know, a little groggy. I'm waking up. I looked outside and everything was kind of glowed like yellow orange. You know, like when there's a fire and and it kind of makes everything. Sure. Okay, that's what it looked like. but there was no fire. And for some reason, everything just looked strange. But I couldn't quite place my put my finger on it. so I could hear his truck real close, but I still couldn't see it.
+And so on this particular day, we had argued in the morning before he went to work. When it was time for him to come back from work, I was sitting in my truck and I dozed off. And then the sound of his truck coming woke me up. And so I, you know, a little groggy. I'm waking up. I looked outside and everything was kind of glowed like yellow orange. You know, like when there's a fire and and it kind of makes everything. Sure. Okay, that's what it looked like. but there was no fire. And for some reason, everything just looked strange. But I couldn't quite place my put my finger on it. so I could hear his truck real close, but I still couldn't see it.
 
 And I saw the dust rising off the road, but I couldn't see the truck. So I had to, I had to tinkle. But for some reason, I was afraid to get out of my truck. I opened the door and I had my.
 
@@ -2923,7 +2923,7 @@ Truth. You believe that, huh?
 Yep.
 
 [02:03:10] Art Bell:  
-Well, he he sounded pretty shook, didn't he?
+Well, he sounded pretty shook, didn't he?
 
 [02:03:13] Caller 79:  
 Yep.
@@ -3817,7 +3817,7 @@ About three years ago, I was living in LA, working for Universal Studios, and I'
 All right.
 
 [02:38:51] Caller 105 (Kendall):  
-And so I stood there and I said, " Hi, George," and he said, " Hi, back," and I finished my business and I started to walk out of the the bathroom, and all of a sudden he said, " Excuse me, son," says, " Could you give me a hand?" And I said, " Sure, George, what do you need?" And says, " I appear to have my my boxer shorts caught in my zipper, and I can't get them undone. So I'm sitting here, and like, so what do you want me to do? And he says, Well, could he just give a little tug? So I'm standing there, and and he said, and I said, Oh, I suppose there was nobody else in there, so I guess it wasn't a big deal. So I helped him get his fly uncaught from his boxer shorts, and then and then and he says, Well, he says, thanks for anything I can do for you. And I said, Well, do you have an extra cigar? And he said, Yeah, sure. And he gave me a cigar, and that's pretty much a story.
+And so I stood there and I said, " Hi, George," and he said, " Hi, back," and I finished my business and I started to walk out of the bathroom, and all of a sudden he said, " Excuse me, son," says, " Could you give me a hand?" And I said, " Sure, George, what do you need?" And says, " I appear to have my my boxer shorts caught in my zipper, and I can't get them undone. So I'm sitting here, and like, so what do you want me to do? And he says, Well, could he just give a little tug? So I'm standing there, and and he said, and I said, Oh, I suppose there was nobody else in there, so I guess it wasn't a big deal. So I helped him get his fly uncaught from his boxer shorts, and then and then and he says, Well, he says, thanks for anything I can do for you. And I said, Well, do you have an extra cigar? And he said, Yeah, sure. And he gave me a cigar, and that's pretty much a story.
 
 [02:39:46] Art Bell:  
 So you got a cigar from George Burns for fixing his fly. That's the truth. That I will put to a panel. West of the Rockies, you're on the air.

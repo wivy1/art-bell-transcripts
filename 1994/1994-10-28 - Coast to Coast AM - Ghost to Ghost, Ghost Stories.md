@@ -206,7 +206,7 @@ Sure.
 [00:24:45] Caller 4:  
 And there was a lady outside pouring water into a bird bath, and she waved and smiled at me, and she was a very beautiful lady. And I waved and and smiled and said hi back, and I kept walking down the road. And there was a white picket fence. And as I walked down the road, the trees kind of made an arch, and as I walked through the arch, a tree's not a perfect arch, but just kind of an arch.
 
-I woke up and I felt pure pleasure. I I just felt great, and I got up. I smoked a quarter of a cigarette and got a drink of water. Went back to bed.
+I woke up and I felt pure pleasure. I just felt great, and I got up. I smoked a quarter of a cigarette and got a drink of water. Went back to bed.
 
 [00:25:20] Art Bell:  
 Right.
@@ -338,7 +338,7 @@ Hi.
 [00:33:54] Caller 6:  
 This happened whenever I was about seven years old. My dad had already been married about a year. His wife started dabbling into the occult, but I didn't know what the occult was. So we were going to church, and of course, my brother, he went up to the altar and committed himself to Jesus Christ, and I didn't because I didn't understand it.
 
-But once I decided to do this, I I had said my prayers and I told the Lord that Sunday morning I'm going to commit myself to you, and you know so that happened on a Friday, and so I was real excited about going to church because I was going to do this thing.
+But once I decided to do this, I had said my prayers and I told the Lord that Sunday morning I'm going to commit myself to you, and you know so that happened on a Friday, and so I was real excited about going to church because I was going to do this thing.
 
 [00:34:44] Art Bell:  
 I understand.
@@ -366,7 +366,7 @@ I, when that thing let go, and it ran out of the room, and it left. I just screa
 Maybe ahead of your commitment on Sunday, it was one last shot, so to speak, of the dark force trying to get hold of you.
 
 [00:37:12] Caller 6:  
-I I believe that. And one other thing about my mom and the power of God: what I had to deal with was that - very quickly - she had a four-foot mod poster. This was back in the '70, '71, '72. Mod came back.
+I believe that. And one other thing about my mom and the power of God: what I had to deal with was that - very quickly - she had a four-foot mod poster. This was back in the '70, '71, '72. Mod came back.
 
 [00:37:31] Art Bell:  
 Okay, very quickly.
@@ -1078,7 +1078,7 @@ Is that in the state of Illinois?
 Yes, it is.
 
 [01:14:48] Art Bell:  
-Well, that's quite a story, and I'm glad you made it through it all right. I I don't think I could have handled thirteen years of that, or even 13 days.
+Well, that's quite a story, and I'm glad you made it through it all right. I don't think I could have handled thirteen years of that, or even 13 days.
 
 [01:14:56] Caller 15:  
 Well, now if I move into a new house, if I have any, like, if I feel any presence, there is no way that I would live there.
@@ -1179,7 +1179,7 @@ You- yeah, that's right. You see, spirits that lose their lives unexpectedly, as
 [01:18:21] Caller 17:  
 Well, the second story has to do with a place in Tennessee called Cookeville, and that happened this summer. We moved into a trailer park into a little trailer, and it was really clean. It was a nice little trailer. No air conditioning, though.
 
-It was when it was real hot. And the first night, I got up to go to the restroom. It was about one or two in the morning. The bathroom. I stepped on and through the living room, and of course we had the windows open and everything. There was an alley by the, the trailer, and I heard a girl laughing, and I thought, 'What in the world?' You know, about two in the morning. I looked out and I didn't see anybody, so I went to the bathroom and then I come on back. And the next morning I was telling you know my friend about it,
+It was when it was real hot. And the first night, I got up to go to the restroom. It was about one or two in the morning. The bathroom. I stepped on and through the living room, and of course we had the windows open and everything. There was an alley by the trailer, and I heard a girl laughing, and I thought, 'What in the world?' You know, about two in the morning. I looked out and I didn't see anybody, so I went to the bathroom and then I come on back. And the next morning I was telling you know my friend about it,
 
 [01:18:58] Art Bell:  
 Right?
@@ -1427,7 +1427,7 @@ And so, with the property came the ghosts.
 Well, what kind of haunting has it been?
 
 [01:32:47] Caller 20 (Henry):  
-Everything. Doors opening and closing. You never- I've never seen them physically. I see their shadows. And there are three sisters that were killed in the fire in 1906, and they run through the house frequently at night. One time, I had a aunt staying with me, and the- the girls ran through the house back and forth for six hours straight.
+Everything. Doors opening and closing. You never- I've never seen them physically. I see their shadows. And there are three sisters that were killed in the fire in 1906, and they run through the house frequently at night. One time, I had a aunt staying with me, and the girls ran through the house back and forth for six hours straight.
 
 [01:33:09] Art Bell:  
 Really?
@@ -1612,7 +1612,7 @@ Yes, sir.
 When I was probably 15, this about your ghost story things, obviously. My parents built a brand-new, brand-new house in southeast Missouri, a town called Dexter, and it was a completely brand-new house, landscaping from the top to bottom. And after the house was built, we proceeded to do the landscaping, and as we were digging in the backyard for rose gardens and flower gardens and things of that nature, we kept digging up all these horseshoes and all these bits of pieces of machinery. My father asked some people in town, you know, exactly if they knew what the history of the area that we lived in was, and we discovered that the home site that our house was built upon was previously an old farmhouse, circa 1890, 1900, something in that effect.
 
 [01:52:45] Caller 23 (Farrell):  
-So one day we were back there helping my father dig some rose gardens, and I unearthed a piece of a- it actually was the handle of what appeared to be a teacup, and I didn't think much of it, so I threw it over to the side and I kept digging, and and I kept digging up all these different pieces. So eventually, I I discovered that I had a multitude of these pieces, so I put them all together and washed them off, and I virtually had an entire teacup, and I washed them off, glued them together, and it was a very fine piece of porcelain china, had a nice floral pattern, etc. So I took it in the house. I thought, well, this is kind of neat, you know, as kind of an artifact or- so to speak.
+So one day we were back there helping my father dig some rose gardens, and I unearthed a piece of a- it actually was the handle of what appeared to be a teacup, and I didn't think much of it, so I threw it over to the side and I kept digging, and and I kept digging up all these different pieces. So eventually, I discovered that I had a multitude of these pieces, so I put them all together and washed them off, and I virtually had an entire teacup, and I washed them off, glued them together, and it was a very fine piece of porcelain china, had a nice floral pattern, etc. So I took it in the house. I thought, well, this is kind of neat, you know, as kind of an artifact or- so to speak.
 
 [01:53:35] Art Bell:  
 Sure.
@@ -1960,7 +1960,7 @@ No.
 No. No.
 
 [02:14:01] Caller 28:  
-The- the cat- the cat was screaming at the top of its lungs, and the next thing I know, it heads straight for me, and, you know, I- I had no alternative. I shut the door. So the next thing I hear is like a scraping along the door, and then I hear a- a smack. Okay, a smack on the roof, and then I heard a loud crash on the floor, and- and that was about it. It- it really- I- I wasn't- I wasn't quite sure what happened until I went out later and found my cat. It- apparently it ran out of gas.
+The- the cat- the cat was screaming at the top of its lungs, and the next thing I know, it heads straight for me, and, you know, I- I had no alternative. I shut the door. So the next thing I hear is like a scraping along the door, and then I hear a smack. Okay, a smack on the roof, and then I heard a loud crash on the floor, and- and that was about it. It- it really- I- I wasn't- I wasn't quite sure what happened until I went out later and found my cat. It- apparently it ran out of gas.
 
 [02:14:47] Art Bell:  
 I told you it was a joke. I've heard it. Thanks for the call. On the first-time caller line, you're on the air. Hi.
@@ -2246,7 +2246,7 @@ I most certainly do.
 Go ahead.
 
 [02:30:40] Caller 34 (Rusty):  
-I'm 23 now, but at the time I was about 12 years old, and my family and I moved into a- a house at a residential lake here in Missouri. The houses there at this lake are pretty old. In our basement, I don't know if this is totally relevant, but there was a lot of natural rock. I don't know. If you go through the woods, you see, like- like ridges and stuff-
+I'm 23 now, but at the time I was about 12 years old, and my family and I moved into a house at a residential lake here in Missouri. The houses there at this lake are pretty old. In our basement, I don't know if this is totally relevant, but there was a lot of natural rock. I don't know. If you go through the woods, you see, like- like ridges and stuff-
 
 [02:30:59] Art Bell:  
 Yes.

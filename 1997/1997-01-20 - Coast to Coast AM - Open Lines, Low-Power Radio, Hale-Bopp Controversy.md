@@ -2525,7 +2525,7 @@ Yeah, I mean it's really easy to over here. It's really a different lifestyle. I
 That's right.
 
 [02:09:54] Caller 36:  
-I I joined the military to get get away from the Reagan years. I kind of self exiled and I've just been overseas since 1985. And I don't really really want to come back right now, but about time I suppose. I've got two kids. I'm a single parent and I'm all I see on is on the news about the crime and the drugs and everything. Kind of concerned about that there. Here it's real safe. Kids can go out pretty much and.
+I joined the military to get get away from the Reagan years. I kind of self exiled and I've just been overseas since 1985. And I don't really really want to come back right now, but about time I suppose. I've got two kids. I'm a single parent and I'm all I see on is on the news about the crime and the drugs and everything. Kind of concerned about that there. Here it's real safe. Kids can go out pretty much and.
 
 [02:10:18] Art Bell:  
 Well, there have been a lot of changes. And you're in the situation I'm in. If you don't come back pretty soon, you probably won't come back at all.
@@ -3899,9 +3899,9 @@ That's right. And look, the reason that I appeared so tough on him the other nig
 No, I understand that too, and I can understand that they are not aware the remote viewing does in fact work. I took the classes; it does work. That's all I can say. And him protecting this astronomer has nothing to do with remote viewing working. And that's what's really frustrating for me because it's being all put in one big ball of wax.
 
 [03:06:59] Art Bell:  
-That's correct. There's damage to remote viewing in general. Sure, thank you. In the public's eye, there is no question about that. What that young lady said is absolutely correct. I too believe there is something to remote viewing. I realize that all of this has had damaging effects, not just on Courtney, not just on Prudence and the Farsight Institute, but remote viewing in general. Perhaps less so to remote viewing in general, and more so to Courtney specifically, but definite damage. And when we were doing the show, I knew that. I I knew it well. I've been in this business a while now. I knew what kind of damage was going on. We'll be right back.
+That's correct. There's damage to remote viewing in general. Sure, thank you. In the public's eye, there is no question about that. What that young lady said is absolutely correct. I too believe there is something to remote viewing. I realize that all of this has had damaging effects, not just on Courtney, not just on Prudence and the Farsight Institute, but remote viewing in general. Perhaps less so to remote viewing in general, and more so to Courtney specifically, but definite damage. And when we were doing the show, I knew that. I knew it well. I've been in this business a while now. I knew what kind of damage was going on. We'll be right back.
 
-By the way, there is a photograph of Area 51 on my website, and in the whole Brown thing over the last few days, that fact got kind of lost. But somebody sent in a photograph, an aerial photograph, apparently, apparently I say, of Area 51, and it is so good that I have no idea how it was obtained. One source says USGS, but I can't imagine how USGS would get an aerial photograph of Area 51. It could be satellite, but it seems too good for that. It could be Russian satellite, but it seems too good for even that. So I I don't know. It could have been a private aircraft, but I can't imagine a private aircraft getting that close without getting shot down. So for what it's worth, there is a photograph of Area 51, quite a bit of detail. It bears some blowing up. In other words, you can magnify it before you begin to get pixelated. Pretty good picture of Area 51. Take a look, see. West of the Rockies, you're on the air.
+By the way, there is a photograph of Area 51 on my website, and in the whole Brown thing over the last few days, that fact got kind of lost. But somebody sent in a photograph, an aerial photograph, apparently, apparently I say, of Area 51, and it is so good that I have no idea how it was obtained. One source says USGS, but I can't imagine how USGS would get an aerial photograph of Area 51. It could be satellite, but it seems too good for that. It could be Russian satellite, but it seems too good for even that. So I don't know. It could have been a private aircraft, but I can't imagine a private aircraft getting that close without getting shot down. So for what it's worth, there is a photograph of Area 51, quite a bit of detail. It bears some blowing up. In other words, you can magnify it before you begin to get pixelated. Pretty good picture of Area 51. Take a look, see. West of the Rockies, you're on the air.
 
 [03:09:07] Caller 53 (Tim):  
 Good morning, Art. This is Tim.
@@ -4147,7 +4147,7 @@ Movie films.
 Yeah, you know, like 16-millimeter.
 
 [03:16:57] Art Bell:  
-Oh, I see. Okay. Well, in other words, you're suggesting MUFON absconded with? No, are you? I guess you're suggesting what? The- the lab absconded with them somehow? It's always like the fish story - the big one that got away. Wildcard line, you're on the air. Hello.
+Oh, I see. Okay. Well, in other words, you're suggesting MUFON absconded with? No, are you? I guess you're suggesting what? The lab absconded with them somehow? It's always like the fish story - the big one that got away. Wildcard line, you're on the air. Hello.
 
 [03:17:16] Caller 58 (Sue):  
 Hi, this is Sue in Flagstaff, Arizona.

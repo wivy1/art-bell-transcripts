@@ -29,7 +29,7 @@ Let me tell you, after the last program we did,
 Yeah,
 
 [00:04:19] Art Bell:  
-I I don't want to say all hell broke loose. Uh huh. I guess
+I don't want to say all hell broke loose. Uh huh. I guess
 
 [00:04:24] Malachi Martin:  
 That would be in context all right. But I know what you mean. It's give the wrong impression.
@@ -53,7 +53,7 @@ If I ought to, I should call you Doctor. Ash.
 No, no, no, no. No doctorates. Anyway, Doctor, are you are you pleased with the decisions that you have made in your life? Would you change any?
 
 [00:07:02] Malachi Martin:  
-No, no. Life has been good to me. God has been good to me. No, no. I I would not. I would leave it as it is. I might change a little thing here. You know, when you look at the old machine, you change a nut and put a little oil into this crank and power up that little flywheel. And but the overall machinery has served its purpose. I think, in my human judgment, God be my judge.
+No, no. Life has been good to me. God has been good to me. No, no. I would not. I would leave it as it is. I might change a little thing here. You know, when you look at the old machine, you change a nut and put a little oil into this crank and power up that little flywheel. And but the overall machinery has served its purpose. I think, in my human judgment, God be my judge.
 
 [00:07:24] Art Bell:  
 All right. Well, I have a lot of new listeners in Chicago and sadly, in Chicago, Cardinal Joseph Bernardin has passed away.
@@ -113,7 +113,7 @@ Yes, he did. He did, and in that he was joined by hundreds of organizations and 
 How would you, doctor, argue against somebody who would say, "Look, I'm in the last stages of a horrible disease. I'm racked by pain. My life is no longer functional in any way that I can measure or want to measure, and I wish not to suffer out these last few days, and wish to take my own life or have somebody assist me in that process, whatever the case may be." In other words, the argument of " It's my life. Whose life is it anyway?"
 
 [00:14:03] Malachi Martin:  
-Yes. The the the main the the difficulty in answering a question like that, which is easy, is to be answered. Finally, in all honesty, is that this cannot be regarded isolate. isolatedly as a personal problem, because unless one is totally an atheist and one does not believe in any sense that God has any right or has a say in anything, or that God even exists, the difficulty is also that what it would open up, by way and even the American government in its comments to the Supreme Court is of that opinion, and Bernardin was too, and most of the organisations, hundreds of them, that have communicated with the Supreme Court, say the same thing. It opens a Pandora's box, and finally, there's this fact about it that you can nowadays, within the limits of medical practice and medical ethics, you can obtain palliatives for your pain, which will diminish the stress of it all.
+Yes. The the the main the difficulty in answering a question like that, which is easy, is to be answered. Finally, in all honesty, is that this cannot be regarded isolate. isolatedly as a personal problem, because unless one is totally an atheist and one does not believe in any sense that God has any right or has a say in anything, or that God even exists, the difficulty is also that what it would open up, by way and even the American government in its comments to the Supreme Court is of that opinion, and Bernardin was too, and most of the organisations, hundreds of them, that have communicated with the Supreme Court, say the same thing. It opens a Pandora's box, and finally, there's this fact about it that you can nowadays, within the limits of medical practice and medical ethics, you can obtain palliatives for your pain, which will diminish the stress of it all.
 
 [00:15:09] Art Bell:  
 Yes.
@@ -158,7 +158,7 @@ Yes.
 What advice do you give if somebody comes to you and Father, I'm a, I'm a homosexual. I'm struggling with myself. I don't like what I am and what I'm doing, but I'm driven and I can't stop. How do you advise? What do you say?
 
 [00:17:29] Malachi Martin:  
-If I have the the occasion and the time and the convenience, it's all a matter of convenience. If they're calling from, say, Anchorage, Alaska, it's one thing. If they're calling from 64th and Madison Avenue in New York, it's something else, of course. Near where I live, ask you know.
+If I have the occasion and the time and the convenience, it's all a matter of convenience. If they're calling from, say, Anchorage, Alaska, it's one thing. If they're calling from 64th and Madison Avenue in New York, it's something else, of course. Near where I live, ask you know.
 
 [00:17:44] Art Bell:  
 Yes.
@@ -206,7 +206,7 @@ Something coming. But that sums it up. Ah, I mean, sums up our mentality. And yo
 What kind of quickening is going on?
 
 [00:22:29] Malachi Martin:  
-Yes, there is a thing going on, and it cannot be laughed at. I remember Freud in 1938 publishing a statement in Vienna. I followed it because my daddy was a doctor, and I was a young man of 17, but I was engrossed in studies like this. And he's saying that why is it? He said it at one of these psychoanalytic meetings that was held in in Vienna, just pre-war Vienna. And by that time, Vienna was under the the the the grip of Hitler with the Anschluss, and the Nazis. Why is it? He said that a majority of you, addressing his his fellow psychiatrists, are reporting that a vast majority of your patients are tortured by dreams of barbed wire and bloody bodies. Why? Why now? And of course, they knew nothing about the horrible things that were going to be transpire for the next five or six years. But there is a, and it does go back to something which was true about Carl Jung. I don't like Carl Jung at all. I don't like his personal life, and I don't like his theories. But he did talk about this sort of universal consciousness.
+Yes, there is a thing going on, and it cannot be laughed at. I remember Freud in 1938 publishing a statement in Vienna. I followed it because my daddy was a doctor, and I was a young man of 17, but I was engrossed in studies like this. And he's saying that why is it? He said it at one of these psychoanalytic meetings that was held in in Vienna, just pre-war Vienna. And by that time, Vienna was under the grip of Hitler with the Anschluss, and the Nazis. Why is it? He said that a majority of you, addressing his his fellow psychiatrists, are reporting that a vast majority of your patients are tortured by dreams of barbed wire and bloody bodies. Why? Why now? And of course, they knew nothing about the horrible things that were going to be transpire for the next five or six years. But there is a, and it does go back to something which was true about Carl Jung. I don't like Carl Jung at all. I don't like his personal life, and I don't like his theories. But he did talk about this sort of universal consciousness.
 
 [00:23:38] Art Bell:  
 Yes.
@@ -242,10 +242,10 @@ Actually, you know, and you've got a source of information that most people have
 Yes, sir.
 
 [00:26:05] Malachi Martin:  
-That the the change is in our spirit. There's a change being operated, and sometimes we like the result, and sometimes we don't like it, but we know it's in spirit. And by spirit, we mean something other than my flesh, the skin on my hand, and the color of my face, and the length of my hair, and the timbre of my voice, and the look in my eye, and the way I walk and what I do. There's something else. We we are something else. We are a soul. We are a spirit, and that is being molded. Really, really.
+That the change is in our spirit. There's a change being operated, and sometimes we like the result, and sometimes we don't like it, but we know it's in spirit. And by spirit, we mean something other than my flesh, the skin on my hand, and the color of my face, and the length of my hair, and the timbre of my voice, and the look in my eye, and the way I walk and what I do. There's something else. We we are something else. We are a soul. We are a spirit, and that is being molded. Really, really.
 
 [00:26:39] Art Bell:  
-Well, I I certainly believe that. I wonder if I can ask you a sensitive question.
+Well, I certainly believe that. I wonder if I can ask you a sensitive question.
 
 [00:26:45] Malachi Martin:  
 Sure.
@@ -302,10 +302,10 @@ Absolutely, absolutely. See, this poor man. I say that with great, with great sy
 Yes.
 
 [00:33:33] Malachi Martin:  
-And he did that, for instance, in Poland, where he did. He was the instrument with Ronald Reagan, the government, mainly. He was the instrument of making the first breach in the wall of the Soviet Union, which led finally to its dismemberment, and the rest is history. So he he has that double function, and his agony actually it was it has been a real agony. His agony has been the balancing of those two forms of geopolitics.
+And he did that, for instance, in Poland, where he did. He was the instrument with Ronald Reagan, the government, mainly. He was the instrument of making the first breach in the wall of the Soviet Union, which led finally to its dismemberment, and the rest is history. So he has that double function, and his agony actually it was it has been a real agony. His agony has been the balancing of those two forms of geopolitics.
 
 [00:34:01] Art Bell:  
-How does anybody, including the Pope, indulge the the politics he must without sinning?
+How does anybody, including the Pope, indulge the politics he must without sinning?
 
 [00:34:12] Malachi Martin:  
 That is such a profound question. And no, I say I'm not I'm not trying to butter you up or flatter you. It's such a profound question because look, you know, in your ordinary life, passions comes in. You can't be reasonable, follow reason all the time. Your passions come in, your prejudices, your former biases, the people that were nice to you and the people you loved, and then the people who were unnice to you and that you didn't like or perhaps hated sometimes. And then you've got national and ethnic and cultural prejudices. All that comes in, and any deviation from reason, any deviation from justice, divine and human, is wrong, is a sin in itself, can be forgiven. God will forgive all these things and cleanse them all by the blood of Jesus. But it's a fact that we do err, and the Pope sitting where he does is more easily guilty of malfeasance in high office than I ever will be, because I was never pope and never will be.
@@ -376,7 +376,7 @@ Two of us. I hope we have the same key. Had a ball around our foot.
 Yes, we have. Well, tell me this. I feel like follow my leader in this matter because I'm purely and simply a non-technician as regards psychiatry or psychology or therapy or anything like that.
 
 [00:38:50] Edward A. Dames:  
-I'd like to share some of my own experiences about the the area of remote viewing and spirituality.
+I'd like to share some of my own experiences about the area of remote viewing and spirituality.
 
 [00:38:58] Malachi Martin:  
 Yes.
@@ -424,7 +424,7 @@ However, for individuals that are balanced,
 Yes,
 
 [00:42:16] Edward A. Dames:  
-They can perceive many many things, including turning this light on to the very deepest, darkest, scariest aspect of all their own mind. And if they have the courage to look, they can they can achieve a great leap in spirituality if they choose. But to get back to the subject at hand, I I have noticed on the part of my seniors, including a a major general, a two star general, and and a very high intelligence executive. That remote viewing; these techniques became replacements for religion.
+They can perceive many many things, including turning this light on to the very deepest, darkest, scariest aspect of all their own mind. And if they have the courage to look, they can they can achieve a great leap in spirituality if they choose. But to get back to the subject at hand, I have noticed on the part of my seniors, including a major general, a two star general, and and a very high intelligence executive. That remote viewing; these techniques became replacements for religion.
 
 [00:42:54] Edward A. Dames:  
 These were in the; these were people who were in their fifties and sixties, who essentially were men without gods.
@@ -571,7 +571,7 @@ But that what I wanted also to say is the connection with God does not go away d
 Further, ultimately.
 
 [00:52:25] Edward A. Dames:  
-But Father, it has been the downfall of a number of people. I've seen it myself. Oh, I know it has. And and yet it's given me it's given me more than I could possibly. It's giving me answers to to many different things, and it's allowed me most of all when I wanted to give back the gift. When when I wanted to serve, I prayed for about six months to make sure that I knew I I I couldn't return the gift that I had been given. Of course not. Answers to all questions. Of course not. Well, I was too naive to know that. By the time I tried to return a gift, I had received dump trucks of gifts back. So I changed my strategy and just asked to serve. And I, and what this tool allowed me to do, was to precisely determine. Well, it took about six months actually to make sure I was correct. How how to serve, and how to serve my God, and that's what this tool gave me-the precise details of what to do, how to serve, rather than just a general sense. And that's why one of the reasons I'm so grateful to to to Ingo Swann.
+But Father, it has been the downfall of a number of people. I've seen it myself. Oh, I know it has. And and yet it's given me it's given me more than I could possibly. It's giving me answers to to many different things, and it's allowed me most of all when I wanted to give back the gift. When when I wanted to serve, I prayed for about six months to make sure that I knew I couldn't return the gift that I had been given. Of course not. Answers to all questions. Of course not. Well, I was too naive to know that. By the time I tried to return a gift, I had received dump trucks of gifts back. So I changed my strategy and just asked to serve. And I, and what this tool allowed me to do, was to precisely determine. Well, it took about six months actually to make sure I was correct. How how to serve, and how to serve my God, and that's what this tool gave me-the precise details of what to do, how to serve, rather than just a general sense. And that's why one of the reasons I'm so grateful to to to Ingo Swann.
 
 [00:53:34] Malachi Martin:  
 And indeed, let me add in: we all should be grateful that such a thing, because in theological terms, Ed, what you're talking about is a charism. It really is. It's a gift. It's an ability given you. And I still don't want to interrupt you because you have a lot more to say on this matter. I just want to add this one thing or say this one thing, and. it's this: that this is a very precise, well-intentioned, nobly-intentioned effort on your part or performance. You're not doing it for self-glorification, and you're not doing it for self-advantage. You primarily you use the word " serve" s e r v e, which is very angelic, by the
@@ -589,13 +589,13 @@ Yes, I will. Hello, is Ed there?
 I'm here, Father Mike.
 
 [00:55:29] Malachi Martin:  
-All right. The I feel I feel really funny. I should call you Major Ed Dames. Please call me Ed. Because, but anyway, let's get over that for the moment. The the original statement I made with us the last time about this being nitroglycerin for the soul, because, and I think you you might even understand it as I do understand it, it is. If it's not done with the proper motivation, and not done as of course scientifically, that is, with proper methods and checks and balances, it can disrupt the soul. It can blow it up. It can cause an explosion in it. We, from my side, from the point of view of exorcists, and that's when I say we-I really mean that-those engaged in this work found that those who did remote viewing or channeling without any of those safeguards that you just described, that they underwent very severe disturbances and disruptions of their personality, their normal persona, and they also had manifestations that could only be explained in the light of Luciferian intervention in human things. The theory or the belief behind it. belief behind it is that there is the supernatural order, and there is the natural order. The natural order is what you what you see: the flesh and bones and blood and earth and metal around us, and wood and material things. And then there's the supernatural order, which is the existence of God and all that belongs to God. And in between, there's what we call the middle plateau. And it's on that plateau that these powers can be exercised, the powers of the soul that apparently can be sharpened and developed. My language is pre-scientific and pre-medical and pre-psychiatric, and you'll appreciate that because I don't even purport to be a psychiatrist or a therapist of any kind, just an exorcist and a priest. Now, when I said the nitroglycerin for the soul, I meant when somebody enters or tries to enter the middle plateau and deal with such powers and faculties and develop them without the proper intention or the proper controls and checks and balances. And the phenomena that take place that take place in people who do that are those that attract us as a group of exorcists and that demand or require, from our point of view, require the attention that we bestow on it with formal exorcism. As such, now the one more thing I want to add in, just as a tabulum, as material for talk, for discussion, is this: that the difficulty is that the supernatural, as Christians conceived it and still conceive it, is totally unimaginable. There is no human concept, and therefore no human word that can describe it. Number one, and number two, it is imperceptible to a man without a special grace from God. He can't even perceive it. So much so that if a man has not got faith, he just can't imagine it. If he loses faith, he does not know he's lost it because if he knew he lost it he'd have it back. The mere fact of knowing you've lost it is a perception itself, belonging to faith. It's complicated as a concept, but that's the reality we have found. Now, the only practical application outside of religious peace and a calm for people who come for agnosticism, the only practical example was, strangely enough, by some army officers, purely as private citizens, who came for help because they had delved into the Middle Plateau, and came away very disturbed. Then there are the normal people who use Ouija boards or who use remote channeling or remote viewing, and they entered an area where they were subject to terrible onslaughts from an angel of light, in that technical sense of the angel of light. And the only succor we could give them was precisely through these ceremonies, which are not therapies at all, because necromancy is not a is not a is not a therapy. It's a confrontation. That may not throw much light, but it will explain to you why I called it the nitroglycerin for the soul. And everything else is absolutely enlightening for me that you have said, and I presume into the harbour of all those ideas, as the expression goes, would go the entire question of the Greenbaum programming, and the summation that somebody like what is name Corey Hammond drew up for the American Psychiatric Association for MPT, the whole idea of the program.
+All right. The I feel I feel really funny. I should call you Major Ed Dames. Please call me Ed. Because, but anyway, let's get over that for the moment. The original statement I made with us the last time about this being nitroglycerin for the soul, because, and I think you you might even understand it as I do understand it, it is. If it's not done with the proper motivation, and not done as of course scientifically, that is, with proper methods and checks and balances, it can disrupt the soul. It can blow it up. It can cause an explosion in it. We, from my side, from the point of view of exorcists, and that's when I say we-I really mean that-those engaged in this work found that those who did remote viewing or channeling without any of those safeguards that you just described, that they underwent very severe disturbances and disruptions of their personality, their normal persona, and they also had manifestations that could only be explained in the light of Luciferian intervention in human things. The theory or the belief behind it. belief behind it is that there is the supernatural order, and there is the natural order. The natural order is what you what you see: the flesh and bones and blood and earth and metal around us, and wood and material things. And then there's the supernatural order, which is the existence of God and all that belongs to God. And in between, there's what we call the middle plateau. And it's on that plateau that these powers can be exercised, the powers of the soul that apparently can be sharpened and developed. My language is pre-scientific and pre-medical and pre-psychiatric, and you'll appreciate that because I don't even purport to be a psychiatrist or a therapist of any kind, just an exorcist and a priest. Now, when I said the nitroglycerin for the soul, I meant when somebody enters or tries to enter the middle plateau and deal with such powers and faculties and develop them without the proper intention or the proper controls and checks and balances. And the phenomena that take place that take place in people who do that are those that attract us as a group of exorcists and that demand or require, from our point of view, require the attention that we bestow on it with formal exorcism. As such, now the one more thing I want to add in, just as a tabulum, as material for talk, for discussion, is this: that the difficulty is that the supernatural, as Christians conceived it and still conceive it, is totally unimaginable. There is no human concept, and therefore no human word that can describe it. Number one, and number two, it is imperceptible to a man without a special grace from God. He can't even perceive it. So much so that if a man has not got faith, he just can't imagine it. If he loses faith, he does not know he's lost it because if he knew he lost it he'd have it back. The mere fact of knowing you've lost it is a perception itself, belonging to faith. It's complicated as a concept, but that's the reality we have found. Now, the only practical application outside of religious peace and a calm for people who come for agnosticism, the only practical example was, strangely enough, by some army officers, purely as private citizens, who came for help because they had delved into the Middle Plateau, and came away very disturbed. Then there are the normal people who use Ouija boards or who use remote channeling or remote viewing, and they entered an area where they were subject to terrible onslaughts from an angel of light, in that technical sense of the angel of light. And the only succor we could give them was precisely through these ceremonies, which are not therapies at all, because necromancy is not a is not a is not a therapy. It's a confrontation. That may not throw much light, but it will explain to you why I called it the nitroglycerin for the soul. And everything else is absolutely enlightening for me that you have said, and I presume into the harbour of all those ideas, as the expression goes, would go the entire question of the Greenbaum programming, and the summation that somebody like what is name Corey Hammond drew up for the American Psychiatric Association for MPT, the whole idea of the program.
 
 [01:01:09] Malachi Martin:  
 Do you understand what I'm trying?
 
 [01:01:11] Edward A. Dames:  
-I I do. Just one comment, and I I I am familiar somewhat with the with operationally with the idea of the middle plateau.
+I I do. Just one comment, and I am familiar somewhat with the with operationally with the idea of the middle plateau.
 
 [01:01:20] Malachi Martin:  
 Yes. Yes.
@@ -619,7 +619,7 @@ And that is is the essence of channeling. But technical remote viewing is is ess
 Yes.
 
 [01:03:05] Edward A. Dames:  
-An an officer to a remote location, there were instances where in navigating that middle plateau, where these people were subject to to to great angst because they ran into other entities, so to speak, on the way. huh. And because and this caused a tremendous amount of grief. We we we actually had two individuals have heart attacks. You and employing these techniques. Not surprising. It's very it was very nonplussing to to.
+An officer to a remote location, there were instances where in navigating that middle plateau, where these people were subject to to to great angst because they ran into other entities, so to speak, on the way. huh. And because and this caused a tremendous amount of grief. We we we actually had two individuals have heart attacks. You and employing these techniques. Not surprising. It's very it was very nonplussing to to.
 
 [01:03:44] Malachi Martin:  
 I would say
@@ -631,19 +631,19 @@ So. The others of us in the unit. And so, we settled on to these mind techniques
 Huh.
 
 [01:04:50] Edward A. Dames:  
-Well, quasi channeling is as good as channeling. Once you have something has its hook in you, you're put. It's got its hook in you, and you may be of course in the shadows, but but it's got you.
+Well, quasi channeling is as good as channeling. Once you have something has its hook in you, you're put. It's got its hook in you, and you may be of course in the shadows, but it's got you.
 
 [01:05:00] Malachi Martin:  
 That's right.
 
 [01:05:01] Edward A. Dames:  
-And that that is why one sees begins to see a a behavioral change. Frenetic. Want these individuals become frenetic, lose their balance, make statements that appear incoherent, and as you well know, and and that is one that kind of behavioral change is a red flag. Something has happened.
+And that that is why one sees begins to see a behavioral change. Frenetic. Want these individuals become frenetic, lose their balance, make statements that appear incoherent, and as you well know, and and that is one that kind of behavioral change is a red flag. Something has happened.
 
 [01:05:24] Malachi Martin:  
 Yes, that's right. Something has happened. All right. Have you identified what that happening was? What did happen? Or have you any? Yes, yes,
 
 [01:05:33] Edward A. Dames:  
-We studied it actually, and it it in in the terms of basic psychology one and one, the hook has been the hook is in the individual's ego. Ego has completely been hooked, and the psyche is is the the hook is in the ego, and the psyche is being pulled along, led.
+We studied it actually, and it it in in the terms of basic psychology one and one, the hook has been the hook is in the individual's ego. Ego has completely been hooked, and the psyche is is the hook is in the ego, and the psyche is being pulled along, led.
 
 [01:05:55] Malachi Martin:  
 It's entailed. Yep, it's entailed, as we say.
@@ -658,10 +658,10 @@ That's a very good description of the process.
 And we've had to study it long and hard, and use models in order to discern when we're on dangerous turf. The further we cross over into giving up our own decision-making ability, because that's all we really-that's all we really have-is our mind, and our mind is where we begin the basis for the formation of whether or not our soul survives.
 
 [01:06:24] Malachi Martin:  
-That's right. If we forsake that, we forsake the the very essence of us.
+That's right. If we forsake that, we forsake the very essence of us.
 
 [01:06:28] Edward A. Dames:  
-I agree. And and when these individuals start to give up their decision-making ability and turn their minds over to something else, I or it becomes their minds become completely imbued with ego. We lose them.
+I agree. And when these individuals start to give up their decision-making ability and turn their minds over to something else, I or it becomes their minds become completely imbued with ego. We lose them.
 
 [01:06:41] Malachi Martin:  
 Well, that's the beginning of what is called, from my point of view, from my side, possession.
@@ -691,7 +691,7 @@ Frenetic behavior is one. That is that is one red flag. The the individual. Anot
 Father, with what you've heard about remote viewing, those types of personalities aside, would there be a relatively safe way to do what Ed does?
 
 [01:08:40] Malachi Martin:  
-Oh yeah, absolutely. You see, he he, I mean, as sort of as his ordinary business, he laid out a a a system of checks and balances from the point of view of intention and method and technique and an intimate knowledge of the various entities that do people this region in which he enters and and works, and that is very different from the loosey goosey, if I can use that expression, approach to opening my mind and receiving whatever comes into it.
+Oh yeah, absolutely. You see, he he, I mean, as sort of as his ordinary business, he laid out a system of checks and balances from the point of view of intention and method and technique and an intimate knowledge of the various entities that do people this region in which he enters and and works, and that is very different from the loosey goosey, if I can use that expression, approach to opening my mind and receiving whatever comes into it.
 
 [01:09:22] Edward A. Dames:  
 May I say one other thing, Father?
@@ -700,7 +700,7 @@ May I say one other thing, Father?
 Yes, of course.
 
 [01:09:26] Edward A. Dames:  
-I I wish to to in terms of experience point out something else too.
+I wish to to in terms of experience point out something else too.
 
 [01:09:31] Malachi Martin:  
 Yes.
@@ -757,7 +757,7 @@ Sure.
 Could Ed's understanding or enlightenment protect him against possession?
 
 [01:13:33] Malachi Martin:  
-It could, given merely the words he has used and the phrases he has used and what he has said, I find no trace of the things that betray the innate weakness, or vanity, or pride, or self-reliance. I find a godliness in it, and that is one of the keys to it. He should be protected against it because the grace, our supernatural grace, is there. And all I'm doing is saying that that has been with him apparently all along because he he started his own career as a young man and then getting into the the dark corners and getting the light to see the lurking dangers that were there, to be able to detect an angel of light, which is really the the shadow itself pretending and trying to deceive him. So yes, the answer is yes. He he can do that with impunity, but but then that would mean that if if I were to be fully and completely thorough in that in that answer, I'd have to sit down with Ed and say to him, "All right, now tell me how you pray and how you think and how you behave and how you live and your morality itself." And I have no intention of doing that to Ed because he wouldn't do it to me in public anyway.
+It could, given merely the words he has used and the phrases he has used and what he has said, I find no trace of the things that betray the innate weakness, or vanity, or pride, or self-reliance. I find a godliness in it, and that is one of the keys to it. He should be protected against it because the grace, our supernatural grace, is there. And all I'm doing is saying that that has been with him apparently all along because he started his own career as a young man and then getting into the dark corners and getting the light to see the lurking dangers that were there, to be able to detect an angel of light, which is really the shadow itself pretending and trying to deceive him. So yes, the answer is yes. He can do that with impunity, but but then that would mean that if if I were to be fully and completely thorough in that in that answer, I'd have to sit down with Ed and say to him, "All right, now tell me how you pray and how you think and how you behave and how you live and your morality itself." And I have no intention of doing that to Ed because he wouldn't do it to me in public anyway.
 
 [01:14:55] Art Bell:  
 All right, Ed, do you want to hang on a little bit longer?
@@ -775,7 +775,7 @@ That's lovely.
 All right, good. We will be back and we will do exactly that next. I'm Art Bell. Well, all right, back now to Dr. Malachi Martin and Major Ed Dames and Dr. Martin. Is remote viewing something that you would not participate in or as described? Is it something that you feel would have value and something you might even try yourself?
 
 [01:15:38] Malachi Martin:  
-Whatever about trying myself because I'm not a technician or haven't been trained in this, I don't regard it as essentially dangerous, and in fact, I think at this stage what we should do is sketch out where the discussion has arrived. Major Dames has outlined a very careful and tried and tested. I'm. I was going to use the word technique, but he will forgive me if it's not exactly that. And of course, that is not the exact word, but it's a method of exploring and remote viewing, especially with view to intelligence, military, and I suppose civilian, and also as regards human behaviour. Now, and he does. He has pointed out that they have learnt by bitter lessons that certain types of people, certain characters, are simply not fitted to be brought along this way because of the dire results that take place. And he didn't expand on that, and there's no need to. We can imagine what he means by it. The position of the exorcist, where we come in, is somebody who has gone off the rails, as it were, somebody who has not merely become frenetic, but does seem to be possessed, as the classical term has it. And in his terms, it is that the shadow has become completely all-powerful over a particular individual, and the the simple technique we use is a technique of confrontation between the exorcist and the exorcise, the possessed person, the presumably possessed person, and that's the initial problem to find out is the person really possessed or is it something else? And the confrontation between the exorcist and the exorcise, and the exercise of authority over the shadow, and forcing the shadow by the authority of God of Christ to depart. That's roughly the area we have covered. And by the way, I must ask a simple, true question of spelling. I don't know how to spell PSI TECH. Is it C I T E X? Yes.
+Whatever about trying myself because I'm not a technician or haven't been trained in this, I don't regard it as essentially dangerous, and in fact, I think at this stage what we should do is sketch out where the discussion has arrived. Major Dames has outlined a very careful and tried and tested. I'm. I was going to use the word technique, but he will forgive me if it's not exactly that. And of course, that is not the exact word, but it's a method of exploring and remote viewing, especially with view to intelligence, military, and I suppose civilian, and also as regards human behaviour. Now, and he does. He has pointed out that they have learnt by bitter lessons that certain types of people, certain characters, are simply not fitted to be brought along this way because of the dire results that take place. And he didn't expand on that, and there's no need to. We can imagine what he means by it. The position of the exorcist, where we come in, is somebody who has gone off the rails, as it were, somebody who has not merely become frenetic, but does seem to be possessed, as the classical term has it. And in his terms, it is that the shadow has become completely all-powerful over a particular individual, and the simple technique we use is a technique of confrontation between the exorcist and the exorcise, the possessed person, the presumably possessed person, and that's the initial problem to find out is the person really possessed or is it something else? And the confrontation between the exorcist and the exorcise, and the exercise of authority over the shadow, and forcing the shadow by the authority of God of Christ to depart. That's roughly the area we have covered. And by the way, I must ask a simple, true question of spelling. I don't know how to spell PSI TECH. Is it C I T E X? Yes.
 
 [01:18:07] Edward A. Dames:  
 Father Martin, it's a it's a a transliteration of the Greek letter C P S I. Psi.
@@ -811,7 +811,7 @@ Yeah, but
 I'm also a simple Christian.
 
 [01:19:45] Malachi Martin:  
-Yeah, I and basically it's a great simplicity, and and there's a whole elaboration of that about the humanity of our Lord Jesus and what He has done and what He does, and the the power that He gives and the authority He gives. But that's simply those are the the details of it all. So, art to conclude that my answer to your question? No, I I would have really really illimitable trust in the methods that Major Ed Dames uses and the techniques. I I have no qualms, whatever. I really have not.
+Yeah, I and basically it's a great simplicity, and and there's a whole elaboration of that about the humanity of our Lord Jesus and what He has done and what He does, and the power that He gives and the authority He gives. But that's simply those are the details of it all. So, art to conclude that my answer to your question? No, I would have really really illimitable trust in the methods that Major Ed Dames uses and the techniques. I have no qualms, whatever. I really have not.
 
 [01:20:30] Art Bell:  
 I find that remarkable. You both apparently agree on the general nature of the middle ground. It's
@@ -850,7 +850,7 @@ Because they take in a human life.
 And from the from the, could I say this and be understood? Because I want to be understood by you. Looking at it from the inside, it's logical. I mean, it's almost an necessary consequence.
 
 [01:23:11] Art Bell:  
-Well, Ed, I I think we really can't do any more than this. I am surprised at the result that we got between the two of you, and pleased by it. And I would imagine you are too.
+Well, Ed, I think we really can't do any more than this. I am surprised at the result that we got between the two of you, and pleased by it. And I would imagine you are too.
 
 [01:23:23] Malachi Martin:  
 I am very surprised, and I'm very pleased, and I've learned so much, and I've been enriched by this. I have really. I want to thank you, Ed Dames. This
@@ -913,7 +913,7 @@ Useless eaters, little babies and old guys like me. But I say that is a joke. Th
 Certainly.
 
 [01:27:31] Malachi Martin:  
-So that's the difficulty. But he, the people say no. So they say we need somebody who is more receptive. Secondly, then within the Church itself, we do need. I think today the modern mind does say it would be better if a priest had the option of celibacy or the option of marriage, and then thirdly, there is the the phenomenon of our age. One of the big phenomena is the rise of women as such. Feminism in the good and the bad sense, because there's a good and a bad sense to everything. And the fact is, why shouldn't women be ordained priests? Why should it be all male? Does priesthood depend on testicles? Pardon my language, but that's briefly the argument that comes down. Is biology destiny in this matter? So they say that we need some, we need a forward-looking man who will be young enough and perceptive enough to start moving on these fronts, because in that case then we can collaborate with the vast movement outside by very powerful and flourishing men and organizations for the control of food and the better nourishment. For the awful figures today, for the malnutrition, and I forget the actual figures, but it's frightening. You might have children that are suffering malnutrition. So the pressure on him is great for that. He has refused so far, obviously because he hasn't resigned. I do feel that the pressure has been so great on him, and his health now is so precarious that it is now fifty-fifty. By the way, I'm not a betting man, as I said so before. I lost a few dollars on the Yankees. My betting is not exactly blessed by God. But I do feel that it is now fifty-fifty percent possible that within one calendar year, we would have another pope. He may resign or he may die because his health is precarious. He has Parkinson's disease. There's no doubt about that. And by the way, it is accompanied by episodic dementia in its early stages. But again, I'm not authoritative in this matter. But I'm told this. He has also an osteoporosis. He breaks things easily if he falls or hits against things. And then he has been operated for cancer.
+So that's the difficulty. But he, the people say no. So they say we need somebody who is more receptive. Secondly, then within the Church itself, we do need. I think today the modern mind does say it would be better if a priest had the option of celibacy or the option of marriage, and then thirdly, there is the phenomenon of our age. One of the big phenomena is the rise of women as such. Feminism in the good and the bad sense, because there's a good and a bad sense to everything. And the fact is, why shouldn't women be ordained priests? Why should it be all male? Does priesthood depend on testicles? Pardon my language, but that's briefly the argument that comes down. Is biology destiny in this matter? So they say that we need some, we need a forward-looking man who will be young enough and perceptive enough to start moving on these fronts, because in that case then we can collaborate with the vast movement outside by very powerful and flourishing men and organizations for the control of food and the better nourishment. For the awful figures today, for the malnutrition, and I forget the actual figures, but it's frightening. You might have children that are suffering malnutrition. So the pressure on him is great for that. He has refused so far, obviously because he hasn't resigned. I do feel that the pressure has been so great on him, and his health now is so precarious that it is now fifty-fifty. By the way, I'm not a betting man, as I said so before. I lost a few dollars on the Yankees. My betting is not exactly blessed by God. But I do feel that it is now fifty-fifty percent possible that within one calendar year, we would have another pope. He may resign or he may die because his health is precarious. He has Parkinson's disease. There's no doubt about that. And by the way, it is accompanied by episodic dementia in its early stages. But again, I'm not authoritative in this matter. But I'm told this. He has also an osteoporosis. He breaks things easily if he falls or hits against things. And then he has been operated for cancer.
 
 [01:29:45] Art Bell:  
 Father, what you're talking about is sort of a papal version of a living will.
@@ -1003,7 +1003,7 @@ There's this instinct. Let's kill him. Let's get rid of him. But I I can't even 
 All right. What about those wonderful little birth control pills that, if taken regularly as prescribed, to 90% or better will prevent birth.
 
 [01:35:20] Malachi Martin:  
-Well, they will interfere with. See, Catholic doctrine is very rigid, and I think will remain so in spite of the the the the zigzag split which today. It says that once there's conception, once there's a a zygote clinging to the endometrial wall of the womb,
+Well, they will interfere with. See, Catholic doctrine is very rigid, and I think will remain so in spite of the zigzag split which today. It says that once there's conception, once there's a zygote clinging to the endometrial wall of the womb,
 
 [01:35:40] Art Bell:  
 Yes,
@@ -1042,7 +1042,7 @@ Yes. And actually, I've always thought of the NFP mentality, natural family plan
 There you are.
 
 [01:38:03] Malachi Martin:  
-So I mean, you know, between that and the actual contraceptive mentality, which says we shall use the condom or we shall use, you know, the the the the the intrauterine. apparatus or the pills. De facto, the the the intention is the same. However, some moralists and some church authorities would allow you use the natural family planning because it is within the movement of nature. It's within the prescriptions of nature. I don't hold that, but that's merely my personal interpretation. But I'm rather rigid on this matter. So, what is the answer? Don't laugh at me when I say it. Don't do it. It's hard.
+So I mean, you know, between that and the actual contraceptive mentality, which says we shall use the condom or we shall use, you know, the intrauterine. apparatus or the pills. De facto, the intention is the same. However, some moralists and some church authorities would allow you use the natural family planning because it is within the movement of nature. It's within the prescriptions of nature. I don't hold that, but that's merely my personal interpretation. But I'm rather rigid on this matter. So, what is the answer? Don't laugh at me when I say it. Don't do it. It's hard.
 
 [01:38:51] Art Bell:  
 Just don't do it.
@@ -1060,7 +1060,7 @@ Yes, that was an old shibboleth against the Church, but actually, I've never fou
 Well, we did talk about politics earlier.
 
 [01:39:55] Malachi Martin:  
-Yes, we did. Yes, I know. I know. Well, that's ben trovato, as they say. That's a well-chosen remark. But it's never. No pope has ever said that, and therefore we will increase and multiply and have more Catholics than dominate the the the the the population of the world. I've not found that, but it's no shibboleth, chiefly because Catholics used to have orphanages, and with pregnant young pregnant women who were unmarried, they would adopt the child.
+Yes, we did. Yes, I know. I know. Well, that's ben trovato, as they say. That's a well-chosen remark. But it's never. No pope has ever said that, and therefore we will increase and multiply and have more Catholics than dominate the population of the world. I've not found that, but it's no shibboleth, chiefly because Catholics used to have orphanages, and with pregnant young pregnant women who were unmarried, they would adopt the child.
 
 [01:40:27] Art Bell:  
 Yes,
@@ -1144,7 +1144,7 @@ Please do. The battle with the flesh stopped from the last nail is put in your c
 I'm sure that's correct.
 
 [01:44:07] Malachi Martin:  
-Yeah, I know it. I know it that way. Now, difficulty or easement in this matter is on the one hand subjective and on the other hand objective. It's subjective in the sense that a lot goes into it: your early background, your nature, your character, the examples you've had around you, your early habits, the way you're trained. For instance, let me tell you this much: that in Ireland of my day, I became a Jesuit at the age of 18. I never dated anybody. I never went to a dance in my life. We had no such thing as co-education at all. We had separation of the sexes, and it was we didn't look on it as separation of the sexes. It was the the natural way we all behaved. It was the ambient in which we lived. We had parties at Christmas and Easter and birthdays in which we all were present, male and female, the young boys and young girls. But there was a regimentation or a rule of life then, which governed everything: the clothes you wore, and the way you looked, and the way you touched. And of course, we were naughty at times. There's no doubt about that. And there was masturbation, of course. There was mutual petting when our parents weren't looking, and things like that. But nothing grave, and nothing sustained, and certainly nothing permanent at all. It was a different thing completely. Now, has it been easy? Oh, as I'm 76, you know, and I must tell you that the early part of my life there were struggles. There's no doubt about that. Thank God they ended as they did. About the age of sixty-five or seventy, things cleared up in the sense that it became easier to be reflective about it. Not because I lost interest in in in in the male and female aspects of life, but because other things came in that fascinated me more readily. And
+Yeah, I know it. I know it that way. Now, difficulty or easement in this matter is on the one hand subjective and on the other hand objective. It's subjective in the sense that a lot goes into it: your early background, your nature, your character, the examples you've had around you, your early habits, the way you're trained. For instance, let me tell you this much: that in Ireland of my day, I became a Jesuit at the age of 18. I never dated anybody. I never went to a dance in my life. We had no such thing as co-education at all. We had separation of the sexes, and it was we didn't look on it as separation of the sexes. It was the natural way we all behaved. It was the ambient in which we lived. We had parties at Christmas and Easter and birthdays in which we all were present, male and female, the young boys and young girls. But there was a regimentation or a rule of life then, which governed everything: the clothes you wore, and the way you looked, and the way you touched. And of course, we were naughty at times. There's no doubt about that. And there was masturbation, of course. There was mutual petting when our parents weren't looking, and things like that. But nothing grave, and nothing sustained, and certainly nothing permanent at all. It was a different thing completely. Now, has it been easy? Oh, as I'm 76, you know, and I must tell you that the early part of my life there were struggles. There's no doubt about that. Thank God they ended as they did. About the age of sixty-five or seventy, things cleared up in the sense that it became easier to be reflective about it. Not because I lost interest in in in in the male and female aspects of life, but because other things came in that fascinated me more readily. And
 
 [01:46:09] Art Bell:  
 You, nevertheless, remember the days of struggle.
@@ -1168,7 +1168,7 @@ Well, I'll tell you, if life goes on as it's going at the present moment. I do n
 Rome doesn't take a lot of polls, does it?
 
 [01:47:18] Malachi Martin:  
-Well, actually, Rome does, but pretends it doesn't. I see. Yes, they take polls. They've got a man in in in in Washington, the Pope's man, Cacciavillan is his name. is is an archbishop, and he he is continually taking polls on all these questions.
+Well, actually, Rome does, but pretends it doesn't. I see. Yes, they take polls. They've got a man in in in in Washington, the Pope's man, Cacciavillan is his name. is is an archbishop, and he is continually taking polls on all these questions.
 
 [01:47:35] Art Bell:  
 Really, Rome's pollster.
@@ -1192,7 +1192,7 @@ Population. Much, much less. What is mounting is this idea that it's a human rig
 That was going to be my next question: a net loss for all of those in the church.
 
 [01:49:30] Malachi Martin:  
-Yes, because I know it's anecdotal to tell you about it, but I was a U.S. chaplain for the U.S. Air Force and with paratroopers in Turkey for a period of my life, and I used to used to go on long trips to the radar domes that the USA maintained around the Black Sea, listening to the Soviet broadcasts. And it was the time when there was great competition about space and missile development. And I remember there were long trips, and the the men, the officers who drove me, always called it an 18 beer trip or a 30 beer 30 beer trip. We had 30 cans of beer because Turkey was terribly hot in summer. Oh yes.
+Yes, because I know it's anecdotal to tell you about it, but I was a U.S. chaplain for the U.S. Air Force and with paratroopers in Turkey for a period of my life, and I used to used to go on long trips to the radar domes that the USA maintained around the Black Sea, listening to the Soviet broadcasts. And it was the time when there was great competition about space and missile development. And I remember there were long trips, and the men, the officers who drove me, always called it an 18 beer trip or a 30 beer 30 beer trip. We had 30 cans of beer because Turkey was terribly hot in summer. Oh yes.
 
 [01:50:09] Malachi Martin:  
 And but I remember talking to them and the chief chaplain with us in Incirlik. We were stationed in Incirlik at the base there in southern Turkey, southeastern Turkey. They, they, the chief chaplain was a Woody. He was a Protestant chaplain, a very decent fellow, married with children, and a very decent man, and very good to me. I was a minor chaplain, and I was a temporary chaplain, by the way. But I remember the men used to say to me, you know, they say, Father, look, having made a confession to me, made the made the confessions in the car, travelling around. If if you were like Woody, if you had a wife and went home at night to your wife and children, we wouldn't tell you all these stupid things. We couldn't, we wouldn't, we wouldn't trust you in the same way. It's not that we distrust Woody. We think he's a great guy, but and some of his own people, the Protestants in the in the forest here, have a great love for him, but they haven't got the same approach, the same intimacy with him as we have with you, because we know that you are ours, you belong to us in a special way. And I was only a parish priest temporarily and in various parts of my life, because I was generally in scholarly work or diplomatic work or something like that or teaching. But the times I was, the close, the close, the degree of closeness between a pastor and his people, behaving himself, hearing their confessions, serving them, baptizing them, and shaming them when they're sinful or say they're sinful, and helping them to die in God, the closeness is something unbelievable, Arch. It really is, and it's all, I think, influenced by the fact that you are totally at their disposal.
@@ -1308,7 +1308,7 @@ What he was talking about.
 Many areas, then he is altogether too liberal for you.
 
 [02:03:03] Malachi Martin:  
-Well, too liberal. I see. I regard liberalism and the way he is liberal as fatal errors. I regard. But listen, I'm a little man. No wonder they didn't make me pope. I couldn't manage it at. But I mean, I can't judge him just from my poor little mind. It is very dangerous what he is attempting to do outside of sexual morality. It is very dangerous. He is endangering the the the integrity of his organization, not of Catholic faith, but the organization itself is in danger due to his liberalism as regards sharing things with other religions.
+Well, too liberal. I see. I regard liberalism and the way he is liberal as fatal errors. I regard. But listen, I'm a little man. No wonder they didn't make me pope. I couldn't manage it at. But I mean, I can't judge him just from my poor little mind. It is very dangerous what he is attempting to do outside of sexual morality. It is very dangerous. He is endangering the integrity of his organization, not of Catholic faith, but the organization itself is in danger due to his liberalism as regards sharing things with other religions.
 
 [02:03:41] Art Bell:  
 So then, given an opportunity, you would urge him to resign. that's
@@ -1440,7 +1440,7 @@ Yes, I know Carlo Martini. He was rector of the last house in which I lived. Oh,
 Oh, he's on the side of the of Rome then.
 
 [02:08:15] Malachi Martin:  
-Yeah. Per se, although he's Cardinal Archbishop of Milan, he is one of the front runners. So he could possibly be the the next pope. He could possibly be elected the next pope. Wow,
+Yeah. Per se, although he's Cardinal Archbishop of Milan, he is one of the front runners. So he could possibly be the next pope. He could possibly be elected the next pope. Wow,
 
 [02:08:28] Caller 1:  
 That's fascinating.
@@ -1470,7 +1470,7 @@ Yes.
 Was disapproved by Rome. Is this a sign of what you were talking about?
 
 [02:08:47] Malachi Martin:  
-Well, you see, what happened was that the the the translators of the new catech of the new version of the Psalms decided to to to be inclusiveist, and therefore they wiped out any his or or her, his his or him, right? That's ridiculous. It goes to extraordinary lengths, and the use of the word man was ruled out.
+Well, you see, what happened was that the translators of the new catech of the new version of the Psalms decided to to to be inclusiveist, and therefore they wiped out any his or or her, his his or him, right? That's ridiculous. It goes to extraordinary lengths, and the use of the word man was ruled out.
 
 [02:09:10] Caller 1:  
 I
@@ -1560,16 +1560,16 @@ Because yes, they have pyramids there. They have ancient books that can fall to 
 I understand. All right, first time caller line. You're on the air with Dr. Martin. Hi,
 
 [02:13:53] Caller 2 (Eliza):  
-Dr. Martin. Yes, it's an honor and a privilege. Where are you? Japanese. I'm on my knees. Where are you? I'm in unincorporated Fort Lauderdale, Florida. Yes. I have six questions, but I'll narrow it down to four, if at all possible. I perceive the the the way I perceive the world is as a an apartheid and genocide corporate in America as a corporate American society, how do you perceive this being in the near future?
+Dr. Martin. Yes, it's an honor and a privilege. Where are you? Japanese. I'm on my knees. Where are you? I'm in unincorporated Fort Lauderdale, Florida. Yes. I have six questions, but I'll narrow it down to four, if at all possible. I perceive the way I perceive the world is as a an apartheid and genocide corporate in America as a corporate American society, how do you perceive this being in the near future?
 
 [02:14:26] Malachi Martin:  
-Oh, I think I'll tell you what I think the the structure of the near future of the world. I will not see it. I think unless God prolongs my age to 120 or something like that.
+Oh, I think I'll tell you what I think the structure of the near future of the world. I will not see it. I think unless God prolongs my age to 120 or something like that.
 
 [02:14:35] Caller 2 (Eliza):  
 Of prediction of
 
 [02:14:36] Malachi Martin:  
-It. The the idea of a national government of a nation state is disappearing. We're going to have regional authorities, and we're already slipping into that with our NAFTA and our European Union. We're slipping into that already, and even within a vast community such as we have in the United States, 200 what is it? 250 people, 250 million people. I can foresee the day when, for instance, there will be certain black or or white enclaves and accepted by people as such. Because you see, I think we're coming to the stage, lady, and I hope it doesn't frighten you or shock you. We're coming to the stage that laws will be made affecting our salaries, our vacations, our education, our birth and death, our medicine, our politics. Laws will be made by more than Americans. It won't be Congress. It won't be the Senate. Merely, it'll be foreigners. I mean, non-Americans.
+It. The idea of a national government of a nation state is disappearing. We're going to have regional authorities, and we're already slipping into that with our NAFTA and our European Union. We're slipping into that already, and even within a vast community such as we have in the United States, 200 what is it? 250 people, 250 million people. I can foresee the day when, for instance, there will be certain black or or white enclaves and accepted by people as such. Because you see, I think we're coming to the stage, lady, and I hope it doesn't frighten you or shock you. We're coming to the stage that laws will be made affecting our salaries, our vacations, our education, our birth and death, our medicine, our politics. Laws will be made by more than Americans. It won't be Congress. It won't be the Senate. Merely, it'll be foreigners. I mean, non-Americans.
 
 [02:15:41] Caller 2 (Eliza):  
 Okay.
@@ -1584,7 +1584,7 @@ I got. I, I, I got the point. Yeah, I understand it quite clearly. That, that is
 Yes,
 
 [02:16:00] Caller 2 (Eliza):  
-Like this plane that just went down. Now they're saying it was a laser. I've always, I always had the, the assumption. I would say, you know, that it was. Am I going into a middle plateau without checks and balances there? Well, how do I respond?
+Like this plane that just went down. Now they're saying it was a laser. I've always, I always had the assumption. I would say, you know, that it was. Am I going into a middle plateau without checks and balances there? Well, how do I respond?
 
 [02:16:19] Malachi Martin:  
 I know. I'll tell you. My advice to you is this. My advice to you is this. If you have that ability and it comes up unbidden, do you understand me?
@@ -1961,7 +1961,7 @@ Oh, yeah, he got pretty freaked out. It's right. I
 Don't know how you would explain something like that. I guess he done the best job he could.
 
 [02:27:58] Malachi Martin:  
-Yeah, well, it's very hard. I think the the the things that always struck me about Dante was his relationship to Beatrice, the woman he fell in love with. Right. He never really got to know, and he met her his guide. And there's a famous picture. Do you know it? Of he meeting her on the Bridge of Sighs.
+Yeah, well, it's very hard. I think the things that always struck me about Dante was his relationship to Beatrice, the woman he fell in love with. Right. He never really got to know, and he met her his guide. And there's a famous picture. Do you know it? Of he meeting her on the Bridge of Sighs.
 
 [02:28:16] Caller 6:  
 Right,
@@ -2038,7 +2038,7 @@ Why is it there?
 Well, because they were again sent for for for censorship for betting, and they have a principle: don't destroy books there. They don't burn books easily.
 
 [02:30:29] Art Bell:  
-Well, I I assume that one gets when one gets permission to visit these areas, it's not the most visited of them.
+Well, I assume that one gets when one gets permission to visit these areas, it's not the most visited of them.
 
 [02:30:36] Malachi Martin:  
 No, it's not. It's not actually, and it's part of that 7 miles of underground stuff I mentioned.
@@ -2083,7 +2083,7 @@ Titus. Oh, it does. It's a confirmation that the man existed, because a hundred 
 I see.
 
 [02:32:06] Malachi Martin:  
-So I mean, it does. It confirms that, but it doesn't give us much more light about Caiaphas. The the only light we have is really from the gospel.
+So I mean, it does. It confirms that, but it doesn't give us much more light about Caiaphas. The only light we have is really from the gospel.
 
 [02:32:14] Caller 7 (Beverly):  
 Well, I thought in the Gospel of Christ saying, "And you shall see me, Christ returning in glory," or whatever they.
@@ -2250,7 +2250,7 @@ Yes.
 Oh,
 
 [02:37:16] Caller 10:  
-But this was after. I'm a handicap person, and this happened after I was 21. Well, I'm calling from Albuquerque, New Mexico, and they just recently had a thing for people to call in that needed help, and a friend of mine, he's a pathological liar and and I don't know he steals and then he's just really confusing. And when I told him about my problem, we used to live together and then he kicked me out. And he went to the the church and his law his lover is a lawyer, and they went and sued and won. And he told me he goes, well, I already know like I'm gonna go to hell, so it don't matter anyway. And when I tried to convince the sister case who's looking over the case about my situation, she said, well, because you're over 21, when it happened, there's nothing we could do. Oh yeah, my friend.
+But this was after. I'm a handicap person, and this happened after I was 21. Well, I'm calling from Albuquerque, New Mexico, and they just recently had a thing for people to call in that needed help, and a friend of mine, he's a pathological liar and and I don't know he steals and then he's just really confusing. And when I told him about my problem, we used to live together and then he kicked me out. And he went to the church and his law his lover is a lawyer, and they went and sued and won. And he told me he goes, well, I already know like I'm gonna go to hell, so it don't matter anyway. And when I tried to convince the sister case who's looking over the case about my situation, she said, well, because you're over 21, when it happened, there's nothing we could do. Oh yeah, my friend.
 
 [02:38:19] Malachi Martin:  
 She's not correct. You can, by the way, try and contact Father John Fitzgerald at the Queen of Heaven Church, on Claremont Avenue.
@@ -2451,7 +2451,7 @@ Became demons. Their leader was a being whose name was always called Lucifer, th
 Right,
 
 [02:43:08] Malachi Martin:  
-Son of the dawn. His eidolon, his sidekick, was a a demon whose name has traditionally been called Satan. And Satan is merely a Hebrew or Semitic term meaning adversary. Satan. Satan is an adversary in modern Hebrew.
+Son of the dawn. His eidolon, his sidekick, was a demon whose name has traditionally been called Satan. And Satan is merely a Hebrew or Semitic term meaning adversary. Satan. Satan is an adversary in modern Hebrew.
 
 [02:43:26] Caller 13 (Joe):  
 Oh, just one thing. Don't cut me off. I have one more thing to say. All right. By the way, keep going. Sorry.
@@ -2516,7 +2516,7 @@ It doesn't mean there couldn't be two more popes, three more popes in between. B
 Ah ha.
 
 [02:44:59] Malachi Martin:  
-We don't know in between, unfortunately. That's the the terrible thing about oracles and predictions, that they they tell you a lot, but they leave you puzzled.
+We don't know in between, unfortunately. That's the terrible thing about oracles and predictions, that they they tell you a lot, but they leave you puzzled.
 
 [02:45:08] Caller 14 (Joan):  
 Now, can I get a copy of those anywhere, Doctor?
@@ -2564,7 +2564,7 @@ This is me, Joan, again. Yes, it is. Aha. Well, I've worn up on the doctor. I'm 
 Oh, you are. Oh, good. Well, I'm always glad to greet somebody like that because they can tell me something about it.
 
 [02:46:55] Caller 14 (Joan):  
-Well, to come back to the subject we were talking about, Doctor. Yes. First of all, regarding the the book, I have the address you gave the last time, and I'll send a stamped addressed envelope and ask you to give me the information. Would you do that?
+Well, to come back to the subject we were talking about, Doctor. Yes. First of all, regarding the book, I have the address you gave the last time, and I'll send a stamped addressed envelope and ask you to give me the information. Would you do that?
 
 [02:47:06] Malachi Martin:  
 I will get it to you. I promise you.
@@ -2950,10 +2950,10 @@ That the Earth would not be hit by a comet, you would say.
 Yes, yes. I don't. I don't believe that God is going to destroy it with a comet like that.
 
 [02:58:28] Caller 17:  
-Okay. My question is in Revelations it states that the the earth would be impacted by a star and that a mountain would fall into the sea. I was wondering what your belief on those might be and what they might be associated with.
+Okay. My question is in Revelations it states that the earth would be impacted by a star and that a mountain would fall into the sea. I was wondering what your belief on those might be and what they might be associated with.
 
 [02:58:41] Malachi Martin:  
-That could happen. It wouldn't necessarily destroy the destroy the the earth as as we know it. I think that several predictions which I trust, who am I? Several predictions I trust speak about a part of the continent being washed away by the sea, by a tsunami.
+That could happen. It wouldn't necessarily destroy the destroy the earth as as we know it. I think that several predictions which I trust, who am I? Several predictions I trust speak about a part of the continent being washed away by the sea, by a tsunami.
 
 [02:59:01] Art Bell:  
 Uh-huh.
@@ -3007,7 +3007,7 @@ If it's money, that aspect of it is very nearly in place already.
 It is. That my point always, Art, is to say that don't speak about the coming new world order. It is here.
 
 [03:01:43] Art Bell:  
-It is here. If it's money, if it's if it's finances, it's here now, and the the political changes will follow on.
+It is here. If it's money, if it's if it's finances, it's here now, and the political changes will follow on.
 
 [03:01:49] Malachi Martin:  
 They will, and the pressure now is not from below. You see, up to this in our century and previous, the pressure was from below, from nations rising up in revolutions and in in popular uprisings. The pressure now is from on top, from those who guide the finances and say, look, in order to manage this financial system, which is now globalist and manages every country's finances, in order to do that, we have to have certain rules, nation state, nation states, and the idea of nationalist governments and local parliaments. That's all got to be diminished. We're going to have regional authorities,

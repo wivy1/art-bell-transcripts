@@ -910,7 +910,7 @@ And because it's so common, there's so many of them, the difference between buy 
 Right. However, for the buyer.
 
 [01:02:16] Andrew Gause:  
-Well, for the buyer, there's no discernible difference. I mean, although it is true that you got it, there is the caveat: the rarer coins historically have outperformed and outproduced the lower coins. But the the thing that I'm most concerned with with people that I do business with is liquidity, and I know that a $20 gold piece and lower grade is far more liquid than a $20 gold piece in extreme state of preservation.
+Well, for the buyer, there's no discernible difference. I mean, although it is true that you got it, there is the caveat: the rarer coins historically have outperformed and outproduced the lower coins. But the thing that I'm most concerned with with people that I do business with is liquidity, and I know that a $20 gold piece and lower grade is far more liquid than a $20 gold piece in extreme state of preservation.
 
 [01:02:44] Art Bell:  
 Right.
@@ -1336,7 +1336,7 @@ Yeah, you can do with Silver Eagles, one-ounce Eagles, and Gold Eagles. Those ar
 Does that make sense to you?
 
 [01:30:31] Andrew Gause:  
-Yes, it makes perfect sense because many people don't have money to invest outside of their IRA. It's a sorry state of affairs, but there it is. You know, the majority of a lot of people's investment dollars is strictly in the IRA, and if you cannot buy any other form of gold with your IRA and the only gold you can buy is in the form of American Eagles, then go for it. If if it's a choice between not buying anything and buying it in your IRA, I would say buy it in your IRA.
+Yes, it makes perfect sense because many people don't have money to invest outside of their IRA. It's a sorry state of affairs, but there it is. You know, the majority of a lot of people's investment dollars is strictly in the IRA, and if you cannot buy any other form of gold with your IRA and the only gold you can buy is in the form of American Eagles, then go for it. If it's a choice between not buying anything and buying it in your IRA, I would say buy it in your IRA.
 
 [01:30:54] Art Bell:  
 All right, thank you very much, caller.
@@ -1533,7 +1533,7 @@ Yes,
 Indeed, and the hot dogs on the right and the hot dogs on the left are running at each other like a big old freight train, and somebody's going to ignite this pretty soon, and I'm scared to death of what it might produce.
 
 [01:45:43] Andrew Gause:  
-Good point, and and you know it's funny that the extremist militia guys are the ones that get all the press. I know several militia leaders who are ex-military men, sober, sound-thinking individuals that you would have no trouble dealing with on a one-to-one basis, and and if you found out that they were militia members, you'd be shocked. But the people that seem to get all the press and all the publicity are those extremist fringe groups that can somehow discredit the entire movement by their thoughtless action.
+Good point, and and you know it's funny that the extremist militia guys are the ones that get all the press. I know several militia leaders who are ex-military men, sober, sound-thinking individuals that you would have no trouble dealing with on a one-to-one basis, and if you found out that they were militia members, you'd be shocked. But the people that seem to get all the press and all the publicity are those extremist fringe groups that can somehow discredit the entire movement by their thoughtless action.
 
 [01:46:12] Art Bell:  
 All right, look, you've been a really good sport, and you've answered just about everything very directly. So I'm going to give you another chance to plug. You send out information to people, right?
@@ -1938,7 +1938,7 @@ Hi, Tim.
 Hi. I have two questions for you. They're not rhetorical. They're legitimate questions. One is concerning the gold. These companies that sell gold, how how do they make money on it if it's a good investment?
 
 [02:03:52] Art Bell:  
-Well, they make money when they sell you the spread, and he he admitted that he was frankly honest, and I say the same thing. If you buy a coin that is a very low grade coin in terms of collectability, it's very close to the actual price of gold.
+Well, they make money when they sell you the spread, and he admitted that he was frankly honest, and I say the same thing. If you buy a coin that is a very low grade coin in terms of collectability, it's very close to the actual price of gold.
 
 [02:04:12] Caller 22 (Tim):  
 Okay.
@@ -2347,7 +2347,7 @@ Oh yeah. He Mamasan was on the line last week.
 Yeah.
 
 [02:25:38] Caller 27 (Bob):  
-And he he said you were a knuckle-dragger.
+And he said you were a knuckle-dragger.
 
 [02:25:43] Art Bell:  
 And I

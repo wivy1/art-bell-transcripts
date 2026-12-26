@@ -170,7 +170,7 @@ George Wingfield, who is with me, has talked with Ray Santilli, who purchased th
 George.
 
 [00:23:02] George Wingfield:  
-Yeah. The photographer, the cameraman who took this footage back in 1947, supposedly, is absolutely key to this, and of course he hasn't come forward into public view. We have an idea of what he's called, but I won't give a name. We know that he's roughly 80 years old, and he lives in the United States. And two years ago, he he wanted to raise some money, and he offered this film to Mr. Santilli. The second circumstance is rather peculiar. Santilli was in the States trying to purchase early footage of Elvis Presley film, which he succeeded in doing from the very same man. And this is the story we've heard. There's a lot of verification is needed here. This is all very recent, and I haven't even seen the Elvis footage, but I'm assured that that was purchased and that is included in some segment of some video or something which they've put out.
+Yeah. The photographer, the cameraman who took this footage back in 1947, supposedly, is absolutely key to this, and of course he hasn't come forward into public view. We have an idea of what he's called, but I won't give a name. We know that he's roughly 80 years old, and he lives in the United States. And two years ago, he wanted to raise some money, and he offered this film to Mr. Santilli. The second circumstance is rather peculiar. Santilli was in the States trying to purchase early footage of Elvis Presley film, which he succeeded in doing from the very same man. And this is the story we've heard. There's a lot of verification is needed here. This is all very recent, and I haven't even seen the Elvis footage, but I'm assured that that was purchased and that is included in some segment of some video or something which they've put out.
 
 Okay, so the cameraman, having sold the Elvis footage, which must date from about 1960, I would imagine, calls up Santilli who's still staying in his hotel near the airport, wherever this is, and says, “I've got something else which might interest you.” And he shows this footage, just actually some footage to Santilli, who is apparently amazed and says, “Well, what is all this about? I simply don't understand.”
 
@@ -398,7 +398,7 @@ Now, the the interesting thing about this particular tape that you have is that 
 But it appears to be associated with something that he's seeing. I mean, clearly from what he said, he was seeing. He said an object.
 
 [00:52:48] Greg Long:  
-Well, I don't. I'm not certain whether he really saw an object or not. I I think he might have only gotten part of the narrative. He was attempting to find an object. It was located somewhere above him in the trees. They attempted to see it, but I don't believe actually they ever saw it.
+Well, I don't. I'm not certain whether he really saw an object or not. I think he might have only gotten part of the narrative. He was attempting to find an object. It was located somewhere above him in the trees. They attempted to see it, but I don't believe actually they ever saw it.
 
 [00:53:04] Art Bell:  
 All right, let's play it. Let's let the audience decide for themselves. It is an odd beeping sound. The audio level was very low. I hope you'll be able to hear it. Here is the sound.
@@ -606,7 +606,7 @@ There are the Brown Mountain Lights, I believe, in North Carolina, which is a fa
 But they don't seem to be related to the kind of things we're talking about here.
 
 [01:10:26] Greg Long:  
-Well, they very well may be. You know, if when I got into the subject, I I wrote to the U.S. Geological Survey and I said, give me all you know about earthquake faults in the United States. I got a map that's about four feet by two and a half feet in dimensions.
+Well, they very well may be. You know, if when I got into the subject, I wrote to the U.S. Geological Survey and I said, give me all you know about earthquake faults in the United States. I got a map that's about four feet by two and a half feet in dimensions.
 
 And the United States remarkably is very very heavily faulted. The only area of the United States that is not filled with faults is the upper Midwest portion of the United States. The Appalachians and the Eastern Seaboard are heavily faulted, and I wouldn't be surprised if some of these things that are being observed in those areas are related to earthquakes.
 
@@ -634,7 +634,7 @@ Oh, before as well.
 [01:12:53] Greg Long:  
 Oh, yeah, before and after them as well. I guess I should have qualified that earlier. It's a lag time of about six to nine months typically, which is what Persinger is talking about, where these balls of light will be observed and then there is an earthquake.
 
-We do know that there are earthquake lights, and this is well documented. There was a a flurry of earthquake activity in Japan in the 1960s, and a number of photographs were taken of glows of light which were emanating from the surface of the earth. These were typically described as being like an overturned bowl or a half circle of light.
+We do know that there are earthquake lights, and this is well documented. There was a flurry of earthquake activity in Japan in the 1960s, and a number of photographs were taken of glows of light which were emanating from the surface of the earth. These were typically described as being like an overturned bowl or a half circle of light.
 
 There's been been a lot of literature that's been compiled over the last 50 or 60 years. There's a researcher that was named Galli in Italy who compiled a large catalog of observations of ball of light and luminous and kind of phenomena in Italy, which also was earthquake proof.
 
@@ -657,7 +657,7 @@ Well, that's interesting.
 Yeah,
 
 [01:14:39] Greg Long:  
-You know the ball of light again, Art. You know we're trying to unravel this mystery of what's causing them. Yes. As I said earlier, there seems to be an association between balls of light and the so-called encounter reports. You know, Ed Conroy. I was again looking through some of the literature. It's such a mess of this, but Ed Conroy worked for the San Antonio Express and wrote a book called Report on Communion, in which he looked at Whitley Strieber's accounts to try to provide validity for them. And he himself saw on Strieber's property when he was invited out there a ball of light which was moving in an undulating fashion. It had the apparent size of a golf ball and moved just above the the trees.
+You know the ball of light again, Art. You know we're trying to unravel this mystery of what's causing them. Yes. As I said earlier, there seems to be an association between balls of light and the so-called encounter reports. You know, Ed Conroy. I was again looking through some of the literature. It's such a mess of this, but Ed Conroy worked for the San Antonio Express and wrote a book called Report on Communion, in which he looked at Whitley Strieber's accounts to try to provide validity for them. And he himself saw on Strieber's property when he was invited out there a ball of light which was moving in an undulating fashion. It had the apparent size of a golf ball and moved just above the trees.
 
 So there seems to be some some compelling connection between balls of light and and aliens, if you will, or the abduction scenario, what have you.
 
@@ -665,13 +665,13 @@ So there seems to be some some compelling connection between balls of light and 
 All right, let's hold it right there for a second. Greg Long is my guest. I kind of like that lady's idea. Some of the rest of you might bear it in mind. Ever faced with a gray or an alien face to face? She told him to “get the hell out of here,” and it did. That's probably worth remembering. North American trading has done a very wonderful program. Thank you.
 
 [01:15:56] Caller 5:  
-I have never seen an alien or ever. I I love your program. I got hooked on this. I'm only 15.
+I have never seen an alien or ever. I love your program. I got hooked on this. I'm only 15.
 
 [01:16:04] Art Bell:  
 Well, I've never seen an alien either, so don't worry about it.
 
 [01:16:08] Caller 5:  
-I've never seen anything. I I did one day see a small ball of light a couple miles from my home.
+I've never seen anything. I did one day see a small ball of light a couple miles from my home.
 
 [01:16:13] Art Bell:  
 Oh.
@@ -816,7 +816,7 @@ You know, Mark Rodeghier, who is the scientific director of the Center for UFO S
 Interesting, because Greg, I've been hearing reports lately that scientists have actually developed some sort of device that can produce an EMF type pulse that can stop a car. I mean, they're doing research so that you know, police, in instead of having a high-speed car chase, can point this at a car and stop the engine. So you know it's not outrageous apparently that there would be this sort of energy possible.
 
 [01:30:54] Greg Long:  
-Yeah, certainly. There's a famous case called the Val Johnson case, in which a sheriff's deputy in I think it was Minnesota or Michigan in the in the late 1970s saw a ball of light which was suspended over a highway, and this thing came hurtling at him and hit struck his automobile, and he became unconscious for a period of time. And the car was studied by the Center for UFO Studies working with General Motors, and they looked at the windshield and a bent antenna and chips of paint that were burnt off of the of the car and that kind of thing. And certainly, is possible that you can generate some kind of ball or or beam of energy and disable you know engines and people.
+Yeah, certainly. There's a famous case called the Val Johnson case, in which a sheriff's deputy in I think it was Minnesota or Michigan in the in the late 1970s saw a ball of light which was suspended over a highway, and this thing came hurtling at him and hit struck his automobile, and he became unconscious for a period of time. And the car was studied by the Center for UFO Studies working with General Motors, and they looked at the windshield and a bent antenna and chips of paint that were burnt off of the of the car and that kind of thing. And certainly, is possible that you can generate some kind of ball or beam of energy and disable you know engines and people.
 
 [01:31:30] Art Bell:  
 That's really something. I suppose that ball lightning though would have a great deal of EMF energy contained in it, wouldn't it?
@@ -889,7 +889,7 @@ Back now to Greg Long. Greg, are you there?
 Yes, I am.
 
 [01:38:51] Art Bell:  
-Have you been tempted, Greg, in your years of investigation, or maybe it's happened? I'm sure it has. From moving to a an investigation of what seemed to be lights or lights in the sky or balls or whatever they are, to so many reports of objects, I I ask that because of my own experience. I mean, Greg, what I saw wasn't a ball light. There was no mistaking what it was. Well, I mean, there was, but it was something. It was either technology that we don't even hint at that we have, or it was from somewhere else. That's what I saw.
+Have you been tempted, Greg, in your years of investigation, or maybe it's happened? I'm sure it has. From moving to a an investigation of what seemed to be lights or lights in the sky or balls or whatever they are, to so many reports of objects, I ask that because of my own experience. I mean, Greg, what I saw wasn't a ball light. There was no mistaking what it was. Well, I mean, there was, but it was something. It was either technology that we don't even hint at that we have, or it was from somewhere else. That's what I saw.
 
 [01:39:29] Greg Long:  
 Yeah, I know what you're saying because they they were looking looking at it. One of them is is lights, you know, lights in the sky and balls of light and and that kind of thing. And of course the structured objects and that and that sort of thing. Yeah, I guess I would say I have been tempted in that. It's hard to make a connection between the two, and yet in cases where balls of light might have been seen in concentrated areas like Yakima, there have also been in some cases structured objects that have been observed.

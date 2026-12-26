@@ -166,7 +166,7 @@ Even I don't know about that one.
 Nobody does. Well, I'm saying nobody. Nobody in the public domain knows about it. That's another satellite that's taking some very interesting pictures out there of Hale-Bopp and some other things.
 
 [00:09:05] Art Bell:  
-Well, let me tell you something else to add to the the mystery. As you know, the shuttle is up right now, and they have extended the shuttle's mission by one day. Now they've done this at a moment when the shuttle door won't even open. In other words, they're very worried about that. They don't want anybody going outside. They have nevertheless, they have nevertheless extended the mission one day with a satellite outside, and from the sources, I'm getting from a lot of sources that the reason they're doing this is get this to get more images of guess what, Hale-Bopp.
+Well, let me tell you something else to add to the mystery. As you know, the shuttle is up right now, and they have extended the shuttle's mission by one day. Now they've done this at a moment when the shuttle door won't even open. In other words, they're very worried about that. They don't want anybody going outside. They have nevertheless, they have nevertheless extended the mission one day with a satellite outside, and from the sources, I'm getting from a lot of sources that the reason they're doing this is get this to get more images of guess what, Hale-Bopp.
 
 [00:09:40] Lee Shargel:  
 Yeah, isn't it interesting that the door doesn't open? It's always open before.
@@ -325,7 +325,7 @@ They were here then because there were others here who didn't belong here, and t
 There are a lot of people listening to this right now who are going to say, "Dr. Shargel, you're out of your mind. How do you know all this stuff?"
 
 [00:16:47] Lee Shargel:  
-We don't have enough time for me to go into how I know it. Suffice to say, it doesn't matter if people believe it or not. The the proof will it will prove itself. I'm not going to prove it.
+We don't have enough time for me to go into how I know it. Suffice to say, it doesn't matter if people believe it or not. The proof will it will prove itself. I'm not going to prove it.
 
 [00:17:00] Art Bell:  
 Well, I must say the photographs of the companion, the object, whatever the hell it is out there, seem rather clear. And you claim you've got.
@@ -520,7 +520,7 @@ Exactly. But something is there. We all know that something's there. We're alrea
 All right, west of the Rockies, you're on the air with Doctor Shargel. Hi.
 
 [00:30:04] Caller 4:  
-Oh, hello, Art. Hello. It's really a pleasure talking with you. You're the the greatest talk show host ever, as far as I know.
+Oh, hello, Art. Hello. It's really a pleasure talking with you. You're the greatest talk show host ever, as far as I know.
 
 [00:30:10] Art Bell:  
 I don't know about that.
@@ -844,7 +844,7 @@ Or underwater, and they're primarily nocturnal. Oh, and I'm sure that this didn'
 Could ever? Could is this like is this radiation wave? How many times does it hit the Earth? How many times does it hit the Earth? Yeah, has it hit? Maybe it hasn't hit the Earth yet.
 
 [00:41:18] Art Bell:  
-No, he meant the the dinosaur extinction that you talked about.
+No, he meant the dinosaur extinction that you talked about.
 
 [00:41:22] Lee Shargel:  
 Oh, that was, it's to our knowledge, it's only happened that one time.

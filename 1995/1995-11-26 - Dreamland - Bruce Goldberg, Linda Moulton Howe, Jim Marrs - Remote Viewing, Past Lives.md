@@ -864,7 +864,7 @@ The one is the very same. Back to Dr. Goldberg in just a moment. Again, there's 
 Well, I can, I can speak for myself, and in fact, you know, when I tape, I do a lot of, as you know, television interviews and radio interviews where I do live regressions on the air and live on tape as well on television. And what I do is, and I love doing that because it shows that it's like you know, it's like being in court. The way I do not ask leading questions. In fact, I will say, where are you? What do you perceive? I don't say you're in 1820 in an English carriage right now, aren't you? See, that's leading. What I I simply say, where are you? What's going on? What do you see? What do you perceive? What's what's happening? And I just ask them the questions, and they give me the answers. So in reality, now, am I thinking? Am I tuning into them psychically? I'll tell you right now, no, because I never get any visions or any intonations what a patient is going to tell me. Patients very often will read my mind. In fact, that telepathy is one of the characteristics of a medium level hypnotic trance.
 
 [01:17:23] Bruce Goldberg:  
-But I can say right now, I do not see auras. I don't have a silver veil over my eyes. I don't have any experience other than strictly clinical, just asking the questions and of course doing the what we call the super conscious mind tap, where I'm training them to access their own higher self. Because the purpose of what I'm doing here is really empowerment. That's why I dislike a lot of the other approaches that are very codependently oriented. Here, what I'm doing is training the patient to be totally independent of me in the shortest amount of time and to go on with their lives and actually to create and and maximize their own destiny in the shortest period of time.
+But I can say right now, I do not see auras. I don't have a silver veil over my eyes. I don't have any experience other than strictly clinical, just asking the questions and of course doing the what we call the super conscious mind tap, where I'm training them to access their own higher self. Because the purpose of what I'm doing here is really empowerment. That's why I dislike a lot of the other approaches that are very codependently oriented. Here, what I'm doing is training the patient to be totally independent of me in the shortest amount of time and to go on with their lives and actually to create and maximize their own destiny in the shortest period of time.
 
 [01:17:55] Art Bell:  
 You say you can do that. You've done that on television, right?
@@ -924,7 +924,7 @@ And the producer of the show, very nice gentleman, really really knew this field
 First time callers, call area 702-727-1222.
 
 [01:21:10] Bruce Goldberg:  
-And I I checked it out because you know the producer's nice man, but I want to make sure.
+And I checked it out because you know the producer's nice man, but I want to make sure.
 
 [01:21:14] Art Bell:  
 All right, so the bottom line is, you're feuding with him.
@@ -1061,7 +1061,7 @@ Well, I was referring to was on July fifteenth of ninety four. He was on Encount
 Okay, two things. What does Armageddon mean?
 
 [01:32:13] Bruce Goldberg:  
-Well, I'm just referring to the biblical reference of the world ending and whatever the of course I'm not trying to get to the theological aspect of the Antichrist. I'm not going into all that. I'm just talking about the major calamities of the geophysical disasters, the earthquakes, the tornadoes, the floods, the the major major geophysical disasters that will significantly impair civilization as we
+Well, I'm just referring to the biblical reference of the world ending and whatever the of course I'm not trying to get to the theological aspect of the Antichrist. I'm not going into all that. I'm just talking about the major calamities of the geophysical disasters, the earthquakes, the tornadoes, the floods, the major major geophysical disasters that will significantly impair civilization as we
 
 [01:32:35] Art Bell:  
 Know it. Well, on the other hand, though biblically, Doctor, it does describe such events prior to the return of right. Of

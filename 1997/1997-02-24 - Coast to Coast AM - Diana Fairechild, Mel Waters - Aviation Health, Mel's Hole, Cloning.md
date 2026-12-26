@@ -64,7 +64,7 @@ The last two years I was flying, I was sick most of the time. So from that point
 Well, that brings us to the meat of the matter, Diana. Number one, why are we getting so damn sick on airliners these days? What's going on?
 
 [00:12:13] Diana Fairechild:  
-It's a very complex situation, and it involves a number of biological and environmental factors. To start with, of course, is the traditional issue of time zone changes. When we when we shift time zones, our inner clock is out of sync with the outer clock. So all our hormonal and and chemical rhythms have to change, and that that takes a couple of days to a couple of weeks, and even in my research, I found that even though hormones may start secreting, that they don't even reach their amplitude for six months. So it takes a while just for that. But the main thing that I started focusing on and pointing attention to it's the environmental stress in the plane itself, which is a place low in air pressure, humidity, and oxygen, and high in radiation, pesticides, and germs. It's low in air pressure. In other words, it's actually has the air pressure of a mountain resort. It's eight thousand feet in the plane.
+It's a very complex situation, and it involves a number of biological and environmental factors. To start with, of course, is the traditional issue of time zone changes. When we when we shift time zones, our inner clock is out of sync with the outer clock. So all our hormonal and chemical rhythms have to change, and that that takes a couple of days to a couple of weeks, and even in my research, I found that even though hormones may start secreting, that they don't even reach their amplitude for six months. So it takes a while just for that. But the main thing that I started focusing on and pointing attention to it's the environmental stress in the plane itself, which is a place low in air pressure, humidity, and oxygen, and high in radiation, pesticides, and germs. It's low in air pressure. In other words, it's actually has the air pressure of a mountain resort. It's eight thousand feet in the plane.
 
 [00:13:27] Art Bell:  
 Ah ha ha! Yes, indeed. Everybody knows your ears pop as you rise to cruise altitude. Whatever it is, it takes a while for you to adjust. So there is a different pressure, and you're saying it's like being at 8,000 feet.
@@ -436,7 +436,7 @@ Oh, I never thought of that. That's probably true.
 Oh, it is, and you see them all over Japan. The Japanese are very, very aware of that, and we are not.
 
 [00:37:08] Diana Fairechild:  
-So, basically, my whole philosophy in Jet Smart, which has 200 tips of this kind, is that the airlines are thinking a different way, and we need to take care of ourselves. We need to take charge. So, what I like to do is present all the environmental stressors to the reader, and they can see all the different things that are going on. The the pesticides, the ozone, the diesel fumes, the viruses, electromagnetic pulses, radiation, toxic chemicals, tobacco smoke is still. I went to Hong Kong recently, all the way to Tokyo and all the way to Hong Kong with smoking flights. And
+So, basically, my whole philosophy in Jet Smart, which has 200 tips of this kind, is that the airlines are thinking a different way, and we need to take care of ourselves. We need to take charge. So, what I like to do is present all the environmental stressors to the reader, and they can see all the different things that are going on. The pesticides, the ozone, the diesel fumes, the viruses, electromagnetic pulses, radiation, toxic chemicals, tobacco smoke is still. I went to Hong Kong recently, all the way to Tokyo and all the way to Hong Kong with smoking flights. And
 
 [00:37:53] Art Bell:  
 Really?
@@ -827,7 +827,7 @@ I think they're pretty well trained, but the thing is, you know, with all the cu
 No.
 
 [00:57:20] Diana Fairechild:  
-He cut his throat in the first class bathroom with a with a little penknife. And I guess the first suicide like that in a plane. And it said that the flight attendant, you know, just found him because he was in for a long time. And I thought to myself, well, she's really aware that she would have the time to to remember who went in and when, because you've seen everybody's Seen how much the flight attendants are running around.
+He cut his throat in the first class bathroom with a with a little penknife. And I guess the first suicide like that in a plane. And it said that the flight attendant, you know, just found him because he was in for a long time. And I thought to myself, well, she's really aware that she would have the time to remember who went in and when, because you've seen everybody's Seen how much the flight attendants are running around.
 
 [00:57:51] Art Bell:  
 Ah, yeah, they're very, very busy, and even more so on relatively short flights. For example, when you fly from Los Angeles to Las Vegas, it's about a one-hour flight, and they barely have time to get the cart up and down, and throw a sack peanuts at you and whatever, and then you're on the way down again. So they're really flying on those flights. I notice on the long-haul flights, they do have some periods where they can sit, and you see the stewards sit down and rest occasionally.
@@ -929,7 +929,7 @@ Well, it's interesting because I've met a lot of really nice people on the inter
 Naturally.
 
 [01:06:33] Diana Fairechild:  
-And so I got a letter from one pilot, kind of like that. What did he call me? I forget. Anyway, I posted it on the internet. I can read you what I wrote. In spite of the angry tone of your letter to me, I've decided to answer you. I took the liberty of forwarding your letter to another commercial airline pilot. Here's his reply. Mind you, some of my best friends are Delta guys. Still, there are some. Every company has them who should have stayed in the military. If he isn't simply having a bad day, Tom might be one of these. A kinder, gentler soul would have pointed out. And then he goes into how everything I'm saying is true-that the air circulation and blah blah blah-and where the switches are and you know, he he just said he backs me up. So I I don't know what to say. I'm sorry that the man feels captain feels that way.
+And so I got a letter from one pilot, kind of like that. What did he call me? I forget. Anyway, I posted it on the internet. I can read you what I wrote. In spite of the angry tone of your letter to me, I've decided to answer you. I took the liberty of forwarding your letter to another commercial airline pilot. Here's his reply. Mind you, some of my best friends are Delta guys. Still, there are some. Every company has them who should have stayed in the military. If he isn't simply having a bad day, Tom might be one of these. A kinder, gentler soul would have pointed out. And then he goes into how everything I'm saying is true-that the air circulation and blah blah blah-and where the switches are and you know, he just said he backs me up. So I don't know what to say. I'm sorry that the man feels captain feels that way.
 
 [01:07:36] Art Bell:  
 Well, what does he care? He's sitting up there with good air, smoking a cigarette when he wants to. I can't get over that part. Here's somebody who wrote, I have flown to Lagos, Nigeria, twice in the last two years. Both times, without notification, I was sprayed upon arrival. You were talking about pesticide spraying.
@@ -970,7 +970,7 @@ Methane? Methane as a problem, Diana?
 I don't know about methane. I know that there's a lot of toxic chemicals. In particular, there's chemicals from fuel exhaust and off-gassing of cabin furnishings and things like that. But not methane. I don't know. Okay. All right. I have a report in my files that somebody- it's on the internet and somebody showed me where it was, and I downloaded it. I don't have it in front of me, but it names all the gases and chemicals and things that were found in the air.
 
 [01:09:12] Art Bell:  
-All right. I was on recently going to Mexico. Seven five seven. I I got really lucky or unlucky, I guess, Diana. And I was just you know looking into the back of the engine. Yeah, that's where I was sitting, right, a window seat. At literally looking at the back of the engine, and I almost choked to death before we took off on the smell of kerosene. I mean, it was really strong, really really strong.
+All right. I was on recently going to Mexico. Seven five seven. I got really lucky or unlucky, I guess, Diana. And I was just you know looking into the back of the engine. Yeah, that's where I was sitting, right, a window seat. At literally looking at the back of the engine, and I almost choked to death before we took off on the smell of kerosene. I mean, it was really strong, really really strong.
 
 [01:09:38] Diana Fairechild:  
 Yes, jet fuel smell.
@@ -1269,7 +1269,7 @@ Well, I you know I think that you want your pilots not to be incapacitated first
 Well, I don't argue that they got to get the airplane down if there's a problem. Yeah, that's fair. That's fair. But I mean, when you talk about the quality of cabin air for passengers, I've been doing a lot of flying, Captain, lately. And what's your attitude about what Diana is saying?
 
 [01:19:55] Caller 8:  
-I think that she's pretty close to target on a lot of what she's saying. There are minor technical inaccuracies, but but not of a substantive nature. The the recycling of the air is is really not a good thing. In actuality, the cabin air is supposed to be different from the cockpit air. But on the newer generation airplanes, the aircraft. aircraft probably don't meet the letter of the law in that the pilots do get the same air or a portion of the same air that's been recycled as the passengers. At the particular airline that I work for, we've had a no smoking policy in the in the cockpit now for about 10 years, and our pilots don't smoke. And in some cases, the passengers are smoking in the back, and the pilots don't smoke.
+I think that she's pretty close to target on a lot of what she's saying. There are minor technical inaccuracies, but but not of a substantive nature. The recycling of the air is is really not a good thing. In actuality, the cabin air is supposed to be different from the cockpit air. But on the newer generation airplanes, the aircraft. aircraft probably don't meet the letter of the law in that the pilots do get the same air or a portion of the same air that's been recycled as the passengers. At the particular airline that I work for, we've had a no smoking policy in the in the cockpit now for about 10 years, and our pilots don't smoke. And in some cases, the passengers are smoking in the back, and the pilots don't smoke.
 
 [01:20:44] Art Bell:  
 Captain, do you get a bonus if you save fuel?
@@ -1305,7 +1305,7 @@ Most pilots don't smoke anymore.
 Well, go ahead, Diana.
 
 [01:21:32] Diana Fairechild:  
-Oh, I I remember that at some point, if one of the pilots, the first officer, the captain, goes to the lavatory, the other one has to automatically go on oxygen. Is that at fourteen thousand or ten thousand?
+Oh, I remember that at some point, if one of the pilots, the first officer, the captain, goes to the lavatory, the other one has to automatically go on oxygen. Is that at fourteen thousand or ten thousand?
 
 [01:21:45] Caller 8:  
 It's at 25,000 feet or above.
@@ -1497,7 +1497,7 @@ Well, I I work or working in the alternative health field here and on the proper
 Yeah.
 
 [01:37:38] Mel Waters:  
-Anyway, so we, because of the nature of the the climate, and it's very similar to northern Nevada, we thought we would cultivate these plants and then use it as cure. It's a very effective cure. It's not a narcotic,
+Anyway, so we, because of the nature of the climate, and it's very similar to northern Nevada, we thought we would cultivate these plants and then use it as cure. It's a very effective cure. It's not a narcotic,
 
 [01:37:53] Art Bell:  
 Is it?
@@ -1965,7 +1965,7 @@ Yeah, so I, you know, I got some, you know, got some sleep, you know, and I went
 Now yesterday, I guess really,
 
 [02:03:24] Mel Waters:  
-Yeah, yeah, yeah. That that I I I lost a day in here, right? But yeah, what they what they saw is actually some mobile buildings being moved onto the property. Apparently, some generators there. Again, I have no power or phone on the property. There, you know, we use cell phone if we need to make call, and we use to use solar out there too.
+Yeah, yeah, yeah. That that I lost a day in here, right? But yeah, what they what they saw is actually some mobile buildings being moved onto the property. Apparently, some generators there. Again, I have no power or phone on the property. There, you know, we use cell phone if we need to make call, and we use to use solar out there too.
 
 [02:03:45] Art Bell:  
 Well, I feel in a way guilty, Mel, but your original fax got me going, and there was no way not to follow up on that, and I guess once we aired that, it was too late. It was a done deal.
@@ -2088,7 +2088,7 @@ No, I'd have the press with me, and I mean I would not go at this alone.
 Oh, I see.
 
 [02:11:03] Caller 11 (Philip):  
-You know, but they're not going to drag in a bunch of military trailers to to examine a drug lab.
+You know, but they're not going to drag in a bunch of military trailers to examine a drug lab.
 
 [02:11:13] Art Bell:  
 Well, no-
@@ -2265,7 +2265,7 @@ Yeah, I was. Any negative, fearful emotion, I had it there. I mean, I was shakin
 What do you think about the idea of you're not even going out, but sending the media out?
 
 [02:19:09] Mel Waters:  
-I you know I I could do that as in terms of you know saying I think there's something interesting going on over there and you know send them out there and and what I assume that'll happen is if they did go, if they thought it was a valid story, they'll say look we're conducting military exercises on this land here and there's nothing for you to see you know and and I think that'll be it. Again, this guy was very clear to me. He said, look, I asked him. I said, "Look, I suppose you don't want me to talk to anybody about this," and he said, "Hey, no one's going to believe anyway. You know, you can tell them anything you want. You know, why? Why are they going to believe you?"
+I you know I could do that as in terms of you know saying I think there's something interesting going on over there and you know send them out there and and what I assume that'll happen is if they did go, if they thought it was a valid story, they'll say look we're conducting military exercises on this land here and there's nothing for you to see you know and and I think that'll be it. Again, this guy was very clear to me. He said, look, I asked him. I said, "Look, I suppose you don't want me to talk to anybody about this," and he said, "Hey, no one's going to believe anyway. You know, you can tell them anything you want. You know, why? Why are they going to believe you?"
 
 [02:19:49] Art Bell:  
 All right. Well, you know, first time caller line, you're on the air with Mel. Hello.
@@ -2436,7 +2436,7 @@ Now, for 60 years, people believed that the Empire State Building was a safe pla
 Yeah.
 
 [02:28:10] Mel Waters:  
-You know, and and and that that's that's how I view beliefs. You know, is should they've had a a metal detector on it for 60 years?
+You know, and and and that that's that's how I view beliefs. You know, is should they've had a metal detector on it for 60 years?
 
 [02:28:17] Art Bell:  
 All right. Look, let me ask you this. You have neighbors.
@@ -2598,7 +2598,7 @@ They would establish a right to it.
 All right, here's Daryl in Rancho Mirage who says, " Kidding aside, Mel's hole. If in fact he is sitting on top of an access point to an extraordinary depth, he's also right on top of a whole bunch of trouble. The potential military scientific significance can go as deep as one's imagination allows. One thing is for sure, the government doesn't have this kind of response to retrieve an old refrigerator. I think Mel better get an attorney, Presto, if he doesn't have one already. Remember, if they accuse him of a drug-related violation, they can recoup that property in a flash.
 
 [02:34:36] Mel Waters:  
-That that is that is exactly what I believe. And again, I have something on the property. I have an old prowler trailer out there that's been gutted, and it's where I do a lot of the work I do with the the plants I have. And you know, I have solvents there. I have alcohol there. I have drying equipment out there. And you know, it you know it would it would take them thirty seconds to to make it look like a you know a methamphetamine lab or whatever it is. I mean, it it just you know it's already my lab. I mean, that's where I do my work.
+That that is that is exactly what I believe. And again, I have something on the property. I have an old prowler trailer out there that's been gutted, and it's where I do a lot of the work I do with the plants I have. And you know, I have solvents there. I have alcohol there. I have drying equipment out there. And you know, it you know it would it would take them thirty seconds to make it look like a you know a methamphetamine lab or whatever it is. I mean, it it just you know it's already my lab. I mean, that's where I do my work.
 
 [02:35:06] Art Bell:  
 I hear you. All right, first time caller line. You're on the air with Mel. Hello. Hello. Hello. Where are you?
@@ -3045,7 +3045,7 @@ And how would he do that?
 Well, actually, I think the best thing to do is just get a bunch of people together and the media, just try and see what they can find out.
 
 [03:00:03] Art Bell:  
-Well, you know, I I said the same thing, but actually, if what Mel says is true, the people, the media would be stopped, at the roadblock, and then Mel might well be arrested for his, be accused of having a drug lab and end up in jail, and and then what?
+Well, you know, I said the same thing, but actually, if what Mel says is true, the people, the media would be stopped, at the roadblock, and then Mel might well be arrested for his, be accused of having a drug lab and end up in jail, and and then what?
 
 [03:00:23] Caller 29 (Max):  
 Yeah. Then get a whole bunch of people out there. They can't arrest everybody, I would think. But
@@ -3078,7 +3078,7 @@ I had to kill my radio real quick. Okay. Hi, Art. This is your volunteer from Au
 Well, obviously, that can't be now.
 
 [03:02:32] Caller 30:  
-Yeah, I can see that. If by any for any reason, this is just a suggestion. I mean, I I would like to be involved, obviously, but if for any reason the next time, if he ever has seizure of his property again, if they ever say, "Okay, you can have your property back, we've already checked out what we needed to check out." If he has control of that property again, I think it would be a good idea to find out what it is, what it's all about, to actually do a little exploration down into the hole.
+Yeah, I can see that. If by any for any reason, this is just a suggestion. I mean, I would like to be involved, obviously, but if for any reason the next time, if he ever has seizure of his property again, if they ever say, "Okay, you can have your property back, we've already checked out what we needed to check out." If he has control of that property again, I think it would be a good idea to find out what it is, what it's all about, to actually do a little exploration down into the hole.
 
 [03:03:03] Art Bell:  
 I agree with you, but you know what? I bet you when the government gets done with it, if they should happen to give it back to him, suddenly it'll be filled, or you know, in a totally different condition.

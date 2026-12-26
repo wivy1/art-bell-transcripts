@@ -134,7 +134,7 @@ Ah, no one first, just the area code number.
 Correct, and it would re-connect you to another number.
 
 [00:25:57] Art Bell:  
-Cool, really cool. I I don't know why people think it's cool the cheap phone company, except that the phone company. Now, in my I got to be very careful here, John, because I have a wonderful relationship with AT&T. Yeah. They they they have provided me with the first ever international toll free, 800 number. So it should be. Please bear in mind, everybody, that what what John is explaining and what he did. The the the well, you did go to jail, didn't you?
+Cool, really cool. I don't know why people think it's cool the cheap phone company, except that the phone company. Now, in my I got to be very careful here, John, because I have a wonderful relationship with AT&T. Yeah. They they they have provided me with the first ever international toll free, 800 number. So it should be. Please bear in mind, everybody, that what what John is explaining and what he did. The the the well, you did go to jail, didn't you?
 
 [00:26:28] John Draper:  
 Yeah, I was eventually caught,
@@ -770,7 +770,7 @@ Correct.
 Okay.
 
 [00:48:14] John Draper:  
-I I personally was adamant against any commercial gain use of this technology back then, known as making free calls and selling them.
+I personally was adamant against any commercial gain use of this technology back then, known as making free calls and selling them.
 
 [00:48:23] Art Bell:  
 You are absolutely. You are absolutely a pure amateur.
@@ -962,7 +962,7 @@ They are the masters of communication, but within their system, their communicat
 I understand. And
 
 [00:54:42] John Draper:  
-So it was not. It was not uncommon. if you used the right telephone company, dark, to just simply get the regular old operator to to do things for you and put you up on certain lines.
+So it was not. It was not uncommon. if you used the right telephone company, dark, to just simply get the regular old operator to do things for you and put you up on certain lines.
 
 [00:54:53] Art Bell:  
 Yes. I yeah I get that. I can imagine that's absolutely true. Because
@@ -986,7 +986,7 @@ Well, in my particular case, I didn't jump on somebody's line without his permis
 Well said, Captain.
 
 [00:55:24] John Draper:  
-I I want to talk to my friend Fred on his other line. And says, Fred, I'd like to get back in on the two one one one conference. I just got knocked off. Do I have your permission to put on the line you're already calling on? He said, "Sure, go ahead and just no test up on my line." I says, "Okay, fine." I went to call the operator up and I said, "Operator, please connect me to a no test trunk, please." He said, "Sure, one moment, sir. Quick." And then I pulled his number and I got right up on Fred's line and I fed him up. He says, "Great." And then that way I was still able to participate in the conference because my because my particular incoming line to the two and one one conference had already been knocked down.
+I want to talk to my friend Fred on his other line. And says, Fred, I'd like to get back in on the two one one one conference. I just got knocked off. Do I have your permission to put on the line you're already calling on? He said, "Sure, go ahead and just no test up on my line." I says, "Okay, fine." I went to call the operator up and I said, "Operator, please connect me to a no test trunk, please." He said, "Sure, one moment, sir. Quick." And then I pulled his number and I got right up on Fred's line and I fed him up. He says, "Great." And then that way I was still able to participate in the conference because my because my particular incoming line to the two and one one conference had already been knocked down.
 
 [00:56:05] Art Bell:  
 So I guess the phone company read the Esquire article. They probably went crackers and said, in a very
@@ -1292,7 +1292,7 @@ Part certainly wasn't. That's the part where we had a lot of fun, where the syst
 Was. Were you ever officially contacted by the phone company?
 
 [01:05:35] John Draper:  
-No, I I thought about it, and I thought about what I would do if I were contacted, and I don't understand why they didn't contact me. They probably thought I was such an evil person.
+No, I thought about it, and I thought about what I would do if I were contacted, and I don't understand why they didn't contact me. They probably thought I was such an evil person.
 
 [01:05:48] Art Bell:  
 Evil. Yeah, I suppose from their point of view, you were evil.
@@ -2230,7 +2230,7 @@ Okay. I remember getting a call from Susan Thunder. I believe it was one of the 
 Now none of the rest of us know who these people are.
 
 [01:41:18] John Draper:  
-Yeah, I actually this is a very smart individual. This guy, he seems to know quite a lot. He's all, because I've just been reading a whole bunch of books on a, a lot of the hackers back in the early '80s and stuff. And it seems like there was a tight knit group of people back then, but for some reason or another, there was a lot of backstabbing off there, and you had a. Oh well, okay. From what I understand, I believe this happened in '83, '84. There were the what we called the LA Wars.
+Yeah, I actually this is a very smart individual. This guy, he seems to know quite a lot. He's all, because I've just been reading a whole bunch of books on a lot of the hackers back in the early '80s and stuff. And it seems like there was a tight knit group of people back then, but for some reason or another, there was a lot of backstabbing off there, and you had a. Oh well, okay. From what I understand, I believe this happened in '83, '84. There were the what we called the LA Wars.
 
 [01:41:46] Art Bell:  
 The LA Wars.
@@ -2293,7 +2293,7 @@ Oh, cool.
 Did they? How did they?
 
 [01:43:44] Art Bell:  
-How did they treat you in that article? I mean, were you sort of the the king of the bad guys?
+How did they treat you in that article? I mean, were you sort of the king of the bad guys?
 
 [01:43:49] Caller 5:  
 That was sort of like the depiction that Ron did when he wrote about it.
@@ -2329,7 +2329,7 @@ Oh yeah. Well, the old the old sidebar doesn't crossbar doesn't work anymore, bu
 All right. Well, I'm going to read through it. Oh, sure there is. Hey Captain, when people email you asking for help with Blue Boxes and such, what? How do you respond? Do you have a firm response, or do you take pity on them? I mean, surely you don't help people out anymore, do you?
 
 [01:44:51] Caller 5:  
-Oh no. Of course not. I I usually tell them, you know, don't try this at home kind of attitude. Crunch
+Oh no. Of course not. I usually tell them, you know, don't try this at home kind of attitude. Crunch
 
 [01:45:00] Art Bell:  
 No longer does this sort of thing. Thank you for your email.
@@ -2443,13 +2443,13 @@ Hello. Hello. This is the Doctor Don from Oregon.
 Yes, sir.
 
 [01:48:34] Caller 7 (Doctor Don):  
-And my question is, I I listened earlier when when Captain Crunch, you you were talking about the technology's been here for quite some time to to tap phone lines instantly, like six years, he said. There's nothing. And my question is, well, I just saw something on the news the other night on CNN, where President Clinton was dating this new supercomputer that IBM commissioned to build, and they said that it's amazing speed. Now, now, don't quote me because I can't remember exactly what he said, but he said the calculation time in one second would be equivalent to someone with a hand calculator to do the same task would take like over thirty thousand years.
+And my question is, I listened earlier when when Captain Crunch, you you were talking about the technology's been here for quite some time to tap phone lines instantly, like six years, he said. There's nothing. And my question is, well, I just saw something on the news the other night on CNN, where President Clinton was dating this new supercomputer that IBM commissioned to build, and they said that it's amazing speed. Now, now, don't quote me because I can't remember exactly what he said, but he said the calculation time in one second would be equivalent to someone with a hand calculator to do the same task would take like over thirty thousand years.
 
 [01:49:22] Art Bell:  
 Yeah, I heard this. They were about to come out with a computer a hundred thousand times faster, something.
 
 [01:49:27] Caller 7 (Doctor Don):  
-Go online in ninety-seven or ninety-eight. Yeah, yeah. Well, okay. Well, this is something I was talking to my dad last night. He listens to U R a lot, and and you know, just popped in my head. I thought, well, whoa, what are we going to use that for? And what is its capabilities? They were saying it would model weather and predict hurricanes and stuff. But you know, my question for Captain Crunch is, are you aware of technology that not only would tap a call, but could it not be possible to to log in every phone call and record it, crunch it, store it? Well, they're associated associated with your phone number, and then go back a year later and say, okay, I want to listen to all the. All right, all right,
+Go online in ninety-seven or ninety-eight. Yeah, yeah. Well, okay. Well, this is something I was talking to my dad last night. He listens to U R a lot, and and you know, just popped in my head. I thought, well, whoa, what are we going to use that for? And what is its capabilities? They were saying it would model weather and predict hurricanes and stuff. But you know, my question for Captain Crunch is, are you aware of technology that not only would tap a call, but could it not be possible to log in every phone call and record it, crunch it, store it? Well, they're associated associated with your phone number, and then go back a year later and say, okay, I want to listen to all the. All right, all right,
 
 [01:50:18] John Draper:  
 That's a good question. There's a logistical problem in that, and it would take one heck of a lot of mass storage.
@@ -3183,7 +3183,7 @@ All right. And I'm
 Sorry. I wanted to know. Go ahead, sir.
 
 [02:12:35] Caller 19 (Van):  
-And somebody busted out the the captain's window, and he couldn't get one there. Anyway, I thought Art's audience might be very interested in the toilet paper crisis story.
+And somebody busted out the captain's window, and he couldn't get one there. Anyway, I thought Art's audience might be very interested in the toilet paper crisis story.
 
 [02:12:47] John Draper:  
 Oh yeah, well that's from
@@ -3270,7 +3270,7 @@ Well, we often traded numbers. So I said, "What have you got to trade?" So it tu
 Yes. And
 
 [02:15:15] John Draper:  
-We used the verify lines to to listen in on the calls, which at that time it was possible to do. Now it's not.
+We used the verify lines to listen in on the calls, which at that time it was possible to do. Now it's not.
 
 [02:15:23] Art Bell:  
 Yes.
@@ -3357,7 +3357,7 @@ Right.
 And and when the server, when you make the connection with the server, you run this program called a CGI program, and it's a program that runs on the server, not on the client, and it sends back various different things to your client, which is your Netscape program on your machine.
 
 [02:18:15] Art Bell:  
-So, in other words, what it's doing to cut it short here is that the the the website is actually making inquiries and getting information from your computer. Do you believe that that is going on, John?
+So, in other words, what it's doing to cut it short here is that the website is actually making inquiries and getting information from your computer. Do you believe that that is going on, John?
 
 [02:18:31] John Draper:  
 Well, I don't really see how that could happen.
@@ -3401,7 +3401,7 @@ And I've been thinking about that during the break, and a couple comments I'd li
 That. All right, go.
 
 [02:20:02] John Draper:  
-When you connect your machine to the net and use Netscape to to go browse the the web, right? You instigate what is called an IP socket to to the internet itself. Now the browser, like Netscape or Microsoft's version of it, is has code that certainly knows how to go out there and read hard disks and get directories off of hard disks. Yikes! Okay, so it's in answer to your question, it is certainly absolutely possible to do that. Yikes! A person writing the browser would have to, of course, have integrity to do that, have integrity not to do that,
+When you connect your machine to the net and use Netscape to go browse the web, right? You instigate what is called an IP socket to the internet itself. Now the browser, like Netscape or Microsoft's version of it, is has code that certainly knows how to go out there and read hard disks and get directories off of hard disks. Yikes! Okay, so it's in answer to your question, it is certainly absolutely possible to do that. Yikes! A person writing the browser would have to, of course, have integrity to do that, have integrity not to do that,
 
 [02:20:42] Art Bell:  
 Not not to do it.
@@ -3925,7 +3925,7 @@ So I hope I'm one of. . . . com.
 Yeah.
 
 [02:37:37] Caller 28 (Commander Keyboard):  
-G E E. Uh-huh. I hope I send you an email tomorrow when I check in. Yeah, I hope I'm one of your 20 people that can sign up for your internet service guide and web page construction. Deep. Yeah, good. Well, that's cool. So anyway, Captain, I I feel that you're more of a Colonel now than a Captain.
+G E E. Uh-huh. I hope I send you an email tomorrow when I check in. Yeah, I hope I'm one of your 20 people that can sign up for your internet service guide and web page construction. Deep. Yeah, good. Well, that's cool. So anyway, Captain, I feel that you're more of a Colonel now than a Captain.
 
 [02:37:57] Art Bell:  
 He
@@ -4066,7 +4066,7 @@ To actually be at a special showing.
 Wow!
 
 [02:42:47] John Draper:  
-And it was quite interesting. The writer, who wrote the movie, actually says he based some of the the script of the movie on some papers that I had written in jail. So a lot of the stuff in the movie was sort of based on me as a character, but not quite like my story.
+And it was quite interesting. The writer, who wrote the movie, actually says he based some of the script of the movie on some papers that I had written in jail. So a lot of the stuff in the movie was sort of based on me as a character, but not quite like my story.
 
 [02:43:09] Art Bell:  
 They took their hints from it.
@@ -4117,7 +4117,7 @@ Wow, I'm learning all these things about you. So you've already really had a sor
 You are not really. I mean, all these guys do is send me the script, and I kind of like flip it over and comment on it back.
 
 [02:44:17] Art Bell:  
-But I mean, somebody ought to actually do your life. I mean, I I can tell. I can tell from reading. Have you put
+But I mean, somebody ought to actually do your life. I mean, I can tell. I can tell from reading. Have you put
 
 [02:44:24] John Draper:  
 On my website? I put on my website in hopes that somebody would go out there and look at my story and say this guy's interesting. Contact me, you know.
@@ -4360,7 +4360,7 @@ Absolutely totally.
 Yeah.
 
 [02:51:54] Caller 33:  
-Yeah. Well, I'm curious as well. The device I have with a flashlight. All right, come on, or go ahead. Well, you know, if the the power grid shuts down and nobody can operate their computer equipment or whatever, are they going to look like my 12 year old when I take his Nintendo away for a week, kind of dazed and
+Yeah. Well, I'm curious as well. The device I have with a flashlight. All right, come on, or go ahead. Well, you know, if the power grid shuts down and nobody can operate their computer equipment or whatever, are they going to look like my 12 year old when I take his Nintendo away for a week, kind of dazed and
 
 [02:52:13] Art Bell:  
 Feeling
@@ -4384,7 +4384,7 @@ Well, what do you mean? What do you know
 What I mean? Have you hugged a tree? I mean, I mean, are you? On the one hand, you are the quintessential. earned myth of the hacker and the guy deeply into electronics. But on the other hand, it sounds like you're beginning to say to yourself, "Maybe all this is wrong."
 
 [02:53:27] John Draper:  
-Well, I've been known to to get out of technology for long periods of time,
+Well, I've been known to get out of technology for long periods of time,
 
 [02:53:35] Art Bell:  
 Yes, at all, but but you always come back.
@@ -4543,7 +4543,7 @@ Denver, Arnold.
 And I used to whistle the 2600 cycle tone, and I used to listen to the other tone, and then go home and build oscillators that would duplicate them. Yep. And unfortunately, or fortunately, whichever way you want to look at it, I never got tied up with a group of people that knew what they were doing with all this stuff. And I accidentally got into a few places and made a couple of phone calls, and also had worked a little bit with the boxes that would trip the ringer before the billing cycle knew that that happened. Yeah, that kind of thing. Yep. But the main question that I had today is, do you know enough to talk a little bit about how they work the billing cycles these days and the time increments that they bill you for?
 
 [03:00:26] Art Bell:  
-All right, that that is a fair question. I don't want to get into any freaking modern details because we'll get into freaking trouble. So, imagine the the phone companies do bill differently, don't they? In other words, I see a lot of advertisements. Some some guys bill you for seconds, minutes, rounded off to the nearest minute, that kind of thing.
+All right, that that is a fair question. I don't want to get into any freaking modern details because we'll get into freaking trouble. So, imagine the phone companies do bill differently, don't they? In other words, I see a lot of advertisements. Some some guys bill you for seconds, minutes, rounded off to the nearest minute, that kind of thing.
 
 [03:00:50] John Draper:  
 Well, okay, Pac Bell and AT&T bill you for the first minute, whether or not you talk for the first minute. They also, if you're using a calling card, they also will bill you, I believe, 80¢ for every call. That's AT&T's rates. At least that's what AT&T's rates were last time I checked. Now they may have changed. And don't quote me
@@ -4839,7 +4839,7 @@ Oh, now, now, now, see, don't, don't respond.
 I decline to answer that in respect for AOL and and and making them look like fools.
 
 [03:10:59] Art Bell:  
-Yeah, don't, obviously, don't do that. Let me tell you, there are internet snobs, and AOL is a. I I like AOL. I don't care what anybody says. I have an AOL account. I like it. It's easy, and it brings a lot of people into the net who otherwise wouldn't beginners who going through some sort of other provider would be totally lost. So it's got its uses.
+Yeah, don't, obviously, don't do that. Let me tell you, there are internet snobs, and AOL is a. I like AOL. I don't care what anybody says. I have an AOL account. I like it. It's easy, and it brings a lot of people into the net who otherwise wouldn't beginners who going through some sort of other provider would be totally lost. So it's got its uses.
 
 [03:11:23] John Draper:  
 He's right. Yeah, that's true. But I personally, of course, would not use it.
@@ -4983,7 +4983,7 @@ Yeah. Yes.
 How do you feel about the legislation pending about computer or internet information flow?
 
 [03:15:35] Art Bell:  
-Information flow. Oh yeah. In other words, the the internet. Remember the they were threatening to, in effect, censor the internet.
+Information flow. Oh yeah. In other words, the internet. Remember the they were threatening to, in effect, censor the internet.
 
 [03:15:46] Caller 45:  
 Oh yeah, yeah, the the the yeah. I mean, I'm kind of glad the bill got shot, you know, got shot down. I mean, that. I mean, the internet is. I mean, how can you police it? Come on, you can't.

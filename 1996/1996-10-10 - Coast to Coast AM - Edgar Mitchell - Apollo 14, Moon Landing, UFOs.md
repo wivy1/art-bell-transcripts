@@ -1391,7 +1391,7 @@ Yeah, I don't think that's probably the most viable way to do it. The all these 
 Well, I guess what I'm asking is, do you think it more likely eventual contact will occur as a result of some mechanical reception of a signal, or more likely through a realization and development of the kind of a paradigm that you've been talking about.
 
 [01:49:35] Edgar Mitchell:  
-Oh, I think the latter. This whole notion of interconnectedness, we're just in non-locality. We really don't know what all that means yet. We say it glibly, but it's very difficult to get our mind around the idea that something is here and everywhere simultaneously, like a wave that extends clear across the Pacific Ocean or a large portion. Is kind of a, a simple example of something that's here but everywhere. But that's a way to look at it. It's very difficult for us to
+Oh, I think the latter. This whole notion of interconnectedness, we're just in non-locality. We really don't know what all that means yet. We say it glibly, but it's very difficult to get our mind around the idea that something is here and everywhere simultaneously, like a wave that extends clear across the Pacific Ocean or a large portion. Is kind of a simple example of something that's here but everywhere. But that's a way to look at it. It's very difficult for us to
 
 [01:50:14] Art Bell:  
 Grasp it.

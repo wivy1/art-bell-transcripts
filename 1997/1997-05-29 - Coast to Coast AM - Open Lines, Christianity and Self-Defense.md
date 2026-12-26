@@ -73,7 +73,7 @@ Yeah.
 But now, as far as putting money in front of everything, including love.
 
 [00:14:21] Art Bell:  
-Ah, now that's a different story. The love of money-that's that's bad news.
+Ah, now that's a different story. The love of money-that's bad news.
 
 [00:14:28] Caller 1 (Ryan):  
 Yeah, but there's one thing that.

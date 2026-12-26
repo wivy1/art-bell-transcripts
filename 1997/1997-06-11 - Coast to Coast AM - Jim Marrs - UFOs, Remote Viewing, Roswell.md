@@ -2565,7 +2565,7 @@ Uh, why don’t we just try mailing it?
 All right, um, it’s Art Bell, PO Box four seven five five, in prepare yourself, Pahrump. That's P A H R U M P, Nevada, zip code eight nine zero four one. Eight nine zero four one dash four seven five five.
 
 [03:29:28] Caller 23 (Jerry):  
-Four seven five five. Okay. Well, we'll definitely send that off, and like I said, it'll be a real treat because I don't know if you know very much about his background. He's very smart. He's he's been there and he's done that, and he's just a heck of a personality.
+Four seven five five. Okay. Well, we'll definitely send that off, and like I said, it'll be a real treat because I don't know if you know very much about his background. He's very smart. He's been there and he's done that, and he's just a heck of a personality.
 
 [03:29:44] Art Bell:  
 My kind of guy.

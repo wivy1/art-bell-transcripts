@@ -1051,7 +1051,7 @@ Okay, first of all, in world culture, a Chinese professor named Chi Pu Tei in 19
 Where was that again?
 
 [01:29:45] David B. Sereda:  
-That's in the mountain. It's on the border of Tibet and China in the mountains of Bayan Kara Ula. Professor Chi Pu Tei in 1938. Now then, when they go through the grave site, they find these round stones, round discs-they're-they're-they're quite large, maybe 2 feet in diameter, roughly. They find 716 of them. They're round. They have a hole in the center, a notch. Many of them have a notch cut out of the side, and they have a spiraling groove of closely written characters, not unlike hieroglyphics, that actually were later translated.
+That's in the mountain. It's on the border of Tibet and China in the mountains of Bayan Kara Ula. Professor Chi Pu Tei in 1938. Now then, when they go through the grave site, they find these round stones, round discs-they're quite large, maybe 2 feet in diameter, roughly. They find 716 of them. They're round. They have a hole in the center, a notch. Many of them have a notch cut out of the side, and they have a spiraling groove of closely written characters, not unlike hieroglyphics, that actually were later translated.
 
 [01:30:22] Dan Aykroyd:  
 So, like a lifesaver with a notch out of it.

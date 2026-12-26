@@ -133,7 +133,7 @@ Sure.
 [00:16:06] J.W. McGinnis:  
 I finally found this area, and I was just really sold on it.
 
-Since I've been here, I've worked as a national sales manager for a computer company out of Palo Alto, California, and then following that, after working there for about approximately one year, I- I had a- a kind of a family tragedy. I lost my daughter in just a terrible automobile accident, and I knew then that I wasn't really happy with what I was doing or where I was going, and I was looking for something else, something that would, well, where I could, you know, feel proud of what I was doing.
+Since I've been here, I've worked as a national sales manager for a computer company out of Palo Alto, California, and then following that, after working there for about approximately one year, I- I had a kind of a family tragedy. I lost my daughter in just a terrible automobile accident, and I knew then that I wasn't really happy with what I was doing or where I was going, and I was looking for something else, something that would, well, where I could, you know, feel proud of what I was doing.
 
 [00:16:48] Art Bell:  
 Yes.
@@ -192,7 +192,7 @@ And back in that day of the early and mid-1800s, women had a very severe time. T
 The old expression, "Necessity being the mother of invention," I think, right?
 
 [00:22:48] J.W. McGinnis:  
-Right. And being a woman of great craft herself, she notices Tesla as he's at a very young age. He developed what was to become later known as his bladeless pump. This was at a time when Tesla was but five years old and had designed a a device that would spin in water.
+Right. And being a woman of great craft herself, she notices Tesla as he's at a very young age. He developed what was to become later known as his bladeless pump. This was at a time when Tesla was but five years old and had designed a device that would spin in water.
 
 Certainly, most children, at one time or another, you build these little paddle wheel devices. You'll put them into water with the hopes of it spinning up. It never does, and it doesn't for a fact of what we call saturating the buckets.
 
@@ -700,7 +700,7 @@ And then these sensations, they declined very slowly, but, you know, after about
 Oh, that's weird. I'm sure you had a few choice words for this.
 
 [00:58:26] J.W. McGinnis:  
-Well, what I did next is, you know, because I was curious, I said, "Well, how far can this operate from?" And he says, "Well, once it's attenuated to your circuit, there really isn't any distance." So I'm, I'm at this auditorium, and it must be a whole block way down at the end of this hallway is a big ice machine, a Pepsi machine, and a Coca-Cola machine.
+Well, what I did next is, you know, because I was curious, I said, "Well, how far can this operate from?" And he says, "Well, once it's attenuated to your circuit, there really isn't any distance." So I'm at this auditorium, and it must be a whole block way down at the end of this hallway is a big ice machine, a Pepsi machine, and a Coca-Cola machine.
 
 [00:58:51] J.W. McGinnis:  
 And so I told him what I was going to do is I was going to go all the way down there. And this Caduceus coil, this was meant to be used as a- so that you could give it direction, so it would only go exactly where this here would point it. And so he plugged that in, and I went way down to the other end of the hallway, and I got behind these three machines, and I felt this thing go right across my body, just, you know, starting from my one shoulder as it went over to the other, I could just feel the whole thing, and I got weak all over. It scared the life out of me because I started to think that if the government had something like this here, and I do believe they do have this type of equipment, there's virtually a- no, there's nothing a human can do to resist anything that somebody would want to put you through.
@@ -709,7 +709,7 @@ And so I told him what I was going to do is I was going to go all the way down t
 Well, now wait a minute. What, what happened to this guy? Where is he?
 
 [00:59:38] J.W. McGinnis:  
-Well, this is what happened to him. I was impressed, and as I said before, you know, I travel around the country and I get to these different areas, and always somebody out of nowhere. Well, this guy shows up, and I I knew I had to see him again, and I had his address and so forth.
+Well, this is what happened to him. I was impressed, and as I said before, you know, I travel around the country and I get to these different areas, and always somebody out of nowhere. Well, this guy shows up, and I knew I had to see him again, and I had his address and so forth.
 
 So I arranged for another fellow to go down and, and visit him and try and get this technology. And this fellow went down there and this guy lived about 70 miles out in the desert from Tucson, Arizona. I mean, he was way out there in the middle of nowhere.
 
@@ -765,7 +765,7 @@ I had a friend who made me a Lakhovsky MWO oscillator.
 Yes.
 
 [01:02:39] Caller 1:  
-And I, I had severe allergies all my life. I, you know, I've been to the doctor, allergist, and hundreds and hundreds of dollars in shots and that, but nothing cured it. But this machine, I I used its frequencies, and my allergies are completely cured.
+And I, I had severe allergies all my life. I, you know, I've been to the doctor, allergist, and hundreds and hundreds of dollars in shots and that, but nothing cured it. But this machine, I used its frequencies, and my allergies are completely cured.
 
 [01:02:58] Art Bell:  
 Huh. And how was it applied?
@@ -779,7 +779,7 @@ Now that's remarkable. Have you ever heard of anything like that, or is that Tes
 [01:03:16] J.W. McGinnis:  
 Well, it is basically Tesla technology, but it was brought forth by George Lakhovsky, the great Russian scientist. I'm trying to think of some period, but it was early early 1900s or late 1800s when it was first introduced.
 
-But that that device itself, I use it myself. I I have one that I suspend over my bed. It's not charged with any exterior electricity all. I'm just using the magnetic field coming off of the Earth itself, and I use it rarely. But when those times arrive when I'm really low on energy and I just can't seem to go or anything else like that, I hang that over my head and I'll be up, you know, two hours earlier than when I-
+But that that device itself, I use it myself. I have one that I suspend over my bed. It's not charged with any exterior electricity all. I'm just using the magnetic field coming off of the Earth itself, and I use it rarely. But when those times arrive when I'm really low on energy and I just can't seem to go or anything else like that, I hang that over my head and I'll be up, you know, two hours earlier than when I-
 
 [01:04:02] Art Bell:  
 Yeah. No offense, Mr. McGinnis, but you know this sounds a little like the kind of thing the FDA agents usually rush in and raid and haul away and call the people quacks. I've seen these kinds of things.
@@ -845,7 +845,7 @@ Yes.
 As a matter of fact, I have a fairly good connection with those people at the Goddard Space Flight Center and some of the other places, and there seems to be a lot of artifact up there that would lead one to believe that yes, indeed, at one time or another, there was intelligent life on that planet, and possibly, just maybe, possibly, and I could get into that scenario later. Perhaps those people that were there are actually us that are here. And I'll let you think about that one for a little bit.
 
 [01:07:42] Art Bell:  
-But do you have any information as well on the moon? There's really something interesting going on right now. After the U.S. went to the moon, and we have studied it to death, and you know the the general feeling was it's nothing but a big rock, and not even a special rock at that.
+But do you have any information as well on the moon? There's really something interesting going on right now. After the U.S. went to the moon, and we have studied it to death, and you know the general feeling was it's nothing but a big rock, and not even a special rock at that.
 
 For a decade, we've been more or less disinterested in the moon, and now all of a sudden, we're sending probes to the moon. There's just a new moon probe announced. We're sending up space shuttles that are focusing telescopes on the moon. What the hell's going on on the moon?
 

@@ -37,7 +37,7 @@ Fireworks are banned in ten of the U.S. states. Elsewhere, varying forms of them
 
 The people of Oklahoma City used the day to thank America for all the help given during the tragedy there. The American flag in Oklahoma City raised to full staff again for the first time today. Now you'll recall immediately after the bombing, our president said justice would be swift, certain, and severe. And that was the solace some of the victims' families in Oklahoma were taking today. I would like to ask you if you think, in fact, justice will be swift, fast, in other words, certain and severe. I think all three categories are not unnecessarily likely. Swift, well, it's already moving very slowly. Trial will probably take forever, citing O.J. Certain, is it certain you get a conviction when you kill your parents with a shotgun? No, no. Is it certain you get a conviction when you are accused of killing your wife and some other guy? No, not at all certain. So, is justice certain? No. Severe. Well, that depends on whether it is certain, doesn't it? I imagine if there would be a conviction, yes, that part of it might be true. It would be severe. There would be a severe sentence.
 
-I'm getting a lot of information, background information on the the bombing in Oklahoma City, and I'm going to hold it for now. KPOC Television in Ponca City, Oklahoma, along with a general, a general Pardon, I understand, a nuclear and a nuclear expert, and that should suggest something to you, are preparing a special that will air, and there is a lot of talk of an independent investigation in Oklahoma. A lot of people want it, including the legislature there, and maybe that will help us get to the bottom of this. Who knows?
+I'm getting a lot of information, background information on the bombing in Oklahoma City, and I'm going to hold it for now. KPOC Television in Ponca City, Oklahoma, along with a general, a general Pardon, I understand, a nuclear and a nuclear expert, and that should suggest something to you, are preparing a special that will air, and there is a lot of talk of an independent investigation in Oklahoma. A lot of people want it, including the legislature there, and maybe that will help us get to the bottom of this. Who knows?
 
 A problem for the president. Oh, here's a big one. This is a really big one. Bill Clinton, absolutely, positively, cannot get elected without carrying the state of California. Without California, Bill Clinton is nothing more than a, well, a new Arkansas resident, I guess. California will very likely not reelect Bill Clinton if he closes McClellan Air Force Base, and herein lies a big problem. No president has ever ruled against the very much non-political commission that was set up to decide which military bases should close. No president has dared interfere with their verdict yet. Now, at stake, many thousands of jobs near Sacramento, which will be gone, and as a result, there will be many angry, very angry voters. During a recent visit to California, that area, President Clinton all but promised to keep the base open. Now, the White House, desperate, is beginning to talk about some kind of deal. In other words, that will then maybe will close the base, but many of the 11,000 jobs that would be lost would, he said, be passed on to the private sector, and remain in California. It is indeed a desperate attempt to save California jobs and President Clinton's job.
 
@@ -47,7 +47,7 @@ So, I'm sure that you sympathize with this president's political dilemma. My que
 
 Mysterious fumes have overcome more people at Tokyo's main railway station again Wednesday. Police say they found a device. Get this, folks, a device that would have unleashed cyanide gas at an at a nearby subway station. Police said the device could have killed thousands of travelers, as many as 8,000. Good Lord, 8,000! So, you know, you think we've got trouble here, and we do. But that's big trouble. That's somebody trying to- Well, of course, we had mass murder here too, didn't we, Oklahoma? I wonder if the Japanese virginity is about gone. Cultural virginity, if you will. I think so. Every Japanese newscast when I was in Tokyo, and I was in the subway system. Don't think I didn't think about it in Tokyo. I was very much in it for quite a while, and I thought about it. It's very clean, very beautiful, and apparently now very dangerous. So, has their cultural virginity gone now? Yeah, I think it's on the way.
 
-Ah, the price of modern society, and and that brings me very nicely into my next topic, which is the Unabomber. A Berkeley University professor has now responded to a letter, the you know the big manifesto that the Unabomber has sent out to now, the Times, the Post, Guccione, and now this Berkeley professor, and so he responded. His name is Professor Tom Tyler, and he said in an open letter to the Unabomber, published in the San Francisco Chronicle, that he quote shares the Unabomber's concerns about modern life, but noted that violence makes people resist change. End quote.
+Ah, the price of modern society, and that brings me very nicely into my next topic, which is the Unabomber. A Berkeley University professor has now responded to a letter, the you know the big manifesto that the Unabomber has sent out to now, the Times, the Post, Guccione, and now this Berkeley professor, and so he responded. His name is Professor Tom Tyler, and he said in an open letter to the Unabomber, published in the San Francisco Chronicle, that he quote shares the Unabomber's concerns about modern life, but noted that violence makes people resist change. End quote.
 
 And I was wondering, you know, all the Unabomber's deeds, evil deeds aside, how many of you would also say you share the Unabomber's concerns about modern life, from the internet to movies and television, pollution, deforestation, whatever your concerns are, computers about modern life and there's a lot to be concerned with. Not all bad. Would you say you share his concerns, and to what degree? I mean, here's a guy who has killed over it, apparently, and so to what degree do you share his concerns? I'm sure not enough to go out and bomb anybody, but do you have some sympathy with the apparent contents or the alleged contents, since I have not seen them, of his wordy manifesto that the Post or New York Times may publish. I'm Art Bell, and we'll be right back.
 
@@ -885,7 +885,7 @@ Ah, what a dilemma.
 [01:21:35] Caller 13:  
 Okay, well, here's the way. Here's what I think of it, and then I'll tell you what I think he should do. I think that if he goes ahead and manipulates it and gets the civilian jobs there in California, and actually changes the decision. It will not hurt him in other states because the people who are against him are already going to vote against him because you know the gays in the military, he's a communist, he's a draft dodger, the GATT and NAFTA. They got ten, they got many reasons to vote against him already. So he's not going to pick up any that way.
 
-He will, he might have an effect in California and the competing base that was closed between McClellan was the one in San Antonio, this Kelly Air Force Base, and he's already lost Texas to the Republican, probably Pat Buchanan. So he gains enough, he he gains everything by going ahead and doing his little deal and trying to do what he's going to do to get the jobs in California.
+He will, he might have an effect in California and the competing base that was closed between McClellan was the one in San Antonio, this Kelly Air Force Base, and he's already lost Texas to the Republican, probably Pat Buchanan. So he gains enough, he gains everything by going ahead and doing his little deal and trying to do what he's going to do to get the jobs in California.
 
 But here's the suggestion I have for Bill Clinton.
 
@@ -1058,7 +1058,7 @@ They got fleas and disease. Well, yeah, but- yeah, but you don't have to touch t
 Yeah that's right I don't have to touch the mouse.
 
 [01:41:26] Art Bell:  
-Well, all right. I think that's awful. I wouldn't flush a mouse. No, I wouldn't do that. The only thing I'd flush is a dead goldfish, and I- I consider that burial at sea. But a live mouse, I wouldn't- I- no, I wouldn't do that. Why do that? I mean if you can trap them without getting disease you know get them in a bottle I just let my cat my cat catches them and and I just scoop them up in a bottle and I take them out into the field and set them free I mean why would anybody want to flush a mouse down a toilet I just, you know, a mouse, even a mouse, is a life, right? I'm telling you, I think this is important. Now, it's my only my personal view, and I know it clashes with hunters and clashes with all kinds of people out there. But to me, a life is a life, and I wouldn't kill a mouse. I'd never kill a mouse. I would feel guilty as hell if I killed a mouse. Ah, in other words, without some cause. Now, a mouse bit me or something. I might squish him. But you know, your average running around. Hey, I'm just a mouse trying to get a scrap here or there. Kind of mouse. I wouldn't kill him. I don't. You know, it's the senseless. There's no reason. You take him out into the field, and there you go, mouse. Goodbye.
+Well, all right. I think that's awful. I wouldn't flush a mouse. No, I wouldn't do that. The only thing I'd flush is a dead goldfish, and I- I consider that burial at sea. But a live mouse, I wouldn't- I- no, I wouldn't do that. Why do that? I mean if you can trap them without getting disease you know get them in a bottle I just let my cat my cat catches them and I just scoop them up in a bottle and I take them out into the field and set them free I mean why would anybody want to flush a mouse down a toilet I just, you know, a mouse, even a mouse, is a life, right? I'm telling you, I think this is important. Now, it's my only my personal view, and I know it clashes with hunters and clashes with all kinds of people out there. But to me, a life is a life, and I wouldn't kill a mouse. I'd never kill a mouse. I would feel guilty as hell if I killed a mouse. Ah, in other words, without some cause. Now, a mouse bit me or something. I might squish him. But you know, your average running around. Hey, I'm just a mouse trying to get a scrap here or there. Kind of mouse. I wouldn't kill him. I don't. You know, it's the senseless. There's no reason. You take him out into the field, and there you go, mouse. Goodbye.
 
 West of the Rockies, you're on the air. Hi.
 
@@ -1222,7 +1222,7 @@ Well, I'm not not against Japan, but it seems like every time we start debating 
 I think Pearl Harbor is relatively safe. You've got to understand the Japanese now have so much investment in Hawaii that it'd be poor idea to bomb their own. I mean, you get-
 
 [01:46:58] Caller 18:  
-Well, I I wouldn't say bombing. I was I was you know like a trade war again, that kind of scenario.
+Well, I wouldn't say bombing. I was I was you know like a trade war again, that kind of scenario.
 
 [01:47:04] Art Bell:  
 Oh, I see.
@@ -1359,7 +1359,7 @@ Finally, at eleven o'clock in the morning, he wasn't even talking to us. Right a
 
 Ghost is now still in the trap. What we did is we brought, you know, the trap has a handle. It's good, big trap, and so we brought the trap in, and laid down a whole bunch of newspaper on the bathroom floor, which is carpeted here, and put the trap on top of that, which, and then put a food, food and water bowl in the trap, and Ghost will remain in the trap until morning, about seven or eight o'clock. As soon as I can get hold of a veterinarian, Ghost will be going to the vet, where Ghost will get examined, cleaned, given shots, given tests. All the things that you've got to get done for a cat will get done, and then Ghost will be free of the trap and in the house. But not until then.
 
-Now, when I go into a commercial break, I will try something. I will go and get Ghost and bring him in here for a moment, and see if we can get him to talk to you. Talking is not exactly what I would describe what he does. He he hasn't been hissing. He hissed once at me. Mostly, it's just meowing, and he's a beautiful cat. He's only about two months old. I knew that about two months old, and he's kind of orange and white, and has beautiful blue eyes. This is a pretty kitten. So anyway, there it is. The story of Ghost. We've got him, and or her. Actually, I don't know yet, and I I don't have the body parts to try and find out right now.
+Now, when I go into a commercial break, I will try something. I will go and get Ghost and bring him in here for a moment, and see if we can get him to talk to you. Talking is not exactly what I would describe what he does. He hasn't been hissing. He hissed once at me. Mostly, it's just meowing, and he's a beautiful cat. He's only about two months old. I knew that about two months old, and he's kind of orange and white, and has beautiful blue eyes. This is a pretty kitten. So anyway, there it is. The story of Ghost. We've got him, and or her. Actually, I don't know yet, and I don't have the body parts to try and find out right now.
 
 So we're talking about a low-frequency receiver in the last hour. Somebody said, guess what, Art? It's in the catalog. So if you've got a C. Crane catalog, you can look for the Earth-listening receiver in there. I guess, and they do have it.
 
@@ -1440,7 +1440,7 @@ I can make the case in 30 seconds for why I think it is involved with that.
 All right, all right.
 
 [02:13:48] Caller 20:  
-It's my belief. Twenty-seven. It's my belief that that the the technology has made it possible for us for to sidestep the most basic of human things.
+It's my belief. Twenty-seven. It's my belief that that the technology has made it possible for us for to sidestep the most basic of human things.
 
 In other words, you live in your little well-insulated box. It's air conditioned. You don't know there's a desert out there. Everybody's gotten soft because the technology has made it so possible to be soft.
 
@@ -1489,7 +1489,7 @@ What is your view?
 Well, I think that that's a good idea. That there's no need to desecrate that resting place of 29 sailors. And what they're talking about doing is putting a replica of the bell back down with all the names.
 
 [02:17:17] Art Bell:  
-I'm sure in their view it does. You know they're they're not intending to desecrate anything. And I'd have to think how I feel about it. I I don't have a ready answer for you.
+I'm sure in their view it does. You know they're they're not intending to desecrate anything. And I'd have to think how I feel about it. I don't have a ready answer for you.
 
 [02:17:29] Caller 21 (Richard):  
 Mm-hmm.
@@ -1518,7 +1518,7 @@ Thank you.
 [02:17:50] Art Bell:  
 Take care. I don't know. It's like talking about the desecration of the flag. It depends on the intent of the person doing it, right? What do they intend? What do they mean by it? Or the burning of the American flag?
 
-I heard stats the other day that there have been that they know of, like two or three at the most, flag burnings in the last couple of years. People are not burning a lot of flags, and so I I don't know about this constitutional amendment. I mean, it sounds good, and maybe if it was a big problem, it would go through, but it really isn't. I mean, two or three flags a year by some nutball case. Just don't know if that means we need an amendment. I don't know if the size of the problem justifies the remedy being suggested.
+I heard stats the other day that there have been that they know of, like two or three at the most, flag burnings in the last couple of years. People are not burning a lot of flags, and so I don't know about this constitutional amendment. I mean, it sounds good, and maybe if it was a big problem, it would go through, but it really isn't. I mean, two or three flags a year by some nutball case. Just don't know if that means we need an amendment. I don't know if the size of the problem justifies the remedy being suggested.
 
 [02:21:24] Art Bell:  
 Okay, here we go. This should be interesting. I'm going to lift the- Here we go. Hello, buddy. Hi, Kitty. Now I don't know whether you can hear this guy or not. I have no idea whether it's coming over the coming over the air.
@@ -1543,7 +1543,7 @@ Well, it, it is too hard to explain on the air, or actually, I don't even think 
 
 Our, by the way, while I'm on the subject, I, my mom, you know, I'm writing this book, and my mom prepared me a whole, just a tremendous, all these materials she sent me, and I have got photographs of myself as a baby. I've got photographs of my mom when she got married and when she was pregnant with me. As a matter of fact, I've got a picture of my mom one day before I was born. One day, I've got a picture of my mom in the Marines, several really nice ones, as a matter of fact, and those will go into the book.
 
-But there was one picture I found that I just fell in love with. It's of my dad, and my dad was the with the First Marine Division that hit Guadalcanal, and that was a hell of a fight, I'll tell you. And it was faded to the point where you could barely detect the photograph. And I took the program in my computer that I work with. I I pride myself now in my scanning abilities, and I resurrected this photograph, and I brought it back. And I tell you, here's my dad. In must been, I guess a lieutenant then. I know when he came back from Guadalcanal, he was a captain at that point, but must have been a lieutenant then, and he's sitting, I guess, at Guadalcanal, and he's got his rifle in his hands, and he's got a hat, you know, typical Marine hat for those days, on decorated with all kinds of bushes. I mean, he looked in in fatigues, and if this isn't John Wayne, I don't know that I've ever seen John Wayne.
+But there was one picture I found that I just fell in love with. It's of my dad, and my dad was the with the First Marine Division that hit Guadalcanal, and that was a hell of a fight, I'll tell you. And it was faded to the point where you could barely detect the photograph. And I took the program in my computer that I work with. I pride myself now in my scanning abilities, and I resurrected this photograph, and I brought it back. And I tell you, here's my dad. In must been, I guess a lieutenant then. I know when he came back from Guadalcanal, he was a captain at that point, but must have been a lieutenant then, and he's sitting, I guess, at Guadalcanal, and he's got his rifle in his hands, and he's got a hat, you know, typical Marine hat for those days, on decorated with all kinds of bushes. I mean, he looked in in fatigues, and if this isn't John Wayne, I don't know that I've ever seen John Wayne.
 
 So that photograph is now on the bulletin board. It is sort of a teaser for some of the ones that are going to be in the book. This is really cool. I think it's cool. So if you want to download a photograph of my dad at Guadalcanal, all you've got to do is dial up the bulletin board, and the name of the file is Dad, D-A-D-M, Dad M. That to me just meant Dad Marines. Dot G-I-F, Dad M. Dot G-I-F. It now is on the bulletin board, and I'd love to get your opinion when you get the photograph. First time caller line, you're on the air.
 
@@ -1756,7 +1756,7 @@ Oh, I think it's fairly serious jail time. He's already had. I I thank you for t
 
 I was talking earlier tonight. I've been threatening to do this for years. I would like to do a show on ham radio, and I don't mean to have my show on ham radio. I mean that I think it would be great some night to actually take the output of my transceiver and hook the audio up to my board, and be able to make a few contacts on the air, and to air the entire thing so that you could hear it clearly. Ham radio is such a wonderful hobby, but you know I understand the eyes of many would glaze over, and to do a show just talking about ham radio, and I know Ray Bream, who I know, who's a friend, used to do those kinds of shows, but I've got my ham rig right next to my broadcast setup, and I could literally hook the two up, and I could actually let you hear me talking to people on the air.
 
-Now, the legality of doing something like that is very obscure. We really don't know, and I just got a fax on it, and what I'm actually asking is that somebody in the FCC send me a fax and and let me know. Now this is not from the FCC, but it attempts to cover it. Listen to this.
+Now, the legality of doing something like that is very obscure. We really don't know, and I just got a fax on it, and what I'm actually asking is that somebody in the FCC send me a fax and let me know. Now this is not from the FCC, but it attempts to cover it. Listen to this.
 
 Hi, Art. Happened to be in my ham shack listening to your show. Some answers. Using ham for broadcasting and the rebroadcast of ham signals is covered in the rules, section 97.113. The rules prohibit using your ham radio to broadcast to a wide audience, except ARRL's Morse code practice sessions and similar things. This, of course, is not what you are talking about. You also can't use your ham to do news gathering for a broadcast facility. However, in the FCC rule book published by the ARRL seventh edition, it says on page 7-2 that a broadcast station can rebroadcast a ham conversation live or taped for demonstration purposes, such as showing a field day, as long as the ham station is not doing something directly related to program production or news gathering for broadcast purposes. So, it's a judgment call. It sounds like you are demonstrating the art of ham radio.
 
@@ -2584,7 +2584,7 @@ Pretty cool call letters for a talk station, you know.
 Well, yeah. Well, Lycus was here once, and we can still smell him. Did you get my fax about the kitty?
 
 [03:42:08] Art Bell:  
-Well, I I don't know.
+Well, I don't know.
 
 [03:42:09] Caller 34 (Jackie):  
 I sent a fax.
@@ -2738,7 +2738,7 @@ Abby's got a lot of kitten left in him.
 Mm-hmm.
 
 [03:46:22] Art Bell:  
-And he loves to play. In fact, he he engages me more than he should, and so this kitten will be great for Abby. I mean, it's going to keep Abby really occupied.
+And he loves to play. In fact, he engages me more than he should, and so this kitten will be great for Abby. I mean, it's going to keep Abby really occupied.
 
 [03:46:33] Caller 35:  
 Great playmate, and and female cats are just so fun. I think you're really going to enjoy her.

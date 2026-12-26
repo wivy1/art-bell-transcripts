@@ -1571,7 +1571,7 @@ That's when I got scared.
 Where had it been?
 
 [01:22:03] Caller 17 (Paul):  
-It had been upstairs somewhere. It was not in the basement. It was just laying there right on the floor. And I have never been able to figure it out. The the only alternative to that is even scarier than if it had been a ghost or.
+It had been upstairs somewhere. It was not in the basement. It was just laying there right on the floor. And I have never been able to figure it out. The only alternative to that is even scarier than if it had been a ghost or.
 
 [01:22:18] Art Bell:  
 Well, what did you do with the rubber mask?
@@ -2414,7 +2414,7 @@ I could see around the room.
 And so then you began to sense light.
 
 [02:07:21] Caller 27 (Heather):  
-Yes. The the light was too bright. We had a candle, you know, prerequisite for the Ouija board. Of course.
+Yes. The light was too bright. We had a candle, you know, prerequisite for the Ouija board. Of course.
 
 [02:07:26] Art Bell:  
 Yes.

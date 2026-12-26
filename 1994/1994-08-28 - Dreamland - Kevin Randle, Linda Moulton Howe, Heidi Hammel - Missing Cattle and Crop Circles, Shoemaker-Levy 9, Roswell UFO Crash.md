@@ -344,7 +344,7 @@ All right. The creatures that they showed in the movie, how did they arrive at h
 [00:27:47] Kevin Randle:  
 I believe what they did in the movie was they took some of the testimony that came about from our first book, some of the things we'd said in the work that we were putting together for the second book, The Truth About the UFO Crash at Roswell, especially based on the eyewitness testimony we'd since uncovered, took some of the- some of their cues from the abduction phenomenon in the current state of UFO literature and created a being that sort of fit all the descriptions.
 
-But the, the beings found at Roswell, according to the eyewitnesses that we talked to, were much more human-looking than they were alien-looking. They're not the typical grays. The eyes, although larger than human eyes, still had pupils. The heads, although slightly larger than human heads, were, were just slightly larger than they would be proportioned for the body. The bodies were extremely thin. The bones were very fragile, according to that.
+But the beings found at Roswell, according to the eyewitnesses that we talked to, were much more human-looking than they were alien-looking. They're not the typical grays. The eyes, although larger than human eyes, still had pupils. The heads, although slightly larger than human heads, were, were just slightly larger than they would be proportioned for the body. The bodies were extremely thin. The bones were very fragile, according to that.
 
 So, so some of the things that we have learned from our investigation were incorporated in it. But they also they also wanted to make the creatures look alien, more alien than, than it is- than they probably were.
 
@@ -1065,7 +1065,7 @@ Excellent, Steve.
 I'm wanted to ask him how about the intimidation that seems to go hand in hand with these type of sightings with Roswell, and what, what was the level of government intimidation, and also where- what level of administration, what level have, have people such as yourself advanced the cause, the cause to get this administration to open up the books or Freedom of Information Act.
 
 [01:19:36] Kevin Randle:  
-All right. Well, what we've done, it was Freedom of Information Act. I just counted up the number of ones I filed myself just yesterday because I was filing a couple more. Freedom of Information gets you to a point, and then the, the government, if they don't want to answer, they say, "Well, we have no documents." If you feel that this answer is not right, you can appeal. Or, "We can either confirm or deny the existence of these documents," and you have to appeal, and you end up in a court. So they, they can, they can pretty well shut you down if they don't want to talk to you about that.
+All right. Well, what we've done, it was Freedom of Information Act. I just counted up the number of ones I filed myself just yesterday because I was filing a couple more. Freedom of Information gets you to a point, and then the government, if they don't want to answer, they say, "Well, we have no documents." If you feel that this answer is not right, you can appeal. Or, "We can either confirm or deny the existence of these documents," and you have to appeal, and you end up in a court. So they, they can, they can pretty well shut you down if they don't want to talk to you about that.
 
  The, the intimidation, clearly, many of the civilians who had some knowledge of it were threatened by the government. If they talked about it, they would be killed. If Frankie Rowe, for example, was alone on that. She was 12 years old when this took place. The government came, the military people came to her house, told her that if she ever talked about it, she'd be taken out in the desert. Now you can say, well, she was 12 years old, she misunderstood what was being said to her, she overreacted to it. But she's not alone. There was Glenn Dennis, who was 22 years old. There's the sheriff's family who remembered these events.
 
@@ -1268,7 +1268,7 @@ Hi. I'm just curious. This material they found at Roswell. Did it have a radar c
 [01:33:47] Kevin Randle:  
 I can go the same direction. I was an Army helicopter pilot. I don't know anybody as an Army helicopter pilot who saw anything out of the ordinary. Although, to be perfectly honest, we did chase a black helicopter in Cambodia once. But I don't think has any relevance to the black helicopters we were talking about.
 
-But but one of the theories that have been postulated was what crashed at Roswell was really a flying wing because the flying wing form has a very small radar cross section, and that was the big secret at Roswell. Not that it was a flying wing, but because it was it it it detracted from radar. But I think our stealth technology kind of eliminates part of that problem.
+But one of the theories that have been postulated was what crashed at Roswell was really a flying wing because the flying wing form has a very small radar cross section, and that was the big secret at Roswell. Not that it was a flying wing, but because it was it it it detracted from radar. But I think our stealth technology kind of eliminates part of that problem.
 
 And the materials at Roswell, we describe them as metal, but they may not have had the same reflective capability of real metals. But but again, Mackenzie and others said that they had watched this object for a number of days on radar. So we've got some problems that we simply just don't have information on. So we have to speculate in various arenas.
 
@@ -1276,7 +1276,7 @@ And the materials at Roswell, we describe them as metal, but they may not have h
 All right, and this comes from Dan. I like this kind of question from Phoenix. Art, it is inconceivable to me that as large as the crash site was, that every piece of wreckage was recovered, no matter how many people police the area. I'm sure something was missed. Most likely, some things were buried and likely still are. How about going out there with bulldozers, digging up the place? I realize nearly 50 years have passed, but I'm sure it would be well worth the effort if the evidence is found.
 
 [01:35:22] Kevin Randle:  
-Well, first of all, we've already sort of done that. Clearly, stuff was missed because Bill Brazel found little bits and pieces of debris for the next couple of years, and and had a cigar box full of them that the military finally came and took away from him after after he mentioned that he had them.
+Well, first of all, we've already sort of done that. Clearly, stuff was missed because Bill Brazel found little bits and pieces of debris for the next couple of years, and had a cigar box full of them that the military finally came and took away from him after after he mentioned that he had them.
 
 We performed what would be the first scientific expedition to the debris field in 1989. We sunk more than 200 holes based on an archaeological grid system, searching for any kind of material. We dug up the yucca plants that looked like they were 40 years old to see if there was anything trapped in the root system. We looked at the sinkholes. We looked in the caves. We looked all over. We found nothing. Does it mean there's nothing there? No, you have to go look. We have attempted to do that, and we'd like to get back and do it again.
 
@@ -1546,7 +1546,7 @@ That was my understanding. That's why I was wondering it when you mentioned, wel
 [01:51:02] Kevin Randle:  
 And I think the problem, the problem is, for example, the current president Bill Clinton probably has no desire to get this information because he's got other problems. Carter supposedly wanted to get the information, and it's my understanding that he did get it, and they convinced him it was best that he keep quiet. I don't know what they told him. That's our understanding.
 
-Now he was questioned about that on a radio program in L.A. when he was out promoting his book after his presidency had ended, and and that question came up. You were going to release all this information. You didn't do it. Why not? And his answer was supposedly because the investigation was ongoing, and he didn't want to release the information prematurely. That's my understanding of what he said. But he was he did get access to the information.
+Now he was questioned about that on a radio program in L.A. when he was out promoting his book after his presidency had ended, and that question came up. You were going to release all this information. You didn't do it. Why not? And his answer was supposedly because the investigation was ongoing, and he didn't want to release the information prematurely. That's my understanding of what he said. But he was he did get access to the information.
 
 [01:51:45] Art Bell:  
 Kevin, I always like to ask UFO investigators this, and I'm going to ask you: If if you had the smoking gun, or laid your hands on the smoking gun, and all of a sudden, boom, boom, boom, knock on your door, a couple of guys in suits, look, Mr. Randle. Yes, you've uncovered the truth, but look, we have study after study, Mr. Randle, that shows if you release this information with all it implies to the general public, there's going to be panic, there's going to be social disruption, a lot of our institutions are going to fall, and we're asking you, Mr. Randle, as a matter of national security, to keep your mouth shut. What are you going to do?
@@ -1731,7 +1731,7 @@ This is Cal from Los Angeles.
 Los Angeles.
 
 [01:58:27] Caller 26 (Cal):  
-All right. Kevin, I want to ask you about holes in space. Are these interdimensional, or or do they just go to other parts of the universe?
+All right. Kevin, I want to ask you about holes in space. Are these interdimensional, or do they just go to other parts of the universe?
 
 [01:58:37] Art Bell:  
 You're referring to black holes.

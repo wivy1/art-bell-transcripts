@@ -58,7 +58,7 @@ Hi, Art.
 How you doing? I'm doing.
 
 [00:26:23] Caller 1:  
-Oh, good. Today on Chuck Harder, he had on a Captain Joyce Riley. She's a military nurse, and Peter, he's a researcher, and I didn't get his last name. And they're investigating the biological Gulf War syndrome. I'd like to see him as guests on your show, if possible. But from their interview, I I just wonder, you know, are our troops being used as pawns? Are the people being used as pawns? Is this, you know, it's like for population control or something?
+Oh, good. Today on Chuck Harder, he had on a Captain Joyce Riley. She's a military nurse, and Peter, he's a researcher, and I didn't get his last name. And they're investigating the biological Gulf War syndrome. I'd like to see him as guests on your show, if possible. But from their interview, I just wonder, you know, are our troops being used as pawns? Are the people being used as pawns? Is this, you know, it's like for population control or something?
 
 [00:26:56] Art Bell:  
 What?
@@ -763,7 +763,7 @@ But the thing with him is he runs around screaming.
 Oh.
 
 [01:04:10] Caller 12 (Nomad):  
-But he doesn't. I mean, he doesn't know who we are, though. Yeah. You know, he'll look at us right in the face and he say, "Where's my mom?" You know, he'll be... my mom will be holding him and he'll be just looking right at the, you know, right at her face, and he'll be like, "Where's my mom? I want my mom," and it's, it's really freaky.
+But he doesn't. I mean, he doesn't know who we are, though. Yeah. You know, he'll look at us right in the face and he say, "Where's my mom?" You know, he'll be... my mom will be holding him and he'll be just looking right at the, you know, right at her face, and he'll be like, "Where's my mom? I want my mom," and it's really freaky.
 
 [01:04:28] Art Bell:  
 You familiar with the word possession?
@@ -2081,7 +2081,7 @@ Oh, absolutely.
 I listen to my hunches, and it's worked for me.
 
 [01:59:54] Caller 28 (Ken):  
-Absolutely. She's, she's always had dreams like this, and, and I listen. I listen to him more than she does.
+Absolutely. She's always had dreams like this, and, and I listen. I listen to him more than she does.
 
 [02:00:01] Art Bell:  
 Last place you want the devil's in your bedroom.
@@ -2477,7 +2477,7 @@ Yeah.
 First of all, it was you know somehow the pictures got out onto the internet worldwide. A few of the still photographs, and people said, "Aha, look at that curly phone cord." Well, they didn't have a curly phone cord in 1945, but that's not true, is it? They did.
 
 [02:27:22] Ray Santilli:  
-Yeah, and when the when the stills were first released, there was a great deal of fuss about the telephone that was in the the picture, and then I think someone traced the cord down to 1939.
+Yeah, and when the when the stills were first released, there was a great deal of fuss about the telephone that was in the picture, and then I think someone traced the cord down to 1939.
 
 You know, there was the thing. The things about this film that seems to have bothered most people. Firstly, that the creatures are all female. That seems to have upset quite a few people.
 
@@ -2532,7 +2532,7 @@ I've got a report here from Dr. Milroy.
 Yes, he was the he's the Home Office pathologist that that works here in the UK. He's a senior sort of forensic pathologist, he is involved in conducting autopsies and so forth for the police and you know for you know various high high profile type of cases.
 
 [02:31:33] Art Bell:  
-And while he did complain about some blurriness in the film at a couple points, he said the the brain that was exposed looked to him, well his words. However, he says the appearances were not those of a human brain.
+And while he did complain about some blurriness in the film at a couple points, he said the brain that was exposed looked to him, well his words. However, he says the appearances were not those of a human brain.
 
 [02:31:49] Ray Santilli:  
 That's right. So there there are many things about the creature that are strange. You know, it's not just the brain. You know, you have to remember that that Doctor Doctor Milroy is a is a professional and he's an academic. You know, you can't expect these people to go as far as saying you know this is an alien creature because you know their reputation is at stake. They go as far as they can. Report, although he doesn't say this creature is an ET or an alien, you know, he's gone as far as he professionally can.
@@ -2550,7 +2550,7 @@ Okay, okay, that's very important. Now I had not heard that before. Kodak has no
 So
 
 [02:33:08] Ray Santilli:  
-Kodak released an official press statement three days ago because or four days ago because they've analysed the film both in Hollywood, in London, and in Europe, and they've come up with the film was manufactured in 1927, 47, or 67. Unfortunately, they used the same code sequence every 20 years, which meant that even they were unable using you know the the regular technology to hand to date the film exactly.
+Kodak released an official press statement three days ago because or four days ago because they've analysed the film both in Hollywood, in London, and in Europe, and they've come up with the film was manufactured in 1927, 47, or 67. Unfortunately, they used the same code sequence every 20 years, which meant that even they were unable using you know the regular technology to hand to date the film exactly.
 
 So what they've, what we've now done is that there's apparently another test, which is a chemical test, which involves the destruction of one frame. So that's going, that that will be attempted next, and hopefully we'll be able to pinpoint the year exactly.
 
@@ -3212,13 +3212,13 @@ Oh, just the autopsy. Oh, okay. Well, I would have to see that, but I think just
 Well, that may be so. It may be so, sir. I think these are the best I've ever seen.
 
 [03:00:11] Caller 43 (Danny):  
-Well, you know the one that I really liked, and I I felt like such an idiot for falling for it, but the devilfish.
+Well, you know the one that I really liked, and I felt like such an idiot for falling for it, but the devilfish.
 
 [03:00:18] Art Bell:  
 Yeah.
 
 [03:00:20] Caller 43 (Danny):  
-When I when I first saw that, I was like, wow, this is great. Yeah. And then I think I I read on the internet on one of the Art Bell pages somebody who left a message saying, you know, hey, you know, hate to burst your bubble, this is actually a devilfish. I got one just like it. I was like, oh, I can't believe I fell for that.
+When I when I first saw that, I was like, wow, this is great. Yeah. And then I think I read on the internet on one of the Art Bell pages somebody who left a message saying, you know, hey, you know, hate to burst your bubble, this is actually a devilfish. I got one just like it. I was like, oh, I can't believe I fell for that.
 
 [03:00:36] Art Bell:  
 Well, there you are. That's, I think, that's what convinced me on these, and I'm pretty convinced. I'm, it's that this met my personal expectation of what an alien really might look like, more so than the little grays or all the traditional explanations what aliens look like. I think that's why I'm interested.
@@ -3229,7 +3229,7 @@ Well, I, I felt it was kind of, I don't know, anticlimactic. I guess I was, I wa
 [03:01:23] Art Bell:  
 Well, I know, but all right, sir. Thank you. But see, first of all, it's a female, so that was not obvious in the photograph. Second of all, I would think you would find that compelling the other way around. Shouldn't there be nipples? Should the eyes be that large? They're nearly double size. No, the ear is that small. No, six digits on each hand and each foot. I mean, give me a break. I found that I, my assessment of these photographs is that. Well, I guess I guess that's what makes the world go round.
 
-Everybody, it hits everybody a little differently. People in the UFO community, ufologists, had a certain expectation of what it should be. I think for those people, they've had a very hard time accepting the this film and these stills. I have not, and I I don't know that I'm any more objective. Maybe I am a little more objective because I've always held myself a little bit out. You know, I'm not I'm not a total believer. I'm not a guy who says they are here. They're absolutely here. I know they are. I don't know that, but somehow in my mind, if they do exist, I always thought they might look just about like what I saw in that photo. We'll be back.
+Everybody, it hits everybody a little differently. People in the UFO community, ufologists, had a certain expectation of what it should be. I think for those people, they've had a very hard time accepting the this film and these stills. I have not, and I don't know that I'm any more objective. Maybe I am a little more objective because I've always held myself a little bit out. You know, I'm not I'm not a total believer. I'm not a guy who says they are here. They're absolutely here. I know they are. I don't know that, but somehow in my mind, if they do exist, I always thought they might look just about like what I saw in that photo. We'll be back.
 
 [03:04:16] Art Bell:  
 If you just happen to join us, too bad you missed a interview with Ray Santilli, who's got the Roswell, the alleged Roswell film, an absolutely amazing film based on these stills that I have, and I weaseled permission. Weaseled is the right word. To publish them in our newsletter, and by gosh, he gave permission. So expect those five photographs to publish in our next newsletter. I'll be zinging them up to the publisher later today.
@@ -3261,7 +3261,7 @@ Yeah, it was great.
 Excellent.
 
 [03:05:36] Caller 44:  
-I appreciate the the fact that you got him on. What I was really calling about, though, is yesterday you had your little poll was that yesterday? I think it was yesterday. A poll about whether pot or whether drugs should be legal.
+I appreciate the fact that you got him on. What I was really calling about, though, is yesterday you had your little poll was that yesterday? I think it was yesterday. A poll about whether pot or whether drugs should be legal.
 
 [03:05:54] Art Bell:  
 Oh, that was actually Friday night, Saturday morning, and that show repeated yesterday.
@@ -3331,7 +3331,7 @@ Hello, Art.
 Yes,
 
 [03:13:15] Caller 46:  
-I I finally got to talk to you because I've been trying for ten days, and I want to talk about a couple of things. And Bosnia, I heard you the other day talk about, you know, call it a land war. And it's funny how somebody called earlier and talked about, you know, the, you know, it's about getting Muslims out of Europe. And I was I'm talking about the same thing, you know. I wanted to ask, you know, if there were Jews instead of Bosnians over there, how would the U.S. react to that war? And,
+I finally got to talk to you because I've been trying for ten days, and I want to talk about a couple of things. And Bosnia, I heard you the other day talk about, you know, call it a land war. And it's funny how somebody called earlier and talked about, you know, the, you know, it's about getting Muslims out of Europe. And I was I'm talking about the same thing, you know. I wanted to ask, you know, if there were Jews instead of Bosnians over there, how would the U.S. react to that war? And,
 
 [03:13:54] Art Bell:  
 Well, if there were Jews instead of Muslims,
@@ -3457,7 +3457,7 @@ There we go. That's it. My mind went blank. And the more I listened to those two
 Well, so-called, yes. Oh. They're really at opposite ends of what anybody could call Republican. Pat Buchanan at one end. I would say Arlen Specter, along with Pete Wilson, at the other end.
 
 [03:17:35] Caller 47 (Dave):  
-You know, I think those two are Democrats. The way they talk like Democrats, they rebut as Democrats. I I don't know why they even got an R in front of their logo when they when they talk on on the TV like that. That was really amazing.
+You know, I think those two are Democrats. The way they talk like Democrats, they rebut as Democrats. I don't know why they even got an R in front of their logo when they when they talk on on the TV like that. That was really amazing.
 
 [03:17:48] Art Bell:  
 Yeah, Specter did come off sounding like a Democrat.
@@ -3466,7 +3466,7 @@ Yeah, Specter did come off sounding like a Democrat.
 Yeah, it was really amazing. Also, it's when when you talked to that young man again about those photographs, could you ask him if any government folks to start asking questions about those pictures? Like wow, you know what I mean?
 
 [03:18:11] Art Bell:  
-I'll tell you. I'll describe to you what is an interesting controversy, sir. And I I haven't figured this one out myself. If the footage that Ray Santilli has actually is the footage of the 1947 Roswell autopsy after the crash, that would mean that it's U.S. government footage, and I'm not sure such a thing could be copyrighted. But as long as it hangs in the air without anybody being sure of the origin, then I guess it can.
+I'll tell you. I'll describe to you what is an interesting controversy, sir. And I haven't figured this one out myself. If the footage that Ray Santilli has actually is the footage of the 1947 Roswell autopsy after the crash, that would mean that it's U.S. government footage, and I'm not sure such a thing could be copyrighted. But as long as it hangs in the air without anybody being sure of the origin, then I guess it can.
 
 It's a really an odd story right now, and I can't tell you that I know the answer to it. I can't tell you that these photographs are real. I can just give you my feeling. My feeling is they are. It may turn out to be a hoax, because I've been hoaxed before.
 

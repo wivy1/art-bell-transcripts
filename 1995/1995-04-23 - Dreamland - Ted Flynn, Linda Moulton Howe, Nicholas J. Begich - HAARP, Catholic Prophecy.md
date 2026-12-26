@@ -358,7 +358,7 @@ Yes.
 [00:37:00] Ted Flynn:  
 And this is why kids can go out and shoot kids, and you know kids are bringing in a classroom a pistol, a notebook, and a pad. You know, I mean, you know they've got only a few things just right around here, just in the next county last week a gun went off in the classroom, and this is not isolated stuff.
 
-You're going to begin to see more and more violence, even greater than what is happening right now around the world, and it's going to be principally focused on the inner cities, because of the you know the the tension that exists there.
+You're going to begin to see more and more violence, even greater than what is happening right now around the world, and it's going to be principally focused on the inner cities, because of the you know the tension that exists there.
 
 But this sort of stuff, you know, this when you are as a nation, let's just take the United States. In 1962, we took prayer out of the classroom. Mm-hmm. Yet they say a prayer in Congress before every session.
 
@@ -610,7 +610,7 @@ Is there a big clash that is probably about to occur?
 [01:01:34] Ted Flynn:  
 I- boy, it's interesting. We've been talking about that that situation because if you took a look at somebody very conservative that holds a lot of the same views, and you know, you don't have to be a rocket scientist to know that that our freedoms are basically being eroded bit by bit. You know, the world will not perish with a bang, but it will go inch by inch.
 
-And that the the very conservative movement in the in the churches throughout the land basically believe a lot of the same things as the militia in philosophy, but not necessarily in execution.
+And that the very conservative movement in the in the churches throughout the land basically believe a lot of the same things as the militia in philosophy, but not necessarily in execution.
 
 [01:02:09] Art Bell:  
 It's true.
@@ -790,13 +790,13 @@ And that was?
 [01:13:05] Ted Flynn:  
 And that said that all would come to completion, including the great tribulation in these next 10 years. And it's called the name of the message, which is actually several pages. It's called "These Ten Years." "All that I have prophesied since La Salette will come to completion, including the great tribulation."
 
-So we're looking, you know, to where it has been said that these next ten years from 1988 to '98, of which we don't speculate, but has been given that they're going to be very, very tumultuous, catastrophic, and some fairly severe events. That I personally think the the extraordinary will become ordinary, and literally almost everything you've played on your news tonight has been along that vein.
+So we're looking, you know, to where it has been said that these next ten years from 1988 to '98, of which we don't speculate, but has been given that they're going to be very, very tumultuous, catastrophic, and some fairly severe events. That I personally think the extraordinary will become ordinary, and literally almost everything you've played on your news tonight has been along that vein.
 
 [01:13:54] Art Bell:  
 It is true.
 
 [01:13:55] Ted Flynn:  
-Of which has been flat out, which years ago would have been considered almost incomprehensible to nevertheless believe, but worse, watch every night on television, which is the extraordinary, which is kind of the the far out stuff that's being observed every single night on television. This will increase.
+Of which has been flat out, which years ago would have been considered almost incomprehensible to nevertheless believe, but worse, watch every night on television, which is the extraordinary, which is kind of the far out stuff that's being observed every single night on television. This will increase.
 
 [01:14:16] Art Bell:  
 It's the quickening.
@@ -805,7 +805,7 @@ It's the quickening.
 That's exactly what. It's the birth pangs of Matthew 24. The birth pangs before the second coming. It's the birth pangs.
 
 [01:14:26] Art Bell:  
-Ted, we've got to go. I I don't know how to thank you. It's eerie, what you've had to say in view of many of the people that I've had on this program from all callings. I'm telling you, what you're saying is eerie. Ted, it's been a pleasure. I hope I hope you sell a billion books. Thank you very much, and we'll have you back again, Ted.
+Ted, we've got to go. I don't know how to thank you. It's eerie, what you've had to say in view of many of the people that I've had on this program from all callings. I'm telling you, what you're saying is eerie. Ted, it's been a pleasure. I hope I hope you sell a billion books. Thank you very much, and we'll have you back again, Ted.
 
 [01:14:52] Ted Flynn:  
 Well, listen, thank you very much. I enjoyed it.

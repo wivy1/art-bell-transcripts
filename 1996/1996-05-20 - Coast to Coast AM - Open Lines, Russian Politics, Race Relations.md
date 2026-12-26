@@ -211,7 +211,7 @@ Yes, I did. Thank you.
 There you are.
 
 [00:32:03] Caller 4:  
-I wanted to find out if there's any relevance in Arco Advanced Power Technologies with their involvement, or they had been involved early on in the HAARP project, that the the purpose of their being involved more than anything else was to sell oil to the HAARP project because it would involve only having to sell oil directly right there in Alaska rather than having to transport it any further away than absolutely necessary to reduce their cost to make maximum
+I wanted to find out if there's any relevance in Arco Advanced Power Technologies with their involvement, or they had been involved early on in the HAARP project, that the purpose of their being involved more than anything else was to sell oil to the HAARP project because it would involve only having to sell oil directly right there in Alaska rather than having to transport it any further away than absolutely necessary to reduce their cost to make maximum
 
 [00:32:37] Art Bell:  
 Profit. The last word I heard on HAARP was that it had been at least temporarily shut down. Right. I'm not sure that's accurate, but that's what I heard.
@@ -502,7 +502,7 @@ And so you could come up with the Same aluminum, but different atomic structure,
 Right. Right.
 
 [00:50:19] Art Bell:  
-Yeah, anything's possible. I I appreciate the call, sir. Linda Moulton Howe called me up this last weekend, all excited. She said it just can't be. She said the scientists went back and measured the pieces again to be very sure of what he was saying with regard to their size, because of the relationship to the weight. And he came back puzzled. So now more tests must be done, and it may be that although it's unlikely that it would be just a bad alloy, but there was there was not even one little Molecular piece of an alloy detected in all the testing done on the outside. So we've got a we've got a real mystery here. We'll see, and I'll let you know. But the story continues and the plot thickens. West of the Rockies, you're on the air.
+Yeah, anything's possible. I appreciate the call, sir. Linda Moulton Howe called me up this last weekend, all excited. She said it just can't be. She said the scientists went back and measured the pieces again to be very sure of what he was saying with regard to their size, because of the relationship to the weight. And he came back puzzled. So now more tests must be done, and it may be that although it's unlikely that it would be just a bad alloy, but there was there was not even one little Molecular piece of an alloy detected in all the testing done on the outside. So we've got a we've got a real mystery here. We'll see, and I'll let you know. But the story continues and the plot thickens. West of the Rockies, you're on the air.
 
 [00:51:18] Caller 11 (Dave):  
 Hi.
@@ -801,7 +801,7 @@ Okay. And about the fire, and I just woke up.
 You just woke up, okay?
 
 [01:05:40] Caller 15 (Mike):  
-Yeah. So, but I just think that's incredible. I mean, you know, normally if you've got a fire and or or explosions, you know, that that that's it, you know. That's that that's it, you know. But now now it's become sort of a wink and a nod, you know, like geez, you know, this is how good our design is, you know. I I think it's fascinating.
+Yeah. So, but I just think that's incredible. I mean, you know, normally if you've got a fire and or or explosions, you know, that that that's it, you know. That's that that's it, you know. But now now it's become sort of a wink and a nod, you know, like geez, you know, this is how good our design is, you know. I think it's fascinating.
 
 [01:06:01] Art Bell:  
 Yep. Well, that makes two of us.
@@ -936,7 +936,7 @@ I'm sure he did.
 And he told me, honey, remember one thing before he died. A communist is a communist, and he always will be a communist, and Russia gonna stay communism no matter what they tell you.
 
 [01:11:22] Art Bell:  
-All right. Well, I I happen to believe you. I believe that communism is on the way back to Russia. It's a sad thing. It's too bad. It's too bad that they've been unable to make the transition. I'm not exactly sure why it is, why democracy has not flourished and reached the common person. I guess everything takes time, and I don't think there's going to be enough time for democracy or a representative democracy to take hold in Russia. So I'm very concerned, very concerned, and I'm glad that I'm going to get over there and get a look pretty soon. I'll come back and I'll tell you what I found. You just can't depend on news reports; you've got to see for yourself. And I will try to get to some hospitals. I will try and talk to some people who can either verify or knock down what we've heard, and I'll let you know. West of the Rockies, you're on the air.
+All right. Well, I happen to believe you. I believe that communism is on the way back to Russia. It's a sad thing. It's too bad. It's too bad that they've been unable to make the transition. I'm not exactly sure why it is, why democracy has not flourished and reached the common person. I guess everything takes time, and I don't think there's going to be enough time for democracy or a representative democracy to take hold in Russia. So I'm very concerned, very concerned, and I'm glad that I'm going to get over there and get a look pretty soon. I'll come back and I'll tell you what I found. You just can't depend on news reports; you've got to see for yourself. And I will try to get to some hospitals. I will try and talk to some people who can either verify or knock down what we've heard, and I'll let you know. West of the Rockies, you're on the air.
 
 [01:12:46] Caller 18 (Jerry):  
 Hi, Art. Jerry, Los Angeles.
@@ -1062,7 +1062,7 @@ Be sure and go up there and look at this Ion Four and let me know.
 Ah. Okay. I'll have a quick look at it. I usually, when I see something like that, that's probably fictional, masquerading as true. I usually kind of.
 
 [01:15:37] Art Bell:  
-Well, that may be, but but at least take a look.
+Well, that may be, but at least take a look.
 
 [01:15:39] Caller 20 (Patrick):  
 Yeah. All right. Yeah, just briefly here. Really enjoyed the debate between Hoagland and Edgar Mitchell.
@@ -1362,7 +1362,7 @@ The Asians, pal? You want to get down to racism? Asians are supposedly superior 
 That's that Wasn't the issue. Blah Blah blah blah. Art Bell didn't ask about Asians. Asians is Ethnic,
 
 [01:30:23] Art Bell:  
-Isn't it? No, he he asked about Asians. That's a fair question. Answer it.
+Isn't it? No, he asked about Asians. That's a fair question. Answer it.
 
 [01:30:27] Caller 23 (Douglas):  
 Art, your premise was should blacks
@@ -1371,7 +1371,7 @@ Art, your premise was should blacks
 Answer the question?
 
 [01:30:30] Art Bell:  
-Yeah, no, it is fair that he asked that question. I think it's a reasonable place to go with this discussion. What about the issue? No, I I think that it is a fair question.
+Yeah, no, it is fair that he asked that question. I think it's a reasonable place to go with this discussion. What about the issue? No, I think that it is a fair question.
 
 [01:30:41] Caller 23 (Douglas):  
 Oh, but it's a change in the issue. If you say I'll change the issue, then we'll go on to a different no,
@@ -1515,7 +1515,7 @@ It's a difficult situation when you have freedom. People have to be free to do w
 A minute, you're acting disabled. You didn't respond to my question. My question was, how do you stop the racial mixture that's going on?
 
 [01:36:06] Caller 23 (Douglas):  
-That is the way you stop it, because because people will know that if they are not as bright, they won't be able to have as much say in the government. So they'll be disinclined to diminish their intelligence by marrying into an inferior race. Inferior race.
+That is the way you stop it, because people will know that if they are not as bright, they won't be able to have as much say in the government. So they'll be disinclined to diminish their intelligence by marrying into an inferior race. Inferior race.
 
 [01:36:26] Art Bell:  
 Inferior race. So you really believe that?
@@ -1659,7 +1659,7 @@ Which was low IQ and
 Antagonistic. No, no, no, no. The thing about it is, is a person white, black, green, purple, or indifferent. If they think they're better than somebody else, then they're going to be treated worse. Simply, okay. In my neighborhood, we have black people that say they're equal to white people, but yet they continuously single themselves out with the black entertainment network and the black chamber of commerce and the Hispanic chamber of commerce and this and that and the other. But you know, that's my question: is why they continuously single themselves out. I look at everybody as equal, my brothers and my sisters. If my sister married a black man or a or a Hispanic man or something like that, hey, great. You know.
 
 [01:44:27] Caller 25 (Jim):  
-Well, I'm not sure, but I I believe that possibly Art is mistakenly misrepresenting the author of the Turner Diaries.
+Well, I'm not sure, but I believe that possibly Art is mistakenly misrepresenting the author of the Turner Diaries.
 
 [01:44:38] Art Bell:  
 No, I'm
@@ -1695,7 +1695,7 @@ I read it and watched it. You know, more than one.
 Then go watch it again because, in fact, in fact, that's what 16 Minutes said. Is this a representation of what you want and what you believe? and he said yes. Yep.
 
 [01:45:02] Caller 25 (Jim):  
-Well, I I don't agree with that.
+Well, I don't agree with that.
 
 [01:45:04] Art Bell:  
 Well, do you agree that there should not be a racial mixture that the races should not mix?
@@ -1704,7 +1704,7 @@ Well, do you agree that there should not be a racial mixture that the races shou
 I guess half of me should go back to Ireland, the other half should go back to Germany. No,
 
 [01:45:16] Caller 25 (Jim):  
-I believe in freedom. Also, I I just think that I would like to go back to literacy tests and you know the the Pew Charitable Trust.
+I believe in freedom. Also, I just think that I would like to go back to literacy tests and you know the the Pew Charitable Trust.
 
 [01:45:29] Art Bell:  
 What you said. What you said at the beginning of this conversation was you believed whites should rule. Your words.
@@ -1800,7 +1800,7 @@ Absolutely. Even blacks. You know, as I said, I mean, Art. You know, I'm a conse
 Then you misrepresented yourself when you said you agreed with the Turner Diaries.
 
 [01:48:56] Caller 25 (Jim):  
-No, I said I said I believe the country would be better off if whites were ruling, and I said that I thought that's what the author of Turner Diaries was advocating. I I didn't think he was advocating, you know.
+No, I said I said I believe the country would be better off if whites were ruling, and I said that I thought that's what the author of Turner Diaries was advocating. I didn't think he was advocating, you know.
 
 [01:49:09] Art Bell:  
 Then obviously, obviously, you missed the program. Then,
@@ -1968,7 +1968,7 @@ No, not at all. Because that's what's supposed to make us different in the begin
 Are you afraid of the mixing?
 
 [01:58:07] Caller 28 (Dale):  
-I I don't see it as afraid. I see it as I don't want nothing to do with it.
+I don't see it as afraid. I see it as I don't want nothing to do with it.
 
 [01:58:12] Caller 29 (Shirley):  
 Well, you don't have to.
@@ -2322,7 +2322,7 @@ Right.
 Alaska and L.A. You're both on the air.
 
 [02:16:17] Caller 35 (Leonard):  
-Yes. Yeah, Rick. What is it that you believe that makes white people so much that you know you should run everything and and that no other people should be involved in the workings of this world.
+Yes. Yeah, Rick. What is it that you believe that makes white people so much that you know you should run everything and that no other people should be involved in the workings of this world.
 
 [02:16:36] Caller 36 (Rick):  
 I believe that everybody is different. We have our different ethical backgrounds, and I don't believe that you're supposed to hate somebody because they're white. And you know that's how it is in this country.
@@ -2464,7 +2464,7 @@ Well, I got a lot of Indian blood in me, and the guy you had on earlier, I think
 And
 
 [02:24:51] Caller 38 (Claude):  
-He had mentioned the name of Yahweh. Well, I I worship that name, and it's been it's been how can I say it? Linked to white supremacist groups, and it's discouraging because we have an assembly, and on outside of our assembly, we have the name of Yahweh on it, and we were getting eggs and all this stuff at us, and we're not racist. We love every race. That's just I guess disheartening, and for those out there that those skinheads, I believe, biblically, salvation is of the Jews, and a Jew is not one of the flesh, but one of the heart, and there will be people from every nation, all tongues, and all kindreds to make the kingdom. And Yeshua or Jesus, he was, he was a Jew. All
+He had mentioned the name of Yahweh. Well, I worship that name, and it's been it's been how can I say it? Linked to white supremacist groups, and it's discouraging because we have an assembly, and on outside of our assembly, we have the name of Yahweh on it, and we were getting eggs and all this stuff at us, and we're not racist. We love every race. That's just I guess disheartening, and for those out there that those skinheads, I believe, biblically, salvation is of the Jews, and a Jew is not one of the flesh, but one of the heart, and there will be people from every nation, all tongues, and all kindreds to make the kingdom. And Yeshua or Jesus, he was, he was a Jew. All
 
 [02:26:04] Art Bell:  
 Right, sir. Thank you. Yeah. Well, I suppose when it all comes down. It'll all run red in the same puddle. I wonder if that'll mean anything to anybody. Used to the Rockies, you're on the air. Hello.
@@ -2768,7 +2768,7 @@ Very little.
 Our moral standards are below gutter level. I mean, you can go on and on, and that's what's happened. There is no there's total ignorance, which then definitely then you cannot tolerate through ignorance.
 
 [02:37:39] Art Bell:  
-All right. Well, I I appreciate your call. I don't disagree with you. I don't know about the timeline. I just know that in the last few years, and I mean very few two, three, four, maybe even five, the situation has been worsening. The tolerance lessening. East of the Rockies, you're on the air.
+All right. Well, I appreciate your call. I don't disagree with you. I don't know about the timeline. I just know that in the last few years, and I mean very few two, three, four, maybe even five, the situation has been worsening. The tolerance lessening. East of the Rockies, you're on the air.
 
 [02:38:02] Caller 45 (Bob):  
 Yes, Sir. Yes. You know, I'm a I'm a native of this area back here east of the Mississippi.

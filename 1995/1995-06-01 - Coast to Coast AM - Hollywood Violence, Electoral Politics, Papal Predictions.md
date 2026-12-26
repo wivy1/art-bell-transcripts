@@ -523,7 +523,7 @@ Americans love them.
 Yes. Well, I happen to have some information about a conspiracy fact about the.
 
 [00:49:55] Art Bell:  
-That that can't be. I mean, if if it is fact, then it is not a conspiracy. It's fact. Oh well, I mean, a conspiracy. Conspiracy by its very nature is a theory, right? Well, well, wait a minute. I guess here you could be convicted of conspiracy. Okay, I see. All right, okay. Two Birds. Let's get to it. What is it? Okay,
+That that can't be. I mean, if it is fact, then it is not a conspiracy. It's fact. Oh well, I mean, a conspiracy. Conspiracy by its very nature is a theory, right? Well, well, wait a minute. I guess here you could be convicted of conspiracy. Okay, I see. All right, okay. Two Birds. Let's get to it. What is it? Okay,
 
 [00:50:14] Caller 10 (Two Birds):  
 I don't know if you're familiar about the original, the true Thirteenth Amendment to the Constitution.
@@ -765,7 +765,7 @@ He is
 Absolutely no deny. Love the guy or hate his guts, you've got to admit he's an intellect.
 
 [01:00:47] Caller 13 (Eric):  
-Yeah, he's brilliant. And when this thing was over with, I couldn't believe that I wanted to hear more. You know, and he's talking about you know the economy and raising or lowering interest rates for you know houses and whatnot. But he he was able to go on about some of the other political aspects. I aspects. I thought it was quite fascinating, actually.
+Yeah, he's brilliant. And when this thing was over with, I couldn't believe that I wanted to hear more. You know, and he's talking about you know the economy and raising or lowering interest rates for you know houses and whatnot. But he was able to go on about some of the other political aspects. I aspects. I thought it was quite fascinating, actually.
 
 [01:01:07] Art Bell:  
 Well, I'm sure it was, and he certainly is, sir. And I hope, you know, I've got my fingers crossed. He has said no Shermanesque-like statements, and that always leaves the door open. In the last couple days, he's made some statements indicating he might be beginning to think about it again. Well, he should.
@@ -819,7 +819,7 @@ Earthquakes.
 Mm-hmm.
 
 [01:05:10] Caller 14:  
-Okay, well, basically, what I was calling about was that I consider myself pretty much a typical Republican, a mix of your moderate to conservative, and maybe some surprisingly, I don't know, you could probe me and find maybe some liberal type leanings, but basically a middle of the road Republican, and I agree with you that Bob Dole. I don't. Basically, I don't think he he would end up being a viable candidate because I don't think we should fool ourselves. The real trick here.
+Okay, well, basically, what I was calling about was that I consider myself pretty much a typical Republican, a mix of your moderate to conservative, and maybe some surprisingly, I don't know, you could probe me and find maybe some liberal type leanings, but basically a middle of the road Republican, and I agree with you that Bob Dole. I don't. Basically, I don't think he would end up being a viable candidate because I don't think we should fool ourselves. The real trick here.
 
 [01:05:41] Art Bell:  
 Well, so what's going on? Here I am with that view, and you with that view. You've just described yourself about the way I describe myself, and yet all the polls show Bob Dole. I mean, is so far out in front. It's not even funny. So we are not typical.
@@ -937,7 +937,7 @@ Yeah, it's a good movie. It's a good family movie. Disney always had a little da
 Yeah.
 
 [01:15:21] Caller 17:  
-The kingdom it went to crap. It just everything died. There was no water. And he he told me that he thought it was similar to the way Bill Clinton was running America.
+The kingdom it went to crap. It just everything died. There was no water. And he told me that he thought it was similar to the way Bill Clinton was running America.
 
 [01:15:33] Art Bell:  
 But like the bad Lion King, huh?
@@ -989,7 +989,7 @@ I wanted to tell you how much I appreciated. Well, I think it was the just plain
 Oh, he calls himself Rate Radio's regular guy.
 
 [01:19:02] Caller 19:  
-Yeah, there you are. Yeah, he he had a guy talking on there a while back about the Philadelphia experiment.
+Yeah, there you are. Yeah, he had a guy talking on there a while back about the Philadelphia experiment.
 
 [01:19:08] Art Bell:  
 No, that was me.
@@ -2344,7 +2344,7 @@ okay
 that's still a whole lot of money so yes believe me trust me what I say is going to hurt them and by the way I want to say this again because it's so rare that I can say it I agree with what the president has done it is it is an act a single act of actual leadership on the president's part the World Trade Organization is probably going to rule it illegal it probably is illegal but I don't care the Japanese have been screwing us for so long that I don't care Clinton is going to go to the WTO with those things that he can present to them that have some legal chance of getting a decision in our favor, but frankly, we're not supposed to levy these kind of unilateral sanctions. I don't care. I'm glad the president's doing it. It's high time. The Japanese have been doing it to us for too long. So there it is-one outstanding, shining act of actual leadership from Bill Clinton.
 
 [02:38:57] Art Bell:  
-This is the final outrage. Has to be the final outrage. I can't believe it. There's somebody I know. His name will be Joe. His name is Joe actually, and he does business in Southeast Asia a lot. And he just sent me a a fax that's hard to believe.
+This is the final outrage. Has to be the final outrage. I can't believe it. There's somebody I know. His name will be Joe. His name is Joe actually, and he does business in Southeast Asia a lot. And he just sent me a fax that's hard to believe.
 
 Dear Art, welcome home. Tonight is the first time that I caught your show since your return. So I unfortunately missed the comments you must have made about your trip. Of course I did for days. Would like to have heard them. I don't know what date you arrived in Bangkok, but I arrived on Sunday the 14th of May. When I opened the Bangkok Nation newspaper, the attached cartoon jumped out at me. Ladies and gentlemen, you know what it was-the the Benson cartoon. I can't believe it. It was in the Bangkok Nation newspaper.
 
@@ -2555,7 +2555,7 @@ My name is Carl. I just wanted to throw my two cents in.
 Okay.
 
 [02:47:29] Caller 44 (Carl):  
-I don't think that Gingrich is. I don't think he's going to run right now. This '96 year coming in, but I think he'll he'll gear up for the next election after that.
+I don't think that Gingrich is. I don't think he's going to run right now. This '96 year coming in, but I think he'll gear up for the next election after that.
 
 [02:47:42] Art Bell:  
 Well, that's the conventional wisdom, but I think he's starting to change his mind.
@@ -3082,7 +3082,7 @@ And you took position on that, which I can't fault you for, because it's more in
 He has already made a statement. He made it yesterday.
 
 [03:09:06] Caller 51:  
-Right. Well, he is. He is. He has declared his presidential intentions, and he's gave a speech as the presidential candidate. I'm pretty sure he was advised to, you know, let loose with both barrels and let it shake loose his image. Yeah. And I think he did that, and I don't see how you can quite fault him for doing that, as opposed to looking at what he actually said, the content of his message. And I think that what I heard you say was that you kind of keyed on a couple of things there that were a little different than what I've heard locally. There's a man up here named Fritz Pettyjohn. You may know him if you lived up here, and he reported on the speech and indicated that what was important to him was the way in which he he did his number on the Time Warner people and said that they were in danger of losing their souls for the way that they were packaging up sleeves for the popular popular popular consumption.
+Right. Well, he is. He is. He has declared his presidential intentions, and he's gave a speech as the presidential candidate. I'm pretty sure he was advised to, you know, let loose with both barrels and let it shake loose his image. Yeah. And I think he did that, and I don't see how you can quite fault him for doing that, as opposed to looking at what he actually said, the content of his message. And I think that what I heard you say was that you kind of keyed on a couple of things there that were a little different than what I've heard locally. There's a man up here named Fritz Pettyjohn. You may know him if you lived up here, and he reported on the speech and indicated that what was important to him was the way in which he did his number on the Time Warner people and said that they were in danger of losing their souls for the way that they were packaging up sleeves for the popular popular popular consumption.
 
 [03:10:08] Art Bell:  
 All right, sir.
@@ -3210,7 +3210,7 @@ Do you know on the back of that seal there's the pyramid that we normally see on
 Yes.
 
 [03:16:52] Caller 54:  
-And it's got a little slogan up there that says, "He, God, has favored our undertakings." Is with Copts, and I noticed in reviewing some tapes that I recorded on some of Clinton's speeches that he didn't have the the seal on the podium the night that he spoke to the people in Oklahoma that Sunday. And I was wondering if you might think that to be a little odd. I've never seen a president without the seal, and it wasn't a like it was a day of mourning because he had one whenever the he was honoring the dead police soldiers the police officers that one day.
+And it's got a little slogan up there that says, "He, God, has favored our undertakings." Is with Copts, and I noticed in reviewing some tapes that I recorded on some of Clinton's speeches that he didn't have the seal on the podium the night that he spoke to the people in Oklahoma that Sunday. And I was wondering if you might think that to be a little odd. I've never seen a president without the seal, and it wasn't a like it was a day of mourning because he had one whenever the he was honoring the dead police soldiers the police officers that one day.
 
 [03:17:38] Art Bell:  
 Very suspicious, sir.

@@ -789,7 +789,7 @@ Well, once the 4,000 watt system is fully assembled and delivered here, and then
 The end of the year.
 
 [01:19:35] David Pares:  
-There's a lot of work has to still be done. We're in the process of building model 14. There's actually been 13 engines prior to this one that we're building right now. Each one has improvements, modifications, things that we've learned and discovered, and get incorporated into the new design. And and these things aren't a trivial thing. You just sit down and knock one out in an hour.
+There's a lot of work has to still be done. We're in the process of building model 14. There's actually been 13 engines prior to this one that we're building right now. Each one has improvements, modifications, things that we've learned and discovered, and get incorporated into the new design. And these things aren't a trivial thing. You just sit down and knock one out in an hour.
 
 [01:19:58] Art Bell:  
 Right.
@@ -939,7 +939,7 @@ Right. So by holding it as a patent, as holding it as a proprietary system, and 
 I'm sure they do, and from what I've heard, I do too. At this point, it is really exciting.
 
 [01:37:00] David Pares:  
-Oh, you know, I kind of play it down. You know, you know, last week we were working on model 13. You know, and that's that's history. That's old news. You know, and model 14 now is the exciting part.
+Oh, you know, I kind of play it down. You know, you know, last week we were working on model 13. You know, and that's history. That's old news. You know, and model 14 now is the exciting part.
 
 [01:37:14] Art Bell:  
 Professor, hold on. I'm going to open the phone lines. So, call.
@@ -1020,7 +1020,7 @@ I think a lot of people listening are getting lost in some of the technical deta
 Yes, and a lot of it, you know, it carries a heavy weight on my shoulder because of what could happen with this particular system. In other words, being, you know, for peaceful uses, this thing could revolutionize the way we do business. In other words, transport stuff, go to space exploration, create an unlimited amount of jobs, a people who want to live on another planet, go to the moon and start a colony, go to Mars, terraform and set up colonies there.
 
 [01:50:47] Art Bell:  
-All of that. If you turned your mind from fast transportation, which is what I know you're thinking about, to to weaponize something like this,
+All of that. If you turned your mind from fast transportation, which is what I know you're thinking about, to weaponize something like this,
 
 [01:50:59] David Pares:  
 And this is the part that weighs heavily on my mind: whether I should go through with the whole thing or just, you know, put it in the garbage can.
@@ -1074,7 +1074,7 @@ All right, all right, hold it right.
 That's what our push is.
 
 [01:54:59] Art Bell:  
-Hold it right there. A professor, David Pares, is my guest, and if you're following this, you're very, very excited. Even if you're not, and you're you're kind of following it, you understand the implications. I'm sure of what you're being told. We'll be right back.
+Hold it right there. A professor, David Pares, is my guest, and if you're following this, you're very, very excited. Even if you're not, and you're kind of following it, you understand the implications. I'm sure of what you're being told. We'll be right back.
 
 [01:56:42] Ross Mitchell (recording):  
 Midnight in the desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
@@ -1482,7 +1482,7 @@ That's well, it's a good idea. I got a Wilson cloud chamber in the lab. We just 
 All right, professor, I've got to stop you there because the show is ending. I mean, I don't know where it went. It just it's ending. So two things: one, incredible what you've said tonight. Two, I need to have you back. We could do shows on this and any number of other subjects. So will you come back again, please?
 
 [02:24:39] David Pares:  
-Oh, absolutely. I thoroughly enjoyed talking with you and and to the audience as well. It's for me. This is kind of like a little vacation. It's relaxing.
+Oh, absolutely. I thoroughly enjoyed talking with you and to the audience as well. It's for me. This is kind of like a little vacation. It's relaxing.
 
 [02:24:49] Art Bell:  
 Well, as you can see, they're a pretty bright bunch. They really are.

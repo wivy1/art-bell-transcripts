@@ -2579,7 +2579,7 @@ I didn't hear you.
 Well, I'm not sure who you're talking about now.
 
 [02:38:05] Caller 24 (Russ):  
-He called it. He he he could read messages, or he saw like this place, in his mind. Oh, psychic reading. He called it, or
+He called it. He could read messages, or he saw like this place, in his mind. Oh, psychic reading. He called it, or
 
 [02:38:17] Art Bell:  
 remote viewing.

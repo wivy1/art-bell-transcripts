@@ -1008,7 +1008,7 @@ Yeah.
 Oh. And and how much of the craft did the three of you, as passengers, occupy? I'm trying to get a sense of the size.
 
 [01:15:44] Robert D. Miles:  
-Probably, I I would think that the the craft in in actual size was maybe a hundred feet in diameter,
+Probably, I I would think that the craft in in actual size was maybe a hundred feet in diameter,
 
 [01:15:51] Art Bell:  
 And so it could have probably held how many?
@@ -1464,7 +1464,7 @@ Yeah,
 Is really pushing it. So we're all a bunch of convicts from elsewhere. Not all of us, I guess.
 
 [01:41:11] Robert D. Miles:  
-Not all of us, but a large number. And many, many people have memories and have experiences that you know from time to time flash in their minds or or emerge in their life. And what what I've come to understand is that if those same principles were applied today to the wars and to the things that are going on in the world, if you know if we waged wars against leaders instead of populations, you know how short our wars would be. And of course, that isn't used at all.
+Not all of us, but a large number. And many, many people have memories and have experiences that you know from time to time flash in their minds or emerge in their life. And what what I've come to understand is that if those same principles were applied today to the wars and to the things that are going on in the world, if you know if we waged wars against leaders instead of populations, you know how short our wars would be. And of course, that isn't used at all.
 
 [01:41:50] Art Bell:  
 Well, actually, we have a law against that.
@@ -1964,7 +1964,7 @@ All right. Yeah, I'll give you. I'll give you this. I'll give you this, Robert. 
 Yeah, and I and I invite your listeners to you know do some research that's being done you know like by Hal Puthoff and by other individuals on on the power of this monoatomic gold and and the fact that it's been used in ancient civilizations down since recorded time, and we as individuals you know have a requirement for gold within our system to be able to help make, if you would, the vibrational leap into some of these other dimensions, and a lot of this information I think will be forthcoming in the future because science is working on it now. The quantum physicists are dealing with it, you know, on a on a day to day basis, and they're discovering that it has amazing properties.
 
 [02:18:32] Art Bell:  
-Well, again, Robert, at the beginning of the program, I spent a lot of time on you because I knew what you were going to say was going to go pretty far out on a limb, and you know, to go that far out on a little limb, you got to be sure you got a big limb behind you, and so you had a pretty straight-on early life, nothing crazy, nothing whack. But this thing is so far out of left field to happen to you, or to anybody, for that matter. I just I felt like I had to establish that base before you went off, and and even with having done that, it's still pretty out there. But you think you met the people that Zecharia Sitchin has always talked about?
+Well, again, Robert, at the beginning of the program, I spent a lot of time on you because I knew what you were going to say was going to go pretty far out on a limb, and you know, to go that far out on a little limb, you got to be sure you got a big limb behind you, and so you had a pretty straight-on early life, nothing crazy, nothing whack. But this thing is so far out of left field to happen to you, or to anybody, for that matter. I just I felt like I had to establish that base before you went off, and even with having done that, it's still pretty out there. But you think you met the people that Zecharia Sitchin has always talked about?
 
 [02:19:16] Robert D. Miles:  
 Well, I think that I didn't meet the Anunnaki or the Nibirians, or as he describes them, but I I the Federation predated, and predates that that civilization, but certainly their desire for gold and the tribute that is paid to them and paid by all interstellar civilizations is gold is a very valuable ingredient. And I think that we're going to see a lot more about that in the future.
@@ -1979,7 +1979,7 @@ That's correct. Yes, I worked with Peter Guber and Douglas Trumbull, who did 200
 Right. That's pretty heavy heavy stuff, I would say, Columbia. And so there are those who will say you wrote this book and did the I'm sorry, short story, and now the book and and the motion picture and all the rest of it. It's just something you're doing to sell books or whatever. People say that. I mean, they are saying that. They're on my screen here. What? How do you answer that?
 
 [02:20:36] Robert D. Miles:  
-Well, first of all, I I came back very very much filled with my mission, which was to take this information. It was like I was to be you know the herald or the messenger to put the information out. And the most I published a short story manuscript, and after the first thousand run, one landed in the hand of a producer, which sold the story idea to Columbia, and I worked for two years with them. And unfortunately, the Regent Varce, who actually the mission is to save the planet, ends up being a villain. And and fortunately, the whole thing never went into production. So the the mission is not fulfilled with the with the writing of the *SafeSpace* story, and with the establishment of the network, the digital network that's out there now. I think that the time is right, and I think that you know the truth. People, when they read it, they'll either sense that it it has truth in it, or they won't.
+Well, first of all, I I came back very very much filled with my mission, which was to take this information. It was like I was to be you know the herald or the messenger to put the information out. And the most I published a short story manuscript, and after the first thousand run, one landed in the hand of a producer, which sold the story idea to Columbia, and I worked for two years with them. And unfortunately, the Regent Varce, who actually the mission is to save the planet, ends up being a villain. And fortunately, the whole thing never went into production. So the mission is not fulfilled with the with the writing of the *SafeSpace* story, and with the establishment of the network, the digital network that's out there now. I think that the time is right, and I think that you know the truth. People, when they read it, they'll either sense that it it has truth in it, or they won't.
 
 [02:21:44] Art Bell:  
 Yes,
@@ -2051,7 +2051,7 @@ And leadership.
 I wouldn't want to press for, for example, a demonstration of a miracle. but I'm telling you, in this modern world, Robert, to preach what you're preaching is fine, and there's a lot of people doing it, and the world is still headed down that same rough road we talked about a little while ago. They're preaching their hearts away and using God's name and others in trying to get things redirected. So you're going to have to have more than good words to turn things around.
 
 [02:26:37] Robert D. Miles:  
-Well, and I think that's why we need the demonstrations. We need the we need the communities. We need the examples of people doing things that are positive, and and then those need to be to be shown, and they need to be brought into the minds of people that they can do it too, and that they can work together and they can create together. I mean, look what we did with our space program when we had the goals, when we were looking at expansion instead of contraction.
+Well, and I think that's why we need the demonstrations. We need the we need the communities. We need the examples of people doing things that are positive, and then those need to be to be shown, and they need to be brought into the minds of people that they can do it too, and that they can work together and they can create together. I mean, look what we did with our space program when we had the goals, when we were looking at expansion instead of contraction.
 
 [02:27:06] Art Bell:  
 Yes.
@@ -2288,7 +2288,7 @@ No, I know.
 Hell, dictatorship. You know.
 
 [02:38:41] Robert D. Miles:  
-No, not at all. I think it's a a structure that has a free flow of information, a free flow of resources and capabilities and contribution. And I wouldn't call it communism. I wouldn't call it socialism. I would call it humankind working together for the betterment of humankind.
+No, not at all. I think it's a structure that has a free flow of information, a free flow of resources and capabilities and contribution. And I wouldn't call it communism. I wouldn't call it socialism. I would call it humankind working together for the betterment of humankind.
 
 [02:39:04] Art Bell:  
 Okay, west of the Rockies, you're on the air with Robert Miles. Hello.

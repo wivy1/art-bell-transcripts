@@ -539,7 +539,7 @@ My left side, and then I erase the part. I I just do that as part of the trap. A
 Asked, I've got a couple of pictures of you, and what the pictures are, it's a it's a mirror image. One, you've got your hair part on the right. One, it's on the left. I got that when I set off for the travel stuff, and there were two different pictures, but it's the same picture. Somebody flipped the negative, and I was trying to figure out which one's right.
 
 [00:37:58] Art Bell:  
-Which one's right? Well, I I put it on the left, and then I sort of erase it with a, you know, I blow blow dry my hair.
+Which one's right? Well, I put it on the left, and then I sort of erase it with a, you know, I blow blow dry my hair.
 
 [00:38:04] Caller 7:  
 Okay, I got a request for you. While you're gone on that wonderful trip, that I'm not going to be able to go on with you, unfortunately. Please, please play the best of Art Bell, because when you were gone last time, these may be some of your very best friends that filled in for you. But Art, you're so far above them on the scale.
@@ -1733,7 +1733,7 @@ He said was there was no time, literally.
 Okay, so there wasn't anything. That's Okay, so therefore that would be a contradiction of the laws of conservation of matter, which states matter cannot be created nor destroyed, but transformed into to another form. So which would imply that a supernatural force would be responsible for the bang to begin with.
 
 [01:32:16] Art Bell:  
-Well, he he seemed to have no problem with that.
+Well, he seemed to have no problem with that.
 
 [01:32:20] Caller 25 (Phil):  
 Yeah. With that theory. Okay, and then then then there's also something in the Bible which has been bugging me for a long time. No quotations, but just God in in the beginning. God said, "Let us form create man in our own image." If you think, who is he talking to, sir?
@@ -3883,7 +3883,7 @@ Morning, Art Gary from Santa Rosa, and I just like to say, Gaia, lock and load.
 Wildcard line, your turn. You're on the air.
 
 [02:42:35] Caller 144:  
-Hi, Art. We women of the world say enough already of having our tax dollars go for male aggression in the military and and the criminal justice system. While we only commit 1% of the violent crimes, enough already and visualize world peace through castration.
+Hi, Art. We women of the world say enough already of having our tax dollars go for male aggression in the military and the criminal justice system. While we only commit 1% of the violent crimes, enough already and visualize world peace through castration.
 
 [02:42:51] Art Bell:  
 Huh. Why doesn't that give you the shivers? East of the Rockies, you're on the air.

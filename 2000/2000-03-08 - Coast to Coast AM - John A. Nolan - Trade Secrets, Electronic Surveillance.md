@@ -149,7 +149,7 @@ No kidding.
 Yeah.
 
 [00:26:31] Caller 2:  
-The one that. The one that I was thinking about. Oh shoot! I was going. I tried to call in last night a bunch of times and and tell it to you.
+The one that. The one that I was thinking about. Oh shoot! I was going. I tried to call in last night a bunch of times and tell it to you.
 
 [00:26:42] Art Bell:  
 Now now you've lost it, haven't you?
@@ -478,7 +478,7 @@ Okay. I have a cat named Sean, and he has a stash of rubber bands that he keeps 
 Rubber rubber bands.
 
 [00:35:56] Caller 6 (Bill):  
-Yeah, and he pulls out a big rubber band that he hooks up between his forepaws and his backpaws, and he plays it like a banjo. He he plucks the the rubber band like with his teeth, and he plays it like a banjo and plays music.
+Yeah, and he pulls out a big rubber band that he hooks up between his forepaws and his backpaws, and he plays it like a banjo. He plucks the the rubber band like with his teeth, and he plays it like a banjo and plays music.
 
 [00:36:17] Art Bell:  
 Your cat plays music.
@@ -556,7 +556,7 @@ Strom Thurmond. You're right. Yes.
 Thank you.
 
 [00:44:44] John A. Nolan:  
-Yeah, and you know that's not really altogether that remarkable. I can imagine somebody sitting down, doing his knob-twisting routine with his headphones on, and suddenly he comes across something that he recognizes as being reasonably interesting. It doesn't mean that he was looking for Strom Thurmond. It's just that he got Strom Thurmond, and it doesn't mean that he was spying on Strom Thurmond to to see what kind of sexual appetite he has at the age of 96 or anything like that, marrying a much younger woman. But rather, it was simply a matter of hey, listen to this. Guess who this is? A pretty prominent guy at that time and still at this time. So that would be the kind of thing that would pique a young operator's interest as he's sitting at a console. And I can very easily see where he would wave to someone as your as your guest unloaded that as she walked by. He said, Hey, listen to this. Guess who I'm talking or guess who I'm listening and I mean when you're picking up literally millions of conversations a week or a month, and as you scan through them, because of whichever keywords the dictionary has caused to come up in the conversation, tag it to be listened to.
+Yeah, and you know that's not really altogether that remarkable. I can imagine somebody sitting down, doing his knob-twisting routine with his headphones on, and suddenly he comes across something that he recognizes as being reasonably interesting. It doesn't mean that he was looking for Strom Thurmond. It's just that he got Strom Thurmond, and it doesn't mean that he was spying on Strom Thurmond to see what kind of sexual appetite he has at the age of 96 or anything like that, marrying a much younger woman. But rather, it was simply a matter of hey, listen to this. Guess who this is? A pretty prominent guy at that time and still at this time. So that would be the kind of thing that would pique a young operator's interest as he's sitting at a console. And I can very easily see where he would wave to someone as your as your guest unloaded that as she walked by. He said, Hey, listen to this. Guess who I'm talking or guess who I'm listening and I mean when you're picking up literally millions of conversations a week or a month, and as you scan through them, because of whichever keywords the dictionary has caused to come up in the conversation, tag it to be listened to.
 
 [00:46:02] Art Bell:  
 There is a list of those words floating around. By the way, send me the official list.
@@ -815,7 +815,7 @@ Sure,
 In terms of ability to gather information about. Oh, absolutely.
 
 [00:55:24] John A. Nolan:  
-You know there are lots of constraints placed on government agencies, and so that's one of the other things that you kind of need to walk the fine line about when you're trying to to assess the level of problems in a person's privacy on a personal privacy level. That is to say, which bureaucrats are willing to actually break all of the laws that were put into place by the Congress in order to monitor and provide oversight of the intelligence community during the 1970s. Who is really willing to go to jail for violating?
+You know there are lots of constraints placed on government agencies, and so that's one of the other things that you kind of need to walk the fine line about when you're trying to assess the level of problems in a person's privacy on a personal privacy level. That is to say, which bureaucrats are willing to actually break all of the laws that were put into place by the Congress in order to monitor and provide oversight of the intelligence community during the 1970s. Who is really willing to go to jail for violating?
 
 [00:56:07] Art Bell:  
 But technically, these you know, unless you were talking about echelon actually spying on Americans as a regular practice,
@@ -929,7 +929,7 @@ Yeah, well, I mean, it gets to kind of like the issue of gun control. You're goi
 Yes.
 
 [01:05:06] John A. Nolan:  
-So I guess that the issue is if you want to go beyond trying to cause that one in a billion piece of legislation to to make it up the chain, then what do you do? You take some personal actions, and there are personal actions that you can take as as companies take action. Like
+So I guess that the issue is if you want to go beyond trying to cause that one in a billion piece of legislation to make it up the chain, then what do you do? You take some personal actions, and there are personal actions that you can take as as companies take action. Like
 
 [01:05:26] Art Bell:  
 What?
@@ -1403,7 +1403,7 @@ No, I would not.
 You wouldn't.
 
 [01:28:38] John A. Nolan:  
-No, I I would not simply because I I try and look at the history of our civilization and I look at people doing things now that ten years ago, fifteen years, thirty years ago, fifty years, a hundred years ago they would never have thought about doing to their fellow man, and there has to be some influence. I mean, I really believe in the in the balance between good and evil, and I mean, you know, I spent twenty plus years in the intelligence community was looking after things that I thought had relationship to to the forces of good versus the forces of evil, and I firmly and fully believe that that somebody is an influencing agent, either for good or for bad. And in our situation these days, we got an awful lot of evil about in the world.
+No, I I would not simply because I I try and look at the history of our civilization and I look at people doing things now that ten years ago, fifteen years, thirty years ago, fifty years, a hundred years ago they would never have thought about doing to their fellow man, and there has to be some influence. I mean, I really believe in the in the balance between good and evil, and I mean, you know, I spent twenty plus years in the intelligence community was looking after things that I thought had relationship to the forces of good versus the forces of evil, and I firmly and fully believe that that somebody is an influencing agent, either for good or for bad. And in our situation these days, we got an awful lot of evil about in the world.
 
 [01:29:30] Art Bell:  
 Yes, but is there any place in the world to equal the intelligence agency with regard to its view of good and bad, and any place where it is more mixed, where it is harder to delineate between good and bad than in the kind of work you do?
@@ -1988,7 +1988,7 @@ I likened it the other day to a million little Ginsu knives.
 Indeed. But the other side of it is that you know while you've got an understanding of something that launches, I mean that's really the last time. That's the last line of defense. The very first line of defense is the intelligence community's ability to penetrate somebody else's delivery system, their development system, and delivery system, in order to be able to identify it early on. Remember back in the seventies 70s, when the Iraqi capital Baghdad was bombed by the Israelis, sure. And why did they? Why did the Israelis bomb Iraq? Are
 
 [01:55:44] Art Bell:  
-You referring now to to the nuclear facility?
+You referring now to the nuclear facility?
 
 [01:55:48] John A. Nolan:  
 Exactly. Yes. Exactly.
@@ -2093,7 +2093,7 @@ Yeah,
 That is true.
 
 [01:58:58] John A. Nolan:  
-I'm not. I'm not necessarily a fan of John Rocker's one way or the other, but he doesn't seem to have any ability to to think his thoughts about the population of New York City and be a guy who's able to open his mouth Because it's not politically appropriate, and if that's not pretty close to, I mean, getting massive numbers of people. Yeah, but wait a minute. Wait a minute.
+I'm not. I'm not necessarily a fan of John Rocker's one way or the other, but he doesn't seem to have any ability to think his thoughts about the population of New York City and be a guy who's able to open his mouth Because it's not politically appropriate, and if that's not pretty close to, I mean, getting massive numbers of people. Yeah, but wait a minute. Wait a minute.
 
 [01:59:24] Art Bell:  
 Hold it. Hold it. Hold it. Hold it. Hold it.
@@ -2111,7 +2111,7 @@ Yeah,
 The retaliation was also political. In other words, he wasn't charged with any criminal thing.
 
 [01:59:41] John A. Nolan:  
-Absolutely not. Right. The the retaliation was in the same arena in which it was issued. What he said was horrible.
+Absolutely not. Right. The retaliation was in the same arena in which it was issued. What he said was horrible.
 
 Right.
 
@@ -2316,7 +2316,7 @@ And one-time pads means that the sender and the receiver are the only ones who k
 But anything with a key, even even a
 
 [02:10:53] John A. Nolan:  
-Changing key. That's right. Even with a changing key, you have the opportunity to break it. And so, what it means is you have to have a terrifically powerful computer to be able to break something. And then you have to say to yourself, well, who is it who's sending it, and what is it that they're sending, and how much interest is there for us to do that if we know that this is a terrorist group, well then we're going to do everything that we can to to to decrypt that. If it is Art Bell and John Nolan sending traffic back and forth, and we're sending dirty jokes back and forth, and we're encrypting those just because we like to giggle a lot, then they're not going to waste their resources. I mean, bear in mind that not too
+Changing key. That's right. Even with a changing key, you have the opportunity to break it. And so, what it means is you have to have a terrifically powerful computer to be able to break something. And then you have to say to yourself, well, who is it who's sending it, and what is it that they're sending, and how much interest is there for us to do that if we know that this is a terrorist group, well then we're going to do everything that we can to decrypt that. If it is Art Bell and John Nolan sending traffic back and forth, and we're sending dirty jokes back and forth, and we're encrypting those just because we like to giggle a lot, then they're not going to waste their resources. I mean, bear in mind that not too
 
 [02:11:40] Art Bell:  
 Long
@@ -2535,7 +2535,7 @@ Yeah,
 John, are you convinced the oversight committees know everything that's going on?
 
 [02:18:27] John A. Nolan:  
-No, I'm not convinced of that because of what we talked about earlier. Are there particularly are there opportunities for people to be rogues about things? Are there opportunities for people in this current administration to be rogues about certain things? Yeah. Is there a way that somebody? I mean, think about this. We're talking about a community of people who live behind a veil in the first place, and the whole mental gymnastic activity is one of secrecy and being able to protect your secrets. So, if you ever wanted to have a group of people who are capable of doing it, it would certainly be the intelligence community. They've got some equally smart folks on the oversight committees. Some of the some of the greatest challenges, I think, are are between those two groups of folks. But it really, if you really don't want to screw the pooch by getting caught doing something like that, and I think that it's every bureaucrat's nightmare to to be one of the the intelligence bureaucrats who steps over the line, does the wrong thing, and has an oversight committee catch you in the act because then you're like John Poindexter standing up there raising your hand in front of a congressional committee, which is not good for your morale. And so, but
+No, I'm not convinced of that because of what we talked about earlier. Are there particularly are there opportunities for people to be rogues about things? Are there opportunities for people in this current administration to be rogues about certain things? Yeah. Is there a way that somebody? I mean, think about this. We're talking about a community of people who live behind a veil in the first place, and the whole mental gymnastic activity is one of secrecy and being able to protect your secrets. So, if you ever wanted to have a group of people who are capable of doing it, it would certainly be the intelligence community. They've got some equally smart folks on the oversight committees. Some of the some of the greatest challenges, I think, are are between those two groups of folks. But it really, if you really don't want to screw the pooch by getting caught doing something like that, and I think that it's every bureaucrat's nightmare to be one of the the intelligence bureaucrats who steps over the line, does the wrong thing, and has an oversight committee catch you in the act because then you're like John Poindexter standing up there raising your hand in front of a congressional committee, which is not good for your morale. And so, but
 
 [02:19:44] Art Bell:  
 The Poindexter example,

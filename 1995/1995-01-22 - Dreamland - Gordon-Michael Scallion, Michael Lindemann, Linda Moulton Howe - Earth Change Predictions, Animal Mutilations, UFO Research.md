@@ -141,7 +141,7 @@ I think my experience now, after being in this field for 15 years and meeting so
 Gordon, is it your view that the gift that you have is exactly that and relatively unique to you, or do you think that you've somehow simply developed what all of us may have?
 
 [00:12:08] Gordon-Michael Scallion:  
-I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and and it was that each of us come wired a certain way, and and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's some part of their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our to our brothers and sisters, then I think it flourishes. It kind of blossoms.
+I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and it was that each of us come wired a certain way, and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's some part of their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our to our brothers and sisters, then I think it flourishes. It kind of blossoms.
 
 [00:13:18] Art Bell:  
 When did you turn the corner from being frightened of it, which certainly would have been my reaction, to trying to mull over what was happening to you, to the point where you said, "Aha, I guess I've got a gift," and we're going to start using this positively? What? Where did you turn that corner?
@@ -260,7 +260,7 @@ Okay. Probably would be helpful is to is to get an overview, view of the year fi
 
 In the 14 or 15 years that I've been seeing visions, the ones that I saw in December, which is the ones that I published in January, were so vivid, so clear, and, and there's some - it's not all gloom and doom. There's some very positive things that are going to happen this year.
 
-The things that are going to happen that people need to know about is that the the weather patterns that we've been seeing - this erratic weather patterns.
+The things that are going to happen that people need to know about is that the weather patterns that we've been seeing - this erratic weather patterns.
 
 [00:24:47] Art Bell:  
 Yes.
@@ -338,7 +338,7 @@ I'll give you an example. You know, the recent the Japan quake that occurred in 
 Yes. Yes.
 
 [00:31:40] Gordon-Michael Scallion:  
-I published and predicted that there was going to be a quake that was going to occur, and I gave the magnitude range because I in the vision I actually saw the needle swinging back and forth, and so I knew that it was going to be somewhere in the, in the mid-seven range. And then I saw the islands of Japan, and I saw the the big big sign. I saw like a map. I saw Honshu, so I knew it was somewhere in the region of Honshu. But I didn't know the timing of it. I just knew that it was there, and I looked and to see the terrain. Was there snow on the ground? Was it - was it warm? Was it cold?
+I published and predicted that there was going to be a quake that was going to occur, and I gave the magnitude range because I in the vision I actually saw the needle swinging back and forth, and so I knew that it was going to be somewhere in the, in the mid-seven range. And then I saw the islands of Japan, and I saw the big big sign. I saw like a map. I saw Honshu, so I knew it was somewhere in the region of Honshu. But I didn't know the timing of it. I just knew that it was there, and I looked and to see the terrain. Was there snow on the ground? Was it - was it warm? Was it cold?
 
 And and that's where the difficulty comes because with Japan, for example, I've had before December 7 when I did my predictions for '95, I probably had ten predictions for different pieces of Japan, different quakes entirely. And three of those have already occurred since December 7. I've had over twenty visions of Japan, and so there are multiple ones, and so it becomes very difficult.
 
@@ -382,7 +382,7 @@ For example?
 [00:35:41] Gordon-Michael Scallion:  
 I've been predicting for two years that we're going to have a birth of a new volcano in California, Mammoth Lakes. There's indications now that something is going on there. There's enough geologists working in that area right now trying to figure out what's causing all the trees to die and things that are going on. If that should become a reality, that's a signal, and and we would, you know, if all of a sudden we start seeing on the news that this volcano is beginning to break the ground, starting to come out with some venting and some steaming, then then within probably within weeks we would see the quake.
 
-Another warning sign I've been given kind of a a sequence scenario. The scenario was that a quake would hit in Japan first. This would be within within a period of about two weeks. We would see four quakes in the world in specific places with magnitudes that would be greater than seven. The sequence was that it would happen first in Japan. The next sequence would be is that we would see something that would occur in the Indian Ocean, someplace. The third sequence would be is it would go back to Japan, and then the fourth sequence is is that it would hit the west coast of the United States, and specifically here, I've targeted Palm Springs, but I really see this almost as a fracture in the in the in the ground. So I see it much larger than that.
+Another warning sign I've been given kind of a sequence scenario. The scenario was that a quake would hit in Japan first. This would be within within a period of about two weeks. We would see four quakes in the world in specific places with magnitudes that would be greater than seven. The sequence was that it would happen first in Japan. The next sequence would be is that we would see something that would occur in the Indian Ocean, someplace. The third sequence would be is it would go back to Japan, and then the fourth sequence is is that it would hit the west coast of the United States, and specifically here, I've targeted Palm Springs, but I really see this almost as a fracture in the in the in the ground. So I see it much larger than that.
 
 So if this sequence starts now, this sequence may have begun, but my sense is is that at least I'm hopeful that this quake will come later in the year rather than earlier, because I haven't had any visions since the Japan quake, other than more quakes in Japan. So those are those are two scenarios to watch for that would be early warning signs. Yes, if the sequence starts of the of the fourth, these things will all occur within a matter of two to three weeks.
 
@@ -478,7 +478,7 @@ I see. I see thirteen colonies, not thirteen states seceding. But I see when I l
 
 This happens and is created because of two factors. One is that the the United States can't, and even now it can't, handle the debt service that it has. Every time one of these natural disasters occurs, it's another ten or twenty billion dollars. You can't get insurance in many places now, in the West Coast, and this is going to just get worse. So I see as part of part of that, and also part of the fact that earthquakes have just caused such a condition that states have to band together and they become colonies.
 
-We still have a a presidential figure, but the colonies are independent, and we move more to a different- there's a new commodities exchanges that's not in New York City anymore, and colonies actually barter between each other through this exchange more for real goods, which is silver, gold, or or commodities of one one form or another.
+We still have a presidential figure, but the colonies are independent, and we move more to a different- there's a new commodities exchanges that's not in New York City anymore, and colonies actually barter between each other through this exchange more for real goods, which is silver, gold, or or commodities of one one form or another.
 
 [00:48:16] Art Bell:  
 Precious metals, yes.
@@ -584,7 +584,7 @@ Cities themselves are going to be the most difficult place to be. Rural areas ar
 [00:58:54] Gordon-Michael Scallion:  
 If you look at Manhattan themselves, And Manhattan is is going to be devastated before the end of this decade. Everything comes over a bridge or an aqueduct.
 
-You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and and they had drills and they and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who who were saved, were saved from an intuitive flash, you know, to to maybe be away that day or or to pay attention to your dreams that that are constantly giving us guidance.
+You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and and they had drills and they and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who who were saved, were saved from an intuitive flash, you know, to to maybe be away that day or to pay attention to your dreams that that are constantly giving us guidance.
 
 [00:59:29] Art Bell:  
 So much of it came to naught. The earthquake buildings that wouldn't fall down, the highways and railway trestles that wouldn't fall down. Gordon, they all fell down.
@@ -789,12 +789,12 @@ Well, even even in my career field, Michael, I do a regular weekday show, as you
 Yeah.
 
 [01:21:05] Art Bell:  
-And it's a risky business, don't you know? And invites a lot of ridicule, and I get it, and I let it just sort of drop off of me. I I don't mind it. I'm willing to take the heat because I think this is a very very important. These are important areas to investigate. It's an important part of our humanity, and I won't turn my back on it. And I know you have not.
+And it's a risky business, don't you know? And invites a lot of ridicule, and I get it, and I let it just sort of drop off of me. I don't mind it. I'm willing to take the heat because I think this is a very very important. These are important areas to investigate. It's an important part of our humanity, and I won't turn my back on it. And I know you have not.
 
 [01:21:30] Michael Lindemann:  
 Well, I know you won't turn your back on it. I commend you totally for the the amount of attention you've given it and the platform you give people like Linda Moulton Howe and myself and others to talk about this. I mean, the reach of your program is certainly a testament not only to your own dedication but also to the fact that out there in the world there are lots of people, Art, who already have made up their mind this is important. That's the good part. That's the good sign.
 
-But on the other side, there are people taking risks. More and more people taking risks, and some of them run afoul of of you know the sort of the status quo, the the inertia that says this is still nonsense. Leave it alone; it'll go away. We have an example.
+But on the other side, there are people taking risks. More and more people taking risks, and some of them run afoul of of you know the sort of the status quo, the inertia that says this is still nonsense. Leave it alone; it'll go away. We have an example.
 
 For example, this book called "The Fire Officer's Guide to Disaster Control." It's an example of what can happen to capable authors when they take a risk. The Fire Officer's Guide to Disaster Control, in its first edition, was one of the most often used training manuals for fire departments around America. In 1992, the authors Kramer and Bahme brought out a second edition, in which Bahme, in particular, an attorney and a well-known author and educator, took an enormous risk personally and professionally. He put in this popular training manual for fire officers a chapter, a subchapter, a portion of a chapter, in which he dared to say that the UFO phenomenon is absolutely real and could pose detrimental impacts on society, and therefore, it was high time for fire departments around the country to recognize that they could not hide from the possibility that there would be UFO events in which the fire department would be the first line of defense.
 
@@ -844,7 +844,7 @@ Yes.
 What comments do you have?
 
 [01:25:22] Michael Lindemann:  
-Well, I I would have to comment like this. Number one, there is a strong likelihood of major earthquakes along the west coast of the United States. That's simply a fact. Very straightforward scientific organization known as the Southern California Earthquake Study Council or whatever it's called, Earthquake Center- just the other day predicted an 86% chance of a quake measuring seven plus within the next 25 years. Now, of course, that's extremely tame compared to what Gordon-Michael Scallion is saying.
+Well, I would have to comment like this. Number one, there is a strong likelihood of major earthquakes along the west coast of the United States. That's simply a fact. Very straightforward scientific organization known as the Southern California Earthquake Study Council or whatever it's called, Earthquake Center- just the other day predicted an 86% chance of a quake measuring seven plus within the next 25 years. Now, of course, that's extremely tame compared to what Gordon-Michael Scallion is saying.
 
 [01:25:55] Art Bell:  
 Yes,
@@ -1085,7 +1085,7 @@ Tacoma, Washington.
 Tacoma. Crop circles. I take it you looked into crop circles along with Linda, Michael.
 
 [01:47:13] Michael Lindemann:  
-Well, I I must confess I haven't done anywhere near the work that she has done. So I key off people like Linda Moulton Howe in terms of trying to address the crop circle. But what, what we can say with certainty about the crop circles is some of them are not explained by any of the customary explanations. Starting with the explanation of hoax, and there have been a bloody lot of hoaxes. We have we have to acknowledge that right off the top. But some of them are not adequately explained by any known explanation to date. What they are remains to me a huge enigma. I am not going to comment beyond that. I do not know if they have anything to do with signals being sent to us by some alien intelligence. Some people think that's so. I'm not ready to say so.
+Well, I must confess I haven't done anywhere near the work that she has done. So I key off people like Linda Moulton Howe in terms of trying to address the crop circle. But what, what we can say with certainty about the crop circles is some of them are not explained by any of the customary explanations. Starting with the explanation of hoax, and there have been a bloody lot of hoaxes. We have we have to acknowledge that right off the top. But some of them are not adequately explained by any known explanation to date. What they are remains to me a huge enigma. I am not going to comment beyond that. I do not know if they have anything to do with signals being sent to us by some alien intelligence. Some people think that's so. I'm not ready to say so.
 
 [01:47:53] Art Bell:  
 All right, on the wild card line, you're on the air with Michael Lindemann. Hello.
@@ -1174,7 +1174,7 @@ Phoenix, yes, sir.
 Yes, sir. I'm calling regarding underground base theory and such. Is there - are there under about ground bases located in Phoenix? If you know, like maybe Glendale area.
 
 [01:50:44] Michael Lindemann:  
-Let me say I I really cannot pinpoint the location of very many underground bases. What I do know for a fact is that the former director of the sort of leading underground base in America, a base called Mount Weather, which is the presidential underground bunker in times of nuclear war. That base exists a little bit outside of Washington, D.C. A man by the name of J. Leo Bourassa, who was the director of that base for many years, went on the Larry King show about a year and a half ago and said that he knew for a personal fact that there was at least one gigantic underground base in every state of the Union, and that was a very, very conservative estimate. But what are we talking about here? We're talking about an underground base, Mount Weather being an example, with a 200,000-square-foot floor plan built out of solid granite and capable of withstanding a direct nuclear hit at ground level.
+Let me say I really cannot pinpoint the location of very many underground bases. What I do know for a fact is that the former director of the sort of leading underground base in America, a base called Mount Weather, which is the presidential underground bunker in times of nuclear war. That base exists a little bit outside of Washington, D.C. A man by the name of J. Leo Bourassa, who was the director of that base for many years, went on the Larry King show about a year and a half ago and said that he knew for a personal fact that there was at least one gigantic underground base in every state of the Union, and that was a very, very conservative estimate. But what are we talking about here? We're talking about an underground base, Mount Weather being an example, with a 200,000-square-foot floor plan built out of solid granite and capable of withstanding a direct nuclear hit at ground level.
 
 [01:51:44] Caller 6:  
 How far would that be located from where I'm at?

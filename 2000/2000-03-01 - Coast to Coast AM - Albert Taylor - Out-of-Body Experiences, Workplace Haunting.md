@@ -518,7 +518,7 @@ Well, you're communicating, but we have not made an advance here. Is what I want
 No. Well, I was wanting to tell that guy that called about the ghost. just think. you're never alone. Even when you think the time you think you're most alone, you never will be.
 
 [00:38:22] Art Bell:  
-Well, then you. What do you think that it would do him no good whatsoever to to get out of there?
+Well, then you. What do you think that it would do him no good whatsoever to get out of there?
 
 [00:38:28] Caller 3:  
 No, I mean even when he quits, the guy. If it's a ghost, it's just going to follow him. And if it's known, he'll find another one.
@@ -1474,7 +1474,7 @@ And that's exactly what inspired that title, is the Audie Murphy movie to Hell a
 Yeah.
 
 [01:30:25] Albert Taylor:  
-But the subtitle is because of our conversations and how so many people believe in a hell, and and all of my experiences and I've had tons on the non-physical side. I haven't seen any traces of a hell, but I can say this: since my life is on both sides of the of the the line, you would say the the non-physical and the physical, the closest thing to hell that I have experienced has definite definitely been in the physical body. And art, I would say, is a definite result of my book, Soul Traveler. That's what that is all about. It is about the hell that Soul Traveler, that wonderful little diary that I started so many years ago, has really why dragged me through, so to speak.
+But the subtitle is because of our conversations and how so many people believe in a hell, and and all of my experiences and I've had tons on the non-physical side. I haven't seen any traces of a hell, but I can say this: since my life is on both sides of the of the line, you would say the non-physical and the physical, the closest thing to hell that I have experienced has definite definitely been in the physical body. And art, I would say, is a definite result of my book, Soul Traveler. That's what that is all about. It is about the hell that Soul Traveler, that wonderful little diary that I started so many years ago, has really why dragged me through, so to speak.
 
 [01:31:13] Art Bell:  
 Why has it dragged you to a physical hell?
@@ -1632,7 +1632,7 @@ Like for instance, when Dannion had his near death experience,
 Yes,
 
 [01:40:18] Albert Taylor:  
-And he he had an encounter with a being of light.
+And he had an encounter with a being of light.
 
 [01:40:21] Art Bell:  
 By the way, you sound like Dannion.
@@ -1749,7 +1749,7 @@ So
 I know I couldn't.
 
 [01:50:15] Art Bell:  
-Look, I'm not sure getting bombed and and sounding off at somebody's funeral, no matter how nasty it might be, gets you to the gates of hell.
+Look, I'm not sure getting bombed and sounding off at somebody's funeral, no matter how nasty it might be, gets you to the gates of hell.
 
 [01:50:24] Albert Taylor:  
 Well, that's just the tip of the iceberg. She was something else. She was the spice in our family.
@@ -1812,7 +1812,7 @@ It's not. It can be very, very frightening.
 Well, people who have taken LSD in in negative circumstances have extremely negative experiences.
 
 [01:53:07] Albert Taylor:  
-Yeah, you can because you're open to extreme emotional levels, be it fear or love, and and when you get into a fear mode, which most of us set off with that foot first, unfortunately, that that sets the tone for the experience, and and when that happens, all of a sudden your imagination, because that's something that you really have to control in the out of body experience, because you can really have a negative experience if your if your imagination runs amok.
+Yeah, you can because you're open to extreme emotional levels, be it fear or love, and when you get into a fear mode, which most of us set off with that foot first, unfortunately, that that sets the tone for the experience, and and when that happens, all of a sudden your imagination, because that's something that you really have to control in the out of body experience, because you can really have a negative experience if your if your imagination runs amok.
 
 [01:53:34] Art Bell:  
 But see, what you're really preaching, though, Al, is I
@@ -1836,7 +1836,7 @@ But I no, but I can't say this that there are a lot of experiences that you can 
 Right?
 
 [01:55:04] Albert Taylor:  
-And he also, once you get past that state where you stop, you stop throwing things in the mix, you start having what I call, and what he refers to also as the pure, uncontaminated out of body experience, and that's what I'm talking about. If it's going to come up, if there was something there, it should come up. I should have experienced that periodically, but that hasn't happened. So that's what I base that on is the fact that I've only I've improved myself and my understanding, and it seems to have affected my experiences 100%. So that's and that and if if there was something negative, art believe me, I would share it because I don't want to mislead anybody. I want to provide as much information on the table as possible for the individual to to realize and accept or or reject it if they choose to. So I never try to convince anything anybody. But what's wonderful about it is I get thousands of letters now as a result of your show, and I would say 95% of those, if not more, are all positive. So if there's negative, then it's like worrying about having a car crash every time you get in your car. The chances are very, very slim, if at all.
+And he also, once you get past that state where you stop, you stop throwing things in the mix, you start having what I call, and what he refers to also as the pure, uncontaminated out of body experience, and that's what I'm talking about. If it's going to come up, if there was something there, it should come up. I should have experienced that periodically, but that hasn't happened. So that's what I base that on is the fact that I've only I've improved myself and my understanding, and it seems to have affected my experiences 100%. So that's and that and if if there was something negative, art believe me, I would share it because I don't want to mislead anybody. I want to provide as much information on the table as possible for the individual to realize and accept or or reject it if they choose to. So I never try to convince anything anybody. But what's wonderful about it is I get thousands of letters now as a result of your show, and I would say 95% of those, if not more, are all positive. So if there's negative, then it's like worrying about having a car crash every time you get in your car. The chances are very, very slim, if at all.
 
 [01:56:15] Art Bell:  
 That's not true. You're more likely to be killed in your car than you are in an airplane.
@@ -1875,7 +1875,7 @@ Well, suppose suppose I were to suggest to you, playing devil's advocate, I like
 Well, you know that's one way of looking at it, but I look at it like they were delusional before they had the experience.
 
 [01:59:45] Art Bell:  
-And that the the out of body experience is the reality.
+And that the out of body experience is the reality.
 
 [01:59:49] Albert Taylor:  
 Yes, it clarified things. And
@@ -1932,7 +1932,7 @@ Guided.
 Yeah.
 
 [02:02:37] Albert Taylor:  
-Well, if it were if it were not guided, then that probably would be something that I would have found out a long time ago. Especially with all the trials and horrors and and the head little the hell that my life has I've gone through the last three years. Believe me, I was looking for my guide, for this being that's around me, to tell me what was around the corner before I got there, because I really wanted to know. But he didn't do that because I needed to go through these experiences to to flex my own particular faith muscles. I can tell you this: as a result of all these negative things that have happened to me, I am truly a better and stronger person, physically and mentally and spiritually. So those things had to happen so that I could get to this state, and I wouldn't trade this state for anything in the world.
+Well, if it were if it were not guided, then that probably would be something that I would have found out a long time ago. Especially with all the trials and horrors and and the head little the hell that my life has I've gone through the last three years. Believe me, I was looking for my guide, for this being that's around me, to tell me what was around the corner before I got there, because I really wanted to know. But he didn't do that because I needed to go through these experiences to flex my own particular faith muscles. I can tell you this: as a result of all these negative things that have happened to me, I am truly a better and stronger person, physically and mentally and spiritually. So those things had to happen so that I could get to this state, and I wouldn't trade this state for anything in the world.
 
 [02:03:26] Art Bell:  
 Okay, well, so you're absolutely sure then that you're now better physical and
@@ -2052,7 +2052,7 @@ Well, let's say it's like that's where the kindergartners are. That's where the 
 So there would be no such thing then as an eternal low vibration location?
 
 [02:13:23] Albert Taylor:  
-Not if you believe in reincarnation. I mean, that's a place to to maybe regroup and and reassess your your your recent experience here on Earth, but it's not it's not a home, and it's you're coming back to because the goal here is what is the meaning of life? Is that we come here to evolve in one way or another? That never changes. So just because the body dies doesn't mean that that mission is over, and wherever you got, that's where you're stuck at.
+Not if you believe in reincarnation. I mean, that's a place to maybe regroup and and reassess your your your recent experience here on Earth, but it's not it's not a home, and it's you're coming back to because the goal here is what is the meaning of life? Is that we come here to evolve in one way or another? That never changes. So just because the body dies doesn't mean that that mission is over, and wherever you got, that's where you're stuck at.
 
 [02:13:51] Art Bell:  
 How do you feel about the death penalty?
@@ -2202,7 +2202,7 @@ You ready for this?
 Yeah, sure. What's
 
 [02:20:50] Albert Taylor:  
-Okay? When I was sitting on that bed with all those eviction notices and all of that. I knew. I said to to my guide or to this whatever you want to call this being. I said, you know what? I never believed in you. And I was sitting in a room talking to you know by myself, talking aloud because I truly believe that they hear me.
+Okay? When I was sitting on that bed with all those eviction notices and all of that. I knew. I said to my guide or to this whatever you want to call this being. I said, you know what? I never believed in you. And I was sitting in a room talking to you know by myself, talking aloud because I truly believe that they hear me.
 
 [02:21:09] Art Bell:  
 Yes.
@@ -2268,7 +2268,7 @@ All right, hold it right there. That's your answer, caller. We'll be right back 
 For all I've said, the truth of the matter is, I know it's possible to leave your body because I've done it. So, a little advice from me: get out a paper and a pencil, and we'll tell you. Soul Traveler, the book, is virtually an instruction manual on how to do this. A lot of you I know have been close to it. Some of you have already done it. Some of you are terribly fearful of it. You put me in that category. But the fact of the matter is, it is absolutely real, and this book will tell you how to do it. So if you want to know how to travel outside your body, get a paper and a pencil ready. We're about to tell you how it's done. How you can get the book.
 
 [02:29:51] Art Bell:  
-By the way, requalifying with all I've said, even though I know it's possible to leave your body. I'm still not convinced that there may not be a negative aspect to it, but I know it is possible, and truthfully, most people do report good experiences. All that said, the book's " Soul Traveler" is the key to figuring out how to do it, and that's that's Al's book. And I presume you can probably get it at `Amazon.com`. Is that true?
+By the way, requalifying with all I've said, even though I know it's possible to leave your body. I'm still not convinced that there may not be a negative aspect to it, but I know it is possible, and truthfully, most people do report good experiences. All that said, the book's " Soul Traveler" is the key to figuring out how to do it, and that's Al's book. And I presume you can probably get it at `Amazon.com`. Is that true?
 
 [02:30:20] Albert Taylor:  
 Yes, definitely. You can. Matter of fact, you can go to either your website or my website at `www.alberttaylor.com`.
@@ -2633,7 +2633,7 @@ Right. No, that didn't convince me at all. Nothing more. Leaving the body and mo
 But what did apparently do it was the meeting with this entity.
 
 [02:45:35] Albert Taylor:  
-Well, that plus on, like I said, July in July of 1993, I had that, and some people call it the Kundalini experience. I didn't know what it was. All I knew is, all of a sudden, my limited awareness that I thought was really broad was expanded so much and affected me so. I'm so profoundly. I had this. I really, and this is the best way I can describe it. Art. I knew beyond a shadow of a doubt I was home. I knew it, and I still do. That's what really did it for me. I knew that's where I originally came from. And and to to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has has really affected me regarding something beyond just me.
+Well, that plus on, like I said, July in July of 1993, I had that, and some people call it the Kundalini experience. I didn't know what it was. All I knew is, all of a sudden, my limited awareness that I thought was really broad was expanded so much and affected me so. I'm so profoundly. I had this. I really, and this is the best way I can describe it. Art. I knew beyond a shadow of a doubt I was home. I knew it, and I still do. That's what really did it for me. I knew that's where I originally came from. And and to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has has really affected me regarding something beyond just me.
 
 [02:46:47] Art Bell:  
 All right, I've got one more hour of show ahead of me, and you're welcome to stay on if you're awakened.
@@ -2723,7 +2723,7 @@ Good morning.
 This is John in Atlanta. I think the Bible says that we must die daily. Maybe that's what it means. We should transcend our bodies. Maybe should.
 
 [02:55:46] Albert Taylor:  
-Well, to me, you know, it's interesting that you would say that because to me, going to sleep is like dying a little bit every day, because we definitely go into almost a comatose state, and a lot of things. If you read the Bible, a lot of people have had incredible visions and dreams and angel visitations during dreams. Joseph, the father, Mary's husband, had dreams of what he needed to do. So yeah, I think in the way we need to die a little bit every day, and and hopefully, if we can reconnect with our spirit, maybe just a little bit of a time, a little dose every day, then it'll affect how we live in our waking state and how we treat one another.
+Well, to me, you know, it's interesting that you would say that because to me, going to sleep is like dying a little bit every day, because we definitely go into almost a comatose state, and a lot of things. If you read the Bible, a lot of people have had incredible visions and dreams and angel visitations during dreams. Joseph, the father, Mary's husband, had dreams of what he needed to do. So yeah, I think in the way we need to die a little bit every day, and hopefully, if we can reconnect with our spirit, maybe just a little bit of a time, a little dose every day, then it'll affect how we live in our waking state and how we treat one another.
 
 [02:56:25] Caller 11 (John):  
 I think it also says after death comes judgment, what Dannion Brinkley describes as panoramic life review sounds an awful lot like judgment.
@@ -2980,7 +2980,7 @@ So, so the fruits of your labor, I think. Look at that, and that to me says ever
 All right. Wildcard line, you're on the air with Dr. Albert Taylor.
 
 [03:08:16] Caller 15:  
-Hello, Albert. I have to agree with the last caller, and and I would take issue of your hospice activities and guiding people at the moment of death. Well, I'll tell you this: I have had the same experiences that that Art has had. I don't where I have had the paralysis, the buzz saw things every single time since I was born in 1958. I'm 41 and a half years old, and every single time that that has happened to me, and you have seen beings and I have, and the ones that I see are dressed in black robes, and I just have this funny feeling, just like Art does, that it's not quite a friendly place to go to. There are, as Father Malachi Martin says, there is a median world between this and the other side. I don't know where you're traveling, but have you ever seen these beings?
+Hello, Albert. I have to agree with the last caller, and I would take issue of your hospice activities and guiding people at the moment of death. Well, I'll tell you this: I have had the same experiences that that Art has had. I don't where I have had the paralysis, the buzz saw things every single time since I was born in 1958. I'm 41 and a half years old, and every single time that that has happened to me, and you have seen beings and I have, and the ones that I see are dressed in black robes, and I just have this funny feeling, just like Art does, that it's not quite a friendly place to go to. There are, as Father Malachi Martin says, there is a median world between this and the other side. I don't know where you're traveling, but have you ever seen these beings?
 
 [03:09:12] Albert Taylor:  
 I've been in my book.
@@ -3109,7 +3109,7 @@ All right, stop right there. What's that, Albert?
 Well, his astral body. I've sat up and still occupied half of my physical body. Also, it's kind of a separation, but you don't move away from the physical body. If that's what I believe he's talking about.
 
 [03:18:19] Caller 16 (Steve):  
-All right. See, I wasn't sure whether I should be talking to to Doctor Taylor or whether I should be talking to Whitley Strieber. The second problem that I had, the second weird happening that I had, we had moved away from the house that this happened in, and we moved into another place. And I was laying down on the bed one night. Had a bed couch pulled out watching TV. Well, I decided it's time to go to bed. I closed up the bed couch. I walked up the stairs. I got in bed upstairs. Now I hear the doorbell ring. The next thing I know, I'm standing beside the bed couch again.
+All right. See, I wasn't sure whether I should be talking to Doctor Taylor or whether I should be talking to Whitley Strieber. The second problem that I had, the second weird happening that I had, we had moved away from the house that this happened in, and we moved into another place. And I was laying down on the bed one night. Had a bed couch pulled out watching TV. Well, I decided it's time to go to bed. I closed up the bed couch. I walked up the stairs. I got in bed upstairs. Now I hear the doorbell ring. The next thing I know, I'm standing beside the bed couch again.
 
 [03:18:54] Albert Taylor:  
 Mmm, fascinating.

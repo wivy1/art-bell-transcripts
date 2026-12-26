@@ -2291,7 +2291,7 @@ Okay. I just had a quick question about meteorites. You said they're like a 50-m
 Peter?
 
 [02:37:22] Peter Ward:  
-You'd have to have some bomb already present in the city, and I hate to think that there are too many nukes in American cities. But I guess I wouldn't put it past our military. Most nuclear weapons are-they are difficult to to explode, and they have to have some actual electrical stuff happen to them. As far as I know, I don't think an air burst would actually probably do that. But who knows? So maybe.
+You'd have to have some bomb already present in the city, and I hate to think that there are too many nukes in American cities. But I guess I wouldn't put it past our military. Most nuclear weapons are-they are difficult to explode, and they have to have some actual electrical stuff happen to them. As far as I know, I don't think an air burst would actually probably do that. But who knows? So maybe.
 
 [02:37:47] Art Bell:  
 Huh. Have you worked at all in the nuclear weapon arena, Peter, or did you ever have that career path open to you?

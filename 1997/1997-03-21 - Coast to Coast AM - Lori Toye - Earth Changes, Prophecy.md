@@ -194,7 +194,7 @@ Yeah,
 Maybe in that spirit. Yeah,
 
 [00:23:19] Lori Toye:  
-And I guess if we embrace the idea of reincarnation, it's a good day to to live, live and die, to be spiritually immortal, to realize that we go beyond this existence.
+And I guess if we embrace the idea of reincarnation, it's a good day to live, live and die, to be spiritually immortal, to realize that we go beyond this existence.
 
 [00:23:30] Art Bell:  
 Yes, yes, I guess we do. But I so wonder in what form.
@@ -350,7 +350,7 @@ I would tend to agree with you, although I'm sure the spiritual teachers would s
 Well, I would even agree with that. But I think that would then take the form of, well, maybe we can ditch the plane and there'll be survivors. You know, if we do the right things. But it would take that kind of form. In other words, I'm saying one way or the other, we're going on to what is next.
 
 [00:36:45] Lori Toye:  
-But actually, though, just the fact that you and I are even talking about this right now, are and and reaching you know millions of people with this message that may change things. People will start becoming aware at at all other levels of just what is going on. I mean, sometimes it's small little baby steps, but maybe all those things will make a difference. You know, so I I think that's why we keep on going on, particularly with this type of work. You know, not everyone you know loves to hear you know when you when you work with prophecy. Not everyone loves to hear what's all going to go wrong.
+But actually, though, just the fact that you and I are even talking about this right now, are and and reaching you know millions of people with this message that may change things. People will start becoming aware at at all other levels of just what is going on. I mean, sometimes it's small little baby steps, but maybe all those things will make a difference. You know, so I think that's why we keep on going on, particularly with this type of work. You know, not everyone you know loves to hear you know when you when you work with prophecy. Not everyone loves to hear what's all going to go wrong.
 
 [00:37:20] Art Bell:  
 Oh, I know.
@@ -392,7 +392,7 @@ Yeah, I did. And I spent about three days alone thinking that over if I wanted t
 But to get the money to print the map.
 
 [00:42:44] Lori Toye:  
-That's right. I well, I needed to get it out. I felt I felt a duty, an obligation to get it out. And and when I finally made that commitment to do that, the house sold in eight hours.
+That's right. I well, I needed to get it out. I felt I felt a duty, an obligation to get it out. And when I finally made that commitment to do that, the house sold in eight hours.
 
 [00:42:56] Art Bell:  
 Eight hours. Did you at that time? You were married then, right?
@@ -527,7 +527,7 @@ I really was. I really was.
 How quickly with Hale-Bopp there now, the Blue Kachina, how quickly do you feel that the next event might follow?
 
 [00:50:21] Lori Toye:  
-I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for the explosion of Mount Rainier. That is the other thing that I think is very key for us to look for. There, there is the old Indian prophecy that when, when little sister speaks, grandfather will answer. Yep. Little sister, Mount St. Helens. I'm looking for Mount Rainier. I think if we see that, as soon as we see that, then we need to seriously look at these prophecies, and start taking measures. And I I mean, we need to start preparing not only spiritually, but we need to to start then with some sort of physical preparation.
+I don't know, but my sense on it, I, I, I'm looking, I'm, I'm still looking for the explosion of Mount Rainier. That is the other thing that I think is very key for us to look for. There, there is the old Indian prophecy that when, when little sister speaks, grandfather will answer. Yep. Little sister, Mount St. Helens. I'm looking for Mount Rainier. I think if we see that, as soon as we see that, then we need to seriously look at these prophecies, and start taking measures. And I I mean, we need to start preparing not only spiritually, but we need to start then with some sort of physical preparation.
 
 [00:51:04] Art Bell:  
 Lori, where will be will there be a safe place?
@@ -536,7 +536,7 @@ Lori, where will be will there be a safe place?
 Oh yes, oh yes. See, because on the other side of these prophecies in the I Am America map, that was the beauty of the map. Yes, there was the downside of these horrible things happening, but they also gave out five protected areas that they said would be the best places to live during the times of changes. Okay, there's five of them. One is located here in Arizona. Another one is located in Colorado. There's one in Illinois, in Indiana. Another one in Georgia, South Carolina, and another one in Montana and Idaho. So those are the five areas, and on the map those are specifically outlined. They call them a Golden City vortex. They also prophecy that during the times of changes, much like the Mayan prophecies of the electromagnetic centers, that these areas will become places of dimensional shifting, and that people who lived in these areas would accelerate to a high vibration, and that they would be be part of the spiritual awakening that is prophesied during the golden age. So their purpose is is very important in the overall prophecies of I Am America. And also, I think that they provide for people, you know, another dimension to understanding the prophecies.
 
 [00:52:34] Art Bell:  
-Okay. I I begin to have a hard time grasping why the people in those areas. Why should those areas be safe? Why are those people of any higher spiritual apparent value?
+Okay. I begin to have a hard time grasping why the people in those areas. Why should those areas be safe? Why are those people of any higher spiritual apparent value?
 
 [00:52:50] Lori Toye:  
 They're not. They're not. It has to do with as the masters have explained with electromagnetics. You're familiar with the with the chakra system on the on the human body.
@@ -647,7 +647,7 @@ Of course, my parents were quite concerned. Horrified. Probably thought I had go
 Yes.
 
 [00:57:49] Lori Toye:  
-But my friends overall were very supportive. I I was surrounded by good people who understood what the whole process was about, and and they encouraged me. That was sort of where the strength was coming from, and that was good. That was very good. But it's not an easy job being a prophet by any means.
+But my friends overall were very supportive. I was surrounded by good people who understood what the whole process was about, and they encouraged me. That was sort of where the strength was coming from, and that was good. That was very good. But it's not an easy job being a prophet by any means.
 
 [00:58:15] Art Bell:  
 No, because you're not rendering good news necessarily, Lori. Hold on, we'll be right back to you. My guest is Lori Toye. She is a prophet. She'll be right back.
@@ -683,7 +683,7 @@ Yeah, well, did our thoughts create the nature reality? Yes. I've always, I know
 I want to ask you. I want to ask you about a very personal worry, and I've thought about it, and I bet you have too, and that is that when you go public as a prophet and you predict truly catastrophic earth changes of the kind that you are predicting. That you're going to cause them to occur.
 
 [01:02:06] Lori Toye:  
-A lot of people, you know, say that you know often about prophets who do this type of work. But I I also feel that you know when you understand what prophecy is as a spiritual teaching, and that is a process that prophecy within itself is a good process for anyone to go through because it allows you then to work through fear, and purify you know and renew yourself in essence.
+A lot of people, you know, say that you know often about prophets who do this type of work. But I also feel that you know when you understand what prophecy is as a spiritual teaching, and that is a process that prophecy within itself is a good process for anyone to go through because it allows you then to work through fear, and purify you know and renew yourself in essence.
 
 [01:02:34] Art Bell:  
 You're doing that process.
@@ -719,7 +719,7 @@ The prophecies for the East Coast are are frightening. Hurricane winds, primaril
 Any idea where?
 
 [01:04:18] Lori Toye:  
-I I don't know where. They they always call it the Christ Stone in the prophecy, and I've often wondered if that was Crestone, Colorado. I've often drawn that correlation there. You're going to see North and South Carolina broken up during the times of changes, and their whole coastline becoming a series of islands. The lower tip of Florida sinks, becomes a swampland, and then sinks. So Miami is now underwater. The Maine becomes landlocked by ocean flowing glaciers and remains sort this frozen solid mass, they say, for several hundred years.
+I don't know where. They they always call it the Christ Stone in the prophecy, and I've often wondered if that was Crestone, Colorado. I've often drawn that correlation there. You're going to see North and South Carolina broken up during the times of changes, and their whole coastline becoming a series of islands. The lower tip of Florida sinks, becomes a swampland, and then sinks. So Miami is now underwater. The Maine becomes landlocked by ocean flowing glaciers and remains sort this frozen solid mass, they say, for several hundred years.
 
 [01:04:57] Art Bell:  
 Well, we're always picking on California, so I'm not going to say I'm glad to hear about the East Coast problems. But everybody always picks on California as sinking, which you also suggest. But the East Coast-it sounds like they're in for about as much trouble as we are.
@@ -755,7 +755,7 @@ They're getting worse and worse. In the prophecies, the master stated that the e
 Are there too many of us here?
 
 [01:08:05] Lori Toye:  
-I I don't know. The masters never indicated anything about that we were too populated or anything. Again, I I feel that we're where we're supposed to be. I think that whoever's ever here at this time during the time of the great purification is here because they are supposed to be here. So, if more people do come as a result of that or born during this time, there is a reason for their presence.
+I don't know. The masters never indicated anything about that we were too populated or anything. Again, I feel that we're where we're supposed to be. I think that whoever's ever here at this time during the time of the great purification is here because they are supposed to be here. So, if more people do come as a result of that or born during this time, there is a reason for their presence.
 
 [01:08:30] Art Bell:  
 All right. Here's the classic question. I'd be interested in how you will answer it, Lori. Most of the people who have ever existed are alive right now. So how do you reconcile this fact with the notion of reincarnation? If reincarnation is true, then only a small percentage of the population could ever have been reincarnated. That's from Tom in Missoula, Montana.
@@ -767,7 +767,7 @@ Well, as I understand it, on the the wheel of life, death, and and rebirth, is t
 Well, you know what, Lori? The last time I did an interview with you, it seemed a difficult notion to grasp because, as far as we were concerned, and this was only a few years ago, and it tells you how we are quickening. We knew of no other life anywhere. The notion was fantastic, and now all of a sudden, oh, gee, microbial life on Mars, so close by, and the very high probability of life on Jupiter's moons. By the way, NASA just went by and took a whole bunch of photographs of Jupiter's moons, and for some unknown reason, they are not releasing those photographs to the public. So the notion of life suddenly elsewhere is common, not uncommon, as it was the last time I talked to you. So then the notion of beings intelligent, perhaps, is not only probable but damn near, in my estimation, absolute. So you can imagine that there would be souls beyond the Earth. That conflicts, I know, with a lot of traditional religion, but it doesn't conflict for me with common sense.
 
 [01:10:53] Lori Toye:  
-Oh no, I mean, when you really do think about it, it's sort of an inner truth. But I I agree with you, Art. That that we are in a quickening, in a sense. I mean, it does seem like that that more people are opening up to the tremendous possibility that that could exist. On the other side, more people are polarizing. Well,
+Oh no, I mean, when you really do think about it, it's sort of an inner truth. But I agree with you, Art. That that we are in a quickening, in a sense. I mean, it does seem like that that more people are opening up to the tremendous possibility that that could exist. On the other side, more people are polarizing. Well,
 
 [01:11:17] Art Bell:  
 Lori, what's happening? Let's just look at the societal side of things. And this is from a you know a talk show host point of view. I'm fond of saying this. There was a day in America, long ago, where if you were a bad guy, and you were going to go rob the equivalent today of a Seven Eleven or whatever, you would go in and you'd hold your gun and you'd take the money away from the guy, and you back out the door and get in the car and zoom away. Today, the difference is the bad guy walks into the Seven Eleven, takes all the money, and for no reason discernible other than the joy of killing, puts a bullet through the head of the clerk and gets in the car and zooms away. In other words, life has been drastically cheapened. We've got children dropping other children out of windows. We've got mothers throwing children out of windows.
@@ -791,7 +791,7 @@ Well, they exist side by side. In the prophecies, they they call that balance. P
 But the darker it becomes, the more I personally believe that the prophecy that you have told of is now set in stone.
 
 [01:13:40] Lori Toye:  
-It would have to be because you've got to understand, much like the swinging, you know, of a pendulum, as much as it swings down, you know, over to this darker side, it must swing now over to this lighter side, and and that is what we have to, you know, hold a focus for. We have to keep our.
+It would have to be because you've got to understand, much like the swinging, you know, of a pendulum, as much as it swings down, you know, over to this darker side, it must swing now over to this lighter side, and that is what we have to, you know, hold a focus for. We have to keep our.
 
 [01:13:57] Art Bell:  
 Yes, but I think not until after the change you describe.
@@ -803,13 +803,13 @@ It's most likely very possible.
 See, I'm outdoing you in the doom and gloom area here. I can actually outdo you. I really think it's coming, and I do believe there will be a better day. And I don't think mankind will be totally wiped out. But the fact of the matter is, I think most of us will.
 
 [01:14:19] Lori Toye:  
-Well, ultimately, good will come from all of it, all all of it. But I I do agree with you. You know that we we do have to be practical too. We have to think about what is ahead, and how how do we properly plan? Of course, you know what we just were talking about. We're talking about spiritual preparation, but you know there is the other side of actual physical preparation. You know, are we living in the right place? Are we living where we should be living?
+Well, ultimately, good will come from all of it, all all of it. But I do agree with you. You know that we we do have to be practical too. We have to think about what is ahead, and how how do we properly plan? Of course, you know what we just were talking about. We're talking about spiritual preparation, but you know there is the other side of actual physical preparation. You know, are we living in the right place? Are we living where we should be living?
 
 [01:14:42] Art Bell:  
 Good. Let's talk about that. A lot of times, you know, I mean, we live in a practical world. You're talking to a lot of people living in Los Angeles right now, Lori. They have jobs, they have families, they have careers. They just can't pick up and move so easily. I mean, what do you say to these people?
 
 [01:15:01] Lori Toye:  
-Well, it's difficult. I mean, what what can you say if a person's not prepared to leave because of of you know those types of factors? They're not going to leave. They're just not going to art, and that's the truth of it. I always like to you know talk about the Hopis at this point because you know after they emerged, you know, into the new world after they had gone through catastrophic earth changes and and their emergence and migration stories, they always listened inside to where they were told to live by their creator, and and sometimes they were not led to to go live in in the nicest place that had the cushiest job or or or that you know had the nicest perks.
+Well, it's difficult. I mean, what what can you say if a person's not prepared to leave because of of you know those types of factors? They're not going to leave. They're just not going to art, and that's the truth of it. I always like to you know talk about the Hopis at this point because you know after they emerged, you know, into the new world after they had gone through catastrophic earth changes and and their emergence and migration stories, they always listened inside to where they were told to live by their creator, and sometimes they were not led to go live in in the nicest place that had the cushiest job or or or that you know had the nicest perks.
 
 [01:15:41] Art Bell:  
 Sure.
@@ -1091,7 +1091,7 @@ Hi there.
 And I would like to know how, Lori, are we going to fare here in Southeast Alaska? No one ever mentions us up here, and I'm. Okay,
 
 [01:28:01] Lori Toye:  
-Where we get a lot of inquiries from Alaska. You know, I didn't get to to speak about the prophecies for Alaska, but you know, the Aleutian Islands, you know, are all part of that ring of fire, so expect many volcanic eruptions. Right.
+Where we get a lot of inquiries from Alaska. You know, I didn't get to speak about the prophecies for Alaska, but you know, the Aleutian Islands, you know, are all part of that ring of fire, so expect many volcanic eruptions. Right.
 
 [01:28:15] Caller 2:  
 We live in. I'm like four hours from Canada.
@@ -1139,7 +1139,7 @@ All right, ma'am.
 All right. I'm on a reservation, and like southeast here, and we have like Dixon Entrance is right out there, and Ketchikan is in the way. We've got an island called Duke Island in the back, and Percy Island, and I'm kind of curious about that.
 
 [01:29:59] Lori Toye:  
-Well, you know, I I still would would say, you know, coastal areas, watch out.
+Well, you know, I still would would say, you know, coastal areas, watch out.
 
 [01:30:04] Art Bell:  
 Islands, watch out.
@@ -1208,7 +1208,7 @@ It's an honor to speak with you. I was hoping that you could help me with the lo
 So this was like a remote viewing situation. You think you saw the future? Well,
 
 [01:34:10] Caller 4:  
-No. I mean, it was just it was shown to me. I know that there's a place where you know it could be the second coming. I don't know, but this temple-I've-I've just been going crazy trying to find the location of this temple. It's going to be rebuilt, but I just don't know where. And
+No. I mean, it was just it was shown to me. I know that there's a place where you know it could be the second coming. I don't know, but this temple-I've just been going crazy trying to find the location of this temple. It's going to be rebuilt, but I just don't know where. And
 
 [01:34:35] Lori Toye:  
 So you think you might have been in the future then?
@@ -1376,7 +1376,7 @@ It's a beautiful map. I think people will not be disappointed. I I agree. People
 Actually, a good friend of mine who passed away who introduced me to you through that map brought it over, and that's when I contacted you. It was awesome.
 
 [01:45:39] Lori Toye:  
-Well, you know, I was so fortunate at the time that you know that I I published the I AM America Map. I was affiliated with just such a beautiful group of designers and technical support. That we've always tried to keep quality in our work. We feel that we have a duty to present it in a beautiful way too. The world map is a much larger map.
+Well, you know, I was so fortunate at the time that you know that I published the I AM America Map. I was affiliated with just such a beautiful group of designers and technical support. That we've always tried to keep quality in our work. We feel that we have a duty to present it in a beautiful way too. The world map is a much larger map.
 
 [01:46:03] Art Bell:  
 Oh.
@@ -1397,7 +1397,7 @@ Hello, Roger.
 I have the impression through scientific research that the only difference between present day and an ice age is 4 degrees overall average Earth's temperature. Is that correct?
 
 [01:46:36] Lori Toye:  
-Boy, I don't know. I I wouldn't know how to answer that.
+Boy, I don't know. I wouldn't know how to answer that.
 
 [01:46:39] Art Bell:  
 But I will try. I think that is about right. It's a very minor change. We live ecologically on a very narrow precipice. I believe. So I believe you're right, caller.
@@ -1601,7 +1601,7 @@ Well, of course, you're going to see the breaking of Lower Lake Michigan, which 
 It's north of that.
 
 [01:56:01] Lori Toye:  
-Yeah, you're going to want to watch for flooding. A lot of flooding in that area. So I I think there's going to be an awful lot of swampland up there. So again, I would treat that Great Lakes area very much as a coastal area.
+Yeah, you're going to want to watch for flooding. A lot of flooding in that area. So I think there's going to be an awful lot of swampland up there. So again, I would treat that Great Lakes area very much as a coastal area.
 
 [01:56:15] Caller 10:  
 Well, then may as well just hang out in L.A. Then. I mean, if you're looking, you know, I was looking for places I wanted to live that were actually going to be safe.
@@ -1622,7 +1622,7 @@ Well, for some people it is.
 For some people it is. I mean, they'll say, Oh my God, I've got to get to some place where it's safe.
 
 [01:56:49] Lori Toye:  
-Of course, of course. But also, also, it speaks to, you know, to the spiritual nature too, and you got to take it all together, all at once, in order to to really comprehend it. That's not to sugarcoat the prophecies.
+Of course, of course. But also, also, it speaks to, you know, to the spiritual nature too, and you got to take it all together, all at once, in order to really comprehend it. That's not to sugarcoat the prophecies.
 
 [01:57:04] Art Bell:  
 I'm really quite serious, Lori, When I tell you, and I've joked about this on the air for a few years now, but it's not really a joke. If if an asteroid were to be coming my way, and I were to be able to get a good look at it, I'd go on. I'd go on the air. I'd talk that baby in until it landed.
@@ -1661,7 +1661,7 @@ Well, I know about 20 years ago, I started going to church. I'm not going to get
 All right, my friend. Thank you so very much. Yeah, it's kind of odd, and in a way, you forced me to think about it for the first time, Lori. I've heard so many prophecies that are very much like yours, knowing what's going to occur here, and yet I'm comfortable-even comfortable. I can use that word. staying where I am, knowing it's going to happen.
 
 [01:59:24] Lori Toye:  
-Yeah, because when you begin to understand the other side of the prophecy, you see how it works together. That ultimately it it will be for a greater good, and you know, as we discussed prior before, you know, about our spiritual immortality, and and the fact that you know we we could possibly be reborn again on a new earth.
+Yeah, because when you begin to understand the other side of the prophecy, you see how it works together. That ultimately it it will be for a greater good, and you know, as we discussed prior before, you know, about our spiritual immortality, and the fact that you know we we could possibly be reborn again on a new earth.
 
 [01:59:46] Art Bell:  
 Yeah, I can consider myself part of the solution. West of the Rockies, you're on the air with Lori Toye. Where are you calling from, please?
@@ -1763,7 +1763,7 @@ New Zealand. Let me pull up my map.
 All right.
 
 [02:06:27] Lori Toye:  
-Sometimes it's really hard to remember all the prophecies. I know the United States prophecies fairly well, but the foreign prophecies, I I need to always source back to the original material. Interesting enough, a lot of new land comes up over New Zealand.
+Sometimes it's really hard to remember all the prophecies. I know the United States prophecies fairly well, but the foreign prophecies, I need to always source back to the original material. Interesting enough, a lot of new land comes up over New Zealand.
 
 [02:06:44] Art Bell:  
 New land over New Zealand.
@@ -1781,7 +1781,7 @@ Yeah, Chet's Chet's work is incredible. He he showed an Australian Aborigine pro
 I've heard others say that Stan Deyo and others. And here's another one from way out, Cornelia, in I believe it's pronounced Luzern, Switzerland. Would like to know what is likely to occur there.
 
 [02:08:02] Lori Toye:  
-The European prophecies. We're working on those right now. Of course, we've got the the prophecies out in the world map. But see, we've compiled all the prophecies in three volumes of books: New World Atlas One, which is the United States and the Americas, Canada; New World Atlas Two, which is the Australian, Japanese, and the Chinese prophecies; and New World Atlas Three, which we're working on right now as we speak, has all of the prophecies for Europe. For Switzerland, exactly, I don't have anything just detailed for that. I can give an overall of the European prophecies. They're pretty horrific. In fact, I I often have thought that maybe the the spiritual teachers kept those until the end to prepare us for them.
+The European prophecies. We're working on those right now. Of course, we've got the prophecies out in the world map. But see, we've compiled all the prophecies in three volumes of books: New World Atlas One, which is the United States and the Americas, Canada; New World Atlas Two, which is the Australian, Japanese, and the Chinese prophecies; and New World Atlas Three, which we're working on right now as we speak, has all of the prophecies for Europe. For Switzerland, exactly, I don't have anything just detailed for that. I can give an overall of the European prophecies. They're pretty horrific. In fact, I often have thought that maybe the the spiritual teachers kept those until the end to prepare us for them.
 
 [02:08:54] Art Bell:  
 Assume that, as a general rule, as bad as it may be here, the industrialized world, with its stronger buildings, with its more advanced society, will fare far better than third world nations where they've got houses, for example, in in Hong Kong, packed on hills on top of each other.
@@ -1868,7 +1868,7 @@ Yes, I Raj from River Forest, Illinois. I was wondering if there was any direct 
 Oh, I know exactly where he's coming from, Lori. In other words, and call it correct. You stop me if I'm wrong, but ancient ruins. In other words, there are many.
 
 [02:14:54] Lori Toye:  
-You've got it. Well, there are some correlations. Although these aren't prophecies from the masters, these are just things that I have found out after the fact. The seven cities of Cibola cover most of the area that is the Gobean vortex. I thought that was sort of interesting. And and I I don't remember the name of the ancient city, but the mound builders. That a lot of those ancient ruins exist in the Indiana Illinois vortex area. David Hatcher Childress. Some of his work is pretty incredible, and that might be a really good source book for someone to pick up any of his work if they're interested in exploring
+You've got it. Well, there are some correlations. Although these aren't prophecies from the masters, these are just things that I have found out after the fact. The seven cities of Cibola cover most of the area that is the Gobean vortex. I thought that was sort of interesting. And and I don't remember the name of the ancient city, but the mound builders. That a lot of those ancient ruins exist in the Indiana Illinois vortex area. David Hatcher Childress. Some of his work is pretty incredible, and that might be a really good source book for someone to pick up any of his work if they're interested in exploring
 
 [02:15:39] Caller 15 (Raj):  
 That, that may have been the book that I was paging through, and I noticed that, and it just clicked together what you had mentioned in that area, and I felt that because of the energy created, possibly by in in those ruined areas.
@@ -2000,7 +2000,7 @@ Seattle.
 Seattle. All right.
 
 [02:23:19] Caller 18:  
-Actually, going along with all of the things that you've been talking about from your trip to to the Beijing, I wondered what the Masters had to say about preparing, in ways spiritual, physical, etc.
+Actually, going along with all of the things that you've been talking about from your trip to the Beijing, I wondered what the Masters had to say about preparing, in ways spiritual, physical, etc.
 
 [02:23:36] Lori Toye:  
 Always, as in these prophecies, the spiritual teachers have always said that we must prepare inside first. So it's always spiritual preparation is where they always put the emphasis. They never have yet said, you know, to do physical preparation, but that doesn't mean that we can't do that as well. Sometimes I think the act of physical preparation is just as sound as the spiritual preparation. So it's a combination of both.
@@ -2018,7 +2018,7 @@ Yeah, go ahead.
 Okay, one of these. One of the teachings is they say since the planet and the humans share the same composition, we are virtually one. You cannot disconnect the two. The second idea is, our world is a thought and feeling hologram created from the many kingdoms-mineral, vegetable, animal, human, etc.-that inhabit it. The Earth is a system. Our body is a system. These systems are interrelated. So the first thing they're doing is to show us the correlation between us and the planet.
 
 [02:25:07] Lori Toye:  
-And the third idea is, and this is really where the preparation idea starts to come in. Every individual thought, desire, and action is recorded, and subsequently influences and creates the collective consciousness. Collective consciousness plays a major role in the outcome of events. It can make the difference between a cataclysmic hurricane Or a gentle summer rain, and these at these five and six, these points are very important. If you live fear, you will create fear. If you live love, you will create love. We are all creating world earth changes now, as an opportunity to to develop personal mastery and evolve spiritually. We must change ourselves enough that this change reflects in our societies, governments, and environments. We have a conscious choice in the upcoming earth changes, and that choice will help determine the outcome. This is an urgent time. The time is now. So it would seem to me that the preparation is is accepting the idea of change, and knowing that change is an integral part of being here on this planet, I view prophecy very much as a perpetual warning. That it's something that is always existing, all the time. Prophecy is something that we almost need, in order to keep us living in harmony and in balance, walking in balance here upon Mother Earth.
+And the third idea is, and this is really where the preparation idea starts to come in. Every individual thought, desire, and action is recorded, and subsequently influences and creates the collective consciousness. Collective consciousness plays a major role in the outcome of events. It can make the difference between a cataclysmic hurricane Or a gentle summer rain, and these at these five and six, these points are very important. If you live fear, you will create fear. If you live love, you will create love. We are all creating world earth changes now, as an opportunity to develop personal mastery and evolve spiritually. We must change ourselves enough that this change reflects in our societies, governments, and environments. We have a conscious choice in the upcoming earth changes, and that choice will help determine the outcome. This is an urgent time. The time is now. So it would seem to me that the preparation is is accepting the idea of change, and knowing that change is an integral part of being here on this planet, I view prophecy very much as a perpetual warning. That it's something that is always existing, all the time. Prophecy is something that we almost need, in order to keep us living in harmony and in balance, walking in balance here upon Mother Earth.
 
 [02:26:32] Art Bell:  
 All right, east of the Rockies, you're on the air with Lori Toye. Good morning.
@@ -2039,7 +2039,7 @@ Well, again, those Great Lakes, they do flood. I would assume that that's from t
 Yeah, I realize that the climactic change and everything else, but I'm sitting here at 263 feet above Lake Huron and I can't seem to imagine that coming up that high is just incredible.
 
 [02:28:20] Lori Toye:  
-I know they are pretty incredible changes to understand, but if these things did happen, I I think it's close to feasible that some of these things possibly that we could see some of these.
+I know they are pretty incredible changes to understand, but if these things did happen, I think it's close to feasible that some of these things possibly that we could see some of these.
 
 [02:28:29] Art Bell:  
 It is not only close to feasible, but sir, even if you consult the mainstream scientists and you ask them what would occur to ocean and water levels, should the caps begin to melt?
@@ -2150,7 +2150,7 @@ I had a question. You know, Sean David Morton the other day said Omaha would be 
 Good question.
 
 [02:30:44] Lori Toye:  
-The new Jerusalem. I I don't have any information that says Omaha will be the new Jerusalem, although Omaha may see beachfront during the times of changes. Really interesting prophecies. I'm just looking up here on the map, looking at Nebraska here. On South, there is an interesting prophecy for Kansas City, Missouri.
+The new Jerusalem. I don't have any information that says Omaha will be the new Jerusalem, although Omaha may see beachfront during the times of changes. Really interesting prophecies. I'm just looking up here on the map, looking at Nebraska here. On South, there is an interesting prophecy for Kansas City, Missouri.
 
 [02:31:09] Art Bell:  
 Really?
@@ -2246,7 +2246,7 @@ Yes. Yes. Near Cuba and the Greater and the Lesser Antilles, all of those island
 Really.
 
 [02:34:57] Lori Toye:  
-There is a ridge of land that is prophecy to come up, and the prophecy states that there'll be a freshwater lake that will be inside there. You can see that on a Freedom Star map. There are other new lands that come up all throughout the whole world. As I mentioned, the ones off of New Zealand, some that will be north, sort of north east of Hawaii, and so those are some of the new lands that I I do know are prophecy to come up after the time the changes during and after the time the changes.
+There is a ridge of land that is prophecy to come up, and the prophecy states that there'll be a freshwater lake that will be inside there. You can see that on a Freedom Star map. There are other new lands that come up all throughout the whole world. As I mentioned, the ones off of New Zealand, some that will be north, sort of north east of Hawaii, and so those are some of the new lands that I do know are prophecy to come up after the time the changes during and after the time the changes.
 
 [02:35:32] Art Bell:  
 All right, we'll squeeze one more in, I guess. East of the Rockies, you're on the air with Lori Toye. Hi.

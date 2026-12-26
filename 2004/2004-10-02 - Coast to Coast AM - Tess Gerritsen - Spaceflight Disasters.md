@@ -1642,7 +1642,7 @@ So what I was seeing in Hawaii were older people with Hansen's who'd had it for 
 Yes.
 
 [02:01:13] Tess Gerritsen:  
-And thousands of people with leprosy were taken on boats and just abandoned on the beach in Molokai, left to their own devices, pretty much to die of starvation. But there was a man, a Belgian priest named Father Damien. I think there's been a movie made of him, who decided that God had called him to serve the lepers in Hawaii. So he he came and established a colony and really did quite saintly work and ended up dying of the disease himself some years later.
+And thousands of people with leprosy were taken on boats and just abandoned on the beach in Molokai, left to their own devices, pretty much to die of starvation. But there was a man, a Belgian priest named Father Damien. I think there's been a movie made of him, who decided that God had called him to serve the lepers in Hawaii. So he came and established a colony and really did quite saintly work and ended up dying of the disease himself some years later.
 
 [02:01:44] Art Bell:  
 These in modern day, how is I don't know the first thing about leprosy. How it's spread by contact?

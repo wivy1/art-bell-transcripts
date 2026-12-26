@@ -750,7 +750,7 @@ So, do you think there's a chance that they can override these vetoes?
 Ah, that'd be a closer call, and my feeling would be many times not. Many times they would not override.
 
 [00:58:56] Caller 12 (Dale):  
-Well, he he wants to use the Harry Truman approach in 1996, and I think it's going to be very difficult for him to do so.
+Well, he wants to use the Harry Truman approach in 1996, and I think it's going to be very difficult for him to do so.
 
 [00:59:02] Art Bell:  
 All right, thank you. I'm calling what he's doing now the Fidel Castro approach: long, rambling, barely coherent, in my opinion, defenses of indefensible policies. That's what he did yesterday. It was a very, very poor answer to what all of you told the president on Tuesday. It just-it doesn't make sense. And I told you to be cautious when he came out and said he got the message. This is a president that can really talk that talk. But yesterday, after reflection, it was obvious he didn't get the message.
@@ -944,7 +944,7 @@ You're a real purist, huh? Well, look, enough were cleared out, sir, so that the
 Oh yeah, I it's I just want to see them get it together. And Newt Gingrich, you know, I yeah that gee whiz, man. I I kind of hope that we'd send a man into his position, but he's calling he's calling people names. I think he's got the wrong attitude for a position of power right now. He needs to focus in, get strength, and and focus on his agenda and go for it.
 
 [01:09:10] Art Bell:  
-Yeah, well, I feel differently about it. At least as far as his temperament is concerned, I actually like that. I actually like a little bomb throwing, and God knows Washington needs a few bombs thrown at it. And so does this president. So I I don't have a problem with it. I understand that as Speaker of the House, he's going to have to mellow out a little bit. But I'm sorry, I kind of like it.
+Yeah, well, I feel differently about it. At least as far as his temperament is concerned, I actually like that. I actually like a little bomb throwing, and God knows Washington needs a few bombs thrown at it. And so does this president. So I don't have a problem with it. I understand that as Speaker of the House, he's going to have to mellow out a little bit. But I'm sorry, I kind of like it.
 
 [01:09:33] Caller 15 (Rob):  
 Well, yeah, no, I can understand you guys. I know you're Republican. You got to be stoked. I would be too. Actually, I don't like to take any sides on that. I just want I want a good American man.
@@ -1299,7 +1299,7 @@ And well, I mentioned about what happened there.
 Right, and what did he remember?
 
 [01:23:01] Caller 21 (John Vasquez):  
-Well, he remembered the staff in a seal and Colonel. However, the formation, the mandatory formation, he had no knowledge of that. It seems to me he had repressed memories. Yeah. And I I told him what date, what time.
+Well, he remembered the staff in a seal and Colonel. However, the formation, the mandatory formation, he had no knowledge of that. It seems to me he had repressed memories. Yeah. And I told him what date, what time.
 
 [01:23:20] Art Bell:  
 Well, I guess listen, I've got to run, but there are going to be a lot of other people that they're going to be able to contact, and I think your story, ultimately, is verifiable. If it is so, it should be absolutely verifiable. It may take a little research. They may have to regress a few people, and free a few memories. But if it occurred, I would think that it would certainly be verifiable. On the toll-free line, you're on the air. Good morning.
@@ -1686,7 +1686,7 @@ How about that?
 So at least we know that there will be some good people in there working for working for America, as opposed to this horrid, horrid thing that seems to be out there, where people are concerned mainly about themselves and to heck with anybody that doesn't have what they have. And let's see. Also, I want to say probably the biggest favor. Now, I say this in all seriousness, tongue not anywhere. The biggest favor that the Republican Party could do President Clinton right now would be to push the agenda of the far, far right. Oh, I know. In Congress,
 
 [01:44:12] Art Bell:  
-I know, and and I absolutely don't want that done. There are lots of things in the middle that we can push, like a capital gains tax cut - reduction, rather - and a middle-class tax cut and maybe the line-item veto, and gee, I could think of a number of things that are considered in the center that we could do that he would probably want to veto that would be bad news for him to veto.
+I know, and I absolutely don't want that done. There are lots of things in the middle that we can push, like a capital gains tax cut - reduction, rather - and a middle-class tax cut and maybe the line-item veto, and gee, I could think of a number of things that are considered in the center that we could do that he would probably want to veto that would be bad news for him to veto.
 
 [01:44:41] Caller 29 (Bill):  
 Well, sure. Let me tell you though, I don't think he would veto a capital gains tax cut.
@@ -1779,7 +1779,7 @@ And it is the best talk show of all time.
 Ah, that's kind of you.
 
 [01:49:37] Caller 30 (the Representative Republic):  
-This has got to be the best. I I appreciate being able to talk with Mister Bell. But Mister Bell, I made a prediction. Do you remember the prediction that I made?
+This has got to be the best. I appreciate being able to talk with Mister Bell. But Mister Bell, I made a prediction. Do you remember the prediction that I made?
 
 [01:49:46] Art Bell:  
 Not exactly.
@@ -3016,7 +3016,7 @@ Tallyho, everybody, and good morning. Yes, I know I don't give it out enough. Le
 [02:49:50] Art Bell:  
 “Hey, Art, the best thing that could have happened did. Bill Clinton was elected to the presidency. Was this planned all along by the Republicans, so as to get control of the House and Senate? If so, this will go down into political history as a new strategy. Way to go! We've got it going our way now.” Doug, in Portland, Oregon. Thank you, Doug.
 
-Well, I never thought of it that way. I suppose we could claim it as a a great strategy, but I don't think that it was. And if it was, it was a strategic couple of years of great suffering. On the toll-free line, you're on the air. Hi.
+Well, I never thought of it that way. I suppose we could claim it as a great strategy, but I don't think that it was. And if it was, it was a strategic couple of years of great suffering. On the toll-free line, you're on the air. Hi.
 
 [02:50:32] Caller 50 (Larry):  
 Hello, Art.

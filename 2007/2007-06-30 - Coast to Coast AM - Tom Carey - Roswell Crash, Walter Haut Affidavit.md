@@ -668,10 +668,10 @@ That one we have. How long it lasted or how long it lived is a matter of conject
 Well, either way, if if if this is true, then through various means, including autopsy, and a lot more, we know an awful lot about these beings.
 
 [01:16:15] Tom Carey:  
-Well, we know we know what they looked like. We know where they were taken. In fact, one of the witnesses at the site, this is before it was removed to the hospital. His family asked him, "Well, did it talk to you? Did it speak to you?" And he said yes. But in my head, you know, he didn't say anything about mental telepathy or anything like that. He he just said that the being talked to him in his head, and that that it told him not to worry, that it was all right, that there was nothing that he could do, that you know, he was he he was accepting his fate, something like that.
+Well, we know we know what they looked like. We know where they were taken. In fact, one of the witnesses at the site, this is before it was removed to the hospital. His family asked him, "Well, did it talk to you? Did it speak to you?" And he said yes. But in my head, you know, he didn't say anything about mental telepathy or anything like that. He just said that the being talked to him in his head, and that that it told him not to worry, that it was all right, that there was nothing that he could do, that you know, he was he he was accepting his fate, something like that.
 
 [01:16:54] Art Bell:  
-God. In other words, he he knew he was going to die.
+God. In other words, he knew he was going to die.
 
 [01:17:01] Tom Carey:  
 Well, that he wouldn't get back to where he came from. That he was more or less stuck, and but that he accepted it and not to worry.
@@ -857,7 +857,7 @@ No, no. The only thing that we're aware of is what the one witness was able to c
 And that was it. That the creature was aware of its fate.
 
 [01:38:11] Tom Carey:  
-Yes, and he he was trying to to calm, you know, to ease the concern of the, you know, the person that was out there, the city official, and he said, you know, don't worry, you know, there's nothing you can do. I accept what's happened.
+Yes, and he was trying to to calm, you know, to ease the concern of the, you know, the person that was out there, the city official, and he said, you know, don't worry, you know, there's nothing you can do. I accept what's happened.
 
 [01:38:31] Art Bell:  
 And can you name this person?
@@ -1295,7 +1295,7 @@ Oh, absolutely, absolutely. He was a stand-up guy. I mean, none of those men, no
 And is there anything your dad told you you haven't made public?
 
 [02:06:54] Caller 8 (John):  
-Ah, he he told me pretty much what Walter Haut had said. Walter and and my dad were were friends, good friends, and and Walter had told my dad about the bodies and about what he had seen, and my dad told me about that.
+Ah, he told me pretty much what Walter Haut had said. Walter and and my dad were were friends, good friends, and and Walter had told my dad about the bodies and about what he had seen, and my dad told me about that.
 
 [02:07:09] Art Bell:  
 Wow!

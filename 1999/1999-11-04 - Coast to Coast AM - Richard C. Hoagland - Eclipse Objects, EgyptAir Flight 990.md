@@ -116,7 +116,7 @@ Well, that's the latest. That's a different meteor stream, and those. If you're 
 Now, why would they be calling up the guard?
 
 [00:13:06] Richard C. Hoagland:  
-Including in Washington, it turns out that they have these annual drills, and they bring in people from around the country to to train with other units and other guard guard divisions.
+Including in Washington, it turns out that they have these annual drills, and they bring in people from around the country to train with other units and other guard guard divisions.
 
 [00:13:21] Art Bell:  
 I know, but they also, Richard, before every war, we have, you know, they always have deployments to those particular hotspot areas, and they say, "Oh, this has been planned for two and a half years now, Operation So and So."

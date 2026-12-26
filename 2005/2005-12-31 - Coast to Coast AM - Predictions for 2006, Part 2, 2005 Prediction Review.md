@@ -3460,7 +3460,7 @@ So you've called what large dairies or what?
 Well, I called like the 800 numbers on-I won't say it on the air-but a couple of huge, you know, bulk warehouse wholesale guys. That's cool. And you know who they are, and they know who they are, and they say they're protecting the vendor. Now, go for that one.
 
 [02:25:43] Art Bell:  
-Well, there are all kinds of legal things, so maybe that's it, or maybe the cows really are proprietary. Well, BSE in milk-that's-that's pretty bad, all right. East of the Rockies, you're on the air. Hello.
+Well, there are all kinds of legal things, so maybe that's it, or maybe the cows really are proprietary. Well, BSE in milk-that's pretty bad, all right. East of the Rockies, you're on the air. Hello.
 
 [02:26:02] Caller 66:  
 Yes, Art.

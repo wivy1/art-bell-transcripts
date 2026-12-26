@@ -221,7 +221,7 @@ With about the same percentage of accuracy that I discussed earlier, yes.
 My, my, my! I've got a fax here from a listener. Please ask these gentlemen to speak about the episode they experienced when they were still active within their military unit. The episode involved eight objects entering the U.S. airspace, followed by one more type of an open airship. This story is both amazing and amusing. Gone in Peoria, Illinois.
 
 [00:31:16] Lyn Buchanan:  
-This was called the the Great Christmas Attack. At one point, we got a someone called up to DIA, and had DIA call tasking to us. Ed Dames was the monitor on this, and one by one we remote viewed. Everyone was in on this except Ted, who is is very prone to lead the viewers, and we were we were sort of doing it just just to to you know show what can happen. The first viewer went in. We got all of this on tape, by the way. The first viewer went in and started giving just simple, you know, there are are live beings here. There are eight objects in in front of a an open aired vehicle and so forth. By the last viewer, by the time of the last viewer, which was me, I was describing runners instead of wheels and drawing a thing, you know, drawing the sleigh runners. I was describing bells jingling and that the pilot's uniform was red with white fuzzy trim. And when I went into the session and sat down, Ed told me that you know all the viewers supposed to get his numbers. He told me that we are experiencing an attack from over the North Pole with open aired helicopters, which are coming down over the northern Canadian border. And what we're trying to do here is to find out their exact location and exactly what their targets are, and so forth. And finally, at one point, I just said something about the the pilot is speaking into his radio, saying " ho ho ho," and that's about the time. I think when I said that, everyone else who was in the monitor room where the TV monitor was laughed so loud that you could hear them through the walls, and that's about the time that Ed caught on to, to the to the Great Christmas Attack.
+This was called the the Great Christmas Attack. At one point, we got a someone called up to DIA, and had DIA call tasking to us. Ed Dames was the monitor on this, and one by one we remote viewed. Everyone was in on this except Ted, who is is very prone to lead the viewers, and we were we were sort of doing it just just to to you know show what can happen. The first viewer went in. We got all of this on tape, by the way. The first viewer went in and started giving just simple, you know, there are are live beings here. There are eight objects in in front of a an open aired vehicle and so forth. By the last viewer, by the time of the last viewer, which was me, I was describing runners instead of wheels and drawing a thing, you know, drawing the sleigh runners. I was describing bells jingling and that the pilot's uniform was red with white fuzzy trim. And when I went into the session and sat down, Ed told me that you know all the viewers supposed to get his numbers. He told me that we are experiencing an attack from over the North Pole with open aired helicopters, which are coming down over the northern Canadian border. And what we're trying to do here is to find out their exact location and exactly what their targets are, and so forth. And finally, at one point, I just said something about the pilot is speaking into his radio, saying " ho ho ho," and that's about the time. I think when I said that, everyone else who was in the monitor room where the TV monitor was laughed so loud that you could hear them through the walls, and that's about the time that Ed caught on to, to the to the Great Christmas Attack.
 
 [00:33:59] Art Bell:  
 So all moments in Stargate were not serious, dire moments. You guys had some fun.
@@ -410,7 +410,7 @@ That's actually not completely correct, and it's no fault of Joe's because they 
 Okay.
 
 [00:50:18] Paul H. Smith:  
-However, that wasn't his primary function. He was indeed more an analyst, a tasker, managing training and stuff. You know, he did. He he he was kind of a jack of all trades in that regard. He wasn't hired primarily as remote viewer, and only under exceptional circumstances did he do that. But he did indeed did do some operational remote viewing.
+However, that wasn't his primary function. He was indeed more an analyst, a tasker, managing training and stuff. You know, he did. He was kind of a jack of all trades in that regard. He wasn't hired primarily as remote viewer, and only under exceptional circumstances did he do that. But he did indeed did do some operational remote viewing.
 
 [00:50:40] Lyn Buchanan:  
 I got that he did one, didn't he? Oh,
@@ -479,7 +479,7 @@ As it stands, he's basically a magician, a sleight of hand and sleight of mind. 
 So forth. Okay, but if yes, but if if the controls were set up independently from Mr. Randi, then he wouldn't participate. That's and so that's why he wouldn't come on the program.
 
 [00:55:35] Joseph McMoneagle:  
-Sure, right. This is Joe. I'd like to to say something about that. He he doesn't accept the current scientific controls that have been verified, proven, and used across nine to eleven labs in the world, and so he's not hardly going to come on your show, Art, and and establish a valid or reasonable protocol and allow someone to attempt to do the remote viewing. So I have to support Ed in in in this because he he really hasn't been proffered the opportunity to demonstrate under an appropriate protocol.
+Sure, right. This is Joe. I'd like to to say something about that. He doesn't accept the current scientific controls that have been verified, proven, and used across nine to eleven labs in the world, and so he's not hardly going to come on your show, Art, and and establish a valid or reasonable protocol and allow someone to attempt to do the remote viewing. So I have to support Ed in in in this because he really hasn't been proffered the opportunity to demonstrate under an appropriate protocol.
 
 [00:56:11] Art Bell:  
 Well, basically, the Amazing Randi wrote back to me and said, "I won't come on your program because I can't be in the studio with you." Well, either is Ed Dames. He's on the phone. He said further, CNN has made yourself and myself an offer to do a weekly program. It is true. CNN has approached me and has approached Randi to do a kind of point-counterpoint program, and I feel it would it would water down that program, and so I don't want to come on your show. All reasons that I considered unreasonable in terms of trying to set something up to to really meet this challenge.
@@ -596,7 +596,7 @@ Absolutely. This this is Joe. I would have to underscore what Lyn said and agree
 Paul,
 
 [01:13:38] Paul H. Smith:  
-Yeah, I I'm actually a Mormon, and some people ask, well, has this affected your beliefs, you know, negatively? And in fact, it's done just the opposite. It's strengthened my beliefs and a lot of the the principles that I've learned growing up, and it's amazing how it all dovetails with things that you've learned and or always knew somehow,
+Yeah, I I'm actually a Mormon, and some people ask, well, has this affected your beliefs, you know, negatively? And in fact, it's done just the opposite. It's strengthened my beliefs and a lot of the principles that I've learned growing up, and it's amazing how it all dovetails with things that you've learned and or always knew somehow,
 
 [01:14:05] Art Bell:  
 You know. It's eerie listening to the three of you agree like this. All right,
@@ -854,7 +854,7 @@ Well, dangerous to the psyche of the remote viewer. In other words, that you mig
 This is Lyn. Can I jump in here for a second? Yes. For each person, when you establish a sort of contact between your conscious and subconscious mind, sometimes there are things that your subconscious and conscious have been waiting for 20 years to say to each other. And there's a period of time, generally, when a person gets very sensitive, very reactive to things, fly off the handle easily, and so forth. But that gets over with. Any real danger that comes to a person, I think, is basically caused by the fact that the subconscious is harboring a danger that is then let loose. I have never had any, or even actually known any person who has had a remote viewing session where the session itself or the target itself had a had a danger to the viewer. I think what you carry into the learning process for remote viewing may be a danger to you, but that danger has been there all along anyway.
 
 [01:40:20] Joseph McMoneagle:  
-I I'd like to add something to that, Lyn. I I this is Joe. I I agree with what Lyn and Paula both said. I've never had a bad experience in remote viewing, but I would like to underscore the fact that this is a very interesting experience: remote viewing or being psychic. And there are a lot of people that that are on the edge to start with, and when they're exposed to the changes, the rather radical changes in their beliefs or their constructs, it can be very undermining or damaging to the psyche. And there is evidence that a lot of people do sort of step off the edge and lose touch with reality. In other words, they become pretty much involved or are caught up in the the irrationality of it, or the they lose their stability or their ability to deal skeptically with the material and
+I I'd like to add something to that, Lyn. I I this is Joe. I I agree with what Lyn and Paula both said. I've never had a bad experience in remote viewing, but I would like to underscore the fact that this is a very interesting experience: remote viewing or being psychic. And there are a lot of people that that are on the edge to start with, and when they're exposed to the changes, the rather radical changes in their beliefs or their constructs, it can be very undermining or damaging to the psyche. And there is evidence that a lot of people do sort of step off the edge and lose touch with reality. In other words, they become pretty much involved or are caught up in the irrationality of it, or the they lose their stability or their ability to deal skeptically with the material and
 
 [01:41:18] Art Bell:  
 What's going on. Have any of you, while remote viewing any target, ever sensed or felt or understood there was another remote viewer in the area, so to speak? In other words, met another remote viewer.
@@ -1172,7 +1172,7 @@ This is Joe. It's I. I always tell people that if you if you wanted me to sell m
 I guess. Yeah, that's a good answer. That's really a good answer. All right. Well, we're about out of time. Anybody want to issue any final words here? I, of course would love to have you all back at some future point. But any any final words for the American audience that is intensely interested in this whole thing you've been doing?
 
 [02:10:33] Paul H. Smith:  
-Well, this is Paul. It sounds like somebody else wants to say something too, but I think this is a very exciting process. I think it's a very exciting time to be involved in this, and and I'm glad that people are interested. That kind of vindicates what we were doing in secret for so many years. So I encourage people to develop an interest in it and explore it and find out about it.
+Well, this is Paul. It sounds like somebody else wants to say something too, but I think this is a very exciting process. I think it's a very exciting time to be involved in this, and I'm glad that people are interested. That kind of vindicates what we were doing in secret for so many years. So I encourage people to develop an interest in it and explore it and find out about it.
 
 [02:10:54] Art Bell:  
 So in other words, go ahead, folks. If you're interested, follow it.
@@ -1184,7 +1184,7 @@ Yes, that's right.
 Joe.
 
 [02:10:58] Joseph McMoneagle:  
-This is Joe. Can I? I just want to add one thing before I get off here. I would encourage people to retain their skepticism and to ask questions, it's okay to challenge whoever's doing this and and have them explain or open to review and criticism what exactly it is that they're doing. That's where knowledge is developed and it's how we decide whether something is truly valid or not. So I would encourage continued interest, but to be skeptical and ask questions.
+This is Joe. Can I? I just want to add one thing before I get off here. I would encourage people to retain their skepticism and to ask questions, it's okay to challenge whoever's doing this and have them explain or open to review and criticism what exactly it is that they're doing. That's where knowledge is developed and it's how we decide whether something is truly valid or not. So I would encourage continued interest, but to be skeptical and ask questions.
 
 [02:11:28] Art Bell:  
 Well, you know, somebody might likely say, and we've only got a few seconds. All right, I want an instant demonstration. You know, Art's holding up something. Tell us what it is. That is not the kind of thing that remote viewing lends itself toward, is it?
@@ -1943,7 +1943,7 @@ Okay. I was wondering. Ah, during your research in the Stargate program, did you
 The Ganzfeld, Ganzfeld experiments. Yeah. We had we had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of whatever worked to collect information. Now we tried some Ganzfeld work, and and it worked about the same as as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV. Okay,
 
 [02:59:42] Caller 10 (Aaron):  
-Hyman. He he was on the panel, the evaluation panel.
+Hyman. He was on the panel, the evaluation panel.
 
 [02:59:46] Lyn Buchanan:  
 Right.

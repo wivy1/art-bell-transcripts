@@ -10,7 +10,7 @@ All right, now a quick fax. Art, we've lived in the Phoenix area, known as the V
  People are moving here from every corner of the country. They have a tendency to bring with them habits, lifestyles of wherever they came from. Some of them tend to bring things like plants not indigenous to the desert Southwest. In the earlier days, if you have sinus problems or asthma or allergy-related conditions, you're advised to move to Arizona. Now, even if you've never had sinus problems, allergies, asthma, people develop them when they move here. I think that it's greatly due to the fact that we have far too many people in this area, which ecologically was never designed to support the mass population. We've got polluted air, auto exhaust, new types of pollens never known before here. We've covered much of the desert with concrete, so it's hotter, more humid. We've altered our weather here. The desert is a delicate balance of nature; can't survive this kind of abuse. People don't seem to get the fact that we're killing this once beautiful area. That's from Carol in Phoenix. Do you agree with that, Ken?
 
 [00:01:22] Ken Goddard:  
-Yeah, I I love the desert. That was my first duty assignment of the Riverside, San Bernardino County Sheriff's Department. I spent a lot of time out in the desert doing crime scene work, and early in the morning, there I don't think there's anything more beautiful than the desert. But it's so fragile, so easily destroyed.
+Yeah, I love the desert. That was my first duty assignment of the Riverside, San Bernardino County Sheriff's Department. I spent a lot of time out in the desert doing crime scene work, and early in the morning, there I don't think there's anything more beautiful than the desert. But it's so fragile, so easily destroyed.
 
 [00:01:40] Art Bell:  
 You know, you know where I am. I'm in a little place called Pahrump, Nevada, about 65 miles west of Las Vegas. Ah,
@@ -133,7 +133,7 @@ Yep.
 All right, and so that's a good thing to be donating to. And if you want to give out an address, go ahead. Well,
 
 [00:08:25] Ken Goddard:  
-I I don't have it here at the Fish Wildlife Foundation, Washington D.C. That would get there, but I'll mail you an address once I get back to work.
+I don't have it here at the Fish Wildlife Foundation, Washington D.C. That would get there, but I'll mail you an address once I get back to work.
 
 [00:08:34] Art Bell:  
 All right. The Fish Wildlife Foundation. All right, good enough. Let's take a few calls. Out east of the Rockies we go. You're on the air with Ken. Hi.
@@ -274,7 +274,7 @@ There, Bill Boy. You're a hard guy to get through to. Well,
 You got me anyway. Where are you?
 
 [00:13:04] Caller 4:  
-Okay, I'm in Springfield, Oregon. Yes, sir. And I've got a lot of family and friends that are in both county and state police up here. And boy, Ken Goddard, maybe 5% or less is is what all of these conspiracy theorists are relating to. But by golly, I I am glad you are down there because you guys are doing ballistics all these poachers and everything,
+Okay, I'm in Springfield, Oregon. Yes, sir. And I've got a lot of family and friends that are in both county and state police up here. And boy, Ken Goddard, maybe 5% or less is is what all of these conspiracy theorists are relating to. But by golly, I am glad you are down there because you guys are doing ballistics all these poachers and everything,
 
 [00:13:31] Ken Goddard:  
 Because we help the local folks around here.
@@ -471,7 +471,7 @@ Was. Yes, probably knowing some of the lethal types of disease vectors they had,
 That, you certainly want to destroy them. Suppose the virus was loose, and since I got such good ratings news today, we'll pick Phoenix, okay? A couple million people in Phoenix. Yeah. Now, now it's a couple of million people. Same same decision. It's
 
 [00:23:38] Ken Goddard:  
-It's a decision. Do you do you save the the larger and sacrifice the smaller? I mean, this is a this is a common decision at that level on all kinds of things. Do you do you look at individual people, their individual faces? Do you look at the remaining what two hundred and fifty million people in the United States?
+It's a decision. Do you do you save the larger and sacrifice the smaller? I mean, this is a this is a common decision at that level on all kinds of things. Do you do you look at individual people, their individual faces? Do you look at the remaining what two hundred and fifty million people in the United States?
 
 [00:23:59] Art Bell:  
 Well,
@@ -698,7 +698,7 @@ We try we we try to take our work seriously, but not ourselves seriously.
 Yeah, I wanted to make a couple of comments first. That that guy that that guy that hung up on with the whole occult thing. I don't know where he was going with it, but I'd like to give you my view on it. I think it's got a lot of you know it's got a. I've read quite a few books, you know, and there's a strong link between that and the New Age movement, you know, and it's pretty dangerous because the New Age movement, you know, it's a it's a rather positive thinking thing, you know, and it's rather addictive to a lot of people. All right,
 
 [00:33:44] Art Bell:  
-But again, that is kind of off topic, and that's that's why. And he even wandered further than that, so I don't see how that necessarily applies to something.
+But again, that is kind of off topic, and that's why. And he even wandered further than that, so I don't see how that necessarily applies to something.
 
 [00:33:51] Caller 9:  
 Well, I just wanted to make that small comment. But my my my the reason I started the call about an hour ago, right, was was the immortality thing. Oh yeah, oh yeah, immortality question. Is that
@@ -971,7 +971,7 @@ Yeah, yeah. And the guy that that died from it, his name was Vic Rail. He's a fa
 There's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, "Who cares?" Well, it
 
 [00:46:07] Caller 10 (Mark):  
-Sounds like there may be a 1, 3, 5% of the population that can develop an immunity. Also, I haven't heard that part yet. Yeah, well, I I don't know, but there were people up there, and and the health authorities and everything in Queensland, I know for sure because it was a big news item for several weeks. really did some heavy duty stuff. They were going around in biological suits and all kinds of stuff, trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it. Absolutely, that's scary. Yeah, it is scary.
+Sounds like there may be a 1, 3, 5% of the population that can develop an immunity. Also, I haven't heard that part yet. Yeah, well, I don't know, but there were people up there, and and the health authorities and everything in Queensland, I know for sure because it was a big news item for several weeks. really did some heavy duty stuff. They were going around in biological suits and all kinds of stuff, trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it. Absolutely, that's scary. Yeah, it is scary.
 
 [00:46:52] Art Bell:  
 All right, thank you very much for the call. It is, it is, it is frightening, and it's like Mother Nature is bad enough by herself. What I'm worried about is these guys working in these labs. Not like you, Ken.

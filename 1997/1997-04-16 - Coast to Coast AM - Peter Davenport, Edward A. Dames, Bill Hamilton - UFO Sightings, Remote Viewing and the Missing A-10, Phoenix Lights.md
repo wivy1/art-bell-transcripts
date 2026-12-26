@@ -419,7 +419,7 @@ And if we can believe our eyes, and I was born in Missouri, by the way. These ph
 All right, and you called his facility back to be sure that you weren't getting a hoax call, right?
 
 [00:47:17] Peter Davenport:  
-That is correct, and I had to work my way through their mechanical voicemail, and I'm quite satisfied that this individual is very sincere. He he sounded very technically skilled when he first called, and he knew what he was talking about.
+That is correct, and I had to work my way through their mechanical voicemail, and I'm quite satisfied that this individual is very sincere. He sounded very technically skilled when he first called, and he knew what he was talking about.
 
 [00:47:31] Art Bell:  
 All right, these images, you will see two of them, ladies and gentlemen, on my website, it's in the newest items, and just click on that. And the left-hand image is the optical image taken, and the right-hand image is the infrared picture taken of the same object. Now, there were five cameras or sensors, including radar, on the spacecraft. And Peter, you told me earlier that all five of them recorded the object. Is that correct?
@@ -539,7 +539,7 @@ Yes I do. Especially since a year ago at the 1-year anniversary, there was no no
 I I appreciate that's a very good point by the way, and I appreciate your call. I've got to agree with him, Peter. That you know what's going on just does not make any sense that I can fathom.
 
 [00:53:57] Peter Davenport:  
-That's my read on it too, Art. I am not a specialist in these matters, so all I can do is conjecture. But as this gentleman was just speaking, he he stimulated a thought in my mind, and that is, it makes me wonder whether something might be going on inside the mountain already, something that would cause them to lock it down until they get that that situation resolved inside the mountain. In view of this unfortunate situation with the A10, I don't think we know enough about what may be going on to really pass judgment.
+That's my read on it too, Art. I am not a specialist in these matters, so all I can do is conjecture. But as this gentleman was just speaking, he stimulated a thought in my mind, and that is, it makes me wonder whether something might be going on inside the mountain already, something that would cause them to lock it down until they get that that situation resolved inside the mountain. In view of this unfortunate situation with the A10, I don't think we know enough about what may be going on to really pass judgment.
 
 [00:54:34] Caller 5:  
 But we've been addressing the possibility of an external threat. I wonder if there's one inside the mountain.

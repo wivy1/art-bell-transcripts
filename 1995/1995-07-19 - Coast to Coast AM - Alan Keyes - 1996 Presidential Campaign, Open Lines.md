@@ -107,7 +107,7 @@ Now, do you mean the speech in New Hampshire?
 Yeah, I believe that's the one.
 
 [00:09:26] Alan Keyes:  
-Well, I think that the, the main thing that caught people was, was that I was articulating what a lot of people feel: that we have been dealing with our problems in this country for a long time, as if we could throw money at them, as if we could spend money on them, as if they were the result of economic factors and money problems.
+Well, I think that the main thing that caught people was, was that I was articulating what a lot of people feel: that we have been dealing with our problems in this country for a long time, as if we could throw money at them, as if we could spend money on them, as if they were the result of economic factors and money problems.
 
 And yet it's increasingly clear that those problems are related to phenomena that have at their root moral rather than material causes, mainly the collapse of the marriage-based family due to, I believe, the adoption of a corrupt concept of freedom that actually contradicts the moral and emotional attitudes that are needed to sustain family life. And so a lot of people have come to the conclusion that we don't have money problems, we have moral problems.
 
@@ -499,7 +499,7 @@ Bosnia could not be worse, but it is by the day. These Serbs are rolling over ev
 [00:56:30] Art Bell:  
 It's tragic and probably I shouldn't laugh, and I'm laughing not at the tragedy, which is awful. I'm laughing at the absolutely ridiculous, almost Keystone Cop-like response of the Clinton administration to this whole thing. Obviously, arm the Muslims, but even it's getting late for that. I mean, it's almost over. Get the UN the hell out of there, and then get out of the UN. That's what I would like to see happen.
 
-Susan Smith trial, Union, South Carolina. A bombshell piece of testimony yesterday. The, the ex-boyfriend of Susan Smith was on the stand, telling about their troubled love affair, and he said - this is Tom Findlay. I think he's a 28-year-old - said on the day of the murders, Susan Smith came to him and told him that she'd been having a sexual relationship with his father. Then, later - and as a matter of fact, he thought at that point she was suicidal - then later, she came back and told him no, she made up that story. A week before the murders, he had written her a letter in which he had said, in part, quote - there, saying to Susan - "There are some things about you that aren't suited for me. I don't want to be responsible for anyone else's children." End quote.
+Susan Smith trial, Union, South Carolina. A bombshell piece of testimony yesterday. The ex-boyfriend of Susan Smith was on the stand, telling about their troubled love affair, and he said - this is Tom Findlay. I think he's a 28-year-old - said on the day of the murders, Susan Smith came to him and told him that she'd been having a sexual relationship with his father. Then, later - and as a matter of fact, he thought at that point she was suicidal - then later, she came back and told him no, she made up that story. A week before the murders, he had written her a letter in which he had said, in part, quote - there, saying to Susan - "There are some things about you that aren't suited for me. I don't want to be responsible for anyone else's children." End quote.
 
 Now, if she is convicted, she, with a unanimous vote, faces the death penalty. And I've got the same question for you today I had yesterday. Susan Smith, I, you know, I think that anybody who would drown their own two children or kill their own children is arguably either at the time of the crime or still crazy as a loon. It was horrible. What happened was horrible, but you would have to be crazy to do that. I mean, you just have to be. And so, do we in this country - should we in this country execute crazy people? You think she was crazy when she committed those crimes? Well, I think a lot of you are going to say yes. And so then the next question is: Should we execute crazy people in this country?
 
@@ -1612,7 +1612,7 @@ You're probably right, sir. Thank you. I do. I've got a... It's not a real grena
 
 I remember. I'm hesitant to tell this story, but I will. Back in the days when I worked for KDWN in Las Vegas, one day I brought my grenade in, and they were doing a two-person talk show there, and I, I almost can't even remember who the two were. At any rate, I just slid the studio door open, and I rolled this grenade into the room. You know, kind of went tumbling over and over, and came to rest on the floor right in front of the both of them, and it really did elicit quite a reaction. I, I, I really, of course, you don't play those kind of practical jokes anymore. But I did do that, and I've done actually worse.
 
-I have a sad, sick propensity for enjoying practical jokes, though. Believe me, I've had enough played on me, so there's been proper vengeance. I'm sure. No, I I never never will forget that. Actually, the expression on their faces-well, it just can't. There's not a word picture in radio that can convey it properly. But when you're a talk show host and you see a grenade rolling across your floor, it was really pretty dirty trick.
+I have a sad, sick propensity for enjoying practical jokes, though. Believe me, I've had enough played on me, so there's been proper vengeance. I'm sure. No, I never never will forget that. Actually, the expression on their faces-well, it just can't. There's not a word picture in radio that can convey it properly. But when you're a talk show host and you see a grenade rolling across your floor, it was really pretty dirty trick.
 
 East of the Rockies, you're on the air.
 
@@ -1977,7 +1977,7 @@ Well, I'm sure she was coached. I'm sure, sir, she was coached for her testimony
 It looked as though she was either bribed or threatened to give that testimony. Just watching her face and listening to her voice, it just did not look like it was something which had happened to her.
 
 [02:26:22] Art Bell:  
-Well, that's a fair assessment, and yours. I I don't know if I agree with it.
+Well, that's a fair assessment, and yours. I don't know if I agree with it.
 
 [02:26:26] Caller 19:  
 Thank you, Mike.
@@ -2816,7 +2816,7 @@ How? What do you do for fun in Ivins?
 All for fun. Well, mostly some yard work once in a while.
 
 [03:01:27] Art Bell:  
-Yard work. Actually, you know, it's funny as you get older, yard work actually does get to be fun, and that's how you know you're getting older because when you were younger, oh man, we're talking serious drudgery here. I I used to have a lawn so big, sir, and I had a good mower. I had a lawn so big that when I finished mowing was time to start on the first piece again. There you go. Yeah, that's great. Endless lawn. All right. Well, listen. Thank you very much, and KDXU for sending you along. I did. I. You know that's horrible. I mean, it's horrible. A lawn so big that even going out and spending like an hour and a half, two hours a day, doing nothing but cutting lawn, by the time you're done, it's time to start on the first thing again. So it's like a never-ending situation. I used to pray for cold weather.
+Yard work. Actually, you know, it's funny as you get older, yard work actually does get to be fun, and that's how you know you're getting older because when you were younger, oh man, we're talking serious drudgery here. I used to have a lawn so big, sir, and I had a good mower. I had a lawn so big that when I finished mowing was time to start on the first piece again. There you go. Yeah, that's great. Endless lawn. All right. Well, listen. Thank you very much, and KDXU for sending you along. I did. I. You know that's horrible. I mean, it's horrible. A lawn so big that even going out and spending like an hour and a half, two hours a day, doing nothing but cutting lawn, by the time you're done, it's time to start on the first thing again. So it's like a never-ending situation. I used to pray for cold weather.
 
 Anyway. Art, just spent the last half hour trying to call. Lots of busies. Think I'd rather try my chances getting through this way on fax. Couple things. I listened with great interest the other night to the interview with Ray Santilli. I thought he was eminently credible, a breath of fresh air in the UFO biz. With regard to that, and also Mr. Hoagland, since there are so many conspiracy theorists and so many theories, I wonder how you sort through it all and decide what you think is credible.
 
@@ -2919,7 +2919,7 @@ Uh huh.
 [03:07:37] Art Bell:  
 And he sent me as a present a work of art that he did. I mean, it was really so very good. I framed it. It's been hanging on my wall in my living room for some time now. It was tremendous. I can't describe it. I wouldn't do it justice, but suffice to say, this man has now moved to Las Vegas, and we talked the other day, and I again thanked him for this wonderful work of art.
 
-He's a commercial artist, and I told him about the book, and I said, you know, "Would you like to design a cover for the book?" And he said, "Well, heck yeah!" So he's going to design the cover for the book, and that's, that's how it's going to happen.
+He's a commercial artist, and I told him about the book, and I said, you know, "Would you like to design a cover for the book?" And he said, "Well, heck yeah!" So he's going to design the cover for the book, and that's how it's going to happen.
 
 [03:08:18] Caller 36:  
 Oh, can I say one more thing?

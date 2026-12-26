@@ -369,7 +369,7 @@ Yeah, it was- it was a real crazy, panicked flight.
 How far down the road going? I guess still going down the mountain, right? How far down the mountain did you get? How much further away from the scene did you get before you started talking about stopping and going back?
 
 [00:14:41] Mike Rogers:  
-Ah, not- probably not even a quarter of a mile. You know, we- me and Ken Peterson, who was sitting right next to me, the one sitting between Travis and I in the front seat of the truck, he was the next oldest to myself. He was only two years younger than me. He was 26. I was 28. And he was, like, the, the next oldest. Travis was actually four years younger than that.
+Ah, not- probably not even a quarter of a mile. You know, we- me and Ken Peterson, who was sitting right next to me, the one sitting between Travis and I in the front seat of the truck, he was the next oldest to myself. He was only two years younger than me. He was 26. I was 28. And he was, like, the next oldest. Travis was actually four years younger than that.
 
 But Ken and I both seemed to realize about the same time that, you know, here we are flying down the road like this. But it was- it was like as soon as I could see that it wasn't following us. As soon as you could tell from looking in the rearview mirror and the other guys looking back and it's not following us. Whatever it is, it's still way back there. We've got a quarter of a mile distance between us. In fact, in the trees, we've lost sight of it.
 
@@ -470,7 +470,7 @@ All right. Both of you stay right there.
 [00:20:54] Art Bell:  
 Stay planted, everybody. I've got guests, Mike Rogers, who was the crew chief, along with Travis Walton. Travis is also here, and we're talking about an incident that occurred, an abduction, the abduction of Travis Walton, as depicted in Fire in the Sky, and sometimes not as depicted in Fire in the Sky. In other words, we're getting the real story.
 
-Travis had already encountered the the vehicle, the craft, whatever it is you want to call it, and it had thrown a light on him, zapped him backwards, literally almost blowing him up. Mike and the rest of the guys had taken off down the hill. They were down the hill, as a matter of fact, about a quarter of a mile away. Finally decided to turn around and go go back and get Travis as soon as they calmed down after that truck careened down the hill. And they're just about to start back up, and we'll get to them in just a moment. Let me take care of the commercial continuity right now.
+Travis had already encountered the vehicle, the craft, whatever it is you want to call it, and it had thrown a light on him, zapped him backwards, literally almost blowing him up. Mike and the rest of the guys had taken off down the hill. They were down the hill, as a matter of fact, about a quarter of a mile away. Finally decided to turn around and go go back and get Travis as soon as they calmed down after that truck careened down the hill. And they're just about to start back up, and we'll get to them in just a moment. Let me take care of the commercial continuity right now.
 
 [00:22:05] Art Bell:  
 Back now with Mike Rogers and Travis Walton. Welcome back, both of you.
@@ -770,7 +770,7 @@ This is another composite character. In reality, there were two brothers. One's 
 
 In reality, one brother was very supportive because he believed this because he had had an experience himself a few years before that, where he had seen something fairly close range in the woods while he was hunting.
 
-The other brother was totally the opposite. He was hot mad. He was certain that that foul play was involved, that his brother had been murdered, and there were some confrontations between him and and us, the crew.
+The other brother was totally the opposite. He was hot mad. He was certain that that foul play was involved, that his brother had been murdered, and there were some confrontations between him and us, the crew.
 
 [00:38:06] Art Bell:  
 Well, I'm sorry to say it, but I can- I have sympathy with that. I mean, if somebody- by the way, you two, I've seen a craft myself, so I have a lot of sympathy with the story you're telling. But if you came back with a story that, "Sorry, your brother's gone, may, may be dead. We saw him hit. He looked like he was dead, and it was aliens." You know, that story's not going to go down real easily. Well,
@@ -863,7 +863,7 @@ See, and you know, in the movie, they made him look like Mister Friendly, and ev
 [00:42:28] Mike Rogers:  
 He- today he sort of looks like Mister Friendly, you know, 20 years later. But back at the time, he looked pretty stern, and he acted real stern, and he was very intimidating.
 
-And there was a-a little conference that went on before they started early in the morning. It was a-a Monday morning, and he-he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for the lie detector test, some of the guys, including myself, were feeling just a little bit uncertain. We we were a little bit afraid that just by the way this guy acted, the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
+And there was a little conference that went on before they started early in the morning. It was a-a Monday morning, and he-he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for the lie detector test, some of the guys, including myself, were feeling just a little bit uncertain. We we were a little bit afraid that just by the way this guy acted, the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
 
 [00:43:22] Art Bell:  
 Oh!
@@ -899,7 +899,7 @@ Yeah, and the inconclusive one, of course, was Allen Dalis, but not because he w
 He might have been afraid they were going to ask him something he didn't want to answer.
 
 [00:45:11] Mike Rogers:  
-Right. He-he was really on the spot and he was concerned about being in that position. And I guess that something happened. I never have heard the the complete explanation.
+Right. He-he was really on the spot and he was concerned about being in that position. And I guess that something happened. I never have heard the complete explanation.
 
 But you know, these lie detector tests, it's not just like they ask you a series of questions once. They actually go through it at least three and maybe four and even five times. The entire- Each test actually involves several series of questioning. Each series of questioning is pretty much identical, but but the whole thing altogether per person took two hours or more.
 
@@ -911,7 +911,7 @@ So, you know, you really get grilled, and so you don't you don't just go through
 
 So I I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in. Only those guys knew who was in order because we'd drawn straws among us to go, you know, in order.
 
-But once in there, he went ahead and and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job.
+But once in there, he went ahead and convinced me by talking to me that that he was on the up and up, that there was nothing, you know, going on here. He hadn't been bought off. He was just doing his job.
 
 [00:47:39] Art Bell:  
 He's going to give you an honest test.
@@ -1428,7 +1428,7 @@ All right. Right at the end of the movie, Mike, this is for you. They, they roll
 [01:10:45] Mike Rogers:  
 Well, there were only three of us that took these- this new series of tests.
 
-What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just, just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and, and he was trying to get Tracy to cease the- the movie to chop it off because he said that, you know, this, this whole thing is a hoax.
+What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just, just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and, and he was trying to get Tracy to cease the movie to chop it off because he said that, you know, this, this whole thing is a hoax.
 
 Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing.
 
@@ -1525,7 +1525,7 @@ Nothing like it? Wow. So what did you do, Mike? You heard he was back. You heard
 [01:17:54] Mike Rogers:  
 Well, obviously, I I wanted to get down there and see him, you know, but I wasn't able to do that for another couple of days more. It was it was like maybe three days before I was actually able to see him for the first time.
 
-And this is one area where where the movie Fire in the Sky actually got real simple. They they showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet and and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
+And this is one area where where the movie Fire in the Sky actually got real simple. They they showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
 
 [01:18:29] Art Bell:  
 That's right.

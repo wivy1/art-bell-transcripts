@@ -25,7 +25,7 @@ That's why I'm calling. My prediction for this year, Art, is is that NASA is goi
 Really? Is it going to be? You say somebody now? Is it going to be a shuttle? Do you know, or is it just going to be like an individual, say, on a spacewalk? Or
 
 [00:13:54] Caller 1 (Steve):  
-I would, my prediction is, it's just going to be an individual on a spacewalk working on something. I don't know if it's going to be NASA in particular or one of the organizations that's involved with NASA. But my prediction is that there's going to be somebody that is going to have some sort of accident. They're either let go, drifted away from the space station, read Read it out. They recover them. I don't know, but that's that's my prediction.
+I would, my prediction is, it's just going to be an individual on a spacewalk working on something. I don't know if it's going to be NASA in particular or one of the organizations that's involved with NASA. But my prediction is that there's going to be somebody that is going to have some sort of accident. They're either let go, drifted away from the space station, read Read it out. They recover them. I don't know, but that's my prediction.
 
 [00:14:19] Art Bell:  
 All right. It is now officially recorded as prediction number one. NASA loses somebody. All right. Thank you very much for the call and take care. That's an interesting way to begin. And I guess that certainly is possible. I know the astronauts wear kind of little backpacks, and if they were to drift away from the shuttle, unless it was too far and too fast, they could get back. But there would be a million ways to die in space, where, as they say, nobody can hear you scream. Wild card line, Billy in California, you are on the air.
@@ -109,7 +109,7 @@ It's a pleasure, Art, to speak with again. This is Mark from Kansas City. Hey. I
 Vaguely, just vaguely. I've got to be honest with you.
 
 [00:22:28] Caller 4 (Mark):  
-Yeah, it's okay. But anyway, my prediction for 2007 is: I've known it, I just knew it when the war started. That you know, being knowledgeable of the violence between the Sunnis, you know, the Turks and Kurds and the Shia, that it would be split up into three sections. And that's my prediction. Is this year they're going to to get peace there? They're going to work it out, and they're going to end up splitting it up into three sections and giving each group their own piece.
+Yeah, it's okay. But anyway, my prediction for 2007 is: I've known it, I just knew it when the war started. That you know, being knowledgeable of the violence between the Sunnis, you know, the Turks and Kurds and the Shia, that it would be split up into three sections. And that's my prediction. Is this year they're going to get peace there? They're going to work it out, and they're going to end up splitting it up into three sections and giving each group their own piece.
 
 [00:23:02] Art Bell:  
 Okay, so Iraq splits into three.
@@ -319,7 +319,7 @@ Well, I'm leaning more towards airspace for planes flying over America and China
 Okay. A big treaty with China.
 
 [00:35:34] Caller 8 (Pete):  
-Yeah, I'm thinking it's going to be an act of good faith, but but that's my prediction. Late, like November or December of next year.
+Yeah, I'm thinking it's going to be an act of good faith, but that's my prediction. Late, like November or December of next year.
 
 [00:35:43] Art Bell:  
 Done deal.
@@ -672,7 +672,7 @@ Wow, why?
 I don't know. I just do. I mean, we've had we've had a lot of them this year, right? I mean, you know, not just the crocodile hunter guy, but then the other stingray and the and the what was that? An alligator.
 
 [01:01:15] Art Bell:  
-Okay, but to be fair, you know, to be fair to the crocodile guy, you know, he he he wasn't really attacked by that thing. He sort of got in the way of it.
+Okay, but to be fair, you know, to be fair to the crocodile guy, you know, he wasn't really attacked by that thing. He sort of got in the way of it.
 
 [01:01:27] Caller 17 (Buddy):  
 Yeah. Well, I mean, okay, okay, but I mean, like we've seen a whole bunch of these kind of things, right, over this past year. I mean, this Year and last year, and I mean, just seems like we've seen more of these kind of animal things that we haven't really seen before. And I think.
@@ -1108,7 +1108,7 @@ That's already happened.
 [01:30:33] Caller 27 (Rob):  
 Yeah, I mean Fox News is 41, but I mean I'm talking like sort of the way that we think about the JFK conspiracy, where everybody kind of knows there's more to it, even if they disagree on the hows and whats. You know what I mean?
 
-But I think the way it's going to happen is either through the the release of a video. You know, CNN's kind of has to sue to get that Pentagon videos and never show a plane. Because I personally believe Flight 77 hit, but a lot of people don't believe that. I think it's either going to be that or a high level government whistleblower. And my feeling on that, it might be Rumsfeld because if you look at since he kind of got booted out, and they said it was kind of in a disrespectful way. If have you seen some of the comments he's made?
+But I think the way it's going to happen is either through the release of a video. You know, CNN's kind of has to sue to get that Pentagon videos and never show a plane. Because I personally believe Flight 77 hit, but a lot of people don't believe that. I think it's either going to be that or a high level government whistleblower. And my feeling on that, it might be Rumsfeld because if you look at since he kind of got booted out, and they said it was kind of in a disrespectful way. If have you seen some of the comments he's made?
 
 [01:31:16] Art Bell:  
 Oh, some yes,
@@ -2125,7 +2125,7 @@ You too.
 Right. Let's see if we can fit one more in, John, in Bonney Lake, Washington. You're on the air.
 
 [02:33:11] Caller 52 (John):  
-Hi, Art. My prediction is due to a dream and and to just like an inner ear hearing, like a spiritual inner ear hearing that this year, you know, two thousand seven, our troops in the Middle East are going to be put upon by a huge surprise attack, and that there's an aircraft carrier and its units that are going to be obliterated by something that's called a sunbird missile that the Iranians have.
+Hi, Art. My prediction is due to a dream and to just like an inner ear hearing, like a spiritual inner ear hearing that this year, you know, two thousand seven, our troops in the Middle East are going to be put upon by a huge surprise attack, and that there's an aircraft carrier and its units that are going to be obliterated by something that's called a sunbird missile that the Iranians have.
 
 [02:33:52] Art Bell:  
 Wow!

@@ -14,7 +14,7 @@ Good evening, Art. Good to be back.
 Great to have you on. Well, gee, where to begin? Since we last talked, of course, there was this incredible sighting in Illinois, and I had the officers on the air and very dramatic. And I guess you all got involved in that and sent some people out to Illinois.
 
 [00:03:22] Colm Kelleher:  
-Yeah, that was a very interesting case. We were really impressed with the way the guys got on your show, and and they were very articulate and exact in their descriptions of this very large crowd.
+Yeah, that was a very interesting case. We were really impressed with the way the guys got on your show, and they were very articulate and exact in their descriptions of this very large crowd.
 
 [00:03:36] Art Bell:  
 Pretty gutsy stuff, actually, for a cop.
@@ -88,7 +88,7 @@ Yeah. Either way, it's very very fast. The other thing that that seems to be puz
 Our military wouldn't do that. I mean, if it's a stealth aircraft and you're flying over populated areas of the U.S., albeit some of them sparsely, you wouldn't put blinding lights on the craft, would you?
 
 [00:09:58] Colm Kelleher:  
-Well, we have a problem with that. There's there really doesn't seem to be any logic if you're trying to keep a program secret to to have that sort of thing. And that is that has been a consistent feature of this of of these sightings. We have this this flight path that this object was in the air for we think about nine hours on that night, and the lights were, as I said, blazing. That that does seem to be inconsistent with some secret program. Now, the interesting thing about this was when the when the media got a hold of it, we think it was an unusually objective series of reportings that happened. We had a lot of reports in the local St. Louis, Missouri area on Fox TV. It showed reports on three consecutive nights. All those reports were just matter of fact reporting it, like any other news item. Then the L.A. Times did a story on it, which was objective.
+Well, we have a problem with that. There's there really doesn't seem to be any logic if you're trying to keep a program secret to have that sort of thing. And that is that has been a consistent feature of this of of these sightings. We have this this flight path that this object was in the air for we think about nine hours on that night, and the lights were, as I said, blazing. That that does seem to be inconsistent with some secret program. Now, the interesting thing about this was when the when the media got a hold of it, we think it was an unusually objective series of reportings that happened. We had a lot of reports in the local St. Louis, Missouri area on Fox TV. It showed reports on three consecutive nights. All those reports were just matter of fact reporting it, like any other news item. Then the L.A. Times did a story on it, which was objective.
 
 [00:11:00] Art Bell:  
 I understand. Even the Chicago Sun Times did one.
@@ -118,7 +118,7 @@ That's right.
 And here it comes. I I don't know. So let's flash forward now. Peter Gersten is in court down in California, and he did an FOIA request asking the government to come back and give any information it had on triangular craft, and the government came back. And first, the box you could actually see was checked. Yes, we have information. Then it was crossed out, and no was put there. And so Peter Gersten is in court in California, arguing a case, saying our government is being non-responsive, exhibiting bad faith. They've got look. In my opinion, and you can echo in if you want. This thing is absolutely in our skies. I've seen it. Millions have seen it. Policemen, airline pilots have seen it. It's in our skies. So either it's our own government's craft, or it's a craft from elsewhere, and our government knows about it. Either way, they're lying through their teeth.
 
 [00:13:39] Colm Kelleher:  
-Well, we we think from the numbers of calls that we've got in the last couple of weeks regarding this sighting, there's been a lot of activity in that area, even before the the night of January fifth and subsequent to the night of January fifth. Now, you mentioned this the the the court case, but one of the one of the recent calls that we got was from a lady who is very very articulate in how she described this thing, and she said that it was literally just over the treetops. It was She put it at about two to three hundred feet long, and it was literally just over the treetops. She actually started running because she thought it was going to crash. It was that low, and it this thing did a perfect swivel right over her head. In other words, it it it did a flat bank. It didn't bank like a seven four seven does by going on its side. It didn't seem to need any airlift whatsoever. It was. It seemed to to make the turn and then head over Lake Michigan. It was, according to her, an extraordinary maneuver without any sound whatsoever. But this thing was so low, she said that there were radio towers, smokestacks, you know, chimneys in the area that were about a hundred feet tall, she said this was this thing was a hazard, a safety hazard, and and it was flying so low that the slightest mistake could have caused it to crash.
+Well, we we think from the numbers of calls that we've got in the last couple of weeks regarding this sighting, there's been a lot of activity in that area, even before the the night of January fifth and subsequent to the night of January fifth. Now, you mentioned this the the the court case, but one of the one of the recent calls that we got was from a lady who is very very articulate in how she described this thing, and she said that it was literally just over the treetops. It was She put it at about two to three hundred feet long, and it was literally just over the treetops. She actually started running because she thought it was going to crash. It was that low, and it this thing did a perfect swivel right over her head. In other words, it it it did a flat bank. It didn't bank like a seven four seven does by going on its side. It didn't seem to need any airlift whatsoever. It was. It seemed to make the turn and then head over Lake Michigan. It was, according to her, an extraordinary maneuver without any sound whatsoever. But this thing was so low, she said that there were radio towers, smokestacks, you know, chimneys in the area that were about a hundred feet tall, she said this was this thing was a hazard, a safety hazard, and it was flying so low that the slightest mistake could have caused it to crash.
 
 [00:15:12] Art Bell:  
 Then, NIDS so far in this investigation has concluded. Have you concluded anything?
@@ -136,7 +136,7 @@ Yeah. well, it it there does seem to be a an inconsistency there with the way th
 I mean, if they do have it, they're flying it like idiots.
 
 [00:16:55] Colm Kelleher:  
-And they're also making absolutely no attempt to to hide it. It's a very interesting conundrum.
+And they're also making absolutely no attempt to hide it. It's a very interesting conundrum.
 
 [00:17:04] Art Bell:  
 Well, that's what you all are in business for at NIDS. Interesting conundrum.
@@ -214,13 +214,13 @@ This this event was the rancher spotted something very bright in the sky. It cam
 Yikes!
 
 [00:26:04] Colm Kelleher:  
-It was extremely reflective. You know, it was shaped almost exactly according to the rancher, like a sardine can, and it hovered about 50 feet from his head, initially he was looking at it as he sat there on the on the water trough. It then began to move in front of him, back and forth slowly, back and forth. He he had a couple of dogs and a couple of horses and some cattle in his vicinity, and he noticed that the dogs were holding this thing right in their eyes. In other words, that they were transfixed by it.
+It was extremely reflective. You know, it was shaped almost exactly according to the rancher, like a sardine can, and it hovered about 50 feet from his head, initially he was looking at it as he sat there on the on the water trough. It then began to move in front of him, back and forth slowly, back and forth. He had a couple of dogs and a couple of horses and some cattle in his vicinity, and he noticed that the dogs were holding this thing right in their eyes. In other words, that they were transfixed by it.
 
 [00:26:39] Art Bell:  
 Right.
 
 [00:26:40] Colm Kelleher:  
-The other animals were very restless, very nervous. The two the cattle and the horses, especially, were very nervous. But the object continued slowly going back and forth about thirty to forty feet, and then it would turn and and go back the same way.
+The other animals were very restless, very nervous. The two the cattle and the horses, especially, were very nervous. But the object continued slowly going back and forth about thirty to forty feet, and then it would turn and go back the same way.
 
 [00:26:56] Art Bell:  
 Holy smokes!
@@ -232,7 +232,7 @@ The rancher Decided to contact his wife so that he could get another another opi
 Right.
 
 [00:27:05] Colm Kelleher:  
-So we stood up to go into the house to to yell at her. Instantly, the thing shot right up into the air, almost quicker than his eye could follow it. It was just it went vertically right up above him. It reacted to his movement almost instantaneously, and it was gone within less than a second. It had it had moved out of his view. Now, the reason I'm talking about this is because one of the people at the SETI in the SETI group, a professor called Allen Tough, has proposed that if there was ever a civilization that was monitoring us, they would use what he would call small, smart probes. And this this object, in in our opinion,
+So we stood up to go into the house to yell at her. Instantly, the thing shot right up into the air, almost quicker than his eye could follow it. It was just it went vertically right up above him. It reacted to his movement almost instantaneously, and it was gone within less than a second. It had it had moved out of his view. Now, the reason I'm talking about this is because one of the people at the SETI in the SETI group, a professor called Allen Tough, has proposed that if there was ever a civilization that was monitoring us, they would use what he would call small, smart probes. And this this object, in in our opinion,
 
 [00:27:54] Art Bell:  
 Acted like a small, smart probe.
@@ -286,7 +286,7 @@ Well, we've got pretty reliable testimony, as I mentioned, going back to the 194
 Colm, as you know, Dr. Steven Greer has an organization that is trying to make contact with whatever it is that we're talking about here. Has NIDS done anything like that, or considered a project of that sort in actually trying to make initiate a contact? I know we talked about the mother and the child a little bit, and the fact they left the ranch for their safety. But other than that, have you given any thought to an attempt to initiate contact?
 
 [00:32:46] Colm Kelleher:  
-Well, one of the one of the things that we've noticed at on the ranch is that there's been a preponderance of events that are completely irreproducible. In other words, they happen only once, and that could be construed as a form of entrainment or even communication. So we have been grappling with the brainstorming, essentially, on the interpretation of a lot of these things. And one of the interpretations is, if if there's a group of people in observer mode and they're kept completely on their toes and they're always exposed to something new, that does constitute a form of entrainment or or communication.
+Well, one of the one of the things that we've noticed at on the ranch is that there's been a preponderance of events that are completely irreproducible. In other words, they happen only once, and that could be construed as a form of entrainment or even communication. So we have been grappling with the brainstorming, essentially, on the interpretation of a lot of these things. And one of the interpretations is, if there's a group of people in observer mode and they're kept completely on their toes and they're always exposed to something new, that does constitute a form of entrainment or or communication.
 
 [00:33:34] Art Bell:  
 Yes.
@@ -316,7 +316,7 @@ We're trying to get as many different reports as possible and try to investigate
 Sure.
 
 [00:36:36] Colm Kelleher:  
-But the bigger the the database that we have and the more experience that we have from the from the calls that we get,
+But the bigger the database that we have and the more experience that we have from the from the calls that we get,
 
 [00:36:43] Art Bell:  
 The closer. Better
@@ -681,7 +681,7 @@ And his name is Doctor Sadwin, and he was the chief of neuropsychiatry at Gradua
 Sure.
 
 [01:10:12] Matthew Alper:  
-And he wrote me. He sent me a whole package of pamphlets he had written on on brain on head trauma and brain trauma. That's his specialty. And he he said that's amazing. My friend told me about you, and he gave me he got me a copy of your book. And all my life I've been doing these cases with head injuries, and I find that you know I've always been fascinated. Why do these people, after they get banged in the head, you know, become suddenly religious? And so there there are a number of cases of this. As a matter of fact, are
+And he wrote me. He sent me a whole package of pamphlets he had written on on brain on head trauma and brain trauma. That's his specialty. And he said that's amazing. My friend told me about you, and he gave me he got me a copy of your book. And all my life I've been doing these cases with head injuries, and I find that you know I've always been fascinated. Why do these people, after they get banged in the head, you know, become suddenly religious? And so there there are a number of cases of this. As a matter of fact, are
 
 [01:10:44] Art Bell:  
 There are there any cases going the other way?
@@ -693,7 +693,7 @@ Honestly, that I've never heard of.
 There should be, shouldn't there?
 
 [01:10:49] Matthew Alper:  
-Sure, there. But see, there would be. It's just that it's not the kind of thing. It's not as evident. It's not something like a doctor would notice. There probably aren't too many people who've had like someone who is really religious in the house who got banged in the head and then like ran to the doctor and said, "My son, he doesn't pray anymore." But there are cases of someone gets knocked in the head and they have like a religious conversion. And a friend of mine just wrote me an email. my friend Tanya, saying how her son was in a car accident, and after the fact, he went through this fit for like a week where he was obsessively praying, and she would tell people, "My son, he's he's changed. There's something weird about him. He's not the same person." And they'd all say, "Well, it's good that he's praying. It's a miracle that he lived." So because of the way, so you know, the the the majority of society thinks, we don't take note of the other, you know, the other extreme, but there are examples of yes, where head trauma can can trigger the spiritual function and activate it.
+Sure, there. But see, there would be. It's just that it's not the kind of thing. It's not as evident. It's not something like a doctor would notice. There probably aren't too many people who've had like someone who is really religious in the house who got banged in the head and then like ran to the doctor and said, "My son, he doesn't pray anymore." But there are cases of someone gets knocked in the head and they have like a religious conversion. And a friend of mine just wrote me an email. my friend Tanya, saying how her son was in a car accident, and after the fact, he went through this fit for like a week where he was obsessively praying, and she would tell people, "My son, he's he's changed. There's something weird about him. He's not the same person." And they'd all say, "Well, it's good that he's praying. It's a miracle that he lived." So because of the way, so you know, the majority of society thinks, we don't take note of the other, you know, the other extreme, but there are examples of yes, where head trauma can can trigger the spiritual function and activate it.
 
 [01:11:48] Art Bell:  
 What bothers me about your whole thesis is that it makes sense, and it rips at me because it makes sense. It just tears at me because it makes sense, and it rips at the fabric of what I believe. I mean, I really do have strong convictions. I'm not, I'm not a churchgoer. I don't go to church on Sunday, and I'm not even sure about the nature of God. But I surely believe there is a creator very strongly, and I am a spiritual person. And I believe
@@ -744,7 +744,7 @@ Okay.
 So that, like, when the body dies, there will be a part of you know me that will say, "Yep, here I am. I'm still Matthew."
 
 [01:13:28] Art Bell:  
-Well, there's there's an argument that says, " Look, we are electrical beings. You know we are. The neurons fire; it's electricity, my friend. And
+Well, there's an argument that says, " Look, we are electrical beings. You know we are. The neurons fire; it's electricity, my friend. And
 
 [01:13:39] Matthew Alper:  
 Right,
@@ -915,7 +915,7 @@ Yeah, yeah. We we could call it pink, or we could call it.
 No, but
 
 [01:22:44] Art Bell:  
-You know, it's it wouldn't matter what we called it. But but there is such a thing in the spectrum. Yes.
+You know, it's it wouldn't matter what we called it. But there is such a thing in the spectrum. Yes.
 
 [01:22:53] Matthew Alper:  
 Again, it's a human. It's a contrived term. I see where he's going. He's saying, well,
@@ -1035,7 +1035,7 @@ That's right. Why if there's one God, why would He create a race of beings that 
 Yeah, there are a lot of people killed in His
 
 [01:29:58] Matthew Alper:  
-Name. Mm-hmm. And that that-that's why I wrote this book, because not until we can recognize this as an inherent impulse in in us, will be will we be able to contain the more negative aspects of that influence. And that seems to be, you know, rampant discrimination and you know, hatred among peoples, and and leading to eventually, what we see time and time again, acts of genocide and war. And until we understand this impulse as exactly just that, and look at it from a rationalistic perspective, we're going to be an animal that continues to to barbarize one another.
+Name. Mm-hmm. And that that-that's why I wrote this book, because not until we can recognize this as an inherent impulse in in us, will be will we be able to contain the more negative aspects of that influence. And that seems to be, you know, rampant discrimination and you know, hatred among peoples, and and leading to eventually, what we see time and time again, acts of genocide and war. And until we understand this impulse as exactly just that, and look at it from a rationalistic perspective, we're going to be an animal that continues to barbarize one another.
 
 [01:30:40] Art Bell:  
 Do you believe that there are people who have parapsychological powers in their living brain? That do you believe that?
@@ -1074,7 +1074,7 @@ Okay, this is this should be like right up your alley. This is like you know, sc
 This man was an atheist.
 
 [01:34:34] Matthew Alper:  
-Well, he was no. He was actually he was an agnostic. He he he had no formed opinion in his beliefs. That's how he stated it. He had his first religious experience, his first contact with God. He felt the first presence of God in his life. And it's probably as much as it might be dormant in my own brain, or by the fact that my logical centers have overwhelmed it. If if I put on the same helmet and pointed it at that same place, I would have that that same experience. And I've even had experiences in my life during times of crisis or anxiety where I actually felt that draw of believing in something, and I felt it like a drug, like an like like like an opiate, you know, coming over me, and it was like, wow, what a sensation! And I thought to myself, wow, should I let myself go with this, or you know, and and given what I had known, I said, you know, I don't think I should because I don't want to go there. I'd rather I'd rather pull back, and I pulled myself away from that sensation. I said I resisted it. Now, a religious person would say I resisted God. Yes,
+Well, he was no. He was actually he was an agnostic. He had no formed opinion in his beliefs. That's how he stated it. He had his first religious experience, his first contact with God. He felt the first presence of God in his life. And it's probably as much as it might be dormant in my own brain, or by the fact that my logical centers have overwhelmed it. If I put on the same helmet and pointed it at that same place, I would have that that same experience. And I've even had experiences in my life during times of crisis or anxiety where I actually felt that draw of believing in something, and I felt it like a drug, like an like like like an opiate, you know, coming over me, and it was like, wow, what a sensation! And I thought to myself, wow, should I let myself go with this, or you know, and and given what I had known, I said, you know, I don't think I should because I don't want to go there. I'd rather I'd rather pull back, and I pulled myself away from that sensation. I said I resisted it. Now, a religious person would say I resisted God. Yes,
 
 [01:35:44] Art Bell:  
 That's what I was about to say. Are you sure? Since I mean, wouldn't science demand that you go ahead and cross that threshold so that you can logically dissemble it and?
@@ -1104,7 +1104,7 @@ They're totally junkies. Religion's the opiate of the masses. Sure, why let go?
 It has another important. This is kind of on the sidetrack, but it's a very important aspect. It has a societal function. In other words, if people believe there is a creator and that there is a life following this one in which you will be accountable for things you have done in this life, then you are to some degree your your actions and the way you interact with society is to some degree controlled. Correct.
 
 [01:37:29] Matthew Alper:  
-Yeah, it it has it's multi-purpose as are most of our cognitive traits. I think the predominant reason that we possess a spiritual function is to allow our species to cope with our awareness of death. We're the only self-conscious animal, and through that self-conscious awareness, we became the only animal aware of our own mortalities. That's why I believe was the was the strongest reason that prompted natural selection to to modify our brains in such a way. But it also is utilized to play a role in our social organization.
+Yeah, it it has it's multi-purpose as are most of our cognitive traits. I think the predominant reason that we possess a spiritual function is to allow our species to cope with our awareness of death. We're the only self-conscious animal, and through that self-conscious awareness, we became the only animal aware of our own mortalities. That's why I believe was the was the strongest reason that prompted natural selection to modify our brains in such a way. But it also is utilized to play a role in our social organization.
 
 [01:38:02] Art Bell:  
 Okay, but if Matthew Alper's book suddenly went to number one on the New York Times bestseller list, it was embraced suddenly by millions of people. Wouldn't we have a Mad Max society on our hands?
@@ -1967,7 +1967,7 @@ Yes. Hello. Am I on?
 Oh yes.
 
 [02:31:35] Caller 6:  
-Okay. Yeah, I've got a couple of observations. Curious though that when we're speaking about theists here, that we're looking at them as presumptive and as imposing assumptions upon the universe. But the reality is that everybody does that. And your guest this evening also has a metaphysical naturalism that he's presuming and casting upon all of the evidences, and casting upon all of his research, and casting upon all of the conversations that are going on right now. He has no way to prove his metaphysical positions and distinctives. He might talk about the inferential method. He might talk about the empirical method. But the fact is that even if you look at the empirical method itself, the empir the empirical method itself is not able to to prove itself because it's a metaphysical construct. The fact is we all approach life, we approach relationships, we approach our research and our studies, presupposing things about the universe. And I would argue that the reality of God is rational knowledge, and that all human beings possess that rational knowledge. Now the problem comes when we think about human sin and the biblical view of this is that human beings, in their ambition and in their autonomy in paradise, sought to arrest something from the Creator that wasn't theirs. They sought knowledge outside of the Creator and began to transpose that onto their own beings. When they did that, they began to think outside of the laws and outside of the ethics that God had given them. And so, what has happened now is that we have an arrogant, and sinful, and repressive nature. We don't want to fess up to the fact that we're sinners. We don't. We we live this doctrine of autonomy. We cast contempt upon the Creator and upon God, when deep down in our heart we know He exists. But in our bitterness and in our anguish of heart, and in our anger over death and our anger over broken relationships, we tend to squash Him and to put Him under our feet because we don't want to look at Him. And another thing too is it's really interesting. I mean, we're so finite and so small, just particles in the grand scheme of things, and to impose a naturalistic metaphysic upon the entire universe when we can't even see behind us when we're walking, when we lay down at night and we fall asleep and we're unconscious, and we have to lock our doors. We're so limited, and we have to understand those limitations.
+Okay. Yeah, I've got a couple of observations. Curious though that when we're speaking about theists here, that we're looking at them as presumptive and as imposing assumptions upon the universe. But the reality is that everybody does that. And your guest this evening also has a metaphysical naturalism that he's presuming and casting upon all of the evidences, and casting upon all of his research, and casting upon all of the conversations that are going on right now. He has no way to prove his metaphysical positions and distinctives. He might talk about the inferential method. He might talk about the empirical method. But the fact is that even if you look at the empirical method itself, the empir the empirical method itself is not able to prove itself because it's a metaphysical construct. The fact is we all approach life, we approach relationships, we approach our research and our studies, presupposing things about the universe. And I would argue that the reality of God is rational knowledge, and that all human beings possess that rational knowledge. Now the problem comes when we think about human sin and the biblical view of this is that human beings, in their ambition and in their autonomy in paradise, sought to arrest something from the Creator that wasn't theirs. They sought knowledge outside of the Creator and began to transpose that onto their own beings. When they did that, they began to think outside of the laws and outside of the ethics that God had given them. And so, what has happened now is that we have an arrogant, and sinful, and repressive nature. We don't want to fess up to the fact that we're sinners. We don't. We we live this doctrine of autonomy. We cast contempt upon the Creator and upon God, when deep down in our heart we know He exists. But in our bitterness and in our anguish of heart, and in our anger over death and our anger over broken relationships, we tend to squash Him and to put Him under our feet because we don't want to look at Him. And another thing too is it's really interesting. I mean, we're so finite and so small, just particles in the grand scheme of things, and to impose a naturalistic metaphysic upon the entire universe when we can't even see behind us when we're walking, when we lay down at night and we fall asleep and we're unconscious, and we have to lock our doors. We're so limited, and we have to understand those limitations.
 
 [02:34:32] Art Bell:  
 I think, though, Matthew is arguing there is not a grand scheme of things,
@@ -1988,7 +1988,7 @@ Let
 Me tell you, it's everything according to that naturalistic metaphysic. Let
 
 [02:35:00] Matthew Alper:  
-Me tell you, it's that natural-it's that naturalistic metaphysics you speak of, which provided us with these telephones that are allowing us to communicate, and the light that's lighting your home right now and heating it, and the and the science that provides you with health care, and all of these things that you're calling this metaphysics is actually not even a metaphysics. It's a very tangible thing. And if you want to know what I have faith in, I have faith that when I flip my light switch, that the lights are going to go on. It's not a it's not a metaphysics. It's a physical reality. And the fact that the same methodology that brought me electricity and computers and and and and space shuttles etc. Has provided me with brain scans that are showing that there are parts of the brain receptive to to religious you know language, and that there are parts of the brain that, if stimulated, which will which will fill us with a sense of the presence of God. It's that same methodology, and it's not a metaphysic.
+Me tell you, it's that natural-it's that naturalistic metaphysics you speak of, which provided us with these telephones that are allowing us to communicate, and the light that's lighting your home right now and heating it, and the and the science that provides you with health care, and all of these things that you're calling this metaphysics is actually not even a metaphysics. It's a very tangible thing. And if you want to know what I have faith in, I have faith that when I flip my light switch, that the lights are going to go on. It's not a it's not a metaphysics. It's a physical reality. And the fact that the same methodology that brought me electricity and computers and and and and space shuttles etc. Has provided me with brain scans that are showing that there are parts of the brain receptive to religious you know language, and that there are parts of the brain that, if stimulated, which will which will fill us with a sense of the presence of God. It's that same methodology, and it's not a metaphysic.
 
 [02:36:01] Art Bell:  
 And it's the same great unseen power that got us through Y2K. So when you throw your switch, it still goes on, Matthew.

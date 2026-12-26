@@ -1747,7 +1747,7 @@ This one was yeah with the condenser.
 Okay.
 
 [01:39:39] Barbara McBeath:  
-It's a child that it sounds like a child, and he he says either he cut my face or he touched my face, and he repeats that. This one really disturbs me. The child sounds very upset, and this voice is not looped. It repeats about six times.
+It's a child that it sounds like a child, and he says either he cut my face or he touched my face, and he repeats that. This one really disturbs me. The child sounds very upset, and this voice is not looped. It repeats about six times.
 
 [01:39:58] Art Bell:  
 So what you're going to hear is not a looped thing, which we do for clarity, so you can hear it several times normally. But it's going to be just repeated six times.

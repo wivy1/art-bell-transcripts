@@ -74,7 +74,7 @@ Well, yes, I had a very definite message in that book. The message, however, is 
 Well, there's no question about it. Oklahoma City was proof of that, and
 
 [00:12:31] William Pierce:  
-Well, not just Oklahoma City. The World Trade Center bombing, the the series of bombings by the Unabomber, all of this these three episodes have happened almost simultaneously. If you look at it from a long-range point of view, and it's unprecedented in American history.
+Well, not just Oklahoma City. The World Trade Center bombing, the series of bombings by the Unabomber, all of this these three episodes have happened almost simultaneously. If you look at it from a long-range point of view, and it's unprecedented in American history.
 
 [00:12:50] Art Bell:  
 Was your book prophetic or educational?

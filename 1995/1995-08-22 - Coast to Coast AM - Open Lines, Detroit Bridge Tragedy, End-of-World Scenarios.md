@@ -90,11 +90,11 @@ I mean, gun control is what you wanted to talk about, right?
 Mel Reynolds is one of the most vehement anti-gun people out there, and I'm just saying that in the history of Congress, if you look at Biaggi, he was a gun controller. He was later convicted, and old Tom Dodd of Connecticut was put out of Congress. I'm just drawing a correlation between some of the people that are vehemently gun control are, in a sense, some of the biggest criminals themselves.
 
 [00:27:14] Art Bell:  
-Yeah. All right. Well, that, you know. All right. I'll take that. It is true that it seems like people who preach constantly about morality are frequently themselves then the target of or convicted of something rather immoral. I mean, go back to remember all the, the troubles with television ministries and all the rest of it.
+Yeah. All right. Well, that, you know. All right. I'll take that. It is true that it seems like people who preach constantly about morality are frequently themselves then the target of or convicted of something rather immoral. I mean, go back to remember all the troubles with television ministries and all the rest of it.
 
 These guys who preach and preach and preach, and I've got to tell you, there's been a couple of instances in my own life. Naturally, I'm not going to name anybody, but I mean, people have been real preachy, preachy, preachy, preachy. You know, you've got to follow God's way, they'll say, and and it's almost annoying to be preached to the way some of them do.
 
-Very high and mighty on morals. I'll tell you, some of these people, and this is the truth, and I don't care whether you believe it or not, have turned out to be thieves, cokeheads. Low class. I mean, I just it it is the most. And I was the one who got preached to. I got preached to by these lowlifes. Turned out to be lowlifes. And you want to hear something even weirder? After they were caught stealing and and more, they kept on preaching. You know, preaching preaching to me. I I actually flipped my top at a situation a few years ago, which I won't go into. But you know, and not it's not necessary that I I do. I'm sure you take my meaning.
+Very high and mighty on morals. I'll tell you, some of these people, and this is the truth, and I don't care whether you believe it or not, have turned out to be thieves, cokeheads. Low class. I mean, I just it it is the most. And I was the one who got preached to. I got preached to by these lowlifes. Turned out to be lowlifes. And you want to hear something even weirder? After they were caught stealing and and more, they kept on preaching. You know, preaching preaching to me. I actually flipped my top at a situation a few years ago, which I won't go into. But you know, and not it's not necessary that I I do. I'm sure you take my meaning.
 
 So from that, in that spirit, I understand exactly what you were saying, sir. East of the Rockies, you're on the air.
 
@@ -175,7 +175,7 @@ It is, yes.
 And your telephone is still no better than it was two years ago.
 
 [00:31:40] Caller 3:  
-Well, well, Art, I I don't have time to hook up my real phone. I mean, it's a real phone, but it's - anyway. I just wanted to say that Chuck Harder has Stanton Friedman on. He's down at the Telford Hotel doing a seminar for the next couple of days about Roswell and so forth.
+Well, well, Art, I don't have time to hook up my real phone. I mean, it's a real phone, but it's - anyway. I just wanted to say that Chuck Harder has Stanton Friedman on. He's down at the Telford Hotel doing a seminar for the next couple of days about Roswell and so forth.
 
 [00:31:59] Art Bell:  
 Oh yes.
@@ -555,7 +555,7 @@ Yeah, well, you called him down on that. You know, that's you know, I think you'
 I agreed with him actually. I because I in my own personal life, this is the truth. A lot of very preachy people have turned out to be total bums.
 
 [00:53:04] Caller 7:  
-Right, right, and and you mentioned you you said it, humanity. I I don't want to attack you on that. I so you're number one in in Kansas City, boy. That's
+Right, right, and and you mentioned you you said it, humanity. I don't want to attack you on that. I so you're number one in in Kansas City, boy. That's
 
 [00:53:16] Art Bell:  
 I didn't say that. I don't know. That may or may not be true. I'll find out about that. I said I had the highest ratings at KCMO.
@@ -861,7 +861,7 @@ Then people started sending me stories of more child tragedies, you know, to mak
 
 And so, somebody sent me this, which I will now reread on the internet. It's very cynical, but here is how it reads. Comes from Missoula, Montana, by the way. Entitled "Forty Ways," and I'm not reading all forty. You can help destroy the Earth and hurry the quickening. People these days are constantly harping about the upcoming Armageddon. But when is the world finally going to end? Most people don't realize it can't happen without their help. Below are a few things that you can do to help end the world. Use motor oil to fertilize your lawn. Feed lead to pigeons. Vacation by your local polluted river. Serve chlorofluorocarbons as appetizers at your next party. Find the remaining woodland in your town and use it for kindling. Leave your car running all day. Drive to the bathroom. Spray your yard with DDT and not those other wimpy pesticides. Pour Agent Orange into local reservoirs to enhance flavor. Wear only polyester, never more than once. Become a megalomaniac and gain control of vast nuclear stockpiles. Use them. Dump your food leftovers into the recycling bin. Keep the bubonic plague virus around as a lovable, low-maintenance pet. Use at least 3 gallons of water for each tooth when brushing. Create an oil slick in your very own backyard for fun science experiments for the kids. Have thirty-seven children. Name them all Bill. Strangle a bald eagle. Spread Styrofoam balls all over your lawn for winter fun all year round. Email Al Gore petitioning to test nuclear arms above ground in major cities. Offer free cigarettes, alcohol, and drugs to all pregnant mothers, own at least forty-three television sets per person per household, and watch them all at once. Build a simple coal-burning power plant in your basement. Remove your catalytic converter and muffler; they simply ruin the fun. Aim X-ray machines at unsuspecting patients in dentists' office. Sunscreen - it's for wimps. Carve holes in the ozone layer; they make great gifts. Drive an M1A1 Abrams tank to work. Develop condominium complexes in beautiful Chernobyl. Develop a secret neurotoxin that makes females pray. Oh, pray! I can't read that one. I should have crossed that out. Work for the government. All right, end this. Aerosol hairspray can be used for a lot more than personal grooming. Putting up posters, cooking lubricant, antiperspirant, ant and roach killer, personal defense, and party favors. Burn your own garbage for fun and profit, and encase dead relatives in Lucite blocks. We hope these simple ideas will inspire you to create your own methods to drag this planet further into its grave. Remember, every person counts.
 
-Then you have to wonder what the other star system is going to say when it begins to get. Now they're probably still seeing Lucy, right? But eventually they are going to begin getting the O.J. Simpson trial, which continues later today, unless they decide that it shall not be so, and that that could happen. The judge threatened to take it off TV yesterday, saying the, the participants, the attorneys, were playing to the cameras. Gee, I haven't detected that. How about you guys playing to the cameras? What a charge! Anyway, the ruling next week on the Fuhrman tapes is going to be made.
+Then you have to wonder what the other star system is going to say when it begins to get. Now they're probably still seeing Lucy, right? But eventually they are going to begin getting the O.J. Simpson trial, which continues later today, unless they decide that it shall not be so, and that that could happen. The judge threatened to take it off TV yesterday, saying the participants, the attorneys, were playing to the cameras. Gee, I haven't detected that. How about you guys playing to the cameras? What a charge! Anyway, the ruling next week on the Fuhrman tapes is going to be made.
 
 Now I don't know whether I believe this one or not. I think not, but it's entitled "New Spin for Needle," and it shows a picture of the Seattle Space Needle from the air, you know, looking down on top of it, and it says the top of Seattle's Space Needle is painted to resemble the spinning wheel from the television game show Wheel of Fortune. The new look is intended to promote the show, which will be taping in Seattle. Now, is that a true or false story? And they actually show a picture of the Space Needle here, but you can't trust photographs anymore. Have you guys really done that? Is the Space Needle really painted to look like the Wheel of Fortune? It can't say it ain't so. Ah, and I'm just - I'm getting all kinds of faxes like this. Dear Art, Having been a citizen of this planet for a sizeable length of time, it amazes me how a species could be so intelligent yet so narrow-minded with regard to visitors from other planets. Most Earthlings, including yourself, assume that for interstellar travel, the aliens must be of superior intelligence. Is not possible that although more advanced in travel techniques, they might be far behind in other areas of knowledge. For instance, you are by far the best late night talk show host, but might not have the intelligence to become a great politician or a psychiatrist. Just a little late night snack to ponder on. Keep up the good work.
 
@@ -919,13 +919,13 @@ Yes.
 Then what's the big deal? What's going on?
 
 [01:20:35] Art Bell:  
-Well, I I don't know where it came from.
+Well, I don't know where it came from.
 
 [01:20:37] Caller 12:  
 You have listeners.
 
 [01:20:38] Art Bell:  
-Wait, no, just one, uno momento. Okay. I saw it, and I described it in very precise detail. Right. But for all I know, it came from Area 51 over the hill here. I I have no way of knowing that it came from another star system or dimension or I I know I don't know.
+Wait, no, just one, uno momento. Okay. I saw it, and I described it in very precise detail. Right. But for all I know, it came from Area 51 over the hill here. I have no way of knowing that it came from another star system or dimension or I I know I don't know.
 
 [01:20:57] Caller 12:  
 But you tried to explain it. Now, how would you like it if everybody just said to you, "I don't believe it"? How would you like that?
@@ -1289,7 +1289,7 @@ Okay.
 So. so what? Now there was no major extinction two million years ago of animal species on the planet. So why the difference?
 
 [01:37:44] Art Bell:  
-I I don't see. I'm sorry, I don't see how the asteroid or comet or anything else that's plowed into Mother Earth proves alien intervention. Now, now maybe I've missed something here.
+I don't see. I'm sorry, I don't see how the asteroid or comet or anything else that's plowed into Mother Earth proves alien intervention. Now, now maybe I've missed something here.
 
 [01:38:00] Caller 17 (Jim):  
 Yeah, yeah, the asteroid that killed the dinosaurs 65 million years ago was a large asteroid. This one is probably larger, but there were no major extinctions after this.
@@ -1649,7 +1649,7 @@ Look, I'm glad we got to hear from the sociopath from Kansas City. It sounds lik
 Ooh, he did sound sour.
 
 [02:00:11] Caller 23 (Radio Free America):  
-No, he's yeah, he but he he cracks me up. Hey, that Noah's Ark story quite interesting, especially your caller last night, who seems to know a little about what's going on over there and the sonic reading that he was talking about.
+No, he's yeah, he but he cracks me up. Hey, that Noah's Ark story quite interesting, especially your caller last night, who seems to know a little about what's going on over there and the sonic reading that he was talking about.
 
 [02:00:27] Art Bell:  
 Ah, that's why I let that call go on for a bit. That was a good call.
@@ -1699,7 +1699,7 @@ Yeah, I have a lot of empathy for you with the gentleman that called in and comp
 Oh yeah.
 
 [02:03:21] Caller 24:  
-I mean, hasn't he ever heard of inflation? You know, I I subscribe to Harper's. I pay like ten, twelve dollars a year. New Yorker. I pay like 33¢ in the issue. They've been in business for a hundred years. You're trying to put out something new. Yep. You know, what I wanted to talk to you about was, you know, the woman in Detroit.
+I mean, hasn't he ever heard of inflation? You know, I subscribe to Harper's. I pay like ten, twelve dollars a year. New Yorker. I pay like 33¢ in the issue. They've been in business for a hundred years. You're trying to put out something new. Yep. You know, what I wanted to talk to you about was, you know, the woman in Detroit.
 
 [02:03:46] Art Bell:  
 Yes.
@@ -1842,7 +1842,7 @@ No, I'm not.
 All right, Dusty. What do you know about this?
 
 [02:14:37] Caller 26 (Dusty):  
-Well, I I just picked up today's issue of the Tacoma News Tribune.
+Well, I just picked up today's issue of the Tacoma News Tribune.
 
 [02:14:42] Art Bell:  
 Yes, sir.
@@ -1896,7 +1896,7 @@ Yep.
 Oh God, it's true.
 
 [02:15:45] Caller 26 (Dusty):  
-Yeah. I I don't know. You you just can't tell with some of these people.
+Yeah. I don't know. You you just can't tell with some of these people.
 
 [02:15:50] Art Bell:  
 It's nearing the end, sir.
@@ -2033,7 +2033,7 @@ You know how you this is really going to see me reverent, but you know I believe
 I might have. You describe it.
 
 [02:19:46] Art Bell:  
-Somehow I I see that except Vanna White on top of the Space Needle. I mean it's a logical follow up to what they. So this really is real, huh?
+Somehow I see that except Vanna White on top of the Space Needle. I mean it's a logical follow up to what they. So this really is real, huh?
 
 [02:19:55] Caller 29:  
 Yeah. I at first I knew it was a wheel of fortune. I just found out tonight that it was. I all I could see was on the side was you know red, yellow, and you know other colors.
@@ -2396,7 +2396,7 @@ Thank you.
 You bet. See you later.
 
 [02:36:21] Art Bell:  
-You guys have got to see the, the Space Needle. I I would not have believed it, actually. Even seeing the photograph, I did not believe it, and it shows you how you can be in doubt about things. They sent me the photograph. I saw it. It's a Wheel of Fortune for real, painted on the entire top of the Space Needle, and it's one of those things you would expect to see, you know, doctored photograph. Ha ha ha! Isn't this funny art? It's real. I bet there's going to be a controversy in Seattle. Maybe we ought to have one here. I could do that. I could. I wonder if I could find somebody in favor of doing this and get somebody over on the other side. That'd make great debate, wouldn't it? West of the Rockies, you're on the air.
+You guys have got to see the, the Space Needle. I would not have believed it, actually. Even seeing the photograph, I did not believe it, and it shows you how you can be in doubt about things. They sent me the photograph. I saw it. It's a Wheel of Fortune for real, painted on the entire top of the Space Needle, and it's one of those things you would expect to see, you know, doctored photograph. Ha ha ha! Isn't this funny art? It's real. I bet there's going to be a controversy in Seattle. Maybe we ought to have one here. I could do that. I could. I wonder if I could find somebody in favor of doing this and get somebody over on the other side. That'd make great debate, wouldn't it? West of the Rockies, you're on the air.
 
 [02:37:15] Caller 34 (Steve):  
 Yes, Art. This is Steve calling from Tempe, Arizona.
@@ -2563,7 +2563,7 @@ Well, you're yeah, you're right there. I mean, I'm a I'm a nethead, so I'm on th
 How do you think the American public will absorb this information? It's a hell of a question. I mean, when they show it, if they just show it, what, what do you think will be the result?
 
 [02:44:24] Caller 36 (Dick):  
-Well, I I don't know because I'm I consider myself a reasonably intelligent human being, and for years the subject of UFOs was something that I never really thought about. You know, I thought, well, yeah, there probably are aliens. I don't know if they're coming or not. I saw so much of the tabloid stuff, and one night driving home from work, I happened upon your show, Dreamland.
+Well, I don't know because I'm I consider myself a reasonably intelligent human being, and for years the subject of UFOs was something that I never really thought about. You know, I thought, well, yeah, there probably are aliens. I don't know if they're coming or not. I saw so much of the tabloid stuff, and one night driving home from work, I happened upon your show, Dreamland.
 
 [02:44:47] Art Bell:  
 Yes,
@@ -3084,7 +3084,7 @@ She was.
 Yes, that's what I heard on the radio this afternoon. Huh. But
 
 [03:11:24] Art Bell:  
-Would you think that it would? I mean, how do you feel about having this on the Space Needle? I I want your true feelings.
+Would you think that it would? I mean, how do you feel about having this on the Space Needle? I want your true feelings.
 
 [03:11:30] Caller 43:  
 Well, you know, I I don't I don't think that we really need it. I mean, it's kind of a defacement of something that. I mean, if you look at products that come from Washington State.

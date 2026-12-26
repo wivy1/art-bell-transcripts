@@ -635,7 +635,7 @@ Back before the break, your guests, the MacGregors, were talking about the flyin
 That was you talking, Rob. Say it.
 
 [00:42:21] Rob MacGregor:  
-Oh, that's what happens to me when I have these flying dreams. That it's so obvious that it's so easy to do, and that but it's exactly it's that other part of ourselves the that the invisible part, the non-physical part of ourselves that we are in more fully at that point, and we're really-it's-it's almost like going home or something. And this is where we're from.
+Oh, that's what happens to me when I have these flying dreams. That it's so obvious that it's so easy to do, and that but it's exactly it's that other part of ourselves the that the invisible part, the non-physical part of ourselves that we are in more fully at that point, and we're really-it's almost like going home or something. And this is where we're from.
 
 [00:42:50] Caller 10:  
 Yeah, that makes a lot of sense to me. It's exactly how I feel too. I was just-I've never heard it expressed that way before. Thanks a lot.

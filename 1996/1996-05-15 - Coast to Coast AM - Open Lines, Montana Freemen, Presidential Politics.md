@@ -232,10 +232,10 @@ Right. You don't want to hold. You don't want to hold the American public hostag
 That's right.
 
 [00:34:24] Caller 5 (John):  
-I agree with you, but I do believe that many opposing opinions to the mainstream in this country are suppressed, and if if we really do have freedom of speech in this country, and I agree, you can you can you can hold your own lectures and do it in a peaceful manner. I may not agree with the way that they're doing it, but I, as a citizen, am still very curious.
+I agree with you, but I do believe that many opposing opinions to the mainstream in this country are suppressed, and if we really do have freedom of speech in this country, and I agree, you can you can you can hold your own lectures and do it in a peaceful manner. I may not agree with the way that they're doing it, but I, as a citizen, am still very curious.
 
 [00:34:50] Art Bell:  
-All right. Well, I I appreciate your suggestion, sir, and we'll chew it over. But look, that's like saying that the Unabomber was justified in killing people so that he could get his manifesto read, huh? It worked. He he did it, and even with regard to the Freemen right now, if they were not holding off the FBI with guns, the ATF with guns, and the threat of violence and death, and political tragedy after Waco and Ruby Ridge, you know, to have another one, they know, they know the federal government doesn't want that. So in a way, their issue is heard. Here we are talking about it, right? It is interesting. It is interesting that you can get a forum. If you've got a gun, you can get a forum. If you've got a bomb, you can get a forum. Well, you can try and get a forum anyway, but the people that that have now succeeded, I think, are paving the way for others who are going to try it. Don't you think? Don't you think the average schmo out there, who wants his idea, whatever it is, crackpot or otherwise, to be heard, if he does something violent, he'll be heard. Otherwise, you know, who's going to print that stuff? All right, Wildcard Line, you're on the air.
+All right. Well, I appreciate your suggestion, sir, and we'll chew it over. But look, that's like saying that the Unabomber was justified in killing people so that he could get his manifesto read, huh? It worked. He did it, and even with regard to the Freemen right now, if they were not holding off the FBI with guns, the ATF with guns, and the threat of violence and death, and political tragedy after Waco and Ruby Ridge, you know, to have another one, they know, they know the federal government doesn't want that. So in a way, their issue is heard. Here we are talking about it, right? It is interesting. It is interesting that you can get a forum. If you've got a gun, you can get a forum. If you've got a bomb, you can get a forum. Well, you can try and get a forum anyway, but the people that that have now succeeded, I think, are paving the way for others who are going to try it. Don't you think? Don't you think the average schmo out there, who wants his idea, whatever it is, crackpot or otherwise, to be heard, if he does something violent, he'll be heard. Otherwise, you know, who's going to print that stuff? All right, Wildcard Line, you're on the air.
 
 [00:36:25] Caller 6 (Lonnie):  
 Yeah, this is Lonnie, Wichita. Hi. Hi, I've got some news about the Freemen.
@@ -271,7 +271,7 @@ Well, I certainly had not heard that, and I should have heard that if it is so.
 Well, I've heard it before. I've heard it on different radio stations.
 
 [00:36:57] Art Bell:  
-Well, all right, I I will accept what you're saying and try and verify it.
+Well, all right, I will accept what you're saying and try and verify it.
 
 [00:37:03] Caller 6 (Lonnie):  
 Well, I don't have you know absolute confirmation myself. That just
@@ -622,7 +622,7 @@ I'm with you.
 And there are fewer sympathetic people to the Freemen in Montana than there are in any other state I talk to.
 
 [00:55:24] Caller 12 (Ken):  
-Okay, well, that may be the case, sir, but it's a lot better to be dragged off to a federal court where you're not only the plaintiff but you're the judge also. In other words, the the plaintiff in this case is the federal court. Okay, they're the ones who filed the charges. Now they're also going to try the case and judge it. That's not fair. What's fair is to be judged in their own state by their own peers, by people who know them, are acquainted with their lifestyle, who know these people.
+Okay, well, that may be the case, sir, but it's a lot better to be dragged off to a federal court where you're not only the plaintiff but you're the judge also. In other words, the plaintiff in this case is the federal court. Okay, they're the ones who filed the charges. Now they're also going to try the case and judge it. That's not fair. What's fair is to be judged in their own state by their own peers, by people who know them, are acquainted with their lifestyle, who know these people.
 
 [00:55:53] Art Bell:  
 All right. Well, look, I that's fine. That is a reasonable definition. And in fact, if that's what occurred, I think they wouldn't stand a chance. Not based on what I've heard from the people that have called from Montana. If anything, there is less support for them in Montana than anywhere else. Those who seem to know them best like them the least. A first-time caller line. You're on the air.
@@ -667,7 +667,7 @@ You have seventeen cats?
 Yes, unfortunately.
 
 [00:57:13] Art Bell:  
-Have you lost your mind? I have three cats, and and these guys eat and eliminate at a rate that I I simply couldn't in my mind project to seventeen. I mean, how do you handle that?
+Have you lost your mind? I have three cats, and these guys eat and eliminate at a rate that I simply couldn't in my mind project to seventeen. I mean, how do you handle that?
 
 [00:57:29] Caller 13 (Jay):  
 Well, I think three cats is probably about two and a half too many. But I make do.
@@ -958,7 +958,7 @@ Yep.
 Freemen, listen. I'm a militia officer back here in Indiana. I'm begging you, please give it up. Come out, surrender. If this keeps going, the government will have to move. What's going to happen is other people will jump in the fracas. It will escalate, escalate, escalate. Innocent blood will be spilled. The blood will be on your hands. God Almighty will judge you, not me, on that basis. I'm begging you, as a fellow American, a patriot, and a veteran, come out. Let's not kill any innocent souls.
 
 [01:13:21] Art Bell:  
-All right. Well said, sir. Well said. That is, you know, that is exactly what's going to happen. This thing could so easily escalate. It's a you know it's a tinderbox. One little spark, one little shot, the violence begins. Others will join in. You know you don't have to be a rocket scientist to follow along with that one and see where that's going. So that's a good appeal, and you know I say I'm sure I'm pretty doggone sure we would have the largest signal over that area from probably a dozen radio stations, so they couldn't miss us. Sure they're listening, and I I have absolute evidence the FBI and BATF listen. So I don't think it's going to go on very much longer. I really don't. I think there is going to be, at some point, a dynamic entry if they don't if they don't come out. There has to be. It just can't go on and on forever. And I notice that a lot of the people who are calling non-militia types are beginning to say, you know, what's the big wait about? I mean, come on, these guys broke the law. After a while, it's going to serve as a reverse example. As the IRS is able to intimidate by, you know, busting some big high-profile person and scaring everybody else, so eventually that psychology will overcome the reluctance of the FBI and BATF to do anything, or to do nothing, or to wait them out. Eventually, that argument will prevail. Otherwise, the exact opposite occurs, and people will begin to conclude that if you hold off the law with guns, you can succeed. West of the Rockies, you're on the air.
+All right. Well said, sir. Well said. That is, you know, that is exactly what's going to happen. This thing could so easily escalate. It's a you know it's a tinderbox. One little spark, one little shot, the violence begins. Others will join in. You know you don't have to be a rocket scientist to follow along with that one and see where that's going. So that's a good appeal, and you know I say I'm sure I'm pretty doggone sure we would have the largest signal over that area from probably a dozen radio stations, so they couldn't miss us. Sure they're listening, and I have absolute evidence the FBI and BATF listen. So I don't think it's going to go on very much longer. I really don't. I think there is going to be, at some point, a dynamic entry if they don't if they don't come out. There has to be. It just can't go on and on forever. And I notice that a lot of the people who are calling non-militia types are beginning to say, you know, what's the big wait about? I mean, come on, these guys broke the law. After a while, it's going to serve as a reverse example. As the IRS is able to intimidate by, you know, busting some big high-profile person and scaring everybody else, so eventually that psychology will overcome the reluctance of the FBI and BATF to do anything, or to do nothing, or to wait them out. Eventually, that argument will prevail. Otherwise, the exact opposite occurs, and people will begin to conclude that if you hold off the law with guns, you can succeed. West of the Rockies, you're on the air.
 
 [01:15:37] Caller 18:  
 Yeah, Art, I got a quick question for you.
@@ -997,7 +997,7 @@ And another quick thing about Chupacabra.
 Yes.
 
 [01:16:03] Caller 18:  
-I can remember about 15 years ago, someone reported seeing something like this in the Cascade Mountains here in Washington State. But I can't remember the details. I think this thing flew, but I I really can't be sure.
+I can remember about 15 years ago, someone reported seeing something like this in the Cascade Mountains here in Washington State. But I can't remember the details. I think this thing flew, but I really can't be sure.
 
 [01:16:17] Art Bell:  
 Well, it may be a pet to Bigfoot.
@@ -1066,7 +1066,7 @@ No, I didn't say that.
 Well, you misheard it. In
 
 [01:18:58] Art Bell:  
-Fact, quite to the contrary, I I took two full days of nothing but calls from Montana about the Freemen.
+Fact, quite to the contrary, I took two full days of nothing but calls from Montana about the Freemen.
 
 [01:19:08] Caller 20 (Mike):  
 Well, the reason I was curious or a little bit upset about it is I used to work in the switcher for the 702 area code in Nevada.
@@ -1141,7 +1141,7 @@ Well.
 Well.
 
 [01:21:45] Caller 20 (Mike):  
-I, I, all I can, I'm not supporting him either. All I'm saying is I I know that if I I just wanted to stay where people didn't bother me, regardless of what I thought.
+I, I, all I can, I'm not supporting him either. All I'm saying is I know that if I just wanted to stay where people didn't bother me, regardless of what I thought.
 
 [01:21:57] Art Bell:  
 Well, they
@@ -1738,7 +1738,7 @@ Go right ahead.
 I think that the first thing we have to do to sort of get our country back on track is to stop identifying this republic as a democracy.
 
 [01:52:06] Art Bell:  
-Well, I I don't do that.
+Well, I don't do that.
 
 [01:52:07] Caller 30 (Dave):  
 Well, I didn't say you did, but there's a lot of callers that call in. You know, I'm sitting here sort of looking at CNN. They got a big thing on democracy in America and all this. And one of the things about democracy that people don't understand is that it's an unstable and it's a dangerous that that is tended to destroy any society that adopted it.
@@ -1960,7 +1960,7 @@ Is it really a horrible noise?
 Yeah, it's a really kind of a longing moan
 
 [02:02:49] Art Bell:  
-Or a. Yeah. Yeah. Well, see, I wouldn't like that. I see. I I stand by my original statement. That's how you find out what it is, sir. I I appreciate the call. You just you get some young lady to help you out. Find some reason to send her into the woods and see what happens. Yeah, guess she didn't come back. We'll be right back.
+Or a. Yeah. Yeah. Well, see, I wouldn't like that. I see. I stand by my original statement. That's how you find out what it is, sir. I appreciate the call. You just you get some young lady to help you out. Find some reason to send her into the woods and see what happens. Yeah, guess she didn't come back. We'll be right back.
 
 [02:04:01] Art Bell:  
 All right, back to the lines and east of the Rockies we go. You're on the air. Hi.
@@ -2344,7 +2344,7 @@ I'm the bald guy. Ha ha ha! Yes.
 You are the man. I should tell everybody. Everybody needs to hear this. I signed this man's head.
 
 [02:21:16] Caller 38 (Leon):  
-Yeah, that was that was really something. I I had no idea I'd see that in there.
+Yeah, that was that was really something. I had no idea I'd see that in there.
 
 [02:21:22] Art Bell:  
 Well, it was such a captivating picture that we had to put it in.
@@ -2851,7 +2851,7 @@ A B C.
 Yeah, I would if I were to talk to the Freemen, I'd say. say Freemen, it's time to pack it in. You've captured some media attention. You've made your point. Now come out. You're looking at 5 to 10 years, possibly. At least you get a big trial, book deal, some credibility, a forum for your politics. If you stay in there, you're accomplishing nothing. You're just a group of nobodies with nothing going for them. Who wants to crash bird to cover your tracks?
 
 [02:47:47] Art Bell:  
-Yeah. Thanks, y'all. You know, I I generally agree with that. It's time to come out. You know what? Let's think about it for a second. Your case will be watched and followed by the patriot community. They will see to it you are not railroaded. You'll get a fair trial. Stay in there. You're risking your women, your children, your life, the possibility of a civil war. Is that what you want? I can't believe that. I don't believe that. It's gone long enough. Don't make the government do what it inevitably is going to have to do with the attendant risks to life, yours, theirs, and frankly, ours. East of the Rockies, you're on the air. Hi.
+Yeah. Thanks, y'all. You know, I generally agree with that. It's time to come out. You know what? Let's think about it for a second. Your case will be watched and followed by the patriot community. They will see to it you are not railroaded. You'll get a fair trial. Stay in there. You're risking your women, your children, your life, the possibility of a civil war. Is that what you want? I can't believe that. I don't believe that. It's gone long enough. Don't make the government do what it inevitably is going to have to do with the attendant risks to life, yours, theirs, and frankly, ours. East of the Rockies, you're on the air. Hi.
 
 [02:48:52] Caller 47 (Chris):  
 Good morning, Mister Bell.
@@ -3139,13 +3139,13 @@ Why should why should we assume that Christianity ends? You know, we always assu
 It could be, Elizabeth. I don't know. I'd rather talk about Bob Dole because I think the tread marks that are going to be produced are going to be all over Bill Clinton's middle.
 
 [03:01:16] Caller 50 (Elizabeth):  
-Well, I I would like this to be my last call on the Chupacabra because I'm getting kind of tired of the subject. But I'll switch if you really want to talk about Dole.
+Well, I would like this to be my last call on the Chupacabra because I'm getting kind of tired of the subject. But I'll switch if you really want to talk about Dole.
 
 [03:01:24] Art Bell:  
 Well, I think he's made a brilliant move, Elizabeth, and and you're kind of taking a Charlie approach to it here.
 
 [03:01:30] Caller 50 (Elizabeth):  
-I I just don't see how he can make the transition because he's just too much a part of the Washington inside. But about Clinton, you know, I've never been a very strong Clinton supporter, but but I disagree that he is dangerous to us because even though he is sexually impulsive, he has a classical mind, and we have never been safer as far as foreign policy is concerned than with Clinton and Gore. They have classical trained minds, and I can't imagine what you're using as evidence for you know this argument that we're in some sort of danger because we have Clinton and Dole in office. I don't see that at all. In fact, I don't see. Excuse me, Clinton and Gore. I don't see Dole as superior in in that sense.
+I just don't see how he can make the transition because he's just too much a part of the Washington inside. But about Clinton, you know, I've never been a very strong Clinton supporter, but but I disagree that he is dangerous to us because even though he is sexually impulsive, he has a classical mind, and we have never been safer as far as foreign policy is concerned than with Clinton and Gore. They have classical trained minds, and I can't imagine what you're using as evidence for you know this argument that we're in some sort of danger because we have Clinton and Dole in office. I don't see that at all. In fact, I don't see. Excuse me, Clinton and Gore. I don't see Dole as superior in in that sense.
 
 [03:02:17] Art Bell:  
 Oh well, with regard to foreign policy decisions and use of the military, Elizabeth, There's not even a contest.
@@ -3454,7 +3454,7 @@ What about writing hot checks now?
 They they set up their own bank. Oh. And then they.
 
 [03:14:18] Art Bell:  
-Well, in other words, in other words, look. If I set up my own bank, all right, and I I wrote a lien against some state senator, a senator I didn't like, or something like that. And you and wait a minute, let me finish. And and you came over to my house, and you did a bunch of work for me, and I paid you with this check, and you took it to your bank, and they laughed at you and said, "There's no money to pay you out of this." Now, would you feel that I did something wrong to you?
+Well, in other words, in other words, look. If I set up my own bank, all right, and I wrote a lien against some state senator, a senator I didn't like, or something like that. And you and wait a minute, let me finish. And and you came over to my house, and you did a bunch of work for me, and I paid you with this check, and you took it to your bank, and they laughed at you and said, "There's no money to pay you out of this." Now, would you feel that I did something wrong to you?
 
 [03:14:46] Unknown Speaker 4:  
 Yeah,

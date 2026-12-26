@@ -2594,7 +2594,7 @@ That means reforestation. That means correcting the areas where you have mined s
 You would replenish with creatures also.
 
 [02:34:46] Art Bell:  
-Oh, good point. Good point. Very good point. I I thank you for the call from L A. Replenish with creatures as well. Well put, man. Well, that's the Bible. You know, you can read just about anything into it you want. A lot of people will read into it that we are the only ones. Our ego also supports that idea. Others will read into it replenishment of beings and even even man or perhaps repetitive cycles of man. Who knows? First time caller line, you're on the air. Hello.
+Oh, good point. Good point. Very good point. I thank you for the call from L A. Replenish with creatures as well. Well put, man. Well, that's the Bible. You know, you can read just about anything into it you want. A lot of people will read into it that we are the only ones. Our ego also supports that idea. Others will read into it replenishment of beings and even even man or perhaps repetitive cycles of man. Who knows? First time caller line, you're on the air. Hello.
 
 [02:35:40] Caller 41 (Stephen):  
 Hi.
@@ -2801,7 +2801,7 @@ Mm-hmm. Now for my Quickening question.
 Yes.
 
 [02:41:39] Caller 43 (Lewis):  
-Okay. I've been watching a lot of the my seismofaxes and been watching, you know, reading the the paper and then watching the news and I'm noticing like you know with KTLA and all the other stations, the only one really is keeping up with it, and you. And I appreciate you for it because it just seems like everybody else just putting their fingers, you know, to the air, saying, "Well, you know, oh, this is the same. You know, it's been going on for years." But
+Okay. I've been watching a lot of the my seismofaxes and been watching, you know, reading the paper and then watching the news and I'm noticing like you know with KTLA and all the other stations, the only one really is keeping up with it, and you. And I appreciate you for it because it just seems like everybody else just putting their fingers, you know, to the air, saying, "Well, you know, oh, this is the same. You know, it's been going on for years." But
 
 [02:42:06] Art Bell:  
 No,

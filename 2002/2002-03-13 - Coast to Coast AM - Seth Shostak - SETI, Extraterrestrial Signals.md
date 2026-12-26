@@ -1275,7 +1275,7 @@ It is real close.
 We were, and that was what.
 
 [01:45:41] Seth Shostak:  
-As it turned out, that was the SOHO satellite, which is a European solar research satellite. You know, it's a million miles away and only ten watts, but that's a strong enough signal for us to to cause us to think that it might be real. That was another case where we had only one telescope. By the way, our second telescope was not working that particular day, too. Otherwise, we probably wouldn't have been fooled. But it was very interesting because we found out what it might be like if we really got that signal.
+As it turned out, that was the SOHO satellite, which is a European solar research satellite. You know, it's a million miles away and only ten watts, but that's a strong enough signal for us to cause us to think that it might be real. That was another case where we had only one telescope. By the way, our second telescope was not working that particular day, too. Otherwise, we probably wouldn't have been fooled. But it was very interesting because we found out what it might be like if we really got that signal.
 
 [01:46:10] Art Bell:  
 Now, people don't generally know this, but because they watched Contact and they heard Jodie Foster listening to the headphones, you don't ever listen to headphones, do you?

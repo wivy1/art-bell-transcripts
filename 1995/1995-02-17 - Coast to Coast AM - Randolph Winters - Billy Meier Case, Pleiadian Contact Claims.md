@@ -89,7 +89,7 @@ And so it was handy for a one-armed man.
 Oh, I see.
 
 [00:05:37] Randolph Winters:  
-So he, he could, he could handle it real easy. Load the film, you know, and shoot it because he's only got the one hand to work with. So he started shooting all these pictures with this little camera. Since he lives out in the countryside and didn't know a thing about cameras or film, he he would shoot two or three rolls of film each time that they had a contact, and then he'd mail it into Zurich to the film developer and wait to get his pictures back.
+So he, he could, he could handle it real easy. Load the film, you know, and shoot it because he's only got the one hand to work with. So he started shooting all these pictures with this little camera. Since he lives out in the countryside and didn't know a thing about cameras or film, he would shoot two or three rolls of film each time that they had a contact, and then he'd mail it into Zurich to the film developer and wait to get his pictures back.
 
 [00:05:58] Art Bell:  
 All right, we've only got a moment before the top of the hour. In all, how many photographs did Billy Meier actually take?
@@ -732,7 +732,7 @@ Hi there. I have a real quick question, Randolph. Did I understand you to say th
 [01:00:01] Randolph Winters:  
 Yes, that's what he believes. He thinks it's happened several times. He thinks his first lifetime was about, about 11,000 years back, and, and has had many lifetimes as a capacity as a contactee. In my book I've got out, The Pleiadian Mission, He told me that he was also Galileo, and had lived that lifetime and had served that one function in you know trying to convince man as Galileo did, you know, that the- we were round and you know we were revolving around the sun.
 
-So he he believes that he's had many lifetimes in a similar capacity, and he believes that he will have six more here on Earth, and then he thinks that he will be returning to the planet that he came from.
+So he believes that he's had many lifetimes in a similar capacity, and he believes that he will have six more here on Earth, and then he thinks that he will be returning to the planet that he came from.
 
 [01:00:40] Caller 3:  
 Okay, my, my- yeah, that, that was my question. Is- would there have been anybody that we had heard of, that he had existed as.

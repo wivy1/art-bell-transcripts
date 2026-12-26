@@ -1225,7 +1225,7 @@ But there are a lot of cats that do eat mice. Witness.
 I haven't seen any. Well, I have had cats all my life.
 
 [01:14:45] Art Bell:  
-Yeah, but I'll tell you, I used to have some cats. Generally, outdoor cats. More, I've got indoor cats now. I don't trust them because we got coyotes out here. But but outdoor cats will proudly bring sometimes like half a mouse to you.
+Yeah, but I'll tell you, I used to have some cats. Generally, outdoor cats. More, I've got indoor cats now. I don't trust them because we got coyotes out here. But outdoor cats will proudly bring sometimes like half a mouse to you.
 
 [01:14:57] Caller 23 (Nancy):  
 They'll bring. They'll no. They'll totally bring the whole mouse to you. They play with it and this and that. Now, if somebody could manufacture a can of food that moves around, I'm sure that would be a good deal.
@@ -1396,7 +1396,7 @@ He
 Charles Ostman,
 
 [01:22:56] Caller 28:  
-That's him. And it showed this the world, and it showed the confrontation of a nuclear war, and it showed it going up in smoke, and all of a sudden it drew back, and it was a cloud of smoke coming out of a cop's coat standing on the beat, and it it was really amazing that he he happened to hit that fact. One other thing I called about was the 800 flight that went down.
+That's him. And it showed this the world, and it showed the confrontation of a nuclear war, and it showed it going up in smoke, and all of a sudden it drew back, and it was a cloud of smoke coming out of a cop's coat standing on the beat, and it it was really amazing that he happened to hit that fact. One other thing I called about was the 800 flight that went down.
 
 [01:23:22] Art Bell:  
 Yes.
@@ -2867,7 +2867,7 @@ Because I've heard Wayne Green a number of times, and that's what I was thinking
 Oh, I see. Did you mean Bob Crane or Wayne Green? Bob Crane. Bob Crane. Yes. Oh, yes. We've had Bob on, and I'm sure I'll have him on again to talk about radio. Heck yeah!
 
 [02:36:59] Caller 50 (Brad):  
-Yeah, so I his company that I hear on there, C. Crane Company, and I just have always been interested to to hear what he's about and you know how he got his start and this net and everything else. And he just,
+Yeah, so I his company that I hear on there, C. Crane Company, and I just have always been interested to hear what he's about and you know how he got his start and this net and everything else. And he just,
 
 [02:37:13] Art Bell:  
 You know, how he got his start, I can tell you. How's that? he was a listener to talk radio, and you know how radio fades in and out at a big distance. Yeah, he was simply trying to figure out how to hear a talk show that he wanted to hear. Uh huh. And there came the what's called the Select-A-Tenna. Uh huh. And in order to just help people out, he decided to begin selling the Select-A-Tenna. He was a carpenter.
@@ -2981,7 +2981,7 @@ We have no model that will sufficiently tell us what's going on with Mother Eart
 Yeah, and it doesn't matter what your other issues are. You know, whether it's gun control or feminism or what. If you don't clean up the earth, you're not going to be alive.
 
 [02:40:58] Art Bell:  
-You got it. Thank you very much for your call. Even up there in Canada, I think people worldwide are beginning to realize this. And it may be that it takes somebody who comes from a fairly conservative background to, to say it and to be heard, because a lot of the organizations, unfortunately, that have you know sprung up to try and ring alarm bells with regard to the environment are not heard, because they're regarded in a very dismissive manner. Let me put it that way.
+You got it. Thank you very much for your call. Even up there in Canada, I think people worldwide are beginning to realize this. And it may be that it takes somebody who comes from a fairly conservative background to say it and to be heard, because a lot of the organizations, unfortunately, that have you know sprung up to try and ring alarm bells with regard to the environment are not heard, because they're regarded in a very dismissive manner. Let me put it that way.
 
 [02:41:33] Art Bell:  
 West of the Rockies, you're on the air. Hi.

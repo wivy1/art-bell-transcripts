@@ -202,7 +202,7 @@ No, it isn't, and I love every minute of it.
 Wonderful.
 
 [00:31:50] Caller 3 (Don):  
-My husband was the one who originally he worked late nights, and he he came home and he told me one day, "You got to listen to this show. It's great," and I've been hooked ever since.
+My husband was the one who originally he worked late nights, and he came home and he told me one day, "You got to listen to this show. It's great," and I've been hooked ever since.
 
 [00:31:59] Art Bell:  
 Well, thank him, and I thank you.
@@ -451,7 +451,7 @@ Initially, I wasn't real interested in the materials because aluminum, extract a
 Yep.
 
 [00:44:23] Dan:  
-But I quit sleeping at night. Well, when I heard about the the bismuth parts that you were talking that you had talked about,
+But I quit sleeping at night. Well, when I heard about the bismuth parts that you were talking that you had talked about,
 
 [00:44:31] Art Bell:  
 Right.
@@ -659,7 +659,7 @@ By the name of Wallace, and Wallace worked for General Electric, and he produced
 All right, Dan. We don't have much time before the bottom of the hour, but I want to ask you this, Dan. I'm perfectly willing to let you give your name on the air, your full name, if you want to. The best you say in this fax, your concern for your safety and your wife and children, and I don't blame you. The reason I've gone public with this the way I have, and the reason Linda has, is for exactly that purpose. In other words, once you're public, if you're not giving away government secrets, which you are not, then you are safe. When you're not public, you're not so safe. Things can happen, and that's why I called you to give you the opportunity to go public. So you be as public, Dan, as you want to be.
 
 [00:57:42] Dan:  
-Okay. Well, I think it might be better for me to to just go at least today with my first name.
+Okay. Well, I think it might be better for me to just go at least today with my first name.
 
 [00:57:47] Art Bell:  
 All right.
@@ -892,7 +892,7 @@ You know the thing is, if if somebody was to break into your house and then they
 No, that's right.
 
 [01:14:55] Caller 7 (Gordon):  
-Well, anyway, you kind of give a little bit too much slack there. I mean, wrong is wrong. Wrong is wrong. He he got the files. It doesn't matter what he did with them.
+Well, anyway, you kind of give a little bit too much slack there. I mean, wrong is wrong. Wrong is wrong. He got the files. It doesn't matter what he did with them.
 
 [01:15:04] Art Bell:  
 No, I don't give any slack at all. My only comment has been that there has been such battering over things that have really, for good or bad, gone nowhere. That the public is damn near numb about it all, and so Filegate came along and they went. It's just one more thing.
@@ -1419,7 +1419,7 @@ Ah.
 But the coating, the outside coating.
 
 [01:45:54] Caller 16 (Ed):  
-Ah, the coating, because I know there's a certain type of armor called a Chobham armor, and it's used on tanks and I think on aircraft too, and it has bismuth in it as well. So it might be interesting to to check that out. But I was thinking about a couple of good candidates for an independent political party: the Chupacabra for blood sucking politicians, and the Bigfoot to stamp out government corruption.
+Ah, the coating, because I know there's a certain type of armor called a Chobham armor, and it's used on tanks and I think on aircraft too, and it has bismuth in it as well. So it might be interesting to check that out. But I was thinking about a couple of good candidates for an independent political party: the Chupacabra for blood sucking politicians, and the Bigfoot to stamp out government corruption.
 
 [01:46:26] Art Bell:  
 Very very good, sir. I particularly like Bigfoot to stamp out government corruption. That would take big feet, all right, wouldn't it? First time caller line, you're on the air.
@@ -1761,7 +1761,7 @@ Sure.
 Like they're programmed to like anything that's strange that walks by. Let's turn my eyes away. Well. I just really feel like this world is about diversity.
 
 [01:59:06] Art Bell:  
-The key to to what I do is an open mind. I try to keep an open mind about things, and maybe that's why these things come to me. I don't know.
+The key to what I do is an open mind. I try to keep an open mind about things, and maybe that's why these things come to me. I don't know.
 
 [01:59:15] Caller 22 (Aaron):  
 Well, that's good.

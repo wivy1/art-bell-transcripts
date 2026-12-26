@@ -71,7 +71,7 @@ Ah hi, Art. This is I'm calling from Peoria, Illinois.
 Yes, sir. W T A Z Country.
 
 [00:18:19] Caller 2:  
-Yeah, you betcha. Boy, I tell you, I wanted to get through to you so bad last night. I thought I was going to explode when that lady called you about this. Build more schools and. Boy. And I would venture to say, if she's out there somewhere listening tonight, there's two items I wanted to to talk about. The first one is, I'd venture to say that if there were enough people like her, what she doesn't seem to realize is, if you stop the defense program and start building schools, the other nations are going to look at us like a hungry lion.
+Yeah, you betcha. Boy, I tell you, I wanted to get through to you so bad last night. I thought I was going to explode when that lady called you about this. Build more schools and. Boy. And I would venture to say, if she's out there somewhere listening tonight, there's two items I wanted to talk about. The first one is, I'd venture to say that if there were enough people like her, what she doesn't seem to realize is, if you stop the defense program and start building schools, the other nations are going to look at us like a hungry lion.
 
 [00:18:51] Art Bell:  
 I know. I didn't really. I would not have, and I wouldn't now mind if she called and expressed that opinion. I might take issue with her, and that everything would be fine. The problem I had with her was that she was saying that because I wanted a defense shield, I was a war monger, and she was putting words in my mouth, and that drove me up a tree.
@@ -227,7 +227,7 @@ Is that there are a number of thermal increases north and west of the Great Lake
 I am aware. Yes, does that that that would be volcanic related stuff, wouldn't it?
 
 [00:29:39] Stan Deyo:  
-That that's correct. There's a there's a subsea volcano that's I think it's about 3,000 feet the top of 3,000 feet under or something like that under the ocean surface is apparently about to to build again. It may just be a magma flow, or it could be a disruptive explosion. But certainly, my spotters who live On the island and near Kilauea, the Kilauea vent are are keeping a close eye because it's going to rock their boat if it's anything bigger.
+That that's correct. There's a there's a subsea volcano that's I think it's about 3,000 feet the top of 3,000 feet under or something like that under the ocean surface is apparently about to build again. It may just be a magma flow, or it could be a disruptive explosion. But certainly, my spotters who live On the island and near Kilauea, the Kilauea vent are are keeping a close eye because it's going to rock their boat if it's anything bigger.
 
 [00:30:09] Art Bell:  
 Stan, hey, I've got an idea. What what are you in the middle of right now?
@@ -476,7 +476,7 @@ Well, the fastest ones are capable of incredible, apparently instantaneous accel
 Wow!
 
 [00:46:03] Stan Deyo:  
-I I have friends who have clocked them in their F/A-18s down here. I have pilots that feed me information from their data on board, and it's rather spooky. I mean, you think you're in an F-18, F/A-18 that you're you know pretty much kingpin in your airspace, but you lock onto one of these babies and say, "Hey, there it is." Let's go get it, and your wingman and you go zeroing in on it with your flare pods on it, and as soon as your your targeting computer locks onto it. The thing just goes straight up, not sideways. Straight up, hundred thousand feet in 11 seconds. Well, that's fairly impressive. When you pack your bags and go home.
+I have friends who have clocked them in their F/A-18s down here. I have pilots that feed me information from their data on board, and it's rather spooky. I mean, you think you're in an F-18, F/A-18 that you're you know pretty much kingpin in your airspace, but you lock onto one of these babies and say, "Hey, there it is." Let's go get it, and your wingman and you go zeroing in on it with your flare pods on it, and as soon as your your targeting computer locks onto it. The thing just goes straight up, not sideways. Straight up, hundred thousand feet in 11 seconds. Well, that's fairly impressive. When you pack your bags and go home.
 
 [00:46:39] Art Bell:  
 That's right. All right, let's go back to the lines. First time caller line. You're on the air with Stan Deyo in Perth, Australia. Hello.
@@ -832,7 +832,7 @@ And about 25 years ago, I. was given an image, if you will, of a seven-level the
 Stan.
 
 [01:09:47] Stan Deyo:  
-Ah, well, to begin with, what you-the first question-I think was something to do with your ability to to have remote viewing from childhood using hypnosis, a form of it.
+Ah, well, to begin with, what you-the first question-I think was something to do with your ability to have remote viewing from childhood using hypnosis, a form of it.
 
 [01:09:58] Art Bell:  
 Yes. Yes.
@@ -973,7 +973,7 @@ Yes, sir.
 Yes, to Stan. Back to a little bit earlier, talking about ideas that he got. Do you feel that those ideas that you get in the morning time frames might have been something that you've started gleaning from your training that you received for remote viewing.
 
 [01:16:33] Stan Deyo:  
-It's possible. As I said, I never like knew that I was in anybody's mind or anything like that. It was like it was a huge database without personality, and it was like three dimensional color movies that you could move in by command. And certainly, this could have been some kind of a post hypnotic or a post indoctrination or training event. I I don't know how to separate the two unless we go back in with hypnosis again and dig it out. And I have never been that keen to do it again.
+It's possible. As I said, I never like knew that I was in anybody's mind or anything like that. It was like it was a huge database without personality, and it was like three dimensional color movies that you could move in by command. And certainly, this could have been some kind of a post hypnotic or a post indoctrination or training event. I don't know how to separate the two unless we go back in with hypnosis again and dig it out. And I have never been that keen to do it again.
 
 [01:17:04] Caller 13:  
 Yeah, that's what I was curious about that. And then the other question I had for Art was in regards to a gentleman you had on your show several weeks ago. discussing energy sources and cold fusion.
@@ -1228,9 +1228,9 @@ But you're up in Hawaii, right?
 Correct. That's where we get our big waves up where you are every summer.
 
 [01:30:56] Art Bell:  
-All right. Well, I I don't know that.
+All right. Well, I don't know that.
 
-Yeah, I didn't know that either, and I I didn't think that a storm could do that from New Zealand. Oh, it could, huh?
+Yeah, I didn't know that either, and I didn't think that a storm could do that from New Zealand. Oh, it could, huh?
 
 [01:31:06] Stan Deyo:  
 Oh yeah. Look on if you get onto my web page and go to the naval feeds for wave heights planetary across the planet for the entire ocean.
@@ -1629,7 +1629,7 @@ At the exact same time.
 Oh my!
 
 [01:49:36] Stan Deyo:  
-This is unusual. Actually, a caller up in your area, even though the earthquake was not major, you know, by by I guess what what our standards would be, but there I noticed something on my thermal change maps, which indicates there's certainly a lot of thermoelectric energy changing hands all the way up from the Aleutians up into Alaska and inland, and I I don't know why it's just there.
+This is unusual. Actually, a caller up in your area, even though the earthquake was not major, you know, by by I guess what what our standards would be, but there I noticed something on my thermal change maps, which indicates there's certainly a lot of thermoelectric energy changing hands all the way up from the Aleutians up into Alaska and inland, and I don't know why it's just there.
 
 [01:49:59] Art Bell:  
 All right, well that that that news about lithium batteries going dead like that is fairly serious news, and we're going to have to follow up on that, Stan. All right,
@@ -1980,7 +1980,7 @@ But I'll send that fax over to you. And one thing I want to mention: we they wer
 Well, do you give any thoughts?
 
 [02:06:27] Art Bell:  
-I I can imagine that any information that it was indeed terrorism, you you bet it would cause panic. Now, whether they would hold it back or not, I don't know. I know the families are really angry. I mean, they're really angry. They kept their mouth shut. They were in a hotel. Is there a problem there on your end, sir?
+I can imagine that any information that it was indeed terrorism, you you bet it would cause panic. Now, whether they would hold it back or not, I don't know. I know the families are really angry. I mean, they're really angry. They kept their mouth shut. They were in a hotel. Is there a problem there on your end, sir?
 
 [02:06:48] Caller 29:  
 No, I just set the fax machine to.
@@ -2232,7 +2232,7 @@ That is true.
 If the Earth has a magnetic force, and either American government spaceships or aliens, if they can change the polarity of their ship to match the number of positive charges or vice versa, negative
 
 [02:18:01] Art Bell:  
-My friend, you're really in in a kind of a strange way. You're onto it. I I want to thank you for the call. We've got to go.
+My friend, you're really in in a kind of a strange way. You're onto it. I want to thank you for the call. We've got to go.
 
 [02:18:07] Caller 34 (Wayne):  
 Okay.
@@ -2253,7 +2253,7 @@ Hi, Art. This is Ed in Southern California, and kilo kilos of cooper chopper coo
 You just can't do it, can you?
 
 [02:22:28] Caller 35 (Ed):  
-No, no. What a night! My gosh, Stan Deyo really has information. He seems like a burst in all these topics and so forth. A couple things. One on the the airline bombing. Maybe one of these witnesses, you know, could call up and give their eyewitness account on your program because I I really haven't heard them say too much. I just heard reports. And did you know the names of the those two pilots, those military pilots?
+No, no. What a night! My gosh, Stan Deyo really has information. He seems like a burst in all these topics and so forth. A couple things. One on the the airline bombing. Maybe one of these witnesses, you know, could call up and give their eyewitness account on your program because I really haven't heard them say too much. I just heard reports. And did you know the names of the those two pilots, those military pilots?
 
 [02:23:00] Art Bell:  
 Ah, no, I don't have the names. But when, as long as we're on the subject of names, let me hear you say it correctly. It is chupacabra.
@@ -2364,7 +2364,7 @@ All right.
 You'll probably have a few people there then.
 
 [02:25:27] Art Bell:  
-Well, maybe it'd be nice. I I hope I'm in an area where I can see him. I'm sure I will be because I'll have to go from one place to another. I'm sure. I hear it's a big airport.
+Well, maybe it'd be nice. I hope I'm in an area where I can see him. I'm sure I will be because I'll have to go from one place to another. I'm sure. I hear it's a big airport.
 
 [02:25:35] Caller 36 (Mike):  
 Oh yeah, about 2 miles or more of concourse there.
@@ -2766,7 +2766,7 @@ Well, the Civil War.
 I'm not talking about that old.
 
 [02:38:14] Art Bell:  
-Okay. I I I meant the major world wars have been fought, you know, in Asia, in Europe, and so I I meant it generally. Yes, you're going to now prove me wrong by talking about what?
+Okay. I meant the major world wars have been fought, you know, in Asia, in Europe, and so I meant it generally. Yes, you're going to now prove me wrong by talking about what?
 
 [02:38:27] Caller 42:  
 Well, last few times I've called radio stations, they usually cut me off from making my opinion. I am not. I'm already putting making my own statement.
@@ -2850,7 +2850,7 @@ They did a pretty good job, though.
 Yeah, they did a great job.
 
 [02:41:33] Caller 43:  
-And they fooled everyone. And I'm still not actually convinced that they did it. I mean, I I couldn't say for sure, could I? But now the ones in Nebraska, I haven't seen any. There are photos. There are aerial photos.
+And they fooled everyone. And I'm still not actually convinced that they did it. I mean, I couldn't say for sure, could I? But now the ones in Nebraska, I haven't seen any. There are photos. There are aerial photos.
 
 [02:41:54] Art Bell:  
 Absolutely. Well, I don't know about aerial. We've got ground photos, and obviously, Doug and Dave would have been hard pressed to get to Nebraska. You know,
@@ -2889,7 +2889,7 @@ I'm working on it.
 You are working on it.
 
 [02:42:40] Art Bell:  
-Yeah, sure. I I want to have him on.
+Yeah, sure. I want to have him on.
 
 [02:42:42] Caller 43:  
 And how about Mr. Terence McKenna?
@@ -3237,7 +3237,7 @@ Yeah, boy, that's about bizarre case of murder suicide, ain't it?
 Well, it's not real. I don't know if a fish can be accused of murder, nor if the man could be accused of suicide for taking a big yawn and getting a fish down his throat.
 
 [02:54:19] Caller 49:  
-Yeah. Hey, I I got one more thing. By golly, this thing only rang about three times and you answered it, so.
+Yeah. Hey, I got one more thing. By golly, this thing only rang about three times and you answered it, so.
 
 [02:54:27] Art Bell:  
 That's why we have the first time caller line.
@@ -3426,7 +3426,7 @@ But one of the reasons I called due to the crop circles.
 Yes, sir.
 
 [03:02:09] Caller 52 (D Man):  
-The thing I I wanted to point out is, you know, with all this weather changing stuff right now, the weather changing and everything. That it wouldn't be out of the question for
+The thing I wanted to point out is, you know, with all this weather changing stuff right now, the weather changing and everything. That it wouldn't be out of the question for
 
 [03:02:22] Art Bell:  
 Weird atmospheric conditions.
@@ -3447,7 +3447,7 @@ Yes, or or several of them in one area because of the atmosphere. There could be
 Look! Your explanation is as good as anybody, sir.
 
 [03:03:17] Caller 52 (D Man):  
-Yeah, I I mean I don't. I'm just trying to think of it as a natural way of it happening. I'm not saying that little guys from outer space there is not out of the question, too.
+Yeah, I mean I don't. I'm just trying to think of it as a natural way of it happening. I'm not saying that little guys from outer space there is not out of the question, too.
 
 [03:03:30] Art Bell:  
 Yeah, I'm with you. I it could be any of the above. One thing, only thing I'm sure of: it's not Doug and Dave. Yeah, I guarantee you that.
@@ -3525,7 +3525,7 @@ There's a lot of them around in the world. The terrorists have been. You
 Better believe it.
 
 [03:05:13] Caller 54 (Bob):  
-Getting them around, but anyway, a white explosion. If if you had an engine instantly disintegrate, what it would do would tear those fuel bladders all to heck, aren't?
+Getting them around, but anyway, a white explosion. If you had an engine instantly disintegrate, what it would do would tear those fuel bladders all to heck, aren't?
 
 [03:05:22] Art Bell:  
 Right.
@@ -3558,7 +3558,7 @@ Yes.
 But anyway, you will not you will not get a ball of fire burning the aircraft because the ball of fire is just slightly behind it. But anyway, we thought we'd throw that in.
 
 [03:06:14] Art Bell:  
-All right. Well, I appreciate your tossing tossing that in. Thank you. Yeah. Look, I think it was it was not a natural event, as in accident. I don't believe that for a second. I I think it was either a bomb or a missile, one of the two. I just hope we get word on these black boxes quickly, and I'm I just, you know that they're examining those quickly and carefully, and maybe even sometime today they're going to have something to say. I hope so. East of the Rockies, you're on the air. Good morning.
+All right. Well, I appreciate your tossing tossing that in. Thank you. Yeah. Look, I think it was it was not a natural event, as in accident. I don't believe that for a second. I think it was either a bomb or a missile, one of the two. I just hope we get word on these black boxes quickly, and I'm I just, you know that they're examining those quickly and carefully, and maybe even sometime today they're going to have something to say. I hope so. East of the Rockies, you're on the air. Good morning.
 
 [03:06:45] Caller 55:  
 Good morning, Mr. Bell.
@@ -3795,7 +3795,7 @@ Doesn't. I was trying to say you could do it.
 I'm sorry.
 
 [03:12:38] Art Bell:  
-I I was trying to say you could do it. I shifted the argument from me to you. You could do it.
+I was trying to say you could do it. I shifted the argument from me to you. You could do it.
 
 [03:12:43] Caller 55:  
 If we get to talk talk about our personal lives. I don't think we're going to see the whole picture of what's going on in the country.

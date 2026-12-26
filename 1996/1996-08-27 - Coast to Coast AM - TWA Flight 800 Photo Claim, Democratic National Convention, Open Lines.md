@@ -15,7 +15,7 @@ You and I have talked about the possibility of some nation getting very close to
 [00:23:39] Art Bell:  
 Art, I checked out the photograph. The close-up looks interesting, but I am puzzled by something. When one checks further down in the story and sees the picture of the people who were photographed, nothing abnormal in the background. Yet, the story quotes Mrs. Kabot saying her husband notices something in the frame that glows. Why can't we see that glow in the background. Well, my guess would be we only have scans, not the original photograph, to begin with. And secondly, it just may be one of those things that after the news of TWA broke, they went back intentionally and took a look at their photographs and looked very closely, very closely. It did require a blowup of that area to get a good look at it. Now, I'm not saying that's a missile, but if it isn't, what is it? What is it? You go take a look. And again, my thanks to everybody involved. But it finally turned out that we were able to just link to MSNBC and obtain the photograph there, and you'll see that one of them will work for you. One of those links. My web page is `www.artbell.com`. Oh, one more little note. Just received a fax from somebody. It says, " Art, there's been a military takeover of a small town in Pennsylvania." My friend just called me and said that the military, with the infamous black helicopters, have taken over a small town in Pennsylvania. Oh no! Have you heard anything? No.
 
-This is Lamar in California, so I guess he got frantic call from somebody in Pennsylvania, who feels they have been taken over. I haven't heard anything about it. If anybody in Pennsylvania would like to tell us what's going on back there, I'd like to hear about it. Oh, by the way, under the category of lies we tell our children during the break, my wife said, " It'll only hurt for a minute." Ah, yes. You remember that one? A big, terrible scratch obtained by crashing into the sidewalk at some great velocity from the altitude of a bicycle or even the lower altitude of a a flyer, a wagon. You remember the wagons? Whatever, hit in the sidewalk, terrible scrapes, skin peeling off. Mom said, " It'll only hurt for a minute. Let me put this on it here. It'll just hurt for a minute." Yeah, right. Or another famous lie we tell our children. It doesn't taste bad. Go ahead, try it. Oh, I remember that one. It doesn't taste bad. How come you don't like lima beans? You will eat every last lima bean on your plate, which I had to. So I swallowed them like pills with milk, one at a time.
+This is Lamar in California, so I guess he got frantic call from somebody in Pennsylvania, who feels they have been taken over. I haven't heard anything about it. If anybody in Pennsylvania would like to tell us what's going on back there, I'd like to hear about it. Oh, by the way, under the category of lies we tell our children during the break, my wife said, " It'll only hurt for a minute." Ah, yes. You remember that one? A big, terrible scratch obtained by crashing into the sidewalk at some great velocity from the altitude of a bicycle or even the lower altitude of a flyer, a wagon. You remember the wagons? Whatever, hit in the sidewalk, terrible scrapes, skin peeling off. Mom said, " It'll only hurt for a minute. Let me put this on it here. It'll just hurt for a minute." Yeah, right. Or another famous lie we tell our children. It doesn't taste bad. Go ahead, try it. Oh, I remember that one. It doesn't taste bad. How come you don't like lima beans? You will eat every last lima bean on your plate, which I had to. So I swallowed them like pills with milk, one at a time.
 
 And then this art. I grew up in the 60s and early 70s. Nixon was president when I was a child. Yeah, he influenced my childhood. I was bugging people too. Tom in Tuscaloosa, Alabama. Oh my! And I guess one more here. Why not, dear Art? If it takes a president to raise a child correctly, why in the hell is juvenile crime and drug use worse than it's ever been? The Clintons don't know anything about raising a child. They had their illegal alien nanny do it for them. I don't know about that, Dan. That's Dan in Illinois, but he makes a pretty good. But it takes a president, takes a village, takes this and that. But at the top of the line, it takes a president to raise a child. Oh, come on! East of the Rockies, you're on the air. Top of the morning to you. Hello, hello, hello.
 
@@ -26,7 +26,7 @@ Yeah, this is Ray. Hi, Tennessee. Yes, Ray. Is it all about?
 Yes, sir.
 
 [00:27:45] Caller 1 (Ray):  
-Ah, long time listener, long time fan. I was wondering if you heard the the rumors going around that some bigwigs in the Democratic Party back in Washington are asking Bill Clinton to either step down from the nomination or resign.
+Ah, long time listener, long time fan. I was wondering if you heard the rumors going around that some bigwigs in the Democratic Party back in Washington are asking Bill Clinton to either step down from the nomination or resign.
 
 [00:28:06] Art Bell:  
 No. No, I haven't heard that. Why would they do that?
@@ -118,7 +118,7 @@ Okay. Hey, did you hear the story? My name's Joe. I'm in Supplement, Oregon.
 Yes, sir.
 
 [00:32:47] Caller 3 (Joe):  
-Did you hear the the story that broke, I think, out of California about the CIA smuggling cocaine and starting the crack epidemic?
+Did you hear the story that broke, I think, out of California about the CIA smuggling cocaine and starting the crack epidemic?
 
 [00:32:56] Art Bell:  
 Yes, San Jose Mercury News.
@@ -175,7 +175,7 @@ Okay,
 And I want to start a debate that doesn't have to end tonight. All right. Based on everything I'm hearing coming out of the Democratic convention, God forbid, should Bill Clinton win re-election and Hillary Clinton run in 2000, the American people may have to arm themselves to defend themselves from their government. I'm trying to figure out what is the right type of long gun for me to obtain, and what is the right cartridge that should be adopted by the American people when they choose weapons with which to defend themselves. Is it .30-30? Is it maybe the NATO .50-62? Is that it? Which is the equivalent of the .223 Remington? Americans, tell me, what should we choose as the right cartridge based on ammunition availability when we decide to defend ourselves? Since we should all- all the right people should choose the right cartridge. And I want your listeners to start thinking, what should we choose? Maybe we should go back to the M1 Garand and get .308. All right,
 
 [00:38:21] Art Bell:  
-Thank you very much. I think that the the question you ask is kind of a flippant one, in the sense that you would appear to be asking what is the right equipment to stock up for a revolution, you know, if I'm reading through what you're saying correctly, and I'm sure I am. And in other words, to fight off the government. Well, I don't think it's going to come to that. If you're if you're sincerely asking what is a good self-defense weapon, that would vary from person to person, their capabilities, their stature, their abilities, and all the rest of it. So, but that is not what, in fact, you were saying. It was readily transparent what you were saying, and kind of silly. East of the Rockies, you're on the air. Hello.
+Thank you very much. I think that the question you ask is kind of a flippant one, in the sense that you would appear to be asking what is the right equipment to stock up for a revolution, you know, if I'm reading through what you're saying correctly, and I'm sure I am. And in other words, to fight off the government. Well, I don't think it's going to come to that. If you're if you're sincerely asking what is a good self-defense weapon, that would vary from person to person, their capabilities, their stature, their abilities, and all the rest of it. So, but that is not what, in fact, you were saying. It was readily transparent what you were saying, and kind of silly. East of the Rockies, you're on the air. Hello.
 
 [00:39:14] Caller 6:  
 Hey, how you doing?
@@ -223,7 +223,7 @@ I am in Bend, Oregon. Bend.
 All right.
 
 [00:40:18] Caller 7:  
-Yeah, I have a comment or thought about the the fax that you got that was on TWA stationery about what it was about communications between the people at TWA and the Pentagon. That's right. What I was thinking is that that could have been kind of a fax that was faked by somebody from a foreign country like Iraq or something that would have the intention of taking the the gaze off of the foreign terrorist and putting it onto friendly fire type of situation.
+Yeah, I have a comment or thought about the fax that you got that was on TWA stationery about what it was about communications between the people at TWA and the Pentagon. That's right. What I was thinking is that that could have been kind of a fax that was faked by somebody from a foreign country like Iraq or something that would have the intention of taking the gaze off of the foreign terrorist and putting it onto friendly fire type of situation.
 
 [00:40:59] Art Bell:  
 Well, no, not necessarily. TWA meeting with the Pentagon, the TWA chief. That could mean any of the above. It could mean that the U.S. military had concerns about friendly fire. It could mean the Pentagon had concerns about foreign suspects. It could mean anything.
@@ -271,7 +271,7 @@ Sure will.
 All right. Take care. That's `www.artbell.com`. Then you send me a fax and let me know what you think.
 
 [00:44:25] Art Bell:  
-We are into several very interesting topics, and I will tell you about them in a moment, briefly. Okay, we've got two very important things going on now. Actually, three. No, two important things and one frivolous. No, two important things and two frivolous things. If you count the Democrat convention, the most important thing, in my opinion, is this missile photograph. We've got it. We went through many machinations during the day trying to get it, our friends at Hard Copy tried their best but couldn't release the photograph to us. Then it turned up on the MSNBC website. So, you can go to my website and take a look at that photograph now. Now, some people are writing and saying, " Well, where's the TWA jet?" Well, that's not necessarily in the photograph at all. I don't see it. Look, this is a woman on Long Island during a political fundraising event of some kind, you know, a party, and her husband who took a photograph of some of the people at the party. It just so happens that she was point, whoever took the picture, was pointing the camera at the right place, at the right time, and what they caught is open to debate. I don't see the TWA jetliner there, nor is it represented as supposed to be as supposedly being there. So I don't see it. But that doesn't mean this missile was not in flight toward it. I say missile. I don't know what it is. You see, they were focusing on the people obviously at the party, trying to take picture of the people, not the sky. And so what they caught was, and obviously out of focus because you're focusing on the people, with respect to a little tiny part of the sky where they caught what appears to be a missile in flight. So, I'm telling you, you go up there and take a look at that photograph, and you tell me what that is. Right place, right time, something very anomalous that looks an awful lot like a missile to me. I think this is a very important photograph. The FBI has confiscated the photographs and the the negatives, but there was one photograph left. It's now out, and you need to take a good, hard look at it and tell me what it is. This is significant. I'm not saying that it is absolute smoking missile proof. It's not, but by God, it's something in the sky at the right time, the right place, and I suggest you take a look. It took a lot of work to get it up there, and I want to thank everybody involved, including MSNBC, which has it on their page, including Keith Rowland, who managed to get the links put in, including Hard Copy, who tried to get it to us. They were very nice, but anyway, it's done. You go up there and take a look, please. The other item is last night. This is really under the category of " here we go again," and I'm going to read you some faxes, and then I think you better do some checking. Keith in Magnetic Volcano last night called up to say, " Hey, we got a big 10 degree magnetic deviation Suddenly, then a lady sent me a fax tonight before the show saying, " Art, I too noticed a 10 degree deviation. So I went out and bought a new compass, and I'll be damned if I didn't get the same one. And now come rolling in the following faxes. Let me read them to you. Art, I missed the top of the show, but I took a compass reading with a very good lensatic compass. I sighted in on a tree that the sun rises behind every day should be east, and lo and behold, I'm off by 10 to 12 degrees. It's happened before. I think about eight to ten months ago. What's up, Robin in San Diego, or this, dear Art, compass readings taken just now on a military unit show a 15 degree shift of magnetic north to the east from the normal here in Alaska. My mobile home was set originally at 355 degrees and is now reading 340. What this will do to navigation? What will it do? Anything not GPS guided? Is there an agency that can be contacted to verify this? Thank you, Rich in Glennallen, Alaska. Or this, dear Art, north on my compass is pointing more to the north-northeast. This is really bizarre. How can we find an explanation? And so forth. So I'm beginning to get those faxes. It it begins to look to me as though we may be in the middle of another strange anomalous magnetic variation. So anybody out there wants to check, is welcome to do so and fax me. And if you've seen the photograph of this anomalous object in the sky in over the skies of Long Island, out toward the ocean at the right time, I would like you to take a look. I'm not saying this is a missile. I'm just saying it's a hell of a coincidence to have something like this in the sky. Whatever this thing is, just literally seconds before the blowup of this airplane, and then inspired by an article in the Orange County Register entitled " The Lies We Tell Our Young People," I've been asking you what lies you think we tell our children. And oh, we do tell lies, don't we? My wife said it'll only hurt for a minute. She said it doesn't taste bad. That's right. We tell our children that. Go ahead, honey. Doesn't taste bad. Go ahead, take a bite. Aren't we begin by telling our children about the tooth fairy, Santa Claus, Easter Bunny? While it's fun and cute, it tells our children that wishing makes true, rather than teaching them that whatever they want, life must be worked for and earned. Sean in Yoka Valley says, " You'll understand that when you grow up." Right, Sean? Yeah, right. You'll understand that when you grow up. There are a lot of things that grown-ups never do understand, right? Back to the phones, east of the Rockies. You're on the air.
+We are into several very interesting topics, and I will tell you about them in a moment, briefly. Okay, we've got two very important things going on now. Actually, three. No, two important things and one frivolous. No, two important things and two frivolous things. If you count the Democrat convention, the most important thing, in my opinion, is this missile photograph. We've got it. We went through many machinations during the day trying to get it, our friends at Hard Copy tried their best but couldn't release the photograph to us. Then it turned up on the MSNBC website. So, you can go to my website and take a look at that photograph now. Now, some people are writing and saying, " Well, where's the TWA jet?" Well, that's not necessarily in the photograph at all. I don't see it. Look, this is a woman on Long Island during a political fundraising event of some kind, you know, a party, and her husband who took a photograph of some of the people at the party. It just so happens that she was point, whoever took the picture, was pointing the camera at the right place, at the right time, and what they caught is open to debate. I don't see the TWA jetliner there, nor is it represented as supposed to be as supposedly being there. So I don't see it. But that doesn't mean this missile was not in flight toward it. I say missile. I don't know what it is. You see, they were focusing on the people obviously at the party, trying to take picture of the people, not the sky. And so what they caught was, and obviously out of focus because you're focusing on the people, with respect to a little tiny part of the sky where they caught what appears to be a missile in flight. So, I'm telling you, you go up there and take a look at that photograph, and you tell me what that is. Right place, right time, something very anomalous that looks an awful lot like a missile to me. I think this is a very important photograph. The FBI has confiscated the photographs and the negatives, but there was one photograph left. It's now out, and you need to take a good, hard look at it and tell me what it is. This is significant. I'm not saying that it is absolute smoking missile proof. It's not, but by God, it's something in the sky at the right time, the right place, and I suggest you take a look. It took a lot of work to get it up there, and I want to thank everybody involved, including MSNBC, which has it on their page, including Keith Rowland, who managed to get the links put in, including Hard Copy, who tried to get it to us. They were very nice, but anyway, it's done. You go up there and take a look, please. The other item is last night. This is really under the category of " here we go again," and I'm going to read you some faxes, and then I think you better do some checking. Keith in Magnetic Volcano last night called up to say, " Hey, we got a big 10 degree magnetic deviation Suddenly, then a lady sent me a fax tonight before the show saying, " Art, I too noticed a 10 degree deviation. So I went out and bought a new compass, and I'll be damned if I didn't get the same one. And now come rolling in the following faxes. Let me read them to you. Art, I missed the top of the show, but I took a compass reading with a very good lensatic compass. I sighted in on a tree that the sun rises behind every day should be east, and lo and behold, I'm off by 10 to 12 degrees. It's happened before. I think about eight to ten months ago. What's up, Robin in San Diego, or this, dear Art, compass readings taken just now on a military unit show a 15 degree shift of magnetic north to the east from the normal here in Alaska. My mobile home was set originally at 355 degrees and is now reading 340. What this will do to navigation? What will it do? Anything not GPS guided? Is there an agency that can be contacted to verify this? Thank you, Rich in Glennallen, Alaska. Or this, dear Art, north on my compass is pointing more to the north-northeast. This is really bizarre. How can we find an explanation? And so forth. So I'm beginning to get those faxes. It it begins to look to me as though we may be in the middle of another strange anomalous magnetic variation. So anybody out there wants to check, is welcome to do so and fax me. And if you've seen the photograph of this anomalous object in the sky in over the skies of Long Island, out toward the ocean at the right time, I would like you to take a look. I'm not saying this is a missile. I'm just saying it's a hell of a coincidence to have something like this in the sky. Whatever this thing is, just literally seconds before the blowup of this airplane, and then inspired by an article in the Orange County Register entitled " The Lies We Tell Our Young People," I've been asking you what lies you think we tell our children. And oh, we do tell lies, don't we? My wife said it'll only hurt for a minute. She said it doesn't taste bad. That's right. We tell our children that. Go ahead, honey. Doesn't taste bad. Go ahead, take a bite. Aren't we begin by telling our children about the tooth fairy, Santa Claus, Easter Bunny? While it's fun and cute, it tells our children that wishing makes true, rather than teaching them that whatever they want, life must be worked for and earned. Sean in Yoka Valley says, " You'll understand that when you grow up." Right, Sean? Yeah, right. You'll understand that when you grow up. There are a lot of things that grown-ups never do understand, right? Back to the phones, east of the Rockies. You're on the air.
 
 [00:51:47] Caller 9 (Sal):  
 Hi. Hello, my name is Sal.
@@ -394,7 +394,7 @@ What he does is tell people what they want to hear, and that works every time. I
 And and so how come? It seems to me that we're more as as a society. I think we're more concerned about what's inside of or what's on the outside of a package than what's on the inside. If it looks good, we think it's great, and we don't really care about the substance of what it might be. And I think that that's kind of the thing that that bothers me. That we, if if it were a Republican that were doing the same thing or had the same track record, I would think the same thing about him. Doesn't matter if it's a Democrat or Republican. Anyway, I just wanted to run that by you. See what
 
 [00:58:04] Art Bell:  
-You thought. Well, I think you're right, is what I think. Thank you very much for the call. I think you're right. That is Mr. Clinton's talent. That he is a good politician. Look, I I would never take that away from him. Now I don't know how much of a compliment that is, a good politician, but that's what he is, a good politician. He has refined it to a new level. He's a mighty morphin' man. He can be and will be what you want him to be. And if it requires that he sign welfare bills that he wouldn't have signed in a trillion years, otherwise he signs them. I mean, we're talking about a man who is president and wants desperately to be president again, and will do whatever it takes to achieve that. And I believe he will be reelected. Under the category of greatest lies to our children, Jackie submits the following: "I'll love you no matter what." Usually said right after you've done something that would blow the love out of the most maternal mother ever seen on the face of the earth-something truly horrible. They they they wind it up by saying, "I'll love you no matter what." Guess that's true. First-time caller line, you're on the air. Hi. Hello.
+You thought. Well, I think you're right, is what I think. Thank you very much for the call. I think you're right. That is Mr. Clinton's talent. That he is a good politician. Look, I would never take that away from him. Now I don't know how much of a compliment that is, a good politician, but that's what he is, a good politician. He has refined it to a new level. He's a mighty morphin' man. He can be and will be what you want him to be. And if it requires that he sign welfare bills that he wouldn't have signed in a trillion years, otherwise he signs them. I mean, we're talking about a man who is president and wants desperately to be president again, and will do whatever it takes to achieve that. And I believe he will be reelected. Under the category of greatest lies to our children, Jackie submits the following: "I'll love you no matter what." Usually said right after you've done something that would blow the love out of the most maternal mother ever seen on the face of the earth-something truly horrible. They they they wind it up by saying, "I'll love you no matter what." Guess that's true. First-time caller line, you're on the air. Hi. Hello.
 
 [00:59:37] Caller 13 (Marion):  
 Hello. This is Marion from
@@ -769,7 +769,7 @@ Yeah, yeah.
 And certainly there would be no tongues.
 
 [01:18:40] Caller 17:  
-No no not at all but I think it would have to do with how much the the animal trusts you just like any other animal if you if you're not if you don't mistreat it it's not going to react in a violent way to you.
+No no not at all but I think it would have to do with how much the animal trusts you just like any other animal if you if you're not if you don't mistreat it it's not going to react in a violent way to you.
 
 [01:18:51] Art Bell:  
 All right, sir. Thank you very much for the call. The whole prospect is ugly to me. Kissing a rat. I kiss cats, but not a rat. I mean, somehow you go. You need to go. Take a piece of your lip away. West of the Rockies, you're on the air. Hello. All right, this is the Economist, Monterey.
@@ -835,7 +835,7 @@ They need water, right? Right. When it rains, if it rains, and we'll think of th
 Sure.
 
 [01:21:59] Art Bell:  
-That's just like trickle down economics. It. It's not a theory. It's like a law of nature. I mean, if things are going well and there's a lot of money around, eventually that money trickles down to the people at the lower end of the the economic scale. That's just fact of life.
+That's just like trickle down economics. It. It's not a theory. It's like a law of nature. I mean, if things are going well and there's a lot of money around, eventually that money trickles down to the people at the lower end of the economic scale. That's just fact of life.
 
 [01:22:13] Caller 18:  
 It might be true in a canopy in the rainforest, however, it's not economics. And as the guy from Kansas City was saying, it's a specious, inane argument, and there's no fact about it in economics. I mean, it's absolutely ridiculous.
@@ -940,13 +940,13 @@ I've been trying to really been wanting to tell you this. I we don't I don't hav
 Right.
 
 [01:35:59] Caller 20 (Deborah):  
-And they showed I can't remember which channel it was on. I think it was channel four, but they showed this amateur film of that missile hitting the plane. And the picture that the the lady took was just a picture of it before it struck the plane. This was an amateur film, and it showed the whole
+And they showed I can't remember which channel it was on. I think it was channel four, but they showed this amateur film of that missile hitting the plane. And the picture that the lady took was just a picture of it before it struck the plane. This was an amateur film, and it showed the whole
 
 [01:36:20] Art Bell:  
-Certainly have not seen that. Now, what I have seen are demonstrations of a shoulder-fired missile. In fact, Hard Copy did that during the the body of their story, and the missile fires and takes down an airplane. I wonder if that's what you might have seen.
+Certainly have not seen that. Now, what I have seen are demonstrations of a shoulder-fired missile. In fact, Hard Copy did that during the body of their story, and the missile fires and takes down an airplane. I wonder if that's what you might have seen.
 
 [01:36:39] Caller 20 (Deborah):  
-Well, I I don't know. I was just watching the news, and they showed it hitting the plane, and they showed people watching it. So I just took it for granted that that was the real thing.
+Well, I don't know. I was just watching the news, and they showed it hitting the plane, and they showed people watching it. So I just took it for granted that that was the real thing.
 
 [01:36:47] Art Bell:  
 No, I think not. I'm sure that is what you saw, but I believe what you saw was a demonstration of how a plane would be taken down by a missile.
@@ -1093,7 +1093,7 @@ Okay, Ray gave it as from a very trustworthy source, but unverified that it was 
 Yes, I've got a number of faxes about that. You
 
 [01:44:27] Caller 23 (Roberta):  
-Have the information, but he said it did come from an extremely good source, and he doesn't normally give that unless give it out over the air unless he trusts the information at least somewhat, but he did say he didn't have it verified. Okay, the second thing that I wanted to ask you about, or to to tell you about, Kennedy was a supply-sider. He did cut taxes, and it raised
+Have the information, but he said it did come from an extremely good source, and he doesn't normally give that unless give it out over the air unless he trusts the information at least somewhat, but he did say he didn't have it verified. Okay, the second thing that I wanted to ask you about, or to tell you about, Kennedy was a supply-sider. He did cut taxes, and it raised
 
 [01:44:55] Art Bell:  
 Revenues.
@@ -1297,7 +1297,7 @@ That's true.
 And also, Art, I've been waiting for this report from the Farsight Institute in Atlanta. Are you going to give that soon?
 
 [01:54:39] Art Bell:  
-I I am going to give it. Yes.
+I am going to give it. Yes.
 
 [01:54:41] Caller 25 (Cindy):  
 Well, we're waiting.
@@ -1420,7 +1420,7 @@ Hey, this is Paul in Somerville, Texas.
 Yes, Sir.
 
 [02:01:16] Caller 28 (Paul):  
-And I've been looking at your photograph here, and I've got a computer program where I can really play with the pixels on this thing, and and it looks to me like we've definitely got some type of missile here. Well, if
+And I've been looking at your photograph here, and I've got a computer program where I can really play with the pixels on this thing, and it looks to me like we've definitely got some type of missile here. Well, if
 
 [02:01:29] Art Bell:  
 It isn't that, look, I'll say it again. You know, you know, you're looking at it. It's pretty indistinct. Well, that's true. However, it is obviously something. It is cylindrical. It seems to have a flare coming from behind it. Right. It's in flight at the right time in the right place, and I think it absolutely cannot be ignored.
@@ -2570,7 +2570,7 @@ Well, I just wanted to say a couple things about good old Charlie Liberal. I cou
 It's so repetitive and so predictable that I guess I'm getting. It's almost like an immunity, you know, when you get you get hit with something so many times, you finally start getting immune to it. It's just sort of like la da da da. You guys, you guys, you cruel guys, you child killers, blah blah blah.
 
 [02:57:21] Caller 45 (Don):  
-That was getting kind of repugnant to me. The idea that I would that I would ever allow my grandparents or my children or anybody to to suffer because of what I believed it just made me feel like he was calling me dirt other bad words.
+That was getting kind of repugnant to me. The idea that I would that I would ever allow my grandparents or my children or anybody to suffer because of what I believed it just made me feel like he was calling me dirt other bad words.
 
 [02:57:38] Art Bell:  
 Yeah, he was. Yeah, he was.
@@ -2762,7 +2762,7 @@ Huh? Well, according to this FBI guy, you know, they just discounted said most o
 Yep, I'm sure there was a lot of that. There always is.
 
 [03:08:27] Caller 47 (Mike):  
-But but why would you just go with the the few and discount the many? You know, it seems very strange.
+But but why would you just go with the few and discount the many? You know, it seems very strange.
 
 [03:08:35] Art Bell:  
 Well, maybe because you're trying to get something to come out the way you want the press. I don't know.
@@ -2786,7 +2786,7 @@ Mm Mm-hmm.
 Mm-hmm. So,
 
 [03:09:34] Caller 47 (Mike):  
-Speaking of credibility, I just saw on one of the tabloids this morning. I was in a store, and and they had a picture on the front page of the Martian life forms, and it looked like a blown up picture of a some sort of insect, a fly or something. Really? And at the bottom of the the front page, they had the face, the Mar, the Martian, the face on Mars.
+Speaking of credibility, I just saw on one of the tabloids this morning. I was in a store, and and they had a picture on the front page of the Martian life forms, and it looked like a blown up picture of a some sort of insect, a fly or something. Really? And at the bottom of the front page, they had the face, the Mar, the Martian, the face on Mars.
 
 [03:10:03] Art Bell:  
 Yes.
@@ -2834,13 +2834,13 @@ My name is Sean.
 Yes, sir.
 
 [03:10:56] Caller 48 (Sean):  
-Just wanted to say I I remember just overhearing the gentleman in Forks, Washington.
+Just wanted to say I remember just overhearing the gentleman in Forks, Washington.
 
 [03:11:01] Art Bell:  
 Yes.
 
 [03:11:02] Caller 48 (Sean):  
-Well, I happen to to work for the Seattle Police Department.
+Well, I happen to work for the Seattle Police Department.
 
 [03:11:06] Unknown Speaker 13:  
 Huh.

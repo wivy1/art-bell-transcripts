@@ -208,7 +208,7 @@ Yeah, like get it going by itself.
 I see. The heat from a laser. That's interesting. So it would- the heat from a laser would attract the spark, sort of.
 
 [00:09:50] Michael Marcum:  
-Well, in a way, the- see, the, the heat from laser lowers the resistance of the air, is what it does.
+Well, in a way, the- see, the heat from laser lowers the resistance of the air, is what it does.
 
 [00:09:57] Art Bell:  
 Right, gotcha.
@@ -2301,7 +2301,7 @@ And then this, and then we'll get the phone lines open. “Art, you have a great
 
 That's Mark from Clackamas, Oregon, and I thought it was a profound argument for legalization. And there are reasons to argue for it as well as against it.
 
-All right, we're going to open the lines now. If you want to comment on the the show we had on between 11 and 1 Pacific time, the first two hours of the program, you're welcome to do it. Time travel, what Mad Man Marcum is doing, has done, plans to do. You're welcome to comment on that, or anything I just brought up, or anything that you would like to bring up at all. And I would like to say once again to everybody that, in my estimation, talk radio is many things. It's not just politics. It's not just, at least to me, it's not. It's my style of talk radio, and you will hear me do many, many different things on this program. I'm convinced over the years that that has contributed to and is part of the reason for its success. It sometimes upsets people, but in my estimation, if you make no waves, then you're not really doing anything at all. So I will continue to do what some people think of as a little more than passing strange every now and then. It's just me, folks.
+All right, we're going to open the lines now. If you want to comment on the show we had on between 11 and 1 Pacific time, the first two hours of the program, you're welcome to do it. Time travel, what Mad Man Marcum is doing, has done, plans to do. You're welcome to comment on that, or anything I just brought up, or anything that you would like to bring up at all. And I would like to say once again to everybody that, in my estimation, talk radio is many things. It's not just politics. It's not just, at least to me, it's not. It's my style of talk radio, and you will hear me do many, many different things on this program. I'm convinced over the years that that has contributed to and is part of the reason for its success. It sometimes upsets people, but in my estimation, if you make no waves, then you're not really doing anything at all. So I will continue to do what some people think of as a little more than passing strange every now and then. It's just me, folks.
 
 [01:43:44] Art Bell:  
 Wildcard line, you're on the air.

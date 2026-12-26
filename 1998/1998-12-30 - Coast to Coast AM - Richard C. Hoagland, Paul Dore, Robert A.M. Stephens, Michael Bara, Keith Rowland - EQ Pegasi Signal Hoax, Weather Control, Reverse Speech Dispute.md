@@ -1709,7 +1709,7 @@ Because your name is in quotes.
 Well, in quotes.
 
 [01:11:51] Richard C. Hoagland:  
-Everyone now knows that you claim you're not the hoaxer. We have put in elaborate detail the story as it unfolded about your coming out and claiming you had been, you know, vilified and it had been taken against your will and all that. This has become-it's-it's like Kleenex. I mean, you know, I hate to say that, but my name is also somewhat of a public commodity in some quarters.
+Everyone now knows that you claim you're not the hoaxer. We have put in elaborate detail the story as it unfolded about your coming out and claiming you had been, you know, vilified and it had been taken against your will and all that. This has become-it's like Kleenex. I mean, you know, I hate to say that, but my name is also somewhat of a public commodity in some quarters.
 
 [01:12:13] Paul Dore:  
 Yeah, your free choice, mine's not.

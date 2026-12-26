@@ -134,7 +134,7 @@ Right
 I am curious and I've got to ask before we get onto the body of the story here. I was always captivated. I guess is the right word, by the amount of responsibility that somebody like yourself would have had down in a launch command center. And what were the psychological pressures like? Is it that you are so trained that you would just automatically do what you're supposed to do, or do you constantly, in your own mind, agonize over what you might have to do if your job description ever was called on?
 
 [00:06:38] Robert Salas:  
-Well, I don't think we constantly agonized about it. But it it it was a dire and we all understood what we had to do. In the event we were given the order to to launch our missiles, because we understood why we had strategic weapons, we understood the necessity for them at the time, and so we we wouldn't have hesitated to launch if ordered to. I don't believe there was a lot of stress involved with that.
+Well, I don't think we constantly agonized about it. But it it it was a dire and we all understood what we had to do. In the event we were given the order to launch our missiles, because we understood why we had strategic weapons, we understood the necessity for them at the time, and so we we wouldn't have hesitated to launch if ordered to. I don't believe there was a lot of stress involved with that.
 
 [00:07:15] Art Bell:  
 Let me ask you a question, Robert. Are you on a portable phone?
@@ -266,13 +266,13 @@ I you know I'm having a difficult time remembering exactly what his injury was, 
 Do you know how he got that injury? In other words, as a direct result of this object, or did he bump into something?
 
 [00:11:55] Robert Salas:  
-No, I. It's kind of strange when when we were relieved later that morning, and I went up to talk to him, the the man that had been injured had already left, and and our helicopter was waiting for us to take us back because they wanted to debrief us right away. So I had the I didn't have very much time to talk to this guard about any details of this injury.
+No, I. It's kind of strange when when we were relieved later that morning, and I went up to talk to him, the man that had been injured had already left, and and our helicopter was waiting for us to take us back because they wanted to debrief us right away. So I had the I didn't have very much time to talk to this guard about any details of this injury.
 
 [00:12:20] Art Bell:  
 All right. So anyway, somebody was injured. The object was there hovering.
 
 [00:12:24] Robert Salas:  
-Somebody was injured. The object was up there hovering, and the the guard that had called me had to hang up and tend to this man that had been injured. So when he hung up, I I woke up my commander. I was the deputy, and woke him up and started talking about these phone calls. And all of a sudden, our missiles started shutting down.
+Somebody was injured. The object was up there hovering, and the guard that had called me had to hang up and tend to this man that had been injured. So when he hung up, I I woke up my commander. I was the deputy, and woke him up and started talking about these phone calls. And all of a sudden, our missiles started shutting down.
 
 [00:12:47] Art Bell:  
 Your missiles started shutting down.
@@ -284,7 +284,7 @@ That's right. In other words, they they went no go or off alert, and they could 
 And what does that mean? Does that mean that the system has detected that there is some sort of malfunction in the missile or in the mechanism that would launch it? Something faulty, and so it begins an auto shutdown.
 
 [00:13:14] Robert Salas:  
-That's correct. That's basically it. There's there was some problem within the system, so that the missile could not be properly launched. And so the the system warned us and. that the vessel had gone off alert and not launchable, and this happened to at least. My original recollection was that we lost just about all of them. But I I recently contacted my commander, the fellow that was in command with me down there in the capsule, and he seemed to think we had lost five or so, and I seem to remember it was more than that. So we're both.
+That's correct. That's basically it. There's there was some problem within the system, so that the missile could not be properly launched. And so the system warned us and. that the vessel had gone off alert and not launchable, and this happened to at least. My original recollection was that we lost just about all of them. But I I recently contacted my commander, the fellow that was in command with me down there in the capsule, and he seemed to think we had lost five or so, and I seem to remember it was more than that. So we're both.
 
 [00:14:02] Art Bell:  
 Did
@@ -350,13 +350,13 @@ At
 Least, and at least, and your commander was. I guess you guys are trained not to panic, right?
 
 [00:18:48] Robert Salas:  
-Well, well, we didn't really panic. We we went ahead and followed our procedures, which was to report the incident. We asked that maintenance crews come out and get the missiles back up. We also sent out a security team to the sites to to check and see what was going on out there. As a matter of fact, while one of our security teams was out at one of the launch sites, they also reported back seeing a UFO. Now
+Well, well, we didn't really panic. We we went ahead and followed our procedures, which was to report the incident. We asked that maintenance crews come out and get the missiles back up. We also sent out a security team to the sites to check and see what was going on out there. As a matter of fact, while one of our security teams was out at one of the launch sites, they also reported back seeing a UFO. Now
 
 [00:19:28] Art Bell:  
 Wait a minute. This was at another launch site?
 
 [00:19:30] Robert Salas:  
-Well, I'll get to that, but this was within our own launch complex. Like I said, we we dispatched a a team, a security team, to go out to the sites. And while one of them was out there, and we got a report back from them that they had observed a a UFO over one of our launch facilities. Now, again, soon after our missiles shut down, we we received a call from another launch facility, launch control facility, and this was Echo Flight. I was in, believe it was November flight.
+Well, I'll get to that, but this was within our own launch complex. Like I said, we we dispatched a team, a security team, to go out to the sites. And while one of them was out there, and we got a report back from them that they had observed a a UFO over one of our launch facilities. Now, again, soon after our missiles shut down, we we received a call from another launch facility, launch control facility, and this was Echo Flight. I was in, believe it was November flight.
 
 The Echo Flight crew called, and or we called them. I I don't remember which, but they told us that the same thing happened at their flight. In other words, except they they did lose all ten of their missiles. Now we've got this confirmed. We've got this in writing from the Air Force. We under Freedom of Information Act request that we processed. We were able to retrieve a what's called a unit history, which outlined the the loss of ten missiles at Echo Flight.
 
@@ -745,7 +745,7 @@ Well, you know, it sounds, Bob, as though you ought to talk to Robert Salas.
 It does indeed,
 
 [00:45:16] Art Bell:  
-And I I can arrange that. I can arrange that for you.
+And I can arrange that. I can arrange that for you.
 
 [00:45:21] Robert Kaminski:  
 Okay, good.
@@ -760,7 +760,7 @@ Well, first of all, I think people are beginning a little bolder now, and it's b
 Oh, I'm not laughing. There's nothing funny at all.
 
 [00:46:14] Robert Kaminski:  
-Well, no, not today. Now it's everything's coming out today, but years ago people just wouldn't talk about it. You know, they they just made fun about it. But no, I actually went through this, and I I didn't go out to the sites myself, but I was responsible for sending the team out.
+Well, no, not today. Now it's everything's coming out today, but years ago people just wouldn't talk about it. You know, they they just made fun about it. But no, I actually went through this, and I didn't go out to the sites myself, but I was responsible for sending the team out.
 
 [00:46:30] Art Bell:  
 I understand. All right, I want to put you on hold because I want to get you together with Robert Salas. All right?

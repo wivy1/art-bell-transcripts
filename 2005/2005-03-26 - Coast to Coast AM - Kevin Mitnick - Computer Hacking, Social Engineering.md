@@ -485,7 +485,7 @@ You're given a lot of attaboys. Unlike you do this today, you probably end up yo
 Of what
 
 [00:53:08] Kevin Mitnick:  
-Of certain operating systems like certain like Solaris and SunOS that was developed by Sun Microsystems, VMS that was developed by DEC, and I moved a copy of the source code to to some computers over at USC in Los Angeles, so I could scour through the code to look for holes or vulnerabilities that have been patched and and some that you know might have not been identified by the developers.
+Of certain operating systems like certain like Solaris and SunOS that was developed by Sun Microsystems, VMS that was developed by DEC, and I moved a copy of the source code to some computers over at USC in Los Angeles, so I could scour through the code to look for holes or vulnerabilities that have been patched and and some that you know might have not been identified by the developers.
 
 [00:53:37] Art Bell:  
 What- What do you think would happen to you in China if you did something like that?
@@ -758,7 +758,7 @@ Yeah,
 Well, otherwise known as hackers that have come into the main world. Listen, ID theft-that is a big concern to me, and I I know a fair amount about my computers. I've got I don't know too many of them, about thirteen or fourteen, for my business and so forth. But so I know a fair amount. But I know enough to know how much I don't know, and so only somebody like you can tell me how much danger I'm really in.
 
 [01:10:00] Kevin Mitnick:  
-Well, usually with respect to identity theft, if your computer is vulnerable and a bad guy breaks in, of course he might have certain data on there that might help them. But usually, the people you have to be concerned about are looking for many pieces of information on many different people, so they're going to target databases. Like for example, in the recent news, I don't know if you heard about this, Art. ChoicePoint, which is a company that sells non-public personal identifying information was essentially hacked. LexisNexis apparently had some problems too, and this is where the bad guys get hundreds, thousands, tens of thousands of social security numbers matched with names, with addresses, dates of birth, and so on. And this is where this is where the serious problem exists. And because in America our system is broken, to to essentially become somebody else, all you need to know is certain key pieces of information to get a birth certificate, to get a certified copy of a birth certificate. All the requester has to know is the person's full name, date of birth, place of birth, mother's name, father's name. Then the bad guy gets a copy of the birth certificate, and they can essentially become you. I mean, it's a real simple process, and that's because of how the system with identity works here in America.
+Well, usually with respect to identity theft, if your computer is vulnerable and a bad guy breaks in, of course he might have certain data on there that might help them. But usually, the people you have to be concerned about are looking for many pieces of information on many different people, so they're going to target databases. Like for example, in the recent news, I don't know if you heard about this, Art. ChoicePoint, which is a company that sells non-public personal identifying information was essentially hacked. LexisNexis apparently had some problems too, and this is where the bad guys get hundreds, thousands, tens of thousands of social security numbers matched with names, with addresses, dates of birth, and so on. And this is where this is where the serious problem exists. And because in America our system is broken, to essentially become somebody else, all you need to know is certain key pieces of information to get a birth certificate, to get a certified copy of a birth certificate. All the requester has to know is the person's full name, date of birth, place of birth, mother's name, father's name. Then the bad guy gets a copy of the birth certificate, and they can essentially become you. I mean, it's a real simple process, and that's because of how the system with identity works here in America.
 
 [01:11:22] Art Bell:  
 No, you're absolutely right, and I've seen all the ads on TV. How widespread is it? How likely is anybody out there to get their ID stolen and and then their money spent or whatever else?
@@ -854,7 +854,7 @@ Well, you know what's interesting? I was just at a at an event in New York. I sp
 Right.
 
 [01:16:22] Kevin Mitnick:  
-And what they do is they base their they they measure their losses. They call them basis points, and I don't know the exact calculation for it at this point because it really wasn't explained to me. But the bottom line, the bottom line is, is they basically measure their loss, and then they measure, well, how much money would it take us to to offset the loss, or how much money is it going to take us to prevent this from happening? And so far, the attitude is, one one remedy is to use a stronger form of authentication. Authentication is when you're you have to prove that you are who you say you are.
+And what they do is they base their they they measure their losses. They call them basis points, and I don't know the exact calculation for it at this point because it really wasn't explained to me. But the bottom line, the bottom line is, is they basically measure their loss, and then they measure, well, how much money would it take us to offset the loss, or how much money is it going to take us to prevent this from happening? And so far, the attitude is, one one remedy is to use a stronger form of authentication. Authentication is when you're you have to prove that you are who you say you are.
 
 [01:17:01] Art Bell:  
 Right.
@@ -1232,13 +1232,13 @@ Yeah and I've been doing this a short time because remember I had these restrict
 Oh, that's right. They wouldn't let you anywhere near a computer.
 
 [01:37:54] Kevin Mitnick:  
-Right they wouldn't let me anything near a transistor really if it had solid state you know I had to get permission to use it was it was quite it was quite interesting because again the the government played me up as such a threat you know that I could start a world war by whistling into a telephone that scared the you know the
+Right they wouldn't let me anything near a transistor really if it had solid state you know I had to get permission to use it was it was quite it was quite interesting because again the government played me up as such a threat you know that I could start a world war by whistling into a telephone that scared the you know the
 
 [01:38:12] Art Bell:  
 I can almost I can almost hear what the prosecutor was saying. Judge, this man is so dangerous; he cannot be let near a seven-transistor radio, or the entire national defense could be. Well, I
 
 [01:38:24] Kevin Mitnick:  
-Couldn't even use a fax machine. You know, it's like I had to call and get permission to use a fax machine. Eventually, that lasted about six months, and then they got tired of it because they realized how ludicrous it was. And and then in the end, I even had permission to use a computer a lot sooner than the public had known about, and under the condition that I not tell the media about it, because it was all about. They were all most most of the concern was, you know, their public image. You know, the government's public image in this case. So a lot of things that I had to keep secret, as, in exchange for them lightening up on a lot of the restrictions that they had, so it's really about the.
+Couldn't even use a fax machine. You know, it's like I had to call and get permission to use a fax machine. Eventually, that lasted about six months, and then they got tired of it because they realized how ludicrous it was. And then in the end, I even had permission to use a computer a lot sooner than the public had known about, and under the condition that I not tell the media about it, because it was all about. They were all most most of the concern was, you know, their public image. You know, the government's public image in this case. So a lot of things that I had to keep secret, as, in exchange for them lightening up on a lot of the restrictions that they had, so it's really about the.
 
 [01:39:05] Art Bell:  
 Well, they must have had a great interest in lightening up on those restrictions. What was pushing them to lighten up to the point where they'd break you-you know-the rules of your whatever parole?
@@ -1775,7 +1775,7 @@ So you've got to watch your back ten times more than anybody else because if som
 There you go.
 
 [02:09:55] Art Bell:  
-So anyway, as I was saying, a lot of my audience is going to want to ask you personal and probably seeming to you to be very simple questions, but but I can understand why after hearing all of this, and I hope you can too. All right.
+So anyway, as I was saying, a lot of my audience is going to want to ask you personal and probably seeming to you to be very simple questions, but I can understand why after hearing all of this, and I hope you can too. All right.
 
 [02:10:09] Kevin Mitnick:  
 All right, Art.
@@ -1940,7 +1940,7 @@ So I use that to check an email account that I use, you know, just for personal,
 And he got your password.
 
 [02:18:45] Kevin Mitnick:  
-And well, he got my email. And presumably, I know he he could have got the password because when you use a wireless network in the clear, where you pay for it, meaning there's no encryption key, anybody could monitor any of the traffic and get your passwords or any of the any of your communications unless you're using something like SSL, which is called Secure Sockets Layer. It's like when you see the little padlock on, like Internet Explorer, you're signing on to your bank.
+And well, he got my email. And presumably, I know he could have got the password because when you use a wireless network in the clear, where you pay for it, meaning there's no encryption key, anybody could monitor any of the traffic and get your passwords or any of the any of your communications unless you're using something like SSL, which is called Secure Sockets Layer. It's like when you see the little padlock on, like Internet Explorer, you're signing on to your bank.
 
 [02:19:15] Art Bell:  
 Right.
@@ -2417,7 +2417,7 @@ The issues were compatibility issues with other with other software that the con
 Ah, so was it wise to wait a while before putting in Service Pack two?
 
 [02:41:30] Kevin Mitnick:  
-Yeah, I did. I actually personally waited on one of my Windows machines to to wait till the bugs got worked out, and I was sufficiently protected through other means, you know, running you know firewall and stuff like that, and I didn't have any issues. But I don't know the issue in this gentleman's case. That it sounds like a compatibility issue.
+Yeah, I did. I actually personally waited on one of my Windows machines to wait till the bugs got worked out, and I was sufficiently protected through other means, you know, running you know firewall and stuff like that, and I didn't have any issues. But I don't know the issue in this gentleman's case. That it sounds like a compatibility issue.
 
 [02:41:53] Art Bell:  
 You know, for all the nasty stuff said about Microsoft and and Windows and all the rest of it. I love Windows, and I use Windows, and I use Microsoft product, and it's really good stuff. Only, I know from a hacker's point of view, many things are said. I mean, it's sort of looked down on as. Well,

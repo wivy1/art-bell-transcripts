@@ -82,7 +82,7 @@ Yeah, it's amazing, and he mentions you all the time.
 Does he?
 
 [00:23:55] Caller 1 (Brian):  
-He says, "Tune in to you know," and he got it wrong because he he said Tomo.
+He says, "Tune in to you know," and he got it wrong because he said Tomo.
 
 [00:24:01] Art Bell:  
 Well, I'm on KOMO.
@@ -718,7 +718,7 @@ Yeah, I was thinking it might have been the writing on the fax or whatever. But 
 I beg your pardon, Ed.
 
 [00:46:52] Caller 11 (Mitch):  
-Yeah. Oh, oh, Ed, Edgar Mitchell and Richard Hoagland. Yes. Yeah. While they were speaking, and boy, I tell you, it's almost like pulling teeth with Edgar sometimes, isn't it? I mean, he's a brilliant man, but his delivery is somewhat plodding. He is a true scientist. I mean, the man is brilliant. There's no no question. He he deserves his Ph.D.
+Yeah. Oh, oh, Ed, Edgar Mitchell and Richard Hoagland. Yes. Yeah. While they were speaking, and boy, I tell you, it's almost like pulling teeth with Edgar sometimes, isn't it? I mean, he's a brilliant man, but his delivery is somewhat plodding. He is a true scientist. I mean, the man is brilliant. There's no no question. He deserves his Ph.D.
 
 [00:47:12] Art Bell:  
 Well, I think that's what Created the magic was the contrast of Hoagland, who is rapid fire. Yeah, he's a he's a laser machine gun man. Yeah, that's right. And Mitchell, who is, as you point out, plotting and very scientific and very careful with his words. It's like the rabbit in the hare, almost something like that. And yet, there was a meeting, a slow meshing of the minds that was magical to listen to.
@@ -1240,7 +1240,7 @@ Well, I'm not calling to argue with you about that.
 Thank you.
 
 [01:08:20] Caller 18 (Laura):  
-But I did call to tell you that I I wanted to send you the cat trap, but I could never get through to you. But you got your cat.
+But I did call to tell you that I wanted to send you the cat trap, but I could never get through to you. But you got your cat.
 
 [01:08:28] Art Bell:  
 Yes, we did.
@@ -1261,7 +1261,7 @@ Yes,
 And you were describing this and that and the other. I thought about a name for him. I said, "Oh God, Wham Bam."
 
 [01:08:44] Art Bell:  
-Now, Comet, believe me, ma'am, Comet fits. Now everybody's asking me about Comet. Comet is a wild, and I mean wild, cat that was living under my house, and I trapped him, And we now he went to the vets and got all his shots and tests for feline leukemia and all that stuff. And he is now home. Well, you have never seen a cat this wild, ever. Have you seen a cat this wild? When we brought him home, he was still under anesthetic from having been at the vets. And we were sitting there. You know, we care a lot, and we had him in a little bed. And we were sitting there watching him, and we we saw him. He he opened his eyes. He blinked his eyes three times and jumped five and a half feet straight up into the air. It was the damnedest thing you ever saw. This cat, I have seen this cat jump over six feet vertically. Anyway, five and a half feet up, straight up he went, and it's a long story. But he had never seen nor come near a human being before, obviously, and he is now beginning to slowly, slowly venture forth, and he'll come near me. but that's about all. And we make a little progress every day; gets a little less wild. For the first day, he spent the day outside. He lives in our chest of drawers. That's the little nest he made for himself. Ah, but he's outgrown it. You see, we fooled him. We started feeding him science diet, and day by day, he's become fatter and fatter and fatter. And for the first time today, he could no longer crawl up into the chest of drawers. Must have been very disappointing for him. He was-he actually yesterday, he was throwing clothes out, trying to make more room for himself. It was funny. Here comes all these underwear and socks flying out, and he's trying to clear a place. Now he can't get behind the chest of drawers anymore, so he's now living behind the bed about half the time. And when he sees us, and we-he sees that we're watching him, he runs. He bit me, you know. He did a job on my hand, but he's become much better. The worst, the most he does now is his at me. If I get too close, it's like, hey, back off, sucker. I'll come to you when I'm ready, but he was truly a wild animal, and he's slowly, slowly, slowly taming out. First time caller line, you're on the air.
+Now, Comet, believe me, ma'am, Comet fits. Now everybody's asking me about Comet. Comet is a wild, and I mean wild, cat that was living under my house, and I trapped him, And we now he went to the vets and got all his shots and tests for feline leukemia and all that stuff. And he is now home. Well, you have never seen a cat this wild, ever. Have you seen a cat this wild? When we brought him home, he was still under anesthetic from having been at the vets. And we were sitting there. You know, we care a lot, and we had him in a little bed. And we were sitting there watching him, and we we saw him. He opened his eyes. He blinked his eyes three times and jumped five and a half feet straight up into the air. It was the damnedest thing you ever saw. This cat, I have seen this cat jump over six feet vertically. Anyway, five and a half feet up, straight up he went, and it's a long story. But he had never seen nor come near a human being before, obviously, and he is now beginning to slowly, slowly venture forth, and he'll come near me. but that's about all. And we make a little progress every day; gets a little less wild. For the first day, he spent the day outside. He lives in our chest of drawers. That's the little nest he made for himself. Ah, but he's outgrown it. You see, we fooled him. We started feeding him science diet, and day by day, he's become fatter and fatter and fatter. And for the first time today, he could no longer crawl up into the chest of drawers. Must have been very disappointing for him. He was-he actually yesterday, he was throwing clothes out, trying to make more room for himself. It was funny. Here comes all these underwear and socks flying out, and he's trying to clear a place. Now he can't get behind the chest of drawers anymore, so he's now living behind the bed about half the time. And when he sees us, and we-he sees that we're watching him, he runs. He bit me, you know. He did a job on my hand, but he's become much better. The worst, the most he does now is his at me. If I get too close, it's like, hey, back off, sucker. I'll come to you when I'm ready, but he was truly a wild animal, and he's slowly, slowly, slowly taming out. First time caller line, you're on the air.
 
 [01:11:24] Caller 19 (Roger):  
 Hello, Art Bell.

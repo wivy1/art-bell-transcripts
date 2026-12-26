@@ -164,7 +164,7 @@ Oh well, then it's well. I didn't go over to C-SPAN, I guess.
 It was very, very. But that's the way they usually do it. They they've got they like to have their other agendas going, and just when it's getting hot and heavy, they're gone.
 
 [00:27:18] Art Bell:  
-Oh, I I got very angry. Very angry.
+Oh, I got very angry. Very angry.
 
 [00:27:21] Caller 2 (Jerry):  
 Big Brother thing. I hope it gets covered more. This is this this thing is going to get deeper and deeper. I'm afraid.
@@ -187,7 +187,7 @@ I'm from Houston. This is the American Observer from Houston.
 The American Observer.
 
 [00:28:01] Caller 3 (American Observer):  
-Yes, I keep an eye out on the American landscape to to see what's going on. Anyway, I think the American people aren't being given enough credit for realizing that in the great scheme of crooked political dealings, the so-called Filegate scandal isn't that serious. Republicans and Democrats.
+Yes, I keep an eye out on the American landscape to see what's going on. Anyway, I think the American people aren't being given enough credit for realizing that in the great scheme of crooked political dealings, the so-called Filegate scandal isn't that serious. Republicans and Democrats.
 
 [00:28:22] Art Bell:  
 Now wait, un momento. The American people, almost seven out of ten, said yes. We think Clinton has done this to get political dirt on his enemies. That's the NBC Wall Street Journal survey last night, sir. So, I don't know what kind of credit you're giving it.
@@ -415,7 +415,7 @@ Good, good. I don't have a radio in my house. I just I work out of my truck quit
 In the very same poll that showed seven out of ten people think that Bill Clinton used those files for political purpose.
 
 [00:35:27] Caller 7 (Jeff):  
-Yes. Right. Right. Well, let me tell you my point of view. I support Bill Clinton in this election, and honestly, I wish I had someone else to support. I I can't align myself with the Republican Party, and there's one reason why. And tell me what you think. It's religious freedom. I'm not a Christian, and I don't. I feel I'm a very moral person. I just don't base my morality on the Judeo-Christian structure that most Americans do. I guess.
+Yes. Right. Right. Well, let me tell you my point of view. I support Bill Clinton in this election, and honestly, I wish I had someone else to support. I can't align myself with the Republican Party, and there's one reason why. And tell me what you think. It's religious freedom. I'm not a Christian, and I don't. I feel I'm a very moral person. I just don't base my morality on the Judeo-Christian structure that most Americans do. I guess.
 
 [00:35:59] Art Bell:  
 And yet I would imagine that if you are a moral person, you would have a hard time drawing a distinction between, say, what's outlined in the Ten Commandments and what you feel personally.
@@ -439,13 +439,13 @@ You know, he's been annoying me for a while as well. And you know, it's just it 
 That's right.
 
 [00:37:01] Caller 7 (Jeff):  
-And it's just my belief that you know, and not all. I don't mean to to speak poorly of Christians because there's a lot of wonderful truth-seeking people out there who are Christians, friends of mine.
+And it's just my belief that you know, and not all. I don't mean to speak poorly of Christians because there's a lot of wonderful truth-seeking people out there who are Christians, friends of mine.
 
 [00:37:12] Art Bell:  
 Right.
 
 [00:37:12] Caller 7 (Jeff):  
-I just I don't like the whole structure being based on blame, and I I just I again I wish I've been a Democrat all my life. I wish that Bill Clinton had has had behaved differently on many instances. I think he sat the fence, sat on the fence with the gay issue in the military, he had an opportunity. You know, he he fired a surgeon general because they talked. She talked about masturbation. You know, I just cannot believe that either. And this file thing, you know, I have problems with that as well. I just I can't align myself with the Republican platform right now. Based mostly on the fact that I I think that there's too many people within the Republican Party that are leaning away from the separation of church and state.
+I just I don't like the whole structure being based on blame, and I I just I again I wish I've been a Democrat all my life. I wish that Bill Clinton had has had behaved differently on many instances. I think he sat the fence, sat on the fence with the gay issue in the military, he had an opportunity. You know, he he fired a surgeon general because they talked. She talked about masturbation. You know, I just cannot believe that either. And this file thing, you know, I have problems with that as well. I just I can't align myself with the Republican platform right now. Based mostly on the fact that I think that there's too many people within the Republican Party that are leaning away from the separation of church and state.
 
 [00:38:03] Art Bell:  
 So what you're really complaining about is Bill Clinton doesn't have the strength of his own supposed convictions.
@@ -457,10 +457,10 @@ Right. Absolutely.
 Well, you're correct.
 
 [00:38:13] Caller 7 (Jeff):  
-And you know, but at the same time, at least those supposed convictions I agree with, and it's very disappointing to me. You know, I I really wish that we had another choice. I just I can't see myself voting for Bob Dole. I don't know what his vision is for America, and I'm not sure he knows either. I
+And you know, but at the same time, at least those supposed convictions I agree with, and it's very disappointing to me. You know, I really wish that we had another choice. I just I can't see myself voting for Bob Dole. I don't know what his vision is for America, and I'm not sure he knows either. I
 
 [00:38:35] Art Bell:  
-Love the fax, by the way. I I did too. Thank you very much for the call. Look, I I basically agree with you, not in sharing the convictions that you wish Bill Clinton had, but I agree with you with regard to his personality and that of Bob Dole. And anyway, I'm fed up with politics again. Took me how long? One day, one day, and I'm fed up. First time caller line, you're on the air. Hello.
+Love the fax, by the way. I did too. Thank you very much for the call. Look, I basically agree with you, not in sharing the convictions that you wish Bill Clinton had, but I agree with you with regard to his personality and that of Bob Dole. And anyway, I'm fed up with politics again. Took me how long? One day, one day, and I'm fed up. First time caller line, you're on the air. Hello.
 
 [00:39:06] Caller 8:  
 Hello.
@@ -614,7 +614,7 @@ Right here.
 Frankly, frankly, I don't. You know, I think the answer is a kind of a depressing. I'm sorry, without bucks, you're dead duck.
 
 [00:51:39] Caller 9:  
-Well, I believe that, but I I believe in providence too. You know, a lot of people call this America an experiment, and I don't think it's an experiment. I think it's, I think it's providence, and I think that that that's going to be the solution in our country. One of the solutions is that we need to get common people in the government. And I mean, for as a real radical example, I I think we ought to have politicians and all government employees be like jury duty, where that you go and you serve your four years and get out and get get rid of this cronyism that's going on in there. I mean, for a real quick example to you, I think there's a crimes that are going on in America that a lot of people are not aware of, and one of them has to do with secretaries and clerks and people that are next to people in positions of power that have been in there for 30, 40 years, and they have their own little clique of you know who they let in, who they don't, how they treat who they treat fairly, and who they don't. Yep. And and I think we've got to we've got to stop.
+Well, I believe that, but I believe in providence too. You know, a lot of people call this America an experiment, and I don't think it's an experiment. I think it's, I think it's providence, and I think that that that's going to be the solution in our country. One of the solutions is that we need to get common people in the government. And I mean, for as a real radical example, I think we ought to have politicians and all government employees be like jury duty, where that you go and you serve your four years and get out and get get rid of this cronyism that's going on in there. I mean, for a real quick example to you, I think there's a crimes that are going on in America that a lot of people are not aware of, and one of them has to do with secretaries and clerks and people that are next to people in positions of power that have been in there for 30, 40 years, and they have their own little clique of you know who they let in, who they don't, how they treat who they treat fairly, and who they don't. Yep. And and I think we've got to we've got to stop.
 
 [00:52:41] Art Bell:  
 All right. Thank you very much for the call. But that's like calling for motherhood and apple pie, and I see no realistic way to do it. I don't disagree. I'm fully aware of the entrenched bureaucrats that really run things, staffs that really run things. But that's going to be about as easy to change as the money, the mother's milk. You know, it is. It is the mother's milk of politics, and always will be, unless we want to change America into the kind of country that none of us really want. Think about it. East of the Rockies, you're on the air.
@@ -671,7 +671,7 @@ Point. Well, somebody sent me a fax and said Livingstone himself couldn't rememb
 Oh, you got to be kidding me!
 
 [00:55:12] Art Bell:  
-No, I I don't know if it's true. I didn't see it myself on CNN. Couldn't be. I mean, how could you forget who hired you into the White House?
+No, I don't know if it's true. I didn't see it myself on CNN. Couldn't be. I mean, how could you forget who hired you into the White House?
 
 [00:55:20] Caller 10:  
 Well, he can't say who did it because Bill did.
@@ -1336,7 +1336,7 @@ Interesting. That would be interesting. Yes.
 Thank you, Art.
 
 [01:40:33] Art Bell:  
-All right. Take care. Yeah, that that would be interesting. I did ask him about that, and I I ought to ask him about Satan too. What do you think? Is there a real Satan, a real true evil force, as real as people believe God to be? It is an intriguing question, isn't it? And I tend to believe there is that there really is an evil force out there. There really is a Satan. I've always thought so. Why can I get this tape out and not back in again? There. All right. First time caller line. You're on the air.
+All right. Take care. Yeah, that that would be interesting. I did ask him about that, and I ought to ask him about Satan too. What do you think? Is there a real Satan, a real true evil force, as real as people believe God to be? It is an intriguing question, isn't it? And I tend to believe there is that there really is an evil force out there. There really is a Satan. I've always thought so. Why can I get this tape out and not back in again? There. All right. First time caller line. You're on the air.
 
 [01:41:08] Caller 22 (Joe):  
 Hi, Art Bell.
@@ -1800,7 +1800,7 @@ Well, he hasn't. But the election is five months away. He's out of money until t
 Evens are at moments of opportunity where the press and the coverage has been free. And an example of that I will give you is a response the other day that he had that he could have made to the whole filegate business. All he did was make a weak little joke and a chuckle, and that was his response to filegate.
 
 [02:02:46] Caller 28:  
-I saw that, and I agree with you. I would be right down right down Clinton's throat. But I think it's very unfair to to have almost equal criticism of Bob Dole when there is actually crimes that have been committed in this Clinton administration, so let's try to really balance it out.
+I saw that, and I agree with you. I would be right down right down Clinton's throat. But I think it's very unfair to have almost equal criticism of Bob Dole when there is actually crimes that have been committed in this Clinton administration, so let's try to really balance it out.
 
 [02:03:03] Art Bell:  
 All right, then maybe you can answer for me, and are not frustrated by the poll that I just cited-the latest one, the NBC Wall Street Journal poll showing almost seven out of ten Americans thinking the Democrats have done wrong, that they were searching for dirt, and that's a horrible thing to do-use FBI files to search for political dirt. That's what the American people think.
@@ -1879,13 +1879,13 @@ Hi. Good morning, Mr. Bell. How are you?
 Fine.
 
 [02:17:13] Caller 30:  
-I I need to say hi to somebody real quick. I got pulled over, and the trooper in Texas asked me why I was pulled over, and I told him I was trying to get through on the Art Bell show. And honest to God, he had the same. He was listening to the show, and he said, "He said, ' Well, son, you just you just slow it down and reduce that speed dial.'" So I need to say hi to the wonderful Texas Department of Safety, and I appreciate their concern over my safety.
+I need to say hi to somebody real quick. I got pulled over, and the trooper in Texas asked me why I was pulled over, and I told him I was trying to get through on the Art Bell show. And honest to God, he had the same. He was listening to the show, and he said, "He said, ' Well, son, you just you just slow it down and reduce that speed dial.'" So I need to say hi to the wonderful Texas Department of Safety, and I appreciate their concern over my safety.
 
 [02:17:40] Art Bell:  
 That's totally cool. So, in other words, you actually sort of got away with it.
 
 [02:17:45] Caller 30:  
-Oh, absolutely not! I I was reprimanded orally.
+Oh, absolutely not! I was reprimanded orally.
 
 [02:17:48] Art Bell:  
 Well, I know, but you didn't get a ticket.
@@ -1897,7 +1897,7 @@ Well, that's correct,
 Brother. That's getting away with it. Believe me.
 
 [02:17:53] Caller 30:  
-I I wanted to know what what is your fear of the religious right, and I bring this up because I have a I'm
+I wanted to know what what is your fear of the religious right, and I bring this up because I have a I'm
 
 [02:18:01] Art Bell:  
 Well, all right. I'll answer it very clearly. All right, I hope. Okay. I, I respect anybody's right to have and believe anything they want.
@@ -2183,7 +2183,7 @@ Because I don't think I should give my beliefs, impose my beliefs in other peopl
 [02:31:45] Art Bell:  
 All right, sir. Thank you very much. I don't know. There is, I don't know. Abortion is kind of a different deal. And my belief on abortion is that it is life. It is life. When you abort a child, even even late-term abortions. My God, that's really awful. You imagine that partial birth? You know what that means? That means when all of the child has exited the mother's uterus, but the head, they reach up with a pair of scissors and stick it in the back of the baby's head. Now, I'm no supporter of that. To me, that's murder. 
 
-However, I am a supporter of birth control, and that's choice. You know, you're choosing not to get pregnant. I'm a big supporter of that. And what's biggest thing gets in the way of that? Catholic Church. And I'm not a supporter of that for that reason. You know, I I see nothing wrong with preventing the birth, preventing the horrible choice that inevitably, no matter what we argue about and talk about, people are going to make. They've got a pregnancy they don't want. A lot of them are going to turn to abortion, and you and I both know that's right. What, two and one and a half million a year? Shameful. We should be preventing these births. That's the answer to abortion. 
+However, I am a supporter of birth control, and that's choice. You know, you're choosing not to get pregnant. I'm a big supporter of that. And what's biggest thing gets in the way of that? Catholic Church. And I'm not a supporter of that for that reason. You know, I see nothing wrong with preventing the birth, preventing the horrible choice that inevitably, no matter what we argue about and talk about, people are going to make. They've got a pregnancy they don't want. A lot of them are going to turn to abortion, and you and I both know that's right. What, two and one and a half million a year? Shameful. We should be preventing these births. That's the answer to abortion. 
 
 Otherwise, in the case of rape, incest, life of the mother, sure. Then you're talking about a life balancing a life. It's like a scale. We're talking about two lives here: the life of the mother and the life of the child. Or in the case of a woman who is raped, you're going to make her go through with a pregnancy that is going to put her in a mental institution or something? I don't think so. Incest? Where you're going to have a child, very likely physically defective, tortured, and you're going to make this little girl go through with something that was acceded by her brother or her father? No, I don't think so. So that's my attitude about abortion. West of the Rockies, you're on the air. Hello.
 
@@ -2211,7 +2211,7 @@ He was given an award.
 Well, I got that. What about the other fella?
 
 [02:34:49] Art Bell:  
-Well, that's winding its way through the juvenile court system, and I I wouldn't have any comment on it.
+Well, that's winding its way through the juvenile court system, and I wouldn't have any comment on it.
 
 [02:34:55] Caller 35:  
 Well, well, good. It sounded like a good deal. Thank you.

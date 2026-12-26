@@ -554,7 +554,7 @@ A terrible failure. We've had very very few successes on that, and that that's m
 Dare I ask how
 
 [00:45:24] Edward A. Dames:  
-We are able to? We looked at what was working in terms of the search problem. What we didn't have in the military unit. I mean, this would have been a dream in the military unit days 25 years ago to have something like this, and we didn't. It took all this time to develop it. We use a terrain index reference system that's still it's still proprietary, but we we and we have to teach our students, of course, how to find things, and it's technical in nature. But the breakthrough is very very elegant and simple, and it takes us an individual probably about a professional two days minimally to to precisely within a few meters locate a target. But without without understanding remote viewing and how and how it works, it would be difficult to explain to you how we actually do it. We run through a series of about oh eighty sixty to eighty remote viewing sessions that last not your regular forty five minute to two hour sessions, but perhaps 15 minutes, and we compile the information and we use some some mathematical some mathematics techniques, and out from that falls pinpoint locations. And we used it this week to to actually locate a child.
+We are able to? We looked at what was working in terms of the search problem. What we didn't have in the military unit. I mean, this would have been a dream in the military unit days 25 years ago to have something like this, and we didn't. It took all this time to develop it. We use a terrain index reference system that's still it's still proprietary, but we we and we have to teach our students, of course, how to find things, and it's technical in nature. But the breakthrough is very very elegant and simple, and it takes us an individual probably about a professional two days minimally to precisely within a few meters locate a target. But without without understanding remote viewing and how and how it works, it would be difficult to explain to you how we actually do it. We run through a series of about oh eighty sixty to eighty remote viewing sessions that last not your regular forty five minute to two hour sessions, but perhaps 15 minutes, and we compile the information and we use some some mathematical some mathematics techniques, and out from that falls pinpoint locations. And we used it this week to actually locate a child.
 
 [00:46:43] Art Bell:  
 Well, it's wonderful to hear that. I guess remote viewing really would you call it a science?
@@ -614,7 +614,7 @@ Oh, we're patently aware of that. We one of the things we're going to do is we'r
 All right, let's talk about them.
 
 [00:52:58] Edward A. Dames:  
-Okay. The again, you were talking. You were mentioning what I consider my failures. The missing children cases were my biggest failures because we could always get close to a missing child, usually a child's body, but never close enough to to be digging in the right spot. We could identify the location of the child's murderer, but we couldn't get enough evidence to take the murderer off the street or to have, let's say, law enforcement conduct a search. There wasn't a there wasn't enough for law enforcement to convince law enforcement that to give them a cause for search. But because of the pinpoint accuracy of this breakthrough, now the pinpoint accuracy, we we don't we don't have to waste resources scurrying around on reconnaissance, many reconnaissance trips and things like that. We can go right to the target. And the missing child case this week, I think, may be the first one that comes to light, but possibly not. We were we're going to help with the Natalee Holloway investigation, and that's a good case in point. I took that project on.
+Okay. The again, you were talking. You were mentioning what I consider my failures. The missing children cases were my biggest failures because we could always get close to a missing child, usually a child's body, but never close enough to be digging in the right spot. We could identify the location of the child's murderer, but we couldn't get enough evidence to take the murderer off the street or to have, let's say, law enforcement conduct a search. There wasn't a there wasn't enough for law enforcement to convince law enforcement that to give them a cause for search. But because of the pinpoint accuracy of this breakthrough, now the pinpoint accuracy, we we don't we don't have to waste resources scurrying around on reconnaissance, many reconnaissance trips and things like that. We can go right to the target. And the missing child case this week, I think, may be the first one that comes to light, but possibly not. We were we're going to help with the Natalee Holloway investigation, and that's a good case in point. I took that project on.
 
 [00:54:08] Art Bell:  
 What can you tell us about her?
@@ -752,7 +752,7 @@ And if, if I myself and one other member of my team are qualified divers, and I 
 Okay, I mean you're making very definitive, relatively short-term statements. A good thing for you to do if you can back it up.
 
 [01:01:18] Edward A. Dames:  
-Oh yes, you have not seen how how how wonderful and profound this discovery is, this breakthrough. It is. If only we had this during the the military unit days, history would have been rewritten, and
+Oh yes, you have not seen how how how wonderful and profound this discovery is, this breakthrough. It is. If only we had this during the military unit days, history would have been rewritten, and
 
 [01:01:31] Art Bell:  
 Well, I imagine the program would still be going.
@@ -818,7 +818,7 @@ Oh, absolutely. Yeah, absolutely. In terms of timeline, but we can work on that 
 Right.
 
 [01:05:43] Edward A. Dames:  
-But every science evolves. It takes a long time for sciences to to evolve, and for technologies to spin out from them.
+But every science evolves. It takes a long time for sciences to evolve, and for technologies to spin out from them.
 
 [01:05:51] Art Bell:  
 Yeah, I agree. I really always have and do firmly believe there's some some real aspects to what you're doing. It's real, but it's not perfected. It's not a perfected science. It's far from over, and we know less about our own minds and what we're capable of than any other part of our body.
@@ -1256,7 +1256,7 @@ And the transmission back was, "We do." And my premise is that there's only two 
 There you go. So, you tend toward believing the latter.
 
 [01:32:27] Edward A. Dames:  
-I, I, I... I'd rather go with facts than beliefs because I don't trust my own mind. We're so fallible, aren't we? We make wrong decisions all the time. That's why viewing is is is the way I go when I want facts. Yes, some some juncture if somebody holds my feet to the fire and says, "What do you believe about them?" I could probably try to pull a rabbit out of the hat. But honestly, this time I don't think I can. I don't know what to believe about them. But I'm hanging some hopes on contact because I see mankind going down really fast, really, really fast, and I've talked to some Hollywood types, some directors, and they agree with me that probably the only thing that could get mankind to look up and away again, instead of towards nuclear weapons and warfare and all this, is contact. So that's why it's so important to me. That's what I've decided. Why I've decided to to to commit resources.
+I, I, I... I'd rather go with facts than beliefs because I don't trust my own mind. We're so fallible, aren't we? We make wrong decisions all the time. That's why viewing is is is the way I go when I want facts. Yes, some some juncture if somebody holds my feet to the fire and says, "What do you believe about them?" I could probably try to pull a rabbit out of the hat. But honestly, this time I don't think I can. I don't know what to believe about them. But I'm hanging some hopes on contact because I see mankind going down really fast, really, really fast, and I've talked to some Hollywood types, some directors, and they agree with me that probably the only thing that could get mankind to look up and away again, instead of towards nuclear weapons and warfare and all this, is contact. So that's why it's so important to me. That's what I've decided. Why I've decided to commit resources.
 
 [01:33:23] Art Bell:  
 That is a true statement. I'm not sure what could possibly lead us from what otherwise appears to be an inevitable disastrous road.
@@ -1643,7 +1643,7 @@ The second question first. I I used my military team and under the guise of adva
 Still.
 
 [01:53:42] Edward A. Dames:  
-Still hidden in Jerusalem. It's not in Ethiopia. It's in Jerusalem. The reason why you would not want to recover it would really be a catalyst to World War III. I mean, World War III has really started. It's a slow burn, but this thing is is really the Ark of the Covenant is really claimed by three nations by three three different religions, and to pull it out of its hiding place and expose it and expose its location and its keepers would really catalyze war, I believe, and that's the reason I don't want to to put an X on that. But
+Still hidden in Jerusalem. It's not in Ethiopia. It's in Jerusalem. The reason why you would not want to recover it would really be a catalyst to World War III. I mean, World War III has really started. It's a slow burn, but this thing is is really the Ark of the Covenant is really claimed by three nations by three three different religions, and to pull it out of its hiding place and expose it and expose its location and its keepers would really catalyze war, I believe, and that's the reason I don't want to put an X on that. But
 
 [01:54:13] Art Bell:  
 All right, Osama,
@@ -1715,7 +1715,7 @@ Yeah. Good morning, Ed. Good morning, Art. Hi. My question is: the last time tha
 Good question, Ed.
 
 [01:58:04] Edward A. Dames:  
-Yes, because we're not telling the terrorists; we're telling somebody else, telling you. And and if that still deals with the paradox, we think, but we're not sure. The paradox, the way it came up, was if a remote viewer, remote view where Art was going to eat dinner, assuming that he was going to another dinner, that he would be alive. Those those kind of pre some preconceived notions. Would we be? Could we tell Art what our what the data was? Well, it turns out that if you have any intention whatsoever as a viewer to to leak that information to the subject, then you can't remote view where they're going to eat dinner. It's tautological.
+Yes, because we're not telling the terrorists; we're telling somebody else, telling you. And and if that still deals with the paradox, we think, but we're not sure. The paradox, the way it came up, was if a remote viewer, remote view where Art was going to eat dinner, assuming that he was going to another dinner, that he would be alive. Those those kind of pre some preconceived notions. Would we be? Could we tell Art what our what the data was? Well, it turns out that if you have any intention whatsoever as a viewer to leak that information to the subject, then you can't remote view where they're going to eat dinner. It's tautological.
 
 [01:58:46] Art Bell:  
 But but couldn't paradoxes then conceivably be used as preventative measures after the fact?
@@ -2074,7 +2074,7 @@ What would the caller?
 I mean, the caller is right. I mean, if you called the government, someone in the government said Osama bin Laden is here, and you hit it, that'd be a good one.
 
 [02:14:24] Edward A. Dames:  
-How how do how do we how do they know I'm going to hit it? The last time I have a direct line to to MacDill Air Force Base to Special Operations Command. 48 hours. 48 hours after nine eleven, we delivered extremely detailed maps of the command post where that particular attack was planned. I wanted to know who funded, who paid for that attack, and where the command post was.
+How how do how do we how do they know I'm going to hit it? The last time I have a direct line to MacDill Air Force Base to Special Operations Command. 48 hours. 48 hours after nine eleven, we delivered extremely detailed maps of the command post where that particular attack was planned. I wanted to know who funded, who paid for that attack, and where the command post was.
 
 [02:14:50] Art Bell:  
 Right.

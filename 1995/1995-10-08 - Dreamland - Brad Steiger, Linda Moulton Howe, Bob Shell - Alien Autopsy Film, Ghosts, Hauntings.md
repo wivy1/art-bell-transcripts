@@ -862,7 +862,7 @@ Now again, I think we can link this in with the legends of the wee people or the
 Okay, and is it does? Do you wrap a lot of this into that Bigfoot Loch Ness?
 
 [01:08:17] Brad Steiger:  
-Well, I I think so. The little people, the pictures, the photographs. Like I say, we've had the droppings, we have the hair, we have the footprints, but we don't have the entity itself. I remember years ago, and are you familiar with the name Bernard Heuvelmans or Ivan Sanderson?
+Well, I think so. The little people, the pictures, the photographs. Like I say, we've had the droppings, we have the hair, we have the footprints, but we don't have the entity itself. I remember years ago, and are you familiar with the name Bernard Heuvelmans or Ivan Sanderson?
 
 [01:08:34] Art Bell:  
 I am not.
@@ -1053,7 +1053,7 @@ Well, I've experienced something like that myself. By the way, I'm also a Seneca
 I see.
 
 [01:20:17] Caller 2 (Larry):  
-Okay. But I I get images like that whenever I'm in a feverish state.
+Okay. But I get images like that whenever I'm in a feverish state.
 
 [01:20:23] Brad Steiger:  
 Uh huh.
@@ -1474,7 +1474,7 @@ Yes, I know John.
 On one of my programs years ago, he said something that I'll never forget. He said, "Art, it is my feeling, or I've been told. Let me get this straight, that when you die or have a near-death experience, the light is a trick, and you should go to the darkness."
 
 [01:47:49] Brad Steiger:  
-I I could not accept that from my personal experience, Art. But we, I would translate what John said because I know John. We are certainly acquaintances. I would interpret that as continual vigilance. As I said, discipline, discernment, and we must be vigilant always.
+I could not accept that from my personal experience, Art. But we, I would translate what John said because I know John. We are certainly acquaintances. I would interpret that as continual vigilance. As I said, discipline, discernment, and we must be vigilant always.
 
 One of my books, I guess that I resonate with in terms of the title, is One with the Light, which, as we speak, is being made into a pilot film for. Hopefully, we'll sell it. It'll be a series which deals with the near-death experience, but also the entire aspect of what it tells us about ourselves, about what we really are and who we really are, and how to utilize this energy. So certainly, I would not say go to the darkness. I would say learn to discern and discriminate who the players are, as I've often said, when some people have said, "Oh, I want to go for a ride in a UFO, and if the UFO lands, I will get in it and go off to them," I said, "Well, before you do, ask to see the driver's license." I mean, you want to know who you're getting aboard with.
 

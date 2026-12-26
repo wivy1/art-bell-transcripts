@@ -422,7 +422,7 @@ Sure.
 Sure.
 
 [00:27:59] Richard C. Hoagland:  
-When he he kind of joined our effort, he came to this completely independent. Now, science is supposed to be, you know, scientists look at stuff, they make some bold speculations, they they hypothesize, and then they're supposed to gather more data to try to prove themselves wrong or right. In that process, other scientists are supposed to kind of stand on the sidelines, like a referee, you know, at halftime at the an Oakland Raiders game, be it played in L.A. or in Oakland, and they're supposed to referee. They're supposed to decide if the field is level, if the playing field is level, if the players are playing by the rules. That's what Stan McDaniel did in terms of our independent investigation, looking at our stuff and looking at NASA's response.
+When he kind of joined our effort, he came to this completely independent. Now, science is supposed to be, you know, scientists look at stuff, they make some bold speculations, they they hypothesize, and then they're supposed to gather more data to try to prove themselves wrong or right. In that process, other scientists are supposed to kind of stand on the sidelines, like a referee, you know, at halftime at the an Oakland Raiders game, be it played in L.A. or in Oakland, and they're supposed to referee. They're supposed to decide if the field is level, if the playing field is level, if the players are playing by the rules. That's what Stan McDaniel did in terms of our independent investigation, looking at our stuff and looking at NASA's response.
 
 He was and and still is the former chairman of the Department of Philosophy at Sonoma State University in Northern California. By the way, you know we've never met to this day. We have not met. I've not met Stan McDaniel face to face.
 
@@ -1219,7 +1219,7 @@ Well, there's always that. Give it your best shot.
 [01:13:46] Richard C. Hoagland:  
 Okay. Well, we left Mars Observer, you know, silent, incommunicative, out there, presumed lost, and NASA running around like a chicken without its head, at least in public, trying to regain control, sending radio commands, waiting for onboard computer signals for time codes and all that, and that went on for like a month or so, and then people kind of forgot and they went away, and you know, it's now history, right?
 
-NASA turned to the Naval Research Laboratory, to basically do a review of what happened, and to write a report and to make recommendations. And in January of 1994, the head of the NRL called a press conference, and at NASA headquarters issued the the findings of their review.
+NASA turned to the Naval Research Laboratory, to basically do a review of what happened, and to write a report and to make recommendations. And in January of 1994, the head of the NRL called a press conference, and at NASA headquarters issued the findings of their review.
 
 What's interesting is this independent review panel, supposedly independent of NASA, starts out by basically saying what we all, you know, in the industry knew anyway, that without any radio data from the spacecraft, with that deliberate command to turn off the radio, in essence, the whole NRL review board was a guess. They didn't know. No
 
@@ -1460,7 +1460,7 @@ The military from the beginning had first dibs on the shuttle. In fact, a lot of
 
 Now, that's where I get suspicious, because what this all meant was that because of the of the delay in the launching of Mars Observer, when it was launched and it got to Mars, the geometry of the Earth-Mars system was such that basically Mars was almost due to go behind the Sun as seen from Earth. Now, if it had been launched 2 years earlier on the original time frame in 1990, that would not have occurred.
 
-So here is what we have reconstructed, and and this is really incredibly elegant and brilliant. And I got to hand it to whoever came up with this plan. It's diabolical. It's incredible, and it worked.
+So here is what we have reconstructed, and this is really incredibly elegant and brilliant. And I got to hand it to whoever came up with this plan. It's diabolical. It's incredible, and it worked.
 
 [01:29:12] Art Bell:  
 Okay,
@@ -2412,7 +2412,7 @@ Astronomy buffs, scientists, physicists,
 Geologists. Yeah, that's right. These people would begin to notice the same five photographs, wouldn't they?
 
 [02:10:55] Richard C. Hoagland:  
-Well, but they have- but they haven't really noticed it because they think it's all the same. So I started thinking about this, and then of course because of the physics, we began discussing in our group, particularly me and Erol Torun, who is my colleague at Defense Mapping in Washington, the the physics impact of the moon.
+Well, but they have- but they haven't really noticed it because they think it's all the same. So I started thinking about this, and then of course because of the physics, we began discussing in our group, particularly me and Erol Torun, who is my colleague at Defense Mapping in Washington, the physics impact of the moon.
 
 Without digressing too much, this hyperdimensional physics, you know, really is a very powerful tool. Once you start assessing the idea of a unified approach to the physics of the universe, and you look at all the various things it should affect, you begin to realize that it should have effects all the way from astrophysics, what makes the sun shine, to geophysics, what makes earthquakes, to biology and biophysics, you know, and we as biological creatures who are conscious are the epitome of that last discipline.
 
@@ -2617,7 +2617,7 @@ Which basically winds up with a piece of the Pacific being ejected as a new moon
 Okay.
 
 [02:20:53] Richard C. Hoagland:  
-It's called a "Crack in the World", and the the idea basically is that in an experiment gone wrong, you know, the the military guys basically create a crack that races around the world, and it's diverted into a circle and it winds up ejecting a plug of material from the Pacific.
+It's called a "Crack in the World", and the the idea basically is that in an experiment gone wrong, you know, the military guys basically create a crack that races around the world, and it's diverted into a circle and it winds up ejecting a plug of material from the Pacific.
 
 [02:21:09] Art Bell:  
 So that could have been the way the moon formed.

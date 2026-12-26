@@ -218,7 +218,7 @@ All right now you say that Bigfoot has a son Littlefoot we'll call him and and y
 No, it's just the feeling I've got. I just got a feeling that he's got the male son that runs around with him at night because there'll be two piles of scats and there'll be two big layers of flattened out grass where they you know sit down or lay down and stuff like that.
 
 [00:20:28] Art Bell:  
-How do you adjust, Elaine? How do you adjust to something like this? I mean, you know right away this is a creature that is well, I'm not sure how to put it, but if not paranormal, then abnormal certainly. And and I just wonder how you can possibly adjust to having it around all the time.
+How do you adjust, Elaine? How do you adjust to something like this? I mean, you know right away this is a creature that is well, I'm not sure how to put it, but if not paranormal, then abnormal certainly. And I just wonder how you can possibly adjust to having it around all the time.
 
 [00:20:51] Elaine:  
 Well, it gets pretty disgusting at times, and we have wanted to just move away because I know he's not going anywhere, but we just haven't been able to. And the only part, besides knowing he's out there at night, and there are nights that I can't sleep at all because I know he's out there, and he may not hurt me, but he puts out this aura or this feeling of fear. I don't know if it's just the way he is, as an animal, human, whatever he is, but it's scary. He puts out a scary feeling, you know. My son and I both get scared, and I don't think he would hurt us. He could hurt us, but he hasn't.
@@ -458,7 +458,7 @@ Yeah, that's what they do. That they scream. They definitely scream, and I know 
 I may be visited every night, but the screaming and the chaos usually happens every other night. Like I believe they hunt the coyotes, because he goes in there and he screams for the coyotes, and they start yipping, and and the chaos is there, and then it suddenly just stops.
 
 [00:40:16] Art Bell:  
-Yeah, and some of the other recordings, you could really hear the coyotes going berserk. I mean, really berserk. It was obvious, and the dogs, and something big was out there, and that's what they were reacting to, and and they sounded scared.
+Yeah, and some of the other recordings, you could really hear the coyotes going berserk. I mean, really berserk. It was obvious, and the dogs, and something big was out there, and that's what they were reacting to, and they sounded scared.
 
 [00:40:30] Elaine:  
 Oh yeah, yeah. It's scary sometimes when you hear that big screaming, yelling, howling, whatever it is he does, and it's like he doesn't care if anybody hears him or not. It's so loud and so close. It's just oh, let's get out of here. You know, let's get in the car and leave.
@@ -875,7 +875,7 @@ That happened probably a couple of months ago, and no one knew what it was, but 
 What was that?
 
 [01:14:11] Elaine:  
-Well, a guy down the road from me, a big giant dude. He got beat up real, real bad. Broke his legs, broke his ribs, and he he knows my son, and he talked to my son. If you'd like for Sierra to tell you the story, he can.
+Well, a guy down the road from me, a big giant dude. He got beat up real, real bad. Broke his legs, broke his ribs, and he knows my son, and he talked to my son. If you'd like for Sierra to tell you the story, he can.
 
 [01:14:29] Art Bell:  
 I would love that.
@@ -1607,7 +1607,7 @@ KQRP over here in Malakoff, Texas.
 Ah, well, I'll be doggone. Malakoff. Yeah, fellow Texan there.
 
 [02:03:47] Caller 16 (Aaron):  
-But something that I wanted to bring up, you know, there was some mention about these Bigfoot or whatever they are, possibly knowing when there is an electronic device around. Well, if if you remember right, back when we had CRT televisions, you could hear the 15 kilohertz horizontal output tube in it. You know, there's there's oscillators and there's different kinds of integrated circuits inside devices that put off a you know they oscillate, they put off a signal.
+But something that I wanted to bring up, you know, there was some mention about these Bigfoot or whatever they are, possibly knowing when there is an electronic device around. Well, if if you remember right, back when we had CRT televisions, you could hear the 15 kilohertz horizontal output tube in it. You know, there's oscillators and there's different kinds of integrated circuits inside devices that put off a you know they oscillate, they put off a signal.
 
 [02:04:24] Art Bell:  
 That's right.
@@ -1619,7 +1619,7 @@ And could it be that it's above the 20k limit that humans hear, and they're able
 Of course, that could be true, sure.
 
 [02:04:38] Caller 16 (Aaron):  
-And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But but back during the 90s, when I was in high school, me and a friend of mine, we used to go out coon hunting in the in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one all one season when we were hunting
+And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But back during the 90s, when I was in high school, me and a friend of mine, we used to go out coon hunting in the in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one all one season when we were hunting
 
 [02:05:13] Art Bell:  
 Behind us, any direction for me. If I heard that sound, I'd be running the other direction.

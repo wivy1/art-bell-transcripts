@@ -3746,7 +3746,7 @@ I remember the man about. His children had hair that was no,
 no, no. If you'd heard the digestive call, you'd remember it. Anyway, proceed, Tony.
 
 [03:03:17] Caller 36 (Tony):  
-Okay, this thing has been talking to me. He talks to me at night, you know. I recorded a lot of it, you know, and he's got so that he he talks when when I'm just sitting and watching TV, you know.
+Okay, this thing has been talking to me. He talks to me at night, you know. I recorded a lot of it, you know, and he's got so that he talks when when I'm just sitting and watching TV, you know.
 
 [03:03:30] Art Bell:  
 Just wait, wait, wait, wait. You've recorded it, as in on a tape recorder?

@@ -11,7 +11,7 @@ It happened. Actually, we finished up. I'm guessing about five minutes before ai
 
 And I want you all to bear in mind that we're just we're just breaking brand-new ground with this. It's very exciting, and maybe we'll get a chance to talk to somebody who has managed to see me. So there it is, ladies and gentlemen. I promised it for Friday night, Saturday morning, with a hope and a prayer. And believe me, on a hope and a prayer, we just barely, barely got it done. Thanks to the help of a lot of very good people. So, if you want that file, once again, it is now, as of about 10 minutes ago, on the bulletin board, and it is a self-extracting file entitled VID or V I D . E X E. And so, those of you who are computer literate know what you're doing. If you don't know what you're doing with a computer, the odds are you're going to have terrible troubles with it. If you know what you're doing, it's going to be a snap. And that is the advice that I'm going to leave for you right now. So I would I would begin to load up those lines. There are many lines available for you to be doing that. And I see somebody's already on there. It's called vid.exe, and I'm going to leave the system up basically all weekend. As a matter of fact, welcome says somebody to me right now on the screen. I see you on my 48633, and I'm hearing fine as well. This is and well, I don't want to give his name because I don't know if he wants his name on the air. And he says the video looks fine. So there you are. Have fun. We will allow a bunch of you to download it and give you a little bit of time. And I would imagine in the next two hours we're going to begin to see a lot of people logging in and calling and taking a look at me doing my program. So that is the first and most important announcement. That's item one. Item two, and I've got to get these out of the way or I'm never going to get them done.
 
-Oh. Oh yes. I couldn't let this one go. We got the the survey for the Las Vegas metropolitan area. Now, as many of you know, and many of you won't have any idea. I began and spent 11 years at KDWN in Las Vegas, KDWN, and then because of a whole bunch of reasons, did not stay at KDWN. Well, prior to my syndication, my program had been either number one or number two in the Las Vegas market for years and years and years and years, including right up until the moment I left in the summer of 1995. KDWN was number one rated in my timeslot, number one in the summer of 1995. New survey that has come out, KDWN is now rated number 14. KDWN went from number one to number 14 in my time slot, losing about 77. That's a 77% change in the amount of audience. 77%. Now, in that same time period, our new affiliate, that is 11 o'clock at night to five in the morning, our new affiliate KVEG, moved up three slots, three ranking slots, and increased a 150% change up. That's one book. I said I would do it in two books. We're well on our way with one book. One more book in Las Vegas, and this program will be number one, having changed affiliates. So again, after we left in one book, KDWN fell from number one rated. Got it right in my hand, to number fourteen rated. And the news station we're on increased 150% change, in the upward direction. Enough said. Now, I guess I've got to get these other things in. By the way, the other survey is coming in number one, in in my time slot in San Diego. Thank you, everybody in San Diego. Survey is coming in all over the place. Coming in number one, I'm very thankful for it. All over the place. I want to quickly give you the telephone number to get a hold of a copy of my book if you would like it, *The Art of Talk*. I have I've got a literal blizzard of paperwork around me, and so I'm going to try to get to as much of this as I can. 
+Oh. Oh yes. I couldn't let this one go. We got the survey for the Las Vegas metropolitan area. Now, as many of you know, and many of you won't have any idea. I began and spent 11 years at KDWN in Las Vegas, KDWN, and then because of a whole bunch of reasons, did not stay at KDWN. Well, prior to my syndication, my program had been either number one or number two in the Las Vegas market for years and years and years and years, including right up until the moment I left in the summer of 1995. KDWN was number one rated in my timeslot, number one in the summer of 1995. New survey that has come out, KDWN is now rated number 14. KDWN went from number one to number 14 in my time slot, losing about 77. That's a 77% change in the amount of audience. 77%. Now, in that same time period, our new affiliate, that is 11 o'clock at night to five in the morning, our new affiliate KVEG, moved up three slots, three ranking slots, and increased a 150% change up. That's one book. I said I would do it in two books. We're well on our way with one book. One more book in Las Vegas, and this program will be number one, having changed affiliates. So again, after we left in one book, KDWN fell from number one rated. Got it right in my hand, to number fourteen rated. And the news station we're on increased 150% change, in the upward direction. Enough said. Now, I guess I've got to get these other things in. By the way, the other survey is coming in number one, in in my time slot in San Diego. Thank you, everybody in San Diego. Survey is coming in all over the place. Coming in number one, I'm very thankful for it. All over the place. I want to quickly give you the telephone number to get a hold of a copy of my book if you would like it, *The Art of Talk*. I have I've got a literal blizzard of paperwork around me, and so I'm going to try to get to as much of this as I can. 
 
 Now we've got a guest to begin the program. Later on in the program, my mom, as you know, my mom is visiting, and she's well. I haven't seen my mom in a long time, and so I'm very much looking forward to that. And I'm going to put her on the air this morning, later this morning. But coming up shortly, in a moment, I'm absorbing so much of this half hour. We've got a very special guest, and I'll tell you all about her in a moment. And I'm going to-I know I'm going to slaughter her name. She is Krsanna Duran, and she will talk to us about UFOs, crop circles, the Mayan calendar, particularly the Mayan calendar. So I'll tell you more about Krsanna in just a moment. You're listening to CBC. It's a Friday night, Saturday morning, and it's going to be a wild one, folks. There's going to be a million things going on at one time. So stay right where you are. We'll be right back. Again, I want to thank everybody who has sweated all of their body parts off to get this video telephone out for demonstration to the American public as quickly as they have. Several companies are involved. Several people are involved. Without their permission, I will not name them. But the C. Crane Company, of course, people at the network, people at the company that is behind this software writers, it's just a whole group of people who have literally broken their necks to get this done, and we got it done five minutes before airtime. That that close. 
 
@@ -735,7 +735,7 @@ That's where I live. I'm visiting Seattle.
 About 150 miles east of Seattle, a student walked into a classroom today, just killed three people, teacher, two other students, wounded yet another student. That student is in custody. No motive known yet. We don't know much about it, but it's just one more story, one more of what I call the head shakers. People going nuts, kids going nuts, and taking life without reason, without care. Life has cheapened. Everything has changed, and this is just one more indication of that, Krsanna.
 
 [00:54:22] Krsanna Duran:  
-I agree with you totally. As a matter of fact, I'm going to be very frank with you at this point. That I I am a UFO experiencer, and in 1991, I was told that this would be the characteristic of what would be occurring in this period. That people who have are not prepared to deal. That as these physical changes occur in our environment, it causes an actual shift in our thought patterns. It could probably be measured, you see, because we really are an electrical system. You can measure electrical systems.
+I agree with you totally. As a matter of fact, I'm going to be very frank with you at this point. That I am a UFO experiencer, and in 1991, I was told that this would be the characteristic of what would be occurring in this period. That people who have are not prepared to deal. That as these physical changes occur in our environment, it causes an actual shift in our thought patterns. It could probably be measured, you see, because we really are an electrical system. You can measure electrical systems.
 
 [00:54:56] Art Bell:  
 All right, you know, having said all you've just said, Krsanna, there's a fellow, Dr. Nick Begich, up in Alaska. Did you get a chance to hear the show I did with him?
@@ -921,7 +921,7 @@ And
 That's an address that people can reasonably get to and write down. Okay. And so if there's a link to your page, then I think you'll get a lot more people on it because that's an awfully long internet address.
 
 [01:06:21] Krsanna Duran:  
-Yeah, we can get it. We can get a link put in, but I I want to say that my whole goal in this, in what I in what I've done in my research, is to take it out of the area of specialists and put it into the hands of ordinary people who can use it every day.
+Yeah, we can get it. We can get a link put in, but I want to say that my whole goal in this, in what I in what I've done in my research, is to take it out of the area of specialists and put it into the hands of ordinary people who can use it every day.
 
 [01:06:38] Art Bell:  
 Sure.
@@ -1226,7 +1226,7 @@ Well, I. You know, honestly, I. I don't know why he's asking that question, and 
 It has been, and so tell her why are you asking?
 
 [01:18:52] Caller 4:  
-Well, I I kind of had a personal experience, and I really don't want to comment too much on it.
+Well, I kind of had a personal experience, and I really don't want to comment too much on it.
 
 [01:18:58] Art Bell:  
 All right, well that's fine, sir. We appreciate it. Without your comment, though, it's hard to respond. First time caller line, you're on the air. Hi.
@@ -1376,7 +1376,7 @@ And he shot five people. Three are dead, and one is in serious condition in Seat
 Mm-hmm.
 
 [01:40:00] Caller 7 (Jake):  
-And, uh, I have a friend. His name is Steve. His mother works in the emergency room, and when the, basically when it hit the fan, she was there, and what the girl who was in serious condition-it's it's pretty mean what happened to her. I guess the boy shot her in the back.
+And, uh, I have a friend. His name is Steve. His mother works in the emergency room, and when the, basically when it hit the fan, she was there, and what the girl who was in serious condition-it's pretty mean what happened to her. I guess the boy shot her in the back.
 
 [01:40:21] Art Bell:  
 Right.
@@ -1881,7 +1881,7 @@ Good morning, Ma Bell.
 Hi, Tim.
 
 [02:07:56] Caller 16 (Tim):  
-I just wanted to say that I think your son is delightful, and I'm sure he gets it from somewhere. So, even though I don't know you, I know where he he gets all of his politeness and his intelligence, and his great rapport with the audience.
+I just wanted to say that I think your son is delightful, and I'm sure he gets it from somewhere. So, even though I don't know you, I know where he gets all of his politeness and his intelligence, and his great rapport with the audience.
 
 [02:08:13] Jane Bell:  
 Well, that's very sweet of you.
@@ -2151,7 +2151,7 @@ Yeah. Hi, mom.
 Hi.
 
 [02:14:43] Caller 21:  
-I I just love hearing you, and it's so nice to have you visiting with us. And I have been thinking about you, and have been concerned. Have you? I'm sure you're aware of the predictions that Gordon-Michael Scallion has made for Long Island.
+I just love hearing you, and it's so nice to have you visiting with us. And I have been thinking about you, and have been concerned. Have you? I'm sure you're aware of the predictions that Gordon-Michael Scallion has made for Long Island.
 
 [02:15:00] Jane Bell:  
 I have heard that it's a possibility that Long Island might not be there sometime, but I don't like to dwell on the thought.
@@ -2317,7 +2317,7 @@ When you say as big, do you mean physically or in radio?
 Well, in radio.
 
 [02:19:16] Jane Bell:  
-Well, he is physically tall too, but no, I didn't. I I didn't realize the great potential he had, and I'm so proud of him. I can't tell you.
+Well, he is physically tall too, but no, I didn't. I didn't realize the great potential he had, and I'm so proud of him. I can't tell you.
 
 [02:19:25] Art Bell:  
 And for your information, caller, I didn't expect it either.
@@ -2326,7 +2326,7 @@ And for your information, caller, I didn't expect it either.
 Well, you turned out to be a great success.
 
 [02:19:32] Art Bell:  
-It's true. We're doing very well, and I I have a lot of people to thank for that. I guess the one right next to me, more than any other. Thank you.
+It's true. We're doing very well, and I have a lot of people to thank for that. I guess the one right next to me, more than any other. Thank you.
 
 [02:19:40] Caller 24 (Paul):  
 You're thank you.
@@ -2488,7 +2488,7 @@ Every newscast, every time you pick up a newspaper, something horrible has happe
 What are your politics?
 
 [02:25:53] Jane Bell:  
-Well, you described me. I I think I feel the same way as you do. Right down the line, we always have felt pretty much the same way.
+Well, you described me. I think I feel the same way as you do. Right down the line, we always have felt pretty much the same way.
 
 [02:26:02] Art Bell:  
 Not not a big Clinton fan.
@@ -2584,7 +2584,7 @@ Take care. My mom was a Marine. A Marine, one of the first Marine drill instruct
 Mm-hmm.
 
 [02:28:52] Art Bell:  
-What made what in the world possessed you? I mean, I I remember my time at Lackland Air Force Base, right? And I remember my drill instructor, meanest sob that I ever ran across in my life. Were you mean like that?
+What made what in the world possessed you? I mean, I remember my time at Lackland Air Force Base, right? And I remember my drill instructor, meanest sob that I ever ran across in my life. Were you mean like that?
 
 [02:29:05] Jane Bell:  
 Yeah.
@@ -2593,7 +2593,7 @@ Yeah.
 You know, to the ladies that you were training.
 
 [02:29:06] Jane Bell:  
-No, not really. I think the reason I became a drill instructor was because I I had had a lot. I taught dancing when I was younger, and I loved the cadence of it and
+No, not really. I think the reason I became a drill instructor was because I had had a lot. I taught dancing when I was younger, and I loved the cadence of it and
 
 [02:29:19] Art Bell:  
 Marching.
@@ -2806,7 +2806,7 @@ That's not a fair question. No,
 That is not a fair
 
 [02:35:40] Jane Bell:  
-Question. His wife. I haven't even spoken about his wife Mona, but and I I met her for the first time when I came out here. She is his partner. She's the power behind the throne. She keeps things going smoothly for him.
+Question. His wife. I haven't even spoken about his wife Mona, but and I met her for the first time when I came out here. She is his partner. She's the power behind the throne. She keeps things going smoothly for him.
 
 [02:35:54] Art Bell:  
 She sure does.
@@ -2996,7 +2996,7 @@ The toilet seat thing.
 Right.
 
 [02:39:32] Art Bell:  
-I thought you know I I came up with this invention idea that a toilet seat should actually have to be pulled down when you're going to use it, and then when you're done and you get up, it just sort of slowly rises back up into its position.
+I thought you know I came up with this invention idea that a toilet seat should actually have to be pulled down when you're going to use it, and then when you're done and you get up, it just sort of slowly rises back up into its position.
 
 [02:39:46] Jane Bell:  
 They do have ones.
@@ -3592,7 +3592,7 @@ Did you really?
 Yeah, because I was frantic at that point. You know, time was marching on, and he said, "I'm sorry." He checked with his wife and he said, "My wife won't let me go to New York." So
 
 [02:56:26] Art Bell:  
-I see. Well, he was, but he he was thinking about it even after he took his front porch out.
+I see. Well, he was, but he was thinking about it even after he took his front porch out.
 
 [02:56:30] Jane Bell:  
 Yeah.
@@ -4273,7 +4273,7 @@ It had a little smiling face on it, and I talked about how much Art's wife has b
 I remember. Yeah,
 
 [03:17:41] Caller 58 (Mike):  
-And and that I felt that you were, and I'm really really glad to hear you. I I have kind of one question. Well, maybe two. How many things did Art Bell tear apart like electronically and stuff when he was younger?
+And and that I felt that you were, and I'm really really glad to hear you. I have kind of one question. Well, maybe two. How many things did Art Bell tear apart like electronically and stuff when he was younger?
 
 [03:17:58] Jane Bell:  
 He has he has never been far away from electricity. And if you could see the house we're in now, everything is either blinking or it's plugged in. I mean, they're. The electronics

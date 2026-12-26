@@ -1661,7 +1661,7 @@ Yes.
 But yet, you know, we can find fossils that are millions of years old, but we find nothing of these civilizations, you know, concrete-wise.
 
 [01:46:14] Art Bell:  
-Yeah. It's a good, it's a, a point. How would you answer that.
+Yeah. It's a good, it's a point. How would you answer that.
 
 [01:46:23] Frank E. Stranges:  
 This is true. But you see, finding fossils is like putting the puzzle together. And because of the journeys that many of these peoples took in the wilderness and other areas across the planet you'll find, uh, certain bones of certain individuals in India and then you'll find the same structure, the same type of bones in Africa and the same in Egypt and places like that and other places far removed from these three countries that I mentioned that show that, uh, these people became nomads shortly after the destruction of their massive cities. You take Sodom and Gomorrah. If you go to that place today, you will still to this day find in the ground or on top of the ground green glass, what appears to be green glass, which is a perfect testimony to nuclear fusion!
@@ -1784,7 +1784,7 @@ Yes.
 I know the Bible does say, you know, if you add anything or take anything away. So what should you do with these versions.
 
 [01:55:12] Frank E. Stranges:  
-Well, let me, let me be specific. As a, as a Bible scholar and a Bible teacher you're, you're referring to the verses in Revelation that say, "If any man adds to or takes away from the words of this prophecy, let him be accursed."
+Well, let me, let me be specific. As a, as a Bible scholar and a Bible teacher you're referring to the verses in Revelation that say, "If any man adds to or takes away from the words of this prophecy, let him be accursed."
 
 [01:55:39] Caller 13:  
 Right.

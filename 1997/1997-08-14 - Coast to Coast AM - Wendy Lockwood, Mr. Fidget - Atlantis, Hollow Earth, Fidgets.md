@@ -836,7 +836,7 @@ And there's this mystic mystery that is about Atlantis, and there's a lot of peo
 Yes, the geological thing seems like a lot of people focus on, but the purpose of Atlantis and the legacy that Atlantis left the world is a lot of it's actually recorded in the biblical teachings in the Old Testament. Melchizedek, for instance, was was an Atlantean. He brought the Kabbalah to the Jewish people, and so we find an awfully lot of it referred to. But the Bible has been so censored, and so depleted, and so deleted, that we really, we really do not have the essence of what was originally there. Not here, but in in the great archives of the of the secret cities of the world and so forth. There are seven secret cities in the world.
 
 [00:57:24] Art Bell:  
-All right, it's it's a strange thing, Doctor. As I listen to you, one side of me says, "Boy, a lot of this is crazy as hell," and the other side of me says, "I'm I'm hearing something that I am convinced that you believe, and that could be true."
+All right, it's a strange thing, Doctor. As I listen to you, one side of me says, "Boy, a lot of this is crazy as hell," and the other side of me says, "I'm I'm hearing something that I am convinced that you believe, and that could be true."
 
 [00:57:47] Wendy Lockwood:  
 I know it is true, and a lot of other great advanced souls knows it. Know it is truth as well. But unless you meditate upon it, and you study, and you do research yourself, and unless within your own heart of hearts, and within your own intuition, you somehow just know it. There's things that we just somehow know. Then it's best to sort out, digest what you can, but don't deny what you have heard, because I'm sure that in the future all the pieces of the puzzle will come together.

@@ -9,7 +9,7 @@ Welcome to Dreamland, a program dedicated to an examination of areas in the huma
 
 It absolutely is a Sunday night and another Dreamland on the air. Good evening, everybody from the High Desert. I'm Art Bell. And let me tell you what is to be for this evening.
 
-Whether you've heard or not, the GAO report on Roswell is out. Released first in the form of a press release from Congressman Schiff's office, and now of course the entire report is available. And you're going to hear a little piece in a moment from Linda Moulton Howe, which is going to, I think, open your eyes a little bit about how to look at this report. And then we'll have possibly Congressman Schiff on, and he is now back in Washington, so it's problematic whether we're going to get him or not. But we're going to give it the college try here, and I've been promised his aide will answer the phone and transfer it studiously to the congressman. We'll see whether that occurs or not. If it does, we'll get straight from the congressman. We'll get the information about how he feels about it. They've been running some articles back in the New Mexico newspaper. The congressman is a little upset with, I understand. So we'll we'll do that. If I'm keeping all of this a little close to the vest right now, it's because I want you to hang on.
+Whether you've heard or not, the GAO report on Roswell is out. Released first in the form of a press release from Congressman Schiff's office, and now of course the entire report is available. And you're going to hear a little piece in a moment from Linda Moulton Howe, which is going to, I think, open your eyes a little bit about how to look at this report. And then we'll have possibly Congressman Schiff on, and he is now back in Washington, so it's problematic whether we're going to get him or not. But we're going to give it the college try here, and I've been promised his aide will answer the phone and transfer it studiously to the congressman. We'll see whether that occurs or not. If it does, we'll get straight from the congressman. We'll get the information about how he feels about it. They've been running some articles back in the New Mexico newspaper. The congressman is a little upset with, I understand. So we'll do that. If I'm keeping all of this a little close to the vest right now, it's because I want you to hang on.
 
 Then comes Richard Sauder, and Richard is going to be talking about underground tunnels and bases and more.
 
@@ -231,7 +231,7 @@ Yeah. As a matter of fact, AT&T does have underground installations all across t
 Aha.
 
 [00:33:23] Richard Sauder:  
-Most of them in isolated rural areas, and actually, in my book, I I give a location of three of them: one in in New Jersey, one in Georgia, one in Kansas. There's another one here in Mexico, which is is just north of the little town of Quemado, which is out in Catron County, just a couple of miles north of Quemado.
+Most of them in isolated rural areas, and actually, in my book, I give a location of three of them: one in in New Jersey, one in Georgia, one in Kansas. There's another one here in Mexico, which is is just north of the little town of Quemado, which is out in Catron County, just a couple of miles north of Quemado.
 
 [00:33:50] Art Bell:  
 And what is it you think they do in these?
@@ -273,7 +273,7 @@ But sure, AT&T has these. I've been told of another one in correspondence I rece
 That's good.
 
 [00:35:45] Richard Sauder:  
-And after my first appearance on your show, I received a whole flood of mail, and some of it very interesting, by the way. I do appreciate it. I I do read it, and and I answer most of it. It is on the crackpot side. I'll be truthful, and well,
+And after my first appearance on your show, I received a whole flood of mail, and some of it very interesting, by the way. I do appreciate it. I do read it, and and I answer most of it. It is on the crackpot side. I'll be truthful, and well,
 
 [00:36:07] Art Bell:  
 There is an element of that in underground bases and tunnels. Now-
@@ -474,7 +474,7 @@ Sure.
 [00:56:53] Richard Sauder:  
 The title of my book is Underground Bases and Tunnels: What Is the Government Trying to Hide? You may refer to it as underground bases and tunnels. The number is 1-800-497-6646. That's 1-800-497-6646. And it might be added, there are 50 pages of photographs and illustrations in the book. I have a lot of illustrations, diagrams, photos that you will find absolutely fascinating. I guarantee you. And I think in the next edition of the book, I will have even more.
 
-I also have plenty of footnotes and documentation in the back of the book for those who want to delve more deeply into this and follow the paper trail for themselves. There is one to be followed and to be delved into and and the documentation I provide will start you on your way.
+I also have plenty of footnotes and documentation in the back of the book for those who want to delve more deeply into this and follow the paper trail for themselves. There is one to be followed and to be delved into and the documentation I provide will start you on your way.
 
 [00:57:50] Art Bell:  
 All right, to the phones east of the Rockies. You're on the air with Richard Sauder, Doctor. Hi.
@@ -512,7 +512,7 @@ All right, thank you.
 [00:58:37] Richard Sauder:  
 Yeah, sure. The hollow earth theory has been around for many years. It's had many different proponents and a number of different formulations. Essentially, it it holds that the earth is hollow, that there is an outer shell of maybe several hundred miles or maybe a couple thousand miles of thickness, and that inside there is another habitable realm, much as we know on the surface, which with some kind of internal sun. On the face of it, it seems like a nice bit of science fiction.
 
-I I don't presume to know the truth of this matter, not having ever been inside the earth and not knowing anyone who has, nevertheless-
+I don't presume to know the truth of this matter, not having ever been inside the earth and not knowing anyone who has, nevertheless-
 
 [00:59:19] Art Bell:  
 Wow! I like
@@ -873,13 +873,13 @@ I'm in Ohio.
 All right.
 
 [01:21:10] Caller 4:  
-The question I had was, and this may be a question that you you covered earlier in the show and I didn't catch. On a TV show I saw on NBC, NBC, they had an abductee on there, and he was taken to an underground base. And some information that he got while the abductee was down there is that there the aliens and the the military were both getting ready for something, but he did not know what that something was. Could you shed any light on that? No,
+The question I had was, and this may be a question that you you covered earlier in the show and I didn't catch. On a TV show I saw on NBC, NBC, they had an abductee on there, and he was taken to an underground base. And some information that he got while the abductee was down there is that there the aliens and the military were both getting ready for something, but he did not know what that something was. Could you shed any light on that? No,
 
 [01:21:53] Art Bell:  
 Doctor Sauder.
 
 [01:21:55] Richard Sauder:  
-Well, you know, there are an increasing number of these stories filtering out now of people, reportedly being abducted and taken to underground installations. The- the story seems to have three basic forms in which it appears.
+Well, you know, there are an increasing number of these stories filtering out now of people, reportedly being abducted and taken to underground installations. The story seems to have three basic forms in which it appears.
 
 In one, in one type of scenario, a person is abducted by special United States military forces and taken underground. And the only beings that they see appear to be terrestrial humans working for the United States military. States military.
 
@@ -979,7 +979,7 @@ By training and by inclination, that's what we do, and that's what I did. And I 
 Well, there's more than one way to skin a researcher too. And if a congressman cannot get to the bottom of what happened at Roswell, I wonder. You say you've obtained a lot of information from the government. They must send it out by accident because it
 
 [01:33:40] Richard Sauder:  
-It it is. I I haven't gotten the juicy stuff, believe me. I've gotten the believing that someone in there, in their divine wisdom, determined that the great unwashed masses could could could get that you know focus their eyeballs on if if they ever got around to ungluing themselves from the O.J. Simpson trial and actually going to a library and reading what's there, which is my case. So yeah, unfortunate. That's the case.
+It it is. I haven't gotten the juicy stuff, believe me. I've gotten the believing that someone in there, in their divine wisdom, determined that the great unwashed masses could could could get that you know focus their eyeballs on if if they ever got around to ungluing themselves from the O.J. Simpson trial and actually going to a library and reading what's there, which is my case. So yeah, unfortunate. That's the case.
 
 [01:34:12] Art Bell:  
 You- you- you've wounded me, Richard. I'm a talk show host. I do a regular talk show during- during the week. I have to watch the O.J. Simpson.
@@ -994,7 +994,7 @@ I- I even admit I'm fascinated by it. So that puts me in that category.
 Well, well, maybe if it's your professional, you know, duty.
 
 [01:34:30] Art Bell:  
-Oh, I'm not going to. I'm not going to use that cop out. I. All right, stay right there, Richard. Maybe that's what got me started in it, but I admit it. I am addicted to the trial, to the drama, to the sort of. I don't know. It's like watching a soap opera, I guess, and you do get addicted, and I admit it freely. And and I don't apologize for it, but I understand, nevertheless, what Richard was saying.
+Oh, I'm not going to. I'm not going to use that cop out. I. All right, stay right there, Richard. Maybe that's what got me started in it, but I admit it. I am addicted to the trial, to the drama, to the sort of. I don't know. It's like watching a soap opera, I guess, and you do get addicted, and I admit it freely. And I don't apologize for it, but I understand, nevertheless, what Richard was saying.
 
 Okay, break here at the bottom of the hour. This is Dreamland, a program-
 

@@ -208,7 +208,7 @@ Well, bad as Mr. Clinton may be, I believe, ma'am, that basically God does have 
 Well, I hope you're right.
 
 [00:32:03] Art Bell:  
-I think I am. Thank you very much for the call. I'm not that downbeat. I do think this president is going to be reelected, and I'm not even downbeat about that anymore. I just think it's going to happen. He's going to get another four years. I'm almost positive, and I think we will survive it. I'm not sure about how the Congress and the Senate are going to come out, but I I think we will survive it. I don't think it's going to be the end. I don't think it's going to be the final election. I don't think Mr. Clinton's going to trash the Constitution and simply crown himself or his wife or his vice president. So we'll make it through it. East of the Rockies, you're on the air. Hi.
+I think I am. Thank you very much for the call. I'm not that downbeat. I do think this president is going to be reelected, and I'm not even downbeat about that anymore. I just think it's going to happen. He's going to get another four years. I'm almost positive, and I think we will survive it. I'm not sure about how the Congress and the Senate are going to come out, but I think we will survive it. I don't think it's going to be the end. I don't think it's going to be the final election. I don't think Mr. Clinton's going to trash the Constitution and simply crown himself or his wife or his vice president. So we'll make it through it. East of the Rockies, you're on the air. Hi.
 
 [00:32:48] Caller 7:  
 Hey, Art.
@@ -238,7 +238,7 @@ Yeah, there's a lot of that. In other words, you're waking up to the reality of 
 Yeah, in a sad way. Yeah, I am.
 
 [00:34:04] Art Bell:  
-Well, in a lot of ways, the state of modern politics is quite sad. So you're seeing reality. I I can't offer you any great great encouragement to tell you that it is not what you see because it is what you see. You're seeing it accurately, sir.
+Well, in a lot of ways, the state of modern politics is quite sad. So you're seeing reality. I can't offer you any great great encouragement to tell you that it is not what you see because it is what you see. You're seeing it accurately, sir.
 
 [00:34:23] Caller 7:  
 Well, I wish I could see it differently.
@@ -652,7 +652,7 @@ And I was calling because I heard earlier tonight someone mentioned aliens in fr
 Yeah, the hollow earth theory.
 
 [00:57:07] Caller 15 (Sean):  
-Yeah, when I I spent about six months in Cordoba, Argentina, and there's a mountain range out there,
+Yeah, when I spent about six months in Cordoba, Argentina, and there's a mountain range out there,
 
 [00:57:15] Art Bell:  
 And
@@ -718,7 +718,7 @@ Oh, by the way, you're on KNRY here in Monterey too.
 Huh. China, but look at China. Look at their savings rate. They don't. They're not squeamish when it comes to morality and all this. They've got a 47% or 40% savings rate. The United States, less than 20. It's more like 15%. So unless we address some of these problems, and the only way to do that is to cross this bridge to the twenty-first century, meaning having healthcare, having incentives that are consistent to employing a workforce, having all the things that President Clinton says, and if we don't, if we go with the Dole camp and the supply siders with their contractionary monetary and fiscal policy, you're going to be looking at a $1 trillion deficit every year. What are you going to do then?
 
 [01:03:22] Art Bell:  
-All right. Well, thank you for the call. I think the Dole camp would represent that a large tax cut that you simply regard as something you subtract from what you will otherwise have from the government's point of view is a very simplistic reaction to a tax cut. And I think that if you look at all of history, you'll find that when taxes are cut, ultimately it produces more revenue, not less, for the the government. That apparently is an abstract, a concept to you that you cannot grasp because you can only do subtraction. First time caller line, you're on the air.
+All right. Well, thank you for the call. I think the Dole camp would represent that a large tax cut that you simply regard as something you subtract from what you will otherwise have from the government's point of view is a very simplistic reaction to a tax cut. And I think that if you look at all of history, you'll find that when taxes are cut, ultimately it produces more revenue, not less, for the government. That apparently is an abstract, a concept to you that you cannot grasp because you can only do subtraction. First time caller line, you're on the air.
 
 [01:04:03] Caller 17 (Clark):  
 Hi. Hi. Good morning, Arthur.
@@ -874,7 +874,7 @@ Oh, really?
 So this this will be a total lunar eclipse, and it will not occur again until the year 2000. So I just thought I'd pass that along.
 
 [01:08:32] Art Bell:  
-Well, I'm glad you did, and I'll be out there checking it out. Sounds a little early in the West, 6:15 or so in the West. That's a little early still in September, and though maybe not, maybe maybe there'll be big old harvest moon up there. I'd like to see the the swath, in other words, where totality will be visible. That's something to look forward to. East of the Rockies, you're on the air. Hi.
+Well, I'm glad you did, and I'll be out there checking it out. Sounds a little early in the West, 6:15 or so in the West. That's a little early still in September, and though maybe not, maybe maybe there'll be big old harvest moon up there. I'd like to see the swath, in other words, where totality will be visible. That's something to look forward to. East of the Rockies, you're on the air. Hi.
 
 [01:09:02] Caller 20 (Andy):  
 Good morning, Art.
@@ -895,7 +895,7 @@ See, I'm a little troubled by the metaphor of building of bridges that President
 That seemed to be the central theme.
 
 [01:09:18] Caller 20 (Andy):  
-And I haven't heard anyone comment on the the use of that metaphor as opposed to a metaphor that perhaps might be a little more well, a little more useful. I'm trying to imagine when we build bridges, we're typically trying to cross over something. And
+And I haven't heard anyone comment on the use of that metaphor as opposed to a metaphor that perhaps might be a little more well, a little more useful. I'm trying to imagine when we build bridges, we're typically trying to cross over something. And
 
 I'm wondering what it is, in fact, that President Clinton wants us to imagine ourselves crossing over.
 
@@ -906,7 +906,7 @@ Well, he wants us to cross over into the land where children don't kill children
 Yeah. Well, my see, my problem with that is that let's say we imagine a river or a you know a body of water that we build a bridge over. The intention of building a bridge is so that we avoid contact with the water or what what have you. Is his the subliminal or psychological intention to get people focused on the end result and to discourage us from having an engagement or an involvement with the act of getting there and the the what we're going through as we get you know go on this you know because he could have used the metaphor of a road or a path that would have involved much more engagement on the part of the public, but the metaphor of building this bridge creates a separation.
 
 [01:10:54] Art Bell:  
-Well, that's one interpretation of it. I, in other words, Fortress America, sort of. I I don't know that that's what he intended for it to mean, but I understand how you could come to that conclusion.
+Well, that's one interpretation of it. I, in other words, Fortress America, sort of. I don't know that that's what he intended for it to mean, but I understand how you could come to that conclusion.
 
 [01:11:10] Caller 20 (Andy):  
 You might want to give that some thought. Maybe there's some other callers that have some ideas about that.
@@ -918,7 +918,7 @@ That and how drug use is up and crime is down. that part I still don't have toge
 Yeah, and and one other thing that really struck me was that this isn't this the president who in his last State of the Union address promised us that the era of big government was already over.
 
 [01:11:37] Art Bell:  
-Yes, and he still is saying that. I think though is just a a sort of a play on words because the era of the big village is upon us. Thank you very much for the call and have a good morning. On the first time caller line, you're on the air. Hi.
+Yes, and he still is saying that. I think though is just a sort of a play on words because the era of the big village is upon us. Thank you very much for the call and have a good morning. On the first time caller line, you're on the air. Hi.
 
 [01:11:55] Caller 21:  
 Hi, I'm a little confused, and I was hoping you could help me out.
@@ -1011,7 +1011,7 @@ Nope, not this year.
 Bummer.
 
 [01:15:27] Caller 23:  
-And did Richard Hoagland was he aware? I tried to get through that night to to make a comment that both of your remote viewer guests or interviews at that time had said something about something that attacked the probe that went out to Mars. And did did you bring that to Richard's attention? I missed the first hour, or is he aware of it? Does he got anything to say about that?
+And did Richard Hoagland was he aware? I tried to get through that night to make a comment that both of your remote viewer guests or interviews at that time had said something about something that attacked the probe that went out to Mars. And did did you bring that to Richard's attention? I missed the first hour, or is he aware of it? Does he got anything to say about that?
 
 [01:15:45] Art Bell:  
 Oh, he's very aware of it. We've talked about it in past. It's more than just a remote viewing thing, sir. The Russians had data and a photograph of a object approaching their spacecraft before. Oh, absolutely. I mean, this is not remote viewed fact, an established fact.
@@ -1080,7 +1080,7 @@ Yep. Absolutely excellent, sir. Thank you very much for the call. A bridge to th
 Tell me something. If you if you had a time machine, you could you could press the lever forward or go in reverse. Which way would you go? Stay put. We'll be right back.
 
 [01:20:55] Art Bell:  
-The unabridged edition. We're talking bridges tonight. What kind of bridge is it the president was talking about? That central theme of his speech, talking about a bridge to the 21st century, is it a bridge over troubled waters, a bridge from democracy to socialism, a bridge too far? What kind of bridge exactly is it, and will it be in good repair, and will it hold up? So many bridges these days are coming down. We're talking about the the president's speech. He features a bridge to a land where children love each other instead of killing each other, a a bridge where children are not terrorized by violence, home or at school, where they are not left to raise themselves, latchkey style. Where crime is a shocking exception and not the usual. So we're talking about bridges. Is it a bridge too far? Kind of bridges.
+The unabridged edition. We're talking bridges tonight. What kind of bridge is it the president was talking about? That central theme of his speech, talking about a bridge to the 21st century, is it a bridge over troubled waters, a bridge from democracy to socialism, a bridge too far? What kind of bridge exactly is it, and will it be in good repair, and will it hold up? So many bridges these days are coming down. We're talking about the president's speech. He features a bridge to a land where children love each other instead of killing each other, a a bridge where children are not terrorized by violence, home or at school, where they are not left to raise themselves, latchkey style. Where crime is a shocking exception and not the usual. So we're talking about bridges. Is it a bridge too far? Kind of bridges.
 
 [01:22:10] Caller 25 (Forrest):  
 Oh, hi, Art.
@@ -1118,13 +1118,13 @@ Okay.
 And I know nothing about it. I was wondering if you could refer me to a good book, periodical, or source that I could find something. I looked in the yellow pages under ham, under shortwave, nothing.
 
 [01:22:39] Art Bell:  
-Okay. There will be a multitude of ham clubs in Denver, and rather than referring you to some book immediately, I recommend that you locate a ham club in Denver, and I can tell you, if no other way, what you can do is just go around and look for ham antennas. I used to do that when I was a kid, And go Up and knock on a door and find out if that person's a ham, and if they are, ask them to help you out. I did that when I was. That's how I got into ham radio. I used to drive my mother crazy Every time there'd be an antenna, I'd say stop, and I'd go knock on the door. Now, failing that, there are other ways. For example, I bet there's a ham store in Denver where they sell ham equipment. Call them; they'll tell you where the local clubs are, and and you can get into it that way. I I would rather have you go to a club or a person than to try to get a book.
+Okay. There will be a multitude of ham clubs in Denver, and rather than referring you to some book immediately, I recommend that you locate a ham club in Denver, and I can tell you, if no other way, what you can do is just go around and look for ham antennas. I used to do that when I was a kid, And go Up and knock on a door and find out if that person's a ham, and if they are, ask them to help you out. I did that when I was. That's how I got into ham radio. I used to drive my mother crazy Every time there'd be an antenna, I'd say stop, and I'd go knock on the door. Now, failing that, there are other ways. For example, I bet there's a ham store in Denver where they sell ham equipment. Call them; they'll tell you where the local clubs are, and and you can get into it that way. I would rather have you go to a club or a person than to try to get a book.
 
 [01:23:43] Caller 25 (Forrest):  
 Okay. And as far as your question goes, I'd rather go forward in time if
 
 [01:23:49] Art Bell:  
-I had a time machine. Ah, yeah. Since we're talking about bridges, and the the Democrats have pinned the the the bridge to the past on Dole, and the bridge to the future on Clinton, I I started idly wondering if you could go forward or in reverse, but only one of the directions. Which way you'd go?
+I had a time machine. Ah, yeah. Since we're talking about bridges, and the the Democrats have pinned the bridge to the past on Dole, and the bridge to the future on Clinton, I started idly wondering if you could go forward or in reverse, but only one of the directions. Which way you'd go?
 
 [01:24:08] Caller 25 (Forrest):  
 Well, forward, but not with Clinton, because that's inherently backwards. I Think.
@@ -1208,10 +1208,10 @@ Oh, it's good to be here.
 Yeah, I bet it's great to be here myself. I was just kind of wondering if you felt a two or anybody else that lately on the quickening type stuff, you feel it's kind of real quiet.
 
 [01:28:41] Art Bell:  
-No, no, no. And if you listen to the president tonight, he was talking about many of those items that I call the quickening. You know, the the drug problem, the problem with our children and violence, and all the rest of it, and talking about a future when it would not be, and trying to talk talk about erecting a bridge to get to that point.
+No, no, no. And if you listen to the president tonight, he was talking about many of those items that I call the quickening. You know, the drug problem, the problem with our children and violence, and all the rest of it, and talking about a future when it would not be, and trying to talk talk about erecting a bridge to get to that point.
 
 [01:29:04] Caller 27 (Jason):  
-Right. I don't. I don't know. I'm kind of up in here about that. I I would say the quickening is less apparent where we live here in Peru.
+Right. I don't. I don't know. I'm kind of up in here about that. I would say the quickening is less apparent where we live here in Peru.
 
 [01:29:15] Unknown Speaker 5:  
 Mm-hmm.
@@ -1250,7 +1250,7 @@ Yes.
 Simpson Ninnies, lava lamp liberals, racket jobbers, airs a baked wind and monkey doodle. Thank you.
 
 [01:30:53] Art Bell:  
-You're welcome. Well, I I don't know. I thought both conventions were pretty boring. If you want to know the truth, pretty boring. As near as I can tell, I was out of the country. Not sorry about it either. During the Republican convention, it was pretty boring. And until yesterday, the Democrats' convention was extraordinarily boring. Then all of a sudden, we got the story about Morris, and it was I'll tell you, it was like it was like going out to Lake Mead and looking at all the and feeding the fish popcorn. It was fun watching the media yesterday. They got hold of the the story on Morris and oh goody goody goody! Finally, we have something to talk about. And oh, they talked it to death yesterday. And they brought every Democrat operative they could find on television and said, "Well, is this going? This really is going to upstage the president's speech tonight, isn't it?" And all the Democrats were squirming, trying to figure out ways to say that it would not would not affect the president. Has nothing to do with the president. It is a remarkable thing to consider, isn't it? That well, here, let me read you something that I I just got on the subject. Well, I can't read it if I can't find it. Basically, it detailed some of the amazing things that this $200 per hour hooker was said to have been privy to, or alleged to have been privy to, some amazing things, even some secrets known only to seven people in the government, and of course this $200 per hour hooker. Even at that, though, if she had some real input into the first lady's speech or even the president's, then I would say she was grossly underpaid. and they say it got pretty kinky. That kinkier as it went. Then she sold her story. It goes to the Star, reprinted then by the Post, and then of course Chris Mash. Fascinating story, though, and it was fun watching the press handle it during the day. They were happy as clams because all of a sudden they actually had a story to talk about, and boy did they ever! East of the Rockies, you're on the air. Hi.
+You're welcome. Well, I don't know. I thought both conventions were pretty boring. If you want to know the truth, pretty boring. As near as I can tell, I was out of the country. Not sorry about it either. During the Republican convention, it was pretty boring. And until yesterday, the Democrats' convention was extraordinarily boring. Then all of a sudden, we got the story about Morris, and it was I'll tell you, it was like it was like going out to Lake Mead and looking at all the and feeding the fish popcorn. It was fun watching the media yesterday. They got hold of the story on Morris and oh goody goody goody! Finally, we have something to talk about. And oh, they talked it to death yesterday. And they brought every Democrat operative they could find on television and said, "Well, is this going? This really is going to upstage the president's speech tonight, isn't it?" And all the Democrats were squirming, trying to figure out ways to say that it would not would not affect the president. Has nothing to do with the president. It is a remarkable thing to consider, isn't it? That well, here, let me read you something that I I just got on the subject. Well, I can't read it if I can't find it. Basically, it detailed some of the amazing things that this $200 per hour hooker was said to have been privy to, or alleged to have been privy to, some amazing things, even some secrets known only to seven people in the government, and of course this $200 per hour hooker. Even at that, though, if she had some real input into the first lady's speech or even the president's, then I would say she was grossly underpaid. and they say it got pretty kinky. That kinkier as it went. Then she sold her story. It goes to the Star, reprinted then by the Post, and then of course Chris Mash. Fascinating story, though, and it was fun watching the press handle it during the day. They were happy as clams because all of a sudden they actually had a story to talk about, and boy did they ever! East of the Rockies, you're on the air. Hi.
 
 [01:33:43] Caller 29 (Ron):  
 Hi, Art. It's Ron from Saskatoon.
@@ -1313,7 +1313,7 @@ Time. They they called it friendly fire, you know, kind of in an amusing tone, s
 I have not quite understood that phrase, " friendly fire." Well, you know, in other words, if you're on the business end of a missile, there's nothing friendly about it.
 
 [01:35:32] Caller 29 (Ron):  
-I know it's kind of a a funny phrase, but it sort of makes sense too. It's not from the enemy; it's from your own forces.
+I know it's kind of a funny phrase, but it sort of makes sense too. It's not from the enemy; it's from your own forces.
 
 [01:35:39] Art Bell:  
 Well, accidental fire, it'd be a better phrase. Thank you very much, Saskatoon. A missile? Can you imagine that? Just sitting there, watching the boring convention coverage, when you hear this whistling sound.
@@ -1394,7 +1394,7 @@ No evidence. No evidence that Bob Dole has had a series of.
 There certainly is evidence that he's the fact that he kicked his wife and kid out of the house, and not only that, his ex-wife was fighting him for money while he was paying Elizabeth Doll all this extra all this extra money for being his secretary. That's kind of funny how that was going on. But I think for you to say that you know we don't know how how moral Bob Doll is because we don't sleep with him. That's period. And so for us to get into that is absolutely ridiculous. But the thing is,
 
 [01:43:52] Art Bell:  
-Well, what do you mean we, Tonto? I speak for your speak for yourself, Charles. Now I I don't know what you do in your spare time.
+Well, what do you mean we, Tonto? I speak for your speak for yourself, Charles. Now I don't know what you do in your spare time.
 
 [01:44:01] Caller 31 (Charlie):  
 Well, I mean, for all I know, men. I don't particularly like men, elderly men. I definitely don't like. Let me just let me just say. Do you like young
@@ -1403,7 +1403,7 @@ Well, I mean, for all I know, men. I don't particularly like men, elderly men. I
 Men, Charles?
 
 [01:44:09] Caller 31 (Charlie):  
-Yeah, you little. Let me just say that the bottom line is this: the only thing that really counts is policy, and and people realize that we support the average American, the working class, and you guys don't, and that's what it's going to come down to-not this morality crap.
+Yeah, you little. Let me just say that the bottom line is this: the only thing that really counts is policy, and people realize that we support the average American, the working class, and you guys don't, and that's what it's going to come down to-not this morality crap.
 
 [01:44:26] Art Bell:  
 All right, Charlie. Thank you. Yeah, did anybody note that that the code word for Mister Morris when he was helping his friend early on was Charlie? Certainly got my attention earlier. I wonder how they picked. How do you think they picked that code name, Charlie? Think somebody there was listening to the program. Oh, I'd say it's entirely possible. Charlie would have been a superb code name for Morris. Absolutely right on the money. And I just-I can't imagine I see, Charlie. I suppose it it could have been plucked from the Vietnam era, but I wouldn't think so. Not with the White House attitude, Bobby and Ron. So I can only imagine the code word Charlie came from somebody who must been listening here. West of the Rockies, you're on the air. Hi.
@@ -1448,7 +1448,7 @@ Oh, I think I've seen it. Yes.
 Well, it didn't break, but it sure did get stressed out, didn't it? Yeah. One more thing. Evidently, Morris is not that finicky of an eater.
 
 [01:48:02] Art Bell:  
-Okay. Well, I don't. I don't know about his culinary habits, sir. I'll try and rise above the innuendo. I I do say though that if she managed to actually account for any of the content of the first lady's speech or the president's, and you know that's possible. I mean, from what I hear, the allegations are Morris actually let her get on the phone, listen to his conversations with the president, made her let her be privy to lots of inside information. I wonder if she planned all along. I mean, she kept a diary of all this, right? Planned all along, you know, knew that she was hanging onto a goldmine there, and figured she'd sell her story at the right time. She did document it, right? So I wonder if she was like encouraging him in bed. Tell me more, Mister Morris. Tell me more. It makes me hot. Tell me more. He just spilled his guts. Want to really have a good time? Then I call the president. Let me listen in. Pretty seedy stuff, huh? But I'll tell you, boy, the press glommed on all this yesterday. It was the only thing they talked about yesterday. It was amazing. East of the Rockies, you're on the air. Hi, whoops, would have been wild card line. You're on the air. Top of the morning,
+Okay. Well, I don't. I don't know about his culinary habits, sir. I'll try and rise above the innuendo. I do say though that if she managed to actually account for any of the content of the first lady's speech or the president's, and you know that's possible. I mean, from what I hear, the allegations are Morris actually let her get on the phone, listen to his conversations with the president, made her let her be privy to lots of inside information. I wonder if she planned all along. I mean, she kept a diary of all this, right? Planned all along, you know, knew that she was hanging onto a goldmine there, and figured she'd sell her story at the right time. She did document it, right? So I wonder if she was like encouraging him in bed. Tell me more, Mister Morris. Tell me more. It makes me hot. Tell me more. He just spilled his guts. Want to really have a good time? Then I call the president. Let me listen in. Pretty seedy stuff, huh? But I'll tell you, boy, the press glommed on all this yesterday. It was the only thing they talked about yesterday. It was amazing. East of the Rockies, you're on the air. Hi, whoops, would have been wild card line. You're on the air. Top of the morning,
 
 [01:49:48] Caller 34 (Mike):  
 Art Bell. Yes, this is Mike from Los Angeles.
@@ -1511,7 +1511,7 @@ Oh, okay. My name's Edwin. Then.
 Edwin. All right. We'll call you just Edwin. That's good.
 
 [01:51:51] Caller 35 (Edwin):  
-I used to to be out of Renton, and now I'm living in the wonderful Emerald City.
+I used to be out of Renton, and now I'm living in the wonderful Emerald City.
 
 [01:51:55] Art Bell:  
 I see.
@@ -1596,7 +1596,7 @@ And you think that if President Clinton is reelected, which is a probability I w
 No, I don't think all our problems are going to go away in four years. But you know what? If it wasn't for the Reagan Bush deficit, we would have a surplus right now.
 
 [01:54:31] Art Bell:  
-Well, you know, if it wasn't for the Reagan military buildup, you might not even have a country right now. Or had you considered that one? That the Soviet Union had a choice; they had a very large nuclear arsenal, and they had a choice. They were stymied. They either had to continue to expand and take from others, or say, "Gee, communism doesn't seem to work. We can't fire our nukes because it'll be the end of the world." So, what do we do? And because of the military strength of this country at that time, they made the choice that resulted in the the beginning, the dissolution of communism, the freeing of so many Eastern Bloc nations. That's what they did. They did that not because we were weak. They did that because we were strong. West of the Rockies, you're on the air. Hi.
+Well, you know, if it wasn't for the Reagan military buildup, you might not even have a country right now. Or had you considered that one? That the Soviet Union had a choice; they had a very large nuclear arsenal, and they had a choice. They were stymied. They either had to continue to expand and take from others, or say, "Gee, communism doesn't seem to work. We can't fire our nukes because it'll be the end of the world." So, what do we do? And because of the military strength of this country at that time, they made the choice that resulted in the beginning, the dissolution of communism, the freeing of so many Eastern Bloc nations. That's what they did. They did that not because we were weak. They did that because we were strong. West of the Rockies, you're on the air. Hi.
 
 [01:55:37] Caller 37:  
 Yes. Hello, Mister Bell. Hello. Yes, I have to take issue with your little trip over to the Communist Soviet Union. If you really believe so much that our country had to fight for so long to put them down, then why are you over there building up the communists and helping them reestablish their evil empire by what you told me, giving away valuable secrets to them and having your little shell, little Charlie, call in and say the things that you're afraid to say because you know that you will lose credibility because all these years while the winds are shifting, you play like you're conservative and then the winds shift and now you're going to be a little liberal. Well, which is it, Mister?
@@ -1947,7 +1947,7 @@ I agree.
 All right. Okay. We'll see.
 
 [02:20:17] Art Bell:  
-All right. Take care. Sure. Oh, sure. I have no illusions about that. Look, this is hardball politics. You know, the the timing of the release of the story. Sure. How how how much doubt can there be about that? Now, how damaging is it? I don't know. Damaging to Morris, that's for damn sure. Damaging to Clinton, I I don't know that that's so sure at all. A little bit embarrassing, certainly embarrassing. Bad timing for the president. Not a coincidence. Not crippling. People are not going to vote for or against Clinton because what Morris did. I I wonder more about the peripheral stuff, like whether she had any input, you know, into the speeches. How much she was really told. And I and we will find out about that because the star apparently has a lot of information about specifics that has you know that hasn't come out yet. So we'll see. And as far as Republicans engaging the services of prostitutes at conventions more than Democrats, yeah, I think that's true stat. But as I said, only half in jest. Republicans have a lot more disposable income. And then there's one other thing too: men of power tend to have exotic sexual proclivities, and that goes for both parties. I mean, I could recall the name Kennedy for you, and displeased as you may be by that, need I say more? Men of power, men of power tend to have very exotic interests, and I'll leave it at that.
+All right. Take care. Sure. Oh, sure. I have no illusions about that. Look, this is hardball politics. You know, the timing of the release of the story. Sure. How how how much doubt can there be about that? Now, how damaging is it? I don't know. Damaging to Morris, that's for damn sure. Damaging to Clinton, I don't know that that's so sure at all. A little bit embarrassing, certainly embarrassing. Bad timing for the president. Not a coincidence. Not crippling. People are not going to vote for or against Clinton because what Morris did. I wonder more about the peripheral stuff, like whether she had any input, you know, into the speeches. How much she was really told. And I and we will find out about that because the star apparently has a lot of information about specifics that has you know that hasn't come out yet. So we'll see. And as far as Republicans engaging the services of prostitutes at conventions more than Democrats, yeah, I think that's true stat. But as I said, only half in jest. Republicans have a lot more disposable income. And then there's one other thing too: men of power tend to have exotic sexual proclivities, and that goes for both parties. I mean, I could recall the name Kennedy for you, and displeased as you may be by that, need I say more? Men of power, men of power tend to have very exotic interests, and I'll leave it at that.
 
 [02:22:19] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -2379,7 +2379,7 @@ Exactly. And you play a little song before some of the breaks by T. Rex, that Ba
 Oh yes.
 
 [02:41:41] Caller 49:  
-And when I was going to college, we used to sing it gang a bong, you know. And I know nothing about what the kids are listening to today. But I also wonder if that type of thing, because I remember when I was in college, it was a big peer thing, you know, media, the the rock bands were doing it.
+And when I was going to college, we used to sing it gang a bong, you know. And I know nothing about what the kids are listening to today. But I also wonder if that type of thing, because I remember when I was in college, it was a big peer thing, you know, media, the rock bands were doing it.
 
 [02:42:01] Art Bell:  
 Oh yeah.
@@ -2396,7 +2396,7 @@ So.
 You don't
 
 [02:42:13] Art Bell:  
-Know. I I guess the media was part of it. Still is today. But I think the big factor again is that people have forgotten the negative effects of drugs.
+Know. I guess the media was part of it. Still is today. But I think the big factor again is that people have forgotten the negative effects of drugs.
 
 [02:42:22] Caller 49:  
 Exactly.
@@ -2414,7 +2414,7 @@ I it's even more of a puzzle than that to me, because everybody has been telling
 It is a puzzle. I think they're massaging the figures there a little bit. What?
 
 [02:43:04] Art Bell:  
-This administration massaging the the figures, sir?
+This administration massaging the figures, sir?
 
 [02:43:07] Caller 49:  
 Well, I wouldn't put it past them.
@@ -2498,7 +2498,7 @@ Well, I'm not sure that you're helping. I mean, by sounding very articulate and 
 Well, there's millions and millions of marijuana poster people, I suppose. You know, and as I say, they do everything under the sun. I just don't think that the real issue is marijuana any more than it's alcohol or tobacco or anything. I think that the real issue that's critical to our development as humans is self-awareness and personal responsibility across the board. Whether it's about how many drinks you have, or whether you choose to go out and get in a car after you drink, you know. And I think that a lot of these okay,
 
 [02:48:21] Art Bell:  
-But even even saying all that, which does sound very reasonable, the government does have some proper role in seeing to the safety and welfare of those that it governs. I mean, that is one appropriate role for the government, as in what, for example, the FDA does, or as in limiting a very very dangerous drugs and crack cocaine, heroin, PCP, LSD, you name it. I I understand with those class of drugs why the government has a proprietary interest in in in limiting access to all of that.
+But even even saying all that, which does sound very reasonable, the government does have some proper role in seeing to the safety and welfare of those that it governs. I mean, that is one appropriate role for the government, as in what, for example, the FDA does, or as in limiting a very very dangerous drugs and crack cocaine, heroin, PCP, LSD, you name it. I understand with those class of drugs why the government has a proprietary interest in in in limiting access to all of that.
 
 [02:49:03] Caller 50:  
 I do too, and it does get complicated when you start discussing the ramifications of making any particular drug legal. But I think that a person with a well developed sense of responsibility, you know, that comes from probably comes from a two parent home, although maybe not, you know, but comes from just
@@ -2593,7 +2593,7 @@ No kidding. I drove the Alcan. Went about fifteen hundred of the miles were grav
 Uh huh. Smoother road, so.
 
 [02:54:35] Art Bell:  
-Yeah. Otherwise, your car looks like it came through the, you know, the the the meteorite belt out there.
+Yeah. Otherwise, your car looks like it came through the, you know, the meteorite belt out there.
 
 [02:54:43] Caller 52 (Earl):  
 Yeah, that's about it. That's about it. She's getting better though.

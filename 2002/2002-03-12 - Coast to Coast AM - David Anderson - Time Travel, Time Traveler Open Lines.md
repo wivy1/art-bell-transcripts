@@ -1210,7 +1210,7 @@ It is a fascinating question. What I'd certainly be glad to offer some insights,
 To give me your best, your best shot.
 
 [00:57:15] David Anderson:  
-Okay, well, you know, it obviously is a basic question to to our conversation. You know, what is it that clocks are measuring? They seem to measure this unseen medium we call time that continues on with a never stopping force, like that river that drags us along. We can't fight us fight it, moving us through life to death. In some ways, last time we spoke, I talked about two of my favorite quotes. One of them is a quote: "Time is the fire in which we burn." It maybe says a little bit. Maybe we don't want to understand what time is. Maybe that's one of the reasons why we can't answer it because it's so linked to our mortality.
+Okay, well, you know, it obviously is a basic question to our conversation. You know, what is it that clocks are measuring? They seem to measure this unseen medium we call time that continues on with a never stopping force, like that river that drags us along. We can't fight us fight it, moving us through life to death. In some ways, last time we spoke, I talked about two of my favorite quotes. One of them is a quote: "Time is the fire in which we burn." It maybe says a little bit. Maybe we don't want to understand what time is. Maybe that's one of the reasons why we can't answer it because it's so linked to our mortality.
 
 [00:57:50] Art Bell:  
 No, I do want to know. I do want to know, and I want to even know about my own mortality and what may be beyond, if anything. And these two questions may coexist.
@@ -1408,7 +1408,7 @@ What we created was let's just say it's an area within space where within that a
 Good Lord. What sustains this field after you back off your power levels? In other words, you're into some sort of a creation here that I'm almost grasping, but I'm not quite there. What sustains this when you back off on the power levels?
 
 [01:14:52] David Anderson:  
-Well, it's the sustaining part of it is is not as confusing to us. Essentially, when we open up the field and it becomes stable, when we back off the power of the laser array we use, we modulate the the lasers that are that are using to you know maintain that we use to maintain the field. We have an array of, as I mentioned, of twelve of them around the field today.
+Well, it's the sustaining part of it is is not as confusing to us. Essentially, when we open up the field and it becomes stable, when we back off the power of the laser array we use, we modulate the lasers that are that are using to you know maintain that we use to maintain the field. We have an array of, as I mentioned, of twelve of them around the field today.
 
 [01:15:15] Art Bell:  
 Right.
@@ -1510,7 +1510,7 @@ Which means when three hours pass outside of the field, we can have, or when one
 Holy smokes!
 
 [01:24:51] David Anderson:  
-Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say about 35%, meaning that we could slow the time rate inside the field to to that point, 35% of the reference time rate. So when a hundred minutes pass outside, we can have thirty-five minutes passing inside.
+Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say about 35%, meaning that we could slow the time rate inside the field to that point, 35% of the reference time rate. So when a hundred minutes pass outside, we can have thirty-five minutes passing inside.
 
 [01:25:09] Art Bell:  
 Well, that's incredible. Absolutely incredible! Oh my god! And so then when you take the clock out, there is in one instance a 300% difference, and you're sitting there looking at two clocks with that much difference.
@@ -1546,7 +1546,7 @@ Well, well, I think we know it's physically there. The answer is yes. We're virt
 Yeah, freak out, yeah, freak out. I would. God, I'd love to see that. And then then it virtually to the eye disappears. Would it disappear to a camera as well?
 
 [01:28:27] David Anderson:  
-Absolutely, because all it is is visible light, and actually this Doppler effect is is a a huge you know problem we have because you got to remember what we have, we have a twelve laser array firing into this field generator. Right. Okay. It Dopplers energy. You know, our laser energy when we are accelerating the field the time rate field when the laser energy hits the boundary layer that plasma field I call it a plasma field. Yes. It's Dopplered up, which means very quickly it can get to ultravi ultraviolet and eventually gamma radiation, harmful radiation. So when we accelerate time rates and we have a living organism inside the field, we eventual essentially are putting it in a radiation cooker when we try to go too fast and accelerate time rate. And doing that more stably with lower power is important to us.
+Absolutely, because all it is is visible light, and actually this Doppler effect is is a huge you know problem we have because you got to remember what we have, we have a twelve laser array firing into this field generator. Right. Okay. It Dopplers energy. You know, our laser energy when we are accelerating the field the time rate field when the laser energy hits the boundary layer that plasma field I call it a plasma field. Yes. It's Dopplered up, which means very quickly it can get to ultravi ultraviolet and eventually gamma radiation, harmful radiation. So when we accelerate time rates and we have a living organism inside the field, we eventual essentially are putting it in a radiation cooker when we try to go too fast and accelerate time rate. And doing that more stably with lower power is important to us.
 
 [01:29:16] Art Bell:  
 All right, that was the first experiment. Now I'm going to sidetrack you for just one second because again I'm blown away. I had this character, Doctor Anderson, near out in KCMO territory, about 25 miles from KCMO, our affiliate, and I've got to tell you, I called a "Mad Man" Marcum. He was a young fellow who tried to make a time machine, and you know what he did? He eventually went out and stole a whole bunch of power company transformers. All right. Okay. For which he went to jail. I mean, I talked to his parole officer. the guy actually stole these transformers, hooked them up backwards to create this gigantic voltage, put together an electromag, an electromagnet affair, and modulated it with lasers, and claimed that he was going to be able to time travel. He had actually thrown I forget a screw or a nut through it or something that the first model he made, and the damn thing disappeared and then reappeared. Now this is a you know a wild ass story. I admit that, but it starts to sound an awful lot like or at least close to some of what you're doing.
@@ -1609,7 +1609,7 @@ Holy smokes!
 Now,
 
 [01:35:20] Art Bell:  
-All right, listen, we're we're at a break point here, Doctor. Hold on, we're at the bottom of the hour. Do you believe all of this is going on right here in the good USA, good old USA, right in on Long Island, and we've got the man who's doing it, Doctor David Anderson? So you might just be hearing something new tonight. Are you surprised by what you're hearing? Intrigued? I am. Stay right where you are. This is Coast to Coast AM.
+All right, listen, we're at a break point here, Doctor. Hold on, we're at the bottom of the hour. Do you believe all of this is going on right here in the good USA, good old USA, right in on Long Island, and we've got the man who's doing it, Doctor David Anderson? So you might just be hearing something new tonight. Are you surprised by what you're hearing? Intrigued? I am. Stay right where you are. This is Coast to Coast AM.
 
 [01:35:47] Art Bell:  
 All right. In a moment, we've got somebody who's got a question for Doctor David Anderson. He's a curious fellow. He's eternally curious, and so we're going to let him ask a couple of questions. We'll get right back to it. All right. I can't resist. Doctor David Anderson doing a fabulous job tonight, describing his research, laboratory research ongoing right now. Doctor Anderson, are you there?
@@ -2053,7 +2053,7 @@ No, it's a distributed system. It's not fuzzy logic. And we yes we do and we hav
 You know what? She sounds like she ought to be working for you. You know, I'm, you know,
 
 [02:06:25] David Anderson:  
-Actually in a way I don't mean to use your show to to look. We one of the things that you know our background and on our staff here is is all you know classical physics, classical mathematics. When you brought up and I'm sorry, your listener, your name was
+Actually in a way I don't mean to use your show to look. We one of the things that you know our background and on our staff here is is all you know classical physics, classical mathematics. When you brought up and I'm sorry, your listener, your name was
 
 [02:06:41] Caller 7 (Anne):  
 Anne.

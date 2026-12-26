@@ -724,7 +724,7 @@ Somewhat yeah
 Data. But ultimately, when it was released, the comet nucleus was too hot to support water, and they actually had to make that statement that the temperature of the nucleus in outer space was so hot that water in any form could not exist on that nucleus.
 
 [00:51:36] Art Bell:  
-Well, now that seems like a a smoking gun.
+Well, now that seems like a smoking gun.
 
 Well, it seems like something a choking gun is what I'd call it. I mean, didn't they choke when they had to say that?
 

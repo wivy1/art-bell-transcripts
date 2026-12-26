@@ -409,7 +409,7 @@ I'm here.
 Okay, that's what I saw. There was no mistaking it. It was not a light in the sky. It was a lot more than that. It was close to me. Either it's technology that we we don't even have a hint about, or it's something from someplace else. I wouldn't know either way. But have you heard reports of that?
 
 [00:41:25] Glenn Campbell:  
-I'm in the same position that you are. I I just don't know. Now the point that I would focus in on is not the object itself, but the reaction from the Air Force. Now, if the Air Force is telling you what essentially sounds like a cover story, that certainly implies an Air Force involvement.
+I'm in the same position that you are. I just don't know. Now the point that I would focus in on is not the object itself, but the reaction from the Air Force. Now, if the Air Force is telling you what essentially sounds like a cover story, that certainly implies an Air Force involvement.
 
 [00:41:42] Art Bell:  
 Correct.
@@ -433,7 +433,7 @@ I can sense that.
 Yeah, it did. It did change me. It did because I now know we're either generations ahead of where we say we are right now, or we're being visited. One of the two is true.
 
 [00:42:46] Glenn Campbell:  
-And the whole thing that really fascinates me, and and how I differ from others, is that I'm not looking at the objects in the sky. I am more interested in you and your reaction, and and how humanity reacts to this whole phenomena. Because I think this is key to whether whether and how the truth comes out is how we are willing to respond to it. How whether humanity has the maturity to respond to it and absorb it into our worldview.
+And the whole thing that really fascinates me, and how I differ from others, is that I'm not looking at the objects in the sky. I am more interested in you and your reaction, and and how humanity reacts to this whole phenomena. Because I think this is key to whether whether and how the truth comes out is how we are willing to respond to it. How whether humanity has the maturity to respond to it and absorb it into our worldview.
 
 [00:43:14] Art Bell:  
 My guess is no,
@@ -451,7 +451,7 @@ Well, we've absorbed bigger things. I think like like world wars are certainly u
 Yes, but they're not upsetting to religious belief.
 
 [00:43:29] Glenn Campbell:  
-Well, I guess the my analogy would be to a distant an island kingdom that has had no contact with white gentle white, white people or with outside culture. And this culture, this this new explorers land on the on the shore of this island. It may be a traumatic experience, but the the islanders do adjust, provided they're not overwhelmed by the the invaders.
+Well, I guess the my analogy would be to a distant an island kingdom that has had no contact with white gentle white, white people or with outside culture. And this culture, this this new explorers land on the on the shore of this island. It may be a traumatic experience, but the islanders do adjust, provided they're not overwhelmed by the invaders.
 
 I don't... Nothing I see indicates that the aliens are in are evil in any way, are are out to take us over. They obviously, if they had that that intention, they would have done that long ago. They would have blown us out of the solar system.
 
@@ -509,9 +509,9 @@ But if you're willing to take this hike, you can see the base, and it might be a
 Huh. So they've annexed that now, correct? In other words, you can no longer go up there. And one can only wonder if operations, really secret stuff, or even the saucers, have been transferred elsewhere. Then then then why are they doing that?
 
 [00:47:37] Glenn Campbell:  
-We you can certainly speculate endlessly about where the saucers have been transferred if they have been. Again, Area 51, the base itself, the physical hangars that you see in these photos, this is almost has always been exclusively a a conventional conventional base. That Bob Lazar says that he says there is nothing at Area 51. He saw his stuff south of Area 51.
+We you can certainly speculate endlessly about where the saucers have been transferred if they have been. Again, Area 51, the base itself, the physical hangars that you see in these photos, this is almost has always been exclusively a conventional conventional base. That Bob Lazar says that he says there is nothing at Area 51. He saw his stuff south of Area 51.
 
-Now, as for whether the the stuff has been moved, sure, you can move it. You can move something secret at any time, but you can't wipe out a history of a place. You can't wipe out all traces of it. And this is the sort of thing that that will continue to stay in the minds of workers. For example, there'll continue to be paperwork involved in it, and and that's the sort of thing that I'm trying to track.
+Now, as for whether the stuff has been moved, sure, you can move it. You can move something secret at any time, but you can't wipe out a history of a place. You can't wipe out all traces of it. And this is the sort of thing that that will continue to stay in the minds of workers. For example, there'll continue to be paperwork involved in it, and and that's the sort of thing that I'm trying to track.
 
 [00:48:29] Art Bell:  
 All right. For the less adventurous, I doubt I'd hike up for a couple of. There is the Black Mailbox, and where is that? And on what road? And if people wanted to find it, go to infamous Black Mailbox. You might tell him about that.
@@ -666,7 +666,7 @@ That's good. All right, I'm going to ask you a question that you really don't ha
 [00:59:10] Glenn Campbell:  
 I, well, there's a whole spectrum. There, there are some. I have been visited by a number of aliens, space aliens, in fact, that that come from that will tell me that they come from all different star systems, from Draconis, from the Pleiades, from various planets here on in our solar system. And my inclination is to say they've got a screw loose, but I stop short of that. I say that really how I evaluate a person is on their human human skills, and most of these aliens don't have those human skills.
 
-But there is a great spectrum. There are very reliable people who I can tell after talking with shortly that what they're saying has great credibility. There's the rest of the majority of people, for example, who report things to me, I have to take with a grain of salt because I don't know them. I don't understand their mental processes. This is something you have to get involved with as a UFO researcher. You have to understand the people that you are talking to and and how their perception works.
+But there is a great spectrum. There are very reliable people who I can tell after talking with shortly that what they're saying has great credibility. There's the rest of the majority of people, for example, who report things to me, I have to take with a grain of salt because I don't know them. I don't understand their mental processes. This is something you have to get involved with as a UFO researcher. You have to understand the people that you are talking to and how their perception works.
 
 [01:00:17] Art Bell:  
 Well, that was very diplomatic. Would you say fifty-fifty or
@@ -761,10 +761,10 @@ Really?
 Now, what does that mean? Does that mean that you're not going to be able to do that?
 
 [01:05:02] Art Bell:  
-Well, I I would presume that even Glenn Campbell must wonder. Well, does that mean that Glenn Campbell is going to be used as a flashpoint to disseminate disinformation, or just to muddy the waters out there somehow, or does it mean that Glenn Campbell has been appointed to disseminate information about what's really going on?
+Well, I would presume that even Glenn Campbell must wonder. Well, does that mean that Glenn Campbell is going to be used as a flashpoint to disseminate disinformation, or just to muddy the waters out there somehow, or does it mean that Glenn Campbell has been appointed to disseminate information about what's really going on?
 
 [01:05:24] Glenn Campbell:  
-Well, in either case, I don't believe that I was chosen specifically. I think I I sort of stumbled upon this this person through other contacts. And but but we've we've hit it off. We get along all right. I see him every now and then.
+Well, in either case, I don't believe that I was chosen specifically. I think I sort of stumbled upon this this person through other contacts. And but but we've we've hit it off. We get along all right. I see him every now and then.
 
 [01:05:38] Art Bell:  
 Is he willing to go public beyond his communication with you?
@@ -927,7 +927,7 @@ An article of faith, and that's just like a religion, and that's not far from a 
 That's right, but a cult leader can only can only work if there there are willing followers, and there certainly are plenty of willing followers. This is something that Area 51 has taught me, that there are people, there are certainly skeptics out there, people who will disbelieve no matter what. But there's also the true believers who will believe no matter what, and they will believe anything connected with UFOs.
 
 [01:14:30] Art Bell:  
-All right, Glenn, stay right there. We'll be right back to you. I have seen one. Of that, I I know it. It gives me no sort of faith in anything, but I do know what I saw. We'll be back with more from the High Desert in a moment. This is CBC.
+All right, Glenn, stay right there. We'll be right back to you. I have seen one. Of that, I know it. It gives me no sort of faith in anything, but I do know what I saw. We'll be back with more from the High Desert in a moment. This is CBC.
 
 [01:15:00] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Art Bell.
@@ -1246,7 +1246,7 @@ Who?
 Townsend Brown.
 
 [01:26:54] Caller 9 (Bob):  
-Townsend. Yeah, that's the one. And he had developed some kind of a capacitor, which evidently would give would defy somehow reduce gravity or chew up gravity waves or something like that. And you know this this sounds like a a real propulsion method that could be used.
+Townsend. Yeah, that's the one. And he had developed some kind of a capacitor, which evidently would give would defy somehow reduce gravity or chew up gravity waves or something like that. And you know this this sounds like a real propulsion method that could be used.
 
 I mean, you just need a bunch of energy is all it is. It's just basically a capacitor, a positive and a negative plate. And you know this this sounds like one way to simply do this. Now I don't know if you've run into that or not. I guess they-
 
@@ -1264,7 +1264,7 @@ But it's not something to be completely dismissed. That maybe electricity, some 
 [01:28:12] Caller 9 (Bob):  
 Well, I think the interesting thing about it is that evidently Brown could never get anyone to buy his invention, and but supposedly, and energy was a problem. Supposedly, he went over to the French, and he attached some big, long, for want of a better term, like an extension cord and plugged in a lot of power to this thing, and they actually got it going off the ground and kind of flying around, you know, remotely on this kind of this tether or this umbilical cord.
 
-So, I think the the thing about Lazar, if I understand, is he says that there's this element from some other planet that produces this tremendous amount of energy, and that seems to be the limiting factor. That-
+So, I think the thing about Lazar, if I understand, is he says that there's this element from some other planet that produces this tremendous amount of energy, and that seems to be the limiting factor. That-
 
 [01:28:53] Art Bell:  
 What element was that? Element
@@ -1381,7 +1381,7 @@ Vermont.
 Vermont. All right.
 
 [01:35:52] Caller 12:  
-Yes. I have a question. See, back in the early '70s, I used to be a paperboy, and I'd always read the paper, and there was, and there was a, a lot of things in the paper about the UFOs, and then all of a sudden it died. I was wondering if Mr. Campbell knows anything about that.
+Yes. I have a question. See, back in the early '70s, I used to be a paperboy, and I'd always read the paper, and there was, and there was a lot of things in the paper about the UFOs, and then all of a sudden it died. I was wondering if Mr. Campbell knows anything about that.
 
 [01:36:17] Art Bell:  
 All right, I'll broaden the question a little bit, Glenn. It seems to go in great cycles, doesn't it?
@@ -1407,9 +1407,9 @@ I'm calling from Oklahoma City, Oklahoma.
 Yes, sir.
 
 [01:37:33] Caller 13:  
-I just want to say, when one looks at statistically from the amount of stars in the universe, the concept that there is some other form of intelligent life in the planet is, to me, statistically highly likely. I I don't feel that that that there's a that there's like a an impossibility that UFOs exist. I think that it's quite possible by statistical analysis.
+I just want to say, when one looks at statistically from the amount of stars in the universe, the concept that there is some other form of intelligent life in the planet is, to me, statistically highly likely. I don't feel that that that there's a that there's like a an impossibility that UFOs exist. I think that it's quite possible by statistical analysis.
 
-And I think that as far as the the technological advancements that are going to be made, I think that they are predominantly made by the military. They're predominantly discovered by the military. Unfortunately, ever since the atomic weapons and the public cannot look for will not be able to look forward to total openness on issues of leading edge technology. That's all I've got to say. Thank you.
+And I think that as far as the technological advancements that are going to be made, I think that they are predominantly made by the military. They're predominantly discovered by the military. Unfortunately, ever since the atomic weapons and the public cannot look for will not be able to look forward to total openness on issues of leading edge technology. That's all I've got to say. Thank you.
 
 [01:38:24] Art Bell:  
 All right. Well, thank you for saying it. I'd agree with that statement. Would you?
@@ -1699,7 +1699,7 @@ All right. Well, that's a great offer. All right. East of the Rockies, you're on
 [01:47:48] Caller 18:  
 Yes, I'm calling from Columbia, Missouri. I'm a sixteen-year-old science student here, and I have a couple topics I'd like to discuss.
 
-The first, the crop circles. I just heard them mentioned. The the producers of the crop circles have already come forth. There's a bunch of punk teenagers. I mean, me personally, I believe in UFOs and other intelligence, but I think this is one topic that needs to be put to rest.
+The first, the crop circles. I just heard them mentioned. The producers of the crop circles have already come forth. There's a bunch of punk teenagers. I mean, me personally, I believe in UFOs and other intelligence, but I think this is one topic that needs to be put to rest.
 
 [01:48:19] Glenn Campbell:  
 Well, this is already way out of my field because I just don't deal with crop circles.

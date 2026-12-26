@@ -302,7 +302,7 @@ I'm afraid so, and they even detected it in the spring water in Japan before the
 I recall
 
 [00:22:24] Jim Berkland:  
-That last year on the day of the full moon in January of '95, and the reports finally begin to gather. They they wanted one way to check on the old water, but they hadn't been doing it, the monitoring it. So they just got the the bottled water that had dates on it, uncapped it, and analyzed each bottle,
+That last year on the day of the full moon in January of '95, and the reports finally begin to gather. They they wanted one way to check on the old water, but they hadn't been doing it, the monitoring it. So they just got the bottled water that had dates on it, uncapped it, and analyzed each bottle,
 
 [00:22:42] Art Bell:  
 Its
@@ -972,7 +972,7 @@ Yeah. I've noticed something strange. I was sitting outside just a few minutes a
 At this time of night?
 
 [01:06:30] Jim Berkland:  
-It's fairly unusual. If you haven't heard it before, then you would say it's abnormal. That's that's it. What may be normal for a pet? You know, they said my my pet is crazy all the time. My cat is crazy all the time. And I said, well, if it starts acting normal, then look out. You know, it's acting differently.
+It's fairly unusual. If you haven't heard it before, then you would say it's abnormal. That's it. What may be normal for a pet? You know, they said my my pet is crazy all the time. My cat is crazy all the time. And I said, well, if it starts acting normal, then look out. You know, it's acting differently.
 
 [01:06:47] Art Bell:  
 So, in other in other words, whatever is Abby normal?
@@ -1130,7 +1130,7 @@ I'm living in Golden, Colorado, listening to KHOW.
 Okay.
 
 [01:17:25] Caller 4:  
-And you do make my day. My day job kind of tough to to get to, Art.
+And you do make my day. My day job kind of tough to get to, Art.
 
 [01:17:31] Art Bell:  
 Sorry about that.
@@ -1160,7 +1160,7 @@ Yep.
 Well, it was just two months later when the Landers quake hit on June 28th, just two days before the eclipse of the sun.
 
 [01:20:23] Art Bell:  
-All right. We don't have a lot of time for the top of the hour, but he he wanted to ask you about mantle movement and tectonic theory.
+All right. We don't have a lot of time for the top of the hour, but he wanted to ask you about mantle movement and tectonic theory.
 
 [01:20:30] Jim Berkland:  
 Well, I'm not a geophysicist nor a seismologist, and I'm willing to accept that the mantle that the plates are driven by plumes, heat plumes coming up from deep down in the lower mantle, and they they come up like in a heated pot of soup. They form currents that come up, and they drive the surface material apart, and that's constantly replaced up in the center, and it goes back down at the edges, and that is analogous to what happens in you know the Kilauea fire pit. They've got a lot of photographs of the kind of mechanism that's been proposed for the plates. We know when new material comes up, it must go someplace, otherwise the Earth would be expanding constantly. And then they it fit in nicely. That's where the trenches are, and that's where the oceanic plates are driven down beneath the continental plates in most cases, and create the deeper and deeper earthquakes as you go away from the oceans and deep under the continents. But at the international meeting of the Geological Society in Montreal in 1972, I raised a question that's never been answered by anybody. You have to. We're given the plate tectonic theory as a as a given mechanism. It's already in operation, but it has to start somewhere. Did it start with the trenches or did it start with the ridges? The new material coming up or the old material, sort of going down and and dragging the plates with them.
@@ -1340,7 +1340,7 @@ I'll try to get hold of that book by Dr. Arnold Lieber. Came out about 15 years 
 Yes.
 
 [01:32:05] Jim Berkland:  
-A very small, not not a very large book, but full of information. And he ran into the same problems I have. He he was saying as Dade County, Florida psychologist, he had access to all of their suicides, for example.
+A very small, not not a very large book, but full of information. And he ran into the same problems I have. He was saying as Dade County, Florida psychologist, he had access to all of their suicides, for example.
 
 [01:32:17] Art Bell:  
 Yes.
@@ -1755,7 +1755,7 @@ Follows me from room to room. She's never done that before. Creeping from the li
 Uh huh.
 
 [01:56:09] Caller 10:  
-And put it back to bed, and she's right back again. And today she was following me around the house. I didn't know why. And also, our birds are very timid. When I'm coming up to the front door of our house, there's a lot of birds always around the front on our lawn. I can walk almost up to them, and a few of them I walked up to tonight when we came in, and I I thought maybe one of them was injured because it wasn't moving away.
+And put it back to bed, and she's right back again. And today she was following me around the house. I didn't know why. And also, our birds are very timid. When I'm coming up to the front door of our house, there's a lot of birds always around the front on our lawn. I can walk almost up to them, and a few of them I walked up to tonight when we came in, and I thought maybe one of them was injured because it wasn't moving away.
 
 [01:56:39] Art Bell:  
 I'm
@@ -1970,7 +1970,7 @@ Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1
 Once again, here I am, and it's good to be here. Glad to have you along, and we'll get back to Jim Berkland in just a moment. I don't know why I like this thing so much, Jim. This is an interesting fax from ML in Anchorage, Alaska. "Here in Anchorage, Jim, we have unusually high numbers of moose in town right now. Common in winter, but not for the summer. They head for the hills, yet they're here. We're also having current salmon runs that have confounded fish and game. They don't even have a clue why the reds are coming in such huge numbers and have raised the daily sports take limit to six per day." That's pretty weird.
 
 [02:08:11] Jim Berkland:  
-That is weird, and we know that off Kobe, unusual fish that they never had seen in numbers before swarmed in the waters off Kobe, and they had ten extra boats out there to harvest them. Really, this was about two weeks before the Kobe quake, and so in *When the Snakes Awake*, there are countless examples of this in the Alps before a big quake in Italy. The deer would cluster around the village without fear of people just before the quakes. They said sometimes they do that before a great storm, but in this case, it was a seven magnitude quake that killed about 1,000 people, including a lot of friends of Helmut Tributsch, and that's why he got into this. And he he just shrugged off the naysayers. He said, "When you're faced with these reports that are legitimate from your friends and family, you have to believe what they're saying about the reports about these animals. And so then, if you still value your reputation, you are you have this conflict of conscience. You know what do you do with the information?
+That is weird, and we know that off Kobe, unusual fish that they never had seen in numbers before swarmed in the waters off Kobe, and they had ten extra boats out there to harvest them. Really, this was about two weeks before the Kobe quake, and so in *When the Snakes Awake*, there are countless examples of this in the Alps before a big quake in Italy. The deer would cluster around the village without fear of people just before the quakes. They said sometimes they do that before a great storm, but in this case, it was a seven magnitude quake that killed about 1,000 people, including a lot of friends of Helmut Tributsch, and that's why he got into this. And he just shrugged off the naysayers. He said, "When you're faced with these reports that are legitimate from your friends and family, you have to believe what they're saying about the reports about these animals. And so then, if you still value your reputation, you are you have this conflict of conscience. You know what do you do with the information?
 
 [02:09:16] Art Bell:  
 Sure.
@@ -2006,7 +2006,7 @@ If you get ready for a six, you'll be ready for a seven, but you wouldn't be rea
 Right.
 
 [02:11:03] Jim Berkland:  
-But anyway, to my friends and the people that I could talk to and explain the background, everything, and they just wouldn't read it as an article in the newspaper. I told them I expected a six and a half to seven, but you can imagine the the criticism I've taken from some of my critics, saying you didn't predict the World Series quake because you only said it'd be up to a six, and it was a seven.
+But anyway, to my friends and the people that I could talk to and explain the background, everything, and they just wouldn't read it as an article in the newspaper. I told them I expected a six and a half to seven, but you can imagine the criticism I've taken from some of my critics, saying you didn't predict the World Series quake because you only said it'd be up to a six, and it was a seven.
 
 [02:11:24] Art Bell:  
 So you you were thinking about that?
@@ -2123,7 +2123,7 @@ Well, it sets you up for reinfiltration when the rains hit again.
 Yes.
 
 [02:18:39] Jim Berkland:  
-And this extra loading. Remember, every foot of water is nearly a million tons per square mile. Then that sets you up for activity. If a fault line nearby is ready to fail, this reintroduction of the water is is the big problem. It's not so much the drying up, although that does often cause the land surface to to settle. It's not the same. It's not a tectonic. It's not a mountain building type of earthquake or reaction to the surface, but it's a you know just a settlement. That quake in… let’s see… in, uh…
+And this extra loading. Remember, every foot of water is nearly a million tons per square mile. Then that sets you up for activity. If a fault line nearby is ready to fail, this reintroduction of the water is is the big problem. It's not so much the drying up, although that does often cause the land surface to settle. It's not the same. It's not a tectonic. It's not a mountain building type of earthquake or reaction to the surface, but it's a you know just a settlement. That quake in… let’s see… in, uh…
 
 [02:19:18] Art Bell:  
 There was one not long ago in a very weird place like in West Texas or something.
@@ -2219,7 +2219,7 @@ And many, many other people. The same wheel has been reinvented, but I'm not con
 Right.
 
 [02:24:23] Jim Berkland:  
-The the thing that does happen, the famous Japanese seismologist in 1906 in March said, "we had these great earthquakes in southern Alaska in 1899, and then the great earthquake occurred in March the 31st down in Chile. It looks like the next great one will sort of fill the gap in between, probably Mexico, but more likely California." Well, this was actually the first weekend in April of 1906. He said that after they'd had the big one in Peru and Chile. So he he was right. It was the gap theory. There's a big gap. We know big quakes have occurred here in the past, and if it hasn't occurred for a long time, it's due. And so he essentially was right. Omori, probably the leading seismologist of the time. So did he predict it? In a way, in a way, but using the gap theory. But then, as I say, if you start plugging these bigger earthquakes, as they occur around the Pacific, you will always see one that follows and one that preceded.
+The thing that does happen, the famous Japanese seismologist in 1906 in March said, "we had these great earthquakes in southern Alaska in 1899, and then the great earthquake occurred in March the 31st down in Chile. It looks like the next great one will sort of fill the gap in between, probably Mexico, but more likely California." Well, this was actually the first weekend in April of 1906. He said that after they'd had the big one in Peru and Chile. So he was right. It was the gap theory. There's a big gap. We know big quakes have occurred here in the past, and if it hasn't occurred for a long time, it's due. And so he essentially was right. Omori, probably the leading seismologist of the time. So did he predict it? In a way, in a way, but using the gap theory. But then, as I say, if you start plugging these bigger earthquakes, as they occur around the Pacific, you will always see one that follows and one that preceded.
 
 [02:25:28] Art Bell:  
 Are we having more earthquakes now?
@@ -2842,7 +2842,7 @@ Well, I thank you so much, and it's really interesting.
 Thank you. Yes, it is. All right, here's one for you, Jim, if time allows, could you tackle this one? Assuming your hypothesis that water table hydraulic pressure frees up the plates, would the would would the drastic lowering of the water table in Central California, especially the San Joaquin Valley, cause the area to act optimistically as an anchor or pessimistically as a pivot?
 
 [02:52:33] Jim Berkland:  
-Oh no, I can't see it at all. This was written up in " We Are the Earthquake Generation" by Jeffrey Goodman, and he referred to the San Joaquin Valley as moving up and down, I guess, dozens of feet. I worked there with the Bureau of Reclamation for about three years, and there's two kinds of subsidence going on: a shallow subsidence caused by dry soils getting saturated, and they just collapse, and that causes up to oh twenty or thirty feet of subsidence, along with the pulling out the deep water table from the farmers and ranchers, and that also adds to groundwater table reduction and the surface dropping along with it. So those two main kinds of subsidence create big problems for canals and topographic surveys and everything else through there. But they're not; it will have nothing to do with the plates. The the theory that I talk about is that the the fault lines, the shallow, relatively shallow fault lines, are where the water collects and increases the pressure,
+Oh no, I can't see it at all. This was written up in " We Are the Earthquake Generation" by Jeffrey Goodman, and he referred to the San Joaquin Valley as moving up and down, I guess, dozens of feet. I worked there with the Bureau of Reclamation for about three years, and there's two kinds of subsidence going on: a shallow subsidence caused by dry soils getting saturated, and they just collapse, and that causes up to oh twenty or thirty feet of subsidence, along with the pulling out the deep water table from the farmers and ranchers, and that also adds to groundwater table reduction and the surface dropping along with it. So those two main kinds of subsidence create big problems for canals and topographic surveys and everything else through there. But they're not; it will have nothing to do with the plates. The theory that I talk about is that the fault lines, the shallow, relatively shallow fault lines, are where the water collects and increases the pressure,
 
 [02:53:39] Art Bell:  
 But
@@ -3221,7 +3221,7 @@ Well, the reports from the wives of the workers, the word gets out in their coff
 Yes.
 
 [03:12:25] Jim Berkland:  
-They had heard that the seven was a foreshock to a nine, and I said, No, no, no, that was a classic main shock, and the aftershocks will decrease in frequency and intensity with time, and don't worry about it. The worst is over. And, but you need somebody to to stem those rumors because they get way out of hand.
+They had heard that the seven was a foreshock to a nine, and I said, No, no, no, that was a classic main shock, and the aftershocks will decrease in frequency and intensity with time, and don't worry about it. The worst is over. And, but you need somebody to stem those rumors because they get way out of hand.
 
 [03:12:45] Art Bell:  
 I've always wanted to know about that. Are there foreshocks? We talk about aftershocks all the time, but we don't talk so much about foreshocks. How frequently do you have a, say, a six point that's followed by a seven point?

@@ -26,7 +26,7 @@ Yes.
 Huh. Okay. Your brother Philip Taylor Kramer disappeared. How long ago?
 
 [00:06:20] Kathy Kramer:  
-It's been well. February 12th this year was the the second year anniversary, so it's now going on three years
+It's been well. February 12th this year was the second year anniversary, so it's now going on three years
 
 [00:06:28] Art Bell:  
 Into the third year.
@@ -56,7 +56,7 @@ Right.
 Since the last program, Kathy, that we did, or the program we did with you, I take it that our show produced quite a number of leads.
 
 [00:07:31] Kathy Kramer:  
-I I ended up probably with over 500 calls, and as many as I could, I I sent out flyers to different people and spoke with some people, and but but but still, we we just don't. We had one group of people that are art dealers in San Diego that said that they would gather and and dispense flyers and everything. We had a very supportive response from a lot of people.
+I ended up probably with over 500 calls, and as many as I could, I sent out flyers to different people and spoke with some people, and but but but still, we we just don't. We had one group of people that are art dealers in San Diego that said that they would gather and and dispense flyers and everything. We had a very supportive response from a lot of people.
 
 [00:08:00] Art Bell:  
 Well, that's wonderful. I understand that we actually produced more calls than the TV shows.
@@ -71,7 +71,7 @@ That's amazing. Ah, really is amazing.
 We had calls from Canada. We had calls from all over the United States, and yeah, we had a lot of people call. All
 
 [00:08:18] Art Bell:  
-Right. Well, I wish that the news, Kathy, was better. And I understand. I I hear your coughing. I know you got the flu on top of everything else. So I'm gonna I'm gonna put you back on hold for a second, Kath, and bring Ed Dames on so that everybody understands what it is they're about to hear. So sit tight for just a minute. Ed, are you there?
+Right. Well, I wish that the news, Kathy, was better. And I understand. I hear your coughing. I know you got the flu on top of everything else. So I'm gonna I'm gonna put you back on hold for a second, Kath, and bring Ed Dames on so that everybody understands what it is they're about to hear. So sit tight for just a minute. Ed, are you there?
 
 [00:08:39] Edward A. Dames:  
 I'm here.
@@ -86,7 +86,7 @@ Art, the the short version is what we what my company does for a living, and tha
 By the way, Ed, this really is important because there are a lot of people who will criticize you when you say you were part of the military program. Listen to me, folks. Say what you will, but I have a copy of Ed's complete military record, and what he's telling you is exactly correct. So I just I want to set everybody straight on that particular point. Your military record, Ed, was absolutely exemplary.
 
 [00:10:30] Edward A. Dames:  
-I had a fairly sterling career, but I stepped down from very celestial levels of intelligence to to take the job of operations and training officer in in the remote viewing unit because it was to me the most significant and the best intelligence collection tool that that I had. And so I stepped down from a as a targeting officer, an engineer of intelligence operations, to being a participant in just one of the the many aspects of intelligence. But this one was a very unique one. And what we did was to use this tool to locate terrorists, hostages, to to accurately describe the not only the locations, but the mind states and the health states of both the both the terrorists and the hostages.
+I had a fairly sterling career, but I stepped down from very celestial levels of intelligence to take the job of operations and training officer in in the remote viewing unit because it was to me the most significant and the best intelligence collection tool that that I had. And so I stepped down from a as a targeting officer, an engineer of intelligence operations, to being a participant in just one of the the many aspects of intelligence. But this one was a very unique one. And what we did was to use this tool to locate terrorists, hostages, to accurately describe the not only the locations, but the mind states and the health states of both the both the terrorists and the hostages.
 
 We Located down aircraft in various wars, and any number of things, in support of not only intelligence operations but in support of regular military operations, both tactical and strategic.
 
@@ -124,7 +124,7 @@ Well, it's ongoing. What we do first is ascertain whether or not the target is d
 All right, I take it then. The details beyond that get significantly more difficult because you're looking and trying to identify a physical area.
 
 [00:16:47] Edward A. Dames:  
-Some some of the details are not that difficult, but the locational data, if we're dealing with a homogeneous area, yes, it can be quite difficult. That was the case when we when we did work for the FBI in the Unabomber. There is another set of individuals that are involved in the Unabomber cases, as I've mentioned, and locating them in a city in the Midwest was was very difficult because there's very many cities that are homogeneous in nature. They all look and feel the same, and it took a matter of a few weeks to to locate the other individuals. It's the same with the Kramer case. We're dealing with a site, a burial site, and now we are dealing with a murder. So it's
+Some some of the details are not that difficult, but the locational data, if we're dealing with a homogeneous area, yes, it can be quite difficult. That was the case when we when we did work for the FBI in the Unabomber. There is another set of individuals that are involved in the Unabomber cases, as I've mentioned, and locating them in a city in the Midwest was was very difficult because there's very many cities that are homogeneous in nature. They all look and feel the same, and it took a matter of a few weeks to locate the other individuals. It's the same with the Kramer case. We're dealing with a site, a burial site, and now we are dealing with a murder. So it's
 
 [00:17:28] Art Bell:  
 Our was this the Taylor case more or less difficult than other missing persons that you've had to go look for or have gone look to look for?
@@ -286,7 +286,7 @@ No matter what I hear, it always hits me emotionally.
 I understand. Let me ask you this way, Kathy. Without, you know, Ed said there were some other things involved that would be better not talked about on the radio. Would you agree with that?
 
 [00:28:23] Kathy Kramer:  
-Yeah. If if we're going to catch, you know, that's one of the things. You know, I want to know if if someone did this to my brother, I want to know, and and I want them as as as Major Dames said, I want them brought to to justice.
+Yeah. If if we're going to catch, you know, that's one of the things. You know, I want to know if if someone did this to my brother, I want to know, and and I want them as as as Major Dames said, I want them brought to justice.
 
 [00:28:38] Art Bell:  
 Of course, what I meant was involvements with other people, without being specific, because obviously that that would lead to alerting people.
@@ -298,7 +298,7 @@ Business involvements, you know, different things.
 Yeah, yeah, that kind of thing.
 
 [00:28:51] Edward A. Dames:  
-That is the kind of thing I mean, as well as others, and that I don't want to go into. But very very pertinent to to solving the case. There's something that's also important that I that I need to make clear, dear Miss Kramer. I know that you believe that your brother should have been subject to an all points bulletin by virtue of the work he was doing. I used to hire people like your brother. I employed them in in technology operations. So let me explain to you why, if if you if you desire, why your brother was not, why the the FBI and other agencies were not hot on the trail of your brother when he turned up missing. It's because of his clearance levels. He did not have a high enough clearance. Although he was involved in an extremely important science to the military industrial community, the community that I used to belong to, very important science. He was not privy to how that science was applied at the technology levels in a program. you might have deduced how his science was was engineered into certain technologies, but he was never privy to the actual weapon systems, which are very very secret. And your brother did not have access to that. If he did, within 24 hours, the FBI would have been looking for him as well as other agencies. And that's the reason that they did not pursue him more forcefully.
+That is the kind of thing I mean, as well as others, and that I don't want to go into. But very very pertinent to solving the case. There's something that's also important that I that I need to make clear, dear Miss Kramer. I know that you believe that your brother should have been subject to an all points bulletin by virtue of the work he was doing. I used to hire people like your brother. I employed them in in technology operations. So let me explain to you why, if if you if you desire, why your brother was not, why the the FBI and other agencies were not hot on the trail of your brother when he turned up missing. It's because of his clearance levels. He did not have a high enough clearance. Although he was involved in an extremely important science to the military industrial community, the community that I used to belong to, very important science. He was not privy to how that science was applied at the technology levels in a program. you might have deduced how his science was was engineered into certain technologies, but he was never privy to the actual weapon systems, which are very very secret. And your brother did not have access to that. If he did, within 24 hours, the FBI would have been looking for him as well as other agencies. And that's the reason that they did not pursue him more forcefully.
 
 [00:30:28] Art Bell:  
 That makes sense, Kathy.
@@ -391,7 +391,7 @@ Oh my goodness! That that was my goodbye to my homies, UFO community here in Los
 Why?
 
 [00:38:35] Edward A. Dames:  
-Oh, it it I think that MUFON particularly has accomplished its goals. In fact, it accomplished its goals years ago. It's turned from an objective, investigative, field reporting agency to a group of conspiracy theorists who have lost their ability to reason. I think, in my mind, and I wanted to close up some loose ends. I've been purported to have said a number of different things over the years, and I wanted to give this representative slice of the Mufoners a chance to to ask me some questions so that I might clear my good name. And
+Oh, it it I think that MUFON particularly has accomplished its goals. In fact, it accomplished its goals years ago. It's turned from an objective, investigative, field reporting agency to a group of conspiracy theorists who have lost their ability to reason. I think, in my mind, and I wanted to close up some loose ends. I've been purported to have said a number of different things over the years, and I wanted to give this representative slice of the Mufoners a chance to ask me some questions so that I might clear my good name. And
 
 [00:39:14] Art Bell:  
 They did, and I'll tell you, Ed, as you know, and I certainly know, rumors spread very quickly, get distorted beyond what they began as, and oh, they've had me dead and a member of the Trilateral Commission, and so I know exactly what you've suffered, Ed. Relax, we've got the news coming up, and we'll be right back. Ed Dames, Major Ed Dames, PSI TECH Ed Dames is my guest. We'll be right back.
@@ -442,7 +442,7 @@ All right. James Randi has a series of numbers that he sent me in a email that h
 Perfect.
 
 [00:48:08] Art Bell:  
-Because I don't think this would be. I I wouldn't even like it.
+Because I don't think this would be. I wouldn't even like it.
 
 [00:48:13] Edward A. Dames:  
 No, that's perfect. Your suggestion is perfect. Because, yeah.
@@ -463,7 +463,7 @@ Let me start with a little one, a tiny one. I mentioned several of your shows ag
 Bugs, fish, frogs. You're
 
 [00:50:03] Edward A. Dames:  
-Talking about mostly frogs and things that are a lot of sessile things. Insects are much more viable, and we can get to those later. But Particularly fish and amphibians, and I I I think that it was only last week that a scientific community announced that sea urchin embryos were dying in Antarctica due to increased ozone.
+Talking about mostly frogs and things that are a lot of sessile things. Insects are much more viable, and we can get to those later. But Particularly fish and amphibians, and I think that it was only last week that a scientific community announced that sea urchin embryos were dying in Antarctica due to increased ozone.
 
 [00:50:32] Art Bell:  
 Huh.
@@ -553,7 +553,7 @@ Seeds will survive as long as in the next several years they're protected from t
 How quickly will the weather continue to deteriorate? Because I mean, we're already talking about events that are producing hundreds of millions of dollars of damage, lost lives, entire areas, thousands of people without homes, that kind of thing. That's with us now. That's not a prediction. Well, it was. It is. It is today's reality. The question is, how much faster is it going to begin to? How much worse is it going to get, Ed?
 
 [00:58:32] Edward A. Dames:  
-It's going to get quite quite bad, and and a good index of how bad it is and how bad how quickly it is becoming worse is food crops. Start taking a look at food crops and expect some shortages and and very high prices in food very quickly. Crops simply, as I've mentioned so often before, crops simply cannot be raised in the same fashion that we've raised them in the last 100 years.
+It's going to get quite quite bad, and and a good index of how bad it is and how bad how quickly it is becoming worse is food crops. Start taking a look at food crops and expect some shortages and very high prices in food very quickly. Crops simply, as I've mentioned so often before, crops simply cannot be raised in the same fashion that we've raised them in the last 100 years.
 
 [00:59:00] Art Bell:  
 So there will be new ways. All right, Ed, hold on, we'll be right back with you. My guest is Major Ed Dames, PSI TECH Ed Dames. If you want to know more, go to my website and jump over to his www.artbell.com right now.
@@ -574,7 +574,7 @@ We're not training past September '97, and those slots are filled. Yep. Mostly w
 Yep. So you put together videotapes that are going to allow people to learn to remote view on their own for a far more reasonable price, far more reasonable. And now people are coming and saying, " Aha! You see, before they couldn't say anything. Now they're saying, ' Aha! Ed Dames is now on the money thing. He wants to make a lot of money. And so here come the videotapes. What was your motivation in releasing the videotapes?
 
 [01:04:59] Edward A. Dames:  
-Retirement. Retirement. So I do not have to teach this anymore. And we were inundated when PSI TECH was a very low profile company until we did the Art Bell show. When we when people found out that we had a training course. We had thousands of people haranguing us for this training. They did not know that we had training courses, tape versions, home study courses in development, and we had been working on that for years. But this one one person cannot, and on a small company that is capacity constrained, really, where how can we teach all of these people something that I would have given anything to learn and was lucky enough to do that to be employed in that capacity? So these tapes they do two things. They prove to people that this is real, because the only way that people like Charlie in Houston are going to believe this is when they do it themselves. No amount of Amazing Randi successes, or those kinds of successes, or or finding Philip Taylor Kramer's body is going to convince the Charleses in Houston that this is right. There'll always be a hitch. There'll always be something. So by putting this in people's hands, they'll be able to to do this themselves and to do things like penetrate facilities in Area 51 and then share their results on the internet within 45 minutes to two hours after they work. And you're talking about a world without secrets.
+Retirement. Retirement. So I do not have to teach this anymore. And we were inundated when PSI TECH was a very low profile company until we did the Art Bell show. When we when people found out that we had a training course. We had thousands of people haranguing us for this training. They did not know that we had training courses, tape versions, home study courses in development, and we had been working on that for years. But this one one person cannot, and on a small company that is capacity constrained, really, where how can we teach all of these people something that I would have given anything to learn and was lucky enough to do that to be employed in that capacity? So these tapes they do two things. They prove to people that this is real, because the only way that people like Charlie in Houston are going to believe this is when they do it themselves. No amount of Amazing Randi successes, or those kinds of successes, or or finding Philip Taylor Kramer's body is going to convince the Charleses in Houston that this is right. There'll always be a hitch. There'll always be something. So by putting this in people's hands, they'll be able to do this themselves and to do things like penetrate facilities in Area 51 and then share their results on the internet within 45 minutes to two hours after they work. And you're talking about a world without secrets.
 
 [01:06:33] Art Bell:  
 Yeah, that is what we're talking about. And again, getting to specifics, would you please give the audience the results of the work you did on TWA 800?
@@ -622,7 +622,7 @@ One of our graduates, a neurosurgeon, asked me personally to remote view an intr
 He couldn't figure it out, or no?
 
 [01:10:36] Edward A. Dames:  
-Yeah, he couldn't figure it out. He thought he thought he he had it, but he didn't. And I I came up with a conclusion that there was a leak of spinal fluid lower in the back, and he thought that that that was probably not correct. That isn't what he thought what the problem was. And the next morning, the individual was who had the had the problem was under the knife in the emergency room, and it was the specific problem that I had objectified using technical remote viewing the day before. So you can see how fast and how powerful these tools are. And that was one person, albeit a professional, myself, working one remote viewing session. So when you have a team of professional viewers or experienced graduate students, you can imagine what we can do.
+Yeah, he couldn't figure it out. He thought he thought he had it, but he didn't. And I came up with a conclusion that there was a leak of spinal fluid lower in the back, and he thought that that that was probably not correct. That isn't what he thought what the problem was. And the next morning, the individual was who had the had the problem was under the knife in the emergency room, and it was the specific problem that I had objectified using technical remote viewing the day before. So you can see how fast and how powerful these tools are. And that was one person, albeit a professional, myself, working one remote viewing session. So when you have a team of professional viewers or experienced graduate students, you can imagine what we can do.
 
 [01:11:27] Art Bell:  
 I can't imagine what you can do, and I want to ask you this. And I don't want a blurted out answer, Ed. I'm telling. I'm telling you. I don't want a blurted out answer. We know that somebody. We know that Courtney Brown rendered up to myself and to Whitley Strieber a photograph that was fraudulent. And I am not here saying, so I'm clear, that Courtney Brown committed a fraud. I'm saying that he gave us a photograph that obviously has been shown to be a fraud. And I asked you during the last show we did if it would be possible to remote view who committed that fraud. Do not tell me over the air who it is. There are legal problems with that. But do tell me. Do you know?
@@ -664,7 +664,7 @@ That's not the goal. Is I can retire now, but we can't we can't really do it res
 Yeah, I understand. What do you anticipate the results will be, or can it not be anticipated? Of so many people suddenly being able to do what you're able to do, is there any consequence to that, Ed?
 
 [01:15:44] Edward A. Dames:  
-Again, I think it's quite mind-boggling, even for someone like myself who's used to mind-boggled things. And my my guess is that what we've seen on the web is that young people really, really learn very fast. And and what we'll probably see is, let's say, there is an event somewhere worldwide or an enigma. People who are trained in the home study course, and and who learn these techniques, will quickly share the results of their remote viewing sessions, which take about forty-five minutes to do. And in a matter of hours, there will the very accurate information on what appeared to be a mystery earlier will be on the net, and people will be cross-checking each other's work very rapidly. So there won't be any mysteries or secrets anymore. The world will be very, very, very different.
+Again, I think it's quite mind-boggling, even for someone like myself who's used to mind-boggled things. And my my guess is that what we've seen on the web is that young people really, really learn very fast. And and what we'll probably see is, let's say, there is an event somewhere worldwide or an enigma. People who are trained in the home study course, and who learn these techniques, will quickly share the results of their remote viewing sessions, which take about forty-five minutes to do. And in a matter of hours, there will the very accurate information on what appeared to be a mystery earlier will be on the net, and people will be cross-checking each other's work very rapidly. So there won't be any mysteries or secrets anymore. The world will be very, very, very different.
 
 [01:16:41] Art Bell:  
 All right, you're not adverse to the money you're going to be making from this, right?
@@ -865,7 +865,7 @@ Chlorella.
 It's very important.
 
 [01:38:42] Art Bell:  
-I take it that Chlorella does not require direct sunlight to to grow. The nature of an algae is that is that.
+I take it that Chlorella does not require direct sunlight to grow. The nature of an algae is that is that.
 
 [01:38:50] Edward A. Dames:  
 It does require direct sunlight.
@@ -937,7 +937,7 @@ I'm heading that direction.
 Mm-hmm. So I. I mean, you've got your cards, as far as I can see, out on the table, and you've been awfully specific tonight. I
 
 [01:45:11] Edward A. Dames:  
-Would like. I do. Before the night is over, I really do want to to inform people about this this food.
+Would like. I do. Before the night is over, I really do want to inform people about this this food.
 
 [01:45:18] Art Bell:  
 Oh yes. By the way, Ed, I'm a hamburger and steak and potato kind of guy.
@@ -979,7 +979,7 @@ David Morehouse was was with the remote viewing unit for about a year, little ov
 Okay.
 
 [01:46:48] Edward A. Dames:  
-And he was taught through the upper intermediate stages of what then was called coordinate remote viewing. Dave was discharged from the army for less than honorable conditions, and some of your listeners who care to familiarize themselves with Dave's case know that he wrote a book, Psychic warrior, and Dave has been been in trouble both in the military and and and has been accused of prevarication in a lot of his public works. And I think the best assessment that a reader or someone who cared to inquire about David Morehouse could could make would be simply to to go out and listen to what he see what he's done and see what he said and and to and to judge them themselves. I'm not going to do that.
+And he was taught through the upper intermediate stages of what then was called coordinate remote viewing. Dave was discharged from the army for less than honorable conditions, and some of your listeners who care to familiarize themselves with Dave's case know that he wrote a book, Psychic warrior, and Dave has been been in trouble both in the military and and and has been accused of prevarication in a lot of his public works. And I think the best assessment that a reader or someone who cared to inquire about David Morehouse could could make would be simply to go out and listen to what he see what he's done and see what he said and and to and to judge them themselves. I'm not going to do that.
 
 [01:47:50] Art Bell:  
 All right, Buchanan, Courtney Brown, others, remote viewers are all at each other's throats.
@@ -1057,7 +1057,7 @@ Geopolitically as well as ecologically.
 Are there any? You talked about Los Angeles. Are there any geophysical events that you would care to attach or can attach a specific timeline to?
 
 [01:53:05] Edward A. Dames:  
-Not specific. I'll say, well, we're going to have another quake here in around 14 or 18 months, and if you really are interested in those kinds of things, then we'll pin it down to day and hour. But it's so what. Buildings are going to shake, the earth is going to quake, and and we may lose a few people here and there. But it won't be as big as the last one. And but I know that timelines are important to some people, and that would be a good that would be a good proof for principle. I think to to pin down the next quake, and I think we'll do that.
+Not specific. I'll say, well, we're going to have another quake here in around 14 or 18 months, and if you really are interested in those kinds of things, then we'll pin it down to day and hour. But it's so what. Buildings are going to shake, the earth is going to quake, and and we may lose a few people here and there. But it won't be as big as the last one. And but I know that timelines are important to some people, and that would be a good that would be a good proof for principle. I think to pin down the next quake, and I think we'll do that.
 
 [01:53:40] Art Bell:  
 All right. A little bit of background. The cylindrical object that had been attached to or with Hale-Bopp, which has now left Hale-Bopp, and you believe is on the way toward Earth, or maybe even be close, may be close now.
@@ -1192,7 +1192,7 @@ Well, on another show, he said that about 80% of us were going to be wiped out b
 All right, all right, all right. Pause, pause now for your answer, Ed. To the degree that she suggested, you first talked about the winds, the jet stream coming down on deck, and a lot of people dead. You also talked about babies dying. These were in early shows some time ago, and the plant pathogen was as of your last appearance on this program. Is is there a problem there, or does it all?
 
 [02:06:22] Edward A. Dames:  
-No, just re-listen To the tapes, and it's kind of mixing and matching. I guess I've been on a little bit too much, and there's too much. There's a lot of mixing and matching there, there also. But I would like to say one thing with regard to to this, and that is, yes, I am. I am. I'll be on the internet in '98 Because all bets are off in mid '98, and especially at the end of '98, we just don't know what's going to happen, and we don't have any real timelines after the end of '98.
+No, just re-listen To the tapes, and it's kind of mixing and matching. I guess I've been on a little bit too much, and there's too much. There's a lot of mixing and matching there, there also. But I would like to say one thing with regard to this, and that is, yes, I am. I am. I'll be on the internet in '98 Because all bets are off in mid '98, and especially at the end of '98, we just don't know what's going to happen, and we don't have any real timelines after the end of '98.
 
 [02:06:56] Art Bell:  
 PSI TECH has made a couple of mistakes. Again, referring back to the tape, and there was one specific that you admitted to, and then one you didn't admit to. The one you admitted to occurred during the Gulf War, and I believe that you suggested you you had remotely viewed what you thought was a nuclear detonation of some sort. A tactical nuclear. Tactical nuclear, which in fact turned out to be a fuel-air explosion.
@@ -1228,7 +1228,7 @@ Absolutely not. It's-we're putting fire into the hands of people. What they do w
 Okay. Because I don't know. I think I might have a clue for you. If you're Remote View Rich and take a look up on his mirror. Thank you.
 
 [02:08:55] Art Bell:  
-You're welcome. So in other words, you're just turning this technology loose. That's correct, Ed. And what people do with it is what people will do with it. There are good and bad people out there. Are you at all concerned about what what may occur? I mean, that many people out there in the plane remote viewing. I think I asked you this earlier, but are there not possible consequences to to that?
+You're welcome. So in other words, you're just turning this technology loose. That's correct, Ed. And what people do with it is what people will do with it. There are good and bad people out there. Are you at all concerned about what what may occur? I mean, that many people out there in the plane remote viewing. I think I asked you this earlier, but are there not possible consequences to that?
 
 [02:09:29] Edward A. Dames:  
 I just I can only hark back. I can only look at my own experience and and witness what this has done to and for me, and and to and for others around me. and I think that it is 95% positive nominally and 5% negative.
@@ -1369,13 +1369,13 @@ All right, go ahead.
 I'm wondering if you are in the act of remote viewing, and your body is disturbed, can you be separated or lose your consciousness?
 
 [02:16:12] Edward A. Dames:  
-No, you're thinking of altered states. Okay. In remote, in using technical remote viewing, you're extremely alert. It's very much like working a math problem. Think of that. It's it might be a little difficult for someone to get your attention. They may have to call your name twice. But you'd have to do the same thing if you're working a math problem or or engrossed in a book. Very high attention.
+No, you're thinking of altered states. Okay. In remote, in using technical remote viewing, you're extremely alert. It's very much like working a math problem. Think of that. It's it might be a little difficult for someone to get your attention. They may have to call your name twice. But you'd have to do the same thing if you're working a math problem or engrossed in a book. Very high attention.
 
 [02:16:37] Caller 6 (Bill):  
 Okay, I got one other thing. I'm reading a book now called Meditative States in Tibetan Buddhism, and it talks about formless absorption. And if you can hone that discipline, would that help me in your discipline?
 
 [02:16:51] Edward A. Dames:  
-No, it wouldn't. It helps your body. It helps your health state. I was a student of Zen in my younger days. It helps your it helps you to become more healthy, but it doesn't do anything to to help your remote viewing other than give you a healthy body, and that helps.
+No, it wouldn't. It helps your body. It helps your health state. I was a student of Zen in my younger days. It helps your it helps you to become more healthy, but it doesn't do anything to help your remote viewing other than give you a healthy body, and that helps.
 
 [02:17:06] Art Bell:  
 Mm-hmm. and an interesting a point. Drugs hurt, don't they?
@@ -1414,7 +1414,7 @@ Go ahead.
 Yeah, I want to know something with the 24 hours. Within 24 hours, you can tell us that would happen.
 
 [02:17:38] Art Bell:  
-That's what. No, I I don't have to ask you that. I can tell you that the answer is no, and it goes back to a basic understanding of what what remote viewing is. People, Ed, come to you and they think you're a psychic.
+That's what. No, I don't have to ask you that. I can tell you that the answer is no, and it goes back to a basic understanding of what what remote viewing is. People, Ed, come to you and they think you're a psychic.
 
 [02:17:50] Edward A. Dames:  
 Yeah, it's the crystal ball.
@@ -1677,7 +1677,7 @@ And another another interesting thing about this particular species of algae, it
 And
 
 [02:35:39] Edward A. Dames:  
-Change it, perhaps make it taste better or increase the protein percentage. Right now, it has naturally occurring chlorella has about 2 to 3% protein, which means you have to eat a lot of it to to eat 10 grams a day, which is generally an average to sustain a human being, and that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
+Change it, perhaps make it taste better or increase the protein percentage. Right now, it has naturally occurring chlorella has about 2 to 3% protein, which means you have to eat a lot of it to eat 10 grams a day, which is generally an average to sustain a human being, and that's a lot of algae. If you genetically engineer it to produce more protein, maybe we can get away with eating less of it.
 
 [02:36:07] Art Bell:  
 Would we be healthier people if that's all we were eating? In other words, it would sustain us with enough nutrition. Would it actually make us healthier?

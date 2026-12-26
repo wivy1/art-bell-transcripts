@@ -90,7 +90,7 @@ All right. Down in New Mexico, Representative Schiff there, of course, has start
 [00:08:44] Kevin Randle:  
 From what we understand, that's exactly what they're doing. They're looking at this event in the context of other similar events. For example, an experimental aircraft crashes. How did the military respond to that? What did they do? How much money was spent? And putting it in that kind of a context, looking to see if they can trace the paper trail.
 
-We have records from flight crew members, for example, their personal flight logs showing some of these flights. So we can document some of this ourselves. And and so from what we understand, the GAO investigation is going to look for those sorts of things, look to see what kind of records should have been created.
+We have records from flight crew members, for example, their personal flight logs showing some of these flights. So we can document some of this ourselves. And so from what we understand, the GAO investigation is going to look for those sorts of things, look to see what kind of records should have been created.
 
 [00:09:20] Art Bell:  
 What about for, yeah? What about, for example, cargo manifests?
@@ -352,7 +352,7 @@ With our aircraft, well, yes, but it may be- But it may be, as has been alleged,
 That's right.
 
 [00:31:11] Kevin Randle:  
-So it's always- there's, there's those distinct possibilities, but we have to keep in the back of our minds that that the secrecy may just revolve around the fact that it's our own experimentation, and we don't want that sort of thing leaking out into the general public at this time. Of course, we have to keep that in the back of our mind.
+So it's always- there's those distinct possibilities, but we have to keep in the back of our minds that that the secrecy may just revolve around the fact that it's our own experimentation, and we don't want that sort of thing leaking out into the general public at this time. Of course, we have to keep that in the back of our mind.
 
 But there's always this other intriguing possibility, and if we can establish that Roswell is extraterrestrial, then those sorts of speculations take on an added dimension because we've already leaped the first hurdle, which is to get the craft here from another planet. We've proven that now. It- now it's distinctly possible that we do, in fact, have a craft, and we are, in fact, experimenting with it.
 
@@ -424,7 +424,7 @@ I say, "Prove it. Prove it's detrimental to the national security."
 Well, I- we can sit you down and let you read all the reports we've got from our psychologists, showing that that there would be social disruption.
 
 [00:37:46] Kevin Randle:  
-I'm aware- I'm- aware that the Brookings Institution, for example, in 1962, did a study. They took 15 different disciplines and asked them - theologians, anthropologists, economists - what would happen if there was a confrontation between people of Earth and an alien civilization, not necessarily a face-to-face confrontation, but the fact we learned about it through radio astronomy, and and of those disciplines, 14 of them said it would be disastrous to our civilization. But isn't that also the way our civilization grows and becomes better?
+I'm aware- I'm- aware that the Brookings Institution, for example, in 1962, did a study. They took 15 different disciplines and asked them - theologians, anthropologists, economists - what would happen if there was a confrontation between people of Earth and an alien civilization, not necessarily a face-to-face confrontation, but the fact we learned about it through radio astronomy, and of those disciplines, 14 of them said it would be disastrous to our civilization. But isn't that also the way our civilization grows and becomes better?
 
 [00:38:19] Art Bell:  
 Grows and becomes better. I guess, I guess it would be growth of a sort. Kevin, hold on just a moment. We'll come right back to you. My guest is Kevin Randle, and he is co-author of The Truth About the UFO Crash at Roswell, and directly we'll get back to him.
@@ -614,7 +614,7 @@ So there's evidence that needs to be looked at and examined, and I think that we
 Okay, Kevin, have you looked at all at the work of Richard C. Hoagland with respect to Mars and the structures on Mars and the mathematical similarities to the pyramids here on Earth, and now his latest work with regard to the Moon? Have you looked at all that?
 
 [00:50:41] Kevin Randle:  
-I've, I've, I've heard, I've heard him on the radio, and I, and I've read his book because I found it fascinating, and I think that the face on Mars, for example, I mean, there, there is an, an area where it demands that we take another look at it.
+I've, I've, I've heard, I've heard him on the radio, and I, and I've read his book because I found it fascinating, and I think that the face on Mars, for example, I mean, there, there is an area where it demands that we take another look at it.
 
 Unfortunately, I, I like to joke about the reason we don't know more about it is because the aliens blew up the, blew up the Mars, Mars Observer, so we wouldn't have the answers and could question it longer. But I think that the, his work is very interesting.
 
@@ -642,7 +642,7 @@ Right.
 [00:52:21] Kevin Randle:  
 And, and how do you explain a nail being pulled out of a block of granite, for crying out loud, if the nail wasn't dropped as the granite was forming millions of years ago, which would be suggestive of that?
 
-There's the, the tracks of the human and the dinosaur that they have in the bed, the, the riverbeds in Texas. And I've heard, I've heard theories that seem plausible, that the dinosaur walked through the place, the area solidified. Later on, it softened up, and then a human walked through it and left his footprint. So it looks like the footprints of a human with the footprints of a dinosaur, or was another type of dinosaur that had a human-looking footprint.
+There's the tracks of the human and the dinosaur that they have in the bed, the riverbeds in Texas. And I've heard, I've heard theories that seem plausible, that the dinosaur walked through the place, the area solidified. Later on, it softened up, and then a human walked through it and left his footprint. So it looks like the footprints of a human with the footprints of a dinosaur, or was another type of dinosaur that had a human-looking footprint.
 
 You know, there are interesting things that I think we need to look at without an idea to, "Well, it can't possibly be. Therefore, it is not."
 
@@ -786,7 +786,7 @@ But it deserves further research.
 Exactly.
 
 [01:01:01] Caller 5:  
-I I swear I am telling the truth.
+I swear I am telling the truth.
 
 [01:01:03] Art Bell:  
 All right.
@@ -890,7 +890,7 @@ Well, I think this is marvelous, and I started calling so I could get informatio
 All right, listen, we're not going to have time for that. We're at the bottom of the hour. I'll give you an option. Do you want to hold on?
 
 [01:03:54] Caller 8:  
-Oh, no, that's okay. I know. Well, I was just - I'm, I'm glad that, that this is all coming out.
+Oh, no, that's okay. I know. Well, I was just - I'm glad that, that this is all coming out.
 
 [01:04:02] Art Bell:  
 All right. Well, keep listening, then. We'll tell you how to get hold of the book. Kevin, we'll be right back with you. This is Coast to Coast AM.
@@ -1347,7 +1347,7 @@ It's going to have to be a little one.
 [01:25:16] Caller 19:  
 Okay. Four boys. We were 10 years old, 1962. We were we were camping out. We were all watching the stars, counting shooting stars, and a ball of fire shot across right over the top of us, going horizontal.
 
-We thought it was you know really crazy, but over the years I've decided that it wasn't a flying saucer, but it was something that was statically controlled. It made it it made a noise like a oh like a a razor or something. It made noise and left a little trail.
+We thought it was you know really crazy, but over the years I've decided that it wasn't a flying saucer, but it was something that was statically controlled. It made it it made a noise like a oh like a razor or something. It made noise and left a little trail.
 
 And and over the years we've I've read things about in Southern California, all sorts of those things were spotted.
 
@@ -1523,7 +1523,7 @@ At least, at least you don't spend 90% of your show bombarding Bill Clinton. You
 Fine, bitch, bitch, bitch. All right, but listen, Charlie, if he can have, in other words, I guess we're saying he has a right to have the Attack Bill Clinton show if that's what he wants it to be, and, and you have a right to have an Attack Art Bell show if you want it to be that way. Now, Charlie, you don't want to lose that right, do you?
 
 [01:53:39] Caller 20 (Charlie Liberal):  
-No, but what Bill Clinton is saying is that it's, it's a right, but it's irresponsible, and there's a difference between giving people rights and just letting people do what the heck they want to do.
+No, but what Bill Clinton is saying is that it's a right, but it's irresponsible, and there's a difference between giving people rights and just letting people do what the heck they want to do.
 
 [01:53:51] Art Bell:  
 All right,
@@ -1616,7 +1616,7 @@ She could have been removing all kinds of things that would have been, you know.
 [01:58:16] Art Bell:  
 Count this as one of the biggest stories of the year, maybe the biggest. Thank you very much for the call.
 
-A really big story. And whether - I'll, I'll tell you, there is the possibility that the prosecution will not be able to muster enough, enough evidence to even ensure that he's bound over for trial. Do you realize that? In the prelim hearing, which begins next week, should that occur, he'd be cut loose. He'd be back on the street. No telling where that one would go.
+A really big story. And whether - I'll tell you, there is the possibility that the prosecution will not be able to muster enough, enough evidence to even ensure that he's bound over for trial. Do you realize that? In the prelim hearing, which begins next week, should that occur, he'd be cut loose. He'd be back on the street. No telling where that one would go.
 
 Wild card line, you're on the air. Hello.
 
@@ -1653,7 +1653,7 @@ Right. Well, you know -
 And the president came unglued at the guy, and you know, as a talk show host, I mean, after all, having the president of the United States on, that must have been a rough one.
 
 [02:00:36] Caller 22 (Otis):  
-Yeah, well, I mean, the host tried to ask him a few questions, and and it sounded like to me that President Clinton just basically was livid and basically lost his cool.
+Yeah, well, I mean, the host tried to ask him a few questions, and it sounded like to me that President Clinton just basically was livid and basically lost his cool.
 
 [02:00:48] Art Bell:  
 Yeah, he lost it.
@@ -2094,7 +2094,7 @@ Well, I hope right after November that that you're not listening to a lot of Bea
 No, I don't think so.
 
 [02:23:40] Art Bell:  
-Well, all right, thank you. I I don't know, boy. I don't know. You didn't have to read very far between the lines, in my opinion, in what the president said yesterday in St. Louis. Not very far between the lines, indeed, at all. Because I mean, where are you going with that? You can complain about somebody laying into you every day for three hours. You can complain about it, but why say anything at all, giving credence and credibility to that person, unless you plan to do something about it? Now, if that doesn't send a chill down your ideological spine, then I suspect you may be one of those aliens walking among us that we talk about. You're listening to Coast to Coast AM on the CBC Radio Network.
+Well, all right, thank you. I don't know, boy. I don't know. You didn't have to read very far between the lines, in my opinion, in what the president said yesterday in St. Louis. Not very far between the lines, indeed, at all. Because I mean, where are you going with that? You can complain about somebody laying into you every day for three hours. You can complain about it, but why say anything at all, giving credence and credibility to that person, unless you plan to do something about it? Now, if that doesn't send a chill down your ideological spine, then I suspect you may be one of those aliens walking among us that we talk about. You're listening to Coast to Coast AM on the CBC Radio Network.
 
 [02:25:51] Art Bell:  
 702-727-8499.
@@ -2430,7 +2430,7 @@ You would.
 I will say this much, and I do mean this quite sincerely. You're the only person on the air. In fact, you're one of the few things in my life, save my fiance, that soothes me. So you know, you would you would replace replace my court harpsichordist.
 
 [02:37:35] Art Bell:  
-I see. All right. Well, it's a hell of an attitude. It is, however, even though it's agreeable ideologically, it's it's certainly kind of fascist.
+I see. All right. Well, it's a hell of an attitude. It is, however, even though it's agreeable ideologically, it's certainly kind of fascist.
 
 [02:37:46] Caller 33 (Monarchist):  
 Well, I suppose it is fascist. But let me put this this to you: the lie of democracy is that ten thousand men are wiser than one man. Now, you could also argue that the lie of fascism is that one man is wiser than ten thousand. However, what we do lack is we lack one man, one strong man that could essentially make decisions for people that have lost the ability to make them.
@@ -2691,7 +2691,7 @@ But we have to find the middle ground. Otherwise, what we end up with is civil w
 No, no, sir. But we have a system that's designed to have this adversarial relationship, for example, between the press and, and government, or various forms of government or branches of government. And without that, we've got much more danger to our future than if we were to all somehow talked into pulling on the same train.
 
 [02:53:59] Caller 37 (Jim):  
-I I absolutely agree with you. I mean that's the press as watchdog, which they're roundly criticized for whenever as being you know negative reporting and so on and so forth.
+I absolutely agree with you. I mean that's the press as watchdog, which they're roundly criticized for whenever as being you know negative reporting and so on and so forth.
 
 Rush has his right, but he should not present as fact and truth that which isn't. And that's where we get down to. There's a big difference between a commentator and a journalist. He likes to take on journalists all the time. If I was a journalist, I would - well, the point is, Rush, you're not a journalist, and you don't govern your show by what is supposed to be the standards of journalism.
 
@@ -3008,7 +3008,7 @@ Yeah, I'm aware of that.
 That's right, and if it goes through, then his crime, his crime bill is not going to go through, Jose.
 
 [03:07:49] Caller 41 (Jose):  
-I I hope not. And can I- just thought of something. Can you imagine the fit he must have with Stephanopoulos like he normally has over this?
+I hope not. And can I- just thought of something. Can you imagine the fit he must have with Stephanopoulos like he normally has over this?
 
 [03:07:59] Art Bell:  
 Yes. Yeah, I imagine he's lashing or even caning Stephanopoulos on a regular basis for all of this.

@@ -401,7 +401,7 @@ He does. It's true. Yes,
 Absolutely. And and it's a shame that these people in in Oklahoma had to be killed. But but no matter how many people that he killed in Oklahoma, it's nothing worse than what the government did to those people in Waco.
 
 [00:27:30] Art Bell:  
-I I keep hearing that again and again, as though one justifies the other. It doesn't justify it. Why do we still have to live in this? Then why do you say it? Either one of you.
+I keep hearing that again and again, as though one justifies the other. It doesn't justify it. Why do we still have to live in this? Then why do you say it? Either one of you.
 
 [00:27:38] Douglas Palaschak:  
 They're just saying the law. Equity delights in justice and not in halves.
@@ -562,7 +562,7 @@ Good morning, Art. It's Alex in San Antonio.
 Hi there.
 
 [00:34:29] Caller 7 (Alex):  
-Hi. I just got back from Oklahoma City last week. I had gone up the the day that it happened, and I saw the destruction and just the the overall misery of that place.
+Hi. I just got back from Oklahoma City last week. I had gone up the day that it happened, and I saw the destruction and just the overall misery of that place.
 
 Now, the way that Douglas would have us think is that the BATF and DEA should all be housed in one building that's clearly labeled, so therefore all the bombings on the part of these nutcases would be self-contained in that particular area, and only those people would be killed.
 
@@ -890,7 +890,7 @@ Well, that's why.
 [00:51:53] Art Bell:  
 And you know, and wait a minute, Douglas. Let me finish. Then I'll let you go. And to me, that sounds like war. That sounds like revolution. And I say to you, and McVeigh, and anybody else of that sort, that you know, we'll lose it all. Do you? You know, have you done any study of revolutions and, and generally how they're betrayed?
 
-Everybody will hold up the Constitution and say, "By God, we're going to go out there and kill, so we can bring back this country to its constitutional foundations." Everybody argues the Constitution on their side, but if, if we go into civil war in this country, Douglas, we're not coming out the, the other side looking at all like anything we recognize today.
+Everybody will hold up the Constitution and say, "By God, we're going to go out there and kill, so we can bring back this country to its constitutional foundations." Everybody argues the Constitution on their side, but if, if we go into civil war in this country, Douglas, we're not coming out the other side looking at all like anything we recognize today.
 
 [00:52:40] Douglas Palaschak:  
 My answer to that is, you have to keep in mind. Timothy McVeigh didn't come to me and say, "Should I blow up this building?" Had he, I would have said, "Oh, definitely not." Jeez, that's ridiculous.
@@ -1041,7 +1041,7 @@ All right. Thank you. You call back later, and I'd be glad to comment with you o
 First time caller line. You're on the air with Douglas.
 
 [00:58:59] Caller 15:  
-All right, Art. Douglas. Yes, sir. You know, I've got a, a problem. You know, I agree with the fact that, that people are entitled to a zealous defense.
+All right, Art. Douglas. Yes, sir. You know, I've got a problem. You know, I agree with the fact that, that people are entitled to a zealous defense.
 
 But I'm a, I'm a military former military man myself from the Marines, and I was a sniper, and we're target specific. So if this guy had a beef with the ATF or the DEA or the FBI, that should have been the target. That particular office.
 
@@ -1170,7 +1170,7 @@ Hello.
 [01:07:40] Caller 18:  
 Yeah, I have a comment. I understand that you'd be defending McVeigh as a soldier, and I truly believe that if he is guilty, he should die. But after the events at Ruby Ridge and Waco, I really believe that, you know, I distrust the government totally.
 
-The, the thing that the question that I have to ask is, after they had the, the trial at Waco, they- the judge pretty much decided which- who was going to be on the jury when they made their decision? He reversed what they decided on. I was wondering how you would handle that. Thank you.
+The, the thing that the question that I have to ask is, after they had the trial at Waco, they- the judge pretty much decided which- who was going to be on the jury when they made their decision? He reversed what they decided on. I was wondering how you would handle that. Thank you.
 
 [01:08:26] Douglas Palaschak:  
 Well, tell me again specifically what happened. I'm sorry, I don't know enough about that jury trial to know without you telling me a few more details. You're saying there were, there were some jurors and the judge took them off. Hello?
@@ -1452,7 +1452,7 @@ Thank you.
 Thank you, Nick. All right, Douglas, we're at a choice point here. I'll give you another hour if you want it.
 
 [01:19:08] Douglas Palaschak:  
-I I would love it. I enjoy this, Art. I think this is really interesting.
+I would love it. I enjoy this, Art. I think this is really interesting.
 
 [01:19:12] Art Bell:  
 Interesting, I would agree with that. All right, Douglas, stand by. My guest is Douglas Palaschak, and he is an attorney at law in California, and he would like to defend Timothy McVeigh, accused of the Oklahoma City bombing. We will continue. We will do one more hour of some pretty serious talk radio. But I am convinced, until they stop us, this is what we are here to do. We'll be back.
@@ -1965,7 +1965,7 @@ You mean I'm waffling?
 Yeah, that's right.
 
 [01:48:09] Douglas Palaschak:  
-I don't think it's a it's a mistake to change your position when somebody brings up a good point. And I I don't like to see things in clearly black and white. I'm just saying, as far as, as-
+I don't think it's a it's a mistake to change your position when somebody brings up a good point. And I don't like to see things in clearly black and white. I'm just saying, as far as, as-
 
 [01:48:20] Art Bell:  
 Just like the president would answer.
@@ -2012,7 +2012,7 @@ Anything else, Leilani?
 [01:50:37] Caller 33 (Leilani):  
 Yeah, you know, it really baffles me because I'm listening to a lawyer who's playing a lot of heavy psychology on the society that that we have today, and so I'm still curious where he stands on that that whole issue.
 
-Because, you know, we are in so much conflict nowadays between the the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and and get so frustrated and angry at the system, and and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and loving? We're kind of caught in the middle here, and so I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
+Because, you know, we are in so much conflict nowadays between the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and and get so frustrated and angry at the system, and and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and loving? We're kind of caught in the middle here, and so I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
 
 [01:51:36] Art Bell:  
 Yeah, he made in the beginning maybe he'll want to go back on that one too, an argument that there was a morality to what was done.
@@ -2065,7 +2065,7 @@ Yes, sir. My name's A.J. from Huffman, Texas.
 Yes, A.J.
 
 [01:54:39] Caller 35 (A.J.):  
-And I'm a first-time caller, but seems to me like if Douglas is going to help this man at all, he he needs to know something about some of the cases. He says he knows something about Waco, and if he knew anything about Waco, he would have known that the jury found the people innocent, the judge overturned it, the and as far as who shot first, most people, and in the in the courtroom, it came out that the the ATF shot first. The ATF didn't serve a warrant, didn't have the warrant, didn't have a legal warrant anyhow.
+And I'm a first-time caller, but seems to me like if Douglas is going to help this man at all, he needs to know something about some of the cases. He says he knows something about Waco, and if he knew anything about Waco, he would have known that the jury found the people innocent, the judge overturned it, the and as far as who shot first, most people, and in the in the courtroom, it came out that the the ATF shot first. The ATF didn't serve a warrant, didn't have the warrant, didn't have a legal warrant anyhow.
 
 [01:55:20] Art Bell:  
 Well, we're not here to reargue Waco, sir.
@@ -2158,7 +2158,7 @@ Yes, it's 805-653-6222. Or you can call me at 1-800-91-LAWYER.
 That's right. Well, thank you for this opportunity. You've been supremely fair, and I've enjoyed it. I appreciate you giving me this much time.
 
 [01:59:37] Art Bell:  
-Well, I I did it for good reason. Thank you, Douglas. I'll be listening to your show tomorrow. Take care.
+Well, I did it for good reason. Thank you, Douglas. I'll be listening to your show tomorrow. Take care.
 
 I did it for a very good reason because I can't imagine in my wildest dreams, or at least I couldn't imagine any defense that could be reasonably raised in Mr. McVeigh's behalf, I don't consider what my guest just presented as a reasonable defense. I think he's going to get laughed out of court. I think that the whole thing is ridiculous.
 
@@ -2259,7 +2259,7 @@ Yes, sir. I understand that.
 Okay.
 
 [02:15:57] Caller 40:  
-Also, I'm calling down here from Phoenix, Arizona, and I I would just listen to the interview you had with the attorney that wanted to represent-
+Also, I'm calling down here from Phoenix, Arizona, and I would just listen to the interview you had with the attorney that wanted to represent-
 
 [02:16:05] Art Bell:  
 Yes.
@@ -2286,7 +2286,7 @@ Yes, ma'am.
 The guest you had on earlier, I think, had the substance of character, something close to Cream of Wheat.
 
 [02:16:32] Art Bell:  
-Well, wasn't that interesting, wasn't it? I mean, it was. It was quite remarkable to listen to the way the interview went. If you got to hear it from the beginning, ah, and the way he began to change as the interview went on, I I found that remarkable, and actually a trait that is very close to the one our president demonstrates all the time. Isn't it true?
+Well, wasn't that interesting, wasn't it? I mean, it was. It was quite remarkable to listen to the way the interview went. If you got to hear it from the beginning, ah, and the way he began to change as the interview went on, I found that remarkable, and actually a trait that is very close to the one our president demonstrates all the time. Isn't it true?
 
 [02:17:00] Caller 41:  
 It is true. I wanted to comment that the change of venue for Mr. McVeigh needs to go clear out of the Great Plains states, because those of us who have the roots of our lives here felt the attack upon the people of Oklahoma. Is attack upon all of us.
@@ -2298,7 +2298,7 @@ Oh, you listen. I feel that way too. And I, you know, I, I could not be an impar
 It'd be difficult. I think that it's my feeling that this bombing in Oklahoma was not just to even up the score at Waco, but was to even it up and then up the ante one more.
 
 [02:18:09] Art Bell:  
-Yeah, that's, that's called escalation, and that's common thing that occurs in war. And thank you, ma'am. And it can occur very quickly. God, don't let it be true. We'll be back.
+Yeah, that's called escalation, and that's common thing that occurs in war. And thank you, ma'am. And it can occur very quickly. God, don't let it be true. We'll be back.
 
 [02:18:53] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -2416,7 +2416,7 @@ I can't tell you how many people now believe, incredibly, but believe that our o
 I didn't say that.
 
 [02:26:03] Art Bell:  
-I I know you didn't say that. I'm saying that so that you understand that the people that that believe that are basically many of them ready to go to war.
+I know you didn't say that. I'm saying that so that you understand that the people that that believe that are basically many of them ready to go to war.
 
 [02:26:13] Caller 43:  
 Right. Okay. Let's don't forget our Constitution, and a lot of people need to start reading the Constitution again. We need to bring that out because that is the foundation of our of our law enforcement.
@@ -2481,7 +2481,7 @@ Right. Okay. And another thing: since this was a federal building, and the feder
 [02:28:32] Art Bell:  
 All right. Well, I I sure agree with that. I hope you were listening to what I said a few minutes ago. God, we're in a dangerous moment. This is such a dangerous moment, and I have this descending feeling of sadness because I'm not so sure we're going to get out of it.
 
-In other words, I I don't think it's ended here. I mean, how do you read what the president did? Promoting this guy who was censured because of Waco, censured because of Waco, promotes him to Assistant FBI Director. He's the same guy who's in charge of the Oklahoma City bombing. The same guy, who was at Waco. Now, again, I'm not taking away from this man's qualifications. He may be a hell of a law enforcement officer, and the word that comes from the FBI is that he is. But this is such an obvious, horrible, terrible sign from the White House to allow this to occur. I mean, it's almost like a declaration of war by proxy. This guy is going to go after the militias. It's really not hard to imagine that, is it? And what do you think's going to happen when they go after the militias? What do you think is going to happen? East of the Rockies, you're on the air.
+In other words, I don't think it's ended here. I mean, how do you read what the president did? Promoting this guy who was censured because of Waco, censured because of Waco, promotes him to Assistant FBI Director. He's the same guy who's in charge of the Oklahoma City bombing. The same guy, who was at Waco. Now, again, I'm not taking away from this man's qualifications. He may be a hell of a law enforcement officer, and the word that comes from the FBI is that he is. But this is such an obvious, horrible, terrible sign from the White House to allow this to occur. I mean, it's almost like a declaration of war by proxy. This guy is going to go after the militias. It's really not hard to imagine that, is it? And what do you think's going to happen when they go after the militias? What do you think is going to happen? East of the Rockies, you're on the air.
 
 [02:30:09] Caller 44:  
 Hi, Art. Let me turn my radio off. First of all, I heard bits and pieces of that attorney, and I, I just hope McVeigh is tried, you know, and gets a fair trial and and and a good and a good decision comes from it. Second of all, I just got done hearing you describe other countries in the world that are oppressive.
@@ -2529,7 +2529,7 @@ Well, I think by your lack of an answer, we we can assume your answer.
 No, you can't assume my answer. You can't assume my answer.
 
 [02:32:25] Art Bell:  
-Yes, I I can do anything I want to do, and and I assume that you think that just might be the case, because you said create chaos to justify repression, right?
+Yes, I can do anything I want to do, and and I assume that you think that just might be the case, because you said create chaos to justify repression, right?
 
 [02:32:35] Caller 44:  
 While you were talking,

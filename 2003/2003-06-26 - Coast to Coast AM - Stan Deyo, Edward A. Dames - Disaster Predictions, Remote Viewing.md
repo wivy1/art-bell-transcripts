@@ -1195,7 +1195,7 @@ Speaking of looking, inspecting that workshop I have coming up this weekend, I h
 Oh, my back! Yeah, it's giving me fits at the moment. Actually,
 
 [01:54:14] Edward A. Dames:  
-Ed, I need to to give the listeners and the enrollment a phone number for these workshops.
+Ed, I need to give the listeners and the enrollment a phone number for these workshops.
 
 [01:54:18] Art Bell:  
 Absolutely, I always let you promote something. It seems like you're hot on workshops tonight. So, a chance for the public to see and what work with you, watch you work, do what? No, no, no.

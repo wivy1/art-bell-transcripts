@@ -192,7 +192,7 @@ Ah, yes. Some kind of some kind of control-mind control, emotional Control, mayb
 There you go.
 
 [00:30:39] John Velez:  
-And then my panic just subsided completely into this really. really calm state where I was completely at ease with the situation, and in fact felt like I knew these beings. I I think that can be attributed to the fact that they somehow wipe your memories after these experiences happen, and that every time you see them, it's almost like you're seeing them for the first time until that recognition sets in. There was something very familiar about it at that point.
+And then my panic just subsided completely into this really. really calm state where I was completely at ease with the situation, and in fact felt like I knew these beings. I think that can be attributed to the fact that they somehow wipe your memories after these experiences happen, and that every time you see them, it's almost like you're seeing them for the first time until that recognition sets in. There was something very familiar about it at that point.
 
 [00:31:08] Art Bell:  
 Was there communication? Did they tell you what they wanted, or why why you, or what was about to happen, or any form of communication other than a feeling of calm?
@@ -237,7 +237,7 @@ No, sir. They never. They never interviewed me. Never tested me. Never requested
 This is the kind of thing, in Bud, that you would expect of you know, Geraldo.
 
 [00:36:40] Budd Hopkins:  
-Yeah, you know, the same genre kind of show, and there's a million of them up there, but not Nova. No, not Nova. And incidentally, I think it should be pointed out that Nova had the gall to say that later on to, you know, cover their fannies, I suppose, they said, well, we offered to do tests, but nobody came forward, and Hopkins didn't present anybody. It was, of course, after John had put it in writing that he he wanted to do any kind of tests they wanted.
+Yeah, you know, the same genre kind of show, and there's a million of them up there, but not Nova. No, not Nova. And incidentally, I think it should be pointed out that Nova had the gall to say that later on to, you know, cover their fannies, I suppose, they said, well, we offered to do tests, but nobody came forward, and Hopkins didn't present anybody. It was, of course, after John had put it in writing that he wanted to do any kind of tests they wanted.
 
 [00:37:15] Art Bell:  
 Did you get any written response, John?
@@ -675,7 +675,7 @@ No, I was pretty appalled with the way the major news media groups handled this.
 Yeah.
 
 [01:22:35] Charles Watson:  
-We don't get many of these, and I got in the business because I just I get goosebumps and I I just jump up and down when these things happen. This is what makes me tick. I like earthquakes are what I do. When we get big quakes like this, I just go bananas. I'm gifted where I can get on the internet and make a bunch of phone calls. I've been in the business long enough where I know a lot of people and start chasing down the leads on what these quakes mean and what they do, and I write about it and try to publish it so that people can see it.
+We don't get many of these, and I got in the business because I just I get goosebumps and I just jump up and down when these things happen. This is what makes me tick. I like earthquakes are what I do. When we get big quakes like this, I just go bananas. I'm gifted where I can get on the internet and make a bunch of phone calls. I've been in the business long enough where I know a lot of people and start chasing down the leads on what these quakes mean and what they do, and I write about it and try to publish it so that people can see it.
 
 [01:23:11] Art Bell:  
 So why is the mass media, which has reported in the past on quakes of far less magnitude. Ignoring why is the mass media suddenly ignoring these major events? What's going on here, Charles?
@@ -737,7 +737,7 @@ Yeah, yeah.
 How can that be?
 
 [01:27:11] Charles Watson:  
-Well, there was New Hampshire. There was Pat Buchanan. There was Dial Soap. I don't know. It was. I I didn't understand why the CNN didn't even give anything towards it. I was kind of nervous because Ted Turner and the whole Atlanta group is really good people. I mean, they've got a they've worked really hard to do what they've got right now. And some other I think they've just gotten too big, you know, where they've lost track of what's important as far as news.
+Well, there was New Hampshire. There was Pat Buchanan. There was Dial Soap. I don't know. It was. I didn't understand why the CNN didn't even give anything towards it. I was kind of nervous because Ted Turner and the whole Atlanta group is really good people. I mean, they've got a they've worked really hard to do what they've got right now. And some other I think they've just gotten too big, you know, where they've lost track of what's important as far as news.
 
 [01:27:42] Art Bell:  
 Okay,
@@ -758,7 +758,7 @@ Now let's discuss that a little bit.
 Another one that passed by the news media.
 
 [01:27:55] Art Bell:  
-I'll say now there is some dispute about the magnitude of the quake. Some are saying it's the mid sixes. You're reporting, and you reported 7.5. And by the way, I I passed on this to Gordon Michael Scallion.
+I'll say now there is some dispute about the magnitude of the quake. Some are saying it's the mid sixes. You're reporting, and you reported 7.5. And by the way, I passed on this to Gordon Michael Scallion.
 
 [01:28:10] Charles Watson:  
 Right.
@@ -791,7 +791,7 @@ Well, seismic windows has been around for a long time, and but it's a as a scien
 I try to tell my audience, Charles, that I you know I too I'm a friend of Gordon's, and I've had as many off air conversations with the man as I have on, and he's no different off the air than he is on. His sincerity, the reason he's doing this, the level of feeling that he has, his record of accuracy, all of this comes crashing through to me in a private conversation with him, and a lot of people I keep feeling the need to say that to people who hear him on the air because I have no way of knowing whether people can perceive earthquakes, but if anybody can, he can. And if anybody is sincere, it's Gordon Michael.
 
 [01:31:34] Charles Watson:  
-You know, and he's got touches with all the other leading people that do the same thing. And so he's he's calling Abramson, he's calling other people, and checking with them what do you feel like. And I wouldn't say all of them, but a large majority of them have some sort of tie with Gordon. And and I think the network that he's building to alert people to this is in that field is great.
+You know, and he's got touches with all the other leading people that do the same thing. And so he's calling Abramson, he's calling other people, and checking with them what do you feel like. And I wouldn't say all of them, but a large majority of them have some sort of tie with Gordon. And and I think the network that he's building to alert people to this is in that field is great.
 
 [01:32:02] Art Bell:  
 Right.
@@ -892,7 +892,7 @@ I remember that program.
 Yeah. And he and somebody said, "Have you seen that?" And they handed him my newsletter, and which is what it is. It's a it's a collection of seismic of maps showing the epicenters for different regions around the country, and it's got a world map and so on and so forth. It's really comprehensive. But Gordon just said, "This is great. I got to call this guy and you know what that was about." Is
 
 [01:36:19] Art Bell:  
-Well, he's a smart cookie. Well, I mean, in more ways than one, he's a very smart cookie. So I'm not surprised that he called you. I I did the same thing. I was so impressed with the I guess down to earth way you present this information when a quake occurs.
+Well, he's a smart cookie. Well, I mean, in more ways than one, he's a very smart cookie. So I'm not surprised that he called you. I did the same thing. I was so impressed with the I guess down to earth way you present this information when a quake occurs.
 
 [01:36:35] Charles Watson:  
 Well, you know, I have to because since I write for so many newspapers, our graphics are seen by about seven million people a week, every week, and so there's a variety of audiences out there for newspapers, and so they tell me tone it down, tone it down, don't be so scientific. And but it's really for the betterment of the public that you know I write so briefly. And what we do is we just do it in kind of a bullet item that a quake occurred here.
@@ -1009,7 +1009,7 @@ Yeah, yeah. And if you're in a in a building or you have things around you that 
 Really scary. Understates what I felt. Now, to you, you study it. If you're in the middle of it, it's the word you use is exhilarating.
 
 [01:45:57] Charles Watson:  
-Well, for example, I was in I was working in the Tampa Bay area when the Morgan Hill earthquake happened, and that was a five nine to six one earthquake. And I felt the ground starting to tremble. Was the P wave come through, and I I knew exactly what what it was.
+Well, for example, I was in I was working in the Tampa Bay area when the Morgan Hill earthquake happened, and that was a five nine to six one earthquake. And I felt the ground starting to tremble. Was the P wave come through, and I knew exactly what what it was.
 
 [01:46:15] Art Bell:  
 Wait, wait, wait, wait. What's a P wave?
@@ -1051,7 +1051,7 @@ I believe it. It can be possible, and I want to talk to you about that more. All
 Deep quake. Yeah. Deep. Oh yeah. I want to talk about deep quakes, and we're going to take calls. Charles Watson, a consulting geologist, is my guest. You're listening to a Friday night, Saturday morning, Coast to Coast AM.
 
 [01:48:35] Art Bell:  
-Now to Charles Watson in Reno, Nevada. He is a consulting geologist who knows Gordon Michael Scallion. Charles, yes, okay. Let's for a second talk deep earthquakes. I, when I talked to you the other day, I recalled a news story, and and fortunately, the news organizations, or at least the radio news organizations, which are better than television, did cover the South American quake. I'm trying to remember where it was, Ecuador, possibly, where there was this incredibly deep earthquake. Now most quakes occur near the surface, or thirty three kilometers down, or not very far from the surface, compared to what occurred. What was that quake? How deep was it? What was it?
+Now to Charles Watson in Reno, Nevada. He is a consulting geologist who knows Gordon Michael Scallion. Charles, yes, okay. Let's for a second talk deep earthquakes. I, when I talked to you the other day, I recalled a news story, and fortunately, the news organizations, or at least the radio news organizations, which are better than television, did cover the South American quake. I'm trying to remember where it was, Ecuador, possibly, where there was this incredibly deep earthquake. Now most quakes occur near the surface, or thirty three kilometers down, or not very far from the surface, compared to what occurred. What was that quake? How deep was it? What was it?
 
 [01:49:36] Charles Watson:  
 You're referring to the the Bolivia quake. Thank you, Bolivia, in June of '94.
@@ -1294,7 +1294,7 @@ Yeah, Alaska and Seattle. Right. And it goes all the way around.
 All right. What,
 
 [02:07:03] Charles Watson:  
-As far as we know, what I could suggest-that's right. I mean, the preparedness is that. I I don't know if you're if you're under one of these eight point five. I'm not sure exactly what you can do, and we might want to call the people down there in New Guinea and ask them how it felt. But I think that the idea would be to to just have as much preparedness products as you can have. You know, like flashlights, food and water for a number of days.
+As far as we know, what I could suggest-that's right. I mean, the preparedness is that. I don't know if you're if you're under one of these eight point five. I'm not sure exactly what you can do, and we might want to call the people down there in New Guinea and ask them how it felt. But I think that the idea would be to to just have as much preparedness products as you can have. You know, like flashlights, food and water for a number of days.
 
 [02:07:32] Art Bell:  
 But if you're roughly near the epicenter of an 8.5, it's
@@ -1306,7 +1306,7 @@ Yeah,
 Down between legs and tuck tucker up because it's goodbye time. So, but but that that is just of course that's you know that's safe. But a lot of people will be affected by lesser degrees, and then you're talking about water and food.
 
 [02:07:51] Charles Watson:  
-Oh yeah, but you know if you're in the mechanical area, like in in downtown Los Angeles or something like that, or Salt Lake City or something, those sort of you know if you're in a building, that's that's a whole different story, and you just have to hang on for the ride. Outside, I would say open your eyes, look around, because there's not nothing that's going to hurt you unless you're standing right close.
+Oh yeah, but you know if you're in the mechanical area, like in in downtown Los Angeles or something like that, or Salt Lake City or something, those sort of you know if you're in a building, that's a whole different story, and you just have to hang on for the ride. Outside, I would say open your eyes, look around, because there's not nothing that's going to hurt you unless you're standing right close.
 
 [02:08:15] Art Bell:  
 One of my deepest, darkest fears is something we'll talk a little bit about when we come back. I always have this horrible, horrible fear of the earth opening up and swallowing me up. I mean, that's in the movies, but of course, nothing like that in real life can happen. Hey, Bob. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
@@ -1395,7 +1395,7 @@ Yeah, well, there isn't a difference. A tectonic movement is an earthquake. That
 So then, what do you think he meant?
 
 [02:12:24] Charles Watson:  
-Because that was I think I think he left off the adjective, which would be a significant tectonic movement. Professor Gordon tries to let people know about or profess to know, so that he he probably was relating, you know, that a significant tectonic event would occur. But I don't want to put any words in good.
+Because that was I think I think he left off the adjective, which would be a significant tectonic movement. Professor Gordon tries to let people know about or profess to know, so that he probably was relating, you know, that a significant tectonic event would occur. But I don't want to put any words in good.
 
 [02:12:45] Art Bell:  
 All right,
@@ -1422,7 +1422,7 @@ Yeah, I was wanting to ask him about a there's a supposedly I heard that there's
 No, no, it's a good it's a good question. We we concentrate so heavily on the Ring of Fire, Charles, that we may not, for example, in the middle part of the country, there is this horrible little possibility that we'll talk about, and then and then his question about Alabama-it's an unlikely place. Could it be?
 
 [02:13:42] Charles Watson:  
-Oh yeah, Alabama has a definite seismic belt that runs through it. It's kind of subdivided into a couple categories, but it's the the tail end of the Appalachians that come down towards Birmingham. In fact, Birmingham was rocked back in 1916 by a 5.1 quake, and that was near Irondale. And there's like South Carolina's got a couple different seismic belt that run through the Appalachians, the coastal plains, and then right along the coast. Charleston, of course, was rocked back in the 1800s by a major quake.
+Oh yeah, Alabama has a definite seismic belt that runs through it. It's kind of subdivided into a couple categories, but it's the tail end of the Appalachians that come down towards Birmingham. In fact, Birmingham was rocked back in 1916 by a 5.1 quake, and that was near Irondale. And there's like South Carolina's got a couple different seismic belt that run through the Appalachians, the coastal plains, and then right along the coast. Charleston, of course, was rocked back in the 1800s by a major quake.
 
 [02:14:24] Art Bell:  
 Now let's talk about another rock and roll event, and that was in the middle part of the country. And the story goes that the Mississippi River ran backwards. True story.
@@ -1638,7 +1638,7 @@ And you mentioned these things have been going on.
 He's called me and and on after these sessions, and he's worried for his own health. The people around him are worried for his health. Yeah, yeah,
 
 [02:24:22] Art Bell:  
-And I I can believe that. I mean, no matter what else you believe, the guy is genuine, absolutely genuine. These things are happening to him. You know, whether or not you believe they're coming true, I guarantee if you talk to this man personally, or for that matter, listen to him on the radio, it translates, and you know it's for real for him.
+And I can believe that. I mean, no matter what else you believe, the guy is genuine, absolutely genuine. These things are happening to him. You know, whether or not you believe they're coming true, I guarantee if you talk to this man personally, or for that matter, listen to him on the radio, it translates, and you know it's for real for him.
 
 [02:24:41] Charles Watson:  
 Oh, then I'll talk to him the following day, and it's yeah, the birds are singing, the snow is flying.
@@ -1695,7 +1695,7 @@ Yeah, yeah. And so what's been concerning scientists at the Napa quake is that t
 So, all right, here's another one for you, and then back to Tom. To your guest: Do you have any information on the Hayward Fault in Northern California? It's supposedly overdue for a big one. This comes from Mark listening to KSFo, which happens to be in San Francisco, so you see the reason for the concern.
 
 [02:37:50] Charles Watson:  
-Oh well, I'm from the San Francisco area originally. I'm from a little town called Arimbo over the Berkeley Hills. All the KSFO people down there. I I attended a conference down there last February, February '95, on the the implications of a 7.2 earthquake on the Northern Hayward Fault, which is from Richmond down to Hayward. Yes, and it was devastating. I mean, they were. I mean, there was a guy that that just captured my attention when he went from slide to slide to slide. That said, this building will come down. This building will come down. This building will come down, and on and on and on it went. The landslides, the liquefaction, which is when the ground shakes, like it turns to like quicksand, and it drops. It loses its supporting strength, and things sink into it. The Oakland Bayfront is full of that. They saw that in the Embarcadero Freeway that that collapsed. That was the main reason. It was poorly founded in Baynes, and a lot of there'll be a lot of damage if that quake happens. Now, hopefully, they'll get some designer quakes, and that's what we call as magnitude five, five and a half, you know, upper five that will, will, will get people alert and ready, you know, before the big one hits.
+Oh well, I'm from the San Francisco area originally. I'm from a little town called Arimbo over the Berkeley Hills. All the KSFO people down there. I attended a conference down there last February, February '95, on the the implications of a 7.2 earthquake on the Northern Hayward Fault, which is from Richmond down to Hayward. Yes, and it was devastating. I mean, they were. I mean, there was a guy that that just captured my attention when he went from slide to slide to slide. That said, this building will come down. This building will come down. This building will come down, and on and on and on it went. The landslides, the liquefaction, which is when the ground shakes, like it turns to like quicksand, and it drops. It loses its supporting strength, and things sink into it. The Oakland Bayfront is full of that. They saw that in the Embarcadero Freeway that that collapsed. That was the main reason. It was poorly founded in Baynes, and a lot of there'll be a lot of damage if that quake happens. Now, hopefully, they'll get some designer quakes, and that's what we call as magnitude five, five and a half, you know, upper five that will, will, will get people alert and ready, you know, before the big one hits.
 
 [02:39:10] Art Bell:  
 What's the state of the art? Aside from people like Gordon, I know there are a lot of ongoing experiments in California in trying to predict earthquakes. And every now and then, you will hear a prediction made by a scientist or somebody of their caliber that has been made as a result of measurements that have been taken. And probably their hit rate is about as good as Gordon's. It seems like, but they're doing it from a scientific, purely scientific point of view. What's the state of the art? Are we going to eventually be able to predict earthquakes?

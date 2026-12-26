@@ -1977,7 +1977,7 @@ He can't.
 Why not?
 
 [01:42:29] Caller 30:  
-Because he he works he has a government job.
+Because he works he has a government job.
 
 [01:42:35] Art Bell:  
 I see, but well then you as his mother might be getting him in trouble.
@@ -2256,7 +2256,7 @@ Okay.
 All right.
 
 [01:53:31] Caller 34 (Ben):  
-Okay. I have seen some crazy stuff out there, and had weird feelings, but not like that other driver talked about. In my whole life, I've seen two UFOs. One was in San Diego, and and the other, many of them, was in New Mexico. And but what I called about is the cloning business. Yeah. That cloning has been around for a while. A friend of mine is in jail over over his clone. He he made a clone. He did. Yes, of
+Okay. I have seen some crazy stuff out there, and had weird feelings, but not like that other driver talked about. In my whole life, I've seen two UFOs. One was in San Diego, and and the other, many of them, was in New Mexico. And but what I called about is the cloning business. Yeah. That cloning has been around for a while. A friend of mine is in jail over over his clone. He made a clone. He did. Yes, of
 
 [01:54:00] Art Bell:  
 Himself.
@@ -2712,7 +2712,7 @@ In other words, as you grow older, you want your clone to be in early twenties, 
 Now, with an intelligent clone, does it have my thoughts and my feelings or just my you know hereditary traits or what?
 
 [02:06:47] Art Bell:  
-Well, I'm not sure about that part, but but I guess we'll know soon the way things are going. Sir, I got to run.
+Well, I'm not sure about that part, but I guess we'll know soon the way things are going. Sir, I got to run.
 
 [02:06:52] Caller 42:  
 Thanks, sir.
@@ -3800,7 +3800,7 @@ I was wondering if I could make a few comments on Ed Dames.
 Sure.
 
 [02:43:09] Caller 57:  
-Well, he he predicted that the world's going to end, starting with a plague of pathogens from Hale-Bopp in Africa.
+Well, he predicted that the world's going to end, starting with a plague of pathogens from Hale-Bopp in Africa.
 
 [02:43:19] Art Bell:  
 Well, that's that's not quite fair. he did not predict the world to end. He said about 80% of the population would be killed.
@@ -5093,7 +5093,7 @@ Mean, you didn't really. I was
 Telling the truth. That that doesn't sound like that illogical of a statement. I mean, depending on the circumstances, because someone who actually did have information of that sort might actually, you know, use something like that to dissuade a person from actually wanting to obtain that.
 
 [03:19:54] Art Bell:  
-All right, all right, then. Look, you're bound and determined to believe it. There's nothing I can do to to dissuade you. So, yes, I know all about the depopulation movement. Yes, I'm in the Trilateral Commission. No, I'm not allowed to talk about any of it. Okay.
+All right, all right, then. Look, you're bound and determined to believe it. There's nothing I can do to dissuade you. So, yes, I know all about the depopulation movement. Yes, I'm in the Trilateral Commission. No, I'm not allowed to talk about any of it. Okay.
 
 [03:20:09] Caller 71 (Ron):  
 Okay, but now, now, okay,
@@ -5353,7 +5353,7 @@ HL9RK. Yep, the
 Radio kid.
 
 [03:28:11] Art Bell:  
-All right. Well, conditions on twenty have really been lousy lately, but but let's do it. Let's wait till we get some good conditions and put a schedule together. How's that?
+All right. Well, conditions on twenty have really been lousy lately, but let's do it. Let's wait till we get some good conditions and put a schedule together. How's that?
 
 [03:28:24] Caller 74 (Heavy Barrel):  
 It sounds great. I got a guy in California on seventy-five. Believe it or not, running barefoot, a hundred watts into a dipole last Saturday.

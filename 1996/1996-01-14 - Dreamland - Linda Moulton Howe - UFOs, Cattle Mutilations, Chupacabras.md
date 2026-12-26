@@ -134,7 +134,7 @@ Yeah, I had an experience where I was in church, and I saw this like a gray alie
 But it's hard to keep up with all correspondence. And I apologize, but I do my best.
 
 [00:10:03] Caller 4 (Tom):  
-Well, I figured you was probably busy, overwhelmed or something. But he sort of like gave me the this power to see into the future. I know it sounds crazy, but he he gave me this power to see like an hour or two into the future, and I witnessed this lady get up in the first row of the church, and she put on a pink raincoat and went outside, and it started to rain. And right after church, the exact same thing that I saw happened. And this was like a gray creature, and he had like yellow, yellow cat eyes. And
+Well, I figured you was probably busy, overwhelmed or something. But he sort of like gave me the this power to see into the future. I know it sounds crazy, but he gave me this power to see like an hour or two into the future, and I witnessed this lady get up in the first row of the church, and she put on a pink raincoat and went outside, and it started to rain. And right after church, the exact same thing that I saw happened. And this was like a gray creature, and he had like yellow, yellow cat eyes. And
 
 [00:10:32] Linda Moulton Howe:  
 Okay, now what you're saying is that you had the impression of this being in your mind's eye, or you thought you were.

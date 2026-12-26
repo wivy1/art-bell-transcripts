@@ -1157,7 +1157,7 @@ That's—that's for sure.
 This is—
 
 [01:47:09] Art Bell:  
-Hold on, Whitley. We're—we're at a break. Whitley Strieber is my guest, and he's telling you what's going on in the larger world right now. But I think he's suggesting that it's manifesting itself in the Gulf of Mexico with this horrible scenario and this horrible hurricane that's apparently about to hit New Orleans. From the High Desert, I'm Art Bell.
+Hold on, Whitley. We're at a break. Whitley Strieber is my guest, and he's telling you what's going on in the larger world right now. But I think he's suggesting that it's manifesting itself in the Gulf of Mexico with this horrible scenario and this horrible hurricane that's apparently about to hit New Orleans. From the High Desert, I'm Art Bell.
 
 [01:49:31] Unknown Speaker 1 (recording):  
 ... to Coast AM with Art Bell.

@@ -83,7 +83,7 @@ That was what launched me into the emerging viruses, AIDS, and Ebola investigati
 Oh yes.
 
 [00:08:25] Leonard G. Horowitz:  
-Okay. This is the type of fellow that Dr. Acker was. He believed he was infected with a virus because he had gotten a hold of, or in essence, what he did was he he created a crime that couldn't be solved without implicating the government. If they told the truth, then everybody would want to know motive. And as I said, the motive was loud and clear, screaming in the legal testimonies. And it was that Dr. Acker had gotten a hold of Dr. Robert Strecker's material.
+Okay. This is the type of fellow that Dr. Acker was. He believed he was infected with a virus because he had gotten a hold of, or in essence, what he did was he created a crime that couldn't be solved without implicating the government. If they told the truth, then everybody would want to know motive. And as I said, the motive was loud and clear, screaming in the legal testimonies. And it was that Dr. Acker had gotten a hold of Dr. Robert Strecker's material.
 
 [00:08:54] Art Bell:  
 Yes.
@@ -113,7 +113,7 @@ Then after I was done the Deadly Innocence investigation, I finally curiosity go
 Doctor, backtracking for just one second, I've never heard. How did Doctor Acker get infected? He
 
 [00:10:42] Leonard G. Horowitz:  
-Got infected. I believe 1985. He was had a sex partner who was HIV positive, and that sex partner, after the affair, called Doctor Acker, told him that he was HIV positive and that Doctor Acker should get tested. And Doctor Acker lived. That's one of his traits: in denial, and so he never did get tested until it was December 18, October 8, 1987, was when he first really realized. He he waited 2 years at least.
+Got infected. I believe 1985. He was had a sex partner who was HIV positive, and that sex partner, after the affair, called Doctor Acker, told him that he was HIV positive and that Doctor Acker should get tested. And Doctor Acker lived. That's one of his traits: in denial, and so he never did get tested until it was December 18, October 8, 1987, was when he first really realized. He waited 2 years at least.
 
 [00:11:14] Art Bell:  
 I see. Fascinating. let's let's backtrack before we begin talking about the origin a little bit. I've got a piece of material on you here, and it says, "Sure, AIDS came from African monkeys, but what they don't tell you is what they did to the monkeys." And I was curious what that meant.
@@ -284,7 +284,7 @@ Before they dropped a fuel air bomb on a community, yes.
 Right, indeed. And so they found this monkey. The monkey lived because it had developed antibodies, and that was the monkey that was required to develop the vaccine. And though that movie was basically mostly true, it's all based on fact, except the Hollywood ending, where they find this monkey and it's 48 hours to develop a vaccine to save the United States, that was shows you what they do with the monkeys that live these experiments. They send them to the vaccine production facilities, and that's exactly where the first Ebola-like virus broke out. The Mar Marburg was entitled Marburg. It broke out simultaneously in three vaccine production facilities in 1967 in Belgrade, Yugoslavia, Frankfurt, Germany, and Marburg, Germany, where it got its name.
 
 [00:25:10] Art Bell:  
-Wow. let me ask you about that movie before we leave. That the the contention was that if something like Ebola got loose, and I've often I've wondered about that, if it did in a community about that size somewhere in the United States, and it was getting loose just about the way it was in that movie. In real life, I suspect that that last-minute cure would not have been found, and that they would have been facing the choice that I thought they were facing, and that is to destroy that community and those American citizens. What would happen, do you suppose, Doctor, in modern America if a community began to come down with Ebola? They
+Wow. let me ask you about that movie before we leave. That the contention was that if something like Ebola got loose, and I've often I've wondered about that, if it did in a community about that size somewhere in the United States, and it was getting loose just about the way it was in that movie. In real life, I suspect that that last-minute cure would not have been found, and that they would have been facing the choice that I thought they were facing, and that is to destroy that community and those American citizens. What would happen, do you suppose, Doctor, in modern America if a community began to come down with Ebola? They
 
 [00:25:56] Leonard G. Horowitz:  
 Would do probably what they did in that movie. They would cordon it off militarily, and they would seriously consider bombing the place, firebombing the place. They would burn the bodies. They wouldn't touch the bodies.
@@ -386,7 +386,7 @@ You're saying they absolutely should have found a different DNA sequence. That i
 Absolutely. The only thing, the answer to the question, what do you need is you need a refrigerator.
 
 [00:29:35] Art Bell:  
-Yeah, yeah. That's the trouble with viruses. They're too easily kept and too easily, I guess, reproduced. So it's pretty frightening. There's no question about it. And you're convinced there is somebody. Now let's talk about Ebola for a second. It seems to burn very hot, very fast. And I've used this analogy. Tell me if it's correct. I live out here in the desert, and we have a little bit of brush here and a little bit of brush there, and not very dense brush. So, if there's an outbreak, if something catches on fire, it burns very brightly, very fast, because it's very dry here in the desert. But it's not close enough to to any other brush generally to catch it on fire. So fires don't spread over a wide area in the desert. You have a little fire and it's out. Now, in the forest, if it's dry, we've got a different situation. One match, and it goes up like crazy and consumes a very wide area. Is that kind of like Ebola? In other words, it'll take out a little village, and just about everything dies. But if it were to ever get loose in a population center outside Washington D.C., Reston, Virginia, would be a good place to talk about. If it were to get loose there, what would have happened?
+Yeah, yeah. That's the trouble with viruses. They're too easily kept and too easily, I guess, reproduced. So it's pretty frightening. There's no question about it. And you're convinced there is somebody. Now let's talk about Ebola for a second. It seems to burn very hot, very fast. And I've used this analogy. Tell me if it's correct. I live out here in the desert, and we have a little bit of brush here and a little bit of brush there, and not very dense brush. So, if there's an outbreak, if something catches on fire, it burns very brightly, very fast, because it's very dry here in the desert. But it's not close enough to any other brush generally to catch it on fire. So fires don't spread over a wide area in the desert. You have a little fire and it's out. Now, in the forest, if it's dry, we've got a different situation. One match, and it goes up like crazy and consumes a very wide area. Is that kind of like Ebola? In other words, it'll take out a little village, and just about everything dies. But if it were to ever get loose in a population center outside Washington D.C., Reston, Virginia, would be a good place to talk about. If it were to get loose there, what would have happened?
 
 [00:30:55] Leonard G. Horowitz:  
 Well, again, Ebola is fairly rapidly brought under control through the use of universal precautions for infection control, gloves and masks and goggles and sterilization and disinfection methods. You can treat Ebola patients very well using those techniques, so long as you don't get a blood-to-blood transmission.
@@ -655,7 +655,7 @@ Absolutely. It's
 [00:45:32] Leonard G. Horowitz:  
 Incredible. At any rate, that's when they released Nicolson and my co-author, the fellow who wrote the foreword to my book Emerging Viruses, AIDS, and Ebola, is W. John Martin. He's one of the world's leading vaccine contamination analysts, who worked as the FDA's Bureau of Biologics director between 1976 and 1980, in charge of testing human vaccines for viral contaminations. And those two folks had spent weeks going to traveling at their own expense to Washington to testify in front of the Gulf War investigation investigators. And they finally released that information on a Friday afternoon, saying that most plausibly, what gave rise to Gulf War syndrome was contaminated vaccines, a new 17-component vaccine that a company in South Texas had produced and was given to virtually all of the military personnel, and that that was the only thing that could explain why some people who went over there did not get it, even though they were exposed to the chemical waste dumps. And some of the people who didn't go over there got Gulf War Syndrome, because what this vaccine contamination did in some of the vaccine vaccine lots, which were contaminated, it caused immune suppression in the individuals that got the contaminations. Which then, when these people took multiple drugs and interacted badly with their system, or they then got exposed to the chemical waste explosion fallout, and they developed the chemical sensitivities, the multiple chemical sensitivities. So they came out with this information. It came out on.
 
-It came out on Friday. Now, what happened the following Monday was horrifying. All of a sudden, the Pentagon announces a reversal of tradition and what they had already decided. They were going to now administer to 1.5 million military personnel a a new anthrax vaccine to protect all the military personnel against anthrax attack.
+It came out on Friday. Now, what happened the following Monday was horrifying. All of a sudden, the Pentagon announces a reversal of tradition and what they had already decided. They were going to now administer to 1.5 million military personnel a new anthrax vaccine to protect all the military personnel against anthrax attack.
 
 [00:47:37] Art Bell:  
 I recall that. Yes.
@@ -765,7 +765,7 @@ And it was based upon what these laws were based upon was Rockefeller-funded stu
 Well, be that as it may, I believe in surveys of black people in America, they fairly, unfairly, by a fairly solid majority, believe that that AIDS and other diseases were specifically and are being specifically targeted at them.
 
 [00:58:53] Leonard G. Horowitz:  
-Yeah, I have no doubt that that's a a clear possibility, if not a high probability.
+Yeah, I have no doubt that that's a clear possibility, if not a high probability.
 
 [00:59:02] Art Bell:  
 And those laws you're suggesting were in place to ensure that it didn't get us. Is that right?
@@ -843,7 +843,7 @@ Because we've not just had AIDS outbreaks or Ebola outbreaks. We've had virtuall
 Doctor, I could imagine that some of these things they were working on got out in various ways that were not intentional. Can you imagine that?
 
 [01:07:02] Leonard G. Horowitz:  
-I I say that that is extremely plausible, and most scientists, including Doctor Robert Gallo himself, has said that that is extremely plausible.
+I say that that is extremely plausible, and most scientists, including Doctor Robert Gallo himself, has said that that is extremely plausible.
 
 [01:07:10] Art Bell:  
 Mm-hmm. And then were spread through various means, bloodborne means, and otherwise, just the way everything else spreads.
@@ -936,7 +936,7 @@ Right,
 My guest again, Doctor Leonard Horowitz, and we will in a moment. In fact, let us do that now. Before I read this fax, I've got a fax for the good doctor. But first, Doctor, your new book, Emerging Viruses, AIDS, and Ebola, it is a big book. How do they get it?
 
 [01:15:27] Leonard G. Horowitz:  
-Well, people can get it through a toll free number by calling one eight hundred three three six nine two six six. That's one eight hundred three three six nine two six six. Or they can go to the library if they can't afford the twenty nine ninety five plus shipping, and ask the library to get one. The librarians will get it for you. Or you can go to any bookstore in the United States, and you have to order it. You know, because the book is not a very politically correct book. You know, the the buyers have not been buying it for the chains.
+Well, people can get it through a toll free number by calling one eight hundred three three six nine two six six. That's one eight hundred three three six nine two six six. Or they can go to the library if they can't afford the twenty nine ninety five plus shipping, and ask the library to get one. The librarians will get it for you. Or you can go to any bookstore in the United States, and you have to order it. You know, because the book is not a very politically correct book. You know, the buyers have not been buying it for the chains.
 
 [01:16:03] Art Bell:  
 Yes,
@@ -984,7 +984,7 @@ Yeah, I see that. I conclude that that's part of a mass propaganda campaign that
 Can I ask you who who funded that research for that study?
 
 [01:19:22] Leonard G. Horowitz:  
-That's a good question. I mean, all right, we're going to talk about the the hot zone, and we're going to talk about that. And it's probably I haven't researched the bell curve, but that's a good point. I should, because when you come back down to who funded the hot zone, it's the population controlling people, it's the Rockefellers, it's the Sloan Foundation. Which now, let's talk about this for a second. Is that okay, Art?
+That's a good question. I mean, all right, we're going to talk about the hot zone, and we're going to talk about that. And it's probably I haven't researched the bell curve, but that's a good point. I should, because when you come back down to who funded the hot zone, it's the population controlling people, it's the Rockefellers, it's the Sloan Foundation. Which now, let's talk about this for a second. Is that okay, Art?
 
 [01:19:46] Art Bell:  
 Well, yes. I want to get as many calls as I can in. Okay,
@@ -993,7 +993,7 @@ Well, yes. I want to get as many calls as I can in. Okay,
 Real quick then. The hot zone. Richard Preston's book that alleged that these viruses are coming out of bat guano at the bottom of Kitum Cave and we're infringing in the tropical rainforest and these bugs are just jumping up in us. Well, it's garbage. It was funded by by the Sloan Foundation, which funded MIT studies for $200,000 a year during the 1960s under the quote neurosciences umbrella for quote public management mass persuasion technologies research brainwashing that's who funded that book The Hot Zone and the purpose was to let people know that these viruses are going to be coming. Now, Kitum Cave is a metaphor for Lytton Biodynamics Research Laboratories in Northwest Uganda. The Sloan Foundation worked intimately with the Rockefeller Foundation to fund population control studies. Now, the other night, another example of how subtle this disinformation is, and the and the black white racial violent agenda is that not only are the Muslims being blamed for bringing in a bowl of viruses and releasing them in the United States, but in that movie, we talked about Pandora’s Clock. You had a white pirate and a black co-pirate, and if the two had guns or knives, they would have killed each other. Again, you have all these themes are very very subtle. What did you have last week? Texaco, not letting black people into bathrooms. Why do you think these are constantly coming out? It's because there is an agenda. The media is largely controlled.
 
 [01:21:27] Art Bell:  
-Is it controlled or is it just a a sort of a a herd instinct type thing? In other words, I think a lot of the media has become lazy, and they just rip and read these days, and they are reading what is being given to them.
+Is it controlled or is it just a sort of a herd instinct type thing? In other words, I think a lot of the media has become lazy, and they just rip and read these days, and they are reading what is being given to them.
 
 [01:21:40] Leonard G. Horowitz:  
 That's exactly right. See the the government. I. wrote an article about this a couple of years ago. The government has ten thousand five hundred and some odd people every day inundating the mass media with press releases, taxpayer-funded press releases that literally tell the herd, the sheep, which way to go. Now, it's incredible the level of denial and indifference you can create by mass public persuasion programs, mass media.
@@ -1116,7 +1116,7 @@ Yep. Well, that's where I was in New York meeting with attorneys last week, and 
 Really? Yep. Now, with respect to his first question, you really already answered that. You believe that somebody infected with HIV can essentially, if they live correctly, live a normal lifespan.
 
 [01:27:45] Leonard G. Horowitz:  
-Yes, and again, go on the website and you can see Joyce Brower. He's under in the the Research News and Views. There's a public access FTP file. It's called RX Prescription for Immune Dysfunction, Immune Suppression. You can download three pages for free of information to boost your immune system and and maintain a healthy life, even though you're HIV positive. Very, very plausible.
+Yes, and again, go on the website and you can see Joyce Brower. He's under in the the Research News and Views. There's a public access FTP file. It's called RX Prescription for Immune Dysfunction, Immune Suppression. You can download three pages for free of information to boost your immune system and maintain a healthy life, even though you're HIV positive. Very, very plausible.
 
 [01:28:07] Art Bell:  
 All right, east of the Rockies, you're on the air with Dr. Leonard Horowitz. Hello, where are you, please?
@@ -1146,7 +1146,7 @@ What I'm wondering about, I'm I've called before. I have lupus, and I'm very int
 All right. Well, let's ask the doctor, Doctor. What is lupus?
 
 [01:29:11] Leonard G. Horowitz:  
-Well, I think I think the the listener is definitely on the right track. I think that the situation is she may have been contaminated during a vaccine, and like John Martin says that all of the live viral vaccines are suspect. The condition that she specifically is suffering with, I'm not tremendously familiar with lupus. I know that neurological diseases. I know it to be a neurological disease, but I don't know a lot about it. I know that Martin talks about a host of neurological diseases being associated with vaccine contamination. I know that, for example, he talks about even attention deficit disorders and hyperactivity disorders in our children. Oh
+Well, I think I think the listener is definitely on the right track. I think that the situation is she may have been contaminated during a vaccine, and like John Martin says that all of the live viral vaccines are suspect. The condition that she specifically is suffering with, I'm not tremendously familiar with lupus. I know that neurological diseases. I know it to be a neurological disease, but I don't know a lot about it. I know that Martin talks about a host of neurological diseases being associated with vaccine contamination. I know that, for example, he talks about even attention deficit disorders and hyperactivity disorders in our children. Oh
 
 [01:29:56] Art Bell:  
 Yes,
@@ -1164,7 +1164,7 @@ I think what's coming right now is Ebola because they're telling us that this is
 In other words, there's a good wide choice of things out there. All right, doctor, hold on. We'll get back to you in a moment. Bottom of the hour. Doctor Leonard Horowitz is my guest. It's all about emerging viruses, AIDS, Ebola. Take your choice. There's more. Right, Joyce Riley, Doctor Leonard Horowitz, who I've got on the air right now, emerging viruses, AIDS, and Ebola, and much more. They both sort of sing a similar thread, don't they? And I've got a fax from Karen in Sedona, Arizona, says tonight shows bringing out the same feelings in me that I felt during the interview with Joyce Riley: tears, sorrow, disgust, anger, betrayal of and by humanity. And I must say that that I joined Karen in Sedona in that feeling. And there was a day when I would not have believed any of this. I must tell you, Doctor, there was a day when the FBI was believable when they would come forward and say something. It was like gold; You could take it to the bank. That day is long gone, and our government has done so many things to us, not for us, but to us. That all of what you say is believable. Yep. And it's sad. It's really sad. It's crying sad.
 
 [01:33:15] Leonard G. Horowitz:  
-You know, I I appreciate that. You know, art that is the most mature. Now, I I am a behavioral science expert. I'm not virology expert, or I don't even consider myself an AIDS expert. I can tell you that what you're experiencing, what your listeners are experiencing, that sadness is the most mature, adult, normal human response, appropriate response for this information. The next step is you got to get beyond that to political action.
+You know, I appreciate that. You know, art that is the most mature. Now, I am a behavioral science expert. I'm not virology expert, or I don't even consider myself an AIDS expert. I can tell you that what you're experiencing, what your listeners are experiencing, that sadness is the most mature, adult, normal human response, appropriate response for this information. The next step is you got to get beyond that to political action.
 
 [01:33:46] Art Bell:  
 Sure. First time caller line. You're on the air with Doctor Leonard Horowitz. Hello.
@@ -1254,7 +1254,7 @@ Yes.
 You know, and then the physicians. When you go back, it's horrifying how brainwashed physicians are by the pharmaceutical companies. If you go back and you say, "Well, I'm suffering from you know a disease," it looks to me like it's associated with a vaccine. They say you know it's in your genes.
 
 [01:36:54] Art Bell:  
-Yes, indeed, that seems the the ready explanation. You were about to say even worse.
+Yes, indeed, that seems the ready explanation. You were about to say even worse.
 
 [01:36:59] Leonard G. Horowitz:  
 Yeah. Now here's I have to share this with you because it's a horrifying reality. Now our children, the Clinton administration, just this year has mandated hepatitis B vaccines for our infants. Now this is insane. First of all, hepatitis B vaccine is hepatitis B is principally a bloodborne pathogen, a sexually transmitted disease. Number one, healthcare workers get it and teachers get it because they're worried about blood to blood exposures when they're caring for people. But now, the manufacturer tells you, every seven years, you have to get your blood rechecked. Also, 30% of the people who get vaccinated never develop any protection. So does this mean now, at age seven, we have to again check for one hundred and seventy-five hours of our children's blood? They're still not sexually active. Seven years later, check them again. Try to get a teenager at age fourteen to do anything.
@@ -1439,7 +1439,7 @@ I started to say I've enjoyed this show, but that's kind of the wrong phrase. Ye
 Garbage.
 
 [01:48:12] Caller 9:  
-Yeah, well, I I I didn't take any kind of hepatitis vaccinations. I I really have no idea how I contracted this. All I can say is, you know, in the last 10 years, I mean, it is wreaked havoc. I'm I've lost two marriages basically because of the the debilitating effects of the virus. I was unable to work for probably a seven or eight year period. It was.
+Yeah, well, I didn't take any kind of hepatitis vaccinations. I really have no idea how I contracted this. All I can say is, you know, in the last 10 years, I mean, it is wreaked havoc. I'm I've lost two marriages basically because of the debilitating effects of the virus. I was unable to work for probably a seven or eight year period. It was.
 
 [01:48:36] Leonard G. Horowitz:  
 Did you take a polio vaccine when you were young?
@@ -1466,7 +1466,7 @@ It is epidemic, isn't it? They're not. They're not about to cure cancer, are the
 This was the other day when the American Cancer Society announced that they have turned the tide, now winning the war on cancer. That was such garbage. Actually,
 
 [01:49:55] Art Bell:  
-I've heard that since I've been alive, old enough to to watch TV and watch the fundraisers. They've always said that.
+I've heard that since I've been alive, old enough to watch TV and watch the fundraisers. They've always said that.
 
 [01:50:02] Leonard G. Horowitz:  
 Yeah. Well, read Emerging Viruses. Read my book, Emerging Viruses: AIDS and Ebola. You'll see that the American Cancer Society, again, this is kind of like a follow up arm of the Sloan Foundation. The Sloan Foundation, which pay for disinformation and population control, they brought us chemotherapy. You know what the first chemotherapy was,
@@ -1475,7 +1475,7 @@ Yeah. Well, read Emerging Viruses. Read my book, Emerging Viruses: AIDS and Ebol
 Doctor?
 
 [01:50:21] Leonard G. Horowitz:  
-It was the the nerve gas that they used in World War One.
+It was the nerve gas that they used in World War One.
 
 [01:50:28] Art Bell:  
 Well, that came sometime after they used to bleed people.
@@ -1484,7 +1484,7 @@ Well, that came sometime after they used to bleed people.
 Yeah.
 
 [01:50:31] Art Bell:  
-All right, Doctor. We're at the end of the the session here, but we will have you back again. And I know that you're around the country. You're going to be where signing books?
+All right, Doctor. We're at the end of the session here, but we will have you back again. And I know that you're around the country. You're going to be where signing books?
 
 [01:50:40] Leonard G. Horowitz:  
 On Friday, November. Let's see. Let's see.
@@ -1546,7 +1546,7 @@ Oh, you're not.
 No, and a lot of people aren't familiar with them. What it is is it's a little device you use in your home. You plug it in, and it gets rid of pests such as insects and rodents, small mice, and things like that by a like an ultrasonic high frequency sound wave.
 
 [01:57:39] Art Bell:  
-Oh, oh! All right, I I was featuring in my mind, and I couldn't figure it out how a bug zapper would would keep anything. Right, I
+Oh, oh! All right, I was featuring in my mind, and I couldn't figure it out how a bug zapper would would keep anything. Right, I
 
 [01:57:50] Rodney:  
 Just chose the wrong words.
@@ -1693,7 +1693,7 @@ No, I don't.
 You don't know Mike Markham? All right, just checking. So anyway, you got all this done, and then how did you summon, or how did your wife, I guess, who you had been making fun of, summon this spirit?
 
 [02:02:43] Rodney:  
-Well, she got up on the the platform that I've talked about, sat on the sofa, and she goes into like a trance. I would say for about five minutes, and then she'll start talking and mumbling and. that's what I used to laugh at because I didn't think there was anything there that she was really talking to. But now I'm convinced that there are. I haven't actually seen it with my own eyes. I can tell we have a thermometer outside the area one on the inside of the area.
+Well, she got up on the platform that I've talked about, sat on the sofa, and she goes into like a trance. I would say for about five minutes, and then she'll start talking and mumbling and. that's what I used to laugh at because I didn't think there was anything there that she was really talking to. But now I'm convinced that there are. I haven't actually seen it with my own eyes. I can tell we have a thermometer outside the area one on the inside of the area.
 
 [02:03:09] Art Bell:  
 Yes,
@@ -1711,7 +1711,7 @@ It sure is.
 And it's not directly below an air conditioning duct, or some reason why no,
 
 [02:03:18] Rodney:  
-No. Matter of fact, I've got the the heat duct turned turned off right now and covered up just in case that could be a route of escape.
+No. Matter of fact, I've got the heat duct turned turned off right now and covered up just in case that could be a route of escape.
 
 [02:03:26] Art Bell:  
 Oh, that's right. I that's right. I hadn't even thought about that. It might get away that way through the ducting. so it's colder there, and you can document that.
@@ -2071,7 +2071,7 @@ Right? That it's like a drop light cover, like a dome shape, and it's facing the
 Uh huh.
 
 [02:12:56] Rodney:  
-He he really has no place to go unless he does go through that. huh. I say he it. Huh. Okay.
+He really has no place to go unless he does go through that. huh. I say he it. Huh. Okay.
 
 [02:13:04] Art Bell:  
 All right. Well, thank you very much for the call. So it I guess we had a really called it it what do you know what it was before no no
@@ -2110,7 +2110,7 @@ Hi, Tony.
 Hey, I'm a little skeptical, but you know, hey, I've seen a lot of ghosts, so you know, I just I just want to know what shape is the consortium of the instrumentation you got set up and is it covered like that? Does it cover the floor? And you say it's dome shaped.
 
 [02:14:15] Rodney:  
-Right. The the housing is the housing for each one. There's six of them in the room. One facing the ceiling, one facing the floor, and one on each wall.
+Right. The housing is the housing for each one. There's six of them in the room. One facing the ceiling, one facing the floor, and one on each wall.
 
 [02:14:29] Caller 11 (Tony):  
 Mm-hmm.
@@ -2167,7 +2167,7 @@ Describe exactly when you threw your cat in. Throw is probably a poor, poor, poo
 But my hands didn't ever enter the.
 
 [02:15:35] Art Bell:  
-So, in other words, you sort of got your cat up to the the the barrier point.
+So, in other words, you sort of got your cat up to the barrier point.
 
 [02:15:40] Rodney:  
 What did you throw? I really threw it.
@@ -2277,7 +2277,7 @@ No, I cannot.
 Your wife can see it though.
 
 [02:19:04] Rodney:  
-Not unless she gets up onto the platform and instantly. This is how I really believe that it's there because usually it'll take her some time to to start communicate, but instantly she'll get up on this platform, sit on the sofa, and go into a trance and start communicate. I mean, just that fast.
+Not unless she gets up onto the platform and instantly. This is how I really believe that it's there because usually it'll take her some time to start communicate, but instantly she'll get up on this platform, sit on the sofa, and go into a trance and start communicate. I mean, just that fast.
 
 [02:19:20] Caller 12 (Dan):  
 And she can see it and hear it and everything. Right. She's in like that.
@@ -2298,13 +2298,13 @@ And then there's this cat,
 Right?
 
 [02:19:48] Art Bell:  
-So it's all very interesting. I I would like you to get a magnetometer in there.
+So it's all very interesting. I would like you to get a magnetometer in there.
 
 [02:19:52] Rodney:  
 Magnetometer.
 
 [02:19:53] Art Bell:  
-A magnetometer. It'll tell you if there's a a magnetic field emanating from that area.
+A magnetometer. It'll tell you if there's a magnetic field emanating from that area.
 
 [02:19:58] Rodney:  
 Okay.
@@ -2379,7 +2379,7 @@ How you doing?
 Fine.
 
 [02:22:48] Caller 14 (Dan):  
-Ah, man, this is fascinating. Ah, Rodney, I commend you for your adventurous spirit and, ah, if if I was doing this, I would try to get my wife to, you know, this could be a fabulous learning experience, posing questions to the entity about what things are like in the spirit realm. If it's being honest with you, it could be a a great chance to learn some things and you know ask questions about the hereafter. And also, there are inroads you could make, actions you could take to maybe get this story on one of the TV shows. And there is a way to contact that Ghostbuster that sightings used.
+Ah, man, this is fascinating. Ah, Rodney, I commend you for your adventurous spirit and, ah, if if I was doing this, I would try to get my wife to, you know, this could be a fabulous learning experience, posing questions to the entity about what things are like in the spirit realm. If it's being honest with you, it could be a great chance to learn some things and you know ask questions about the hereafter. And also, there are inroads you could make, actions you could take to maybe get this story on one of the TV shows. And there is a way to contact that Ghostbuster that sightings used.
 
 [02:23:36] Art Bell:  
 Yeah do you want publicity beyond this program, Rodney?
@@ -2520,7 +2520,7 @@ Funny thing happened to me. I was I was sitting here thinking it sounds to me li
 I never thought of that. I never. In other words, somebody who went through sleep paralysis left his body. It could be Ed Dames. And got and got trapped in in in Rodney's little trap. Yep. And so there's somewhere there's a body sitting there waiting for it to be snapped back, and nothing snapping back.
 
 [02:28:01] Caller 16 (Chuck):  
-I I can imagine that poor soul.
+I can imagine that poor soul.
 
 [02:28:04] Art Bell:  
 Yeah, they'd be lucky if they don't bury the guy.
@@ -2550,7 +2550,7 @@ Oh, she'll be back. She'll be back in the morning,
 Right? Flipping the switch, but I wouldn't dare do it without her.
 
 [02:28:33] Art Bell:  
-You know what I would do? I would do. I would do a test. I I would have her contact Everett, and again ask, "You're really going to stay if we turn this thing off?" And then turn it off, and if Everett goes sliding, slipping, and sliding back to wherever, then well, then you will know that you were definitely lied to, and that would put into question all the information, other information. Or if Everett stays, then I think that would underscore the other information,
+You know what I would do? I would do. I would do a test. I would have her contact Everett, and again ask, "You're really going to stay if we turn this thing off?" And then turn it off, and if Everett goes sliding, slipping, and sliding back to wherever, then well, then you will know that you were definitely lied to, and that would put into question all the information, other information. Or if Everett stays, then I think that would underscore the other information,
 
 [02:29:06] Rodney:  
 Right?
@@ -2985,7 +2985,7 @@ Yes, I wouldn't necessarily turn that off unless I had the father that was there
 Huh.
 
 [02:40:09] Art Bell:  
-It's a that's a very good point, Rodney. I I really think it's a good point. This thing, I know if I was Everett, I'd be really ticked off at you.
+It's a that's a very good point, Rodney. I really think it's a good point. This thing, I know if I was Everett, I'd be really ticked off at you.
 
 [02:40:18] Rodney:  
 Right.
@@ -3362,7 +3362,7 @@ That'd be good, caller.
 There you go. And also another thing is on sightings. I want to make this real brief. That if you take a video camera, and again, this this works the same thing as with the snapshot type cameras. If you take a video camera and you filmed the area where it's at, obviously you're not going to see anything because, as they say, naked eye cannot see these types of things. But if you videotape it and you go back and play the videotape in your VCR, if there's something in the picture in the snapshot, you're going to conceivably see it also on the videotape.
 
 [02:53:37] Art Bell:  
-All right. All right. Well, we appreciate the the the advice. Thank you very much, Rodney. Yes, sir. Rodney, turn off the power. I'll be good. First time caller line, you're on the air with Rodney. Hello.
+All right. All right. Well, we appreciate the advice. Thank you very much, Rodney. Yes, sir. Rodney, turn off the power. I'll be good. First time caller line, you're on the air with Rodney. Hello.
 
 [02:53:52] Caller 26 (Mike):  
 Yes, hi, Art Bell. This is Mike. I'm calling from Evansville, Indiana.
@@ -3410,10 +3410,10 @@ Well, there you are.
 And now to Rodney, regards to Doctor Father Malachi Martin, you might consider. I don't think you'll be possessed, but I think maybe Everett will be harassing you when you let him go. So when you do turn off the power, you might want to set up another array as big enough where you can jump in because I don't think Everett would follow you back.
 
 [02:56:35] Art Bell:  
-You know what? You're right, caller. In other words, he could be possessed. Don't discount that possibility. If I was Rodney, I think when I turned off the power, I'd get the kids and the wife out, and then I'd go to the the the main switch box, hopefully outside the house, and turn the power off there.
+You know what? You're right, caller. In other words, he could be possessed. Don't discount that possibility. If I was Rodney, I think when I turned off the power, I'd get the kids and the wife out, and then I'd go to the main switch box, hopefully outside the house, and turn the power off there.
 
 [02:56:53] Caller 27 (David):  
-Yeah, but he might want that power back on so that the the spirit or entity wouldn't pass through the barrier to get to Rodney.
+Yeah, but he might want that power back on so that the spirit or entity wouldn't pass through the barrier to get to Rodney.
 
 [02:57:02] Rodney:  
 Well, I couldn't live there the rest of my life.

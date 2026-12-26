@@ -210,7 +210,7 @@ Ah, Ken, hold on. We're here at the bottom of the hour. There's more, more to th
 Ken tells me Sherry, his girlfriend, is there and prepared to verify everything you're hearing from Ken right now. I'm Art Bell. Don't move.
 
 [00:23:21] Art Bell:  
-Right, back now to to Ken. Ken, you know, if I had encountered a radio blaring out " Time to Kill" my child room, hey, that would be when I'd pack up and haul butt, and that's what some people on Fast Blast are saying here. It would be time to go.
+Right, back now to Ken. Ken, you know, if I had encountered a radio blaring out " Time to Kill" my child room, hey, that would be when I'd pack up and haul butt, and that's what some people on Fast Blast are saying here. It would be time to go.
 
 [00:23:39] Ken:  
 Uh huh. Which is that's one of the things that we have been discussing between ourselves and what was going on because something would happen like that or something else, and it seemed like within fifteen to twenty minutes' time that it was like you never even knew it happened. Like there was some type of control, manipulation, whatever it was, the power that this thing had.
@@ -2250,7 +2250,7 @@ You're a ham.
 You're a ham. Yeah. Okay.
 
 [01:56:41] Caller 9 (Albert):  
-Finally, I spent a lot of evening hours inside that shed, and you know, nothing unusual happened, other than you know, just listening to to you on the radio. But one night, I was working on a circuit board, and then all of a sudden, I start hearing like a crunching sound on top of the garage roof.
+Finally, I spent a lot of evening hours inside that shed, and you know, nothing unusual happened, other than you know, just listening to you on the radio. But one night, I was working on a circuit board, and then all of a sudden, I start hearing like a crunching sound on top of the garage roof.
 
 [01:56:57] Art Bell:  
 Crunching.

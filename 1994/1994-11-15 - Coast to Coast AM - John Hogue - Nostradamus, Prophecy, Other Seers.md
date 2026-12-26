@@ -80,7 +80,7 @@ I see.
 And the message behind the mystical crypticness of that is that you don't. The point of making a threat is not to have it come true. It's to actually wake up and say, "Oh, well, I, I don't want that to happen." I'm going to make you wrong, Mister Nostradamus.
 
 [00:06:23] Art Bell:  
-Well, John, Tuesday excepted. If you look at the social trends in America with regard to crime and people driving babies into lakes and all the rest of that sort of thing. There are times when I'm not very encouraged about the future. Tuesday was, was encouraging to me, but it- that came from sort of combination of frustration, even anger. And and if you look at the social line as it progresses, I think it's more in the down direction than the up direction. I guess I'm a pessimist in this area. How do you feel about it?
+Well, John, Tuesday excepted. If you look at the social trends in America with regard to crime and people driving babies into lakes and all the rest of that sort of thing. There are times when I'm not very encouraged about the future. Tuesday was, was encouraging to me, but it- that came from sort of combination of frustration, even anger. And if you look at the social line as it progresses, I think it's more in the down direction than the up direction. I guess I'm a pessimist in this area. How do you feel about it?
 
 [00:07:05] John Hogue:  
 Well, there is a collective vision from many different times and many different religious and prophetic disciplines, which indicate that we are in for about 30 years of chaos, but out of those 30 years of chaos, to steal a quote from Nietzsche, stars will be born, and one of those stars will be an entirely new way of looking at politics, an entire new way of looking at religion. The move from a nation-state point of view to a global state point of view. These are unstoppable.
@@ -1166,7 +1166,7 @@ Problem problem with the key first first first about the great king of the Mongo
 Yes,
 
 [01:53:27] John Hogue:  
-I did find out that in the end of the '80s, after Tiananmen Square massacre, the the leaders, the old leaders of China, rehabilitated Genghis Khan in Chinese schoolbooks, put him back in, and made him as a noble model of all that was good in being a tyrant. So in a way, bringing back to life Genghis Khan does not have to mean that actually a reincarnation of Genghis Khan or a Eastern leader, but simply it's already happened. So 1989 would be the beginning, one end of the window that ends with the other end in 1999.
+I did find out that in the end of the '80s, after Tiananmen Square massacre, the leaders, the old leaders of China, rehabilitated Genghis Khan in Chinese schoolbooks, put him back in, and made him as a noble model of all that was good in being a tyrant. So in a way, bringing back to life Genghis Khan does not have to mean that actually a reincarnation of Genghis Khan or a Eastern leader, but simply it's already happened. So 1989 would be the beginning, one end of the window that ends with the other end in 1999.
 
 Now, about there's a hopeful clue inside this prophecy, and that is the link is Mars. Now, if you most interpreters of Nostradamus, I would criticize them for not looking at the occult significance of the application of words in his prophecies. The man was a mystic and an occult scientist. You know, Mars is every everything in the occult has two aspects: one negative and one positive.
 
@@ -1180,7 +1180,7 @@ You embrace the world as one divine thing of either lower energies or higher ene
 
 You know, well, and what they didn't do in the show is - which is one of the few criticisms I have of the show - is that they don't they don't really spend enough time giving you both sides of the prophetic angle.
 
-I will predict for you. Excuse me. I will predict for you that the - that will probably - this doomsday theme of Friday's show will probably be much doomier and gloomier than I would like them to portray. I keep, hopefully, as we do more and more of these shows, they'll run out of dark things to say and and give me a chance to talk about all the alternatives.
+I will predict for you. Excuse me. I will predict for you that the - that will probably - this doomsday theme of Friday's show will probably be much doomier and gloomier than I would like them to portray. I keep, hopefully, as we do more and more of these shows, they'll run out of dark things to say and give me a chance to talk about all the alternatives.
 
 [01:56:03] Art Bell:  
 Well, I would guess before you get that opportunity they'll run out of ratings. And that's where it will stop. But listen, I wonder, you know, television only has so much time.
@@ -2005,7 +2005,7 @@ Yes. I'm trying to get a copy of it. I don't think it holds much weight.
 I just I wondered if.
 
 [02:51:11] John Hogue:  
-I mean, I get I get that question a lot. Did O.J. do it? Well, I I think at least my study of prophecy is focused on more matters that affect us all personally, like the movements of leaders, of political and religious changes and earth changes.
+I mean, I get I get that question a lot. Did O.J. do it? Well, I think at least my study of prophecy is focused on more matters that affect us all personally, like the movements of leaders, of political and religious changes and earth changes.
 
 [02:51:35] Art Bell:  
 Is it is it some somehow bad bad karma to use prophecy for lesser things? Well,
@@ -2210,7 +2210,7 @@ And and you'll open them up in that way.
 [03:05:01] John Hogue:  
 Yes, I mean in a way, it's been an uphill battle, even with Millennium Book of Prophecy. I mean, I've probably got one of the most terrifying examinations of Doomsday, but I have 350 pages of alternatives.
 
-I I don't think there are many books, if any books, out there at this moment that try so exhaustively with hundreds of prophecies to show that there is creative alternatives to the future. They've been there working in the prophecy business for centuries, but because of the mindset, most people are fixated on the negative.
+I don't think there are many books, if any books, out there at this moment that try so exhaustively with hundreds of prophecies to show that there is creative alternatives to the future. They've been there working in the prophecy business for centuries, but because of the mindset, most people are fixated on the negative.
 
 [03:05:34] Art Bell:  
 Well, but I'm no different than they are. You've mentioned several times now this most terrifying version of Doomsday. What, what is it?
@@ -2512,7 +2512,7 @@ I'm not saying I believe or disbelieve in that. I mean, certainly one can see a 
 Yes.
 
 [03:24:17] John Hogue:  
-The six billion people on the planet, enough CFCs to punch holes in the ozone, and all these things could be like that old straw that breaks the camel's back, as it were, and then somebody could sit back and say, "That's Judgment Day," and you don't actually need a God, a personification of the divine, to say, "Okay, we're going to bury this right now." It's, it's our own actions.
+The six billion people on the planet, enough CFCs to punch holes in the ozone, and all these things could be like that old straw that breaks the camel's back, as it were, and then somebody could sit back and say, "That's Judgment Day," and you don't actually need a God, a personification of the divine, to say, "Okay, we're going to bury this right now." It's our own actions.
 
 [03:24:43] Art Bell:  
 Suicide, then.
@@ -2545,7 +2545,7 @@ Very well put, and thank you very much.
 [03:26:21] Art Bell:  
 Thank you. And unfortunately, we're about out of time, John. A lot of what you've said this morning has resonated with me. I don't know that it's resonated in the way you've wanted it to, but most of what you have quoted, sort of on the negative side, before just then turning positive in your way, the negative side of it, of course, has resonated with me.
 
-And I don't see the upturn, the uptick, the, the pulling out of the bottom. To me, we're still at the bottom, or it's even going to get worse. And I just- I see bad signs all around me, socially, economically.
+And I don't see the upturn, the uptick, the pulling out of the bottom. To me, we're still at the bottom, or it's even going to get worse. And I just- I see bad signs all around me, socially, economically.
 
 [03:26:57] John Hogue:  
 I do too. It's going to get worse.

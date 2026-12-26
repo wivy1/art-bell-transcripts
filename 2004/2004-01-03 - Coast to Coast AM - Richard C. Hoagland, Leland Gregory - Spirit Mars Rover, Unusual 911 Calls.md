@@ -2351,7 +2351,7 @@ Oh my God, sir!
 This time I'm going to include this video. Just remain there for a second, please.
 
 [01:38:00] Art Bell:  
-You got to love it. Ah, I guess you do. Oh, geez! And you know, other than the fact that the one cop couldn't keep a straight face, exactly. He he sounded young. He sounded new on the job, and like he was trying. He was trying so hard. Yeah, he really was trying hard. Yeah.
+You got to love it. Ah, I guess you do. Oh, geez! And you know, other than the fact that the one cop couldn't keep a straight face, exactly. He sounded young. He sounded new on the job, and like he was trying. He was trying so hard. Yeah, he really was trying hard. Yeah.
 
 [01:38:27] Leland Gregory:  
 And it's true. It is funny. That one is on the video "Stupid Crooks Caught on Tape," so you get to see the young officer reading, you know, his little pamphlet, trying to keep a straight face.

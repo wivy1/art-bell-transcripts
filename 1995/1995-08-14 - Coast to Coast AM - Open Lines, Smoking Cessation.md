@@ -668,7 +668,7 @@ Right.
 That's about it.
 
 [00:53:30] Art Bell:  
-All right. Thank you very much for the call. Well, first these smokes, they'll rip them from your hands. Then will come coffee. Surely, coffee is by definition a drug. Coffee. I I don't think coffee is food. Is it? Now I'm going by the David Kessler's definition of what a drug is. Coffee would certainly qualify, wouldn't it? It would be outside the food category, and it definitely produces changes to your body. East of the Rockies, you're on the air.
+All right. Thank you very much for the call. Well, first these smokes, they'll rip them from your hands. Then will come coffee. Surely, coffee is by definition a drug. Coffee. I don't think coffee is food. Is it? Now I'm going by the David Kessler's definition of what a drug is. Coffee would certainly qualify, wouldn't it? It would be outside the food category, and it definitely produces changes to your body. East of the Rockies, you're on the air.
 
 [00:54:08] Caller 11 (Digger):  
 Good morning, Art. Digger in Racine, Wisconsin.
@@ -704,7 +704,7 @@ All right, I'll investigate it. Thank you.
 I'd appreciate-
 
 [00:55:46] Art Bell:  
-I'll see what I can find out. I have no idea. I I would have imagined the curing method not to make a great deal of difference, unless there's tobacco company executives sneaking into the curing vats in the middle of the night, throwing in extraneous amounts of nicotine, as a certain senator I think suspects.
+I'll see what I can find out. I have no idea. I would have imagined the curing method not to make a great deal of difference, unless there's tobacco company executives sneaking into the curing vats in the middle of the night, throwing in extraneous amounts of nicotine, as a certain senator I think suspects.
 
 West of the Rockies, you're on the air.
 
@@ -1783,7 +1783,7 @@ Well, the whole idea is to put it on 24 hours, and it time releases into you.
 But if you're using such a potent version of it, you may only want to use it in moderation, like when you get a craving.
 
 [01:41:05] Art Bell:  
-Well, it was a thought. Yeah, I appreciate that. Thank you. I think the answer is to get a much milder version. I realize now that- What I should have done is I should have told the doctor. Look, I mean, I'm insulted by my cigarettes. They have so little nicotine in them that you know every now and then somebody will bum a cigarette from you. "Can I have a smoke?" "Sure. Here you go." And I hand them one of these, and they hand it back. And they say, "That's not a cigarette." You know, so it's- it's a little embarrassing and insulting, and so that's the reason why the patch got me, I believe. West of the Rockies, you're on the air.
+Well, it was a thought. Yeah, I appreciate that. Thank you. I think the answer is to get a much milder version. I realize now that- What I should have done is I should have told the doctor. Look, I mean, I'm insulted by my cigarettes. They have so little nicotine in them that you know every now and then somebody will bum a cigarette from you. "Can I have a smoke?" "Sure. Here you go." And I hand them one of these, and they hand it back. And they say, "That's not a cigarette." You know, so it's a little embarrassing and insulting, and so that's the reason why the patch got me, I believe. West of the Rockies, you're on the air.
 
 [01:41:50] Caller 26:  
 Hi, Art.
@@ -3145,7 +3145,7 @@ Yeah, because you'll think you sound terrible.
 Oh, well, I'm well aware of that. That's why you have the job where you get paid for this.
 
 [02:43:01] Art Bell:  
-That's- that's right. I don't listen to my own voice. I don't listen to my own show. I don't do it. I can't handle it. Thank you very much for the call. For some reason, listening to my own voice kills me. And if you doubt that I'm- try it. Go ahead, do what he said. Call me up, and record your call and listen back to it. You'll be sorry. line, you're on the air. Hi.
+That's right. I don't listen to my own voice. I don't listen to my own show. I don't do it. I can't handle it. Thank you very much for the call. For some reason, listening to my own voice kills me. And if you doubt that I'm- try it. Go ahead, do what he said. Call me up, and record your call and listen back to it. You'll be sorry. line, you're on the air. Hi.
 
 [02:43:35] Caller 45:  
 Hi, Art. Out here in your 200th station, KMPC.
@@ -3317,7 +3317,7 @@ Right. To what end?
 Well, all it does is just tell you what the keys are. You don't know what the actual prompts are on the screen when you actually put your card in. That's the only disadvantage to it.
 
 [02:49:06] Art Bell:  
-Well, then I I do not understand how you could operate it.
+Well, then I do not understand how you could operate it.
 
 [02:49:11] Caller 47 (Marty):  
 Well, you you still have to have help, but you know you know what the keys are. But that- it's- I told the bank when I had a mishap with the one of the new ATMs last week. I said, you know, the only problem with the Braille on the ATMs is that you know what the keys are, but what good does that do you if you can't know what the keys are?
@@ -3332,7 +3332,7 @@ She was kind of flabbergasted. She didn't know what to say.
 Well, it just- you know, it, it really doesn't make sense unless there was some way to have a Braille readout so that you knew what you were doing. It doesn't make sense.
 
 [02:49:53] Caller 47 (Marty):  
-Yeah, I I mean I actually agree. I think that what they should do in a situation like that is make maybe actually make a Braille pamphlet up and you know telling you what the functions of the ATM are and and what the you know what you will be asked to do when you-
+Yeah, I mean I actually agree. I think that what they should do in a situation like that is make maybe actually make a Braille pamphlet up and you know telling you what the functions of the ATM are and and what the you know what you will be asked to do when you-
 
 [02:50:11] Art Bell:  
 Now I've got an idea. How about this? This would be technically feasible, that the ATM on request would give you voice commands of what is being digitally read out. Now there is an idea.

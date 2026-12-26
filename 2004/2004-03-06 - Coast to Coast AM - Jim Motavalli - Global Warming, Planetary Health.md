@@ -574,7 +574,7 @@ Okay, so so you're saying you believe that firmly, man's hand does or is playing
 I think it's beyond scientific debate.
 
 [00:54:51] Art Bell:  
-But even I've said to my audience, for the purpose of trying to get the message through, that I don't think it matters whether it's man's hand. Maybe it does matter, but but from a perspective of we ought to be doing something about it. It doesn't matter which it is. It's going to happen, so we need to begin to make adjustments to make it through to the other side.
+But even I've said to my audience, for the purpose of trying to get the message through, that I don't think it matters whether it's man's hand. Maybe it does matter, but from a perspective of we ought to be doing something about it. It doesn't matter which it is. It's going to happen, so we need to begin to make adjustments to make it through to the other side.
 
 [00:55:11] Jim Motavalli:  
 We have to make fairly drastic adjustments, and it's not the kind of thing we can comfortably do within our current American lifestyles. It's we're looking at fairly drastic changes that may have to be made.
@@ -670,7 +670,7 @@ Right. So if the world, the United States, and the world continues to move the w
 Well, I'm not sure if there's really a point where it's like flicking a switch. Right now, we're at the point where I think that small island nations in the Pacific or in the Caribbean face total annihilation. I mean, for their world, it's like already a switch, right? It's catastrophic for them.
 
 [01:02:43] Art Bell:  
-Yeah, already happening. But the people in this country don't pay a lot of attention. I mean, if if a bunch of islanders have to be evacuated because their island's now underwater in the you know far Pacific somewhere, it doesn't really register on them.
+Yeah, already happening. But the people in this country don't pay a lot of attention. I mean, if a bunch of islanders have to be evacuated because their island's now underwater in the you know far Pacific somewhere, it doesn't really register on them.
 
 [01:02:56] Jim Motavalli:  
 Yeah, what's on TV, right?
@@ -915,7 +915,7 @@ They do. They enforce. I think this is actually breaking down a bit, but they ha
 Right.
 
 [01:19:24] Jim Motavalli:  
-And I think in some cases you can have two children now, but it's interesting because the world fertility, the number of children people have, is actually falling around the world. That's why world population is expected to level off, probably around nine to ten billion, and it actually could start shrinking after that. The problem is that all of the population increase, 97% of it, is in the third world, which means that the places least able to to support greater populations are where they're going to be. We're talking about Africa and Asia. Asia is already under a brown cloud of particulate matter caused by burning cooking fires and auto rickshaws. And you you were in Asia, so you've had this experience.
+And I think in some cases you can have two children now, but it's interesting because the world fertility, the number of children people have, is actually falling around the world. That's why world population is expected to level off, probably around nine to ten billion, and it actually could start shrinking after that. The problem is that all of the population increase, 97% of it, is in the third world, which means that the places least able to support greater populations are where they're going to be. We're talking about Africa and Asia. Asia is already under a brown cloud of particulate matter caused by burning cooking fires and auto rickshaws. And you you were in Asia, so you've had this experience.
 
 [01:20:15] Art Bell:  
 I experienced it, and it's hard for any American to understand how really bad it is. I mean, it's so bad that you take in a lungful of air, and it hurts.
@@ -1887,7 +1887,7 @@ And I think that's true. I think already, particularly people who own SUVs, beca
 Well, sure they are.
 
 [02:37:37] Jim Motavalli:  
-And I think for the first time in history, we're starting to move backwards in terms of the fuel economy of our average automobile. And this is because of the larger, heavier SUVs we have on the road. And I think people have irrationally become attached to having these large four-wheel-drive vehicles. And I have actually done a story for the New York Times recently. It's sort of counterintuitive in a way because it says that SUVs are not the best car to have on ice. And I think I think we have SUV overconfidence in America. I interviewed a whole number of state troopers for this story about how the the cars they see having accidents in winter storms are SUVs because the drivers are overconfident.
+And I think for the first time in history, we're starting to move backwards in terms of the fuel economy of our average automobile. And this is because of the larger, heavier SUVs we have on the road. And I think people have irrationally become attached to having these large four-wheel-drive vehicles. And I have actually done a story for the New York Times recently. It's sort of counterintuitive in a way because it says that SUVs are not the best car to have on ice. And I think I think we have SUV overconfidence in America. I interviewed a whole number of state troopers for this story about how the cars they see having accidents in winter storms are SUVs because the drivers are overconfident.
 
 So that's one thing we we need to look at. I think we need to look at our consumption patterns. I think people are living in larger and larger houses every year. The average size of the American house has gotten larger, and that means more more home heating oil is being burned to keep them warm. Our consumption patterns in general have shot up in every respect. We're the most consumptive people on earth. The Americans are 5% of the world's population.
 

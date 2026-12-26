@@ -439,7 +439,7 @@ That's one hell of a story.
 And that's really a true story?
 
 [00:43:50] Caller 3 (Corey):  
-Yes, sir. It is. It is. We told my dad about it, and he he said he had heard about the Civil War deal going on around there and stuff like that. But you know, he didn't. He wasn't for sure exactly what all happened there, and he he tended to believe us a little bit too. So,
+Yes, sir. It is. It is. We told my dad about it, and he said he had heard about the Civil War deal going on around there and stuff like that. But you know, he didn't. He wasn't for sure exactly what all happened there, and he tended to believe us a little bit too. So,
 
 [00:44:11] Art Bell:  
 Well, look, I can't tell you. I appreciate your story, and I'm better you than me.
@@ -1122,7 +1122,7 @@ Oh,
 That
 
 [01:10:30] Caller 1 (Dean):  
-I just had a party home from a party one night, and literally wound up in a graveyard. And it was a case where I got completely lost trying to go from Fort Worth to to Dallas. She gave me the directions off the highway, and we suddenly realized we were just near the Oklahoma border. And I knew right then that we were having a problem. She led me to this little town of Denton, Texas, which at the time I had no clue what that was. She said she used to live there. I'd never met this girl before; very nice girl, but the one thing I knew about her, she gave me the name of Clarity. Now, the only thing I ever got from Clarity. Clarity.
+I just had a party home from a party one night, and literally wound up in a graveyard. And it was a case where I got completely lost trying to go from Fort Worth to Dallas. She gave me the directions off the highway, and we suddenly realized we were just near the Oklahoma border. And I knew right then that we were having a problem. She led me to this little town of Denton, Texas, which at the time I had no clue what that was. She said she used to live there. I'd never met this girl before; very nice girl, but the one thing I knew about her, she gave me the name of Clarity. Now, the only thing I ever got from Clarity. Clarity.
 
 [01:11:02] Art Bell:  
 Now, now, wait a minute. Back up a little bit, please. You, how did you encounter this girl?
@@ -1730,7 +1730,7 @@ Huh. So I said, okay. Could you just come to the door and and? I mean, he told m
 Right. Sure.
 
 [01:38:28] Caller 14:  
-Oh, so he says, "Okay," and he he gives me he he walks by me. I can feel him walking up to me, and he says, "Oh, you have such a beautiful shepherd. I love shepherds." And I say, "Thank you." And she wags her tail. And he he comes up by me, and I said, "Can I take your arm?" And he says, "Most definitely." So I get his arm, and it's a it's a suit, but it doesn't have it has those cords on it. You know those braided cords.
+Oh, so he says, "Okay," and he he gives me he he walks by me. I can feel him walking up to me, and he says, "Oh, you have such a beautiful shepherd. I love shepherds." And I say, "Thank you." And she wags her tail. And he comes up by me, and I said, "Can I take your arm?" And he says, "Most definitely." So I get his arm, and it's a it's a suit, but it doesn't have it has those cords on it. You know those braided cords.
 
 [01:38:52] Art Bell:  
 Yes.
@@ -1847,7 +1847,7 @@ But only in a reflection, like if he looked out the window or or didn't directly
 That's right.
 
 [01:42:35] Caller 15:  
-And he also said that if he was trying to to see it, he wouldn't see it. Only if it caught him off guard. Right. And I would listen to him. You know, I didn't think really nothing about it, but he would always go home before dark. He was really strict with the Ouija board; he wouldn't play it or nothing. And one night we're getting hay for our teacher, and getting getting
+And he also said that if he was trying to see it, he wouldn't see it. Only if it caught him off guard. Right. And I would listen to him. You know, I didn't think really nothing about it, but he would always go home before dark. He was really strict with the Ouija board; he wouldn't play it or nothing. And one night we're getting hay for our teacher, and getting getting
 
 [01:43:02] Art Bell:  
 Hay for your teacher?

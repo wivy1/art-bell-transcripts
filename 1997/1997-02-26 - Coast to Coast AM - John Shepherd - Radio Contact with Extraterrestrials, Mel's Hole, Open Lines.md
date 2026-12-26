@@ -2137,7 +2137,7 @@ No, they have not. There are people who tried to show they were a hoax. They fou
 Yeah, I was there, and I mean, we didn't spend much time looking, but we found a little spot where they kind of congregate along the south beach there.
 
 [02:53:11] Art Bell:  
-No, it seems credible. Bob Lazar, my answer is I don't know. I don't know. I would like. I've interviewed Bob Lazar on about two or three occasions. It's been a while, and I would like to interview him again. He's probably sick to death of telling his story. So my answer is I don't know. He he tells a very good story.
+No, it seems credible. Bob Lazar, my answer is I don't know. I don't know. I would like. I've interviewed Bob Lazar on about two or three occasions. It's been a while, and I would like to interview him again. He's probably sick to death of telling his story. So my answer is I don't know. He tells a very good story.
 
 [02:53:36] Caller 30 (Mike):  
 Yeah, I got that model for Christmas.

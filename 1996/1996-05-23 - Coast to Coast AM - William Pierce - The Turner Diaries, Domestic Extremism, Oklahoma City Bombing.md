@@ -62,7 +62,7 @@ Well, not not just Oklahoma City. The the World Trade Center bombing, the series
 Yes,
 
 [00:11:04] William Pierce:  
-All of this these these three episodes have have happened almost simultaneously. If you look at it from a a long range point of view, and it's unprecedented in American history,
+All of this these these three episodes have have happened almost simultaneously. If you look at it from a long range point of view, and it's unprecedented in American history,
 
 [00:11:16] Art Bell:  
 Was your book prophetic or educational?
@@ -120,7 +120,7 @@ As we were indeed.
 Do, do we carry any genetic guilt for that, Doctor?
 
 [00:16:10] William Pierce:  
-Oh, I don't believe that we do. You know, the the course of world history has been the one of conflict between peoples, between races, with the ones who were strong being able to take territory away from the ones who were weak or were not willing to fight, and imposing their genes and their values on the
+Oh, I don't believe that we do. You know, the course of world history has been the one of conflict between peoples, between races, with the ones who were strong being able to take territory away from the ones who were weak or were not willing to fight, and imposing their genes and their values on the
 
 [00:16:38] Art Bell:  
 Land. Probably not one of your favorite people, Reverend Louis Farrakhan.
@@ -310,7 +310,7 @@ The Turner Diaries is not a book of advocacy. It's not a book which says this is
 Okay, but you seem to embrace the concepts and ideas personally that would drive this scenario in your book to be reality.
 
 [00:35:37] William Pierce:  
-No, I don't. I mean, the specific plot in the book, which involved nuclear weapons and and a lot of other you know, unpleasant and violent things, that's not something that that I look forward to with eagerness. That's not the sort of thing that I relish. Those are not the ideas in the book-that is simply the plot of the book-and I tried to make the plot interesting. I tried to make a gripping adventure story so that people wouldn't put the book down after the first few pages and say, "Ho hum, I've got better things to do." I wanted them to read the whole thing through, so I tried to make a a believable adventure scenario. I tried to put myself in the in the skin of the protagonist, Earl Turner, as I was writing, and and to make it exciting. You know, this was one chapter a month, and so something exciting had to happen in every chapter to keep up the interest.
+No, I don't. I mean, the specific plot in the book, which involved nuclear weapons and and a lot of other you know, unpleasant and violent things, that's not something that that I look forward to with eagerness. That's not the sort of thing that I relish. Those are not the ideas in the book-that is simply the plot of the book-and I tried to make the plot interesting. I tried to make a gripping adventure story so that people wouldn't put the book down after the first few pages and say, "Ho hum, I've got better things to do." I wanted them to read the whole thing through, so I tried to make a believable adventure scenario. I tried to put myself in the in the skin of the protagonist, Earl Turner, as I was writing, and and to make it exciting. You know, this was one chapter a month, and so something exciting had to happen in every chapter to keep up the interest.
 
 [00:36:41] Art Bell:  
 All right,
@@ -434,7 +434,7 @@ Excuse me.
 Specifically, an example.
 
 [00:47:58] William Pierce:  
-Yeah, he he has complained about this this overindustrialized lifestyle has has done to us as a people, what it's done to the world, and when I was studying history, I was struck by the changes that the Industrial Revolution made in the in the life and in the thinking of people. It it took people off the farms, out of the countryside, away from the villages, and urbanized them. It packed them together into factory towns, into mill towns, and I think that by and large, this was an unhealthy change. Now, I'm not a a Luddite like Mister Kaczynski. I'm a bit of a technology freak myself. I've always been interested in computers and other devices, but I do think that the way in which technology has been applied to our lives has not been well thought out. That it has had some very unfortunate consequences, and I I could see Mister Kaczynski agonizing over these things in his manifesto, and I I sympathize with a lot of what he said.
+Yeah, he has complained about this this overindustrialized lifestyle has has done to us as a people, what it's done to the world, and when I was studying history, I was struck by the changes that the Industrial Revolution made in the in the life and in the thinking of people. It it took people off the farms, out of the countryside, away from the villages, and urbanized them. It packed them together into factory towns, into mill towns, and I think that by and large, this was an unhealthy change. Now, I'm not a a Luddite like Mister Kaczynski. I'm a bit of a technology freak myself. I've always been interested in computers and other devices, but I do think that the way in which technology has been applied to our lives has not been well thought out. That it has had some very unfortunate consequences, and I I could see Mister Kaczynski agonizing over these things in his manifesto, and I I sympathize with a lot of what he said.
 
 [00:49:17] Art Bell:  
 What about his method?
@@ -508,7 +508,7 @@ Depends upon how you define soul. If I
 Really
 
 [00:53:55] Art Bell:  
-Want this, something I'll do it for you. Something that would live beyond the physical exist beyond the the physical.
+Want this, something I'll do it for you. Something that would live beyond the physical exist beyond the physical.
 
 [00:54:03] William Pierce:  
 No, no, I don't. I don't believe in ghosts. I don't believe that I or anybody else continues to be conscious and to be able to think about things and observe what's going on after his body has been destroyed.

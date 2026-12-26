@@ -211,7 +211,7 @@ Oh, I saw Gargoyles. Yeah. I remember that. In fact, this has a relationship to 
 Another question I wanted to ask is: Is there any kind of way that somebody that you know does not have access to the internet could get that picture?
 
 [00:31:28] Art Bell:  
-Well, we will publish it in our newsletter. I'm, you know, I'm. I don't know what else to do to reach massive numbers of people. I I don't know how else to do it. We'll put it in the newsletter.
+Well, we will publish it in our newsletter. I'm, you know, I'm. I don't know what else to do to reach massive numbers of people. I don't know how else to do it. We'll put it in the newsletter.
 
 [00:31:41] Caller 4 (Dan):  
 Okay. How would somebody get that, sir?
@@ -373,7 +373,7 @@ You said before you were in interracial marriage, huh?
 Yep.
 
 [00:39:01] Caller 7 (Jeff):  
-I I hope he wipes you through the mud. Yeah, I used to I used listening. I used to respect you.
+I hope he wipes you through the mud. Yeah, I used to I used listening. I used to respect you.
 
 [00:39:07] Art Bell:  
 You you hope that he wipes me through the mud, and you say you used to listen to me and used to respect.
@@ -723,10 +723,10 @@ I think I'll serve first this time.
 That's my pleasure, Steve. Go right ahead.
 
 [01:00:43] Caller 9 (Steve):  
-Okay. You, when I mentioned that I felt that I'd been robbed. From every day that this passes by, every day we spend more money out of our already impoverished coffers to perpetuate this standoff, this pointless standoff. I I submit also that not only do I feel robbed, I really feel sorry for the people of Los Angeles County, as I remember last year it was national news that this healthcare president-that's what he ran on-I'm the healthcare president, Bill Clinton-and the administration cut enough funding that Los Angeles County had to shut down over 40 regional healthcare centers, and not only that, but they were threatening to shut down County USC Medical Center, and. the reason I'm bringing this up is, I think a lot of people that want to have their children immunized and get healthcare and preventative treatment, or perhaps emergency care, I think they would feel very robbed from too. We don't have money to provide you those services, but we have money to spend. FBI agents to stand around and eat donuts all night waiting for the freemen to make up their mind when these guys don't even want to come out and talk it over in a court of law in the United States. And well, that's quite a mouthful. I'll let you respond to that before I go on.
+Okay. You, when I mentioned that I felt that I'd been robbed. From every day that this passes by, every day we spend more money out of our already impoverished coffers to perpetuate this standoff, this pointless standoff. I submit also that not only do I feel robbed, I really feel sorry for the people of Los Angeles County, as I remember last year it was national news that this healthcare president-that's what he ran on-I'm the healthcare president, Bill Clinton-and the administration cut enough funding that Los Angeles County had to shut down over 40 regional healthcare centers, and not only that, but they were threatening to shut down County USC Medical Center, and. the reason I'm bringing this up is, I think a lot of people that want to have their children immunized and get healthcare and preventative treatment, or perhaps emergency care, I think they would feel very robbed from too. We don't have money to provide you those services, but we have money to spend. FBI agents to stand around and eat donuts all night waiting for the freemen to make up their mind when these guys don't even want to come out and talk it over in a court of law in the United States. And well, that's quite a mouthful. I'll let you respond to that before I go on.
 
 [01:02:08] Caller 8 (Bob):  
-Well, Steve, I I agree that you are being robbed. Okay. I don't believe that the freemen are doing it. And and let me say something before I go any further. You know. Okay. There are people's lives at stake here, and I enjoy having this debate. And I think that this is a great forum for us to at least air things out.
+Well, Steve, I agree that you are being robbed. Okay. I don't believe that the freemen are doing it. And and let me say something before I go any further. You know. Okay. There are people's lives at stake here, and I enjoy having this debate. And I think that this is a great forum for us to at least air things out.
 
 [01:02:24] Caller 9 (Steve):  
 Absolutely.
@@ -789,7 +789,7 @@ All right. Well, then why aren't these guys willing to come out and have their d
 Because the courts are not common law courts. I mean, what makes them privileged courts that don't operate under the Constitution? They're contract courts. When you go into
 
 [01:06:54] Caller 9 (Steve):  
-The Constitution, is going to be irrelevant if you let every group that wants to have its own way have its own way. There will be no point in having a Constitution. It will emasculate the entire system of whatever code of laws and justice and ethics we want. It will be chaos, pandemonium. I I don't feel like I'm being protected if that precedent is allowed to continue, and that's seems like that's just the direction these freemen want to move in. That's what scares me.
+The Constitution, is going to be irrelevant if you let every group that wants to have its own way have its own way. There will be no point in having a Constitution. It will emasculate the entire system of whatever code of laws and justice and ethics we want. It will be chaos, pandemonium. I don't feel like I'm being protected if that precedent is allowed to continue, and that's seems like that's just the direction these freemen want to move in. That's what scares me.
 
 [01:07:22] Caller 8 (Bob):  
 I don't I don't blame you for being scared. Okay, but we need to put the blame where the where the blame goes, and the blame belongs on the officials in our government who violate the Constitution set up by our founders to protect us. That's the reason for that Constitution, and that's why this country is on the brink of a major disaster. Is because they refuse to honor their oath of office, and whenever they take a public position, they swear to uphold and defend this Constitution.
@@ -870,7 +870,7 @@ Who died and made the bank the middleman between our government and us. Our gove
 All right, so where's that tie-in with the freemen then?
 
 [01:10:55] Caller 8 (Bob):  
-What the freemen are saying is this system needs to stop. This system is usury. It is wrong. It is not Christian, and they are Christian men. Believe me, I know them. I I spent time with them. I broke bread with them. They don't want violence. At the same time, they know that this country is going to the dogs, and is going to the dogs because we don't hold our public officials accountable. We go into just here in San Diego.
+What the freemen are saying is this system needs to stop. This system is usury. It is wrong. It is not Christian, and they are Christian men. Believe me, I know them. I spent time with them. I broke bread with them. They don't want violence. At the same time, they know that this country is going to the dogs, and is going to the dogs because we don't hold our public officials accountable. We go into just here in San Diego.
 
 [01:11:19] Caller 9 (Steve):  
 But I think in this case, I don't think our public officials, in the case of the three men, are holding us accountable.
@@ -1077,7 +1077,7 @@ They would fill me full of holes.
 That's a good guess.
 
 [01:17:52] Caller 12:  
-Now I I think that it's pretty sad that they can be held off, the government can be held off and held hostage just because people have a lot of guns. I don't think that that's just not right to me.
+Now I think that it's pretty sad that they can be held off, the government can be held off and held hostage just because people have a lot of guns. I don't think that that's just not right to me.
 
 [01:18:08] Art Bell:  
 Well, some of it, arguably, is political. The government made mistakes at Waco, at Ruby Ridge.
@@ -1206,7 +1206,7 @@ Or put another way, the FBI has every right to be there.
 Yes.
 
 [01:28:16] Art Bell:  
-Listen, I'm going to have to go now, but I I appreciate your argument and I agree.
+Listen, I'm going to have to go now, but I appreciate your argument and I agree.
 
 [01:28:20] Caller 13:  
 Okay, I have a web page at `www.adv.advweb.com/kw`, and I will increasingly start dealing with these issues.
@@ -1284,7 +1284,7 @@ I it's a very very difficult situation when there's children involved.
 It certainly is. Listen, I won't keep you any longer. I just been trying to get in a couple of nights, and you have a good one. Keep on doing what you're doing.
 
 [01:33:14] Art Bell:  
-Thank you very much. Have a good morning. I determined pretty early on with regard to the Freemons what I thought about them, and I did some looking into it before I opened my mouth. And when I did, early on, I got the vitriolic letters that I got. You can't believe calling me a traitor, calling me not a patriot. That I I had no idea what the word means, and then the American public slowly began to find out. In fact, in response to that, for two days, two days, I opened these lines to people in Montana, right in the area there, and without exception, they all called and said these people, these so-called free men, have been terrorizing us and our community. And the vitriolic letters didn't come from Montana; they came from other areas where this so-called patriot community was being fraudulently drawn into the sympathetic-sounding arguments made by the so-called free men to cover up what they've been doing, which is which is nothing more or less than the big bully on the block used to do when you were a kid. You remember him, right? First-time caller line. You're on the air. Hello.
+Thank you very much. Have a good morning. I determined pretty early on with regard to the Freemons what I thought about them, and I did some looking into it before I opened my mouth. And when I did, early on, I got the vitriolic letters that I got. You can't believe calling me a traitor, calling me not a patriot. That I had no idea what the word means, and then the American public slowly began to find out. In fact, in response to that, for two days, two days, I opened these lines to people in Montana, right in the area there, and without exception, they all called and said these people, these so-called free men, have been terrorizing us and our community. And the vitriolic letters didn't come from Montana; they came from other areas where this so-called patriot community was being fraudulently drawn into the sympathetic-sounding arguments made by the so-called free men to cover up what they've been doing, which is which is nothing more or less than the big bully on the block used to do when you were a kid. You remember him, right? First-time caller line. You're on the air. Hello.
 
 [01:34:44] Caller 16:  
 Hello, Art. Let me turn my radio off.
@@ -1710,7 +1710,7 @@ Okay, I just wanted to make sure.
 Do you think it's a good idea or not a good idea for the U.S. to have some kind of defense against somebody, anybody, not just the Russians, anybody, who would fire a ballistic missile at our country?
 
 [01:57:01] Caller 24:  
-Oh, I I fully believe that we should be armed and ready, but I don't think we should be bringing the enemy over here.
+Oh, I fully believe that we should be armed and ready, but I don't think we should be bringing the enemy over here.
 
 [01:57:07] Art Bell:  
 Well, look, what you just said really does not bear on what I said. It's interesting, but yes, we have contacts with the Russians. It is safer to do so to be talking to them than not. But again, I say, and I mean it, you better look carefully at a president who opposes any kind of missile, ballistic missile defense for this country. It's in the news this morning, and it ought to be higher in the news. We'll be right back.
@@ -1807,7 +1807,7 @@ Well, there is yeah, but there's a big difference, sir. Mm-hmm. And that is that
 Now, do you go back to Waco? Those things weren't being said. Oh, a few people were, but basically, the people in and around Waco said they don't bother anybody.
 
 [02:06:09] Caller 26 (John):  
-Well, well, the point I'm trying to make is I I can understand why some of the people are having a hard time believing yes what's being said about what's being said about the Freeman because the same kind of propaganda was used against the Branch Davidians and the and the Weaver family.
+Well, well, the point I'm trying to make is I can understand why some of the people are having a hard time believing yes what's being said about what's being said about the Freeman because the same kind of propaganda was used against the Branch Davidians and the and the Weaver family.
 
 [02:06:24] Art Bell:  
 That is a valid point.
@@ -1849,7 +1849,7 @@ Yeah, I'm trying to reach it.
 Okay, that would be WSTA, our affiliate in the Virgin Islands. Yes, sir.
 
 [02:08:15] Caller 27:  
-I I might be a little out of place, but getting back to the Simpson case, the name of that restaurant was called the Mezzaluna.
+I might be a little out of place, but getting back to the Simpson case, the name of that restaurant was called the Mezzaluna.
 
 [02:08:27] Art Bell:  
 Yes.
@@ -2041,7 +2041,7 @@ Right. We realize that that it's going to fill in a lot of a lot of spots for us
 I sure do. It's fantastic. Keeps me awake at night.
 
 [02:16:30] Art Bell:  
-All right, my friend. Thank you. And I I want to say that I do appreciate it, folks. Those of you who have contributed to the very very high ratings for a you know a very eclectic kind of show. So thank you, thank you all, and to the stations that we are no doubt going to yet get, and I look forward to it on behalf of the network. Thank you. It's fun.
+All right, my friend. Thank you. And I want to say that I do appreciate it, folks. Those of you who have contributed to the very very high ratings for a you know a very eclectic kind of show. So thank you, thank you all, and to the stations that we are no doubt going to yet get, and I look forward to it on behalf of the network. Thank you. It's fun.
 
 [02:17:53] Art Bell:  
 Dear Art, I can sympathize with Americans who are denied their freedom. I can sympathize with Americans who are denied their constitutional rights, but but I cannot sympathize with common criminals who hide like cowards behind women and children while claiming their constitutional rights and liberties have been violated. Now is the time to get them out. Mike in Phoenix. East of the Rockies, you're on the air. Hello.
@@ -2050,7 +2050,7 @@ Dear Art, I can sympathize with Americans who are denied their freedom. I can sy
 You know how leery it is when I go to see the movie. Did you hear in Minnesota or Michigan or Wisconsin the other night, people were driving or watching that when a twister came through?
 
 [02:19:02] Art Bell:  
-And I've been I've been hearing these stories. Let me tell you what I've done. It might be of some interest to you. Friday night, Saturday morning. Assuming he's he's healthy because he's got a back like my back is a bad one. A good friend of mine from the past, Lynn Whitlake, who with me or leading me is more like it. Lynn and I chased tornadoes in a Volkswagen. Uh huh. Pretty dumb, huh? And took pictures of them and we were just we were storm chasers. So I'm dying to see that movie. And Friday night, Saturday morning, I'm going to have Lynn on the air and we're going to talk for about an hour about tornadoes.
+And I've been I've been hearing these stories. Let me tell you what I've done. It might be of some interest to you. Friday night, Saturday morning. Assuming he's healthy because he's got a back like my back is a bad one. A good friend of mine from the past, Lynn Whitlake, who with me or leading me is more like it. Lynn and I chased tornadoes in a Volkswagen. Uh huh. Pretty dumb, huh? And took pictures of them and we were just we were storm chasers. So I'm dying to see that movie. And Friday night, Saturday morning, I'm going to have Lynn on the air and we're going to talk for about an hour about tornadoes.
 
 [02:19:40] Caller 31:  
 You should take Mike Murphy with you.
@@ -2505,7 +2505,7 @@ I, you know, in fact, I listened to that one neighbor. You may recall him, who i
 I well, in fact, that that whole thing was underway. They were actually yeah deputizing people and getting ready to move in themselves. Yeah.
 
 [02:41:33] Caller 38 (Andrew):  
-Now you know, I my own feelings about the FBI aside. In fact, I mean, I I wouldn't necessarily think it was the smartest thing to bring them in necessarily in this case.
+Now you know, I my own feelings about the FBI aside. In fact, I mean, I wouldn't necessarily think it was the smartest thing to bring them in necessarily in this case.
 
 [02:41:45] Art Bell:  
 Well, I think the local. It is my understanding the local authorities requested it because they were not prepared.

@@ -71,7 +71,7 @@ Yes.
 This ad about asking if you pay nine million dollars for a piece of a UFO drive mechanism. Okay. Where did you get what what you think is maybe a piece of a UFO drive mechanism? That'd be my first question.
 
 [00:08:37] James Hughes:  
-Okay. Forty-four years ago, a friend of mine was down at a New Jersey dump on his motorcycle, and he saw a cigar-shaped UFO come in and hover over the dump. Then a door opened in the side, and he he could hear a banging as if on radiator pipes. Then the.
+Okay. Forty-four years ago, a friend of mine was down at a New Jersey dump on his motorcycle, and he saw a cigar-shaped UFO come in and hover over the dump. Then a door opened in the side, and he could hear a banging as if on radiator pipes. Then the.
 
 [00:09:00] Art Bell:  
 You mean like the UFO then was making a deposit at the dump, sort of.
@@ -83,7 +83,7 @@ Well, presumably they have no dumping laws in. Why in outer space, you know? Yea
 But when is the UFO going to follow any sort of anything about dumping? I mean, they they obviously you said they came right over a junkyard. By the way, what was your friend doing in a junkyard? You don't often.
 
 [00:09:29] James Hughes:  
-Well, he he had an intense curiosity about everything, and he would ride his cycle in the the different places
+Well, he had an intense curiosity about everything, and he would ride his cycle in the the different places
 
 [00:09:37] Art Bell:  
 And including junk. In other words, just sort of.
@@ -203,7 +203,7 @@ Yes.
 What properties it has and what it's made out of?
 
 [00:15:32] James Hughes:  
-Yes, yes, I have. First of all, I did my own testing, and I found that it would not the the metal would not dissolve in concentrated nitric acid, but it turned into a a white, yellowish powder. But it did not dissolve. And chemistry books say that apparently that all nitrates are soluble. But then we went to the professional testers, and I had I had Lehigh University test the piece, and they said it was made of indium antimonide.
+Yes, yes, I have. First of all, I did my own testing, and I found that it would not the the metal would not dissolve in concentrated nitric acid, but it turned into a white, yellowish powder. But it did not dissolve. And chemistry books say that apparently that all nitrates are soluble. But then we went to the professional testers, and I had I had Lehigh University test the piece, and they said it was made of indium antimonide.
 
 [00:16:09] Art Bell:  
 What the heck is that?
@@ -379,7 +379,7 @@ Yes.
 And so I guess you're probably regretting not having done it right on the spot, or were you insulted?
 
 [00:23:55] James Hughes:  
-No, I wanted a certified check, and he he went to the bank to get a certified check. In fact, from the bank, he accidentally dialed my house, and I heard him talking to to the bank. You know, right. And the the deal should have gone through then.
+No, I wanted a certified check, and he went to the bank to get a certified check. In fact, from the bank, he accidentally dialed my house, and I heard him talking to the bank. You know, right. And the the deal should have gone through then.
 
 [00:24:14] Art Bell:  
 But boy, I tell you, life will give you ups and downs, huh?
@@ -580,7 +580,7 @@ Yeah. Actually, what I'll do is I'll send you a link too. That because last last
 Even that'd be all right. If you fire me a link, I'll get that up.
 
 [00:28:34] Paul:  
-Yeah, the the link that I'm talking about has to do with indium antimonide, and one one of the uses that I looked up yesterday on the internet talks about using it for semiconductors. But the the article that I was reading about today talks about using it in layers, and that's what caught my attention in the article was that they're talking about nanotechnology and layering to to to such a degree that so so micro so micro that that it's like four four atoms wide.
+Yeah, the the link that I'm talking about has to do with indium antimonide, and one one of the uses that I looked up yesterday on the internet talks about using it for semiconductors. But the the article that I was reading about today talks about using it in layers, and that's what caught my attention in the article was that they're talking about nanotechnology and layering to such a degree that so so micro so micro that that it's like four four atoms wide.
 
 [00:29:10] Art Bell:  
 You know, I have a a very similar piece, is very very interesting, and I've had that for years. It is also a layered piece, and it's a whole other story. Anyway, I if you could get me some JPEGs and and get me that link, we'll get up the information on all of this.
@@ -916,7 +916,7 @@ That's right. And at the end of the day, you simply download the golem's memory.
 Does the does the resulting short-term memory have self-awareness.
 
 [00:48:06] David Brin:  
-Oh yes, in fact, as a matter of fact, in the novel, I take the the detective. It's a it's a it's a detective story. It's it has all the rhythms of a noir murder mystery. I love those. The the detective basically makes three or four copies at the beginning of the day, and I follow several of them. And he he notes wryly that a number of his dittos have been shot and killed and drowned over the years.
+Oh yes, in fact, as a matter of fact, in the novel, I take the the detective. It's a it's a it's a detective story. It's it has all the rhythms of a noir murder mystery. I love those. The the detective basically makes three or four copies at the beginning of the day, and I follow several of them. And he notes wryly that a number of his dittos have been shot and killed and drowned over the years.
 
 [00:48:34] Art Bell:  
 Really?
@@ -1075,7 +1075,7 @@ Of course, there are changed circumstances. I'm a science fiction author. We all
 What is that?
 
 [00:58:31] David Brin:  
-On that day, the only effective actions that were taken to palliate the the damage, to combat the terror, to record it, to document it,
+On that day, the only effective actions that were taken to palliate the damage, to combat the terror, to record it, to document it,
 
 [00:58:43] Art Bell:  
 Yes,
@@ -1249,7 +1249,7 @@ Well, there's one school of thought that would say that such a generation of hap
 And and I would love to see what percentage of the population actually ascribes to that. I'll bet it's about point zero zero zero zero zero one percent.
 
 [01:11:32] Art Bell:  
-I think you'd be really surprised. I asked one night on this program if you could have something that would not really, as we understand it, be human, but would be very happy to be doing what it's doing, fulfilled in its life, doing what it's doing, have no other wants or nor needs other than making you happy. We're talking essentially about a biological robot engineered genetically. It could be done. Would you have such? Would you buy and pay for such a a being? Well,
+I think you'd be really surprised. I asked one night on this program if you could have something that would not really, as we understand it, be human, but would be very happy to be doing what it's doing, fulfilled in its life, doing what it's doing, have no other wants or nor needs other than making you happy. We're talking essentially about a biological robot engineered genetically. It could be done. Would you have such? Would you buy and pay for such a being? Well,
 
 [01:12:04] David Brin:  
 You're talking about a shmoo.
@@ -2153,7 +2153,7 @@ Oh, my goodness.
 Well, it might be that I know it under a different name, but...
 
 [02:12:05] Art Bell:  
-No, no, no, no. Bentwaters is correct. You know, it would. We really can't take the time right now to to lay out the whole Bentwaters affair for him. We just can't do it. But there were people like the Lieutenant Colonel that he spoke of. They had this close encounter in the woods. I mean, with beings and the whole ball of wax and witnesses and the Lieutenant Colonel and all the rest of it. And it's a very famous case. It's a
+No, no, no, no. Bentwaters is correct. You know, it would. We really can't take the time right now to lay out the whole Bentwaters affair for him. We just can't do it. But there were people like the Lieutenant Colonel that he spoke of. They had this close encounter in the woods. I mean, with beings and the whole ball of wax and witnesses and the Lieutenant Colonel and all the rest of it. And it's a very famous case. It's a
 
 [02:12:30] David Brin:  
 Look. The thing that I can do in this short time is, and the thing that I can do with both my fiction and the nonfiction is not to answer specifics, but to try to provoke looking at things from a different angle. Here's another. Here's a metaphor that I think may help. Take a look at the movie E.T. Now you are manipulated throughout that movie to worry about the dark government because the music is set that way. But when you finally meet the guy with the keys, he's Elliot grown up. He's the guy qualified to make contact.
@@ -2465,7 +2465,7 @@ Okay. Ah, apologize. The reason I called mainly is just to thank you for such a 
 Okay.
 
 [02:34:01] Caller 6:  
-And it's really just a a great thing to be able to listen and keep your mind focused on something other than driving all the time. And I really enjoy your show and your your.
+And it's really just a great thing to be able to listen and keep your mind focused on something other than driving all the time. And I really enjoy your show and your your.
 
 [02:34:12] Art Bell:  
 It's very kind. I agree with you. Driving all night is the only way to do it. Music will never cut it. You'll fall asleep eventually. Do you have a question for David?

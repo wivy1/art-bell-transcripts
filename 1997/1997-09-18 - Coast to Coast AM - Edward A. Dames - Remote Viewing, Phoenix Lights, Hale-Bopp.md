@@ -989,7 +989,7 @@ It's the unconscious directly hooked with bypasses conscious awareness goes righ
 In my book, this quickening book that I wrote, which almost wrote itself, and so people are now accusing me of having channeled the thing. It wasn't like that. At least I don't think it was like that. One never really, I suppose, knows for sure when their thoughts are their own. And that is my question, Ed. It goes to remote influencing. How does a person understand whether it is from a remote viewer doing remote influencing, or from something else beyond, when their thoughts are their own, and when they have been in effect injected to them through some means or another?
 
 [01:44:32] Edward A. Dames:  
-Well, I think remote influencing-it's-it's taken on the connotation that I understand remote influencing. There are some individuals out there who have suggested that, particularly former military types, have suggested that they were involved in remote influencing.
+Well, I think remote influencing-it's taken on the connotation that I understand remote influencing. There are some individuals out there who have suggested that, particularly former military types, have suggested that they were involved in remote influencing.
 
 [01:44:50] Art Bell:  
 Yes, correct.

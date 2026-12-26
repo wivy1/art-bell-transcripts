@@ -233,7 +233,7 @@ Yes, I am.
 I mean, this is a lot to be going on. Where is your husband?
 
 [00:19:45] Michelle LaVigne:  
-Well, generally, sometimes, sometimes he he is taking part in this, and but most of the time he's lying there on the bed and he's totally oblivious to what's going on. He's put in a very deep state of sleep, and so and that's very common actually for people who have abduction experiences to have a loved one or a roommate or whatever to be totally oblivious of what's happening to this to the person to the abductee.
+Well, generally, sometimes, sometimes he is taking part in this, and but most of the time he's lying there on the bed and he's totally oblivious to what's going on. He's put in a very deep state of sleep, and so and that's very common actually for people who have abduction experiences to have a loved one or a roommate or whatever to be totally oblivious of what's happening to this to the person to the abductee.
 
 [00:20:10] Art Bell:  
 Well, I'll tell you, if I woke up and somebody was pulling my hair to wake me up, and it wasn't the one next to me. I just don't know what I'd do. I guess because it began early for you, you could tolerate it. But I don't see how the average person could maintain sanity.
@@ -829,7 +829,7 @@ No, no. You know, unless you were doing your income taxes.
 Ha ha ha! Yeah, good luck on that claim. Listen, what did Professor John Mack? Because he is so well respected, and people are probably sitting out there right now saying, "Ooh, what a crackpot!" But Professor Mack is anything but at Harvard, and he extensively regressed you and interviewed you. What did he conclude?
 
 [00:58:21] Michelle LaVigne:  
-I I honestly don't know if John has made any definite conclusions. I know that he is still looking into the you know into the subject. He's doing some very fascinating work in South Africa right
+I honestly don't know if John has made any definite conclusions. I know that he is still looking into the you know into the subject. He's doing some very fascinating work in South Africa right
 
 [00:58:34] Art Bell:  
 Now. No, I mean about your regressions, your stories. Did you get the impression he believed you or thought you a crackpot? I mean you got through all his screeners.
@@ -892,7 +892,7 @@ Of you know, changes your perspective of things.
 Michelle, is it your view that the proof, if there ever is to be any, of aliens or beings, whatever they are, will come from the spiritual realm, or will it possibly ever come from the scientific community?
 
 [01:02:02] Michelle LaVigne:  
-I I think the scientific, but my personal opinion right now is that the scientific community has had some proof for a while, and pretty much their hands are tied. I think, but I think that when the proof does come, it's not going to come in a way that that anyone's expecting it. I really couldn't tell you. I don't think we're ever going to see a UFO land on the White House lawn. I don't think that they're going to fly over the Super Bowl and knock the blimp down or anything like that.
+I think the scientific, but my personal opinion right now is that the scientific community has had some proof for a while, and pretty much their hands are tied. I think, but I think that when the proof does come, it's not going to come in a way that that anyone's expecting it. I really couldn't tell you. I don't think we're ever going to see a UFO land on the White House lawn. I don't think that they're going to fly over the Super Bowl and knock the blimp down or anything like that.
 
 [01:02:28] Art Bell:  
 Well, with the recent experiences of the White House, the lawn, and all the rest of it, I'd say it'd be very inadvisable to land there.
@@ -1267,7 +1267,7 @@ Yeah.
 But once in a while, it does tend to get filled up.
 
 [01:23:26] Art Bell:  
-I I know about that. All right. Now, you have written a book. it is a summation of how to deal with being abducted. It's called the Alien Abduction Survival Guide by Michelle LaVigne.
+I know about that. All right. Now, you have written a book. it is a summation of how to deal with being abducted. It's called the Alien Abduction Survival Guide by Michelle LaVigne.
 
 [01:23:40] Michelle LaVigne:  
 Mhm.

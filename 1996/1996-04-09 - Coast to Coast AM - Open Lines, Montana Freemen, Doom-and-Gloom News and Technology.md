@@ -480,7 +480,7 @@ Spare me.
 Just watch that show, and then and maybe you'll be talking to Mister Crane, and you guys can plan on someplace else besides China or whatever for a vacation.
 
 [00:45:23] Art Bell:  
-All right, see you later. Well, look, just because I go to China doesn't mean that I have to either observe the way they go after their animals or what they eat. Now I'll tell you, when we were in Bangkok, Bob Crane did we think eat something that either barked or meowed? We kind of think barked at one time. It's hard to say, but he he went out very adventurous. Some you know in Bangkok they've got street vendors, and they have these large pots of stewing whatever you know. There's a lot of stuff that floats in it, and you don't exactly know what it is. And Bob got adventurous, and he went down there, and he the guy was very nice, you know, very friendly, very excited that an American would come to one of these little streetside vendors and have something to eat. So he served it up to Bob, and Bob could not handle the odor coming from the food, and tried to give it back. Well, the guy came with a whole bunch of onions and dumped the onions in to mask the odor coming from this whatever it was. And Bob did, in fact, eat whatever it was. And to this day, we don't know. And to this day, I would think he wouldn't want to know. West of the Rockies, you're on the air. Hello.
+All right, see you later. Well, look, just because I go to China doesn't mean that I have to either observe the way they go after their animals or what they eat. Now I'll tell you, when we were in Bangkok, Bob Crane did we think eat something that either barked or meowed? We kind of think barked at one time. It's hard to say, but he went out very adventurous. Some you know in Bangkok they've got street vendors, and they have these large pots of stewing whatever you know. There's a lot of stuff that floats in it, and you don't exactly know what it is. And Bob got adventurous, and he went down there, and he the guy was very nice, you know, very friendly, very excited that an American would come to one of these little streetside vendors and have something to eat. So he served it up to Bob, and Bob could not handle the odor coming from the food, and tried to give it back. Well, the guy came with a whole bunch of onions and dumped the onions in to mask the odor coming from this whatever it was. And Bob did, in fact, eat whatever it was. And to this day, we don't know. And to this day, I would think he wouldn't want to know. West of the Rockies, you're on the air. Hello.
 
 [00:46:56] Caller 8 (Lucy):  
 Good morning, Art.
@@ -1330,7 +1330,7 @@ Hey, I was just calling about those Freeman and the fact that they only want men
 Jury.
 
 [01:18:54] Caller 19:  
-The jury, yeah. Yeah. I I know what my wife would say about this. Hang on a second. I'm getting over on the side of the road. I'm on. I'm a truck driver.
+The jury, yeah. Yeah. I know what my wife would say about this. Hang on a second. I'm getting over on the side of the road. I'm on. I'm a truck driver.
 
 [01:19:03] Art Bell:  
 All right.
@@ -1723,7 +1723,7 @@ You know, so much.
 I know
 
 [01:49:05] Caller 26 (Lee):  
-That, and then with the other, you know, what do you call it? Oh, the you know the minimum wage go up. That you know I'm getting caught in this middle, you know, and you know like I worked out here about 10 years ago. I'm working for the same wage I was 10 years ago, but doing twice the equipment, twice the work, you know, stuff like that. And listening to these two senators is what I'm. I'm kind of a question I I would really like to ask is, you know, I I understand a person trying to better themselves anywhere they are at, but you know, I've seen us over the last how many years now pump money into Mexico. Their economy has not gotten any better.
+That, and then with the other, you know, what do you call it? Oh, the you know the minimum wage go up. That you know I'm getting caught in this middle, you know, and you know like I worked out here about 10 years ago. I'm working for the same wage I was 10 years ago, but doing twice the equipment, twice the work, you know, stuff like that. And listening to these two senators is what I'm. I'm kind of a question I I would really like to ask is, you know, I understand a person trying to better themselves anywhere they are at, but you know, I've seen us over the last how many years now pump money into Mexico. Their economy has not gotten any better.
 
 [01:50:02] Art Bell:  
 Well, that is true. Thank you. Of just about anybody or anything you give money to, when you give it, it rarely accomplishes its goal. When it is earned, it does with regard to the aliens that were beaten. No amount of complaining justifies the manner of the beating. It was excessive. It was clearly excessive. Now, having said that, if we would properly police our borders, then this wouldn't happen. So, when you take the kind of approach you're taking, it does run the risk of being dubbed racism or racist. Instead, try taking the tack that I take, and that is that every country is sovereign, every nation, and we are a sovereign nation. We have not only a right, but a duty to protect our borders. And I'm not talking about locking everybody out. I'm talking about having whatever it takes-a wall, physical or electronic, or both-so that we know exactly who comes and goes from America. Now, I realize that crops need to be picked, some jobs need to be done that Americans don't do. A lot of industries are dependent on these workers. There's nothing wrong with having them here, and there is every possibility that we could allow, as on an as-needed basis, people in to do work. We can certainly allow people to come and visit, and have a manner of tracking them so we know where they are. I assure you, when you travel as an American with an American passport, they know where you are and what your business is when you come into their country, and we've got every right to do that here. And if we were doing it, then we wouldn't be concerned about chasing a truckload of illegal aliens down at 80 to 100 miles an hour, because they wouldn't have made it that far. Am I clear? I don't begrudge these people wanting to make a better living, and if I was in Mexico, I'm sure I'd be considering exactly the same thing. particularly since we make it so damn easy. First time caller line, you're on the air. Hello.
@@ -2245,7 +2245,7 @@ Yeah, but I think everything's pretty settled down, and the financial markets ar
 That's exactly what I've heard, and I'm glad to hear it.
 
 [02:19:13] Caller 38:  
-Yeah. Well, I I always listened to you back home in Sacramento, so I figured I'd give you a call over here.
+Yeah. Well, I always listened to you back home in Sacramento, so I figured I'd give you a call over here.
 
 [02:19:20] Art Bell:  
 Well, I'm glad you did, and feel free to call any time and give us a report if anything happens. We're going to depend on you to get on the phone right away.

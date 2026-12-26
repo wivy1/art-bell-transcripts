@@ -50,7 +50,7 @@ I love ham radio.
 Oh yeah. Well, I've been quiet now for several for several years. You know, I've been Reverse Speech has taken my whole time up. I still have my rig sitting here on my desk, and one of these days I'll get my antenna back up again and and get back on the air. You know.
 
 [00:08:02] Art Bell:  
-Well, one of the days the the sun cycle is going to improve, and it's going to be worth doing that.
+Well, one of the days the sun cycle is going to improve, and it's going to be worth doing that.
 
 [00:08:06] David John Oates:  
 Yeah, I hope so. I've been I've been out of touch for quite some time. So you know, so I've got a fairly good ear tuned to sounds, and you know, and I've been pulling out faint sounds out of the static for many, many years. And when I started to hear these things in the verse, they had a real genuine ring to them. You know, I the first thing I looked for was superimposed soundtracks. I mean, that's obviously the first thing you're going to check.
@@ -1631,7 +1631,7 @@ Yeah.
 So that you could determine what sort of man he is. But you only got two minutes of it. Well, you didn't. All right. I see. Well, I would suggest to you that you order a copy of that program so you can comment intelligently on it. That was the whole purpose, you see, of doing the interview. Kind of man that that he is can be reasonably well discerned from the interview that we did. That's why I did it. So rather than give you an assessment or my assessment Of the man, which I think was obvious to those who listened between lines, even reasonably carefully. Forget the reverse speech, just check out the forward stuff. I think it'll be very obvious. I still think that you've got had his name wrong, but I'll have to check into that. It was an interesting interview in a lot of ways, and I did it in the spirit that I do a lot of the interviews I do, not necessarily because these are wonderful people or even good people, just because they are people with ideas that cause other people to think. That's kind of what we do around here, and it's different all the time. Otherwise, it would get boring.
 
 [01:49:05] Art Bell:  
-Let's take the word kook. You know, that's what that caller said. Sometimes you have kooks on. A lot of times, the the use of the word kook, when you examine it carefully, comes from somebody who simply is suddenly being exposed to a new idea that they don't understand. So to them, it is kooky. That doesn't make it kooky, it just makes it kooky from your perspective or your lack of understanding. So that's what we do here. Sometimes we have kooky people on, but sometimes they're really not so kooky. After you, after you, you know, you've had an opportunity to sit down and think about it a little bit. You start to you're provoked and you begin to think about it. Then all of a sudden, it doesn't seem quite so kooky. I love that kind of stuff, you know I do. Art thought you might find this interesting. I normally listen to Dreamland, but due to increased business, I don't normally listen during the week anymore. I just can't get getting old, I guess. Anyway, There was a news bulletin handed to Rush this afternoon, and it's not verbatim, but it basically says the following: The President, Bill Clinton, announced today a new space policy that will benefit all of the people of the world. He announced a policy to put robot space vehicles on Mars by the year 2000, thereby expanding the space program and opening up Earth to quote free and fair trade with anyone or anything occupying other worlds. End quote.
+Let's take the word kook. You know, that's what that caller said. Sometimes you have kooks on. A lot of times, the use of the word kook, when you examine it carefully, comes from somebody who simply is suddenly being exposed to a new idea that they don't understand. So to them, it is kooky. That doesn't make it kooky, it just makes it kooky from your perspective or your lack of understanding. So that's what we do here. Sometimes we have kooky people on, but sometimes they're really not so kooky. After you, after you, you know, you've had an opportunity to sit down and think about it a little bit. You start to you're provoked and you begin to think about it. Then all of a sudden, it doesn't seem quite so kooky. I love that kind of stuff, you know I do. Art thought you might find this interesting. I normally listen to Dreamland, but due to increased business, I don't normally listen during the week anymore. I just can't get getting old, I guess. Anyway, There was a news bulletin handed to Rush this afternoon, and it's not verbatim, but it basically says the following: The President, Bill Clinton, announced today a new space policy that will benefit all of the people of the world. He announced a policy to put robot space vehicles on Mars by the year 2000, thereby expanding the space program and opening up Earth to quote free and fair trade with anyone or anything occupying other worlds. End quote.
 
 [01:50:49] Art Bell:  
 Amazing.
@@ -2498,7 +2498,7 @@ And was it as he described?
 No, my symptoms were somewhat different. Although I, I did some of them were the same. For instance, the, I do think it has something to do with astro projection. I used to hear a hum and be able to actually feel a vibration at the top base of my spine in my head.
 
 [02:28:37] Art Bell:  
-Now you know a medical doctor might say it's a form of sleep sleep apnea that your heart is skipping beats, that your blood pressure has undergone a sudden change. That would account for the the humming and the vibration you feel. What do you think?
+Now you know a medical doctor might say it's a form of sleep sleep apnea that your heart is skipping beats, that your blood pressure has undergone a sudden change. That would account for the humming and the vibration you feel. What do you think?
 
 [02:28:57] Caller 14 (Mike):  
 I don't think so. A couple other different symptoms I had. I wouldn't ever be able to see anything, but I could hear. You know, like if the radio was on, I could you know make out what they were saying and be able to repeat it when I woke up.
@@ -2681,7 +2681,7 @@ Yeah. Well, I went and picked it back up and read it again, and I'm not so sure 
 Yes, sir.
 
 [02:40:24] Caller 16:  
-The fact that it, the the motion, she was describing the motion. I'd like to see that video if there's video of it, because I would like to know if, like, perhaps it's doing an eccentric.
+The fact that it, the motion, she was describing the motion. I'd like to see that video if there's video of it, because I would like to know if, like, perhaps it's doing an eccentric.
 
 [02:40:38] Art Bell:  
 All right. Well, I'll tell you what we'll do. Thank you. That video, I talked to Linda Moulton Howe earlier today. The video that was done at Redstone in alabama is in Linda's hands. It is being sent to me by a very fast method. Linda just got back home, and I will have that video in my hands shortly. The experiment done on the materials that were sent to me allegedly from the 1947 Roswell crash. It is a striking video. I am told when I get it, I am going to create some AVI files. I can do that and try and get them uploaded to the web page. I hope they can do that. I trust that it can be done. Nearly anything can these days, and I will create those AVI files and put them up there so you can all see the results of this experiment for yourself with one piece of Art's Parts. So I should have that in the next couple of days and might be able to get it up. Let's see today. Well, today is Friday, actually, isn't it? So I may not get it up until next week, but I guarantee you it is coming.
@@ -2855,7 +2855,7 @@ I don't think so.
 I've never had it. I hope it never happens to me.
 
 [02:51:29] Art Bell:  
-It's not fun. It's very disturbing. That's all I can say. And and I just told the story about myself.
+It's not fun. It's very disturbing. That's all I can say. And I just told the story about myself.
 
 [02:51:36] Caller 19 (Jane):  
 Yeah, that was interesting.

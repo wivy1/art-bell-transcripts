@@ -1583,7 +1583,7 @@ Yes, sir. Yes, sir.
 Well, I'm sure he is under duress. I would. I would agree. I would agree with that.
 
 [01:01:28] Caller 22 (Boyd):  
-I I mean maybe a little bit more duress than, you know, maybe a tank, maybe, you know, maybe death threats by people in three-piece suits and sunglasses, type deal.
+I mean maybe a little bit more duress than, you know, maybe a tank, maybe, you know, maybe death threats by people in three-piece suits and sunglasses, type deal.
 
 [01:01:43] Art Bell:  
 Well, you can imagine anything you like, sir.
@@ -3540,7 +3540,7 @@ Oh, I'm delighted. My name is Kyle.
 Kyle.
 
 [02:23:41] Caller 52 (Kyle):  
-Yes, and I'm in close to where the Northridge quake took place. And what I'm going to tell you and your listeners is absolute truth. I worked with the Department of Interior for many years. There is no remote viewing. By God, if we had had it, we certainly would have done better than just predicting the Whittier, the Nicaraguan, the Mexico City, and the Frisco quake. I don't believe a thing about this guy Courtney, whoever he is. But we literally did the hard work. We did this with a computer, with astrology. We did with dream sensory work that that was not ever programmed. It was true, and I don't know who you're trying to bamboozle there, but this was hard work, well done. It can be proven, and I will give you my number off the air to to have you call me, and I will prove this to you. We worked with, and the the only problem was the branch that we worked with was taken over by the Air Force when George Bush became the president. This is absolute truth, and I'm on the level.
+Yes, and I'm in close to where the Northridge quake took place. And what I'm going to tell you and your listeners is absolute truth. I worked with the Department of Interior for many years. There is no remote viewing. By God, if we had had it, we certainly would have done better than just predicting the Whittier, the Nicaraguan, the Mexico City, and the Frisco quake. I don't believe a thing about this guy Courtney, whoever he is. But we literally did the hard work. We did this with a computer, with astrology. We did with dream sensory work that that was not ever programmed. It was true, and I don't know who you're trying to bamboozle there, but this was hard work, well done. It can be proven, and I will give you my number off the air to have you call me, and I will prove this to you. We worked with, and the only problem was the branch that we worked with was taken over by the Air Force when George Bush became the president. This is absolute truth, and I'm on the level.
 
 [02:24:54] Art Bell:  
 Okay.
@@ -3852,7 +3852,7 @@ What'd you think?
 Well, why don't you explain to the audience you're referring to what's going to go crashing in?
 
 [02:37:04] Caller 56 (Mark):  
-Right. Right. Well, I had watched a a video on like the Panic Project, you know, being the the alien invasion, so forth. It's kind of like a hoax, and so forth.
+Right. Right. Well, I had watched a video on like the Panic Project, you know, being the alien invasion, so forth. It's kind of like a hoax, and so forth.
 
 [02:37:20] Caller 56 (Mark):  
 And that there was also a special payload on Galileo satellite.

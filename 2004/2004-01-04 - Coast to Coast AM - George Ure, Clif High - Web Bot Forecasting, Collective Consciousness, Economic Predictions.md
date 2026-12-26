@@ -176,7 +176,7 @@ This is before the Big Bang. We all believe in our own God. I call I call him th
 Yes.
 
 [00:13:52] Caller 2 (Russ):  
-When the Creator, when the Creator started, he he had a thought to create everything from nothing. Now you have to realize in in the existence of the Creator, the Creator is surrounded by energy. So when he created, he started with a sphere, an empty sphere, which is our universe, but it was completely empty. The only thing that penetrated that sphere, that bubble, was the energy that surrounded the creator. This energy was a frequency. The frequency, because of the mass of the bubble, compressed, and it compressed and compressed into matter. The matter started to pull towards each other and compress. As the matter started getting more and more dense, it it started to create an energy within, and because there was nowhere for the energy to go, it exploded into the Big Bang, and if you think about it, that free energy that you're talking about-if you can compress that matter and get it to the point of explosion, just before the point of explosion, that's where your energy is. Anyway, the big explosion happens. The molting matter blows up and starts in this molting state of, you know, molting matter is blown out into into the bubble, and in its in its molting state, it's like a blob of jello. Finally, it it starts to starts to
+When the Creator, when the Creator started, he had a thought to create everything from nothing. Now you have to realize in in the existence of the Creator, the Creator is surrounded by energy. So when he created, he started with a sphere, an empty sphere, which is our universe, but it was completely empty. The only thing that penetrated that sphere, that bubble, was the energy that surrounded the creator. This energy was a frequency. The frequency, because of the mass of the bubble, compressed, and it compressed and compressed into matter. The matter started to pull towards each other and compress. As the matter started getting more and more dense, it it started to create an energy within, and because there was nowhere for the energy to go, it exploded into the Big Bang, and if you think about it, that free energy that you're talking about-if you can compress that matter and get it to the point of explosion, just before the point of explosion, that's where your energy is. Anyway, the big explosion happens. The molting matter blows up and starts in this molting state of, you know, molting matter is blown out into into the bubble, and in its in its molting state, it's like a blob of jello. Finally, it it starts to starts to
 
 [00:15:47] Art Bell:  
 Break up.
@@ -500,7 +500,7 @@ Yeah.
 How does your husband feel about this dream time physicality?
 
 [00:30:59] Caller 7:  
-Yeah, well, he actually has a lot of problems with it. He he puts himself at a distance when I get in bed because he's always afraid I'm going to hit him in the eye with my elbow as I slam it down. And I also have this tendency of bicycling off all the blankets because I move my legs in my sleep. So when I wake up in the morning, I'm absolutely exhausted because I do all my these calisthenics in my sleep.
+Yeah, well, he actually has a lot of problems with it. He puts himself at a distance when I get in bed because he's always afraid I'm going to hit him in the eye with my elbow as I slam it down. And I also have this tendency of bicycling off all the blankets because I move my legs in my sleep. So when I wake up in the morning, I'm absolutely exhausted because I do all my these calisthenics in my sleep.
 
 [00:31:28] Art Bell:  
 As is probably your husband. you know, from dodging you, from dodging you, or something.
@@ -992,7 +992,7 @@ We'll call it, and it would do a lot of searching on the web and come to conclus
 No, it's more of a data gatherer at that stage. Then our then once the data comes back here in vast quantities, all of which is text, by the way, because we don't care about images, because what we're really after is an emotional quantity here to be able to quantify the emotions with which people might be dealing with a particular subject. And so once that brings back all that that information, then I have all these prolog programs that go through and compare it. That is, compare the words that have been brought back with a much augmented version of the Oxford English Dictionary. I went through a number of years ago for another software project and obtained a copy of 110,000. English word lexicon from Oxford, and I've supplemented that by putting emotional values to the words. Then we then we make these little matrices and make some decisions, and populate it in a sort of a CAD program, and then we make conclusions.
 
 [00:53:35] George Ure:  
-Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the of the slice of bread, and over time you can see shifts of language this way.
+Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the of the slice of bread, and over time you can see shifts of language this way.
 
 [00:54:55] Art Bell:  
 Shifts of language.
@@ -1040,7 +1040,7 @@ Really prone to noise,
 Of course.
 
 [00:56:53] George Ure:  
-And and that's why when we we do one of these runs, they they almost the output that we get from the system almost reads like the I Ching, the Chinese book of changes. But but in that I Ching like output, there are sufficient hits. The Northeast power outage that's up on the Urban Survival site.
+And and that's why when we we do one of these runs, they they almost the output that we get from the system almost reads like the I Ching, the Chinese book of changes. But in that I Ching like output, there are sufficient hits. The Northeast power outage that's up on the Urban Survival site.
 
 [00:57:17] Art Bell:  
 Now, whoo, what are we suggesting is occurring here, and how with these bots did you detect the Northeast power outage coming? That we're taking a big leap here.
@@ -1454,7 +1454,7 @@ That may be. It's a very onerous and difficult process without the funding behin
 How much bandwidth are you working with now?
 
 [01:32:00] Clif High:  
-At the moment, I'm. Well, I don't want to say I'm stealing bandwidth, but I'm big borrowing, and people have been very kind to to run some of my programs for me. So basically, we're dealing with cable modem kind of things.
+At the moment, I'm. Well, I don't want to say I'm stealing bandwidth, but I'm big borrowing, and people have been very kind to run some of my programs for me. So basically, we're dealing with cable modem kind of things.
 
 [01:32:12] Art Bell:  
 Right.
@@ -1859,7 +1859,7 @@ Wow.
 And in fact, it's kind of curious. One of the readers of my website actually sent in the insignia from Fort Lewis, of the particular army group. I mean, we we had things that that were associated with military paratrooper kinds of things, including globes circling above and so forth. And to us, you know, it's like okay, we've been there, we've time stamped, and I think really one of our motivations for being on your show tonight is is to put it out there because we're confident there are other researchers. And and for example, Princeton. I mean, if if you if you took the Princeton Egg Project and married it up with our project, you know, it's like getting a number of different perspectives, and if you can then take all of those, yeah, it's like diversity receivers almost.
 
 [01:55:36] Art Bell:  
-Yeah, absolutely, absolutely, and there may be others out there. Who knows what kind of research is is going on? Again, when was that real aha moment? When you when you describe that again, when you realize that instead of just seeing a sort of a return expected on economic data that you were seeking, which is a legitimate reason to have started into all of this, to to begin to see these other these other things.
+Yeah, absolutely, absolutely, and there may be others out there. Who knows what kind of research is is going on? Again, when was that real aha moment? When you when you describe that again, when you realize that instead of just seeing a sort of a return expected on economic data that you were seeking, which is a legitimate reason to have started into all of this, to begin to see these other these other things.
 
 [01:56:05] Clif High:  
 It was really in June of two thousand and one. Now, bear in mind, I'd been plotting this since perhaps mid-1999 in IntelliCAD, and I was used to seeing, for all intents and purposes, it looks like fireworks. I mean, there are various different little colored dots that appear to move in short little bursts as I advance the program, and all of a sudden there was this aha movement, a moment, because the movement of the dots no longer was sort of little jerky and random. They all coalesced into what I was specifically looked like a tipping point, and that's when I contacted George and said, "George, it's amazing."
@@ -1967,7 +1967,7 @@ Reading the emotion of the masses. That's what they're doing, and they're gettin
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:05:03] Art Bell:  
-Very interesting, isn't it? That the information gleaned from writing these programs, these bots, and sending them out into the net, looking for response from the collective, really. that's what it is. That's certainly what we're talking about. Collective consciousness. It's predictive, and I guess it's timeless. In other words, you can look forward into the future, or perhaps to calibrate what you're doing. Like Princeton, you can look into the past as well. We'll ask about that. Okay, listen. Everything I'm hearing from these gentlemen makes absolute, absolute sense to me. And if you followed along with the Princeton story, the experiments that we've done on the air over the years, and now what George and Clif have stumbled into, and I think it's fair to say they did stumble into it based on what I've heard. I mean, they had good intentions, surely, in what they were doing. Nothing wrong with making a buck, trying to figure out what stocks or the stock market is going to do. Nothing wrong with that in the world. People have been writing programs and trying to figure out ways to take a look, see what's going to happen with stocks for a long time. So nothing wrong with trying to get rich, and that's you know what probably the motivation was, and that's cool. But then you stumble into something else, something totally unexpected like this, and it probably isn't going to make you much money, is it? yeah, yeah. In fact, it's probably going to cost you. In fact, yeah, it's going to cost you money to even get this thing off its wobbly legs and and get going, isn't it? It already costs you money, I bet.
+Very interesting, isn't it? That the information gleaned from writing these programs, these bots, and sending them out into the net, looking for response from the collective, really. that's what it is. That's certainly what we're talking about. Collective consciousness. It's predictive, and I guess it's timeless. In other words, you can look forward into the future, or perhaps to calibrate what you're doing. Like Princeton, you can look into the past as well. We'll ask about that. Okay, listen. Everything I'm hearing from these gentlemen makes absolute, absolute sense to me. And if you followed along with the Princeton story, the experiments that we've done on the air over the years, and now what George and Clif have stumbled into, and I think it's fair to say they did stumble into it based on what I've heard. I mean, they had good intentions, surely, in what they were doing. Nothing wrong with making a buck, trying to figure out what stocks or the stock market is going to do. Nothing wrong with that in the world. People have been writing programs and trying to figure out ways to take a look, see what's going to happen with stocks for a long time. So nothing wrong with trying to get rich, and that's you know what probably the motivation was, and that's cool. But then you stumble into something else, something totally unexpected like this, and it probably isn't going to make you much money, is it? yeah, yeah. In fact, it's probably going to cost you. In fact, yeah, it's going to cost you money to even get this thing off its wobbly legs and get going, isn't it? It already costs you money, I bet.
 
 [02:07:01] Clif High:  
 It already has. We've been diverted because we kind of like got our focus shifted once we discovered what it was capable of, and no longer really pursued the individual stock kind of thing, and so have kind of I don't want to say abandoned that, but in another larger direction.
@@ -2012,7 +2012,7 @@ Absolutely, sure.
 Say, don't waste your time looking at that particular area. Go and look at this area. It's more likely to find profit for you.
 
 [02:12:18] Art Bell:  
-All right. Well, yeah. Speaking of that, you're on a national radio program right now. a fairly rare opportunity, perhaps, and certainly an opportunity for you to to take any data, let's say, for the coming year that you feel at all confident about and getting it out here and now publicly. There is nothing like a whopper of a prediction made ahead of time on national radio, it has great effect.
+All right. Well, yeah. Speaking of that, you're on a national radio program right now. a fairly rare opportunity, perhaps, and certainly an opportunity for you to take any data, let's say, for the coming year that you feel at all confident about and getting it out here and now publicly. There is nothing like a whopper of a prediction made ahead of time on national radio, it has great effect.
 
 [02:12:50] Clif High:  
 I wish we had a whopper to make. Yeah,
@@ -2045,7 +2045,7 @@ Correct? But now also look at this. Let me be very specific, since we're getting
 And you are getting very specific.
 
 [02:15:17] Clif High:  
-No, no. I mean much more specific than that. In the sense that the data that I gathered, I did so over the past four days. This, and since we don't have a lot of data, we don't have enough to cause a shift forward in time to to apply that to it. So we're looking at a snapshot, not really a little tiny movie. In addition to that, the projection may be talking about how people are perceiving the current events around the British Airways flights, and I'll let George talk about how we perceived the terrorist attack on the causing the blackout.
+No, no. I mean much more specific than that. In the sense that the data that I gathered, I did so over the past four days. This, and since we don't have a lot of data, we don't have enough to cause a shift forward in time to apply that to it. So we're looking at a snapshot, not really a little tiny movie. In addition to that, the projection may be talking about how people are perceiving the current events around the British Airways flights, and I'll let George talk about how we perceived the terrorist attack on the causing the blackout.
 
 [02:15:55] Art Bell:  
 George,
@@ -2351,7 +2351,7 @@ And yeah, but but you know, and that's what good collegial exchange is about. I 
 Yeah, that's kind of like Contact after Jody got the signal. There wasn't that close. Yeah,
 
 [02:40:27] George Ure:  
-Exactly. And we're we're looking at it, going, " Well, what's what would be the right thing to do? And and you know, frankly, I think our what we have agreed to.
+Exactly. And we're looking at it, going, " Well, what's what would be the right thing to do? And and you know, frankly, I think our what we have agreed to.
 
 [02:40:36] Art Bell:  
 Well, sounds to me like actually like one of you has one idea of what to do, and the other has another idea of what to do. And how are you going to work that out?

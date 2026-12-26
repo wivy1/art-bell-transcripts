@@ -128,7 +128,7 @@ Yes.
 On what basis do you do that? Isn't is it not traditional that no man shall know the time?
 
 [00:15:29] Larry Wilson:  
-No man knows the day or the hour of Christ's return. That's a that's a a foregone conclusion.
+No man knows the day or the hour of Christ's return. That's a that's a foregone conclusion.
 
 [00:15:36] Art Bell:  
 Well, how does a man know about the trumpets that have begun to blow?
@@ -473,10 +473,10 @@ I believe so, and and the movement of the tectonic plates, as you were just ment
 So, how do you come at this? Do you do you think that this is written in stone? Earlier, you said this might not happen. This is kind of a qualifier. I mean, if the trumpets are blowing, the trumpets are blowing, Larry, as I understand biblical prophecy or revelations, once the tune begins to play, it's playing, isn't it?
 
 [00:38:24] Larry Wilson:  
-Yes, yes. My the reason I couched my words is that there is a possibility that I can be wrong. Of course, that always is true with anything I do. My interpretation of revelation follows a series of interpretive principles or hermeneutics, as they're called, in which I try to show that this is not my attempt to take a mountain of wax and to and to mold it and to create an image that I want it to be. I try to approach the the interpretation of Revelation from a scientific point of view, using, as you would in math or any science, a set of guiding principles or rules of interpretation, so that it's not just Larry Wilson.
+Yes, yes. My the reason I couched my words is that there is a possibility that I can be wrong. Of course, that always is true with anything I do. My interpretation of revelation follows a series of interpretive principles or hermeneutics, as they're called, in which I try to show that this is not my attempt to take a mountain of wax and to and to mold it and to create an image that I want it to be. I try to approach the interpretation of Revelation from a scientific point of view, using, as you would in math or any science, a set of guiding principles or rules of interpretation, so that it's not just Larry Wilson.
 
 [00:39:23] Art Bell:  
-Okay, that's that's good, Larry. How do you connect? What what science would you quote? To connect your belief with regard to blowing trumpets.
+Okay, that's good, Larry. How do you connect? What what science would you quote? To connect your belief with regard to blowing trumpets.
 
 [00:39:38] Larry Wilson:  
 Well, in 1988, when I came to these conclusions, the following year in 1989, I believe it was, I felt a certain amount of vindication. I guess is the only word when Clark Chapman and David Morrison concluded and made quite a public announcement that asteroids not only had impacted the Earth in the past, but that we are due in the near future. And in science, you know, in scientific terms, near future can be anywhere from oh, 100 to 300 years. And when they, you know, when they publicly stated that it is conceivable that Earth is due on the celestial clock a major impact within a 300-year timeline. I figured that. Well, this is wonderful, not in the sense of what we're portending, but that science and the Bible do find some harmony.
@@ -1354,7 +1354,7 @@ I hear your angst in the sense of this whole thing of religion and having to be 
 I talked about all the. I can't believe it. Yeah, I can't believe it. I mean, I'm sorry. I don't believe it. I don't believe that the born agains and the you know the particularly religious devotees are going to be all sucked up, while the rest of us who haven't taken that step are going to be left behind, be hit by meteor and.
 
 [01:51:53] Caller 11 (Midiana):  
-Well, I've been baptized, you know, but I mean, I hate to I hate to put it on someone, you know, out there in outer Mongolia who hasn't, you know, and and by the way, I did get through to his line on his book. He's going to be really busy on that. And no, you haven't brought this up yet. I mean, I could talk about Bosnia, but one thing that's really been on my mind is there was a custody case in Texas where a judge told a woman she's Mexican by birth, she lives in the United States, and she was trying to make her daughter bilingual, who's five. And
+Well, I've been baptized, you know, but I mean, I hate to I hate to put it on someone, you know, out there in outer Mongolia who hasn't, you know, and by the way, I did get through to his line on his book. He's going to be really busy on that. And no, you haven't brought this up yet. I mean, I could talk about Bosnia, but one thing that's really been on my mind is there was a custody case in Texas where a judge told a woman she's Mexican by birth, she lives in the United States, and she was trying to make her daughter bilingual, who's five. And
 
 [01:52:25] Art Bell:  
 Oh, I'm very familiar with the case. Yes,
@@ -1954,7 +1954,7 @@ Yep.
 Fifteen, twenty countries ganging up on one country, Mr. Bell.
 
 [02:38:51] Art Bell:  
-All right, thank you. I've got a couple things to say about that. I did see the 60 Minutes piece on Saddam Hussein, his double, and was-is it Saddam's son and his double? And they told the story of the son who goes out and roams the streets of Baghdad for women. And when he finds a woman that he likes, as in the case of a honeymoon couple, he, according to that program, has the husband beaten or shot, takes the wife away to his hotel room and rapes her, and then instructs his goons to go out and and run her over with a car. Now I sat and I watched that and I thought, my God. Debauchery at its greatest. But how does that differ marginally from this story we're getting from Los Angeles this morning? Does anybody want to comment on that? Horrified as I was at what I saw Sunday, is it really any more horrible than what is going on right here, right now? Do we separate ourselves from Iraq that easily and say they're so bad, we're so good? Are we? Or is it a universal quickening? Stay right there. We'll be right back.
+All right, thank you. I've got a couple things to say about that. I did see the 60 Minutes piece on Saddam Hussein, his double, and was-is it Saddam's son and his double? And they told the story of the son who goes out and roams the streets of Baghdad for women. And when he finds a woman that he likes, as in the case of a honeymoon couple, he, according to that program, has the husband beaten or shot, takes the wife away to his hotel room and rapes her, and then instructs his goons to go out and run her over with a car. Now I sat and I watched that and I thought, my God. Debauchery at its greatest. But how does that differ marginally from this story we're getting from Los Angeles this morning? Does anybody want to comment on that? Horrified as I was at what I saw Sunday, is it really any more horrible than what is going on right here, right now? Do we separate ourselves from Iraq that easily and say they're so bad, we're so good? Are we? Or is it a universal quickening? Stay right there. We'll be right back.
 
 [02:41:08] Art Bell:  
 Wildcard line, you're on the air. Hi,
@@ -2203,7 +2203,7 @@ Radio Free America.
 Good morning.
 
 [03:05:35] Caller 26:  
-Well, you might want to read the book of Jonah. See what's going on in this country. Maybe we can save it if we, you know, start realizing there's there's a difference between right and wrong. And doesn't take a genius to figure it out. We've got another story down here, Art. This kind of you might find this funny.
+Well, you might want to read the book of Jonah. See what's going on in this country. Maybe we can save it if we, you know, start realizing there's a difference between right and wrong. And doesn't take a genius to figure it out. We've got another story down here, Art. This kind of you might find this funny.
 
 [03:05:51] Art Bell:  
 Funny.

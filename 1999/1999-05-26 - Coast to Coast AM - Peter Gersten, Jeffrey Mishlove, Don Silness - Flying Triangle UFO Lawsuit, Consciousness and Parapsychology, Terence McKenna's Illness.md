@@ -2127,7 +2127,7 @@ You're talking about Ed Dames.
 Yes. If he was, I want to remind you of a person you had on your program. I'm trying to think of too many things at once here.
 
 [02:53:16] Art Bell:  
-Yeah, you are, sir. You're you're going to drift. Do you have a specific?
+Yeah, you are, sir. You're going to drift. Do you have a specific?
 
 [02:53:19] Caller 8:  
 Listen to this.

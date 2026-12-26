@@ -905,7 +905,7 @@ My first name is Valya, and I'm calling from Vancouver, British Columbia.
 Welcome.
 
 [01:40:52] Caller 10 (Valya):  
-Welcome. I love your show. I'm-I'm an addict. You're wreaking havoc on my marriage because I listen to you every night instead of going to bed with my husband. But the story happened to me in Billings, Montana. My sister and I lived in-or had our room in the basement of our house-and she was a couple years older than me. Every night she would wake up with horrible nightmares, and it just got to be a habit that I would roll over in my bed, turn the light on, and have her tell me what was happening to her.
+Welcome. I love your show. I'm an addict. You're wreaking havoc on my marriage because I listen to you every night instead of going to bed with my husband. But the story happened to me in Billings, Montana. My sister and I lived in-or had our room in the basement of our house-and she was a couple years older than me. Every night she would wake up with horrible nightmares, and it just got to be a habit that I would roll over in my bed, turn the light on, and have her tell me what was happening to her.
 
 [01:41:21] Art Bell:  
 Sure.

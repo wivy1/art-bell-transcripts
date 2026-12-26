@@ -578,7 +578,7 @@ Yeah, well, our publisher, the late Judy Lynn Del Rey, always wanted us to do a 
 What is
 
 [00:50:04] Jerry Pournelle:  
-An Orion? Orion is a basically take a a manhole cover, a big one, say in the order of three four hundred feet across,
+An Orion? Orion is a basically take a manhole cover, a big one, say in the order of three four hundred feet across,
 
 [00:50:12] Jerry Pournelle:  
 A big thick manhole cover.

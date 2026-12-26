@@ -24,7 +24,7 @@ Santa Fe. All right, good. How's life in Santa Fe tonight?
 It's delightful. I can hear the coyotes singing outside my window tonight.
 
 [00:05:24] Art Bell:  
-Oh, we have them here too. They're great, aren't they? The the little yipping sounds they make.
+Oh, we have them here too. They're great, aren't they? The little yipping sounds they make.
 
 [00:05:30] Larry Dossey:  
 Oh, I know. It's tremendously. It reminds me tremendously that there's some wilderness that isn't paved over yet. All right.
@@ -1613,7 +1613,7 @@ Well, yeah, it's a failure to follow what the book says. I mean, just the fact t
 Yeah, but why would the name matter?
 
 [02:16:44] Caller 15:  
-Why? Yep. Well, the book states oh, probably three or four hundred times that that he he went through the effort to give us his name.
+Why? Yep. Well, the book states oh, probably three or four hundred times that that he went through the effort to give us his name.
 
 [02:16:57] Art Bell:  
 But you know that just doesn't. I'm sorry, that's not logical to me. Maybe you can make it logical to me. But if by whatever name you pray to him and you're sincere and you love him, not using the name, then, would he really reject your pleas or your prayers based on the fact that you weren't saying his name right?
@@ -1751,7 +1751,7 @@ And something he said tripped a light in my head.
 Oh.
 
 [02:23:55] Caller 18 (Richard):  
-He said that from his implant, he he would drive along the street and the street lamps would go out.
+He said that from his implant, he would drive along the street and the street lamps would go out.
 
 [02:24:03] Art Bell:  
 Yes.

@@ -371,7 +371,7 @@ Vern Atkinson, who is not living anymore, was a hell of a neat guy. It's so funn
 Now, you know, you're looking back at this, and it's obvious you can laugh. But on the day that it actually happened, did did people at that moment see the really see the humor in this? Or I'm talking about the group that was actually there and had all this stuff falling on them. They probably weren't laughing.
 
 [00:30:34] Walt Umenhofer:  
-It wasn't funny at all, and it's absolutely amazing that no one was seriously injured. I mean, and that's what I tried to tell this guy when he was doing it, and and port commissioner and Vernon told me it was none of my business, this guy going to kill somebody, you know. And and as luck has it, it turned out to be a funny story. But thank God.
+It wasn't funny at all, and it's absolutely amazing that no one was seriously injured. I mean, and that's what I tried to tell this guy when he was doing it, and and port commissioner and Vernon told me it was none of my business, this guy going to kill somebody, you know. And as luck has it, it turned out to be a funny story. But thank God.
 
 [00:30:55] Art Bell:  
 Indeed, Walt. I would like to submit just a few moments of questions from listeners. This is such a famous story that I thought I'd let you take a couple of calls. You willing to do that?
@@ -526,7 +526,7 @@ It's in print now.
 Because I was wondering, what's the big advantage to the first edition?
 
 [00:35:23] Art Bell:  
-Well, listen, I I don't want to go into that.
+Well, listen, I don't want to go into that.
 
 [00:35:25] Caller 5:  
 No, you listen. Don't tell me to listen.
@@ -1060,7 +1060,7 @@ It is a little bit of that, Chris.
 You know, I'm overstating it slightly here, but the point is that here you had a major news event that took place. A prestigious financial newsletter held a conference. A preeminent expert. They used more examples and exemplars than the government did. They demonstrated how the government did not handle it properly. They demonstrated why it was a forgery over ten separate different points, yet, and yet, and yet, it was not on the top of the news. It's not on the top of the newspapers. AP ran it in two or three paragraphs at the end of its story.
 
 [01:14:27] Art Bell:  
-I want to ask you a question, Chris. I am not a fan of Bill Clinton's, particularly his administration. I I don't like the way he operates, but I'm also not one of his dire enemies. I'm not a Rush Limbaugh, right? And I I really, really do want the audience to understand that I'm not just out to get a president. But my God, the truth ought to be out on this. If this is a cover up or in a big obstruction of justice, whether or not it goes to that level, I just don't see how they can ignore this.
+I want to ask you a question, Chris. I am not a fan of Bill Clinton's, particularly his administration. I don't like the way he operates, but I'm also not one of his dire enemies. I'm not a Rush Limbaugh, right? And I I really, really do want the audience to understand that I'm not just out to get a president. But my God, the truth ought to be out on this. If this is a cover up or in a big obstruction of justice, whether or not it goes to that level, I just don't see how they can ignore this.
 
 [01:15:01] Christopher Ruddy:  
 Well, let's get something straight. Truth is not Republican or Democrat. One of the reasons why I think we're not having progress as much progress as we should in getting to the bottom of the Foster case.
@@ -1087,7 +1087,7 @@ Number two, this part, this one of the main supporters of my work is James Dale 
 You know, you've got to wonder if you'd had this report and the news conference had already occurred when 60 Minutes came to whether they would have even included this in the report?
 
 [01:16:33] Christopher Ruddy:  
-They probably wouldn't have. And you know the the funny thing is, a number of people said, "Well, Mrs. Foster has identified the note." Well, as the experts pointed out, the English expert was telling a number of funny stories where people believed the family members believed they had actual documents when they really had forgeries of loved ones and things like this. That a family doesn't have a particularly trained eye, and if a forger is a good forger, they can fool anyone.
+They probably wouldn't have. And you know the funny thing is, a number of people said, "Well, Mrs. Foster has identified the note." Well, as the experts pointed out, the English expert was telling a number of funny stories where people believed the family members believed they had actual documents when they really had forgeries of loved ones and things like this. That a family doesn't have a particularly trained eye, and if a forger is a good forger, they can fool anyone.
 
 [01:17:08] Art Bell:  
 Well, except I guess the full blown experts. I mean, there have been people in museums fooled by forged artwork, but then there are levels of experts they can bring in that absolutely determine this is either the real McCoy or a fake,
@@ -1392,7 +1392,7 @@ There are there are, sir similarities in the way the Washington Post had to dogg
 I don't know. Back in those days, I think you know nobody wanted to report on what Kennedy was doing because it was the zeitgeist of the the spirit of the times in those days was that we leave the president alone, the dirty things about the president alone, going all the way back to to
 
 [01:53:02] Art Bell:  
-Not not quite true. We leave the the womanizing or the boozing or the personal things
+Not not quite true. We leave the womanizing or the boozing or the personal things
 
 [01:53:09] Caller 14:  
 Yeah
@@ -1739,7 +1739,7 @@ Mean it should be on the news. I agree with you on that. But I mean you know tha
 No, it's not.
 
 [02:18:36] Caller 19:  
-I mean you're telling me there's going to be a war on at the border. I I didn't tell you that. Between the militiamen and I don't know what's going on. I
+I mean you're telling me there's going to be a war on at the border. I didn't tell you that. Between the militiamen and I don't know what's going on. I
 
 [02:18:44] Art Bell:  
 Told you that Dean Compton had a plan to send 250,000 militiamen down the border. Yes, that is true. But what happened with that? If we're lucky, not much.
@@ -2084,7 +2084,7 @@ Art, I appreciate your patience with me. I'm a first-time caller. I've listened 
 Oh yes, and
 
 [02:36:19] Caller 23 (Elwood):  
-I I really am concerned as with you and other people with what you call the quickening. I'm a Bible student. I'm not a minister. I'm just a Bible student myself, and I became legally blind, and so now I I have it on tape, but I'm watching the events unfold, and definitely it is a quickening going on.
+I really am concerned as with you and other people with what you call the quickening. I'm a Bible student. I'm not a minister. I'm just a Bible student myself, and I became legally blind, and so now I have it on tape, but I'm watching the events unfold, and definitely it is a quickening going on.
 
 [02:36:39] Art Bell:  
 Sure, it is.

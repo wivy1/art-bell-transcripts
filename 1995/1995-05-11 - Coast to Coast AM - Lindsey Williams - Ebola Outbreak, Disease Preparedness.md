@@ -469,7 +469,7 @@ My understanding was they actually - I don't know how we define contract - but t
 That is correct. Okay, so according to Richard Preston's book, 90% of the population could be wiped out if it breaks into the human race.
 
 [00:49:49] Art Bell:  
-Uh-huh. So, the - obviously, the, the variety in Zaire is, we know now, in the human race. It's in the human species. It's killing them quickly, right?
+Uh-huh. So, the - obviously, the variety in Zaire is, we know now, in the human race. It's in the human species. It's killing them quickly, right?
 
 [00:50:01] Lindsey Williams:  
 That is correct.
@@ -605,7 +605,7 @@ And Winnetka, the city, said contact the Cannon Falls Hospital at Cannon Falls, 
 Yes, sir.
 
 [01:06:05] Lindsey Williams:  
-The, the producer came back on the station a few minutes later, and the talk show host said, "We have called. They told us to call Cannon Falls Hospital. We did. They verified that four people have died. It is strep A. It's a new type of flesh-eating disease."
+The producer came back on the station a few minutes later, and the talk show host said, "We have called. They told us to call Cannon Falls Hospital. We did. They verified that four people have died. It is strep A. It's a new type of flesh-eating disease."
 
 And then came the part that caused me to actually order an audio tape of the program because I want to keep it for posterity. Otherwise, it might have trouble being believed.
 
@@ -1210,7 +1210,7 @@ Oh, I feel exactly like the person who sent you that fax. When someone, when my 
 But the University of Wisconsin is giving an example of the question that you asked a moment ago. It seems that I only use one or two things. You'll remember from the previous broadcast that I had the privilege of doing with you. I used a multitude of things from many different sources.
 
 [02:10:03] Art Bell:  
-Oh, you did. No, I I was coming to your defense in that sense. In other words, you are collecting information from reliable sources, so I'm not exactly sure that that's a very valid complaint. What's wrong with quoting USA Today or, for that matter, the best work that we know of on the subject, which happens just happens to be Hot Zone. Yes, I I see no problem with that at all. Here, there's this.
+Oh, you did. No, I was coming to your defense in that sense. In other words, you are collecting information from reliable sources, so I'm not exactly sure that that's a very valid complaint. What's wrong with quoting USA Today or, for that matter, the best work that we know of on the subject, which happens just happens to be Hot Zone. Yes, I I see no problem with that at all. Here, there's this.
 
 RT CNN reported tonight that the Ebola Ebola virus outbreak is not airborne. Have you heard other reports of this? Is it a lie? Lock high and dry in New Orleans. Glad you're high and dry, Lock. So yeah, CNN, that's right, is reporting it's not airborne. And here we come again to the definition of airborne, I guess, huh?
 
@@ -1324,7 +1324,7 @@ Lindsey, you've been such a good soldier being with us for so long this morning.
 [02:18:36] Lindsey Williams:  
 Art, I have been so concerned about all this, and I know tonight that we've stuck with the subject of Ebola, I have dealt for a number of years now with the total picture of all of these mutations, everything from AIDS to TB to the mystery illness with the Persian Gulf men, to the hantavirus, the Four Corners mystery illness, flesh-eating disease, the strep A, what happened in Minneapolis, Minnesota, just recently, and all of this has been my expertise.
 
-I felt such a a moral obligation to try to present this from a professional standpoint that a number of medical professionals across the country worked and helped and interviewed to try to tell the story of how it began 40 to 50 years ago and how we have created this medical nightmare, and now what we can do about it with some actual solutions to the problem. So the person out in the listening audience can know that we don't have to go to bed tonight, or maybe not go to bed at all for lack of fear. But there are some answers to all of this.
+I felt such a moral obligation to try to present this from a professional standpoint that a number of medical professionals across the country worked and helped and interviewed to try to tell the story of how it began 40 to 50 years ago and how we have created this medical nightmare, and now what we can do about it with some actual solutions to the problem. So the person out in the listening audience can know that we don't have to go to bed tonight, or maybe not go to bed at all for lack of fear. But there are some answers to all of this.
 
 So last week, well, a year ago, I produced a videotape, did the best I could with it. But we found out that there are so many new things now, and so many new methods, so much more that we need to consider. One week ago, we went in a studio in Seattle, Washington, and did what I believe is without a doubt the most dynamic videotape. And the reason that we have to do it on video is because it must be seen. You can't lecture this over an audio tape.
 

@@ -2291,7 +2291,7 @@ And this thing looks like- had human eyes, and the thing was alive, but it was c
 Holy mackerel, Mel!
 
 [01:35:27] Mel Waters:  
-And we could see the seal moving his eyes, and it was-I'm calling it a seal, okay? But I have no idea what the heck this thing is, okay? I'm calling it a seal, but it's-it's opening his eyes, it's closing it. The flippers are moving. It's still in connected to its tumor there. And then we noticed, and I noticed that it seemed to be studying us. It seemed to be looking at us. That-that was the feeling I got. It seemed to be regarding us while we were looking at it. And so that's the feeling I got off of this seal, and then this thing separated from the tumor without our assistance. We thought, well, maybe we will cut this thing free.
+And we could see the seal moving his eyes, and it was-I'm calling it a seal, okay? But I have no idea what the heck this thing is, okay? I'm calling it a seal, but it's opening his eyes, it's closing it. The flippers are moving. It's still in connected to its tumor there. And then we noticed, and I noticed that it seemed to be studying us. It seemed to be looking at us. That-that was the feeling I got. It seemed to be regarding us while we were looking at it. And so that's the feeling I got off of this seal, and then this thing separated from the tumor without our assistance. We thought, well, maybe we will cut this thing free.
 
 [01:36:12] Art Bell:  
 Right there on the table.

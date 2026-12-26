@@ -361,7 +361,7 @@ I really had no plans on writing a book, but in doing seminars and so on, people
 Count me in, yeah.
 
 [00:27:35] Ann N. Martin:  
-That it seemed, other than the articles I've written for publications in the U.S. and that, it seemed the only way to make people aware, not only of the companion animals in the pet food, but everything else they're feeding their pets that that is in the commercial products. And the fact that, despite what vets say and despite what the industry says, we can feed our pets human food, and and they survive a lot longer. They're a lot healthier. I often point out that if these people, as if they're not old enough, ask their mother, ask their grandmother, when they were children, they had pets. Those pets were, and I can remember my own mother after dinner, put any leftovers in the dog's bowl. bowl-that's what they ate. You can't remember taking a pet to a vet because it was-it had cancer, it had allergies. Those pets died of old age or were killed by a car.
+That it seemed, other than the articles I've written for publications in the U.S. and that, it seemed the only way to make people aware, not only of the companion animals in the pet food, but everything else they're feeding their pets that that is in the commercial products. And the fact that, despite what vets say and despite what the industry says, we can feed our pets human food, and they survive a lot longer. They're a lot healthier. I often point out that if these people, as if they're not old enough, ask their mother, ask their grandmother, when they were children, they had pets. Those pets were, and I can remember my own mother after dinner, put any leftovers in the dog's bowl. bowl-that's what they ate. You can't remember taking a pet to a vet because it was-it had cancer, it had allergies. Those pets died of old age or were killed by a car.
 
 [00:28:46] Art Bell:  
 I am a particular cat lover, as I said at the beginning of the program.
@@ -445,7 +445,7 @@ No.
 Gone and followed, maybe watched a pickup and followed to see where it goes and how the animals are disposed of.
 
 [00:31:30] Ann N. Martin:  
-No. No. I I was invited by one inspector for the government to go with him to one of the rendering plants, and I asked, and I don't think I could have gone, but I asked to go to a particular rendering plant where I knew cats and dogs were being rendered, and he he said no. He said no.
+No. No. I I was invited by one inspector for the government to go with him to one of the rendering plants, and I asked, and I don't think I could have gone, but I asked to go to a particular rendering plant where I knew cats and dogs were being rendered, and he said no. He said no.
 
 [00:31:54] Art Bell:  
 What did he say?
@@ -685,7 +685,7 @@ Well, I realize that, but you've got to understand the rendering process. I'll b
 Yes,
 
 [00:49:11] Caller 1 (Ruel):  
-Are also sent to to the renderer. Those are classified in different classifications than roadkill, than dogs and cats. The in the process, the it is not heated for 20 minutes. It's usually from four to eight hours. The temperatures-it's a boiler that's there, and it's like in a pressure cooker. So the temperatures are probably four and five hundred degrees to kill bacteria. The products are to be real truthful. They are they they are very concerned about keeping a good product. The reason they're behind fences and that is because of environmental concerns and laws that that have been passed. They don't come at night to do it, or if they do, it's just simply because that's when you know the pickup times are.
+Are also sent to the renderer. Those are classified in different classifications than roadkill, than dogs and cats. The in the process, the it is not heated for 20 minutes. It's usually from four to eight hours. The temperatures-it's a boiler that's there, and it's like in a pressure cooker. So the temperatures are probably four and five hundred degrees to kill bacteria. The products are to be real truthful. They are they they are very concerned about keeping a good product. The reason they're behind fences and that is because of environmental concerns and laws that that have been passed. They don't come at night to do it, or if they do, it's just simply because that's when you know the pickup times are.
 
 [00:50:08] Art Bell:  
 All right, sir, but stop for a second.
@@ -742,7 +742,7 @@ Not very many.
 This disease is not a bacteria or a virus, according to the information. It's a prion, which will withstand extremely high temperatures.
 
 [00:52:09] Caller 1 (Ruel):  
-Well, if that's the case, then they will do something to to solve that problem.
+Well, if that's the case, then they will do something to solve that problem.
 
 [00:52:15] Art Bell:  
 But, but, sir, if they're not, if if vets, for example, are not really doing autopsies and not determining causes of death, which generally they certainly are not, they just you know have the dead body taken away to this godforsaken process. How the hell do we know what's being rendered?
@@ -1176,7 +1176,7 @@ Sodium pentobarbital.
 And that just, and that just, it goes right into the rendering process.
 
 [01:10:21] Caller 7 (Kathy):  
-Okay, it all goes into the whole thing. That's very interesting. Can I rule out with pet pet food brands, even the ones that claim to be nature oriented, the the all natural product.
+Okay, it all goes into the whole thing. That's very interesting. Can I rule out with pet pet food brands, even the ones that claim to be nature oriented, the all natural product.
 
 [01:10:34] Ann N. Martin:  
 I, as I say, I
@@ -1754,7 +1754,7 @@ Hey Art, this is Billy in Birmingham listening on WAPI 1070.
 Yes sir.
 
 [01:55:33] Caller 16 (Billy):  
-Listen, I just wanted to to let you know they did do some changes in that bill that protects a doctor who is delivering a baby and runs into complications and must unexpectedly abort the baby or the fetus.
+Listen, I just wanted to let you know they did do some changes in that bill that protects a doctor who is delivering a baby and runs into complications and must unexpectedly abort the baby or the fetus.
 
 [01:55:45] Art Bell:  
 Well, the president
@@ -1772,7 +1772,7 @@ And well, I just want to let you know that they did change that bill so that the
 In that case,
 
 [01:56:04] Caller 16 (Billy):  
-Your fear of your wife having a baby-that's-that's been done in the bill. It's taken out.
+Your fear of your wife having a baby-that's been done in the bill. It's taken out.
 
 [01:56:10] Art Bell:  
 Then what's the problem?
@@ -1906,7 +1906,7 @@ So, anyways, Art.
 Tell me something. So much for tell me. Tell me something, sir. If you had been in my position, would you have aired what I aired tonight?
 
 [02:00:59] Caller 18 (Alex):  
-Actually, no, because it's so disgusting. But see, that's where I admire you-is that you have the guts, you have what it takes to to actually bring something that that is so perverse in nature. You know, it's like you know beating your children, your grandmother.
+Actually, no, because it's so disgusting. But see, that's where I admire you-is that you have the guts, you have what it takes to actually bring something that that is so perverse in nature. You know, it's like you know beating your children, your grandmother.
 
 [02:01:16] Art Bell:  
 Yeah, I mean, it's just-

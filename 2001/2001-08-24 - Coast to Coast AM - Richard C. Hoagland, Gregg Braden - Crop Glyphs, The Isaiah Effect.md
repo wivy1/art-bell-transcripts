@@ -2057,7 +2057,7 @@ Sure. Tesla, Rife, Reich, Keely-all these-they were all contemporaries, late 180
 Yeah. Well, if we could duplicate them now and apply today's technology to them, we could probably produce pictures that would scare you to death.
 
 [02:47:12] Gregg Braden:  
-Oh, sure. You know, these things-they're-they're like clunky old machines. Big brass bolts. It's the principles that are there.
+Oh, sure. You know, these things-they're like clunky old machines. Big brass bolts. It's the principles that are there.
 
 [02:47:17] Art Bell:  
 I understand.

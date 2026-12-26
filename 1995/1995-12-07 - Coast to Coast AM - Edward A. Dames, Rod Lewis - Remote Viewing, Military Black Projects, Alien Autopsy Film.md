@@ -140,7 +140,7 @@ Or you know, that's a very good question. And the honest answer is, I have no id
 What are your major major things that that you're following? I mean, we've been talking about, or you've been talking about earthquakes and geological movements lately, but more in terms of geopolitical developments.
 
 [00:26:56] Art Bell:  
-All right, fine. Let's look at that for a second. We have a government right now about to go out of business again, shut down because they cannot agree on how to balance the budget in seven years. Now, if you look at the size of the debt and what the debt is going to do in terms of the the debt service and the financial disaster that we're all headed for, that nobody even wants to talk about except Ross Perot briefly during presidential campaign. He he knows what's happening. So do a lot of other people. It is inevitable, and we're sitting here and arguing about a few dollars in the year two thousand and two, one way or the other. It's absolutely ridiculous. So economically, we're headed off a cliff, and they're sitting here and arguing about virtual pennies in
+All right, fine. Let's look at that for a second. We have a government right now about to go out of business again, shut down because they cannot agree on how to balance the budget in seven years. Now, if you look at the size of the debt and what the debt is going to do in terms of the the debt service and the financial disaster that we're all headed for, that nobody even wants to talk about except Ross Perot briefly during presidential campaign. He knows what's happening. So do a lot of other people. It is inevitable, and we're sitting here and arguing about a few dollars in the year two thousand and two, one way or the other. It's absolutely ridiculous. So economically, we're headed off a cliff, and they're sitting here and arguing about virtual pennies in
 
 [00:27:50] Caller 2 (Gib):  
 Years, and the public is completely consumed with things like an OJ trial.
@@ -443,7 +443,7 @@ You say target, you mean a specific individual.
 What I mean is a person, a play, information about a person, a place, a thing, an object, or an event. We can reconstruct an event using these techniques. What happened in a place?
 
 [00:52:08] Art Bell:  
-And that that would be interesting. How does one, if if there's a way to explain it, teach somebody with these powers to delineate between their own imagination and what is being remotely viewed? That that would be quite a trick.
+And that that would be interesting. How does one, if there's a way to explain it, teach somebody with these powers to delineate between their own imagination and what is being remotely viewed? That that would be quite a trick.
 
 [00:52:25] Edward A. Dames:  
 That was part and parcel of the breakthrough discovery by made by Ingo Swann, the person who was a contractor, the natural psychic who was contracted by the U.S. government, the the army in this case, that was part of his discovery at Stanford Research Institute in 1983. He had been there for a number of years and had been the guinea pig of the American Society for Parapsychological Research for many years.
@@ -563,7 +563,7 @@ I don't know, Mr. Bell. I really don't know. would be a world without secrets. W
 I understand why it scares people. I don't want somebody in my mind.
 
 [01:04:52] Edward A. Dames:  
-I I understand that. It's it would be a brave new world. I and again I I civilianize this to use it against just practical solutions outside of law enforcement too. We can look at the causes of illnesses and the treatments, those kinds of things. Lots of science applications, things that we used it for in the military. As a matter of fact, where it's going,
+I understand that. It's it would be a brave new world. I and again I I civilianize this to use it against just practical solutions outside of law enforcement too. We can look at the causes of illnesses and the treatments, those kinds of things. Lots of science applications, things that we used it for in the military. As a matter of fact, where it's going,
 
 [01:05:22] Art Bell:  
 Sky's limit. Here's a fax. Ask your guest, Art, to comment on the suspicious circumstances surrounding the death of Ingo Swann and others who were involved in the original projects.
@@ -599,7 +599,7 @@ If that kid was prepared to come with me and start from square one in a training
 Of the two possibilities, would you rather train the untrained and you know the those who have a sort of latent ability that you can bring out, or would you rather have somebody already with a great power in this area come to you?
 
 [01:08:56] Edward A. Dames:  
-I've been training training since 1983, and I think it's split down down the middle, fifty-fifty. About half of the people I have trained who have become all-stars rather than just mere professionals, were said they had no psychic ability to speak of, and it turns out that they they did and didn't know it, and they were superb. The other half were people who had natural psychic ability and and knew it, but were willing to toe the line and submit to the training protocols, which are rigorous.
+I've been training training since 1983, and I think it's split down down the middle, fifty-fifty. About half of the people I have trained who have become all-stars rather than just mere professionals, were said they had no psychic ability to speak of, and it turns out that they they did and didn't know it, and they were superb. The other half were people who had natural psychic ability and knew it, but were willing to toe the line and submit to the training protocols, which are rigorous.
 
 [01:09:30] Art Bell:  
 Is there a physical, psychological price somebody pays for doing this work?
@@ -699,7 +699,7 @@ That also will transmit this bovine AIDS that will not affect adults as much as 
 Grimmer. All right, I am not as sensitive any more than anybody else, but I watch the news. I've done this show, you know, news-oriented program for 11 years now. This particular program. So every day, I do homework and I watch the news, and I have come to coin or use a word called the quickening. I call it that. Whether it's economic, political, social, in every single area of human endeavor, events appear to be accelerating toward I don't know what, but I can just feel it, and so I've called it the quickening, and it kind of gone on. Do you feel what I feel? To me, it's just the hair stands up on the back of my neck, the other shoe about to fall kind of feeling, the acceleration of events. Is there anything to that?
 
 [01:17:45] Edward A. Dames:  
-I think we're in for a lot of character building opportunities as as corporately, world body. One of my best remote viewers. I took the best and the brightest from the military team and and employed them in my company. One of them is still on active duty with the Defense Intelligence Agency. He he has an explanation. Well, actually, he has a good description of what he and those of us on the team feel is happening. The Wankel engine, as you know, needs a governor on it. It's a rotary engine.
+I think we're in for a lot of character building opportunities as as corporately, world body. One of my best remote viewers. I took the best and the brightest from the military team and and employed them in my company. One of them is still on active duty with the Defense Intelligence Agency. He has an explanation. Well, actually, he has a good description of what he and those of us on the team feel is happening. The Wankel engine, as you know, needs a governor on it. It's a rotary engine.
 
 [01:18:21] Art Bell:  
 Yeah. Oh, yes, I have one.
@@ -729,7 +729,7 @@ Many of my students who are scientists and doctors do subscribe to that. I'm mor
 All right. As you look into the collective unconscious, I too share that half-empty glass of water. View with you, by the way, but I'm not sure what lies upon the other side. I simply know that, like the airplane halfway across the Pacific in the old days, the little red light saying " point of no return." That's already on for humanity. We are going to go on to whatever is next. I just don't know what is next. Maybe you do.
 
 [01:19:59] Edward A. Dames:  
-I I really don't. I don't think that this is necessarily the forum to to discuss that. It it involves things that we perceive in the out ears, and they're fairly esoteric. And I I don't want to really, as president of SciTech, talk about those things now because they are sort of off the wall, let's say.
+I really don't. I don't think that this is necessarily the forum to to discuss that. It it involves things that we perceive in the out ears, and they're fairly esoteric. And I don't want to really, as president of SciTech, talk about those things now because they are sort of off the wall, let's say.
 
 [01:20:29] Art Bell:  
 Off the wall.
@@ -780,7 +780,7 @@ Yeah, I think also the point where they were the researchers experiencing only 1
 That's right. That's how effective- That's what your tax dollars paid for. That degree of effectiveness, as professional officers, we would not have stuck with something that was ineffective for that many years. This thing really worked.
 
 [01:23:26] Art Bell:  
-Well, in a way, though, what you're doing makes what Orwell predicted and wrote about pale by comparison. I I wonder what kind of world Major Dames' world would be. It'd be a different place, that's for certain. Major, I want to thank you again. Thank you for being here. You take care. There you have it, everybody. That's Major Ed Dames of SciTech. He took it from the military into the private sector. And remember, Mister Unabomber, he's checking his mail.
+Well, in a way, though, what you're doing makes what Orwell predicted and wrote about pale by comparison. I wonder what kind of world Major Dames' world would be. It'd be a different place, that's for certain. Major, I want to thank you again. Thank you for being here. You take care. There you have it, everybody. That's Major Ed Dames of SciTech. He took it from the military into the private sector. And remember, Mister Unabomber, he's checking his mail.
 
 [01:23:59] Art Bell:  
 We'll be back.
@@ -849,7 +849,7 @@ That's correct.
 All right, let's begin by defining Stargate. What is Stargate? Besides a very intriguing name that reminds me of the movie I saw by the same name.
 
 [01:29:44] Dr. Rod Lewis:  
-Well, I find that very odd that that they did name it Stargate because this was something, of course that that the movie didn't come out until two years ago or a year and a half ago, and this was a project that was started back in the seventies. This remote viewing project, but essentially Stargate was the the military, the DoD Department of Defense's version of what Mr. Dames has taken and is doing privately now, which is using psychics, natural psychics, and then training them to perform remote viewing. And originally, all the applications were of a military nature. However, while they were performing the remote viewing exercises, they claimed that they were being blocked by external agents. I'm not sure exactly what that means, but they alluded to something to do with UFOs.
+Well, I find that very odd that that they did name it Stargate because this was something, of course that that the movie didn't come out until two years ago or a year and a half ago, and this was a project that was started back in the seventies. This remote viewing project, but essentially Stargate was the military, the DoD Department of Defense's version of what Mr. Dames has taken and is doing privately now, which is using psychics, natural psychics, and then training them to perform remote viewing. And originally, all the applications were of a military nature. However, while they were performing the remote viewing exercises, they claimed that they were being blocked by external agents. I'm not sure exactly what that means, but they alluded to something to do with UFOs.
 
 [01:30:37] Art Bell:  
 Oh, that was not mentioned by the major.
@@ -1164,7 +1164,7 @@ Yes, I just wanted to know what some of his qualifications were.
 Well, we went over that at the beginning of the hour. We-
 
 [01:53:00] Dr. Rod Lewis:  
-Yeah, and, and I'd be happy to review them. I I have a bachelor's degree in biology and chemistry. I have a master's degree in clinical psychology. I attended the University of Texas Dental School at San Antonio. Graduated 1983. Practiced to 1991. I'm a full-time journalist now. I'm a member of the Federation of American Scientists, the National Association of Science Writers, and investigative editors and reporters.
+Yeah, and, and I'd be happy to review them. I have a bachelor's degree in biology and chemistry. I have a master's degree in clinical psychology. I attended the University of Texas Dental School at San Antonio. Graduated 1983. Practiced to 1991. I'm a full-time journalist now. I'm a member of the Federation of American Scientists, the National Association of Science Writers, and investigative editors and reporters.
 
 [01:53:30] Art Bell:  
 That ought to do it. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello. Yeah,
@@ -1188,7 +1188,7 @@ Madison, Wisconsin.
 All right.
 
 [01:53:47] Caller 8:  
-What I'm wondering about is if alien beings or or out of the body entities are capable of getting into the picture. How do we know we're not being fed wrong information? And I'll get off.
+What I'm wondering about is if alien beings or out of the body entities are capable of getting into the picture. How do we know we're not being fed wrong information? And I'll get off.
 
 [01:53:59] Art Bell:  
 All right. Thank you. Sure. Good question. How do we know? How are we able to verify the validity of the information we get through these kinds of sources?
@@ -1704,13 +1704,13 @@ And we hear about things like the Talisman and these different phenomenon, Area 
 All right. That having been said, the one person who probably ought to know certainly alluded to the fact that he knows is Major Dames. Correct. What's he doing in California?
 
 [02:27:58] Dr. Rod Lewis:  
-Well, he he hasn't been there very long. He moved from Albuquerque, from what I understand, to California, and I believe he's in Beverly Hills someplace.
+Well, he hasn't been there very long. He moved from Albuquerque, from what I understand, to California, and I believe he's in Beverly Hills someplace.
 
 [02:28:07] Art Bell:  
 That's right.
 
 [02:28:08] Dr. Rod Lewis:  
-He has an office for SciTech. I can't say what his motivation is. Maybe he he believes that whatever is going to happen, he may have enough forewarning to take a quick vacation or perhaps his particular area might not be affected, or perhaps something else will happen where he will be be basically made immune to whatever is going on.
+He has an office for SciTech. I can't say what his motivation is. Maybe he believes that whatever is going to happen, he may have enough forewarning to take a quick vacation or perhaps his particular area might not be affected, or perhaps something else will happen where he will be be basically made immune to whatever is going on.
 
 [02:28:30] Art Bell:  
 What bothers me about what you've said, what the major has said, Gordon Michael Scallion, Standale-I could run through a whole litany, a whole list of people-is that all of you are saying roughly the same thing, coming at it from different directions: some scientific, some psychic, some pseudo science. But all of them seem to be-all of you seem to be delivering approximately the same message. Even the Hopi Indians,

@@ -40,7 +40,7 @@ I presume. I predicted before that Russia won't let us sleep peacefully. Anyway,
 Well, see, that's what Zyuganov is saying.
 
 [00:08:18] Luba Brezhneva:  
-Yes, and yes, and I was absolutely sure because of this before, this this event that is happening now in Russia, but because both sides had very strong intention to to receive this power.
+Yes, and yes, and I was absolutely sure because of this before, this this event that is happening now in Russia, but because both sides had very strong intention to receive this power.
 
 [00:08:38] Art Bell:  
 Yes.
@@ -67,7 +67,7 @@ So you think it's more likely that the forces that would like to take Yeltsin ou
 It can be, of course, because the right now you know money talks, and the people with money, rich people, wealthy people, are very powerful right now. As
 
 [00:13:20] Art Bell:  
-You know, I am going to Moscow in early August. I I am determined to to go, but it is well. let me just ask you: How bad is it?
+You know, I am going to Moscow in early August. I am determined to go, but it is well. let me just ask you: How bad is it?
 
 [00:13:36] Luba Brezhneva:  
 Is there in Russia?
@@ -253,7 +253,7 @@ Yes, its country is dying, and probably because of this, we can explain why some
 Yes,
 
 [00:30:47] Luba Brezhneva:  
-The people have the choice between hate and between fear. The people really hate the so-called democrats, and they are afraid of communists. They are in despair just right now. And you know the threat of return of a return of communist rule is still present, and it's possibly, it's absolutely possible that the communists will rise to power. Ironically, this threat was called by the so-called democrats through their failed policies. And I I hope that even Americans understand that perestroika and democracy are failed in Russia. And what is the worst that if the communists will rise to power, it seems to me that the Russian, the Russia, will will give up on the democracy for many many years.
+The people have the choice between hate and between fear. The people really hate the so-called democrats, and they are afraid of communists. They are in despair just right now. And you know the threat of return of a return of communist rule is still present, and it's possibly, it's absolutely possible that the communists will rise to power. Ironically, this threat was called by the so-called democrats through their failed policies. And I hope that even Americans understand that perestroika and democracy are failed in Russia. And what is the worst that if the communists will rise to power, it seems to me that the Russian, the Russia, will will give up on the democracy for many many years.
 
 [00:31:40] Art Bell:  
 Well, they must give up because if the communists come back, the only way communism ever did survive was to expand, to take other countries and to take wealth from other countries as it expanded. When it could no longer expand, that is when it collapsed.
@@ -319,7 +319,7 @@ Not all of them. I'm absolutely sure that they'll never, never will get rid of a
 Yes.
 
 [00:39:51] Luba Brezhneva:  
-And I remember how how was concerned about this the China, the government of my uncle and my uncle personally. And because of this, they they decided, they made a decision to to spend a lot of money, huge money, on this road rail railroad and sorry line.
+And I remember how how was concerned about this the China, the government of my uncle and my uncle personally. And because of this, they they decided, they made a decision to spend a lot of money, huge money, on this road rail railroad and sorry line.
 
 [00:40:14] Luba Brezhneva:  
 You remember? Yes.
@@ -471,13 +471,13 @@ I would like to be optimistic too, but you know, I'm really a pessimist. But the
 Yes.
 
 [00:52:02] Luba Brezhneva:  
-So and he didn't solve no one problem at all. He was sleeping. He you know it. He he looks like a Russian bear you know who got a prey and then he went to sleep for four years for all winter. Now he was waking up and he's trying to you know to solve some problems. Believe me, I found his behavior in the current election campaign downright. unethical because using his presidential power, he has grabbed control of the powerful news media, and he. It seems to me that he has not yet started acting like a human being and stopped acting like a communist.
+So and he didn't solve no one problem at all. He was sleeping. He you know it. He looks like a Russian bear you know who got a prey and then he went to sleep for four years for all winter. Now he was waking up and he's trying to you know to solve some problems. Believe me, I found his behavior in the current election campaign downright. unethical because using his presidential power, he has grabbed control of the powerful news media, and he. It seems to me that he has not yet started acting like a human being and stopped acting like a communist.
 
 [00:52:49] Caller 2 (Dmitri):  
 Well, as far as I know, most of Russian media supported Yeltsin without any pressure because they just did not want Zyuganov to get elected because if he would get elected, any free media in Russia would be over, and they certainly realized that Yeltsin was their only chance that the free market, free media in Russia would still exist after this election, and as far as his presidential campaign style is concerned, I mean that's perfectly Russian style. Americans have their own style, and Russians have their own. Don't you think so?
 
 [00:53:27] Luba Brezhneva:  
-Yes, I'm absolutely agree that any any country, you know, had its own way to build the democracy, but all of them finally got the same result. They are prosperous. Most of them are prosperous, but it seems to me that Russia didn't need to to imitate America, and probably it might be better to go its own course and according its own historical and psychological and economical background, and taken in into account the mentality of Russian people.
+Yes, I'm absolutely agree that any any country, you know, had its own way to build the democracy, but all of them finally got the same result. They are prosperous. Most of them are prosperous, but it seems to me that Russia didn't need to imitate America, and probably it might be better to go its own course and according its own historical and psychological and economical background, and taken in into account the mentality of Russian people.
 
 [00:54:10] Art Bell:  
 Yes, I understand, Luba, that for a long time anything American in Russia was very very much in demand and still is to some extent. But there is now beginning a rebellion against some things from the West. Is that true?
@@ -492,7 +492,7 @@ Well, maybe it's because they got everything too fast.
 Yes, more we cannot ignore the fact that it was American, particular that was urging Russia to adapt, for example, radical economic reforms too quickly, and the privatization, they and the denationalization carried out over the last three years have led to great deal of criminality, and you know, it it seems to me that Russia right now Russian people, most of Russian people, especially poor, average people-they don't trust America anymore.
 
 [00:56:18] Art Bell:  
-No, are they? You know, I'm going, as you know, to to Moscow. What advice would you give me? Going to Moscow.
+No, are they? You know, I'm going, as you know, to Moscow. What advice would you give me? Going to Moscow.
 
 [00:56:27] Luba Brezhneva:  
 Oh, please, please be careful. Don't trust people around you because a lot of criminal people will could try to get your passport, American passport, or money or whatever. And the situation there is really very dangerous. I mean, very very criminal. Be careful. I have a lot of examples when the American people came there and had a lot of problems.
@@ -687,7 +687,7 @@ No, I don't know. Nobody knows what will happen next. Next, what will happen? I.
 No, no, in July. In July. If Yeltsin wins in July, or if Zyuganov wins in July, the next government will not be able to govern.
 
 [01:07:58] Luba Brezhneva:  
-Not. Oh yeah, you're right. They won't be able to rule. First of all, don't forget that we don't know how will be the end of this fighting between the struggle between Yeltsin and Zyuganov. It seems to me that we can expect very very special situation there. Yeah, if you would like to to compare the this government that will help will will rise to power in July with Kerensky government, probably you are right. But Yeltsin, even right now, it seems to me that the government of Yeltsin isn't able to solve any problems at all. It's worse than Kerensky government.
+Not. Oh yeah, you're right. They won't be able to rule. First of all, don't forget that we don't know how will be the end of this fighting between the struggle between Yeltsin and Zyuganov. It seems to me that we can expect very very special situation there. Yeah, if you would like to compare the this government that will help will will rise to power in July with Kerensky government, probably you are right. But Yeltsin, even right now, it seems to me that the government of Yeltsin isn't able to solve any problems at all. It's worse than Kerensky government.
 
 [01:08:42] Art Bell:  
 All right, wildcard line. You're on the air with Luba Brezhnev. Good morning. Hello there.
@@ -806,7 +806,7 @@ Oh, yeah, that's for sure, and I know that we have in academia of of science we 
 Yes, many of the files are still coming out. As a matter of fact, he asked about the reburial of the czar. Is that that was going to happen, but now, maybe not, huh?
 
 [01:12:49] Luba Brezhneva:  
-What do you mean rebellion? I I don't understand what you mean.
+What do you mean rebellion? I don't understand what you mean.
 
 [01:12:53] Art Bell:  
 The czar that that was killed in Russia.
@@ -844,7 +844,7 @@ And I was wondering if it has ever been the agenda of Luba's uncle to somehow ge
 It's a good question, Luba. Did your uncle ever express a desire to get his hands on the oil riches of the Middle East.
 
 [01:14:16] Luba Brezhneva:  
-Never, I never heard it. I I know that my uncle, the generations from my uncle, have been through the terrible war, the World War Second. He had a very bad experience, and I know that he all his life he was against the war. And I never heard this. I don't know. I never heard that he wants to get. First of all, Russia is very rich. Russia has a lot of natural resources. We had a lot of gas and oil. We don't need any foreign gas and oil.
+Never, I never heard it. I know that my uncle, the generations from my uncle, have been through the terrible war, the World War Second. He had a very bad experience, and I know that he all his life he was against the war. And I never heard this. I don't know. I never heard that he wants to get. First of all, Russia is very rich. Russia has a lot of natural resources. We had a lot of gas and oil. We don't need any foreign gas and oil.
 
 [01:14:53] Art Bell:  
 In the past, though, it did not have the ability to efficiently take it from the ground. It did not have the equipment. It did not have the knowledge to take the oil from the ground. All right, east of the Rockies, you're on the air with Luba Brezhnev. Hello.
@@ -949,7 +949,7 @@ Have a lot of friends here. They really love me. They they give me a lot of supp
 And not so comfortable with the Yeltsin government.
 
 [01:20:32] Luba Brezhneva:  
-Oh no, no, I even don't want to shake their hands. You know, I had this, I had the opportunity to shake a hand to the colonel of the KGB. He came. He was so excited to to be introduced to me at the party, and I refused to shake his hand.
+Oh no, no, I even don't want to shake their hands. You know, I had this, I had the opportunity to shake a hand to the colonel of the KGB. He came. He was so excited to be introduced to me at the party, and I refused to shake his hand.
 
 [01:20:51] Art Bell:  
 All right, Luba, I want to thank you for being with us this morning. It was very very interesting, and as events come in Russia, we will call you again.
@@ -1027,7 +1027,7 @@ Yes, Brian. Good to have you.
 Yeah, good to be on. I just wanted to say that. Well, yeah, it's looking pretty pretty grim as far as well Bill Clinton goes. But I have a feeling that if he's if he's our next president again, he's going to invoke the wrath of God on this country. I just feel that.
 
 [01:40:28] Art Bell:  
-Well, I I don't know if I feel that. I think that the people that are going to invite the wrath of God upon this country are the people of this country.
+Well, I don't know if I feel that. I think that the people that are going to invite the wrath of God upon this country are the people of this country.
 
 [01:40:38] Caller 13 (Brian):  
 Yeah, that's true too. Especially when you got thirty million abortions a year.
@@ -1102,7 +1102,7 @@ Your answer-that's it. You're answering your own question. In your circles, you 
 Yeah, but but I'm talking about you know just random stops at the barber shop, at the convenience store. You know the people I run into there are cross section of society, and in general I would say that they're not impressed with either candidate, but they're definitely alerted to the fact that the that the Clinton and company cannot be trusted. I think if they were asked, they would say I would rather have a man who could be trusted. Now you know perhaps what we're pointing at here is the problem that people don't feel they can trust Dole either.
 
 [01:47:52] Art Bell:  
-Well, maybe that's right. Maybe they just don't want Dole. Maybe they think he's too old, not articulate. I I don't know what it is. I really don't. I'm at a loss. But I'm sorry. I do believe the polls.
+Well, maybe that's right. Maybe they just don't want Dole. Maybe they think he's too old, not articulate. I don't know what it is. I really don't. I'm at a loss. But I'm sorry. I do believe the polls.
 
 [01:48:04] Caller 14 (Mike):  
 Well, I appreciate getting my chance and have a good evening.
@@ -1153,7 +1153,7 @@ If that were to happen here, if if things were to get so bad that a lot of the A
 If you listen carefully to Luba Brezhnev in that interview, it's not really going to much matter how the election turns out because that country is split down the middle, and that is the prescription in the shape they're in for a civil war, and that's what's going to come.
 
 [01:53:49] Caller 16 (Nonpartisan Tim):  
-That's right, and the same thing would happen here. And I get so tired of people walking around saying that it will never happen here. It will never happen here. You just take a little bit of somebody's food or toys away, you know the American people are nothing but a bunch of grazing cattle, and and when it comes down to it, they would they would trade their freedom for comfort in a heartbeat.
+That's right, and the same thing would happen here. And I get so tired of people walking around saying that it will never happen here. It will never happen here. You just take a little bit of somebody's food or toys away, you know the American people are nothing but a bunch of grazing cattle, and when it comes down to it, they would they would trade their freedom for comfort in a heartbeat.
 
 [01:54:09] Art Bell:  
 Well, I suspect you're right. Thank you. And isn't that what they're doing? I mean, wasn't there a day when the American people would, for all the other scandals that are going on, and whatever may be in Mr. Clinton's past in Arkansas as governor, whatever, now there was a lot of you know what that went on down there, and for all his dalliances and whatever else we might talk about with respect to Clinton, that was nothing. You look at this FBI thing. Here they're already lying about where they got this list. That was evident yesterday. Even Biden was beside himself, as I as I illustrated to you with this comment earlier. This is frightening. I mean, this really is big government at its worst. This is 1984, in you know, few years later, and it's not even affecting the American people. If you believe the surveys, Clinton's on his way back up, 20 points or better. It's just, it's absolutely astounding. So, isn't that what they're doing? Trading freedom for what? For the comfort Clinton provides? For what? I I don't even understand it. Wildcard line, you're on the air. Hello.
@@ -1261,7 +1261,7 @@ Okay, well, I'll grant you that.
 And I'm not saying, look, I'm not saying that it may not change. I'm just saying that with the revelations over the last oh I don't know two or three weeks there was a dip in the president's popularity and it popped right back again.
 
 [02:00:53] Caller 19 (JD):  
-Right. Well, I agree. That's kind of disturbing. And anytime you have a poll that shows a, you know, 60% or 70% or whatever it is doesn't don't trust him, you know, and but 50 something percent will still vote for him. That is very disturbing. And I think, but I do think I'll stand by. I think that that the polls are flawed at this point. And I think maybe as we get a little closer, maybe more people will be inclined to participate. But I think at this point, I think you have so many people, and I think they're basically conservatives that are just not wanting to to opt into the into the poll.
+Right. Well, I agree. That's kind of disturbing. And anytime you have a poll that shows a, you know, 60% or 70% or whatever it is doesn't don't trust him, you know, and but 50 something percent will still vote for him. That is very disturbing. And I think, but I do think I'll stand by. I think that that the polls are flawed at this point. And I think maybe as we get a little closer, maybe more people will be inclined to participate. But I think at this point, I think you have so many people, and I think they're basically conservatives that are just not wanting to opt into the into the poll.
 
 [02:01:29] Art Bell:  
 Well, sir, I would say to you, if it feels better for you to believe that, I'm happy for you, and have a good night.
@@ -1273,7 +1273,7 @@ Okay, take care.
 I'm sorry. I do believe the polls. I believe they're accurate, roughly accurate. Oh, sure, polls have been wrong. They have been wrong, but generally they're not. And when you talk about the big Gallup series of polls, they're pretty close, and frankly, pretty representative. I know we all complain about the questions, or we might say, well, conservatives don't participate, but they have a very scientific way. You can write to Gallup, for example. It's like measurement of radio audiences. It's not always right, but it's close, and it's pretty much right. All right, it varies a little from survey to survey. I understand that because I'm in the business, as it does with you know with polls. Polls vary a little bit from poll to poll, but when you've got many of them showing roughly the same thing, then you can pretty well begin to figure out that hey, this is the way it is right now, and I think your time is then better spent trying to figure out why it is that way, why the American people, despite all of the incredible news, still support this president. How come?
 
 [02:03:29] Art Bell:  
-Good to be here. Glad to be telling you what I really think and not afraid to. Put another way, I think Bob Dole is like a guy who brings a knife to a gunfight. Not good. Clinton is a gunfighter, And he is a consummate politician. Can you deny that? I mean, he is so good at what he does, so good at what he does. And Bob Dole has decided he's going to take the high road, which apparently means-and to me, there really is no high road left in American politics. You've got to go for the juggler. And somebody's coming after you with a gun. You better have one. And Bill Clinton is a guy with a gun, the political gun, and not afraid to use it. And Bob Dole isn't that guy. The only thing that I would say-and the only-you know-I'm certainly not the only hope. But somebody's got to do it. I would be willing to do it. I would love to have Bob Dole on. I've made the invitation. The American people have got to get to know Bob Dole. In a way, they have not yet, and maybe that could be done on national radio. And it doesn't have to be me. Maybe Rush, somebody, has got to sit down with Bob Dole and drag the passion out of that man. And maybe it's nerves. Maybe it's that he is nervous in front of the major media. He doesn't do well. Maybe if he were sitting at home, relaxed, on a telephone, and somebody had an opportunity to bring the passion from him, if it's there, the vision from him for for America, because that's what the American people want to hear. Then maybe, maybe. But the way I see it and read it right now, there's no hope. I don't like having that feeling. I don't like feeling without hope. And I wish I didn't have to tell you I felt that way. Art, I heard Dole voted against only three of Clinton's judicial nominees. Some difference, huh? Arthur in San Francisco, looking forward to voting for Harry Browne. The other guy who has spoken the truth, not just Ross Perot. Well, it depends on your vision of the truth. Harry Browne certainly tells us what he believes. I've had Harry Browne on if he becomes the nominee of the party. As a matter of fact, I talked to the Harry Browne people earlier today. But I don't think Harry Browne is going to be our next president either. I'm not beyond going to a third party. Believe me, I'm not. If there was a candidate out there who would have a chance to win, I'd be there. Depending on who it was, I I could conceivably vote for a third party candidate. But there's nobody out there right now. I'm not in the business of wasting my vote. For all I've said and all my discouragement, I'm not going to waste my vote. And I'm sorry, Harry Browne, Libertarian supporters, that's a waste. He's not going to win. I will vote for Bob Dole. There's no question about it. I will vote for Bob Dole, but I know where my vote is going. And it's going to no good effect because I don't believe he will win. Isn't that terrible? But that's just an honest read for you as I stand back and I look at this from any angle. I'm sorry, that's the way I read it. West of the Rockies, you're on the air.
+Good to be here. Glad to be telling you what I really think and not afraid to. Put another way, I think Bob Dole is like a guy who brings a knife to a gunfight. Not good. Clinton is a gunfighter, And he is a consummate politician. Can you deny that? I mean, he is so good at what he does, so good at what he does. And Bob Dole has decided he's going to take the high road, which apparently means-and to me, there really is no high road left in American politics. You've got to go for the juggler. And somebody's coming after you with a gun. You better have one. And Bill Clinton is a guy with a gun, the political gun, and not afraid to use it. And Bob Dole isn't that guy. The only thing that I would say-and the only-you know-I'm certainly not the only hope. But somebody's got to do it. I would be willing to do it. I would love to have Bob Dole on. I've made the invitation. The American people have got to get to know Bob Dole. In a way, they have not yet, and maybe that could be done on national radio. And it doesn't have to be me. Maybe Rush, somebody, has got to sit down with Bob Dole and drag the passion out of that man. And maybe it's nerves. Maybe it's that he is nervous in front of the major media. He doesn't do well. Maybe if he were sitting at home, relaxed, on a telephone, and somebody had an opportunity to bring the passion from him, if it's there, the vision from him for for America, because that's what the American people want to hear. Then maybe, maybe. But the way I see it and read it right now, there's no hope. I don't like having that feeling. I don't like feeling without hope. And I wish I didn't have to tell you I felt that way. Art, I heard Dole voted against only three of Clinton's judicial nominees. Some difference, huh? Arthur in San Francisco, looking forward to voting for Harry Browne. The other guy who has spoken the truth, not just Ross Perot. Well, it depends on your vision of the truth. Harry Browne certainly tells us what he believes. I've had Harry Browne on if he becomes the nominee of the party. As a matter of fact, I talked to the Harry Browne people earlier today. But I don't think Harry Browne is going to be our next president either. I'm not beyond going to a third party. Believe me, I'm not. If there was a candidate out there who would have a chance to win, I'd be there. Depending on who it was, I could conceivably vote for a third party candidate. But there's nobody out there right now. I'm not in the business of wasting my vote. For all I've said and all my discouragement, I'm not going to waste my vote. And I'm sorry, Harry Browne, Libertarian supporters, that's a waste. He's not going to win. I will vote for Bob Dole. There's no question about it. I will vote for Bob Dole, but I know where my vote is going. And it's going to no good effect because I don't believe he will win. Isn't that terrible? But that's just an honest read for you as I stand back and I look at this from any angle. I'm sorry, that's the way I read it. West of the Rockies, you're on the air.
 
 [02:07:15] Caller 20:  
 All right. Yes. I agree with you about the third parties, but if the third parties would get up and get like really now, Clinton seems to be ahead. But if a third good third party can, because Dole won't do it, but if a good third party candidate would get in there and get into neighborhood watch groups and stuff. Show around the film of the Clinton Chronicles. Get out the book called Flick Willie One and Flick Willie Two. You don't need the Clinton Chronicles.
@@ -1394,7 +1394,7 @@ I believe Bill Cosby would be.
 Bill Cosby.
 
 [02:12:37] Caller 22 (Dick):  
-Yeah, I mean, he was he was a hospital corpsman in the Navy, who who served with the Marines during the Vietnam War. He's got a doctorate in psychology, so he's a learned man. And I mean, if I would vote for him because I I firmly believe that I am not racist at all. And if we were to put in a man like Bill Cosby, I mean, I think that bring a little humor to the White House.
+Yeah, I mean, he was he was a hospital corpsman in the Navy, who who served with the Marines during the Vietnam War. He's got a doctorate in psychology, so he's a learned man. And I mean, if I would vote for him because I firmly believe that I am not racist at all. And if we were to put in a man like Bill Cosby, I mean, I think that bring a little humor to the White House.
 
 [02:13:09] Caller 22 (Dick):  
 Well, sometimes maybe that's what is needed too. You know.
@@ -1543,7 +1543,7 @@ No, I think there's more hope. I think people are getting
 Mad. Oh, Barb! Oh, Barb! Sweet. You don't think so? No. No, I don't.
 
 [02:17:09] Caller 24 (Barb):  
-I think that's portrayed in the media, but if you talk to people on the streets, they don't seem to. I I don't run into that. Everybody's very concerned about the country, and they do want to make a correction.
+I think that's portrayed in the media, but if you talk to people on the streets, they don't seem to. I don't run into that. Everybody's very concerned about the country, and they do want to make a correction.
 
 [02:17:21] Art Bell:  
 Well, you've got. How do you account for the polls, Barb?
@@ -1618,7 +1618,7 @@ So I'm going to vote. I'm going to vote for Dole, but I'm honest when I tell you
 Well, then there's this debate. You vote for Dole because it's a vote against Clinton, but is your vote really for Dole?
 
 [02:19:22] Art Bell:  
-Well, let me examine that. Let me think about that, Barb. It's a fair question. No, I think that I could honestly say that my vote would be for Dole. In other words, I'm realistic. The candidates are going to be Clinton and Dole. I know what Clinton is, and I I know pretty much what Bob Dole is too. And no, I could vote for Bob Dole, as in voting for him, not against Clinton. I can do that. But again, as an honest observer, and I'm trying to be an honest observer. I don't think he can win. I'm sorry. And I'll get faxes and letters and oh art, you'll make it happen. Your defeatism, your observations will make it happen. No, no, it won't. And I even even if that is the case, and I don't believe it to be the case. I don't have that kind of power. I don't delude myself. I don't have that kind of power. I have an obligation to come on here and tell you what I really think, even if it is to me and probably to you. I'm sure depressing. If it changes, I'll let you know. I bet it doesn't. Wildcard line, you're on the air.
+Well, let me examine that. Let me think about that, Barb. It's a fair question. No, I think that I could honestly say that my vote would be for Dole. In other words, I'm realistic. The candidates are going to be Clinton and Dole. I know what Clinton is, and I know pretty much what Bob Dole is too. And no, I could vote for Bob Dole, as in voting for him, not against Clinton. I can do that. But again, as an honest observer, and I'm trying to be an honest observer. I don't think he can win. I'm sorry. And I'll get faxes and letters and oh art, you'll make it happen. Your defeatism, your observations will make it happen. No, no, it won't. And I even even if that is the case, and I don't believe it to be the case. I don't have that kind of power. I don't delude myself. I don't have that kind of power. I have an obligation to come on here and tell you what I really think, even if it is to me and probably to you. I'm sure depressing. If it changes, I'll let you know. I bet it doesn't. Wildcard line, you're on the air.
 
 [02:20:36] Caller 25:  
 Yeah, good morning. All right, I can hardly wait for Charlie or Doc Democrat to call you about, and you can swing that.
@@ -1727,7 +1727,7 @@ You know, well, they can keep ten paces behind you. You know, they're not going 
 But anyway, my main point was I had this strange feeling that the Republicans don't want to win this election somehow. I mean, you know, Bob Dole against this young, this this young guy. I don't know whether something to do with the new world order. They want him to win. Conspiracy between parties or something. I mean, I just have this just crazy feeling that they don't want to win, and I just can't put my finger on it.
 
 [02:30:48] Art Bell:  
-Well, I'm not sure I'd go that far. I think that what happened. I I appreciate your call. I think what happened is Bob Dole is a good man. Bob Dole is an honest man. Bob Dole is a patriot. Bob Dole, in in and for a lot of people, earned what he has now. He did. He's put a lot of very hardworking, faithful years into this country. He's not always done what people like. He's compromised. That was his job. And it was sort of a tenure, almost a tenure kind of deal. Pat Buchanan was not going to win; was not going to be the nominee. When it came down to Pat Buchanan and Bob Dole, as it did, I knew at that moment where it was going. I knew Pat wasn't going to win, couldn't win, and I knew Bob Dole was going to. And that's when my depression began to set in long ago. So it accounts for my lethargic attitude now about the elections. I guess that's the right word, lethargic. I'm just not excited. In years past, elections past, and I've gone through a lot of them now in talk radio. I managed to get excited. Maybe I will yet, but I sure am not right now. East of the Rockies, you're on the air. Hello. Yes.
+Well, I'm not sure I'd go that far. I think that what happened. I appreciate your call. I think what happened is Bob Dole is a good man. Bob Dole is an honest man. Bob Dole is a patriot. Bob Dole, in in and for a lot of people, earned what he has now. He did. He's put a lot of very hardworking, faithful years into this country. He's not always done what people like. He's compromised. That was his job. And it was sort of a tenure, almost a tenure kind of deal. Pat Buchanan was not going to win; was not going to be the nominee. When it came down to Pat Buchanan and Bob Dole, as it did, I knew at that moment where it was going. I knew Pat wasn't going to win, couldn't win, and I knew Bob Dole was going to. And that's when my depression began to set in long ago. So it accounts for my lethargic attitude now about the elections. I guess that's the right word, lethargic. I'm just not excited. In years past, elections past, and I've gone through a lot of them now in talk radio. I managed to get excited. Maybe I will yet, but I sure am not right now. East of the Rockies, you're on the air. Hello. Yes.
 
 [02:32:35] Caller 28:  
 Oh, I'm calling about you and Barb, your conversation.
@@ -1817,7 +1817,7 @@ The worst argument you can make about Bob Dole, why Bob Dole should become presi
 He's already said there'd be no litmus test. So what are you talking about?
 
 [02:34:38] Caller 29 (Doctor Democrat):  
-Well, people don't believe that he has no credibility when he he comes out and says that he's for a ban. He wants to use the Constitution to ban abortion. He has no credibility on that issue, so people are scared to death that he will get elected and you know appoint justices like Scalia or somebody. But let me tell you something. This FBI files.
+Well, people don't believe that he has no credibility when he comes out and says that he's for a ban. He wants to use the Constitution to ban abortion. He has no credibility on that issue, so people are scared to death that he will get elected and you know appoint justices like Scalia or somebody. But let me tell you something. This FBI files.
 
 [02:34:57] Art Bell:  
 Yes.

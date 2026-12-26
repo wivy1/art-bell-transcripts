@@ -3371,7 +3371,7 @@ Is this Larry Nichols?
 No.
 
 [03:14:34] Art Bell:  
-Oh no, it's not Larry Nichols. No, I I wouldn't have any reason to believe that, Larry. And since I've got you on the phone, where's the proof?
+Oh no, it's not Larry Nichols. No, I wouldn't have any reason to believe that, Larry. And since I've got you on the phone, where's the proof?
 
 [03:14:43] Caller 48:  
 Where's the proof?

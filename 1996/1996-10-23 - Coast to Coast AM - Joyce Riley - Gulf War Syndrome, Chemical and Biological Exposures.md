@@ -266,7 +266,7 @@ We're talking about men's lives. We're talking about their future. We're talking
 Right.
 
 [00:32:03] Joyce Riley:  
-So just so you take your suit off and your mask off, doesn't mean the biologicals have gone away. They're in the equipment. They're in your tents. They they were in the scud missiles, so they're exploded everywhere. They're in the sand, and we now know that the silica binds to the the biologicals bind to the silica in the sand for at least ten years. Ten years, and be up to forty years.
+So just so you take your suit off and your mask off, doesn't mean the biologicals have gone away. They're in the equipment. They're in your tents. They they were in the scud missiles, so they're exploded everywhere. They're in the sand, and we now know that the silica binds to the biologicals bind to the silica in the sand for at least ten years. Ten years, and be up to forty years.
 
 [00:32:28] Art Bell:  
 Really?
@@ -356,7 +356,7 @@ I, at this point, of everything that I have said to you thus far tonight, I am 1
 Well, the world saw what Saddam Hussein did to the Kurds. He gasped. We saw the bodies. It was a big, big story, and then it just sort of went away. But to me, that clearly demonstrates capability and intent and intent and willingness to use those kinds of weapons. I mean, obviously he did it. He would do it again. He was facing the big war, so I always thought he would have used those weapons, and I was surprised at the time that a lot of what came down in Israel, a lot of what came down over the heads of RGI's, didn't. We didn't get any news of biologicals or chemicals, not at all. Not when the war was going on.
 
 [00:42:26] Joyce Riley:  
-No, we didn't. And you know, the sad part is that there has been evidence since 1991 that chemicals were used back into February. I have you in, or I have. I'm sorry, documents that are the NBC logs. Now, I want to go back to to focus on these NBC logs because they are so critical.
+No, we didn't. And you know, the sad part is that there has been evidence since 1991 that chemicals were used back into February. I have you in, or I have. I'm sorry, documents that are the NBC logs. Now, I want to go back to focus on these NBC logs because they are so critical.
 
 [00:42:46] Art Bell:  
 Sure. Well, of course.
@@ -806,7 +806,7 @@ I'm afraid the unfortunate answer is yes. For whatever reason, we are finding a 
 No, no, not not not yet.
 
 [01:20:15] Joyce Riley:  
-That's one thing we're finding among the the females. At least about 50% of them. But yes, the swollen painful joints. Yes, that definitely is a symptom of the stasis.
+That's one thing we're finding among the females. At least about 50% of them. But yes, the swollen painful joints. Yes, that definitely is a symptom of the stasis.
 
 [01:20:25] Art Bell:  
 All right, Joyce. I hate to bring this up, but I keep seeing these parallels to AIDS to the HIV virus because it's now thought that people can carry the HIV virus, infecting others, and yet not come down with AIDS themselves.
@@ -926,7 +926,7 @@ It was a nerve agent. And when we couldn't go in and get our guys on the ground 
 Yes, I have. Yes, I have.
 
 [01:26:25] Caller 5 (Fred):  
-Well, we would go in there, dust an area, land, pick up our people, and walk casually walk around and just shoot the the bad guys in the head.
+Well, we would go in there, dust an area, land, pick up our people, and walk casually walk around and just shoot the bad guys in the head.
 
 [01:26:38] Art Bell:  
 And nerve agent.
@@ -944,7 +944,7 @@ Oh yeah,
 You're aware of this, Joyce?
 
 [01:26:57] Joyce Riley:  
-Yes. Yeah, there's so many violations of the Geneva Convention. It's time that it stop. You know our troops have been used as guinea pigs. What this man is talking about is so tragic because his whole life has been affected by this. Not just Agent Orange, but whatever else. I mean there is an unbelievable document that has come out from the government that I would encourage your listeners to get. Senate Report 103-97, in which they state the following: Hundreds of thousands of our military have been experimented upon without their knowledge. It goes into not only this, but Operation White Coat, which was the experimentation on Seventh Day Adventists. That's in the document. It's about a 40 page document. You can get it from your senator. You know this is just one thing he's talking about. The the peripheral neuropathy, but my God, what are we doing to mankind by this? That's what we need to look at.
+Yes. Yeah, there's so many violations of the Geneva Convention. It's time that it stop. You know our troops have been used as guinea pigs. What this man is talking about is so tragic because his whole life has been affected by this. Not just Agent Orange, but whatever else. I mean there is an unbelievable document that has come out from the government that I would encourage your listeners to get. Senate Report 103-97, in which they state the following: Hundreds of thousands of our military have been experimented upon without their knowledge. It goes into not only this, but Operation White Coat, which was the experimentation on Seventh Day Adventists. That's in the document. It's about a 40 page document. You can get it from your senator. You know this is just one thing he's talking about. The peripheral neuropathy, but my God, what are we doing to mankind by this? That's what we need to look at.
 
 [01:27:52] Art Bell:  
 I don't know. It's suicidal. I don't understand any of it. If we created this and we sold it and we knew it was going to be used and we allowed our troops to be exposed, then we are in essence committing suicide. It just doesn't make
@@ -962,7 +962,7 @@ Hi, my name is Emily. I'm calling from Salt Lake City.
 Hello, Emily.
 
 [01:28:43] Caller 6 (Emily):  
-Hi, I would like to discuss with Joyce. I have an acquaintance who was a nurse in the in the the war, and her job was basically to administer vaccinations to soldiers.
+Hi, I would like to discuss with Joyce. I have an acquaintance who was a nurse in the in the war, and her job was basically to administer vaccinations to soldiers.
 
 [01:28:56] Art Bell:  
 Oh yes.
@@ -1097,7 +1097,7 @@ Will hold it. One thing at a time. Okay,
 Joyce.
 
 [01:39:03] Joyce Riley:  
-Yes, I have, and probably, and you know, we have to to realize that people have different immune systems, and we're different, and we're exposed to probably different types of things at different times. Also, if you ever received any course of antibiotics for for the flu or whatever from '91 on, that may have helped you. So, I really can't answer, and I don't know. Just thank God, not everybody is ill with this disease, but unfortunately. And by the way, which unit were you attached to?
+Yes, I have, and probably, and you know, we have to realize that people have different immune systems, and we're different, and we're exposed to probably different types of things at different times. Also, if you ever received any course of antibiotics for for the flu or whatever from '91 on, that may have helped you. So, I really can't answer, and I don't know. Just thank God, not everybody is ill with this disease, but unfortunately. And by the way, which unit were you attached to?
 
 [01:39:29] Caller 8 (Peter):  
 I was part of Special Ops.
@@ -1199,7 +1199,7 @@ Hi, this is Joel from Minneapolis, Minnesota.
 Yes, sir.
 
 [01:41:40] Caller 10 (Joel):  
-I just have a couple of questions. She seemed, or she claimed that we engineered this bacteria, and then we sold it to to Hussein. And I just have a comment. I'm a pre med student, and right now I've got a microbiology class and one of the things that we're going over right now is how it's pretty easy to genetically engineer different types of bacteria using the just basics. You know, Bacillus, Staph, you know, Strept, and then you know, E. coli is like a lab rat that we work on everything. And we've even engineered E. coli to produce human insulin. And he said that our professor told us that that they've got grad students now who at the university who will who will make these things on their own, or not on their own, but they'd know how to make them. And what I'm wondering is if you know, and they can get get the raw products from the same you know from a company. And I'm wondering, couldn't Hussein have just made it himself, and
+I just have a couple of questions. She seemed, or she claimed that we engineered this bacteria, and then we sold it to Hussein. And I just have a comment. I'm a pre med student, and right now I've got a microbiology class and one of the things that we're going over right now is how it's pretty easy to genetically engineer different types of bacteria using the just basics. You know, Bacillus, Staph, you know, Strept, and then you know, E. coli is like a lab rat that we work on everything. And we've even engineered E. coli to produce human insulin. And he said that our professor told us that that they've got grad students now who at the university who will who will make these things on their own, or not on their own, but they'd know how to make them. And what I'm wondering is if you know, and they can get get the raw products from the same you know from a company. And I'm wondering, couldn't Hussein have just made it himself, and
 
 [01:42:45] Art Bell:  
 Reasonable question. Yeah, sure, it's a reasonable question. We know he was trying to Joyce.
@@ -1367,7 +1367,7 @@ And the voicemail, which is presently full, and it's going to be completely out 
 Okay, and let me give out a one eight hundred number if you want to order the video with a one eight hundred number two zero one seven eight nine two. That's 1-800-201-7892 to get the video or the document package. The document package is about 100 pages, and we ask for a $10 donation, and that's the document that I have been telling you about. The support, the information that I'm giving you. Okay,
 
 [01:54:34] Art Bell:  
-And you've got all the the things you've been talking about this morning, the the bill numbers, and do you also include evidence like the lot numbers of that stuff that went to
+And you've got all the things you've been talking about this morning, the the bill numbers, and do you also include evidence like the lot numbers of that stuff that went to
 
 [01:54:46] Joyce Riley:  
 Saddam. Yes, I do.

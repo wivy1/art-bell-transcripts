@@ -612,7 +612,7 @@ We think it was placed on Earth by our progenitors, by the human, the progenitor
 Well, yeah, exactly. It's exactly the same thing, then, because most of the heavy weight theoretical physicists and people like that, the Michio Kaku's of the world, they think the the most practical way to make contact, as it were, would be beacons that would be left in places like, say, on Jupiter or right here on Earth. Some kind of something that would be left and discovered when the civilization thought to be budding at the time reached the the point technologically where they could and would discover it and or get get to it. So it's commonly thought to be the way contact might occur.
 
 [00:54:16] Edward A. Dames:  
-It seems to be something like that. Although we believe, of course, we're biased in in our work, especially Matrix Intelligence Agency team is is biased. We believe that that remote viewing, this kind of mind tool, and that's all it is a mind tool was the is the required was the required method to be able to discern what this is and and to find it. That we had to reach a point where, well, for instance, I think it's easy for you to see that if I had never seen you before in person, and and and I see you, I might I might immediately because of my cultural conditioning and biological programming draw assumptions about what kind of a person you are, right? And I think that if we use if I remote view you, remote viewing is direct knowledge by going to your deep mind, which I would not do because it's not ethical. Just because one has a specialized skill, I don't think gives one the the right to be able to employ it. But if we did, we would see who you what you what kind of character you you really possess and know much more about you.
+It seems to be something like that. Although we believe, of course, we're biased in in our work, especially Matrix Intelligence Agency team is is biased. We believe that that remote viewing, this kind of mind tool, and that's all it is a mind tool was the is the required was the required method to be able to discern what this is and to find it. That we had to reach a point where, well, for instance, I think it's easy for you to see that if I had never seen you before in person, and and and I see you, I might I might immediately because of my cultural conditioning and biological programming draw assumptions about what kind of a person you are, right? And I think that if we use if I remote view you, remote viewing is direct knowledge by going to your deep mind, which I would not do because it's not ethical. Just because one has a specialized skill, I don't think gives one the the right to be able to employ it. But if we did, we would see who you what you what kind of character you you really possess and know much more about you.
 
 [00:55:33] Art Bell:  
 Yeah.
@@ -762,7 +762,7 @@ Well, craft. I used the term craft loosely. Right now, we can call the craft for
 So it was picked up by something.
 
 [01:04:45] Edward A. Dames:  
-Yes, it was picked up by something not belonging to us down here and went into a space in a chamber. We stepped in a chamber where it was being desanguinated. Blood was drained off, like it would if it were in space or or under any partial pressure. The heart was still beating, and then it was opened up and ripped apart, just like you would in a butcher shop, and dropped back down.
+Yes, it was picked up by something not belonging to us down here and went into a space in a chamber. We stepped in a chamber where it was being desanguinated. Blood was drained off, like it would if it were in space or under any partial pressure. The heart was still beating, and then it was opened up and ripped apart, just like you would in a butcher shop, and dropped back down.
 
 [01:05:07] Art Bell:  
 Yeah.
@@ -864,7 +864,7 @@ No, it's simply to demonstrate. It's show us butchery. To to the idea that we ar
 Oh well, that's not good at all, Ed. Just to show us that we are butchers. Yeah. Oh, that's not that's not good.
 
 [01:08:45] Edward A. Dames:  
-Colm talked about another instance, and and in fact, that's on the National Institute for Discovery Science website. You can see an eyeball one on another case, and the eyeball of the cow has been removed and is looking back at butchered animals,
+Colm talked about another instance, and in fact, that's on the National Institute for Discovery Science website. You can see an eyeball one on another case, and the eyeball of the cow has been removed and is looking back at butchered animals,
 
 [01:09:01] Art Bell:  
 That is correct. Yeah.
@@ -948,7 +948,7 @@ This next pass will be one of those times, and that's why biblical prophets 2,50
 Saying you're saying the city off the coast of Cuba was once obviously above water, and the last pass or one of the passes put it down there.
 
 [01:16:41] Edward A. Dames:  
-That's correct. That's what we're saying. That is what that gravity, this passing space body, the gravitation, the gravitational effect of this this body past this tenth planet, if if if you will, passing in the inner solar system, caused the Earth to not just precess but but wobble and wobbled so badly that it inundated vast tracts of land and and changed the geography tremendously. And in our lifetime, you and I will see this.
+That's correct. That's what we're saying. That is what that gravity, this passing space body, the gravitation, the gravitational effect of this this body past this tenth planet, if if if you will, passing in the inner solar system, caused the Earth to not just precess but but wobble and wobbled so badly that it inundated vast tracts of land and changed the geography tremendously. And in our lifetime, you and I will see this.
 
 [01:17:13] Art Bell:  
 Now I know timelines are the most difficult thing for remote viewers to nail down, but in this case, timeline would be really important. Do you have any help there?
@@ -2015,7 +2015,7 @@ I, I, I don't know. We'd have to actually look at that disease origin and not th
 Mm-hmm. A lot of people don't understand, Ed, that you're not a psychic and you're not prepared to sit here and give answers to questions that people raise that you have not done specific projects on.
 
 [02:33:11] Edward A. Dames:  
-Yeah, we have we. This is a a knowledge collect an information collection skill. We're better than the best natural psychics on the planet, especially when we're used in concert. We had to be to support military operations, but but we're not psychics.
+Yeah, we have we. This is a a knowledge collect an information collection skill. We're better than the best natural psychics on the planet, especially when we're used in concert. We had to be to support military operations, but we're not psychics.
 
 [02:33:28] Art Bell:  
 In the sense that you can sit here and answer off the wall questions without actually putting people to work on a day. It's important people understand that.

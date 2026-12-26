@@ -292,7 +292,7 @@ Peter, you want that's right. Actually, as I think back to it, the first call we
 Well, there's. you never say never. They're not supposed to be up there. We all have secret clearances, and you know we're supposed to be able to keep that kind of stuff secret. They're supposed to. I mean, if they're up there, we're supposed to know about it, especially at those altitudes where the airliners are at.
 
 [00:24:19] Art Bell:  
-Are you allowed, Joe, to to know how to identify them, or simply that they are going to be in the area? I don't want to ask you anything classified, but obviously they probably don't run with transponders if they're over there.
+Are you allowed, Joe, to know how to identify them, or simply that they are going to be in the area? I don't want to ask you anything classified, but obviously they probably don't run with transponders if they're over there.
 
 [00:24:35] Joe:  
 If they're up there, they should have a transponder, or in some sort of large warning area, or you know a military operating area, and then they we can just miss the area, and they can do what they want inside the area.
@@ -657,7 +657,7 @@ So nice, as a matter of fact. Loaded with all kinds of goodies.
 In that, in in what we just heard, Captain, you said at altitude, but you didn't say what altitude. What altitude, roughly, were you at?
 
 [00:46:10] Captain Carl:  
-We were at 37,000 feet that night, and the three lights that we saw appear to be at least at our altitude and perhaps higher. It's very difficult to tell even where the tops of storms are at altitude, and storms are any distance from you, because of the curvature of the Earth and the speeds we fly, it's sometimes difficult to estimate whether or not you'll clear the top of a storm at altitude. So it's even more difficult to to estimate altitude at night, certainly.
+We were at 37,000 feet that night, and the three lights that we saw appear to be at least at our altitude and perhaps higher. It's very difficult to tell even where the tops of storms are at altitude, and storms are any distance from you, because of the curvature of the Earth and the speeds we fly, it's sometimes difficult to estimate whether or not you'll clear the top of a storm at altitude. So it's even more difficult to estimate altitude at night, certainly.
 
 [00:46:49] Art Bell:  
 Sure. Are you convinced, Captain, that what you saw were three separate aircraft, or is it possible you were seeing one craft of some type?
@@ -777,7 +777,7 @@ Is there any way that either one or both of you can estimate the speed of this o
 No, I don't think so. It's difficult to tell speeds. It's virtually impossible for us to tell speeds of other objects or other airplanes.
 
 [00:53:55] Jose:  
-That's true. It is tough to to tell how fast other guys are going. Personally, I was going about 0.8. A
+That's true. It is tough to tell how fast other guys are going. Personally, I was going about 0.8. A
 
 [00:54:05] Art Bell:  
 0.8 Mach.
@@ -1307,7 +1307,7 @@ Full report, along with our diagrams and descriptions, is is available on our we
 And that is, by the way, the most conventionally bought explanation for what happened. So, okay, that was flight 800. Now this one.
 
 [01:41:49] Edward A. Dames:  
-Now this one. So the way we, the way as as technical reporters, the way that we attack the problem is to simply look for this pattern of information, cause and effect. We know what the effect the the effect is. The effect is a crash, a crashed aircraft, and we're looking for the cause. And those two patterns of information are directly linked in the in the collective unconscious. So it's an easily searchable term, and it doesn't take a lot of skill to to ferret out the answer. So EgyptAir Flight 990 crash, we and we're looking for the cause of that crash. That's how we search this. After about 45 minutes of work, we have an answer. The answer is that there was a very violent altercation in the cockpit. Art, one of the crew members, or it could have been a flight attendant. It was not a passenger. Attacked the pilot from behind. there was a very violent altercation that followed. Members of the crew tried to hold down a single individual, but the individual got up again and started and essentially went postal in the cockpit. That is why, when the cockpit voice recorder is is retrieved,
+Now this one. So the way we, the way as as technical reporters, the way that we attack the problem is to simply look for this pattern of information, cause and effect. We know what the effect the the effect is. The effect is a crash, a crashed aircraft, and we're looking for the cause. And those two patterns of information are directly linked in the in the collective unconscious. So it's an easily searchable term, and it doesn't take a lot of skill to ferret out the answer. So EgyptAir Flight 990 crash, we and we're looking for the cause of that crash. That's how we search this. After about 45 minutes of work, we have an answer. The answer is that there was a very violent altercation in the cockpit. Art, one of the crew members, or it could have been a flight attendant. It was not a passenger. Attacked the pilot from behind. there was a very violent altercation that followed. Members of the crew tried to hold down a single individual, but the individual got up again and started and essentially went postal in the cockpit. That is why, when the cockpit voice recorder is is retrieved,
 
 [01:43:04] Art Bell:  
 Wow,
@@ -1339,7 +1339,7 @@ It was a male that attacked the pilot from behind. Yes, either either a crew mem
 Wow, I don't know what to say to that. That's
 
 [01:44:39] Edward A. Dames:  
-Well, it will come out. I'm pretty sure they've got a lock on the cockpit voice recorders. If they retrieve that, it's going to have to come out. And the reason that it would have to come out is because simply to to better screen crew members in the future for stability, you know, emotional mental stability. I think that even something like that would have to occur. We do that in our armed forces when in submarine crews, for instance. I know we do. The same criteria should be applied.
+Well, it will come out. I'm pretty sure they've got a lock on the cockpit voice recorders. If they retrieve that, it's going to have to come out. And the reason that it would have to come out is because simply to better screen crew members in the future for stability, you know, emotional mental stability. I think that even something like that would have to occur. We do that in our armed forces when in submarine crews, for instance. I know we do. The same criteria should be applied.
 
 [01:45:11] Art Bell:  
 You never you never fail to blow me away. Every time you're on this program, I think you're going one place and you go someplace altogether different.
@@ -1351,7 +1351,7 @@ Well, it's just direct knowledge. We all have these conspiracy theories, and we 
 Well, I know that certainly in all the early years you worked with real nuts and bolt stuff. I mean, remote viewing can be called nuts and bolts; it really can't. But I mean, looking for gas canisters or looking for biological development areas or that sort of thing for our government. And now, at some point there, you began to see anomalous phenomena, various sorts of anomalous phenomena, which began leaking into the information retrieval. That actually began even during the military aspect of what you did, and certainly has followed on and even gone a lot further. I think with SciTech and when was it that began to happen? And how how did you handle that?
 
 [01:46:38] Edward A. Dames:  
-Well, I think you're referring to to the UFO problem. Well,
+Well, I think you're referring to the UFO problem. Well,
 
 [01:46:41] Art Bell:  
 Maybe not just that.
@@ -1634,7 +1634,7 @@ It appears to me from my research on myself, using technical remote viewing as a
 Yes.
 
 [02:10:12] Edward A. Dames:  
-Looking inside at all those shadowy pockets and things like that. Yes. It's a it's in terms of epistemology, the science of knowledge. This is a revelatory tool. It's knowledge by revelation. It it gets you to a point where where you can self realize. You can become self self-realized. You have knowledge of who you are, but that doesn't equal self-actualization because you have to act and choose on that knowledge. You may see true using that remote viewing, but you still have to act, make a choice, and act, and to get you to a new state of being in terms of any destiny potential. So I looked at those things, and I also wanted the perspective instead of looking from this point in my life outward along a timeline to the right, say by convention. I wanted to walk that line all the way to my own physical death, and then look back and have that perspective too to see what it was all about, and what I might have changed. What I and in in terms of a standard, standard being whatever created me or the control system that put me here, however you wish to to call it. What what wasn't what was most important to guide me? If I had it to do over again, what would I have done differently? Which means, what would I do differently now?
+Looking inside at all those shadowy pockets and things like that. Yes. It's a it's in terms of epistemology, the science of knowledge. This is a revelatory tool. It's knowledge by revelation. It it gets you to a point where where you can self realize. You can become self self-realized. You have knowledge of who you are, but that doesn't equal self-actualization because you have to act and choose on that knowledge. You may see true using that remote viewing, but you still have to act, make a choice, and act, and to get you to a new state of being in terms of any destiny potential. So I looked at those things, and I also wanted the perspective instead of looking from this point in my life outward along a timeline to the right, say by convention. I wanted to walk that line all the way to my own physical death, and then look back and have that perspective too to see what it was all about, and what I might have changed. What I and in in terms of a standard, standard being whatever created me or the control system that put me here, however you wish to call it. What what wasn't what was most important to guide me? If I had it to do over again, what would I have done differently? Which means, what would I do differently now?
 
 [02:11:37] Art Bell:  
 Depending on what you believe, you may do it over again.
@@ -1668,13 +1668,13 @@ No.
 What?
 
 [02:12:19] Edward A. Dames:  
-No, no. I I just wanted to to to allegorically stand at that point and look back in time at my life.
+No, no. I I just wanted to allegorically stand at that point and look back in time at my life.
 
 [02:12:27] Art Bell:  
 Yes.
 
 [02:12:27] Edward A. Dames:  
-To to to discern what what will be my regrets, for instance. Obviously, at this point, I could only have regrets for let's at the age fifty, fifty years old now.
+To discern what what will be my regrets, for instance. Obviously, at this point, I could only have regrets for let's at the age fifty, fifty years old now.
 
 [02:12:38] Art Bell:  
 Right.
@@ -1805,7 +1805,7 @@ No, it requires dedication and commitment to master the intermediate skills, ski
 With 12,000 people now, Ed, remote viewing. Have you at any point noticed any sort of sea change in what you're able to do or what you encounter as a result of that many people being out there?
 
 [02:23:21] Edward A. Dames:  
-The only thing I've noticed, and and I expected to see, was that there are a lot of people who are far better than I am as the coach, as the principal instructor, in terms of the skill itself, not necessarily teaching it, but in terms of performance, because you have such a large pool of talent, raw talent.
+The only thing I've noticed, and I expected to see, was that there are a lot of people who are far better than I am as the coach, as the principal instructor, in terms of the skill itself, not necessarily teaching it, but in terms of performance, because you have such a large pool of talent, raw talent.
 
 [02:23:41] Art Bell:  
 So then there are there's quite a number of people who have taken those tapes and
@@ -1856,7 +1856,7 @@ I think he'll be very happy. Yes, we look at we we seem to be bored in America. 
 We're about to get kicked.
 
 [02:26:20] Edward A. Dames:  
-Yeah, we look around and the globe, and you've got a lot of suffering. Mother Nature is is doing its best to crush a lot of populations right now. We've been fairly fortunate, but but I think there's something knocking on our door. Post haste here in America.
+Yeah, we look around and the globe, and you've got a lot of suffering. Mother Nature is is doing its best to crush a lot of populations right now. We've been fairly fortunate, but I think there's something knocking on our door. Post haste here in America.
 
 [02:26:41] Art Bell:  
 You have talked about something called the kill shot from the sun.
@@ -2030,7 +2030,7 @@ We were actually at one point. There was a. You know how you buzz someone with a
 Well, you remember you and I were discussing the ranch that Nids sponsors and what it would take to get one to land, and you remember you mentioned a mother and a child.
 
 [02:37:35] Edward A. Dames:  
-As the years went by, we began to to realize that we we were being dealt with like not only as children but almost monkeys, as a very primitive race. And so, using technical remote viewing, we could get behind the agendas of these visitors. Let's call them.
+As the years went by, we began to realize that we we were being dealt with like not only as children but almost monkeys, as a very primitive race. And so, using technical remote viewing, we could get behind the agendas of these visitors. Let's call them.
 
 [02:37:52] Art Bell:  
 But you said a mother and an infant. The love between them would bring this contact about. That's the essence of what you said.
@@ -2323,7 +2323,7 @@ Claviceps purpurea.
 Yep.
 
 [03:05:58] Edward A. Dames:  
-The the holy fungus. It's one of the 32 species of ergot. Ergot is a LSD is a derivative of ergot. But that this fungus has now popped up in Texas and is very quietly being monitored.
+The holy fungus. It's one of the 32 species of ergot. Ergot is a LSD is a derivative of ergot. But that this fungus has now popped up in Texas and is very quietly being monitored.
 
 [03:06:13] Art Bell:  
 I think I even heard that. All right, a wild card line. You're on the air with Major Ed Dames. Hi.
@@ -2568,7 +2568,7 @@ I am not sure. There's no water on the islands anymore. In order to get it, the 
 Well, Ed, we've done it again. It's the end of the program and
 
 [03:18:01] Edward A. Dames:  
-Art. I've been honored to be a guest for the last three years. Your friendship and your hospitality and your support, I truly treasure. I look forward to talking to you in the next millennium. I won't see you until then. You have an open invitation to to visit us here in Maui. Wai a lot of good aloha.
+Art. I've been honored to be a guest for the last three years. Your friendship and your hospitality and your support, I truly treasure. I look forward to talking to you in the next millennium. I won't see you until then. You have an open invitation to visit us here in Maui. Wai a lot of good aloha.
 
 [03:18:24] Art Bell:  
 Nighttime we want. Good night.

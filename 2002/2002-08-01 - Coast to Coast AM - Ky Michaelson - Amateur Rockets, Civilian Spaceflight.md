@@ -333,7 +333,7 @@ Well, wouldn't it be the damnedest thing if because we shoot and chase UFOs, sho
 But that's exactly right, and we're pretty much ahead of everybody else in UFO investigation. Field since World War II, we've been documenting with the Foo Fighters and you know the so-called Gremlins.
 
 [00:35:43] Art Bell:  
-Yeah, I know, but you you just think about it for a second. Imagine a headline. I don't know how it would read. Bangladesh dictates terms to world. Maybe something like that. Bangladesh takes over world. You know, gets welcomes technology that the U.S. would not allow anywhere near its shores without a threat of terminal bodily harm, and so they go to Bangladesh or something, and that's that's it for us. East of the Rockies, you're on the air. Hello. Hello. Yes. Hello.
+Yeah, I know, but you you just think about it for a second. Imagine a headline. I don't know how it would read. Bangladesh dictates terms to world. Maybe something like that. Bangladesh takes over world. You know, gets welcomes technology that the U.S. would not allow anywhere near its shores without a threat of terminal bodily harm, and so they go to Bangladesh or something, and that's it for us. East of the Rockies, you're on the air. Hello. Hello. Yes. Hello.
 
 [00:36:20] Caller 3:  
 Yes. You know, I'm really concerned about this. I say railing about against Iraq, and I think that people have got to start using their own head because the Democrats, the Republicans, and the corporate media, which interlocks with the military-industrial corporations in this country, always bipartisanly support wars, interventions that cause deaths of millions of people abroad and hundreds and thousands of Americans.
@@ -503,7 +503,7 @@ Downhill and pedaling. And then so then then at some great rate of speed, you yo
 My mom bought me a or I got a chemistry set from Santa Claus, and that started the whole deal. And I eventually learned how to make black powder.
 
 [00:52:10] Art Bell:  
-You know, I thought *October Sky* was maybe one of the best movies I've ever seen in in my life. I mean, it was really just a superb, superb, inspiring movie. God, it was a great movie, and and you really built the rockets.
+You know, I thought *October Sky* was maybe one of the best movies I've ever seen in in my life. I mean, it was really just a superb, superb, inspiring movie. God, it was a great movie, and you really built the rockets.
 
 [00:52:24] Ky Michaelson:  
 Yeah, Homer Hickam-that was his life story, and well, a number of the Rocket Boys. But yeah, I built the Miss Riley and some of the other smaller rockets for that. As a matter of fact, I I have some of the original rockets right here.
@@ -1080,7 +1080,7 @@ It was hanging over the side, and the wind itself had snapped up on top. It came
 And what did Dar have to say about all this? I mean, after?
 
 [01:19:42] Ky Michaelson:  
-Well, you got to realize that he just. Cathy Lee Crosby said to him right after he did the stunt. He says, " Well, what do you think was different? What do you think how how was?" He says, " I thought I was going to die." You know, because he really thought he was going to die. That, for if I can tell you a little bit about that, that night before the the jump, I went up to his room and I said, " Dar, says, how do you feel about the stunt?" He says, " Guy, I don't know." And so I said, " I tell you, because he was my best friend at the time, and I told him, I says, Dar, I'll tell you what, I'll go up there tonight and shove the equipment over the side of the building, and he said, " You do that for me." I said, " You're my buddy." I said, " It's not worth it," and he says, " Well, I'll think about it." So the next morning, we met down at six o'clock in the morning to rig the harness up, and nobody in the whole team said nothing. It was very, very quiet, and we put the harness on them and balanced them up. We went up this elevator, and when we were taking them up the elevator, I actually felt like I was taking somebody to his death and death roll.
+Well, you got to realize that he just. Cathy Lee Crosby said to him right after he did the stunt. He says, " Well, what do you think was different? What do you think how how was?" He says, " I thought I was going to die." You know, because he really thought he was going to die. That, for if I can tell you a little bit about that, that night before the jump, I went up to his room and I said, " Dar, says, how do you feel about the stunt?" He says, " Guy, I don't know." And so I said, " I tell you, because he was my best friend at the time, and I told him, I says, Dar, I'll tell you what, I'll go up there tonight and shove the equipment over the side of the building, and he said, " You do that for me." I said, " You're my buddy." I said, " It's not worth it," and he says, " Well, I'll think about it." So the next morning, we met down at six o'clock in the morning to rig the harness up, and nobody in the whole team said nothing. It was very, very quiet, and we put the harness on them and balanced them up. We went up this elevator, and when we were taking them up the elevator, I actually felt like I was taking somebody to his death and death roll.
 
 [01:20:39] Art Bell:  
 So it's like it sounds like the crew thought he was going to die too.

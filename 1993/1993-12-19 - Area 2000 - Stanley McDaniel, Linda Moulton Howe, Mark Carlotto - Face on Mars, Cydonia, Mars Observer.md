@@ -811,7 +811,7 @@ Well, I'm not a great believer in conspiracies, but it sure does look like NASA 
 But one has to ask, and I will, Professor, if they were concerned about what was there or public revelation of what was there, then why launch a $1 billion spacecraft that you're going to have to end up turning off or taking away from the public as as they did? In other words, it was bad PR. It was a bad move. And if you didn't want to go to Mars, then why launch?
 
 [01:27:03] Stanley McDaniel:  
-Yeah, it could be that they really wanted to find out what was there. That they have very deep suspicions themselves, even though they're not letting us know that. And that their purpose in sending it up was just to do what we wanted them to do, namely find out. But but they weren't going to let us know. And in fact, that's one of the reasons that one might think the mission is ongoing secretly. Is that now they may be finding out what they needed to know.
+Yeah, it could be that they really wanted to find out what was there. That they have very deep suspicions themselves, even though they're not letting us know that. And that their purpose in sending it up was just to do what we wanted them to do, namely find out. But they weren't going to let us know. And in fact, that's one of the reasons that one might think the mission is ongoing secretly. Is that now they may be finding out what they needed to know.
 
 I grant you that the idea that they're doing it on purpose and that it's still operative is considered very far out by many, and I'm not espousing it. But I want to say that in 200 pages of analysis, that took me over a year to research, the thing does smell. That's the way I would put it. It's just not. It doesn't compute, as they say.
 

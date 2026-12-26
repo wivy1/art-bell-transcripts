@@ -31,7 +31,7 @@ Correct.
 Correct.
 
 [00:14:48] Caller 1:  
-And he talked about a a friendly missile.
+And he talked about a friendly missile.
 
 [00:14:51] Art Bell:  
 Yes.
@@ -55,7 +55,7 @@ Huh.
 Which kind of throws that theory out of the out of the right.
 
 [00:15:11] Art Bell:  
-Well, I don't know. I I don't think they've decided on anything absolutely yet. Have you heard they have?
+Well, I don't know. I don't think they've decided on anything absolutely yet. Have you heard they have?
 
 [00:15:17] Caller 1:  
 No, I have not. Huh. I'm just saying that the last time I I heard, I listen to the show as often as I can. I work days, so it it comes on in my area very late at night. But the last thing I heard was that it was a mechanical failure, which blows Doctor Holcomb's theory out of the water. Correct.
@@ -88,7 +88,7 @@ Correct.
 Okay. So no theories are blown out the window. As far as I know, all theories are still alive.
 
 [00:16:20] Caller 1:  
-But the the friendly missile theory, which was Dr. Hoagland's original idea, I believe.
+But the friendly missile theory, which was Dr. Hoagland's original idea, I believe.
 
 [00:16:27] Art Bell:  
 It's not a doctor, just Richard
@@ -217,7 +217,7 @@ They were using magnetic fields, extremely strong magnetic and rotating RF field
 And the last question is like, what was the end result, supposedly?
 
 [00:21:29] Art Bell:  
-Well, it depends on what you believe. I I would recommend you go out and rent a movie, the original Philadelphia Experiment.
+Well, it depends on what you believe. I would recommend you go out and rent a movie, the original Philadelphia Experiment.
 
 [00:21:36] Caller 2:  
 Okay,
@@ -672,7 +672,7 @@ Well, yeah, but I mean, all you have to do is tell him that in a nice way. I tho
 You're incredible.
 
 [00:34:58] Caller 8:  
-Yeah, you're incredible. First time I've ever heard you, but I was just tuning in, and I thought, "Holy smokes!" I don't know what this guy's problem is, but he's-he's going to put down everybody who calls. That's the way of insulting everyone. So I don't believe I'll be tuning in anymore.
+Yeah, you're incredible. First time I've ever heard you, but I was just tuning in, and I thought, "Holy smokes!" I don't know what this guy's problem is, but he's going to put down everybody who calls. That's the way of insulting everyone. So I don't believe I'll be tuning in anymore.
 
 [00:35:11] Art Bell:  
 Well, in that case, have a good night.
@@ -693,7 +693,7 @@ Electoral college.
 Yes.
 
 [00:35:25] Art Bell:  
-The electoral college is kind of a a way for those who have participated in the party politics of getting a candidate elected to go to Washington and celebrate their victory. And of course, they cast what is more of a ceremonial vote than anything else. And generally, it follows what the electorate has done in the popular vote. But it's pretty much a way for the people who participated, you know, at the top, to go and celebrate their victory.
+The electoral college is kind of a way for those who have participated in the party politics of getting a candidate elected to go to Washington and celebrate their victory. And of course, they cast what is more of a ceremonial vote than anything else. And generally, it follows what the electorate has done in the popular vote. But it's pretty much a way for the people who participated, you know, at the top, to go and celebrate their victory.
 
 [00:36:02] Caller 9:  
 Okay. For some reason, I thought that the electoral college were what what elected the president.
@@ -993,13 +993,13 @@ Guess we can only hope that nothing hitches a ride that develops a taste for hum
 Well, see, that's why I'm a little concerned about the plans in Australia to let loose a virus to kill all the cats. Now, fine if it's just Australia, it's their country. I guess they can do what they want, but what makes us think it will stay in Australia?
 
 [00:46:44] Caller 13:  
-Yeah, it's you get messing around with things, and you never know where it's going to backfire. Can I tell you a funny kitty story? Sure, a little lighter note after that kind of cranky guy there a couple minutes ago rang. Oh, right. Although I will say you handle it pretty well, you know. Well, anyway, I I got these two beautiful cats. One's a big old chubby male, and one's this sleek, beautiful Angora, all white and fluffy.
+Yeah, it's you get messing around with things, and you never know where it's going to backfire. Can I tell you a funny kitty story? Sure, a little lighter note after that kind of cranky guy there a couple minutes ago rang. Oh, right. Although I will say you handle it pretty well, you know. Well, anyway, I got these two beautiful cats. One's a big old chubby male, and one's this sleek, beautiful Angora, all white and fluffy.
 
 [00:47:17] Art Bell:  
 Oh yes.
 
 [00:47:18] Caller 13:  
-And I never let them go outside because there's too many things up in this neck of the woods would like to munch on them, shall we say? Good on you. One day they got out, and the the old tomcat came to the rescue of the the little girl. That there was this predator bird diving down on her. Wow! Yeah, and I wouldn't think that this guy could punch his way out of a wet paper bag, but there he was fending off this
+And I never let them go outside because there's too many things up in this neck of the woods would like to munch on them, shall we say? Good on you. One day they got out, and the old tomcat came to the rescue of the little girl. That there was this predator bird diving down on her. Wow! Yeah, and I wouldn't think that this guy could punch his way out of a wet paper bag, but there he was fending off this
 
 [00:47:57] Art Bell:  
 Big bird,
@@ -1014,7 +1014,7 @@ Well, look, they're fighting for their lives. Cornered, that's what they do. You
 Thanks very much.
 
 [00:48:04] Art Bell:  
-All right, thank you, sir, for the call. And with respect to the the cranky caller a little while ago, it's all right. Don't don't let it bother you all. It does not bother me. I'm used to it over the last 13 years now of doing this program. I've had lots of them, and I include them in. As far as I'm concerned, talk radio should be free, open, unlimited, and those who want to come along and take a shot at me are perfectly welcome to do it. I don't mind a bit. That's part of what open lines is all about, and if it's not, then it's not open lines, and I happen to believe in it. West of the Rockies, you're on the air. Hello.
+All right, thank you, sir, for the call. And with respect to the cranky caller a little while ago, it's all right. Don't don't let it bother you all. It does not bother me. I'm used to it over the last 13 years now of doing this program. I've had lots of them, and I include them in. As far as I'm concerned, talk radio should be free, open, unlimited, and those who want to come along and take a shot at me are perfectly welcome to do it. I don't mind a bit. That's part of what open lines is all about, and if it's not, then it's not open lines, and I happen to believe in it. West of the Rockies, you're on the air. Hello.
 
 [00:48:45] Caller 14 (Dorothy):  
 Well, hello, Art. This is your old friend Dorothy. Hi, Dorothy. Formerly from the land of Oz, now from the land of make believe.
@@ -1653,7 +1653,7 @@ And you think he's going to run again?
 I don't know. It's a good question. He may allow another candidate to head the Reform Party next time, and I really think it's it comes down to that that he will allow because if he runs, he will be the candidate. Yeah, in my opinion. So, if he sets the Reform Party loose, We may get another candidate next time.
 
 [01:14:28] Caller 24:  
-Okay, and just one thing: when you had the two candidates from the the other parties, like the libertarian.
+Okay, and just one thing: when you had the two candidates from the other parties, like the libertarian.
 
 [01:14:36] Art Bell:  
 Yes.
@@ -1668,7 +1668,7 @@ I we have
 To have some government.
 
 [01:14:56] Art Bell:  
-Yep. I I do agree, sir. I believe me, I do agree. I am very much in the middle, and I do agree. I am not able to embrace libertarian philosophy, and I really, really, really, really like Harry Browne. He is the real thing. He believes in what he says. I just happen not to agree with all of it. Two important, non-trivial points. One is legalized drugs, very bad idea in my opinion, and the other is open borders. We have every right to control our borders, and we should be doing so. That is my view. East of the Rockies, you're on the air. Hello.
+Yep. I do agree, sir. I believe me, I do agree. I am very much in the middle, and I do agree. I am not able to embrace libertarian philosophy, and I really, really, really, really like Harry Browne. He is the real thing. He believes in what he says. I just happen not to agree with all of it. Two important, non-trivial points. One is legalized drugs, very bad idea in my opinion, and the other is open borders. We have every right to control our borders, and we should be doing so. That is my view. East of the Rockies, you're on the air. Hello.
 
 [01:15:33] Caller 25 (Steve):  
 Hi, Art. Steve from South Dakota.
@@ -1818,7 +1818,7 @@ All right. Take care. Thank you. Pacifier. All right. We'll be right back.
 You're
 
 [01:21:57] Art Bell:  
-Good morning, everybody. I'm Art Bell. Good to be here. Well, the news just had it: the clocks turned back this Sunday. I'm telling you, I'm growing to hate this. I don't know about you, but it's going to cost me a good hour of changing clocks in my home. Clocks in radios, clocks in microwaves, clocks on televisions and VCRs, and little gadgets. Clocks everywhere. Clocks. I have, I have a good hour to an hour and a half of setting clocks. Gosh, I wish they'd get this straightened out. “Hi, Art. With regard to why the public says they don't really trust Clinton, but will vote for him anyway. The answer comes from the ’92 campaign. ‘It’s the economy, stupid.’ The economy is doing remarkably well, and even if you disagree with that statement, most voters perceive that it is. That is why Clinton will win in a landslide. As far as the media is concerned, did the media elect Nixon, Reagan, Bush? The fact is, the GOP has a lousy, inarticulate candidate with a backward-looking vision. He'll be lucky to win ten states. None of his desperate scandal mongering has worked because no one cares about any of it. This is a statement that the voting public has become more educated as to real issues than the gossip of dirty politics, I hope all your listeners will enjoy watching Dole go down as much as I.” Bill in Seattle. Yikes! Well, I will not enjoy watching Dole go down. In fact, there is very little about this election that I am going to and presently am enjoying. Very, very little. I. The only place that we really agree is that this is a lousy campaign, a completely lousy campaign with lousy choices for the presidency, and that's the way I feel about it. And my, at this point, I am pretty clear about what is going to occur. I know there are those out there looking for miracles. I'm not one of them. I think I do generally believe the the polling. It is generally correct. Bill Clinton is going to win. I think now, and I think frankly, it really, even though it's not being said, it already is going on. The candidate Dole is out in states where he would otherwise not be, trying to support congressional candidates, and so they certainly are not saying it. I believe they have concluded the presidential race is lost, and they're beginning to turn energies and money of the Republican Party toward maintaining the congressional majorities. East of the Rockies, you're on the air. Hi.
+Good morning, everybody. I'm Art Bell. Good to be here. Well, the news just had it: the clocks turned back this Sunday. I'm telling you, I'm growing to hate this. I don't know about you, but it's going to cost me a good hour of changing clocks in my home. Clocks in radios, clocks in microwaves, clocks on televisions and VCRs, and little gadgets. Clocks everywhere. Clocks. I have, I have a good hour to an hour and a half of setting clocks. Gosh, I wish they'd get this straightened out. “Hi, Art. With regard to why the public says they don't really trust Clinton, but will vote for him anyway. The answer comes from the ’92 campaign. ‘It’s the economy, stupid.’ The economy is doing remarkably well, and even if you disagree with that statement, most voters perceive that it is. That is why Clinton will win in a landslide. As far as the media is concerned, did the media elect Nixon, Reagan, Bush? The fact is, the GOP has a lousy, inarticulate candidate with a backward-looking vision. He'll be lucky to win ten states. None of his desperate scandal mongering has worked because no one cares about any of it. This is a statement that the voting public has become more educated as to real issues than the gossip of dirty politics, I hope all your listeners will enjoy watching Dole go down as much as I.” Bill in Seattle. Yikes! Well, I will not enjoy watching Dole go down. In fact, there is very little about this election that I am going to and presently am enjoying. Very, very little. I. The only place that we really agree is that this is a lousy campaign, a completely lousy campaign with lousy choices for the presidency, and that's the way I feel about it. And my, at this point, I am pretty clear about what is going to occur. I know there are those out there looking for miracles. I'm not one of them. I think I do generally believe the polling. It is generally correct. Bill Clinton is going to win. I think now, and I think frankly, it really, even though it's not being said, it already is going on. The candidate Dole is out in states where he would otherwise not be, trying to support congressional candidates, and so they certainly are not saying it. I believe they have concluded the presidential race is lost, and they're beginning to turn energies and money of the Republican Party toward maintaining the congressional majorities. East of the Rockies, you're on the air. Hi.
 
 [01:24:48] Caller 28:  
 Hi.
@@ -1833,7 +1833,7 @@ Yeah, I wanted to ask about you a question about the political deal about the pr
 Yes, sir.
 
 [01:24:57] Caller 28:  
-I mean, who are we to believe? That's that's my biggest problem. Is that you listen to the Republicans? They say the Democrats are going to, you know, send this country to hell in a handbasket. You listen to the Democrats and Republicans. They're going, you know, Republicans are going to do it. I mean, where are we to get the right information?
+I mean, who are we to believe? That's my biggest problem. Is that you listen to the Republicans? They say the Democrats are going to, you know, send this country to hell in a handbasket. You listen to the Democrats and Republicans. They're going, you know, Republicans are going to do it. I mean, where are we to get the right information?
 
 [01:25:18] Art Bell:  
 Well, in my opinion,
@@ -2400,7 +2400,7 @@ Well, I'm not one to put my head in the sand. In other words, I will listen to w
 That's right. Don't, yeah. Be prepared. Do what you can if you know something's going to happen, which we all think there probably is going to be. You start packing up your canned goods and get your medications together and get your car in order and in case you have to leave the cities and we're thinking of maybe heading up to Montana and getting up into the mountains and the snow and we'll take it if it comes and we're watching for signs and I'm sure we'll see them.
 
 [01:50:11] Art Bell:  
-That's right. I I agree with you. Thank you. If there is going to be a real problem, societal, or otherwise, you're going to be able to see it coming. You're going to be able to see it building, and as the lady said, all you can do is prepare, and do what you can. And I feel the very same thing. And there are times when I do shows and I listen to what some of the guests say, when it kind of gets to me. But I there's a process, a personal process for me, of resetting and going on. Life goes on, doesn't it? And if that is your attitude, you'll get through every day because you're taking it one day at a time. West of the Rockies, you're on the air.
+That's right. I agree with you. Thank you. If there is going to be a real problem, societal, or otherwise, you're going to be able to see it coming. You're going to be able to see it building, and as the lady said, all you can do is prepare, and do what you can. And I feel the very same thing. And there are times when I do shows and I listen to what some of the guests say, when it kind of gets to me. But I there's a process, a personal process for me, of resetting and going on. Life goes on, doesn't it? And if that is your attitude, you'll get through every day because you're taking it one day at a time. West of the Rockies, you're on the air.
 
 [01:50:52] Caller 38:  
 Yes, Art Bell.
@@ -2703,7 +2703,7 @@ Where you guys have the only smart way of doing things, you don't change times t
 Right. I think we're the only place in the country.
 
 [02:01:55] Art Bell:  
-Well, there there may be one other. I I would very much like to join you. I am so sick of changing clocks, I could scream.
+Well, there there may be one other. I would very much like to join you. I am so sick of changing clocks, I could scream.
 
 [02:02:02] Caller 41:  
 I was just talking to my wife earlier. I must be out of state. She's up in Idaho. And you know, it's kind of frustrating for her. She likes it down here as well, especially as cold as it is up there right now. But she's up there skiing, visiting her family and stuff. Huh. And I said, well, why don't why don't I drive up there and we drive down and let's let's go over to Pahrump, Nevada. Oh
@@ -3147,7 +3147,7 @@ It would depend on the candidates.
 Okay.
 
 [02:16:29] Art Bell:  
-I I don't vote a straight party line.
+I don't vote a straight party line.
 
 [02:16:32] Caller 45:  
 Okay.
@@ -3303,10 +3303,10 @@ Yes, and if we're smart, we will keep Republicans in there.
 Absolutely. That's the thing I'm hoping for. That at least if Clinton is reelected,
 
 [02:22:01] Art Bell:  
-Realist, and I I do believe he is going to be reelected. I'm not here to be a cheerleader. I'm reading the tea leaves the way I think they're dropping, and so I my feeling now is to concentrate on keeping the checks and the balances in place.
+Realist, and I do believe he is going to be reelected. I'm not here to be a cheerleader. I'm reading the tea leaves the way I think they're dropping, and so I my feeling now is to concentrate on keeping the checks and the balances in place.
 
 [02:22:17] Caller 46 (Roberta):  
-Absolutely. I I would be interested in in people you know commenting if they have heard anything about these particular treaties. I've been trying to you know get more information on them myself, but when you delve into them and find out what they really say, you know they're going to take the sovereignty of the United States completely away.
+Absolutely. I would be interested in in people you know commenting if they have heard anything about these particular treaties. I've been trying to you know get more information on them myself, but when you delve into them and find out what they really say, you know they're going to take the sovereignty of the United States completely away.
 
 [02:22:44] Art Bell:  
 All right. Well, let's see what we can find out from the audience. All right.
@@ -3357,7 +3357,7 @@ Oh yes, Ararat. Yeah,
 I think that would answer everybody's question in the world about the Bible and all that other stuff.
 
 [02:24:32] Art Bell:  
-Well, maybe. I've seen the satellite photos of the of what is said to be Noah's Ark. Now, maybe it is, maybe it isn't. Some of the satellite photographs look very interesting. Other people say it is nothing but an interesting formation. So, I I don't know what the truth is, sir.
+Well, maybe. I've seen the satellite photos of the of what is said to be Noah's Ark. Now, maybe it is, maybe it isn't. Some of the satellite photographs look very interesting. Other people say it is nothing but an interesting formation. So, I don't know what the truth is, sir.
 
 [02:24:50] Caller 47 (Italian Stallion):  
 Yeah, that's. Well, I think we ought to do more research up there, but otherwise, you have a good one, Art, and I'll see you.
@@ -3471,7 +3471,7 @@ Art, I called you one day last week, and I was. the subject of reincarnation, an
 Well, I'm pleased to talk about it.
 
 [02:31:53] Caller 50:  
-Oh well, I I wondered if you would get a guest on who would be opposed to it, and you said you were going to have the priest on Friday. I sure did. To the whole program, and it never came up. The subject of reincarnation.
+Oh well, I wondered if you would get a guest on who would be opposed to it, and you said you were going to have the priest on Friday. I sure did. To the whole program, and it never came up. The subject of reincarnation.
 
 [02:32:09] Art Bell:  
 Oh, I see. Well, it would have been obvious. I mean, he's a Catholic priest.
@@ -3549,7 +3549,7 @@ Well, I know I mean. Oh, I'm in Las Vegas.
 Okay, that helps. You mean KVEG? Yeah. Yeah. Maybe not since we've been on KVEG. That's right.
 
 [02:34:35] Caller 50:  
-Well, that's what I mean. You know, and I I know you had him before that. Yes. Oh. Would you consider having him?
+Well, that's what I mean. You know, and I know you had him before that. Yes. Oh. Would you consider having him?
 
 [02:34:43] Art Bell:  
 Of course.
@@ -3636,7 +3636,7 @@ Yeah, well, it was so obvious the things that just went click click click click.
 Yeah, yeah.
 
 [02:37:20] Art Bell:  
-And then to have somebody of the the church on who I just it stopped me cold, and I just I thought I don't even need to call attention to this. They're all getting it.
+And then to have somebody of the church on who I just it stopped me cold, and I just I thought I don't even need to call attention to this. They're all getting it.
 
 [02:37:29] Caller 51 (Mike):  
 Well, I tell you what, Art. Hey, I've turned 50 years old August first, and I don't know whether this comes with getting older or what, but I know that something has changed in my life just in the last four or five years. I think when you get older, you get more spiritual.
@@ -3651,7 +3651,7 @@ You get more introspective, within you know, looking into yourself, and I've bec
 No, I hear you. I'm 51 years old, and I have begun to awaken to many of the same things, sir.
 
 [02:38:04] Caller 51 (Mike):  
-It is really an adventure, and I I think that we might see a wave of more of this. But if anybody was ever the conduit to bring these things to the attention of people, I think you're doing a wonderful job of it. As a matter of fact, I bought me an espresso machine.
+It is really an adventure, and I think that we might see a wave of more of this. But if anybody was ever the conduit to bring these things to the attention of people, I think you're doing a wonderful job of it. As a matter of fact, I bought me an espresso machine.
 
 [02:38:22] Art Bell:  
 All right, look, I got to run. We're at the news here. All righty, you take care, my friend.

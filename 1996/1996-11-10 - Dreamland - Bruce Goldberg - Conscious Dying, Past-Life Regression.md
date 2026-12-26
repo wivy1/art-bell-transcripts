@@ -41,7 +41,7 @@ Without the near death part? This is the part where, for example, you know how p
 Yeah, but you're saying it is the identical experience minus the actual physical near death.
 
 [00:03:45] Bruce Goldberg:  
-That's correct. What it is is this is what you can do. Most people do not, but you can do this. And and this is what the the lamas in India and Tibet would do. When the the Tibetan Book of the Dead talked about this, is what the Egyptian Book of the Dead talked about. This is what Reiki masses offer the Christian masses.
+That's correct. What it is is this is what you can do. Most people do not, but you can do this. And and this is what the lamas in India and Tibet would do. When the the Tibetan Book of the Dead talked about this, is what the Egyptian Book of the Dead talked about. This is what Reiki masses offer the Christian masses.
 
 What this is really is a way of think of it as the ultimate of spiritual growth, like Buddha's enlightenment under the Bodhi tree. What this is is maintain the connection with the perfect part of your being, which we call the higher self, or clinically we call this the super conscious mind, and maintain that connection until that almost like a reflex response. Think of it as chemic Pavlovian responses here. At the moment of death, you will then maintain that connection, not just enter the white light as you hear about in near death and actual death experiences, but merge with the white light. Something you never hear about.
 
@@ -67,7 +67,7 @@ Well, actually, it's the mechanism. For example, I live in Los Angeles. If you c
 Right.
 
 [00:05:33] Bruce Goldberg:  
-The the escalator in this analogy is really the white light is around you. It is really your higher self. What it is doing, it is guiding you, if you will, to what we call the soul plane. This is a dimension far above the earth plane, where you actually go to perceive the in between life state. This is where you will select your next life. This is where where you will be advised by your higher self, as well as your masters and guides, angels, whatever you want to refer to your spirit guides, and this soul plane, if you will, is the is the bus station, so to speak, up there in the skies, that will allow you to then perceive and karmically select your next life.
+The escalator in this analogy is really the white light is around you. It is really your higher self. What it is doing, it is guiding you, if you will, to what we call the soul plane. This is a dimension far above the earth plane, where you actually go to perceive the in between life state. This is where you will select your next life. This is where where you will be advised by your higher self, as well as your masters and guides, angels, whatever you want to refer to your spirit guides, and this soul plane, if you will, is the is the bus station, so to speak, up there in the skies, that will allow you to then perceive and karmically select your next life.
 
 [00:06:11] Art Bell:  
 All right, this bus station is this in your higher self, or is it an actual place removed from our consciousness, or even?
@@ -91,7 +91,7 @@ Well, the Monroe Institute, you understand, Monroe Institute, they're developing
 Understand. No, I meant with respect to your definition of the various levels.
 
 [00:08:28] Bruce Goldberg:  
-Right. Well, they're doing is they're trying to use frequencies to separate the left and right brain, so the actual participant, if you will, the subject, can experience an out of body experience, and in a way that is sort of like preparing them. Indirectly, they're really doing this without really using the terms or the actual specifics, because they don't really promote themselves as as assuring enlightenment or or trying to make that connection, the conscious out of body experience of the COBE, if you will, is a term I coined several years ago. But the what what they're doing is in in principle they're doing a regular OBE, out of body experience. All of our dreams are examples of out of body experiences. There, you and your listeners have all had dreams of flying or falling, but not splatting. You know, of course, these these are out of body experience remnants, which of course we know from the research of Krippner and Ullman from Maimonides in Brooklyn many years ago, and currently UCLA, Stanford, and others have also confirmed it, many others. So this is a a form of like using the ultimate level of the out of body experience to not only do that, but also there's many other things you can do. One is that you can also, in addition to cleansing or raising your soul's energy, naturally one of the side effects will be increasing your psychic development, and that includes but not limited to progression or seeing into the future.
+Right. Well, they're doing is they're trying to use frequencies to separate the left and right brain, so the actual participant, if you will, the subject, can experience an out of body experience, and in a way that is sort of like preparing them. Indirectly, they're really doing this without really using the terms or the actual specifics, because they don't really promote themselves as as assuring enlightenment or or trying to make that connection, the conscious out of body experience of the COBE, if you will, is a term I coined several years ago. But the what what they're doing is in in principle they're doing a regular OBE, out of body experience. All of our dreams are examples of out of body experiences. There, you and your listeners have all had dreams of flying or falling, but not splatting. You know, of course, these these are out of body experience remnants, which of course we know from the research of Krippner and Ullman from Maimonides in Brooklyn many years ago, and currently UCLA, Stanford, and others have also confirmed it, many others. So this is a form of like using the ultimate level of the out of body experience to not only do that, but also there's many other things you can do. One is that you can also, in addition to cleansing or raising your soul's energy, naturally one of the side effects will be increasing your psychic development, and that includes but not limited to progression or seeing into the future.
 
 [00:09:42] Art Bell:  
 May I ask you about something?
@@ -150,7 +150,7 @@ Yes.
 Now that can be interpreted in a very deep level trance as being paralysis. In reality, of course, they can move. They just don't choose to move, therefore they don't move. And of course, if you ask them afterwards, they would say, "Well, I felt I was paralyzed."
 
 [00:11:48] Art Bell:  
-What about the rushing sound or the the big humming sound that people seem to hear?
+What about the rushing sound or the big humming sound that people seem to hear?
 
 [00:11:53] Bruce Goldberg:  
 Right now, that's a very that's also correlated occasionally, although not as commonly, with the different colors and different lights people will perceive.
@@ -189,7 +189,7 @@ This is the experience that a lot of people have with out of body experiences. I
 Going over the line. Now they may not flatline, but it sure feels like something. But it's not
 
 [00:13:47] Bruce Goldberg:  
-Going to lead to a near death experience. It's going to lead to a full blown out of body experience. But if you don't know that and don't have that Vulcan mind meld confidence about it, then what happens is people think they're going to you know go over the edge. Now the the other advantages, by the way, we'll go continue with that. But the other advantages are you can contact angels or spirit guides in the conscious out of body experience state. You can eliminate the need to reincarnate, as we'll discuss later on. You can also guide your departed loved ones. This is a bereavement thing too. Now, let's say you've lost someone, and by the way, it could also be pets. You have three cats. I have two dogs, and to me, they're the same as humans as far as their future is concerned.
+Going to lead to a near death experience. It's going to lead to a full blown out of body experience. But if you don't know that and don't have that Vulcan mind meld confidence about it, then what happens is people think they're going to you know go over the edge. Now the other advantages, by the way, we'll go continue with that. But the other advantages are you can contact angels or spirit guides in the conscious out of body experience state. You can eliminate the need to reincarnate, as we'll discuss later on. You can also guide your departed loved ones. This is a bereavement thing too. Now, let's say you've lost someone, and by the way, it could also be pets. You have three cats. I have two dogs, and to me, they're the same as humans as far as their future is concerned.
 
 [00:14:22] Art Bell:  
 I know.
@@ -225,7 +225,7 @@ Right.
 And it concerned bereavement. You said that you could go through this process and the bereavement would end. And what I said is, the skeptic would say that this is all an internalized process and the mind Healing itself, and how do you know that it is indeed external? In other words, that you're actually going someplace.
 
 [00:17:21] Bruce Goldberg:  
-It's a good question. What I do is in a conscious out-of-body experience in my office in Los Angeles. Here, people can actually contact the soul of their departed loved one. For example, in my new book, Llewellyn book *Soul Healing*, which will be out next month, there's a very dynamic case of a gentleman who lost his daughter in a car accident when she was 18 years old, and he could not even work. This man is a self-employed businessman. He couldn't go to work for three weeks. He just was moping, depressed, almost suicidal. As it turns out, when he finally got the guts to see me, he was he was able to contact the soul of his departed. Of course, she was now very traumatized. She was she'd only died about three months before altogether, I believe, two or three months before. She was a very troubled spirit. He was able not only to calm her down and to perceive a future life with her, where she would be his granddaughter in about 300 years, but also at the same time guide her into the white light and allow her to enter into the eventual soul plane. The moment she entered that white light, he stopped her grieving. This man is a very emotional man. He was there wasn't a day that went by used up more tissues in my office than most of my female patients. And the day that she entered that white light, he he cried with joy, and then that ended the bereavement. And she actually communicated that fact to him, which is one of the many many hummus and hummus of examples.
+It's a good question. What I do is in a conscious out-of-body experience in my office in Los Angeles. Here, people can actually contact the soul of their departed loved one. For example, in my new book, Llewellyn book *Soul Healing*, which will be out next month, there's a very dynamic case of a gentleman who lost his daughter in a car accident when she was 18 years old, and he could not even work. This man is a self-employed businessman. He couldn't go to work for three weeks. He just was moping, depressed, almost suicidal. As it turns out, when he finally got the guts to see me, he was he was able to contact the soul of his departed. Of course, she was now very traumatized. She was she'd only died about three months before altogether, I believe, two or three months before. She was a very troubled spirit. He was able not only to calm her down and to perceive a future life with her, where she would be his granddaughter in about 300 years, but also at the same time guide her into the white light and allow her to enter into the eventual soul plane. The moment she entered that white light, he stopped her grieving. This man is a very emotional man. He was there wasn't a day that went by used up more tissues in my office than most of my female patients. And the day that she entered that white light, he cried with joy, and then that ended the bereavement. And she actually communicated that fact to him, which is one of the many many hummus and hummus of examples.
 
 [00:18:35] Art Bell:  
 Okay, my question is though, doctor, how do you know that she communicated that to him? How do you know that he did not communicate that to himself? That's my question.
@@ -303,7 +303,7 @@ You're sort of saying there are not angels as people think of them. In other wor
 Cabinet member. All right.
 
 [00:25:00] Bruce Goldberg:  
-All right. I mean, you know, Satan being one of the big ones. You know. Yeah. But see, that that's what the the church is, and they kind of get that from you know they they kind of stole that from the ancient Greeks, and we don't really have any documentation other than simply the proverbial shall we say the theological old wives' tale here. Whereas we have thousands of examples in my practice alone, thousands of examples of people. No one's ever told me that they've met an angel that really was never in the human form. And my colleagues, Kenneth Ring, and many others will also confirm at least their opinion shares with we all up the stairs.
+All right. I mean, you know, Satan being one of the big ones. You know. Yeah. But see, that that's what the church is, and they kind of get that from you know they they kind of stole that from the ancient Greeks, and we don't really have any documentation other than simply the proverbial shall we say the theological old wives' tale here. Whereas we have thousands of examples in my practice alone, thousands of examples of people. No one's ever told me that they've met an angel that really was never in the human form. And my colleagues, Kenneth Ring, and many others will also confirm at least their opinion shares with we all up the stairs.
 
 [00:25:30] Art Bell:  
 So then, according to you, there must not be a Satan.
@@ -369,7 +369,7 @@ Yeah, but that doesn't that doesn't mean a hell because according to the theory 
 Okay, but wait a minute. If you're going to suggest that the bad experiences are a result of drugs or some other external influence, then you've got to imagine the same thing for the positive influences.
 
 [00:29:17] Bruce Goldberg:  
-But that's not what I'm saying. What I'm saying is that the, for example, if a person has, I'm talking about people who die of overdoses, clinically die of an overdose of heroin or or a bad trip with LSD or PCP or some of the others. Those are a very small percentage of near death experiences. Most of the NDEs, just like this case of Richard, who was on the Richard Base show, his name was Rich Daniel, was are heart attacks or people who die of or clinically die of respiratory or other things. Sure. Sure. They, the only drugs they're given, if they're given them at all, are general anesthetics, and and we all know from the literature, and and I describe this very intimately in Soul Healing, that the drugs themselves could not recreate the actual panorama of experiences, especially the the futuristic, the precognition, nor the new lease on life that near-death experiences report-you cannot get that from giving somebody sodium pentothal. It doesn't happen. Nor does the carbon dioxide buildup occur during the general anesthesia. What you get is oxygen, not carbon dioxide.
+But that's not what I'm saying. What I'm saying is that the, for example, if a person has, I'm talking about people who die of overdoses, clinically die of an overdose of heroin or or a bad trip with LSD or PCP or some of the others. Those are a very small percentage of near death experiences. Most of the NDEs, just like this case of Richard, who was on the Richard Base show, his name was Rich Daniel, was are heart attacks or people who die of or clinically die of respiratory or other things. Sure. Sure. They, the only drugs they're given, if they're given them at all, are general anesthetics, and and we all know from the literature, and and I describe this very intimately in Soul Healing, that the drugs themselves could not recreate the actual panorama of experiences, especially the futuristic, the precognition, nor the new lease on life that near-death experiences report-you cannot get that from giving somebody sodium pentothal. It doesn't happen. Nor does the carbon dioxide buildup occur during the general anesthesia. What you get is oxygen, not carbon dioxide.
 
 [00:30:14] Art Bell:  
 Has anybody done a study of people who have led, by our standards, bad lives?
@@ -381,7 +381,7 @@ Yeah.
 Near-death experiences in that group.
 
 [00:30:23] Bruce Goldberg:  
-Well, they don't. I've never read that. I mean, they don't classify. I don't. I've never seen a study where they say we only want to get a skewed sample of people who are really nasty people, comically. I mean, if anybody knows of one, please let me know because I've never seen one. The only ones you get are the people who are supposedly relatively isolated from the near-death experience by pre-knowledge or the cultural. They go by racial and cultural breakdowns, but I've never seen you know good karma versus bad karma, good guy, bad guy, the criteria for that. I've never seen that. But but I'll say I'll send a message out. I mean I'm you know I'm doing this new Collins State magazine now. I'll put a little message in there about whether that's done. My people they they read the the journals, but I may not. And if anybody's doing it, I'd like to know. That might be a university project, but I've never ever heard of it. So again, I would have to say that I I don't have any experience.
+Well, they don't. I've never read that. I mean, they don't classify. I don't. I've never seen a study where they say we only want to get a skewed sample of people who are really nasty people, comically. I mean, if anybody knows of one, please let me know because I've never seen one. The only ones you get are the people who are supposedly relatively isolated from the near-death experience by pre-knowledge or the cultural. They go by racial and cultural breakdowns, but I've never seen you know good karma versus bad karma, good guy, bad guy, the criteria for that. I've never seen that. But but I'll say I'll send a message out. I mean I'm you know I'm doing this new Collins State magazine now. I'll put a little message in there about whether that's done. My people they they read the journals, but I may not. And if anybody's doing it, I'd like to know. That might be a university project, but I've never ever heard of it. So again, I would have to say that I don't have any experience.
 
 [00:31:11] Art Bell:  
 Well, if we want to discover whether or not there's a hell, that's a good way to find out. It is, but
@@ -477,10 +477,10 @@ Yes, sir
 Of problems spiritually.
 
 [00:33:53] Art Bell:  
-I agree with you. I agree with you, doctor. And I too want to know how to do it. I said at the beginning the half hour. I don't have the proper body parts to do it because I I just refuse to let go. But let's say that somebody wants to do it. They want to let go. What is the process they use to very simply?
+I agree with you. I agree with you, doctor. And I too want to know how to do it. I said at the beginning the half hour. I don't have the proper body parts to do it because I just refuse to let go. But let's say that somebody wants to do it. They want to let go. What is the process they use to very simply?
 
 [00:34:08] Bruce Goldberg:  
-I I developed a very simple self hypnotic technique which I call the conscious out of body experience, which is a marrying of two major techniques that I use. One is the super conscious mind tap, which is a way of accessing the higher self, and the other is a standard out of body experience. If you grasp the two together, two thirds super conscious, one third out of body experience, you get what I call the C O B E or conscious out of body experience. Now let me just go over this system just for a moment, and then this will really give you a much better understanding. Normally, when you when you die, whether it's a near death experience leading to death, which is the usual pattern, sometimes you don't necessarily have to have that, or do I? I do feel you do. You you die, and then because you haven't consciously died, which is 99.99% of the population, what you do is enter what we call unconscious dying. Near death experiences are examples of unconscious dying. This is not what you want to do. What you do then is go to what we call the you experience the disorienting forces of the karmic cycle, which is very very confusing to say the least.
+I developed a very simple self hypnotic technique which I call the conscious out of body experience, which is a marrying of two major techniques that I use. One is the super conscious mind tap, which is a way of accessing the higher self, and the other is a standard out of body experience. If you grasp the two together, two thirds super conscious, one third out of body experience, you get what I call the C O B E or conscious out of body experience. Now let me just go over this system just for a moment, and then this will really give you a much better understanding. Normally, when you when you die, whether it's a near death experience leading to death, which is the usual pattern, sometimes you don't necessarily have to have that, or do I? I do feel you do. You you die, and then because you haven't consciously died, which is 99.99% of the population, what you do is enter what we call unconscious dying. Near death experiences are examples of unconscious dying. This is not what you want to do. What you do then is go to what we call the you experience the disorienting forces of the karmic cycle, which is very very confusing to say the least.
 
 [00:35:11] Art Bell:  
 Yes, sir. Can I just one second stop you? Is among that group of people, is that how we end up with what we call ghosts?
@@ -624,10 +624,10 @@ Well, they're not on my Christmas card list, and I'm not on theirs because I don
 Well, actually, I do too, and I actually agree with you. You don't need an agent. It can be done within yourself, without question. But you
 
 [00:46:29] Bruce Goldberg:  
-Understand, if you don't have the agents, then you don't have the the bureaucracy. Cannot be supported by the proverbial tax-free donations. And there's a self-interest mentality here. And that that that I think that I don't think people are are are are that stupid where they just don't realize that. I think it's in my definition of spiritual evolution.
+Understand, if you don't have the agents, then you don't have the bureaucracy. Cannot be supported by the proverbial tax-free donations. And there's a self-interest mentality here. And that that that I think that I don't think people are are are are that stupid where they just don't realize that. I think it's in my definition of spiritual evolution.
 
 [00:46:46] Art Bell:  
-Doctor, doctor, that might be kind of an elitist position. There are a lot of people who need agents who need the help. And I I tend not to in any way criticize them or put them down or even suggest they're a lower level of evolutionary scale.
+Doctor, doctor, that might be kind of an elitist position. There are a lot of people who need agents who need the help. And I tend not to in any way criticize them or put them down or even suggest they're a lower level of evolutionary scale.
 
 [00:47:02] Bruce Goldberg:  
 Well,
@@ -720,7 +720,7 @@ All look, I expect to make it long before 2012. Okay.
 All right.
 
 [00:49:56] Bruce Goldberg:  
-And and by the way, and still, if you're if you're somehow alive in year 2050, we can we can then add the the multi factorials on that.
+And and by the way, and still, if you're if you're somehow alive in year 2050, we can we can then add the multi factorials on that.
 
 [00:50:06] Art Bell:  
 I'll be collecting before 2050. No problem. Okay. I'm happy with 2012.
@@ -795,7 +795,7 @@ Very, I'm very. It's a very good question, too. I'm really glad you you brought 
 All right, ma'am. Thank you very much. It was such a good question. I look. Why? why would you say that it could not have been, in effect, a guardian angel, the guides, whoever you want to, whatever you want to call it, whatever entity, saying, no, wait a minute, this is dangerous. You're not headed for a good place. Whoa, protecting.
 
 [00:53:29] Bruce Goldberg:  
-Well, because first of all, the guides, the the higher self or the angelic spirit, the spirit guide, would be surrounded by the white light that they represent. They would protect Sue, Sue's physical body as well as her astral body. And we all know that out of body experiences are not dangerous. So therefore, the only thing then, because we're getting... she's being fed false information, which would suggest a minor demonic entity, or it's some little poltergeist who decides that, you know, they think they're just going to make somebody's life a little miserable for the evening. There's no way any higher spirit would ever do that. It just goes against every rule in the world.
+Well, because first of all, the guides, the higher self or the angelic spirit, the spirit guide, would be surrounded by the white light that they represent. They would protect Sue, Sue's physical body as well as her astral body. And we all know that out of body experiences are not dangerous. So therefore, the only thing then, because we're getting... she's being fed false information, which would suggest a minor demonic entity, or it's some little poltergeist who decides that, you know, they think they're just going to make somebody's life a little miserable for the evening. There's no way any higher spirit would ever do that. It just goes against every rule in the world.
 
 [00:54:01] Art Bell:  
 West of the Rockies, you're on the air with Doctor Bruce Goldberg. Hello.
@@ -1094,7 +1094,7 @@ I hope you don't feel guilty as a result of this.
 Well, I did initially, but now I don't
 
 [01:05:46] Bruce Goldberg:  
-Anymore. Was there a time when the the bereavement issues or the the grief, if you will, was there a time when it just simply let up and stopped?
+Anymore. Was there a time when the bereavement issues or the grief, if you will, was there a time when it just simply let up and stopped?
 
 [01:05:54] Caller 4 (Maria):  
 Yeah, they have. Mm-hmm.
@@ -1193,7 +1193,7 @@ All right.
 Hi, Randy.
 
 [01:08:52] Caller 5 (Randy):  
-Hi, hi, Dr. Goldberg. I'm one of those people that try and try to to have an out of body experience, but been able to, but when I go to bed, quite real often, I have that sleep paralysis.
+Hi, hi, Dr. Goldberg. I'm one of those people that try and try to have an out of body experience, but been able to, but when I go to bed, quite real often, I have that sleep paralysis.
 
 [01:09:07] Bruce Goldberg:  
 Okay, you're describing now. This is now what's going on here. But the problem, I'm sure that one of your goals, Randy, is that you'd like to do this during the day and not just before going to bed.
@@ -1208,7 +1208,7 @@ It
 Scares me.
 
 [01:09:17] Bruce Goldberg:  
-Right. And you might also want to lighten up the the the numbing of the arms and legs and what you're calling the paralysis. Right. Right. Okay. You can do that. Let me show you a much better way of doing that. If you just do like, let's say you play an out of body experience tape. It doesn't. There's a million of them on the market. That's not really going to solve your problem. What I would suggest, what I do with my patients is I teach them to do the super conscious mind tap technique first. This is accessing your higher self. And remember, I told you earlier, if you listen to the early part of the show, the conscious out of body experience is a melding of the superconscious mind tap with the out of body experience that eliminates pretty much the paralysis, unless you're a somnambul patient, which is very rare. Right. So now what you can do is access the higher self, which will get you out of the body smoother and faster, eliminate most, if not all, of what you would consider to be discomforting side effects like the numbing or you call paralysis. That's
+Right. And you might also want to lighten up the numbing of the arms and legs and what you're calling the paralysis. Right. Right. Okay. You can do that. Let me show you a much better way of doing that. If you just do like, let's say you play an out of body experience tape. It doesn't. There's a million of them on the market. That's not really going to solve your problem. What I would suggest, what I do with my patients is I teach them to do the super conscious mind tap technique first. This is accessing your higher self. And remember, I told you earlier, if you listen to the early part of the show, the conscious out of body experience is a melding of the superconscious mind tap with the out of body experience that eliminates pretty much the paralysis, unless you're a somnambul patient, which is very rare. Right. So now what you can do is access the higher self, which will get you out of the body smoother and faster, eliminate most, if not all, of what you would consider to be discomforting side effects like the numbing or you call paralysis. That's
 
 [01:10:03] Caller 5 (Randy):  
 What I think that maybe there is something I don't know evil or wrong about it because because one time I was I was paralyzed in a in darkness to start coming in.
@@ -1337,13 +1337,13 @@ All right.
 So to be fair here, if there's anybody out there with a negative OBE, I would like to know about it. Be sure to contact me or
 
 [01:16:21] Bruce Goldberg:  
-Email me or send your mouse to the to the discussion. But what I'm saying is that when you see this, you'll see people who, of course, will respond to fear of the unknown, but no one's going to really report. And I'll be happy. Listen, I'm willing to—believe me, I'm more than willing to talk to them. But unless you're getting some demonic entity, which is possible, very, very rare and unlikely. When you talk to people who are the the priests who do exorcisms, when you ask them about the percentage of people they have to do that to, it's really the proverbial drop in the bucket, the pebble on Santa Monica Beach, as we say. So basically, these out of body experiences are safe. The only reason I I recommend white lights and using more conscious out of body experience techniques is because they're far more controllable. You don't have the physical discomforts of the paralysis or the numbness. You can maintain. You can be a lot more efficient in what you want to do with it, as well as obviously prepare yourself so that you don't have to reincarnate and ascend spiritually.
+Email me or send your mouse to the to the discussion. But what I'm saying is that when you see this, you'll see people who, of course, will respond to fear of the unknown, but no one's going to really report. And I'll be happy. Listen, I'm willing to—believe me, I'm more than willing to talk to them. But unless you're getting some demonic entity, which is possible, very, very rare and unlikely. When you talk to people who are the priests who do exorcisms, when you ask them about the percentage of people they have to do that to, it's really the proverbial drop in the bucket, the pebble on Santa Monica Beach, as we say. So basically, these out of body experiences are safe. The only reason I recommend white lights and using more conscious out of body experience techniques is because they're far more controllable. You don't have the physical discomforts of the paralysis or the numbness. You can maintain. You can be a lot more efficient in what you want to do with it, as well as obviously prepare yourself so that you don't have to reincarnate and ascend spiritually.
 
 [01:17:13] Art Bell:  
 Do you think that you should devise a name that is more attractive than conscious dying.
 
 [01:17:20] Bruce Goldberg:  
-Well, it's a name that people can relate to, and and I understand the idea of public relations. And I don't. My philosophy, you know me well enough, Art. You know that I'm a straight shooter. I believe in calling it like it is.
+Well, it's a name that people can relate to, and I understand the idea of public relations. And I don't. My philosophy, you know me well enough, Art. You know that I'm a straight shooter. I believe in calling it like it is.
 
 [01:17:30] Art Bell:  
 It is what it is.
@@ -1397,7 +1397,7 @@ Huh. Make sense here? Yeah. So I mean, it's a nice try, but I don't think it's c
 Right. Good try, sir.
 
 [01:19:12] Bruce Goldberg:  
-But but the half and half out is good because you can actually learn how to go all the way with this. When you're half in and half out, you really the white light also helps. It's like it's like lubricating something. You know, the the white light helps you to to flip out instantly and to flip back in instantly and not be in this you know come see come so situation.
+But but the half and half out is good because you can actually learn how to go all the way with this. When you're half in and half out, you really the white light also helps. It's like it's like lubricating something. You know, the white light helps you to flip out instantly and to flip back in instantly and not be in this you know come see come so situation.
 
 [01:19:29] Art Bell:  
 The white light o lubrication.
@@ -1430,7 +1430,7 @@ Oh, very good.
 Oh, yeah, that is a good question.
 
 [01:19:47] Bruce Goldberg:  
-You're blind. Let me show you the the evidence of the of near death experiences. Ray Moody reports a case in one of his books about a woman who was blind for 50 years. She not only described the the mechanics of the operation of the o room where she died clinically, but she described the colors of the instruments on the table in order. And she had been blind for 50 years.
+You're blind. Let me show you the evidence of the of near death experiences. Ray Moody reports a case in one of his books about a woman who was blind for 50 years. She not only described the mechanics of the operation of the o room where she died clinically, but she described the colors of the instruments on the table in order. And she had been blind for 50 years.
 
 [01:20:05] Art Bell:  
 Now that is impressive.
@@ -1478,7 +1478,7 @@ But let's talk about the Helen Keller syndrome here, okay?
 All right.
 
 [01:20:36] Bruce Goldberg:  
-When you're when the soul leaves the body, it will now retain all the senses, if you will, that you had on the Earth plane, whether or not it had it or not. It will be able to see here, feel, taste, touch, smell everything, even if those senses were destroyed by somebody getting their head blown up in a in a bomb explosion. The the souls, the astral body, will experience everything, including the bouquet of the wine on the table.
+When you're when the soul leaves the body, it will now retain all the senses, if you will, that you had on the Earth plane, whether or not it had it or not. It will be able to see here, feel, taste, touch, smell everything, even if those senses were destroyed by somebody getting their head blown up in a in a bomb explosion. The souls, the astral body, will experience everything, including the bouquet of the wine on the table.
 
 [01:20:58] Art Bell:  
 Very good. East of the Rockies, you're on the air with Dr. Bruce Goldberg. Hi.

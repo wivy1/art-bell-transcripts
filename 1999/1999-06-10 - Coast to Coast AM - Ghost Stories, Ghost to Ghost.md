@@ -502,7 +502,7 @@ And he said, " Don't aggravate it. Don't don't bring in a priest." And he had of
 You opened, yeah, you opened the door.
 
 [00:34:19] Caller 2 (Ed):  
-And I think we were able to get it closed up because we didn't do that. And he said, if you can, just acknowledge the spirit. He goes and tell them that you're aware of why they're there, but they're not wanted there. That you don't belong here anymore. You need to go to the light. And I made sure that nobody was in the house when I said it because I felt foolish doing it. But it seemed it seemed to to help a lot. I think what I really did it was my I had come home one more time when my wife had had a very bad night, and I said, " What was it this time?" And she said, " And she knows nothing. She doesn't listen to the you know subject matter of what your your show is about. She's just not into that, you know. And so
+And I think we were able to get it closed up because we didn't do that. And he said, if you can, just acknowledge the spirit. He goes and tell them that you're aware of why they're there, but they're not wanted there. That you don't belong here anymore. You need to go to the light. And I made sure that nobody was in the house when I said it because I felt foolish doing it. But it seemed it seemed to help a lot. I think what I really did it was my I had come home one more time when my wife had had a very bad night, and I said, " What was it this time?" And she said, " And she knows nothing. She doesn't listen to the you know subject matter of what your your show is about. She's just not into that, you know. And so
 
 [00:34:53] Art Bell:  
 you personally, privately, alone exorcised that entity.

@@ -80,7 +80,7 @@ So they're going to hem and haw. And I found that people, I done a lot of cases 
 Well, when I talked to you earlier today, you said, "Look," and a lot of it depends on what you say when the police arrive. In other words, if there's been a shooting, your attitude, your demeanor, what you say, bears on where that case is going to go.
 
 [00:10:18] Alexander Jason:  
-That's right. Well, first, I'd like to say to the people out there, rethink what you know. Many people think they know what to do and what not to do, but most of that knowledge, if they really examine it, has come from Hollywood, from TV and movies, and from a guy at the gun store and a guy over at the shooting range and another guy you met in the army who told you some stuff. And most of that is absolute crap. And I tell you, the the fountain of misinformation, the central fountain of misinformation on this subject, are gun stores. Everyone thinks that the guys who work at the gun store know the stuff. They don't, but they never tell they don't know. They just they just give you opinions, and it is terrible. So, having said that, I don't want to encourage anybody to shoot somebody unless they have to. And I'm not trying to give anybody a reason to explain why they shot someone to get away with committing murder.
+That's right. Well, first, I'd like to say to the people out there, rethink what you know. Many people think they know what to do and what not to do, but most of that knowledge, if they really examine it, has come from Hollywood, from TV and movies, and from a guy at the gun store and a guy over at the shooting range and another guy you met in the army who told you some stuff. And most of that is absolute crap. And I tell you, the fountain of misinformation, the central fountain of misinformation on this subject, are gun stores. Everyone thinks that the guys who work at the gun store know the stuff. They don't, but they never tell they don't know. They just they just give you opinions, and it is terrible. So, having said that, I don't want to encourage anybody to shoot somebody unless they have to. And I'm not trying to give anybody a reason to explain why they shot someone to get away with committing murder.
 
 [00:11:08] Art Bell:  
 Well, let's take a case down in Texas. Do you remember that recent case in which there was a foreign student, and there was a party going on or something, and he went to the wrong house.
@@ -101,7 +101,7 @@ Yeah, I I didn't wasn't involved in the case. I'm not sure. I think there was tw
 That's right.
 
 [00:11:51] Alexander Jason:  
-Well, this is another thing you have to realize that even though you may know the law and you you think well I know I can shoot somebody if they put a step of foot in my house, whatever you're going to get sued. This happens almost all the time. I deal with police departments very often. I I represent or help police departments in defending their shootings, and you'll get the most egregious criminals who have been shot. Their relatives will sue on their behalf for clearly criminal acts that these guys are perpetrating. Doesn't matter anymore. There's money in it, so there are lawyers out there who encourage people to sue. And you're going to get if you sue somebody, if he's not the worst criminal in the world with no relatives around, you're going to get sued. So you may be right. You may be totally justified, but you're going to go to court and you're going to pay big money to defend yourself, like like OJ Simpson.
+Well, this is another thing you have to realize that even though you may know the law and you you think well I know I can shoot somebody if they put a step of foot in my house, whatever you're going to get sued. This happens almost all the time. I deal with police departments very often. I represent or help police departments in defending their shootings, and you'll get the most egregious criminals who have been shot. Their relatives will sue on their behalf for clearly criminal acts that these guys are perpetrating. Doesn't matter anymore. There's money in it, so there are lawyers out there who encourage people to sue. And you're going to get if you sue somebody, if he's not the worst criminal in the world with no relatives around, you're going to get sued. So you may be right. You may be totally justified, but you're going to go to court and you're going to pay big money to defend yourself, like like OJ Simpson.
 
 [00:12:39] Art Bell:  
 Sure. You did some work on that case for what CBS as a consultant.
@@ -131,7 +131,7 @@ No,
 Sorry, I didn't look at the dates here.
 
 [00:13:33] Alexander Jason:  
-No, it's okay. No, I wasn't. No, the the kind of thing I see is that people, so many people have guns in their house for self defense,
+No, it's okay. No, I wasn't. No, the kind of thing I see is that people, so many people have guns in their house for self defense,
 
 [00:13:40] Art Bell:  
 Right?
@@ -167,7 +167,7 @@ That's right, and and perhaps that's your feeling. And perhaps I would agree wit
 Well, the classic case: somebody's breaking into your house. All right, you've got a gun. It's dark. You don't know what they've got. You're not a trained person with a firearm, but they're breaking into your house. You shoot them. They fall down on your rug. You call the police. Then what?
 
 [00:15:42] Alexander Jason:  
-Well, the police are going to arrive. They're going to take a quick look. They're going to do a real, a quick summation here of a year. They're going to look at you in your bathrobe, look at your wife and your crying kids, and and your nice house. And then this guy, hopefully some real scummy looking guy who's when they get his ID, he's got a record mile long. You're in pretty good shape there. Now the guys they're going to say what happened. Now some people will tell you you're the the lawyer that you know at the Kiwanis Club there who does wills and things. He's going to say, oh don't make any statement. You don't have to talk. Well no you don't have to. He's right. But then you're probably going to get arrested because they're going to figure you're hiding something. There's something going on here because an honest homeowner is probably is going to tell what happened.
+Well, the police are going to arrive. They're going to take a quick look. They're going to do a real, a quick summation here of a year. They're going to look at you in your bathrobe, look at your wife and your crying kids, and and your nice house. And then this guy, hopefully some real scummy looking guy who's when they get his ID, he's got a record mile long. You're in pretty good shape there. Now the guys they're going to say what happened. Now some people will tell you you're the lawyer that you know at the Kiwanis Club there who does wills and things. He's going to say, oh don't make any statement. You don't have to talk. Well no you don't have to. He's right. But then you're probably going to get arrested because they're going to figure you're hiding something. There's something going on here because an honest homeowner is probably is going to tell what happened.
 
 [00:16:22] Art Bell:  
 So are you better off appearing to be conversational, willing to explain what occurred, or shutting your mouth and saying I want my lawyer here.
@@ -305,7 +305,7 @@ He doesn't have a clear weapon. The police will probably draw their guns and say
 And if he runs,
 
 [00:27:47] Alexander Jason:  
-If he runs, they're not going to shoot at him. They're not allowed to shoot at a fleeing robber, unless they have reason to believe that he's going now to to get his gun to shoot shoot back at them or get more ammunition or something like that. But just because he's running away, you cannot shoot at them. It's frustrating as can be.
+If he runs, they're not going to shoot at him. They're not allowed to shoot at a fleeing robber, unless they have reason to believe that he's going now to get his gun to shoot shoot back at them or get more ammunition or something like that. But just because he's running away, you cannot shoot at them. It's frustrating as can be.
 
 [00:28:04] Art Bell:  
 So they've got to run after him.
@@ -323,7 +323,7 @@ Yes, I did.
 How did you see it?
 
 [00:28:29] Alexander Jason:  
-I saw as I didn't see anything wrong with what the police did, and this may be controversial, but what you saw was sausage being made. The police work. If Rodney King had at any time obeyed the police instructions to lay down and spread his arms out, he would not have been hit one time. So he is at fault, not the police. Now, did the police hit him too hard? Well, maybe, but at any time he could have just said, "Okay, okay," and put his arms down. But he kept trying to get up, which they they interpreted as a threat to them. Which I so would I. So it just became another big political issue, and I'm amazed at the the the furor that came out about it. He was being chased by police, failure to stop, speeding. He was trying to get away. They finally get him. He does not cooperate with them. Well,
+I saw as I didn't see anything wrong with what the police did, and this may be controversial, but what you saw was sausage being made. The police work. If Rodney King had at any time obeyed the police instructions to lay down and spread his arms out, he would not have been hit one time. So he is at fault, not the police. Now, did the police hit him too hard? Well, maybe, but at any time he could have just said, "Okay, okay," and put his arms down. But he kept trying to get up, which they they interpreted as a threat to them. Which I so would I. So it just became another big political issue, and I'm amazed at the furor that came out about it. He was being chased by police, failure to stop, speeding. He was trying to get away. They finally get him. He does not cooperate with them. Well,
 
 [00:29:18] Art Bell:  
 Yeah.
@@ -365,7 +365,7 @@ Yes, sure. Why not? It's like a free chance to get away.
 Yeah, the helicopter can't be everywhere at once. I guess.
 
 [00:31:00] Alexander Jason:  
-If you get caught, okay, okay. Now I get caught. Well, it used to be unwritten rule way back in the days that anybody that did that, you beat the hell out of them as a lesson, because maybe the the fine they get from failure to heed a siren and this sort of thing is not going to really motivate them not to do that again. But if they get their rear end kicked real hard, they may remember that. And that that was the old school, way back, and that that's not the way it is now. But there was a reason for that, because they know that otherwise it encourages people to do that to try to get away.
+If you get caught, okay, okay. Now I get caught. Well, it used to be unwritten rule way back in the days that anybody that did that, you beat the hell out of them as a lesson, because maybe the fine they get from failure to heed a siren and this sort of thing is not going to really motivate them not to do that again. But if they get their rear end kicked real hard, they may remember that. And that that was the old school, way back, and that that's not the way it is now. But there was a reason for that, because they know that otherwise it encourages people to do that to try to get away.
 
 [00:31:30] Art Bell:  
 What do you feel about the Second Amendment? Basically, in other words, there are a lot of guns out there. A lot of people have guns. Should they be able to? A lot of police chiefs say, "
@@ -413,7 +413,7 @@ So let's let's say you got by that hurdle. Then then they're going to say, well,
 Right?
 
 [00:36:31] Alexander Jason:  
-And I followed him off here and he flipped me the bird and then when we pulled up at the light, he essentially did this or that, which made me so mad that he this guy deserved to be taught a lesson. And you say something like that, or you're going downtown. You're in trouble. If what you did was out of anger or or revenge, that there is no legal justification for anger. Using anger as a defense or revenge, it has to be that I whatever happened on the freeway, and I tried to take the next exit. He came, he followed me off, and at the red light, he came out of his car, and I I couldn't get through because there's a car ahead of me. I rolled my window up. He came over and he had the crowbar and he started smashing my window, and then I pulled a gun out and I warned him, and then I shot him. Now that would be a much easier case to defend. But on the street, it's a whole different world.
+And I followed him off here and he flipped me the bird and then when we pulled up at the light, he essentially did this or that, which made me so mad that he this guy deserved to be taught a lesson. And you say something like that, or you're going downtown. You're in trouble. If what you did was out of anger or or revenge, that there is no legal justification for anger. Using anger as a defense or revenge, it has to be that I whatever happened on the freeway, and I tried to take the next exit. He came, he followed me off, and at the red light, he came out of his car, and I couldn't get through because there's a car ahead of me. I rolled my window up. He came over and he had the crowbar and he started smashing my window, and then I pulled a gun out and I warned him, and then I shot him. Now that would be a much easier case to defend. But on the street, it's a whole different world.
 
 [00:37:22] Art Bell:  
 Suppose somebody tries to carjack you. You stop at a light. A lot of that going on these days. You know, somebody sticks a gun or a knife towards you and tells you to get out of the car.
@@ -467,7 +467,7 @@ All right, I'll tell you what. We're going to have to finish this after the top 
 Life and death issues. Alexander Jason is my guest. He's a certified senior crime scene analyst, shooting incident reconstructions, forensic animations. He's got a long, long history of work in law enforcement. Was a cop in San Francisco. Consulted with CBS on the O.J. Simpson case. He's a member of the American Academy of Forensic Sciences, Association for Crime Scene Reconstruction, International Wound Ballistics Association, the International Homicide Investigators Association, and on and on and on and on, a very long resume, and we're talking about when you can and when you cannot use a gun or deadly force. We'll get back to him in a moment. Back now to Alex. We will call him Jason by his permission. And Alex, you were telling us about a friend who had a convenience store.
 
 [00:44:03] Alexander Jason:  
-Well, this was a client, really. Yeah, he had a convenience store in inner city, and he had a lot of problems with the criminals of shoplifting and robbing his stores. And he, the one shoplifter. got away with some stuff, and he tried to stop him, and ended up. Guy got away, so the store owner went and got a 38 from under the counter, got into his car, and went looking for him. And he found the shoplifter a few blocks away. He pulled the gun, ordered him to get in the car. The shoplifter did, and the the store owner was trying to take him back to the store, where he was going to call the police.
+Well, this was a client, really. Yeah, he had a convenience store in inner city, and he had a lot of problems with the criminals of shoplifting and robbing his stores. And he, the one shoplifter. got away with some stuff, and he tried to stop him, and ended up. Guy got away, so the store owner went and got a 38 from under the counter, got into his car, and went looking for him. And he found the shoplifter a few blocks away. He pulled the gun, ordered him to get in the car. The shoplifter did, and the store owner was trying to take him back to the store, where he was going to call the police.
 
 [00:44:41] Art Bell:  
 Sure.
@@ -488,10 +488,10 @@ Murder and kidnapping.
 Kidnapping and murder.
 
 [00:45:58] Art Bell:  
-What What should he have done? He he went out. He found the guy. What should he have done instead of what he did?
+What What should he have done? He went out. He found the guy. What should he have done instead of what he did?
 
 [00:46:04] Alexander Jason:  
-He should not have taken his gun with him to confront the shoplifter because there's no legal justification for using it. It could only get him into trouble. He might want to take the gun with him and go drive around looking for the guy just in case the the fellow attacked him or something. But to confront him with a gun and force him into the car, he's now guilty of kidnapping. So he was tried for kidnapping and murder, and he was found. guilty of a manslaughter charge. I forget what what type, but he lost everything, and now he's being sued civilly by the family.
+He should not have taken his gun with him to confront the shoplifter because there's no legal justification for using it. It could only get him into trouble. He might want to take the gun with him and go drive around looking for the guy just in case the fellow attacked him or something. But to confront him with a gun and force him into the car, he's now guilty of kidnapping. So he was tried for kidnapping and murder, and he was found. guilty of a manslaughter charge. I forget what what type, but he lost everything, and now he's being sued civilly by the family.
 
 [00:46:39] Art Bell:  
 Oh, brother! All right, here's another case, a very interesting case. Shop owners getting hit again and again and again and again, and he's getting real sick of it as they do. So he's constantly got these little thugs coming through a skylight into his shop. So he erects a little cage below the skylight where the bad guy jumps in. Sure enough, bad guy comes through the skylight, jumps down into the cage, and is promptly electrocuted. Traps are they legal?
@@ -503,7 +503,7 @@ No. If you design a trap that is designed to kill someone or inflict serious inj
 All right, here is a fax. I'm getting many of them. You're creating a lot of interest. It's from a lawyer. Art, I'm a lawyer, intensively involved in firearms issues and self-defense, and I've got to disagree with your guest regarding talking to the police. Besides, quote, I want to talk to my lawyer. End quote. In the excitement of the moment, with the adrenaline pumping, it is very easy to say something you will no doubt regret later in either civil or criminal court, unless you need to say something to preserve evidence. In other words, the shooting is at a truck stop, and a truck with your or your assailant's bullets is about to drive off. It's better to spend a night arrested in jail than to spend the rest of your life in prison or paying off a civil verdict.
 
 [00:49:04] Alexander Jason:  
-You know what? What he says is very, very accurate. He knows what he's talking about. What I was saying is, I'm giving you the general advice that if you don't talk, you might start something. You may spend a night in the night overnight in jail, but he's right. You may regret it if you're going to say a bunch of things. I would say my advice for what I would do is that I would give the minimum. I would say I was asleep. I heard the guy come in, whatever, blah blah blah, and I shot him, and that's it. And try to keep it to a minimum. Now I know how this stuff works, so I would feel comfortable doing that. If you're not, he's probably giving you good advice. But sometimes that can hurt you. You have to make your own decisions in this as to what happened and and what you're going to do about it. But I would listen to the attorney. That's good advice.
+You know what? What he says is very, very accurate. He knows what he's talking about. What I was saying is, I'm giving you the general advice that if you don't talk, you might start something. You may spend a night in the night overnight in jail, but he's right. You may regret it if you're going to say a bunch of things. I would say my advice for what I would do is that I would give the minimum. I would say I was asleep. I heard the guy come in, whatever, blah blah blah, and I shot him, and that's it. And try to keep it to a minimum. Now I know how this stuff works, so I would feel comfortable doing that. If you're not, he's probably giving you good advice. But sometimes that can hurt you. You have to make your own decisions in this as to what happened and what you're going to do about it. But I would listen to the attorney. That's good advice.
 
 [00:49:54] Art Bell:  
 But what you're suggesting is if you clam your mouth shut, demand a lawyer, the police are then naturally going to look at you as a suspect, and they're going to begin in their minds building a case against you.
@@ -527,7 +527,7 @@ Well, to be frank, there might be, but but in general, anything that I would not
 Right?
 
 [00:52:00] Alexander Jason:  
-He made no statement, so the police didn't know whether he just grabbed this guy in the street and killed him. They they didn't know anything about anything. They didn't know he'd been in the store even, because he didn't make any statement. Now, I don't know if that would have helped him or hurt him at the time, but the police had no other really alternative than say, well, we have witnesses to say he pulled a gun on this guy, he put him in the car, and then the guy tried to get away and he and he shot him. So that's kidnapping and murder. So they had really no no chance to to get a lesser charges filed to begin with. whether or not he should have talked and said something, this is a very difficult, complicated legal strategy. It could go any of many ways.
+He made no statement, so the police didn't know whether he just grabbed this guy in the street and killed him. They they didn't know anything about anything. They didn't know he'd been in the store even, because he didn't make any statement. Now, I don't know if that would have helped him or hurt him at the time, but the police had no other really alternative than say, well, we have witnesses to say he pulled a gun on this guy, he put him in the car, and then the guy tried to get away and he and he shot him. So that's kidnapping and murder. So they had really no no chance to get a lesser charges filed to begin with. whether or not he should have talked and said something, this is a very difficult, complicated legal strategy. It could go any of many ways.
 
 [00:52:37] Art Bell:  
 All right. Well, while we're on the subject, here's another one. Same thing, really. This is Pat from Minneapolis-St. Paul, Minnesota. As a police officer at the scene of a shooting, I will take down every word you say, quote, and hope I get it all right. End quote. Use it against you in any shooting situation that you're involved in. Shut your mouth. Wait for your attorney before you say a word. The police department is there for a prosecution, not for the defense. Quote. Just wait for your lawyer. End quote. And then there will be no chance your statement can be used against you.
@@ -566,7 +566,7 @@ That's what happened many times in that in the L.A. riots, which which was cause
 Are there areas in our major cities, Los Angeles, San Francisco, Chicago, and you're being heard in all of these and many more, where the police, for all practical purposes, will not go.
 
 [00:56:17] Alexander Jason:  
-No, not really. The police, most police are are very dedicated, conscientious people, and you hear about that. Oh, police won't even go in there. Oh, they will. Sometimes they won't go in without a backup guy by themself. Won't go in, and that's just being prudent. But I don't think there's any place that police will definitely not go in. If it's that bad, then they'll get forty guys together and go in there and and straighten it out. So it isn't that bad. But that's generally a myth.
+No, not really. The police, most police are are very dedicated, conscientious people, and you hear about that. Oh, police won't even go in there. Oh, they will. Sometimes they won't go in without a backup guy by themself. Won't go in, and that's just being prudent. But I don't think there's any place that police will definitely not go in. If it's that bad, then they'll get forty guys together and go in there and straighten it out. So it isn't that bad. But that's generally a myth.
 
 [00:56:44] Art Bell:  
 Where gangs control turf absolutely in neighborhoods, that sort of thing.
@@ -620,7 +620,7 @@ And to put another unknown factor in there is people are just really afraid of d
 All right, Mr. Bell, I am a police officer, very much interested in shooting recreation and ballistics. Could you ask Alex what courses or materials for research he would recommend for me to study? also is your guest familiar with Dr. Martin Fackler's studies?
 
 [01:00:50] Alexander Jason:  
-Yeah, Martin Fackler, Dr. Fackler, and I founded, were co-founders of the International Wound Ballistics Association. I worked with him for several years in the Army Research Lab at Letterman Institute, doing wound ballistics research. And he's really the the modern day. He's changed wound ballistics; he brought wound ballistics into the modern age. And what he, if any of your listeners are familiar with his works, you should regard them highly because he does know what he's talking about. And yeah, I'm familiar with him, of course. And if if the officer was asking about shooting reconstruction, I didn't know if he was asking about learning about shooting reconstruction in general.
+Yeah, Martin Fackler, Dr. Fackler, and I founded, were co-founders of the International Wound Ballistics Association. I worked with him for several years in the Army Research Lab at Letterman Institute, doing wound ballistics research. And he's really the modern day. He's changed wound ballistics; he brought wound ballistics into the modern age. And what he, if any of your listeners are familiar with his works, you should regard them highly because he does know what he's talking about. And yeah, I'm familiar with him, of course. And if if the officer was asking about shooting reconstruction, I didn't know if he was asking about learning about shooting reconstruction in general.
 
 [01:01:30] Art Bell:  
 Well, no, he wants to know what courses or materials for research he would recommend, and here's an opportunity to give out a phone number for your videotapes.
@@ -815,7 +815,7 @@ Now this this is a situation where it gets very this is very technical because h
 Yeah.
 
 [01:13:48] Alexander Jason:  
-I think I would be in trouble. Now, this you better check local laws. But I wanted to mention some to to your listeners before we all come back to it. But how they can find out about this, these kind of laws and things. But that's a bad idea. You don't bring a gun out unless your life is threatened or someone's life is.
+I think I would be in trouble. Now, this you better check local laws. But I wanted to mention some to your listeners before we all come back to it. But how they can find out about this, these kind of laws and things. But that's a bad idea. You don't bring a gun out unless your life is threatened or someone's life is.
 
 [01:14:06] Art Bell:  
 Okay, but his question was, what are his rights to self-defense once I have pointed a gun at him?
@@ -872,7 +872,7 @@ I don't know. I know that they have the right; they can break down your door and
 Where does the the legal support for such a thing come from?
 
 [01:16:33] Alexander Jason:  
-Well, my understanding-you might talk to someone who's more qualified than I-but my understanding is that you sign it away when you get a bail bond from that agency. You sign a agreement saying I'm letting these people come into my home any time, day or night, unannounced. They can search through my stuff if I don't show up. So you've already agreed to this, and then they're serving a a warrant from the courts, arrest warrant, failure to appear. So they have a lot of powers, but it's a very unique situation. That's what I was describing the the process of. But Mr. Dobbs,
+Well, my understanding-you might talk to someone who's more qualified than I-but my understanding is that you sign it away when you get a bail bond from that agency. You sign a agreement saying I'm letting these people come into my home any time, day or night, unannounced. They can search through my stuff if I don't show up. So you've already agreed to this, and then they're serving a warrant from the courts, arrest warrant, failure to appear. So they have a lot of powers, but it's a very unique situation. That's what I was describing the process of. But Mr. Dobbs,
 
 [01:17:01] Art Bell:  
 I see. Yes, very interesting. So as a police officer, have you ever run into a bounty hunter doing his job?
@@ -899,7 +899,7 @@ Well, not really. In terms of if your life is in danger, it doesn't have to be. 
 Yeah,
 
 [01:17:57] Alexander Jason:  
-That's necessary. He's threatening you with a knife, says I want to kill you, and he's towards you. You can take out a 12 gauge shotgun. That's not equal, but you can you can use that if that's the the situation.
+That's necessary. He's threatening you with a knife, says I want to kill you, and he's towards you. You can take out a 12 gauge shotgun. That's not equal, but you can you can use that if that's the situation.
 
 [01:18:07] Caller 3:  
 If you have a protection trained German Shepherd, I know not everybody does, but you know, would you rather you could use that instead of taking somebody's?
@@ -956,7 +956,7 @@ Yeah, there's a difference. There always is. I mean, if you're a little 85 pound
 Even in the situation at home, for example, somebody is breaking into the home. A woman is home alone. They're going to look at her shooting somebody in a different way than they are a man, aren't they?
 
 [01:22:57] Alexander Jason:  
-Yes, not not legally, but not in terms of the the statutes, but in terms of human nature, yes, they are. But remember, at home, a man and a woman, anybody, if you're in your home, you are a sacred person, and generally the law respects that. So if you're home, running your business, someone's breaking in, you're in very good grounds for using deadly force. If you can say that you, you can show that your life was threatened. You felt that your life was threatened. A person in your situation would have a reasonable fear. Like that.
+Yes, not not legally, but not in terms of the statutes, but in terms of human nature, yes, they are. But remember, at home, a man and a woman, anybody, if you're in your home, you are a sacred person, and generally the law respects that. So if you're home, running your business, someone's breaking in, you're in very good grounds for using deadly force. If you can say that you, you can show that your life was threatened. You felt that your life was threatened. A person in your situation would have a reasonable fear. Like that.
 
 [01:23:29] Art Bell:  
 And once again, on your videotapes, you interview criminals who break into homes, and they say their greatest fear is somebody inside having a gun.
@@ -1013,7 +1013,7 @@ Yeah.
 Yeah. Essentially, and well, that is that. There's really there's no legal difference in shooting to wound or shooting to kill. Using deadly force is using deadly force, whether you shot him the kneecap or you shot him in the head or you shot him in the hand. difference legally as far as whether you're allowed to use the gun. So it's not a situation to say, well, I know I wasn't allowed to use deadly force because my life wasn't threatened, so I just shot him in the knee. That that won't work.
 
 [01:30:12] Caller 5 (Ethan):  
-Okay, so so but you, if you are threatened, you can't shoot them in the kneecap. And I I know in some cases if you shoot them in the kneecap, they'll lose their leg from the knee down.
+Okay, so so but you, if you are threatened, you can't shoot them in the kneecap. And I know in some cases if you shoot them in the kneecap, they'll lose their leg from the knee down.
 
 [01:30:24] Alexander Jason:  
 Well, here here's the problem with what you're saying. There's a lot of talk like that at the gun range, and people are always coming up with strategies like that. But the problem is, first of all, if you do that and you the police arrive, you say, well, you know, I I I shot him in the kneecap because I knew I would stop him and I wouldn't kill him or. If you have that presence of mind to think about what you're doing and to carefully aim and hit a narrow little thing like a kneecap, then they're going to question whether or not you really need to shoot this guy. Was this such an extreme, sudden event that with your life in imminent danger, and you said, "I think I'll shoot him in the kneecap"? It's not going to look good.
@@ -1052,7 +1052,7 @@ Bernhard Goetz.
 Thank you. The Goetz case. How did you look at that one? I mean, he was he claims he was threatened with whatever it was-a screwdriver, something or another, knife, whatever.
 
 [01:33:44] Alexander Jason:  
-Yes. Now here's a guy who really got himself into trouble by talking. Instead of just saying, "They threatened me. They came around me. They were surrounding me. They pulled a screwdriver, and and I knew they were going to stab me, and I shot them." He said he told the whole story. He was a man. He was fed up. He'd been beaten up before. He'd been threatened. He was fed up, and he told the police on videotape. And I saw some of that work. And I I hated these guys. And after I shot the one guy, I said, "Oh, you need another one, buddy. And how about you? You don't look hurt that bad." Yeah. That's what really hurt him.
+Yes. Now here's a guy who really got himself into trouble by talking. Instead of just saying, "They threatened me. They came around me. They were surrounding me. They pulled a screwdriver, and and I knew they were going to stab me, and I shot them." He said he told the whole story. He was a man. He was fed up. He'd been beaten up before. He'd been threatened. He was fed up, and he told the police on videotape. And I saw some of that work. And I hated these guys. And after I shot the one guy, I said, "Oh, you need another one, buddy. And how about you? You don't look hurt that bad." Yeah. That's what really hurt him.
 
 [01:34:15] Art Bell:  
 Sunk his case.
@@ -1213,7 +1213,7 @@ Well, I have I own a couple handguns, and I'm in the security business, and I ty
 [01:47:47] Alexander Jason:  
 That's all hype. That's not true.
 
-Not true. This record of stops. Look, if you shoot somebody, let me give you an example. Here in San Francisco, some guy came out right at noon on Market Street with a gun and was waving it around and screaming, so the police were called and they surrounded him and told him to drop the weapon. And he didn't. And they fired one shot, and the guy just just flew backwards, gun went flying all over. So some fools in the gun business or the ammunition business would say, Hey, what kind of gun was that? What kind of bullet was that? I want to get that kind of bullet. So you write down what that was a super duper bullet that whatever did that. Well, the fact is the bullet just grazed the person's skin, didn't even penetrate. It just grazed and gave a little scratch or like a little abrasion. He just reacted that way. And if I fired a blank at you, you'd probably jump over backwards. It just it's not the the force of the bullet or the. I'm talking about mass
+Not true. This record of stops. Look, if you shoot somebody, let me give you an example. Here in San Francisco, some guy came out right at noon on Market Street with a gun and was waving it around and screaming, so the police were called and they surrounded him and told him to drop the weapon. And he didn't. And they fired one shot, and the guy just just flew backwards, gun went flying all over. So some fools in the gun business or the ammunition business would say, Hey, what kind of gun was that? What kind of bullet was that? I want to get that kind of bullet. So you write down what that was a super duper bullet that whatever did that. Well, the fact is the bullet just grazed the person's skin, didn't even penetrate. It just grazed and gave a little scratch or like a little abrasion. He just reacted that way. And if I fired a blank at you, you'd probably jump over backwards. It just it's not the force of the bullet or the. I'm talking about mass
 
 [01:48:42] Caller 7 (Kevin):  
 Opuses. I'm sure you're familiar with Evan Marshall and the fraud I U. These are actual shootings. These are you know they're
@@ -1252,7 +1252,7 @@ You've known Evan Marshall for 20 years?
 Yes, I think so. Twenty, maybe longer. Everything is a hoax. His data supposedly is a hoax. It's a joke. He says it's all secret. He can't reveal sources. I challenge him publicly. I said, look, if you think you have data like this, you don't want to show it to me because I'm going to steal your information or whatever. Let's agree upon a neutral party. Publicly challenge you, a neutral scientist, to review your data, see if it's true.
 
 [01:49:59] Art Bell:  
-What is the the controversy here? Is it velocity versus the argument we're having right now?
+What is the controversy here? Is it velocity versus the argument we're having right now?
 
 [01:50:05] Caller 7 (Kevin):  
 Well, the gentleman, you're totally correct in stating that velocity is not the only factor. But I mean, there are years and years and years. The 125 grand to my jacket at Hollow Point.
@@ -1261,10 +1261,10 @@ Well, the gentleman, you're totally correct in stating that velocity is not the 
 No, no, no, no. What I'm, excuse me. What I'm asking is, what is the controversy between these two gentlemen mentioned? Between you, Jason, and the other gentleman.
 
 [01:50:25] Alexander Jason:  
-Well, the other, the Evan Marshall is. There really isn't a controversy. I don't know. I guess there's still people believe in that stuff. But he says that he went around and wrote down and collected data on shootings and in situations where someone fell over immediately after being shot, and other in times when they didn't, and saying the the most effective bullets are the ones that make people fall over. Well, people people fall over for all sorts of reasons. People faint when when a gun is pointed at them. They faint when they're when they're shot at and missed. There's a wide reaction, a wide variety of reaction to being shot, and it depends on all sorts of things, and attributing it to the bullet and then the velocity of the bullet is complete nonsense. So not only is it nonsense to begin with, his supposed data is completely fraudulent. It's all made up. I don't have time to really explain it to you, but that's my opinion.
+Well, the other, the Evan Marshall is. There really isn't a controversy. I don't know. I guess there's still people believe in that stuff. But he says that he went around and wrote down and collected data on shootings and in situations where someone fell over immediately after being shot, and other in times when they didn't, and saying the most effective bullets are the ones that make people fall over. Well, people people fall over for all sorts of reasons. People faint when when a gun is pointed at them. They faint when they're when they're shot at and missed. There's a wide reaction, a wide variety of reaction to being shot, and it depends on all sorts of things, and attributing it to the bullet and then the velocity of the bullet is complete nonsense. So not only is it nonsense to begin with, his supposed data is completely fraudulent. It's all made up. I don't have time to really explain it to you, but that's my opinion.
 
 [01:51:16] Caller 7 (Kevin):  
-All right. In your in your judgment about a specific handgun load and its ability to to deliver the the wanted effect, of course, stopping power. What do you base your data on, or or what's the data that you base your?
+All right. In your in your judgment about a specific handgun load and its ability to deliver the wanted effect, of course, stopping power. What do you base your data on, or or what's the data that you base your?
 
 [01:51:32] Alexander Jason:  
 Oh, I have lots of data. Well, first of all, is common sense, and you know that there are no magic effects with bullets. What a bullet does is destroys tissue; it makes a hole in the body, and this is all explained in my tape, Deadly Effects, Wound Ballistics.
@@ -1294,10 +1294,10 @@ And Mr. Jason, it's a privilege to talk to you.
 Well, thank you.
 
 [01:52:59] Caller 8:  
-I've been a firearms instructor for security in Las Vegas for about 14 years, and I've got a burning question for you. I need to preface it real quick. We teach our officers that to have a justifiable homicide, you have to have four elements. That would be ability, opportunity, manifest intent, and then preclusion. And I'm sure you're familiar with all those terms. We teach our officers that a primary objective in using deadly forces to incapacitate an opponent. And my question is, we also train them to to use a two round incapacitation tat. What's your take on that?
+I've been a firearms instructor for security in Las Vegas for about 14 years, and I've got a burning question for you. I need to preface it real quick. We teach our officers that to have a justifiable homicide, you have to have four elements. That would be ability, opportunity, manifest intent, and then preclusion. And I'm sure you're familiar with all those terms. We teach our officers that a primary objective in using deadly forces to incapacitate an opponent. And my question is, we also train them to use a two round incapacitation tat. What's your take on that?
 
 [01:53:44] Alexander Jason:  
-Well, the the second shot is for insurance. So, well, the first of all, as you say, police and and your people, you're not trying to kill people. And if you talk to the police in the shooting, they weren't trying to kill somebody. They're trying to stop him. take away his capacity to do you great bodily injury, yes, or to a hostage or whatever else. So let's put that aside. Now, the reason why you shoot someone is to stop them from doing whatever they're doing or about to do, and you should continue to shoot until the person is clearly not able to do what he's planning to do. And if that takes two shots or three shots or five shots or 14 shots, that's what you do, and that's the current doctrine that's been adopted by I don't know most police departments, many of them, the FBI. I don't know. Lately, they used to have that policy. It used to be that well, you fire one shot and you wait to see what happened, or you fire two shots. Now you continue to fire until the person is clearly no longer a threat, and that that's justified. And I testified in cases where the police have shot people, and they say, "Well, we shot them five times. Isn't that excessive force?" No, I don't think so.
+Well, the second shot is for insurance. So, well, the first of all, as you say, police and and your people, you're not trying to kill people. And if you talk to the police in the shooting, they weren't trying to kill somebody. They're trying to stop him. take away his capacity to do you great bodily injury, yes, or to a hostage or whatever else. So let's put that aside. Now, the reason why you shoot someone is to stop them from doing whatever they're doing or about to do, and you should continue to shoot until the person is clearly not able to do what he's planning to do. And if that takes two shots or three shots or five shots or 14 shots, that's what you do, and that's the current doctrine that's been adopted by I don't know most police departments, many of them, the FBI. I don't know. Lately, they used to have that policy. It used to be that well, you fire one shot and you wait to see what happened, or you fire two shots. Now you continue to fire until the person is clearly no longer a threat, and that that's justified. And I testified in cases where the police have shot people, and they say, "Well, we shot them five times. Isn't that excessive force?" No, I don't think so.
 
 [01:54:51] Caller 8:  
 I always have a student ask me, "What's that second shot for?" And what we tell them is that
@@ -1414,7 +1414,7 @@ Yeah. Hi, Art.
 Hello.
 
 [02:02:27] Caller 10 (Dave):  
-Hi, Dave. In Sacramento, we're Crime Scene Cleanup Company and advised with the SID Lab, Pipe Tech, Master in L.A. Question I have concerns the the skeletal and skull cap that's often left behind by transport companies at the crime sites itself. Some of the coroners are asking us to save this, and I wanted to know if there's any kind of sizing that we could determine whether or not we could handle it a different way.
+Hi, Dave. In Sacramento, we're Crime Scene Cleanup Company and advised with the SID Lab, Pipe Tech, Master in L.A. Question I have concerns the skeletal and skull cap that's often left behind by transport companies at the crime sites itself. Some of the coroners are asking us to save this, and I wanted to know if there's any kind of sizing that we could determine whether or not we could handle it a different way.
 
 [02:02:51] Art Bell:  
 Boy, I wish I knew what you just said. I
@@ -1516,7 +1516,7 @@ Yeah, or I I'm just mad at that guy.
 All right, here's another one. Besides the Kennedy assassination, and you're right, it's religion. We'll leave it alone. And this one comes close to being religion as well, but it's forensics, and it's interesting, and it's Vince Foster.
 
 [02:09:40] Alexander Jason:  
-Oh, I don't really know, to tell you the truth. I people ask me about that. I've never got into it because see, when I when I have to give an answer to this these kind of questions I have to really research it and like I found an old army buddy of mine I knew years ago and he's a JFK nut so he gives me peppers me with all these questions like I said I don't have time I just can't give you the answer I have to do a whole research project to to answer these questions specifically so I'm very cautious about what I will comment upon unless I really know the case the Vince Foster I I don't know I just haven't delved into it I've got enough work to do that I need to do then get involved in something like that it's an interesting case but I don't know
+Oh, I don't really know, to tell you the truth. I people ask me about that. I've never got into it because see, when I when I have to give an answer to this these kind of questions I have to really research it and like I found an old army buddy of mine I knew years ago and he's a JFK nut so he gives me peppers me with all these questions like I said I don't have time I just can't give you the answer I have to do a whole research project to answer these questions specifically so I'm very cautious about what I will comment upon unless I really know the case the Vince Foster I I don't know I just haven't delved into it I've got enough work to do that I need to do then get involved in something like that it's an interesting case but I don't know
 
 [02:10:16] Art Bell:  
 All right Art every time a gun is fired we evolve less as a culture guns are reactive measures against something in other words revolution even with only faith not in the religious sense as my only measure against evil in society, so he's against guns sort of as a religion, saying that we evolve or devolve every time a gun is fired. How do you react to that kind of argument?
@@ -1706,13 +1706,13 @@ I have first a favor, a couple of quick comments, and then a question. The favor
 All right.
 
 [02:17:34] Caller 13 (Rick):  
-The the comment I wanted to make is, you had a lot of law enforcement people call.
+The comment I wanted to make is, you had a lot of law enforcement people call.
 
 [02:17:40] Art Bell:  
 Yes.
 
 [02:17:40] Caller 13 (Rick):  
-And you know, telling about their experience, that they're all trained and everything. The reality, the reality of this situation is this. I live in a very small community. Four years ago, I was burglarized. House was trashed, possessions stolen. I don't care about possessions; they can be replaced. Luckily, we were not home. Two years ago, there was a very brutal rape and murder two miles from my home. It was it was so vicious. The guy actually tortured this young mother for hours before he finally murdered her. I have a I have a petite wife and a young daughter at home. I I own a handgun. It's right next to my bed. I have gone over the scenario of what I would do in a situation if someone were to break into my house and threaten us. This is the reality of the situation for all those people out there that don't think that that we should own handguns. I'm in my home, and I and the scenario is this: someone comes in my house, they turn at the bottom of my stairs, and I'm up and in time enough to see them turn at the bottom of my stairs. That's about 20 feet. I can say to them, "Halt! I have a gun. Don't come any further, or I can shoot." I would have enough time to do that. If, if on the other hand, I'm at the top of my stairs, and the guy is halfway up the stairs, the reality of it is, I'm thinking of my young daughter, and I'm thinking of my wife, and I'm thinking if he gets by me, they can't. They're what? They're helpless. Well, he's going down.
+And you know, telling about their experience, that they're all trained and everything. The reality, the reality of this situation is this. I live in a very small community. Four years ago, I was burglarized. House was trashed, possessions stolen. I don't care about possessions; they can be replaced. Luckily, we were not home. Two years ago, there was a very brutal rape and murder two miles from my home. It was it was so vicious. The guy actually tortured this young mother for hours before he finally murdered her. I have a I have a petite wife and a young daughter at home. I own a handgun. It's right next to my bed. I have gone over the scenario of what I would do in a situation if someone were to break into my house and threaten us. This is the reality of the situation for all those people out there that don't think that that we should own handguns. I'm in my home, and I and the scenario is this: someone comes in my house, they turn at the bottom of my stairs, and I'm up and in time enough to see them turn at the bottom of my stairs. That's about 20 feet. I can say to them, "Halt! I have a gun. Don't come any further, or I can shoot." I would have enough time to do that. If, if on the other hand, I'm at the top of my stairs, and the guy is halfway up the stairs, the reality of it is, I'm thinking of my young daughter, and I'm thinking of my wife, and I'm thinking if he gets by me, they can't. They're what? They're helpless. Well, he's going down.
 
 [02:19:20] Alexander Jason:  
 That's a reasonable expectation, generally, and you should check your local laws. But I want to tell you how in a minute. But generally, you don't have to wait until the guy's on top of you or anything like that in your house. But you might check your local I don't know what New York State laws are. But if you're in your home and someone's coming in there with criminal intent, either to burglarize a home or to kill somebody, you don't have a problem with that.
@@ -1877,7 +1877,7 @@ Well, I got to say one thing about guard dogs. I know there was a case where som
 All right, here's a question I'd like to ask you, which you're free not to answer, Alex. But somebody with your depth of knowledge of crime scenes, ballistics, all the rest of it, if you wanted to commit a murder and not be caught, could you?
 
 [02:32:49] Alexander Jason:  
-You have to be able to control all the variables, and that's very difficult to say that I'm going to control everything that that I'm gonna, no one will see what I do. No one will know what I do. It is possible, and it probably happens more often than than we know. I mean, I got a lot of cases. A lot of cases. I I'm given that they want to know is this a suicide or a murder, and it's very difficult to tell. A lot of times I I tell them, look, you you can't tell. It's consistent with either one, especially where you have the the husband says that he came in, the wife is going to commit suicide. She had the gun to her head. He reached over and he grabbed the gun, tried to pull away from her, and she fired it.
+You have to be able to control all the variables, and that's very difficult to say that I'm going to control everything that that I'm gonna, no one will see what I do. No one will know what I do. It is possible, and it probably happens more often than than we know. I mean, I got a lot of cases. A lot of cases. I I'm given that they want to know is this a suicide or a murder, and it's very difficult to tell. A lot of times I I tell them, look, you you can't tell. It's consistent with either one, especially where you have the husband says that he came in, the wife is going to commit suicide. She had the gun to her head. He reached over and he grabbed the gun, tried to pull away from her, and she fired it.
 
 [02:33:30] Art Bell:  
 Yeah.
@@ -1901,7 +1901,7 @@ Hi, Art. You've had a lot of questions and things about guns and things. What ab
 Well, it's not deadly force, but what what is it, Alex?
 
 [02:34:28] Alexander Jason:  
-Well, each state I think defines it, and I think in California, just talking about making it a felony to to use it to inappropriately. I forget how they define that, but you have to check on your own state. It's not deadly force, and you can use that even though if you're not in fear of your life. But you have to check your local laws about that.
+Well, each state I think defines it, and I think in California, just talking about making it a felony to use it to inappropriately. I forget how they define that, but you have to check on your own state. It's not deadly force, and you can use that even though if you're not in fear of your life. But you have to check your local laws about that.
 
 [02:34:47] Caller 16:  
 Okay, and I have one more question. Okay, what do you know about UFOs?
@@ -1931,7 +1931,7 @@ And I'm losing you in Charlotte, and I can't quite pick you up in Chicago anymor
 Right.
 
 [02:35:14] Caller 17 (Tim):  
-And as a former medic and also as a former army officer, I I know a little bit about that. And it you know it seems as if you look back at the army, there was a change in philosophy in warfare before just before the Vietnam War. And early on, they used to use you know 45s, thirty-ought-six, those type of rounds. And generally, the idea was to kill people. And then with Vietnam, you came out with high velocity, low mass ballistics. And generally, they maimed.
+And as a former medic and also as a former army officer, I know a little bit about that. And it you know it seems as if you look back at the army, there was a change in philosophy in warfare before just before the Vietnam War. And early on, they used to use you know 45s, thirty-ought-six, those type of rounds. And generally, the idea was to kill people. And then with Vietnam, you came out with high velocity, low mass ballistics. And generally, they maimed.
 
 [02:35:48] Art Bell:  
 And that was the idea because then it takes that guy out plus somebody else to carry him away.
@@ -1959,10 +1959,10 @@ So you
 Go yeah exactly.
 
 [02:36:35] Caller 17 (Tim):  
-Yeah, you get a little more spin on the bullet with a rifle, and it tends to penetrate a little better. But another thing too is if it hits the chest, it gets inside there and bounces all around, tears things up pretty good too. So it just all depends on you know the the velocity and the and and the amount of mass of the bullet.
+Yeah, you get a little more spin on the bullet with a rifle, and it tends to penetrate a little better. But another thing too is if it hits the chest, it gets inside there and bounces all around, tears things up pretty good too. So it just all depends on you know the velocity and the and and the amount of mass of the bullet.
 
 [02:36:52] Alexander Jason:  
-Well, not only the velocity is what the bullet hits. If it hits something important, you got problems. If it doesn't, you don't as much. So that that that's really the the key thing. But it's not velocity alone. I have a picture I use in in in some when I give talks where I show a foot. And this is a naked foot of someone who's been shot through the foot along the plane of the sole of the foot. So it went in so just under the heel, just about the sole of the foot, came out just before the toes. So it just went under the skin and came out. And I show it to people. I say, what what what what what do you think did this? What kind of a weapon? What kind of bullet? You all kind of estimate. But it's an M16. Because because M sixteen does no more damage than a twenty two caliber bullet, slightly more, but nothing significant if it doesn't yaw. But this is, I guess, time maybe for another program or something. But how bullets work and what they do. But generally, the velocity of an M sixteen is much higher than the twenty two. Velocity M sixteen is like thirty two hundred, thirty one hundred feet per second, and a twenty two is like typically eleven hundred, maybe twelve, thirteen hundred feet per second. But the effect is not very different if the bullet doesn't yaw. But I'm sorry, I'm getting too technical here. But anyway, velocity is not the thing. Placement, what the bullet hits, is the important thing.
+Well, not only the velocity is what the bullet hits. If it hits something important, you got problems. If it doesn't, you don't as much. So that that that's really the key thing. But it's not velocity alone. I have a picture I use in in in some when I give talks where I show a foot. And this is a naked foot of someone who's been shot through the foot along the plane of the sole of the foot. So it went in so just under the heel, just about the sole of the foot, came out just before the toes. So it just went under the skin and came out. And I show it to people. I say, what what what what what do you think did this? What kind of a weapon? What kind of bullet? You all kind of estimate. But it's an M16. Because because M sixteen does no more damage than a twenty two caliber bullet, slightly more, but nothing significant if it doesn't yaw. But this is, I guess, time maybe for another program or something. But how bullets work and what they do. But generally, the velocity of an M sixteen is much higher than the twenty two. Velocity M sixteen is like thirty two hundred, thirty one hundred feet per second, and a twenty two is like typically eleven hundred, maybe twelve, thirteen hundred feet per second. But the effect is not very different if the bullet doesn't yaw. But I'm sorry, I'm getting too technical here. But anyway, velocity is not the thing. Placement, what the bullet hits, is the important thing.
 
 [02:38:05] Art Bell:  
 All right, wildcard line. You're on the air with Alex Jason. Good morning.
@@ -2025,13 +2025,13 @@ Just a couple of quick points to make, and then I'll let you take over. The firs
 Yeah, oh, that is that that is a very good point.
 
 [02:40:00] Alexander Jason:  
-If if you let's say someone is armed, has a gun, and you shoot him, and now he's down on the ground, you have to consider him still a threat. You don't know if he's dead or if he just if he just ducked down, if he's laying on the ground or he's actually shot. Not like in the movies where you see someone shot in the movies and the blood flies out in front where the entry wound is. It's not like that at all. Most wounds are not visible when you shoot somebody. The the the skin will heal and not heal. Excuse me, will contract around the wound, and it's much smaller than the diameter of the bullet, and if you have clothing on, especially dark clothing, you you don't even know if you shot the guy. And they're not going to fall over backwards. That's all a myth. I mean, they might, but that's a reaction to the to being shot out of fear, but not. Now the bullet doesn't do that. So you you generally don't know if you shot someone. If they fall down, look at what they what they're doing with their hands. If the gun is now disconnected and the gun's fallen away from the body, keep keep keep your gun on him. And if he starts to move towards the gun, you can shoot him again, probably.
+If if you let's say someone is armed, has a gun, and you shoot him, and now he's down on the ground, you have to consider him still a threat. You don't know if he's dead or if he just if he just ducked down, if he's laying on the ground or he's actually shot. Not like in the movies where you see someone shot in the movies and the blood flies out in front where the entry wound is. It's not like that at all. Most wounds are not visible when you shoot somebody. The skin will heal and not heal. Excuse me, will contract around the wound, and it's much smaller than the diameter of the bullet, and if you have clothing on, especially dark clothing, you you don't even know if you shot the guy. And they're not going to fall over backwards. That's all a myth. I mean, they might, but that's a reaction to the to being shot out of fear, but not. Now the bullet doesn't do that. So you you generally don't know if you shot someone. If they fall down, look at what they what they're doing with their hands. If the gun is now disconnected and the gun's fallen away from the body, keep keep keep your gun on him. And if he starts to move towards the gun, you can shoot him again, probably.
 
 [02:40:58] Art Bell:  
 So when we in a movie in a movie when we see somebody shot and they literally fly across the room, that's right. That's generally baloney.
 
 [02:41:06] Alexander Jason:  
-Well, it's not generally baloney. It's always baloney. And even with a with a 12 gauge shotgun, if you think about the very fundamental physics that the the the recoil cannot be greater than the impact of the bullet, or the impact of the bullet cannot be greater than the recoil. Which means they're opposite. If it would knock the bullet would knock a man down, it would knock down the man firing the gun.
+Well, it's not generally baloney. It's always baloney. And even with a with a 12 gauge shotgun, if you think about the very fundamental physics that the recoil cannot be greater than the impact of the bullet, or the impact of the bullet cannot be greater than the recoil. Which means they're opposite. If it would knock the bullet would knock a man down, it would knock down the man firing the gun.
 
 [02:41:26] Art Bell:  
 Do you know how many movies you're going to ruin for me now? I mean, I have seen people blown from one side of the room through a window and then fall about a hundred stories.
@@ -2100,7 +2100,7 @@ Oh yeah.
 You know what happens is if my husband is is five foot nine and weighs 195 pounds, and this man is let's say five eight and weighs 150 pounds. He may not be justified, but I may be.
 
 [02:43:40] Alexander Jason:  
-He may be, but here's the question that they want to answer: Why did you shoot the guy? Now that that's the key thing, and how you respond to that question is going to make the difference between your whether you're justified or not. And you know what happens is if you find out who this guy is, if he's the mayor's son, or if he's the guy who was chasing a basketball and you you missed the turf of the way he was doing, or or if he's a crazed maniac from the mental institution just got out and he got a big machete, then that's something else. But they're going to take a hard look at what happened here. Why did you shoot him? Why did you think you had to? Maybe you did have to, but they want to know that, so you have to be able to to discuss that.
+He may be, but here's the question that they want to answer: Why did you shoot the guy? Now that that's the key thing, and how you respond to that question is going to make the difference between your whether you're justified or not. And you know what happens is if you find out who this guy is, if he's the mayor's son, or if he's the guy who was chasing a basketball and you you missed the turf of the way he was doing, or or if he's a crazed maniac from the mental institution just got out and he got a big machete, then that's something else. But they're going to take a hard look at what happened here. Why did you shoot him? Why did you think you had to? Maybe you did have to, but they want to know that, so you have to be able to discuss that.
 
 [02:44:18] Caller 20 (Tina):  
 Okay.

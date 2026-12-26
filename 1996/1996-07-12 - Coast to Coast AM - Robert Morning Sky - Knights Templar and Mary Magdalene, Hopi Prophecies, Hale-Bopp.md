@@ -251,7 +251,7 @@ I'm sorry, let's not put me under the gun here.
 I'm told that now.
 
 [00:31:53] Robert Morning Sky:  
-I'm going to start by denying emphatically that that is the case. On the other hand, I am sure that that anyone who is familiar with any of the the ancient cultures and the primitive societies, whatever that is, I'm really proud of the word primitive. Anybody who holds prophecy is not about to declare to beings outside of their own culture, that they're the holders of prophecy. I mean, all right. So
+I'm going to start by denying emphatically that that is the case. On the other hand, I am sure that that anyone who is familiar with any of the ancient cultures and the primitive societies, whatever that is, I'm really proud of the word primitive. Anybody who holds prophecy is not about to declare to beings outside of their own culture, that they're the holders of prophecy. I mean, all right. So
 
 [00:32:18] Art Bell:  
 In other words, if you had it, which you officially deny, you're telling us if you had, yeah, yeah, I heard that. If you had it, you wouldn't tell us.
@@ -970,7 +970,7 @@ Is that it?
 Holy Blood, Holy Grail.
 
 [01:26:01] Robert Morning Sky:  
-Holy Blood, Holy Grail has a lot of the very, very same information that we have been working with for a long time. I'm sure that I'm not going to put myself in any greater danger than to identify what other authors have identified as a family known as the Merovingians, the the only possible problem I may have with what you said is that apparently Jesus did not go to France; that he fled to India. There is a remarkable author from Australia, Barbara Thiering, who has done work on the Dead Sea Scrolls, and she in fact found evidence in Dead Sea scrolls that are generally not released or translated. Evidence in the scrolls suggests that Jesus and Mary did not have a good relationship at the end; that she was very concerned for his safety, understandably so, and her family, and that there was a Passover plot, and he fled to India. She left to France with her family, and at the Merovingians, the secret family, as as I portray them, were descended from Mary and her offspring, and Holy Blood, Holy Grail, I think, is a must-read for anybody. And if anyone follows that book, then perhaps the target on my forehead will get a little bit smaller, and perhaps we'll look to Europe for some other authors.
+Holy Blood, Holy Grail has a lot of the very, very same information that we have been working with for a long time. I'm sure that I'm not going to put myself in any greater danger than to identify what other authors have identified as a family known as the Merovingians, the only possible problem I may have with what you said is that apparently Jesus did not go to France; that he fled to India. There is a remarkable author from Australia, Barbara Thiering, who has done work on the Dead Sea Scrolls, and she in fact found evidence in Dead Sea scrolls that are generally not released or translated. Evidence in the scrolls suggests that Jesus and Mary did not have a good relationship at the end; that she was very concerned for his safety, understandably so, and her family, and that there was a Passover plot, and he fled to India. She left to France with her family, and at the Merovingians, the secret family, as as I portray them, were descended from Mary and her offspring, and Holy Blood, Holy Grail, I think, is a must-read for anybody. And if anyone follows that book, then perhaps the target on my forehead will get a little bit smaller, and perhaps we'll look to Europe for some other authors.
 
 [01:27:15] Art Bell:  
 Yeah, but in the meantime, if Salman Rushdie is out there, he he could probably sublet you some space for a while here. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
@@ -1098,7 +1098,7 @@ And and right, west of the Rockies, you're on the air with Robert Morning Sky. H
 Good morning, Robert. This is Monterey Dave. An accident, I don't think.
 
 [01:38:45] Caller 15 (Monterey Dave):  
-But my question was, have you read any of the Dead Sea Scrolls and the the references in there to the darker leader during that period, and also the esoteric and the secular meanings behind all the imagery that's in the Bible,
+But my question was, have you read any of the Dead Sea Scrolls and the references in there to the darker leader during that period, and also the esoteric and the secular meanings behind all the imagery that's in the Bible,
 
 [01:39:02] Robert Morning Sky:  
 Our resources come from all over the United States. I do have a source coming out of Australia that has provided, as best as is possible, ancient interpretations, the linguistic interpretations of the Dead Sea Scrolls, and so I'm familiar with it. Again, you know, you're subject to the researcher and their interpretation of our particular phrase or or a word. So I am familiar with it. I I am very fortunate in that I have Native American background. I've worked with the Aborigines, the Maoris, other Native people throughout the planet, and that has played a very very big part in one assisting me in unraveling a lot of the prophecies that that we find around the planet, but the prophecies and the work that I had been doing up to less than two months ago supports dramatically what is in the Dead Sea Scrolls and what is occurring now. So I find myself overwhelmed with what what is coming out of all of this.
@@ -1996,7 +1996,7 @@ Yeah. All right. One more thing.
 Yes.
 
 [02:39:25] Caller 40 (Sparkster):  
-Just for the the listeners out there, there's there's an old saying: when the student is ready, the teacher will appear. And and I think that goes with belief systems throughout. Until we're breaking paradigms as we go day to day by day by day. And Robert is really true, is speaking truth, and this is up to the individual to do their research on this to find their individual truth because there is no smoking gun in any of this. And I thank you for having the show, and Robert, thanks a lot for coming on.
+Just for the listeners out there, there's there's an old saying: when the student is ready, the teacher will appear. And and I think that goes with belief systems throughout. Until we're breaking paradigms as we go day to day by day by day. And Robert is really true, is speaking truth, and this is up to the individual to do their research on this to find their individual truth because there is no smoking gun in any of this. And I thank you for having the show, and Robert, thanks a lot for coming on.
 
 [02:40:00] Robert Morning Sky:  
 Thank you, Sparkster. Ah, buddy.

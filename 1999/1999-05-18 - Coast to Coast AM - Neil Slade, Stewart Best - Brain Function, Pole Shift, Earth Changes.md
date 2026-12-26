@@ -2356,7 +2356,7 @@ Sounds like another episode of South Park.
 It's a deadly battle. and many many human lives are going to be destroyed over this.
 
 [02:31:22] Art Bell:  
-Well, that's that's the part that I have a hard time just sort of glossing over, saying, " Oh yeah, you know, a little rough period, and then things will be better." And but the little rough period means billions of people who are here won't be.
+Well, that's the part that I have a hard time just sort of glossing over, saying, " Oh yeah, you know, a little rough period, and then things will be better." And but the little rough period means billions of people who are here won't be.
 
 [02:31:35] Stewart Best:  
 Oh yes, the scripture is very clear that there are few men left after the polar shift. Men are as rare as fine gold, is the way it's worded. Well, fine gold is pretty rare. So are you going to go from six billion down to I don't know, but it'd be well under one million probably.

@@ -361,13 +361,13 @@ Yes, that's quite possible. The biopsies that are often like scars, often seen o
 Did you ever during this whole process, doubt your own sanity?
 
 [00:49:33] Betty Andreasson Luca:  
-Yes, yes, very often, Art, because it was so fantastic what I I was going through, and in the very beginning I was very fearful of it. And one of the investigators came to me and said I I wanted to stop because it it seemed like science fiction, and he pleaded with me not to stop because he wasn't supposed to say anything, but much of what I was experiencing was happening to people worldwide, and I had no knowledge of the UFO phenomena at the time.
+Yes, yes, very often, Art, because it was so fantastic what I was going through, and in the very beginning I was very fearful of it. And one of the investigators came to me and said I I wanted to stop because it it seemed like science fiction, and he pleaded with me not to stop because he wasn't supposed to say anything, but much of what I was experiencing was happening to people worldwide, and I had no knowledge of the UFO phenomena at the time.
 
 [00:50:11] Art Bell:  
 Well, being a devout Christian, I would have guessed that you would have run to your church. Did you do that? Well,
 
 [00:50:16] Betty Andreasson Luca:  
-I ran to the Bible, and of course I had been reading and studying the Bible for many years. And then when I realized that I was having these encounters, I I asked Jesus, Why? What is this? Why am I going through this? What is happening? And I began to look into a lot of the prophetic books and could see that the Ezekiel's wheel was quite possibly the dealing with the UFO phenomena. And many other parts in the Bible show that it it is UFO connected.
+I ran to the Bible, and of course I had been reading and studying the Bible for many years. And then when I realized that I was having these encounters, I asked Jesus, Why? What is this? Why am I going through this? What is happening? And I began to look into a lot of the prophetic books and could see that the Ezekiel's wheel was quite possibly the dealing with the UFO phenomena. And many other parts in the Bible show that it it is UFO connected.
 
 [00:50:59] Art Bell:  
 Well, again, I take it you're, you were, and probably are now church going.
@@ -385,7 +385,7 @@ Well, most of the people that we've come in contact with, Christians, they've be
 That's interesting. Do the did the the elder group that spoke with you tell you what was going to happen, or just what was going to happen if we didn't straighten out, or how much information did you actually get from them?
 
 [00:52:09] Betty Andreasson Luca:  
-Well, the elders told told me that they were masters of rings, cycles, and arcs, and that they were ambassadors of O. Now, this is hard to explain. I I really couldn't understand everything that they were telling me. However, at one point an experience that both Bob and I had, and this was in Meriden, Connecticut, we had a small cottage. At one point, we recalled a whirring sound over our bedroom, and it seemed as if Bob did a doppelganger. In other words, he was in two places at one time, and he was at the bed and taking off his socks. I was in the bathroom brushing my teeth, and suddenly, when the whirring started, I turned around to look at him, and as I did, he came out of himself. He was in two places at one time, rushed to the door, stood there and looked astonished, turned around and went back into himself, and we discussed it just a short period of time, and then let it go. 
+Well, the elders told told me that they were masters of rings, cycles, and arcs, and that they were ambassadors of O. Now, this is hard to explain. I really couldn't understand everything that they were telling me. However, at one point an experience that both Bob and I had, and this was in Meriden, Connecticut, we had a small cottage. At one point, we recalled a whirring sound over our bedroom, and it seemed as if Bob did a doppelganger. In other words, he was in two places at one time, and he was at the bed and taking off his socks. I was in the bathroom brushing my teeth, and suddenly, when the whirring started, I turned around to look at him, and as I did, he came out of himself. He was in two places at one time, rushed to the door, stood there and looked astonished, turned around and went back into himself, and we discussed it just a short period of time, and then let it go. 
 
 Well, it was years later under regressive hypnosis. We thought that was it, and years later under hypnosis, we realized more information came out that we were taken out of our bedroom and up into a craft. And at that point, a very unusual thing happened where I turned into a light being, and there were other light beings there. And at that point, Bob was taken on another side of the craft, and I could see him. There were two elders standing side by side on both sides of him, and they took him into another room, and this time when we went under regressive hypnosis, Bob recalled certain information, and there were messages than that that he might be able to tell you.
 
@@ -420,7 +420,7 @@ I did. As a matter of fact, I did the show I did. Friday night, Saturday morning
 Okay. I have one question regarding Project HAARP. Now they're playing with the ionosphere, and if they are wrong, if if they misjudge and destroy the ionosphere, that can adversely affect every human being on Earth. And my question is, what gives them or any government the right to even think of experimenting with this?
 
 [00:59:13] Art Bell:  
-I I have no idea. We spent a lot of time on that exact question Saturday morning, and I have absolutely no idea. It's not just there either. We're experimenting genetically. We're experiment. For example, there was in San Francisco recently announced after the fact a young man with AIDS was given a baboon's immune system. They tried to anyway,
+I have no idea. We spent a lot of time on that exact question Saturday morning, and I have absolutely no idea. It's not just there either. We're experimenting genetically. We're experiment. For example, there was in San Francisco recently announced after the fact a young man with AIDS was given a baboon's immune system. They tried to anyway,
 
 [00:59:38] Unknown Speaker 2:  
 And
@@ -504,7 +504,7 @@ Pardon?
 Do you have any guesses or information about its form? That, in other words, after death, do you think that we will meet with the elders? Do you think we will see these people, or do you think it will be an entirely, perhaps the soul, just taken a different road?
 
 [01:05:37] Betty Andreasson Luca:  
-Well, I think that positively there will be light, and I I believe that Christ will be there for us.
+Well, I think that positively there will be light, and I believe that Christ will be there for us.
 
 [01:05:48] Art Bell:  
 Do you think that Christ and God preside over worlds of beings?
@@ -522,7 +522,7 @@ I had a very difficult time at first, especially because of family and friends t
 Without some trick in direction. Do you have any idea how long it will be before some catastrophic event sort of does a reset, the way you do when you push a reset button on your computer?
 
 [01:07:41] Betty Andreasson Luca:  
-Well, a lot of people are feeling the year 2000, but I I don't feel that. I feel that we will go through a lot of troublous times and a lot of terrible things with wars, of course, like the Word of God has said wars and rumors of wars and upheavals and weather conditions and so forth, all before it happens. But I I don't feel as if any person can name the day or hour that it will finally be finished.
+Well, a lot of people are feeling the year 2000, but I don't feel that. I feel that we will go through a lot of troublous times and a lot of terrible things with wars, of course, like the Word of God has said wars and rumors of wars and upheavals and weather conditions and so forth, all before it happens. But I don't feel as if any person can name the day or hour that it will finally be finished.
 
 [01:08:15] Art Bell:  
 Well, we certainly have been having strange weather. You moved from Connecticut to Virginia, and I'm sure Virginia this year probably feels like Connecticut.
@@ -579,10 +579,10 @@ Mm-hmm.
 Uh-huh. And and Betty, I take it you're half full glass on that.
 
 [01:12:14] Betty Andreasson Luca:  
-Well, I I feel that there will be many that will show that love, that will find the truth and the light and and the Lord and and will help so many different people. And in the UFO phenomenon, there are many people that are feeling because the reason for their abduction or encounter is because in the latter days that they will come together and they will be able to help others. I believe also that, like Bob said, the greed is there, and this is why a lot of governments all over the world they're all they're interested in the military power, power, power. It's such a power struggle, and this is half of our problem.
+Well, I feel that there will be many that will show that love, that will find the truth and the light and and the Lord and and will help so many different people. And in the UFO phenomenon, there are many people that are feeling because the reason for their abduction or encounter is because in the latter days that they will come together and they will be able to help others. I believe also that, like Bob said, the greed is there, and this is why a lot of governments all over the world they're all they're interested in the military power, power, power. It's such a power struggle, and this is half of our problem.
 
 [01:12:59] Art Bell:  
-And yet, at the individual single level, how does Betty or how does Bob affect what the governments do? It seems impossible, and I hate to agree with Bob, and I hate to be negative, but I I think that it's gone too far, and I I think whatever is going to come next, I'm not saying it's the end of the world, but whatever is going to come next is going to come.
+And yet, at the individual single level, how does Betty or how does Bob affect what the governments do? It seems impossible, and I hate to agree with Bob, and I hate to be negative, but I I think that it's gone too far, and I think whatever is going to come next, I'm not saying it's the end of the world, but whatever is going to come next is going to come.
 
 [01:13:22] Betty Andreasson Luca:  
 Well, there's going to be changes. That's for certain. But there are also people now. A lot of people feel you know the breakdown of the government and everything, but this would be a terrible thing because there are some good people in government. It's just that the general populace has got to get more involved, and I know a lot of people feel as if, well, what's the use of voting? You know, we can't do anything about it because a lot of them already have their men in place and everything for what they want to do with the one worlders and so forth. But we can't give up like that.
@@ -870,7 +870,7 @@ It is a big question mark. Or is it just some- or is Bigfoot one more manifestat
 Well, it certainly leaves tracks. There is a colleague of mine in Illinois who has been studying this for a long time, and he has photographs of plaster of Paris footprints left in many parts of this country that range from the so-called three foot, which I think is more consistent with the Yeti over in the other part of the world in the Mount Everest area, to deep prints. I mean, they're huge, they're long, they're obviously it's something that's heavy and deep, and that would have to be a physical creature that would leave those tracks. But how do you reconcile that with the rancher in Montana in 1976 who shot with a .30-86 rifle at an eight foot tall hairy creature that he said looked like a big primate standing in front of him, and when he shot, that creature disappeared in a flash of light.
 
 [01:44:34] Art Bell:  
-I I don't reconcile that, and I wouldn't try. Linda, we are at the end of it again. Tell everybody how to get hold of you, how to get your publications. There are contact numbers, so give them out.
+I don't reconcile that, and I wouldn't try. Linda, we are at the end of it again. Tell everybody how to get hold of you, how to get your publications. There are contact numbers, so give them out.
 
 [01:44:46] Linda Moulton Howe:  
 All right. Thanks, Art. It's been a pleasure to be on for an hour with some of this tonight, and I would look forward to hearing from people. I have a new mailing address. It is Post Office Box 300, at Jamison, Pennsylvania, J A M I S O N, zip code one eight nine two nine dash zero three zero zero, and the eight hundred toll free number for information about my work is 800-707-9993. That's 800-707-9993. And for people who like to fax, it's 215-491-9842.

@@ -332,7 +332,7 @@ That's what they named them hundreds of years ago. They've dealt with them.
 No, I did not know that. It means large, gentle being.
 
 [00:20:46] Stan Johnson:  
-Yes. And that's just what they are. They go in and out of the fifth dimension. Now we've poisoned all their food. They're strictly vegetarians by the spray and stuff, and there's a a big reward out for them. Dead or alive.
+Yes. And that's just what they are. They go in and out of the fifth dimension. Now we've poisoned all their food. They're strictly vegetarians by the spray and stuff, and there's a big reward out for them. Dead or alive.
 
 [00:21:02] Art Bell:  
 Well, were you aware that Sasquatch was officially put on the endangered species list?
@@ -644,7 +644,7 @@ Archangel Michael, Lord Michael, Lord Gabriel, Archangel Gabriel.
 What are you religious person? Are you a religious person?
 
 [00:31:35] Stan Johnson:  
-Ah, not exactly. I believe from my heart. I go from what my heart tells me. My Bible is my heart. My church is my heart. I don't go to church. I am an ordained minister, but I I do spiritual healing. So rather, I'm an instrument of it. Jesus and God gives me the power to do that. I do that. I had to be ordained because they told me psychic healing was against the law. So it cost me $25 for five councilmen and ministers to sign the papers and hand them in.
+Ah, not exactly. I believe from my heart. I go from what my heart tells me. My Bible is my heart. My church is my heart. I don't go to church. I am an ordained minister, but I do spiritual healing. So rather, I'm an instrument of it. Jesus and God gives me the power to do that. I do that. I had to be ordained because they told me psychic healing was against the law. So it cost me $25 for five councilmen and ministers to sign the papers and hand them in.
 
 [00:32:05] Art Bell:  
 I see.
@@ -1463,7 +1463,7 @@ I'm in Arizona.
 Arizona. And you say this because of what? You say this because you know what he says is so. You've experienced it.
 
 [01:08:29] Caller 11:  
-I I have experiences that correlate with what he's saying, and when someone tells the truth, you can tell if if you know what you're listening for. And what he says is true. I would also like to say that in physics, there are an infinite number of two-dimensional spaces in three-dimensional space, which correlates. There are an infinite number of three-dimensional spaces in fourth and fifth-dimensional space.
+I have experiences that correlate with what he's saying, and when someone tells the truth, you can tell if if you know what you're listening for. And what he says is true. I would also like to say that in physics, there are an infinite number of two-dimensional spaces in three-dimensional space, which correlates. There are an infinite number of three-dimensional spaces in fourth and fifth-dimensional space.
 
 [01:08:59] Art Bell:  
 All right. Well, gone beyond me. I understand the third dimension. I'm not sure I understand the fifth or segments within each one of them. I'm not sure what you mean.
@@ -1601,7 +1601,7 @@ Right, I believe that. And
 They're you know relaxing.
 
 [01:17:02] Art Bell:  
-Uh huh. Yes, I I believe that. And I believe it's a legitimate field of inquiry. I just for my taste and the way it was presented.
+Uh huh. Yes, I believe that. And I believe it's a legitimate field of inquiry. I just for my taste and the way it was presented.
 
 [01:17:13] Caller 14:  
 Yeah, it should have been more focused on the Bigfoot thing instead of him going off on all these other tangents.
@@ -1688,7 +1688,7 @@ Does seem like that they do have some control over whether or not you can see th
 I know, and unfortunately, it it gives some credence to what part of what at least Stan was trying to say-that they can come and go at will.
 
 [01:21:15] Caller 16:  
-Yeah, yeah, I I could sort of buy that. It just wasn't clearly, you know,
+Yeah, yeah, I could sort of buy that. It just wasn't clearly, you know,
 
 [01:21:20] Art Bell:  
 Succinctly succinctly laid out for you. Yes. All right. Thank you very much. On the other hand, folks, Stan, as I said, is 80 years old, and is from the backwoods in Oregon. Has lived there all his life. Is not a complicated person. Is not a well-to-do person. And I think believes every word of what he was saying. much I will give him. But the way it was laid out, with just literally every aspect of the metaphysical and alien world, and we didn't even get to the Socorro crash and the six-fingered creatures, but he reached into sort of every metaphysical bucket that's sitting out there right now, and I guess that's what did it for me. 
@@ -1768,7 +1768,7 @@ I appreciate the call, sir.
 Okay. Thanks, Art.
 
 [01:24:45] Art Bell:  
-Thank you, and take care. So, there you are, folks. I don't know. I don't know what it is. I I just know that I will continue to pursue an articulate spokesman with regard to the Sasquatch business because there are stories that simply abound. And I'm not saying that my guest didn't grasp some of it, or I'm not even going to question what he said because I do believe that the man believed what he was telling us. It's just that I want some more information on this, and I want it from a good, articulate. spokesperson, and we will continue to seek that, despite the difficulties entailed in doing so. We'll be right back.
+Thank you, and take care. So, there you are, folks. I don't know. I don't know what it is. I just know that I will continue to pursue an articulate spokesman with regard to the Sasquatch business because there are stories that simply abound. And I'm not saying that my guest didn't grasp some of it, or I'm not even going to question what he said because I do believe that the man believed what he was telling us. It's just that I want some more information on this, and I want it from a good, articulate. spokesperson, and we will continue to seek that, despite the difficulties entailed in doing so. We'll be right back.
 
 It is, and I've got a very interesting report here. It's a follow-up to the Somaliland story, and it's by Reuters, and it says Somaliland authorities are saying mysterious explosions over northwest Somalia have made people fall ill and animals behave strangely, and they are now asking for an international probe into reports that unidentified aircraft flew over that region of the breakaway state. The government of the self-declared Republic of Somaliland says two explosions in the sky were heard in December in the port city of Berbera on the Gulf of Aden, and in the Soland Sana regions to the east and southeast. And you already know the rest of it: how it affected people and animals. But they are now calling for an international investigation into what it was. And again, they had some sightings of what they call aircraft. They're not using the word UFOs; they're talking about aircraft. So somehow, I'm beginning to suspect the evil hand of man at work here. And I wonder what it is we exploded or let me correct that: what it is, somebody exploded over that country. 
 
@@ -1814,7 +1814,7 @@ Right.
 And yet he began his lecture by saying that only those that believe in the Lord Jesus Christ are worthy of this knowledge, and Sasquatch can only trust those who accept, who are Christian, in other words, and a few of us there are not. We're not Christian.
 
 [01:28:44] Art Bell:  
-Well, he didn't deny religion. He said, to be fair to him, he said he had his own personal contact with God, and I would give much the same answer. I I feel the same way. I'm not. I do too,
+Well, he didn't deny religion. He said, to be fair to him, he said he had his own personal contact with God, and I would give much the same answer. I feel the same way. I'm not. I do too,
 
 [01:28:56] Caller 18:  
 But it. But at the time, that is what he said at the lecture. I mean, who knows? You know, I'm not. And I agree with a lot of the other callers. I he has his own experiences, and I want to respect that. But as you've said, he's just tying all of these things together, and it's troublesome. And-

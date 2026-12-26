@@ -23,7 +23,7 @@ Okay, let me handle the remote viewing aspect first.
 Sure.
 
 [00:01:10] Edward A. Dames:  
-Remote viewing was a government-sponsored project beginning in the late seventies and culminating in the about two years ago with the announcement that the the CIA announcement that it had dropped the program over that almost decade and a half period, for most of that period, I was the operations and training officer for a unit that did this at the Department of Defense level, and the protocols that we used, the techniques that we used, evolved over that time. And in that in that interim, there was a particular breakthrough discovery that came about as a result of government funding at Stanford Research Institute that led to what, in 1983, when this breakthrough occurred, was termed coordinate remote viewing. What this technique allowed us military intelligence officers to do was learn how natural psychics, gifted natural psychics, use their unconscious to communicate ideas, accurate information about distant targets, a target being a person, a place, a thing, or an event, to their conscious awareness. But the set of protocols, this way that the this natural syntax and grammar for the way in which that communication takes place, was really the the discovery itself. It became a model that allowed those of us who are not gifted psychics, including myself, to be trained to be a gifted natural psychic. And when this training was completed, the team that we had put together became better and more consistent than the best natural psychics in history.
+Remote viewing was a government-sponsored project beginning in the late seventies and culminating in the about two years ago with the announcement that the the CIA announcement that it had dropped the program over that almost decade and a half period, for most of that period, I was the operations and training officer for a unit that did this at the Department of Defense level, and the protocols that we used, the techniques that we used, evolved over that time. And in that in that interim, there was a particular breakthrough discovery that came about as a result of government funding at Stanford Research Institute that led to what, in 1983, when this breakthrough occurred, was termed coordinate remote viewing. What this technique allowed us military intelligence officers to do was learn how natural psychics, gifted natural psychics, use their unconscious to communicate ideas, accurate information about distant targets, a target being a person, a place, a thing, or an event, to their conscious awareness. But the set of protocols, this way that the this natural syntax and grammar for the way in which that communication takes place, was really the discovery itself. It became a model that allowed those of us who are not gifted psychics, including myself, to be trained to be a gifted natural psychic. And when this training was completed, the team that we had put together became better and more consistent than the best natural psychics in history.
 
 [00:03:05] Art Bell:  
 May I stop you for just one second, Major? Do you have two telephones there? Do you have another telephone by any chance?
@@ -116,7 +116,7 @@ Actually, the beginnings of that report were were really started years ago when 
 Right.
 
 [00:08:02] Edward A. Dames:  
-It entered Martian orbit in 1989. You might remember that there are photos floating around of a a female cosmonaut holding a picture what was allegedly the last photograph that Phobos Phobos 2 snapped in orbit around Mars, and this was in an elongated bright object. Our work, we spent a lot of professional technical remote viewing time on this, and what you see in that report is a representative of our best our best job.
+It entered Martian orbit in 1989. You might remember that there are photos floating around of a female cosmonaut holding a picture what was allegedly the last photograph that Phobos Phobos 2 snapped in orbit around Mars, and this was in an elongated bright object. Our work, we spent a lot of professional technical remote viewing time on this, and what you see in that report is a representative of our best our best job.
 
 [00:08:40] Art Bell:  
 So you were commissioned by the Russians.
@@ -206,13 +206,13 @@ Well, I can only judge by the behavior and. and use our own analytical terms. It
 No, I understand. In other words, you do specific jobs, and you were commissioned by the Russians to find out what happened.
 
 [00:17:36] Edward A. Dames:  
-Yeah, we were commissioned by the Russians initially, and then we the company picked this up as an in house project and and looked at it more circumspectly. What we can say about the the machine that arose from the Martian surface, and we have a lot to say about that in our report, is that it seems to have a type of ascension, something that goes beyond the idea of artificial, advanced artificial intelligence. It has characteristics that are like a friendly, loyal guard dog, but it has behavior, some behaviors that mimic what, in anthropomorphic terms, what one would see in a Saint Bernard or a dolphin that would respond to a to evolved intelligences, a human, an injured human, or a stranded human. So there's something about this that is like an escort vehicle or a rescue vehicle, but it's not designed for a NASA spacecraft. It's designed for someone else's conveyance. It comes up to meet. It's designed to meet somebody else's conveyance. Now, who that somebody else is is the subject of a future report that PSI TECH will have, and we're studying that now. Having said that, there is a control element that is a command and control element beneath the Martian surface that does appear to have associated with it biological life forms.
+Yeah, we were commissioned by the Russians initially, and then we the company picked this up as an in house project and and looked at it more circumspectly. What we can say about the machine that arose from the Martian surface, and we have a lot to say about that in our report, is that it seems to have a type of ascension, something that goes beyond the idea of artificial, advanced artificial intelligence. It has characteristics that are like a friendly, loyal guard dog, but it has behavior, some behaviors that mimic what, in anthropomorphic terms, what one would see in a Saint Bernard or a dolphin that would respond to a to evolved intelligences, a human, an injured human, or a stranded human. So there's something about this that is like an escort vehicle or a rescue vehicle, but it's not designed for a NASA spacecraft. It's designed for someone else's conveyance. It comes up to meet. It's designed to meet somebody else's conveyance. Now, who that somebody else is is the subject of a future report that PSI TECH will have, and we're studying that now. Having said that, there is a control element that is a command and control element beneath the Martian surface that does appear to have associated with it biological life forms.
 
 [00:19:02] Art Bell:  
 Oh,
 
 [00:19:03] Edward A. Dames:  
-Now we don't know how biological they are. We don't know very much about them now, but we will. And that cell, that particular agency, is the one that pushed the button, figuratively and literally speaking, to take out both the Mars Observer and Phobos 2. So, are those Martians, or are those anything other than intelligent robots? At this point, we cannot say. We have a lot to say about the the object that appeared as a bright bright flash, the terminal flash in the Phobos 2 photo, and we just have a lot more work to do. We have to check and double check and cross check using the same rigor that we used in the military. That's how we conduct our work.
+Now we don't know how biological they are. We don't know very much about them now, but we will. And that cell, that particular agency, is the one that pushed the button, figuratively and literally speaking, to take out both the Mars Observer and Phobos 2. So, are those Martians, or are those anything other than intelligent robots? At this point, we cannot say. We have a lot to say about the object that appeared as a bright bright flash, the terminal flash in the Phobos 2 photo, and we just have a lot more work to do. We have to check and double check and cross check using the same rigor that we used in the military. That's how we conduct our work.
 
 [00:19:50] Art Bell:  
 I believe that we still have. I'm sure we do a link to your web page from my web page, and you're suggesting this full report is available now on your web page.
@@ -242,7 +242,7 @@ Well, Art, this type of problem is is very easy for us to do. It's the kind of t
 Other words, you could be doing that work now, but couldn't comment.
 
 [00:24:32] Edward A. Dames:  
-We are. I I would. I'm not going to prevaricate. I will always tell tell you the truth. Right now, we are not working the the flight, the TWA Flight 800 problem, but if we did, we would not work it in conjunction with a federal agency because it they would not provide feedback about our work to the public, and that is something that we demand in our work. We demand credit for what we do.
+We are. I I would. I'm not going to prevaricate. I will always tell tell you the truth. Right now, we are not working the flight, the TWA Flight 800 problem, but if we did, we would not work it in conjunction with a federal agency because it they would not provide feedback about our work to the public, and that is something that we demand in our work. We demand credit for what we do.
 
 [00:25:04] Art Bell:  
 I see.
@@ -260,7 +260,7 @@ I think it will come when we either lose the the three spacecraft that are that 
 All right, we're going to get the phone shortly. But when we talked earlier on the phone, you told me about one other thing your company doesn't do. And stop me if you don't want to discuss this. But it was with regard to the drug cartels.
 
 [00:26:35] Edward A. Dames:  
-Okay, I'll comment on the rest of that, Art. There are certain there are certain missions that my remote viewing team perform as part of their military duties, as part of our military mission. When the Cold War ended, for instance, we needed a new enemy. We needed a new job. We turned our assets towards the the drug war. My company does not do that. We do not prosecute that mission in house at PSI TECH. We do other things now. That's that's a no win proposition for us for a couple of reasons. One is just it is unwinnable for reasons that we believe to be true, and two, it's suicidal.
+Okay, I'll comment on the rest of that, Art. There are certain there are certain missions that my remote viewing team perform as part of their military duties, as part of our military mission. When the Cold War ended, for instance, we needed a new enemy. We needed a new job. We turned our assets towards the drug war. My company does not do that. We do not prosecute that mission in house at PSI TECH. We do other things now. That's that's a no win proposition for us for a couple of reasons. One is just it is unwinnable for reasons that we believe to be true, and two, it's suicidal.
 
 [00:27:21] Art Bell:  
 In other words,
@@ -308,7 +308,7 @@ I would prefer that they have at least that individuals' prospective candidates 
 Are there advanced or specialized courses that can or should be taken after the basic course? A kind of postgraduate work.
 
 [00:30:27] Edward A. Dames:  
-This is a professional development course. We only teach a professional development course. It is 10 days with a one day break. It's very intensive. It is very intensive indeed. There's a lot to be learned, and there are no postgraduate courses. However, we want. we want graduates for the next year to fax us copies of their work to make sure that they are not going off course and to make sure that the rigorous protocols, the controls that are installed to make this work correctly, are not are not being violated. And we do that by having the home office monitor the work of the the chosen work that our graduates do.
+This is a professional development course. We only teach a professional development course. It is 10 days with a one day break. It's very intensive. It is very intensive indeed. There's a lot to be learned, and there are no postgraduate courses. However, we want. we want graduates for the next year to fax us copies of their work to make sure that they are not going off course and to make sure that the rigorous protocols, the controls that are installed to make this work correctly, are not are not being violated. And we do that by having the home office monitor the work of the chosen work that our graduates do.
 
 [00:31:16] Art Bell:  
 What what criterion do you use for choosing those who then go on to become, in effect, residents or employees of PSI TECH?
@@ -320,7 +320,7 @@ We pick the best viewers,
 Of course. What system is used for keeping the target unknown to the viewer during the training exercises,
 
 [00:31:33] Edward A. Dames:  
-We we choose random numbers that are associated with a target folder, and that's all that the trainees are provided with. Their unconscious is trained to do the work. In other words, we'll choose a a target. For instance, I think a good example would be I was told by one of my officers that while I was in Europe, you you had somebody do an ESP exercise where they attempted to describe something that was in front of you.
+We we choose random numbers that are associated with a target folder, and that's all that the trainees are provided with. Their unconscious is trained to do the work. In other words, we'll choose a target. For instance, I think a good example would be I was told by one of my officers that while I was in Europe, you you had somebody do an ESP exercise where they attempted to describe something that was in front of you.
 
 [00:32:05] Art Bell:  
 That's right.
@@ -338,7 +338,7 @@ Courtney is not an advanced student. He did not complete the one year product es
 That's true.
 
 [00:34:05] Edward A. Dames:  
-So that these rigorous protocols, when they've been abandoned in many cases, or altered to the point where the information, the the accuracy rates are starting to fall off tremendously.
+So that these rigorous protocols, when they've been abandoned in many cases, or altered to the point where the information, the accuracy rates are starting to fall off tremendously.
 
 [00:34:17] Art Bell:  
 All right. Regarding targets, how detailed information can be gathered? What sort of detail
@@ -350,7 +350,7 @@ Can you get? Extreme detail, depending upon the length of the project, particula
 Yes.
 
 [00:34:41] Edward A. Dames:  
-We can we can sketch the actual particular part that's leaking. How how fast it is leaking? We can sketch the the assemblies and sub assemblies that are associated with it. We could go into we could actually describe what a person's mind state or modus operandi is. In fact, as as military intelligence officers and remote viewers, we used to do this when we assessed potential spies for recruitment. We would go into their minds first to see if they were recruitable. We would vet them remotely using these mind techniques that we discovered. Any other examples I could give you?
+We can we can sketch the actual particular part that's leaking. How how fast it is leaking? We can sketch the assemblies and sub assemblies that are associated with it. We could go into we could actually describe what a person's mind state or modus operandi is. In fact, as as military intelligence officers and remote viewers, we used to do this when we assessed potential spies for recruitment. We would go into their minds first to see if they were recruitable. We would vet them remotely using these mind techniques that we discovered. Any other examples I could give you?
 
 [00:35:18] Art Bell:  
 Can it be so detailed, for example, as you can read a billboard, a street sign, fine print in a newspaper being held by a target?
@@ -401,7 +401,7 @@ Yes, Scott.
 And my question is, if something very disastrous is about to happen, would he inform us that it is going to happen, like within a week or a month or so?
 
 [00:40:41] Art Bell:  
-Good question. So, yes, in in a sense, you have already done that with respect to the the mother's milk, the baby's dying, the jet stream coming down on deck. But if you saw something really near term, really disastrous, what would you do?
+Good question. So, yes, in in a sense, you have already done that with respect to the mother's milk, the baby's dying, the jet stream coming down on deck. But if you saw something really near term, really disastrous, what would you do?
 
 [00:40:59] Edward A. Dames:  
 We would subject it to further study. We're not going to put anything on. My company is not going to put anything on the streets that we're not certain about. Otherwise, the public will lose their confidence in our in our work. We we have to be sure. Sometimes that may mean that we missed the boat. And that has occurred in the past. But we would have to be we'd have to be certain. Those are those are my requirement as president of the company.
@@ -416,7 +416,7 @@ I think there would be one instance where that might be the case, and that was w
 Oh of course.
 
 [00:42:03] Edward A. Dames:  
-The Hanta virus. There was there was another problem that that aggravated the the Hanta virus epidemic, and that was what was called an algal bloom. And my company picked up on the growth in the cisterns, particularly in the Navajo lands and in the pueblos along the Rio Grande. The cisterns were... had an overgrowth of blue-green algae. Blue-green algae produces an extremely deadly toxin. That toxin suppressed the immune systems of many people and led to aggravation of the toxicological insult by the hantavirus. We were pretty sure that this was going to and I did. I I was on the the phone with the Center for Disease Control and other agencies, but not quickly enough.
+The Hanta virus. There was there was another problem that that aggravated the the Hanta virus epidemic, and that was what was called an algal bloom. And my company picked up on the growth in the cisterns, particularly in the Navajo lands and in the pueblos along the Rio Grande. The cisterns were... had an overgrowth of blue-green algae. Blue-green algae produces an extremely deadly toxin. That toxin suppressed the immune systems of many people and led to aggravation of the toxicological insult by the hantavirus. We were pretty sure that this was going to and I did. I I was on the phone with the Center for Disease Control and other agencies, but not quickly enough.
 
 [00:42:55] Art Bell:  
 All right, Wildcard Line, you're on the air with Major Ed Dames.
@@ -455,7 +455,7 @@ About it.
 All right. On our environment, I know you've done a lot of work on our environment. How much trouble are we in?
 
 [00:43:58] Edward A. Dames:  
-We're in a lot of trouble. We are in a lot of trouble, particularly with regard to to water. What's happening is that any the the UV index, as I mentioned before, NASA made the the announcement. the ultraviolet indices worldwide are going straight up particularly in the the mid latitudes. What is happening is that any cells that are in developmental stages, eggs for instance of insects, eggs of frogs or fishes that are exposed constantly to these higher levels of ultraviolet radiation are going to not only mutate they're going to flat out die. And we're looking at a lot of just dead water, sterile, sour water, particularly in England, in the United Kingdom. They're going to get hit heavy. We'll see the effect there first. They'll be most noticeable in the United Kingdom, where you have waters with that are just as sterile as, say, Crater Lake, Oregon, where there's nothing in the water.
+We're in a lot of trouble. We are in a lot of trouble, particularly with regard to to water. What's happening is that any the the UV index, as I mentioned before, NASA made the announcement. the ultraviolet indices worldwide are going straight up particularly in the mid latitudes. What is happening is that any cells that are in developmental stages, eggs for instance of insects, eggs of frogs or fishes that are exposed constantly to these higher levels of ultraviolet radiation are going to not only mutate they're going to flat out die. And we're looking at a lot of just dead water, sterile, sour water, particularly in England, in the United Kingdom. They're going to get hit heavy. We'll see the effect there first. They'll be most noticeable in the United Kingdom, where you have waters with that are just as sterile as, say, Crater Lake, Oregon, where there's nothing in the water.
 
 [00:45:00] Art Bell:  
 Just dead water.
@@ -488,7 +488,7 @@ Well, I know this. Without plankton, the entire food chain begins to collapse,
 Doesn't it? But that-that's the very bottom of the food chain, and in the in the oceans. And but that plankton will come later. The problems with plankton will come later. Plankton has a diurnal ebb and flow that's vertical. Rises up to the top, gets hit by UV. There's a certain amount of die off there, and then sinks down to the bottom. You'll see the results first in shallow water, a shallow fresh water.
 
 [00:47:01] Art Bell:  
-For those who don't know, by the way, we are in the mid latitudes. For your reference, those of you who are listening in the U.S. We're in the mid latitudes, so that affects us. So a a very serious environmental crisis ahead. Avertible? No, no.
+For those who don't know, by the way, we are in the mid latitudes. For your reference, those of you who are listening in the U.S. We're in the mid latitudes, so that affects us. So a very serious environmental crisis ahead. Avertible? No, no.
 
 [00:47:21] Edward A. Dames:  
 Perhaps it may have been in the past. If we would have had the prescience and the foresight to, and even if we had the prescience and the foresight to predict what would would happen if we continued to abuse our environment, we we are not together as a as a group of nations enough to to agree to have prevented the problem. There's no. There would have been no remedial action that would have been practical. Do
@@ -608,7 +608,7 @@ No, we won't do it. That's called in the old days it was industrial espionage. T
 Something we do. No, it isn't something you do. All right, I've got a fax here, and it says during a previous interview, you said some of your people had looked back to the time of Jesus and had seen that he did exist. The person sending the fax would like to know what Jesus looked like: tall, short, dark, red hair. What What Jesus looked like? It's an interesting question and a great cliffhanger, even if you don't have the answer. So, Major, stay right there. We'll be back to you in a moment. From the high desert, you're listening to Major Ed Dames, PSI TECH's Ed Dames. He is a remote viewer. When we come back, we will ask him about Jesus. Stay right where you are. Back now to Major Dames, Major. With regard to Jesus, people need to know that remote viewing is not confined necessarily to contemporary events as they occur, but you can actually look back, or I guess forward in time. In this case, back, you did go back and look at Jesus. You said he did exist. What can you tell us of Jesus, if anything?
 
 [00:56:53] Edward A. Dames:  
-All I can say is that we used the the event of Calvary as a as a training target for day five of our training, because we're attempting to install the skills in our trainees that deal with emotions, high-level aesthetic impacts such as pathos, grief, anger. So one of our training targets in that in day four and five is Calvary, and when we work that particular target, we get an event where three people, three men, are crucified, and I I do not have descriptions on any of the three men except that one appears to be, for all intents and purposes, a supernatural type of entity, and that's all I can tell you. We've never sketched the individual. We're the reason we use that particular event as training. Once again, is just to make sure that trainees are able to pick up on higher level aesthetics. That's all.
+All I can say is that we used the event of Calvary as a as a training target for day five of our training, because we're attempting to install the skills in our trainees that deal with emotions, high-level aesthetic impacts such as pathos, grief, anger. So one of our training targets in that in day four and five is Calvary, and when we work that particular target, we get an event where three people, three men, are crucified, and I I do not have descriptions on any of the three men except that one appears to be, for all intents and purposes, a supernatural type of entity, and that's all I can tell you. We've never sketched the individual. We're the reason we use that particular event as training. Once again, is just to make sure that trainees are able to pick up on higher level aesthetics. That's all.
 
 [00:58:02] Art Bell:  
 All right, then let us go the other way, and then we'll go back to the phones. Having looked at that event, have you ever a faxer wants to know used looked at the devil as a target, the devil of the Bible as a target, and if not, the faxer says I can certainly understand why not.
@@ -782,7 +782,7 @@ So, in other words, this decoy does not it it it stays the progression of the di
 Do. To the weather for a moment. The hurricanes right now are lined up like so many soldiers, all the way from Africa to the Caribbean and beyond. The weather seems to be worsening. The hurricanes are strong. This one, the present one, had 140 mile an hour, 145 mile an hour winds, and it looks as though there's going to be a long march and many more hurricanes than they had forecasted for the year. What's going to happen with our weather?
 
 [01:11:48] Edward A. Dames:  
-Well, as I mentioned before, the the first major earth changes are happening now, and that is weather. What will that result in in terms of ecological and economic damage, food supplies, mentioned before, there is just we're just not going to be able to grow food crops the way we've done before, and we're going to feel the effects of that post haste. The the next thing that will follow on the heels of the weather changes and be concomitant with it will be these microbiological mutations, and we're going to be we're going to be ravaged, particularly the lesser developed country, by pandemics, not viral but bacteriological in nature, bacteriological toxins. So, and we have other things to come.
+Well, as I mentioned before, the first major earth changes are happening now, and that is weather. What will that result in in terms of ecological and economic damage, food supplies, mentioned before, there is just we're just not going to be able to grow food crops the way we've done before, and we're going to feel the effects of that post haste. The next thing that will follow on the heels of the weather changes and be concomitant with it will be these microbiological mutations, and we're going to be we're going to be ravaged, particularly the lesser developed country, by pandemics, not viral but bacteriological in nature, bacteriological toxins. So, and we have other things to come.
 
 [01:12:37] Art Bell:  
 If you if you were giving out advice to people, would you say store food, or is that just a useless short term thing to do in the larger scheme.
@@ -881,7 +881,7 @@ I think that that wouldn't altogether answer Kevin's question. I'll answer the s
 Yeah, but suppose they're stealing your work.
 
 [01:20:32] Edward A. Dames:  
-I, I'm not. Well, they wouldn't be stealing my work. They could go if they were professional remote viewers. They could go to the same collective unconscious from whence we derive our data to get the to get the same data because this is a a replicable a tool. That's why the scientific community has has supported it. At least the DoD scientific community.
+I, I'm not. Well, they wouldn't be stealing my work. They could go if they were professional remote viewers. They could go to the same collective unconscious from whence we derive our data to get the to get the same data because this is a replicable a tool. That's why the scientific community has has supported it. At least the DoD scientific community.
 
 [01:20:56] Art Bell:  
 So
@@ -980,7 +980,7 @@ So it's one of those things where the proof is in the pudding.
 The it's replicable, and that is trained professionals working independent of each other produce similar results against the same target. That is part of the scientific method.
 
 [01:26:47] Art Bell:  
-So in other words, it is provable scientifically that it can be done. You've certainly done that, but it is not discernible with regard to the the physics if it is physics behind it.
+So in other words, it is provable scientifically that it can be done. You've certainly done that, but it is not discernible with regard to the physics if it is physics behind it.
 
 [01:27:00] Edward A. Dames:  
 We do not have a theory. We have working hypotheses. We have models that we've borrowed from many other disciplines, but we do not have a theory.
@@ -1121,10 +1121,10 @@ I I know of no dangers to one's a person or one's psyche. so I I in fact no dang
 People really need to understand this is not something that was acquired through channeling from the great guru of the past or something. This was developed by the U.S. military.
 
 [01:37:39] Edward A. Dames:  
-You have to be able to recognize when your imagination is present and overlaying the the the information from the target. You have to also know and be taught when you are your own personal opinion or analysis of the data, either the conscious or the preconscious level, is overlaying the data. Those are just two of the of the real problems that I, as an instructor, run into in the classroom in the first three or four days of instruction. After that, those problems are gone.
+You have to be able to recognize when your imagination is present and overlaying the information from the target. You have to also know and be taught when you are your own personal opinion or analysis of the data, either the conscious or the preconscious level, is overlaying the data. Those are just two of the of the real problems that I, as an instructor, run into in the classroom in the first three or four days of instruction. After that, those problems are gone.
 
 [01:38:12] Art Bell:  
-Isn't not a worry of yours? You mentioned that you've got 10% rogue students-students that go out there and either don't finish the course or take off in their own direction. Isn't that a danger for the the entire reputation, not of your company, but of remote viewing in general? In other words, as more and more students pass through, that 10% number begins to grow-the actual numerical number of those who are out there, in effect, doing harm to the reputation of remote viewing.
+Isn't not a worry of yours? You mentioned that you've got 10% rogue students-students that go out there and either don't finish the course or take off in their own direction. Isn't that a danger for the entire reputation, not of your company, but of remote viewing in general? In other words, as more and more students pass through, that 10% number begins to grow-the actual numerical number of those who are out there, in effect, doing harm to the reputation of remote viewing.
 
 [01:38:45] Edward A. Dames:  
 It's extremely disturbing for me. It reminds me of the situation vis-a-vis clairvoyance in the late eighteen hundreds, where psychometry was recognized. There was something to psychometry. That is, it's psychometry similar to to clairvoyant and ESP techniques, and yet there were so many charlatans that began to to spring up around the idea of this very real phenomenon that they tainted the whole field to the point where the public no longer trusted anyone in the in the field of psychometry at all. And it took another 35 years before parapsychology could come along and and be resurrected. This was in the 1920s in Europe primarily, and and begin to to build a new reputation.
@@ -1196,7 +1196,7 @@ I do have some assistance, maybe, on this. In my perusal on the web, can I menti
 Sure.
 
 [01:44:53] Caller 13 (Ron):  
-I ran across now. I don't know the validity of this, mean yay or nay, but there is reputedly and allegedly, Gray's having their own website, particularly ZetaTalk, Z E T A ZetaTalk dot com, and that site is extensive. In fact, it is so extensive you can order a a book that is the HTML pages of the website and produce it your own convenience, or if you don't have a computer. But anyway, they concur, you know, in in line with everything that you said that you found, and there there their comments in as far as what that is is that they propose that the human consciousness is going or or the what have you is going to be changed into what they refer to as a fourth the fourth density, where we go from being individual persons to being a collective. You know, like like you mentioned yourself, the collective
+I ran across now. I don't know the validity of this, mean yay or nay, but there is reputedly and allegedly, Gray's having their own website, particularly ZetaTalk, Z E T A ZetaTalk dot com, and that site is extensive. In fact, it is so extensive you can order a book that is the HTML pages of the website and produce it your own convenience, or if you don't have a computer. But anyway, they concur, you know, in in line with everything that you said that you found, and there there their comments in as far as what that is is that they propose that the human consciousness is going or or the what have you is going to be changed into what they refer to as a fourth the fourth density, where we go from being individual persons to being a collective. You know, like like you mentioned yourself, the collective
 
 [01:45:51] Art Bell:  
 Entity.
@@ -1232,7 +1232,7 @@ There is no way you can cause any physical manifestation. You can't cause me to 
 No, this is an entirely passive act. What you're talking about is psychokinesis, telekinesis, and other things that we cover in our in our our first couple of days of lectures in class, and have nothing to do with technical remote viewing.
 
 [01:49:14] Art Bell:  
-All right, here's an old item that I've been interested in for years, with more than just passing interest. Ouija boards. Ouija boards are are they simply a sort of a a door that opens, or or is it that people? Is there anything to a Ouija board, or is it the mindset that people get into when they use them? Or what can you tell
+All right, here's an old item that I've been interested in for years, with more than just passing interest. Ouija boards. Ouija boards are are they simply a sort of a door that opens, or or is it that people? Is there anything to a Ouija board, or is it the mindset that people get into when they use them? Or what can you tell
 
 [01:49:43] Edward A. Dames:  
 Us? Anything? Let me regress to a point just for a moment, and then is we haven't seen any bad Grays so far. Anything that we would say bad? So I don't want to comment further on that. I'm not convinced that there are bad Grays.
@@ -1280,7 +1280,7 @@ Back now to PSI TECH's Major Ed Dames, Major. I was kind of joking around a minu
 Indeed, it does. We we spend a lot of time doing that, both in the classroom and out of the classroom.
 
 [01:52:48] Art Bell:  
-Really. So you can actually look at somebody internally and and determine where there is a problem. Are you led there automatically, or does it require on the part of the student or the viewer almost a medical knowledge?
+Really. So you can actually look at somebody internally and determine where there is a problem. Are you led there automatically, or does it require on the part of the student or the viewer almost a medical knowledge?
 
 [01:53:09] Edward A. Dames:  
 No, it is. It's fairly easy you learn the remote viewing protocols. However, if there is a problem that either biochemically or microbiologically complex, then a physician or someone who has that thesaurus, which armed with that lexicon, really needs to to do the work. However, having said that, as trained remote viewers, we're also we're really trained observers, technical observers. Sure. So, if I not being a virologist, for instance, I could be I could be guided the same way that an unskilled pilot could be guided from the ground into solving a problem just by virtue of looking at specific things that a technical expert would ask me to look at. They could ask a series of questions, and I could go back into the problem. In this case, being a human body, and answer a question about a molecular action site, whether or not a particular enzyme is is doing something, or or what a particular liquid that someone is supposed to drink tastes like. Those kinds of things.
@@ -1331,7 +1331,7 @@ It hasn't happened.
 Well, actually, it has happened, but in in my memory prior to that, it had not happened. There was a very great deal of damage in parts of Arizona, and it was due to 120 mile an hour winds, and when I heard that, I remembered what you said. Now, now somebody else writes: When the major was last on your show, you asked him what he saw regarding earth changes, earthquakes. There was a long pause before he answered. " Quote: Beyond all that, humans are more durable. We appear to undergo some changes." Then he expanded on the durability of future generations and stated, in terms of earth changes, only what my company stands by. In other words, high winds and other atmospheric, geological changes he previously discussed. It appeared to me from the major's long pause and comment regarding human durability that he was specifically sidestepping the earthquake question, Major.
 
 [01:57:04] Edward A. Dames:  
-That was not what I was pausing about in terms of human durability. The the pause was because it appears that there's a genetic change in humans, and I don't know what the source of that genetic change is. That was the cause for pause in terms of earthquakes. We're not perceiving and describing anything that is outside of the norm. Yes, we get some big quakes here and there, but I think statistically, no no greater frequency and no greater magnitudes than we have
+That was not what I was pausing about in terms of human durability. The pause was because it appears that there's a genetic change in humans, and I don't know what the source of that genetic change is. That was the cause for pause in terms of earthquakes. We're not perceiving and describing anything that is outside of the norm. Yes, we get some big quakes here and there, but I think statistically, no no greater frequency and no greater magnitudes than we have
 
 [01:57:48] Art Bell:  
 Now. All right, Major, we have twice now noted shifts in the magnetic north. This has occurred twice on my program, and I have had literally hundreds of faxes of people who have noted for hours, or in one case a full day, a shift in magnetic north-a significant one, ten to fifteen degrees-and we can literally track it across from Hawaii to the Caribbean. In other words, that shift with respect to magnetic north is in a different direction as you as you travel naturally, but that there has been a shift in magnetic north. Do you know anything at all about this? A
@@ -1571,7 +1571,7 @@ I'm in Woodland Hills. All right. Question is, I was wondering if the major had 
 About. Wonderful question. Graham Hancock and others, many others, have talked about that. They think there is a wealth of knowledge, a virtual library, containing the knowledge of a previous civilization in a chamber below the Sphinx.
 
 [02:13:38] Edward A. Dames:  
-The company has not looked at the any interiors of the the pyramids, except perhaps for one on Mars that I told you they were working on. It happens to be very similar to symmetries and geometries here on Earth of pyramids of Giza. The Sphinx is another question. It's a very interesting target. In fact, it's interesting enough that if we get any more requests to do it, we'll probably put it up. We'll probably do it as an on-demand PSI TECH on-demand project. If you look at the website again, you'll see there are requests to do certain things, and there does appear to be that certain evidence that suggests that we have that there is there is a hidden chamber underneath the left foot of the Sphinx, and that now what it holds I do not know in terms of knowledge base, but nevertheless has not been discovered. And so
+The company has not looked at the any interiors of the pyramids, except perhaps for one on Mars that I told you they were working on. It happens to be very similar to symmetries and geometries here on Earth of pyramids of Giza. The Sphinx is another question. It's a very interesting target. In fact, it's interesting enough that if we get any more requests to do it, we'll probably put it up. We'll probably do it as an on-demand PSI TECH on-demand project. If you look at the website again, you'll see there are requests to do certain things, and there does appear to be that certain evidence that suggests that we have that there is there is a hidden chamber underneath the left foot of the Sphinx, and that now what it holds I do not know in terms of knowledge base, but nevertheless has not been discovered. And so
 
 [02:14:34] Art Bell:  
 You're getting close to going after that.
@@ -1595,7 +1595,7 @@ Yes, I can answer in terms of technical remote viewing. What we teach our new tr
 I wanted people to understand that because I think casually listening to this program, they might get the impression that you sort of personally just go into a little trance and come up with sudden answers. That is not the way it happens.
 
 [02:16:10] Edward A. Dames:  
-No, it takes a lot of work. The protocols are the same. The the the protocols are standardized and all of that. But it has to be done over and over again, double check, triple check, and to the point where, again, your tax dollars at work. We were able to to employ this in life or death situations or to support critical command decisions and national emergencies, or where the use of deadly force-that is, dropping bombs on targets-was was needed. And we, I have civilianized those techniques.
+No, it takes a lot of work. The protocols are the same. The protocols are standardized and all of that. But it has to be done over and over again, double check, triple check, and to the point where, again, your tax dollars at work. We were able to to employ this in life or death situations or to support critical command decisions and national emergencies, or where the use of deadly force-that is, dropping bombs on targets-was was needed. And we, I have civilianized those techniques.
 
 [02:16:41] Art Bell:  
 All right, east of the Rockies, you're on the air with Major Ed Dames. Hi.
@@ -1754,7 +1754,7 @@ Huh? That's right, atmospheric
 Do you see any effects from it? Is it something to be concerned about, or will it not have a major effect as many worry?
 
 [02:24:58] Edward A. Dames:  
-We have not remote-viewed HAARP, except I think that the the ozone problem and ultraviolet problem are going to eclipse HAARP as a problem. So that's just a personal opinion. There is another system that has been tested in the past that is far far more damaging than HAARP, but I cannot go into that at this juncture. I'll try to find a way around it somehow, but it damages the atmosphere beyond repair to the point where other intelligence officers that I worked with resigned their commission because they could not talk about it and how damaging it was. Wow! Those of us in the military, almost across the board, didn't care about the environment. I think
+We have not remote-viewed HAARP, except I think that the ozone problem and ultraviolet problem are going to eclipse HAARP as a problem. So that's just a personal opinion. There is another system that has been tested in the past that is far far more damaging than HAARP, but I cannot go into that at this juncture. I'll try to find a way around it somehow, but it damages the atmosphere beyond repair to the point where other intelligence officers that I worked with resigned their commission because they could not talk about it and how damaging it was. Wow! Those of us in the military, almost across the board, didn't care about the environment. I think
 
 [02:25:46] Art Bell:  
 I understand.
@@ -1787,7 +1787,7 @@ I think I would have to recommend Rupert Sheldrake's works, the Morphogenic Fiel
 You you affirm though that that it is happening.
 
 [02:27:05] Edward A. Dames:  
-Yes, yeah, it it is happening, and there seems to be not if it's not an exponential increase in these abilities, a a linear geometric increase in these abilities. People are becoming better and better and better, more plugged in to something. I don't know whether that's driven by a sense of urgency at the unconscious level or what, but my students are becoming better and better and better at what they do.
+Yes, yeah, it it is happening, and there seems to be not if it's not an exponential increase in these abilities, a linear geometric increase in these abilities. People are becoming better and better and better, more plugged in to something. I don't know whether that's driven by a sense of urgency at the unconscious level or what, but my students are becoming better and better and better at what they do.
 
 [02:27:30] Art Bell:  
 Fascinating, Major. We're out of time, utterly out of time. As always, it has been an absolute pleasure, and I will not say goodbye, but to be continued. I'm sure we'll have you back again, my friend. Thank you.

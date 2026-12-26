@@ -822,7 +822,7 @@ It's I think New Line Cinema.
 New Line Cinema, sure. Is
 
 [01:15:24] John Lear:  
-The movie company? I don't. I think they're they're well advanced in the project. I think they finished the script. I don't know too much about it, but
+The movie company? I don't. I think they're well advanced in the project. I think they finished the script. I don't know too much about it, but
 
 [01:15:31] Art Bell:  
 Have you been involved in it at all?
@@ -1021,7 +1021,7 @@ Yeah, would eat you alive, I suppose. John, just before we go to the phones you 
 [01:29:26] John Lear:  
 Well, it it has to do with religion, and and no, people should not know this. This is this is something that is irritating as might be. It's none of their business. There's nothing they can do to influence or modify it in any way. It's best they just go on with their lives and pay their taxes, find something they enjoy - boating, sailing, growing lawn, or something like that - and get on with their life because there's there's no reason to know this. 
 
-And and if they knew the true ramifications of this, it would bother them. It would eventually, it would eventually result in the breakdown of society. So
+And if they knew the true ramifications of this, it would bother them. It would eventually, it would eventually result in the breakdown of society. So
 
 [01:30:09] Art Bell:  
 The breakdown of society. How much do you know, John? Without telling me what you know, how much do you still know that you haven't told?
@@ -1491,13 +1491,13 @@ Been a long time since I've been in Wichita.
 I bet it has. I wondered, are you familiar with the writings of René Guénon or Frithjof Schuon?
 
 [01:53:05] John Lear:  
-No. What's, what's that?
+No. What's that?
 
 [01:53:06] Caller 10 (Bryce):  
 Religious writings concerning metaphysical how about stuff like the Tibetan Book of the Dead? You said you go you go toward the dark light instead of the light. Are you familiar with? Have you read that?
 
 [01:53:24] John Lear:  
-No, but that's that's an interesting thing - a dark light. I haven't heard that before.
+No, but that's an interesting thing - a dark light. I haven't heard that before.
 
 [01:53:28] Caller 10 (Bryce):  
 Yeah, you gotta you gotta read the Tibetan Book of the Dead, and I would recommend people like you to get in touch with people like, say, the Dalai Lama, and and talk to them about this kind of stuff and see what they think.
@@ -1632,7 +1632,7 @@ I'm trying. Second of all, without getting very in depth at all about religion, 
 All right, that's a reasonable question, sir. John, do these beings themselves have a religious faith that we are aware of?
 
 [01:58:25] John Lear:  
-Well, in answer to your question, let me tell you what Whitley Strieber said about that when he was abducted, and he's he's absolutely horrendously terrified, and he's screaming and he's saying, "Oh God, oh God, help me! God, God, please help me!" And the the little greys are looking down, and very coolly they said, "Why do you call for their God? For your God? There's only us up here."
+Well, in answer to your question, let me tell you what Whitley Strieber said about that when he was abducted, and he's absolutely horrendously terrified, and he's screaming and he's saying, "Oh God, oh God, help me! God, God, please help me!" And the the little greys are looking down, and very coolly they said, "Why do you call for their God? For your God? There's only us up here."
 
 [01:58:54] Art Bell:  
 That that will certainly serve as a as an answer. No question about it. On the wild card line, you're on the air with John Lear. Good morning.
@@ -2676,7 +2676,7 @@ MJ-12, and elaborate on that. Within the MJ-12 intelligence community, there's a
 
 Security clearances work like this: the lowest security clearance you can get is top secret. Above that, there's 28 levels of which is called top secret crypto, and they run through one to twenty-eight, twenty-eight being the highest. Above that, there's ten names like Umbra, Amber, Ultra, the top being Majestic.
 
-Now, the President of the United States has a clearance about top secret crypto seventeen. He doesn't know very much. He doesn't need to know very much. He's kind of a figurehead, so they tell him, you know, a little bit. They they tell him probably that there's recovered vehicles and and that they maybe have a dead body or so, but he doesn't know the whole story. He doesn't need to know the whole story to perform his job.
+Now, the President of the United States has a clearance about top secret crypto seventeen. He doesn't know very much. He doesn't need to know very much. He's kind of a figurehead, so they tell him, you know, a little bit. They they tell him probably that there's recovered vehicles and that they maybe have a dead body or so, but he doesn't know the whole story. He doesn't need to know the whole story to perform his job.
 
 [02:49:22] Art Bell:  
 All right, John. This and then we'll go back to the phones from San Clemente, California: "Art, I heard that a nuclear explosion can actually destroy a soul, and I heard Mark McCandless say there is a death ray that can eliminate the soul. Does John know if the soul can die or be destroyed?"
@@ -2949,7 +2949,7 @@ Seattle.
 Seattle. All right.
 
 [03:00:42] Caller 39:  
-Yeah, I'd like to ask him a little more about that that security that the the government has that doesn't allow the president to know very much. Yeah.
+Yeah, I'd like to ask him a little more about that that security that the government has that doesn't allow the president to know very much. Yeah.
 
 What was that called again?
 
@@ -3179,7 +3179,7 @@ Yeah, she was saying that that somebody had, you know, they have these secret va
 Sure.
 
 [03:10:34] John Lear:  
-And somebody had stepped out, opened the door, and as somebody went in, they said, "Well, how's Earth's secret war going?" And of course, what he was referring to is is the the conflict we have with the Gray.
+And somebody had stepped out, opened the door, and as somebody went in, they said, "Well, how's Earth's secret war going?" And of course, what he was referring to is is the conflict we have with the Gray.
 
 [03:10:49] Art Bell:  
 All right. Gonna ask you about one more thing. I've done a series of interviews, John. I don't know whether you heard any of them with Richard Hoagland.
@@ -3280,13 +3280,13 @@ Well, I got a question for him. My question is that out of all the things I've a
 All right, why not, John? Do you think that is in mankind's future? In other words, is there going to be a federation? Is there going to be an Earth that goes outward? Is that where we're headed, or do you think not?
 
 [03:15:19] John Lear:  
-No, I don't think so. First of all, I think the the cleaning out of the petri dish is going to is going to come
+No, I don't think so. First of all, I think the cleaning out of the petri dish is going to is going to come
 
 [03:15:25] Art Bell:  
 Pretty soon.
 
 [03:15:26] John Lear:  
-Well, not pretty soon, but whenever it comes, you know, the Star Trek was based on that. Well, I guess I'm right. I was going to say based on that we were first, but that's not not not what it was based on. Gene Roddenberry was supposedly one of three Hollywood producers that was given- excuse me, special information to use in his series. Now, since that, I've read where where he he denies that, but who knows?
+Well, not pretty soon, but whenever it comes, you know, the Star Trek was based on that. Well, I guess I'm right. I was going to say based on that we were first, but that's not not not what it was based on. Gene Roddenberry was supposedly one of three Hollywood producers that was given- excuse me, special information to use in his series. Now, since that, I've read where where he denies that, but who knows?
 
 [03:15:57] Art Bell:  
 Who knows? All right, but you think on balance we're going to be pretty much earthbound. We're not, and and then there's the petri dish.

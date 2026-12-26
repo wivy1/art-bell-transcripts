@@ -604,7 +604,7 @@ Ma'am, I'm not sure what I believe. I think I do believe that such things can oc
 Well, thank you and happy birthday, Mr. Oh,
 
 [00:29:53] Art Bell:  
-Thank you very much. I would avoid malls. You know, if, you know, you've got to follow your gut on this stuff, as it is with a lot of life. You know, you've got to be true to yourself, honest with yourself, and if you're not, then you're going to make a hell of a lot of mistakes. If you're not true to yourself, if you don't follow what you believe in and and pursue that, then you're going to make mistakes. And maybe there's a lot of people who don't listen to things and they make the ultimate mistake. You know, and they're immediately sent to the other side. Of course, we never never hear any complaints about those mistakes because they were the last mistakes made of that sort. Wildcard line, you're on the air.
+Thank you very much. I would avoid malls. You know, if, you know, you've got to follow your gut on this stuff, as it is with a lot of life. You know, you've got to be true to yourself, honest with yourself, and if you're not, then you're going to make a hell of a lot of mistakes. If you're not true to yourself, if you don't follow what you believe in and pursue that, then you're going to make mistakes. And maybe there's a lot of people who don't listen to things and they make the ultimate mistake. You know, and they're immediately sent to the other side. Of course, we never never hear any complaints about those mistakes because they were the last mistakes made of that sort. Wildcard line, you're on the air.
 
 [00:30:39] Art Bell:  
 Hello.
@@ -1213,7 +1213,7 @@ Too. The Manhattan Project itself.
 Yes. Yeah. I
 
 [01:18:06] H. Paul Shuch:  
-Mean, clearly there are good reasons for national secrecy when working with high levels of technology for military purposes. I have no problem with that. Where I draw the line is that when there is science to benefit all of humankind, let's face it. If you receive a piece of physical evidence of a visitor, that visitor didn't come to visit a particular government. He came to visit our planet. If I receive a confirmed, undeniable, conclusive signal, that wasn't a person-to-person call. That was a call to our entire planet, and and for a government to try to stifle knowledge of it, of course, it probably will happen. Of course, The governments are in the business of misinformation. Maybe they cover up. Maybe they lie.
+Mean, clearly there are good reasons for national secrecy when working with high levels of technology for military purposes. I have no problem with that. Where I draw the line is that when there is science to benefit all of humankind, let's face it. If you receive a piece of physical evidence of a visitor, that visitor didn't come to visit a particular government. He came to visit our planet. If I receive a confirmed, undeniable, conclusive signal, that wasn't a person-to-person call. That was a call to our entire planet, and for a government to try to stifle knowledge of it, of course, it probably will happen. Of course, The governments are in the business of misinformation. Maybe they cover up. Maybe they lie.
 
 [01:18:51] Art Bell:  
 Well, you really are in stark disagreement with Seth Shostak, who said, "Look, if we get a signal, there is no way in the world any kind of signal. He doesn't even differentiate any kind of signal. There's no way in the world that the government could keep it secret." You disagree with Seth?
@@ -2078,7 +2078,7 @@ Well,
 I I didn't say they did, but George Bush may feel that way about it. In other words, whoever's running the biggest organization in the country is the one that's probably going to end up running things if everything unites. And so I'm not really. It could be any American president. I mean, America right now is the last standing superpower. So whether it's President Bush or it it would have been any other president or will be any other president. That's what I'm asking. Do you believe that that that something could be staged for that express purpose for fattening the contractors for building space weapons for uniting the world, whatever?
 
 [02:21:37] H. Paul Shuch:  
-Well, it wouldn't be the first time that opportunists have taken advantage of an outside event to to line their own pockets. And I think Steven Greer is is right to the extent that we have the capacity for staging whatever event we wish. Now, whether he has inside information or not is another matter altogether. I think again, it falls into the area of interesting speculation.
+Well, it wouldn't be the first time that opportunists have taken advantage of an outside event to line their own pockets. And I think Steven Greer is is right to the extent that we have the capacity for staging whatever event we wish. Now, whether he has inside information or not is another matter altogether. I think again, it falls into the area of interesting speculation.
 
 [02:21:58] Stanton Friedman:  
 Yeah, I agree. Interesting speculation. I am not with Steve when it comes to the notion that the government's got free energy technology and a whole bunch of other things that they're covering up.

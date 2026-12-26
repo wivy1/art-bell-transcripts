@@ -357,7 +357,7 @@ Oh, I certainly agree that they're fifty years beyond any of the technology that
 So wouldn't it make sense that they would?
 
 [00:22:14] Caller 7 (Michelle):  
-Wouldn't it make sense instead of spending these vast amount of resources years in advance to to do this big military exercise when you know that this earth this asteroid or whatever is coming wouldn't make sense to channel all your funds to just getting off or getting you know even if it's just like a small group you know one of those what was that you're looking at documentary in the seventies when the BBC the the fake one
+Wouldn't it make sense instead of spending these vast amount of resources years in advance to do this big military exercise when you know that this earth this asteroid or whatever is coming wouldn't make sense to channel all your funds to just getting off or getting you know even if it's just like a small group you know one of those what was that you're looking at documentary in the seventies when the BBC the the fake one
 
 [00:22:40] Art Bell:  
 Okay one at a time Ronald what was that
@@ -1386,7 +1386,7 @@ My question again is: Was it at high speed?
 Well, I'm thinking really high speed because they're like that at that distance and at those angles. They must have been going 10 miles at a shot.
 
 [01:09:46] Art Bell:  
-Okay. All right. I've got it. Well, what I would say is, if if that's what you had, you would have somebody inside that was jelly. Now, if they were a human, they would be just you know jelly. You can't make sharp turns going really fast without turning biological mass, as we understand it, pretty much into. Now, jelly is a rough term, but but you get the idea, right? Let's go here and see what we've got. Hello, on the phone. Hello. Yes. Hello.
+Okay. All right. I've got it. Well, what I would say is, if if that's what you had, you would have somebody inside that was jelly. Now, if they were a human, they would be just you know jelly. You can't make sharp turns going really fast without turning biological mass, as we understand it, pretty much into. Now, jelly is a rough term, but you get the idea, right? Let's go here and see what we've got. Hello, on the phone. Hello. Yes. Hello.
 
 [01:10:20] Caller 19 (Nathan):  
 Hello, Art.
@@ -2062,7 +2062,7 @@ You dump the trash down and bangs on down to the basement where the bin is. Okay
 Yeah.
 
 [01:35:38] Caller 24 (Marcy):  
-And then the stalls are after that. No, I woke up three o'clock. Remember, I'm just a little kid. three o'clock in the morning, and I had to pee like a racehorse. So I pat on out past the dorm, past the showers, across the hall into the first stall next to the big bin chute, and sat down to do my business. Well, when I was just about through, I heard this bang, bang, bang on the trash chute, and and then I heard the flutter of cardboard and paper coming down, and that startled me for a minute. So I just sat there, and not long after that, a moment or so after that, I heard footsteps coming down from the upper floors, down the steps. And after it came down the steps, I heard it walking down the hall, step, step, step, and it went right past the bathroom, and to the immediate right are the stairs to the ground floor. We were on the second floor, and going down the steps, I heard this bang, bang, bang, following each footstep, and I'm frozen. I had to redo my business. Anyway. we're going to skip to the next night. Wake up three o'clock in the morning, and did the same thing: pass the dorm, pass the showers on the left, cross the hall, sat down to do my business, and sure enough, bang, bang, bang on the trash chute, flutter, flutter, and moments later, come the footsteps down the stairs, tap, tap, tap, down the hall, patter, patter, patter. Turns the corner, goes down the last flight of steps, and the bang, bang, bang after the footsteps. Okay.
+And then the stalls are after that. No, I woke up three o'clock. Remember, I'm just a little kid. three o'clock in the morning, and I had to pee like a racehorse. So I pat on out past the dorm, past the showers, across the hall into the first stall next to the big bin chute, and sat down to do my business. Well, when I was just about through, I heard this bang, bang, bang on the trash chute, and then I heard the flutter of cardboard and paper coming down, and that startled me for a minute. So I just sat there, and not long after that, a moment or so after that, I heard footsteps coming down from the upper floors, down the steps. And after it came down the steps, I heard it walking down the hall, step, step, step, and it went right past the bathroom, and to the immediate right are the stairs to the ground floor. We were on the second floor, and going down the steps, I heard this bang, bang, bang, following each footstep, and I'm frozen. I had to redo my business. Anyway. we're going to skip to the next night. Wake up three o'clock in the morning, and did the same thing: pass the dorm, pass the showers on the left, cross the hall, sat down to do my business, and sure enough, bang, bang, bang on the trash chute, flutter, flutter, and moments later, come the footsteps down the stairs, tap, tap, tap, down the hall, patter, patter, patter. Turns the corner, goes down the last flight of steps, and the bang, bang, bang after the footsteps. Okay.
 
 [01:37:26] Art Bell:  
 Okay.
@@ -2206,7 +2206,7 @@ Yeah, I had a few points I'd like to make to your atheist.
 Oh, really? Okay, let's do it. My atheist is right here. He's been waiting patiently, probably, pretty nearly ready to give up. It's been so long. So go ahead.
 
 [01:43:43] Caller 26 (Don):  
-Okay, my name's Don. I'm calling from Amarillo, Texas, and I'm a retired chemist, and and I'm probably not the most qualified to speak from a religious point of view. But one second. But I think the best evidence that science has to offer about the creation of the universe is the Big Bang theory. And I used to be an atheist myself, but then I got to thinking one night: How is it any easier to believe that everything we perceive to come from infinitesimal point of infinite energy than it is to believe in a supernatural force creating the universe.
+Okay, my name's Don. I'm calling from Amarillo, Texas, and I'm a retired chemist, and I'm probably not the most qualified to speak from a religious point of view. But one second. But I think the best evidence that science has to offer about the creation of the universe is the Big Bang theory. And I used to be an atheist myself, but then I got to thinking one night: How is it any easier to believe that everything we perceive to come from infinitesimal point of infinite energy than it is to believe in a supernatural force creating the universe.
 
 [01:44:33] Art Bell:  
 You sound out of breath. Are you okay?

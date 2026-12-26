@@ -1091,7 +1091,7 @@ I mean, AC will work at any frequency. What Tesla did was to leave us a clue. Se
 Oh yes.
 
 [01:19:23] Richard C. Hoagland:  
-When he tried unsuccessfully to get Morgan to fund a global free power system, Where do you think that energy was going to come from? When you look at some of Tesla's old books, which we did many many weeks ago, and the reason we were looking at them is because of the tethered satellite experiment. You'll find that the the plans for his you know free energy global generator
+When he tried unsuccessfully to get Morgan to fund a global free power system, Where do you think that energy was going to come from? When you look at some of Tesla's old books, which we did many many weeks ago, and the reason we were looking at them is because of the tethered satellite experiment. You'll find that the plans for his you know free energy global generator
 
 [01:19:52] Art Bell:  
 Yes
@@ -1606,7 +1606,7 @@ And they're eyeballing it, and they're using the sun and all kinds of makeshift 
 I recall,
 
 [01:46:32] Richard C. Hoagland:  
-And they get it back on course, and then the guys down on the ground are watching the the plots, you know, the trajectory plots from the radio tracking, and they say, "Well, how are we going to tell them? It's shallowing again. It's going higher. It's leveling out. It shouldn't be doing that. This is the recurrent mystery all the way home."
+And they get it back on course, and then the guys down on the ground are watching the plots, you know, the trajectory plots from the radio tracking, and they say, "Well, how are we going to tell them? It's shallowing again. It's going higher. It's leveling out. It shouldn't be doing that. This is the recurrent mystery all the way home."
 
 [01:46:50] Art Bell:  
 Where did that energy come from?
@@ -2205,7 +2205,7 @@ It had particulation, which said that it had not been to this solar system previ
 [02:27:58] Richard C. Hoagland:  
 No, not quite.
 
-What I said was that the that the the reports of course corrections, as far as I can determine, are totally erroneous.
+What I said was that the that the reports of course corrections, as far as I can determine, are totally erroneous.
 
 [02:28:07] Caller 6:  
 Right. Okay.

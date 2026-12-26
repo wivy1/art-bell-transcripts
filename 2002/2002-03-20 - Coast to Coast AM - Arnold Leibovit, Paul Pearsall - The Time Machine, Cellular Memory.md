@@ -62,7 +62,7 @@ So the long and the short of it is, I did this fantasy film, Worlds, which was r
 Well, and the influence that movies have on America.
 
 [00:08:59] Arnold Leibovit:  
-Right, exactly, and it. One one fellow, the publisher of Starlog magazine, Kerry O'Quinn, wrote a beautiful, touching article after George Pal passed away, calling his effect on films, filmmakers, and audiences a ripple effect. Where he he made the analogy of how Pal influenced not just filmmakers but writers, Ray Bradbury, Robert Bloch, Robert Heinlein, Harlan Ellison. Talked about how Pal influenced the industry, the science of the industry, like astronauts, Gene Roddenberry, and all of these different effects, just the ripple effect. So he really was the father of the science fiction movie.
+Right, exactly, and it. One one fellow, the publisher of Starlog magazine, Kerry O'Quinn, wrote a beautiful, touching article after George Pal passed away, calling his effect on films, filmmakers, and audiences a ripple effect. Where he made the analogy of how Pal influenced not just filmmakers but writers, Ray Bradbury, Robert Bloch, Robert Heinlein, Harlan Ellison. Talked about how Pal influenced the industry, the science of the industry, like astronauts, Gene Roddenberry, and all of these different effects, just the ripple effect. So he really was the father of the science fiction movie.
 
 [00:09:51] Art Bell:  
 But to remake this, to remake something as classic as this, some decision made. I should tell you, I had an unsolicited call last night during an open line session where somebody said I just got back from seeing the Time Machine. So I asked him, "What do you think?" He said, "Oh, totally excellent." He said, "I said, did it? As you know, I haven't seen it yet. Did it? You know, sort of go true to form of the original movie?" He said, "Yes, but with much better special effects." And so he just really gave it a total thumbs up last night.
@@ -134,7 +134,7 @@ You know, I went. Now you know, I started out like with this idea, and then 15, 
 No.
 
 [00:16:12] Arnold Leibovit:  
-And and then it happened, and it happened in a way which was so wonderful. And Steven is such a fan of the original, and and he tried so much to get that feeling of the Victorian and and the machine.
+And and then it happened, and it happened in a way which was so wonderful. And Steven is such a fan of the original, and he tried so much to get that feeling of the Victorian and and the machine.
 
 [00:16:24] Art Bell:  
 Actually, almost only Steven Spielberg could do justice. It's sort of an honor to get to remake such a film, and you know he's the one person who can sit in that seat.
@@ -404,7 +404,7 @@ What?
 That's right.
 
 [00:33:06] Arnold Leibovit:  
-So, you know, you talk about H. G. Wells. I'm glad you mentioned Wells himself because you know Wells. They say Wells invented tomorrow. I mean, you think about what Wells did. I mean he he wrote him. He wrote a book in 1895 called The Time Machine. When talking about time travel, when there weren't even working toilets.
+So, you know, you talk about H. G. Wells. I'm glad you mentioned Wells himself because you know Wells. They say Wells invented tomorrow. I mean, you think about what Wells did. I mean he wrote him. He wrote a book in 1895 called The Time Machine. When talking about time travel, when there weren't even working toilets.
 
 [00:33:28] Art Bell:  
 That's a good point.
@@ -506,7 +506,7 @@ Right.
 Sure.
 
 [00:39:36] Arnold Leibovit:  
-You want them to feel that as they're discovering the future, you're discovering it with them. You're, you're, you're with that character, and you don't want to be thinking about his persona, quote unquote. So I think it was very astute to use really good people, really talented people. And in case of Samantha Mumba, who plays the Eloi,
+You want them to feel that as they're discovering the future, you're discovering it with them. You're with that character, and you don't want to be thinking about his persona, quote unquote. So I think it was very astute to use really good people, really talented people. And in case of Samantha Mumba, who plays the Eloi,
 
 [00:39:58] Art Bell:  
 Boy, is she beautiful!
@@ -539,7 +539,7 @@ She speaks with a thick... She has a beautiful, beautiful accent.
 She does.
 
 [00:40:17] Arnold Leibovit:  
-Yeah, and she's English. She's kind of English Irish, but she's she's you know just beautiful and she's very charming. She has a very a real innocence about her that fits the part perfectly. Her brother, the little boy Omero, plays the the her brother, and I think he does a superb job. We also have Jeremy Irons in it, who is the who is so sublime and so brilliant, really, and a number of other actors. Sienna Guillory, for instance, who is his who is Emma, who is beautiful, beautiful lady. She's English also. And Philip Bosco played a part in it, and we had Phyllida Law, who played Mrs. Watchit, who was excellent. So the casting it was very classy. My feeling is the movie is very classy.
+Yeah, and she's English. She's kind of English Irish, but she's you know just beautiful and she's very charming. She has a very a real innocence about her that fits the part perfectly. Her brother, the little boy Omero, plays the the her brother, and I think he does a superb job. We also have Jeremy Irons in it, who is the who is so sublime and so brilliant, really, and a number of other actors. Sienna Guillory, for instance, who is his who is Emma, who is beautiful, beautiful lady. She's English also. And Philip Bosco played a part in it, and we had Phyllida Law, who played Mrs. Watchit, who was excellent. So the casting it was very classy. My feeling is the movie is very classy.
 
 [00:41:10] Art Bell:  
 The whole thing is classy, and and sorry you, Arnold, we're out of time.
@@ -638,7 +638,7 @@ And they sacrificed the worms that they had trained, and then transferred cells 
 Wow.
 
 [00:50:52] Paul Pearsall:  
-This data has accumulated and accumulated, and this evening we'll talk about certainly some of the dramatic stories, and and some have happened even within hours since your producers asked me to come on the show.
+This data has accumulated and accumulated, and this evening we'll talk about certainly some of the dramatic stories, and some have happened even within hours since your producers asked me to come on the show.
 
 [00:51:02] Art Bell:  
 Really,
@@ -803,7 +803,7 @@ Yeah, I said, I know when they diagnosed me with stage 4 cancer. I never smoked.
 I I do I I guess I do want to ask you about being diagnosed with the stage four cancer and for being who you are, being a doctor yourself. Hold on, doctor, we're at the bottom of the hour. You can only you know it's hard to imagine how a doctor who would fully understand the implications of a diagnosis of stage four cancer would take the news. Probably not very well. I or perhaps I should broaden it and say that most doctors would not accept that news very well at all. Perhaps not even as well as the average person. I don't know. We'll ask. Anyway, Doctor Paul Pearsall is my guest, and we are going to be telling you some fascinating stories. And by the end of the night, you'll believe something you did not believe before. I'm Art Bell. This is Coast to Coast AM.
 
 [01:05:09] Art Bell:  
-Certainly, as my guest is Dr. Paul Pearsall. We're talking about some incredibly interesting things that you probably didn't know about yourself. I certainly didn't know about myself. I didn't know all that about the heart, did you? But there's so much more to tell. We'll be right back to tell it. Tell you a very quick little story. I was a medic in the Air Force, and and of course as a result I worked in a hospital. And I worked in one in Amarillo, Texas. And one day a girlfriend of mine. This was when I was 20 years old. I said, " What's this on your shoulder blade? You know, it's a big lump on my shoulder blade. Something you wouldn't notice, right? Your bed partner certainly would. And I said, " Oh my God, I don't know." I went in, and of course I knew the doctors because I worked with them every day, and they knew me. And so I went into this doctor, a captain whose name I will not mention, for his sake. And I said, " Take a look at this, doc." And he said, " Oh my," he said, " We're going to have to go get that right away." Well, turned out it was a great-it was really big, a big tumor. It was a big, nasty old tumor, and they-you know-they took it out and sent it, sent it off for the pathology. And in those days, you had to wait. It took-I forgot two or three days, you know. And at the end of that time, he-oh, he was so somber. He called me into his office, you know, took me off duty, and called me into his office and sat me down and looked me in the face and there was this long silence and he said well you got about six months, you know." So I went totally ashen I turned utterly ashen white and and he took about a two second take of just sitting there and then totally cracked up and fell on the floor and ha ha ha funniest thing he he couldn't stop laughing he was on the floor for five minutes while my color slowly returned and so for a few seconds Dr Pearsall I was I was there and so then what's it like for a physician to to be diagnosed with stage 4?
+Certainly, as my guest is Dr. Paul Pearsall. We're talking about some incredibly interesting things that you probably didn't know about yourself. I certainly didn't know about myself. I didn't know all that about the heart, did you? But there's so much more to tell. We'll be right back to tell it. Tell you a very quick little story. I was a medic in the Air Force, and and of course as a result I worked in a hospital. And I worked in one in Amarillo, Texas. And one day a girlfriend of mine. This was when I was 20 years old. I said, " What's this on your shoulder blade? You know, it's a big lump on my shoulder blade. Something you wouldn't notice, right? Your bed partner certainly would. And I said, " Oh my God, I don't know." I went in, and of course I knew the doctors because I worked with them every day, and they knew me. And so I went into this doctor, a captain whose name I will not mention, for his sake. And I said, " Take a look at this, doc." And he said, " Oh my," he said, " We're going to have to go get that right away." Well, turned out it was a great-it was really big, a big tumor. It was a big, nasty old tumor, and they-you know-they took it out and sent it, sent it off for the pathology. And in those days, you had to wait. It took-I forgot two or three days, you know. And at the end of that time, he-oh, he was so somber. He called me into his office, you know, took me off duty, and called me into his office and sat me down and looked me in the face and there was this long silence and he said well you got about six months, you know." So I went totally ashen I turned utterly ashen white and and he took about a two second take of just sitting there and then totally cracked up and fell on the floor and ha ha ha funniest thing he he couldn't stop laughing he was on the floor for five minutes while my color slowly returned and so for a few seconds Dr Pearsall I was I was there and so then what's it like for a physician to be diagnosed with stage 4?
 
 [01:07:33] Paul Pearsall:  
 Well, you know, doctors are are no different than anyone else when it comes to these types of things. What was interesting and pertinent to what we're discussing tonight, Art, is that I wasn't shocked when they told me I had cancer.
@@ -1318,7 +1318,7 @@ I think so.
 That's what it feels like to me. And I do all these interviews, and that's where I'm certainly headed. And I have a feeling it is where you're headed too.
 
 [01:35:54] Paul Pearsall:  
-I think you're right because I think it demeans the importance of what we're talking about if it's simply just putting an organ in somebody in some kind of special weird energy is transferred. I think it's much more than that, and that's what you're dancing around when you're talking about that. As a scientist, I want to make sure I have my ducks lined up and make sure that these stories are verified and reported carefully. And I know when the the most recent publication was in the Journal of Near-Death Studies, and we did open-ended tape interviews, quoted verbatim with transplant recipients, family members, donor family, and friends, and nurses and doctors where possible. And even in that article, the stories were just dramatic.
+I think you're right because I think it demeans the importance of what we're talking about if it's simply just putting an organ in somebody in some kind of special weird energy is transferred. I think it's much more than that, and that's what you're dancing around when you're talking about that. As a scientist, I want to make sure I have my ducks lined up and make sure that these stories are verified and reported carefully. And I know when the most recent publication was in the Journal of Near-Death Studies, and we did open-ended tape interviews, quoted verbatim with transplant recipients, family members, donor family, and friends, and nurses and doctors where possible. And even in that article, the stories were just dramatic.
 
 [01:36:34] Art Bell:  
 One one night I did some. You know, I'm all the time doing things that other people won't do, and I just opened the lines one night in an open line night, and I'm going to do it again soon too, real soon. And I said I only want to talk to people who have experienced clinical death. And oh my God, the stories I got were absolutely incredible. Now you said you experienced clinical death yourself,
@@ -2066,7 +2066,7 @@ You may.
 Cloning has been a reality for decades, also nearly a century since almost the turn of the century, actually. And transplants are fine for what they do, but when can we start looking forward to regeneration of our own organs, the way our liver already regenerates itself? I want to be able to regenerate everything in my body. Would that be nice?
 
 [02:36:28] Art Bell:  
-We can do that pretty quick. But but we are getting close, as you pointed out.
+We can do that pretty quick. But we are getting close, as you pointed out.
 
 [02:36:34] Paul Pearsall:  
 Absolutely, we are getting

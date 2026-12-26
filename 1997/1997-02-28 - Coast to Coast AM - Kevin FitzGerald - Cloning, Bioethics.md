@@ -35,7 +35,7 @@ Well, I guess for myself, you might say that the two were always combined. I alw
 All right. and I'm sure we'll come back to that. Now, the other day when this story broke, the world seemed to go into sort of a state of catatonic shock, and you know, the news was everywhere. I'm sure you heard it, and I wonder what your reaction was when you first heard this.
 
 [00:09:01] Kevin FitzGerald:  
-Well, you know, it was very interesting because when I first heard it, I, the thing that was most incredible to me was from the scientific end of things that I had been told that if this cloning had come from an adult animal, and as you mentioned before, most of the research had been done on embryos or fetal tissue or something like this in animals because they thought that's where you had to go. So that was an amazing breakthrough. That's an incredible breakthrough, and you're right; it does have ramifications for our own medical applications. It's going to have ramifications. I certainly hope even for cancer genetics, where I work. So I was I was quite surprised. I mean, I would say pleasantly surprised that that someone had been able to overcome the technical obstacles to this. Now, if you look closely at the research and it's been published, I believe in the journal Nature, you will find that it's not been terribly successful as of yet. I mean, they've done it once out of 277, I believe it was original tries. Now, what they did is they attempted to form this fusion of cells between an adult cell and an egg cell without a nucleus, and I believe they had some something around 17 or so of these successfully done, so they could implant them back into the sheep, and then one of those was able to to implant and further develop, and you had a a young ewe that was sort of the delayed identical twin of its mother.
+Well, you know, it was very interesting because when I first heard it, I, the thing that was most incredible to me was from the scientific end of things that I had been told that if this cloning had come from an adult animal, and as you mentioned before, most of the research had been done on embryos or fetal tissue or something like this in animals because they thought that's where you had to go. So that was an amazing breakthrough. That's an incredible breakthrough, and you're right; it does have ramifications for our own medical applications. It's going to have ramifications. I certainly hope even for cancer genetics, where I work. So I was I was quite surprised. I mean, I would say pleasantly surprised that that someone had been able to overcome the technical obstacles to this. Now, if you look closely at the research and it's been published, I believe in the journal Nature, you will find that it's not been terribly successful as of yet. I mean, they've done it once out of 277, I believe it was original tries. Now, what they did is they attempted to form this fusion of cells between an adult cell and an egg cell without a nucleus, and I believe they had some something around 17 or so of these successfully done, so they could implant them back into the sheep, and then one of those was able to implant and further develop, and you had a a young ewe that was sort of the delayed identical twin of its mother.
 
 [00:10:50] Art Bell:  
 How? First of all, how much confidence do you now have that the story is true? I mean, I listen to various talk shows, and on a lot of them, people are so shocked they're calling in and saying it's a hoax.
@@ -143,7 +143,7 @@ If you were to look at how the brain is developing there, that you would see the
 But you you believe that those changes that you could document would be as a result of environment.
 
 [00:25:04] Kevin FitzGerald:  
-Yes, they are result of factors which then which interact with the genetic code, which which interact with the genetic regulation of this development, and and in some way direct it in that way.
+Yes, they are result of factors which then which interact with the genetic code, which which interact with the genetic regulation of this development, and in some way direct it in that way.
 
 [00:25:20] Art Bell:  
 Huh. There are with every powerful, just like the splitting of the atom, doctor. There are very positive and then of course potentially very negative things that can be done with this technology. If you imagine it becoming fruitful and plentiful and moving on into the human population, and without yet addressing the ethics or the religious aspects, what could you? What do you see as possible positive application?
@@ -170,7 +170,7 @@ Okay, let me stop you there and ask you: Does that mean that geneticists would b
 Well, let's see some aspects in the sense that the reason for rejection, say, of an organ, as I think many people are aware, is the fact that you have on all cells and all tissues you have certain proteins that are expressed. That it's a way that cells recognize each other. I mean, it's a way. In one way, in a sense, our immune system works. We can recognize, to a great extent, what is self and what is other. If you can express those sort of signals on the cells of an organ and make those signals say that it is self or at least it's not other, then the immune system wouldn't attack it. So, if you want to say human genes, the genes that are responsible for making that particular signal come up on the cell surface, yes, that's what you would do. You would move those, or at least engineer the ones that are in the animal to mimic those.
 
 [00:29:55] Art Bell:  
-When we begin to to tamper in this way, dangers are there, and are there potential dangers, or can it all be easily controlled within a lab, or could something untoward occur as you begin to modify the genetic structure of an animal to be more compatible with a human being?
+When we begin to tamper in this way, dangers are there, and are there potential dangers, or can it all be easily controlled within a lab, or could something untoward occur as you begin to modify the genetic structure of an animal to be more compatible with a human being?
 
 [00:30:21] Kevin FitzGerald:  
 Well, it certainly it isn't easy. That's for sure. If it was easy, I think that we'd have that already. That particular technology, something untoward happening. What usually, I would guess, for me at least, I would think it's untoward happening. Is of course this is difficult research, and so there are a lot of failures and misdirections that are taken in this sort of thing. Now, the question that we have to ask ourselves is: Is this something that we would even do to animals? You know, this kind of research and the possibility of having something go wrong in the sense that that it doesn't work out perfectly for the animal. Maybe there's a immune response within the animal. Maybe the animal gets some kind of immune disease, like an arthritis, or even worse from an experiment gone awry. Is that worth doing that in the animals in order to provide human beings with the kind of medical technology to fight the diseases that we want to fight.
@@ -215,7 +215,7 @@ Now, if let's say, for instance, had worked, and for some, you know, in some ama
 Right. Okay. So that brings me to my point, and that is, I guess, isn't science sometimes beginning to race a little bit ahead of where it perhaps ought to be, and is science doing stuff like this that could result in some sort of tragic occurrence, not just for the individual involved, but for society at large. And if that is the case, should there not be some sort of societal discussion prior to doing it?
 
 [00:35:35] Kevin FitzGerald:  
-Right. Well, I agree, and I think that this is this is something that we we need to do. Is is more of this discussion, not in the sense of saying we have to do it to to prevent some sort of you know global or wide spread disaster that the scientists are going to engender. Because I mean, the scientists are people too, and if some widespread disaster is going to happen, it's going to happen to the scientists too. In fact, they'll probably be the first ones because they're the ones in the lab working, you know, with this material. If it is dangerous, and so they'd be the first ones to get it.
+Right. Well, I agree, and I think that this is this is something that we we need to do. Is is more of this discussion, not in the sense of saying we have to do it to prevent some sort of you know global or wide spread disaster that the scientists are going to engender. Because I mean, the scientists are people too, and if some widespread disaster is going to happen, it's going to happen to the scientists too. In fact, they'll probably be the first ones because they're the ones in the lab working, you know, with this material. If it is dangerous, and so they'd be the first ones to get it.
 
 [00:36:13] Art Bell:  
 Of course.
@@ -251,7 +251,7 @@ And as we know, we as we develop from one cell and we get more and more cells. T
 It's just growing.
 
 [00:41:09] Kevin FitzGerald:  
-It's just right, and it's using your nutrients and all to grow. And so yes, this could be a tremendous use to look into, investigate how they did this, to to look and see how these genes get turned back on because that's what we need to understand better.
+It's just right, and it's using your nutrients and all to grow. And so yes, this could be a tremendous use to look into, investigate how they did this, to look and see how these genes get turned back on because that's what we need to understand better.
 
 [00:41:26] Art Bell:  
 Have you broached this subject with anybody at Loyola in terms of perhaps trying to get some funding or take advantage of an ongoing program to begin to look in these directions?
@@ -311,7 +311,7 @@ You know, I think would even be better than sort of regrowing something in a in 
 So somewhere there is a genetic switch that, if thrown, says grow lung.
 
 [00:48:14] Kevin FitzGerald:  
-Well, I mean there'd be a common. We wouldn't be that simple, but there'd be a lot of switches. But yes, if switches were thrown, and if this were, if we were able to to do that in a specific pattern, we may be able to stimulate the organ to regenerate part of itself. In fact, even at present in human beings, part liver can can regenerate itself from some damage, or if part of it is cut out.
+Well, I mean there'd be a common. We wouldn't be that simple, but there'd be a lot of switches. But yes, if switches were thrown, and if this were, if we were able to do that in a specific pattern, we may be able to stimulate the organ to regenerate part of itself. In fact, even at present in human beings, part liver can can regenerate itself from some damage, or if part of it is cut out.
 
 [00:48:42] Art Bell:  
 All right, Brad in Nashville, Tennessee, faxes: How much of intelligence is genetic, and how much is environment? That retraces a little of what we've done, but again, it's a good question. How much of intelligence is genetic? How much environment?
@@ -326,7 +326,7 @@ Let's try this question. If if we were able to clone Einstein, would we have ano
 Well, I mean, one of the interesting things about Einstein is he. The biographies of his life, he was a pretty lousy student. He didn't do so well in school. He got terrible grades. So there were obviously a lot of people when he was growing up who didn't think he was very intelligent. Now perhaps they weren't, you know, measuring it the right way. What would we get? It'd be hard to say. I mean, I certainly would have some again underlying genetic ability. The question is, would that be able to be tapped and developed? And all maybe in in in some ways, in the process of saying, okay, you are, you know, the clone, the delayed identical twin, you know, of Einstein. I keep saying that because people keep thinking when you get a clone, you're getting a Xerox copy, but you're not. You you would say to that child as that child was growing up, you have to be this way. So maybe under those circumstances, you wouldn't get an Einstein. You get somebody who'd be more interested in playing soccer or basketball, you know, than doing physics.
 
 [00:51:43] Art Bell:  
-All right. Again, your genetic expertise is being applied to to cancer research.
+All right. Again, your genetic expertise is being applied to cancer research.
 
 [00:51:53] Kevin FitzGerald:  
 Yeah.
@@ -429,7 +429,7 @@ That's fascinating. All right, then here's yet another factor. Who asks? It is s
 [01:03:21] Kevin FitzGerald:  
 Sure is the answer.
 
-Sure. The problem with cancer cells is that, in order to continue to to keep dividing, right, without ever stopping, they can't perform their specialized tasks. And so.
+Sure. The problem with cancer cells is that, in order to continue to keep dividing, right, without ever stopping, they can't perform their specialized tasks. And so.
 
 [01:03:38] Art Bell:  
 Because they've given that up.
@@ -459,7 +459,7 @@ And my guest is Dr. Kevin FitzGerald from Loyola University. And I would imagine
 All right, back now to Dr. Kevin FitzGerald in Maywood, Illinois, near Chicago. Doctor, people who are fat, obese, there is an obvious environmental consideration, i.e., they eat too much. But is there also, do you think, a genetic reason for obesity? Is that clear at this point?
 
 [01:07:59] Kevin FitzGerald:  
-Well, they have recently discovered several genes which seem to be involved in in weight gain and weight loss and that sort of thing. The question is, to to what extent in in sort of the population are these things of significance, so you could actually have a genetic condition, I believe, where even if you try very hard to to watch what you eat and all, that you would still have quite a tendency for gaining weight, and this, of course, results in people of quite enormous weight, and things have to you have to take rather serious measures to to work against this because something obviously in their biological makeup has gone somewhat awry, and in order to combat that, it takes rather stringent measures. I think, from what I've heard from nutritionists and most physiologists, I mean, for most people, watching your diet, exercising, can handle the kind of weight problems that most people would encounter.
+Well, they have recently discovered several genes which seem to be involved in in weight gain and weight loss and that sort of thing. The question is, to what extent in in sort of the population are these things of significance, so you could actually have a genetic condition, I believe, where even if you try very hard to watch what you eat and all, that you would still have quite a tendency for gaining weight, and this, of course, results in people of quite enormous weight, and things have to you have to take rather serious measures to work against this because something obviously in their biological makeup has gone somewhat awry, and in order to combat that, it takes rather stringent measures. I think, from what I've heard from nutritionists and most physiologists, I mean, for most people, watching your diet, exercising, can handle the kind of weight problems that most people would encounter.
 
 [01:09:12] Art Bell:  
 As we continue to map the human genome, and you said we're ahead of schedule, there are going to be all kinds of problems involved. For example, insurance companies. If I was an insurance company and I was able to get the genetic information on Art Bell, oh boy, I'd be very pleased to have that, and I sure as heck would use it before I'd issue a million dollar policy on somebody who is going to have some genetic problem at age fifty-two years of age and drop dead of a heart attack.
@@ -594,7 +594,7 @@ Right, right. I see where you're going.
 Maybe a place where we shouldn't be going. I I don't know, and that's where the ethical question begins.
 
 [01:18:31] Kevin FitzGerald:  
-Well, you know, but that that we can we can go there without necessarily having to to use the science fiction to kind of make the point in the sense that a very big issue right now in the United States is what when do we consider ourselves to be dead, and is it brain death? Is there more, you know, to the human being than just the brain? And different states have passed different types of legislation. How you measure death and all that sort of thing. So these are these are important and powerful questions because they reflect back on how we see ourselves, how we value ourselves, what we want to sort of do with ourselves. And so you know, the the the idea of what you were bringing up-that sort of science fiction thing of you know maybe even the the headless body with all the various organs that you would need-is the idea of you know where is where is the the essential aspect or aspects of human life,
+Well, you know, but that that we can we can go there without necessarily having to use the science fiction to kind of make the point in the sense that a very big issue right now in the United States is what when do we consider ourselves to be dead, and is it brain death? Is there more, you know, to the human being than just the brain? And different states have passed different types of legislation. How you measure death and all that sort of thing. So these are these are important and powerful questions because they reflect back on how we see ourselves, how we value ourselves, what we want to sort of do with ourselves. And so you know, the idea of what you were bringing up-that sort of science fiction thing of you know maybe even the headless body with all the various organs that you would need-is the idea of you know where is where is the the essential aspect or aspects of human life,
 
 [01:19:35] Art Bell:  
 The soul. We're talking about the soul, all right. As since we've come to that, let me bring this up. And I know we're out here on the edge. Just live with me on the edge for a second. Okay. In 1907, there was an article, a medical study conducted by a physician named Duncan MacDougall, M.D. of Haverhill, Massachusetts, published in the Journal of Physical Research, in which this doctor, to cut it short, measured quite a number of people at the instant of death. Right. He measured their actual weight and was able to detect, I believe, three quarters of an ounce of change at the exact instant of death, and attributed that to what he called the soul substance. Any comments?
@@ -675,7 +675,7 @@ Well, I mean, I'm let me see. I'm trying to remember how many of these diseases 
 Is there then, in that, in an understanding, eventual understanding of that, also an application to slow or or even stop the aging process? If we understand why somebody ages prematurely, and we can do something about that. Can we go the other direction?
 
 [01:24:52] Kevin FitzGerald:  
-Again, this is the thing. If you treated this disease genetically, the idea would be to return someone to normalcy. If you were to try and go the other way with it, again, my guess would be since this is a an enzyme which is involved in replication of the cell, I mean, a cell dividing and making a copy of itself and all. Again, if you push that and and try and get that to to go faster or longer or something, again, you you move more into the realm of cancer.
+Again, this is the thing. If you treated this disease genetically, the idea would be to return someone to normalcy. If you were to try and go the other way with it, again, my guess would be since this is a an enzyme which is involved in replication of the cell, I mean, a cell dividing and making a copy of itself and all. Again, if you push that and and try and get that to go faster or longer or something, again, you you move more into the realm of cancer.
 
 [01:25:25] Art Bell:  
 So you would run into all sorts of various cancers.
@@ -699,7 +699,7 @@ Have you been struggling to understand cloning? Ever since the story broke, a lo
 Back now to Dr. Kevin FitzGerald at Loyola University. I learned to say that, Doctor from a graduate from Loyola. The following fax: Wouldn't one of the obvious uses of cloning be the replacing of children who died. Here is the scenario: a young six-year-old son of a rich man dies tragically, say by drowning. Since early intellectual development is largely genetic, and growing up in the same family would produce the same environment, generally, wouldn't the obvious answer be to get a new copy of the son by cloning? Indeed, I can see a day when some agency might collect tissue samples instead of fingerprints of young children.
 
 [01:31:22] Kevin FitzGerald:  
-Right. Well, you you asked me just before this too: is there a time when this thing can go too far? And I think, in one sense, this may be an example of how that can happen. Not to say that in a situation like that a terrible tragedy has not occurred, and we want in some way to be able to to fix it, to make the pain go away, to to put something else in its place. And I think that's the problem here, because first of all, as we know, first you can't replace the child genetically. You might be able to through cloning or whatever to make a child that looks a lot like the child that was lost. But again, even though it may you may think it's a similar environment, imagine the pressures that this child is growing up under.
+Right. Well, you you asked me just before this too: is there a time when this thing can go too far? And I think, in one sense, this may be an example of how that can happen. Not to say that in a situation like that a terrible tragedy has not occurred, and we want in some way to be able to fix it, to make the pain go away, to put something else in its place. And I think that's the problem here, because first of all, as we know, first you can't replace the child genetically. You might be able to through cloning or whatever to make a child that looks a lot like the child that was lost. But again, even though it may you may think it's a similar environment, imagine the pressures that this child is growing up under.
 
 [01:32:11] Art Bell:  
 Sure.
@@ -870,7 +870,7 @@ Yes, I have a. I was wondering, do you think that this technology will lead to t
 Oh, there's an ugly question. Could such a thing, in your wildest imagination, doctor, occur-a half human, a half animal?
 
 [01:48:30] Kevin FitzGerald:  
-Well, I mean, crossing species and things like that is, of course, you know, one of the ways that it's prevented is to keep breeding from happening between species. So, you know, that half human, half animal kind of thing, I find difficult to to imagine. I
+Well, I mean, crossing species and things like that is, of course, you know, one of the ways that it's prevented is to keep breeding from happening between species. So, you know, that half human, half animal kind of thing, I find difficult to imagine. I
 
 [01:48:53] Art Bell:  
 Would, I would simply add, I hope not. Yeah, well,
@@ -930,7 +930,7 @@ Well, I'm just saying, right? I don't think it's it's. I mean, certainly can't. 
 So a revolting prospect on all fronts. It's
 
 [01:54:02] Kevin FitzGerald:  
-Just one that I think is right. It's definitely a disvalue to to everyone involved on all fronts, yes.
+Just one that I think is right. It's definitely a disvalue to everyone involved on all fronts, yes.
 
 [01:54:09] Art Bell:  
 All right. First time caller line, you're on the air with Doctor FitzGerald. Hi.
@@ -1086,7 +1086,7 @@ For a woman to be created from a man's DNA.
 Yes. In other words, we have the the X Y.
 
 [02:03:43] Kevin FitzGerald:  
-Right. Well, but actually, it's much it's becoming much more complicated than that, as always. It always does in science. It it also turns out the fact that When you put sperm and egg together and get the fertilization and a new human being, when the male and the female make their particular sex cells, whether they be sperm or egg, there's a process that goes on where we leave an imprint on our genes. Okay, the process in fact is called imprinting, and that process has to occur for the genetic material to be able to get together in fertilization and and produce a new human being. If, for instance, you took say a male genome, the genes from a man, all right, the chromosomes, and just duplicated it. Okay, in a sperm, just make two copies.
+Right. Well, but actually, it's much it's becoming much more complicated than that, as always. It always does in science. It it also turns out the fact that When you put sperm and egg together and get the fertilization and a new human being, when the male and the female make their particular sex cells, whether they be sperm or egg, there's a process that goes on where we leave an imprint on our genes. Okay, the process in fact is called imprinting, and that process has to occur for the genetic material to be able to get together in fertilization and produce a new human being. If, for instance, you took say a male genome, the genes from a man, all right, the chromosomes, and just duplicated it. Okay, in a sperm, just make two copies.
 
 [02:04:43] Art Bell:  
 Right.
@@ -1149,7 +1149,7 @@ I hear that they're doing amazing things with a brain damage. With a, they're do
 Oh boy!
 
 [02:09:28] Kevin FitzGerald:  
-I love science fiction. It's so much fun. No, the mRNA, mRNA or RNA is is a is a different type of nucleic acid. As we say, DNA stands for deoxy nucleic acid, deoxyribonucleic acid, and RNA stands for ribonucleic acid. So, I mean, you don't have to worry about that. It's just a different type of molecule in the body. It performs certain tasks. They have discovered in some experiments and things that sometimes this RNA is important in the memory process, but the memory is by no means in the RNA. The things that you're talking about with the rewiring of the brain, as in many things in the body, there's a great deal of redundancy. It's like backup systems, you know, to to help in times of stress or failure or damage. And what they're talking about is it's something that already that occurs in the brain when there are strokes and things. The brain attempts to rewire to make find new pathways.
+I love science fiction. It's so much fun. No, the mRNA, mRNA or RNA is is a is a different type of nucleic acid. As we say, DNA stands for deoxy nucleic acid, deoxyribonucleic acid, and RNA stands for ribonucleic acid. So, I mean, you don't have to worry about that. It's just a different type of molecule in the body. It performs certain tasks. They have discovered in some experiments and things that sometimes this RNA is important in the memory process, but the memory is by no means in the RNA. The things that you're talking about with the rewiring of the brain, as in many things in the body, there's a great deal of redundancy. It's like backup systems, you know, to help in times of stress or failure or damage. And what they're talking about is it's something that already that occurs in the brain when there are strokes and things. The brain attempts to rewire to make find new pathways.
 
 [02:10:32] Art Bell:  
 Exactly, sure. Yeah. All right, doctor. Boy, what a pleasure it has been, and how much I have learned. is a wild field that that you are in, and with your disciplines, it must make for you must have some interesting days and nights.
@@ -1647,7 +1647,7 @@ And then we'll get the photograph up, and everybody can go. Oh wow, a chuppy. Wh
 Huh. Well, I am looking forward to getting that information. I one last quick question. Do you have any plans in the nearby future to do anything with the Steven Gibbs saga?
 
 [02:52:12] Art Bell:  
-Well, I don't know what I. I may do a follow up. In other words, thank you. In other words, Steven Gibbs is a fellow who claims to have the time machine. I've got his copy of his catalog, by the way. So that part certainly exists, and I will, yeah, I'll probably do a follow up with Mr. Gibbs, given enough time for you know he he he manufactured time machines, and I don't know if anybody out there got one. I presume some probably did, probably many got the catalog. I said, what a cool, I mean, imagine how cool it would be to have a time travel catalog sitting on your coffee table. You know, it's not like having a Radio Shack catalog or whatever else kind of catalog sitting on your table, or even a National Geographic, but it gets-it's like a conversation piece. Oh, a time travel catalog-you don't see those every day. So we'll probably do some kind of follow up with Steven Gibbs. I-I don't know what that would be, but sure, something. First-time caller line, you're on the air.
+Well, I don't know what I. I may do a follow up. In other words, thank you. In other words, Steven Gibbs is a fellow who claims to have the time machine. I've got his copy of his catalog, by the way. So that part certainly exists, and I will, yeah, I'll probably do a follow up with Mr. Gibbs, given enough time for you know he manufactured time machines, and I don't know if anybody out there got one. I presume some probably did, probably many got the catalog. I said, what a cool, I mean, imagine how cool it would be to have a time travel catalog sitting on your coffee table. You know, it's not like having a Radio Shack catalog or whatever else kind of catalog sitting on your table, or even a National Geographic, but it gets-it's like a conversation piece. Oh, a time travel catalog-you don't see those every day. So we'll probably do some kind of follow up with Steven Gibbs. I-I don't know what that would be, but sure, something. First-time caller line, you're on the air.
 
 [02:53:28] Caller 19:  
 Hi. Hi. Hello. Hi. How are you?

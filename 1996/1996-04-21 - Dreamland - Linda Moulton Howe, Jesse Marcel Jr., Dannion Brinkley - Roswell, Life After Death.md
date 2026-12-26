@@ -231,7 +231,7 @@ Oh, I was conscious. You never
 Yeah. To have that much pain, remember that pain, you would have had to have been conscious.
 
 [00:26:34] Dannion Brinkley:  
-Yeah, you never. You know, you're always conscious. It doesn't happen. You know, you're always conscious. Then I'm floating. I roll over. I see myself lying across the bed. I I hear my wife telling me that lightning had struck very near the house. The guy on the other end of the phone comes over to give you an impact of that. I was dead for 28 minutes. No pulse. No respiration. No heartbeat.
+Yeah, you never. You know, you're always conscious. It doesn't happen. You know, you're always conscious. Then I'm floating. I roll over. I see myself lying across the bed. I hear my wife telling me that lightning had struck very near the house. The guy on the other end of the phone comes over to give you an impact of that. I was dead for 28 minutes. No pulse. No respiration. No heartbeat.
 
 [00:26:57] Art Bell:  
 28 minutes.
@@ -255,7 +255,7 @@ That's not something that they ever say, even when they when you're having. Usua
 But that's on your hospital record.
 
 [00:27:21] Dannion Brinkley:  
-Oh yeah, I mean, there's no question. Happened in a medical university. I have like 176 pages. My the things that happened to me weren't just you know happened in the woods somewhere. I was struck by lightning. I was dead for 28 minutes. I was completely paralyzed for six days. I was partially paralyzed for seven months. Took me two years to learn to walk and feed myself, and I lost more than 60 pounds. And there's medical records of it every day. It's not like you know. I I just came up out of the woods one day with this story.
+Oh yeah, I mean, there's no question. Happened in a medical university. I have like 176 pages. My the things that happened to me weren't just you know happened in the woods somewhere. I was struck by lightning. I was dead for 28 minutes. I was completely paralyzed for six days. I was partially paralyzed for seven months. Took me two years to learn to walk and feed myself, and I lost more than 60 pounds. And there's medical records of it every day. It's not like you know. I just came up out of the woods one day with this story.
 
 [00:27:50] Art Bell:  
 Well, did you did you ask any of the medical people? I mean, after 28 minutes, Dannion, there should have been irreversible brain damage at room temperature.
@@ -323,7 +323,7 @@ I'm recalling our earlier interview, Dannion. And check me if I'm wrong, and I'm
 Yeah.
 
 [00:34:51] Art Bell:  
-Now, having you know, I I wrote a book, Dannion, and that was that was painful enough. That was like revisiting my whole life. It was very painful. But at the level of revisiting your early life that you're talking about, it must have been a terror.
+Now, having you know, I wrote a book, Dannion, and that was that was painful enough. That was like revisiting my whole life. It was very painful. But at the level of revisiting your early life that you're talking about, it must have been a terror.
 
 [00:35:07] Dannion Brinkley:  
 Well, it had its moments.
@@ -442,7 +442,7 @@ Well, I would. Well, they estimate that some of some thirteen million Americans 
 Well, remember, we are quite uniquely, individually spiritual beings, and there are mitigating circumstances. Like me, I was struck by lightning the first time, so there wasn't a chance that I was going to have too much anesthesia, that I was going to have a reaction to it, or that I was in a situation to where it could be controlled by how much morphine I was under, or what age, or what How the neurochemical reactions in the brain were, and then maybe a lot of times, aren't people block it out because if they knew, if they chose to remember the experience, then it would keep them from finishing the job of the mission that they come to this earth to do. I mean, I think that we're all very. Everyone tries to find a blanket answers because that's the nature of scientific the scientific approach. When you enter spirituality, and you look at it from that point, then you see that there are so many different deviations because of how how each of us are unique.
 
 [00:49:18] Art Bell:  
-All right, let's try this question. I I would think a very interesting study, Dannion, would be people who, while they were here, were very spiritual people versus those who were not, and then and then compare the percentages of those two groups that reported near death experiences. Wouldn't that be interesting?
+All right, let's try this question. I would think a very interesting study, Dannion, would be people who, while they were here, were very spiritual people versus those who were not, and then and then compare the percentages of those two groups that reported near death experiences. Wouldn't that be interesting?
 
 [00:49:43] Dannion Brinkley:  
 Oh, there's been like nine of those studies done in ten countries.
@@ -609,13 +609,13 @@ Everybody said I even described what kind of uniforms they would wear. What I wr
 All right, you know Dannion that the candidate leading a big lead right now in Russia is a communist.
 
 [01:04:23] Dannion Brinkley:  
-Now see, and it was gonna. It's not. It's going to shift back. I honestly believe that everything that we've been hearing about the Russians was only to gain Western technology and to delude the United States. I mean, everything that I saw in the future predictions. I think that they're far stronger, far more powerful than we've ever let know. And when you look at the information from those last years of Gorbachev, that two thousand tons of gold was shipped to America. Now Gorbachev has a hundred million dollar tank tank, and that I I talk about Gorbachev in the predictions and who I think he is and how I think he's evolved. And now he just recently found an environmental group called Green Cross.
+Now see, and it was gonna. It's not. It's going to shift back. I honestly believe that everything that we've been hearing about the Russians was only to gain Western technology and to delude the United States. I mean, everything that I saw in the future predictions. I think that they're far stronger, far more powerful than we've ever let know. And when you look at the information from those last years of Gorbachev, that two thousand tons of gold was shipped to America. Now Gorbachev has a hundred million dollar tank tank, and that I talk about Gorbachev in the predictions and who I think he is and how I think he's evolved. And now he just recently found an environmental group called Green Cross.
 
 [01:05:10] Art Bell:  
 I know.
 
 [01:05:11] Dannion Brinkley:  
-That supersedes all kinds of laws and and when I look at all that stuff and I see it coming to pass exactly like the vision was shown to me, then I see that we are not doing enough to change it.
+That supersedes all kinds of laws and when I look at all that stuff and I see it coming to pass exactly like the vision was shown to me, then I see that we are not doing enough to change it.
 
 [01:05:24] Art Bell:  
 Yep, that's well. That's where I was going. Without change, major change, it's not going to be very long, is it?
@@ -989,7 +989,7 @@ I'm convinced. Oh, Dannion. Listen, we've got to take a few calls. We've just go
 Think that that means that people like us are?
 
 [01:33:26] Art Bell:  
-I I think that means you've blown them away. I'm sure you've blown them away. You've blown me away. I'm going to have to get a partial recording of this show for tomorrow night. East of the Rockies, you're on the air with Dannion Brinkley. Where are you calling from, please?
+I think that means you've blown them away. I'm sure you've blown them away. You've blown me away. I'm going to have to get a partial recording of this show for tomorrow night. East of the Rockies, you're on the air with Dannion Brinkley. Where are you calling from, please?
 
 [01:33:38] Caller 1:  
 Yes, I'm calling from Lexington, Kentucky. Yes, sir. Yes, I wanted to ask a question about something he'd mentioned earlier. I have a friend who has a serious medical condition. It's potentially life threatening, and he has mentioned some alternative healing perspectives that he had. I wonder if he could elaborate on that a little bit.
@@ -1078,7 +1078,7 @@ They're the most delightful people.
 Look at I'm sorry,
 
 [01:41:38] Art Bell:  
-Dannion. No, that was it. I mean, I I took a call. Well, how must we be? The said I was leading people to the devil and everything else.
+Dannion. No, that was it. I mean, I took a call. Well, how must we be? The said I was leading people to the devil and everything else.
 
 [01:41:44] Dannion Brinkley:  
 Well, and when people ask me, they say, Dannion, what about people who are skeptical and sometimes even the stuff that you say? If I get along with them, great. Because if they think they've got a cynical, skeptical person, then they think they are. They should have met the Dannion Brinkley thing. Art. When you start listening, and I asked him, I said, " Well, do you mean to tell me that something that took so long it's been good to me because I've worked my? "
@@ -1158,7 +1158,7 @@ Well, I believe that it'll move so fast once that people, if they can't stop alt
 All right, well, they can say what they want of you, Dannion, but I'll tell you anybody who's done as much hospice work as you have done, sat by the dying, that many of them, I would be comfortable with your motivations before I would be many others. Believe me, Dannion.
 
 [01:45:59] Dannion Brinkley:  
-And I do it, but you see, Art, it's what I do best, and I have recruited more hospice volunteers than anybody ever. And all I mean, there's more people who go and do hospice work every day because of my workshops and seminars, and I get letters from all over the world. They call them Dannionites because I teach people. I I don't try to compete with hospice. I said, look, go do hospice programs, and then I'll teach you teach you to get around. Because that where we are, here's baby boomers that just came off the mountain and have. We different scenes in my books are where I have seen beings of light come to take someone. I have seen people saying "Mother's here," and I look at the end of the bed, and it doesn't look like mother to me. But I can see the difference in the light that it came away. If a person wants to be able to know there's a life after death and find the security in it, then hospice work is it. I think the greatest sin is all this crap that doctors do in religions and institutions to keep us fear-based, keeps us from closure. I see events in the history of the world.
+And I do it, but you see, Art, it's what I do best, and I have recruited more hospice volunteers than anybody ever. And all I mean, there's more people who go and do hospice work every day because of my workshops and seminars, and I get letters from all over the world. They call them Dannionites because I teach people. I don't try to compete with hospice. I said, look, go do hospice programs, and then I'll teach you teach you to get around. Because that where we are, here's baby boomers that just came off the mountain and have. We different scenes in my books are where I have seen beings of light come to take someone. I have seen people saying "Mother's here," and I look at the end of the bed, and it doesn't look like mother to me. But I can see the difference in the light that it came away. If a person wants to be able to know there's a life after death and find the security in it, then hospice work is it. I think the greatest sin is all this crap that doctors do in religions and institutions to keep us fear-based, keeps us from closure. I see events in the history of the world.
 
 [01:47:03] Art Bell:  
 Well, that's what I meant when I said they would say to you, you should be putting the fear of God into them.
@@ -1185,7 +1185,7 @@ Well, Fritz, you know, and I know what Dannion said tonight is blockbuster news.
 That's a blockbuster. It's a major event. If this is true, the whole if the world doesn't react, the world deserves what's going to come. If they don't react, but Neil Armstrong is going to say, and the next afternoon, I'm sure it's going to be Cooper. He will come out of the woodwork too. The dominoes going to fall now.
 
 [01:50:33] Art Bell:  
-Yeah, this would do it. I I agree with Fritz. It's
+Yeah, this would do it. I agree with Fritz. It's
 
 [01:50:35] Dannion Brinkley:  
 May seventh on Paranormal Borderline at nine p.m. on UPN.

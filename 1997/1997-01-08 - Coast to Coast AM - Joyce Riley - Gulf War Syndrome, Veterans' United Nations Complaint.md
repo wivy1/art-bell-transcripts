@@ -33,7 +33,7 @@ Oh my! You know, it's interesting because I was thinking very strongly about tha
 Just a very quiet way. In other words, a little too much morphine or whatever.
 
 [00:04:58] Joyce Riley:  
-Sure, and there are nurses that are doing it also. It's happening all over the country. It is a very personal decision. It's one that I personally I think would I would want to know that I could have my life ended, but I I have to believe that it is wrong for me now, and I've been almost at that point, so I have to say, at this time in my life, I don't believe in it. I could not personally do it myself.
+Sure, and there are nurses that are doing it also. It's happening all over the country. It is a very personal decision. It's one that I personally I think would I would want to know that I could have my life ended, but I have to believe that it is wrong for me now, and I've been almost at that point, so I have to say, at this time in my life, I don't believe in it. I could not personally do it myself.
 
 [00:05:22] Art Bell:  
 Okay, but separating, you see, I agree with you. I have come to believe suicide is wrong. That it is wrong to end your life, and that you are meant to live out whatever you're going to live out, including the end. But that's my personal view. Now, I also have the view that my life is not the business of the state of Nevada where I live, nor sure as hell isn't the business of Washington, D.C. And so I have mixed feelings too, and I'm not sure that you contemplated was a Smith and Wesson assisted suicide, not doctor assisted. You know where you could take a pill or whatever it is. So it seems to me that the government has no business telling us what to do. And there's a lot of messy ways to do it. You named one of them, and then there are easier ways. Doctors know easier ways. Nurses know easier ways. There are things you can take, I guess, and just go to sleep, basically.
@@ -243,7 +243,7 @@ They got it.
 That's exactly right. We've got 50% of the people that are being tested that are now positive for it. Now, here's the other interesting thing: is that the VA is not testing for it, will not test you for it, and will not give you the doxycycline. And I can't tell you the number of people that called me today saying, "No doctor will give it to me." Every doctor has told me they don't want to get involved because they're afraid the government will come after them. Well, I want to give a plea out for any doctor to please contact us who will be willing to treat Gulf War veterans. I've even had doctors saying, "Look, I don't want to get the disease. It is communicable, and I don't want to get it. I don't want it in my waiting room." And here we have a new problem, which is turning our Gulf War veterans into lepers, which my God is the last thing we want to do to them. They have had a bad enough time all along, but we do have a communicable illness. You know, I'm not imagining this. Neither are the families. It is communicable. It's in the bloodstream or in the blood system. It's being transmitted. It's what are we going to do with the disease? I don't care where it came from. I don't care if it came down from a an airplane. I don't care where it came from. We need to treat the people.
 
 [00:41:39] Art Bell:  
-Well, I certainly agree with that, and and so that plea seems reasonable to me. Doctors willing to treat Gulf War veterans, and apparently a lot of them are not or will not with the appropriate antibiotics. All right, we're going to break here, and when we come back, there is new information about the direction some Gulf War vets are going to take, since the direction of the Pentagon has not been working so well for them. That, when we come back.
+Well, I certainly agree with that, and so that plea seems reasonable to me. Doctors willing to treat Gulf War veterans, and apparently a lot of them are not or will not with the appropriate antibiotics. All right, we're going to break here, and when we come back, there is new information about the direction some Gulf War vets are going to take, since the direction of the Pentagon has not been working so well for them. That, when we come back.
 
 [00:43:25] Art Bell:  
 My guest is Joyce Riley, and there is new information about what some vets are going to do about the Gulf War disease, since they're not having a lot of luck with the Pentagon. We're going to get to that in a moment.
@@ -296,7 +296,7 @@ To get help. Now, in talking with Daniel New the other night, we were discussing
 That's right.
 
 [00:48:47] Joyce Riley:  
-As an entity, and I think that it is beyond reproach that the United States government has not taken care of its own military, and they have forced them into this kind of action. You know, for me to come on your show, for me to to talk on the airwaves and say there is an illness, there is an illness for the Pentagon to get up there and say there isn't one, there isn't one. Meanwhile, men and women are dying. The issue is not is there an illness or not. The issue is can it be treated and how. But to admit that they have to admit certain unethical, illegal activities that occurred, and that is what they're not wanting to do.
+As an entity, and I think that it is beyond reproach that the United States government has not taken care of its own military, and they have forced them into this kind of action. You know, for me to come on your show, for me to talk on the airwaves and say there is an illness, there is an illness for the Pentagon to get up there and say there isn't one, there isn't one. Meanwhile, men and women are dying. The issue is not is there an illness or not. The issue is can it be treated and how. But to admit that they have to admit certain unethical, illegal activities that occurred, and that is what they're not wanting to do.
 
 [00:49:25] Art Bell:  
 Why can't they blame it on? Here's what I don't understand: if it is treatable, and most of it is, then to get rid of all this, why not blame it on the Iraqis? I mean, even if they developed this at Fort Meade or some place like that, and it got out of hand, or it got sold to them, or whatever, blame it politically on the Iraqis and treat it. Why not?
@@ -308,7 +308,7 @@ Because a lot of it cannot be treated. A lot of it is past the point of no retur
 Oh.
 
 [00:49:56] Joyce Riley:  
-This is the sad part, and this is a part I don't like to talk about. But we know individuals that cannot be treated now. Where are we going to go now with the military that has been devastated? They got about six hundred thousand of the individuals out of the military as fast as they could, so that the military would not be faced with this problem, so that we would not have a a sick military. But now we've got a sick military on the outside. Yes, the antibiotic is effective in many of the cases, in about 60% of the cases. But that's all. The organophosphate poisoning from the chemical weapon can it be treated? They couldn't answer that question at today and the news conference because organophosphate poisoning is very serious. Where are we going to go, America? Now I hope you realize the severity of this.
+This is the sad part, and this is a part I don't like to talk about. But we know individuals that cannot be treated now. Where are we going to go now with the military that has been devastated? They got about six hundred thousand of the individuals out of the military as fast as they could, so that the military would not be faced with this problem, so that we would not have a sick military. But now we've got a sick military on the outside. Yes, the antibiotic is effective in many of the cases, in about 60% of the cases. But that's all. The organophosphate poisoning from the chemical weapon can it be treated? They couldn't answer that question at today and the news conference because organophosphate poisoning is very serious. Where are we going to go, America? Now I hope you realize the severity of this.
 
 [00:50:47] Art Bell:  
 Well, then there only can be one word: liability. That's it. I mean, they've got to be afraid of the level of liability. If there's a lot that cannot be treated, that's a lot of liability.
@@ -468,7 +468,7 @@ Yeah.
 [01:09:14] Joyce Riley:  
 And yes, it absolutely is dangerous. Salman Pak was one of the areas, biological areas that were bombed. You haven't heard about Salman Pak yet. You know they're going to sneak out Khamisiyah, sneak out all of these biological and chemical dumps that were bombed. You know even even let me tell you another insult to our intelligence is that they keep telling us nobody got sick over there, so therefore we didn't think there was a problem. Well, I just got a message from the Joint Chiefs of Staff that said during the war 40% of all our U.S. troops were sick. They had some type of problem, chest pain, problem probably related to a chemical or biological agent. So you know it's just one lie after the other. You could tell a million lies. There's only one truth, and we're seeing the numbers of lies that have been told. One of the lies is that we had adequate chemical detection systems. They misfired a lot, but you know they were okay.
 
-Well, what we find out now is that it took one thousand times too much sarin gas to detonate our alarms or to to make our alarms sound. In other words, the threshold was a thousand less than that. But we didn't. You know we're just now learning all these things, and yet they're still saying, "Gee, I don't know if they're sick or not." Organophosphate poisoning is deadly, and exposure to that kind of sarin gas is deadly.
+Well, what we find out now is that it took one thousand times too much sarin gas to detonate our alarms or to make our alarms sound. In other words, the threshold was a thousand less than that. But we didn't. You know we're just now learning all these things, and yet they're still saying, "Gee, I don't know if they're sick or not." Organophosphate poisoning is deadly, and exposure to that kind of sarin gas is deadly.
 
 [01:10:35] Art Bell:  
 Well, if fourteen thousand alarms went off, and they were false alarms, then what damn good were the units they had?
@@ -579,7 +579,7 @@ Hi. I was wondering if Miss Riley's had heard of it's called MCS, which is multi
 Ah, yes. In other words, people who are to or reactive to almost every artificial chemical out there, Joyce.
 
 [01:17:21] Joyce Riley:  
-True. Yes. What we're finding is that the ones that are most affected by MCS or multiple chemical sensitivity are the Gulf War veterans that were really deep in the area of the chemical explosions. Those that were affected by the organophosphates tend to be most severely affected. There is one I know, one guy that I know that is, I believe he's 30 years old now, and he has to live in a room that the the room is papered with aluminum foil. He is too sensitive to everything, and we're not talking about an imaginary type thing. We're talking about an anaphylaxis or going into respiratory arrest when they're affected with these chemicals. It's destroyed their immune systems, so yes, we're seeing it. We're not seeing it among the spouses. We're seeing it, or the people that maybe have been affected by the mycoplasma until the latter stages. But it's primarily those that were involved in the chemical arena.
+True. Yes. What we're finding is that the ones that are most affected by MCS or multiple chemical sensitivity are the Gulf War veterans that were really deep in the area of the chemical explosions. Those that were affected by the organophosphates tend to be most severely affected. There is one I know, one guy that I know that is, I believe he's 30 years old now, and he has to live in a room that the room is papered with aluminum foil. He is too sensitive to everything, and we're not talking about an imaginary type thing. We're talking about an anaphylaxis or going into respiratory arrest when they're affected with these chemicals. It's destroyed their immune systems, so yes, we're seeing it. We're not seeing it among the spouses. We're seeing it, or the people that maybe have been affected by the mycoplasma until the latter stages. But it's primarily those that were involved in the chemical arena.
 
 [01:18:12] Art Bell:  
 Joyce, war is never going to be the same, is it?
@@ -846,7 +846,7 @@ Yeah, I was listening to the radio. You haven't talked about the nuclear shells 
 Nuclear shells.
 
 [01:36:49] Caller 8 (Gary):  
-Yeah. According to the L.A. Times, you know the the story that first broke about the Persian Gulf syndrome being contagious.
+Yeah. According to the L.A. Times, you know the story that first broke about the Persian Gulf syndrome being contagious.
 
 [01:37:00] Art Bell:  
 Yes.
@@ -1029,7 +1029,7 @@ This is the only program you'll ever hear me say dittoes on. I'm very- I salute 
 Thank you.
 
 [01:48:23] Caller 13 (Tom):  
-I'd like to just comment that if you look around the military, the only people you see there are the poor. Either black, white, you know, Hispanic, but the only thing they have in common is they're poor. It's the only option that they have. In Vietnam, at one time there was, in essence of, or in excess of 50% was black. Until this was discovered by the press. It's just been a history that they've used us for guinea pigs and denied us everything that we've ever thought we fought for when we came home. And I, I think it's very frustrating. It's not the America that I was raised to to see and participate in. The one thing I have noticed through the years is veterans tend to take care of veterans, and the good old boy network is in power in Washington and everywhere else. And if they keep stepping on the veterans like they are, who do they expect to protect them if there ever is an armed conflict within this country?
+I'd like to just comment that if you look around the military, the only people you see there are the poor. Either black, white, you know, Hispanic, but the only thing they have in common is they're poor. It's the only option that they have. In Vietnam, at one time there was, in essence of, or in excess of 50% was black. Until this was discovered by the press. It's just been a history that they've used us for guinea pigs and denied us everything that we've ever thought we fought for when we came home. And I, I think it's very frustrating. It's not the America that I was raised to see and participate in. The one thing I have noticed through the years is veterans tend to take care of veterans, and the good old boy network is in power in Washington and everywhere else. And if they keep stepping on the veterans like they are, who do they expect to protect them if there ever is an armed conflict within this country?
 
 [01:49:22] Art Bell:  
 I'm not sure.
@@ -1941,7 +1941,7 @@ Right.
 But there is a multitude of dimensions coexisting, and what a ghost is is a bleed through from what we would call the past, but it's actually a coexisting experience. In other words, at certain places, the past can bleed through into the present. What do you think?
 
 [02:31:40] Art Bell:  
-I I think that may be so, and I think at times even the future may leak through to the present. That time is, you know, I've said it a million times. I think it's our invention, and that time is something we don't really quite understand, and that there could be feed-through effect from both directions. Yes, I believe that could be true.
+I think that may be so, and I think at times even the future may leak through to the present. That time is, you know, I've said it a million times. I think it's our invention, and that time is something we don't really quite understand, and that there could be feed-through effect from both directions. Yes, I believe that could be true.
 
 [02:32:07] Caller 29:  
 And I'd also like to address your theory on the quickening. I believe what that is, is a form of- it's media-induced perception. For example, if you walked out of your house and had never read a newspaper, watched a TV show, heard a radio show, seen a movie, would you think the world was going to hell in a handbasket? No, you wouldn't, because you'd walk outside. It'd be a beautiful day. You'd say hi to your neighbor.
@@ -2176,7 +2176,7 @@ Hello. Hello. Here's a magazine. The latest issue of Extra, and the latest issue
 Excuse me, Covert Action Quarterly.
 
 [02:44:40] Caller 34:  
-Yes, and Extra, and this Extra is a media watchdog group that really documents how the the corporate establishment media has been really suppressing any kind of evidence that would embarrass the CIA, the military industrial complex that really interlocks and runs that very same media. Some of the the stuff you've been talking about over the years-the chemical and biological experiments by the CIA and the Pentagon on people-and the latest here is this CIA crack cocaine Contra link, where the San Jose Mercury News brought.
+Yes, and Extra, and this Extra is a media watchdog group that really documents how the corporate establishment media has been really suppressing any kind of evidence that would embarrass the CIA, the military industrial complex that really interlocks and runs that very same media. Some of the stuff you've been talking about over the years-the chemical and biological experiments by the CIA and the Pentagon on people-and the latest here is this CIA crack cocaine Contra link, where the San Jose Mercury News brought.
 
 [02:45:18] Art Bell:  
 Yeah, but whatever happened to that story?

@@ -1396,7 +1396,7 @@ Well, I could add a couple more things. Sure, I I I do know that Jonathan goes t
 Some paranoia is justified, and with what he's been through.
 
 [01:55:44] Shawn Atlanti:  
-And and he he he mentioned, you know, when he when he got to the lecture hall, and he says, "Well, I hope I don't get shot." And I says, "You're not going to get shot in front of you know all these witnesses, or you know." So I assured him, and you know, just just so people out there think this isn't a big act, you know, when he was on the lecture stand, you know, he he he was nervous and stressed, and you could see that, you know, although everything came off fine, and you know, afterwards, you know, he says, "Man, is my stomach going?" You know, wow, you know, like those are all like, but those are emotional reactions that are important, though. Okay, to me as as a researcher.
+And and he he he mentioned, you know, when he when he got to the lecture hall, and he says, "Well, I hope I don't get shot." And I says, "You're not going to get shot in front of you know all these witnesses, or you know." So I assured him, and you know, just just so people out there think this isn't a big act, you know, when he was on the lecture stand, you know, he was nervous and stressed, and you could see that, you know, although everything came off fine, and you know, afterwards, you know, he says, "Man, is my stomach going?" You know, wow, you know, like those are all like, but those are emotional reactions that are important, though. Okay, to me as as a researcher.
 
 [01:56:20] Art Bell:  
 I understand, and and and these reactions were pretty much shared by the other MUFON members that saw it.
@@ -3272,7 +3272,7 @@ Happens at the federal political level here. My best friend, it happened to him.
 Yeah. In other words, this story of a shadow government or a shadow cabal behind everything.
 
 [03:35:27] Caller 12:  
-He he knows intimately now about the Freemasons.
+He knows intimately now about the Freemasons.
 
 [03:35:32] Art Bell:  
 All right. Appreciate the call. There you are, gentlemen. Listen, we're out of time. I want to give you one more opportunity. You've got a book. Finally, it's taken a long time. And again, the name of your book is

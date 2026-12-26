@@ -1174,7 +1174,7 @@ Yeah. Well, they're not very big. I was in two of those California ones-the one 
 Something. Well, you're just over the hill in Las Vegas. Let me tell you, we had a pretty damn good one-seven point whatever it was-just a three weeks ago, whatever.
 
 [01:32:19] George Carlin:  
-No, we need a twenty-five. I think of it as an amusement park ride. All right, it's really-I mean, it's such a wonderful thing to realize you have absolutely no control, and to see the dresser move across the bedroom floor unassisted-it just, to me, it's a very exciting thing. And and I'll tell you the truth-I never got scared in either quake I was in. I did go. I did cover my wife with my body. You know, kind of an instinctive thing. I rolled over in the bed and kind of covered her. I thought the ceiling might fall in or something. And our daughter ran in. Kelly ran in. Went and went. This was the one in the early '70s. She was she was about nine or ten. But but I honestly felt gee disappointed when it was over that it wasn't bigger. And I looked out and I you know there wasn't enough destruction. I really think there's great human drama in destruction and in nature unleashed. And and I don't get enough of it.
+No, we need a twenty-five. I think of it as an amusement park ride. All right, it's really-I mean, it's such a wonderful thing to realize you have absolutely no control, and to see the dresser move across the bedroom floor unassisted-it just, to me, it's a very exciting thing. And and I'll tell you the truth-I never got scared in either quake I was in. I did go. I did cover my wife with my body. You know, kind of an instinctive thing. I rolled over in the bed and kind of covered her. I thought the ceiling might fall in or something. And our daughter ran in. Kelly ran in. Went and went. This was the one in the early '70s. She was she was about nine or ten. But but I honestly felt gee disappointed when it was over that it wasn't bigger. And I looked out and I you know there wasn't enough destruction. I really think there's great human drama in destruction and in nature unleashed. And I don't get enough of it.
 
 [01:33:14] Art Bell:  
 George, a 25 would turn entire continents over.
@@ -1831,7 +1831,7 @@ No. First of all, I I own all of my own record albums and masters. I have made 1
 Sure.
 
 [02:17:30] George Carlin:  
-And it's a licensing thing, and then I they run it for 18 times if they want, and and then I keep it.
+And it's a licensing thing, and then I they run it for 18 times if they want, and then I keep it.
 
 [02:17:36] Art Bell:  
 But they never say a word?
@@ -2359,7 +2359,7 @@ Well, the thing about words is that they're arbitrary designations, and they fre
 Yes, you are.
 
 [02:43:32] George Carlin:  
-I'm trying to rush, but but it has to do with superstition. It is not a reality. The two most uncompromising forces in human experience are going to the bathroom and having sex, and these are the two things that are obscene. Not the taking of human life, but but these two things are considered obscene, and these are the most irrepressible forces in nature.
+I'm trying to rush, but it has to do with superstition. It is not a reality. The two most uncompromising forces in human experience are going to the bathroom and having sex, and these are the two things that are obscene. Not the taking of human life, but but these two things are considered obscene, and these are the most irrepressible forces in nature.
 
 [02:43:56] Art Bell:  
 That's what Howard Stern gets in trouble for.

@@ -524,7 +524,7 @@ I absolutely yes.
 Now what this gives you is a hyperbaric context.
 
 [00:53:33] Art Bell:  
-So in other words, the the amount of oxygen, for example, would have been double the density.
+So in other words, the amount of oxygen, for example, would have been double the density.
 
 [00:53:38] Carl Edward Baugh:  
 Well, it's better than that.
@@ -590,7 +590,7 @@ Really, really, Keith, you're listening. Please, once again, put that up for my.
 Not in this room. The computer's in my office, but I visualize quite readily.
 
 [00:56:46] Art Bell:  
-All right. Well, this was a photograph taken during the 9/11 crisis, and this giant pterodactyl apparently. You'd have to see the photograph, and and maybe during a break, you'll have like 15 minutes. I mean, you could go in and take a look, right?
+All right. Well, this was a photograph taken during the 9/11 crisis, and this giant pterodactyl apparently. You'd have to see the photograph, and maybe during a break, you'll have like 15 minutes. I mean, you could go in and take a look, right?
 
 [00:57:03] Carl Edward Baugh:  
 Well, it's across the county to my office.
@@ -1248,7 +1248,7 @@ If it were possible for life to evolve, then you have stated a probability again
 It's not possible for life to evolve. Well, is it possible though that God plopped some down elsewhere, or is that ruled out?
 
 [01:51:23] Carl Edward Baugh:  
-He he said he concentrated his energy on planet Earth, and in fact, there is a new scientific study called equidistant letter sequencing.
+He said he concentrated his energy on planet Earth, and in fact, there is a new scientific study called equidistant letter sequencing.
 
 [01:51:36] Art Bell:  
 But if that's true, though, Doctor, it's so sad you can hardly think about it. And in other words, if we are the only life in all of this, the only intelligent life, or even any kind of life in all of this,
@@ -1446,7 +1446,7 @@ Yeah,
 That's very little.
 
 [02:05:12] Carl Edward Baugh:  
-Very little. In fact, it's a lot more incredible than that. It goes back to to creation.
+Very little. In fact, it's a lot more incredible than that. It goes back to creation.
 
 [02:05:21] Art Bell:  
 Well, how much of the brain were Adam and Eve using before the apple?
@@ -1566,7 +1566,7 @@ If you've listened to all the program, you know that I direct a scientific proje
 Can I point something out to you, Doctor? You know, I interview some really-I interview some strange people, and then I interview some extremely credible scientists, physicists, theoretical physicists, men of science of all kinds of stripes. And a lot of times, in in the course of those interviews, I actually pin them down and I say, "Do you believe in God? And do you know that at least eight out of ten times the answer is no? I say, "Do you believe in the God of the Bible? and the answer is no. Eight out of ten times, with scientists.
 
 [02:21:11] Carl Edward Baugh:  
-Well, I I can appreciate that because there was a time I was in that camp. I very seriously questioned the existence of a God. I think a very interesting guest might be to consider Dr. Michael Behe of Lehigh University, microbiologist, and Cardoline was talking about the scientific discoveries. This is cutting edge discovery where they have found at the microscopic level, in fact, lower than that at the microbiological level, an incredible design. Cardoline, I think it may be of interest for you to to realize that when we're talking about these factors, we're not just saying my grandmother believed it, so I have a religious mindset.
+Well, I I can appreciate that because there was a time I was in that camp. I very seriously questioned the existence of a God. I think a very interesting guest might be to consider Dr. Michael Behe of Lehigh University, microbiologist, and Cardoline was talking about the scientific discoveries. This is cutting edge discovery where they have found at the microscopic level, in fact, lower than that at the microbiological level, an incredible design. Cardoline, I think it may be of interest for you to realize that when we're talking about these factors, we're not just saying my grandmother believed it, so I have a religious mindset.
 
 [02:21:55] Carl Edward Baugh:  
 In fact, I have across the room from me here in my office at home, scientific work, Statistical Science, published by the world's most prestigious mathematical scientific journal, and in that, in August 1994 issue, they explored the incredible phenomenon of equidistant letter sequencing in the biblical record in the Bible itself.
@@ -1617,7 +1617,7 @@ Okay, let's address that. John Woodmorappe, a friend of mine, published an entir
 So you're saying they essentially slept through the trip.
 
 [02:26:25] Carl Edward Baugh:  
-Essentially slept through the trip, but I've done research on Noah's Ark. Ed Davis, who died recently, saw Noah's Ark in 1943, or claims to have seen it in 43. The description is that actually there were portholes for refuse disposal, and you take three men, four men, including Noah, Shem, Ham, and Japheth, his sons, and their abilities to to shovel the poop of creatures in a stupor, and the potential is absolutely there.
+Essentially slept through the trip, but I've done research on Noah's Ark. Ed Davis, who died recently, saw Noah's Ark in 1943, or claims to have seen it in 43. The description is that actually there were portholes for refuse disposal, and you take three men, four men, including Noah, Shem, Ham, and Japheth, his sons, and their abilities to shovel the poop of creatures in a stupor, and the potential is absolutely there.
 
 [02:27:02] Art Bell:  
 All right, all right, hold on, Dr. Baugh. This is incredible stuff. You've got to admit, and I guess it's all right back where we started from, and we will be back.

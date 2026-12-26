@@ -170,7 +170,7 @@ I mean, forget for. I mean, what happened to the teller who deposited this check
 I would imagine not too often. Yeah. The other thing is, they also said that the law is on his side because the bank waited too long; they didn't catch the mistake in time.
 
 [00:38:44] Art Bell:  
-Well, I can't stand it. Let me tell you a little secret. We just got a call from Patrick Combs, and we're going to bring him on the air here at the top of the hour. Okay. How's that? That's great. We'll find out exactly what the deal is with Patrick, I thought it was a cool story, absolutely an excellent story, and I'm not really sure about the legal ramifications of all of this. You know, it seems like it might be his money in a way, and it seems, but it really, of course, is not his money. But but then again, I bet there's going to be a lot of people that are going to run out here and duplicate this now and try and duplicate it. On the West of the Rockies line, you're on the air.
+Well, I can't stand it. Let me tell you a little secret. We just got a call from Patrick Combs, and we're going to bring him on the air here at the top of the hour. Okay. How's that? That's great. We'll find out exactly what the deal is with Patrick, I thought it was a cool story, absolutely an excellent story, and I'm not really sure about the legal ramifications of all of this. You know, it seems like it might be his money in a way, and it seems, but it really, of course, is not his money. But then again, I bet there's going to be a lot of people that are going to run out here and duplicate this now and try and duplicate it. On the West of the Rockies line, you're on the air.
 
 [00:39:35] Caller 5 (Janae):  
 Hi, Art. I'm Janae, KSRO.
@@ -218,7 +218,7 @@ Do you watch soaps?
 No, I don't watch daytime soaps because I said they're not reality. But now with the OJ case, I guess they're not any more outlandish than that.
 
 [00:40:46] Art Bell:  
-I mean, I don't know whether that's about a slam on the soaps or OJ Simpson. I I disagree with you anyway. OJ Simpson is much better than the soaps. When the OJ Simpson trial concludes, and I no longer have it to look forward to, I wonder how life can even continue. Of course it will, but for me, because I'm off on those hours, it is at times very exciting. How many of you have noticed, as I said last week, it is far more interesting when when they don't have a witness on the stand. Now that may change, OJ, you know, his witness. But right now, watching the attorneys go at each other and Judge Ito trying to control it all is downright entertaining. Wildcard line, you're on the air. Hello.
+I mean, I don't know whether that's about a slam on the soaps or OJ Simpson. I disagree with you anyway. OJ Simpson is much better than the soaps. When the OJ Simpson trial concludes, and I no longer have it to look forward to, I wonder how life can even continue. Of course it will, but for me, because I'm off on those hours, it is at times very exciting. How many of you have noticed, as I said last week, it is far more interesting when when they don't have a witness on the stand. Now that may change, OJ, you know, his witness. But right now, watching the attorneys go at each other and Judge Ito trying to control it all is downright entertaining. Wildcard line, you're on the air. Hello.
 
 [00:41:39] Caller 6 (Jim):  
 Hey, Art. It's Jim calling from Houston.
@@ -288,7 +288,7 @@ NBC got it all right. I think they did a really fantastic job with the story. Th
 Yeah, I'm really not. Legally, you know, I'm not an attorney, and and
 
 [00:48:19] Patrick Combs:  
-I'm not either. But but let me tell you what I you know they did. I I got a cashier's check when when they insisted that it had legally become mine. A teller did, you know, but it was you know they said by law the check can no longer come back because it's been your in your account so long. Huh. So I got a cashier's check. Well, then I began to wonder, you know, maybe the teller didn't know the law. So I I ended up in a law library reading law books for the first time on bank checks. And I was reading the definitive law book, and it was in there that I learned I have a legal right to the money three different ways.
+I'm not either. But but let me tell you what I you know they did. I got a cashier's check when when they insisted that it had legally become mine. A teller did, you know, but it was you know they said by law the check can no longer come back because it's been your in your account so long. Huh. So I got a cashier's check. Well, then I began to wonder, you know, maybe the teller didn't know the law. So I ended up in a law library reading law books for the first time on bank checks. And I was reading the definitive law book, and it was in there that I learned I have a legal right to the money three different ways.
 
 [00:48:54] Art Bell:  
 Are you going to get a lawyer?
@@ -348,7 +348,7 @@ He didn't. He just said he said. Well, then can you fly back right now to open t
 Huh?
 
 [00:50:18] Patrick Combs:  
-Yeah, I thought it was the craziest thing I ever heard. I was like, you know, no sir. And then he said, then is there somebody else that can open the box? And I said, no sir, I'm the only one on the signature card. And then he said, well then, will you give me permission to drill the box? And I said, no sir. And that's when it really took a different turn because I, because he said, why you're not willing to cooperate? And I said, I am willing to cooperate, but now I feel a responsibility for this money. And I expected that it was the the person who wrote the check that was probably out the money. And I just like let's start at the beginning with an official letter. Just send me a letter that says you really work at the bank and that the check really came back.
+Yeah, I thought it was the craziest thing I ever heard. I was like, you know, no sir. And then he said, then is there somebody else that can open the box? And I said, no sir, I'm the only one on the signature card. And then he said, well then, will you give me permission to drill the box? And I said, no sir. And that's when it really took a different turn because I, because he said, why you're not willing to cooperate? And I said, I am willing to cooperate, but now I feel a responsibility for this money. And I expected that it was the person who wrote the check that was probably out the money. And I just like let's start at the beginning with an official letter. Just send me a letter that says you really work at the bank and that the check really came back.
 
 [00:50:56] Art Bell:  
 Right.
@@ -414,7 +414,7 @@ A lawyer.
 The check said non-negotiable, right?
 
 [00:52:26] Patrick Combs:  
-Art, you're in for the surprise of your life. That that I that I I got the shock of my life in the Hastings Law Library in in San Francisco when I was reading about check law. You can write a check to someone and you can you can stamp non negotiable right across the front and non negotiable doesn't mean anything on a check.
+Art, you're in for the surprise of your life. That that I that I got the shock of my life in the Hastings Law Library in in San Francisco when I was reading about check law. You can write a check to someone and you can you can stamp non negotiable right across the front and non negotiable doesn't mean anything on a check.
 
 [00:52:45] Art Bell:  
 Really?
@@ -738,13 +738,13 @@ I would love a brand new color PowerBook, you know, or a brand new Mustang. Exac
 Yeah, you don't happen to know who the teller was, do you? I don't want to name, but I mean, have you had any discussions with the bank about the fate of the teller?
 
 [01:09:41] Patrick Combs:  
-Let me let me tell you this. I worry that a teller will lose their job over this because because the bank made a mistake and people realize that. But but everybody think about this. The tellers get paid $5 an hour and they're part time trained. You know if they make mistakes, it's because they're not being trained the right way. But but I view it differently when a VP makes a makes a customer service mistake because VPs are paid a lot of money and they're supposed to be they're supposed to have excellent social skills and customer service skills. If I wouldn't want anybody to lose their job over it, but if someone had to reevaluate the way they were treating their customers or doing their banking business, I would hope that it would be somebody high up in the company.
+Let me let me tell you this. I worry that a teller will lose their job over this because the bank made a mistake and people realize that. But but everybody think about this. The tellers get paid $5 an hour and they're part time trained. You know if they make mistakes, it's because they're not being trained the right way. But but I view it differently when a VP makes a makes a customer service mistake because VPs are paid a lot of money and they're supposed to be they're supposed to have excellent social skills and customer service skills. If I wouldn't want anybody to lose their job over it, but if someone had to reevaluate the way they were treating their customers or doing their banking business, I would hope that it would be somebody high up in the company.
 
 [01:10:31] Art Bell:  
 Sure. All right. Mike in Portland says the fraud occurred when he punched the numbers into the machine with his card and pin number, and then manually entered the check amount into the machine. How do you respond to that?
 
 [01:10:43] Patrick Combs:  
-Mike is wrong because fraud is based on intention. If I can punch numbers into a bank, let's say if I Mike, if I walk up to my ATM machine and I literally have a monopoly $500 bill and I punch five hundred into it, and then I slide that orange dollar bill into the ATM, I'm not attempting fraud because because the opposing party would have an enormously difficult time convincing a judge that I was-I actually thought that I could get. I was actually trying to get the bank to give me money.
+Mike is wrong because fraud is based on intention. If I can punch numbers into a bank, let's say if I Mike, if I walk up to my ATM machine and I literally have a monopoly $500 bill and I punch five hundred into it, and then I slide that orange dollar bill into the ATM, I'm not attempting fraud because the opposing party would have an enormously difficult time convincing a judge that I was-I actually thought that I could get. I was actually trying to get the bank to give me money.
 
 [01:11:20] Art Bell:  
 They would have a better case, wouldn't they? Had you signed the back of the check, then it would show more intent.
@@ -843,7 +843,7 @@ No, sir. At that point, I would give it all to charity.
 Charity. No, hundred megahertz Pentium laptop. No, I'll tell you why. Sports car, nothing.
 
 [01:16:04] Patrick Combs:  
-I'll tell you why. I would be so proud of the fact that I stood up for myself against against a massive institution, and and I I believe as the Indians used to believe that gifts have to stay in motion. If the minute they stop, that they they become property, and they you know and you've changed the fundamental nature. So no, I would give it all away, and I'd be really proud of the fact that I've gotten to play a little bit of Robin Hood.
+I'll tell you why. I would be so proud of the fact that I stood up for myself against against a massive institution, and and I believe as the Indians used to believe that gifts have to stay in motion. If the minute they stop, that they they become property, and they you know and you've changed the fundamental nature. So no, I would give it all away, and I'd be really proud of the fact that I've gotten to play a little bit of Robin Hood.
 
 [01:16:28] Art Bell:  
 You would think of it as a legal gift.
@@ -900,7 +900,7 @@ Can I say something here?
 Yeah. Go ahead.
 
 [01:18:28] Patrick Combs:  
-Yeah. It it begs two questions. My instant response is it's not my money because I didn't earn it at the value and consideration level. I didn't earn the money. It's not mine. But but it also begs a very serious question, which is then what is the law for? You know, are you? Why do we have? Why? Why? Why is there? Why are there tomes and and court cases on what entitles a person legally to money? And you know, if it's not if if if a bank is supposed to dishonor a check by a certain amount of time in order to save people from hardship, and none and we don't follow the rules when it's in our favor, but the bank wants us to follow it when it's in their favor, then you know what are we talking about?
+Yeah. It it begs two questions. My instant response is it's not my money because I didn't earn it at the value and consideration level. I didn't earn the money. It's not mine. But it also begs a very serious question, which is then what is the law for? You know, are you? Why do we have? Why? Why? Why is there? Why are there tomes and court cases on what entitles a person legally to money? And you know, if it's not if if if a bank is supposed to dishonor a check by a certain amount of time in order to save people from hardship, and none and we don't follow the rules when it's in our favor, but the bank wants us to follow it when it's in their favor, then you know what are we talking about?
 
 [01:19:12] Art Bell:  
 Yeah, isn't there a Monopoly card that says bank error in your favor, collect two hundred dollars?
@@ -1318,7 +1318,7 @@ That's right.
 You you learn something new. My edge, you know, I have become educated through this process. Other people aren't educating me. I've learned about banks and NSF funds, banks unfair handling about money practices.
 
 [01:39:43] Art Bell:  
-Look, I I want to say something too. It's not like you're going to make any money by people going to your website. You're not going to make a penny from that, as far as I can see. Point two: you have written a book, and I'm going to let you plug it just for coming on the air with me. I don't care.
+Look, I want to say something too. It's not like you're going to make any money by people going to your website. You're not going to make a penny from that, as far as I can see. Point two: you have written a book, and I'm going to let you plug it just for coming on the air with me. I don't care.
 
 [01:39:58] Patrick Combs:  
 Well, let me add to point two, too. You know, because he called me a loser with nothing going for myself.
@@ -1496,10 +1496,10 @@ Yes, Scott.
 I just want to tell Patrick, hats off to him. I think banks, as well as many other large corporations today, just they get away from the customer service aspect of it. And I don't, I don't feel like he's asking too much.
 
 [01:53:33] Art Bell:  
-Well, I I don't either.
+Well, I don't either.
 
 [01:53:36] Caller 14 (Scott):  
-The personal the personal feel from it just isn't there anymore. And I I think companies tend to act like we need them rather than they need us. And they're they're they are there for our service.
+The personal the personal feel from it just isn't there anymore. And I think companies tend to act like we need them rather than they need us. And they're they're they are there for our service.
 
 [01:53:49] Art Bell:  
 It is a good point. And there was a day when you went to a gas station, Patrick, and they used to wipe your windows and say hi to you and check your oil and stuff. And banks have kind of gone the same way. There's not very much personal attention anymore. And you would think, when $95,000 is involved, you know, they wouldn't they wouldn't be so adverse to giving you a little personal attention.
@@ -1601,7 +1601,7 @@ I have no idea. No, I think that the I appreciate his response because to me it 
 Sure.
 
 [01:56:44] Patrick Combs:  
-But no, I think that the that the that the first caller who really laid into me definitely feels that way because because he he actually believes that I have nothing going on in my life and that I'm a loser and that this is the biggest event in my life. And the thing that I've actually kept track of for myself on a database since this exploded in the media is that my life is bigger than this incident.
+But no, I think that the that the that the first caller who really laid into me definitely feels that way because because he actually believes that I have nothing going on in my life and that I'm a loser and that this is the biggest event in my life. And the thing that I've actually kept track of for myself on a database since this exploded in the media is that my life is bigger than this incident.
 
 [01:57:11] Art Bell:  
 Are you afraid?
@@ -1640,7 +1640,7 @@ Well, certainly banks do use intimidating tactics at times themselves.
 True, but
 
 [01:58:23] Art Bell:  
-And he he is arguing the law technically. He is,
+And he is arguing the law technically. He is,
 
 [01:58:27] Caller 16 (Lori):  
 But but the whole thing is morally and ethically,
@@ -1658,7 +1658,7 @@ All right. And to be fair, I'm a first interstate customer myself. I have an acc
 This woman a lot, and I like what she's saying. And I also like this is the first bad incident incident that I've had with First Interstate. I too have had nothing but just fine experiences for the 12 years that I've been with First Interstate Bank. I also don't think that it really is my place to teach the bank a lesson. What I'm and that's why I started off this hour, and maybe she didn't hear it by saying that this isn't for me about getting them to do anything. This is for me about retaining my own sense of honor. If I, you know, if I bow down because they told me they're going to wipe me out if I don't give this back, then I'm going to start living my life in fear.
 
 [01:59:59] Art Bell:  
-I look, I I kind of agree. I I would expect reasonable, decent treatment under the circumstances, not threats of jail and police and all the rest of it. This is the kind of thing that you would first, at least first, want to try to reach some kind of amicable agreement before you start calling in the federals.
+I look, I kind of agree. I would expect reasonable, decent treatment under the circumstances, not threats of jail and police and all the rest of it. This is the kind of thing that you would first, at least first, want to try to reach some kind of amicable agreement before you start calling in the federals.
 
 [02:00:20] Caller 17 (Kirk):  
 Yeah.
@@ -1736,7 +1736,7 @@ All right. Yeah. Now, if they put right above where a person signs for the check
 Let's see. Not non-negotiable.
 
 [02:03:24] Art Bell:  
-Okay, but he he never signed.
+Okay, but he never signed.
 
 [02:03:26] Caller 19:  
 I know he didn't. But I'm saying that nothing on the front of the check means anything. I mean, you put non-negotiable on the front; it don't mean nothing, right? But you put non-negotiable above where you sign for the check.
@@ -1781,10 +1781,10 @@ Yeah, if it was a if it was a charitable giveaway, I would have to I have to loo
 All right, stay right there. We'll be right back.
 
 [02:06:34] Art Bell:  
-Now back to Patrick. Patrick, I'm going to let you go here at the top of the hour because you sound tired. I know you're in Kansas City. It's got to be coming up on four o'clock, and you got to get up in about two hours. But I I do want to ask this: if it comes down to it, Patrick, and you're facing jail, possibility of actually going to jail, or giving the money back, and the bank has not budged, and they still have a foul attitude as far as you're concerned, and would you then give it back or go to the pokey?
+Now back to Patrick. Patrick, I'm going to let you go here at the top of the hour because you sound tired. I know you're in Kansas City. It's got to be coming up on four o'clock, and you got to get up in about two hours. But I do want to ask this: if it comes down to it, Patrick, and you're facing jail, possibility of actually going to jail, or giving the money back, and the bank has not budged, and they still have a foul attitude as far as you're concerned, and would you then give it back or go to the pokey?
 
 [02:07:08] Patrick Combs:  
-I'd probably give it back because because my work is really important to me. I mean, tomorrow I'm doing a leadership retreat for 140 students. I'm not gonna I'm not gonna go to jail for this, you know, and stop doing my work. I love my work, so I I would doubt that I would choose to go to jail
+I'd probably give it back because my work is really important to me. I mean, tomorrow I'm doing a leadership retreat for 140 students. I'm not gonna I'm not gonna go to jail for this, you know, and stop doing my work. I love my work, so I would doubt that I would choose to go to jail
 
 [02:07:28] Art Bell:  
 If they push it that far. Then yeah,
@@ -2402,7 +2402,7 @@ Yeah, I thought about that myself.
 The hardship that he's going to encounter over this, if any, it'd be nice to know he got a little something out of it if he had to give it back, at least enough to pay for his time and trouble.
 
 [02:37:36] Art Bell:  
-Well, maybe he'll end up doing us all a favor. Now, I I may have given him this idea, and somebody criticized me for that, but I'll tell you something. I'm sick of getting those checks that really aren't checks myself. And if this stops that practice, then I'm all for it.
+Well, maybe he'll end up doing us all a favor. Now, I may have given him this idea, and somebody criticized me for that, but I'll tell you something. I'm sick of getting those checks that really aren't checks myself. And if this stops that practice, then I'm all for it.
 
 [02:37:53] Caller 26:  
 I agree completely.
@@ -2492,7 +2492,7 @@ Because he published that article. Yeah. Well, was he under exclusive contract t
 Here's what they told him. I'm not sure, but they told him you can publish it somewhere else, but we can't publish it. But then he said that Forbes went on to publish it. I tried to get hold of the magazine. I don't know when they come out. I don't know. But anyway, the White House. This is what the last I heard yesterday. The White House told him, told Forbes not to publish it, to quash this. They didn't want this out. You know that is a damn shame.
 
 [02:41:08] Art Bell:  
-Well, it is. It's not. I I cannot confirm any aspects of that story, of course. I guess Forbes. It would depend on the nature of the contract that he had with Forbes. I don't know whether he was just under contract or whether he was a freelance journalist that did work for Forbes, actually on the payroll. It's going to depend on a lot of facts, and we're going to have to wait and see. First time caller line, you're on the air. Hello.
+Well, it is. It's not. I cannot confirm any aspects of that story, of course. I guess Forbes. It would depend on the nature of the contract that he had with Forbes. I don't know whether he was just under contract or whether he was a freelance journalist that did work for Forbes, actually on the payroll. It's going to depend on a lot of facts, and we're going to have to wait and see. First time caller line, you're on the air. Hello.
 
 [02:41:41] Caller 28 (Marian):  
 Hi.
@@ -2570,7 +2570,7 @@ Oh, you were.
 Yeah, I was. I kind of brought everything over down onto my
 
 [02:45:40] Art Bell:  
-System. So you've got a photograph. I I hope somebody will take some of what's on his web page and send it to me, attach it to a message on AOL and I'll get it up on our bulletin board too. Well,
+System. So you've got a photograph. I hope somebody will take some of what's on his web page and send it to me, attach it to a message on AOL and I'll get it up on our bulletin board too. Well,
 
 [02:45:52] Caller 29 (Milton):  
 You know, I'll see what I can do about that.
@@ -2651,7 +2651,7 @@ Israel.
 Are you a friend of Saddam's?
 
 [02:49:07] Caller 30:  
-Yeah, I'm a friend of Saddam, and I I would like to give some of our old atom bombs to Saddam so he could drop it on Israel, the parasitic Jew leeches that are sucking our life blood out of our country.
+Yeah, I'm a friend of Saddam, and I would like to give some of our old atom bombs to Saddam so he could drop it on Israel, the parasitic Jew leeches that are sucking our life blood out of our country.
 
 [02:49:20] Art Bell:  
 All right. Well, did you catch the slight whiff of anti-Semitism there? That wasn't just a whiff. That was a full-blown blow in the nose, wasn't it?
@@ -2690,7 +2690,7 @@ Well, you know what? Legally, he suggested in the end they may be. In other word
 Right?
 
 [02:50:34] Art Bell:  
-Then it may be that the bank, if they can't get it from Patrick, is going to have to take legal steps to try and get the issuer to pay it. Look, I'm no attorney. I have no idea, but there is that possibility. And if that should be the case, I would imagine a lot of people are going through their trash right now, real quick. And I I worry that there's going to be a lot of checks and a lot of ATM machines, and a lot of tellers are going to. There's going to be a red alert going out to every teller in the U.S. later today. Look out, here it comes.
+Then it may be that the bank, if they can't get it from Patrick, is going to have to take legal steps to try and get the issuer to pay it. Look, I'm no attorney. I have no idea, but there is that possibility. And if that should be the case, I would imagine a lot of people are going through their trash right now, real quick. And I worry that there's going to be a lot of checks and a lot of ATM machines, and a lot of tellers are going to. There's going to be a red alert going out to every teller in the U.S. later today. Look out, here it comes.
 
 [02:51:12] Caller 31:  
 But you know, as you stated, Art, and I think many of us out here, I hate that kind of junk mail, and there are people such as this little lady that we heard about, North Carolina, this elderly lady, that are fooled by this, that are taken in by it, and maybe this is what it will take to stop that nonsense. So maybe a lot of good will come out of what Patrick did, and I for one think he took the right approach. I like his attitude. He's not trying to cheat them.

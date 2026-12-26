@@ -136,7 +136,7 @@ Right.
 That Simpson had stalked Nicole and her boyfriend. She'd go to restaurants, and he'd go to restaurants and sit a couple tables away and stare at them for a half hour. You know, I would have put that on. There was evidence that he was peering through the window, observing her doing things with other men. He was following her around in her car. He'd be behind her. She was at Starbucks once with Ron Goldman, and and a friend of Ron Goldman's, and he pulls up, honks the car, very angry, and tells her to come over to the car, orders her over to the car. This was just a couple of months before the murder. I think this would have been good evidence, but that's not the main reason why I've been criticizing them for their handling of this case, but I do think they should have put on more domestic violence evidence.
 
 [00:18:50] Art Bell:  
-All right, the jury seemed very impressed when they went to O.J.'s home. Aside from the the elegance of the home and all the rest of it, but there was there was white rug, and
+All right, the jury seemed very impressed when they went to O.J.'s home. Aside from the elegance of the home and all the rest of it, but there was there was white rug, and
 
 [00:18:59] Vincent Bugliosi:  
 There was what
@@ -217,7 +217,7 @@ No, no, no. It's okay to vigorously defend someone even though you know that the
 So far, that somebody ought to be taken into the bar.
 
 [00:30:12] Vincent Bugliosi:  
-Well, I'm not going to say that because this type of thing happens in court. It happens in court, and and and lawyers are given tremendous latitude in court. But I I don't think it was ethical at all.
+Well, I'm not going to say that because this type of thing happens in court. It happens in court, and and and lawyers are given tremendous latitude in court. But I don't think it was ethical at all.
 
 [00:30:22] Art Bell:  
 You do what you have to do.
@@ -301,7 +301,7 @@ Pardon?
 Even a C.
 
 [00:38:00] Vincent Bugliosi:  
-Yeah, you'd have had a guilty verdict, or at a minimum, a hung jury. But but you'd have had problems with this jury unless you had an A plus performance. The only type of jury, the only type of jury that you can't turn around, Art, is the type of jury whose state of mind is: even though we know OJ is guilty, We don't care. We like O.J. Blacks have been discriminated against by whites throughout the years. We're going to give O.J. two free murders. But let me tell you, Art, it would be extremely difficult to find even one juror with that outrageous state of mind, much less all twelve. And in looking at the backgrounds of these jurors, for instance, the Simpson foreperson was the 1990 L.A. County Employee of the Year. Listening to what they said on radio and television, reading a book written by three of them, I get no sense that even one of them had that state of mind, and I don't believe it for one single moment. So this was not the best jury, but they would have responded to an A plus performance. What happened here is that the prosecution allowed this jury to live with their conscience. They did not eliminate for this jury all possibilities of Simpson being found not guilty.
+Yeah, you'd have had a guilty verdict, or at a minimum, a hung jury. But you'd have had problems with this jury unless you had an A plus performance. The only type of jury, the only type of jury that you can't turn around, Art, is the type of jury whose state of mind is: even though we know OJ is guilty, We don't care. We like O.J. Blacks have been discriminated against by whites throughout the years. We're going to give O.J. two free murders. But let me tell you, Art, it would be extremely difficult to find even one juror with that outrageous state of mind, much less all twelve. And in looking at the backgrounds of these jurors, for instance, the Simpson foreperson was the 1990 L.A. County Employee of the Year. Listening to what they said on radio and television, reading a book written by three of them, I get no sense that even one of them had that state of mind, and I don't believe it for one single moment. So this was not the best jury, but they would have responded to an A plus performance. What happened here is that the prosecution allowed this jury to live with their conscience. They did not eliminate for this jury all possibilities of Simpson being found not guilty.
 
 [00:39:01] Art Bell:  
 All right. Had not the pall of the Rodney King business and the riots and all the rest of it been hanging over this, which it was,
@@ -370,7 +370,7 @@ Well, I had never heard of either one of them before, but that that really doesn
 Sure.
 
 [00:47:06] Vincent Bugliosi:  
-And then there was also the argument of whether he was a token black. But I can tell you a little bit about his background because I've checked into it at least the seven years prior to the trial. He told the jury, I'm talking about Darden. I've been prosecuting bad cops for seven years. Well, I happen to know that the DA doesn't prosecute bad cops here in LA. It's extremely rare. In the Rodney King situation, was no exception. I can just about guarantee you, Art, that if there hadn't been a tape there by that George Holliday, the 81-second tape, private citizen, no one would have ever heard the name Rodney King. In fact, Rodney King's brother went up to the foothill division of the LAPD the day after the beating, and this was before the LAPD knew about the tape, and he he wanted to file a complaint against these officers. And the desk sergeant said, " Look, your brother is in a lot of trouble. There wasn't going to be any filing against these four officers. In any event, when Darden said, " I've been prosecuting bad cops for seven years," I started thinking, " Well, wait a while. Is this in the middle of the night with the goblins out? I mean, how come I haven't heard about this? So I called down the office and spoke to two fellow deputy DAs down there who worked alongside Darden in the Special Investigations Division of the DA's office, which is responsible for prosecuting police misconduct cases. And here's what they told me: that in the 7 years leading up to this trial, 1987 to 1994, Darden tried one case and one case only. It was a misdemeanor case, wasn't even a felony case, and he lost it. It's the 39th and Dalton Street case. 39th and Dalton. There was a duplex there that was believed to be a crack house, and the police went in there and trashed it looking for crack, and they were prosecuted for vandalism, and Darden handled it and lost that case. And if you look at his book, he mentions a lot of cases in SID, but the only case that he mentions taking to trial, if you read very closely, is the 39th and Dalton Street case. So he didn't really have a sufficient background for this.
+And then there was also the argument of whether he was a token black. But I can tell you a little bit about his background because I've checked into it at least the seven years prior to the trial. He told the jury, I'm talking about Darden. I've been prosecuting bad cops for seven years. Well, I happen to know that the DA doesn't prosecute bad cops here in LA. It's extremely rare. In the Rodney King situation, was no exception. I can just about guarantee you, Art, that if there hadn't been a tape there by that George Holliday, the 81-second tape, private citizen, no one would have ever heard the name Rodney King. In fact, Rodney King's brother went up to the foothill division of the LAPD the day after the beating, and this was before the LAPD knew about the tape, and he wanted to file a complaint against these officers. And the desk sergeant said, " Look, your brother is in a lot of trouble. There wasn't going to be any filing against these four officers. In any event, when Darden said, " I've been prosecuting bad cops for seven years," I started thinking, " Well, wait a while. Is this in the middle of the night with the goblins out? I mean, how come I haven't heard about this? So I called down the office and spoke to two fellow deputy DAs down there who worked alongside Darden in the Special Investigations Division of the DA's office, which is responsible for prosecuting police misconduct cases. And here's what they told me: that in the 7 years leading up to this trial, 1987 to 1994, Darden tried one case and one case only. It was a misdemeanor case, wasn't even a felony case, and he lost it. It's the 39th and Dalton Street case. 39th and Dalton. There was a duplex there that was believed to be a crack house, and the police went in there and trashed it looking for crack, and they were prosecuted for vandalism, and Darden handled it and lost that case. And if you look at his book, he mentions a lot of cases in SID, but the only case that he mentions taking to trial, if you read very closely, is the 39th and Dalton Street case. So he didn't really have a sufficient background for this.
 
 [00:48:54] Art Bell:  
 So then, what do you say? Because of color?
@@ -400,7 +400,7 @@ Okay. Let Let me just briefly tell you why why he did it. Normally, you collect 
 Yeah, but it would have made the argument that he had carried it around and had opportunity impossible.
 
 [00:51:11] Vincent Bugliosi:  
-Yeah, right. But yes, but so so it was inadvisable. But I mean, how could he ever dream that people like Scheck and Cochran are out there accusing him of framing someone for murder? I mean, here's a guy, 28 years on the force, not one citizen complained against him in 28 years. He's about to retire in a few months with his wife Rita to his farm in Indiana, and he's going to frame OJ Simpson. It's mind boggling. You you plant evidence in a capital case in California and testify falsely, you can get the death penalty yourself under 128 of the California Penal Code. The prosecutors never even made that argument. In in any event, Fung had already given item number one to the spot of blood above the door handle, and so so Vannatter brings the vial of blood back to Fung, and any detective will tell you that when they turn over items of evidence to the to the criminalist, in their mind, that's the equivalent of booking. Now, I just I'm giving you the background as to why he brought it back here, why he brought it back to Rockingham at 5:20 p.m. on the day after the murders. But but here's the point that I want to get into. The defense argument of police frame up and conspiracy and all that. At the heart of that very argument was Vannatter bringing the vial of blood back, and what they claimed is that Vannatter and his evil co-conspirators took blood out of that vial and planted it at Rockingham and Bundy. It was a major major major issue at the trial, post trial, post trial, several of the jurors said that it was the most suspicious thing that the LAPD did during the entire case. Okay, now there were several arguments that the prosecution could have made to knock down this core defense argument about Vannatter bringing the vial of blood back to Rockingham. I mentioned several in the book. I'll just give you two very brief ones right here. If he was going to bring the vial of blood back to Rockingham, obviously he put it in his suit pocket. He wouldn't put it in a large envelope, thereby advertising to everyone that he was bringing something onto the premises. That's just common sense.
+Yeah, right. But yes, but so so it was inadvisable. But I mean, how could he ever dream that people like Scheck and Cochran are out there accusing him of framing someone for murder? I mean, here's a guy, 28 years on the force, not one citizen complained against him in 28 years. He's about to retire in a few months with his wife Rita to his farm in Indiana, and he's going to frame OJ Simpson. It's mind boggling. You you plant evidence in a capital case in California and testify falsely, you can get the death penalty yourself under 128 of the California Penal Code. The prosecutors never even made that argument. In in any event, Fung had already given item number one to the spot of blood above the door handle, and so so Vannatter brings the vial of blood back to Fung, and any detective will tell you that when they turn over items of evidence to the to the criminalist, in their mind, that's the equivalent of booking. Now, I just I'm giving you the background as to why he brought it back here, why he brought it back to Rockingham at 5:20 p.m. on the day after the murders. But here's the point that I want to get into. The defense argument of police frame up and conspiracy and all that. At the heart of that very argument was Vannatter bringing the vial of blood back, and what they claimed is that Vannatter and his evil co-conspirators took blood out of that vial and planted it at Rockingham and Bundy. It was a major major major issue at the trial, post trial, post trial, several of the jurors said that it was the most suspicious thing that the LAPD did during the entire case. Okay, now there were several arguments that the prosecution could have made to knock down this core defense argument about Vannatter bringing the vial of blood back to Rockingham. I mentioned several in the book. I'll just give you two very brief ones right here. If he was going to bring the vial of blood back to Rockingham, obviously he put it in his suit pocket. He wouldn't put it in a large envelope, thereby advertising to everyone that he was bringing something onto the premises. That's just common sense.
 
 [00:53:02] Art Bell:  
 Good point.
@@ -1019,7 +1019,7 @@ Could it have been? Yes.
 Well, that's what I was thinking.
 
 [01:43:49] Art Bell:  
-Maybe it could have been a submarine. All right. Well, look. At this point, it could have been anything, but I think that they think that it was a stinger. That's why they're swarming over the whole place right now. There also, by the way, was a report that there were two men who rented a boat that same night flight 800 went down, and surprise, surprise, the boat was returned. But the two men didn't even bother to retain to get their $66 deposit back. If they wouldn't have gone back to get their deposit, sure would, wouldn't you? If you'd rented a boat, wouldn't you go back to to get your deposit back? You bet I would. Anyway, we'll be right back.
+Maybe it could have been a submarine. All right. Well, look. At this point, it could have been anything, but I think that they think that it was a stinger. That's why they're swarming over the whole place right now. There also, by the way, was a report that there were two men who rented a boat that same night flight 800 went down, and surprise, surprise, the boat was returned. But the two men didn't even bother to retain to get their $66 deposit back. If they wouldn't have gone back to get their deposit, sure would, wouldn't you? If you'd rented a boat, wouldn't you go back to get your deposit back? You bet I would. Anyway, we'll be right back.
 
 [01:47:00] Art Bell:  
 Okay, back to it. We go west of the Rockies. You're on the air.
@@ -1353,7 +1353,7 @@ Ah,
 Well, so then you'd be right. right. You'd probably be right in the area where this sucker'd hang out.
 
 [01:58:40] Caller 16:  
-Yeah. What what happened? I I had this house built 20 years ago, and this was about it. They weren't going to go much further towards the Everglades. But you know, people get land hungry and money hungry, and they've built almost up to the edge of the Everglades now.
+Yeah. What what happened? I had this house built 20 years ago, and this was about it. They weren't going to go much further towards the Everglades. But you know, people get land hungry and money hungry, and they've built almost up to the edge of the Everglades now.
 
 [01:58:57] Art Bell:  
 Right.
@@ -2199,7 +2199,7 @@ I look. We, you know, there, you know, there have been reports of Chupa up there
 Uh-huh, in the Klamath Falls area. Sweet Home.
 
 [02:39:14] Art Bell:  
-That's, that's right.
+That's right.
 
 [02:39:15] Caller 27:  
 I read that on your page.
@@ -2555,7 +2555,7 @@ You say that that's.
 Man, man, stop before you go on. Can you deny that's a truth?
 
 [02:56:09] Caller 30:  
-I'm saying that the philosophy of survival of the fittest is part of is the problem, and that that isn't strength to to fight and kill people so that you survive.
+I'm saying that the philosophy of survival of the fittest is part of is the problem, and that that isn't strength to fight and kill people so that you survive.
 
 [02:56:23] Art Bell:  
 Fight and kill people. It's strength to protect yourself, to be armed, to be prepared to protect yourself.
@@ -2630,7 +2630,7 @@ Don't try to tell me that that attitude translates to or is a cover for a warlik
 But it what it is if you believe in buying weapons instead of building schools.
 
 [02:58:35] Art Bell:  
-I didn't say I I believed in buying weapons. I said I believed in in a good defense.
+I didn't say I believed in buying weapons. I said I believed in in a good defense.
 
 [02:58:42] Caller 30:  
 And people that buy weapons and put all their stake in building weapons, if there's no war, they will make war.
@@ -2672,7 +2672,7 @@ Yes.
 Is probably nine. I'm 95% sure that it's a Florida black panther. They're about 50 to 75 pounds. They're black and they're like they're like a house cat on steroids.
 
 [03:00:13] Art Bell:  
-Like house cat on steroids. Well, I've never heard that expression before, but I can I can picture that since I have a wild feral cat that I'm taming right now, who shredded me at one point, and I you know it's like he was on steroids. So yes, I I can picture that, but what I can't picture is it tearing up a Lexus.
+Like house cat on steroids. Well, I've never heard that expression before, but I can I can picture that since I have a wild feral cat that I'm taming right now, who shredded me at one point, and I you know it's like he was on steroids. So yes, I can picture that, but what I can't picture is it tearing up a Lexus.
 
 [03:00:35] Caller 31:  
 Oh, he's probably trying to get. He was probably very hungry and trying to get one of those pets that that he was trying to eat and that was hiding underneath the car, and trying to get to it, he probably scratched it. That would be my guess.
@@ -2765,7 +2765,7 @@ Okay.
 I had a long time to speak. Women like that, Art, seem to take for granted that they're able to call a show like yours and voice an opinion like hers because we've kept the defense strong over the years. We're not making the rules; we're playing by them that were already established here when we got here. Better to have it and not need it, than to need it and not have it.
 
 [03:08:16] Art Bell:  
-Boy, you better believe it. And and to have that translated into war mongering really ticks me off, and I I just wouldn't have those kind of words. You know, I'll have a discussion or even a debate about it, but I'll not allow anybody to put those kind of words in my mouth.
+Boy, you better believe it. And and to have that translated into war mongering really ticks me off, and I just wouldn't have those kind of words. You know, I'll have a discussion or even a debate about it, but I'll not allow anybody to put those kind of words in my mouth.
 
 [03:08:28] Caller 34:  
 I'll tell you, Arthur, it just blows my mind. Makes me want to crawl through the phone and and you know, wrap her upside the head. But I can see where you get angry over it because she obviously isn't listening. And just look around. This is not a pretty place in the world. It's pretty pretty violent and pretty aggressive out there. By nature, that's what we are. That is the reality. You got to defend yourself if you want to stay.
@@ -2864,7 +2864,7 @@ No, sir. You're saying Pulaski is the birthplace of it. The birthplace of the Kl
 I didn't know nothing about it.
 
 [03:17:31] Art Bell:  
-No, I I can't say as I could verify that, or I mean, you you ought to be able to tell us. You're living in here. Yeah,
+No, I can't say as I could verify that, or I mean, you you ought to be able to tell us. You're living in here. Yeah,
 
 [03:17:36] Caller 36 (Kevin):  
 I live down here, but I just found out myself.
@@ -3128,7 +3128,7 @@ But that's okay. Are you sure about the plane type?
 No, I really can't be sure because, like I said, they're not sure what it was. But it was a plane with the with the crew and their dog tags, just as the lady stated.
 
 [03:25:50] Art Bell:  
-Well, a plane, yes, that I could understand, but I I can't imagine a B fifty two. Maybe I'm all. Maybe it was a B fifty one.
+Well, a plane, yes, that I could understand, but I can't imagine a B fifty two. Maybe I'm all. Maybe it was a B fifty one.
 
 [03:25:56] Caller 40:  
 Who knows? I mean, I'm not familiar with planes.

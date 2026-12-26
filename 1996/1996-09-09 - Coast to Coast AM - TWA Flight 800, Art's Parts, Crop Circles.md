@@ -52,13 +52,13 @@ Yes, and.
 Last I saw, it was over you. It was over. It looked like St. Croix might be getting a bigger beating than you are. Yes,
 
 [00:23:10] Caller 1:  
-They they did say that St. Croix was going to pass to the south of St. Croix, but it seems as though it's. I I wouldn't say it's a hurricane, but the winds are high and we're having lots of rain.
+They they did say that St. Croix was going to pass to the south of St. Croix, but it seems as though it's. I wouldn't say it's a hurricane, but the winds are high and we're having lots of rain.
 
 [00:23:23] Art Bell:  
-Well, at 80 miles an hour, it is of course officially a hurricane. Though it's not right over you, so I I feel so sorry for you folks. I mean, it's one after another.
+Well, at 80 miles an hour, it is of course officially a hurricane. Though it's not right over you, so I feel so sorry for you folks. I mean, it's one after another.
 
 [00:23:31] Caller 1:  
-And you know, SBA has not been helping us much here. We're at the towers, the infamous towers that were really destroyed, and we haven't gotten the the money yet, so we can't fix the roofs. And it's just continuous. So you gotta you gotta be
+And you know, SBA has not been helping us much here. We're at the towers, the infamous towers that were really destroyed, and we haven't gotten the money yet, so we can't fix the roofs. And it's just continuous. So you gotta you gotta be
 
 [00:23:49] Art Bell:  
 You gotta be there with a bucket.
@@ -85,7 +85,7 @@ Right.
 It's just it's just lots and lots.
 
 [00:24:29] Art Bell:  
-Lots of water. Yeah. All right. Well, listen. Thank you. Thank you very very much for the report. Take care. And now I will open the east of the Rockies for everybody. I just wanted to get a report. Lots of rain. Those poor people. Well, it's south of them and sort of beating them to death with the the circulation, just bringing rain bands over them and sitting there. Nobody knows exactly what's going to happen. Hopefully, it will not come to the mainland, but I have this awful feeling that it will. It'll build, it'll intensify, it will take aim, and it will hit the U.S. mainland. Probably. Total bummer. West of the Rockies, you're on the air. Hello.
+Lots of water. Yeah. All right. Well, listen. Thank you. Thank you very very much for the report. Take care. And now I will open the east of the Rockies for everybody. I just wanted to get a report. Lots of rain. Those poor people. Well, it's south of them and sort of beating them to death with the circulation, just bringing rain bands over them and sitting there. Nobody knows exactly what's going to happen. Hopefully, it will not come to the mainland, but I have this awful feeling that it will. It'll build, it'll intensify, it will take aim, and it will hit the U.S. mainland. Probably. Total bummer. West of the Rockies, you're on the air. Hello.
 
 [00:25:10] Caller 2:  
 Hello.
@@ -112,7 +112,7 @@ Right. I turned it off.
 Yes.
 
 [00:25:25] Caller 2:  
-What I wanted to mention, you just read the. I guess it was a fax. I just came in on on the program, so I I haven't heard too much. I wanted to mention that I enjoy immensely your program. I listen to it just constantly.
+What I wanted to mention, you just read the. I guess it was a fax. I just came in on on the program, so I haven't heard too much. I wanted to mention that I enjoy immensely your program. I listen to it just constantly.
 
 [00:25:44] Art Bell:  
 Well, thank you.
@@ -130,7 +130,7 @@ You cut that short. I think you better mention that they're swooped up that tube
 You mean they live?
 
 [00:26:07] Caller 2:  
-Oh yeah. The the purpose of the doggone thing is to transfer from areas. transfer gophers from areas where they're not wanted.
+Oh yeah. The purpose of the doggone thing is to transfer from areas. transfer gophers from areas where they're not wanted.
 
 [00:26:20] Art Bell:  
 Well, what do they do for gopher heart attacks? I mean, if you got sucked out of a hole at 300 miles an hour, foam or no foam, you're going to have a heart attack.
@@ -154,7 +154,7 @@ Well, they they go about the gopher colonies the with this truck, and they're no
 Yeah, but I mean, how would you prevent? For example, suppose there's a whole family-mom, dad, and three little gopher babies-all sort of in there together. You have. What?
 
 [00:28:01] Caller 2:  
-Well, they didn't. They didn't mention the the the offspring, the little ones, in that.
+Well, they didn't. They didn't mention the offspring, the little ones, in that.
 
 [00:28:07] Art Bell:  
 Well, if the inventor of this insidious machine or wonderful machine would like to contact me, I will interview him. Yeah,
@@ -277,7 +277,7 @@ Well, look, yes, no, that one doesn't wash here. I mean, we're talking about 230
 Oh, I agree with that.
 
 [00:32:19] Art Bell:  
-Period. I mean, not only the act itself. Thank you. Is bad enough. If it was an accident, that's horrible. But it is not as horrible as one federal agency, in effect, keeping it from another. I'm not not saying that's what's going on here, but that would be truly horrible. That would mean the the the end of everything that we hold and cherish as dear, and that is, I don't know, the American way. You just don't do that. If there is an accident, you're up to it. You make changes so it never happens again. You don't hide it. If you indulge a cover up, You know, then we're losing it. First time caller line, you're on the air. Hi. No, I guess we missed you. Too bad. Wild card line, you're on the air. Good morning.
+Period. I mean, not only the act itself. Thank you. Is bad enough. If it was an accident, that's horrible. But it is not as horrible as one federal agency, in effect, keeping it from another. I'm not not saying that's what's going on here, but that would be truly horrible. That would mean the end of everything that we hold and cherish as dear, and that is, I don't know, the American way. You just don't do that. If there is an accident, you're up to it. You make changes so it never happens again. You don't hide it. If you indulge a cover up, You know, then we're losing it. First time caller line, you're on the air. Hi. No, I guess we missed you. Too bad. Wild card line, you're on the air. Good morning.
 
 [00:33:12] Caller 5 (James):  
 Art.
@@ -496,7 +496,7 @@ I understand you're going to have Richard C. Hoagland on. Is that correct?
 I am. This anti-gravity business is absolutely stunning, and he is prepared to talk about it. So, sometime-I don't know-maybe this week he wants to do a little more research, get totally up to speed, and then tell us what's going on.
 
 [00:47:22] Caller 8 (Chuck):  
-I I got a couple questions I'd like you to ask, and if if you could.
+I got a couple questions I'd like you to ask, and if if you could.
 
 [00:47:26] Art Bell:  
 All right.
@@ -565,7 +565,7 @@ I do indeed, boy. I tell you, they used to say there is a direct line from the A
 Well, that's right. Well, it's all flat between here and the North Pole, anyhow.
 
 [00:49:37] Art Bell:  
-Yeah, that's that's it. Thank you, my friend.
+Yeah, that's it. Thank you, my friend.
 
 [00:49:40] Caller 8 (Chuck):  
 Yeah, thank you.
@@ -721,7 +721,7 @@ Mm-hmm. a
 Sort of a kind of a jealousy or a hatred or
 
 [00:58:37] Caller 10 (Maja):  
-Yeah, pretty much. It's the the most they can do to get us found out or just just basically get the general populace after us is a plus on their side.
+Yeah, pretty much. It's the most they can do to get us found out or just just basically get the general populace after us is a plus on their side.
 
 [00:58:49] Art Bell:  
 Have you ever been identified by a vampire?
@@ -880,7 +880,7 @@ Check out Shelley Kelly. You'll find out. I'm telling you the truth.
 Yeah, well, maybe, but it doesn't sound like Time Magazine.
 
 [01:04:45] Caller 11 (Lonnie):  
-Well, they kind of got the story jerked by the the head of it.
+Well, they kind of got the story jerked by the head of it.
 
 [01:04:49] Art Bell:  
 Also, in other words, it didn't run in Time.
@@ -1092,7 +1092,7 @@ It there's an S in the middle of the crater.
 You mean like a Superman symbol?
 
 [01:11:20] Caller 13 (Steve):  
-Yes. Well, no, no, no, no. It's just like a a line that was drawn, an S, a perfect S.
+Yes. Well, no, no, no, no. It's just like a line that was drawn, an S, a perfect S.
 
 [01:11:29] Art Bell:  
 Perfect, huh?
@@ -1281,7 +1281,7 @@ I thought you said it was the sixties.
 Well, this is late sixties, early seventies.
 
 [01:16:54] Art Bell:  
-All right. Well, thank you. But I I don't think she's a political prisoner, and I'm sorry, but you can hear stories dumb doesn't like yours in the jailhouse. You know, everybody's innocent. They planted. They framed me. They framed me. Well, maybe they did, but for some nefarious reason. Mm. not saying that it doesn't happen. People do get framed, but not as frequently as you would imagine. Wildcard line, you're on the air. Hello.
+All right. Well, thank you. But I don't think she's a political prisoner, and I'm sorry, but you can hear stories dumb doesn't like yours in the jailhouse. You know, everybody's innocent. They planted. They framed me. They framed me. Well, maybe they did, but for some nefarious reason. Mm. not saying that it doesn't happen. People do get framed, but not as frequently as you would imagine. Wildcard line, you're on the air. Hello.
 
 [01:17:25] Caller 16:  
 Hello.
@@ -1350,7 +1350,7 @@ Well, okay. And have you heard any more about at the at the end of the Sphinx or
 Yes, I've heard a great deal about it, and of course we've had many guests on about that. As I just finished saying, incidentally, toward the end of this month, Graham Hancock and his co-author, Mr. Bauval, are coming to America, and we're going to have them both back on again. You know what I think would be really cool is if we could get Graham to come down when we go to Egypt. If we could get Graham to fly down from London and and give us a tour, wouldn't that be cool? I sort of thought of that Recently, now I'm way out ahead of things here, and I haven't even asked Graham about it. But I, I thought that would be particularly an interesting thing to do, and to have Graham give the group the tour. I don't know if that could be done, but it's worth a shot. Anyway, we are indeed next year, and by the way, it's on the same ship we were on this year, the Maasdam, going to Egypt. And I'm going into the pyramid. I'm going to get inside the pyramid. I want to experience it. It's just one of those things that I want to get done while I'm here. If you know what I mean. All right, we're going to break here at the top of the hour, and we'll be right back with more.
 
 [01:24:18] Art Bell:  
-Yup. Good morning, everybody. We'll kind of cruise over the news here in a moment and cover what there is to cover. Our president wants $1 billion for airline security. One wonders whether some of that money perhaps ought to go for electronic countermeasures to be installed in 747s. $1 billion is a lot of money, and we're jumping on it kind of early since we don't know what brought down 800 just yet. One TWA, check that. One other pilot, an American Airlines pilot. This is an Associated Press article, by the way, says he saw a missile zip by his airliner, shoo, like that, hundreds of miles apart. But still, and all, when you think about it, there should not be missiles passing within sight or near the windshield of any commercial airliner. And here we've got a pilot saying that such is the case. Oh, listen, you've got to get to my web page. There is this article written by this newspaper up in Canada, which I, you know, I called it perhaps wrongly, a tabloid. But I'll tell you, if this somebody sent me a fax and said it's not a tabloid, but listen to the headlines. Those of you familiar with the story should know better than this. It says, "Talk show host hiding saucer parts, exclusive. Learn the truth behind Art's Parts. Feds ready to swoop." And it's a long article. It's up on the the web page. Somebody sent it to the web page, and so Keith put it up there. And I I really think that you ought to read this, and you tell me what kind of an article you think it is. They they never consulted me. They never called me. Of course, talks about me and Art's Parts and all the rest of it. But I mean, come on. All the all the testing. I mean, they've gone to Carnegie Institute in Washington. All the testing that we've done, every every sort of legitimate scientist we could lay our hands on, every government agency we could consult, every rare metals manufacturer in the U.S. that might even manufacture something of this sort, and they're saying talk show host hiding saucer parts. Give me a break. Iraq turns out we had a big operation up in northern Iraq. CIA did to, you know, overthrow Saddam, probably get him killed or whatever, and so he got upset and chased up there, and CIA guys had to split real quick and leave a bunch of good stuff behind that now no doubt Saddam has, and that's part of the reason why all of that happened. I am told, and that is rather interesting, very interesting, actually. And I just wonder, we spend all these millions on CIA guys to chase around and train people to go do what we ought to just do. You know, if we're going to kill this guy, I said it earlier, then we have to just kill him. You know, and stop with all this baloney. If we're going to kill him, we're going to kill him. Fran, the hurricane, now not a hurricane, of course, but leaving behind a billion dollars' damage in North Carolina and flooding all over West Virginia, Virginia, Maryland, Washington D.C. Flooding, flooding, flooding. A new hurricane is now born, named Hortense. Hortense is hardly moving, sitting threatening now Puerto Rico, and my good friends in the islands. And I talked to a lady in the Virgin Islands at the beginning of the program, and she said it's just raining like hell. It may dump up to a foot of rain, and the bad part of it is it's roughly just sitting, kind of wobbling. It was going six miles an hour, then they couldn't measure any forward movement, and it's sitting and building, and so that's not good. And it may or may not threaten the U.S. mainland. We're going to have to wait and see. I got a call from Harry Browne's headquarters. They said, "Hey, Art, the night of the debates, how would you like to have Harry Browne on?" I thought, "What a cool idea!" You know, Clinton and Dole will debate. I think the election commission is going to meet the debate people commission, and they're not going to let Harry Browne in. I really doubt they're going to let the little Texan in either. I think this year they're not going to. I could be wrong, and I hope I am wrong, but I think the odds are that they're not going to be allowed in. And so, if that turns out to be the case, the offer is to have Harry on the show, and he apparently would like to be on the program. So I'm kind of all for it. I think it would be kind of fun just to write down the questions that the candidates debate, and then throw them to Harry, and then we can all get an idea of what it would be like if they had allowed some other point of view, whether I agree with it or not, into the into the debates, and let Harry answer right here on the air. What do you think? Good idea. You guys like that idea? Should I do it? They are they are offering, and I'm honored they're offering. We're also talking a little bit about Susan McDougal. Somebody called up and said that she's protecting the Clintons, taking it in the gut for the Clintons, and I don't think so. She says she doesn't know anything that will damage them, and my view is that if she did, she'd sing. And of course, there's a lot of disagreement about that because a lot of people want to believe that she's got all these secrets that bring the Clintons down. Mike sends me the following: Art, if Susan McDougal sang, who would protect her? Well, to me, the obvious answer is Mike. Her song would protect her, And if she's going into a federal correctional institution, which I guess she is, right? For what, 18 months? Isn't that what she got? Or is it more, two and a half years? I forget. Whatever it is, she would sing to keep herself out of prison. Moreover, with regard to protection, her song would protect her. If anything, if she really did have all these terrible secrets, then once she was inside a federal correctional institution, her life wouldn't be worth two cents. Wouldn't be worth two cents. You know, if what you imagine to be true is true, that's where they'd get her, because they'd figure. I mean, I'm just playing now with your theory or a conspiracy theory. If the Clintons would do her in For what she knows, then once she was in jail, she'd have no protection at all. The other hand, if she sang like a bird, she'd have all kinds of protection because Starr wouldn't put her in jail. And once she has sung the song, then the song is there for all to hear. And there's no point in doing anything to her because the song has been sung. If you follow me, Mike. So it seems to me, with regard to what you ask, who would protect her? Her song would protect her. All right. I want to give out the international number, and I don't do that enough. I know it. I keep forgetting it. We have got a toll-free international line. I don't care where you are in the world. You can call us toll-free. Really, it won't cost you anything. and I know a lot of people listen on the internet, and a lot of people are able to hear our big fifty thousand watt stations out of the country. So whether you're in Europe or Asia or South America, Central America, if you want to call us, here's how to do it: call and get the AT&T operator, or get the country code for your country and dial that, and then call 800-893-0903. Let me say that again: get the AT&T operator for your country, or the USA direct access code number, then dial eight hundred, or have her dial for you. 800-893-0903. And that line is open all the time that I'm on the air. 800-893-0903. Back to work we go. Actually, it's not work. This is more like play. East of the Rockies, you're on the air. Good. Whoops, would have been. West of the Rockies, you're on the air. Hello.
+Yup. Good morning, everybody. We'll kind of cruise over the news here in a moment and cover what there is to cover. Our president wants $1 billion for airline security. One wonders whether some of that money perhaps ought to go for electronic countermeasures to be installed in 747s. $1 billion is a lot of money, and we're jumping on it kind of early since we don't know what brought down 800 just yet. One TWA, check that. One other pilot, an American Airlines pilot. This is an Associated Press article, by the way, says he saw a missile zip by his airliner, shoo, like that, hundreds of miles apart. But still, and all, when you think about it, there should not be missiles passing within sight or near the windshield of any commercial airliner. And here we've got a pilot saying that such is the case. Oh, listen, you've got to get to my web page. There is this article written by this newspaper up in Canada, which I, you know, I called it perhaps wrongly, a tabloid. But I'll tell you, if this somebody sent me a fax and said it's not a tabloid, but listen to the headlines. Those of you familiar with the story should know better than this. It says, "Talk show host hiding saucer parts, exclusive. Learn the truth behind Art's Parts. Feds ready to swoop." And it's a long article. It's up on the web page. Somebody sent it to the web page, and so Keith put it up there. And I really think that you ought to read this, and you tell me what kind of an article you think it is. They they never consulted me. They never called me. Of course, talks about me and Art's Parts and all the rest of it. But I mean, come on. All the all the testing. I mean, they've gone to Carnegie Institute in Washington. All the testing that we've done, every every sort of legitimate scientist we could lay our hands on, every government agency we could consult, every rare metals manufacturer in the U.S. that might even manufacture something of this sort, and they're saying talk show host hiding saucer parts. Give me a break. Iraq turns out we had a big operation up in northern Iraq. CIA did to, you know, overthrow Saddam, probably get him killed or whatever, and so he got upset and chased up there, and CIA guys had to split real quick and leave a bunch of good stuff behind that now no doubt Saddam has, and that's part of the reason why all of that happened. I am told, and that is rather interesting, very interesting, actually. And I just wonder, we spend all these millions on CIA guys to chase around and train people to go do what we ought to just do. You know, if we're going to kill this guy, I said it earlier, then we have to just kill him. You know, and stop with all this baloney. If we're going to kill him, we're going to kill him. Fran, the hurricane, now not a hurricane, of course, but leaving behind a billion dollars' damage in North Carolina and flooding all over West Virginia, Virginia, Maryland, Washington D.C. Flooding, flooding, flooding. A new hurricane is now born, named Hortense. Hortense is hardly moving, sitting threatening now Puerto Rico, and my good friends in the islands. And I talked to a lady in the Virgin Islands at the beginning of the program, and she said it's just raining like hell. It may dump up to a foot of rain, and the bad part of it is it's roughly just sitting, kind of wobbling. It was going six miles an hour, then they couldn't measure any forward movement, and it's sitting and building, and so that's not good. And it may or may not threaten the U.S. mainland. We're going to have to wait and see. I got a call from Harry Browne's headquarters. They said, "Hey, Art, the night of the debates, how would you like to have Harry Browne on?" I thought, "What a cool idea!" You know, Clinton and Dole will debate. I think the election commission is going to meet the debate people commission, and they're not going to let Harry Browne in. I really doubt they're going to let the little Texan in either. I think this year they're not going to. I could be wrong, and I hope I am wrong, but I think the odds are that they're not going to be allowed in. And so, if that turns out to be the case, the offer is to have Harry on the show, and he apparently would like to be on the program. So I'm kind of all for it. I think it would be kind of fun just to write down the questions that the candidates debate, and then throw them to Harry, and then we can all get an idea of what it would be like if they had allowed some other point of view, whether I agree with it or not, into the into the debates, and let Harry answer right here on the air. What do you think? Good idea. You guys like that idea? Should I do it? They are they are offering, and I'm honored they're offering. We're also talking a little bit about Susan McDougal. Somebody called up and said that she's protecting the Clintons, taking it in the gut for the Clintons, and I don't think so. She says she doesn't know anything that will damage them, and my view is that if she did, she'd sing. And of course, there's a lot of disagreement about that because a lot of people want to believe that she's got all these secrets that bring the Clintons down. Mike sends me the following: Art, if Susan McDougal sang, who would protect her? Well, to me, the obvious answer is Mike. Her song would protect her, And if she's going into a federal correctional institution, which I guess she is, right? For what, 18 months? Isn't that what she got? Or is it more, two and a half years? I forget. Whatever it is, she would sing to keep herself out of prison. Moreover, with regard to protection, her song would protect her. If anything, if she really did have all these terrible secrets, then once she was inside a federal correctional institution, her life wouldn't be worth two cents. Wouldn't be worth two cents. You know, if what you imagine to be true is true, that's where they'd get her, because they'd figure. I mean, I'm just playing now with your theory or a conspiracy theory. If the Clintons would do her in For what she knows, then once she was in jail, she'd have no protection at all. The other hand, if she sang like a bird, she'd have all kinds of protection because Starr wouldn't put her in jail. And once she has sung the song, then the song is there for all to hear. And there's no point in doing anything to her because the song has been sung. If you follow me, Mike. So it seems to me, with regard to what you ask, who would protect her? Her song would protect her. All right. I want to give out the international number, and I don't do that enough. I know it. I keep forgetting it. We have got a toll-free international line. I don't care where you are in the world. You can call us toll-free. Really, it won't cost you anything. and I know a lot of people listen on the internet, and a lot of people are able to hear our big fifty thousand watt stations out of the country. So whether you're in Europe or Asia or South America, Central America, if you want to call us, here's how to do it: call and get the AT&T operator, or get the country code for your country and dial that, and then call 800-893-0903. Let me say that again: get the AT&T operator for your country, or the USA direct access code number, then dial eight hundred, or have her dial for you. 800-893-0903. And that line is open all the time that I'm on the air. 800-893-0903. Back to work we go. Actually, it's not work. This is more like play. East of the Rockies, you're on the air. Good. Whoops, would have been. West of the Rockies, you're on the air. Hello.
 
 [01:32:48] Caller 18:  
 Good morning, Art.
@@ -1503,7 +1503,7 @@ Well a lot of people have run stories, sir, but I've seen no absolute evidence n
 No, and you're not going to see an admission of guilt.
 
 [01:36:57] Art Bell:  
-All right, well then I don't, you know, I I don't mind, I guess discussing the possibility, but until there is evidence, to just call up and give that like a ball score is pretty flippant and not fair. And I I wouldn't say the Navy or the Air Force or the Army or anybody else shot it down until I had some sort of evidence. I don't want to believe that. I'm not saying it can't be so. It could be that it was a mistake, but I'll tell you, if we shot that airliner down by mistake and we're now covering it all up, then God help us, as a nation. It'll tear this country apart. So I wouldn't be flipping about it, and I hope to hell it's not true. First-time caller line, you're on the air. Art. Yes, sir.
+All right, well then I don't, you know, I don't mind, I guess discussing the possibility, but until there is evidence, to just call up and give that like a ball score is pretty flippant and not fair. And I wouldn't say the Navy or the Air Force or the Army or anybody else shot it down until I had some sort of evidence. I don't want to believe that. I'm not saying it can't be so. It could be that it was a mistake, but I'll tell you, if we shot that airliner down by mistake and we're now covering it all up, then God help us, as a nation. It'll tear this country apart. So I wouldn't be flipping about it, and I hope to hell it's not true. First-time caller line, you're on the air. Art. Yes, sir.
 
 [01:37:46] Caller 20:  
 I'm a truck driver in Greenville, South Carolina.
@@ -1857,7 +1857,7 @@ What outfit is in museum? I'm not sure what you mean.
 Well, Art been talking about, been discussing with these people about what he's found.
 
 [01:52:33] Art Bell:  
-Oh, you mean the the parts? Yeah, the parts. All right. Well, look, just briefly. All right, fine. Briefly, and I mean briefly. What happened is it's been I don't know six months now ago or seven or eight whatever it is a long time ago. Somebody sent me some metal metal fragments that are alleged to have been from the Roswell crash of 1947 or Socorro, and actually that is one thing I don't identify, and that is the actual crash site specified in the letters for good reason. But they sent me all these metal pieces, and we have had them ever since then. We have been trying to determine what the hell they are. The ones sent me were bismuth and magnesium. Bismuth is a very strange element, and magnesium and layered. Nobody can duplicate it. Nobody knows what it is, and so forth and so on. So this has been ongoing now for months and months, and we put it through every conceivable test except a few left that we have yet to do, and we have let contrary to what it says in that. I said, you know, why would they write something like that? Talk show host hiding saucer parts. I couldn't. I picked that up earlier today, you know, out of the mail, and I looked at that and said, oh my God, look, it's a tabloid. But you know, now I'm told it isn't a tabloid. It's tabloid-like, anyway. Talk show host hiding saucer parts. Give me a break. Where would they get something like that? We have been so public with this, intentionally been so public with it. I mean, every result, every scientific result that we've received has been publicized up there for everybody to see. We've documented carefully every step we've taken, and you get a headline like that. Talk show host hiding saucer parts. That's really insulting. So I mean, you know, and in a nutshell, without giving you the specifics, which would take all night, I'm not going to do it. I'm not going to bore the audience to death with that. That's the gist of it. I've got these parts, and testing continues. So there. All right. By the way, this guy who wrote this article, sticking in my craw, this Nick Kelly, guest column, Nick Kelly, talk show host hiding saucer parts, Nick Kelly. I'd like to talk to Nick Kelly. Nick, I'd like to talk to you. Some expression you got there on your face, bud. I'm getting a lot of requests to repeat this, so I'm going to repeat it. It is a summary of the world. It's not very frequent that you can read something like this or ever get something like this, and I will put it up on the web. Everybody's asking me to do that. If we could shrink the Earth's population to a village, a Hillary village of about one-not about, but precisely 100 people-with all existing human ratios remaining the same, it'd look like this. There would be 57 Asians, 21 Europeans, 14 from the Western Hemisphere, North and South, and eight Africans. Now that puts it in perspective for you, doesn't it? 57 Asians, man, would we be a minority? 51 would be female, 49 male. 70 non-white, 30 white. 70 non-Christian, 30 Christian. 50% of the entire world's wealth would be in the hands of only six people, and all six of those would be citizens of the United States of America. 80 would live in substandard housing. 70 would be unable to read. 50 would suffer malnutrition. One would be near death. One near birth. One would have only one would have a college education. No one would own a computer. When one considers our world from such an incredibly compressed perspective, the need for both tolerance and understanding becomes glaringly apparent. Isn't that cool? And a good friend of mine, Jerry Luhine, sent that to me by email, and I thought you would enjoy that. Incidentally, my email address is `artbell@aol.com`. `Artbell@aol.com`. If you would like to send me a fax, you can do so by dialing area code 702-727-8499. 702-727-8499. Never, ever more than three pages, because it goes into memory first. Anything in excess of three pages is dumped before it prints. East of the Rockies, you're on the air. Hi. Hello.
+Oh, you mean the parts? Yeah, the parts. All right. Well, look, just briefly. All right, fine. Briefly, and I mean briefly. What happened is it's been I don't know six months now ago or seven or eight whatever it is a long time ago. Somebody sent me some metal metal fragments that are alleged to have been from the Roswell crash of 1947 or Socorro, and actually that is one thing I don't identify, and that is the actual crash site specified in the letters for good reason. But they sent me all these metal pieces, and we have had them ever since then. We have been trying to determine what the hell they are. The ones sent me were bismuth and magnesium. Bismuth is a very strange element, and magnesium and layered. Nobody can duplicate it. Nobody knows what it is, and so forth and so on. So this has been ongoing now for months and months, and we put it through every conceivable test except a few left that we have yet to do, and we have let contrary to what it says in that. I said, you know, why would they write something like that? Talk show host hiding saucer parts. I couldn't. I picked that up earlier today, you know, out of the mail, and I looked at that and said, oh my God, look, it's a tabloid. But you know, now I'm told it isn't a tabloid. It's tabloid-like, anyway. Talk show host hiding saucer parts. Give me a break. Where would they get something like that? We have been so public with this, intentionally been so public with it. I mean, every result, every scientific result that we've received has been publicized up there for everybody to see. We've documented carefully every step we've taken, and you get a headline like that. Talk show host hiding saucer parts. That's really insulting. So I mean, you know, and in a nutshell, without giving you the specifics, which would take all night, I'm not going to do it. I'm not going to bore the audience to death with that. That's the gist of it. I've got these parts, and testing continues. So there. All right. By the way, this guy who wrote this article, sticking in my craw, this Nick Kelly, guest column, Nick Kelly, talk show host hiding saucer parts, Nick Kelly. I'd like to talk to Nick Kelly. Nick, I'd like to talk to you. Some expression you got there on your face, bud. I'm getting a lot of requests to repeat this, so I'm going to repeat it. It is a summary of the world. It's not very frequent that you can read something like this or ever get something like this, and I will put it up on the web. Everybody's asking me to do that. If we could shrink the Earth's population to a village, a Hillary village of about one-not about, but precisely 100 people-with all existing human ratios remaining the same, it'd look like this. There would be 57 Asians, 21 Europeans, 14 from the Western Hemisphere, North and South, and eight Africans. Now that puts it in perspective for you, doesn't it? 57 Asians, man, would we be a minority? 51 would be female, 49 male. 70 non-white, 30 white. 70 non-Christian, 30 Christian. 50% of the entire world's wealth would be in the hands of only six people, and all six of those would be citizens of the United States of America. 80 would live in substandard housing. 70 would be unable to read. 50 would suffer malnutrition. One would be near death. One near birth. One would have only one would have a college education. No one would own a computer. When one considers our world from such an incredibly compressed perspective, the need for both tolerance and understanding becomes glaringly apparent. Isn't that cool? And a good friend of mine, Jerry Luhine, sent that to me by email, and I thought you would enjoy that. Incidentally, my email address is `artbell@aol.com`. `Artbell@aol.com`. If you would like to send me a fax, you can do so by dialing area code 702-727-8499. 702-727-8499. Never, ever more than three pages, because it goes into memory first. Anything in excess of three pages is dumped before it prints. East of the Rockies, you're on the air. Hi. Hello.
 
 [01:57:48] Caller 25:  
 I'm calling from San Antonio again, and I wanted to talk to you about flight 800.
@@ -1890,7 +1890,7 @@ Yes, it would. But the thing is, you can take on, you know, carry on baggage, yo
 Yeah, but they they look they they either look through or X-ray and more your carry-on baggage. All of it. And if they did find something that was in his carry-on baggage after he got on the aircraft, then the authorities should have held him.
 
 [01:59:28] Caller 25:  
-Okay. The the other rumor I heard was that there were two men that that rented a boat and they brought it back later after the explosion.
+Okay. The other rumor I heard was that there were two men that that rented a boat and they brought it back later after the explosion.
 
 [01:59:34] Art Bell:  
 Yes. The FBI has been looking into that. They've had people swarming over that side of Long Island, interviewing people, trying to get information about that. And and look, they've said themselves they know more than they are telling us. Oh
@@ -1983,7 +1983,7 @@ But wait a minute now. That if if it was suction, would have to be suction from 
 I don't know, but I was.
 
 [02:01:27] Art Bell:  
-I mean, think about that for a minute, because the the crops are absolutely mashed down flat. So, if suction is the thing, unless you're thinking of-remember those when you were a kid? You had those little dart guns, and it would stick to your forehead.
+I mean, think about that for a minute, because the crops are absolutely mashed down flat. So, if suction is the thing, unless you're thinking of-remember those when you were a kid? You had those little dart guns, and it would stick to your forehead.
 
 [02:01:41] Caller 26 (Jenny):  
 No, that's not the impression I got.
@@ -2118,7 +2118,7 @@ So I'm up there and I'm walking around. I'm reading the names, you know, and loo
 You found your own brick.
 
 [02:09:16] Caller 27 (Cindy):  
-I I found a brick that was in memory to someone with my name.
+I found a brick that was in memory to someone with my name.
 
 [02:09:22] Art Bell:  
 Did you see Rod Serling anywhere?
@@ -2139,7 +2139,7 @@ Is it still there?
 Yeah. As a matter of fact, I had to bend down to touch it to make sure it was really there.
 
 [02:09:37] Art Bell:  
-I I think I'd do some inquiry about that. Go tell the bricklayers that you know the reports of your death have been greatly exaggerated in in Brictum,
+I think I'd do some inquiry about that. Go tell the bricklayers that you know the reports of your death have been greatly exaggerated in in Brictum,
 
 [02:09:46] Caller 27 (Cindy):  
 I came home and told my husband about it. He said, "He said he didn't know that I had had that in there."
@@ -2214,7 +2214,7 @@ Well, I think some kind of investigation should be done on it, and I don't think
 Yeah,
 
 [02:12:09] Caller 28 (David):  
-And he was in there saying that he dealt directly with intelligence agencies and he he made a deal where where he shipped drugs to the contras.
+And he was in there saying that he dealt directly with intelligence agencies and he made a deal where where he shipped drugs to the contras.
 
 [02:12:19] Art Bell:  
 Why would he ship drugs to the contras?
@@ -2418,7 +2418,7 @@ And
 Coal miner
 
 [02:19:02] Caller 30 (John):  
-In the early '80s when Reagan got in there, it went down. You? Yeah, I'm talking about the the high sulfur coal.
+In the early '80s when Reagan got in there, it went down. You? Yeah, I'm talking about the high sulfur coal.
 
 [02:19:12] Art Bell:  
 The economy went down further than the mines you worked in, huh?
@@ -2496,7 +2496,7 @@ I know, but this this is... After all, the man is president of the United States
 Well, what about the Speaker of the House? Now, the Democrats did a big job on him. They maligned him just beyond belief. So it's both parties.
 
 [02:21:35] Caller 31:  
-It's both parties, but as far as the Republican Party goes, it's filth. That's what I think it is, filth. Well, the older people, I I want to tell you something. The older Republicans are getting turned off. I've heard it.
+It's both parties, but as far as the Republican Party goes, it's filth. That's what I think it is, filth. Well, the older people, I want to tell you something. The older Republicans are getting turned off. I've heard it.
 
 [02:21:50] Art Bell:  
 Well,
@@ -2656,7 +2656,7 @@ You know, the only person I, the only people I feel that are going to vote Repub
 Really, and why is that?
 
 [02:29:42] Caller 32 (Socialist from Kansas City):  
-Because the right wing is very sophisticated in their use of words. They use it as magic. They manipulate the the unaware, the the populace in this country that can't can't can't follow their shenanigans day in and day out, floored. Can't even remember, you know.
+Because the right wing is very sophisticated in their use of words. They use it as magic. They manipulate the unaware, the populace in this country that can't can't can't follow their shenanigans day in and day out, floored. Can't even remember, you know.
 
 [02:30:07] Caller 33 (Ben):  
 Well, the first problem is you're running on an assumption that all the right wing is rich. That's a that's a baseless assumption. I mean, how do I know it's a baseless assumption?
@@ -2668,7 +2668,7 @@ I didn't say that. I said that anybody votes anybody votes for the right is eith
 The problem the problem with you is is that you believe that the government, big daddy, will take care of everybody, which it can't possibly do. The the millions of people that you have in these United States, big government cannot individually take a single person and work out all their problems. It's just impossible.
 
 [02:30:40] Caller 32 (Socialist from Kansas City):  
-I'll tell you, I don't know about this big daddy stuff, but I know that right after the depression, there was extreme, terrible poverty, and the only way to to help these people, the old, the sick, and the weak, and the ordinary, was for government to step in. Well, capitalism sure wasn't going to do it. The thing that pulled us out of the depression was war.
+I'll tell you, I don't know about this big daddy stuff, but I know that right after the depression, there was extreme, terrible poverty, and the only way to help these people, the old, the sick, and the weak, and the ordinary, was for government to step in. Well, capitalism sure wasn't going to do it. The thing that pulled us out of the depression was war.
 
 [02:30:58] Caller 33 (Ben):  
 It was had nothing to do with the socials programs that pulled us. That that you know were invented during that time. It was pure war that that pulled us out.
@@ -2737,7 +2737,7 @@ Stopped the communists. Hey, you guys. Hold on. Just say. Now, now listen to thi
 Talk about family values. Sheesh.
 
 [02:33:55] Caller 32 (Socialist from Kansas City):  
-Mister Bell, and my debater here. The Democratic Party backed the Family Leave Act, Medical Leave Act. The Republicans and the right wingers they're against that. Now you you go tell me which party is backing family values. Look at Head Start. Look at nutrition. I'm live out here in the real world. I take my paycheck. I can't afford to buy the. I don't get food stamps by the way, and I can't afford to buy the vegetables and fruit my children should have. You know, we go to the the grocery store and well, we'll get hot dogs and potato chips this time. You know, because you know that day, that particular day, maybe we only have $5 to spend or $10 to spend. You know,
+Mister Bell, and my debater here. The Democratic Party backed the Family Leave Act, Medical Leave Act. The Republicans and the right wingers they're against that. Now you you go tell me which party is backing family values. Look at Head Start. Look at nutrition. I'm live out here in the real world. I take my paycheck. I can't afford to buy the. I don't get food stamps by the way, and I can't afford to buy the vegetables and fruit my children should have. You know, we go to the grocery store and well, we'll get hot dogs and potato chips this time. You know, because you know that day, that particular day, maybe we only have $5 to spend or $10 to spend. You know,
 
 [02:34:37] Caller 33 (Ben):  
 You think that's anything spectacular? I've been going to college for six years. I've had a whole a full time job the whole time, and I've been going full time college. I've been working my butt off and going to college, and I don't get any government assistance. I don't get any federal grants. I don't get any federal.
@@ -2761,7 +2761,7 @@ We'll hear you crying about spending too much on taxes.
 Because I feel that that's my earnings.
 
 [02:35:26] Caller 32 (Socialist from Kansas City):  
-That's your earnings. Well, I I got news for you, buddy boy. If you were to would have been born in.
+That's your earnings. Well, I got news for you, buddy boy. If you were to would have been born in.
 
 [02:35:31] Caller 33 (Ben):  
 Hey hey, is the government doing the work for me? Is it getting out there enslaving away? Is it helping me out? No.
@@ -2842,7 +2842,7 @@ Where you're all backwards and stuff.
 How am I backwards? I feel that I can take better care of my money than the government can. Period. That's it. I mean, I was the one that earned it. I'm the one that worked the job.
 
 [02:39:36] Caller 32 (Socialist from Kansas City):  
-I thought we already established that, buddy boy. You aren't creating money out of nothing. You're dependent on our society. You're dependent on the the government regulating the banks and the financial institutions, and providing medicine, and and and all the other millions of things that government does for us.
+I thought we already established that, buddy boy. You aren't creating money out of nothing. You're dependent on our society. You're dependent on the government regulating the banks and the financial institutions, and providing medicine, and and and all the other millions of things that government does for us.
 
 [02:39:54] Caller 33 (Ben):  
 Oh, so you think you think that more government is better government? Is that what you're trying to tell me?
@@ -2854,7 +2854,7 @@ Government is the only way that we can buffer the savageness of these predators 
 But it's not all.
 
 [02:40:22] Caller 32 (Socialist from Kansas City):  
-This is a simplistic thing. It started with Reagan. Well, I earn my money. I, you know, I deserve all of it. I can take care of myself. It's society that we're supporting here. Family values, the village, the whole debt bit. You get it? That's what the the election's about. All right,
+This is a simplistic thing. It started with Reagan. Well, I earn my money. I, you know, I deserve all of it. I can take care of myself. It's society that we're supporting here. Family values, the village, the whole debt bit. You get it? That's what the election's about. All right,
 
 [02:40:37] Art Bell:  
 Listen. All right, listen, you two. We're gonna we're gonna have to hold it right there. And I I do want you to hear this. Appreciate the debate, but listen to her words. Very informative. If we ever get to it.

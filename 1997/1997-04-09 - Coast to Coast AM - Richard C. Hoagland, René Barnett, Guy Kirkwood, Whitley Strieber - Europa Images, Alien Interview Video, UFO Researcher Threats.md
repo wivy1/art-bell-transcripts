@@ -262,13 +262,13 @@ Yes.
 Dr. Leir was apparently also invited to come and view the film along with the rest of the group.
 
 [00:17:25] René Barnett:  
-Actually, no. He just accompanied Alice Leavy. We were not expecting Dr. Leir. Oh. To to be with the group.
+Actually, no. He just accompanied Alice Leavy. We were not expecting Dr. Leir. Oh. To be with the group.
 
 [00:17:35] Art Bell:  
 I see.
 
 [00:17:35] René Barnett:  
-And as it turned out, he he did wish to see the video, and I was hoping to be allowed to show it to him. But a representative of Rocket Pictures, in fact, the producer and director of their documentary, was there and was in charge of the video.
+And as it turned out, he did wish to see the video, and I was hoping to be allowed to show it to him. But a representative of Rocket Pictures, in fact, the producer and director of their documentary, was there and was in charge of the video.
 
 [00:17:55] Art Bell:  
 Who saw the video?
@@ -316,7 +316,7 @@ No, I won't be in it. I'm a behind the scenes kind
 Of person. Behind the scenes, huh? How do you? I would like to get one more impression from you, and that is, of course, the trail of where this came from is almost as important, maybe not quite as important, but almost as important, at least as the video itself. To know the origin of it, and is that origin, in your opinion, strong or weak? The trail, in other words, how much we know about where it came from.
 
 [00:22:18] René Barnett:  
-Well, I know only you know what I've been told by Rocket Pictures and what I've seen now on their particular documentary, and part of this will be shown on Strange Universe on Monday. We see the gentleman that brought this video to to Rocket Films, and although we see him in shadow and his his voice has been manipulated somewhat, it's almost as though you know you can kind of see the person and you can get the outline of his face and. But I think that his identity and hopefully we'll get more close to it in the future. We're certainly going to be following it up on Strange Universe at some later date. But at this time, I have not been allowed to speak personally with the gentleman. He identifies himself only as Victor, which I don't believe is his real first name.
+Well, I know only you know what I've been told by Rocket Pictures and what I've seen now on their particular documentary, and part of this will be shown on Strange Universe on Monday. We see the gentleman that brought this video to Rocket Films, and although we see him in shadow and his his voice has been manipulated somewhat, it's almost as though you know you can kind of see the person and you can get the outline of his face and. But I think that his identity and hopefully we'll get more close to it in the future. We're certainly going to be following it up on Strange Universe at some later date. But at this time, I have not been allowed to speak personally with the gentleman. He identifies himself only as Victor, which I don't believe is his real first name.
 
 [00:23:19] Art Bell:  
 Okay, René, why does this gentleman? Why why do you think he felt compelled to not come forward with his, you know, just come on camera and say, okay, here I am, Harry so and so?
@@ -328,7 +328,7 @@ Well, Area 51, as we know, is a is a top secret installation, and he knocked the
 Here, here.
 
 [00:23:45] René Barnett:  
-So I guess he has some concerns as to you know possible prosecution for what he's done. Plus, you know, he might be possibly in fear of his life if if this is true. I would imagine he he should be in fear of his life.
+So I guess he has some concerns as to you know possible prosecution for what he's done. Plus, you know, he might be possibly in fear of his life if if this is true. I would imagine he should be in fear of his life.
 
 [00:23:59] Art Bell:  
 Yes, there's a lot of strange things going on out there in the community right now with regard to threats and people have been burned out, threatening people to be burned out, and we're going to get into that a little bit next hour. All right, René, it should be a hell of a show. It's going to be Monday. It'd be a strange universe, the 14th at whatever time your local TV guide says it's on. Is that about right?
@@ -511,7 +511,7 @@ Roger Leir is a is he's a podiatrist and works, by the way, with other surgeons 
 Sure.
 
 [00:32:32] Whitley Strieber:  
-And he looked and he saw, and by goodness, he started taking them out of people, and got involved with another surgeon who, who I won't name, who doesn't, I don't think, wants to be named, and who works with him. He's one of the Leir is one of the most honest, straightforward people I've ever met. These are a pleasure to to know as a human being and a. a scientist of a kind that we don't have enough of, in the sense that he's really only interested in what's there. He's not he's not terribly interested in theories. He doesn't he doesn't come at things with a set of beliefs. He just comes at them, and if they're there, he reacts to that. If they're not there, then he reacts to that.
+And he looked and he saw, and by goodness, he started taking them out of people, and got involved with another surgeon who, who I won't name, who doesn't, I don't think, wants to be named, and who works with him. He's one of the Leir is one of the most honest, straightforward people I've ever met. These are a pleasure to know as a human being and a. a scientist of a kind that we don't have enough of, in the sense that he's really only interested in what's there. He's not he's not terribly interested in theories. He doesn't he doesn't come at things with a set of beliefs. He just comes at them, and if they're there, he reacts to that. If they're not there, then he reacts to that.
 
 [00:33:17] Art Bell:  
 Hands on,
@@ -691,7 +691,7 @@ Correct.
 So we know about actually two now, and of course, poor David Oates, who's lost his home.
 
 [00:43:00] Guy Kirkwood:  
-Correct. I spent about four hours today with David at the house, going over the remains. There's, I was hoping and looking for any type of evidence or testimony that it wasn't arson, and instead it just continued to, to show the factors that it was.
+Correct. I spent about four hours today with David at the house, going over the remains. There's, I was hoping and looking for any type of evidence or testimony that it wasn't arson, and instead it just continued to show the factors that it was.
 
 [00:43:16] Art Bell:  
 Yes, and and there's something that I'm going to make public that I maybe I shouldn't, but I I should because it ties it all together. David's public presentations of reverse speech have mostly been celebrities and politicians and that sort of thing, dangerous as that might be, it's not generally known that David has done a great deal of work for the UFO community with reverse speech.
@@ -862,7 +862,7 @@ Yeah, absolutely. And I sold it a second time to another publisher who published
 That's called shelving it. They do that with radio programs sometimes. For example, in a market where they don't where where they don't want the competitive edge, my program, the Art Bell program, is acquired by somebody. They sign a contract and they never run the show. They just put it up on the shelf so that nobody else can get it in the market.
 
 [00:58:23] Whitley Strieber:  
-Yeah, but that's that sort of thing happens, and that's in this case it was because of the some kind of connection that Ritzoli had to the church, according to what this man said. Although, my point is, this had nothing to do with anything. I don't think it had anything to do with any kind of secret government or anything. It was just something. It was it was unrelated persecution. but there's there's so much of it out there that whether the gasoline and the banks' activities were related or not, I don't know.
+Yeah, but that's that sort of thing happens, and that's in this case it was because of the some kind of connection that Ritzoli had to the church, according to what this man said. Although, my point is, this had nothing to do with anything. I don't think it had anything to do with any kind of secret government or anything. It was just something. It was it was unrelated persecution. but there's so much of it out there that whether the gasoline and the banks' activities were related or not, I don't know.
 
 [00:58:53] Art Bell:  
 Yeah, well, the gasoline and what we've heard so far tonight. This is really it sounds.
@@ -880,13 +880,13 @@ Say so.
 And I thought that guy made a pretty good point. He said, "Look, when you get when it gets this serious, and people's lives are being threatened and their homes are being burned, what that means is that you're getting close to something."
 
 [00:59:14] Whitley Strieber:  
-Exactly. I think that Dr. Greer. My impression is that, with there has been a lot of false starts and confusion connected with that whole operation. But at the same time, there's been a basic level of a threatness that's always been there, and I think that that's beginning to, to threaten somebody. Obviously, very much.
+Exactly. I think that Dr. Greer. My impression is that, with there has been a lot of false starts and confusion connected with that whole operation. But at the same time, there's been a basic level of a threatness that's always been there, and I think that that's beginning to threaten somebody. Obviously, very much.
 
 [00:59:33] Art Bell:  
 Well, it will be interesting to find out from Dr. Greer how many people that were due to testify were threatened and didn't make it, and whether they effectively, whoever whoever the hell they are, effectively stunted the effect that Dr. Greer wanted to have in Washington. I hope that's not the case, but I fear it may be.
 
 [00:59:53] Whitley Strieber:  
-Well, I'm aware of some of the people that were planning to to do this, and they certainly had the capacity to make some extraordinary statements and back them up, as Mister Kirkwood was going to with documents of various kinds. If that came off, I think it probably would mean that there would have to be a more serious investigation of this coverup.
+Well, I'm aware of some of the people that were planning to do this, and they certainly had the capacity to make some extraordinary statements and back them up, as Mister Kirkwood was going to with documents of various kinds. If that came off, I think it probably would mean that there would have to be a more serious investigation of this coverup.
 
 [01:00:15] Art Bell:  
 Well, look, I don't for one second blame Guy Kirkwood. If somebody tells you your house is going up in flames, if you go back there and somebody else's house just did, I don't think I would have gone to Washington under those circumstances either.
@@ -1042,7 +1042,7 @@ Yeah. It certainly it wasn't wouldn't have been they wouldn't have been treating
 Yeah.
 
 [01:10:44] Whitley Strieber:  
-And that the problem I have with that idea is, if that's the case, then and if they seem to be as they are apparently, if they're real in the possession of breathtakingly powerful technology, then why do they hold back? Why would why would one of them ever be in a situation of being captured? Because the the extraordinary technology that we have video of in the skies,
+And that the problem I have with that idea is, if that's the case, then and if they seem to be as they are apparently, if they're real in the possession of breathtakingly powerful technology, then why do they hold back? Why would why would one of them ever be in a situation of being captured? Because the extraordinary technology that we have video of in the skies,
 
 [01:11:14] Art Bell:  
 Yes,
@@ -1120,7 +1120,7 @@ Describing this. He's the person who brought the tape out.
 Victor,
 
 [01:14:55] Whitley Strieber:  
-Victor, yes, and he's describing the tape and describing the situation and some of the things he says are are are weak, to be frank. One of the things he says is that a telepath, that the man who is trying to interview the alien is a telepath, and the man who's sitting, seen sitting, in sort of in profile, sitting near the the alien, and that the telepathic communication was unsuccessful because of the being's stress; it was incoherent, and that that whole scenario struck me as being made up or improbable in the same sense that the famous interview with, I believe, was Falcon, who turned out to be a gentleman named Richard Doty,
+Victor, yes, and he's describing the tape and describing the situation and some of the things he says are are are weak, to be frank. One of the things he says is that a telepath, that the man who is trying to interview the alien is a telepath, and the man who's sitting, seen sitting, in sort of in profile, sitting near the alien, and that the telepathic communication was unsuccessful because of the being's stress; it was incoherent, and that that whole scenario struck me as being made up or improbable in the same sense that the famous interview with, I believe, was Falcon, who turned out to be a gentleman named Richard Doty,
 
 [01:15:47] Art Bell:  
 Who

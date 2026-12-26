@@ -239,7 +239,7 @@ Yeah, so it was a very large landmass. In fact, at one time, the lowlands of Atl
 You know, you know, Gordon. There are stories that Tesla himself actually caused earthquakes. It was able to cause earthquakes. Now, you never. It's hard to separate myth from fact when you research Tesla, but it is said, and there were witnesses to the fact that he did that. And that's the same energy you're talking about, isn't it?
 
 [00:37:21] Gordon-Michael Scallion:  
-It is, and he he discovered the same key that that they used to build the pyramids was used in in there's a place in in Florida called Coral Castle.
+It is, and he discovered the same key that that they used to build the pyramids was used in in there's a place in in Florida called Coral Castle.
 
 [00:37:37] Art Bell:  
 That's right. The same technology.
@@ -347,7 +347,7 @@ Yes, we are.
 And so, imagine a civilization that is advanced knows that there's great changes coming to the world, and that because they are spiritually based people, they want to leave something that's going to survive thousands of years, so that the people who come later, if they are intelligent enough to understand and read the messages, Can can gain from it, and so construction was was designed for that. And then in these rooms, they put history of their world, where they came from, archaeological items, various placemats, if you will, showing kind of recipes. These are in forms of tablets. I counted thirty-two in one room. Kind of look like a gold foil with an emerald cast to it, and they're all in symbolic form, like hieroglyphs. And so you've got these. They've got some of the tools. They've got the plans for how they built the device, and then they also lead to where you can find other things. So it's kind of like once you get into these halls, you start getting clues to the puzzle, and then you can then go to the next stage and find some more.
 
 [00:49:05] Art Bell:  
-They nevertheless, however, didn't make it. I mean, they essentially became extinct, despite the the spiritual and high technological level they had achieved with all their power, Tesla technology, and all the rest of it. They're not around. So when when you get back, I want to ask Gordon whether there's information which many people believe in centers and in this library of knowledge yet to be uncovered, we think yet to be uncovered that would tell us how to save ourselves. How can we save ourselves if they were unable to save themselves?
+They nevertheless, however, didn't make it. I mean, they essentially became extinct, despite the spiritual and high technological level they had achieved with all their power, Tesla technology, and all the rest of it. They're not around. So when when you get back, I want to ask Gordon whether there's information which many people believe in centers and in this library of knowledge yet to be uncovered, we think yet to be uncovered that would tell us how to save ourselves. How can we save ourselves if they were unable to save themselves?
 
 [00:49:59] Unknown Speaker 4 (recording):  
 AM 840 KXNT.
@@ -424,7 +424,7 @@ It was it was like you know seeing this interconnectedness that that's possible 
 Yes. And here's where I want to ask you a big question. You know the weather changes on Earth right now, Gordon, are obvious obvious to almost everybody. The Arctic has lost 40% of the ice depth. The Antarctica has ice fields falling off. The glaciers are melting. The signs are everywhere, and the weather-I mean, the storms that just hit Europe, for example-unbelievable storms. What would have been Category Four hurricanes that shouldn't even be developing at this time of year in the winter in Europe, and yet they slammed into Europe with horrid destruction. And our own storms, our hurricanes, our tornadoes-they're all getting bigger and more frequent. And is that a part of this cycle?
 
 [01:02:57] Gordon-Michael Scallion:  
-It is part of it. It's according to the American Red Cross. This is the 1999 was the most destructive year in recorded history. We had more natural disasters affecting more places on the planet than ever before, and and so you know the Red Cross is is one of those organizations that I I support wholeheartedly. In fact, the the royalties from my book, *Notes from the Cosmos*, are donated to organizations like the Red Cross.
+It is part of it. It's according to the American Red Cross. This is the 1999 was the most destructive year in recorded history. We had more natural disasters affecting more places on the planet than ever before, and so you know the Red Cross is is one of those organizations that I I support wholeheartedly. In fact, the the royalties from my book, *Notes from the Cosmos*, are donated to organizations like the Red Cross.
 
 [01:03:34] Art Bell:  
 They've had a lot of work lately.
@@ -643,13 +643,13 @@ We could see a shifting of seasons, for example. It could be that severe.
 Well, how else do they account for the woolly mammoths with the green things in their mouths and bellies that they have found in the ice? I mean, there is how else could you account for that?
 
 [01:24:42] Gordon-Michael Scallion:  
-Well, it depends on what what scientific group is studying it. There is no consensus whatsoever. It's one of those enigmas like the Great Pyramid. But you know, you do know one thing. One of the things they do know is they know when it happened. I mean, first it was well, last Ice Age was at this date, you know, plus or minus two, three thousand years. Now, then they got it down to well, it happened within a couple of years. Now they're at the point where they know exactly, almost to the week, when those mammoths died. And they knew that because the buttercups, the things they were feeding on at that time, they knew when they would be in bloom. So by studying the seeds, they were able to tell, you know, know the month it would be in. They were able to tell several things by studying many of them, and from that study, they know that snow piled up. You know, so so extensive that that they just kept walking on top of each other and stacking them up like cordwood. And so something happened, twelve thousand years ago, eleven thousand five hundred years ago, that changed weather patterns to shift instantly. I believe that what happened is that when the plate that was supporting Atlantis let go, it it entirely disrupted the magnetic field and also the jet stream, the Gulf Stream. The Gulf Stream at that time would have went to the east and around the Antarctic and up the African coast. So immediately you changed the ocean currents, you changed the magnetic field, and so you are now changing the weather. And it just it just sucked in all the cold air from the the Arctic, just drove it in, and and created a whole new ecosystem. And it stabilized itself, and it's been that way ever since.
+Well, it depends on what what scientific group is studying it. There is no consensus whatsoever. It's one of those enigmas like the Great Pyramid. But you know, you do know one thing. One of the things they do know is they know when it happened. I mean, first it was well, last Ice Age was at this date, you know, plus or minus two, three thousand years. Now, then they got it down to well, it happened within a couple of years. Now they're at the point where they know exactly, almost to the week, when those mammoths died. And they knew that because the buttercups, the things they were feeding on at that time, they knew when they would be in bloom. So by studying the seeds, they were able to tell, you know, know the month it would be in. They were able to tell several things by studying many of them, and from that study, they know that snow piled up. You know, so so extensive that that they just kept walking on top of each other and stacking them up like cordwood. And so something happened, twelve thousand years ago, eleven thousand five hundred years ago, that changed weather patterns to shift instantly. I believe that what happened is that when the plate that was supporting Atlantis let go, it it entirely disrupted the magnetic field and also the jet stream, the Gulf Stream. The Gulf Stream at that time would have went to the east and around the Antarctic and up the African coast. So immediately you changed the ocean currents, you changed the magnetic field, and so you are now changing the weather. And it just it just sucked in all the cold air from the the Arctic, just drove it in, and created a whole new ecosystem. And it stabilized itself, and it's been that way ever since.
 
 [01:26:52] Art Bell:  
 Well, except that it's not all that stable right now. And as you look at the current signs that we know about and can document, what's your feeling with regard to where we are? I mean, here we are moving along with all these signs we all can see. Where are we with respect to the shift?
 
 [01:27:11] Gordon-Michael Scallion:  
-Well, the the window that I that I published in ninety one and wrote about it extensively in my book was that there would be two time periods where we really had to watch out for the triggers. A visionary or a futurist can see can see things very clearly, but to to put a date on things becomes very difficult for any intuitive. You have to either have a dream where you actually see a newspaper that gives you a date, or you have to study the signs that you're seeing. You know, is it spring? Is it summer? Is it snow in the ground? Can you see license plates? You know, you have to look for things that give you a clue.
+Well, the the window that I that I published in ninety one and wrote about it extensively in my book was that there would be two time periods where we really had to watch out for the triggers. A visionary or a futurist can see can see things very clearly, but to put a date on things becomes very difficult for any intuitive. You have to either have a dream where you actually see a newspaper that gives you a date, or you have to study the signs that you're seeing. You know, is it spring? Is it summer? Is it snow in the ground? Can you see license plates? You know, you have to look for things that give you a clue.
 
 [01:27:56] Art Bell:  
 Sure.
@@ -843,7 +843,7 @@ It's there's several companies. PowerPlug is one of the largest ones. They're in
 Why not? Otherwise, it goes to waste. So
 
 [01:51:49] Gordon-Michael Scallion:  
-By the time you know they roll out the first units, and and they're claiming delivery in in 2000. By the time they roll that out, you know engineering is already pretty much along the way for the second evolution, which will be half the size of the unit. So fuel cells and and that technology being transferred to to cars. As long as gasoline and as long as oil is cheap, as long as it's cheap, and here in the states, you know it's really cheap. You go to Europe, it's a whole different ballgame. Who
+By the time you know they roll out the first units, and and they're claiming delivery in in 2000. By the time they roll that out, you know engineering is already pretty much along the way for the second evolution, which will be half the size of the unit. So fuel cells and and that technology being transferred to cars. As long as gasoline and as long as oil is cheap, as long as it's cheap, and here in the states, you know it's really cheap. You go to Europe, it's a whole different ballgame. Who
 
 [01:52:27] Art Bell:  
 All say?
@@ -975,7 +975,7 @@ I heard that the A.R.E. had proposed it. I didn't know that it had.
 The FCC just came out with a rulemaking.
 
 [02:02:57] Gordon-Michael Scallion:  
-I know had gone down and I had an advanced class, and I had I had taken the code at back in the days when you could go down to to an FCC station and take it.
+I know had gone down and I had an advanced class, and I had I had taken the code at back in the days when you could go down to an FCC station and take it.
 
 [02:03:10] Art Bell:  
 Same here.
@@ -1014,7 +1014,7 @@ It is true. And last year when I was on, all the stores, the Barnes and Nobles, 
 Want to give out that number?
 
 [02:09:47] Gordon-Michael Scallion:  
-Sure. This is a Monday through Friday, nine to five Eastern. The office will be closed until Monday, and it's six zero three three six three four one six four. And the the royalties from this book goes to to charities. My prime one is American Red Cross.
+Sure. This is a Monday through Friday, nine to five Eastern. The office will be closed until Monday, and it's six zero three three six three four one six four. And the the royalties from this book goes to charities. My prime one is American Red Cross.
 
 [02:10:09] Art Bell:  
 The American Red Cross. Notes from the Cosmos. Area code six zero three three six three four one six four. Or in in bookstores, no doubt across America. All right, to the phones we go. First time caller line, you're on the air with Gordon Michael Scallion. Happy New Year.
@@ -1100,10 +1100,10 @@ I don't think we will go backwards. I think it's a natural process. One of the t
 Yes.
 
 [02:17:01] Gordon-Michael Scallion:  
-And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they they have an understanding. There's a a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this spiritual matrix. And what it does is it it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back ten years, you know, or twenty years, I can just see we're like this freight train that's pulled out of the Clown, Saturday Night Deloitte, RNT. It's in the middle part of the country station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can we can go through denial, we can go through anger, you know. Eventually, depending on our path, we we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for a thousand years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and and you do the seven minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for twenty one consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
+And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they they have an understanding. There's a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this spiritual matrix. And what it does is it it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back ten years, you know, or twenty years, I can just see we're like this freight train that's pulled out of the Clown, Saturday Night Deloitte, RNT. It's in the middle part of the country station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can we can go through denial, we can go through anger, you know. Eventually, depending on our path, we we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for a thousand years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and and you do the seven minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for twenty one consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
 
 [02:20:34] Caller 2 (Karen):  
-Well, I understand what you mean by trust because I do trust that a grand creator does not make mistakes. So everything must be in place, and and so I feel like if we can really draw on that, then we will be following the right lead.
+Well, I understand what you mean by trust because I do trust that a grand creator does not make mistakes. So everything must be in place, and so I feel like if we can really draw on that, then we will be following the right lead.
 
 [02:20:49] Art Bell:  
 Well, the grand creator may not, but we do. We're capable of mistakes, and so that was good instruction. East of the Rockies, you're on the air with Gordon Michael Scallion. Hello.
@@ -1160,7 +1160,7 @@ One of the very in 1979, one of the first series of visions I got was from space
 So there's speaking of sacred spaces, that's the reason why I called you. My name is John, by the way. There is an an enigmatic pile in in Queenstown called Black Mountain. It's a pile of boulders, a thousand feet high and several miles long, which has strange significance to the aborigines there. There's no way to account for a half billion ton pile of boulders, and I just wanted to know if you had heard anything about that, or if that affected you perhaps the same way as the Great Pyramid of Giza might
 
 [02:23:31] Gordon-Michael Scallion:  
-Have. Ah, Ears Rock did. Ears Rock, the Red Rock, had a great effect on me. The pile that you're speaking of, I did have a whole series of visions about that part of the world, and and what I saw was this great deluge that took and took and moved huge boulders and stones and just packed it into canyons and then and then and if it was like open plains, it would just dump it wherever the water would end. And I'm quite certain that what you're talking about is that area.
+Have. Ah, Ears Rock did. Ears Rock, the Red Rock, had a great effect on me. The pile that you're speaking of, I did have a whole series of visions about that part of the world, and what I saw was this great deluge that took and took and moved huge boulders and stones and just packed it into canyons and then and then and if it was like open plains, it would just dump it wherever the water would end. And I'm quite certain that what you're talking about is that area.
 
 [02:24:10] Caller 3 (John):  
 Because, well, given its proximity to the coast of Australia, it's only about 50 miles from the coast. So that that might jive with the Oceania, the Lemuria extinction phenomenon, perhaps.
@@ -1616,7 +1616,7 @@ It really was one. And everybody's saying, " Oh, we're making such a big deal of
 You're right.
 
 [03:01:13] Richard C. Hoagland:  
-And that other thought today was we're all diverse, we're all different, but we're really all fundamentally the same. I mean, it was it was extraordinary, absolutely extraordinary to to watch this. And tomorrow morning, for those who missed it, apparently Sam Donaldson on ABC from eight to eleven Eastern Time is going to have 3 hours of the highlights, the best of the best of the transition today.
+And that other thought today was we're all diverse, we're all different, but we're really all fundamentally the same. I mean, it was it was extraordinary, absolutely extraordinary to watch this. And tomorrow morning, for those who missed it, apparently Sam Donaldson on ABC from eight to eleven Eastern Time is going to have 3 hours of the highlights, the best of the best of the transition today.
 
 [03:01:38] Art Bell:  
 Did you see the Eiffel Tower?
@@ -1673,7 +1673,7 @@ And they had planned this thing. It was, I think, was aluminum superstructure, a
 Well, Gordon Michael Scallion. Gordon Michael Scallion spent a good part of three hours telling us about what's below, and and there is a lot below, and it's about to be discovered, and or already has been.
 
 [03:05:08] Richard C. Hoagland:  
-Well, you know, it's so extraordinary, and of course, I did listen, and amongst, you know, doing a bunch of other stuff here tonight to to Gordon. The the station we normally get that comes from Tennessee, TRN through satellite
+Well, you know, it's so extraordinary, and of course, I did listen, and amongst, you know, doing a bunch of other stuff here tonight to Gordon. The station we normally get that comes from Tennessee, TRN through satellite
 
 [03:05:19] Art Bell:  
 Oh, yes.
@@ -4605,7 +4605,7 @@ I just thought I'd tell you he he did really terribly. He
 He did.
 
 [04:48:00] Caller 39:  
-He he was the worst singer ever.
+He was the worst singer ever.
 
 [04:48:02] Art Bell:  
 Why?
@@ -5829,7 +5829,7 @@ Oh yes.
 As as to you living in the desert, she assumed that you had like dunebuggies and stuff.
 
 [05:52:46] Caller 50:  
-She laughed. She she quite frankly laughed a lot about the fact that you were going to send this Daryl guy from the TV station home. That's what she was telling all her friends. She says he could kick a toolbox clear across the floor, and and he was going to send this guy home.
+She laughed. She she quite frankly laughed a lot about the fact that you were going to send this Daryl guy from the TV station home. That's what she was telling all her friends. She says he could kick a toolbox clear across the floor, and he was going to send this guy home.
 
 [05:53:10] Art Bell:  
 And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, and I either catch up here, or they they send somebody to get me. So let me take care of it.

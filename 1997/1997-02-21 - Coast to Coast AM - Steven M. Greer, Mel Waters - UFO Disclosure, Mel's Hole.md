@@ -17,7 +17,7 @@ Thank you. Glad to be here.
 Good to have you. Since you're an emergency room doctor, before we get on off into other subjects, have you any experience, Doctor, with people who travel in airplanes and get sick?
 
 [00:03:52] Steven M. Greer:  
-Well, sure. I I travel about 100,000 miles a year, and so I know firsthand. And I've actually had to take care of a couple of emergencies on transatlantic flights, including a woman who had a massive stroke. But certainly, there's a high risk of spread of infectious disease that's on airplanes because of the the close proximity and the recirculation of the air, but that's another subject. But right, I think that you should get a lot of rest, perhaps and take take some extra vitamin C to help fight off the viral illnesses, and be sure you get lots of rest when you're traveling.
+Well, sure. I travel about 100,000 miles a year, and so I know firsthand. And I've actually had to take care of a couple of emergencies on transatlantic flights, including a woman who had a massive stroke. But certainly, there's a high risk of spread of infectious disease that's on airplanes because of the close proximity and the recirculation of the air, but that's another subject. But right, I think that you should get a lot of rest, perhaps and take take some extra vitamin C to help fight off the viral illnesses, and be sure you get lots of rest when you're traveling.
 
 [00:04:30] Art Bell:  
 Sounds like standard advice. All right, good. Anyway, the reason we have you here tonight, you're involved in a sort of a motivational thing, trying to get people motivated, aren't you?
@@ -71,7 +71,7 @@ Well, the people that I have met with, and that people on my team have met with,
 Well, to a degree, our government's power comes from the maintenance of secrets.
 
 [00:13:08] Steven M. Greer:  
-Well, that may be true at this juncture, but I think that being the descendant of one of the founders of the United States, people who fought in the American Revolution, and and and somewhat of a student of the Constitution, I I differ with those who say that that is, is something which has evolved, and I think Eisenhower warned us of this when he gave his speech where he he said, "Beware the military-industrial complex." But I I think that in a certain degree of secrecy, you would always expect in an advanced society and even in ancient societies. But when you have a subject like this, which is is of immense importance to the world, and which is being seen by people of the world, and yet which continues to be shrouded in the most extraordinary layers of secrecy, so much so that, and if I can share this little anecdotal story, imagine sitting across the conference table at a at a meeting which has been set up with a sitting and current member of the Senate Intelligence Committee and briefing this individual on the subject. And the person blinks and looks at you and says, "Doctor, I have no doubt that what you're saying is true, but in my many years of being on the Senate Intelligence Committee, I have never heard of this matter, and I have never been briefed about this matter." Now there's a problem here, and the man I I felt there was no prevarication, you know, in these statements. and and I'll say something else which may be equally startling to people is that, and I'll say this with some confidence. I'm quite sure that I'm the only UFO researcher in the world who has had a nearly three-hour meeting with a sitting and empowered director of central intelligence, and I have
+Well, that may be true at this juncture, but I think that being the descendant of one of the founders of the United States, people who fought in the American Revolution, and and and somewhat of a student of the Constitution, I differ with those who say that that is, is something which has evolved, and I think Eisenhower warned us of this when he gave his speech where he he said, "Beware the military-industrial complex." But I I think that in a certain degree of secrecy, you would always expect in an advanced society and even in ancient societies. But when you have a subject like this, which is is of immense importance to the world, and which is being seen by people of the world, and yet which continues to be shrouded in the most extraordinary layers of secrecy, so much so that, and if I can share this little anecdotal story, imagine sitting across the conference table at a at a meeting which has been set up with a sitting and current member of the Senate Intelligence Committee and briefing this individual on the subject. And the person blinks and looks at you and says, "Doctor, I have no doubt that what you're saying is true, but in my many years of being on the Senate Intelligence Committee, I have never heard of this matter, and I have never been briefed about this matter." Now there's a problem here, and the man I I felt there was no prevarication, you know, in these statements. and and I'll say something else which may be equally startling to people is that, and I'll say this with some confidence. I'm quite sure that I'm the only UFO researcher in the world who has had a nearly three-hour meeting with a sitting and empowered director of central intelligence, and I have
 
 [00:15:01] Art Bell:  
 On this subject?
@@ -857,7 +857,7 @@ Well, it was a toss up. So, so that one, I think he could record. But my other t
 Really?
 
 [01:48:02] Caller 6:  
-Just off the record, a portal possibly to to the world below.
+Just off the record, a portal possibly to the world below.
 
 [01:48:05] Art Bell:  
 But hey, by the way, did you hear about the Indonesian? There you go. Wow! Ding, ding, ding, ding, ding.
@@ -1819,7 +1819,7 @@ And then and then towards the end of the night, you know, I was in this a line t
 So in other words, that was your last meal.
 
 [02:20:56] Caller 18 (Lou):  
-Huh. Yeah. You that you were encouraged. See, the the world was so bleak because of everything that was going on, you know, all the the the famine and the plagues on the earth.
+Huh. Yeah. You that you were encouraged. See, the world was so bleak because of everything that was going on, you know, all the famine and the plagues on the earth.
 
 [02:21:08] Art Bell:  
 So in other words, they give you a great last meal. They put you in a lazy boy. They put some good stereo headphones on, and then

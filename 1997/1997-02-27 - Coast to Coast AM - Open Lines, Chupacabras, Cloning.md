@@ -397,7 +397,7 @@ Yeah.
 Sure, he would. Yeah. Sure, he would.
 
 [00:39:10] Caller 6 (Derek):  
-I have a feeling that we were backed into a corner. I think he he released something, and the government knows about it. They said, " Look, you have like 20 years before you can cure this. If you don't get back off now, I'll release something that you'll have two days. You know, I'm proving to you that I'm crazy enough to do this. Leave me alone now. Do you understand what I'm saying?
+I have a feeling that we were backed into a corner. I think he released something, and the government knows about it. They said, " Look, you have like 20 years before you can cure this. If you don't get back off now, I'll release something that you'll have two days. You know, I'm proving to you that I'm crazy enough to do this. Leave me alone now. Do you understand what I'm saying?
 
 [00:39:30] Art Bell:  
 Clearly.
@@ -445,7 +445,7 @@ Electronic clone of the former Art Bell.
 Yeah. You know, isn't that too much?
 
 [00:40:23] Caller 7:  
-It's pretty good. That's that's you know the evil part of the World Wide Web. Anybody can say anything they want to and blow it all out of proportion.
+It's pretty good. That's you know the evil part of the World Wide Web. Anybody can say anything they want to and blow it all out of proportion.
 
 [00:40:34] Art Bell:  
 That's right.
@@ -996,7 +996,7 @@ But what I have gathered from my audience, which is an honest audience, more I t
 Well, the people with money, they ain't gonna think about anything else.
 
 [01:22:57] Art Bell:  
-You're really exactly right, and I I appreciate your honesty. Maybe it's not right, but it's honest, and we all know that facing the decrepit, deteriorating old age, given the opportunity, of brand-spanking-new bodies, especially knowing what you know now. People are going to take that opportunity, particularly rather than die. They're just going to do it because it's the nature of humanity. So that that it really lays out a lot of very basic important questions about about cloning. But I I mean this genie folks is out of the bottle. First time caller line, you're on the air. Good morning.
+You're really exactly right, and I appreciate your honesty. Maybe it's not right, but it's honest, and we all know that facing the decrepit, deteriorating old age, given the opportunity, of brand-spanking-new bodies, especially knowing what you know now. People are going to take that opportunity, particularly rather than die. They're just going to do it because it's the nature of humanity. So that that it really lays out a lot of very basic important questions about about cloning. But I I mean this genie folks is out of the bottle. First time caller line, you're on the air. Good morning.
 
 [01:23:42] Caller 14 (Craig):  
 Yes, good morning, Art. This is Craig in Old Town, Maine.
@@ -1080,7 +1080,7 @@ As I said earlier tonight, all the officials commenting on this only talk about 
 Well, I think that's the other scary thing is they don't want to admit the troops on the ground had no defense against biological weapons. The normal NBC gear, your MOPP suit and whatnot, can't defend against that. Yep.
 
 [01:26:15] Art Bell:  
-Know, and I I think it was used. That's just my opinion, and I I went through this earlier. I mean, we all know what Saddam is like. He'll have relatives shot in the head.
+Know, and I think it was used. That's just my opinion, and I went through this earlier. I mean, we all know what Saddam is like. He'll have relatives shot in the head.
 
 [01:26:25] Caller 14 (Craig):  
 Well, this is a guy who basically got the power because he was nothing more than what we'd consider a mafia hitman,
@@ -1196,7 +1196,7 @@ Well, it can't be.
 I mean, are you are you what? The average person would look at you and go, "Ugly."
 
 [01:29:26] Caller 15:  
-No, actually, I'm extremely handsome, blond hair, blue eyes, but I I really don't think I am.
+No, actually, I'm extremely handsome, blond hair, blue eyes, but I really don't think I am.
 
 [01:29:35] Art Bell:  
 You don't think you are?
@@ -1699,7 +1699,7 @@ Art Bell.
 Yes.
 
 [01:49:48] Caller 35:  
-If I were a dictator, if I were a dictator, what I would do is I would look into, I would, I would, I would analyze all of the races, and I would check into the ones that, that, to, to distinguish which one had godlike qualities, and those that distributed ungodlike qualities. I would first of all put them in check because there seem to be a group of people on the face of earth that distributes no compassion toward others. They're selfish. They want to rule at any, at any cost.
+If I were a dictator, if I were a dictator, what I would do is I would look into, I would, I would, I would analyze all of the races, and I would check into the ones that, that, to distinguish which one had godlike qualities, and those that distributed ungodlike qualities. I would first of all put them in check because there seem to be a group of people on the face of earth that distributes no compassion toward others. They're selfish. They want to rule at any, at any cost.
 
 [01:50:13] Art Bell:  
 Well, let us define, Put them in check. What do you mean, put them in check? An entire race.
@@ -2801,13 +2801,13 @@ I'm curious. What kind of videotape is this?
 VHS.
 
 [02:33:36] Caller 64 (JJ):  
-I I mean no, I mean like, is it a videotape of the corpse?
+I mean no, I mean like, is it a videotape of the corpse?
 
 [02:33:40] Art Bell:  
 Yep.
 
 [02:33:41] Caller 64 (JJ):  
-Okay, that's that explains a little bit. What I did today is I I got up and I assumed that they would take it to the University of Texas for study, and I immediately began combing, beginning at the biology lab, and began asking questions,
+Okay, that's that explains a little bit. What I did today is I got up and I assumed that they would take it to the University of Texas for study, and I immediately began combing, beginning at the biology lab, and began asking questions,
 
 [02:33:59] Art Bell:  
 Right,
@@ -2837,7 +2837,7 @@ Now I realize that, and I got snubbed at the door. I'll have to know.
 Oh, you you did?
 
 [02:34:56] Caller 64 (JJ):  
-Yeah. So I and I I did a little bit of asking around, like students and all that stuff coming in and out of the building, just asking.
+Yeah. So I and I did a little bit of asking around, like students and all that stuff coming in and out of the building, just asking.
 
 [02:35:05] Art Bell:  
 Can you can you hold during our break?
@@ -3209,10 +3209,10 @@ Oh, the first part of it was great.
 They really rushed into it, and I thought, "Where are they going? Where are they? They're making this happen too fast."
 
 [02:50:04] Art Bell:  
-I thought the same thing, and the second half was such a crushing disappointment. I I got to where I hated that kid, that stupid little kid. His grandfather falls into the pit, right? And so what does he do? He heads straight to Ground Zero, so that by the very end of the movie, he's hanging by his little hands, ready to fall into the very center of Ground Zero and burn to a crisp. And if I'd been there, I swear I'd have stepped on his hands.
+I thought the same thing, and the second half was such a crushing disappointment. I got to where I hated that kid, that stupid little kid. His grandfather falls into the pit, right? And so what does he do? He heads straight to Ground Zero, so that by the very end of the movie, he's hanging by his little hands, ready to fall into the very center of Ground Zero and burn to a crisp. And if I'd been there, I swear I'd have stepped on his hands.
 
 [02:50:33] Caller 69:  
-Well, what I was disappointed with is that I I thought they had an opportunity, rather than making a soap opera out of it, to make it into a ah I like a somewhat of a nuclear devastation film. I've seen the movies called Threads. Have you ever seen that?
+Well, what I was disappointed with is that I thought they had an opportunity, rather than making a soap opera out of it, to make it into a ah I like a somewhat of a nuclear devastation film. I've seen the movies called Threads. Have you ever seen that?
 
 [02:50:53] Art Bell:  
 Oh, that look, you can't sit down and watch that very frequently, or you
@@ -3974,7 +3974,7 @@ Irrelevant.
 Absolutely.
 
 [03:16:47] Caller 83:  
-Well, okay. The the very last thing earlier when you were talking about the religious aspect of souls, and you know the guy was talking about the the lamb or the
+Well, okay. The very last thing earlier when you were talking about the religious aspect of souls, and you know the guy was talking about the the lamb or the
 
 [03:17:03] Art Bell:  
 Cloning,
@@ -3986,7 +3986,7 @@ Right? Regarding that, you're talking about who hands out souls, if or or I shou
 You're beginning to drift on me, sir.
 
 [03:17:24] Caller 83:  
-Yeah, I am. I I was completely caught off guard.
+Yeah, I am. I was completely caught off guard.
 
 [03:17:27] Art Bell:  
 All right, well I've got to run. Thank you, and I'll leave your name at the front desk. Will you somehow picture him at the controls of a seven forty-seven?

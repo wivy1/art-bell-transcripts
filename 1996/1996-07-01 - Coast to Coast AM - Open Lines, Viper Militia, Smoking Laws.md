@@ -109,7 +109,7 @@ Yeah. Like I said last time I called you, Bill Clinton is getting is getting har
 [00:28:58] Art Bell:  
 Well, they have sounded a little that way over the last a couple of years.
 
-Well, you know, and and I I went through the litany of things, and I understand the Republicans desperately dislike Bill Clinton, but there's been an error made here, and that is again that in doing so much all the time, this constant pounding, when something really serious does come along, people just don't grasp it.
+Well, you know, and and I went through the litany of things, and I understand the Republicans desperately dislike Bill Clinton, but there's been an error made here, and that is again that in doing so much all the time, this constant pounding, when something really serious does come along, people just don't grasp it.
 
 [00:29:27] Caller 2 (American Observer):  
 Exactly, exactly. I remember when Bill Clinton was before he even got nominated, he was heard to be a favorite of the of the Democratic Party. There were people at my job at the time, hardcore Republicans here in Texas, who were already digging up the dirt, bringing out the political jokes. I mean, it was it was like it was highly organized. They were already berating the man.
@@ -157,7 +157,7 @@ Yes,
 But he doesn't speak that way all the time. I don't understand it, and I think it's his political consultant.
 
 [00:31:02] Art Bell:  
-It may be. I I appreciate your call, sir. And it it may be. He's going to have to get that kind of exposure, and I would be more than happy to provide it. I do that kind of interview, as you know. And I'm of the belief when you interview somebody, you don't. If you're going to come at them like a like a cement mixer in the night and run them over, you're not going to find out what they're all about. The only way you do that is to sort of meet them at the level they wish to be met, and try to find out about them. Then you get a good interview. At least that's my that's the way I like to do it. And so I think I'd be a good one to interview Bob Dole, and find out about the man, and about the core beliefs. With Ronald Reagan, that was always very obvious. And whether you liked or disliked Ronald Reagan, you knew what he believed, and you knew why he believed it. And so when he was going to make a decision, you could almost know exactly what it would be because you knew what he believed. And we need to find out what it is that Bob Dole believes, and that could be done in not a short interview, but an extended opportunity to just sit down and, in effect, talk with the American people. Does that make sense to you? It does to me. That is exactly what I told his headquarters. I faxed them things about the network and how many affiliates and how I felt about interviewing Bob Dole. And we'll see. We'll see. First-time caller line, you're on the air. Hello.
+It may be. I appreciate your call, sir. And it it may be. He's going to have to get that kind of exposure, and I would be more than happy to provide it. I do that kind of interview, as you know. And I'm of the belief when you interview somebody, you don't. If you're going to come at them like a like a cement mixer in the night and run them over, you're not going to find out what they're all about. The only way you do that is to sort of meet them at the level they wish to be met, and try to find out about them. Then you get a good interview. At least that's my that's the way I like to do it. And so I think I'd be a good one to interview Bob Dole, and find out about the man, and about the core beliefs. With Ronald Reagan, that was always very obvious. And whether you liked or disliked Ronald Reagan, you knew what he believed, and you knew why he believed it. And so when he was going to make a decision, you could almost know exactly what it would be because you knew what he believed. And we need to find out what it is that Bob Dole believes, and that could be done in not a short interview, but an extended opportunity to just sit down and, in effect, talk with the American people. Does that make sense to you? It does to me. That is exactly what I told his headquarters. I faxed them things about the network and how many affiliates and how I felt about interviewing Bob Dole. And we'll see. We'll see. First-time caller line, you're on the air. Hello.
 
 [00:32:48] Caller 3:  
 Hello.
@@ -199,7 +199,7 @@ No, I'm not avoiding it. I I think that I I think
 You're dealing with it tonight, whereas last week you didn't.
 
 [00:33:23] Art Bell:  
-Oh yes, I did. Well, last week I was in the middle of trying to figure out why the American people felt that the Clinton administration had done this thing were wrong, and yet still supported Bob or Bill Clinton by 17 percentage points. That has dropped to to 15, but it's still incredible.
+Oh yes, I did. Well, last week I was in the middle of trying to figure out why the American people felt that the Clinton administration had done this thing were wrong, and yet still supported Bob or Bill Clinton by 17 percentage points. That has dropped to 15, but it's still incredible.
 
 [00:33:43] Caller 3:  
 Well, it is incredible, but at the same time, you have to think about the Republican Party record. I mean, you have to think about the prosecutor of Whitewater is Al D'Amato, who, you know, is not the cleanest politician around.
@@ -638,10 +638,10 @@ Yeah, I kind of agree with you there too. But you know what? I, if I may be allo
 Right?
 
 [00:58:30] Caller 10 (Steve):  
-You know, so it's not just. I think the Clinton situation, although I I believe 100 that is a contributing factor. And really, you know, if I hate to say it, but the Republicans seem to have become a bunch of crybabies and poor sports over all this. I just really wish they'd get on with politics. You know.
+You know, so it's not just. I think the Clinton situation, although I believe 100 that is a contributing factor. And really, you know, if I hate to say it, but the Republicans seem to have become a bunch of crybabies and poor sports over all this. I just really wish they'd get on with politics. You know.
 
 [00:58:48] Art Bell:  
-All right, sir, I I agree with you. Crybabies. That's the same thing as saying crying wolf. Same thing. To some degree, there is validity to that charge. You just can't keep making allegations. I mean, there have been videotapes out there saying the president's dealing drugs, president is a murderer, these sorts of things. And I'll tell you something. I'm beginning to come to the point of view that these things are actually helping Nixon. They are Nixon, Clinton. There, there, there are so many of them, and they are so outrageous that when something really serious does come along, the American people just don't even pay attention. Files, FBI files, and White House.
+All right, sir, I agree with you. Crybabies. That's the same thing as saying crying wolf. Same thing. To some degree, there is validity to that charge. You just can't keep making allegations. I mean, there have been videotapes out there saying the president's dealing drugs, president is a murderer, these sorts of things. And I'll tell you something. I'm beginning to come to the point of view that these things are actually helping Nixon. They are Nixon, Clinton. There, there, there are so many of them, and they are so outrageous that when something really serious does come along, the American people just don't even pay attention. Files, FBI files, and White House.
 
 [00:59:32] Unknown Speaker 1:  
 Yeah,
@@ -1107,7 +1107,7 @@ Sooner we figure it out and we say, okay.
 We're eventually going to go to a war with Iran.
 
 [01:22:00] Caller 17:  
-That's correct, and we're looking at it very soon, considering that they're looking for missing nuclear weapons that may have shown up in Iran. But to to get to the the Saudis and their execution recently of the guys that took out the complex and tried to take out the complex in Riyadh, the FBI actually helped find those individuals and did get to talk to them before they were executed.
+That's correct, and we're looking at it very soon, considering that they're looking for missing nuclear weapons that may have shown up in Iran. But to get to the the Saudis and their execution recently of the guys that took out the complex and tried to take out the complex in Riyadh, the FBI actually helped find those individuals and did get to talk to them before they were executed.
 
 [01:22:25] Art Bell:  
 It's not my understanding.
@@ -1184,7 +1184,7 @@ He wouldn't give it to you. Mm. You think you can pry it from his shotgun-vibrat
 Well, I could ask him to make a copy, and if I do, I'll probably send it to you.
 
 [01:25:05] Art Bell:  
-If you'll send it to me, I I will scan it, get it up there for computer people, and put it in my newsletter. How about that?
+If you'll send it to me, I will scan it, get it up there for computer people, and put it in my newsletter. How about that?
 
 [01:25:13] Caller 18 (Dan):  
 Well, I'll ask him about that, and you know, just
@@ -2276,7 +2276,7 @@ No, I don't think that's accurate at all. From what I've heard, the only two pla
 I'll tell you what. I'm going to open the line for people in Mesa. We'll go right to the heart of the problem and find out how.
 
 [02:17:59] Caller 38:  
-Well, I hope you hear from a lot more people in Mesa. All right, no. Even though it's predominantly, it may not be predominantly Mormon any anymore because it has such a huge growth. Nevertheless, the predominant politics and who runs the town are the Mormons. It has to do with their Puritan values, and I I really appreciate the Mormons. I think they have a lot of fine values and everything. So do I. So I'm not criticizing them for that purpose, but I do believe that that has an influence.
+Well, I hope you hear from a lot more people in Mesa. All right, no. Even though it's predominantly, it may not be predominantly Mormon any anymore because it has such a huge growth. Nevertheless, the predominant politics and who runs the town are the Mormons. It has to do with their Puritan values, and I really appreciate the Mormons. I think they have a lot of fine values and everything. So do I. So I'm not criticizing them for that purpose, but I do believe that that has an influence.
 
 [02:18:33] Art Bell:  
 All right, thank you. Well, maybe it does. Who knows? We'll be right back.
@@ -2653,7 +2653,7 @@ It sure is. The way I understand it, from reading the paper and from listening t
 Oh my god! Oh my. How are people in Mesa taking it?
 
 [02:28:00] Caller 46:  
-Well, I guess the non-smokers, for most part, the non-smokers are just kind of figures that everybody else is just blowing smoke, I suppose. A lot of the smokers are really ticked off about it. I I used to smoke. I don't smoke anymore, and I really think it's none of their business. You know, if somebody wants to walk down the sidewalk,
+Well, I guess the non-smokers, for most part, the non-smokers are just kind of figures that everybody else is just blowing smoke, I suppose. A lot of the smokers are really ticked off about it. I used to smoke. I don't smoke anymore, and I really think it's none of their business. You know, if somebody wants to walk down the sidewalk,
 
 [02:28:18] Art Bell:  
 What are they going to do? I mean, if they catch somebody smoking on the sidewalk, what are they going to do to them?
@@ -2697,7 +2697,7 @@ That's right. They can't even. The bartenders are all told not to serve intoxica
 I wonder how they make that judgment.
 
 [02:29:41] Caller 47 (Clint):  
-I I don't know. I wonder how they can enforce it. You know, where are you supposed to go to drink now? Either your home, or you can't be on the street because that's public drunkenness.
+I don't know. I wonder how they can enforce it. You know, where are you supposed to go to drink now? Either your home, or you can't be on the street because that's public drunkenness.
 
 [02:29:49] Art Bell:  
 Well, maybe the bars will have to have a little breathalyzer machine right there by the door.
@@ -3028,7 +3028,7 @@ Maybe that
 That they have to pick on a little thing. I'm sorry, but if if you're gonna do that, you might as well outlaw BMS writing.
 
 [02:43:26] Art Bell:  
-No, I I agree with you, sir. Thank you very much for the call. I mean, I picture people hiding behind dipsy dumpsters. You probably see big bush with smoke slowly rising out of it. It's going to be rough in Mesa. Rough, I'm telling you.
+No, I agree with you, sir. Thank you very much for the call. I mean, I picture people hiding behind dipsy dumpsters. You probably see big bush with smoke slowly rising out of it. It's going to be rough in Mesa. Rough, I'm telling you.
 
 West of the Rockies, you're on the air. Hello.
 

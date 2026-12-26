@@ -565,7 +565,7 @@ Actually, I kind of ignored them.
 Ignored them.
 
 [00:45:35] Alan Hale:  
-Yeah, because I I knew that this object was a star, and that was the whole thing started because that was you know the object was a star, and people were starting to see various things in various images. So I was actually out of town during most of this.
+Yeah, because I knew that this object was a star, and that was the whole thing started because that was you know the object was a star, and people were starting to see various things in various images. So I was actually out of town during most of this.
 
 [00:45:47] Art Bell:  
 Ah.
@@ -724,7 +724,7 @@ So in other words, it's likely this is a regular occurrence, nothing specific to
 Right, and I, I although I don't believe anyone's detected X-rays in Hale-Bopp yet, I don't think anyone's looked for it yet. I know there are proposals out there and plans to look for X-rays from Hale-Bopp when it gets a little bit closer.
 
 [00:54:30] Art Bell:  
-All right, this may be out on a limb time here, but I'll ask you about it. Uh huh. There are a lot of people who have theories about an energy that is in space, here, all around us. They call it zero point energy, and that an object traveling through space, a mass traveling through space, would interact with this energy, and could that be one explanation for a source of energy to to produce the emission of X rays?
+All right, this may be out on a limb time here, but I'll ask you about it. Uh huh. There are a lot of people who have theories about an energy that is in space, here, all around us. They call it zero point energy, and that an object traveling through space, a mass traveling through space, would interact with this energy, and could that be one explanation for a source of energy to produce the emission of X rays?
 
 [00:55:00] Alan Hale:  
 Well, I'm not really sure I can comment on that because I'm not really familiar with the idea. I kind of tend to discount it. Would not the Earth do the same thing?
@@ -838,7 +838,7 @@ Oh, really?
 That's something. Once you identify an object and you calculate its orbit, you can compute its orbit for an indefinite period of time to the future.
 
 [01:05:14] Art Bell:  
-All right. I've never been shot with a bullet, but I am told that when you are, you you never hear the the rifle shot from the bullet that hits you, and and and the asteroids might be a little bit like that ones that are headed directly for you. Are they harder to see?
+All right. I've never been shot with a bullet, but I am told that when you are, you you never hear the rifle shot from the bullet that hits you, and and and the asteroids might be a little bit like that ones that are headed directly for you. Are they harder to see?
 
 [01:05:29] Alan Hale:  
 If the if something is coming directly towards you, yes, it would be pretty difficult to see, simply because the way we detect asteroids is we detect their motion against the background stars. If there's something coming directly at you, it's kind of hard to see that.
@@ -922,7 +922,7 @@ Well, let's try the question the other way around, though. It does the orbit of 
 Yeah yeah I mean Hale-Bopp's orbit was changed somewhat when it came by Jupiter a year ago so yes the planets do gravity does affect the comets
 
 [01:09:17] Art Bell:  
-Is there a chance that the the orbit of a comet Hale-Bopp or some other large comet could be perturbed in an annoying way from our point of view
+Is there a chance that the orbit of a comet Hale-Bopp or some other large comet could be perturbed in an annoying way from our point of view
 
 [01:09:27] Alan Hale:  
 By one of the large planets yes and it's certainly possible I mean look what happened with Shoemaker-Levy 9 and Jupiter
@@ -991,7 +991,7 @@ It's somewhere in that ballpark, I believe.
 Mm-hmm. All right. So your forecast for this comet, and this surprised me when we talked the other day. I had thought that around April 1st at the latest it would be at its brightest, but that is not necessarily so. And the truth is, you said it could continue to brighten through April. Is that right?
 
 [01:13:58] Alan Hale:  
-Through part of April. My feeling is is well, its brightest will probably be right at the near the very beginning of April. It may start to fade slowly, although with who knows? again, these comets do weird things from time to time. But the tail development will will probably be better towards the middle of April. I mean, that's I'm kind of assuming here that comet's going to behave like a typical comet and, of course, get dangerous after a while. But but the comet should be a brilliant object at least through the end of April, at least, and will actually still be bright, although fading by May and June still. But
+Through part of April. My feeling is is well, its brightest will probably be right at the near the very beginning of April. It may start to fade slowly, although with who knows? again, these comets do weird things from time to time. But the tail development will will probably be better towards the middle of April. I mean, that's I'm kind of assuming here that comet's going to behave like a typical comet and, of course, get dangerous after a while. But the comet should be a brilliant object at least through the end of April, at least, and will actually still be bright, although fading by May and June still. But
 
 [01:14:39] Art Bell:  
 All right, we will not pass, or will we, through the orbit of Hale-Bopp?
@@ -1282,7 +1282,7 @@ He's a incredibly nice guy. He's very nice. I had not heard of Tom. I don't know
 Huh.
 
 [01:32:09] Alan Hale:  
-Tom is an amateur astronomer who works and lives around Phoenix and was out with a few of his friends when he found the same little fuzzy object that I did at around the same time, and we've gotten to know each other. We've met met on a few occasions. We've done a few joint appearances, and he has done a few speaking engagements on his own. He's a a quieter guy than I am. I he knows how to keep his mouth shut, whereas I don't. And but he's actually an incredibly nice guy, and is helping with this world pedestal that we're kind of being both kind of being put on for a while.
+Tom is an amateur astronomer who works and lives around Phoenix and was out with a few of his friends when he found the same little fuzzy object that I did at around the same time, and we've gotten to know each other. We've met met on a few occasions. We've done a few joint appearances, and he has done a few speaking engagements on his own. He's a quieter guy than I am. I he knows how to keep his mouth shut, whereas I don't. And but he's actually an incredibly nice guy, and is helping with this world pedestal that we're kind of being both kind of being put on for a while.
 
 [01:32:46] Art Bell:  
 It really is going to be a kind of an interesting couple of months for you now, because I think even though the media at a gigantic level has not yet grasped this, they're about to.
@@ -1312,13 +1312,13 @@ Okay. It's of course I had to capitalize on this thing like anyone should, and
 Nothing wrong with that.
 
 [01:33:32] Alan Hale:  
-Yeah. The title was very deliberate. I I wanted this to be a comet for everyone to enjoy, and it's I it's written in layman's language. Before this ever got to the publisher, I ran this the manuscript by my next door neighbor, by my mother, so they could say I don't understand that. I rewrite that. So I I did, and it went through all that, and then then it finally went to the publishers. And there's basically five sections. The first one is about comets in general. What do we know about comets? What have we learned about them for the past few centuries? Second section is how was Hale-Bopp discovered, and what were the early signs that this was an unusual object, and so on. The second the next section is where do I look? How do I look? When do I look? And so on.
+Yeah. The title was very deliberate. I wanted this to be a comet for everyone to enjoy, and it's I it's written in layman's language. Before this ever got to the publisher, I ran this the manuscript by my next door neighbor, by my mother, so they could say I don't understand that. I rewrite that. So I I did, and it went through all that, and then then it finally went to the publishers. And there's basically five sections. The first one is about comets in general. What do we know about comets? What have we learned about them for the past few centuries? Second section is how was Hale-Bopp discovered, and what were the early signs that this was an unusual object, and so on. The second the next section is where do I look? How do I look? When do I look? And so on.
 
 [01:34:22] Art Bell:  
 Sure.
 
 [01:34:23] Alan Hale:  
-So that's the thing that most people probably be interested in. I have a brief afterward that where I talk about my own personal view of this thing, what this has meant to me, what I'd like to do with this. Again, that's a very personal thing. And then I've got a few appendices, various other sources of information, a timeline. I had to use a few technical terms throughout the course of the book, although I I tried to use those as little as I could. I do have a glossary which explains anything out of the ordinary, and an appendix about some of the work I'm doing at the Southwest Institute for Space Research, or at least what I'd like to do.
+So that's the thing that most people probably be interested in. I have a brief afterward that where I talk about my own personal view of this thing, what this has meant to me, what I'd like to do with this. Again, that's a very personal thing. And then I've got a few appendices, various other sources of information, a timeline. I had to use a few technical terms throughout the course of the book, although I tried to use those as little as I could. I do have a glossary which explains anything out of the ordinary, and an appendix about some of the work I'm doing at the Southwest Institute for Space Research, or at least what I'd like to do.
 
 [01:34:57] Art Bell:  
 All right. Where is your book available? How do they get it?
@@ -2104,7 +2104,7 @@ Well, thank you very much.
 Yes, sir.
 
 [02:24:12] Caller 11:  
-Basically, it just struck me kind of funny. I I don't lend myself to any kind of false prophecies or anything like that normally, but this book just happened to pop up in my basically a collection that I inherited, and it included Cudmore's prophecy of the 20th century, written in 1899,
+Basically, it just struck me kind of funny. I don't lend myself to any kind of false prophecies or anything like that normally, but this book just happened to pop up in my basically a collection that I inherited, and it included Cudmore's prophecy of the 20th century, written in 1899,
 
 [02:24:33] Art Bell:  
 Right?
@@ -2964,7 +2964,7 @@ Well, well, we we didn't realize it at the time, you know. You know, we kind of 
 That's really cruel, sir.
 
 [02:51:20] Caller 24:  
-Yeah, yeah. I mean, well, he was only in there for about maybe fifteen minutes, but he he looked at us and turned around and walked back into the kitchen. Well, well, through the kitchen.
+Yeah, yeah. I mean, well, he was only in there for about maybe fifteen minutes, but he looked at us and turned around and walked back into the kitchen. Well, well, through the kitchen.
 
 [02:51:30] Art Bell:  
 Well, did did you did you just hear the top sixteen signs that your cat may be planning to kill you?
@@ -3192,7 +3192,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 ea
 Hale-Bopp's out there right now. Northeast sky from where I am, about twenty degrees above the horizon. there she is, tail and all, cutting across the night sky. Really, is something to see. You can see it right now. If you're here in the West, I, you know, of course, can't speak for all the time zones, and we're across many of them right now. But I would suspect in the Mountain and Western time zones. Let's see, three, four, five, six thirty. No, Eastern time zone. It's a little late now, but Central, Mountain, Western time zones. Go take a look. It is incredible.
 
 [02:59:05] Art Bell:  
-That's Maria. She's going to be out in Boulder City here soon too. All right, back to to the phone lines, open lines west of the Rockies. You're on the air. Hello.
+That's Maria. She's going to be out in Boulder City here soon too. All right, back to the phone lines, open lines west of the Rockies. You're on the air. Hello.
 
 [02:59:19] Caller 28 (Eddie):  
 Hi. How you doing? This is Eddie in Terrell, California.
@@ -3306,7 +3306,7 @@ And they would merge some of their soul or a soul with yours, hence a hybrid sou
 Yes.
 
 [03:03:33] Art Bell:  
-I got it. All right. Well, I I thank you for the call. I don't exactly know where we'd go with that, but it sounds like something that somebody who is a medium or does channeling would claim. I'm a hybrid soul. First time caller line, you're on the air. Hello.
+I got it. All right. Well, I thank you for the call. I don't exactly know where we'd go with that, but it sounds like something that somebody who is a medium or does channeling would claim. I'm a hybrid soul. First time caller line, you're on the air. Hello.
 
 [03:04:01] Caller 31 (John):  
 Hi, this is John calling from Racine, Wisconsin.
@@ -3426,7 +3426,7 @@ See, you know what?
 What's that?
 
 [03:06:48] Art Bell:  
-You're sounding just like Nick Begich, Doctor Nick Begich. I appreciate your call, sir, but see, why would you think he's giving out disinformation? Then proceed to to mimic virtually what he's saying, and I I don't discount what he's saying. I'm simply suggesting that you sound very much like him, with some good cause. Wildcard line, you're on the air. Hello.
+You're sounding just like Nick Begich, Doctor Nick Begich. I appreciate your call, sir, but see, why would you think he's giving out disinformation? Then proceed to mimic virtually what he's saying, and I I don't discount what he's saying. I'm simply suggesting that you sound very much like him, with some good cause. Wildcard line, you're on the air. Hello.
 
 [03:07:14] Caller 34 (Ed):  
 Good morning, Art. This is Ed in San Diego. Your board up.
@@ -3534,7 +3534,7 @@ Right.
 Right. I saw it this yesterday evening.
 
 [03:10:01] Art Bell:  
-All right. I I appreciate that information. He did acknowledge that though low on the horizon, you may be able to see it with a good unobstructed view to the west. Oh, when it gets to be evening, then we won't have such a hard time convincing people to go see it. But right now, now, here in the west, and I suspect mountain and Midwest, you can go outside and see hail bop. Throw on a jacket, go take a look. Northeast, You can't miss it. First time caller line. You're on the air. Hi,
+All right. I appreciate that information. He did acknowledge that though low on the horizon, you may be able to see it with a good unobstructed view to the west. Oh, when it gets to be evening, then we won't have such a hard time convincing people to go see it. But right now, now, here in the west, and I suspect mountain and Midwest, you can go outside and see hail bop. Throw on a jacket, go take a look. Northeast, You can't miss it. First time caller line. You're on the air. Hi,
 
 [03:10:33] Caller 36 (Eric):  
 Art.
@@ -3564,7 +3564,7 @@ Thank you.
 And you've got a great group of people here listening to you every night.
 
 [03:10:54] Art Bell:  
-Well, I I continually try to prove that we will do anything.
+Well, I continually try to prove that we will do anything.
 
 [03:10:58] Caller 36 (Eric):  
 Yeah. Well, you've satisfied a great number of people here, and we really enjoy your program. I'll let you go, and looking forward to talking to you a little later.
@@ -3603,7 +3603,7 @@ A friend of mine had a personal encounter with one of those down by a little tow
 So then you you kind of buy the idea that he could have had a photograph.
 
 [03:12:15] Caller 37 (Mike):  
-Yeah, there's a a lot of wilderness type area down in there, and lots of old mine shafts and other places where things like that could possibly hang out.
+Yeah, there's a lot of wilderness type area down in there, and lots of old mine shafts and other places where things like that could possibly hang out.
 
 [03:12:27] Art Bell:  
 Well, I hope he sends it along, and if he does, we'll put it up there for the world.
@@ -3666,7 +3666,7 @@ Okay, that's the CW tone. There it is.
 Did you want to hear the whole message?
 
 [03:15:07] Art Bell:  
-No, that's that'll that'll that'll definitely do. I I could copy from the HAARP.
+No, that's that'll that'll that'll definitely do. I could copy from the HAARP.
 
 [03:15:13] Caller 38 (Jim):  
 Yeah.

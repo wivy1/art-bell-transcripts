@@ -124,7 +124,7 @@ And so he put me- kept me in an end of a ward I think which was like an intensiv
 Well, you you know, in a way, you did have stress, or maybe you didn't regard it as stress, but you were giving a very, very important presentation. That is stress.
 
 [00:09:28] Gordon-Michael Scallion:  
-Well, he was. I'm sure I was. I was stressful when I first came in. When I first met him, a half hour later, an hour later, I was less stressful, and I think I was at this point probably a lot of fear and and really feeling spirit, and I can remember the thoughts were that this must be some kind. It's either a stroke that I'm having of some type, or if if it's not that, it's somehow I've just gone over the edge. You know, I must have been pressing something. I mean, I can remember the the laundry list of things that went through my mind at the time.
+Well, he was. I'm sure I was. I was stressful when I first came in. When I first met him, a half hour later, an hour later, I was less stressful, and I think I was at this point probably a lot of fear and and really feeling spirit, and I can remember the thoughts were that this must be some kind. It's either a stroke that I'm having of some type, or if if it's not that, it's somehow I've just gone over the edge. You know, I must have been pressing something. I mean, I can remember the laundry list of things that went through my mind at the time.
 
 [00:10:06] Art Bell:  
 Well, I would think if you couldn't speak, you know, if no sounds would come out, the last thing you would suspect would be mental, because it would seem absolutely physical, whether or not it was mental. It would certainly seem physical. So, you know, they did the test. They didn't find anything. I guess then what? They slammed you in the hospital for observation.
@@ -203,7 +203,7 @@ Yeah. The a few minutes passed by and I just kind of was observing it. At this s
 
 The next thing that happened is that where the mist had been created in the room, all of a sudden symbols seemed to float. It was like would be like balloons floating in the air, and on these balloons would be would be symbols, and some of these symbols were were symbols of like pyramids, and some of these were were really strange a strange language, similar to hieroglyphic, but but much different. And they were they were just floating.
 
-And then a series of shafts of light seemed to disappear beneath the the floor and go up through the ceiling. And at this time, I began to to lose it. I really began to-
+And then a series of shafts of light seemed to disappear beneath the floor and go up through the ceiling. And at this time, I began to to lose it. I really began to-
 
 [00:16:04] Art Bell:  
 I was about to say, I'd freak out at that point.
@@ -275,7 +275,7 @@ But I had this calmness, and I saw a woman's face begin to appear in the sphere,
 Sure.
 
 [00:22:33] Gordon-Michael Scallion:  
-To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in in my, my life and in the world, and that I should remember the things that she was she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
+To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in in my, my life and in the world, and that I should remember the things that she was she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
 
 [00:24:53] Art Bell:  
 11:30.
@@ -408,7 +408,7 @@ Wow.
 [00:35:41] Gordon-Michael Scallion:  
 And so I don't know how that part of it came out, but he knew. I mean, he, he knew and he did it. And they left. And, and then I saw him again about two three months later they stop by and I and I immediately noticed the difference in his in his aura at that time, and he came in, and I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
 
-And, and that started the the healing process for me, which which lasted up until 1991, and and at that time, all of the healing work that I had done from, from, from '82 to, to '91 stopped. It just stopped abruptly.
+And, and that started the healing process for me, which which lasted up until 1991, and and at that time, all of the healing work that I had done from, from, from '82 to, to '91 stopped. It just stopped abruptly.
 
 [00:36:24] Art Bell:  
 But the the word kind of got out, I guess somehow or another, underground or above ground. You might be able to tell me that, that you had this power, and people, I'm sure, began coming to you, and during that period of time, how did you handle that? What did you do?
@@ -541,7 +541,7 @@ Yes.
 [00:48:28] Gordon-Michael Scallion:  
 And if I saw that person six months later, the amazing thing to me was that the the whatever I whatever discussion we had six months before would would be instant recall, and I would look at the screens again.
 
-And and many times the screens would change. In other words, the the screen that was the most probable one, which indicated that somebody was going to, you know, be disabled, all of a sudden changed, and that one became a gray screen, and then their vitality was healthy. So I I watched the screens change, and so that told me that that there's no such thing as that everything is going to happen. That there is there is always that possibility of free will that that we can change our destiny, change our path if we choose.
+And and many times the screens would change. In other words, the screen that was the most probable one, which indicated that somebody was going to, you know, be disabled, all of a sudden changed, and that one became a gray screen, and then their vitality was healthy. So I I watched the screens change, and so that told me that that there's no such thing as that everything is going to happen. That there is there is always that possibility of free will that that we can change our destiny, change our path if we choose.
 
 [00:49:13] Art Bell:  
 Well, just as a matter of curiosity, at what percentage of the time would you say that what you consider to be the most probable reality, based on what you were seeing, changed to something else? I mean, was it more often than not, or-
@@ -821,7 +821,7 @@ And then the interesting thing is that I I was out in California before the firs
 
 The the interesting thing is that in that same vision, I saw myself out California, right after that quake. I think it had been more than a month after, learned that that's a prophetic part of my life. I usually see visions about what what I'm going to be doing, so I know that right after that happens, that I'm going to be out there.
 
-And the time period was very difficult to tell. I didn't know whether whether it was the the winter months in California or whether it was the the summer. You know, I had no no reference on time. That was the thing I've been trying to wrestle with, try to see if I can nail down a time. I do have the sequences down. I'm quite confident. I have the magnitudes and damage levels.
+And the time period was very difficult to tell. I didn't know whether whether it was the winter months in California or whether it was the the summer. You know, I had no no reference on time. That was the thing I've been trying to wrestle with, try to see if I can nail down a time. I do have the sequences down. I'm quite confident. I have the magnitudes and damage levels.
 
 [01:16:21] Art Bell:  
 There are times when you can actually see newspaper headlines, aren't there?
@@ -957,7 +957,7 @@ In three stages, as as I have been shown in these visions, yeah. And and this wh
 Not much time. Well, there would be millions and millions and millions of people dead.
 
 [01:32:12] Gordon-Michael Scallion:  
-Ah, there can be, and it can be reduced. I think- if- I think as things begin to happen, there's another magical thing going on now that I observe. At the same time that this Earth is doing doing its its changes, I'm noticing a major shift in consciousness. I'm noticing because that's all I do all the time is work with vision and and with other people who see vision, is that people are coming more intuitive every day, and and a larger number of people are listening within. They're starting to to listen, and and they're just a lot of people. I've had so many letters of people who said, you know, something told me to to move here or move there, and I didn't know why.
+Ah, there can be, and it can be reduced. I think- if- I think as things begin to happen, there's another magical thing going on now that I observe. At the same time that this Earth is doing doing its its changes, I'm noticing a major shift in consciousness. I'm noticing because that's all I do all the time is work with vision and with other people who see vision, is that people are coming more intuitive every day, and and a larger number of people are listening within. They're starting to to listen, and and they're just a lot of people. I've had so many letters of people who said, you know, something told me to to move here or move there, and I didn't know why.
 
 [01:32:54] Art Bell:  
 Yes.
@@ -1169,7 +1169,7 @@ And then as we look around in the Gulf of Mexico, what we find is that that port
 That's right.
 
 [01:50:56] Gordon-Michael Scallion:  
-So herein is where is where we have massive movements of people. A lot of these changes are going to give advance warnings because we're going to watch these things unfold. One of the things about our technological marvels today is it's like your show tonight is is being broadcast through satellite. It's traveling around the world, and and people instantly are in communication. Fax machines tell us what's going on. Video cameras show us what's going on. We watched Kobe. We watched Oklahoma. We all participate in that in some emotional and spiritual ways. And these things, I think, are going to actually aid us in many ways.
+So herein is where is where we have massive movements of people. A lot of these changes are going to give advance warnings because we're going to watch these things unfold. One of the things about our technological marvels today is it's like your show tonight is is being broadcast through satellite. It's traveling around the world, and people instantly are in communication. Fax machines tell us what's going on. Video cameras show us what's going on. We watched Kobe. We watched Oklahoma. We all participate in that in some emotional and spiritual ways. And these things, I think, are going to actually aid us in many ways.
 
 And so the variable that I see is even though these landmasses are occurring, they're still. I think it's still out for judgment how we play it out, and and a lot of people may very well be saved because of our technology today, and because more and more people are beginning to listen within. You know, I I tell people don't listen to what I say, watch and and track what I say, and then if if it makes some sense to you and it can and it can help you, then then it's a valuable thing. If not, then just put it away for another day.
 
@@ -1221,7 +1221,7 @@ Not just them, but but Japan. I see I see I see Japan creating thinking of Japan
 All right, Alaska, Alaska, which of course has experienced a tragic earthquake in its not too distant past. What will happen there?
 
 [01:55:44] Gordon-Michael Scallion:  
-Alaska stays pretty much the the same. There's a there's an inland sea that develops inside of it, so it does lose some of its land mass because of the rising water. But most of northern Canada and good portions of the central portion of the United States, but Canada, North, and including good portions of Alaska remain geophysically stable.
+Alaska stays pretty much the same. There's a there's an inland sea that develops inside of it, so it does lose some of its land mass because of the rising water. But most of northern Canada and good portions of the central portion of the United States, but Canada, North, and including good portions of Alaska remain geophysically stable.
 
 [01:56:13] Art Bell:  
 So if you were to- you were to look at what you see for the future of this country, and you wanted to move to one of the safest places, the center of what will be fairly geologically stable, something you could live through, where would you go?
@@ -1229,7 +1229,7 @@ So if you were to- you were to look at what you see for the future of this count
 [01:56:30] Gordon-Michael Scallion:  
 Well, I'm there. I could live anywhere in the world, and I've chosen this area. The reason, and there's many, there's many areas in my Future Map of the United States. If you look at the contours, and I suggest that people take about a 50- to 100-mile radius inside of that of the lines that I put, what the new coastline is, like and find places in there.
 
-The southeast portion of the United States is excellent, some of the best portions of Ohio, West Virginia, Virginia, North Carolina, and South Carolina, mostly, again away from the coastline, those are those are good areas. Good portions. So that's a dynamic area. Portions of Pennsylvania are dynamic areas. Nebraska and and Kansas are going to be very significant, as as will Iowa. You can almost- New Mexico itself is is an area that is probably going to expand, and and in many ways, it's going to become the new entertainment capital very soon. In fact, Hollywood will move there. And
+The southeast portion of the United States is excellent, some of the best portions of Ohio, West Virginia, Virginia, North Carolina, and South Carolina, mostly, again away from the coastline, those are those are good areas. Good portions. So that's a dynamic area. Portions of Pennsylvania are dynamic areas. Nebraska and and Kansas are going to be very significant, as as will Iowa. You can almost- New Mexico itself is is an area that is probably going to expand, and in many ways, it's going to become the new entertainment capital very soon. In fact, Hollywood will move there. And
 
 [01:57:37] Art Bell:  
 Gordon, you can almost close your eyes, and as you picture the fracture you talk about in the big one in the center of the United States, you can easily see why what you're saying would occur to the coasts would occur. I can picture that in my mind. Gordon, stay right where you are. Gordon-Michael Scallion is my guest. It's a rough message. If you want more, there'll be more in a moment.
@@ -1324,7 +1324,7 @@ Yes. I was wondering. I've read the the account that George Washington had his v
 Interesting question.
 
 [02:06:16] Gordon-Michael Scallion:  
-I've seen extensive visions on on the United States, as I said earlier, on the the geopolitical structure, and and I have I've never seen a vision- most of the the chaos and and the disruption that I have seen comes from within our country, and not from without our country.
+I've seen extensive visions on on the United States, as I said earlier, on the the geopolitical structure, and and I have I've never seen a vision- most of the chaos and and the disruption that I have seen comes from within our country, and not from without our country.
 
 The rest of the world is going to have problems much more severe than we are, even though the changes I'm speaking of is obviously unbelievable and and dramatic, cataclysmic. The rest of the world actually has a much harder time. So they're going to be dealing with their own their own the war that that I believe has begun in in Europe, which will then spread to the Middle East and throughout Africa. So I don't see that. I have never seen a vision where there were foreign troops in here, but I do see crisis in our own country and divisions in our country. I do see that.
 
@@ -1441,7 +1441,7 @@ You say you saw its construction. It seems impossible that human beings could ha
 [02:15:03] Gordon-Michael Scallion:  
 The the stones themselves were quarried on site. Many of them. If you would remove the pyramid from its base, what you would find is is the center of it is a passageways that descend down four hundred or five hundred feet deep. So underneath the pyramid, there's all kinds of cutting that was done, not only there but in and around the plateau. So a lot of the limestone came right from that side.
 
-I was watching them cut holes, and they and they used a a form of a laser. Is the only way I could describe it because it was a loud humming sound and a very sharp a light that would occur at the stone, but between the instrument and the stone, I didn't observe any light. But when it hit the stone, it was a light. So they actually cut these stones from from using a laser technology.
+I was watching them cut holes, and they and they used a form of a laser. Is the only way I could describe it because it was a loud humming sound and a very sharp a light that would occur at the stone, but between the instrument and the stone, I didn't observe any light. But when it hit the stone, it was a light. So they actually cut these stones from from using a laser technology.
 
 [02:16:00] Art Bell:  
 But that implies a technological civilization that did not exist, and that implies that there have been previous civilizations on this very Earth, really, that have come and gone. Yes? No?
@@ -1476,7 +1476,7 @@ I don't know. The only thing I saw in the vision is that I was on the other side
 Okay.
 
 [02:18:59] Gordon-Michael Scallion:  
-In in what it did, however, is it immediately started, and and other things have happened, like major quakes have been forecasted, and so the the plants across the country begin to shut down like dominoes, literally shut down.
+In in what it did, however, is it immediately started, and and other things have happened, like major quakes have been forecasted, and so the plants across the country begin to shut down like dominoes, literally shut down.
 
 Most of the plants are old and are are in trouble right now, anyways. But this kind of does it, and there's an amazing breakthrough in technology that I believe is already been is already been developed, and I think it's being used, but I think it will service for general use, and that's the way to take our nuclear stockpile, and it neutralizes it. It's an incredible technology, and I've seen a vision of that. So the nuclear waste gets gets cleaned up very very quickly as a result of this plant that they built to do that, and they've they built several of them.
 
@@ -1564,7 +1564,7 @@ Yeah, I was wondering if you foresee this quake being. Could you correlate the d
 [02:27:38] Gordon-Michael Scallion:  
 Yeah, we'll see many of the similar things. The thing, of course, is difference is is that the the industrialization and the population base is so different than it was back then. What is what I see causing this quake is different.
 
-I see a a buckling in the middle of the country. Anytime we see activity in the Indian Ocean region, we can expect that we'll see activity, significant activity in Indian Ocean. We'll see significant activity in the in the the middle to the western part of the United States. There's a cycle there that I've seen in my vision, and we will see we'll actually see some water supplies totally just disappear.
+I see a buckling in the middle of the country. Anytime we see activity in the Indian Ocean region, we can expect that we'll see activity, significant activity in Indian Ocean. We'll see significant activity in the in the the middle to the western part of the United States. There's a cycle there that I've seen in my vision, and we will see we'll actually see some water supplies totally just disappear.
 
 I've seen in that vision they just dry away, and I've actually seen land masses in some areas being shifted up where elevations will shift several hundreds of feet in some areas, some hills will actually come down, others will come up. So this is a this is a major land bulge or displacement. It rises. It's like boiling water when you see a bubble come up. It rises up out of the ground and then it just collapses back down on itself.
 

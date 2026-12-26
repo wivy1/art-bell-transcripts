@@ -508,7 +508,7 @@ Yeah.
 And positioning himself to go that route accordingly, yes, sir.
 
 [00:58:25] Caller 8 (Dennis):  
-Yeah. Did you hear the that former juror Michael Knox? He he was on Tom Snyder the other night, and he said that he thinks this jury is going to reach a verdict. He said he thinks the prosecution did a good job.
+Yeah. Did you hear the that former juror Michael Knox? He was on Tom Snyder the other night, and he said that he thinks this jury is going to reach a verdict. He said he thinks the prosecution did a good job.
 
 [00:58:39] Art Bell:  
 Well,
@@ -577,7 +577,7 @@ All right.
 Okay. In the last year, you've had one guest on who never, ever, I mean, had anything personally to sell, and that was John Lear. And I'm wondering what his whole take is on this photo from England from Mister Santilli.
 
 [01:07:01] Art Bell:  
-Ah, you know, you know what, sir? You know what? I have not yet talked to John about that, but I really ought to. I don't know that John's even seen the photographs. I could certainly see to it that he he will see them. I have them, and I can send them by computer to John. So that's a very good idea.
+Ah, you know, you know what, sir? You know what? I have not yet talked to John about that, but I really ought to. I don't know that John's even seen the photographs. I could certainly see to it that he will see them. I have them, and I can send them by computer to John. So that's a very good idea.
 
 [01:07:19] Caller 9 (Robert):  
 Okay, and one more thing.
@@ -676,7 +676,7 @@ Yes, sir.
 And they looked really sharp. I wanted to ask if you had inquired or talked with somebody who's good with anatomy to look at those things and see if they could shed any credibility on what those look like.
 
 [01:10:32] Art Bell:  
-Yes, sir. I have a report from a pathologist, a written report from a pathologist who, in England, who is sort of a stodgy, very meanlyish kind of pathologist, who doesn't go-you know-he kind of sticks his neck out a little bit and seems to imply, although there's no way to know for sure, clearly what what he saw does not appear to be human, but, but anatomically plausible is a variation on the human form. Well, he commented, for example, on the brain. In other words, he he was able to see the moving pictures that we have not yet seen. Oh, where where they actually exposed the brain and so forth and so on. He saw good close-ups, though somewhat blurry, of the internal organs, and so he was able to comment as a pathologist. And he rather thought the. I'll tell you, this story is beginning to grow. I understand a number of television stations are beginning to pick it up now, and Congressman Schiff is getting involved and doesn't discount this film. This is getting to be a really big story.
+Yes, sir. I have a report from a pathologist, a written report from a pathologist who, in England, who is sort of a stodgy, very meanlyish kind of pathologist, who doesn't go-you know-he kind of sticks his neck out a little bit and seems to imply, although there's no way to know for sure, clearly what what he saw does not appear to be human, but, but anatomically plausible is a variation on the human form. Well, he commented, for example, on the brain. In other words, he was able to see the moving pictures that we have not yet seen. Oh, where where they actually exposed the brain and so forth and so on. He saw good close-ups, though somewhat blurry, of the internal organs, and so he was able to comment as a pathologist. And he rather thought the. I'll tell you, this story is beginning to grow. I understand a number of television stations are beginning to pick it up now, and Congressman Schiff is getting involved and doesn't discount this film. This is getting to be a really big story.
 
 [01:11:52] Caller 11 (John):  
 Yes, it certainly seems that way. Can we expect any further sets of these photographs to be on the internet?
@@ -879,7 +879,7 @@ And well, my understanding is it's already been killed in committee. But he had 
 Interesting. My, I was more interested in sort of the political aspect of it. I've been watching Governor Wilson very carefully, and he's a real bandwagon kind of guy. And there's something about that that bugs me.
 
 [01:21:58] Caller 15 (Rick):  
-Oh yeah, yeah. He, I've watched him for quite some. He jumps on any bandwagon. You know the Polly Klaas thing. He he decided to become tough on crime, and then-
+Oh yeah, yeah. He, I've watched him for quite some. He jumps on any bandwagon. You know the Polly Klaas thing. He decided to become tough on crime, and then-
 
 [01:22:09] Art Bell:  
 Now, do do you think there's any chance at all that he could be nominated by a Republican convention?
@@ -1416,7 +1416,7 @@ your comments in the first hour about the lack of media coverage were right on p
 Well, I actually described how many stories went to what.
 
 [02:06:17] Caller 21 (Jerry):  
-Well, the lack thereof. The MacNeil/Lehrer Report, you know, had that little roundtable they do on Friday night, and the the big point was that the Clinton administration went in with this being hell week and came out with it being heck week. To which I responded, "Yeah, because of you guys not properly covering these things."
+Well, the lack thereof. The MacNeil/Lehrer Report, you know, had that little roundtable they do on Friday night, and the big point was that the Clinton administration went in with this being hell week and came out with it being heck week. To which I responded, "Yeah, because of you guys not properly covering these things."
 
 [02:06:34] Art Bell:  
 That's right.
@@ -1992,7 +1992,7 @@ I am not that stupid, you know. And I don't, I don't know anybody.
 Well, now, now, now, now, now. Maybe not your friends, but maybe enough to cause the re-election of Bill Clinton. Don't discount that.
 
 [02:29:51] Caller 28:  
-Well, you know, I I don't know what this world is coming to, but it really it really scares me. You know, it really honestly scares me. I don't know what to think.
+Well, you know, I don't know what this world is coming to, but it really it really scares me. You know, it really honestly scares me. I don't know what to think.
 
 [02:29:59] Art Bell:  
 Well, before it goes to completely to hell, sir, you can always fool them and die.
@@ -2048,7 +2048,7 @@ Right, or sometimes there's none, and you have to get some from your neighbor, p
 [02:31:19] Art Bell:  
 I don't think I'd ask. Hey, hey, over there! How about some paper? Can you pass some paper over? I've never, never done such a thing.
 
-My big question is, why do women go in pairs? Now, now that really is an, an important question because I think it adds to it. Now you can't tell me that two girls who don't know each other and feel like gabbing don't use the opportunity to go to the bathroom as a place to gab.
+My big question is, why do women go in pairs? Now, now that really is an important question because I think it adds to it. Now you can't tell me that two girls who don't know each other and feel like gabbing don't use the opportunity to go to the bathroom as a place to gab.
 
 [02:31:45] Caller 29:  
 Well, yeah, yeah, we do.
@@ -2636,7 +2636,7 @@ I need the answer. I was just wanting to make sure for myself. And another quest
 I never saw any evidence of that.
 
 [03:05:02] Caller 38 (Carol):  
-I I never did either.
+I never did either.
 
 [03:05:04] Art Bell:  
 And that is the only thing that allowed the involvement of the military. And why isn't that a big issue? Well, you know, so you know these hearings are being orchestrated with the cooperation of the media, totally away from headed toward the truth, which is really sad. And I thought, you know, Doc Democrat did it up really well this morning. What a great PR move he said.
