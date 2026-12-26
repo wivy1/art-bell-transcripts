@@ -1501,21 +1501,25 @@ It really, it really is true, and with the comment of the physicist here in the 
 [00:56:27] Caller 3:  
 Right, because anything's possible unless it's already been proven physically not to be possible. But just a couple comments and then one question. One, I hope you're taking and leaving very good note because, you know, you may send yourself into the wild blue yonder,
 
-[00:56:43] Unknown Speaker 5:  
+[00:56:43] Michael Marcum:  
 Yeah,
 
 [00:56:44] Caller 3:  
-And someone can maybe pick up where you left off, even though we would say we'd miss you. Yeah.
+And someone can maybe pick up where you left off, even though we would say we'd miss you.
 
+[00:56:48] Michael Marcum:  
+Yeah.
+
+[00:56:48] Caller 3:  
 And next thing is, if you do see yourself making progress, I'm sure you'll be taking everything, you know, wisely and step by step. Do not let any kind of big company bureaucracy or anything horn in or try and get in on a piece of the action because you know what that'll end up being like. Just like everything else, it'll be totally taken away from your control, and you'll just be more or less cast to the wayside.
 
 [00:57:13] Michael Marcum:  
-Yeah, that's what I'm worried about right now.
+Yeah, that's what I'm worried about right now, 'cause-
 
 [00:57:16] Caller 3:  
 Yeah, I would just move carefully before you make any decision or any step because I've got, you know, some government experience, and just, you know, just take a very careful step. Don't ever jump into anything.
 
-[00:57:26] Unknown Speaker 6:  
+[00:57:26] Michael Marcum:  
 Yeah.
 
 [00:57:28] Caller 3:  
@@ -1724,7 +1728,7 @@ Well, that's like - well, before my laser burn up, that's pretty much just - I d
 [01:09:53] Art Bell:  
 I'll say this much, Michael. All kidding aside, you know, I think that if I had done what you've done, and I'm the kind of person likely to do that, I disassembled all my mom's appliances when I was about eight or nine years old.
 
-[01:10:05] Unknown Speaker 7:  
+[01:10:05] Michael Marcum:  
 Yeah.
 
 [01:10:05] Art Bell:  
@@ -1809,24 +1813,27 @@ Yeah.
 Okay.
 
 [01:12:30] Caller 8 (John):  
-Well, how about the Philadelphia Experiment? You checked that one out too? It's like real hard to find information on that in libraries. So I'd like - I've got, like, this, this conference I went to just a few days ago found out like information on that information on the Mont- the Montauk Project, which is a spinoff of the Philadelphia Experiment.
+Well, how about the Philadelphia Experiment? You checked that one out too?
+
+[01:12:34] Michael Marcum:  
+It's like real hard to find information on that in libraries. So I'd like - I've got, like, this, this conference I went to just a few days ago found out like information on that information on the Mont- the Montauk Project, which is a spinoff of the Philadelphia Experiment.
 
 [01:12:56] Art Bell:  
 Michael, let me add something here. Michael, we did a program with one of the people involved in the Philadelphia Experiment, and, Michael, he gave all the technical details of exactly how they did it in the program.
 
-[01:13:11] Caller 8 (John):  
+[01:13:11] Michael Marcum:  
 What was it? Was that guy Al Bielek?
 
 [01:13:14] Art Bell:  
 Al Bielek.
 
-[01:13:15] Caller 8 (John):  
+[01:13:15] Michael Marcum:  
 Ah, I'm trying to get in touch with that guy.
 
 [01:13:17] Art Bell:  
 I can get in touch with Mr. Bielek, and what I'm telling you, though, is we did a program with him in which he gave the exact technical details, the RF field and the electrical field that they, that they used, the intensities, the power, the whole thing.
 
-[01:13:33] Unknown Speaker 8:  
+[01:13:33] Michael Marcum:  
 Yeah.
 
 [01:13:33] Art Bell:  
@@ -1862,9 +1869,15 @@ And well, all right, rephrase the question then for us.
 Well, he, he - I'm not sure exactly what he asked. He just said that he asked the question about the high voltage. Something about where did he get the information for that? And I think that you know, I've been listening, and it's amazing about the way that works, you know. And I'd like to hear the answer. And if you would give me a few seconds to go and shut my radio off.
 
 [01:14:30] Art Bell:  
-All right. Well, I'm not exactly sure how to respond to it. Do you remember the original question, Michael? Something about the high voltage. Yeah. I'm, I'm not sure. We went through it, and Michael explained how he built the first transformer.
+All right. Well, I'm not exactly sure how to respond to it. Do you remember the original question, Michael? Something about the high voltage.
 
-[01:14:45] Unknown Speaker 3:  
+[01:14:39] Michael Marcum:  
+Yeah.
+
+[01:14:39] Art Bell:  
+I'm, I'm not sure. We went through it, and Michael explained how he built the first transformer.
+
+[01:14:45] Michael Marcum:  
 Yeah.
 
 [01:14:45] Art Bell:  
@@ -3100,7 +3113,7 @@ Oh, yes.
 [02:16:48] Caller 25:  
 And you know, I notice a lot. I drive by there every evening after I leave work. And one thing I notice is from the University of Oregon, I think it is.
 
-[02:16:57] Unknown Speaker 3:  
+[02:16:57] Art Bell:  
 Yeah.
 
 [02:16:58] Caller 25:  
@@ -3916,19 +3929,10 @@ Yes.
 [02:55:37] Caller 35:  
 And I'm not sure about the NSA or CIA because it's been too long ago that I've read them all.
 
-But there was a room with nothing but five-drawer filing cabinets, and I had gotten special permission to go in and read them because I was in a special training situation, and I was just interested in the subject at the time. It wasn't until recently, till I moved out here in Nevada, that I've gotten more intrigued because of what we allegedly have out here in Area 51.
+But there was a room with nothing but five-drawer filing cabinets, and I had gotten special permission to go in and read them because I was in a special training situation, and I was just interested in the subject at the time. It wasn't until recently, till I moved out here in Nevada, that I've gotten more intrigued because of what we allegedly have out here in Area 51 and what you report on your show.
 
 [02:56:08] Art Bell:  
-Did you sign?
-
-[02:56:09] Caller 35:  
-Did you?
-
-[02:56:09] Unknown Speaker 9:  
-Yes.
-
-[02:56:10] Art Bell:  
-Did you sign a security statement?
+Did you sign- Did you- Yes. Did you sign a security statement?
 
 [02:56:12] Caller 35:  
 Say again?
