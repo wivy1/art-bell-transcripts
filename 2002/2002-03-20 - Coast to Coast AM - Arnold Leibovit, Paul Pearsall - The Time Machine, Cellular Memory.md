@@ -1150,10 +1150,10 @@ Oh, they are.
 Stories.
 
 [01:22:55] Art Bell:  
-They are, and you know, is there? I mean, what do you? Are you then allowed to go back and say, "Guess what? I did a little checking," or you were
+They are, and you know, is there? I mean, what do you? Are you then allowed to go back and say, "Guess what? I did a little checking," or you were unable?
 
 [01:23:07] Paul Pearsall:  
-Unable? It was hard for me because remember you mentioned earlier correctly. You know the privacy issue, and I said, " Can I talk to him in generalities about this?
+With this man, it was hard for me because remember you mentioned earlier correctly. You know the privacy issue, and I said, " Can I talk to him in generalities about this?
 
 [01:23:17] Art Bell:  
 Yes.

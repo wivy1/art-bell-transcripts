@@ -650,10 +650,22 @@ Let's take a step back. Yes and no, but let's take a step back, right? And I don
 No, go ahead, whatever.
 
 [01:05:50] Caller 8 (Dutch):  
-Okay, the Obama administration, their narrative on Benghazi, right? Yes. Was we all know that it was a lie, right? The right on the television on Sunday, and told a lie and sold us that narrative, and it's not true. So here's the thing: what right-minded thinking person on the planet is going to believe the narrative coming out of the administration right now? So we can't even trust the information coming from the national leadership. What we heard about Libya. Let's
+Okay, the Obama administration, their narrative on Benghazi, right?
+
+[01:05:56] Art Bell:  
+Yes.
+
+[01:05:56] Caller 8 (Dutch):  
+Was - we all know that it was a lie, right? The right on the television on Sunday, and told a lie and sold us that narrative, and it's not true. So here's the thing: what right-minded thinking person on the planet is going to believe the narrative coming out of the administration right now? So we can't even trust the information coming from the national leadership. What we heard about Libya was...
 
 [01:06:26] Art Bell:  
-You and I go back to Benghazi for just a moment, okay? You said it was a lie, and yeah, you know, kind of, it was a lie. It was a spin, and yeah, I think you're right to say it was a lie, and so we know our government does lie to us, right?
+Let's you and I go back to Benghazi for just a moment,
+
+[01:06:29] Caller 8 (Dutch):  
+All right.
+
+[01:06:29] Art Bell:  
+okay? You said it was a lie, and yeah, you know, kind of, it was a lie. It was a spin, and yeah, I think you're right to say it was a lie, and so we know our government does lie to us, right?
 
 [01:06:48] Caller 8 (Dutch):  
 Right.

@@ -2387,20 +2387,29 @@ Not after not after 1989 and what Pons and Fleischmann did. There are now small 
 
 No doubt about it. We didn't measure helium. We don't aren't equipped for it. But I bet your dollars to donuts, if we sample the gas and we eventually will in experiments, we'd find helium.
 
-[03:47:06] Caller 30 (Stephen):  
-Probably. Well, I think what you're saying is that you're producing more energy than you put in.
+[03:47:06] George Noory:  
+Probably.
+
+[03:47:07] Caller 30 (Stephen):  
+Well, I think what you're saying is that you're producing more energy than you put in.
 
 [03:47:10] Eugene Mallove:  
-We are definitely doing.
+We are definitely doing that.
 
 [03:47:11] George Noory:  
-Yes. Well, that.
+Yes. Well said.
 
 [03:47:13] Caller 30 (Stephen):  
-Well, that's a. Basically proves the point that I was unaware of, but well, this and this energy last. What's holding you back then? What holding
+Well, that's a. Basically proves the point that I was unaware of, but-
+
+[03:47:22] Eugene Mallove:  
+Well, this- And this energy lasts-
+
+[03:47:23] Caller 30 (Stephen):  
+What's holding you back then?
 
 [03:47:24] Eugene Mallove:  
-Us back? Oh, nothing too much actually. It's taken a year of great struggle.
+What's holding us back? Oh, nothing too much actually. It's taken a year of great struggle.
 
 [03:47:30] George Noory:  
 A little cash, a little support, maybe, huh?

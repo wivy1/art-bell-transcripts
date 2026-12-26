@@ -1818,13 +1818,16 @@ Yeah.
 Okay.
 
 [01:52:05] Art Bell:  
-All right.
-
-[01:52:07] Art Bell:  
-It basically purifies the blood. Wayne, is there going to be any laboratory type testing, or is anybody looking into this
+All right. It basically purifies the blood. Wayne, is there going to be any laboratory type testing, or is anybody looking into this scientifically?
 
 [01:52:19] Wayne Green:  
-Scientifically? I have been trying to get a friend of mine who runs a research hospital in Canada to do this, and he apparently has met so much resistance. Well, just remember what happened to Hagelstein down at MIT. Yes, with cold fusion, and remember also that MIT gets millions of dollars for hot fusion research.
+I have been trying to get a friend of mine who runs a research hospital in Canada to do this, and he apparently has met so much resistance. Well, just remember what happened to Hagelstein down at MIT.
+
+[01:52:34] Art Bell:  
+Yes.
+
+[01:52:34] Wayne Green:  
+With cold fusion, and remember also that MIT gets millions of dollars for hot fusion research. So-
 
 [01:52:44] Art Bell:  
 So much for academic freedom.

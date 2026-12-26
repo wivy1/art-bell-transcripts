@@ -997,7 +997,7 @@ Yeah. Oh, yes.
 And there's one song that's really really pretty. It's called “Precious and Few.”
 
 [01:37:09] Art Bell:  
-Oh, of course.
+Oh, of course. “Precious and Few.”
 
 [01:37:10] Caller 13 (Nancy):  
 Yeah, I don't want to name the group. You probably don't want to either.
@@ -1009,7 +1009,13 @@ No, go ahead.
 No, that's okay.
 
 [01:37:15] Art Bell:  
-I don't. I don't mind. “Precious and Few.” All right, thank you. Yes, I remember that. And do I remember who did it? No. The mind goes. Is it the first thing to go? “Precious and Few.” I should know the name of that group. Ah well. International line, you're on the air. Hello.
+I don't.
+
+[01:37:16] Caller 13 (Nancy):  
+Sorry.
+
+[01:37:17] Art Bell:  
+I don't mind. “Precious and Few.” All right, thank you. Yes, I remember that. And do I remember who did it? No. The mind goes. Is it the first thing to go? “Precious and Few.” I should know the name of that group. Ah well. International line, you're on the air. Hello.
 
 [01:37:38] Caller 14:  
 Well, give me a second here. I'll kill the radio.
@@ -2172,7 +2178,13 @@ Oh, okay. And I just thought I'd let you know too.
 Keith has told me 100% guaranteed.
 
 [02:28:16] Caller 25 (Byron):  
-Oh, okay. You hope. What? Yeah. I just wanted to let you know, up here in Canada, that the
+Oh, okay. You hope.
+
+[02:28:19] Art Bell:  
+Well, yeah.
+
+[02:28:20] Caller 25 (Byron):  
+I just wanted to let you know, up here in Canada, that the Canadian military...
 
 [02:28:23] Art Bell:  
 Keith. Well, Keith. Keith is also going to be going into a concrete bunker in Mesa.

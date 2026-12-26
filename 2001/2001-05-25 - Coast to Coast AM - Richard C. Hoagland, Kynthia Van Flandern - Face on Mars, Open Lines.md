@@ -1700,7 +1700,7 @@ Yeah, I'm same age as you, I believe.
 Well, I'm 55.
 
 [01:52:18] Caller 6 (CW):  
-Same as old man.
+So am I.
 
 [01:52:19] Art Bell:  
 Headed for six June 17th.
@@ -1709,16 +1709,34 @@ Headed for six June 17th.
 And I saw a shadow person head on, or being whatever. And
 
 [01:52:28] Art Bell:  
-Well, then what? Then what do you say to this person who says your listeners mass hysteria? What do you think?
+Well, then what?
+
+[01:52:29] Caller 6 (CW):  
+Remember the show you had...
+
+[01:52:30] Art Bell:  
+Okay, then what do you say to this person who says your listeners mass hysteria? What do you think?
 
 [01:52:38] Caller 6 (CW):  
-Well, you remember the show you had here, what four or five weeks ago on a Friday? Yes. I listened to the whole show, and you could figure out a few things by taking in what everybody said. The for them to be shocked when they realize we can see them, they must be able to see themselves continually, and they don't realize that we can't. That all of a sudden we can see them.
+Well, you remember the show you had here, what four or five weeks ago on a Friday?
 
-[01:53:08] Art Bell:  
+[01:52:43] Art Bell:  
 Yes.
 
+[01:52:44] Caller 6 (CW):  
+I listened to the whole show, and you could figure out a few things by taking in what everybody said. The for them to be shocked when they realize we can see them, they must be able to see themselves continually, and
+
+[01:53:04] Art Bell:  
+Well, yes.
+
+[01:53:04] Caller 6 (CW):  
+they don't realize that we can't. That all of a sudden we can see them.
+
+[01:53:08] Art Bell:  
+Yes. Yes.
+
 [01:53:08] Caller 6 (CW):  
-Yes. It's as if a battery pack went bad.
+It's as if a battery pack went bad.
 
 [01:53:10] Art Bell:  
 Absolutely.
@@ -1946,10 +1964,22 @@ Yes, sir.
 Okay, I heard you say that you don't really believe that that face on Mars is a face.
 
 [02:06:01] Art Bell:  
-I said that the latest image provided by NASA, this brand new image. Yes. Yes, to me it does not look like a face, sir.
+I said that the latest image provided by NASA, this brand new image.
+
+[02:06:09] Caller 9 (Walter):  
+Yes.
+
+[02:06:09] Art Bell:  
+Yes, to me it does not look like a face, sir.
 
 [02:06:11] Caller 9 (Walter):  
-Well, I might. I took the picture and I opened it in. Can I say the name of the program? Yeah. It's on a Microsoft Picture Express.
+Well, I might. I took the picture and I opened it in. Can I say the name of the program?
+
+[02:06:18] Art Bell:  
+Yeah.
+
+[02:06:19] Caller 9 (Walter):  
+It's on a Microsoft Picture It! Express version...
 
 [02:06:21] Art Bell:  
 Well, it doesn't matter what you open it on. It is what it is, right?
@@ -1961,7 +1991,13 @@ Yeah, but see, the thing is, is you can change the contrast and everything in th
 Right.
 
 [02:06:30] Caller 9 (Walter):  
-And when you do, it looks like the structure of the eyes, the face, the bone, everything. Mm-hmm. And maybe some of your listeners out there might have the program. Can I give them the numbers to see it?
+And when you do, it looks like the structure of the eyes, the face, the bone, everything.
+
+[02:06:36] Art Bell:  
+Mm-hmm.
+
+[02:06:37] Caller 9 (Walter):  
+And maybe some of your listeners out there might have the program. Can I give them the numbers to see it?
 
 [02:06:44] Art Bell:  
 I beg your pardon. The numbers to see it?
@@ -2222,7 +2258,13 @@ How old is your daughter?
 About 19 months.
 
 [02:19:48] Art Bell:  
-Nineteen? Nineteen months? Yes. Has your daughter ever gone into your car and locked out all the doors before?
+Nineteen? Nineteen months?
+
+[02:19:51] Caller 12 (Avery):  
+Yes.
+
+[02:19:53] Art Bell:  
+Has your daughter ever gone into your car and locked out all the doors before?
 
 [02:19:57] Caller 12 (Avery):  
 She no. There's no way. First of all, we have double doors. We have a gate, a metal hinge gate, and we have a wooden door. Both of those were locked. And on the top of that, our car doors are locked, so it's not like she could put the key in and open the door and hop in.
@@ -2243,7 +2285,7 @@ She was fine. She we brought her inside, and you know, I just my first thought w
 Yeah. Oh yes.
 
 [02:20:29] Caller 12 (Avery):  
-Brought her inside, and we had you know sit around for a few minutes. I'm checking all over her body, you know, looking for different things, not necessarily you know puncture wounds or not, but just make sure she didn't scrape herself or herself.
+Brought her inside, and we had you know sit around for a few minutes. I'm checking all over her body, you know, looking for different things, not necessarily you know puncture wounds or not, but just make sure she didn't scrape herself or hurt herself.
 
 [02:20:37] Art Bell:  
 Of course.

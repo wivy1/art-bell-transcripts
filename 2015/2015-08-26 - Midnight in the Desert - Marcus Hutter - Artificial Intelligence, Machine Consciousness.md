@@ -109,7 +109,19 @@ It's hard to compare, right? I mean, this project is a one billion euro project,
 I just wanted to give you an opportunity to say we're way ahead here.
 
 [00:12:37] Marcus Hutter:  
-What is we? I mean, Europe, maybe? Yeah. Well,
+What is we? I mean,
+
+[00:12:40] Art Bell:  
+Well...
+
+[00:12:40] Marcus Hutter:  
+Europe, maybe? Yeah.
+
+[00:12:41] Art Bell:  
+Well...
+
+[00:12:42] Marcus Hutter:  
+But on the other hand...
 
 [00:12:42] Art Bell:  
 Or you could have said I am.

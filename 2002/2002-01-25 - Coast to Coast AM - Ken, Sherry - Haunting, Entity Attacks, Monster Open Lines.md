@@ -321,13 +321,13 @@ Okay.
 And I had other occasions where it would just come in and just touch my leg, and you could actually see the comforter indent. With you couldn't see anything there, but you could feel it, and you could see the comforter move. And at times it would tuck you in just like you were a child, not hurt you, just tuck your comforter all the way around you. It was really, it was terrifying. And it got to after that happened. I refused to go to bed by myself. I refused to go to any room but the kitchen. I just sat in the kitchen for almost two years straight.
 
 [00:27:49] Art Bell:  
-Oh my God! This went on for two
+Oh my God! This went on for how?
 
 [00:27:51] Sherry:  
-Years. For
+Two years. Mm-hmm.
 
 [00:27:53] Art Bell:  
-Two years.
+For two years?
 
 [00:27:54] Sherry:  
 Two years.
@@ -1463,13 +1463,13 @@ Well, you know, I have real mixed feelings. I don't believe that humans should b
 Well, how about ancient animals, though? I mean, bringing back ancient animals is
 
 [01:21:25] Caller 2 (Chuck):  
-That you know, I my life is tied up in carving and dealing in. I'll send you a picture of myself. I've sold probably more mammoth tusks and ivory than anybody in the country. I've sold tens of thousands of pounds of mammoth ivory, and these creatures fascinate me. We're Fairbanks.
+That you know, I my life is tied up in carving and dealing in. I'll send you a picture of myself. I've sold probably more mammoth tusks and ivory than anybody in the country. I've sold tens of thousands of pounds of mammoth ivory, and these creatures fascinate me. We're in Fairbanks.
 
 [01:21:43] Art Bell:  
-I understand that, and I understand the condition of the ground in Fairbanks. Believe me, but I still, you know, should we be? They've done movies about this, you know, dinosaurs. Remember? I
+I understand that, and I understand the condition of the ground in Fairbanks. Believe me, but I still, you know, should we be? They've done movies about this, you know, dinosaurs. Remember?
 
 [01:21:56] Caller 2 (Chuck):  
-Think it's going to happen. I don't know about humans. I think these, these, they're, you know, the Japanese are working on the mammoths, and there's such an interest in it. It would be, it's going to happen. They really, these, these new cells that I'm talking about, you're reading about.
+I think it's going to happen. I don't know about humans. I think these, these, they're, you know, the Japanese are working on the mammoths, and there's such an interest in it. It would be, it's going to happen. They really, these, these new cells that I'm talking about, you're reading about.
 
 [01:22:11] Art Bell:  
 Yes, sir.
@@ -1508,10 +1508,10 @@ Oh, just twenty thousand.
 But the they have found evidence in Russia, like on Wrangel Island, three thousand years, and there's legends of people that would say that it's been within the last twelve fifteen hundred years. Some of these things. These and there were so many more animals.
 
 [01:23:09] Art Bell:  
-I know, but I know, but Christ was, you know, just right two 2002. Right, so you're talking about 20,000 years, and it was still maybe a blink in cosmic time. But I'm telling you, 20,000 years evolutionary, and in terms of the world's history as we know it, say since Christ, gosh, folks, that's a pretty ancient animal and a pretty modern world. And why do I always think something like this is going to go
+I know, but I know, but Christ was, you know, just right two 2002. Right, so you're talking about 20,000 years, and it was still maybe a blink in cosmic time. But I'm telling you, 20,000 years evolutionary, and in terms of the world's history as we know it, say since Christ, gosh, folks, that's a pretty ancient animal and a pretty modern world. And why do I always think something like this is going to go wrong?
 
 [01:23:39] Caller 2 (Chuck):  
-Wrong? Well, it could. It very well could. And you know, I believe that the reason that these animals aren't here anymore is because of man. And I, I, you know, I, I look at it from a Christian perspective that the man that Earth was designed and and very and it was so much more complex and beautiful. And because of what man has done to it by not taking care of the environment and not following the rule book, things have gotten the way they are, and we're continuing to lose species, and you know we're really really messing things up.
+Well, it could. It very well could. And you know, I believe that the reason that these animals aren't here anymore is because of man. And I, I, you know, I, I look at it from a Christian perspective that the man that Earth was designed and and very and it was so much more complex and beautiful. And because of what man has done to it by not taking care of the environment and not following the rule book, things have gotten the way they are, and we're continuing to lose species, and you know we're really really messing things up.
 
 [01:24:10] Art Bell:  
 Still, doesn't it slightly give you the heebie-jeebies?
@@ -2417,13 +2417,19 @@ You know, no. Wait a minute. Let's back up here a little bit.
 Yeah.
 
 [02:07:48] Art Bell:  
-Let's consider the wisdom of you're in Detroit, the old murder capital. There was somebody murdered in the house where you're you are, and you're cranking out a Ouija board.
+Let's consider the wisdom of you're in Detroit, the old murder capital. There was somebody murdered in the house where you're you are,
+
+[02:07:56] Caller 11:  
+Yeah.
+
+[02:07:56] Art Bell:  
+And you're cranking out a Ouija board.
 
 [02:07:58] Caller 11:  
-I was skeptical because I'm you know I used to be that way about ghosts and monsters. So they, I
+I was skeptical because I'm you know I used to be that way about ghosts and monsters. So they, you know, they-
 
 [02:08:04] Art Bell:  
-Know, but this whole scenario is just that it's not very bright. I mean, you already know you're in a bad house, and you're bringing out a Ouija board. You're just asking for trouble.
+I know, but this whole scenario is just that it's not very bright. I mean, you already know you're in a bad house, and you're bringing out a Ouija board. You're just asking for trouble.
 
 [02:08:15] Caller 11:  
 Yeah, so I fall asleep, you know.

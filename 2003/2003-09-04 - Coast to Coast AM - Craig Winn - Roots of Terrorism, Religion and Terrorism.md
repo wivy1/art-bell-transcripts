@@ -812,10 +812,31 @@ Yeah, we'll take that. Yes, just hold it right there. We'll be right back. We'll
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [01:26:07] Art Bell:  
-Yes, that would be me. What an honor to be in here for George. Thank you very much, everybody. My guest is Craig Winn. He went into the lair of those who would see us dead, and on a fairly regular basis lately have been demonstrating that it's quite a discussion to have. Now, bear in mind what he just said. Shocking as it may have been, that the American media and even our president have it all wrong, and that if you really read the words and adhere to them in a very fundamentalist way, might be a way to put it, that they'd all be terrorists. Well, no, they wouldn't. 90, 95% might not be, but that that'd be because once they understood what it really means, their basic center, moral center, would stop them and make them instead walk away from those beliefs. So that clear is 90 or 95%, I suppose, in that in that sense. So we're not talking about all of Islam. We're talking about those who don't interpret things a certain way, but simply believe them in a very, very fundamental way. We'll get back to all of that, Craig Winn, in a moment. Once again, Craig Winn. Craig, here's what I'm curious about: if our president, if certainly our government and our intelligence agencies within our government and other governments understand if what you say is so. They understand the same things. They know what this is all about. So, based on that, and what they must have told our president, unless they're lying to our president, after 9/11, what should the president have said versus what he did say? Oh, Craig's not there. I'm going to have to redial Craig. Craig Winn is is gone. I wonder how that happened. Good old telephone systems. I'll tell you. Now I'm going to have to rephrase that entire question. Well, I'm used to this live radio. That's the way it works. Let's see if we can get Craig back. And if he didn't hear that, I'll rephrase it for him. Are you there, Craig? Yeah. Oh, good. Well, I don't know what happened there. Craig has got us.
+Yes, that would be me. What an honor to be in here for George. Thank you very much, everybody. My guest is Craig Winn. He went into the lair of those who would see us dead, and on a fairly regular basis lately have been demonstrating that it's quite a discussion to have. Now, bear in mind what he just said. Shocking as it may have been, that the American media and even our president have it all wrong, and that if you really read the words and adhere to them in a very fundamentalist way, might be a way to put it, that they'd all be terrorists. Well, no, they wouldn't. 90, 95% might not be, but that that'd be because once they understood what it really means, their basic center, moral center, would stop them and make them instead walk away from those beliefs. So that clear is 90 or 95%, I suppose, in that in that sense. So we're not talking about all of Islam. We're talking about those who don't interpret things a certain way, but simply believe them in a very, very fundamental way. We'll get back to all of that, Craig Winn, in a moment. Once again, Craig Winn. Craig, here's what I'm curious about: if our president, if certainly our government and our intelligence agencies within our government and other governments understand if what you say is so. They understand the same things. They know what this is all about. So, based on that, and what they must have told our president, unless they're lying to our president, after 9/11, what should the president have said versus what he did say? Oh, Craig's not there. I'm going to have to redial Craig. Craig Winn is is gone. I wonder how that happened. Good old telephone systems. I'll tell you. Now I'm going to have to rephrase that entire question. Well, I'm used to this live radio. That's the way it works. Let's see if we can get Craig back. And if he didn't hear that, I'll rephrase it for him. Are you there, Craig?
+
+[01:28:35] Craig Winn:  
+Yes.
+
+[01:28:35] Art Bell:  
+Oh, good. Well, I don't know what happened there.
+
+[01:28:38] Craig Winn:  
+Gremlins got us.
 
 [01:28:38] Art Bell:  
-I'm used to it. Okay. Let me do this and this and this, which is supposed to insure against that kind of baloney. And rephrase my question. Did you did you happen to hear it? No idea. Okay. Good. All right. So after 9/11 occurred, I'm going to assume that our intelligence agencies understand know the things that you have just explained to us. If they're true, they would certainly be aware of them, having interviewed terrorists themselves. They would understand these perhaps basic what you consider to be basic truths. Therefore, what should our president have said after 9/11 when he gave his speech versus what what he did say.
+I'm used to it. Okay. Let me do this and this and this, which is supposed to insure against that kind of baloney. And rephrase my question.
+
+[01:28:48] Craig Winn:  
+Yeah.
+
+[01:28:48] Art Bell:  
+Did you did you happen to hear it?
+
+[01:28:50] Craig Winn:  
+No, I didn't. Sorry.
+
+[01:28:51] Art Bell:  
+Okay. Good. All right. So after 9/11 occurred, I'm going to assume that our intelligence agencies understand know the things that you have just explained to us. If they're true, they would certainly be aware of them, having interviewed terrorists themselves. They would understand these perhaps basic what you consider to be basic truths. Therefore, what should our president have said after 9/11 when he gave his speech versus what what he did say.
 
 [01:29:19] Craig Winn:  
 Well, had I been in his shoes, what I would have said is that that the prayer request that we discovered in the cars of the men who did this said that they were to scream "Allahu akbar" as they were slitting the stewardesses' throats and forcing their ways into the cabin. "Allahu akbar" means Allah is greatest. So there is obviously a connection here between Allah and the deeds that are being perpetrated. And if I were him, I would have said I do not at this point understand the full consequence of that connection. But obviously, understanding the motivation of those who want to kill us is more important than anything else in my job, and I'm going to find out what it is. And when I find out what it is, even if it's unpopular, I'm going to tell you the truth. And then together, we'll deal with this. That's what he should have said.
@@ -1370,10 +1391,22 @@ The reason...
 That's what it is, though.
 
 [02:06:39] Craig Winn:  
-Yes. The reason that that we have not had another Al Qaeda type, what's called an Al Qaeda kind of attack, but a fundamentalist Islamic suicide attack with a yelling "Allahu akbar" and flying planes into buildings. Is it's very difficult for them to maintain the control, the indoctrination over the suicide bomber when they move them to a free society. The reason you see them in Israel all the time, in Pakistan all the time, and in India all the time, and in Indonesia all the time, and in Russia where they have so many Muslims all the time, is they're able to control the environment. They can't control the environment in America. All right. We're making the kind of environment in America that will make it easier for them.
+Yes. The reason that that we have not had another Al Qaeda type, what's called an Al Qaeda kind of attack, but a fundamentalist Islamic suicide attack with a yelling "Allahu akbar" and flying planes into buildings. Is it's very difficult for them to maintain the control, the indoctrination over the suicide bomber when they move them to a free society. The reason you see them in Israel all the time, in Pakistan all the time, and in India all the time, and in Indonesia all the time, and in Russia where they have so many Muslims all the time, is they're able to control the environment. They can't control the environment in America.
+
+[02:07:12] Art Bell:  
+All right.
+
+[02:07:12] Craig Winn:  
+We're making the kind of environment in America
+
+[02:07:14] Art Bell:  
+Craig.
+
+[02:07:14] Craig Winn:  
+that will make it easier for them.
 
 [02:07:15] Art Bell:  
-All right, great. Hold it right there. Maybe they have. Wonder why it hasn't happened yet. This is Coast to Coast AM. I'm Art Bell.
+All right, Craig. Hold it right there. Maybe they have. Wonder why it hasn't happened yet. This is Coast to Coast AM. I'm Art Bell.
 
 [02:08:42] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
