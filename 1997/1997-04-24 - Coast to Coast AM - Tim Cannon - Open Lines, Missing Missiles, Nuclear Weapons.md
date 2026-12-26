@@ -1918,10 +1918,25 @@ I wouldn't go that far. I wouldn't go that far.
 Well, you know darn well that's about right, though.
 
 [01:26:11] Caller 28:  
-No, there's plenty of repercussions. It's just that it's not a. It's. I don't want. That's something I don't want to get into right now. Oh, by the way, I drive through Nevada quite a bit on Highway 83.
+No, there's plenty of repercussions. It's just that it's not a. It's. I don't want. That's something I don't want to get into right now.
 
-[01:26:23] Art Bell:  
-Call us toll free at 1-800-618-8255. Oh, never give your call letters on the air. See, when you give your call letters on the air, then you give away your address.
+[01:26:18] Art Bell:  
+Okay.
+
+[01:26:18] Caller 28:  
+Oh, by the way, I drive through Nevada quite a bit on Highway 93.
+
+[01:26:23] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[01:26:29] Art Bell:  
+Oh, never give your call letters on the air.
+
+[01:26:30] Caller 28:  
+No.
+
+[01:26:32] Art Bell:  
+See, when you give your call letters on the air, then you give away your address.
 
 [01:26:36] Caller 28:  
 Oh no, I don't.

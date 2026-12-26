@@ -1180,11 +1180,14 @@ First question: What HTML editor do you use on your page?
 [01:23:13] Keith Rowland:  
 I use HoTMetaL Pro.
 
-[01:23:15] Art Bell:  
+[01:23:15] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [01:23:22] Keith Rowland:  
-Well, I don't have too many complaints. Well, you should get front pages like fifty-seven times better.
+Well, I don't have too many complaints.
+
+[01:23:24] Caller 19:  
+Well, you should get FrontPage. It's like fifty-seven times better.
 
 [01:23:27] Art Bell:  
 Well, everybody's.

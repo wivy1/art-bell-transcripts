@@ -351,7 +351,7 @@ All right. What is it you do? This is not what's my line, but I mean, what on a 
 [00:41:29] Caller 5:  
 To put it at its weirdest, I take.
 
-[00:41:32] Art Bell:  
+[00:41:32] Unknown Speaker 1 (recording):  
 Call us toll-free at 1-800-618-8255.
 
 [00:41:38] Caller 5:  

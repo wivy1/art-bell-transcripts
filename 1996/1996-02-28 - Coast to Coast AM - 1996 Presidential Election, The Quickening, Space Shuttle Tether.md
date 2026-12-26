@@ -2649,10 +2649,10 @@ That is totally bizarre.
 [02:36:25] Caller 38 (Jay):  
 And it was a pretty strong quake for the North Pole, and I don't know.
 
-[02:36:30] Ross Mitchell (recording):  
+[02:36:30] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
-[02:36:33] Caller 38 (Jay):  
+[02:36:36] Caller 38 (Jay):  
 Something pretty big there.
 
 [02:36:37] Art Bell:  
