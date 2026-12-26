@@ -1852,16 +1852,40 @@ William? They have to where you're trying to figure out these contrails and ever
 Okay, well, you're a little off topic, but I'll tell you what, Lady of Knik. You're going to want to go watch a movie called “Civil Action.” If you want to know why people won't take up cases like this, go watch a movie called “A Civil Action,” and I think you'll understand. And I'll just leave it at that. It'll be available soon on videotape, if not already. First-time caller line, you're on the air with William Thomas.
 
 [03:25:04] Caller 15:  
-Yeah, Art, Thanks for taking the call. I wanted to ask a question to William about the lupus-like symptoms, the Mycoplasma lumitans.
+Yeah, Art, Thanks for taking the call. I wanted to ask a question to William about the lupus-like symptoms, the Mycoplasma lumitans?
 
-[03:25:11] Art Bell:  
-Right. Where Where are you, by the way?
+[03:25:12] Art Bell:  
+Right.
+
+[03:25:12] William Thomas:  
+Yeah.
+
+[03:25:12] Art Bell:  
+Where- Where are you, by the way?
 
 [03:25:13] Caller 15:  
-California, Northern California. Okay. Yeah, I was a little bit startled by that suggestion. I know that the sort of the outbreak, okay, of lupus-like symptoms is kind of a phenomenal sort of situation. I am a researcher, and I'm hearing this from more and more people that are in the field. I also had the tenderness under the feet and the swollen joints, and I have tendons that just seem to like flip flop around the body. And I was wondering if you could kind of expound on that a little.
+California, Northern California.
+
+[03:25:14] Art Bell:  
+Okay.
+
+[03:25:15] Caller 15:  
+Yeah, I was a little bit startled by that suggestion. I know that the sort of the outbreak, okay, of lupus-like symptoms is kind of a phenomenal sort of situation. I am a researcher, and I'm hearing this from more and more people that are in the field. I also had the tenderness under the feet and the swollen joints, and I have tendons that just seem to like flip flop around the body. And I was wondering if you could kind of expound on that a little.
 
 [03:25:38] William Thomas:  
-I can't expound on it much. In fact, I would dearly hope you get in touch with me by email, and we can correspond. Okay. But again, I have lupus outbreaks in Oklahoma, Kansas, and I'm not aware that lupus is something that normally has an outbreak. I am in touch with Dr. Garth Nicolson, who, with his wife, discovered the Mycoplasma fermentans as a transmissible infectious agent in Gulf War illness, and he has confirmed my hunch that we are seeing an epidemic of mycoplasma infections in the United States and elsewhere that are not naturally caused. This is higher, much, much higher than background levels of mycoplasma, and we are seeing it in lupus, fibromyalgia, chronic fatigue, ALS, all these autoimmune diseases have a very high percentage. Are now testing for multiple mycoplasmas, in fact, and I think that there is much more to be done here in terms of research. But I would suggest that very ill people get tested for mycoplasma.
+I can't expound on it much. In fact, I would dearly hope you get in touch with me by email, and we can correspond.
+
+[03:25:45] Caller 15:  
+Okay.
+
+[03:25:45] William Thomas:  
+But again, I have lupus outbreaks in Oklahoma, Kansas, and I'm not aware that lupus is something that normally has an outbreak. I am
+
+[03:25:54] Caller 15:  
+Well-
+
+[03:25:54] William Thomas:  
+In touch with Dr. Garth Nicolson, who, with his wife, discovered the Mycoplasma fermentans as a transmissible infectious agent in Gulf War illness, and he has confirmed my hunch that we are seeing an epidemic of mycoplasma infections in the United States and elsewhere that are not naturally caused. This is higher, much, much higher than background levels of mycoplasma, and we are seeing it in lupus, fibromyalgia, chronic fatigue, ALS, all these autoimmune diseases have a very high percentage. Are now testing for multiple mycoplasmas, in fact, and I think that there is much more to be done here in terms of research. But I would suggest that very ill people get tested for mycoplasma.
 
 [03:26:55] Caller 15:  
 Yeah. Okay. All right. Well, it certainly gives me something else to go towards, and I was using outbreak flippantly because I'm hearing it from just not my particular research group, but several others. So I will get together the email. Okay. Thank you very much. Yeah, and I wanted to say something else, or quickly. I'm surprised if another researcher didn't kind of call in about the but tomorrow may rain, I'll follow the sun.

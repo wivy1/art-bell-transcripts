@@ -1016,13 +1016,13 @@ Well, in other words, there is a happy ending somewhere out there.
 Yeah, it's a ways out. There's going to be some tough times.
 
 [01:43:46] Art Bell:  
-All right, on the east of the Rockies line, you're on the air with Michael Lindemann. Hi. Yes.
+All right, on the east of the Rockies line, you're on the air with Michael Lindemann. Hi.
 
 [01:43:50] Caller 2:  
-Hi.
+Yes, hi. Uh-
 
 [01:43:51] Art Bell:  
-Where Where are you, sir?
+Where- Where are you, sir?
 
 [01:43:52] Caller 2:  
 I'm in Kemp, Ohio.
@@ -1037,13 +1037,31 @@ And I just wanted to know, basically, the abduction theory.
 Yes.
 
 [01:44:05] Caller 2:  
-Yes. I went to bed one night and woke up the next morning with a funny scar on my arm and some strange memories of something that I really don't remember actually happening, but I can't explain it. And I was just wondering, you know, why
+Yes. I went to bed one night and woke up the next morning with a funny scar on my arm
+
+[01:44:10] Art Bell:  
+Hm.
+
+[01:44:10] Caller 2:  
+And some strange memories of something that I really don't remember actually happening, but I can't explain it. And I was just wondering, you know,
+
+[01:44:23] Art Bell:  
+How much-
+
+[01:44:23] Caller 2:  
+Why?
 
 [01:44:24] Art Bell:  
 How much credibility he gives to these abduction things?
 
-[01:44:27] Michael Lindemann:  
-Yes. Yeah. Well, let me say, in your particular case, sir, we would have to do a lot more talking before I could determine if there was any likelihood that you were that you experienced an abduction. Sometimes people do come up with scars overnight, which have nothing to do with abduction.
+[01:44:27] Caller 2:  
+Yes.
+
+[01:44:28] Art Bell:  
+Yeah.
+
+[01:44:28] Michael Lindemann:  
+Well, let me say, in your particular case, sir, we would have to do a lot more talking before I could determine if there was any likelihood that you were that you experienced an abduction. Sometimes people do come up with scars overnight, which have nothing to do with abduction.
 
 But let's just say that in a general way, I have become convinced over a period of a number of years, starting very skeptical and quite ignorant of the subject. I have become convinced that there is a phenomenon, a legitimate phenomenon, which we call abduction, which seems to involve highly anomalous events in people's lives. They do not invite these events. They are perfectly rational, sane people with nothing to gain by creating this hideous distortion and distraction in their life.
 

@@ -679,13 +679,25 @@ Right. They pull all all metal off of the objects, ain't off of the animals. If 
 Is it possible, sir, that the rendering plant practices differ?
 
 [00:48:11] Caller 1 (Ruel):  
-Well, no. It's what they're really doing is that they differ in depending on where the product is going. If it is for human consumption, then all of the product, and I might say I've also had four years' experience as a USDA meat inspector. Okay. The product that is going into human consumption is all rendered inside of the slaughterhouse itself. That's okay,
+Well, no. It's what they're really doing is that they differ in depending on where the product is going. If it is for human consumption, then all of the product, and I might say I've also had four years' experience as a USDA meat inspector.
 
-[00:48:39] Art Bell:  
-But I, you know, that's not what we're talking about.
+[00:48:28] Art Bell:  
+Okay.
+
+[00:48:29] Caller 1 (Ruel):  
+Um, the product that is going into human consumption is all rendered inside of the slaughterhouse itself. That's-
+
+[00:48:38] Art Bell:  
+Okay, but I, you know, that's not what we're talking about. We're talking about-
 
 [00:48:41] Caller 1 (Ruel):  
-Well, I realize that, but you've got to understand the rendering process. I'll be as quick as I possibly can. All right. Any any animals or any of the offal that means the intestines and lungs and stuff like that are thrown into a render a tank that goes to the renderer. Any animals that are condemned on the kill floor, you know, for any number of diseases that that make it not fit for human consumption,
+Well, I realize that, but you've got to understand the rendering process. I'll be as quick as I possibly can.
+
+[00:48:46] Art Bell:  
+All right.
+
+[00:48:47] Caller 1 (Ruel):  
+Any, any animals or any of the offal (that means the intestines and lungs and stuff like that) are thrown into a render- a tank that goes to the renderer. Any animals that are condemned on the kill floor, you know, for any number of diseases that that make it not fit for human consumption,
 
 [00:49:10] Art Bell:  
 Yes,

@@ -583,19 +583,25 @@ Well, Ashcroft wanted that.
 Yeah.
 
 [01:02:47] Candice DeLong:  
-In the Patriot Act, he didn't get it. What he got was we can only hold people for it used to be 24 hours without charging them. Now it's seven days. You have to charge them. the there have been a lot of people were arrested on INS violations after 9/11. Still, are they just arrested somebody in Florida last week on an INS violation whom they believe was also involved in this dirty bomb plot?
+In the Patriot Act, he didn't get it. What he got was we can only hold people for it used to be 24 hours without charging them. Now it's seven days. You have to charge them. However, the- there have been a lot of people were arrested on INS violations after 9/11. Still are. They just arrested somebody in Florida last week on an INS violation whom they believe was also involved in this dirty bomb plot.
 
 [01:03:14] Art Bell:  
 That's right. Well, if it's INS related, then you can hold them flat long as you want, right?
 
 [01:03:20] Candice DeLong:  
-You have to charge them, but they can be held. Yes,
+You have to charge
+
+[01:03:20] Art Bell:  
+Pretty much.
+
+[01:03:21] Candice DeLong:  
+Them, but they can be held. Yes.
 
 [01:03:22] Art Bell:  
 Pretty much.
 
-[01:03:24] Candice DeLong:  
-Yeah, they have they have to be charged, but they can be held. And I it's my understanding that an awful lot of people that have been arrested since 9/11 on INS violations, although they have been charged, they have not. Here we are, eight months later, have not had due process.
+[01:03:23] Candice DeLong:  
+Yeah. They have- yeah, they have to be charged, but they can be held. And I it's my understanding that an awful lot of people that have been arrested since 9/11 on INS violations, although they have been charged, they have not- here we are, eight months later- have not had due process.
 
 [01:03:40] Art Bell:  
 Yeah, that's my understanding too. And okay, hold on, Candice, we're at the bottom of the hour. Candice DeLong, a retired FBI agent, is my guest, and that's exactly what we're talking about: is the FBI, and of course, what's happening in America today.

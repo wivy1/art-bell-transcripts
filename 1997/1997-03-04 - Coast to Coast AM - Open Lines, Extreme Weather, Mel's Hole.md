@@ -4252,13 +4252,13 @@ Actually a little bit. Yeah, he's a funny guy.
 Yeah. Are you going to go see his movie?
 
 [02:53:59] Art Bell:  
-Not based on the trailer, what what's the matter with those people? Now, you've seen what they're running on TV, right?
+Not based on the trailer. What- What's the matter with those people? Now, you've seen what they're running on TV, right?
 
 [02:54:08] Caller 62:  
 Yeah, man. Well, I find it some pretty good stuff.
 
 [02:54:11] Art Bell:  
-I take it you're a stern fan, right?
+I take it you're a Stern fan, right?
 
 [02:54:13] Caller 62:  
 Yeah, straight.

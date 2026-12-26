@@ -1497,19 +1497,19 @@ Art, I have to trash ID4.
 Why?
 
 [01:46:44] Caller 17 (Pat):  
-It was okay on a special effects scale, it was awesome, but on an acting scale, the male actors were just a hokey. Is the best way I can explain it.
+It was okay on a special effects scale, it was awesome, but on an acting scale, the male actors were just, uh, hokey, is the best way I can explain it. There's-
 
 [01:46:56] Art Bell:  
-Why Why do you think that so many people have so many different opinions? I mean, some people thought it was superb, even in the acting category. Others, like you, have said.
+Why- Why do you think that so many people have so many different opinions? I mean, some people thought it was superb, even in the acting category. Others, like you, have said.
 
 [01:47:08] Caller 17 (Pat):  
 I think because well, I really like sci fi films. I used to be a member of the Sci Fi Academy,
 
 [01:47:14] Art Bell:  
-And.
+Mm-hmm.
 
 [01:47:15] Caller 17 (Pat):  
-I wanted to really like it, and the you know the buildup was great and everything, and the special effects were just literally awesome. But it was such a letdown when.
+And I wanted to really like it, and the you know the buildup was great and everything, and the special effects were just literally awesome. But it was such a letdown when-
 
 [01:47:30] Art Bell:  
 Now don't don't tell the end.

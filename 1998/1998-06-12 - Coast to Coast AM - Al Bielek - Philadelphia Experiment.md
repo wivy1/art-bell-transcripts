@@ -1526,13 +1526,25 @@ Okay. Well, as far as I'm not sure exactly how to put this.
 Just do your best. Take your best shot.
 
 [01:45:14] Caller 14:  
-All right. As far as the world, quote unquote, coming to an end. Yes. I, I've never told anyone about this or anything, but I have all my life had dreams of that happening.
+All right. As far as the world, quote unquote, coming to an end.
+
+[01:45:20] Art Bell:  
+Yes.
+
+[01:45:21] Caller 14:  
+Um, I, I've never told anyone about this or anything, but I have all my life had dreams of that happening.
 
 [01:45:34] Art Bell:  
-Well, there's only one thing that we know for sure. When you die, for you, the world has ended. This is true.
+Well, there's only one thing that we know for sure.
 
-[01:45:45] Caller 14:  
-And one thing that I would like to point out is I have a very imminent feeling about this, and that it's not going to be good for anyone.
+[01:45:37] Caller 14:  
+Mm-hmm.
+
+[01:45:38] Art Bell:  
+When you die, for you, the world has ended.
+
+[01:45:42] Caller 14:  
+This is true. And one thing that I would like to point out is I have a very imminent feeling about this, and that it's not going to be good for anyone.
 
 [01:45:56] Art Bell:  
 I know many, many have that same feeling.

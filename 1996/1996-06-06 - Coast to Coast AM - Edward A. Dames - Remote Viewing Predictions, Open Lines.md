@@ -2753,16 +2753,16 @@ Wow.
 It's but it's the same kind of deal. See, it's you know creature, and he sucks. You know, I just thought it was pretty interesting that it kind of sounds the same.
 
 [02:29:48] Art Bell:  
-Well, it does. Except I don't have the evidence of that in the Philippines. I think there is not supporting evidence, as there is of.
+Well, it does. Except I don't have the evidence of that in the Philippines. I think there is not supporting evidence, as there is of, uh-
 
-[02:29:58] Caller 38:  
-Oh no, I'm not that. I'm just saying that it was kind of interesting.
+[02:29:59] Caller 38:  
+Oh no, I'm not saying that. I'm just saying that it was kind of interesting.
 
 [02:30:02] Art Bell:  
 Sure.
 
 [02:30:03] Caller 38:  
-People do talk about it.
+Uh, people do talk about it.
 
 [02:30:04] Art Bell:  
 Well, we love our monsters, as I said earlier. We really like our monsters, and Americans like their monsters. And I must admit that I'm no different. I'm fascinated by monsters, and so we talk about monsters. And now, all of a sudden, in modern day America, figures along with everything else, we appear to have a monster.

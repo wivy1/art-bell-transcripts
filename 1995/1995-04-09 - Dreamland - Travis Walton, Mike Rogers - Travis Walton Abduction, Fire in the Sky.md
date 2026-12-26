@@ -357,16 +357,22 @@ Oh, yeah.
 Oh really?
 
 [00:14:02] Mike Rogers:  
-Smacked the mirror, busted the mirror off. You know, there were actually humps in the road which they didn't show there. Humps that were bulldozed-up mounds of dirt to prevent erosion. And every time I'd hit one of those things, the truck would go flying, and you know, crash down on its shocks real hard. And-
+Smacked the mirror, busted the mirror off. You know, there were actually humps in the road which they didn't show there. Humps that were bulldozed-up mounds of dirt to prevent erosion. And every time I'd hit one of those things, the truck would go flying,
+
+[00:14:17] Art Bell:  
+Holy mackerel.
+
+[00:14:18] Mike Rogers:  
+And, you know, crash down on its shocks real hard. And-
 
 [00:14:24] Art Bell:  
-All right.
+All right. How-
 
 [00:14:24] Mike Rogers:  
 Yeah, it was- it was a real crazy, panicked flight.
 
 [00:14:28] Art Bell:  
-How far down the road going? I guess still going down the mountain, right? How far down the mountain did you get? How much further away from the scene did you get before you started talking about stopping and going back?
+How far down the road, uh, going- I guess still going down the mountain, right? How far down the mountain did you get? How much further away from the scene did you get before you started talking about stopping and going back?
 
 [00:14:41] Mike Rogers:  
 Ah, not- probably not even a quarter of a mile. You know, we- me and Ken Peterson, who was sitting right next to me, the one sitting between Travis and I in the front seat of the truck, he was the next oldest to myself. He was only two years younger than me. He was 26. I was 28. And he was, like, the next oldest. Travis was actually four years younger than that.

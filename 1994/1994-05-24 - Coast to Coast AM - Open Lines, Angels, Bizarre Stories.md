@@ -1702,10 +1702,10 @@ You know that that that's a very conservative idea.
 It is. It really is, and I've been a fan of it for a long, long time.
 
 [01:45:25] Caller 21 (Tony):  
-Yeah. So that that's what I would define a new temper.
+Yeah. So that's what I would define a new Democrat.
 
 [01:45:28] Art Bell:  
-I I'm also no single thing. There are some I suppose not quite liberal but leaning toward liberal aspects to me at times. And economically, I'm quite conservative. I guess even politically, I'm fairly conservative, but not far right wing by a long shot.
+I- I'm also no single thing. There are some I suppose not quite liberal but leaning toward liberal aspects to me at times. And economically, I'm quite conservative. I guess even politically, I'm fairly conservative, but not far right wing by a long shot.
 
 [01:45:43] Caller 21 (Tony):  
 Well, you know, I agreed with what you were saying with regard to Haiti, I mean it's something that this other person would call globalonia. But the fact that we're going to embargo the Dominican Republic, I think, is only going to hasten the ultimate you know climax of things. I mean, the way that things are probably going to turn out anyway.

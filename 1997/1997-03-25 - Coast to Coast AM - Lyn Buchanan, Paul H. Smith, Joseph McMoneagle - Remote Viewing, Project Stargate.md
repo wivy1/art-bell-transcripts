@@ -911,13 +911,19 @@ Yes, I did on several occasions meet a now let me preface this by saying that th
 Oh,
 
 [01:41:55] Lyn Buchanan:  
-And actually, over a period of time, of several meetings, sort of struck up a very good relationship there. However, there's no proof of that. I never got feedback on it because, of course, we never knew anything about the project or if there was a project or who the remote viewers were for China and so forth. Would it be your view there?
+And actually, over a period of time, of several meetings, sort of struck up a very good relationship there. However, there's no proof of that. I never got feedback on it because, of course, we never knew anything about the project or if there was a project or who the remote viewers were for China and so forth.
 
-[01:42:23] Art Bell:  
-Right. Would it be your view they are probably still still have a project of that sort, either in China or Russia?
+[01:42:22] Art Bell:  
+Would it be your view they're-
+
+[01:42:23] Lyn Buchanan:  
+But on several occasions, yeah.
+
+[01:42:24] Art Bell:  
+Right. Would it be your view they are probably still, uh, still have a project of that sort, either in China or Russia?
 
 [01:42:32] Joseph McMoneagle:  
-Oh, this is this is Joe. I can respond to that. I can say most emphatically that there are a number of countries-Russia, China, Hungary, a number of other countries-that are very heavily involved in pursuing remote viewing and researching it. It would be silly to suspect that they weren't using it for the obvious reasons that it can be used for.
+Oh, this is- this is Joe. I can respond to that. I can say most emphatically that there are a number of countries-Russia, China, Hungary, a number of other countries-that are very heavily involved in pursuing remote viewing and researching it. It would be silly to suspect that they weren't using it for the obvious reasons that it can be used for.
 
 [01:42:58] Art Bell:  
 Mm-hmm. Then, for that reason, above all the others I've heard so far, it again-it's so hard to imagine that our own government would not do it, knowing there are others out there doing it. So, if I had to make a guess, I'd say we're still doing it. But you guys say no.

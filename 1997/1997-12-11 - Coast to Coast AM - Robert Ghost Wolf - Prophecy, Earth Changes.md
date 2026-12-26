@@ -185,13 +185,25 @@ These incidents is starting to happen more and more, and it's that the animals o
 Yeah.
 
 [00:28:04] Robert Ghost Wolf:  
-And there is no place they can no longer adapt because we're encroaching everywhere, and that we can, which it and there is literally no place for them to go. So there's only one thing that's going to happen. They're going to come back on us, and this is what's going on now. Happening. It's a global thing. I mean, it's not just happening here. This is an incident that happened here, but it was quite the thing, you know. And what I'd like to talk to you about is based on the thousands of letters that I get from people who've heard us on the show.
+And there is no place they can no longer adapt because we're encroaching everywhere, and that we can, which it and there is literally no place for them to go. So there's only one thing that's going to happen. They're going to come back.
+
+[00:28:18] Art Bell:  
+On us.
+
+[00:28:19] Robert Ghost Wolf:  
+They're going to come back, and this is what's going on now. Happening. It's a global thing. I mean, it's not just happening here. This is an incident that happened here, but it was, uh, quite, quite the thing, you know. And what I'd like to talk to you about is based on the thousands of letters that I get from
+
+[00:28:38] Art Bell:  
+Right.
+
+[00:28:38] Robert Ghost Wolf:  
+People who've heard us on the show.
 
 [00:28:41] Art Bell:  
 Sure.
 
 [00:28:41] Robert Ghost Wolf:  
-I think you have like a unique audience.
+Um, I think you have like a unique audience.
 
 [00:28:44] Art Bell:  
 Oh, I do.

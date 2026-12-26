@@ -3212,10 +3212,10 @@ Hopefully, they already do. Mm-hmm.
 Uh-huh. All right, west of the Rockies, you're on the air with a group. Good morning.
 
 [03:08:28] Caller 15:  
-Good morning. All right, hello. I just have a quick question for you.
+Good morning. All right, hello. I just have a quick question for the hackers.
 
 [03:08:31] Art Bell:  
-Sure. Where Where are you, sir?
+Sure. Where- Where are you, sir?
 
 [03:08:32] Caller 15:  
 I am calling you from Las Vegas, Nevada.
@@ -3227,7 +3227,7 @@ Las Vegas. All right.
 I'll be there in about a month and a half.
 
 [03:08:37] Caller 15:  
-All right. Super. And oh, going to be hacking a few machines.
+All right. Super. And, oh, going to be hacking a few machines?
 
 [03:08:42] Pete Shipley:  
 No, actually, we're going to be at DEFCON at the end of next month.

@@ -1450,16 +1450,22 @@ Absolutely no, absolutely not. My son thinks that too. And I also have something
 All right. Well, that would be the subject of another call. Now that's a remarkable story, Doctor. Have you heard others like that?
 
 [01:38:23] Loren Coleman:  
-Well, I think if we take all of the abuse, which is kind of noise, you know, if we take all of that away, and it's an important element and variable to look at and wonder about this woman and her fantasy worlds and things like that. But looking at the whole idea that 10-year-olds in the Pacific Northwest, it's very interesting that there's lots and lots of reports of kids between 6 and 10 years old seeing these creatures and these creatures not being afraid of them, almost as if they know there's no threat from children,
+Well, I think if we take all of the abuse, which is kind of noise, you know, if we take all of that away, and it's an important element and variable to look at and wonder about this woman and her fantasy worlds and things like that. But looking at the whole idea that 10-year-olds in the Pacific Northwest, it's very interesting that there's lots and lots of reports of kids between 6 and 10 years old seeing these creatures and these creatures not being afraid of them, almost as if they know there's no threat from children. And, uh-
 
-[01:39:02] Art Bell:  
-And I almost felt like I was listening to the old lady talk about the Titanic in the movie.
+[01:39:03] Art Bell:  
+I almost felt like I was listening to the old lady talk about the Titanic in the movie.
 
 [01:39:07] Loren Coleman:  
 Yeah.
 
 [01:39:07] Art Bell:  
-Just that's a remarkable story, and I and she sounded very credible to me.
+Uh, just, uh, that's a remarkable story, and I-
+
+[01:39:10] Loren Coleman:  
+Yeah.
+
+[01:39:10] Art Bell:  
+And she sounded very credible to me, and, and-
 
 [01:39:12] Loren Coleman:  
 Yeah, she sounds sincere and like it was just a regular normal experience for her.

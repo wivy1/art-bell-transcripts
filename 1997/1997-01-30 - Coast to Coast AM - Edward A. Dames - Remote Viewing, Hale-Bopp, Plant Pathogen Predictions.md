@@ -1906,13 +1906,13 @@ That's a good answer. Wildcard line, you're on the air with Major Ed Dames. Good
 Good morning, Mr. Art Bell.
 
 [02:32:28] Art Bell:  
-Yes. Where Where are you, sir?
+Yes. Where- Where are you, sir?
 
 [02:32:30] Caller 13:  
 Bakersfield.
 
 [02:32:31] Art Bell:  
-All right, you're going to have to speak up, good and loud. You're not too loud for somebody.
+All right, you're going to have to speak up, good and loud. You're not too loud for some reason.
 
 [02:32:34] Caller 13:  
 Hard to ask, Mr. Sergeant Ed.
