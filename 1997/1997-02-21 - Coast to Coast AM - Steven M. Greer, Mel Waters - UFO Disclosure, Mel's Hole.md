@@ -1154,10 +1154,10 @@ I'm in Sault Ste. Marie, Ontario, Canada.
 Yes, sir.
 
 [01:59:09] Caller 10:  
-It's been nearly two years now since you last had Gordon Michael Scallion on, and we're getting close to the time where these major Earth changes are going to- are supposed to be taking place. Do you plan to have him on?
+It's been nearly two years now since you last had Gordon-Michael Scallion on, and we're getting close to the time where these major Earth changes are going to- are supposed to be taking place. Do you plan to have him on?
 
 [01:59:22] Art Bell:  
-I've got a message in to Gordon Michael Scallion. I've not heard back from him. I know that he has been flat out of touch with the media. When I hear from him, if I can get him on the air, you know I will.
+I've got a message in to Gordon-Michael Scallion. I've not heard back from him. I know that he has been flat out of touch with the media. When I hear from him, if I can get him on the air, you know I will.
 
 [01:59:36] Caller 10:  
 Okay, one more question, quick question.

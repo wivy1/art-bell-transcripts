@@ -1826,7 +1826,7 @@ Not the latter.
 Yeah. Okay.
 
 [01:50:58] Caller 23:  
-Okay. Gordon Michael Scallion says all the islands to the southwest are going to sink because of tectonic plate movement.
+Okay. Gordon-Michael Scallion says all the islands to the southwest are going to sink because of tectonic plate movement.
 
 [01:51:06] Art Bell:  
 That'd be sort of an irony for Major Dames.

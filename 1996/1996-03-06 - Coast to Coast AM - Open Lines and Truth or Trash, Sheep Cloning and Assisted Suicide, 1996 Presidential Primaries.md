@@ -67,7 +67,7 @@ Yeah, it just seems like the entire Ring of Fire is living up to its name, Ring 
 It is. Sure, it is.
 
 [00:29:52] Caller 2:  
-Yeah, and I'm here in Marysville, California, and according to Gordon Michael Scallion's map, that put us in the need of a boat.
+Yeah, and I'm here in Marysville, California, and according to Gordon-Michael Scallion's map, that put us in the need of a boat.
 
 [00:30:00] Art Bell:  
 Well, you know, remember those concrete boats people used to build in their front lawns?

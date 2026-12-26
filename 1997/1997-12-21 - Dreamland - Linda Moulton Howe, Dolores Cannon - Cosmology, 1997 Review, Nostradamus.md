@@ -1277,7 +1277,7 @@ All right.
 But he says when the volcano erupts, there will be an earthquake at the same time, and a city at the base of this will be destroyed, and the rivers will run red, not only from blood but from the color of the soil. So a lot of people have told me there is red soil out in California, but when I spoke in Santa Fe, they said Santa Fe is really the middle of a caldera there that's very ancient and has red soil. So different people have been trying to find out where this was going to be, but it was interesting that that definitely was an old volcano up there in California, that's beginning to rumble and show signs of life.
 
 [01:37:35] Art Bell:  
-Are you familiar with Gordon Michael Scallion?
+Are you familiar with Gordon-Michael Scallion?
 
 [01:37:37] Dolores Cannon:  
 Yes, I and I know him very well. We started out together years ago.

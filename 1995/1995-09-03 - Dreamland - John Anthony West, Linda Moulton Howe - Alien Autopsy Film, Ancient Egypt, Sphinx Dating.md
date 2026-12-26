@@ -272,7 +272,7 @@ On the other hand, you know it's solid stuff. We're dealing with highly credenti
 But in fact, with or without the Library of Atlantis in that chamber, we're in fact quite certain that if we can get back there with our seismographs and all of our equipment, and there's a whole bunch of there now dating techniques where you can use the isotopic dating, you can date stone in a somewhat analogous way to the way you date organic material with carbon dating. Whether or not that technique is good enough to give you thousands of years rather than geological billions of years, that we don't know yet either. But the point is that there's a lot. on just even even just a couple of months over there wouldn't even be very expensive to mount such an expedition. We're sure we'd come up with a lot of very, very interesting information. And as I said, the chamber is there exactly where Cayce said it was. And curiously enough, some of those nasty reviews that came up following our show said that West is completely discredited because he mentions Edgar Cayce. The fact that Cayce in fact predicted the chamber right where there is a chamber. I mean, our you know Cayce was giving this information. I mean, then called what mediumship, but now called transchanneling.
 
 [00:35:51] Art Bell:  
-I follow Gordon Michael Scallion.
+I follow Gordon-Michael Scallion.
 
 [00:35:53] John Anthony West:  
 Right.

@@ -503,7 +503,7 @@ Thank you.
 Yeah, disseminating information and carrying on the conversation, which is something that I think is very, very important right now.
 
 [00:39:54] Art Bell:  
-All right. I understand somebody sent me some email and said that in your in a recent interview, or I guess perhaps in your newsletter, I'm not sure where you had mentioned Gordon Michael Scallion and the ECR and the big spiritual wave that is occurring. And I interviewed Gordon recently, and indeed he says that that may modify what he sees coming. That if there is enough spiritual conversion, it may modify whatever timeline for Earth changes lies ahead. Would you agree with that generally, or why did you write about them?
+All right. I understand somebody sent me some email and said that in your in a recent interview, or I guess perhaps in your newsletter, I'm not sure where you had mentioned Gordon-Michael Scallion and the ECR and the big spiritual wave that is occurring. And I interviewed Gordon recently, and indeed he says that that may modify what he sees coming. That if there is enough spiritual conversion, it may modify whatever timeline for Earth changes lies ahead. Would you agree with that generally, or why did you write about them?
 
 [00:40:34] James Redfield:  
 Well, I definitely think that's true. You know, I think that earth changes are something that are seem imminent to some degree, and you know, we've got so many prophecies out there. You know, some of them very, very old. Nostradamus, Edgar Cayce, own now in the Scalia, and then we have the same range of, I mean, very old predictions from the Native Americans, especially the Hopi, and you had some of them on, I think.

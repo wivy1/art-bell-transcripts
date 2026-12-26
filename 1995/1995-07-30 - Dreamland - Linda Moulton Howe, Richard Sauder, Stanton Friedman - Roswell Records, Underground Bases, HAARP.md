@@ -13,7 +13,7 @@ Whether you've heard or not, the GAO report on Roswell is out. Released first in
 
 Then comes Richard Sauder, and Richard is going to be talking about underground tunnels and bases and more.
 
-Actually, I've got a very interesting fact here, suggesting that there are reports coming in that Chile was just hit by a 7.8 earthquake at about 11 a.m. Eastern Time. Now this would seem to be fulfilling the cycle of quakes that Gordon Michael Scallion talked about. That would be seven-point-plus quakes, very worrisome. And I've also got a call in to Gordon Michael Scallion, so we'll try and get information for you on that. And I believe that Mr. Sauder, tonight's guest, will have some news on that as well.
+Actually, I've got a very interesting fact here, suggesting that there are reports coming in that Chile was just hit by a 7.8 earthquake at about 11 a.m. Eastern Time. Now this would seem to be fulfilling the cycle of quakes that Gordon-Michael Scallion talked about. That would be seven-point-plus quakes, very worrisome. And I've also got a call in to Gordon-Michael Scallion, so we'll try and get information for you on that. And I believe that Mr. Sauder, tonight's guest, will have some news on that as well.
 
 So that's kind of an outline of where we're going. In a moment, we go there. If you all the way to Philadelphia, and she's got a special report, and it concerns Roswell. Linda, it's all yours.
 
@@ -168,16 +168,16 @@ You know, I never realized you were a PhD, and I've had your bios, and all this 
 There you go.
 
 [00:25:48] Art Bell:  
-All right, Doctor Sauder. Before we get into the strict topic of underground tunnels and bases, we've had many times a fellow named Gordon Michael Scallion on. I presume you've heard him.
+All right, Doctor Sauder. Before we get into the strict topic of underground tunnels and bases, we've had many times a fellow named Gordon-Michael Scallion on. I presume you've heard him.
 
 [00:26:05] Richard Sauder:  
 Sure.
 
 [00:26:06] Art Bell:  
-Okay. There is a present series of quakes going on, and this relates to your work in the 7.0 range that would appear, or better, the latest being in Chile at 11 o'clock Eastern Time. Gordon Michael Scallion predicts that such a series as is going on right now will culminate in California with a very large earthquake in the Palm Springs area. We could be on the verge of such an earthquake if all of this is correct. And I'm trying to get through to Gordon Michael Scallion, but I thought I would ask you what you think.
+Okay. There is a present series of quakes going on, and this relates to your work in the 7.0 range that would appear, or better, the latest being in Chile at 11 o'clock Eastern Time. Gordon-Michael Scallion predicts that such a series as is going on right now will culminate in California with a very large earthquake in the Palm Springs area. We could be on the verge of such an earthquake if all of this is correct. And I'm trying to get through to Gordon-Michael Scallion, but I thought I would ask you what you think.
 
 [00:26:49] Richard Sauder:  
-Well, I can tell you what I think. I understand, and am not a a earth scientist. I don't have any type of degree in geology or a related field. Indeed, it does seem to be true that there has been an increasing- an increasingly large number of earthquakes around the planet in recent years. And Gordon Michael Scallion may well be right. I don't know. I guess the proof will be in the pudding, and we'll all stand by. And if it goes bang one day in a big way, we'll say, huh?
+Well, I can tell you what I think. I understand, and am not a a earth scientist. I don't have any type of degree in geology or a related field. Indeed, it does seem to be true that there has been an increasing- an increasingly large number of earthquakes around the planet in recent years. And Gordon-Michael Scallion may well be right. I don't know. I guess the proof will be in the pudding, and we'll all stand by. And if it goes bang one day in a big way, we'll say, huh?
 
 [00:27:26] Art Bell:  
 Yeah, the trouble is, Scallion

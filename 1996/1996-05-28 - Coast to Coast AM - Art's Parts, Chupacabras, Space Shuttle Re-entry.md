@@ -94,7 +94,7 @@ I used to listen to you on WJR. Now I get you better on 3WE.
 Well, that's the reason for it.
 
 [00:26:32] Caller 2 (Brett):  
-Great. What I wanted to ask you about was Gordon Michael Scallion.
+Great. What I wanted to ask you about was Gordon-Michael Scallion.
 
 [00:26:36] Art Bell:  
 Yes.
@@ -4012,7 +4012,7 @@ Well, I bet you got to see. That's great. Thanks for joining the air.
 I had to pick just the right moment, you know, to run out. Yes, I saw it.
 
 [03:20:20] Caller 63:  
-Yeah, is Gordon Michael Scallion coming back on? And have you had any more information about another debate with Mitchell and Hoagland?
+Yeah, is Gordon-Michael Scallion coming back on? And have you had any more information about another debate with Mitchell and Hoagland?
 
 [03:20:29] Art Bell:  
 Well, we're going to be doing another one. Gordon Michael will eventually come on. He sent me a fax here a week and a half ago, which I read on the air. Did you hear that?

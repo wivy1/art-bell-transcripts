@@ -1085,7 +1085,7 @@ And he just described the basic idea of it-that the for people who, I mean, do y
 Well, you're welcome to fill them in. Let me tell my audience just quickly. Tomorrow night, I'm going to have Paul McGuire on, and he is very much into biblical prophecy. Now, is this timely or what? And guess what? Earth changes. Okay. Tomorrow night.
 
 [00:53:57] Alex Heard:  
-Well, just briefly, it's the idea. The idea usually is that the planet is that there are more earthquakes and volcanoes and hurricanes and diseases, and in a map like Lori's or Gordon Michael Scallion's, you'll actually see huge physical changes in the United States.
+Well, just briefly, it's the idea. The idea usually is that the planet is that there are more earthquakes and volcanoes and hurricanes and diseases, and in a map like Lori's or Gordon-Michael Scallion's, you'll actually see huge physical changes in the United States.
 
 [00:54:17] Art Bell:  
 You betcha, yeah, you betcha. In fact, if you look at the map, you'll find out here in Nevada I'm swimming.

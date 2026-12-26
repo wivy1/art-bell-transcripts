@@ -1199,7 +1199,7 @@ Where will Atlantis begin to show itself again?
 Right now, right in the Atlantean. I mean, right in the Atlantic Ocean. It's just like Lemuria will show up in the Pacific.
 
 [01:42:17] Art Bell:  
-Yes, Gordon Michael Scallion did his map of the future, and both of those places reappear in roughly just the areas you talked about.
+Yes, Gordon-Michael Scallion did his map of the future, and both of those places reappear in roughly just the areas you talked about.
 
 [01:42:26] Sylvia Browne:  
 Well, you know, Jacques Cousteau started seeing all kinds of things off of Bimini and Santorini and everything, and for some reason I don't know why, but that got shut down like you won't believe. But you know, anything that has to do with that, they shut it down.

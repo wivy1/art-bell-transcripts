@@ -529,7 +529,7 @@ Anything could be. I could say just the wrong thing, then they could take that t
 Remember what I said, sir. "Kilo, kilo." It'll get the attention of the crazes. Listen, I gotta go. I got news. Thanks. All right, we'll see you later.
 
 [00:40:56] Art Bell:  
-It is, and I've got a big update from Gordon Michael Scallion. I will repeat it next hour. Otherwise, it's open lines. My email address is Art Bell, A R T B E L L at aol dot com. That's Art Bell at aol dot com. 
+It is, and I've got a big update from Gordon-Michael Scallion. I will repeat it next hour. Otherwise, it's open lines. My email address is Art Bell, A R T B E L L at aol dot com. That's Art Bell at aol dot com. 
 
 If you want to join my infamous flaming news group, I can tell you how to do it on AOL. I can't tell you how to do it on other internet access points, but presumably you internet junkies certainly know how to do it. So the way you do it on AOL is go in, hit keyword, and just type in news groups. When you get to news groups, you will be greeted by some graphics, and you simply hit expert add, expert add, and then they'll want you to type in something there. What you do is type in alt dot fan dot art dash in the middle, b e l l, Bell. I'll give that again in a second. And when you do, from then on, you hit my favorite news groups and my news group will come up and you can read all the latest insults. Again it is A L T, as in alternate, or A L T. dot F A N. dot A R T dash in the middle then B E L L. No spaces in any of that. So there you are. 
 
@@ -1812,7 +1812,7 @@ Hi, Art. This is Chris comin’ atcha from KOGO.
 KOGO in San Diego. Yes, sir.
 
 [01:40:51] Caller 21 (Chris):  
-Well, I was trying to find a marker, so I could write down the 1-800 number for West of the Rockies. I finally got that, but I missed the 1-800 number you left for Gordon Michael Scallion.
+Well, I was trying to find a marker, so I could write down the 1-800 number for West of the Rockies. I finally got that, but I missed the 1-800 number you left for Gordon-Michael Scallion.
 
 [01:41:01] Art Bell:  
 Oh, really?
@@ -1881,7 +1881,7 @@ Yes, well, we're expecting. My group especially is expecting all kinds of season
 You heard the report. I take it.
 
 [01:43:33] Caller 22:  
-Yes. Well, we've been familiar with Gordon Michael Scallion for some time, but I'm a member of the Rochester UFO study group.
+Yes. Well, we've been familiar with Gordon-Michael Scallion for some time, but I'm a member of the Rochester UFO study group.
 
 [01:43:42] Art Bell:  
 I'm a very good friend of Gordon's, and we stay in very close touch. And this is something he sent just to me-a special bulletin-and I found it horrendously sobering. I saw the report Sunday on CBS, as I said, about Vesuvius, and they had an Italian geologist saying she thought it was going to go. And then, then I get a report on Etna, and all the alarm bells began to go off. And then comes the thing from Scallion late in the day, and that was the capper.
@@ -2541,13 +2541,13 @@ That really is true. Now, I did find the facts in question that came from a fell
 Okay.
 
 [02:13:29] Art Bell:  
-But he said Edgar Cayce, the sleeping prophet, long ago predicted a chamber beneath the paws of the Sphinx would be found. In it would be found records of Atlantis. I believe Gordon Michael Scallion mentioned a major find in Egypt this year. Yes, he did. Also, John Anthony West. Today on KOIN TV here in Portland, they ran a story that indeed they had just uncovered a chamber, just exactly where Cayce said it would be. Now I've also got late news that I will give you and the audience from Gordon Michael Scallion. He sent it to me late today. Very serious stuff. But regarding the area under the Sphinx, do you know anything about that, or is this sort of updating you?
+But he said Edgar Cayce, the sleeping prophet, long ago predicted a chamber beneath the paws of the Sphinx would be found. In it would be found records of Atlantis. I believe Gordon Michael Scallion mentioned a major find in Egypt this year. Yes, he did. Also, John Anthony West. Today on KOIN TV here in Portland, they ran a story that indeed they had just uncovered a chamber, just exactly where Cayce said it would be. Now I've also got late news that I will give you and the audience from Gordon-Michael Scallion. He sent it to me late today. Very serious stuff. But regarding the area under the Sphinx, do you know anything about that, or is this sort of updating you?
 
 [02:14:20] Stan Deyo:  
 It's updating me. I have to be honest, Art. I do have a com link to Scallion over the computer, and I've just been remiss this week. I haven't gotten back to his last message, but I know he has said that, and I know there are digs occurring near the Sphinx. They have been for several months with reputable archaeologists, and there have been chambers found there and further up the Nile. I will just have to wait and see, as far as I can say.
 
 [02:14:51] Art Bell:  
-How do you feel about Gordon Michael Scallion? I just, you know, just sort of an off the hip a reaction on Scallion.
+How do you feel about Gordon-Michael Scallion? I just, you know, just sort of an off the hip a reaction on Scallion.
 
 [02:14:59] Stan Deyo:  
 Well, let's say he does things differently than I do. Certainly, his earthquake and volcano-type stuff, his predictions there, are almost identical to what I get doing the hard slog with mathematics and computers and data from NASA. I come up with the same answers, perhaps not as quick or not as far in advance as is, but on that particular side of things, yes, I think what he is saying is is of good social value.
@@ -2652,7 +2652,7 @@ I see.
 Believe it or not,
 
 [02:23:01] Art Bell:  
-I see. Stan, what I would like to know first, I guess, is you agree in substance with Gordon Michael Scallion about the Earth changes that you both say are coming, but you come at it from different directions. Explain to the audience how you reach the conclusions that you have reached.
+I see. Stan, what I would like to know first, I guess, is you agree in substance with Gordon-Michael Scallion about the Earth changes that you both say are coming, but you come at it from different directions. Explain to the audience how you reach the conclusions that you have reached.
 
 [02:23:23] Stan Deyo:  
 All right. Well, there's two things. First of all, my findings have about earthquakes and volcanoes and various other things are from analyzing data from the NASA SeaWiFS program and from the Otis program from Naval Fleet Headquarters, which I have access to over the internet. I have been putting together color image maps and plotting earthquake data from USGS in Denver to put together long-term period plans for- or forecasts for when earthquakes are going to get worse in various areas, and going on that basis, which is basically statistical, I've been able to know when different times of year we're going to have windows like Gordon does, and certainly we're approaching three windows right now, between now and the end of January. 
@@ -2944,7 +2944,7 @@ Well, it didn't sound like a dance to me. I thought it was very clear. But go ah
 I had a number of folks email me with that same kind of comment, and certainly my first program was a little bit cautious, mainly because I wasn't too certain of the technology or the equations I was using to derive the earthquake occurrences and when and where. I still am a bit cautious of them because they're running on statistical figures. Gordon Michael Scallion is he's got access to things I certainly don't in the way he gets it, and if he says that he sees the quakes hitting in various places. Well, I can't compete with that. I can only generally say, look, these areas are prone. They are about to go. It would appear statistically they're going to happen. And so mine is, in the end, run not as efficient as someone who can see into the future, if indeed he can do that. I know that from my biblical studies that there are prophecies for the times we live in that do say that there will be tremendous earthquakes in diverse places, and famines, and plagues of disease all over the planet when we kind of enter into the beginning of the millennial period that people speak of. So I speak in generalities in that sense. As specific as I can get, I put onto my web page, which is the actual maps that I'm working with, and I try to do that every day, so that you can see where the heat patterns are building up. And if I see something there that that catches my attention, I put it on the picture or write about it on the web page and say, "Look at this. This could mean something." And certainly, I've done that in the last couple of weeks that I've been on the web. Two days, three days ago, I put on the temperature changes for the planet and showing where I thought there was trouble. And in the last what 48 hours, a new typhoon threatens to wipe the Philippines. Mexico has a quake. Nicaragua has a quake. Puerto Rico has a quake, and two earthquake, two volcanoes are firing up over the Soviets, and they had an earthquake over in the Balkans. Again, all this was stuff that you could derive from looking at our thermal charts. So I'm pleasantly surprised by this, but I don't know how how more specific I could be.
 
 [02:51:09] Art Bell:  
-I'm not sure. I'm pleasantly surprised by it. I'm unpleasantly surprised by it. When I picked up the information about Vesuvius and Etna that Scallion warned about, Stan, I I was I shock is the right word. In other words, I've always felt you know I talked to Gordon. He's a good friend. We've spent a lot of time talking, and my opinion has always been: if there is a real McCoy, Gordon is the one, because he will talk to me in private with the same concern and worry and intensity that he talks on the air, or even more so, and we'll spend a long time talking about it. Now, the one thing I'll say of Gordon Michael Scallion is, again, it's the only way I know to put it. If there is a real McCoy of you know somebody you can see, he's the one. Modern day, he's the one. Right. And you reach, and he reaches what seem like similar catastrophic conclusions through different means, and to me, that is meaningful.
+I'm not sure. I'm pleasantly surprised by it. I'm unpleasantly surprised by it. When I picked up the information about Vesuvius and Etna that Scallion warned about, Stan, I I was I shock is the right word. In other words, I've always felt you know I talked to Gordon. He's a good friend. We've spent a lot of time talking, and my opinion has always been: if there is a real McCoy, Gordon is the one, because he will talk to me in private with the same concern and worry and intensity that he talks on the air, or even more so, and we'll spend a long time talking about it. Now, the one thing I'll say of Gordon-Michael Scallion is, again, it's the only way I know to put it. If there is a real McCoy of you know somebody you can see, he's the one. Modern day, he's the one. Right. And you reach, and he reaches what seem like similar catastrophic conclusions through different means, and to me, that is meaningful.
 
 [02:52:15] Stan Deyo:  
 I guess it is. Actually, I hadn't thought about it that way.

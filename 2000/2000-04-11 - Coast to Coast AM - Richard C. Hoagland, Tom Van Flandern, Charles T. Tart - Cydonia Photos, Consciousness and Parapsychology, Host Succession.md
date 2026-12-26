@@ -923,7 +923,7 @@ That really prevents any concrete definition of consciousness, doesn't it?
 Let me give you an example of that kind of misunderstanding. A friend of mine who's a good psychic was inspired to become a psychic by another woman who she heard was a good psychic and heard this other woman talking about learning to see all this information. So she spent years trying to develop visual images that would bring psychic information to her. And then when she talked to this first person years later, she found out, oh no, she didn't mean she got visual images. That was just a figure of speech. She'd been going down the wrong track for years.
 
 [01:27:30] Art Bell:  
-That is interesting. I have interviewed some of the world's best intuitives, and they have put partially into words what they have felt when they have visions or when they have intuitive sessions. Gordon Michael Scallion's a really good example of that. He's-
+That is interesting. I have interviewed some of the world's best intuitives, and they have put partially into words what they have felt when they have visions or when they have intuitive sessions. Gordon-Michael Scallion's a really good example of that. He's-
 
 [01:27:52] Charles T. Tart:  
 Yeah. I think you've had Joe McMoneagle on.

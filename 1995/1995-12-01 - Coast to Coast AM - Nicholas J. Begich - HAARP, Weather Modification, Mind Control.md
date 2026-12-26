@@ -1754,7 +1754,7 @@ And even George Michael Scallion.
 Gordon Michael. Gordon. Yeah, so my as a matter of fact.
 
 [02:47:33] Caller 23 (Kevin):  
-Right, Gordon Michael Scallion, and actually, for one of my something that I'll tell you is that his predictions of the changes in the are the hurricane season.
+Right, Gordon-Michael Scallion, and actually, for one of my something that I'll tell you is that his predictions of the changes in the are the hurricane season.
 
 [02:47:45] Art Bell:  
 Yes.
@@ -1775,7 +1775,7 @@ Mm-hmm.
 And so anybody could pick that type of a thing up and pass it off as a, uh, premonition or something.
 
 [02:48:07] Art Bell:  
-Well, they—they, they could, except that in the case of Gordon Michael Scallion, and he maintains a newsletter called Earth Changes Report, and he documents his predictions, and he made that prediction well in advance of the scientific predictions of the warming causing the great, so in other words, it was made earlier, and you would have to track him to know that. His track record is undeniably good, very good, up in the 80-some-odd percent range.
+Well, they—they, they could, except that in the case of Gordon-Michael Scallion, and he maintains a newsletter called Earth Changes Report, and he documents his predictions, and he made that prediction well in advance of the scientific predictions of the warming causing the great, so in other words, it was made earlier, and you would have to track him to know that. His track record is undeniably good, very good, up in the 80-some-odd percent range.
 
 [02:48:40] Caller 23 (Kevin):  
 What about let's go to one?

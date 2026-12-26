@@ -652,7 +652,7 @@ Freaked out
 Yes, yes, sir, yes, sir. And there are some things, I guess since June is over, I guess we wait until December on whether Japan, Indian Ocean, going with the series of earthquakes which your guest on Dreamland had talked about.
 
 [01:08:57] Art Bell:  
-Gordon Michael Scallion.
+Gordon-Michael Scallion.
 
 [01:08:58] Caller 10 (Joseph):  
 Yes, sir, that's right.

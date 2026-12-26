@@ -44,10 +44,10 @@ Yes, I'm here. Listen, I'm on. I'm calling you from Alaska, and our cable is dow
 Well, that's all right. I can bear with it as long as we know there is that delay, then there won't be a problem.
 
 [00:24:30] Caller 1:  
-Okay. One one reason I called tonight, Art, I wanted to see if I could get a number where I could call. I wanted to get the map that Gordon Michael Scallion was talking about.
+Okay. One one reason I called tonight, Art, I wanted to see if I could get a number where I could call. I wanted to get the map that Gordon-Michael Scallion was talking about.
 
 [00:24:42] Art Bell:  
-Okay. Well, that would have to come directly from Gordon Michael Scallion, and I would have an awful lot of paperwork that I'd have to go through here to be able to find it for you. So all I can do is promise I'll try and find it and get that on the air for you.
+Okay. Well, that would have to come directly from Gordon-Michael Scallion, and I would have an awful lot of paperwork that I'd have to go through here to be able to find it for you. So all I can do is promise I'll try and find it and get that on the air for you.
 
 [00:24:57] Caller 1:  
 That'd be great. All right, thank you, Art.
@@ -874,7 +874,7 @@ Yeah, I wanted to know when's the next time you're going to have Mr. Scallion on
 [01:09:23] Art Bell:  
 All right, thank you. Let's see. Next time I'm going to have Mr. Scallion on. Well, I don't know. We just we did a gigantic show with him, as you know, not long ago, four hours, four hours. It's the longest interview ever given to anybody by Gordon Scallion. So we'll wait a little while. I mean, Gordon will come back on if I ask him to.
 
-And now that may be influenced by what happens with this cycle. Now, the earthquake in Russia, about 30 miles from the Japanese coast, may well be, and according to Gordon Scallion, may well be the beginning of the cycle of the larger quakes. If it is, and if I see this cycle progress as we all fear that it might, then let me put it to you this way: before the cycle gets past South America, I will have Gordon Michael Scallion back on. Depend on it. So I'm watching the present cycle very carefully, and we will see. How's that for an answer? Best I can do. East of the Rockies, you're on the air.
+And now that may be influenced by what happens with this cycle. Now, the earthquake in Russia, about 30 miles from the Japanese coast, may well be, and according to Gordon Scallion, may well be the beginning of the cycle of the larger quakes. If it is, and if I see this cycle progress as we all fear that it might, then let me put it to you this way: before the cycle gets past South America, I will have Gordon-Michael Scallion back on. Depend on it. So I'm watching the present cycle very carefully, and we will see. How's that for an answer? Best I can do. East of the Rockies, you're on the air.
 
 [01:10:36] Caller 16 (Craig):  
 Hi, Art. This is Craig in Memphis, listening on WMC.

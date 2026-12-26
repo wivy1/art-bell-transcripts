@@ -1461,7 +1461,7 @@ Edgar Cayce speaks of the future contact with UFOs and ESP research indicates th
 All right, big Earth movements, predictions by people like Cayce, true?
 
 [01:53:40] Michael Lindemann:  
-Well, what I can say is that there is no geological precedent that we know of for the kind of Earth changes that have been predicted by some people. For example, Gordon Michael Scallion, who, who firmly believes that the western third of the United States will simply be inundated.
+Well, what I can say is that there is no geological precedent that we know of for the kind of Earth changes that have been predicted by some people. For example, Gordon-Michael Scallion, who, who firmly believes that the western third of the United States will simply be inundated.
 
 [01:53:59] Art Bell:  
 That's right.

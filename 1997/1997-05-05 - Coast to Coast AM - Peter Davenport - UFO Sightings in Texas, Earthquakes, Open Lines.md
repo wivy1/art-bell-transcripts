@@ -4359,7 +4359,7 @@ Yes, I'm in Spokane, Washington.
 Spokane, KGA.
 
 [03:26:56] Caller 72:  
-Yes, and I do have one question. What ever happened to Michael, Gordon Michael Scallion?
+Yes, and I do have one question. What ever happened to Michael, Gordon-Michael Scallion?
 
 [03:27:03] Art Bell:  
 He still lives.

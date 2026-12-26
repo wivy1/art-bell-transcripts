@@ -942,7 +942,7 @@ That's good. This is Alice in Kennewick, Washington.
 Yes, Alice.
 
 [01:13:07] Caller 15 (Alice):  
-And I was wondering if you'd heard anything lately from Gordon Michael Scallion.
+And I was wondering if you'd heard anything lately from Gordon-Michael Scallion.
 
 [01:13:11] Art Bell:  
 I've got a message into Gordon right now. Gordon is not doing much in public. Period.

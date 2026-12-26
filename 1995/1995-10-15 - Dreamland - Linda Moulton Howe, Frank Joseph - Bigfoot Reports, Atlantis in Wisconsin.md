@@ -179,7 +179,7 @@ Right?
 but that it is parallel for our time. Oh, right. No,
 
 [00:26:28] Art Bell:  
-No, no. Oh, no. You're exactly right. Now you mentioned Edgar Cayce. Do you know the name Gordon Michael Scallion?
+No, no. Oh, no. You're exactly right. Now you mentioned Edgar Cayce. Do you know the name Gordon-Michael Scallion?
 
 [00:26:35] Frank Joseph:  
 I certainly do.

@@ -518,7 +518,7 @@ Of how you kind of disagreed with him, I guess, about-
 I did.
 
 [00:30:53] Caller 5:  
-This evil thing, but you know that that's really kind of inconsistent of how you've talked the whole long. Especially Gordon Michael Scallion, he also sees it as as a transition, as a
+This evil thing, but you know that that's really kind of inconsistent of how you've talked the whole long. Especially Gordon-Michael Scallion, he also sees it as as a transition, as a
 
 [00:31:05] Art Bell:  
 It is true,
@@ -947,7 +947,7 @@ Yes.
 Vesuvius covered itself in ash in 1906. It erupted during World War II in 1944, but just smaller eruptions. It's but it's known to as as all those types of volcanoes that are associated with the plate interaction they blow up very dramatically.
 
 [01:08:48] Art Bell:  
-All right. I guess what Gordon Michael Scallion is prophesizing is a total shift, a total change in the Earth's magna- magma, and do you believe that to be occurring?
+All right. I guess what Gordon-Michael Scallion is prophesizing is a total shift, a total change in the Earth's magna- magma, and do you believe that to be occurring?
 
 [01:09:04] Dorian Weisel:  
 Well, let's maybe refer back to your long-winded interview with him, which I did listen to and recorded and listened to over and over again. And I, from what I understand, he specifically says at the root of all this is a shift in the inner core of our planet.
@@ -1381,7 +1381,7 @@ It is. It is. And I am a native Hawaiian here with ancestral roots back to so fa
 In other words, some of your relatives may have been tossed into Dorian's volcano.
 
 [01:45:08] Caller 10 (Milani):  
-Yes, and I'm very impressed with his intellect, and I sense he has also. I don't know how long you've been on the island, but I sense you have a cultural feeling as well, which adapts to your philosophy with what you're saying. It's such a connection with Michael- Gordon Michael Scallion, and yourself, and you folks come from the complete opposite perspective, and I really am proud of hearing somebody like you on our island.
+Yes, and I'm very impressed with his intellect, and I sense he has also. I don't know how long you've been on the island, but I sense you have a cultural feeling as well, which adapts to your philosophy with what you're saying. It's such a connection with Michael- Gordon-Michael Scallion, and yourself, and you folks come from the complete opposite perspective, and I really am proud of hearing somebody like you on our island.
 
 [01:45:46] Dorian Weisel:  
 Thank you very much.
@@ -1426,7 +1426,7 @@ If we had to care for each other instead of care for our own desires, we would c
 So again, you do expect these earth changes, don't you? And you expect they will produce ultimately some sort of change, positive or negative. We'll get back to Dorian in just a second and ask him about exactly that.
 
 [01:50:15] Art Bell:  
-From the Big Island of Hawaii, not a quarter mile from the crater at Kilauea. My guest is Dorian Weisel, and all the things he's saying, the things that sort of provide an underscore to those things Gordon Michael Scallion is saying.
+From the Big Island of Hawaii, not a quarter mile from the crater at Kilauea. My guest is Dorian Weisel, and all the things he's saying, the things that sort of provide an underscore to those things Gordon-Michael Scallion is saying.
 
 [01:50:36] Art Bell:  
 A different approach, but I'm sorry to say, the same conclusion. And in a way, well, I'll hold this for a second. Now, I'm recalling a movie. In you remember that? You remember that movie where the guy rode the atomic bomb down at the last moment, going Yahoo with his hat? You remember that? How I, how I learned to stop. Let's see, how I stopped worrying and learned to love the bomb. That's our Dorian, right up there, right up there near the very peak of the volcano. How about that, Dorian? I mean, is there a little bit of that? In other words, when it happens, there are people who said, if there's going to be a nuclear holocaust or war, why I'm going to run out and I'm going to just watch that sucker come down, open my arms and say, baby, take me.

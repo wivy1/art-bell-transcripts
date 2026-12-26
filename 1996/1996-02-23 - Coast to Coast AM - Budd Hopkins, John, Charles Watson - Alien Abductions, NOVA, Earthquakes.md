@@ -770,7 +770,7 @@ Now let's discuss that a little bit.
 Another one that passed by the news media.
 
 [01:27:55] Art Bell:  
-I'll say now there is some dispute about the magnitude of the quake. Some are saying it's the mid sixes. You're reporting, and you reported 7.5. And by the way, I passed on this to Gordon Michael Scallion.
+I'll say now there is some dispute about the magnitude of the quake. Some are saying it's the mid sixes. You're reporting, and you reported 7.5. And by the way, I passed on this to Gordon-Michael Scallion.
 
 [01:28:10] Charles Watson:  
 Right.
@@ -782,7 +782,7 @@ Right.
 Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. But it was in another remote region. It was centered off the coast. And so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the mid seven, seven point five, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
 
 [01:29:03] Art Bell:  
-All right. When Gordon Michael Scallion says the following, that I'm quite confident that in late April, as late as May 10th, we will see, referring to the West Coast, not earthquakes, not just earthquakes. His words, but tectonic plate movement. What does that mean?
+All right. When Gordon-Michael Scallion says the following, that I'm quite confident that in late April, as late as May 10th, we will see, referring to the West Coast, not earthquakes, not just earthquakes. His words, but tectonic plate movement. What does that mean?
 
 [01:29:23] Charles Watson:  
 Well, I mean all these little. I mean we track even microseisms down to the magnitude one level. Okay, but that's what we show in newspapers. And those are tectonic movements. So, but I think what Gordon means is a major proportion,
@@ -1069,7 +1069,7 @@ I believe it. It can be possible, and I want to talk to you about that more. All
 Deep quake. Yeah. Deep. Oh yeah. I want to talk about deep quakes, and we're going to take calls. Charles Watson, a consulting geologist, is my guest. You're listening to a Friday night, Saturday morning, Coast to Coast AM.
 
 [01:48:35] Art Bell:  
-Now to Charles Watson in Reno, Nevada. He is a consulting geologist who knows Gordon Michael Scallion. Charles, yes, okay. Let's for a second talk deep earthquakes. I, when I talked to you the other day, I recalled a news story, and fortunately, the news organizations, or at least the radio news organizations, which are better than television, did cover the South American quake. I'm trying to remember where it was, Ecuador, possibly, where there was this incredibly deep earthquake. Now most quakes occur near the surface, or thirty three kilometers down, or not very far from the surface, compared to what occurred. What was that quake? How deep was it? What was it?
+Now to Charles Watson in Reno, Nevada. He is a consulting geologist who knows Gordon-Michael Scallion. Charles, yes, okay. Let's for a second talk deep earthquakes. I, when I talked to you the other day, I recalled a news story, and fortunately, the news organizations, or at least the radio news organizations, which are better than television, did cover the South American quake. I'm trying to remember where it was, Ecuador, possibly, where there was this incredibly deep earthquake. Now most quakes occur near the surface, or thirty three kilometers down, or not very far from the surface, compared to what occurred. What was that quake? How deep was it? What was it?
 
 [01:49:36] Charles Watson:  
 You're referring to the the Bolivia quake. Thank you, Bolivia, in June of '94.
@@ -1575,7 +1575,7 @@ Right.
 All right. Well, when he says timeline, I'm not exactly sure what he means. Timeline for what, sir?
 
 [02:19:58] Caller 5:  
-I'm sorry for the things. I'd heard. I think Gordon Michael Scallion had talked on a local radio show here once before, and I was curious about the geography affected in the United States and the timeline. Is is it 1996, Is there now between ninety?
+I'm sorry for the things. I'd heard. I think Gordon-Michael Scallion had talked on a local radio show here once before, and I was curious about the geography affected in the United States and the timeline. Is is it 1996, Is there now between ninety?
 
 [02:20:18] Art Bell:  
 All right. Well, I can answer in terms of what Gordon is saying. Gordon earlier today left a message for me. If you wish to embrace this information, that in late April through May tenth, Gordon's words, we will see not just quakes but tectonic plate movement. Now, he apparently meant very serious tectonic plate movement. So, that's the timeline Gordon's talking about. Does that help you?

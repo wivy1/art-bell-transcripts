@@ -1773,7 +1773,7 @@ I'm sorry, I don't. And we just replayed that show the other night.
 I know, and I didn't have my tape rolling, and so because I wanted to tell somebody who's in the aerospace industry, and so I'll dig it up. But anyway, Art, welcome back. It's good to have you back.
 
 [02:16:20] Art Bell:  
-Thank you, my friend. Take care. And for any of you who would like to order a copy of a program that we have done, Sean David Morton, Gordon Scallion, Gor- Michael Gordon Scallion, whatever, Gordon Michael Scallion. East of the Rockies, you're on the air. Good morning. Hello? Hello? Goodbye. Wildcard line, you're on the air. Hi.
+Thank you, my friend. Take care. And for any of you who would like to order a copy of a program that we have done, Sean David Morton, Gordon Scallion, Gor- Michael Gordon Scallion, whatever, Gordon-Michael Scallion. East of the Rockies, you're on the air. Good morning. Hello? Hello? Goodbye. Wildcard line, you're on the air. Hi.
 
 [02:16:42] Caller 14 (Gerhard):  
 Hi, Art. With respect to this global warming issue, I think this is something that's been going on since the very beginning of time. After all, we've gone through innumerable ice ages and warmings.

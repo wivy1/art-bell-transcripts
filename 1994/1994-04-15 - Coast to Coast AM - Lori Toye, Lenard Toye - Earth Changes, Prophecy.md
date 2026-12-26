@@ -1934,7 +1934,7 @@ All right, the first hour was particularly interesting. Well, I did, and ma'am, 
 [01:55:37] Caller 22:  
 You're ruining my sleep. Is the problem, Lori? I had a couple real quick questions for you.
 
-I'm wondering how. I presume that you're familiar with Gordon Michael Scallion's work.
+I'm wondering how. I presume that you're familiar with Gordon-Michael Scallion's work.
 
 [01:55:49] Lori Toye:  
 Yes. Yes, I am.

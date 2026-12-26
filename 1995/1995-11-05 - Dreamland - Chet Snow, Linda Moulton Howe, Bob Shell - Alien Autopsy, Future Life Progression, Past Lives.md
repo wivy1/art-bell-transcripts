@@ -410,13 +410,13 @@ One...
 Of the future we're going into.
 
 [00:38:29] Art Bell:  
-Very good. That's what I want to talk about. A very good friend of mine is Gordon Michael Scallion.
+Very good. That's what I want to talk about. A very good friend of mine is Gordon-Michael Scallion.
 
 [00:38:34] Chet Snow:  
 Right, and I know Gordon Michael also, GMS, as he likes to be called.
 
 [00:38:37] Art Bell:  
-Yes, he sent me a special bulletin last week, which is truly frightening. The Ring of Fire right now is absolutely alive. We've got six or more active volcanoes, earthquakes all over the place. Gordon Michael Scallion seems to feel the final cycle may have begun. Now, that will result, as you well know, if you know GMS,
+Yes, he sent me a special bulletin last week, which is truly frightening. The Ring of Fire right now is absolutely alive. We've got six or more active volcanoes, earthquakes all over the place. Gordon-Michael Scallion seems to feel the final cycle may have begun. Now, that will result, as you well know, if you know GMS,
 
 [00:39:03] Chet Snow:  
 Yes,
@@ -449,7 +449,7 @@ Yes, I've heard that. I haven't been in touch with him since we've been back. We
 I'd love to hear about that. And it really does fit right in. And look, I'm just a talk show host. I'm not a researcher, but I deal with the news on a daily basis, every single day. I'm deep into it, and there is a kind of a quickening going on, Doctor. Socially, economically, politically, every arena you can think of, things are quickening faster and faster and faster. Events are occurring at a faster pace. It is definitely as though we are headed toward an event of some sort.
 
 [00:41:13] Chet Snow:  
-We're going into a whole series of events or sequence of events. Edgar Cayce and all the great prophets like to talk about sequence of events. And what Gordon Michael Scallion is talking about is very much what I saw in Mass Dreams of the Future. We called it the lighting of the ring of fire. That was the term I used in my future vision, and it does have to do with these volcanoes. And there are a lot more going off under the water than are above the water, and we're just getting more information on that. There's been a new island sighted off of the Tonga area in Southwest Pacific.
+We're going into a whole series of events or sequence of events. Edgar Cayce and all the great prophets like to talk about sequence of events. And what Gordon-Michael Scallion is talking about is very much what I saw in Mass Dreams of the Future. We called it the lighting of the ring of fire. That was the term I used in my future vision, and it does have to do with these volcanoes. And there are a lot more going off under the water than are above the water, and we're just getting more information on that. There's been a new island sighted off of the Tonga area in Southwest Pacific.
 
 [00:41:48] Art Bell:  
 That's right. I heard about that. And
@@ -496,7 +496,7 @@ Norma Milanovich, who's well known in her work, and also myself and some others.
 What I felt was the most serious thing that came out of the conference was that the prophets are saying, wake up to the world, wake up to the world, wake up not only to Earth changes and to the real need of the Earth to go through a period in which there will be increasing turmoil from our point of view, but from the Earth's point of view, this is a necessary readjustment, you might say, and a necessary cleansing, but also to wake up to our spiritual reality, and maybe that's hard to put forward in our society today. But I think it's really my grandmother even was saying this to me. We need to wake up to who we are as eternal souls, as eternal spirits. However you want to define that, and that's not a religious thing of one religion or another. Ultimately, they all come together when you leave the body and you look at where you've been and you do a life review, as they call it, as Dannion says, "I've gone through that review a couple times. I'm starting to get it right." He's a very funny guy, by the way.
 
 [00:45:33] Art Bell:  
-I - this is in no way to belittle anything you're saying, but perhaps bolster it in a strange sort of way. I have a hard time buying what any single individual says, but week after week, I do interviews with credentialed people like yourself, Gordon Michael Scallion, and a zillion others, and collectively there seems to be a single message about the coming changes, and that is extremely impressive to me. You know, I am a collector of evidence. I'm not necessarily a believer because I have not seen the things that you and others have seen. But as I listen to so many like you, you all seem to be saying the same thing, and there is a collective message, and that is very, very important and impressive,
+I - this is in no way to belittle anything you're saying, but perhaps bolster it in a strange sort of way. I have a hard time buying what any single individual says, but week after week, I do interviews with credentialed people like yourself, Gordon-Michael Scallion, and a zillion others, and collectively there seems to be a single message about the coming changes, and that is extremely impressive to me. You know, I am a collector of evidence. I'm not necessarily a believer because I have not seen the things that you and others have seen. But as I listen to so many like you, you all seem to be saying the same thing, and there is a collective message, and that is very, very important and impressive,
 
 [00:46:23] Chet Snow:  
 And urgent. That's what you have
@@ -550,7 +550,7 @@ Yes, that's very likely.
 Well, if you look at my book, freeways are likely to go the way of the dodo.
 
 [00:51:04] Art Bell:  
-Doctor, if you look at your book, or Lori Toye's map, or Gordon Michael Scallion's map, you can say it's not the end. But for millions, if not billions, of people, it will be the end.
+Doctor, if you look at your book, or Lori Toye's map, or Gordon-Michael Scallion's map, you can say it's not the end. But for millions, if not billions, of people, it will be the end.
 
 [00:51:19] Chet Snow:  
 It will be a transition, Art. Very important distinction. Well, these are these. Now I realize from the purely materialist point of view that may be how it's seen by some people. But the truth is, from my point of view, and that's what I'm trying to get across to people, that we are much more than any one life or any one body. And all of the great spiritual teachers have taught us this. You know, it was written out of Christianity, but that was several hundred years after Jesus walked the earth. So
@@ -765,7 +765,7 @@ Of course.
 Post office box 1738 in Sedona, S-E-D-O-N-A, Arizona, 86339. And if you send me a self-addressed stamped envelope, I'll send you information about these topics, and maybe a little later we'll get into how they can order my book and my audio tape and a new videotape that I'm bringing out of my prophecy results at the prophecy conference.
 
 [01:07:50] Art Bell:  
-All right. I am curious about one thing on Lori Toye's map and Gordon Michael Scallion's map. Where is Sedona?
+All right. I am curious about one thing on Lori Toye's map and Gordon-Michael Scallion's map. Where is Sedona?
 
 [01:07:58] Chet Snow:  
 Sedona is going to be a seaport, right at the edge.
@@ -1080,7 +1080,7 @@ I want to make a sort of prophecy on this for your listeners. I think that the l
 I, doctor, I'm sorry, but again, from the cynical side, all of the things you just mentioned are more probable than not. All four of them.
 
 [01:33:13] Chet Snow:  
-I'll wait. I'll wait for the jury. Because that - those are from my knowledge of prophecy and from the research that I've done and the listening to other people, as you say, like Gordon Michael Scallion and Lori Toye and the other prophets at our prophecy conference, and we're going to have another one next year in Phoenix, I believe. All of that brings me to those points. If those types of things happen, and those are very specific ones, then you're absolutely right. Then what do we do?
+I'll wait. I'll wait for the jury. Because that - those are from my knowledge of prophecy and from the research that I've done and the listening to other people, as you say, like Gordon-Michael Scallion and Lori Toye and the other prophets at our prophecy conference, and we're going to have another one next year in Phoenix, I believe. All of that brings me to those points. If those types of things happen, and those are very specific ones, then you're absolutely right. Then what do we do?
 
 And I want to talk just for a minute, one minute, about some possible solutions that may surprise you, Art, because I think that one of the first things that we have to think about doing, and this is a real key one, is we've got to start downsizing government. We've got to start building self-reliant communities. We've got to start learning from native peoples, and finally, and this is maybe my part, we've got to start doing collective spiritual work.
 

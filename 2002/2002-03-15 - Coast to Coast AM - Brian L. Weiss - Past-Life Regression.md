@@ -257,7 +257,7 @@ Okay. All right. And lastly.
 Yes.
 
 [00:37:13] Caller 4 (Rita):  
-I miss Gordon Michael Scallion, and I enjoyed Robert Ghost Wolf. My favorite is Doctor Kaku, and also Ed Dames and Father Martin.
+I miss Gordon-Michael Scallion, and I enjoyed Robert Ghost Wolf. My favorite is Doctor Kaku, and also Ed Dames and Father Martin.
 
 [00:37:25] Art Bell:  
 Okay. Thank you. Thank you very much, Father Martin. We've got to rely on replays for that one, unfortunately, sadly. West of the Rockies, you're on the air. Hello. Hello.

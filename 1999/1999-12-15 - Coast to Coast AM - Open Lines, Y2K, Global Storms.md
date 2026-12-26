@@ -1935,7 +1935,7 @@ Take care, my friend.
 Thank you, Art.
 
 [02:09:52] Art Bell:  
-All right. Yeah, as a matter of fact, we'll do that. Now, in the first three hours of the program, we're going to intersperse that with Gordon Michael Scallion. He does not frequently come on the radio, and he has been invited by major networks and all kinds of people to come on the air New Year's Eve. But he has chosen to come on this program to do his predictions for the millennium, for what lies directly ahead. And I wonder what Gordon's going to have to say, don't you? It's been a while, and so he'll be the only guest, and he will be here for three hours, from seven to ten o'clock, our normal start time. At ten o'clock, we'll begin to take calls. Actually, we'll do that even earlier, but mostly at ten, we'll begin to take calls and find out what's really going on out there. And if you are a police officer, a fireman, a city official of some kind, we're going to be inquiring how it's going. And so it'll be kind of a as it happens by the seat of your pants. That's the way I do my radio anyway. Kind of affair. So that'll be New Year's Eve, folks. Now, quickly, who sang this one? Don't fax me. Say it now.
+All right. Yeah, as a matter of fact, we'll do that. Now, in the first three hours of the program, we're going to intersperse that with Gordon-Michael Scallion. He does not frequently come on the radio, and he has been invited by major networks and all kinds of people to come on the air New Year's Eve. But he has chosen to come on this program to do his predictions for the millennium, for what lies directly ahead. And I wonder what Gordon's going to have to say, don't you? It's been a while, and so he'll be the only guest, and he will be here for three hours, from seven to ten o'clock, our normal start time. At ten o'clock, we'll begin to take calls. Actually, we'll do that even earlier, but mostly at ten, we'll begin to take calls and find out what's really going on out there. And if you are a police officer, a fireman, a city official of some kind, we're going to be inquiring how it's going. And so it'll be kind of a as it happens by the seat of your pants. That's the way I do my radio anyway. Kind of affair. So that'll be New Year's Eve, folks. Now, quickly, who sang this one? Don't fax me. Say it now.
 
 [02:13:33] Art Bell:  
 Believe me, you listen to this song, it'll start going around and around in your mind. Just something about it. Good morning. Now here's somebody with an interesting fact. Dear Mr. Bell, our banks have convinced us they are Y2K ready, but what about our checkbooks? Ooh. What should we all do about the 19, the 19, on all of our checks? What do we do? Cross it out? What do you recommend? I don't have the slightest idea. He's right. I looked at my checkbook. It says one nine, and you fill in the blanks, right? Wow, our checkbooks are not Y2K ready. Do you suppose the banks are going to send us a new check? They don't barely have time to do it. I assume the checks will still be good, right? Well, certainly hope so. Anyway, there you have it. Checkbooks not Y2K compliant. I never thought about that.
@@ -2922,7 +2922,7 @@ Gordon Bell.
 Michael Scallion.
 
 [03:00:16] Art Bell:  
-Gordon Michael Scallion. Yes.
+Gordon-Michael Scallion. Yes.
 
 [03:00:18] Caller 39:  
 Yes. He said that New Hampshire was the safest place to move.
@@ -2964,7 +2964,7 @@ All right.
 Thanks.
 
 [03:00:48] Art Bell:  
-Take care. I don't know about Alaska. What we're going to do on New Year's Eve is devote 30 minutes, or 30-minute segments, three hours of 30-minute segments, to different aspects of what's coming in the new millennium. Gordon Michael Scallion is one of our nation's premier intuitives, and he's really quite a guy. We have a lot in common. We're both ham operators, and we just have a lot in common and a lot not in common because I am certainly not a prophet. West of the Rockies, you're on the air. Good morning.
+Take care. I don't know about Alaska. What we're going to do on New Year's Eve is devote 30 minutes, or 30-minute segments, three hours of 30-minute segments, to different aspects of what's coming in the new millennium. Gordon-Michael Scallion is one of our nation's premier intuitives, and he's really quite a guy. We have a lot in common. We're both ham operators, and we just have a lot in common and a lot not in common because I am certainly not a prophet. West of the Rockies, you're on the air. Good morning.
 
 [03:01:29] Caller 40 (Cherry):  
 Good morning. It's good to talk to you, Art. This is Cherry in Phoenix.

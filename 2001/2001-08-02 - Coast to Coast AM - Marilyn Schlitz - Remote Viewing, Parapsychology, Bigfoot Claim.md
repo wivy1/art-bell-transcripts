@@ -1070,7 +1070,7 @@ And I was like fortunate enough to get to speak with her, and she had just she h
 The Aura Meter,
 
 [00:38:13] Caller 6 (Reba):  
-Yeah, cool, and which is going to come out in a little around a year from now. Sounds kind of neat. Anyway, it is, and I'm excited about it. But anyway, and I had asked him, made a request before I spoke with her, for you to please contact Gordon Michael Scallion because I felt that's someone you had developed a rapport with, because I just felt something really bad was going to happen on your, you know, while you were on vacation, and.
+Yeah, cool, and which is going to come out in a little around a year from now. Sounds kind of neat. Anyway, it is, and I'm excited about it. But anyway, and I had asked him, made a request before I spoke with her, for you to please contact Gordon-Michael Scallion because I felt that's someone you had developed a rapport with, because I just felt something really bad was going to happen on your, you know, while you were on vacation, and.
 
 [00:38:42] Art Bell:  
 Well, that's not going too far out on a limb, considering all the history of my vacations.

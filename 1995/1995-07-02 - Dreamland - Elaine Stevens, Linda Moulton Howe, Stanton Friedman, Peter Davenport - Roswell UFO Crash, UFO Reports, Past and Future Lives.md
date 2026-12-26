@@ -812,7 +812,7 @@ Now you say many are not on this planet,
 But and and then the other question is, is this just a possibility that's afforded to people at that point?
 
 [01:03:59] Art Bell:  
-I talk to people like you probably heard Gordon Michael Scallion.
+I talk to people like you probably heard Gordon-Michael Scallion.
 
 [01:04:03] Elaine Stevens:  
 Oh, of course.

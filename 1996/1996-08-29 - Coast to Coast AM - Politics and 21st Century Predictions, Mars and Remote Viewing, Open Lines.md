@@ -172,7 +172,7 @@ You know, your list that you were reading off. As far as what would take us into
 Well, he was saying we should have a 21st century where children are not killing children anymore, where children's lives are not shattered by violence at home or in the schoolyard, where a generation of young people are not left to raise themselves on the streets, where crime is a shocking exception, not business as usual. And so it is reasonable, I think, to ask what is going to be going on in the 21st century.
 
 [00:28:20] Caller 4 (Mitch):  
-Of course, Art. It's all in perfect order. I mean, let's talk about Hopi prophecy. Let's talk about Gordon Michael Scallion. It makes perfect sense that with all the earth changes and so forth going on, that we would fall into that. I think, put it in this way, that Clinton will get a lot of help. I think we're in first, you know, some exciting times.
+Of course, Art. It's all in perfect order. I mean, let's talk about Hopi prophecy. Let's talk about Gordon-Michael Scallion. It makes perfect sense that with all the earth changes and so forth going on, that we would fall into that. I think, put it in this way, that Clinton will get a lot of help. I think we're in first, you know, some exciting times.
 
 [00:28:41] Art Bell:  
 No, you're talking about Richter scale help.

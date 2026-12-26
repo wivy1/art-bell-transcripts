@@ -729,7 +729,7 @@ Mike Murphy Country, we call it.
 You bet.
 
 [00:54:35] Caller 16 (Phil):  
-Listen, may change the subject just a little bit, but I'm wondering on this Gordon Michael Scallion situation, his predictions. I haven't heard much out of him lately.
+Listen, may change the subject just a little bit, but I'm wondering on this Gordon-Michael Scallion situation, his predictions. I haven't heard much out of him lately.
 
 [00:54:47] Art Bell:  
 Well, he hasn't been on the air. I got a fax from Gordon Gordon's people the other day, and he's on a break. He has long periods of time where after taking or having visions, he is not well.
@@ -1983,7 +1983,7 @@ That's been a recent concern of scientists. So it's a good reason to have a spac
 Yep. And you see this illustrates what I'm talking about in our evolutionary path. We are indeed; these events can come under our conscious control. By the time that might happen, see, it's not. They say the probability is very, very low in the next 10,000 years, virtually zero. In within 10,000 years, we certainly would have the technology to divert an object like that with perhaps nuclear nuclear power or some such technology that we could invent by the time that happens. So that illustrates the fact we could bring this sort of natural disaster within our ability to prevent it or change it. We may not be able to get to earthquakes by that time, but again we might. But certainly, it's feasible that we could divert an asteroid that was going to collide with it.
 
 [02:29:35] Art Bell:  
-All right, there are many who have prophets, people who claim to see. You mentioned earthquakes. Gordon Michael Scallion, he's a fellow I work with, brilliant guy. Others who see great earth changes coming, great great earthquakes coming, and indeed I look at our society right now. We're dealing with the story this morning of a six-year-old who may have or is alleged to have planned the murder of a 30-day-old child. This sort of thing, events socially, economically, politically, seem to be in rapid deterioration and events appear to be quickening. Geologic events as well. Have you looked at that?
+All right, there are many who have prophets, people who claim to see. You mentioned earthquakes. Gordon-Michael Scallion, he's a fellow I work with, brilliant guy. Others who see great earth changes coming, great great earthquakes coming, and indeed I look at our society right now. We're dealing with the story this morning of a six-year-old who may have or is alleged to have planned the murder of a 30-day-old child. This sort of thing, events socially, economically, politically, seem to be in rapid deterioration and events appear to be quickening. Geologic events as well. Have you looked at that?
 
 [02:30:17] Edgar Mitchell:  
 Well, yes, I have, and I describe part of this in the book. I don't know that geologic events are accelerating, but certainly, well, in the sense that weather events, if they're influenced by the ozone layer, if they're influenced by the global warming, the greenhouse effect, those can be traced to human activity. And if we can trace it to human activity, then yes, it's accelerating because every measure of human activity has a period of doubling now that is less than a human lifetime, and it's the first time that's happened in all human history.

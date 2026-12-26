@@ -847,7 +847,7 @@ Well, I had-I know now. I don't really think it was precognitive at all. I think
 Well, you know, any time that I hear somebody say something like that, I have a criterion. So the first thing I want to know is, what were you watching? A movie? Were you reading something? What were you personally exposed to? Could be a dream. It could be something stimulated from what you were exposed to. Then the other thing I want to ask you is, have you ever had actual precogs where you dream something and then wham it happened because that tells a lot. People don't have singular precogs.
 
 [02:08:24] Art Bell:  
-Unfortunately, it's not the line. But you know what he said about being shown screens calls to mind Gordon Michael Scallion. I don't. Do you know that name?
+Unfortunately, it's not the line. But you know what he said about being shown screens calls to mind Gordon-Michael Scallion. I don't. Do you know that name?
 
 [02:08:34] Starfire Tor:  
 Yes. Yes.

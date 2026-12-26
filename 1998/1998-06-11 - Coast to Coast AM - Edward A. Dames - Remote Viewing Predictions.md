@@ -173,7 +173,7 @@ Sure.
 If I were the director of a an institute or a research center, then I would speak differently. For instance, instead of saying Matrix or collective unconscious, I would use the term 'the universal mind', mind that is much, much more powerful and omnipotent than the collective unconscious which we believe to be all minds that are human or intelligent.
 
 [01:22:29] Art Bell:  
-Did you hear portions, at least, of the Gordon Michael Scallion show the other night?
+Did you hear portions, at least, of the Gordon-Michael Scallion show the other night?
 
 [01:22:40] Edward A. Dames:  
 I did.
@@ -407,7 +407,7 @@ What?
 We'll go back to business as usual and pretend like everything is hunk dory but, meanwhile, those of us in PSI TECH are going to pack up and make sure that all our equipment is out of here because that's the precursor that we're talking about. The next time this happens, it's not going to be a shot across the bow. It's going to be a series of deadly events, solar related events, that strike Earth and either push away the magnetic field and hurt us that way or hurt us in another way that we don't quite understand, right now. We understand enough of it that we're going to have to be down in a hole to be protected from heat, radiation, or both.
 
 [01:56:29] Art Bell:  
-Alright. Scientists know that our magnetic field, here on Earth, has been weakening. They can actually measure it, they are measuring it, that's occurring. Gordon Michael Scallion, the other night, and others, I might add, and now you, are suggesting an event of the magnitude that might cause a polar shift. Is that what we're talking about?
+Alright. Scientists know that our magnetic field, here on Earth, has been weakening. They can actually measure it, they are measuring it, that's occurring. Gordon-Michael Scallion, the other night, and others, I might add, and now you, are suggesting an event of the magnitude that might cause a polar shift. Is that what we're talking about?
 
 [01:57:04] Edward A. Dames:  
 When you talk about polar shift, this term that has been so oft used over the decades, the only thing that we, as remote viewers, as professional remote viewers, at PSI TECH, have ever construed as a pole shift is a magnetic pole shift. We're not certain that there's a shift in the axis of the Earth. We don't know that.
@@ -419,7 +419,7 @@ Oh no, no. Just a magnetic shift. What was North become South or some gradient t
 When we actually remote view the causal agent, there seems to be a big molten glob of iron, or something, at the Earth's core. The iron does not seem to be distributed equally. It seems to be a big glob that, all of a sudden, moves. Then, that is what causes, in our minds, that magnetic shift. Then, of course, there is a lot of movement on the surface. The coefficient of friction between the Earth's mantle and the crust is different and then there is a different coefficient of friction between the crust and the atmosphere, so there is a time delay, a time lag, but it eventuates in, when it hits the atmosphere, in very high winds, very high winds indeed, and, of course, a lot of tidal action and volcanism, to boot. We don't see, as remote viewers, the physical axis of the Earth moving.
 
 [01:59:29] Art Bell:  
-Alright. Hold on. Those of you who listened carefully to Gordon Michael Scallion should understand why I immediately booked Ed Dames. What Gordon Michael Scallion said the other night and what Ed Dames just said are exactly the same thing, exactly the same thing. Two disciplines, same answer.
+Alright. Hold on. Those of you who listened carefully to Gordon-Michael Scallion should understand why I immediately booked Ed Dames. What Gordon-Michael Scallion said the other night and what Ed Dames just said are exactly the same thing, exactly the same thing. Two disciplines, same answer.
 
 [02:00:00] Art Bell:  
 And again, PSI TECH's Major Ed Dames, back again. Ed, whether or not you know it, you said virtually the same thing that Gordon Michael Scallion said and you also said it before he did. Then, when he said it, the light bulb went on over my head, "Boy, Ed said that!" That's when I said, "Ed's gotta come back on the air" and so here you are. I mean, too many people are saying exactly the same thing: Stan Deyo, down in Australia, doing research on the Sun and ocean temperatures, thinks it's related to the Sun. I had a guest who said the exact same thing, that it would produce a polar shift, a changing of the magnetic fields, maybe not all the way but a shifting and extremely high winds and a blast from the Sun.
@@ -914,7 +914,7 @@ I know that.
 It's miraculous and there are so many millions of people out there that don't see it and are so dumbfounded at the idea.
 
 [03:21:49] Art Bell:  
-Let me tell you, sir, and everybody else, that there are increasing numbers of people who do know it's coming and I mean big numbers of people who are beginning, not to remote view, not to hear Gordon Michael Scallion programs or Hopi Indian programs or anything else, they just have a gut feeling of impending something. I think that they are feeling the same thing that all these others are, including you, Ed. You just know more about it than they do.
+Let me tell you, sir, and everybody else, that there are increasing numbers of people who do know it's coming and I mean big numbers of people who are beginning, not to remote view, not to hear Gordon-Michael Scallion programs or Hopi Indian programs or anything else, they just have a gut feeling of impending something. I think that they are feeling the same thing that all these others are, including you, Ed. You just know more about it than they do.
 
 [03:22:45] Edward A. Dames:  
 We're two separate, we're two separate systems, as human beings. We're biophysical systems, and that's our Earth connection which we, white men, have really almost lost that connection, and we're spiritual entities and that is another system. It is difficult to integrate those two systems. We have to do that, in the future, when we rebuild the planet. For instance, energy, that's one of the spin-offs that we're hoping to get out of Starman is an environmentally safe energy because we certainly can't rebuild the culture with fossil fuels and nuclear fuel.
@@ -995,7 +995,7 @@ You know something, Ed, let me tell you something and my audience the truth, too
 It's a real commitment.
 
 [03:36:03] Art Bell:  
-Ya. I don't know if I want to. I'm being absolutely honest, here. I don't know if I want to. You know, maybe part of me would like to listen to somebody like you or Father Martin or Gordon Michael Scallion or whoever all else. Hopis, and hear this stuff and hold out a reservation, a reservoir of doubt in my own mind. I think that is why I have not proceeded ahead. I don't know that I want to see it myself, Ed.
+Ya. I don't know if I want to. I'm being absolutely honest, here. I don't know if I want to. You know, maybe part of me would like to listen to somebody like you or Father Martin or Gordon-Michael Scallion or whoever all else. Hopis, and hear this stuff and hold out a reservation, a reservoir of doubt in my own mind. I think that is why I have not proceeded ahead. I don't know that I want to see it myself, Ed.
 
 [03:36:55] Edward A. Dames:  
 There is a person who actually brought us together, more than two years ago. This person. Robert, and he is the same way. I have tried and tried and tried. He is the one who first told me about Art Bell He is a good friend, an old friend of my vice president, a good friend of mine. He is very much like you. He would prefer to do the same thing that you would do. Just to know that it exists and that's enough.

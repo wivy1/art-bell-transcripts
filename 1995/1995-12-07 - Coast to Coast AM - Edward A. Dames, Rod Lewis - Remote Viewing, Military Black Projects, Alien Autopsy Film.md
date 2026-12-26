@@ -161,7 +161,7 @@ Enjoy your program.
 Thank you. Militarily, we won the Cold War, and now we are doing what? We're going to have troops in Bosnia, the Golan Heights next. Maybe we could go insert some troops. In fact, why don't we? It's logical between the Cambodian people and the Khmer Rouge. I'm sure there's a zillion other hot spots we could get into if we wanted You look at the news, you look at social behavior in this country, and if you don't see a quickening, as it were, then you're blind. So, I'm just an observer. You know, I'm just a talk show host. I don't pretend to be more. I'm not more. If I have expertise, it is because I concentrate so heavily every day on international and national news, and I've been watching events over many, many years. And there is no question about it. It is quickening. What is it? Where is it headed? I'm not a philosopher. I'm not a religious icon of any sort. I don't have those answers? About as close as I can come to giving you a sense of where I feel we are is my old airplane analogy. You know, the aircraft going across the Pacific Ocean in the old days of the reciprocal engine aircraft, and you can only carry so much fuel. And there was a little red light in the cockpit that comes on and simply says "point of no return." Now, that doesn't mean the plane is going to crash. What it does mean is you now have only enough fuel to go on to your destination. You can't turn around now and go home. You'll go into the water if you do that and crash for sure. So I think humanity's little red light came on some time ago, in the cockpit of the ship of state. How's that? And we are now headed to whatever is going to come next. I don't know what that is going to be. I just know that is where we're going. I know it is insufficient, and I'm giving you a feeling more than I am facts. I can document the speed and acceleration of events, but beyond that, it is speculation regarding where we're going. West of the Rockies, you're on the air.
 
 [00:30:40] Caller 3:  
-Hi, yeah, I had a question. I missed last night's show, and I would really like to hear the facts sent to you by Gordon Michael Scallion in entirety. If you could do it.
+Hi, yeah, I had a question. I missed last night's show, and I would really like to hear the facts sent to you by Gordon-Michael Scallion in entirety. If you could do it.
 
 [00:30:50] Art Bell:  
 I guess I could do that.
@@ -693,7 +693,7 @@ I don't suppose you coined the phrase "think globally."
 No, not me.
 
 [01:14:32] Art Bell:  
-All right, I have had on my program, and we'll have on tomorrow night somebody who claims great psychic powers and has documented them to a great degree. Gordon Michael Scallion.
+All right, I have had on my program, and we'll have on tomorrow night somebody who claims great psychic powers and has documented them to a great degree. Gordon-Michael Scallion.
 
 [01:14:44] Edward A. Dames:  
 I've heard of.
@@ -907,7 +907,7 @@ Mm-hmm. What in the world led you from that to this?
 Well, actually, of course, my background is virtually all research oriented. I did practice clinical dentistry for about 10 years, and I decided to take a one-year sabbatical to do some research and writing because I've always had a passion and a love for journalism, and I just kind of fell into this thing, and my life has never been the same since.
 
 [01:33:22] Art Bell:  
-Same since. Um, all right, you're right. He only, and very carefully, sort of confirmed between the lines a lot of what Gordon Michael Scallion has been saying regarding Earth changes. He just rendered a simple yes, and to a great amount of pain before any gain for the human race, or even the an area where you apparently know more, or are willing to talk about more than he was. Is that correct?
+Same since. Um, all right, you're right. He only, and very carefully, sort of confirmed between the lines a lot of what Gordon-Michael Scallion has been saying regarding Earth changes. He just rendered a simple yes, and to a great amount of pain before any gain for the human race, or even the an area where you apparently know more, or are willing to talk about more than he was. Is that correct?
 
 [01:33:56] Dr. Rod Lewis:  
 That's right.
@@ -1750,7 +1750,7 @@ That's right.
 He has an office for SciTech. I can't say what his motivation is. Maybe he believes that whatever is going to happen, he may have enough forewarning to take a quick vacation or perhaps his particular area might not be affected, or perhaps something else will happen where he will be basically made immune to whatever is going on.
 
 [02:28:30] Art Bell:  
-What bothers me about what you've said, what the major has said, Gordon Michael Scallion, Stan Deyo-I could run through a whole litany, a whole list of people-is that all of you are saying roughly the same thing, coming at it from different directions: some scientific, some psychic, some pseudo science. But all of them seem to be-all of you seem to be delivering approximately the same message. Even the Hopi Indians,
+What bothers me about what you've said, what the major has said, Gordon-Michael Scallion, Stan Deyo-I could run through a whole litany, a whole list of people-is that all of you are saying roughly the same thing, coming at it from different directions: some scientific, some psychic, some pseudo science. But all of them seem to be-all of you seem to be delivering approximately the same message. Even the Hopi Indians,
 
 [02:29:00] Dr. Rod Lewis:  
 Right? And if you listen to Robert Morning Sky. He is the official spokesman, I believe.
@@ -2086,7 +2086,7 @@ I enjoyed it.
 Take care. That's Dr. Rod Lewis from Houston, Texas, and was a follow to Major Ed Dames, who organized the government's PSI operation that they talked about on Nightline. What a fascinating morning. One hour of solid open line talk radio, dead ahead. I'm Art Bell, and this is CBC.
 
 [02:46:26] Art Bell:  
-Kinda like a freight train through the nighttime. Good morning, everybody. I'm Art Bell. All right, it's going to be open lines this hour just ahead. A little bit later today, I'm going to be doing an interview, if everything comes off, with Gordon Michael Scallion. I'll have that for you tonight. Later tonight, I think I may do it around midnight, so the Bay Area gets to hear it. They have concerns about such things there. Good morning. Wildcard line, you're on the air.
+Kinda like a freight train through the nighttime. Good morning, everybody. I'm Art Bell. All right, it's going to be open lines this hour just ahead. A little bit later today, I'm going to be doing an interview, if everything comes off, with Gordon-Michael Scallion. I'll have that for you tonight. Later tonight, I think I may do it around midnight, so the Bay Area gets to hear it. They have concerns about such things there. Good morning. Wildcard line, you're on the air.
 
 [02:46:56] Caller 21 (Mike):  
 Hello, Art. Let me turn our radio off here.
@@ -3028,4 +3028,4 @@ Oceanside,
 to all of America. Good night.
 
 [03:22:19] Art Bell:  
-Ah, see, my audience is so well trained. If we're lucky, Gordon Michael Scallion coming up tonight. Thank you very much. Good night, America.
+Ah, see, my audience is so well trained. If we're lucky, Gordon-Michael Scallion coming up tonight. Thank you very much. Good night, America.
