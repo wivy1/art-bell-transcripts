@@ -1077,13 +1077,13 @@ No, I mean I've seen FBI documents that state that it was a crash weather balloo
 Yep, that's right. All right, Jeffrey in North Hollywood, California. You're on with David.
 
 [02:34:27] Caller 13 (Jeffrey):  
-Hey, last caller. Looks like. How you guys doing? I'm sort of ironic that I live right down the street, or actually, I have two places where that UFO crashed in North Hollywood on Magnolia Boulevard.
+Hey, last caller. Looks like. How you guys doing? I'm sort of ironic that I live right down the street, or actually, I have two places where that UFO crashed in North Hollywood on Magnolia Boulevard, believe it-
 
 [02:34:38] David B. Sereda:  
-Believe it.
+Really?
 
 [02:34:40] Caller 13 (Jeffrey):  
-Really? Yeah. Actually, I have photographs of that UFO that crashed. It was the size of a large turkey platter, and it was, you know, the Project Have Blue because a lot of UFOs have this blue aura around it. This thing was glowing with a blue aura around it when it hit this guy's wall in an apartment on Magnolia near Colfax.
+Yeah. Actually, I have photographs of that UFO that crashed. It was the size of a large turkey platter, and it was, you know, the Project Have Blue because a lot of UFOs have this blue aura around it. This thing was glowing with a blue aura around it when it hit this guy's wall in an apartment on Magnolia near Colfax.
 
 [02:34:55] David B. Sereda:  
 Yeah, I have that in my film. And the interesting thing about that saucer is it's aluminum. It's 30 inches in diameter, and Boyd Bushman says aluminum, and he demonstrates this right in front of me. Interface with certain fields actually taps into the sixth or anti-gravity force. There's something about aluminum, and as I've gone over the Majestic documents, there are so many accounts of eyewitnesses describing the saucers to look like polished aluminum. So the question in that North Hollywood case is: they say it's a 16-year-old kid who testifies that he built this thing, and it produced anti-gravity. It had a radio tube mounted in the center of it. The question is: where's this kid today, and where did he get the information? And his saucer crashes on July 9, 1947, days within the Roswell incident. So what is going on?

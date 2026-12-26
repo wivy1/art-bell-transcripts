@@ -1529,10 +1529,19 @@ Just explain that.
 No, you didn't. You avoided the question and just said the la la la. They go together, but you didn't say how.
 
 [01:36:20] Lori Toye:  
-How they go together? Mm-hmm. I just stated it.
+How they go together?
+
+[01:36:21] Caller 15 (Jeremiah):  
+Mm-hmm.
+
+[01:36:23] Lori Toye:  
+I, I just, I just stated it.
 
 [01:36:25] Caller 15 (Jeremiah):  
 No, you didn't.
+
+[01:36:25] Art Bell:  
+Well, okay.
 
 [01:36:25] Lori Toye:  
 I stated that we were that we are divine beings. We have a saying here, and we say we are divine beings having a human experience.

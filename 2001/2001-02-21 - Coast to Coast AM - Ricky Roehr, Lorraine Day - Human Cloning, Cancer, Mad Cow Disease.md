@@ -2083,13 +2083,22 @@ Yeah, twirling disease. That's right. Okay, I have one question too. My brother-
 Yeah.
 
 [02:21:26] Caller 13:  
-Does your plan- will it address that? Yeah. Can he go on it to get fixed up?
+Does your plan- will it address that?
+
+[02:21:28] Lorraine Day:  
+Yes.
+
+[02:21:28] Caller 13:  
+And can he go on it to get, to get fixed up?
 
 [02:21:31] Lorraine Day:  
 Yes.
 
 [02:21:32] Caller 13:  
 Because now he just had a colostomy and he has to wear that bag and everything.
+
+[02:21:35] Lorraine Day:  
+Yes.
 
 [02:21:35] Art Bell:  
 All right. Well, she's saying yes.

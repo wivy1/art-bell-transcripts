@@ -1907,16 +1907,28 @@ I've met Dannion.
 Have you? You know? Do you know that he saw crystal palaces?
 
 [02:58:05] Mark Macy:  
-I believe it. Yeah, he's. A lot of people experiencing these near-death experiences are getting a very beautiful taste of what life is like. Right. Okay.
+I believe it. Yeah, he's. A lot of people experiencing these near-death experiences are getting a very beautiful taste of what life is like over on the
+
+[02:58:16] Art Bell:  
+Huh.
+
+[02:58:16] Mark Macy:  
+Other side.
 
 [02:58:18] Art Bell:  
-Please continue. I'm sorry, I couldn't help but stop you and call attention to that.
+Okay. Please continue. I'm sorry, I couldn't help but stop you and call attention to that.
 
 [02:58:22] Mark Macy:  
-What? Yeah. Then they say that there are vast recreation centers on the other side where people can enjoy Motorcycling and skiing at incredible speeds and other activities beyond our wildest dreams.
+What? Yeah. Then they say that there are vast recreation centers on the other side where people can enjoy Motorcycling and skiing at incredible speeds and other activities beyond our
+
+[02:58:35] Art Bell:  
+Really?
+
+[02:58:35] Mark Macy:  
+Wildest dreams.
 
 [02:58:37] Art Bell:  
-What is this rocket ball?
+Wonder if there's racquetball.
 
 [02:58:38] Mark Macy:  
 I suspect there is. Yeah, there's just about any kind of activity you love to do.
@@ -2516,16 +2528,22 @@ Yeah, I was just wondering. I was listening to your program for last couple nigh
 Right. Ah, okay.
 
 [03:56:07] Caller 21 (Joe):  
-And I was just wondering, do you have any idea about what's supposed to happen after the two years that he was talking about of being in his hole or whatever,
+And I was just wondering, do you have any idea about what's supposed to happen after the two years that he was talking about of being in his hole or, or whatever?
 
 [03:56:20] Art Bell:  
-Well, do I have any idea? No. I don't.
+Well, do I have any idea? No.
+
+[03:56:23] Caller 21 (Joe):  
+Or-
+
+[03:56:23] Art Bell:  
+I don't.
 
 [03:56:24] Caller 21 (Joe):  
-Or has he said anything about it?
+Or has he said anything about it, or-
 
-[03:56:26] Art Bell:  
-Or no, there's a sort of a time past which he cannot see.
+[03:56:28] Art Bell:  
+No, there's a sort of a time past which he cannot see.
 
 [03:56:33] Caller 21 (Joe):  
 Oh, okay.

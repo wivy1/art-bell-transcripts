@@ -611,7 +611,19 @@ Well, I still get emails from that, and unfortunately, people don't have access 
 Oh well, I know they need to hear the story, and they're going to. But what I'm saying to everybody is, up on my website now is a picture of your reptilian friend.
 
 [01:02:38] Pamela Stonebrooke:  
-Right now, and I can tell you that it's not exact because I only described it for a quick 15 minutes to Kasara, but it is. It's very close. There are some differences, and I hope to have a better drawing in my book. So just. People say that doesn't look like that's not a picture. You know, it's like no, it's not a picture. I didn't have my camera, okay? Okay. No cameras work on an interdimensional level. Sorry.
+Right now, and I can tell you that it's not exact because I only described it for a quick 15 minutes to Kasara, but it is. It's very close. There are some differences, and I hope to have a better drawing in my, in my book. So just-
+
+[01:02:54] Art Bell:  
+Well, you're writing, you're writing a book.
+
+[01:02:55] Pamela Stonebrooke:  
+People say, well, that doesn't look like- that's not a picture. You know, it's like no, it's not a picture. I didn't have my camera, okay?
+
+[01:03:01] Art Bell:  
+Okay.
+
+[01:03:01] Pamela Stonebrooke:  
+No cameras work on an interdimensional level. Sorry.
 
 [01:03:06] Art Bell:  
 In other words, you wouldn't have taken a picture of him anyway.
@@ -2920,11 +2932,17 @@ But I may be leaving.
 [02:34:56] Art Bell:  
 Like what?
 
-[02:34:57] Pamela Stonebrooke:  
-Like you're having interaction?
+[02:34:56] Caller 16:  
+You know?
 
-[02:34:58] Art Bell:  
-Stop. Like what? Are you? Yeah. Are you having? And she's asking the right question. Are you having an interaction with another being?
+[02:34:57] Art Bell:  
+Like-
+
+[02:34:57] Pamela Stonebrooke:  
+You think you're having interaction?
+
+[02:34:57] Art Bell:  
+Stop. Stop. Like what? Are you- yeah. Are you having an- she's asking the right question. Are you having an interaction with another being?
 
 [02:35:07] Caller 16:  
 I don't know. Had, you know, dreams, you know, I remember from my childhood. But any interaction that I'm having right now, other than seeing UFOs in the sky,

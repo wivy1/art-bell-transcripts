@@ -4408,7 +4408,13 @@ Other areas of that, which was something else I was going to mention.
 Huh.
 
 [03:11:43] Caller 38 (Darren):  
-You'd mentioned that New Orleans. You were wondering about some of the possible reasons for that? Yes. Why they'd tend to gravitate?
+You'd mentioned that New Orleans. You were wondering about some of the possible reasons for that?
+
+[03:11:47] Art Bell:  
+Yes.
+
+[03:11:48] Caller 38 (Darren):  
+Why they'd tend to gravitate?
 
 [03:11:49] Art Bell:  
 Yes.

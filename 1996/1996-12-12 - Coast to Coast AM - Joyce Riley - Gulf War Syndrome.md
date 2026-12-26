@@ -764,10 +764,22 @@ Well, that makes two of us. I thought I would have to ask though. It's flying al
 That's right, and that's why I try to stay with the documentation because this stuff gets real dangerous. What I'm saying tonight is like the most critical thing anybody in this country is saying today, and I want to be as specific and as accurate as I can.
 
 [01:33:41] Art Bell:  
-All right. So you were aware of this junk floating around too? Yes. All right. All right. East of the Rockies, you're on the air with Joyce Riley. Hi. Hello there. Oh
+All right. So you were aware of this junk floating around too?
+
+[01:33:44] Joyce Riley:  
+Yes.
+
+[01:33:45] Art Bell:  
+All right.
+
+[01:33:45] Joyce Riley:  
+Yes.
+
+[01:33:45] Art Bell:  
+All right. East of the Rockies, you're on the air with Joyce Riley. Hi. Hello there.
 
 [01:33:51] Caller 8 (Matthew):  
-Yes, sir.
+Oh, yes, sir.
 
 [01:33:52] Art Bell:  
 You're on the air.
@@ -2108,10 +2120,16 @@ Yes, Art Bell.
 Ah, that's me.
 
 [03:03:50] Caller 38:  
-Art, I hate to make your morning here, but the topic here that you've had about gassing American citizens, unfortunately, it's been done before.
+Art, I hate to make your morning here, but the topic here that you've had about gassing American citizens, unfortunately, it's been done before. About-
 
 [03:04:01] Art Bell:  
-I know that I know that there was an experiment in San Francisco, for example.
+I, I know that.
+
+[03:04:02] Caller 38:  
+About-
+
+[03:04:02] Art Bell:  
+I know that. I- there was, was an experiment in San Francisco, for example.
 
 [03:04:06] Caller 38:  
 Mm-hmm.

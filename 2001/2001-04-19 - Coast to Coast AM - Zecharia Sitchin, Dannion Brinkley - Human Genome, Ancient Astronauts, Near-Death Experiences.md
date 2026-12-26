@@ -539,10 +539,16 @@ The whole area is so, I don't know, early America beautiful. I mean, it's just a
 Oh yeah, and the wind's not blowing. It's like 80 degrees here.
 
 [00:46:15] Art Bell:  
-It's 80 there? Uh-huh. We're getting 40 miles per hour plus. It's screaming. The devil winds of the desert, I call it. All right.
+It's 80 there?
+
+[00:46:16] Dannion Brinkley:  
+Uh-huh.
+
+[00:46:17] Art Bell:  
+We're getting 40 miles per hour plus. It's screaming. The devil winds of the desert, I call it. All right, well, so anyway-
 
 [00:46:23] Dannion Brinkley:  
-When it's not lightning.
+Long as it's not lightning.
 
 [00:46:25] Art Bell:  
 Yeah. Yeah. Well, hey, did you like my little- or maybe you didn't like it? I don't know. When you hear that sound, does that have a sort of a mental effect on you?

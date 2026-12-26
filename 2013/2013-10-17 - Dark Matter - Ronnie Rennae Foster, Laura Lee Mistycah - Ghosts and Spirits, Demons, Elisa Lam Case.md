@@ -315,17 +315,20 @@ Absolutely. Oh, you hit it right on the head, Art. That's what we want people to
 [00:34:22] Art Bell:  
 An ass soul.
 
+[00:34:23] Ronnie Rennae Foster:  
+And the- an ass-
+
 [00:34:23] Laura Lee Mistycah:  
-That's funny.
+Isn't that funny?
 
 [00:34:24] Ronnie Rennae Foster:  
 Soul.
 
 [00:34:25] Art Bell:  
-I do. I like that. Yes.
+I, I do. I like that. Yes, yes.
 
 [00:34:26] Ronnie Rennae Foster:  
-You like that? Yeah. That's lovely.
+You like that? Yeah, that's Laura Lee's.
 
 [00:34:27] Art Bell:  
 Yes, I can apply it immediately. Actually.
@@ -1676,10 +1679,10 @@ Yeah, because like thoughts attract like thoughts. So they don't really want to.
 I got another question. Someone that is interested and would like to be able to speak with, like the two of you, do y'all ever do any kind of workshops or have any? Is there any way to be able to actually be able to sit in front of you and be able to ask you questions and find to understand more about the goings on of, I guess you could say, life and death, in a one-on-one conversation?
 
 [02:16:02] Art Bell:  
-All right. Listen, sir. Listen on the air for your answer. It's coming.
+All right. Listen, sir. Listen on the air for your answer. It's coming. Go ahead, please.
 
-[02:16:06] Laura Lee Mistycah:  
-Do I have the mic? Okay. First of all, the reason we wrote the book it was to help people to bust their own ghosts, so that they can read the book and it has a how-to.
+[02:16:07] Laura Lee Mistycah:  
+Okay. First of all, the reason we wrote the book it was to help people to bust their own ghosts, so that they can read the book and it has a how-to.
 
 [02:16:18] Ronnie Rennae Foster:  
 But we wanted to teach a class on Ghost Busting 101, but we haven't done it yet. But we could get enough people over there and wherever you are, and we'll come.

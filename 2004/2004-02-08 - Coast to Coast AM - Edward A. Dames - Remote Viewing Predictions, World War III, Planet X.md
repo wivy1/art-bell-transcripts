@@ -2105,10 +2105,22 @@ I just didn't want to. You know, bravery has its limits.
 So that was one of your limits, huh?
 
 [02:29:20] Edward A. Dames:  
-I think so. I- who wants to know that? I mean, I don't want to know that.
+I think so. I- who wants to know that?
+
+[02:29:21] Art Bell:  
+I mean, what the heck, Ed?
+
+[02:29:22] Edward A. Dames:  
+I mean, I don't want to know that.
 
 [02:29:24] Art Bell:  
-Let it be a surprise, right? Yeah. Okay. Hold on, Ed. Bottom of the hour, coming right up. Can you tell I like this piece of music? Used on a television program called Dead Like Me, which is coming back pretty soon, I think in June, and you've got to catch it. It's on Showtime. I'm Art Bell.
+Let it be a surprise.
+
+[02:29:25] Edward A. Dames:  
+Right.
+
+[02:29:25] Art Bell:  
+Yeah. Okay. Hold on, Ed. Bottom of the hour, coming right up. Can you tell I like this piece of music? Used on a television program called Dead Like Me, which is coming back pretty soon, I think in June, and you've got to catch it. It's on Showtime. I'm Art Bell.
 
 [02:31:05] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

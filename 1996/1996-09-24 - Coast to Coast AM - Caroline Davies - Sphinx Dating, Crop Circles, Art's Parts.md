@@ -2270,7 +2270,13 @@ That's why we can't give a definitive date on it because we can go well. Okay, w
 All right. Well, there you are, caller.
 
 [02:19:01] Caller 29:  
-I've also wondered. There have obviously been excavations around the structure. Have there ever been any attempts, possibly, to retrieve an item that might have been left behind that could be carbon dated? And lastly, I'd like to ask Art to comment on: Have any of your remote viewers indicated or given any information at all? Yes. Concerning the dating as well?
+I've also wondered. There have obviously been excavations around the structure. Have there ever been any attempts, possibly, to retrieve an item that might have been left behind that could be carbon dated? And lastly, I'd like to ask Art to comment on: Have any of your remote viewers, Art, indicated or given any information at all
+
+[02:19:31] Art Bell:  
+Yes.
+
+[02:19:31] Caller 29:  
+Concerning the, the dating as well?
 
 [02:19:34] Art Bell:  
 Well, not so much. All right, sir. Not so much the dating, but the items within the secret chambers lying below the Sphinx. What do you think may lie below the Sphinx, Caroline?

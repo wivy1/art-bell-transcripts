@@ -947,7 +947,13 @@ Well, if I were yeah, but if I were in the government, professor, I would come t
 This is a horrible theorem from game theory, but you're right. It's a consequence of what's called the prisoner's dilemma. It's a terrible thing, and it leads to an arms race or a goo gap race. Here, yeah. So, what you don't want to do, or if you possibly can, is start that process. Will it happen? Unfortunately, probably not. Again, because it's a lot easier to cut down a tree than it is to grow one, and it's a lot easier to just not worry about how you disassemble particles or molecules than to try to put them in very careful Lego-like shapes.
 
 [01:56:42] Art Bell:  
-Well, we got the atomic bomb before we got reactors capable of producing electricity, right? Right. Yeah. So, so probably this work is. Would it be a safe guess to say it's going on?
+Well, we got the atomic bomb before we got reactors capable of producing electricity, right?
+
+[01:56:49] Bart Kosko:  
+Right.
+
+[01:56:49] Art Bell:  
+Yeah, yeah. So, so probably this work is- Would it be a safe guess to say it's going on?
 
 [01:56:58] Bart Kosko:  
 I would say it's a safe guess in the sense that we, researchers and world worried about terrorism, have to be worried about this kind of thing. As I said, if you want to go to the American Chemical Society's journal Nano Letters, just click on it, and there it is, publicly available. If you're sufficiently smart and dedicated, there's no telling what great things you could do or what terrible things you could do with that information. And when we're at the forefront like this, we're not thinking about these consequences. We're thinking about surviving peer review and getting published. And so we do keep pushing that frontier forward, and inevitably, in some unforeseen way, we will very likely be pushing this. And other people have to be thinking about that, trying to anticipate it. In the course of it, they may come up with a great result.
@@ -1433,7 +1439,13 @@ Well, okay then. This lady had a brain aneurysm.
 Yeah.
 
 [02:45:20] Art Bell:  
-Oh, it was terrible. An aneurysm was going to kill her any minute. That's a you know like a blown up balloon of blood that's going to burst and you're dead, right? Right. And so what they did, this was now a few years ago, they froze her body. Well, actually, they reduced her body's temperature to the point where she had no brainwave, she had no heartbeat, she had no respiration. Frankly, sir, she was dead. D-E-A-D, dead. Technically and legally, and every way you want to look at it, she was dead, and she was dead for about, I believe, 40 minutes. And what they did is they took all the blood out of her body, every last drop, and they went in, opened her skull, and clipped out that aneurysm, which of course, with no blood, had deflated. Sewed it up successfully, and brought her back to temperature, and she came back alive, and she was the same lady who had gone down 45 minutes earlier. But the question is, where was she for that 45 minutes?
+Oh, it was terrible. An aneurysm was going to kill her any minute. That's a you know like a blown up balloon of blood that's going to burst and you're dead, right?
+
+[02:45:28] Caller 8:  
+Right.
+
+[02:45:28] Art Bell:  
+And so what they did, this was now a few years ago, they froze her body. Well, actually, they reduced her body's temperature to the point where she had no brainwave, she had no heartbeat, she had no respiration. Frankly, sir, she was dead. D-E-A-D, dead. Technically and legally, and every way you want to look at it, she was dead, and she was dead for about, I believe, 40 minutes. And what they did is they took all the blood out of her body, every last drop, and they went in, opened her skull, and clipped out that aneurysm, which of course, with no blood, had deflated. Sewed it up successfully, and brought her back to temperature, and she came back alive, and she was the same lady who had gone down 45 minutes earlier. But the question is, where was she for that 45 minutes?
 
 [02:46:22] Caller 8:  
 Yes. Yes. Well, thank you, Art.

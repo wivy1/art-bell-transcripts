@@ -576,13 +576,31 @@ Okay.
 You know, and
 
 [00:55:25] Art Bell:  
-All right, all right. What about other people having seen these crafts? Yeah. Obviously, if there are craft in the sky in that area, then so you're saying there's well over a hundred.
+All right, all right. What about other people having seen these craft?
+
+[00:55:29] Michael Horn:  
+Yeah.
+
+[00:55:29] Art Bell:  
+Obviously, if there are
+
+[00:55:30] Michael Horn:  
+There's a- well over a hundred people.
+
+[00:55:30] Art Bell:  
+Craft in the sky in that area, then- oh, so you're saying there's well over a hundred others?
 
 [00:55:34] Michael Horn:  
-Well over 100 people, and not just in that area, even in other countries, who then would write to Meier because they either saw and or
+Well over 100 people, and not just in that area, even in other countries, who then would write to Meier because they either saw and or-
 
 [00:55:40] Art Bell:  
-No, no, no, no, I'm talking about the same craft at the same location that Billy saw them.
+No, I- no, no, no, no, no. I'm talking about the same
+
+[00:55:43] Michael Horn:  
+Same craft.
+
+[00:55:44] Art Bell:  
+Craft at the same location that Billy saw them.
 
 [00:55:46] Michael Horn:  
 There's about 100 people there. I've spoken to twelve. There's four other photographers I've talked to, either all of them or three of them. There's one guy I was over there when I was over last year. He told me the year before he and 15 other people were outside, and I talked to some of the other people, and they all said the same thing. In broad daylight, two of the ships came and hovered over the center, high up in the sky, and danced around. They took photographs for 30 minutes. To them, what we have to understand is, to them, the UFO part is old news. For us. We're still fascinated with the ships they came in, like the Niña, the Pinta, the Santa Maria, and the Columbus story. This isn't about the ships they came in. This is about us and our survival. But we're gonna move to that. But it's fair. It's fair questions, and it's still to get back to the question about me. Yes, I sell this DVD. I want people to have it because, quite frankly, when we open up what this is about, I think some people may understand that I have that my feelings that this is truly about our future survival, are genuine feelings in my part.
@@ -1107,7 +1125,19 @@ Okay, this is how they have expressed to the best of my ability to express it ri
 Who will beat the peace into people.
 
 [01:44:57] Michael Horn:  
-No, no. I mean, it's. I guess that's a long way to put it, isn't it? Yes. You know, you're going to love me or else you've had it. You know, well, what they're saying about it actually is that if this force is drawn equally from all peoples on the planet and operates under a true international legal structure with a true international court, whereby there is no party and no nation that is immune from the laws and the enforcement of it, this international armed peacekeeping or peace combat force is empowered to go and pursue any and all terrorists, dictators, revolutionary forces, warmongers, wherever they may be. Once they are identified, they are sent en masse to go get them. Now they specify.
+No, no. I mean, I mean, it's- I, I guess that's
+
+[01:45:01] Art Bell:  
+Yeah.
+
+[01:45:01] Michael Horn:  
+A long way to put it, isn't it?
+
+[01:45:02] Art Bell:  
+Yes.
+
+[01:45:02] Michael Horn:  
+You know, you're going to love me or else you've had it. You know, well, what they're saying about it actually is that if this force is drawn equally from all peoples on the planet and operates under a true international legal structure with a true international court, whereby there is no party and no nation that is immune from the laws and the enforcement of it, this international armed peacekeeping or peace combat force is empowered to go and pursue any and all terrorists, dictators, revolutionary forces, warmongers, wherever they may be. Once they are identified, they are sent en masse to go get them. Now they specify.
 
 [01:45:49] Art Bell:  
 You know, Michael, some of the way they put it, the way it was said, sounds like it comes right out of an Al Qaeda pamphlet on why we hate America, because America is going to come and do this to countries and do that to countries and seek out people and kill many innocent civilians. I mean, that could have come right out of an Al Qaeda pamphlet almost.

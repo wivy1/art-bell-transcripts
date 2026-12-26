@@ -1708,10 +1708,16 @@ Yeah.
 And it's not just the storm that's about to come in either.
 
 [01:20:04] Caller 33 (Keith):  
-Yeah, we're evil people, huh? Yeah. Art, I've been correct on your prediction shows six years in a row, and before I give you my prediction, yeah, is there one? Is there a way you can review my 2005? Because I think it's one of the biggest you've had. Well,
+Yeah, we're, we're evil people, huh? Yeah. Art, I've been correct on your prediction shows six years in a row, and, and before I give you my prediction,
+
+[01:20:14] Art Bell:  
+Yeah.
+
+[01:20:14] Caller 33 (Keith):  
+Is there one- is there a way you can review my 2005? Because I think it's one of the biggest you've had.
 
 [01:20:19] Art Bell:  
-What number was it?
+Well, what number was it?
 
 [01:20:21] Caller 33 (Keith):  
 Number 100.

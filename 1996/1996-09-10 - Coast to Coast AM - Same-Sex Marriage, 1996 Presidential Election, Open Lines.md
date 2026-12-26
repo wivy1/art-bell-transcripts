@@ -847,16 +847,22 @@ Yeah, I'm. I've been kind of an angry person all day, but I have a particular pa
 Okay. Can I ask you a question?
 
 [01:07:12] Caller 13:  
-Yeah,
+Yeah, sure.
 
 [01:07:12] Art Bell:  
-Sure. Maybe a hard question for you, okay? Yeah. President Clinton has, by I think anybody's measure, right or left, been more responsive to the homosexual community than any president we've ever had. Would you agree?
+Maybe a hard question for you, okay?
+
+[01:07:15] Caller 13:  
+Yeah.
+
+[01:07:15] Art Bell:  
+President Clinton has, by I think anybody's measure, right or left, been more responsive to the homosexual community than any president we've ever had. Would you agree?
 
 [01:07:27] Caller 13:  
-I would agree, but I would say that. Okay.
+I would agree, but I would say that-
 
 [01:07:28] Art Bell:  
-Well, I'm not. I'm not done. Let let let, sir. Let me finish, and then you can have it again.
+Okay, well, I'm not. I'm not done. Let let let, sir. Let me finish, and then you can have it again.
 
 [01:07:33] Caller 13:  
 Okay.

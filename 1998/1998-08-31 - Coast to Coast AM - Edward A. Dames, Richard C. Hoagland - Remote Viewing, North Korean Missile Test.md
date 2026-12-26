@@ -1543,10 +1543,16 @@ Hi, Paula. How are the islands?
 Ah, pretty good. Pretty good. Really beautiful. Well, the reason why I called is because I faxed you last week about your concern about not knowing whether your experiments were good or not.
 
 [01:44:57] Art Bell:  
-Here we go.
+Here we go again.
 
 [01:44:58] Caller 9 (Paula):  
-Were they safe? Yes. Yes. But in the Western when the Western tradition of hermetics, we do what we call is a tarot divination, and we do a certain tarot spread, and we ask the question, what will be the outcome if I do such and such? And that way you determine, you know, from the divine above, tell you yes or no. If you don't do a tarot divination, it's considered black magic.
+Were they safe?
+
+[01:44:58] Art Bell:  
+Yes. Yes.
+
+[01:44:59] Caller 9 (Paula):  
+But in the, in the Western- when the Western tradition of hermetics, we do what we call is a tarot divination, and we do a certain tarot spread, and we ask the question, what will be the outcome if I do such and such? And that way you determine, you know, from the divine above, tell you yes or no. If you don't do a tarot divination, it's considered black magic.
 
 [01:45:25] Art Bell:  
 Okay, but how do you how are you sure that you know where the answer is coming from? Is it coming from a divine place or is it coming from your own mind? How do you know?

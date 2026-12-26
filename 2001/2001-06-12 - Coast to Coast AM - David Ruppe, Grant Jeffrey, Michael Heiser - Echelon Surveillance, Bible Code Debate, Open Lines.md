@@ -2263,13 +2263,49 @@ I won't talk about it. Do you believe that actually happened?
 Yes.
 
 [04:08:27] Caller 12 (Tom):  
-Oh my God. Oh my God. I've called several talk show hosts on that, and they don't believe it. But I wanted your opinion because you knew the man. Yes, I believe it. Yeah. Oh boy. Okay. Oh well, you've got a great show, Art. Thank. Oh, by the way. Yeah, Art.
+Oh my God. Oh my God. I've called several talk show hosts on that, and they, they don't believe it.
+
+[04:08:34] Art Bell:  
+Mm-hmm.
+
+[04:08:35] Caller 12 (Tom):  
+But I wanted your opinion because you knew the man.
+
+[04:08:38] Art Bell:  
+Yes, I, I believe it.
+
+[04:08:39] Caller 12 (Tom):  
+Yeah. Oh boy.
+
+[04:08:41] Art Bell:  
+Okay.
+
+[04:08:41] Caller 12 (Tom):  
+Oh well, you got a great show, Art.
+
+[04:08:43] Art Bell:  
+Thank- oh, by the way.
+
+[04:08:44] Caller 12 (Tom):  
+Yeah, Art.
 
 [04:08:44] Art Bell:  
-If you were a big time official in the new one world government, uh huh. What would you proclaim? What would you do?
+If you were a big time official in the new one world government,
+
+[04:08:48] Caller 12 (Tom):  
+Uh-huh.
+
+[04:08:48] Art Bell:  
+What would you proclaim? What would you do?
 
 [04:08:51] Caller 12 (Tom):  
-What would I do? Yes. I'd give everybody a copy of the Bible.
+What would I do?
+
+[04:08:52] Art Bell:  
+Yes.
+
+[04:08:53] Caller 12 (Tom):  
+I'd give everybody a copy of the Bible.
 
 [04:08:56] Art Bell:  
 All right. Thank you. Give everybody a copy of the Bible. Don't you think that? See, then we'd be back to war, because all the Koran carriers, well, they're not going to like that. The I wonder what happened to the Taliban. Now the Taliban, they'd be really upset. They're already saying that women can't drive and have to wear veils, and oh gosh, all kinds of things. So I don't think that'd go over too well. First time caller line, you are on the air. Hello.

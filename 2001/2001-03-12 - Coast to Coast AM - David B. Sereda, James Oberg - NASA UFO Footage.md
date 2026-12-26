@@ -178,7 +178,19 @@ Well, there's a lot of material on the web. Do you have a computer?
 No, I don't.
 
 [00:28:13] Art Bell:  
-You don't have another person without a computer. Right. I thought America was connected. Sheesh. Well, go to the library and go to the computer at the library. They've got one there, right? Right. And do a search on that name, or do a search on the Antichrist. Look, I'm not saying that person is the Antichrist.
+You don't have a- another person without a computer.
+
+[00:28:16] Caller 3 (Rima):  
+Right.
+
+[00:28:16] Art Bell:  
+I thought America was connected. Sheesh. Well, go to the library and go to the computer at the library. They've got one there, right?
+
+[00:28:23] Caller 3 (Rima):  
+Right.
+
+[00:28:24] Art Bell:  
+And do a search on that name, or do a search on the Antichrist. Look, I'm not saying that person is the Antichrist.
 
 [00:28:30] Caller 3 (Rima):  
 Oh, I know.

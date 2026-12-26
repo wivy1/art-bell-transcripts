@@ -1565,13 +1565,19 @@ And I'm going to talk to you about something I saw back in '79 and '80. But I wa
 I don't have a producer, sir. I answer the phones myself. The cell phones are an example of technology gone in reverse.
 
 [01:43:37] Caller 10 (Dennis):  
-I'm inclined to agree. What I did is I put an external antenna on it, and I'm talking to you.
+I'm inclined to agree. What I did is I put an external antenna on it, and I'm, I'm talking to you. It's wor-
 
 [01:43:43] Art Bell:  
-Well, there you go.
+Well, there, there, there you go.
 
 [01:43:44] Caller 10 (Dennis):  
-Isn't that crazy? Yeah. Anyway, the reason I called, sir, is that back in it was either '79 or '80. I lived over in the San Francisco Bay Area, Silicon Valley. I was driving to work, and every time I tell this story, people think I'm nuts. But I thought if anyone, and maybe you've got some information on this. All right. I was driving to work about a three-mile stretch, and I looked over. I was doing about fifty, fifty-five in my car. I looked off to the left, and about 30 feet off the ground was a round sphere. Is the best way to describe it, like a round ball that was chrome in color. That looked about to be maybe twice to three times the size of a basketball.
+Isn't that crazy?
+
+[01:43:45] Art Bell:  
+Yes.
+
+[01:43:45] Caller 10 (Dennis):  
+But anyway, the reason I called, sir, is that back in it was either '79 or '80. I lived over in the San Francisco Bay Area, Silicon Valley. I was driving to work, and every time I tell this story, people think I'm nuts. But I thought if anyone, and maybe you've got some information on this. All right. I was driving to work about a three-mile stretch, and I looked over. I was doing about fifty, fifty-five in my car. I looked off to the left, and about 30 feet off the ground was a round sphere. Is the best way to describe it, like a round ball that was chrome in color. That looked about to be maybe twice to three times the size of a basketball.
 
 [01:44:31] Art Bell:  
 Mm-hmm.
