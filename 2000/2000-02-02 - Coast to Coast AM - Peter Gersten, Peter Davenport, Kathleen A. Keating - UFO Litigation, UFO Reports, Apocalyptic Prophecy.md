@@ -1781,7 +1781,7 @@ And I had experienced some things in my life. The closer I got to stories, the m
 You have written a book called The Final Warning, which is not really available, `Amazon.com`.
 
 [01:49:56] Kathleen A. Keating:  
-It will be art. It's available now, as far as reserving a copy.
+It will be, Art. It's available now, as far as reserving a copy.
 
 [01:50:00] Art Bell:  
 So it's just coming out, though.

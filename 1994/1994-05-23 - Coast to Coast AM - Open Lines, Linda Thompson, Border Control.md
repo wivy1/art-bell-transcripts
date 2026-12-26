@@ -568,7 +568,7 @@ Hi. Well, fine, except I've gotten information that the knock and talk, the warr
 Oh.
 
 [00:31:24] Caller 9 (Denise):  
-I don't quite know how to read that, except that I think it's kind of unconstitutional. But Art, I wanted to talk to you about Lynch.
+I don't quite know how to read that, except that I think it's kind of unconstitutional. But, Art, I wanted to talk to you about Lynch.
 
 [00:31:31] Art Bell:  
 Well, actually, it isn't. I mean, they can knock and talk. That is not illegal. I can come to your door.

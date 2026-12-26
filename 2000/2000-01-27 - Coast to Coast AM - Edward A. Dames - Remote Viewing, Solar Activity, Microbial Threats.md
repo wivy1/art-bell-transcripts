@@ -651,7 +651,7 @@ There might not be any physical descriptions that we would be able to-
 Yes. Maybe not, but would you be able to actually determine whether or not Jesus did return to life? Because we've talked about how you see people who are dead. You know, you've done searches for people who are no longer alive. So wouldn't a return to life be a big event in the chain of things?
 
 [00:48:40] Edward A. Dames:  
-It would be art, but we have not succeeded in remote viewing and in maintaining chain of custody when someone dies, we cannot track a person's essence after they die.
+It would be, Art, but we have not succeeded in remote viewing and in maintaining chain of custody when someone dies, we cannot track a person's essence after they die.
 
 [00:48:53] Art Bell:  
 In other words, I got you. In other words, you don't really see anything for them when they're gone. That's it. You don't see anything.

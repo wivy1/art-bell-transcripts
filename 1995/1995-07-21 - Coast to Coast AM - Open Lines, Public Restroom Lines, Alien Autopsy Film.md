@@ -963,7 +963,7 @@ I'm Fort Myers, Florida.
 Fort Myers, Florida. All right. Welcome to the show.
 
 [01:36:55] Caller 16:  
-And Art, I've got just a couple of things I'd like to mention. And before you cut me off, the last one I'd like to mention is a little bit personal, and I think you might enjoy it too. The first thing I want to mention, Art, is what you talked about a few days on radio about happenings of hurricanes and so forth and so forth.
+And, Art, I've got just a couple of things I'd like to mention. And before you cut me off, the last one I'd like to mention is a little bit personal, and I think you might enjoy it too. The first thing I want to mention, Art, is what you talked about a few days on radio about happenings of hurricanes and so forth and so forth.
 
 [01:37:26] Art Bell:  
 The weather.

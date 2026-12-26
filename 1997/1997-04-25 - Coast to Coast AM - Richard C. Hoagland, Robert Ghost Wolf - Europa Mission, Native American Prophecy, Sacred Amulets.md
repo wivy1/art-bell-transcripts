@@ -1766,7 +1766,7 @@ To WTCM 580 out of Traverse City.
 That's the way to do it. What's on your mind?
 
 [03:39:04] Caller 9:  
-Listening this morning and for a long time to this wonderful program, I've picked up again on the vibration and the frequency art, and kind of in relation to your book, The Quickening.
+Listening this morning and for a long time to this wonderful program, I've picked up again on the vibration and the frequency, Art, and kind of in relation to your book, The Quickening.
 
 [03:39:15] Art Bell:  
 Yes.

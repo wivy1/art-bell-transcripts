@@ -737,7 +737,7 @@ It's going to make it harder for him to go into Saudi Arabia or Kuwait again or 
 Is, now you're talking about something else. Now you're saying that we're doing it to protect adjacent Arab nations. Is that correct?
 
 [01:09:36] Caller 4 (Doc Democrat):  
-Well, of course, because oil is economy art, and
+Well, of course, because oil is economy, Art, and
 
 [01:09:39] Art Bell:  
 Listen, that has to do with us.

@@ -107,7 +107,7 @@ Got it.
 Wow.
 
 [00:08:24] Linda Moulton Howe:  
-And Art, as you know, since the Reagan administration in the 1980s, there have long been rumors that the Star Wars program is actually part of some kind of Earth secret war with an off-planet intelligence. That's the question we always have to keep raising.
+And, Art, as you know, since the Reagan administration in the 1980s, there have long been rumors that the Star Wars program is actually part of some kind of Earth secret war with an off-planet intelligence. That's the question we always have to keep raising.
 
 [00:08:42] Art Bell:  
 Well, I have two big questions. One involves: I wonder what frequencies will be emitted by this HAARP project, both toward the ionosphere and apparently toward the Earth. This sounds like a dual mission. They said they're going to be looking for hidden tunnels, in effect, mapping the underground earth. That's what I got out of it. Yeah. And then, then also trying to affect the ionosphere.

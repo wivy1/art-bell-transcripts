@@ -768,7 +768,7 @@ Right, there are things you can do. You see, once you understand what the proces
 Right.
 
 [00:56:26] Krsanna Duran:  
-And the whole environment is saturated with sodium sulfate, which is different than sodium chloride. And Art, I'm telling you that I can tell an enormous difference when I'm in that area, and it's the salt. I'm positive it's the salt.
+And the whole environment is saturated with sodium sulfate, which is different than sodium chloride. And, Art, I'm telling you that I can tell an enormous difference when I'm in that area, and it's the salt. I'm positive it's the salt.
 
 [00:56:47] Art Bell:  
 Well, salt certainly is a conductor.
@@ -4093,7 +4093,7 @@ Ma'am, I will be totally honest with you on that. And let me begin with first. I
 Thank you.
 
 [03:10:27] Caller 53 (Sky):  
-And Art, once again, Charlie Liberal reaches a new low.
+And, Art, once again, Charlie Liberal reaches a new low.
 
 [03:10:31] Art Bell:  
 Yeah, that was probably that was pretty miserable.

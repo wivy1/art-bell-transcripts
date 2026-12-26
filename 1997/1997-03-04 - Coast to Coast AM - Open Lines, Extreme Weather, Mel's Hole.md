@@ -5529,7 +5529,7 @@ No. On seventy-five meters. On seventy-five. I kid you not.
 I'll try that.
 
 [03:28:38] Caller 75 (Heavy Barrel):  
-That was the hobby you introduced me into into art.
+That was the hobby you introduced me into into, Art.
 
 [03:28:40] Art Bell:  
 All right, my friend. We'll try that even on seventy-five if you would like.

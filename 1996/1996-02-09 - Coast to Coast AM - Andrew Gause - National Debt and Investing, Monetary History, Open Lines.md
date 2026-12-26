@@ -3495,7 +3495,7 @@ It. Look, whatever I do. Okay, as far as you know, my show, right? It won't be A
 That's right.
 
 [03:04:26] Caller 41 (Terry):  
-But Art, really, man. I mean, like I've been listening to talk radio all my life. Okay, big fan of Larry King's, big fan of Tom Snyder's. Dude, you've just really got something going there.
+But, Art, really, man. I mean, like I've been listening to talk radio all my life. Okay, big fan of Larry King's, big fan of Tom Snyder's. Dude, you've just really got something going there.
 
 [03:04:37] Art Bell:  
 Kind of you. I hope. Yeah, I think I do. Actually,

@@ -1293,7 +1293,7 @@ I had a question. I've seen things. I've seen isn't like I could say it was a UF
 How long ago was that, Mike?
 
 [01:34:03] Caller 10 (Mike):  
-About four years ago. Okay. We were coming into Las Vegas. I'm not sure exactly where we were, you know, in the state, but then just about a week ago, I live in Minnesota. We saw one, and it looked like it arced. It looked like- Well, my- And so it was me and my dad the first time, then me and him this time, and my girlfriend couldn't see it happen, and because she was in the back of the van and we were driving. And it appeared to, like, come up out of the atmosphere and then arc back down, and then it was really a really thick band of green, and we could see, the you know, like burning red. And Art, you were talking about that with Whitley Strieber last week.
+About four years ago. Okay. We were coming into Las Vegas. I'm not sure exactly where we were, you know, in the state, but then just about a week ago, I live in Minnesota. We saw one, and it looked like it arced. It looked like- Well, my- And so it was me and my dad the first time, then me and him this time, and my girlfriend couldn't see it happen, and because she was in the back of the van and we were driving. And it appeared to, like, come up out of the atmosphere and then arc back down, and then it was really a really thick band of green, and we could see, the you know, like burning red. And, Art, you were talking about that with Whitley Strieber last week.
 
 [01:34:43] Art Bell:  
 Right?

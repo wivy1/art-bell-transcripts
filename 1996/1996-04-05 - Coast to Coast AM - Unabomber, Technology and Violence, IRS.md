@@ -346,7 +346,7 @@ Well, I know.
 But we're going to do it. We think the right way.
 
 [00:36:00] Caller 6:  
-Yeah, it's wonderful art.
+Yeah, it's wonderful, Art.
 
 [00:36:03] Art Bell:  
 So that'll be a, it'd be a lot of fun.

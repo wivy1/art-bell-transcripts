@@ -685,7 +685,7 @@ Ha. Unless our
 Somebody.
 
 [01:00:00] Richard C. Hoagland:  
-Unless art, we really don't want to know.
+Unless, Art, we really don't want to know.
 
 [01:00:03] Art Bell:  
 Unless we don't want to know.

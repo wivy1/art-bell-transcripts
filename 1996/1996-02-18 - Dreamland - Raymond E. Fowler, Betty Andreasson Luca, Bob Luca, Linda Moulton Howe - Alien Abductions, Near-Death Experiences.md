@@ -829,7 +829,7 @@ It seems to me like when this took place, it's like I felt like it was being lau
 Okay.
 
 [01:39:16] Linda Moulton Howe:  
-So Art, I have never heard a better description of both the camouflage of sound and then what appears to be some kind of either a projected image. In this case, it seemed to be outside of his mind and projected at him. That has been described in the literature, but seemed to be used in this case both to either keep him away and at the same time convey information that they were making fun with of him a wolf with horns and a tail is like some of the mythological characters of history in a funny, strange way.
+So, Art, I have never heard a better description of both the camouflage of sound and then what appears to be some kind of either a projected image. In this case, it seemed to be outside of his mind and projected at him. That has been described in the literature, but seemed to be used in this case both to either keep him away and at the same time convey information that they were making fun with of him a wolf with horns and a tail is like some of the mythological characters of history in a funny, strange way.
 
 [01:39:56] Art Bell:  
 No, you know, as I listened, I thought his story was very credible.

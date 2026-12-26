@@ -2374,7 +2374,7 @@ Yes. Good evening, sir.
 Good evening.
 
 [02:32:34] Caller 50:  
-Listen, I'm calling. It's probably rather anticlimactic. I have two small issues for you. First, about the chupacabra. Since I was just a poor Caucasian salt from the Midwest, I well heard about it the first time on your program. And the other day, the next day at work, I work with a large Latino population at work, and I mentioned if anyone had heard of a thing called a chupacabra. Well, it was like plugging in a Christmas tree art.
+Listen, I'm calling. It's probably rather anticlimactic. I have two small issues for you. First, about the chupacabra. Since I was just a poor Caucasian salt from the Midwest, I well heard about it the first time on your program. And the other day, the next day at work, I work with a large Latino population at work, and I mentioned if anyone had heard of a thing called a chupacabra. Well, it was like plugging in a Christmas tree, Art.
 
 [02:32:57] Art Bell:  
 I bet.

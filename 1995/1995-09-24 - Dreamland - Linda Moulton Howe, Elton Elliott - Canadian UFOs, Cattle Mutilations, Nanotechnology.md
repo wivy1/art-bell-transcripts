@@ -197,7 +197,7 @@ You could get insurance.
 Yes. You know, we'd get something out of it. Like we we don't know what we're gonna do. Like we're gonna maybe, are we gonna sell the cow herd? Are we gonna have to move on? Something else because I mean the crop is there's no crop up here this year, so we're pretty well financially strapped right now.
 
 [00:14:21] Linda Moulton Howe:  
-And Art, this farmer he doesn't want to have his name known.
+And, Art, this farmer he doesn't want to have his name known.
 
 [00:14:25] Art Bell:  
 I don't blame him a bit.
@@ -209,7 +209,7 @@ Yeah, and I've talked with so many in the same situation, but he said to me, you
 Well, I can just see sitting down with an insurance adjuster explaining about the disc and the little reptilian half-human beings or whatever he saw. No, thank you. That's not going to work. So you're right. It's the only hope.
 
 [00:15:20] Linda Moulton Howe:  
-Yeah, and if anyone in Montana, North Dakota, the Great Lakes, or other areas along the U.S.-Canadian border, who hear Dreamland, have had any similar incidents occur on their ranches or farms, or know anyone who has, I would really appreciate them contacting me, if possible, by mail at Post Office Box 538 in Huntingdon Valley, Pennsylvania, and the zip code is 19006. Again, that's post office box 538 in Huntingdon Valley, Pennsylvania, zip code 19006. And Art, for information about books and videos, now I have a toll-free 800 number, and that is 800-707-9993. Again, that's 800-707-9993 for information about books and videos.
+Yeah, and if anyone in Montana, North Dakota, the Great Lakes, or other areas along the U.S.-Canadian border, who hear Dreamland, have had any similar incidents occur on their ranches or farms, or know anyone who has, I would really appreciate them contacting me, if possible, by mail at Post Office Box 538 in Huntingdon Valley, Pennsylvania, and the zip code is 19006. Again, that's post office box 538 in Huntingdon Valley, Pennsylvania, zip code 19006. And, Art, for information about books and videos, now I have a toll-free 800 number, and that is 800-707-9993. Again, that's 800-707-9993 for information about books and videos.
 
 [00:16:26] Art Bell:  
 All right, one more number, then we've got to go. Do you want to give out your fax number?

@@ -35,7 +35,7 @@ I don't know what's going on in this world today, Art. You were talking before t
 Yes.
 
 [00:21:15] Caller 1 (Glenn):  
-Ladies and gentlemen, please, we are all brothers and sisters under God's eyes. And Art, I'm going to ask for a big favor tonight. I need some healing from faith healers. If you would kindly pray for me, Glenn, in Jamestown, New York.
+Ladies and gentlemen, please, we are all brothers and sisters under God's eyes. And, Art, I'm going to ask for a big favor tonight. I need some healing from faith healers. If you would kindly pray for me, Glenn, in Jamestown, New York.
 
 [00:21:37] Art Bell:  
 What is the problem?

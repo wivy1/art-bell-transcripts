@@ -4796,7 +4796,7 @@ Oh no, it's raining like a storm blaster here.
 Yep.
 
 [03:06:39] Caller 67 (Kirk):  
-But Art, there was a story here in the Northern California paper, San Jose Mercury, that - that was similar to yours. They broadcasted today on our local ABC affiliate. Yesterday on a news broadcast, a story based on the U.S. Forestry that there was a mountain lion problem by Sunset Beach.
+But, Art, there was a story here in the Northern California paper, San Jose Mercury, that - that was similar to yours. They broadcasted today on our local ABC affiliate. Yesterday on a news broadcast, a story based on the U.S. Forestry that there was a mountain lion problem by Sunset Beach.
 
 [03:07:01] Art Bell:  
 Really?

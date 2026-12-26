@@ -1334,7 +1334,7 @@ Well, I was free of everything. I mean, spiritually, and all right. All I know i
 You came down gently. You didn't come down like the Road Runner.
 
 [01:51:02] Caller 19:  
-No, no, no, no. I was just suddenly I was back down on the floor, and I floated through that tunnel. And Art, believe me, when we went up there was about 2 o'clock in the afternoon. They were locking up the pyramid when I was trying to get out. There was just a great big lattice door.
+No, no, no, no. I was just suddenly I was back down on the floor, and I floated through that tunnel. And, Art, believe me, when we went up there was about 2 o'clock in the afternoon. They were locking up the pyramid when I was trying to get out. There was just a great big lattice door.
 
 [01:51:17] Art Bell:  
 Probably lucky you didn't get locked in, huh?

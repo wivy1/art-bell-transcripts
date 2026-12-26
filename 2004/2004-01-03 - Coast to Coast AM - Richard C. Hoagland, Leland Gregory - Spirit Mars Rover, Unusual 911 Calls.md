@@ -62,7 +62,7 @@ And the Earth set from where the rover is,
 Right. But they've got the flyover. Yes,
 
 [00:06:04] Richard C. Hoagland:  
-The flyover of Odyssey in about 14 minutes. Now, they expect that we will actually get not only data but pictures art. So, within about 45 minutes, we may have pictures on the ground of what this landing site looks like. Because the first thing they're going to do is to turn the cameras on on the mast, which is the little telescopic mast that has two sets of cameras on it.
+The flyover of Odyssey in about 14 minutes. Now, they expect that we will actually get not only data but pictures, Art. So, within about 45 minutes, we may have pictures on the ground of what this landing site looks like. Because the first thing they're going to do is to turn the cameras on on the mast, which is the little telescopic mast that has two sets of cameras on it.
 
 [00:06:29] Art Bell:  
 Sure,

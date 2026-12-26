@@ -386,7 +386,7 @@ March, April '97.
 All right. All right. And I guess we all knew that, but a lot of people have felt something's going on with Hale-Bopp.
 
 [00:44:01] Chuck Shramek:  
-Well, I have too. There's been a real lack of pictures from the Hubble Space Telescope or any big observatories. And Art, I can tell you when they cut them off. It was about May, end of May '96. and so that got me all the more curious. I can smell when they're.
+Well, I have too. There's been a real lack of pictures from the Hubble Space Telescope or any big observatories. And, Art, I can tell you when they cut them off. It was about May, end of May '96. and so that got me all the more curious. I can smell when they're.
 
 [00:44:19] Art Bell:  
 Why would they do that?
@@ -809,7 +809,7 @@ I'm here, Art.
 All right, good. Chuck, once again, please describe to everybody to get me out of the middle of this. When you took it, what you've got, what you think it might be.
 
 [01:22:28] Chuck Shramek:  
-Okay, Art. I've been taking pictures of Hale-Bopp for almost two months now. Every night it's clear out here. I mean, the comet has been such an amazing thing. I've been drawn to it since it was first announced, and I have a 10-inch telescope with a CCD imaging system. It's a fairly sophisticated piece of equipment, and what struck me tonight, and it wasn't even quite dark yet here in Houston. I was just focusing on the comet. The computer in the telescope will steer the telescope to the comet, and I was so amazed because I thought, my goodness, I wasn't expecting to see a bright star next to it. I have a computer program that can generate the field of view that I'll see when I go out there, so I'll pretty much know ahead of time what I'm going to see, and there were no bright stars predicted to be anywhere around Hale-Bopp. And Art, I ran inside the house, looked at the one computer, the program, the map, the star map, went back outside and looked at the telescope picture on the computer monitor, and back and forth, and I checked the date, and I went, "Whoa, there's something real that is there." And as I played with the exposures and got to some longer exposures, and as it got darker, I could see not only was this a round thing and very bright thing, it had what appeared to be I call it ring like things. It reminds me of looking at Saturn when the rings are almost on edge.
+Okay, Art. I've been taking pictures of Hale-Bopp for almost two months now. Every night it's clear out here. I mean, the comet has been such an amazing thing. I've been drawn to it since it was first announced, and I have a 10-inch telescope with a CCD imaging system. It's a fairly sophisticated piece of equipment, and what struck me tonight, and it wasn't even quite dark yet here in Houston. I was just focusing on the comet. The computer in the telescope will steer the telescope to the comet, and I was so amazed because I thought, my goodness, I wasn't expecting to see a bright star next to it. I have a computer program that can generate the field of view that I'll see when I go out there, so I'll pretty much know ahead of time what I'm going to see, and there were no bright stars predicted to be anywhere around Hale-Bopp. And, Art, I ran inside the house, looked at the one computer, the program, the map, the star map, went back outside and looked at the telescope picture on the computer monitor, and back and forth, and I checked the date, and I went, "Whoa, there's something real that is there." And as I played with the exposures and got to some longer exposures, and as it got darker, I could see not only was this a round thing and very bright thing, it had what appeared to be I call it ring like things. It reminds me of looking at Saturn when the rings are almost on edge.
 
 [01:24:00] Art Bell:  
 All right, Chuck. Can I stop you there for a second? Yeah. When you look at the photograph and you look at Hale-Bopp in the photograph, very bright, with a corona about it, a gigantic corona that frankly extends almost over to this other object, very nearly anyway.
@@ -875,7 +875,7 @@ That's rough, but I would say that's real close. Yeah. All right. It appears on 
 Yeah,
 
 [01:26:19] Chuck Shramek:  
-Certainly. By the way, it doesn't show up in the picture art, but it is considerably brighter than the comet. That picture just sort of washes out, and everything becomes a white. But by manipulating the pixels and stretching it different ways, like I can do, it is considerably brighter than the comet.
+Certainly. By the way, it doesn't show up in the picture, Art, but it is considerably brighter than the comet. That picture just sort of washes out, and everything becomes a white. But by manipulating the pixels and stretching it different ways, like I can do, it is considerably brighter than the comet.
 
 [01:26:36] Art Bell:  
 All right, I've got Professor Brown, as you know, on the line. I'm sure you've been listening.

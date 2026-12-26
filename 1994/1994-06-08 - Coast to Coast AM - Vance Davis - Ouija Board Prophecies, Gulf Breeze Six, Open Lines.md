@@ -1446,7 +1446,7 @@ It's about a group of people that also channeled through a Ouija board.
 Yes.
 
 [00:59:40] Caller 4 (Carrie):  
-And Art, you have a sister that's a channeler, don't you?
+And, Art, you have a sister that's a channeler, don't you?
 
 [00:59:43] Art Bell:  
 I'm. I do. Yes.

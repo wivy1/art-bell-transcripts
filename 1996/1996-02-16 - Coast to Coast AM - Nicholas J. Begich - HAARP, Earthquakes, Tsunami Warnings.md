@@ -1133,7 +1133,7 @@ My name is Elijah.
 Okay.
 
 [02:41:53] Caller 14 (Elijah):  
-And Art, can I ask you a favor first?
+And, Art, can I ask you a favor first?
 
 [02:41:55] Art Bell:  
 Sure.

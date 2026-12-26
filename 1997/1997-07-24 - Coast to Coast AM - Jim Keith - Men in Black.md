@@ -425,7 +425,7 @@ Yes, it does.
 All right. Let's take the remainder of this half hour and still talk about the men in black and ask you what other instances, for example, around. Oh, I know. Before I even get to that, my wife said you asked him about the about a woman in black, and he said there was only one story. And she said I want to hear it because somehow we got launched into Mothman.
 
 [00:50:05] Jim Keith:  
-Well then, what I would say is is for your dear wife to crack the darn book. It's a complicated story, and frankly, I don't remember a lot of the details. I'm sort of, in many ways, I'm kind of the mad professor. I dive in to whatever book I'm working on at the time and immerse myself in that subject. And if I've done a book like The Men in Black about a year ago, sometimes the details drop out. I swim in a lot of detail art.
+Well then, what I would say is is for your dear wife to crack the darn book. It's a complicated story, and frankly, I don't remember a lot of the details. I'm sort of, in many ways, I'm kind of the mad professor. I dive in to whatever book I'm working on at the time and immerse myself in that subject. And if I've done a book like The Men in Black about a year ago, sometimes the details drop out. I swim in a lot of detail, Art.
 
 [00:50:31] Art Bell:  
 All right. I was going to ask you, and now I shall. I have retrieved already a couple of stories from listeners tonight about Men in Black. How do you get them?

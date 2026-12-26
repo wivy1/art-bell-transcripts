@@ -1073,7 +1073,7 @@ Yeah, because then money and credit is going to become very tight. And also, I w
 This is getting worse and worse and worse in every category.
 
 [01:05:16] Evelyn Paglini:  
-Yeah, I know art.
+Yeah, I know, Art.
 
 [01:05:17] Art Bell:  
 Do you have any? Do you have any understanding of what issue will bring on civil unrest?

@@ -1918,7 +1918,7 @@ Right.
 They would not warn us. So it would be up to us to figure it out. And even if we did, what good would that do?
 
 [02:21:17] Caller 22 (Susan):  
-Absolutely. And Art, one last thing.
+Absolutely. And, Art, one last thing.
 
 [02:21:19] Art Bell:  
 Yes, ma'am.
@@ -2221,7 +2221,7 @@ I'm sorry to have missed your mother when she was on your program, as I am a Wor
 Well, be darned.
 
 [02:33:41] Caller 27 (Francis):  
-And Art, I recently read the Jeff Stearns book about the psychic lives of Taylor Caldwell. It's entitled In Search of a Soul, when it was printed in 1972.
+And, Art, I recently read the Jeff Stearns book about the psychic lives of Taylor Caldwell. It's entitled In Search of a Soul, when it was printed in 1972.
 
 [02:33:52] Art Bell:  
 Oh yes, I know Taylor Caldwell's ex-husband. Now he calls the show frequently, as a matter of fact.

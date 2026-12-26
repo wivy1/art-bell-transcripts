@@ -483,7 +483,7 @@ Well, nobody died. Well, there were a lot of people sick, and maybe it was a dis
 Well, it just does not surprise me because we all know that Saddam was working hard on biological agents, very hard, and he was really backed into a corner. Did he use them? My guess would have been sure he used them. Now I can't be positive about that, but since we had no way to monitor, how do we know?
 
 [01:11:34] Joyce Riley:  
-And Art, wouldn't you err on the side of safety?
+And, Art, wouldn't you err on the side of safety?
 
 [01:11:38] Art Bell:  
 Of course.

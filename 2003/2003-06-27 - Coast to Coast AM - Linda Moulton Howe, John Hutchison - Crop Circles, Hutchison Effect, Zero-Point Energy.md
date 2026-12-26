@@ -1093,7 +1093,7 @@ Being a direct shorted out.
 Yeah, but we don't really know, do we? How it's recharging itself.
 
 [01:23:03] John Hutchison:  
-A lot of science and physics art. We really don't understand it all. In nature, it's so exotic that makes that which makes it the challenge. But it, these little things, they seem to rebuild. I'd like to downgrade it to like an energy scavenging cell.
+A lot of science and physics, Art. We really don't understand it all. In nature, it's so exotic that makes that which makes it the challenge. But it, these little things, they seem to rebuild. I'd like to downgrade it to like an energy scavenging cell.
 
 [01:23:19] Art Bell:  
 Energy scavenging. It's interesting.

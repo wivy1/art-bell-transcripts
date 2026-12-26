@@ -338,7 +338,7 @@ Isn't one good example of that the tethered satellite? I saw a lot of after repo
 Thank you.
 
 [00:23:44] Richard C. Hoagland:  
-We are going to be collecting all those, many of them from NASA's official web pages, and posting them in the physics section of Enterprise. That's why I've been working very hard since we came back from Europe to organize the web because the new part of the equation art, which we have not had before, which gives us a fighting chance to actually do something for the so-called common man and woman, who are as uncommon as all get-out, if the truth be known, is the web, is the internet, is this electronic leveling mechanism that if Bucky Fuller were with us, he would call the Great Equalizer.
+We are going to be collecting all those, many of them from NASA's official web pages, and posting them in the physics section of Enterprise. That's why I've been working very hard since we came back from Europe to organize the web because the new part of the equation, Art, which we have not had before, which gives us a fighting chance to actually do something for the so-called common man and woman, who are as uncommon as all get-out, if the truth be known, is the web, is the internet, is this electronic leveling mechanism that if Bucky Fuller were with us, he would call the Great Equalizer.
 
 [00:24:17] Art Bell:  
 Sure.

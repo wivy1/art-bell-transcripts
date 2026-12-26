@@ -666,7 +666,7 @@ And she said, we wanted you to know. That we're here. And we wanted you to know.
 Okay. Did you ask any more questions, or did you just say okay onto the briefing? Or
 
 [01:00:04] Robert D. Miles:  
-Well, I said, I said okay. You know, first of all, there was no reluctance on my part. I didn't have any fear art. I didn't feel any sort of intimidation. It was not frightening.
+Well, I said, I said okay. You know, first of all, there was no reluctance on my part. I didn't have any fear, Art. I didn't feel any sort of intimidation. It was not frightening.
 
 [01:00:18] Art Bell:  
 But but even though you've got a beautiful woman on your hands, people don't have colors and energy almost beyond description, and beautiful women popping up out of thin air every day. So, are you sure that you were in? I don't know your right state of mind. I mean, to accept this calmly, as you just finished telling me, is not necessarily logical.

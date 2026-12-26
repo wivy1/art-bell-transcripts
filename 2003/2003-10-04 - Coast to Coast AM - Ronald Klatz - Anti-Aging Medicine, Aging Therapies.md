@@ -1696,7 +1696,7 @@ And unfortunately, the government hasn't seen fit to fund any of this, and there
 That's incredible. So I mean, you need money, right?
 
 [02:17:07] Ronald Klatz:  
-We need a telethon art. We need an Art Bell, not me, but the profession needs an Art Bell radio telethon to raise enough money to create a clinical center of excellence, you know the American Academy of Anti-Aging Medicine is a five hundred one c three. We're a nonprofit organization. I'm an unpaid volunteer for the academy, so are all the other doctors who run the academy.
+We need a telethon, Art. We need an Art Bell, not me, but the profession needs an Art Bell radio telethon to raise enough money to create a clinical center of excellence, you know the American Academy of Anti-Aging Medicine is a five hundred one c three. We're a nonprofit organization. I'm an unpaid volunteer for the academy, so are all the other doctors who run the academy.
 
 [02:17:26] Art Bell:  
 Right.

@@ -507,7 +507,7 @@ I see things are happening very fast,
 Doctor. I've got a question, and maybe it's a larger question. If these devices here, or in Japan, or in India, or wherever in the world they are, exist and they really do what they say they do, this is a very capitalistic country, and somebody surely somebody would come out and produce one and say, here it is. Put this box outside your home. Disconnect the power company. That's it, and they'd make themselves a multiple billionaire in the process. And so, why have?
 
 [00:59:24] Dr. Brian O'Leary:  
-Yeah, it is very strange art, but when you get into it, and of course that's what my book is about. In fact, I talked about one financier, one potential financier of the project, and most most people in that world are waiting for commercial prototypes to become actually available. It's a chicken and the egg problem.
+Yeah, it is very strange, Art, but when you get into it, and of course that's what my book is about. In fact, I talked about one financier, one potential financier of the project, and most most people in that world are waiting for commercial prototypes to become actually available. It's a chicken and the egg problem.
 
 [00:59:43] Art Bell:  
 Yeah, but all you'd have to do, Doctor, is hook up one house, disconnect the power, and say invite the press in, and say exactly.

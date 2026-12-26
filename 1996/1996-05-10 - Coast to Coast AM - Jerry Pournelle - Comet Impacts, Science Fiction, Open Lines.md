@@ -842,7 +842,7 @@ Oh, hi, Art. Hi, Doctor Pournelle. Andy in Eugene, Oregon. Hi. I was wondering, 
 I'm afraid I'm not. I am what you would call a hard science writer, and I spend more time at things like the American Association for the Advancement of Science meetings than I do in places that discuss philosophy and metaphysics and occult and that sort of thing. I know some people who do pay a great deal of attention to that sort of thing, but I am not one of them.
 
 [01:05:39] Caller 3 (Andy):  
-Sure. Okay. Thanks. And Art, congratulations on being number one, pal.
+Sure. Okay. Thanks. And, Art, congratulations on being number one, pal.
 
 [01:05:42] Art Bell:  
 Oh, thank you, my friend. All right. Take care. Yes, I rather have always enjoyed the style of science fiction that you do. The good hard sciences kind of science fiction, as opposed to the paranormal aspect. Although I look into that as well.

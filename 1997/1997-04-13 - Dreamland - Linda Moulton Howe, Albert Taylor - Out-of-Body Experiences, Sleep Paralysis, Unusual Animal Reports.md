@@ -113,7 +113,7 @@ Well, and now we go to December on Thursday, December 12th at five thirty-eight 
 Mm-hmm.
 
 [00:20:45] Linda Moulton Howe:  
-At area code 215-491-9842, and my mailing address is post office box three hundred in Jamison, Pennsylvania, PA, code one eight nine two nine. That's post office box three hundred, Jamison, Pennsylvania one eight nine two nine. And Art, you might get something else too on coast to coast or anything. I think that there is something very strange. Is seems to be building up as a pattern here.
+At area code 215-491-9842, and my mailing address is post office box three hundred in Jamison, Pennsylvania, PA, code one eight nine two nine. That's post office box three hundred, Jamison, Pennsylvania one eight nine two nine. And, Art, you might get something else too on coast to coast or anything. I think that there is something very strange. Is seems to be building up as a pattern here.
 
 [00:21:21] Art Bell:  
 Oh, I agree. I think is there some way to check Linda and reference pilot reports of those sorts of things in other geographic areas?

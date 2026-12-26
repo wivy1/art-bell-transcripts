@@ -115,7 +115,7 @@ So I was going to do that for you, but curiosity's up over tomorrow night's show
 All right. Tell me about it. I don't even know. I mean, can you imagine Richard's comment to me? I ask him what it's about, and he kind of hems and haws, and really doesn't want to tell me, and so I said, "Come on, Richard, I got to know what it's about." He said, "Well, then you'll ask good questions."
 
 [00:20:21] Caller 2 (Tim):  
-But Art, you always ask good questions. That's one of the reasons we like to listen to you.
+But, Art, you always ask good questions. That's one of the reasons we like to listen to you.
 
 [00:20:25] Caller 2 (Tim):  
 You're always asking the questions that we're thinking that we'd like to ask ourselves.

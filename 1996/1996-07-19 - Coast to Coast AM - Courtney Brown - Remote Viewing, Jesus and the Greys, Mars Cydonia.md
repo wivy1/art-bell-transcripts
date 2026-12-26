@@ -17,7 +17,7 @@ Also, for those of you into the chatting thing, my son is now in the ParaScope r
 All right, are you strapped in? Are you ready? Courtney Brown, Dr. Brown, Professor Brown, PhD, is an associate professor of political science at Emory University in Atlanta, specializing in nonlinear mathematical modeling of social phenomena, environmental politics, and elections. He held the Charles Grove Haines Professorship at UCLA, and was a Hewlett Fellow at the Carter Presidential Center. He is the author of several books, including *Serpents in the Sand* (sounds interesting): *Essays on the Nonlinear Nature of Politics* (and I like that title) *and Human Destiny*, and *Chaos and Catastrophe Theories*, both published in 1995. The good doctor heads a group of remote viewers at a place called the Farsight Institute, and one of their main targets, I understand, has been Mars. But let us begin at the beginning. Doctor, welcome to the program. Can you hear me?
 
 [00:06:50] Courtney Brown:  
-I can hear you very well. And Art, I want to say thank you very much for inviting me on your show. It is truly a great honor.
+I can hear you very well. And, Art, I want to say thank you very much for inviting me on your show. It is truly a great honor.
 
 [00:06:56] Art Bell:  
 Well, it is a great honor to have you. And I can assure you, over the last weeks and months, I have been inundated with faxes and email and so forth and so on, saying you've got to get Doctor Brown on. So many kind words.

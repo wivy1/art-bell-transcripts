@@ -425,7 +425,7 @@ Our choices every day make a difference. We have a saying: a change of heart can
 Well, we have affiliates all over Missouri, for example, where the Mississippi is presently rising once again, and you're telling me that if they think good thoughts back there, they can think this water level Mississippi level down.
 
 [00:32:29] Lori Toye:  
-Yes, they can. Yes, they can. In fact, there was a man who did quite an extensive study, and he was linked up with Sun Bear and his work, the Bear Tribe near Spokane, Washington. I can't remember his name, but I do remember the work that he was bringing forth, and it was incredible art.
+Yes, they can. Yes, they can. In fact, there was a man who did quite an extensive study, and he was linked up with Sun Bear and his work, the Bear Tribe near Spokane, Washington. I can't remember his name, but I do remember the work that he was bringing forth, and it was incredible, Art.
 
 What he had done, he had done a study of different areas of the world, noting the weather and noting what was happening in the socio-economic areas? For instance, in this one area where they kept on getting really horrific rain and rainstorms,
 

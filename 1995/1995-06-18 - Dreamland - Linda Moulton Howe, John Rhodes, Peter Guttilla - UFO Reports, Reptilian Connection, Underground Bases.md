@@ -161,7 +161,7 @@ Well, I sure like to know if anybody else out there has had something like that 
 All right, I'm way short on time because we did that again. So give your address to everybody. We'll be playing your commercial here in a bit.
 
 [00:14:50] Linda Moulton Howe:  
-Okay, thanks. It is Linda Moulton Howe at Post Office Box 538 in Huntingdon Valley, Pennsylvania, ZIP code 19006. My fax number is 215-491-9842. And Art, I can give this out again later in the program.
+Okay, thanks. It is Linda Moulton Howe at Post Office Box 538 in Huntingdon Valley, Pennsylvania, ZIP code 19006. My fax number is 215-491-9842. And, Art, I can give this out again later in the program.
 
 [00:15:18] Art Bell:  
 Yes.

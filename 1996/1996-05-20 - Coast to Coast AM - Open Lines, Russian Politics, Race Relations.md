@@ -2670,7 +2670,7 @@ Well, it's so ridiculous, isn't it? And the other ridiculous thing is this: Yahv
 If we spent one tenth the time trying to be productive, for example, going to space or going to some other galaxy or traveling faster than light, we'd already be in saucers. We would be the aliens if we spent one tenth of time doing that as we do hating.
 
 [02:30:12] Caller 40 (Elizabeth):  
-You're absolutely right, and I've got one final thought. What is the opposite of the quickening art?
+You're absolutely right, and I've got one final thought. What is the opposite of the quickening, Art?
 
 [02:30:20] Art Bell:  
 A time machine to go back to 1955. The

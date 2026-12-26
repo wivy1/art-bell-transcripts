@@ -783,7 +783,7 @@ In a moment, we will be joined by Peter Gersten. Peter is the founder of CAUS, t
 Here we go again. Stephen Bassett, Richard C. Hoagland, and now Peter Gersten. Peter, good morning.
 
 [01:40:38] Peter Gersten:  
-Good morning. This is like deja vu art. Wasn't just a couple of weeks ago the three of us were on all over again.
+Good morning. This is like deja vu, Art. Wasn't just a couple of weeks ago the three of us were on all over again.
 
 [01:40:45] Art Bell:  
 As a matter of fact, there has been a lot of doggy drivel under the bridge since. A lot, indeed. And before we begin, Peter, Richard, I think wants to say something about the politics of all this. Richard,

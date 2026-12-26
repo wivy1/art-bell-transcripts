@@ -1624,7 +1624,7 @@ Yeah,
 We are
 
 [01:45:34] Caller 20 (Mark):  
-Manufactured. I think a lot of this is manufactured art.
+Manufactured. I think a lot of this is manufactured, Art.
 
 [01:45:38] Art Bell:  
 Yeah, I kind of disagree with you. I think what we're facing right now is real. ISIS is real. Al Qaeda is real.

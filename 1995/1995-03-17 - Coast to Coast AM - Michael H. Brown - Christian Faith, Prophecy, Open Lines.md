@@ -1615,7 +1615,7 @@ Hi, Art, Libertarian of Aurora, Colorado.
 Yes, sir. Good morning.
 
 [02:28:45] Caller 16:  
-Good morning. Concerning New Orleans, I was down there last time about six years ago, and it was apparent then that they were really at a crossroads. And Art, I think the biggest single factor, and that you had a caller from New Orleans last night that said it's a harbinger of things to come, and I think he's absolutely right. I think the biggest single factor that's causing this is the welfare state, because over decades, when you tell people that their lives can be devoid of personal responsibility, and no matter what choices they make in life, they're going to get a check from the government every month.
+Good morning. Concerning New Orleans, I was down there last time about six years ago, and it was apparent then that they were really at a crossroads. And, Art, I think the biggest single factor, and that you had a caller from New Orleans last night that said it's a harbinger of things to come, and I think he's absolutely right. I think the biggest single factor that's causing this is the welfare state, because over decades, when you tell people that their lives can be devoid of personal responsibility, and no matter what choices they make in life, they're going to get a check from the government every month.
 
 [02:29:20] Art Bell:  
 And we well see, yeah, but we've created the monsters now. So, so now the Republicans are coming along, and they're saying, "Everybody out of the pool, ball game over. You're all going to have to go to work, or something pretty close to it." And the message coming back from the street clearly is, "If you don't give us what you usually give us, we're going to take it from you."

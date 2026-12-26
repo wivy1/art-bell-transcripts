@@ -566,7 +566,7 @@ Asked, I've got a couple of pictures of you, and what the pictures are, it's a m
 Which one's right? Well, I put it on the left, and then I sort of erase it with a, you know, I blow blow dry my hair.
 
 [00:38:04] Caller 7:  
-Okay, I got a request for you. While you're gone on that wonderful trip, that I'm not going to be able to go on with you, unfortunately. Please, please play the best of Art Bell, because when you were gone last time, these may be some of your very best friends that filled in for you. But Art, you're so far above them on the scale.
+Okay, I got a request for you. While you're gone on that wonderful trip, that I'm not going to be able to go on with you, unfortunately. Please, please play the best of Art Bell, because when you were gone last time, these may be some of your very best friends that filled in for you. But, Art, you're so far above them on the scale.
 
 [00:38:25] Art Bell:  
 That's very nice of you. I don't know. I don't. I don't know what we're going to do yet.
@@ -1591,7 +1591,7 @@ Well, he said they got a promo going that whenever they catch the Bigfoot, Mike 
 I'm sure he will.
 
 [01:18:37] Caller 19 (Wendy):  
-But Art, thank you very much. And I work for Ford Motor Company, and these guys are they are just turning on to you quick.
+But, Art, thank you very much. And I work for Ford Motor Company, and these guys are they are just turning on to you quick.
 
 [01:18:45] Art Bell:  
 That's super.

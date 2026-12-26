@@ -233,7 +233,7 @@ I'm in Denton, Texas, and we can barely pick you up here. But I try my damnedest
 I'll tell you, conditions have not been very good lately. We've been having some solar storms, and radio reception has been the pits.
 
 [00:29:01] Caller 5:  
-It's horrible here. But I like I said, I do the best I can to get you because I feel like the things that you're doing is so important to humanity, and I don't mean to try to balloon it, but it just is. But Art, I wanted to ask you: Have you been approached or called by any government officials about your latest findings?
+It's horrible here. But I like I said, I do the best I can to get you because I feel like the things that you're doing is so important to humanity, and I don't mean to try to balloon it, but it just is. But, Art, I wanted to ask you: Have you been approached or called by any government officials about your latest findings?
 
 [00:29:21] Art Bell:  
 Nary a one.
