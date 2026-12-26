@@ -95,11 +95,8 @@ Well, let me tell you what I discovered.
 [00:19:20] Art Bell:  
 Well, right, hold on. I ate this last half hour alive. I had so many announcements. So we're at a break point, and we will come back, and we will find out what fifty-two means. All right.
 
-[00:19:32] Unknown Speaker 1:  
-It's
-
 [00:19:32] Krsanna Duran:  
-Yes.
+It's- Yes.
 
 [00:19:33] Art Bell:  
 All right, good. Krsanna Duran is my guest, and she's going to talk about the Mayan calendar. And you're going to there's a shocking and important reason why you understand this. So stay right where you are.
@@ -767,14 +764,14 @@ And that is kind of a specific scientific experiment that sounds exactly like th
 [00:56:12] Krsanna Duran:  
 Right, there are things you can do. You see, once you understand what the process is, I live in Soap Lake, which is a natural lake. It's a salt lake in Washington State.
 
-[00:56:25] Unknown Speaker 1:  
+[00:56:25] Art Bell:  
 Right.
 
 [00:56:26] Krsanna Duran:  
-And the whole environment is is saturated with sodium sulfate, which is different than sodium chloride. And Art, I'm telling you that I can tell an enormous difference when I'm in that area, and it's the salt. I'm positive it's the salt. Well,
+And the whole environment is is saturated with sodium sulfate, which is different than sodium chloride. And Art, I'm telling you that I can tell an enormous difference when I'm in that area, and it's the salt. I'm positive it's the salt.
 
 [00:56:47] Art Bell:  
-Salt certainly is a conductor.
+Well, salt certainly is a conductor.
 
 [00:56:50] Krsanna Duran:  
 Absolutely, but okay. There's also other mineral factors.
@@ -909,16 +906,31 @@ Sheesh.
 I know it's almost over. And then b c r i s s e y.
 
 [01:05:40] Art Bell:  
-Oh, that's horrible, Krsanna. I would suggest that you get hold of the people who run my page and have a link put in, if you want a lot of people to be on there. My internet address is a www a dot artbell dot com. That's it. Www. Www. Artbell. Okay. Dot com.
+Oh, that's horrible, Krsanna. I would suggest that you get hold of the people who run my page and have a link put in, if you want a lot of people to be on there. My internet address is a www a dot artbell dot com. That's it. Www.
 
-[01:06:08] Unknown Speaker 2:  
+[01:06:05] Krsanna Duran:  
+Www.
+
+[01:06:06] Art Bell:  
+Dot artbell.
+
+[01:06:07] Krsanna Duran:  
 Okay.
 
+[01:06:08] Art Bell:  
+Dot com.
+
 [01:06:08] Krsanna Duran:  
-And
+Okay.
 
 [01:06:09] Art Bell:  
-That's an address that people can reasonably get to and write down. Okay. And so if there's a link to your page, then I think you'll get a lot more people on it because that's an awfully long internet address.
+And that's an address that people can reasonably get to and write down.
+
+[01:06:15] Krsanna Duran:  
+Okay.
+
+[01:06:16] Art Bell:  
+And so if there's a link to your page, then I think you'll get a lot more people on it because that's an awfully long internet address.
 
 [01:06:21] Krsanna Duran:  
 Yeah, we can get it. We can get a link put in, but I want to say that my whole goal in this, in what I in what I've done in my research, is to take it out of the area of specialists and put it into the hands of ordinary people who can use it every day.
@@ -1028,11 +1040,23 @@ And I just wanted to ask you, you know, other most people who don't meditate or 
 [01:10:35] Krsanna Duran:  
 Absolutely, exactly. And we and and we were just talking about the magnetic microparticles in the brain.
 
-[01:10:41] Unknown Speaker 3:  
+[01:10:41] Caller 1 (Nancy):  
 Mhm.
 
 [01:10:43] Krsanna Duran:  
-And I don't want to go into a lot of esoteric information on the phone. Mhm. But basically, you know, the subtle the body is surrounded by a subtle energy. Mhm. Well, it's affected by magnetics also.
+And I don't want to go into a lot of esoteric information on the phone.
+
+[01:10:49] Caller 1 (Nancy):  
+Mhm.
+
+[01:10:50] Krsanna Duran:  
+But basically, you know, the subtle the body is surrounded by a subtle energy.
+
+[01:10:55] Caller 1 (Nancy):  
+Mhm.
+
+[01:10:56] Krsanna Duran:  
+Well, it's affected by magnetics also.
 
 [01:10:59] Caller 1 (Nancy):  
 Okay. So that that this is picking up on the shift that is occurring at this point.
@@ -2388,7 +2412,7 @@ Oh my goodness.
 [02:22:26] Caller 26:  
 I'm going to put on shorts and a tank top. Two questions for you if I could.
 
-[02:22:32] Unknown Speaker 4:  
+[02:22:32] Jane Bell:  
 Sure.
 
 [02:22:33] Caller 26:  
@@ -2511,7 +2535,7 @@ Hi, Charlie.
 [02:26:29] Caller 28 (Charlie the Terrible):  
 Yeah, well, your son's a moron. But here's the thing: I don't. Here's the thing: I don't understand. What kind of an egomaniac, knuckle-dragger would bring his mother on a radio talk show? I mean, but anyway, let me ask. Let me ask you a question here.
 
-[02:26:48] Unknown Speaker 5:  
+[02:26:48] Jane Bell:  
 Sure.
 
 [02:26:49] Caller 28 (Charlie the Terrible):  
@@ -2533,13 +2557,19 @@ I really think he could answer that better. You know, I haven't, I haven't seen 
 Right. This is actually a reunion of what?
 
 [02:27:30] Jane Bell:  
-About 10 or 12 years, something like that.
+Oh.
 
-[02:27:32] Unknown Speaker 6:  
-Right.
+[02:27:30] Art Bell:  
+About 10 or 12
+
+[02:27:31] Jane Bell:  
+Twelve, yeah.
+
+[02:27:31] Art Bell:  
+years, something like that?
 
 [02:27:32] Jane Bell:  
-And I'm going to meet my grandson tomorrow for the first. Haven't seen him since he was just probably about four years old.
+Right. And I'm going to meet my grandson tomorrow for the first. Haven't seen him since he was just probably about four years old.
 
 [02:27:39] Art Bell:  
 So, there you are. When did I begin to show signs of being conservative? Well, most of my adult life, really. Always been that way.
@@ -2815,10 +2845,16 @@ She sure does.
 She's a wonderful cook. I mean, really.
 
 [02:35:58] Caller 35 (Ken):  
-I know it's a it's a question that's pretty far out, but it's one of those things where you know how it is though. Mother's always important, no matter what, right? Oh,
+I know it's a it's a question that's pretty far out, but it's one of those things where you know how it is though.
 
-[02:36:10] Unknown Speaker 7:  
-Well,
+[02:36:08] Art Bell:  
+No.
+
+[02:36:08] Caller 35 (Ken):  
+Mother's always important, no matter what, right?
+
+[02:36:10] Art Bell:  
+Oh, well-
 
 [02:36:11] Caller 35 (Ken):  
 You never forget about your mother, even if you don't talk to her for a long time.
@@ -2832,10 +2868,7 @@ That's the main thing I'd like to say.
 [02:36:19] Art Bell:  
 Oh well, you sure said it, and you can take that one to the bank. All right, thank you, and we'll be back in just a moment.
 
-Okay, I'm Art Bell, and I'm with my mom. That's the first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, mom, that I wanted you to hear.
-
-[02:36:40] Unknown Speaker 8:  
-Listen.
+Okay, I'm Art Bell, and I'm with my mom. That's the first time I've ever done this, and just as we go back to her, this is the Bigfoot sound, mom, that I wanted you to hear. Listen.
 
 [02:36:51] Art Bell:  
 Wouldn't want to meet that in Long Island, would you?
@@ -3072,17 +3105,23 @@ I hope so.
 [02:41:22] Art Bell:  
 It is a little bizarre at times and strange and dry.
 
-[02:41:25] Unknown Speaker 1:  
+[02:41:25] Jane Bell:  
 Dry.
 
 [02:41:26] Art Bell:  
-Yeah, yeah, dry. And some people don't get it. And a lot of things I say, people take, pretend to take, I notice, very literally, even though I'm utterly kidding. They take it literally until they get to know me well enough. Well, look, she's going to stay, folks, for another hour. Oh, aren't we? We're going to stay for another hour,
+Yeah, yeah, dry. And some people don't get it. And a lot of things I say, people take, pretend to take, I notice, very literally, even though I'm utterly kidding. They take it literally until they get to know me well enough. Well, look, she's going to stay, folks, for another hour.
+
+[02:41:41] Jane Bell:  
+Oh.
+
+[02:41:42] Art Bell:  
+Aren't we? We're going to stay for another hour, huh?
 
 [02:41:45] Jane Bell:  
-Huh? Are you
+Are you sure?
 
 [02:41:45] Art Bell:  
-Sure? It's not that hard. Is this hard? No, it's not hard.
+It's not that hard. Is this hard? No, it's not hard.
 
 [02:41:48] Jane Bell:  
 It's very exciting.
@@ -3369,11 +3408,11 @@ Yeah, I kind of notice that.
 [02:50:22] Art Bell:  
 Yeah, it really is true. Actually, they are they are seasoning. Sometimes they're like some of the red peppers that I grew out here. You bite. Thank you very much for the call.
 
-[02:50:37] Unknown Speaker 9:  
-Yeah.
+[02:50:37] Caller 43 (Mad Mike):  
+Yep, yep.
 
 [02:50:38] Art Bell:  
-Yeah. Take care. Sometimes they get you. All right. A wild card line. You're on the air with Ma Bell. Hi.
+Take care. Sometimes they get you. All right. A wild card line. You're on the air with Ma Bell. Hi.
 
 [02:50:44] Caller 44 (Bob):  
 Hi. Good morning, Art. Bob in Las Vegas.

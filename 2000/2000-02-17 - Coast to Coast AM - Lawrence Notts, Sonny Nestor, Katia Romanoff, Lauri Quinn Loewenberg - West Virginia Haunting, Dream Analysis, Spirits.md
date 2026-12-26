@@ -112,7 +112,7 @@ You're divorced. All right. So you live alone.
 [00:04:58] Lawrence Notts:  
 I do now. The problem I did have my mother living with me, and the thing got to attacking her, and she left.
 
-[00:05:06] Unknown Speaker 1:  
+[00:05:06] Art Bell:  
 Uh huh.
 
 [00:05:07] Lawrence Notts:  
@@ -364,7 +364,7 @@ I see. When you watched all this, Sonny, how did you react?
 [00:14:14] Sonny Nestor:  
 Well, by the end of it, well, of course I was surprised, but I was also very tired, so it took a while to kick it in. So the next week, when we went riding, we discussed it at a place we stopped to dine, and it spooked me out.
 
-[00:14:34] Unknown Speaker 1:  
+[00:14:34] Art Bell:  
 Huh.
 
 [00:14:35] Sonny Nestor:  
@@ -949,17 +949,23 @@ Slapped you?
 [00:51:27] Lawrence Notts:  
 And I said, "Hey, has this got anything to do with my ghost problem?" Slapped me again, and I was looking down there where the graveyard was at, and the timber cutters cut a lot of trees into it.
 
-[00:51:39] Unknown Speaker 1:  
-Huh.
+[00:51:39] Art Bell:  
+Uh-huh.
 
 [00:51:39] Lawrence Notts:  
-And really traced it up, and I said, " Do you want them that graveyard cleaned up. And that thing slapped me twice, right, real quick. And I said, " I can understand that." So I took seventeen truckloads of firewood out of that graveyard, made it look, took all the brush out of it, and planted pine trees around it. Made it look real nice, and put up a permanent stainless steel sign.
+And really trashed it up, and I said, "Do you want them- that graveyard cleaned up?" And that thing slapped me twice, right, real quick. And I said, " I can understand that." So I took seventeen truckloads of firewood out of that graveyard, made it look, took all the brush out of it, and planted pine trees around it. Made it look real nice, and put up a permanent stainless steel sign.
 
 [00:52:07] Art Bell:  
-You
+You did?
 
 [00:52:07] Lawrence Notts:  
-Did marketed as a graveyard. You did graveyard.
+Marketed as a graveyard.
+
+[00:52:09] Art Bell:  
+You did?
+
+[00:52:10] Lawrence Notts:  
+Graveyard.
 
 [00:52:11] Art Bell:  
 When did you do this? How long ago?
@@ -1825,7 +1831,7 @@ But but you see, not not really. I mean, well, in other words, I have been becau
 [01:52:45] Katia Romanoff:  
 Yeah, all change is uncomfortable, but it's always a good thing. You're moving forward in your evolution, your personal evolution. We're all evolving. We're moving toward integration. That's what dreams help us do. Our dreams are the royal road to the subconscious, as Sigmund Freud said.
 
-[01:53:08] Unknown Speaker 1:  
+[01:53:08] Art Bell:  
 Mm-hmm.
 
 [01:53:08] Katia Romanoff:  
@@ -2011,43 +2017,67 @@ Yeah, yeah.
 [02:05:09] Art Bell:  
 Tornadoes don't generally occur in January and February; they don't happen. They happen in the spring, and they happen to a slightly lesser degree in the fall. But they're happening now because there's too damn much hot air coming up from the south, too much hot air, and so we're having this horrid, horrendous, violent weather. I guess more on the way now. We're having thunderstorms here in Nevada in February, something we never have. We had a light show that would rival the best, and winds and thunder and lightning and oh man, it just came roaring across here. And Doug in Phoenix sent me the following facts. I'll read all of it to you. It says, " Hi, Art, thanks for having the guy on from West Virginia. Now, I'm going to have to try to sleep with all the lights on. Thanks a bunch." He goes on though, could you do me a favor and ask your guests about a dream of mine that's becoming more and more frequent? I'm dreaming of tornadoes. I see these things coming, and I'm yelling at people to take cover. It always hits, and I can feel the winds and see the debris flying around me. What does it mean? And why are the dreams becoming more frequent? Thanks so much, and I've still got the lights on. Doug in Phoenix.
 
-[02:06:31] Lauri Quinn Loewenberg:  
+[02:06:31] Katia Romanoff:  
 Very well written. Tornadoes in dreams are symbols of mental torment. Something is tormenting him. Some situation, a relationship, something is causing him considerable discomfort in life. And notice in the dream that he feels that no one is listening to him. He's trying to warn others of danger.
 
 [02:06:53] Art Bell:  
 Yes.
 
-[02:06:54] Lauri Quinn Loewenberg:  
-And no one's listening. So he feels like someone in his life, part of this relationship, or someone involved in the same situation, is not listening to him. Yeah, that's
+[02:06:54] Katia Romanoff:  
+And no one's listening. So he feels like someone in his life, part of this relationship, or someone involved in the same situation, is not listening to him.
 
 [02:07:04] Art Bell:  
-what I would expect to hear in standard dream interpretation. But you know, one of the dreams that you've listed here as at least a possibility is a precognitive dream. Can you rule that out?
+Yeah, that's what I would expect to hear in standard dream interpretation.
 
-[02:07:18] Lauri Quinn Loewenberg:  
-No, but the requirement for a precognitive dream, of course, is that it occurs. So we have to then have it occur similar. It has to be almost exactly like the dream that he's having. He would have to see the same images, not just any tornado anywhere. It would have to be very similar to his dream situation. And of course, the other criteria is that he will have written this dream down, which he did, and dated it, and told someone else. And then it needs to occur. For instance, if he sees a tornado striking a certain town and the buildings, he needs to describe them. And then, if it does hit that town, he sees the news coverage and it matches up. Then we have a nice, cut and dry case of a precognitive dream. Otherwise, it's not.
+[02:07:07] Katia Romanoff:  
+Right.
+
+[02:07:07] Art Bell:  
+But you know, one of the dreams that you've listed here as at least a possibility is a precognitive dream. Can you rule that out?
+
+[02:07:18] Katia Romanoff:  
+No, but the requirement for a precognitive dream, of course, is that it occurs. So we have to then have it occur similar. It has to be almost exactly like the dream that he's having. He would have to see the same images, not just any tornado anywhere. It would have to be very similar to his dream situation. And of course, the other criteria is that he will have written this dream down, which he did, and dated it, and told someone else. And then it needs to occur. For instance, if he sees a tornado striking a certain town and the buildings, he needs to describe them. And then, if it does hit that town, he sees the news coverage and it matches up.
+
+[02:08:02] Art Bell:  
+Mm-hmm.
+
+[02:08:02] Katia Romanoff:  
+Then we have a nice, cut and dry case of a precognitive dream. Otherwise, it's not.
 
 [02:08:09] Art Bell:  
 Well, I just hope it doesn't relate to these changing climate, climactic conditions that we're seeing.
 
-[02:08:15] Lauri Quinn Loewenberg:  
-I've heard, read something this morning about the solar flares causing it. There's all these new sunspots just appeared this morning, February seventeenth.
+[02:08:15] Katia Romanoff:  
+I've heard, read something this morning about the solar flares causing it. There's all these new sunspots just appeared this morning,
+
+[02:08:22] Art Bell:  
+I know.
+
+[02:08:22] Katia Romanoff:  
+February seventeenth.
 
 [02:08:23] Art Bell:  
 I know.
 
-[02:08:25] Lauri Quinn Loewenberg:  
+[02:08:25] Katia Romanoff:  
 Bizarre.
 
 [02:08:25] Art Bell:  
 I know, and there you can't rule out the fact that the sun has a grand effect on our weather, and the sun is doing backflips right now.
 
-[02:08:33] Unknown Speaker 4:  
+[02:08:33] Katia Romanoff:  
 Yes.
 
 [02:08:34] Art Bell:  
-I know that's all true. We're at a solar maximum. No question about it. We're going into a strange time. I always thought the time between January and April, or May, you know, May 5th, we get this alignment of the planets and all that. I thought it was going to be a very interesting time, and so far, it's not at all disappointing me. It's a very, very interesting time. It's
+I know that's all true. We're at a solar maximum. No question about it. We're going into a strange time. I always thought the time between January and April, or May, you know, May 5th, we get this alignment of the planets and all that. I thought it was going to be a very interesting time, and so far, it's not at all disappointing me. It's a very, very interesting time.
 
-[02:08:59] Lauri Quinn Loewenberg:  
+[02:08:59] Katia Romanoff:  
+It's
+
+[02:08:59] Art Bell:  
+All right.
+
+[02:08:59] Katia Romanoff:  
 a rocky time of transition for the planet. What exactly is happening?
 
 [02:09:04] Art Bell:  
@@ -2174,15 +2204,15 @@ Well, there's also a Druid and Celtic tradition of the knock on wood. Exactly wh
 So, in other words, somebody going in there with a chainsaw and willy-nilly cutting these things to the ground to stumps was a not like knocking on wood.
 
 [02:14:30] Caller 2:  
-Exactly. But about dreams, I wanted to ask. I forgot the doctor's name and Lauri. Doctor
+Exactly. But about dreams, I wanted to ask. I forgot the doctor's name and Lauri.
 
 [02:14:41] Art Bell:  
-Katia and Lauri.
+Doctor Katia and Lauri.
 
 [02:14:43] Caller 2:  
 Doctor Katia. about like psychic dreams. Like I find that I get them frequently, but uncontrollably. And one of the dreams I had was seemed in real time, like actual time. I fell asleep in class.
 
-[02:15:03] Unknown Speaker 5:  
+[02:15:03] Art Bell:  
 Huh.
 
 [02:15:04] Caller 2:  
@@ -2618,10 +2648,10 @@ Back to the geometry.
 Yeah, the triangle with its three sides. If you take a triangle pointing up and you take a triangle pointing down, you overlap them. You get a cosmic symbol. Some people call it the Seal of Solomon, the Star of David, but it's also used in Hinduism as the symbol of Shiva and Shakti, the unification of the masculine and the feminine archetypes. Triangles are cool.
 
 [02:38:38] Art Bell:  
-All right. Could be
+All right.
 
 [02:38:39] Lauri Quinn Loewenberg:  
-the Trinity if you're a Christian.
+Could be the Trinity if you're a Christian.
 
 [02:38:41] Art Bell:  
 Listen, ladies, I am going to. We're going to do another show very shortly. I want to get one hour of open lines in, so I'm going to end it in this hour, and I'm going to thank the two of you so much, and I want you to be able to plug. I know you've got a website called the Dream Zone, right? www.thedreamzone.com.
@@ -2630,10 +2660,13 @@ Listen, ladies, I am going to. We're going to do another show very shortly. I wa
 Yeah.
 
 [02:39:00] Art Bell:  
-And everybody's got to be patient because you're having a few troubles with it. Yeah,
+And everybody's got to be patient because you're having a few troubles with it.
+
+[02:39:06] Katia Romanoff:  
+Yes.
 
 [02:39:06] Lauri Quinn Loewenberg:  
-there's some glitches going on there, and some images aren't aren't coming up, and the.
+Yeah, there's some glitches going on there, and some images aren't aren't coming up, and the.
 
 [02:39:10] Art Bell:  
 Is there any other way? Email or address that people can get hold of you?
@@ -2645,37 +2678,37 @@ There is on the About Us page. You can email us any questions you have, but it l
 All right.
 
 [02:39:24] Lauri Quinn Loewenberg:  
-They're telling us the things are looking good in there.
+They're telling me that things are looking good in there.
 
 [02:39:26] Katia Romanoff:  
-We just told you we did the website. It is brand new and so cool and exciting. You guys have got to look at the intro.
+It's brand new. We just totally redid the website. It is brand new and so cool and exciting. You guys have got to look at the intro.
 
 [02:39:31] Art Bell:  
 All right. So as the weekend wears on, probably even in the next few hours, you'll have it cooking, right?
 
-[02:39:36] Unknown Speaker 6:  
-Yes,
+[02:39:36] Katia Romanoff:  
+Yes.
 
-[02:39:37] Unknown Speaker 7:  
-Yes, yes. It is.
+[02:39:37] Lauri Quinn Loewenberg:  
+Yes. Yes, it is.
 
 [02:39:38] Art Bell:  
 All right, I'm going to have the two of you on again soon, and I really, really, really thank you for coming on tonight.
 
-[02:39:43] Unknown Speaker 7:  
+[02:39:43] Katia Romanoff:  
 Oh, we enjoyed it.
 
-[02:39:44] Unknown Speaker 6:  
-Thank you. It was a lot of fun.
+[02:39:44] Lauri Quinn Loewenberg:  
+Well, thank you. It was a lot of fun.
 
 [02:39:46] Art Bell:  
 All right, you guys are great. Thanks.
 
 [02:39:48] Lauri Quinn Loewenberg:  
-Okay, bye
+Okay, bye-bye.
 
 [02:39:49] Art Bell:  
-bye. Good night. We will be back with one hour of open lines and some various things that I do want to get in before my week ends. I'm Art Bell, and this
+Good night. We will be back with one hour of open lines and some various things that I do want to get in before my week ends. I'm Art Bell, and this
 
 [02:41:39] Art Bell:  
 Good morning, everybody. We're headed toward open lines in a moment, and I've got some pretty interesting stuff for you. Well, you know, to me that sax has always been like a bit of soul, so I always let it go. Anyway, I do have some interesting items for you, and then open lines directly ahead. Stay right there.
@@ -2831,13 +2864,25 @@ Okay, this is kind of inside information. So if the NASA people are listening, j
 Yeah.
 
 [02:57:50] Caller 8 (Missing Learjet Tim):  
-Anyways, it was a beautiful summer's day in the middle of the winter, and they had an easy goal. And the guy in charge of the camp decided that it was time to move the camp because it's all about working together and doing what you're told.
+Anyways, it was a beautiful summer's day in the middle of the winter, and they had an easy goal. And the guy in charge of the camp decided that it was time to move the camp because it's all about working together and
 
-[02:58:06] Unknown Speaker 8:  
+[02:58:05] Art Bell:  
+As a team.
+
+[02:58:05] Caller 8 (Missing Learjet Tim):  
+doing what you're told.
+
+[02:58:06] Art Bell:  
 Yeah.
 
 [02:58:07] Caller 8 (Missing Learjet Tim):  
-So, anyways, he said it was two o'clock in the afternoon. He said, " Beautiful day. It was just above zero. Okay, we're moving the camp." Yeah. And I guess the rest of the people didn't want to do it, and they got together and they came back to the guy in charge, who was a sergeant major retired from the Canadian Forces, the old British sergeant major. Yeah. And they said, " Well, this is the way it works. Not speaking for NASA, but as a group, we're on the shuttle. If we want to do something, we get together, we have a discussion, and if we decide that we're not going to do it as a group, we make the decision, and that's the way it works. So we're not moving camp. So he just let it ride, and he waited till two o'clock that morning.
+So, anyways, he said it was two o'clock in the afternoon. He said, " Beautiful day. It was just above zero. Okay, we're moving the camp." Yeah. And I guess the rest of the people didn't want to do it, and they got together and they came back to the guy in charge, who was a sergeant major retired from the Canadian Forces, the old British sergeant major.
+
+[02:58:25] Art Bell:  
+Yeah.
+
+[02:58:25] Caller 8 (Missing Learjet Tim):  
+And they said, " Well, this is the way it works. Not speaking for NASA, but as a group, we're on the shuttle. If we want to do something, we get together, we have a discussion, and if we decide that we're not going to do it as a group, we make the decision, and that's the way it works. So we're not moving camp. So he just let it ride, and he waited till two o'clock that morning.
 
 [02:58:45] Art Bell:  
 Yes.
