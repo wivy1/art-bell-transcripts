@@ -389,7 +389,7 @@ A problem to me. It might have been to others.
 Huh. So you made a very easy transition then, with your talents, into a more disciplined use of your talents.
 
 [00:55:21] Ingo Swann:  
-Well, when I first started, I volunteered to work in three labs in- and I thought, well, you know, this will take one or two months, and then it'll be all over with. And I get back to doing what I want to do, which was write a best-selling novel at the time. But it just kept on going, and by 1972, I was invited to go to SRI by Dr. Puthoff, whom I'd like to say something about at some point here.
+Well, when I first started, I volunteered to work in three labs in 1970, and I thought, well, you know, this will take one or two months, and then it'll be all over with. And I get back to doing what I want to do, which was write a best-selling novel at the time. But it just kept on going, and by 1972, I was invited to go to SRI by Dr. Puthoff, whom I'd like to say something about at some point here.
 
 [00:55:57] Art Bell:  
 Oh, please go right ahead.

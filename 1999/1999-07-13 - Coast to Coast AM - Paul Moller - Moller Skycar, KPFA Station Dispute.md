@@ -622,7 +622,7 @@ On any one level, all the vehicles would be going at the same speed in the same 
 Like a highway.
 
 [00:36:45] Paul Moller:  
-Like a highway, and so you have layers. In effect, you have 24 layers. Everybody going the same speed in the same direction in every layer. And if you picture yourself in that mode, you can see why it would be pretty benign. You wouldn't. You'd look around you, and as far as you're concerned, everybody's going the same way you are in the same speed. And that's a fairly easy environment to control, and it's a very safe environment to generate.
+Yeah, like a highway, and so you have layers. In effect, you have 24 layers. Everybody going the same speed in the same direction in every layer. And if you picture yourself in that mode, you can see why it would be pretty benign. You wouldn't. You'd look around you, and as far as you're concerned, everybody's going the same way you are in the same speed. And that's a fairly easy environment to control, and it's a very safe environment to generate.
 
 [00:37:07] Art Bell:  
 All right, doctor. I just have a million questions, but I know my audience has a lot of questions. So, if I can, when we come back, I'd like to open the lines and let them ask some. Would that be all right?

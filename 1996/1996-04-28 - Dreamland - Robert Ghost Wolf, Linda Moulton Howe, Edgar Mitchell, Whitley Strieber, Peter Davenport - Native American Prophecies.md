@@ -170,7 +170,7 @@ Now, so far, it's only hearsay evidence. He called the highway patrol when he fo
 Well, listen. With gas prices the way they are, maybe it was causing him to see things. Peter, you want to hold on for a moment?
 
 [00:18:51] Peter Davenport:  
-I will.
+I will indeed.
 
 [00:18:51] Art Bell:  
 Bring you back after the bottom of the hour.

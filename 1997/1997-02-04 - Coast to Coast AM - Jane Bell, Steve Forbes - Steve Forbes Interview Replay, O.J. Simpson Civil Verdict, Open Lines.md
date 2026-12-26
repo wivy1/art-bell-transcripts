@@ -3549,7 +3549,7 @@ Was it about the size of a football field or bigger?
 Well, about 150 feet or more from point to point on the triangle.
 
 [02:27:44] Caller 55:  
-Oh, that could be like a silent Vulcan.
+Oh, wow. That could be like a silent Vulcan.
 
 [02:27:48] Art Bell:  
 Could be.
@@ -4533,7 +4533,7 @@ I don't know anything about the hum, so I'm not calling about that. But I kind o
 I am.
 
 [02:59:46] Caller 70 (Chris):  
-I've been standing up for you until last.
+I've been standing up for you until last hour.
 
 [02:59:48] Art Bell:  
 Well, no, they're right. I am strange.

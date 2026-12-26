@@ -1141,13 +1141,13 @@ Now you probably also know then that the laser they're talking about is called a
 That's exactly correct. Yes.
 
 [01:43:27] Michael Horn:  
-All right. Now I'm not a scientist, but you know I'm looking. I'm putting pieces together. The quote I had in the COIL: the power of a chemical reaction is converted to laser energy, and the weapon can carry on firing as long as the power source is intact.
+All right. Now I'm not a scientist, but you know I'm looking. I'm putting pieces together. The quote I had in the COIL: the power of a chemical reaction is converted to laser energy, and the weapon can carry on firing as long as the power source is intact. Okay.
 
 [01:43:39] Art Bell:  
-That is an exact quote, actually.
+That is an exact quote, actually, yes.
 
 [01:43:41] Michael Horn:  
-It is now July 6th, 1977, and prior to that, also on September 29th, 1976, Meier was given a laser pistol that operates by. Here it is, combining two different elements to generate the beam. Meier was not only given that weapon; he was photographed with it. The one of the E.T.s, with the exception of her face in her gold spacesuit, if you will, was photographed holding it, and more importantly, Meier was allowed to shoot it at a dead apple tree on his property. Now here's the thing, and I spoke with Wendelle Stevens about this. That when they went there, they thought maybe he had just simply taken like a welding torch and tried to bore through the tree.
+It is. Now, July 6th, 1977, and prior to that, also on September 29th, 1976, Meier was given a laser pistol that operates by. Here it is, combining two different elements to generate the beam. Meier was not only given that weapon; he was photographed with it. The one of the E.T.s, with the exception of her face in her gold spacesuit, if you will, was photographed holding it, and more importantly, Meier was allowed to shoot it at a dead apple tree on his property. Now here's the thing, and I spoke with Wendelle Stevens about this. That when they went there, they thought maybe he had just simply taken like a welding torch and tried to bore through the tree.
 
 [01:44:27] Art Bell:  
 Yes.

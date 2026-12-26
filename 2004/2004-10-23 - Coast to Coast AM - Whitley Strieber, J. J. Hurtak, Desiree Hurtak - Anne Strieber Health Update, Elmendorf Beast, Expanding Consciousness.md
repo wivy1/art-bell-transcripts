@@ -361,25 +361,37 @@ Right, and when you click on that story on my website, that's the lead right now
 All of this in Texas so far?
 
 [00:35:55] Whitley Strieber:  
-No, we have credible reports from California and a possible report from Maryland,
+No, we have credible reports from California and a possible report from Maryland.
 
 [00:36:08] Art Bell:  
-Maryland,
+Maryland.
 
 [00:36:10] Whitley Strieber:  
-And I'll tell you another thing. There was a photograph taken some years ago by some people who were near the old NIDS Ranch. That that it was a it was very very hard to make out in the distance, but it could have been an animal like this.
+Yeah, and I'll tell you another thing. There was a photograph taken some years ago by some people who were near the old NIDS Ranch. That that it was a it was very very hard to make out in the distance, but it could have been an animal like this.
 
 [00:36:25] Art Bell:  
-Oh, you know, I want to ask you a question. You said you mentioned the NIDS Ranch, right? Yeah, that's a ranch that Mr. Bigelow Robert Bigelow purchased because there were so many unexplained things going on in this ranch. Some really wild stuff happened on that ranch.
+Oh, you know, I want to ask you a question. You said you mentioned the NIDS Ranch, right?
+
+[00:36:31] Whitley Strieber:  
+Yeah.
+
+[00:36:31] Art Bell:  
+That's a ranch that Mr. Bigelow Robert Bigelow purchased because there were so many unexplained things going on in this ranch. Some really wild stuff happened on that ranch.
 
 [00:36:44] Whitley Strieber:  
 Yeah,
 
 [00:36:44] Art Bell:  
-There was just a notice from NIDS that they're closing down investigative operations and laying some people off because they say nothing has happened basically in two and a half years. It's a very strange announcement. And had you heard about that? I, you know, yeah,
+There was just a notice from NIDS that they're closing down investigative operations and laying some people off because they say nothing has happened basically in two and a half years. It's a very strange announcement.
+
+[00:37:01] Whitley Strieber:  
+Yeah.
+
+[00:37:01] Art Bell:  
+And had you heard about that? I, you know-
 
 [00:37:04] Whitley Strieber:  
-I had heard about that, and I, you know, with my experience with this stuff, is you have to be really patient and you have to be really careful. But it's unfortunate that they're closing down just when something sure as heck did happen that they could put their fingers on.
+Yeah, I had heard about that, and I, you know, with my experience with this stuff, is you have to be really patient and you have to be really careful. But it's unfortunate that they're closing down just when something sure as heck did happen that they could put their fingers on.
 
 [00:37:21] Art Bell:  
 Yeah, they could be all over this DNA thing,
@@ -531,7 +543,7 @@ It does. It does. And what you're saying here is that there's a liberating influ
 Well, it's a change. I don't know. Liberating, maybe. Perhaps so. But a change, definitely. Something that changes.
 
 [01:04:07] J. J. Hurtak:  
-We found consistent in all of the places where we looked in the world, from Japan and China with the Great Pyramids in the areas of northern China to those in South America, in Yucatan, is that there are correlations between form, mathematics, and harmonics. And if we can create the right harmonic set and step into that, things in a very unique way come together. Solar frequencies, according to what I was experiencing in 1973, trap us into a certain resonant state. And if we can go beyond the solar frequencies, if we can go beyond where we are in the spectrum into a higher level, things begin to happen.
+What we found consistent in all of the places where we looked in the world, from Japan and China with the Great Pyramids in the areas of northern China to those in South America, in Yucatan, is that there are correlations between form, mathematics, and harmonics. And if we can create the right harmonic set and step into that, things in a very unique way come together. Solar frequencies, according to what I was experiencing in 1973, trap us into a certain resonant state. And if we can go beyond the solar frequencies, if we can go beyond where we are in the spectrum into a higher level, things begin to happen.
 
 [01:04:50] Art Bell:  
 All right, hold it right there. Yeah, things do begin to happen in the nighttime, talking about matters of the mind. I'm Art Bell.

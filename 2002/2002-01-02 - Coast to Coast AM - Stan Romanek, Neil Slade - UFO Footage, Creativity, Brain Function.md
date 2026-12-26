@@ -650,10 +650,16 @@ Exactly.
 Now I understand you have. There may be others out there who either saw this same thing or have a sighting very much like it, and I understand you would like to hear from them. Is that correct?
 
 [00:36:38] Stan Romanek:  
-That's correct. I actually, if you don't mind, I set up a an email address through Yahoo.
+That's correct. I actually, if you don't mind, I set up an email address through Yahoo.
 
 [00:36:45] Art Bell:  
-I see that you want to give it out.
+Yeah, I see that. You want-
+
+[00:36:46] Stan Romanek:  
+Yeah.
+
+[00:36:46] Art Bell:  
+You want to give it out?
 
 [00:36:47] Stan Romanek:  
 Yeah, if that's okay,
@@ -2225,13 +2231,19 @@ Hey. Good morning, Art.
 Good morning, sir.
 
 [02:31:06] Caller 4:  
-First, if you don't mind, if I can answer the last caller's question, he should try some gemstones or some quartz crystal. And the reason why they work is because they electric electromagnetically induce a voltage into the body, which forces the body to tune itself to the frequency of the quartz. And the reason I called was because I'm interested, Neil, in your opinion about the nature of reality, have you ever read any of the books by Carlos Castaneda?
+First, if you don't mind, if I can answer the last caller's question, he should try some gemstones or some quartz crystal. And the reason why they work is because they electric electromagnetically induce a voltage into the body, which forces the body to tune itself to the frequency of the quartz. And the reason I called was because I'm interested, Neil, in your opinion about the nature of reality, have you ever read any of the books by Carlos Castaneda, by-
 
 [02:31:36] Neil Slade:  
 Oh, sure, decades ago when they came out new, I read them.
 
 [02:31:41] Caller 4:  
-Awesome. I'm kind of digging around for a while as to what you think about his concept that everything really is outside of us and that we create what we see. We create our version of reality. It kind of fits in with your UFO experience, for instance, and maybe a few other things.
+Awesome. I'm kind of cur-
+
+[02:31:43] Neil Slade:  
+I've been around for a while.
+
+[02:31:44] Caller 4:  
+As to what you think about his concept that everything really is outside of us and that we create what we see. We create our version of reality. It kind of fits in with your UFO experience, for instance, and maybe a few other things.
 
 [02:32:01] Neil Slade:  
 Sure, I think it's you know I think it's really a mixture. You know, when I looked up at the sky, I saw and still believe I saw a non-man-made object that was neither a celestial object nor a man-made object. I saw something I could not explain. On the other hand, the person next to me at the bus stop thought they were seeing a star. Now they will probably die thinking that they saw a star or satellite. So in their brain, they have one. They have one universe that they're living in. But in my brain, there's another universe that I am equally convinced that exists. So which is the real reality? I don't. I think you know. I think there is. You know what reality is. A lot of it is the construct inside our own head. But at the same time, you know, two people walking up and petting a dog will both have agreement that there's this dog that exists outside of themselves, and so there is also this external reality. So, you know, it's a fluid mixture of both, and I don't think you can necessarily pin it down as being, you know, as the universe being all inside our skull or all outside our skull.

@@ -497,7 +497,7 @@ Okay. Well, the best way to do that is to play them and discuss them one by one.
 All right, fire away.
 
 [00:43:15] David John Oates:  
-That is what we'll do. And I picked up the tape about 10 minutes into the interview. I was on a time crunch. I just come back from vacation, and I really went straight to the heart of the matter. So this is the first forward transcript I picked
+That is what we'll do. And I picked up the tape about 10 minutes into the interview. I was on a time crunch. I just come back from vacation, and I really went straight to the heart of the matter. So this is the first forward transcript I picked up.
 
 [00:43:30] Kent (recording):  
 Put the cap onto the Federal Express cylinder, seal it, take it down to the lady where the Federal Express machine is, and then she fills out the labels, puts them on there, and puts them into the outbound box for Federal Express.
@@ -1226,7 +1226,7 @@ Do you ever expect you will hear from our friend Kent again?
 I don't know. It's really irrelevant because the science and the photographs and the confirmations are there, and we're doing additional work. I had a call tonight from Ron Nicks, who's preparing a geology paper on things that are not geology down on that surface? We have the third set of images coming in on Friday morning. Goldin has held out the promise through John Holliman that we might take additional pictures if everyone is not satisfied. Can I see a show of hands? Is everybody satisfied yet?
 
 [01:18:18] Art Bell:  
-Well, with regard to the first image of the Face on Mars, my hand is way up in the air. Hell, no! I'm not satisfied. I wasn't satisfied that night. I'm not satisfied now. And as a matter of fact, the people who have interpreted the photographs, including Mark Carlotto and everybody else concerned, even Malin really wasn't satisfied and admitted that there was what was the word he used whatever. No, hell, no. We're not satisfied.
+Well, with regard to the first image of the Face on Mars, my hand is way up in the air. Hell, no! I'm not satisfied. I wasn't satisfied that night. I'm not satisfied now. And as a matter of fact, the people who have interpreted the photographs, including Mark Carlotto and everybody else concerned, even Malin really wasn't satisfied and admitted that there was-what was the word he used? Haze, whatever. No, hell, no. We're not satisfied.
 
 [01:18:49] Richard C. Hoagland:  
 Of course not.

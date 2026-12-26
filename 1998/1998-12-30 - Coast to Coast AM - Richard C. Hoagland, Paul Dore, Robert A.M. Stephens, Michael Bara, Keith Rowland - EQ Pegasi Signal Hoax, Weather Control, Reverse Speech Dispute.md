@@ -1433,7 +1433,7 @@ If it was done from the UK, then the messages that were sent one would have spel
 Let's get back to some interesting speculation. If as you contend, this was not done for some larger, more intriguing purpose, having to do with geopolitics or the agencies or whatever, but was a simple hoax, what was the point? Who benefited and how?
 
 [01:02:43] Paul Dore:  
-Benefited? The only people that I can think of that benefited from this hoax is yourself, because you go to conferences.
+Who benefited? The only people that I can think of that benefited from this hoax is yourself, because you go to conferences.
 
 [01:02:51] Richard C. Hoagland:  
 Ah, ah, you're getting into dangerous territory again.
@@ -1565,7 +1565,7 @@ The hoaxer obviously went to trouble to get all these frequencies, etc., and get
 I agree. The hoaxer went to a great deal of trouble. That's what I'm trying to say.
 
 [01:07:13] Paul Dore:  
-Unfortunately, the hoaxer's illiterate.
+Yeah, unfortunately, the hoaxer's illiterate.
 
 [01:07:15] Art Bell:  
 It seems - well,

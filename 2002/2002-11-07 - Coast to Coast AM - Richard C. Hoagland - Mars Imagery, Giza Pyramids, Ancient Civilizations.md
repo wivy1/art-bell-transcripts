@@ -431,7 +431,13 @@ I was wondering if it's possible for the space shuttle to be landing and taking 
 Yeah, sure. Every Thursday.
 
 [00:33:26] Caller 8:  
-Okay. Okay. Okay.
+Okay.
+
+[00:33:27] Art Bell:  
+Okay?
+
+[00:33:27] Caller 8:  
+Okay, thanks.
 
 [00:33:28] Art Bell:  
 All right. Yeah. Take care. Yeah, they zip over to the dark side of the moon and land every Thursday. They collect all the molten gold and other expensive metals, and take off again, and they're back in orbit before we know it. East of the Rockies, you're on the air. Hello.
@@ -515,10 +521,10 @@ Yes, hello. I want to talk to Art about an out of body experience.
 You too, huh?
 
 [00:36:57] Caller 10:  
-Yeah.
+Yeah, I know.
 
 [00:36:58] Art Bell:  
-Well, here you are, and I'm Art. So go ahead.
+Okay, well, here you are, and I'm Art. So go ahead.
 
 [00:37:01] Caller 10:  
 Okay. Well, when I was 19, I was running next to a train, wanting to hop on that train, and suddenly the universe pretty much stopped, and I saw a grid in front of my eyes and space, and I saw all different kinds of every kind of possible conceivable conception of human activity.

@@ -232,10 +232,16 @@ Very hi. It's so nice to talk to you. What a surprise! I didn't think I'd get th
 That's how it works.
 
 [00:24:38] Caller 5 (Donna):  
-That's how it works. Anyway, I wanted to tell you a really cute bee story, but first of all, I just want to say that I love the bees very much, and I'm very sad that they're kind of going away. And I've noticed this for the past oh, three or four years or so. And what I always do is go out to the flowers and I coax them onto my hands, and they walk around my fingers and on my hands.
+That's how it works. Anyway, I wanted to tell you a really cute bee story, but first of all, I just want to say that I love the bees very much, and I'm very sad that they're kind of going away.
+
+[00:24:49] Art Bell:  
+Mm-hmm.
+
+[00:24:49] Caller 5 (Donna):  
+And I've noticed this for the past oh, three or four years or so. And what I always do is go out to the flowers and I coax them onto my hands, and they walk around my fingers and on my hands.
 
 [00:25:02] Art Bell:  
-I don't do that.
+See, I don't do that.
 
 [00:25:04] Caller 5 (Donna):  
 Why not?
@@ -1784,13 +1790,19 @@ Greetings and salutations, gentlemen.
 Hi.
 
 [02:33:45] Caller 22 (John):  
-I'm a first-time caller, and I've had three experiences with these critters over the years. Once in 1959, my dad and I were hunting, and we ran across these tracks. And he says, "Oh my God, I can't believe that I'm seeing what I'm seeing." And he was manager of a very large tree farm, almost 100,000 acres. So he was covering a lot of ground all the time. But this is about like the third time he's seen something like this. And he had told us about, well, yeah, you know, you heard stories about the Yetis and stuff, but he says this is something like they've got here in the Northwest. And so we were walking along, and we weren't more than 300 feet away from this-I don't know-human-looking thing, but it had reddish-brown hair, like a orangutan, and but the hair was different. It was like with that color, and it just kind of looked at us, and then walked off into the brush. And Dad says, "Well, we're not following." He says, "says I don't want to be in this area." He says, "We could get into some serious trouble." He says, "It was huge. It was probably like eight and a half feet tall." The next time I saw one, I was up in the Okanagan by myself, and I was sitting in a bowl, and this is a pretty good sized bowl, probably oh a good
+I'm a first-time caller, and I've had three experiences with these critters over the years. Once in 1959, my dad and I were hunting, and we ran across these tracks. And he says, "Oh my God, I can't believe that I'm seeing what I'm seeing." And he was manager of a very large tree farm, almost 100,000 acres. So he was covering a lot of ground all the time. But this is about like the third time he's seen something like this. And he had told us about, well, yeah, you know, you heard stories about the Yetis and stuff, but he says this is something like they've got here in the Northwest. And so we were walking along, and we weren't more than 300 feet away from this-I don't know-human-looking thing, but it had reddish-brown hair, like a orangutan, and but the hair was different. It was like with that color, and it just kind of looked at us, and then walked off into the brush. And Dad says, "Well, we're not following." He says, "says I don't want to be in this area." He says, "We could get into some serious trouble." He says, "It was huge. It was probably like eight and a half feet tall." The next time I saw one, I was up in the Okanagan by myself, and I was sitting in a bowl, and this is a pretty good sized bowl, probably oh a good quarter of a mile across.
 
 [02:35:27] Art Bell:  
-Caller. Listen, we're out of time. We're out of time. Can you do me a favor?
+Caller, listen, we're-
+
+[02:35:29] Caller 22 (John):  
+Pardon?
+
+[02:35:29] Art Bell:  
+Caller, listen, we're out of time. We're out of time. Can you do me a favor?
 
 [02:35:33] Caller 22 (John):  
-Yes,
+Yes, Art.
 
 [02:35:34] Art Bell:  
 Put it together, and this goes for everybody because you know the calls are just stacked up. So if everybody would be so kind, and you would be so kind as to put the details, everything you can think of, in an email, and get it to Todd Standing, I'd appreciate it. Todd would appreciate it. We'll let you know what the follow up is with Bugs. That's really something. And Todd, again, if you would give out your email address one more time, please clearly.

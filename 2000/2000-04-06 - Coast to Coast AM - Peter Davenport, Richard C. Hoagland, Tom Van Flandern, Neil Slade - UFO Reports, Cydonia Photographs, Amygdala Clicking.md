@@ -218,10 +218,16 @@ Now, wouldn't that really have something to do with that too? I mean, as far as 
 The only way that I would really worry about the grand alignment, the way I understand the dynamics and the physics of it, since these planets really cannot affect each other. The grand alignment is going to be May 5th of 2000. Now, if all the planets were lined up, and something the size of Jupiter times three came along, and hit the first planet, we would all be thrown out of the solar system like so many billiard balls. Aside from that concern, I don't think we've got much to worry about. But you never know.
 
 [00:10:36] Caller 4 (Dave):  
-I was concerned because they're all happening at once, and I just wanted to get your opinion.
+Yeah, I was concerned because they're all happening at once, and I just wanted to get your opinion.
 
-[00:10:43] Art Bell:  
-The end. All right, thanks. All right, take care. You didn't even get that wildcard line. You're on the air. Hello.
+[00:10:42] Art Bell:  
+Mm-hmm. The end.
+
+[00:10:44] Caller 4 (Dave):  
+All right, thanks.
+
+[00:10:45] Art Bell:  
+All right, take care. You didn't even get that. Wildcard line. You're on the air. Hello.
 
 [00:10:49] Caller 5 (Mark):  
 Hi there, Art.

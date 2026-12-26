@@ -449,7 +449,7 @@ How dare you, sir? How dare you? You know who this is, Mr. Bell?
 Oh my God, I do. And why would you pick this moment to call? Hold on, Linda. I've got to deal with this.
 
 [02:42:30] Caller 1 (J. C.):  
-Well, I picked this moment because I'm calling you out. This is J. C. Webster the Third, God's ten-star, ten-star, ten-star general in the war against media pornography, and I don't know what you're pulling, Mr. Bell. You're supposed to be retired. You see, you're retired. I played against you to have you removed from the airwaves, and you are hereby-what is it? A social security scam? Are you double dipping? Is that what's going on?
+Well, I picked this moment because I'm calling you out. This is J. C. Webster the Third, God's ten-star, ten-star, ten-star general in the war against media pornography, and I don't know what you're pulling, Mr. Bell. You're supposed to be retired. You see, you're retired, and I prayed against you to have you removed from the airwaves, and you are hereby-what is it? A social security scam? What, are you double dipping? Is that what's going on?
 
 [02:42:52] Art Bell:  
 What's going on, anyway, JC? I get the feeling that probably you're under stress because of your family breakup situation.

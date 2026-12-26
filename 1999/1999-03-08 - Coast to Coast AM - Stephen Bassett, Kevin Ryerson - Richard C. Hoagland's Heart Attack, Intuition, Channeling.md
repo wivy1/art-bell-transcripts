@@ -800,7 +800,7 @@ And being 2,174 years.
 Yes.
 
 [01:45:44] Caller 5 (Dawson):  
-In Graham Hancock's book, Fingerprint of the Gods,
+Okay, in Graham Hancock's book, Fingerprint of the Gods,
 
 [01:45:48] Kevin Ryerson:  
 Yes,

@@ -1508,7 +1508,7 @@ Exactly. Exactly.
 Against it. Well, the information's out now. What kind of an impact do you suppose it will have? Isn't it in essence a terrible tampering with all kinds of timelines?
 
 [01:36:32] Caller 8:  
-The timeline problem which we dealt with,
+See, the timeline problem which we dealt with,
 
 [01:36:37] Art Bell:  
 Yeah,

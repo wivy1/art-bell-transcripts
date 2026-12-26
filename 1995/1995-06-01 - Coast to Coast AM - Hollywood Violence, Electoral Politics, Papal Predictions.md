@@ -699,7 +699,7 @@ I look. I look at it this way. Bob Dole does not represent the up and coming Rep
 Well, I do agree with that.
 
 [00:58:34] Caller 12:  
-I mean, he has. If you look back at everything he has done, he has basically flip flopped almost as much as Clinton. He has.
+I mean, he has. If you look back at everything he has done, he has basically flip flopped almost as much as Clinton. He has made-
 
 [00:58:45] Art Bell:  
 Oh, yeah. There's no question about it. Bob Dole's a compromiser. Bob Dole's been all his adult life a compromiser. It's what he does. I mean, that's what a minority leader and then a majority leader. That's what they do. It's compromise. It's not good. It's not good training for strong leadership, in my opinion. He touts it as such, but a life of compromise is not a good OJT for a president who has got to make decisions.
@@ -1125,7 +1125,7 @@ Ah.
 All right. Now, do you know why you're stumbling and you don't know what to say? It's because you have your radio on. Do the wild thing. It's 702-727-1295. No, no, no, no, no, no, no, no. We're not allowed to use last names on the air,
 
 [01:46:55] Caller 20 (Poindexter):  
-Oh.
+Oh, okay.
 
 [01:46:55] Art Bell:  
 So I had to just eliminate your last name. Your name is Poindexter.

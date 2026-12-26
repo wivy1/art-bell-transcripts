@@ -215,7 +215,7 @@ Or maybe just crap. Well, listen. I appreciate it. I certainly do. Keep me infor
 Hello.
 
 [00:29:29] Art Bell:  
-Good evening.
+Yes, good evening.
 
 [00:29:30] Caller 3 (Dan):  
 Yeah, this is Dan from St. Louis calling from KTRS.

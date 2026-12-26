@@ -1867,13 +1867,7 @@ Indeed, a good night under the circumstances to talk about anything you want to 
 Hey, Art, I wanted to play a game of make believe with you.
 
 [01:50:20] Art Bell:  
-I do that every day.
-
-[01:50:22] Caller 10:  
-Right,
-
-[01:50:24] Art Bell:  
-Sure.
+I do that every day. All right, sure.
 
 [01:50:25] Caller 10:  
 If you were Vladimir Putin,
@@ -1957,7 +1951,13 @@ Yes, sir.
 Hey, about that blast on the China border. Are they saying North Korea set off nuclear bomb?
 
 [01:55:47] Art Bell:  
-Well, you've asked a very interesting question. The first thing I saw suggested it might have been a nuclear explosion. However, the CNN story I just read said it definitely is not a nuclear explosion, and yet, you know, there's a cloud there that would suggest nuclear, and there's a, I guess, a hole in the ground that would suggest it might have been something as extensive as a nuclear bomb. So it's up in the air right now. We don't know. What's China saying? What's China? Not much yet. They're really not saying anything that I've got my hands on yet. So
+Well, you've asked a very interesting question. The first thing I saw suggested it might have been a nuclear explosion. However, the CNN story I just read said it definitely is not a nuclear explosion, and yet, you know, there's a cloud there that would suggest nuclear, and there's a, I guess, a hole in the ground that would suggest it might have been something as extensive as a nuclear bomb. So it's up in the air right now. We don't know.
+
+[01:56:17] Caller 12 (Mark):  
+What's China saying? What's China saying?
+
+[01:56:19] Art Bell:  
+Not much yet. They're really not saying anything that I've got my hands on yet. So
 
 [01:56:25] Caller 12 (Mark):  
 They could pick up the fallout.
