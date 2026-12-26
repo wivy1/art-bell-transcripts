@@ -78,8 +78,8 @@ Okay, so to them that is the genesis of what they call the myth.
 [00:07:31] Marshall Barnes:  
 Right. Exactly.
 
-[00:07:33] Unknown Speaker 1:  
-Huh.
+[00:07:33] Art Bell:  
+Uh-huh.
 
 [00:07:33] Marshall Barnes:  
 Exactly. So I have to be honest. I mean, they weren't involved in it, but however, the the only thing in that letter which I can really nail them on is when they say that their scientists looked at it. It's and it says, "ONR scientists do not believe that such an experiment could be possible, except in realm of science fiction." So, if that's true, that means their scientists look at this story and they had to determine that it wouldn't work. But the only problem is when you really look at the story and really do the work, then you start to realize, yeah, it would work. So that means basically one of three things: one, their scientists didn't look at it, and so that statement's not true because of that; or two, they looked at it and they told their bosses, "Yeah, this would probably work," and their bosses lied about it. Or three, they told their bosses the truth, and their bosses, you know, were told by somebody else higher up, no, you're not going to tell anybody about this. It's a top secret.
@@ -102,7 +102,7 @@ What about Tesla? Was he involved?
 [00:09:45] Marshall Barnes:  
 Tesla could have been involved. It's circumstantial evidence on that because of two things. One, Tesla would have been really good to have figured out how to maximize the ability to generate all the power needed to do it, because he was a big electricity man. And second of all, there was a top secret. There were top secret plans that were taken from his safe when he died by the FBI.
 
-[00:10:12] Unknown Speaker 2:  
+[00:10:12] Art Bell:  
 That's true.
 
 [00:10:12] Marshall Barnes:  
@@ -156,7 +156,7 @@ Everybody's seen it on a hot summer day: the the shimmering, rising heat waves f
 [00:13:51] Marshall Barnes:  
 Oh yeah, sure. Not only that, the only way you get the water effect, but you also appears it appears that there are things reflected in the water, and there'll be even things that that are really there that you can see that aren't part of the mirage, and they appear to be reflected in this water which isn't there at all. And so, which is one of the funny things about it is because you know when we see that water on the road kind of effect, the road is basically being cloaked by this artificial water that doesn't exist.
 
-[00:14:16] Unknown Speaker 3:  
+[00:14:16] Art Bell:  
 That's right.
 
 [00:14:16] Marshall Barnes:  
@@ -166,16 +166,13 @@ So that's another form of invisibility right there. The what they were trying to
 Through what means?
 
 [00:14:38] Marshall Barnes:  
-What they were trying to do was use an electromagnetic field that would cause severe disturbances in the air and water around the boat.
+What they were trying to do was use an electromagnetic field that would cause severe disturbances in the air and water around the boat. For example,
 
 [00:14:45] Art Bell:  
-Disrupting.
-
-[00:14:45] Unknown Speaker 4:  
-Talking
+Disruptions.
 
 [00:14:45] Marshall Barnes:  
-About dielectric breakdown of the air and disturbance of the water. Talking about things like ionization and demansing of the atoms in the air, that kind of thing. And it causes this bluish, greenish kind of glow at first, but because of the rotating nature of the magnetic field or electromagnetic field. That's when you start to get this kind of, for a lack of better description, it's almost like a glass kind of a thing. Okay.
+We're talking about dielectric breakdown of the air and disturbance of the water. Talking about things like ionization and demansing of the atoms in the air, that kind of thing. And it causes this bluish, greenish kind of glow at first, but because of the rotating nature of the magnetic field or electromagnetic field. That's when you start to get this kind of, for a lack of better description, it's almost like a glass kind of a thing. Okay.
 
 [00:15:09] Art Bell:  
 All right. Now I want to. I'm a slight bit of a technical person, so I want to ask you here. Al Bielek talked about a magnetic field, strong magnetic fields, and rotating RF fields. Now that made some sense to me at the time. Very intense rotating RF fields. Do you think that was part of it?
@@ -279,8 +276,8 @@ And so it must have continued and I wonder where we are today.
 [00:29:16] Marshall Barnes:  
 Well, okay, here to give you some insight on that. Basically, what we have is situation where the way the story goes, it went wrong. It said, "Forget it." We've got it. We've got. We have to concentrate on things that are going to work because we have to win this war. And so they went on that, and then like everyone's kind of pulled off the experiment, going to work on the atomic bomb, basically. So, but after the war, there was some review the way the way the stories go. There was some review of what could be done in terms of you know, is it possible to do anything with this stuff at all? In fact, there was rumors about various versions of this project being tested at different universities around the country. But this is what we can't know for sure. There is, for example, the coding for the Philadelphia experiment was Project Rainbow. Now, radar invisibility was supposed to be part of the project as well. In 1956, I believe it was, the CIA was running the U-2 spy plane program, and when they knew that the Soviets were getting close to being able to track the U-2 spy plane, they made a special effort to reduce the radar signature of the U-2 spy plane, and they called that project they called that Project Rainbow as well.
 
-[00:30:27] Unknown Speaker 5:  
-Rainbow,
+[00:30:27] Art Bell:  
+Rainbow. Again.
 
 [00:30:27] Marshall Barnes:  
 Exactly. In other words, and see, in the William Moore book, they already had a top secret code name index where Rainbow was listed, and it was the index was from dated around 1941. So you're talking about the CIA going back and reusing a name that had already been used for another top secret project, and oddly enough, this this includes you know another radar kind of thing.
@@ -313,10 +310,10 @@ And so, but this thing that I saw was kind of glowing, and then it would like ju
 Mm-hmm.
 
 [00:32:56] Marshall Barnes:  
-And of course Wright-Patterson Air Force Base is you know famous you know for you know, having various kinds of top secret technology and alien bodies and all kinds of
+And of course Wright-Patterson Air Force Base is you know famous you know for you know, having various kinds of top secret technology and alien bodies and all kinds of stuff like that.
 
-[00:33:06] Unknown Speaker 2:  
-Stuff like that. Sure. Sure.
+[00:33:06] Art Bell:  
+Sure. Sure.
 
 [00:33:07] Marshall Barnes:  
 But I don't believe what I was seeing was a test of a UFO. What I believe I was seeing was a test of an of a plane that they have that can actually get optically invisible. And I've heard stories about these things before, anyway.
@@ -355,9 +352,15 @@ Right now, and that's the problem. See, and because I know both these guys, you 
 Well, to be fair though, he may not have known what a lot of it meant.
 
 [00:38:15] Marshall Barnes:  
-Well, no, he didn't. That's my whole point. My point is, if it was a hoax, if he was just making it up, then why leave out all this other stuff and make the story sound more credible?
+Well, no, he didn't. That's my whole point. My point is, if it was a hoax, if he was just making it up, then why leave out all this other stuff
 
-[00:38:24] Unknown Speaker 2:  
+[00:38:23] Art Bell:  
+Sure.
+
+[00:38:23] Marshall Barnes:  
+And make the story sound more credible?
+
+[00:38:24] Art Bell:  
 Sure.
 
 [00:38:24] Marshall Barnes:  
@@ -492,8 +495,11 @@ Oh, no kidding.
 [00:45:45] Caller 2:  
 Yes, it's a naval ordnance center on Foothill Boulevard in Pasadena, and they made rockets and torpedoes here during World War II.
 
-[00:45:54] Unknown Speaker 6:  
-Right.
+[00:45:54] Art Bell:  
+All right.
+
+[00:45:54] Marshall Barnes:  
+Uh-huh.
 
 [00:45:54] Caller 2:  
 And rumor over here is they were making nuclear torpedoes, which they tested in Port Chicago. Do you know anything about that?
@@ -801,8 +807,8 @@ I've always thought they're damn well Freedom of Information Act or not. If it's
 [01:08:06] Marshall Barnes:  
 Exactly, and that's why, for example, I'll check naval records. But for example, there was a guy that Jacques Vallée supposedly has as his witness, okay? And I'm not going to go into all the detail about. But I checked out that guy's whole story, and when I checked out his story, I was looking at naval records that were published, that were already in libraries, that weren't, you know, in other words, they were already released, and it wasn't a situation where the government could fudge something after the fact.
 
-[01:08:32] Unknown Speaker 7:  
-Yes.
+[01:08:32] Art Bell:  
+Mm-hmm. Yes.
 
 [01:08:33] Marshall Barnes:  
 And and so those are the kind of things I looked at, like the stuff that I found, the photographs of like you know the German battleships and all that kind of stuff. You know, those are the kind of things I looked at in terms of records and histories and whatnot.
@@ -853,13 +859,10 @@ If it saw optically, it appeared as though it had cranes on the deck, like a car
 Right.
 
 [01:10:31] Caller 10 (Brian):  
-Something like that, from a from an optical point of view, but
+Something like that, from a from an optical point of view, but-
 
-[01:10:33] Unknown Speaker 8:  
-Right.
-
-[01:10:34] Marshall Barnes:  
-And the Germans used to do similar kind of things. Well, they would take. They actually had phony smokestacks that they would burn oil in, so that it would make like a destroyer look like it was some other kind of a ship.
+[01:10:33] Marshall Barnes:  
+Right. And the Germans used to do similar kind of things. Well, they would take. They actually had phony smokestacks that they would burn oil in, so that it would make like a destroyer look like it was some other kind of a ship.
 
 [01:10:46] Caller 10 (Brian):  
 Right.
@@ -912,11 +915,11 @@ Like what?
 [01:13:12] Caller 11:  
 Well, for one thing, some of the people that were involved actually were missing arms and legs and stuff like that. Afterwards, he said they were actually there, yet, but they were invisible. The people that were on the ship. He was on the adjacent ship. He actually stuck his arm into the force field that surrounded the ship that was involved, and I mean, there's just real incredible stuff. And about some of the people meshing with the metal of the ship, you know, he confirmed that too.
 
-[01:13:47] Unknown Speaker 9:  
+[01:13:47] Art Bell:  
 All right.
 
 [01:13:48] Caller 11:  
-A lot of the people that were involved kind of disappeared or were institutionalized or whatever, kind of never to be seen or heard from again.
+And that a lot of the people that were involved kind of disappeared or were institutionalized or whatever, kind of never to be seen or heard from again.
 
 [01:13:56] Art Bell:  
 All right, a lot of that should be traceable in records. In other words, people rarely disappear, and if they do, usually family members and other people try to find them. And there's a big stink. Shouldn't there have been a lot of that, Marshall?
@@ -1164,31 +1167,31 @@ That's Marshall Barnes on a quest believes the Philadelphia experiment absolutel
 [01:23:35] Art Bell:  
 You bet it is. Once again, Once again, our 243 affiliate is KARN in Little Rock, Arkansas. Good to have you all with us. Now I'll review just a little bit of the. Well, I'll tell you what I'll do first. Actually, somebody sent me something today that I can't identify the person that sent it, but it's somebody up in Microsoft, that big company of Bill’s up there. And as you know, I have been for some time a little reluctant to go to Windows 95, I'm a big computer buff, big computer fan. I've got a couple of Pentiums. I've got now a laptop and so forth and so on. So I'm thoroughly sunk. I'm thoroughly bitten by computers, and love them. But I've been hesitant to go to Windows 95, afraid of it. I've actually gone right up to the point where my finger hovered above. You know, I put in the CD and my finger hovered above the button, ready to go, make the change to Windows 95, and I just can't do it. I've heard so many stories. I've had so many faxes, people saying this and that about it. So I got kind of a kick out of it when somebody sent me this earlier today, from the inner circle, the very inner circle of Microsoft, comes the following production. Employees with too much time on their hands up there, I think.
 
-[01:25:04] Unknown Speaker 10 (recording):  
+[01:25:04] Unknown Speaker 1 (recording):  
 From the producers of Airport 75 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
 
-[01:25:14] Unknown Speaker 11 (recording):  
+[01:25:14] Unknown Speaker 2 (recording):  
 Product support, how may I help you?
 
-[01:25:17] Unknown Speaker 12 (recording):  
+[01:25:17] Unknown Speaker 3 (recording):  
 Please, I can't save my document. I need your help.
 
-[01:25:20] Unknown Speaker 11 (recording):  
+[01:25:20] Unknown Speaker 2 (recording):  
 Damn, I'll have to duck you down. You see the save icon? You have to click it once.
 
-[01:25:27] Unknown Speaker 12 (recording):  
+[01:25:27] Unknown Speaker 3 (recording):  
 I can't. I'm scared.
 
-[01:25:29] Unknown Speaker 11 (recording):  
+[01:25:29] Unknown Speaker 2 (recording):  
 Damn it, woman! You've got to try.
 
-[01:25:30] Unknown Speaker 12 (recording):  
-Okay, okay, I'll click it twice. I mean once. I mean no.
+[01:25:30] Unknown Speaker 3 (recording):  
+Okay, okay, I'll click it twice. I mean once. I mean no. No, we're rebooting. We're gonna crash.
 
-[01:25:32] Unknown Speaker 13 (recording):  
-No, we're rebooting. We're gonna crash. It's so complicated.
+[01:25:42] Unknown Speaker 2 (recording):  
+It's so complicated.
 
-[01:25:41] Unknown Speaker 10 (recording):  
+[01:25:44] Unknown Speaker 1 (recording):  
 Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows 95, upgrading soon near you.
 
 [01:25:52] Art Bell:  
@@ -2736,31 +2739,31 @@ From Basement John: “Art, hot stuff, breaking news: They found Clinton's finge
 [02:42:44] Art Bell:  
 Morning, everybody. This is Coast to Coast AM. Unscreened, uncharted talk radio, all night long, right here. Now, one more time, from the far north country, actually, KOMO country.
 
-[02:43:06] Unknown Speaker 10 (recording):  
+[02:43:06] Unknown Speaker 1 (recording):  
 From the producers of Airport 75 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
 
-[02:43:15] Unknown Speaker 11 (recording):  
+[02:43:15] Unknown Speaker 2 (recording):  
 Product support. How may I help you?
 
-[02:43:19] Unknown Speaker 12 (recording):  
+[02:43:19] Unknown Speaker 3 (recording):  
 Please, I can't save my document. I need your help.
 
-[02:43:22] Unknown Speaker 11 (recording):  
+[02:43:22] Unknown Speaker 2 (recording):  
 Damn, I'll have to duck you down. You see the save icon? You have to click it once.
 
-[02:43:29] Unknown Speaker 12 (recording):  
+[02:43:29] Unknown Speaker 3 (recording):  
 I can't. I'm scared.
 
-[02:43:31] Unknown Speaker 11 (recording):  
+[02:43:31] Unknown Speaker 2 (recording):  
 Damn it, woman! You've got to try.
 
-[02:43:32] Unknown Speaker 12 (recording):  
-Okay, okay, I'll click it twice. I mean once. I mean no.
+[02:43:32] Unknown Speaker 3 (recording):  
+Okay, okay, I'll click it twice. I mean once. I mean no. No, we're rebooting. We're gonna crash.
 
-[02:43:54] Unknown Speaker 13 (recording):  
-No, we're rebooting. We're gonna crash. It's so complicated.
+[02:43:44] Unknown Speaker 2 (recording):  
+It's so complicated.
 
-[02:43:55] Unknown Speaker 10 (recording):  
+[02:43:46] Unknown Speaker 1 (recording):  
 Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows 95, upgrading soon near you.
 
 [02:43:57] Art Bell:  
@@ -3288,8 +3291,8 @@ Now let yourself feel this.
 [03:02:30] Art Bell:  
 Point of interest, and they are so exciting. You gotta see them sometime. And they do. Morning, everybody. This is Coast to Coast AM, whatever that is.
 
-[03:02:49] Unknown Speaker 14:  
-Oh,
+[03:02:49] Art Bell:  
+Ho!
 
 [03:02:52] Art Bell:  
 There's a little piece of piano in the middle of this. It drives me absolutely nuts. Art, I'm not sure if all dogs go to heaven, but I'm pretty sure all cats go to hell. Signed, a cat hater in Bellingham, Washington. How could anybody hate cats? How could they? God, I love this song.
