@@ -1187,7 +1187,7 @@ All right, so we've got to get to a question here.
 Okay, well the question is, how in the world do you believe, if you really have studied some of our scientists and their work, that the Earth could be anywhere near 45 to 125 million years old?
 
 [02:20:45] Lloyd Pye:  
-I don't believe that. I believe that the Earth is four point six billion years. It started to coalesce, and I say that it's at least 4 billion years old in the shape that it's in.
+I don't believe that. I believe that the Earth is 4.6 billion years. It started to coalesce, and I say that it's at least 4 billion years old in the shape that it's in.
 
 [02:20:56] Art Bell:  
 Okay, that's right. You did not say that. In fact, that is exactly what you said. East of the Rockies, you're on the air with Lloyd Pye.

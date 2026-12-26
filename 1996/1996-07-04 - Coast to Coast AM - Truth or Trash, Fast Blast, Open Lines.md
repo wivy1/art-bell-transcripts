@@ -3529,10 +3529,10 @@ And finally, I you know found the rock, but then I, I and there it was. You know
 How much gold, Seth?
 
 [02:28:05] Caller 95 (Seth):  
-Six point two pounds.
+6.2 pounds.
 
 [02:28:07] Art Bell:  
-Six point two pounds of pure gold?
+6.2 pounds of pure gold?
 
 [02:28:09] Caller 95 (Seth):  
 Yep. Bullion.
@@ -3562,7 +3562,7 @@ Let's see, an ounce of gold is worth something short of $400 right now, right?
 That's right. Times sixteen.
 
 [02:28:28] Art Bell:  
-Times six point two.
+Times 6.2.
 
 [02:28:30] Caller 95 (Seth):  
 Well, four hundred per ounce times 16 ounces in a pound. I found 6.2 pounds.
@@ -4623,7 +4623,7 @@ God bless America and happy birthday.
 First-time caller line, you're on the air.
 
 [03:03:23] Caller 186:  
-Yeah, they fired they fired up HAARP the other day for two point three seconds, which caused the power failure and we lost all satellite feed.
+Yeah, they fired they fired up HAARP the other day for 2.3 seconds, which caused the power failure and we lost all satellite feed.
 
 [03:03:30] Art Bell:  
 Well, as a matter of fact, I have a fax from a pilot who lost his navigational system, as as did all of them. East of the Rockies, you're on the air.

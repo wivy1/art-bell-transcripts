@@ -680,7 +680,7 @@ That's, but it's theoretical.
 Theoretical.
 
 [01:16:12] Linda Moulton Howe:  
-Could you take aluminum and change the density from what it should be and increase it one point six times?
+Could you take aluminum and change the density from what it should be and increase it 1.6 times?
 
 [01:16:20] Brent:  
 No, I don't know of any process that can do that. Like I said, the high energy rate forming might do it, but there's a extreme difficulty in removing the heat from the material and keeping it dense.
@@ -785,7 +785,7 @@ I had a question. Wondering, you were talking about the density of the metal and
 Oh, I would think so, or something less significant, even than than a black hole. In other words, in a very different gravitational environment, as the nuclear physicist said a few moments ago, you could produce that. So the answer would be yes, I guess, right?
 
 [01:24:14] Linda Moulton Howe:  
-We really should do more interviews now with people who are physicists and specialty in this whole area of density. I hope to do that myself in the coming week. I feel that we're in an area where it's difficult for us to give any hard answers right now because all of the people that I have talked to so far, who are professionals, are having a difficult time understanding how this density would be one point six times. They're having a difficult time with that. So the mechanism of how that would be accomplished, we need to learn more about.
+We really should do more interviews now with people who are physicists and specialty in this whole area of density. I hope to do that myself in the coming week. I feel that we're in an area where it's difficult for us to give any hard answers right now because all of the people that I have talked to so far, who are professionals, are having a difficult time understanding how this density would be 1.6 times. They're having a difficult time with that. So the mechanism of how that would be accomplished, we need to learn more about.
 
 [01:24:53] Art Bell:  
 Okay, wildcard line. You're on the air with Linda Moulton Howe.
@@ -1051,7 +1051,7 @@ He's definitely impressed with the nature of the evolution of what we have disco
 And we have haven't.
 
 [01:40:56] Linda Moulton Howe:  
-And as far as I'm concerned, as far as the scientist who has gone back and recalibrated, and they've tried different scales, even. I mean, when you go into multiple scales and you keep getting the same results, I think that we are past the point of arguing whether there could be lab mistakes on the scale calibration. Assuming all of that is correct, and that the density is one point six times what aluminum should be, that, like what everyone else says, Stanton has fingered as being, this has got to be explained or resolved, and if it continues to lead us into areas where we find, and we talked about the whole isotope issue and about
+And as far as I'm concerned, as far as the scientist who has gone back and recalibrated, and they've tried different scales, even. I mean, when you go into multiple scales and you keep getting the same results, I think that we are past the point of arguing whether there could be lab mistakes on the scale calibration. Assuming all of that is correct, and that the density is 1.6 times what aluminum should be, that, like what everyone else says, Stanton has fingered as being, this has got to be explained or resolved, and if it continues to lead us into areas where we find, and we talked about the whole isotope issue and about
 
 [01:41:39] Art Bell:  
 All right, Linda, time wise, we've got to hold it. Stay right there. We'll be right back.
@@ -1096,7 +1096,7 @@ Okay.
 I hear a lot of these guys that call in and sound like they're a lot of experts. Sound like they really know what they're talking about. I'm no expert. I'm I was in chemical. I'm a fifth year general study student at LSU, but this I mean I've got a prediction for your sample. Sure, you take a little bit of it, melt it down, and let it cool down, and let it form into a solid again. It's going to have normal density.
 
 [01:44:29] Linda Moulton Howe:  
-Yeah, well, that's one of the things we're going to look at. But it wouldn't explain why all of these pieces have a weight that is and a density that is one point six times what it should be. That's the part we're trying to understand. If it does return to normal, then we have also another part of the story. But we haven't done that yet.
+Yeah, well, that's one of the things we're going to look at. But it wouldn't explain why all of these pieces have a weight that is and a density that is 1.6 times what it should be. That's the part we're trying to understand. If it does return to normal, then we have also another part of the story. But we haven't done that yet.
 
 [01:44:50] Caller 10:  
 And and I'm oh, I'm not saying whether it was made here or on you know on another planet or you know by extraterrestrials or whatever. I you know I firmly believe that a lot of things that we find today, in you know deep in the ground or whatever that were made, they found metals that we can't even make today, you know around Noah's Ark. But one of the things that that I'm that I'm suggesting is that this was this metal was made under a very high pressure, you know what you know much higher than the atmospheric pressure you know of the Earth.

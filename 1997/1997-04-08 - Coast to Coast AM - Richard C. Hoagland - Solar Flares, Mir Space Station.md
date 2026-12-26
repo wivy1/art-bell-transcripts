@@ -206,7 +206,7 @@ Yeah, exactly. All right. And the effects, you know, let me describe the physics
 Right.
 
 [00:10:57] Richard C. Hoagland:  
-On the lower right-hand section of the sun's surface, at nineteen point five degrees.
+On the lower right-hand section of the sun's surface, at 19.5 degrees.
 
 [00:11:03] Art Bell:  
 Of course.

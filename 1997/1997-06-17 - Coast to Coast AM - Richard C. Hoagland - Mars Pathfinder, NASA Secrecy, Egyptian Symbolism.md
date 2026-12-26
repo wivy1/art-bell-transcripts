@@ -1387,7 +1387,7 @@ What would you see?
 Orion.
 
 [01:50:01] Richard C. Hoagland:  
-You would see Orion at nineteen point five degrees above the western horizon.
+You would see Orion at 19.5 degrees above the western horizon.
 
 [01:50:06] Art Bell:  
 Right, I recall that.

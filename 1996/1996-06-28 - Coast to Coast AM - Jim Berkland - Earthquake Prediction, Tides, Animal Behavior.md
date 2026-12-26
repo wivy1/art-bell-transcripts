@@ -203,7 +203,7 @@ Oh sure, they'll do things. They'll not eat their favorite food. They will follo
 Yodel.
 
 [00:14:56] Jim Berkland:  
-Four hours later, we had a four point four quake, the strongest in about a year in the area. And
+Four hours later, we had a 4.4 quake, the strongest in about a year in the area. And
 
 [00:15:03] Art Bell:  
 What do you? How do you think? This is a silly question, of course, but how do you think these animals are feeling this?
@@ -428,13 +428,13 @@ They'll see a couple of pages about me and my methods in there.
 Oh, no kidding!
 
 [00:27:06] Jim Berkland:  
-Yeah, it's quite surprising to look in there and see oh, seismic windows, and they have identified them for each month. Huh. And for example, in May, it was quite an ordinary month tide wise. The moon and the perigee were some four days apart, and so the tides reached no higher than seven point three feet at the Golden Gate-the difference between a high and a low on a single day.
+Yeah, it's quite surprising to look in there and see oh, seismic windows, and they have identified them for each month. Huh. And for example, in May, it was quite an ordinary month tide wise. The moon and the perigee were some four days apart, and so the tides reached no higher than 7.3 feet at the Golden Gate-the difference between a high and a low on a single day.
 
 [00:27:30] Art Bell:  
 Right.
 
 [00:27:31] Jim Berkland:  
-But then in June, on June 2nd, we had an eight point three foot range, and it gradually declined from that. And on that day, we had a seven point zero magnitude quake in the Mid-Atlantic Ridge. We hadn't had a major quake-a seven or better-since April. All of May, we didn't get a seven, and then we got that one on the second, and on the ninth, a seven point seven in Adak, and the tenth, seven point two in Adak, eleventh, seven point two in the Philippine Samar Island, and on the seventeenth, a seven point five or eight by one reading in the Flores Sea. Well, that was five major quakes in one month.
+But then in June, on June 2nd, we had an 8.3 foot range, and it gradually declined from that. And on that day, we had a 7.0 magnitude quake in the Mid-Atlantic Ridge. We hadn't had a major quake-a seven or better-since April. All of May, we didn't get a seven, and then we got that one on the second, and on the ninth, a seven point seven in Adak, and the tenth, seven point two in Adak, eleventh, seven point two in the Philippine Samar Island, and on the seventeenth, a seven point five or eight by one reading in the Flores Sea. Well, that was five major quakes in one month.
 
 [00:28:04] Art Bell:  
 Yeah, I've been watching these. And it averages
@@ -494,7 +494,7 @@ It's gone beyond scorn to real resentment and anger in some cases. One of my ers
 Yes.
 
 [00:30:37] Jim Berkland:  
-And just as I came in the door, I heard that they had a quake. Well, it happened to be the second day of my April seismic window, and I was wanting to hear about some quakes. We hadn't had any for several weeks, and they said we just had one, and it turned out to be a 3.7. Although the first report was a 3.1, which was beyond below my minimum of 3.5, and so I was a little disappointed. So we went into the meeting, and there they flashed up on the screen 3.8, and I burst out, "All right!" The people suddenly looked at me and and wondered. And so I said, "Well, yes, I predicted at least a 3.5, so that one made it," and then the beeper went off on the speaker's beeper, and he said, "It looks like we've had a little more seismic activity. We'll show you how this new rapid call-up feature works on our computer." So he he plugged away, and all of a sudden his computer crashed because everybody was calling in at the same time, and after 20 minutes, he was able to get through to his own station there, and it turned out to be a four point seven, the strongest in three years in the Bay Area, so that was quite pleasing to me because my range was a three and a half to five and a half, and it was right in the middle, and so I saw this bearded geologist who is actually the one responsible for nearly having me fired when he gave some misinformation to the state geologist. So I saw him walking down the hall, and so I gave him a big smile and I said, "Al, would you like a copy of my newsletter? I just I predicted the quake we just had." He looked stonily ahead and shoved this to one side, and he says, "I don't want to deal with that," and he walked out the first door.
+And just as I came in the door, I heard that they had a quake. Well, it happened to be the second day of my April seismic window, and I was wanting to hear about some quakes. We hadn't had any for several weeks, and they said we just had one, and it turned out to be a 3.7. Although the first report was a 3.1, which was beyond below my minimum of 3.5, and so I was a little disappointed. So we went into the meeting, and there they flashed up on the screen 3.8, and I burst out, "All right!" The people suddenly looked at me and and wondered. And so I said, "Well, yes, I predicted at least a 3.5, so that one made it," and then the beeper went off on the speaker's beeper, and he said, "It looks like we've had a little more seismic activity. We'll show you how this new rapid call-up feature works on our computer." So he he plugged away, and all of a sudden his computer crashed because everybody was calling in at the same time, and after 20 minutes, he was able to get through to his own station there, and it turned out to be a 4.7, the strongest in three years in the Bay Area, so that was quite pleasing to me because my range was a three and a half to five and a half, and it was right in the middle, and so I saw this bearded geologist who is actually the one responsible for nearly having me fired when he gave some misinformation to the state geologist. So I saw him walking down the hall, and so I gave him a big smile and I said, "Al, would you like a copy of my newsletter? I just I predicted the quake we just had." He looked stonily ahead and shoved this to one side, and he says, "I don't want to deal with that," and he walked out the first door.
 
 [00:32:19] Art Bell:  
 Oh, isn't science wonderful? So,
@@ -873,7 +873,7 @@ Site,
 But
 
 [00:59:40] Jim Berkland:  
-It's also never to expect any quake of greater than five magnitude. And then after the Landers quake, about four days after, they had a five point six that did some damage.
+It's also never to expect any quake of greater than five magnitude. And then after the Landers quake, about four days after, they had a 5.6 that did some damage.
 
 [00:59:49] Art Bell:  
 So where I am, what what should I, what could I expect? Am I in a relatively safe place, or
@@ -1397,7 +1397,7 @@ The moment to 250 zip code aspects on the JPL printout showed that San Fernando 
 All right, all right. We have the idea. Allow him to respond to this.
 
 [01:35:33] Jim Berkland:  
-What you're giving me are the intensity numbers, usually given in Roman numerals, and they vary from place to place. But each earthquake has only one magnitude, one energy. How many sticks of dynamite was it equivalent to? But the effects are, are which side of the brick wall were you on? How far away were you from the explosion? So there, there is an infinite number of intensities, and it varies usually upon your local geologic setting and the type of structure you're in. But all those numbers you gave me were not, you know, we have never, the world has never experienced a nine Richter magnitude, as far as we know. The Lisbon quake of 1755 is about eight point nine.
+What you're giving me are the intensity numbers, usually given in Roman numerals, and they vary from place to place. But each earthquake has only one magnitude, one energy. How many sticks of dynamite was it equivalent to? But the effects are, are which side of the brick wall were you on? How far away were you from the explosion? So there, there is an infinite number of intensities, and it varies usually upon your local geologic setting and the type of structure you're in. But all those numbers you gave me were not, you know, we have never, the world has never experienced a nine Richter magnitude, as far as we know. The Lisbon quake of 1755 is about 8.9.
 
 [01:36:09] Caller 6 (Diana):  
 I'm sorry, we have sensors in 250 zip codes. That's the way it's done now.

@@ -93,7 +93,7 @@ Yeah, yeah. That's the 64, the Great Alaska earthquake, measured 9.2. These are 
 Uh-huh.
 
 [00:07:58] Charles Watson:  
-Yeah, these are. This is calculated on the length of the rupture of the fault that ruptures and the amount of force or the energy that's released. And so those are some of the two largest quakes that have ever struck the world the century, and that they fall second and third only from the great Chilean quake, which was 1960, measured nine point six.
+Yeah, these are. This is calculated on the length of the rupture of the fault that ruptures and the amount of force or the energy that's released. And so those are some of the two largest quakes that have ever struck the world the century, and that they fall second and third only from the great Chilean quake, which was 1960, measured 9.6.
 
 [00:08:25] Art Bell:  
 Whew!
@@ -159,7 +159,7 @@ I mean it's really coming unglued. April. Let me give you some numbers real quic
 Sure.
 
 [00:10:51] Charles Watson:  
-Okay. In January, there were ten quakes measuring six point zero or larger. Okay. In February, there were twenty. In March, there were fifteen. In April, there were seven. May there were seven, and already in the month of June there are eight in the first 10 days. So what it kind of says is that February and March were kind of a high cycle, you know. If you look at earthquake cycles, you don't want to look too closely at them. But you know, just kind of generally, you can kind of arm wave and say, "Well, gosh, February there was twenty, and March there were fifteen. That's that's pretty robust."
+Okay. In January, there were ten quakes measuring 6.0 or larger. Okay. In February, there were twenty. In March, there were fifteen. In April, there were seven. May there were seven, and already in the month of June there are eight in the first 10 days. So what it kind of says is that February and March were kind of a high cycle, you know. If you look at earthquake cycles, you don't want to look too closely at them. But you know, just kind of generally, you can kind of arm wave and say, "Well, gosh, February there was twenty, and March there were fifteen. That's that's pretty robust."
 
 [00:11:27] Art Bell:  
 But when you track them this way, can you discern any pattern? Is there any pattern as far back as you can look? I don't know how far back you can look, but is there a discernible pattern?
@@ -237,7 +237,7 @@ It kind of relieved the strain and along the the Hayward Fault, and and so that 
 Yeah. Yeah. All right. And the Calaveras Fault, which is you know another offshoot of the Hayward, just a little bit to the east, is a another one of equally high importance, it's got just as long a rupture, possible rupture zone, and it's cut through towns like Danville, Pleasanton, San Jose. I mean, some areas which are heavily populated.
 
 [00:17:29] Art Bell:  
-All right, I want to test your craziness quotient here. If you knew, this will be a several part question. If you knew where there was going to be a six point oh earthquake, and you knew for sure where it was going to be, and you knew where the exact epicenter was going to be, and you were certain of this, would you go stand on the epicenter?
+All right, I want to test your craziness quotient here. If you knew, this will be a several part question. If you knew where there was going to be a 6.0 earthquake, and you knew for sure where it was going to be, and you knew where the exact epicenter was going to be, and you were certain of this, would you go stand on the epicenter?
 
 [00:17:49] Charles Watson:  
 Yeah,
@@ -393,7 +393,7 @@ Pretty much.
 What can you tell us?
 
 [00:26:34] Caller 1:  
-Well, I do have some other information for you. We've actually had three earthquakes that began on Saturday, and the first one was six point three, and then one Sunday evening at eight oh three, and then one this morning. And I was just curious if it could be really related to the volcano at Akutan in any way, and just want to let you guys know that.
+Well, I do have some other information for you. We've actually had three earthquakes that began on Saturday, and the first one was 6.3, and then one Sunday evening at eight oh three, and then one this morning. And I was just curious if it could be really related to the volcano at Akutan in any way, and just want to let you guys know that.
 
 [00:26:57] Charles Watson:  
 Yeah. Well, I haven't heard from my buddies about volcanoes doing anything unusual. I imagine at the end of tomorrow we'll get some information on what's happening with the volcanoes. Because sometimes when you get big quakes, they do like shaking a can of warm soda pop. You know, they just go fizz. And right,
@@ -2217,7 +2217,7 @@ I'm just calling to say we're getting rain here in Anchorage, so that's good for
 That sure is good.
 
 [02:08:55] Caller 22 (Marty):  
-We did not feel the earthquake in Anchorage, but I understand that they felt it quite a ways up the chain. I have to agree with your guest earlier in the show today. I've been through several earthquakes, ranging from closer than I care to admit to an epicenter when I was in Japan with a six point eight ten years ago. Fascinating to feel the Earth move.
+We did not feel the earthquake in Anchorage, but I understand that they felt it quite a ways up the chain. I have to agree with your guest earlier in the show today. I've been through several earthquakes, ranging from closer than I care to admit to an epicenter when I was in Japan with a 6.8 ten years ago. Fascinating to feel the Earth move.
 
 [02:09:25] Art Bell:  
 It is, but I don't think that I'd race to the center of one.

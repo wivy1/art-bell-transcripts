@@ -335,7 +335,7 @@ All right, gentlemen, we're at the top of the hour and we're going to break. Whe
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:53] Art Bell:  
-That's what it is. I'm Art Bell. We have NASA with us in the personages of Don Savage, who is the Public Affairs Officer of the Office of Space Science, Ray Villard, who is the Public Affairs Officer for Space Telescope Science Institute, and we'll get back to them in a moment. We're about to talk about Europa. Listen, if you own any stock, four three eight. Back now to Don Savage and Ray Villard. Ray, I think this one is for you. It has been said that Hubble's resolution is approximately one pixel at the distance of Mars, or about one point five miles per pixel, is that about right, or is that wrong? For some reason, I'm not hearing you. Ray, are you there? You know, for some reason, I'm not hearing you. I don't know why. Let me try something here. Let me put you on hold. Don, are you hearing me?
+That's what it is. I'm Art Bell. We have NASA with us in the personages of Don Savage, who is the Public Affairs Officer of the Office of Space Science, Ray Villard, who is the Public Affairs Officer for Space Telescope Science Institute, and we'll get back to them in a moment. We're about to talk about Europa. Listen, if you own any stock, four three eight. Back now to Don Savage and Ray Villard. Ray, I think this one is for you. It has been said that Hubble's resolution is approximately one pixel at the distance of Mars, or about 1.5 miles per pixel, is that about right, or is that wrong? For some reason, I'm not hearing you. Ray, are you there? You know, for some reason, I'm not hearing you. I don't know why. Let me try something here. Let me put you on hold. Don, are you hearing me?
 
 [00:43:54] Don Savage:  
 Yes, I can hear you. Can hear me?
@@ -395,7 +395,7 @@ All right, I think I've got Ray back. Ray, are you there?
 Right here, Art.
 
 [00:55:42] Art Bell:  
-Good, good, good. All right, let me repose the question to you, and that is regarding Hubble's resolution that Hubble can resolve roughly one pixel at the distance of Mars, or about one point five miles. Would that be about right?
+Good, good, good. All right, let me repose the question to you, and that is regarding Hubble's resolution that Hubble can resolve roughly one pixel at the distance of Mars, or about 1.5 miles. Would that be about right?
 
 [00:55:57] Ray Villard:  
 No. Let me give you the numbers, Art. Right. When Mars, the the last the time Mars was closest to Earth, the last opposition, which was in March, Mars was 60,000,000 miles away.

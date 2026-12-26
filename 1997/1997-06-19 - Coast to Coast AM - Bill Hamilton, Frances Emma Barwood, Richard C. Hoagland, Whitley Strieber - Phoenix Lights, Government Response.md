@@ -632,7 +632,7 @@ So to get at a certain place in time on three separate worlds and have everythin
 Impossible. So,
 
 [01:03:37] Richard C. Hoagland:  
-But the computer popped out Orion nineteen point five degrees over the horizon of Tranquility, next to the vacant landing site of Apollo Eleven, and because of March Thirteenth and the events over Phoenix,
+But the computer popped out Orion 19.5 degrees over the horizon of Tranquility, next to the vacant landing site of Apollo Eleven, and because of March Thirteenth and the events over Phoenix,
 
 [01:03:53] Art Bell:  
 Yes,
