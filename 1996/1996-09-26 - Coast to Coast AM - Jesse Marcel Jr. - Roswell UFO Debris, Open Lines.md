@@ -2694,13 +2694,13 @@ Disappeared.
 Huh.
 
 [02:18:57] Caller 25 (Ed):  
-Like, it was a coal mining area, and then became a ghost town. Now
+Like, it was a coal mining area, and then became a ghost town. Now I...
 
 [02:19:01] Art Bell:  
-I see it's
+Oh, I see.
 
 [02:19:02] Caller 25 (Ed):  
-A cow pasture.
+It's a cow pasture.
 
 [02:19:03] Art Bell:  
 I see. All right. Thank you very much for the call. The city named after Tesla. I thought he meant actually physically disappeared. First time caller line, you're on the air. Hello.

@@ -260,19 +260,31 @@ Okay. Well, basically, something happens while you're in the paralysis. Usually,
 Huh? Your legs independently?
 
 [00:42:33] Albert Taylor:  
-Well, yeah. That's in the beginning. See, it was really funny because in the beginning, sometimes my legs would just float upward, and I couldn't dislodge any part of my body above the waist, so I would literally be stuck. Maybe sometimes even half
+Well, yeah. That's in the beginning. See, it was really funny because in the beginning, sometimes my legs would just float upward, and I couldn't dislodge any part of my body above the waist, so I would literally be stuck. Maybe sometimes even-
 
 [00:42:48] Art Bell:  
-In,
+Half in, half-
 
 [00:42:48] Albert Taylor:  
-Half in,
+My head.
 
-[00:42:49] Art Bell:  
-Half out.
+[00:42:48] Art Bell:  
+Half in, half out?
 
 [00:42:49] Albert Taylor:  
-Exactly, exactly. And then I would push my legs back down and touch the bed, and then they would start rising up again. And then after I pushed them down down the second time, what I realized is that the covers felt very strange. Normally they feel very, very thick, but they felt almost spiderwebish. So I kept pushing, and all of a sudden I penetrated the covers. And I sleep on a water bed, and the next thing I knew, I could actually feel the water inside of the bed with what I felt with my feet.
+Exactly.
+
+[00:42:50] Art Bell:  
+Oh!
+
+[00:42:50] Albert Taylor:  
+Exactly.
+
+[00:42:51] Art Bell:  
+Sheesh!
+
+[00:42:52] Albert Taylor:  
+And then I would push my legs back down and touch the bed, and then they would start rising up again. And then after I pushed them down down the second time, what I realized is that the covers felt very strange. Normally they feel very, very thick, but they felt almost spiderwebish. So I kept pushing, and all of a sudden I penetrated the covers. And I sleep on a water bed, and the next thing I knew, I could actually feel the water inside of the bed with what I felt with my feet.
 
 [00:43:17] Art Bell:  
 Ooh, so in other words, you went down that time instead of up.

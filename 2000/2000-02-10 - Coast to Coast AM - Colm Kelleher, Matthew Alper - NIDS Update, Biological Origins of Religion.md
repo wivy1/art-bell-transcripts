@@ -1911,19 +1911,28 @@ Pardon me?
 These are just presumptions you're making until that time, until you provide evidence that there is a God, not through some secondary means that well, there's order and therefore there must be an orderer. That's called the teleological argument of God, and I don't subscribe to it. That there must be, you know, that if there's organization in the universe, there must be an ultimate conscious organizer. Perhaps it's just the laws of nature, and we can't let go of the fact that maybe there is no protective force out there. There is no spiritual father looking over us.
 
 [02:29:29] Caller 5:  
-If there was no spiritual father looking over us, or something, I
+If there was no spiritual father looking over us, or something-
 
-[02:29:35] Matthew Alper:  
-Think we do that anyway.
+[02:29:32] Matthew Alper:  
+All suffer and die? I think we do that anyway.
 
 [02:29:36] Caller 5:  
-Well, let him finish. If there was no spiritual father overlooking,
+How's it-
 
-[02:29:40] Art Bell:  
-Okay.
+[02:29:36] Art Bell:  
+Well, let him finish.
 
-[02:29:41] Caller 5:  
-If there was no order, if I'm presuming there's only order, then there would have to be some kind of anti-order or chaos, in which it would be impossible. Well, it would be impossible for things to be.
+[02:29:37] Matthew Alper:  
+Yeah.
+
+[02:29:37] Art Bell:  
+If there was no spiritual father overlooking...
+
+[02:29:40] Matthew Alper:  
+Mm-hmm.
+
+[02:29:40] Caller 5:  
+Okay. If there was no order, if I'm presuming there's only order, then there would have to be some kind of anti-order or chaos, in which it would be impossible. Well, it would be impossible for things to be.
 
 [02:29:55] Art Bell:  
 But but there is periodically great chaos on Earth, sir. People hack each other to death with machetes. They fight and kill in the name of their particular god. There is chaos all the time.
@@ -2060,13 +2069,31 @@ Then epistemological evolution is also true. That is, that our knowledge is cons
 Give this man a pulpit. He's good at saying it, but I don't know what he's saying.
 
 [02:38:26] Caller 6:  
-Well, the fact is, it's very simple. If the doctrine of evolution is true, and it impacts my intelligence, it impacts ethics, and it impacts reason.
+Well, the fact is, it's very simple. If the doctrine of evolution is true, and it impacts my intelligence,
+
+[02:38:34] Matthew Alper:  
+Mm-hmm.
+
+[02:38:34] Caller 6:  
+And it impacts ethics, and it
+
+[02:38:36] Matthew Alper:  
+Mm.
+
+[02:38:36] Caller 6:  
+Impacts reason.
 
 [02:38:38] Matthew Alper:  
-And
+Mm-hmm.
 
 [02:38:38] Caller 6:  
-The fact is that the stuff that we're discussing in this very moment is going to be irrelevant and outdated and relative to this particular time.
+And the fact is that the stuff that we're discussing in this very moment
+
+[02:38:42] Matthew Alper:  
+Mm-hmm.
+
+[02:38:42] Caller 6:  
+Is going to be irrelevant and outdated and relative to this particular time.
 
 [02:38:47] Matthew Alper:  
 Only for an outdated species.

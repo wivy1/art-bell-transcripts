@@ -1067,10 +1067,16 @@ He didn't dismiss it. He grappled with it and even brought up additional details
 He left himself open. McCain may or may not have strong views on this. I think he does, but we do know this. He is in the center. We know that he commands a substantial amount of power right now. We know that he heads a committee, significant committee, Senate Commerce Committee, major committee, which is not an irrelevant committee to the issues of the politics of UFOs because many of the issues there have enormous commercial and commerce implications, but you know the fact. Nevertheless, he also has the power to influence people who run other committees in the Senate as well as the House. So I would hope that people around the country and that anywhere in the country is appropriate, but most appropriately in his state, right, which he served, would get in touch with him and say, look, this issue is not being addressed. That the likely what's likely to happen is the two candidates will definitely try to avoid it, the main candidates, because you know winning is everything now in American politics. You're in a special position. Take this on. Help get open congressional hearings on this. Either hold them yourself, or going to help get another committee to do it. Talk to some people in Washington, maybe even myself, who can set you up with other people so you can talk face to face with the people that have been who worked in the government, astronauts, and others who have spoken openly about this, and take it on.
 
 [01:27:18] Art Bell:  
-Okay, Stephen, we're about out of time here. Do you want to direct the audience towards some sort of effort to do
+Okay, Stephen, we're about out of time here. Do you want to direct the audience towards some sort of effort to do all this?
 
 [01:27:25] Stephen Bassett:  
-All this? Well, all of these types of fax is Dick is conveniently made available on his website. They can go there and get that information. The other thing I want to mention tonight: this is breaking news, and this is important.
+Well...
+
+[01:27:26] Art Bell:  
+All of this-
+
+[01:27:27] Stephen Bassett:  
+All of these types of fax is Dick is conveniently made available on his website. They can go there and get that information. The other thing I want to mention tonight: this is breaking news, and this is important.
 
 [01:27:36] Art Bell:  
 Yes.

@@ -1300,13 +1300,13 @@ Why do you think they're so generally uninformed on the subject there?
 There is very much an attitude on the part of the what I call the ancient academics, the fossilized physicists of the country, the journalists, that there's nothing to this subject, and very few scientists over there have spoken out at all, and so
 
 [02:06:27] Art Bell:  
-They're
+They're afraid of it.
 
 [02:06:27] Stanton Friedman:  
-Afraid of it. The tabloid side, and that's what they see.
+There's the tabloid side, and that's what they see.
 
-[02:06:29] Art Bell:  
-They're afraid of it.
+[02:06:28] Art Bell:  
+Mm. They're afraid of it.
 
 [02:06:31] Stanton Friedman:  
 Yeah, fear of ridicule is a primary attribute, and you know, I wasn't surprised at the results. If you look at the Gallup polls for the last 30 years in this country, and forget about the people say, I don't know what's going on. 60% of the rest say indeed that flying saucers are real, and the greater the education, the more likely to say
@@ -1567,10 +1567,10 @@ I, I don't, I don't want to say any more than that.
 Yeah.
 
 [02:31:54] Art Bell:  
-But that that he's
+But that, that error-
 
 [02:31:56] Stanton Friedman:  
-Donating his time.
+But he's donating his time.
 
 [02:31:57] Art Bell:  
 That's right.

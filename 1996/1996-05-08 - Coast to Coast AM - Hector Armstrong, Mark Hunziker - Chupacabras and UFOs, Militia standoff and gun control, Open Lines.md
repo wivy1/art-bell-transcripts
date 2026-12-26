@@ -1850,10 +1850,10 @@ Hello, John.
 How you doing?
 
 [02:00:01] Art Bell:  
-I'm doing. On the
+I'm doing.
 
 [02:00:02] Caller 25 (John):  
-Show.
+On the show.
 
 [02:00:02] Art Bell:  
 Yes.
@@ -2657,19 +2657,37 @@ Uh huh. And you being a rebel, you're gonna get your gun and you're gonna go out
 In 1776, John Hancock was a liberal or was a rebel. He established what you're living under today. Let me cut. He established what you're living under today because he was a rebel.
 
 [02:32:10] Caller 29 (Charlie):  
-Let me tell you something, and you get this through your thick skull. If you pick up a gun and you go after federal or police officers, A, you're going to get your butt killed, and you deserve to get killed. Just like the Afghans did.
+Let me tell you something, and you get this through your thick skull. If you pick up a gun and you go after federal or police officers, A, you're going to get your butt killed, and you deserve to get killed.
 
-[02:32:22] Caller 27 (Jay):  
-You are nothing.
+[02:32:21] Caller 27 (Jay):  
+Just like the Afghanistans did?
 
 [02:32:22] Caller 29 (Charlie):  
-But listen to this.
+But B, you are nothing- but listen to this.
 
 [02:32:23] Caller 27 (Jay):  
-Just like the Afghans did, right, sir?
+Just like the Afghanistans did, right, sir?
 
 [02:32:25] Caller 29 (Charlie):  
-What you are, what you are, is a criminal, pure and simple. I've never committed a criminal act in my life, and then you can wrap it around. You can say, oh, Thomas Jefferson, and how about the Constitution? Don't give me that crap. Common sense tells me, sir. When you kill innocent people.
+What you are, what you are, is a criminal, pure and simple.
+
+[02:32:29] Caller 27 (Jay):  
+I am not a criminal.
+
+[02:32:30] Caller 29 (Charlie):  
+You kill innocent people and you are a criminal.
+
+[02:32:30] Caller 27 (Jay):  
+I've never committed a criminal act in my life.
+
+[02:32:32] Caller 29 (Charlie):  
+And then you can wrap it around. You can say, oh, Thomas Jefferson, and how about the Constitution? Don't give me that crap. Common sense tells me-
+
+[02:32:39] Caller 27 (Jay):  
+I've already given it to you, sir. I've already told you-
+
+[02:32:41] Caller 29 (Charlie):  
+When you kill innocent people-
 
 [02:32:42] Caller 27 (Jay):  
 I've already told you how I believe.
@@ -2677,38 +2695,80 @@ I've already told you how I believe.
 [02:32:43] Caller 29 (Charlie):  
 Common sense tells me, when you kill innocent people, you are a criminal. Period.
 
-[02:32:48] Unknown Speaker 1:  
+[02:32:48] Caller 27 (Jay):  
+Who have I-
+
+[02:32:48] Caller 29 (Charlie):  
 Period.
 
 [02:32:49] Caller 27 (Jay):  
 Who have I killed?
 
 [02:32:50] Caller 29 (Charlie):  
-And you just went through saying, you just went through saying a minute ago, didn't you, that you wouldn't kill a police officer? Didn't you say that?
+And you just got through saying-
+
+[02:32:50] Caller 27 (Jay):  
+You have no- I've never killed anybody.
+
+[02:32:52] Caller 29 (Charlie):  
+You just got through saying a minute ago, didn't you, that you wouldn't kill a police officer? Didn't you say that?
 
 [02:32:57] Caller 27 (Jay):  
-I said that I would do what I have been asked to do to military posts. I never said I would kill anybody.
+I said that I would
+
+[02:32:58] Caller 29 (Charlie):  
+Didn't you say that?
+
+[02:32:59] Caller 27 (Jay):  
+Do what I have been asked to do to military posts. I never said I would kill anybody.
 
 [02:33:04] Caller 29 (Charlie):  
-Well, you just said a second ago that if they give the word, you're going
+Well, you just said a second ago that if they give the word, you're going to go out and kill a police-
 
 [02:33:08] Caller 27 (Jay):  
-To have somebody out there, or or what?
+Art, do you want to have somebody else here, or-
+
+[02:33:09] Caller 29 (Charlie):  
+What?
+
+[02:33:10] Caller 27 (Jay):  
+Or what?
 
 [02:33:11] Caller 29 (Charlie):  
 Are you confused or something?
 
 [02:33:12] Caller 27 (Jay):  
-I'm not confused. I just know that I'm beating a dead horse right here.
+I'm not confused.
 
-[02:33:16] Caller 27 (Jay):  
-Are you going to twist my words? You're going to make me say what you want me to say, just like no, no, no, no, no. I really, let me finish.
+[02:33:13] Caller 29 (Charlie):  
+Are you going-
+
+[02:33:13] Caller 27 (Jay):  
+I just know that I'm beating a dead horse right here.
+
+[02:33:16] Caller 29 (Charlie):  
+Are you going to kill-
+
+[02:33:17] Caller 27 (Jay):  
+Because you're going to twist my words. You're going to make me say what you want me to say, just like your buddy Bill Clinton sitting-
+
+[02:33:22] Caller 29 (Charlie):  
+No, no, no, no, no. I really, I really want to-
+
+[02:33:24] Caller 27 (Jay):  
+Hey, whoa! Let me finish.
 
 [02:33:26] Caller 29 (Charlie):  
-I'm
+I- go ahead, I'm sorry.
 
 [02:33:26] Caller 27 (Jay):  
-Dead. All right, Charlie buddy, Bill Clinton sitting in that damn White House right now is doing to me. He is restricting my freedoms. He is restricting the freedoms of every American-born person in this country.
+Just like-
+
+[02:33:27] Art Bell:  
+Charlie!
+
+[02:33:27] Caller 27 (Jay):  
+Your buddy Bill Clinton sitting in that damn White House right now is doing to me. He is restricting my freedoms. He is restricting the freedoms of every American-born person in this country.
 
 [02:33:41] Caller 29 (Charlie):  
 Okay, it's Bill. Okay, it's Bill Clinton's fault. Bill Clinton's too liberal. I understand all that. All I want to know, and I really, honestly want to know this: if these guys in Montana are viciously killed, and you know they burn down the building, and it's terrible, and they give the orders to you...
@@ -3428,19 +3488,22 @@ The list includes federal satellite uplinks, telecommunication centers, military
 Media.
 
 [03:17:58] Art Bell:  
-Yeah. Media. ABC, CBS, CNN, NBC. Media.
+Yeah. Media. ABC, CBS,
+
+[03:18:01] Caller 37 (Slick Willie):  
+Yeah.
+
+[03:18:01] Art Bell:  
+CNN, NBC. Media.
 
 [03:18:06] Caller 37 (Slick Willie):  
 Mmm.
 
-[03:18:07] Unknown Speaker 2:  
+[03:18:07] Art Bell:  
 Mmm.
 
-[03:18:07] Art Bell:  
-Yeah,
-
 [03:18:08] Caller 37 (Slick Willie):  
-They're really kind of losing it out there.
+Yeah, they're really kind of losing it out there.
 
 [03:18:11] Art Bell:  
 Mmm. They are.
