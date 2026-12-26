@@ -701,7 +701,7 @@ And it came back on, and then the sky flashed red. I mean, it looked like a nega
 Well, a lot of people should have seen it.
 
 [01:11:06] Caller 4:  
-That's what I thought, and then our electricity went off totally, and then I mean, I went to the phone to call somebody and say, My gosh!" And the phone was dead. And we live like on in a beach area out on an Indian reservation, and there's like maybe 25 houses along the beach there, and the entire beach was dark. So, I mean, all of the electricity went out, and it's next to a pretty big size city called Marysville, and I mean, there wasn't anything in the paper, and nobody said anything about it, and I thought.
+That's what I thought, and then our electricity went off totally, and then I mean, I went to the phone to call somebody and say, "My gosh! Did you..." And the phone was dead. And we live like, um, in a beach area out on an Indian reservation, and there's like maybe 25 houses along the beach there, and the entire beach was dark. So, I mean, all of the electricity went out, and it's next to a pretty big size city called Marysville, and I mean, there wasn't anything in the paper, and nobody said anything about it, and I thought...
 
 [01:11:41] Art Bell:  
 Sounds to me like a quick dimensional door might have opened.
@@ -710,7 +710,13 @@ Sounds to me like a quick dimensional door might have opened.
 What?
 
 [01:11:47] Art Bell:  
-A dimensional door. Dimensional door. That's right. Well. There must have been a gigantic electromagnetic flux that occurred instantaneously, zapping your phone and power,
+A dimensional door.
+
+[01:11:49] Caller 4:  
+Dimensional door.
+
+[01:11:50] Art Bell:  
+That's right. Well. There must have been a gigantic electromagnetic flux that occurred instantaneously, zapping your phone and power,
 
 [01:12:01] Caller 4:  
 And everybody else in the whole area. I mean,
@@ -755,13 +761,19 @@ Oh, so what do you think it really was?
 Are you listening carefully? I mean, can you hear anything rustling outside your house?
 
 [01:12:49] Caller 4:  
-So, isn't there someone in the Seattle area that that takes care or?
+So, isn't there someone in the Seattle area that that takes care, or...
 
 [01:12:55] Art Bell:  
 Yes, there is. His name is Peter Davenport.
 
 [01:12:57] Caller 4:  
-Oh yeah, you talk about him sometimes. The Seattle UFO Reporting Center. And maybe somebody reported something to him about it.
+Oh yeah, you talk about him sometimes.
+
+[01:13:00] Art Bell:  
+Mm-hmm. At the Seattle UFO Reporting Center.
+
+[01:13:04] Caller 4:  
+And maybe somebody reported something to him about it.
 
 [01:13:08] Art Bell:  
 Well, why don't you report it?
@@ -791,7 +803,13 @@ Hey.
 In the meantime, don't let something do a Tyson to you.
 
 [01:13:27] Caller 4:  
-Well, I feel well protected. And you have a great show, by the way.
+Well, I feel well protected.
+
+[01:13:30] Art Bell:  
+Okay.
+
+[01:13:31] Caller 4:  
+And you have a great show, by the way.
 
 [01:13:33] Art Bell:  
 Well, it's different.
@@ -821,7 +839,7 @@ Hi, this is Dee Dee from St. Louis.
 Yes, Dee Dee.
 
 [01:13:51] Caller 5 (Dee Dee):  
-I was listening to your show a few weeks ago, and you were talking about channeling.
+And I was listening to your show a few weeks ago, and you were talking about channeling.
 
 [01:13:56] Art Bell:  
 Channeling, yes.
@@ -848,7 +866,13 @@ That's the problem that I have with it.
 Well, we've got a lot of their books, and I'm waiting right now for some of her channeling cassettes. I just was, I don't know. I would really like to hear exactly what is said during these, and I was just interested in how you felt about her since you had her on.
 
 [01:14:56] Art Bell:  
-Well, I have all kinds of people on. I like Lori Toye actually a lot, but I mean I could be a channeler, I could do it, I could convince you, I could go into a trance, I could become the ancient arturist and the ancient arturist could forecast anything you want, stock market, whatever you want.
+Well, I have all kinds of people on. I like Lori Toye actually a lot.
+
+[01:15:00] Caller 5 (Dee Dee):  
+Well, I talk...
+
+[01:15:01] Art Bell:  
+But I mean I could be a channeler, I could do it, I could convince you, I could go into a trance, I could become the ancient arturist and the ancient arturist could forecast anything you want, stock market, whatever you want.
 
 [01:15:15] Caller 5 (Dee Dee):  
 Yeah, well I just like I said I was just wondering how you felt about her and I just wanted to I really like your show and thanks very much.
@@ -1469,13 +1493,13 @@ It was red. It flashed, and then our electricity flashed off.
 Really.
 
 [01:53:02] Caller 14:  
-And came back on, and then the sky flashed red. I mean, it looked like a negative of the sky. It was. It was so weird, and my whole body just got all like a goosebump, you know.
+And it came back on, and then the sky flashed red. I mean, it looked like a negative of the sky. It was. It was so weird, and my whole body just got all like a goosebump, you know.
 
 [01:53:13] Art Bell:  
 Well, a lot of people should have seen it.
 
 [01:53:16] Caller 14:  
-That's what I thought, and then our electricity went off totally. And then I mean, I went to the phone to call somebody and say, "My gosh!" And the phone was dead. And we live like in a beach area out on an Indian reservation, and there's like maybe 25 houses along the beach there, and the entire beach was dark. So, I mean, all of the electricity went out, and it's next to a pretty big size city called Marysville, and I mean, there wasn't anything in the paper, and nobody said anything about it, and I.
+That's what I thought, and then our electricity went off totally. And then I mean, I went to the phone to call somebody and say, "My gosh! Did you..." And the phone was dead. And we live like in a beach area out on an Indian reservation, and there's like maybe 25 houses along the beach there, and the entire beach was dark. So, I mean, all of the electricity went out, and it's next to a pretty big size city called Marysville, and I mean, there wasn't anything in the paper, and nobody said anything about it, and I thought...
 
 [01:53:51] Art Bell:  
 Sounds to me like a quick dimensional door might have opened.
@@ -1484,7 +1508,13 @@ Sounds to me like a quick dimensional door might have opened.
 What?
 
 [01:53:57] Art Bell:  
-A dimensional door. That's right. Well, there must have been a gigantic electromagnetic flux that occurred instantaneously, zapping your phone and power,
+A dimensional door.
+
+[01:53:59] Caller 14:  
+Dimensional door.
+
+[01:54:00] Art Bell:  
+That's right. Well, there must have been a gigantic electromagnetic flux that occurred instantaneously, zapping your phone and power,
 
 [01:54:11] Caller 14:  
 And everybody else in the whole area. I mean,
@@ -1505,13 +1535,13 @@ Oh, come on.
 What do you think? What do you think comes through dimensional doors, dear? Not baby carriages. Things with long teeth.
 
 [01:54:31] Caller 14:  
-So it was probably, you know, fireworks left over or lightning or something. Is
+So it was probably, you know, fireworks left over or lightning or something. Is that...
 
 [01:54:36] Art Bell:  
 Fireworks? You think fireworks shut off your phone and your power?
 
 [01:54:40] Caller 14:  
-But you're not serious about like things with long teeth. I mean, you?
+But you're not serious about like things with long teeth. I mean, are you?
 
 [01:54:46] Art Bell:  
 What do you think?
@@ -1529,13 +1559,19 @@ Oh. So, what do you think it really was?
 Are you listening carefully? I mean, can you hear anything rustling outside your house?
 
 [01:55:00] Caller 14:  
-So, isn't there someone in the Seattle area that that takes care?
+So, isn't there someone in the Seattle area that that takes care, or...
 
 [01:55:05] Art Bell:  
 Yes, there is. His name is Peter Davenport.
 
 [01:55:08] Caller 14:  
-Oh yeah, you talk about him sometimes. The Seattle UFO Reporting Center. And maybe somebody reported something to him about it.
+Oh yeah, you talk about him sometimes.
+
+[01:55:10] Art Bell:  
+Mm-hmm. At the Seattle UFO Reporting Center.
+
+[01:55:14] Caller 14:  
+And maybe somebody reported something to him about it.
 
 [01:55:18] Art Bell:  
 Well, why don't you report it?
@@ -1565,7 +1601,13 @@ Hey.
 In the meantime, don't let something do a Tyson to you.
 
 [01:55:38] Caller 14:  
-Well, I feel well protected. Okay. And you have a great show, by the way.
+Well, I feel well protected.
+
+[01:55:40] Art Bell:  
+Okay.
+
+[01:55:41] Caller 14:  
+And you have a great show, by the way.
 
 [01:55:43] Art Bell:  
 Well, it's different.
@@ -1592,10 +1634,10 @@ That's good.
 Hi, this is Dee Dee from St. Louis.
 
 [01:56:01] Art Bell:  
-Yes.
+Yes, Dee Dee.
 
 [01:56:02] Caller 15 (Dee Dee):  
-I was listening to your show a few weeks ago, and you were talking about channeling.
+And I was listening to your show a few weeks ago, and you were talking about channeling.
 
 [01:56:06] Art Bell:  
 Channeling, yes.
@@ -1625,10 +1667,10 @@ Well, we've got a lot of their books, and I'm waiting right now for some of her 
 Well, I have all kinds of people on. I like Lori Toye actually a lot.
 
 [01:57:11] Caller 15 (Dee Dee):  
-Why?
+Well, I talk...
 
 [01:57:12] Art Bell:  
-But I mean, I could be a channeler. I could do it. I could convince you. I could go into a trance. I could become the ancient arturist. The ancient arturist could forecast anything you want, stock market, whatever you want.
+But I mean, I could be a channeler. I could do it. I could convince you. I could go into a trance. I could become the ancient arturist. And the ancient arturist could forecast anything you want, stock market, whatever you want.
 
 [01:57:25] Caller 15 (Dee Dee):  
 Yeah. Well, I just like I said, I was just wondering how you felt about her, and I just wanted to. I really like your show, and thanks very much.
