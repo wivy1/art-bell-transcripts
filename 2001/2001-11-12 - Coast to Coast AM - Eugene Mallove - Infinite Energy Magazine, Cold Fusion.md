@@ -2164,7 +2164,7 @@ The movie was based on this real event,
 Right? Now they were looking at the water, trying to see what might he might have done to the water to try to get it to burn.
 
 [03:25:30] Eugene Mallove:  
-We wrote a story about a fellow in India a few years ago who claimed to be able to have a. He took some weed of some kind and he took it with water.
+We wrote a story about a fellow in India a few years ago who claimed to be able to have a- he took some weed of some kind and he took it with water.
 
 [03:25:41] George Noory:  
 A weed?

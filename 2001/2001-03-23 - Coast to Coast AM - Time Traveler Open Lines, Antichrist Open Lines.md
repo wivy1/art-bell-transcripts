@@ -1453,7 +1453,7 @@ Okay, I called to ask you if you have ever heard of a song by the Alan Parsons P
 Well, I know the Allens. It's a song. What is it?
 
 [01:18:53] Caller 11:  
-It's a. It's like is something. The title is something like "Some Other Place, Some Other Time."
+It's a- it's like is something. The title is something like "Some Other Place, Some Other Time."
 
 [01:18:57] Art Bell:  
 Oh, see, you're going to try.

@@ -2287,7 +2287,7 @@ We have seen these things when we have been out on investigations and I've also 
 My,
 
 [02:44:29] Barbara McBeath:  
-But I and I know that a lot of interpretation goes into these. A lot of people feel like they're wicked or evil because of the. I think because a lot of it is associated with them being color black, and but I don't believe that. I feel like they're just a regular manifestation of ghosts are able to manifest themselves in many different ways, and I think that that is just one way that they manifest.
+But I and I know that a lot of interpretation goes into these. A lot of people feel like they're wicked or evil because of the- I think because a lot of it is associated with them being color black, and but I don't believe that. I feel like they're just a regular manifestation of ghosts are able to manifest themselves in many different ways, and I think that that is just one way that they manifest.
 
 [02:45:07] Art Bell:  
 All right, Wildcard line, you're on the air with the GIS Group.

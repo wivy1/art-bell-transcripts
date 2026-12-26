@@ -1688,7 +1688,7 @@ That this is James Oberg again.
 Yes. Well,
 
 [02:06:34] John Brandenburg:  
-He's a very sober guy. I'm, you know, he's a you know big proponent of a human mission to Mars. I no doubt he's very frustrated, but he has a lot of. I consider him a very credible person.
+He's a very sober guy. I'm, you know, he's a you know big proponent of a human mission to Mars. I no doubt he's very frustrated, but he has a lot of- I consider him a very credible person.
 
 [02:06:49] Art Bell:  
 Remember when you all said, "The red light, the red warning light is on."

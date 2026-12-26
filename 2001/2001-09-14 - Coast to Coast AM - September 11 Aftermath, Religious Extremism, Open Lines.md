@@ -2291,7 +2291,7 @@ The rest of the flight
 Makes sense. Sure.
 
 [02:32:26] Caller 38 (Chris):  
-They're seen as a threat to the control of the. I hate to keep referring to them as Islamics, but because I don't want to step on the toes of any group, but I am told that what has happened has happened.
+They're seen as a threat to the control of the- I hate to keep referring to them as Islamics, but because I don't want to step on the toes of any group, but I am told that what has happened has happened.
 
 [02:32:42] Art Bell:  
 Yeah. Okay.

@@ -886,7 +886,7 @@ You know, believe me, our technology when we when what's really interesting abou
 Can you are you constricted from talking about any more detail?
 
 [01:00:56] Albert Taylor:  
-I can talk about SDIs to a certain degree. Of course, I did have to sign something, you know, and I am I have to I will be responsible for the rest of my life, I guess, for what they've allowed me to see and share and work on. But yeah, I can talk about some of the things. I was an engineer on the. I can talk about now because it's been in Popular Mechanics, I think, on boost surveillance and tracking system satellite.
+I can talk about SDIs to a certain degree. Of course, I did have to sign something, you know, and I am I have to I will be responsible for the rest of my life, I guess, for what they've allowed me to see and share and work on. But yeah, I can talk about some of the things. I was an engineer on the- I can talk about now because it's been in Popular Mechanics, I think, on boost surveillance and tracking system satellite.
 
 [01:01:23] Art Bell:  
 What is it again?

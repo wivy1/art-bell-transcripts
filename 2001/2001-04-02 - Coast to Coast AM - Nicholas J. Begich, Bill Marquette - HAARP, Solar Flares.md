@@ -1271,7 +1271,7 @@ You know, I'm sure this one, since it happened in Las Vegas, is probably hitting
 Oh yeah. Well, you know, back in the olden days, we were taught sportsmanship. You don't shoot an animal unless he has a fair chance to get away. Now going into a pet store and killing little animals in a cage that are defenseless like that, it just shows a lack of morality and maybe even more. Maybe it's like the cloning that's going on. You find that the animals are starting to get all these horrible diseases and die and all these things like that. Maybe our genetic code is breaking down some way, and it's like this kid that goes and kills the animals. I mean, they wouldn't do that back in the 1880s. They had more respect for life.
 
 [02:19:43] Art Bell:  
-They didn't do that back in the '50s. I mean, there were isolated cases of things that happened, but look at the. I mean, go to the school shootings. Those didn't happen as late as the '40s and '50s. It never happened. Now it happens all the time. What the hell's changed?
+They didn't do that back in the '50s. I mean, there were isolated cases of things that happened, but look at the- I mean, go to the school shootings. Those didn't happen as late as the '40s and '50s. It never happened. Now it happens all the time. What the hell's changed?
 
 [02:19:57] Caller 9 (Dave):  
 That's right. Maybe our genetic code is breaking down and we're devolving.

@@ -2544,7 +2544,7 @@ See where I'm at? I can't pick up anything local, so I pick you up out of Chicag
 Well, you say you're in Motley, Minnesota.
 
 [02:08:03] Caller 44:  
-Yes, it's a. It's about 20 miles west of Brainerd, where they have the International Speedway.
+Yes, it's a- it's about 20 miles west of Brainerd, where they have the International Speedway.
 
 [02:08:10] Art Bell:  
 Do you have a radio station in Motley?

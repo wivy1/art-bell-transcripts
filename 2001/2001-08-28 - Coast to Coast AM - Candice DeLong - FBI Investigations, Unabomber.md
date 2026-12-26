@@ -2846,7 +2846,7 @@ Yeah, yeah, absolutely fascinating.
 What is your position on the drug war, Candice? If you were the drug czar, you've looked at all this long enough to come to some sort of conclusion. A lot of very conservative people are beginning to say that's it. Enough. We've got to change our drug laws in America. Are you one of those?
 
 [02:45:48] Candice DeLong:  
-No. And I do have a. I do. I have a very strong statement about that in my book. However, my feelings about. I used to be of the feeling. Come on, let's start locking up the users again. Well, there aren't enough prisons. We'd have to build so many more. And I mean, we have to stop the demand for drugs. And I think probably the only way to do that is in increased education and starting it in kindergarten.
+No. And I do have a- I do. I have a very strong statement about that in my book. However, my feelings about. I used to be of the feeling. Come on, let's start locking up the users again. Well, there aren't enough prisons. We'd have to build so many more. And I mean, we have to stop the demand for drugs. And I think probably the only way to do that is in increased education and starting it in kindergarten.
 
 [02:46:12] Art Bell:  
 About 60% of the incarcerated now, I understand, which top a million easily, going toward two million, I think.

@@ -2237,7 +2237,7 @@ Oh, I so much of their music. Yes.
 Oh, I just absolutely love it, and also, I hope that there is a special place in hell for the people that abandon or mistreat their animals.
 
 [03:12:07] Art Bell:  
-Why, I'm with you there. I sure am with you there. Thank you very much. And I'm sure there is. You know, a lot of people, a lot of. I rarely talk about religion, in the sense we did tonight. I just rarely do. But every now and then I do, and tonight was one of those nights. Because I generally, pretty irreverent and cherry pick, and I'm kind of like this lady. I know that a lot of religious people think that animals are put here for us to use, or to do with what we will, and to them, the fate of an animal, the torture of an animal, the whatever-it just is not a significant thing biblically. Well, I'm kind of with this lady, and I think. No, I know that there is a special place, if there is a hell, for the people who do that kind of thing, for who just irresponsibly cast these little lives off, as if they were nothing. Well, they're not nothing, and I think that there's every possibility that they are inculcated with a soul, as are we, and have an intelligent intelligence, a personality, perhaps not quite the same sort of intelligence we have, but a personality, emotions, things that make up a lot of what's human. First-time caller line, you're on the air. Hello.
+Why, I'm with you there. I sure am with you there. Thank you very much. And I'm sure there is. You know, a lot of people, a lot of- I rarely talk about religion, in the sense we did tonight. I just rarely do. But every now and then I do, and tonight was one of those nights. Because I generally, pretty irreverent and cherry pick, and I'm kind of like this lady. I know that a lot of religious people think that animals are put here for us to use, or to do with what we will, and to them, the fate of an animal, the torture of an animal, the whatever-it just is not a significant thing biblically. Well, I'm kind of with this lady, and I think. No, I know that there is a special place, if there is a hell, for the people who do that kind of thing, for who just irresponsibly cast these little lives off, as if they were nothing. Well, they're not nothing, and I think that there's every possibility that they are inculcated with a soul, as are we, and have an intelligent intelligence, a personality, perhaps not quite the same sort of intelligence we have, but a personality, emotions, things that make up a lot of what's human. First-time caller line, you're on the air. Hello.
 
 [03:13:46] Caller 20:  
 Yes.
@@ -2390,7 +2390,7 @@ Art, first I want to say I totally agree with you about the animals. I've learne
 Sure.
 
 [03:18:03] Caller 21:  
-I have a. I have an older golden retriever.
+I have a- I have an older golden retriever.
 
 [03:18:06] Art Bell:  
 Right.

@@ -2197,7 +2197,7 @@ And the troop I was with was attached to a church, and it'll become apparent lat
 Oh, that's up there. Yes.
 
 [02:21:25] Caller 38:  
-Yeah, and I wasn't particularly in shape, kid. So I took a few breaks along the way, and when we got to the very top, there was this huge boulder that they had cut a pathway through to finish the path. We, I knew I was near the top, and the instant I saw that boulder, now I couldn't see what was on the other side of it? Because it was too big and brush and trees and stuff on the other side. But I saw in my mind's eye instantly in a flash what was on the other side. There was a. I knew there was going to be a big green grassy area. There's a big, lone, tall tree at the end of the field, and someone was sitting at the base of the tree waving at me and hollering my name. I couldn't tell who it was in this flash, but it just freaked me out so much. I paused. It just took an instant for all that to come in my mind, and then I just went ahead. And 60 seconds later, I went and sure enough, the scene was exactly as I saw it. It was my Sunday school teacher that was sitting at the tree, giving me a hard time that he had beat me up. You know, so you let an old man beat you up, you know, just razzing me. Well, but I couldn't tell it was him. But what was that? I mean, it wasn't a life saving thing. It wasn't like, hey, there's a fire burning out of the house or
+Yeah, and I wasn't particularly in shape, kid. So I took a few breaks along the way, and when we got to the very top, there was this huge boulder that they had cut a pathway through to finish the path. We, I knew I was near the top, and the instant I saw that boulder, now I couldn't see what was on the other side of it? Because it was too big and brush and trees and stuff on the other side. But I saw in my mind's eye instantly in a flash what was on the other side. There was a- I knew there was going to be a big green grassy area. There's a big, lone, tall tree at the end of the field, and someone was sitting at the base of the tree waving at me and hollering my name. I couldn't tell who it was in this flash, but it just freaked me out so much. I paused. It just took an instant for all that to come in my mind, and then I just went ahead. And 60 seconds later, I went and sure enough, the scene was exactly as I saw it. It was my Sunday school teacher that was sitting at the tree, giving me a hard time that he had beat me up. You know, so you let an old man beat you up, you know, just razzing me. Well, but I couldn't tell it was him. But what was that? I mean, it wasn't a life saving thing. It wasn't like, hey, there's a fire burning out of the house or
 
 [02:22:42] Art Bell:  
 No. It was precognition.
@@ -2626,7 +2626,7 @@ I've got a dead cat story for you.
 Oh.
 
 [02:44:40] Caller 44:  
-I have a. I bought my, or actually, I adopted a kitten for my wife and my son back when my son was first learning to crawl.
+I have a- I bought my, or actually, I adopted a kitten for my wife and my son back when my son was first learning to crawl.
 
 [02:44:49] Art Bell:  
 Right.

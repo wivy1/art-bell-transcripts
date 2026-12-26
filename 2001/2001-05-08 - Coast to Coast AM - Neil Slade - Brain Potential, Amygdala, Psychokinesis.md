@@ -1151,7 +1151,7 @@ And focus on moving the will from the belly. So again, here's reference to this 
 That's what he said. All right.
 
 [01:41:36] Neil Slade:  
-Right. Yep. Another reference to this belly comes from now. Now I've just a mental block on my. Let's see, where did I? Now I can't think of this.
+Right. Yep. Another reference to this belly comes from now. Now I've just a mental block on my- Let's see, where did I? Now I can't think of this.
 
 [01:41:55] Art Bell:  
 You're stuck.
@@ -2153,7 +2153,7 @@ No.
 What? What is that, hon?
 
 [02:57:43] Caller 11 (Yvonne):  
-Well, I'm not too good at describing it, but my understanding is that it has something to do with sort of an internal kind of a. Oh, you know what? I'm going to let it go at that. Someone out there who knows what I'm talking about, please call in and explain it better than I possibly could. Thanks, Art.
+Well, I'm not too good at describing it, but my understanding is that it has something to do with sort of an internal kind of a- Oh, you know what? I'm going to let it go at that. Someone out there who knows what I'm talking about, please call in and explain it better than I possibly could. Thanks, Art.
 
 [02:58:04] Art Bell:  
 Yeah, you're very welcome.

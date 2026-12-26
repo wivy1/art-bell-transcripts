@@ -567,7 +567,7 @@ Oh, I remember that. Yeah. Yeah. Okay. So, in other words, the bulb was inside t
 Well, actually, the bulb was on the outside of the banana. No, it would have been really cool if it was inside and the banana was somewhat opaque, and that that would have introduced manufacturing details. I had to build this in my bedroom.
 
 [00:52:30] Art Bell:  
-I see. All right. Somebody writes already on my. You know, I get these computer messages while I'm doing the show, and in in build up on our website, let's see. It's Eric from Bartlesville, Oklahoma, says the comment in tonight's guest info is somewhat misleading. It says, quote, "Real life basis for the story portrayed in Contact." Sounds a bit exaggerated. You must admit, but it isn't. It is not really, is it? I mean yourself and Jill Tarter. I believe Jill Tarter was the model for Jodie Foster's a character in Contact, wasn't she?
+I see. All right. Somebody writes already on my- you know, I get these computer messages while I'm doing the show, and in in build up on our website, let's see. It's Eric from Bartlesville, Oklahoma, says the comment in tonight's guest info is somewhat misleading. It says, quote, "Real life basis for the story portrayed in Contact." Sounds a bit exaggerated. You must admit, but it isn't. It is not really, is it? I mean yourself and Jill Tarter. I believe Jill Tarter was the model for Jodie Foster's a character in Contact, wasn't she?
 
 [00:53:12] Seth Shostak:  
 She was. Insofar as anyone was the character, Jill was definitely it. Now, mind you, of course, Carl Sagan was well aware of the various SETI projects when he wrote that novel in, I believe, 1983 is when it came out, and

@@ -2080,7 +2080,7 @@ Yeah, I've always, I've missed that show. Could you tell me what does that mean 
 Well, what are you experiencing?
 
 [02:19:48] Caller 32 (Stephen):  
-Well, I see the same numbers like 12:12 come up, and 7:13, and 4:20. These times always come up at the. I mean, I never fail to look at the clock when it's at that particular time, and it always surprises me when I see that. And I'm, I was just curious, what does that mean?
+Well, I see the same numbers like 12:12 come up, and 7:13, and 4:20. These times always come up at the- I mean, I never fail to look at the clock when it's at that particular time, and it always surprises me when I see that. And I'm, I was just curious, what does that mean?
 
 [02:20:10] Art Bell:  
 What were those numbers again?

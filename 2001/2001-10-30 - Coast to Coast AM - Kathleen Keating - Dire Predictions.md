@@ -902,7 +902,7 @@ I suppose in this day and age that you know something did change. 9/11, it perma
 You do, and I don't know. Do you have trouble when you go to sleep now, wondering what the world's going to be like when you wake up?
 
 [00:56:47] Art Bell:  
-I have a. I have had a lot of trouble sleeping since 9/11. Period.
+I have a- I have had a lot of trouble sleeping since 9/11. Period.
 
 [00:56:51] Kathleen Keating:  
 Yeah.

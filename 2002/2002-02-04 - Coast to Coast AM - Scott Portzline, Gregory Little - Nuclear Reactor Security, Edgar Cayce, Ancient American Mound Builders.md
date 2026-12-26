@@ -1012,7 +1012,7 @@ They are energy forms designed to mislead you, to make you choose in certain dir
 And do they have a boss?
 
 [01:09:37] Gregory Little:  
-A boss? Maybe at one end of the. I think they're being pulled by one end of the electromagnetic energy spectrum.
+A boss? Maybe at one end of the- I think they're being pulled by one end of the electromagnetic energy spectrum.
 
 [01:09:44] Art Bell:  
 All right. Hold on, doctor. So, so close. And it's that little inch of difference between the good doctor here in fundamentalist. Really interesting. Being pulled to the other boss. Well, no. But being pulled by one side. Well, who's directing that side anyway? Not a big difference here. Not a really big difference. I'm Art Bell from the High Desert. This is Coast to Coast AM.

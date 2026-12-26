@@ -1150,7 +1150,7 @@ The only this. The only thing.
 Yes.
 
 [00:55:28] Caller 11 (Dave):  
-Exactly. At that same moment that we realize the shack isn't there, there's a graveyard of cars. And when I say a graveyard of cars, it's almost-it was like a. Well, let me just tell you that the cars that were there had-I don't know-we didn't count them, but there was 30 to 50 Corvairs.
+Exactly. At that same moment that we realize the shack isn't there, there's a graveyard of cars. And when I say a graveyard of cars, it's almost-it was like a- well, let me just tell you that the cars that were there had-I don't know-we didn't count them, but there was 30 to 50 Corvairs.
 
 [00:55:50] Art Bell:  
 Corvairs?

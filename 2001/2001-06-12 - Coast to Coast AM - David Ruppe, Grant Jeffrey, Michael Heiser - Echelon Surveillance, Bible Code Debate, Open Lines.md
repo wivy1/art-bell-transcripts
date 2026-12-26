@@ -116,7 +116,7 @@ That's to target me.
 But that's like getting a search warrant. It's like getting a search warrant, right?
 
 [00:19:45] David Ruppe:  
-Right, right, exactly. But to keep the document, they don't have to go through all that. They just have to determine that it's necessary to understand and or assess the intelligence, basically. And it has to that, and it also has to have some sort of a. It has to involve some sort of foreign intelligence. You know, it has to be about spying or some illegal activity, or something.
+Right, right, exactly. But to keep the document, they don't have to go through all that. They just have to determine that it's necessary to understand and or assess the intelligence, basically. And it has to that, and it also has to have some sort of a- it has to involve some sort of foreign intelligence. You know, it has to be about spying or some illegal activity, or something.
 
 [00:20:15] Art Bell:  
 Okay, but it's illegal activity. All right, but it's important for me to understand that this would all have to be determined after the fact, after the intercept.

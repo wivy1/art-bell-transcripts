@@ -1607,7 +1607,7 @@ And so certainly, extraterrestrials and shadow people and other beings would see
 I was going to ask you about them.
 
 [02:22:26] Morgan Spence:  
-Well, I see a lot of. Typically, it's difficult to study shadow people, in my experience, without also studying extraterrestrials because they seem to come hand in hand. And I believe that's probably because these beings, some of them are extraterrestrials, and they may be very advanced and coming from the future. And they may be capable of manipulating energy fields to where they are invisible, unless they decide to show themselves, or unless something goes wrong. Which you know, even in our space program, we experience mistakes, don't we? We know all about those.
+Well, I see a lot of- typically, it's difficult to study shadow people, in my experience, without also studying extraterrestrials because they seem to come hand in hand. And I believe that's probably because these beings, some of them are extraterrestrials, and they may be very advanced and coming from the future. And they may be capable of manipulating energy fields to where they are invisible, unless they decide to show themselves, or unless something goes wrong. Which you know, even in our space program, we experience mistakes, don't we? We know all about those.
 
 [02:23:05] Art Bell:  
 Oh, you bet.

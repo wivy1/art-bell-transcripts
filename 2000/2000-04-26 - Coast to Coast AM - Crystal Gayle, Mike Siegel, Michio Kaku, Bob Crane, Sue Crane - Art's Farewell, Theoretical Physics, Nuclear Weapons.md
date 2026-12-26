@@ -654,7 +654,7 @@ Wow!
 Now that's a very ingenious idea. There's no time machine. There's no blinking dials. You don't have to go into a box and spin a dial and go back in the future. Here is just your voice. It's just radio that goes through a hole in space opened up by the northern lights and allowing you to have a tunnel through time and talk to your parents before you were born.
 
 [01:17:03] Art Bell:  
-But you know, doctor, I went up on the. I have a friend who always looks at new patents, and on the new on the patent page, there is a very serious presentation of a faster-than-light antenna. It's been it received its patent. It's got a patent now. I don't know whether such a thing is really possible or not.
+But you know, doctor, I went up on the- I have a friend who always looks at new patents, and on the new on the patent page, there is a very serious presentation of a faster-than-light antenna. It's been it received its patent. It's got a patent now. I don't know whether such a thing is really possible or not.
 
 You mentioned the northern lights. Surely there is a tremendous amount of energy compression going on in our magnetosphere as we get slammed by the sun at a solar maximum. But could a romantic imagine that a radio signal, maybe a ham signal like the ones I send all the time, could suddenly traverse, if not the present linear time frame, then find a hole and make it into another dimension?
 

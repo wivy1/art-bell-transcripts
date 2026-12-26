@@ -1380,7 +1380,7 @@ Well, we would hope, but since it's basically fishermen talking about it rather 
 Well, I also don't question the possibility that all of this is in some manner connected. I mean, these are some pretty wild things going on.
 
 [02:16:54] Caller 18 (Cat):  
-Also, don't forget that's also in the perimeter zone of the. I believe it's referred to as the K-T event that took out the dinosaurs.
+Also, don't forget that's also in the perimeter zone of the- I believe it's referred to as the K-T event that took out the dinosaurs.
 
 [02:17:03] Art Bell:  
 Right, right, but that would have been a totally external event. It would not have been a would not have been an event, a cyclical event that occurs on Earth. It would have been Here comes a big rock and kaboom and goodbye dinosaurs. East of the Rockies, you're on the air. Hello. Hello. Going once, going twice, gone. West of the Rockies, you are on the air. Good morning.

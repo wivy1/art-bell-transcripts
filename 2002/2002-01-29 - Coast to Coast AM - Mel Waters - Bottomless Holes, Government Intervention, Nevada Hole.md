@@ -2429,7 +2429,7 @@ The cubes catch fire, and I guess maybe catching fire might be the wrong word. T
 Was it? Was there a flame?
 
 [01:52:49] Mel Waters:  
-It was not so much a flame as a kind of a. Oh, have you ever used the gas stove?
+It was not so much a flame as a kind of a- Oh, have you ever used the gas stove?
 
 [01:52:58] Art Bell:  
 Sure.

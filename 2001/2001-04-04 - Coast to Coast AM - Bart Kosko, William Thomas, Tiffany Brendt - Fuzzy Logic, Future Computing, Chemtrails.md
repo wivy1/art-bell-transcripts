@@ -2063,7 +2063,7 @@ Professor Bart Kosko is here, and we're talking about his book Heaven in a Chip,
 Good to be back.
 
 [02:08:33] Art Bell:  
-There are a lot of people that want to talk to you and ask questions, but I have one first, and this one no doubt comes from a. See, we're all products of what we read, our environment, our television, everything you were saying earlier, and I remember a movie in which somebody decided to view a person's death. Now, wouldn't that be high on the list of things if you had the ability to actually experience and view, but experience precisely what that person experienced, then the moment of death would be of high interest to a lot of people.
+There are a lot of people that want to talk to you and ask questions, but I have one first, and this one no doubt comes from a- see, we're all products of what we read, our environment, our television, everything you were saying earlier, and I remember a movie in which somebody decided to view a person's death. Now, wouldn't that be high on the list of things if you had the ability to actually experience and view, but experience precisely what that person experienced, then the moment of death would be of high interest to a lot of people.
 
 [02:09:12] Bart Kosko:  
 Yes, it would. I think it would create a new kind of extreme sport.

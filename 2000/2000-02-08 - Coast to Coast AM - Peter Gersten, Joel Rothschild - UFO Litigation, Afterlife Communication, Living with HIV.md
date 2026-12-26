@@ -1702,7 +1702,7 @@ I was wondering if it'll be a normal pattern when someone passes away that you k
 It happen to you?
 
 [02:17:05] Caller 8 (Dan):  
-Ah, that's kind of hard for me to say though because I have a. I know there's one woman who passed away from having cancer, and the only regret that I have is I never really got to know her, and so I can't really really answer answer that, but I was just wondering, you know, for any close friends or family, if any good things would happen afterwards.
+Ah, that's kind of hard for me to say though because I have a- I know there's one woman who passed away from having cancer, and the only regret that I have is I never really got to know her, and so I can't really really answer answer that, but I was just wondering, you know, for any close friends or family, if any good things would happen afterwards.
 
 [02:17:32] Joel Rothschild:  
 The only time I ever heard of anything like that was tonight on your show, Art. The guy that called and said that was the first time I've ever heard of anything like that. Well,

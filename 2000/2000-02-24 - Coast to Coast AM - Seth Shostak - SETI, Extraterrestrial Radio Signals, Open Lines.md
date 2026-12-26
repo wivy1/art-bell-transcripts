@@ -527,7 +527,7 @@ All right. I'm going to tell you what I see. I see you. I believe. Do you have a
 I definitely have a green shirt and jeans.
 
 [00:43:28] Art Bell:  
-Okay. That's you. I see you're. I see you from behind, and then I see a lady next to you, in one frame. In the other frame, I see a kind of a. Well, I wouldn't call it a frontal view. I'd call it a kind of a side view, of you, and you look great. And then I see the lady next to you in a. Oh, what would that be? Kind of a blue coat. It looks like.
+Okay. That's you. I see you're. I see you from behind, and then I see a lady next to you, in one frame. In the other frame, I see a kind of a- well, I wouldn't call it a frontal view. I'd call it a kind of a side view, of you, and you look great. And then I see the lady next to you in a. Oh, what would that be? Kind of a blue coat. It looks like.
 
 [00:43:53] Seth Shostak:  
 Exactly right.

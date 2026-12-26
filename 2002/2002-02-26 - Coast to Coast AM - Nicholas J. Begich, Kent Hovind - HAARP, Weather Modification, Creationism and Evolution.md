@@ -1868,7 +1868,7 @@ It's for Doctor Hovind. I wanted the phone number and the website. Unless you're
 Happy to give that, and we'll do it right after your call.
 
 [01:57:19] Caller 11:  
-Okay, good. I fall more on the. I don't really see this as a two sided thing. However, for the purposes of the show, I guess I'd have to side more on the side of science or what's normally called science in the West.
+Okay, good. I fall more on the- I don't really see this as a two sided thing. However, for the purposes of the show, I guess I'd have to side more on the side of science or what's normally called science in the West.
 
 [01:57:36] Art Bell:  
 So evolution.

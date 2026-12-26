@@ -2015,7 +2015,7 @@ Optimistic about the world's chances.
 Absolutely.
 
 [02:18:24] Bonnie Ramthun:  
-Instead, you know, I really felt like I was putting on the. I was going into the phone booth and putting on my Superman.
+Instead, you know, I really felt like I was putting on the- I was going into the phone booth and putting on my Superman.
 
 [02:18:29] Art Bell:  
 I mean, by percentage, Bonnie, how many of these war games that you played out, these real serious ones, ended up in peace and love and roses?

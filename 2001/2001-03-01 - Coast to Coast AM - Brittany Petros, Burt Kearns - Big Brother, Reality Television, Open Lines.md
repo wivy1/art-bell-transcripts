@@ -3093,7 +3093,7 @@ Ah, who were they? Do you know? Do you remember who I'm talking about?
 No, not at all. I'm sure we've had discussions about that, but I'm not sure who you're talking about.
 
 [02:59:45] Caller 20 (Mitch):  
-I thought there was a. I don't know if there were a couple or just a man and a woman that were on there talking about it.
+I thought there was a- I don't know if there were a couple or just a man and a woman that were on there talking about it.
 
 [02:59:50] Art Bell:  
 Well, I'll tell you what I want to talk about. I'm doing that here. I have at my home, I have wind generators that produce electricity, and I have a lot of solar panels that produce electricity, and I'm running my entire house on all of that right now, full time.

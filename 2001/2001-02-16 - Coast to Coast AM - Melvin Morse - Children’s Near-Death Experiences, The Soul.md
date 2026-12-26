@@ -1748,7 +1748,7 @@ Hello, Dr. Morse.
 Hi.
 
 [02:01:06] Caller 3 (Shane):  
-I have a. I need to get his doctor's opinion on something that happened to me when I was about 20 years old. Incidentally, this is unrelated, Mr. Bell. I am an operator for WQBE AM 950, and I've been with you since the beginning.
+I have a- I need to get his doctor's opinion on something that happened to me when I was about 20 years old. Incidentally, this is unrelated, Mr. Bell. I am an operator for WQBE AM 950, and I've been with you since the beginning.
 
 [02:01:24] Art Bell:  
 Oh, that's a long time. Oh, I see. All right. Well, that's a short time actually, but I'm glad you've been there.

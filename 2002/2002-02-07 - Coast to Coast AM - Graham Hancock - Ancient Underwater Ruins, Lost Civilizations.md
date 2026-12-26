@@ -1005,7 +1005,7 @@ It's just rather charming and slow-moving. It's the sort of worst of British bur
 Oh my goodness!
 
 [01:46:13] Graham Hancock:  
-Now, what's intriguing about this structure in Southeast India is the depth of submergence on that coast. We have to remember that there's a. I mentioned this earlier, but there is an increasingly highly developed science which takes into account all the variables that you need to take into account to figure out what the sea level was on any particular location anywhere in the world at any particular time, and when that program is run on this site, we find that the underwater structure that I've dived on there was submerged eleven and a half thousand years ago.
+Now, what's intriguing about this structure in Southeast India is the depth of submergence on that coast. We have to remember that there's a- I mentioned this earlier, but there is an increasingly highly developed science which takes into account all the variables that you need to take into account to figure out what the sea level was on any particular location anywhere in the world at any particular time, and when that program is run on this site, we find that the underwater structure that I've dived on there was submerged eleven and a half thousand years ago.
 
 [01:46:52] Art Bell:  
 11,500 years.

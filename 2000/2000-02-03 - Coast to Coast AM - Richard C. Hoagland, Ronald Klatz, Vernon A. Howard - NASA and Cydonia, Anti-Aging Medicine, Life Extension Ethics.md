@@ -1675,7 +1675,7 @@ Vernon.
 Yes?
 
 [02:16:52] Ronald Klatz:  
-Yeah. I think it's a. I think this is a good point to maybe address the importance of the institutions, the educational institutions picking up the ball and starting to address some of these issues. Because you're absolutely right, the technology is already upon us.
+Yeah. I think it's a- I think this is a good point to maybe address the importance of the institutions, the educational institutions picking up the ball and starting to address some of these issues. Because you're absolutely right, the technology is already upon us.
 
 [02:17:14] Vernon A. Howard:  
 Exactly.

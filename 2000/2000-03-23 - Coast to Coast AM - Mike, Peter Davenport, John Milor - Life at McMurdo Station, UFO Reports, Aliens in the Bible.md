@@ -2492,7 +2492,7 @@ And my name is Art also.
 All right, Art.
 
 [02:54:00] Caller 11 (Art):  
-I'm originally from Maine, and I belong to the. I go to the MUFON conferences when we have them, and I try to go to several, you know, in on the East Coast.
+I'm originally from Maine, and I belong to the- I go to the MUFON conferences when we have them, and I try to go to several, you know, in on the East Coast.
 
 [02:54:09] Art Bell:  
 Right.

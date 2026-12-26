@@ -80,7 +80,7 @@ You had asked like my name, like on the air, to call about something. I don't kn
 What did? Well, unless you were in the news or there was a news story about you.
 
 [00:22:38] Caller 3 (Lindsay):  
-No, it was like a. I think I thought maybe it was something like I had emailed you or whatnot, but.
+No, it was like a- I think I thought maybe it was something like I had emailed you or whatnot, but.
 
 [00:22:44] Art Bell:  
 I don't know. I read some emails on the air. Maybe it was that.
@@ -1238,7 +1238,7 @@ That's some serious dough.
 I know, but we're really living comfortable lives.
 
 [01:24:13] Mark McLaughlin:  
-Oh, you bet we are. We're at the. I kind of think we're at the apex, you know, at the pinnacle.
+Oh, you bet we are. We're at the- I kind of think we're at the apex, you know, at the pinnacle.
 
 [01:24:18] Art Bell:  
 Uh-huh.

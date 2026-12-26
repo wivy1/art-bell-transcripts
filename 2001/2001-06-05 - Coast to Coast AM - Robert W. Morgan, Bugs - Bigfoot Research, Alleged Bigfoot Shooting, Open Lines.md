@@ -1489,7 +1489,7 @@ Number three is in an oval.
 Yeah.
 
 [01:37:29] Art Bell:  
-And it's a. You say it's almost a dead ringer for you?
+And it's a- You say it's almost a dead ringer for you?
 
 [01:37:31] Bugs:  
 Yeah, almost identical.

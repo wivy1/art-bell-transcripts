@@ -2654,7 +2654,7 @@ Yes, but there's so many people that flock to those kind of places in hopes of h
 Yes, I know. All right, the final one that we've got here. What do we have?
 
 [02:30:07] Barbara McBeath:  
-This was recorded in a cemetery, of course. And it sounds like a child. And I was putting on my. We had just arrived at the location, and I was putting on my microphone, attaching it to my shirt, and starting the tape. And there's a child that says, "Can you talk with it?" And I am assuming that it was referring to the tape recorder.
+This was recorded in a cemetery, of course. And it sounds like a child. And I was putting on my- we had just arrived at the location, and I was putting on my microphone, attaching it to my shirt, and starting the tape. And there's a child that says, "Can you talk with it?" And I am assuming that it was referring to the tape recorder.
 
 [02:30:35] Art Bell:  
 You don't like children's voices either, do you?

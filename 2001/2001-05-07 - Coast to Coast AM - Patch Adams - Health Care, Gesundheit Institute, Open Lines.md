@@ -1262,7 +1262,7 @@ My name is John. I wanted to know if you're ever going to have Mr. Callahan, the
 Sounds like an interesting idea. You know, I don't know the story. I guess until I see the movie or read the book or whatever it is. But if it's interesting, I'll have him on.
 
 [01:41:59] Caller 4 (John):  
-Yeah, he's great. Hey, can I sing the chupas? I wrote a song about the chupacabra. It's a. Can I sing a verse to you?
+Yeah, he's great. Hey, can I sing the chupas? I wrote a song about the chupacabra. It's a- Can I sing a verse to you?
 
 [01:42:05] Art Bell:  
 No, we never allow people to sing here.

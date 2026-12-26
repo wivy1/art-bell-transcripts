@@ -3101,7 +3101,7 @@ I mean, NASA, you know, it is observing all this.
 Says Handsome Lake said, "They said the maple tree, leader of all trees, will begin dying from the top down." Yep. And nobody knows how to deal with it. So, what you're saying is true. In other words, NASA has run into an obvious brick wall with regard to climate change, which no longer can be explained by saying La Nina, El Nino, or any of those things, it's changed way beyond that already, and they damn well know it, and they can see it and document it, and they can't explain it
 
 [02:53:23] Caller 14 (Dave):  
-Because there is no way they would go to the. I mean, publicly,
+Because there is no way they would go to the- I mean, publicly,
 
 [02:53:27] Art Bell:  
 I agree.
