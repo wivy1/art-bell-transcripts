@@ -573,7 +573,7 @@ So another dimension is certainly one possibility for a source of these voices, 
 Yes, that's true. But it's obvious on most of these voices that they're interacting with us and they're aware of us.
 
 [00:55:16] Brendan Cook:  
-And you know, and that could be, you know, you mentioned the dimension, and that could be because, you know, maybe there's a very thin line between our dimension and theirs. If that was the case, however, why would we be getting these voices in certain places that are, as you said before, associated with death? Whether it's.
+And you know, and that could be, you know, you mentioned the dimension, and that could be because, you know, maybe there's a very thin line between our dimension and theirs. If that was the case, however, why would we be getting these voices in certain places that are, as you said before, associated with death? Whether it's-
 
 [00:55:36] Art Bell:  
 Well, wait a minute now. That's my line. Your line is to say something usually like, "Well, you know, we yes, we go to cemeteries, but you can get EVPs anywhere, and you don't have to be in a cemetery." And yet, I've noted over the years, you keep going back to cemetery like lemming.

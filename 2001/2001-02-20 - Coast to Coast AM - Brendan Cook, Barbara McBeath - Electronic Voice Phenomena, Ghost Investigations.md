@@ -359,7 +359,7 @@ I also think that it's a quality, an ability that they learn.
 All right, this will be interesting because one thing I want to learn from all of this is whether the audience has heard any of these sounds. We get so many ghost stories, and I wonder if anything that we play tonight is going to resonate with any of the audience who will say, "Oh my God, I've heard that before," or something, you know, something like it.
 
 [00:27:53] Barbara McBeath:  
-This is... most of these voices that we record, we don't hear them at the time we record them. When we're out on an investigation, I always ask them, the ghosts, to interact with us and join in our conversation. And there are times when we go out on an investigation and we get no voices. But when we do, that's one of the most exciting things to me is when we.
+This is... most of these voices that we record, we don't hear them at the time we record them. When we're out on an investigation, I always ask them, the ghosts, to interact with us and join in our conversation. And there are times when we go out on an investigation and we get no voices. But when we do, that's one of the most exciting things to me is when we-
 
 [00:28:25] Art Bell:  
 What percentage of the time do you get an answer? Just a rough guess.

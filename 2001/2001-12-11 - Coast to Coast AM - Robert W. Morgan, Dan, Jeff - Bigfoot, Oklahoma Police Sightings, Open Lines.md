@@ -893,7 +893,7 @@ Ah, yes. Well, in a capsule form, it'll probably have some people screaming bloo
 And along came humans.
 
 [01:24:11] Robert W. Morgan:  
-Yeah, and along came humans, and they.
+Yeah, and along came humans, and they-
 
 [01:24:14] Art Bell:  
 But we're not so well adapted. I mean, we don't have the hair and the protection for being outside. Mostly, we need to live inside, unless we're in a sort of a semi-tropical environment. Other than that, we need protection. We've got this skin, hardly any hair at all, and you know we can suffer and die very quickly in the elements if we don't know what we're doing. We're not adapted very well at all for the elements.

@@ -1799,7 +1799,7 @@ I don't. Big day. I don't even ask questions about what's going on.
 Do you ask? Do you ask about? I understand. Do you ask about Daggett ever?
 
 [01:37:51] Caller 19 (Ron):  
-Well, now it's funny. I asked her tonight and.
+Well, now it's funny. I asked her tonight and-
 
 [01:37:54] Art Bell:  
 Well, listen. We're not going to have time. I'm at a break point. That's a hell of a story though, sir, and I appreciate it. Daggett in the chair.

@@ -1653,7 +1653,7 @@ And I kind of got that kind of feeling that after this one because of well, you 
 Well, now don't tell us the whole plot.
 
 [01:40:31] Caller 22 (Wayne):  
-I want to tell you the whole plot. Well, anyhow, I just didn't think it was right the way he.
+I want to tell you the whole plot. Well, anyhow, I just didn't think it was right the way he-
 
 [01:40:39] Art Bell:  
 All right, all right, all right. Let's hold it there. Did people die harder in the movie?

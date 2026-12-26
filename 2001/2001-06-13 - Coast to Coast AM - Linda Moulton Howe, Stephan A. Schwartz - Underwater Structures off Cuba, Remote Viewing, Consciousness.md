@@ -1132,7 +1132,7 @@ Talk about publicity. I'm calling about the Sunken City.
 Ah, yes.
 
 [02:08:44] Caller 1 (Stephan):  
-First of all, have you seen any indication of whether the region in question is considered international waters or if.
+First of all, have you seen any indication of whether the region in question is considered international waters or if-
 
 [02:08:54] Art Bell:  
 Oh no, we got news on that today. This is the first time tonight. In tonight's interview, it was confirmed for us that it was Cuban territorial waters, and you don't happen to know offhand what Cuba claims, do you?

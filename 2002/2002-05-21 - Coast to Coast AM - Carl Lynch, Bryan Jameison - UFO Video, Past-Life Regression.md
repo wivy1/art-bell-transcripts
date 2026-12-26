@@ -248,7 +248,7 @@ How are you tonight?
 I'm okay. How are you?
 
 [00:31:45] Caller 1:  
-Well, I'm pretty good. I agree with what you said about the war, we.
+Well, I'm pretty good. I agree with what you said about the war, we-
 
 [00:31:49] Art Bell:  
 Oh, hold on, hold on, just one sec. I finally see what's happened here. So that's done. All right, there we've got you. So, with regard to the war.

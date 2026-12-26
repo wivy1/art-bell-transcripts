@@ -314,7 +314,7 @@ Project Grand Slam.
 Grand Slam. And what was Grand Slam?
 
 [00:28:03] Caller 5 (Greg):  
-It was a multi-faceted program to bring down the Iron Curtain, to liberate the overrun countries, and.
+It was a multi-faceted program to bring down the Iron Curtain, to liberate the overrun countries, and-
 
 [00:28:12] Art Bell:  
 Well, I hate to break this to you, but the Iron Curtain has already come down.

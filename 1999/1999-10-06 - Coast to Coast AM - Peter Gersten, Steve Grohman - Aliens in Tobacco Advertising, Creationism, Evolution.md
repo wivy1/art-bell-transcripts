@@ -2927,7 +2927,7 @@ Well, well, yes, it's true. But I've heard stories about people being turned awa
 Well, I know, but there's a lot of propaganda, sir, that makes its way up north.
 
 [02:34:42] Caller 15 (Bruce):  
-Well, but you know, this is not propaganda necessarily, whatever. I mean, I've seen this kind of stuff. I've seen this on like Oprah, a couple of Oprah shows where she.
+Well, but you know, this is not propaganda necessarily, whatever. I mean, I've seen this kind of stuff. I've seen this on like Oprah, a couple of Oprah shows where she-
 
 [02:34:51] Art Bell:  
 Well, now let me ask you a question, sir. So you get Oprah up there, huh?

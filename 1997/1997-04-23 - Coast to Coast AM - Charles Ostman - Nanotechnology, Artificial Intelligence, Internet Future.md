@@ -83,7 +83,7 @@ Because I visualize a realm in where experiential conveyance becomes the methodo
 Right. Right.
 
 [00:11:01] Charles Ostman:  
-And it's still very primitive, very crude. A bunch of my friends who are part of the technical community are probably very forefront in creating these things, but I see it as a blink in the eye, just a little niche because.
+And it's still very primitive, very crude. A bunch of my friends who are part of the technical community are probably very forefront in creating these things, but I see it as a blink in the eye, just a little niche because-
 
 [00:11:13] Art Bell:  
 What you're, I think, what you're saying. Let me try and I've got to stop you, otherwise you're going to race ahead of the audience. But you seem to be trying to say that there's going to be an internet, or what is going to be whatever grows into the internet. What what it's going to be and a connection, a biological, direct connection to human beings.

@@ -394,7 +394,7 @@ Well, in terms of lower animals, it's a third eye. It's got a retina and a corne
 Really?
 
 [00:49:56] Rick Strassman:  
-In, you know, in terms of color of the skin and temperature and.
+In, you know, in terms of color of the skin and temperature and-
 
 [00:50:01] Art Bell:  
 No, wait a minute. In an animal, Rick, the pineal gland is located in the same place as a human. That would be the center of the brain, right?

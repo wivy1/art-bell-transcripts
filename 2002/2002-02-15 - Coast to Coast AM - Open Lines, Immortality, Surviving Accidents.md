@@ -1180,7 +1180,7 @@ I wanted to talk a little bit about immortality. I think the Green Mile movie wa
 Yes.
 
 [01:16:23] Caller 14 (Vic):  
-And I really do believe in it. I believe that we are free agents, and we.
+And I really do believe in it. I believe that we are free agents, and we-
 
 [01:16:32] Art Bell:  
 No, wait a minute. Now, now, wait a minute. Free, being a free agent, and being a victim-we use that word-a participant in everything that is predestined. These are clashing things.

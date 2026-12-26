@@ -2489,7 +2489,7 @@ And not only that, the day that Jim Dilettoso tells me what is ethical, what is 
 All right, and on that note, gentlemen, I think I'm going to end it here. I would like to ask you, Kal, do you feel you've been treated fairly?
 
 [02:51:10] Kal Korff:  
-Yes, I do, Art, and you have done your audience and the American people a tremendous favor because, regardless of who's telling the truth, Art, you ask the hard questions and you asked a lot of both of us, and I'm glad that Jim did hang in there because.
+Yes, I do, Art, and you have done your audience and the American people a tremendous favor because, regardless of who's telling the truth, Art, you ask the hard questions and you asked a lot of both of us, and I'm glad that Jim did hang in there because-
 
 [02:51:26] Art Bell:  
 Okay, Kal, we're way out of time, Jim. Thank you, Jim. Do you feel you've been treated fairly?

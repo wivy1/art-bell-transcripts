@@ -1386,7 +1386,7 @@ Right.
 All right. So for some reason, though, it had to be you that went back. So, so
 
 [01:33:03] Al Bielek:  
-Then sent us back to the Eldridge, and we found some axes and with heavy insulated gloves on because.
+Then sent us back to the Eldridge, and we found some axes and with heavy insulated gloves on because-
 
 [01:33:10] Art Bell:  
 Okay, can I can I stop you? Please let me stop you. Yeah. You went by that too fast. They sent you back to the Eldridge. Obviously, you had to be able to get a look at some of what they had in 1983, equipment-wise, to be able to accomplish that. What did you see?

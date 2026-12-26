@@ -3190,7 +3190,7 @@ Ever thought of it that way? I mean,
 Maybe those who have done well get reincarnated into the future. Those who have not done well get reincarnated into the past, kind of like getting held back in school.
 
 [03:16:59] Caller 31:  
-Or you could look at it another way. Perhaps somebody certain karma, whatever it is, and whatever say lessons they need to learn, could maybe only do that in the past. Maybe there's something that they need to go back and.
+Or you could look at it another way. Perhaps somebody certain karma, whatever it is, and whatever say lessons they need to learn, could maybe only do that in the past. Maybe there's something that they need to go back and-
 
 [03:17:15] Art Bell:  
 No, maybe when you die, you get a choice. Either you go back in time or you go to summer school.

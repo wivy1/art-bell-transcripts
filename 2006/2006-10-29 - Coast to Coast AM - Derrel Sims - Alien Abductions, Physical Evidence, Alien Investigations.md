@@ -286,7 +286,7 @@ It did, and they. It's a very good idea. One of the well, 9/11 is the best examp
 Well, so basically, you said what about the NSA?
 
 [00:51:26] Derrel Sims:  
-I said there is fault for 9/11 occurring and for us not knowing that. Just to me, it was a great stretch of my imagination that NSA could not know, even if everybody else had screwed up. NSA has to know. I mean, these people are so massive in their ability, it is just - it's just phenomenal. I mean, they.
+I said there is fault for 9/11 occurring and for us not knowing that. Just to me, it was a great stretch of my imagination that NSA could not know, even if everybody else had screwed up. NSA has to know. I mean, these people are so massive in their ability, it is just - it's just phenomenal. I mean, they-
 
 [00:51:48] Art Bell:  
 Well, it is phenomenal, but at that time we didn't have the kind of authority to wiretap and to do all the rest that they've got today. So how can you say they had to know? I mean, intelligence agencies are good, and frankly, they do it. It seems to me they don't get credit, of course, because we never know about the good things they do and they prevent. But how can you say they had to know?
