@@ -1065,7 +1065,7 @@ Now, $34.95.
 Now, now, and at infinite-energy.com is the website.
 
 [01:57:23] George Noory:  
-And you can of course just go to Art Bell's website, and it'll steer you right into right into it in what you're doing there. Are you excited about this field?
+And you can of course just go to Art Bell's website, and it'll steer you right into it in what you're doing there. Are you excited about this field?
 
 [01:57:35] Eugene Mallove:  
 I'm very excited. I have to keep keep keep that excitement up, frankly, in view of the difficulties that this field has had. Let's face it, many

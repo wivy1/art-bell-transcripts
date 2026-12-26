@@ -2852,7 +2852,7 @@ Oh, really?
 [03:22:52] Sean David Morton:  
 After the major quakes in California, what will happen is is that if the Juan de Fuca plate ruptures, you will have what is called Cocos plate begin to fracture and actually begin to twist. Mexico City and Guadalajara sit not only on a swamp, but right on a fractured platelet. It's a large triangular platelet that runs right between Guadalajara and Mexico City. Mexico City's got 27 million people. Guadalajara's got almost 20, and they're getting ready for Mount Popocatépetl to explode. That's also the next major volcano that's going to go off.
 
-I believe that Mexico will be will be flooded on both coasts, and that most of what will be left of Mexico by the year 2000 to 2001 will be one large chunk of islands in the center, mostly the mountains. But Mexico is the place that is the most damaged by a majority of the quakes,
+I believe that Mexico will be flooded on both coasts, and that most of what will be left of Mexico by the year 2000 to 2001 will be one large chunk of islands in the center, mostly the mountains. But Mexico is the place that is the most damaged by a majority of the quakes,
 
 as far as the grays and the reptilians. Actually, I don't think we have time to get into that. That's a whole other subject.
 

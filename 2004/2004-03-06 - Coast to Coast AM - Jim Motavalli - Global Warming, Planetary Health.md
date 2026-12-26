@@ -897,7 +897,7 @@ I would put it around there. I mean, you can't give it an exact number. But I've
 So if you were the dictator of the world and you stepped forward and made your first edict about population, what is it? What edict would you issue? I mean, we have 6 billion people, and if we were in excess at one billion, then what do we do?
 
 [01:18:31] Jim Motavalli:  
-Well, I would have to say I don't know what the carrying capacity of the earth is. I would say we should we should study that. We should try to figure out what it is, and then try to live within our means. I think that's always a good idea. I think we have to look at the whole biosphere, the whole planet, and see what it's really capable of. And everything that we're doing right now, all the effects we're having, causing planetary extinctions and loss of plant life around the globe.
+Well, I would have to say I don't know what the carrying capacity of the earth is. I would say we should study that. We should try to figure out what it is, and then try to live within our means. I think that's always a good idea. I think we have to look at the whole biosphere, the whole planet, and see what it's really capable of. And everything that we're doing right now, all the effects we're having, causing planetary extinctions and loss of plant life around the globe.
 
 [01:18:58] Art Bell:  
 Yes. Yes.

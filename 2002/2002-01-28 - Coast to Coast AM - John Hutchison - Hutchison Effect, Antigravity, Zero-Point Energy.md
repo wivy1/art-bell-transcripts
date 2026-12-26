@@ -475,7 +475,7 @@ A UFO. Oh, back in '65. Yes, I was sending up hydrogen balloons coated with tin 
 Uh-oh.
 
 [00:23:44] John Hutchison:  
-And I wasn't. I was just doing this because it was fascinating thing to do, and the neighbors, basically called, basically called the Vancouver Sun newspaper and the Province newspaper, and the Canadian Broadcasting Corporation, and they all came around into the backyard, and I was caught basically. But in those days, it was kind of a fun thing, and even the military people were.
+And I wasn't. I was just doing this because it was fascinating thing to do, and the neighbors, basically called the Vancouver Sun newspaper and the Province newspaper, and the Canadian Broadcasting Corporation, and they all came around into the backyard, and I was caught basically. But in those days, it was kind of a fun thing, and even the military people were.
 
 [00:24:09] Art Bell:  
 They were humorous.

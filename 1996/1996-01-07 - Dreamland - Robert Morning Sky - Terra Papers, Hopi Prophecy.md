@@ -263,7 +263,7 @@ I'm very proud of what we have done in the short year. I will honor a few engage
 Right, then let me ask you this: Why are there not more in your shadow? Why are there not more Hopi Indians? Why are there not other Indian nations that speak out publicly the way you do, or that have people that speak out publicly? I'm sure there are some, but frankly, I haven't heard of them. And so, what's going on?
 
 [00:22:08] Robert Morning Sky:  
-Well, there are absolutely good reasons. Now, let me let me begin by correcting a very common misconception, and I want to make sure that people understand that Duncan Roads has made an error in his quote, and several other people have in their comments about me. I am Native American. I am Hopi and Apache, full blooded. I am not, however, a medicine man, a shaman. I am not an elder. Never have claimed to be anything of that sort. And I want to stress that I speak only for myself. I do not speak for any nation.
+Well, there are absolutely good reasons. Now, let me begin by correcting a very common misconception, and I want to make sure that people understand that Duncan Roads has made an error in his quote, and several other people have in their comments about me. I am Native American. I am Hopi and Apache, full blooded. I am not, however, a medicine man, a shaman. I am not an elder. Never have claimed to be anything of that sort. And I want to stress that I speak only for myself. I do not speak for any nation.
 
 [00:22:43] Art Bell:  
 So the whole nation? No, I understand that. That's correct. I'm simply asking you why there aren't more Robert Morning Skies out there.

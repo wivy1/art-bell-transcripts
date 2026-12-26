@@ -737,7 +737,7 @@ Okay, great. Well, I was with a couple friends of mine, and they saw it as well.
 Classic descriptions.
 
 [01:22:54] Caller 3:  
-The most disturbing thing about it that I didn't hear you comment that still haunts me to this day when I think about is its head movement. It kind of moved its head almost like a like a pigeon and very very kind of darty, very quick head movements. And
+The most disturbing thing about it that I didn't hear you comment that still haunts me to this day when I think about is its head movement. It kind of moved its head almost like a pigeon and very very kind of darty, very quick head movements. And
 
 [01:23:14] Linda S. Godfrey:  
 You know, it's funny you should say that because I just recently had somebody write me the same thing. They said it was, as they looked at it, it was moving its head sort of back and forth as if it was kind of trying to measure when was the best time to pounce.

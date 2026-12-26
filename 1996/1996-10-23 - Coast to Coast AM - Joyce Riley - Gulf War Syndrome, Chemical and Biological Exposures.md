@@ -59,7 +59,7 @@ Yeah, they said they were all falses. That's
 Correct. Now here is an interesting thought. And now I was trained as a flight nurse to take care of any type of victims of biological or chemical warfare, and we did not know this fact. And I was shocked to find out after the war, and I did not find out until three years later that the United States military did not have one biological detection monitoring system in the entire Persian Gulf. Not one. Our troops were sent into the theater of operations totally unprotected and totally unmonitored with respect to biological weapons.
 
 [00:08:57] Art Bell:  
-Joyce, is there is there an alarm for biological weapons in the field. In other words, I know there is for chemicals. That's fairly easy, but biologicals are kind of different, aren't they?
+Joyce, is there an alarm for biological weapons in the field. In other words, I know there is for chemicals. That's fairly easy, but biologicals are kind of different, aren't they?
 
 [00:09:07] Joyce Riley:  
 That's correct. I understand that there is one that exists, but the truth to this issue, though, is that we thought we were protected. We thought we were going to be exposed to anthrax, but we believed that there was some system of monitoring to protect us. We did not know that there was not.
@@ -167,7 +167,7 @@ Believe we told them that as
 Well. Well, that's right. I understand that, but I know that for sure. I can document that Israel did.
 
 [00:16:39] Art Bell:  
-I'm sure Israel did. Look, I want. Let me ask you this again. A lot of the symptoms are non-specific. A lot of the diseases that you talked about are, you know, that's what's making this hard. Is that there is no exact disease, and that makes me wonder. Some of the symptoms that are talked about, you talked about numbness, night sweats, typical, right? Loss of loss of appetite, swollen lymph nodes. All of these symptoms, it occurs to me, Joyce, are also found in AIDS, and with apparent opportunistic, a sort of disease hitting a lot of these Gulf War vets now, isn't it possible that we have some form of autoimmune deficiency here?
+I'm sure Israel did. Look, I want. Let me ask you this again. A lot of the symptoms are non-specific. A lot of the diseases that you talked about are, you know, that's what's making this hard. Is that there is no exact disease, and that makes me wonder. Some of the symptoms that are talked about, you talked about numbness, night sweats, typical, right? Loss of appetite, swollen lymph nodes. All of these symptoms, it occurs to me, Joyce, are also found in AIDS, and with apparent opportunistic, a sort of disease hitting a lot of these Gulf War vets now, isn't it possible that we have some form of autoimmune deficiency here?
 
 [00:17:29] Joyce Riley:  
 I don't think it's possible. I think it is probable. I think that when we are looking at the Gulf War illness, what we are talking about, according to Dr. Garth Nicholson of the MD Anderson Cancer Center, is we are seeing a disease that mimics AIDS. It cannot be detected on the Western blot or the ELISA test. One does not seroconvert positive to AIDS. However, according to Dr. Nicholson, and he is a Nobel Prize nominee, I am not obviously, and I am referring to his science. He states that 40% of the HIV envelope gene has been inserted into the nucleus of the mycoplasma, thus giving us something called mycoplasma incognitus.

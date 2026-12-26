@@ -946,7 +946,7 @@ I left an email for you about it.
 Where? Maybe it was you then. Where?
 
 [01:00:56] Caller 18 (Tim):  
-Well, there's a scene where they have a picture of or a scene of the Japanese version of the machine, the large machine that does the transporting, and there's a jet, jump jet type thing that flies through the picture. And what drew me drew me to it was that I was looking at the exhaust and how the special effects were so so complete that they actually had the distortion of the exhaust on the horizon beyond the jet. And as I followed the exhaust down to about at about four o'clock from the aircraft towards the right corner, this crop circle starts to come out. And I don't recall whether it was two or three circles, but it was this crop circle that I believe I'd seen before.
+Well, there's a scene where they have a picture of or a scene of the Japanese version of the machine, the large machine that does the transporting, and there's a jet, jump jet type thing that flies through the picture. And what drew me to it was that I was looking at the exhaust and how the special effects were so so complete that they actually had the distortion of the exhaust on the horizon beyond the jet. And as I followed the exhaust down to about at about four o'clock from the aircraft towards the right corner, this crop circle starts to come out. And I don't recall whether it was two or three circles, but it was this crop circle that I believe I'd seen before.
 
 [01:01:45] Art Bell:  
 They probably could not resist.

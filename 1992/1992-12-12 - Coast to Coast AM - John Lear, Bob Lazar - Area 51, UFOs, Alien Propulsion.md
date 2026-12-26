@@ -1231,7 +1231,7 @@ John, is that right? Have you built a time machine? And could I go to the '50s, 
 And it'll go. What I suppose forward in time or backwards in time? Have you ever tried it out?
 
 [01:51:57] John Lear:  
-Well, what the bottom line on that story is, is I asked Bob if one could be built, and he said yes. And I said, what would we need? And he gave me a list of materials of what we would need. A lot of it we couldn't we couldn't get. For instance, the power source.
+Well, what the bottom line on that story is, is I asked Bob if one could be built, and he said yes. And I said, what would we need? And he gave me a list of materials of what we would need. A lot of it we couldn't get. For instance, the power source.
 
 [01:52:13] Art Bell:  
 Kidding. You're kidding. You really thought about doing this, John?

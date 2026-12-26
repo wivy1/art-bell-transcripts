@@ -320,7 +320,7 @@ Correct.
 And then people can't call out of Modesto.
 
 [00:32:22] John Draper:  
-Only, only between the two cities. Other cities coming into coming into Stockton and Modesto, it would probably work.
+Only, only between the two cities. Other cities coming into Stockton and Modesto, it would probably work.
 
 [00:32:32] Art Bell:  
 But you were locking out entire areas, and you were doing this with purpose, or just

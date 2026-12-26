@@ -1499,7 +1499,7 @@ Yeah, really.
 You need to go. You definitely. I would. What a case that would be.
 
 [01:32:20] Art Bell:  
-Yeah. Well, I guess the question the question really is, what would make somebody who's dreamt normally, in quotes, all their life, suddenly begin to dream in this utterly completely different mode?
+Yeah. Well, I guess the question really is, what would make somebody who's dreamt normally, in quotes, all their life, suddenly begin to dream in this utterly completely different mode?
 
 [01:32:34] Katia Romanoff:  
 Your mind is suddenly open to it. You've reached a threshold.

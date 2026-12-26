@@ -343,7 +343,7 @@ That's true.
 One last thing for you. Cut me off. Like I said, I really enjoy your show, but just out of curiosity, do you know what the main thing that Bill and Hillary Clinton have in common?
 
 [00:35:44] Art Bell:  
-Call toll-free 1-800-618-8255. Yeah. Okay, sir. You take care. See, then that's terrible. That's I took that out. I knew I knew that that was going to be trouble. I don't know why I let him go on. I knew it was going to be trouble. You can only imagine what he said. Maybe you can imagine what he said. It was it was a slam on the first lady. Hello there, on the wild card line, you're on the air.
+Call toll-free 1-800-618-8255. Yeah. Okay, sir. You take care. See, then that's terrible. That's I took that out. I knew I knew that that was going to be trouble. I don't know why I let him go on. I knew it was going to be trouble. You can only imagine what he said. Maybe you can imagine what he said. It was a slam on the first lady. Hello there, on the wild card line, you're on the air.
 
 [00:36:14] Caller 5:  
 Saint Louis KSD five fifty.

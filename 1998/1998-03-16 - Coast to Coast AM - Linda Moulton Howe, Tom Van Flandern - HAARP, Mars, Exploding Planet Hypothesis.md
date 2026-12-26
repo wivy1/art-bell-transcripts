@@ -2304,7 +2304,7 @@ Yes.
 Around Spokane is a bunch of reserves there also. Well, there might be a connection.
 
 [03:16:57] Art Bell:  
-Are you are you connecting the aliens to the Native American areas?
+Are you connecting the aliens to the Native American areas?
 
 [03:17:01] Caller 17 (Yellow Wing):  
 I think they're interested in us because we do a lot of work spiritually and not so much physically. We like we can heal-

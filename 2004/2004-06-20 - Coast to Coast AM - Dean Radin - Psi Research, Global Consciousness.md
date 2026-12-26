@@ -1165,7 +1165,7 @@ That's the hypothesis.
 Huh.
 
 [01:20:39] Dean Radin:  
-So the way that we test this, the way that we have been testing it from the beginning when we started in 1998, is there are two basic types of types of events that can occur. It's either something planned, like New Year's, or something not planned, like 9/11. So if it's planned, we make a prediction in advance. We're going to look at the data at this time for this length of time. If it's an unexpected event, then we use the same four-hour period, but we of course have to look at it retrospectively, and we start from whenever the event occurred and we go out four hours later. Actually, we start 10 minutes before it occurs and goes out later. So to date, we've done 174 events, and these are massive events like 9/11. There are meditations, worldwide meditations, the Madrid bombings, and so on. Lots and lots of things.
+So the way that we test this, the way that we have been testing it from the beginning when we started in 1998, is there are two basic types of events that can occur. It's either something planned, like New Year's, or something not planned, like 9/11. So if it's planned, we make a prediction in advance. We're going to look at the data at this time for this length of time. If it's an unexpected event, then we use the same four-hour period, but we of course have to look at it retrospectively, and we start from whenever the event occurred and we go out four hours later. Actually, we start 10 minutes before it occurs and goes out later. So to date, we've done 174 events, and these are massive events like 9/11. There are meditations, worldwide meditations, the Madrid bombings, and so on. Lots and lots of things.
 
 [01:21:35] Art Bell:  
 The well, actually, a lot has happened since we last spoke. The Iraq War.
@@ -2452,7 +2452,7 @@ So let's separate two people and stimulate one, look at their brain, and see whe
 Oh, so twins would be ideal. Right. Okay.
 
 [02:44:11] Dean Radin:  
-And then someone's going to look in the literature, and they're going to find that in 1965, in science, a paper came out in which pairs of identical twins were in fact tested to see if their brains were entangled. And the way they would do it is, they would have the two the two twins separated. They'd have one of the twins close their eyes, which would create increased alpha rhythm in that person's brain.
+And then someone's going to look in the literature, and they're going to find that in 1965, in science, a paper came out in which pairs of identical twins were in fact tested to see if their brains were entangled. And the way they would do it is, they would have the two twins separated. They'd have one of the twins close their eyes, which would create increased alpha rhythm in that person's brain.
 
 [02:44:36] Art Bell:  
 Right.

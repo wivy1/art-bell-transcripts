@@ -561,7 +561,7 @@ And the cover-up.
 And are you beginning to get more press inquiries?
 
 [01:16:24] Joyce Riley:  
-Yes, yes. In fact, I just came back from Odessa, Texas, where I met with the German 60 Minutes people who are doing a full-blown story on this in Germany. You know the Germans did not provide any troops during the during the war, and by the way, they had vehicles like you cannot imagine that were in. They did provide vehicles though, and they did not take one of their vehicles back. They left them all in the sand over there. Thought that was kind of interesting.
+Yes, yes. In fact, I just came back from Odessa, Texas, where I met with the German 60 Minutes people who are doing a full-blown story on this in Germany. You know the Germans did not provide any troops during the war, and by the way, they had vehicles like you cannot imagine that were in. They did provide vehicles though, and they did not take one of their vehicles back. They left them all in the sand over there. Thought that was kind of interesting.
 
 [01:16:53] Art Bell:  
 It is wild card line. You're on the air with Joyce Riley. Hi. Hello.

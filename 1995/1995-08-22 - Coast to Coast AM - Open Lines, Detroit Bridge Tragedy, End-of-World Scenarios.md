@@ -813,7 +813,7 @@ That's right. I've had the same experience. But you know, if you start on like t
 I'm going for the sevens. I've got a pack of the sevens here.
 
 [01:04:06] Caller 10:  
-Yeah, yeah, that'll probably work a lot better. Anyway, I'm a longtime listener. I really enjoy your show. I remember when you only had one toll free toll free line, I believe.
+Yeah, yeah, that'll probably work a lot better. Anyway, I'm a longtime listener. I really enjoy your show. I remember when you only had one toll free line, I believe.
 
 [01:04:16] Art Bell:  
 Yes,

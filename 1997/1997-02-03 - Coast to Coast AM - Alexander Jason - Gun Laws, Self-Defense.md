@@ -917,7 +917,7 @@ No one requires you to go on yourself with a knife to be equal first, and then t
 Yeah. Horrible as a potential court case or civil case may be, it sure beats being under the ground.
 
 [01:19:19] Alexander Jason:  
-Yes. So you make your own decisions, but you have to. I want everyone to realize the consequences of what they do. That there are terrible penalties, and I'm talking about criminal and civil. I mean, you get go to civil court and being sued is a is a horrible thing. Even if you're totally right, it's going to cost you a bundle. It's a terrible situation, but that's the way it is.
+Yes. So you make your own decisions, but you have to. I want everyone to realize the consequences of what they do. That there are terrible penalties, and I'm talking about criminal and civil. I mean, you get go to civil court and being sued is a horrible thing. Even if you're totally right, it's going to cost you a bundle. It's a terrible situation, but that's the way it is.
 
 [01:19:37] Art Bell:  
 All right, west of the Rockies, you're on the air with Alex Jason. Hi.

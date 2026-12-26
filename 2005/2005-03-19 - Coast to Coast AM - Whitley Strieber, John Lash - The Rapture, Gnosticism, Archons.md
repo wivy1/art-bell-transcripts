@@ -407,7 +407,7 @@ Right, it's happened around the lake in Africa.
 Yes.
 
 [00:42:30] Whitley Strieber:  
-People just suddenly keeled over because they were they were suffocated. That would be a possibility. Another possibility is that onshore winds and suddenly people at the beach would start keeling over because they couldn't breathe anymore. It's odorless, by the way, so you know, it would be something like that might happen. And what's interesting to me is, if it happens during the time when people who are in power now are running the thing,
+People just suddenly keeled over because they were suffocated. That would be a possibility. Another possibility is that onshore winds and suddenly people at the beach would start keeling over because they couldn't breathe anymore. It's odorless, by the way, so you know, it would be something like that might happen. And what's interesting to me is, if it happens during the time when people who are in power now are running the thing,
 
 [00:42:57] Art Bell:  
 Yes.

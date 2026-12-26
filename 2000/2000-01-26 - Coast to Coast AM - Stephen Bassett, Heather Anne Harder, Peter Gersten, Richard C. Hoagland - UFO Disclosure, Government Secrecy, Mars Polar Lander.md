@@ -324,7 +324,7 @@ I think the version of the assassination that we were given was a lie.
 A lie, yes. And and it pretty went pretty well went downhill from that point.
 
 [00:37:48] Heather Anne Harder:  
-I think it was already bad before that point, but we pretended everything was okay, and then with the assassination, we couldn't pretend any longer. Then we had to start taking responsibility for it, and we're seeing it a continued a continued degradation of our constitution that's taken us to this point today.
+I think it was already bad before that point, but we pretended everything was okay, and then with the assassination, we couldn't pretend any longer. Then we had to start taking responsibility for it, and we're seeing it a continued degradation of our constitution that's taken us to this point today.
 
 [00:38:06] Art Bell:  
 Boy, I would just dearly love to see you become president. You have no idea how much I would love to see that. You or anybody else who would go and grab everything back in and shake it until you know all the penny secrets came loose. Turn it upside down and shake it. I'd love to see that. I just wish I saw that it was possible.

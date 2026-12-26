@@ -2486,7 +2486,7 @@ Oh yeah, I can understand that and I can relate to it. My father went through th
 Yeah.
 
 [02:22:19] Caller 37:  
-But it just it's a hard thing to come out and you know make it make it public to people and you know whether he'd have a lawyer or not, he would still be faced with them kinds of charges. I don't I don't I find it hard to believe he'd get off on that.
+But it just it's a hard thing to come out and you know make it public to people and you know whether he'd have a lawyer or not, he would still be faced with them kinds of charges. I don't I don't I find it hard to believe he'd get off on that.
 
 [02:22:39] Art Bell:  
 Well, there is no statute of limitations on murder. Thank thank you very much for the call. There is no statute of limitations. However, again, I can tell you. I mean, this is personal experience. As you get older, you begin to reflect on things that you've done, and we have all done things that we are sorry for, things that we carry guilt about. You heard it from a caller here a little while ago. I kind of got angry about that, but we all carry things. You know, we're imperfect beings, and I'm certainly an imperfect being. Don't mind telling you that. And I've had moments of serious reflection about things I've done in my life that I'm not proud of. So, I understand why somebody would want this off their chest or want it cleared up in their life. Don't you? Maybe in your twenties or your thirties, you can't consider that. But I assure you, as you get older, you do have moments of reflection about this kind of thing. We'll be right back.

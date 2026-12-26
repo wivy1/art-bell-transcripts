@@ -1955,7 +1955,7 @@ There are many aspects of it that are very sensitive. There are many aspects of 
 All right, can you?
 
 [03:01:37] Lyn Buchanan:  
-Yes. I have no feedback on this one because, you know, I was I was the viewer, and this is one we wouldn't get feedback on. I did one session where, right in the middle of the session, what's called the phase the stage seven came in and basically my subconscious turned and addressed me and said, "You're not going to believe what's coming next."
+Yes. I have no feedback on this one because, you know, I was the viewer, and this is one we wouldn't get feedback on. I did one session where, right in the middle of the session, what's called the phase the stage seven came in and basically my subconscious turned and addressed me and said, "You're not going to believe what's coming next."
 
 [03:02:04] Art Bell:  
 Really? And like a preview.

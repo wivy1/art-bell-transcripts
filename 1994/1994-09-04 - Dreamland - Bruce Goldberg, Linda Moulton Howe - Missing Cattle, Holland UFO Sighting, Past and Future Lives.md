@@ -349,7 +349,7 @@ However, I wanted to test the hypothesis while I was a resident being trained in
 I see.
 
 [00:35:03] Bruce Goldberg:  
-And the very first patient I decided to test this on was a was a friend of mine. She was a graduate student at Florida State University in social work, and she went into nine different lives, which I thought was interesting.
+And the very first patient I decided to test this on was a friend of mine. She was a graduate student at Florida State University in social work, and she went into nine different lives, which I thought was interesting.
 
 [00:35:13] Art Bell:  
 Well, now, now, now, wait a minute. You said you decided to test it on one of your patients. What made you? Was it the earlier research you had done? I mean, what culminated in hey, I know hypnosis. I'm going to try this, and I'm going to see if there's anything to it. What? That must have been quite a step.

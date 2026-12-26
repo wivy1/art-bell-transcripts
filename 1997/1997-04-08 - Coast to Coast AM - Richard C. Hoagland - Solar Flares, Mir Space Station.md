@@ -437,7 +437,7 @@ The solar wind is what's causing the blue ion tails to stream out behind Hale-Bo
 So suddenly, so suddenly we're going to get a big charge.
 
 [00:21:16] Richard C. Hoagland:  
-There's a huge blob of this stuff. Think of think of it as a kind of a storm in an atmosphere. That's a good good metaphor.
+There's a huge blob of this stuff. Think of it as a kind of a storm in an atmosphere. That's a good good metaphor.
 
 [00:21:23] Art Bell:  
 Okay.

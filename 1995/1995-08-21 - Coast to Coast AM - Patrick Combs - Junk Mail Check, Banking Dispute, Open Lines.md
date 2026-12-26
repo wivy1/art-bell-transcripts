@@ -705,7 +705,7 @@ I am currently refusing to give back the money.
 All right, hold it there. That's a good hook. Hold it right there. Patrick Combs is my guest. He'll be right back.
 
 [01:06:34] Art Bell:  
-My guest is Patrick Combs. He put some junk mail he got into his first interstate account and they credited his account with ninety some odd thousand dollars, ninety ninety five thousand dollars plus, and he still got it. He's got it locked up in a box, in a in a check in a cashier's check. And we were just discussing Patrick. Certainly, your attitude I think is commendable that you wanted to do the right thing. But I've got to be honest with you. If I had the money and I began to see that I might have a legal right to it, I'd think long and hard, long and hard. And I'll tell you what it would depend on, and see if see if you're in agreement with this.
+My guest is Patrick Combs. He put some junk mail he got into his first interstate account and they credited his account with ninety some odd thousand dollars, ninety ninety five thousand dollars plus, and he still got it. He's got it locked up in a box, in a in a check in a cashier's check. And we were just discussing Patrick. Certainly, your attitude I think is commendable that you wanted to do the right thing. But I've got to be honest with you. If I had the money and I began to see that I might have a legal right to it, I'd think long and hard, long and hard. And I'll tell you what it would depend on, and see if you're in agreement with this.
 
 [01:07:24] Patrick Combs:  
 Okay.

@@ -680,7 +680,7 @@ Now, of course, if I were to use that on the show, it would probably not rise to
 Is that really take the scene or some of the scenes with the ganglions very, very expensive to do?
 
 [00:51:36] Bryce Zabel:  
-Well, they're very time consuming because the ganglion scene that's in the pilot, for example, took the better part of two full days to shoot. Had it been a feature, I'm sure they would have shot on it for two weeks. But this is TV, and we shot for two days, and it involved puppets. It involved, you know, well, it involved different kinds of puppets. And in some cases, this stuff requires computer-generated effects and post and sound design, and there's all kinds of little tricks you do to make it make it work. And you know that the rule of thumb in doing these effects is that if you have to hold it together with chewing gum and baling wire for the five seconds that you need the shot, that's all that matters. It just needs to look good in that one moment.
+Well, they're very time consuming because the ganglion scene that's in the pilot, for example, took the better part of two full days to shoot. Had it been a feature, I'm sure they would have shot on it for two weeks. But this is TV, and we shot for two days, and it involved puppets. It involved, you know, well, it involved different kinds of puppets. And in some cases, this stuff requires computer-generated effects and post and sound design, and there's all kinds of little tricks you do to make it work. And you know that the rule of thumb in doing these effects is that if you have to hold it together with chewing gum and baling wire for the five seconds that you need the shot, that's all that matters. It just needs to look good in that one moment.
 
 [00:52:21] Art Bell:  
 That's right.
@@ -1241,7 +1241,7 @@ Well, I mean, I think
 You did it, Bryce.
 
 [01:27:05] Bryce Zabel:  
-No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I saw that special and I never quite understood exactly why these effects people were saying, "Boy, that's just so good." I don't know how we would do it. I I see things routinely that are that are more convincing.
+No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I saw that special and I never quite understood exactly why these effects people were saying, "Boy, that's just so good." I don't know how we would do it. I I see things routinely that are more convincing.
 
 [01:27:40] Art Bell:  
 All right, first time caller line. You're on the air with Bryce Zabel. Hi,

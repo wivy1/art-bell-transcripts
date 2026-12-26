@@ -1061,7 +1061,7 @@ No, no. But where did it show up?
 Same place. I mean, the small scale, the low power tests, basically anywhere from a few feet to a few yards from where they disappeared.
 
 [00:58:44] Art Bell:  
-So so the higher the voltage and power, the further away they would they would go.
+So so the higher the voltage and power, the further away they would go.
 
 [00:58:50] Michael Marcum:  
 Yeah. Well, I mean, keep in mind the plus. Well, that's another thing I was trying to figure out was what exactly controls the the where this stuff shows up at. Was it the voltage or the power, or the speed of the rotating magnetic field, or what? So.

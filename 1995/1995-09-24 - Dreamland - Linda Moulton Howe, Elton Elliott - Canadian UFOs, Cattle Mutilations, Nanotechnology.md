@@ -967,7 +967,7 @@ Have you seen it?
 Zardoz was a movie starring Sean Connery back in the early '70s, and I've seen parts of it.
 
 [01:10:22] Caller 11:  
-Well, anyway, the people wanted to die because they were so bored. Now I'm going to give you a best scenario and a worst scenario. If it was totally beneficial, just think of think of things like silicone breast implants and what penicillin is done to create the super viruses. In terms of foresight, that's the most beneficent government. In terms of the worst, which we see going on today, look at how they support things like abortion, such like that. And they're not going to be trying to increase populations. What they'd be trying to do is decrease populations because all you see in terms of the media is trying to cause strife.
+Well, anyway, the people wanted to die because they were so bored. Now I'm going to give you a best scenario and a worst scenario. If it was totally beneficial, just think of things like silicone breast implants and what penicillin is done to create the super viruses. In terms of foresight, that's the most beneficent government. In terms of the worst, which we see going on today, look at how they support things like abortion, such like that. And they're not going to be trying to increase populations. What they'd be trying to do is decrease populations because all you see in terms of the media is trying to cause strife.
 
 [01:10:57] Art Bell:  
 All right, sir. Thank you. All

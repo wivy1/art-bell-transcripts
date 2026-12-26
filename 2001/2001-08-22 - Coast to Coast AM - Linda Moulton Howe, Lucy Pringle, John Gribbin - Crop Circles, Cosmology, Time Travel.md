@@ -1236,7 +1236,7 @@ Aside from that, I mean, the discovery of Atlantis, for God's sakes, is going to
 Well, there's no doubt, and I just can't wait to hear more about it. And I'll be listening diligently for sure.
 
 [02:14:29] Art Bell:  
-All right, sir. I appreciate the call. Thank you very much. You did hear that first here, and so I'm not yet obviously prepared. There are sources that would be compromised. That right now, in search of more information on this, we cannot compromise. I mean, if we blew it now, by telling you where this information is coming from, it would it would blow the whole thing. So I'm sworn not to say more. A wild card line. You're on the air. Hello.
+All right, sir. I appreciate the call. Thank you very much. You did hear that first here, and so I'm not yet obviously prepared. There are sources that would be compromised. That right now, in search of more information on this, we cannot compromise. I mean, if we blew it now, by telling you where this information is coming from, it would blow the whole thing. So I'm sworn not to say more. A wild card line. You're on the air. Hello.
 
 [02:15:04] Caller 8 (Eddie):  
 Hello.

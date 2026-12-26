@@ -3075,7 +3075,7 @@ Not not relayed via radio to the surface for a number of reasons, but you know w
 Right.
 
 [03:07:53] Caller 31 (Mark):  
-So the main the main purpose, at least the first trip, was to get get video of what we had still because we couldn't give them a direct match from anything we had in the computer system. There was not a direct match, at least of that part of the vessel.
+So the main purpose, at least the first trip, was to get get video of what we had still because we couldn't give them a direct match from anything we had in the computer system. There was not a direct match, at least of that part of the vessel.
 
 [03:08:09] Art Bell:  
 Once again, I'm going to ask you to hold on. All right.

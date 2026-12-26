@@ -507,7 +507,7 @@ Yes, I'm absolutely agree that any any country, you know, had its own way to bui
 Yes, I understand, Luba, that for a long time anything American in Russia was very very much in demand and still is to some extent. But there is now beginning a rebellion against some things from the West. Is that true?
 
 [00:54:29] Luba Brezhneva:  
-Yes, anti-American feelings are becoming, you know, more aggressive. And unfortunately, at human level, I see two reasons why Russians no longer trust Americans. First of all, most of Russian consider that West with its economic advice was pursuing the goal of make the former Soviet Union weak and poor. So and then second reason that Russia has somehow managed to borrow only the worst sides of capitalism of America. I mean that night and gambling clubs, pornography, street crime, drugs, and even child prostitution that we never had. And the common people, the average people, are sure that all these negative things come from America. Came from America. They refuse to accept the fact the fact that there are a lot of ways to interpret freedom. Not only like that. It's their fault that they borrowed only negative things from America.
+Yes, anti-American feelings are becoming, you know, more aggressive. And unfortunately, at human level, I see two reasons why Russians no longer trust Americans. First of all, most of Russian consider that West with its economic advice was pursuing the goal of make the former Soviet Union weak and poor. So and then second reason that Russia has somehow managed to borrow only the worst sides of capitalism of America. I mean that night and gambling clubs, pornography, street crime, drugs, and even child prostitution that we never had. And the common people, the average people, are sure that all these negative things come from America. Came from America. They refuse to accept the fact that there are a lot of ways to interpret freedom. Not only like that. It's their fault that they borrowed only negative things from America.
 
 [00:55:32] Art Bell:  
 Well, maybe it's because they got everything too fast.
@@ -1207,7 +1207,7 @@ Yeah, I know. He's saying he used Calvary as one of his targets. And the thing I
 All right. Well, if he gets back on, you can ask him that. But he's not here now, so you sure can't. First time caller line, you're on the air. Hello.
 
 [01:56:09] Caller 18:  
-Yeah. Hi there, Art. Hi. Wow, I'm amazed I got through. I had I had one question for you first before I made my comment. The other night you made a, you were holding something in your hand there. Have you ever announced what that is?
+Yeah. Hi there, Art. Hi. Wow, I'm amazed I got through. I had one question for you first before I made my comment. The other night you made a, you were holding something in your hand there. Have you ever announced what that is?
 
 [01:56:21] Art Bell:  
 No, I wasn't holding in my hand. I had it sitting over here. Yeah, it was dolphins jumping.

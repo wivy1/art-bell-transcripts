@@ -1904,7 +1904,7 @@ Oh yeah, I think its value is in more quickly allowing people to achieve a kind 
 Bingo.
 
 [02:37:57] Dale Graff:  
-And I also think that even as people work in remote viewing or any form of psi or start remembering dreams or do meditation, you automatically start bringing the hemisphere activities closer in sync. So you can go either way. You can do it alla natural, or you can you can use techniques like the Hemi-Sync.
+And I also think that even as people work in remote viewing or any form of psi or start remembering dreams or do meditation, you automatically start bringing the hemisphere activities closer in sync. So you can go either way. You can do it alla natural, or you can use techniques like the Hemi-Sync.
 
 [02:38:19] Art Bell:  
 All right, west of the Rockies, you are on the air with Dale Graff. Where are you, please? Is this me? Well, only you know that for sure. But it sounds like you. Where are you?

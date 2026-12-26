@@ -3104,7 +3104,7 @@ No, I was like six or seven years old. I took it in the house to show my mother.
 Yeah,
 
 [02:45:37] Caller 33:  
-She was she was reading a book or doing a checkbook or doing something.
+She was reading a book or doing a checkbook or doing something.
 
 [02:45:40] Art Bell:  
 Yeah,

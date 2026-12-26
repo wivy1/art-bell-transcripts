@@ -1795,7 +1795,7 @@ Well, that's a that was a problem too. That problem, by the way, was brought up 
 He said, "Beware of."
 
 [02:47:24] Caller 25 (Charlie Liberal):  
-So I have I have no problem with that, but again, it shows you where conservatism is going. They basically want no controls on business whatsoever, as far as pollution, as far as I think if you look at-
+So I have no problem with that, but again, it shows you where conservatism is going. They basically want no controls on business whatsoever, as far as pollution, as far as I think if you look at-
 
 [02:47:34] Art Bell:  
 Well, do you think the Unabomber, since you mentioned it, do you think the Unabomber is a conservative, Charlie, or a liberal?

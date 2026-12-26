@@ -830,7 +830,7 @@ And that has to do again with the quality of your DNA, the quality of your blood
 Even though my sweater is half unraveled already, huh?
 
 [01:22:08] Ronald Klatz:  
-Oh yeah, there are very exciting technologies coming along specifically for specifically for DNA repair that have great potential, art, and that you know might be, you know, all you need is one breakthrough drug to turn the entire equation of human aging on its ear.
+Oh yeah, there are very exciting technologies coming along specifically for DNA repair that have great potential, art, and that you know might be, you know, all you need is one breakthrough drug to turn the entire equation of human aging on its ear.
 
 You know, remember when penicillin came out?
 

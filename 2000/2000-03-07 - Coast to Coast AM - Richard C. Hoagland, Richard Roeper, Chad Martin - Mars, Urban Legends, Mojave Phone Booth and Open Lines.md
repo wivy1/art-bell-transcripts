@@ -1772,7 +1772,7 @@ Yes. Good evening, Richard.
 Hi. How you doing?
 
 [01:54:21] Caller 9 (Michael):  
-Pretty good. Okay, I got I got two questions about urban legends. Do you have any good urban legends about UFOs or aliens? And I'll hang up for the answer. Thank you.
+Pretty good. Okay, I got two questions about urban legends. Do you have any good urban legends about UFOs or aliens? And I'll hang up for the answer. Thank you.
 
 [01:54:31] Art Bell:  
 All right. All right. You're welcome.

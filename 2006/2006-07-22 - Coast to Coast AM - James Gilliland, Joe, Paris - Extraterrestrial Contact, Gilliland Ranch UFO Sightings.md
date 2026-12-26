@@ -89,7 +89,7 @@ I don't believe the parallel universes exist, but for years, or at least for a w
 There's a lot of that going on,
 
 [00:25:50] Caller 2:  
-And the use of depleted uranium ammunition, which I understand is radioactive, is being is being used by the United States on various battlefields, Afghanistan and Iraq, and some some people think that that's causing birth defects, which happens on both sides of the conflict. And for people to allow this is it's like I think I'm dealing with people that are have just basically shut down.
+And the use of depleted uranium ammunition, which I understand is radioactive, is being used by the United States on various battlefields, Afghanistan and Iraq, and some some people think that that's causing birth defects, which happens on both sides of the conflict. And for people to allow this is it's like I think I'm dealing with people that are have just basically shut down.
 
 [00:26:14] Art Bell:  
 Well, I said it toward the bottom of the hour. We are a warrior people. I mean, if an alien civilization were to look down upon us, there's absolutely no question about it. We're a warrior people. The world's people, not just the U.S., although we probably lead the pack. But we certainly are a warlike people. I wonder if that actually will ever end.

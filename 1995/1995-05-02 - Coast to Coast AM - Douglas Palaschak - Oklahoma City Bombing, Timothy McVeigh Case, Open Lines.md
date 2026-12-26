@@ -2125,7 +2125,7 @@ Just somewhere out of Oklahoma. I think that's where. That the problem there is 
 All right. On the wild card line, you're on the air with Douglas.
 
 [01:57:54] Caller 38:  
-Well, good evening, Art. Good evening, Douglas. Good evening. I was calling. I just tuned in a little bit ago, and I was I was also wondering about this. Now, there's been speculation on the O.J. trial as to what's going to happen if O.J. is cut loose. What's going to happen if he is you know declared guilty? Blah, blah, blah. And I would put this question, this same question, to the both of you for the simple fact that I kind of like to hear some other people's opinions.
+Well, good evening, Art. Good evening, Douglas. Good evening. I was calling. I just tuned in a little bit ago, and I was also wondering about this. Now, there's been speculation on the O.J. trial as to what's going to happen if O.J. is cut loose. What's going to happen if he is you know declared guilty? Blah, blah, blah. And I would put this question, this same question, to the both of you for the simple fact that I kind of like to hear some other people's opinions.
 
 [01:58:22] Art Bell:  
 What is it?

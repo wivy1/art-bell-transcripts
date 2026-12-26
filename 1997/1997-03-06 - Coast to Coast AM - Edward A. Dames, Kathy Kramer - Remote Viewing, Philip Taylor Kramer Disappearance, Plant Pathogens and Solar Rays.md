@@ -313,7 +313,7 @@ Well, let's get back to the basics. The basics are that that your brother was in
 All right, Ed. How should the chronology of that go? In other words, should you speak first with law enforcement or concurrently with Kathy and law enforcement concurrently? Concurrently. When will your company or you be ready to do that?
 
 [00:32:19] Edward A. Dames:  
-We have we have some information that we could pass to Kathy post taste. We'd like to get an investigation going. There's information that would be that could start this rolling, and I think we'll start with Ventura County or something like that. But it's really, I think it's Kathy's call. It's Kathy's call what to do with the information and and and whether or not to pursue it and whether or not to trust PSI TECH those kinds of things.
+We have some information that we could pass to Kathy post taste. We'd like to get an investigation going. There's information that would be that could start this rolling, and I think we'll start with Ventura County or something like that. But it's really, I think it's Kathy's call. It's Kathy's call what to do with the information and and and whether or not to pursue it and whether or not to trust PSI TECH those kinds of things.
 
 [00:32:49] Art Bell:  
 Kathy.

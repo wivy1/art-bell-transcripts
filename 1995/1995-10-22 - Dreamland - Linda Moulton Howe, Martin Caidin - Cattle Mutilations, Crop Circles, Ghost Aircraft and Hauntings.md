@@ -1574,7 +1574,7 @@ Well, what it actually did, it came down and hit the trunk line. It was that clo
 Wow!
 
 [02:17:12] Caller 13:  
-And we went out. We were so shook up. My dad said, "Stand still in the grass." And he got in the car, and he felt. He told me later that he felt like he was safe from being electrocuted because of the tires on the car. And my stepmother had almost grabbed an iron wrought staircase, and he said, "Don't touch the staircase." And this thing made the hair. It was like maybe a half a block from us. We watched it go right by us very slowly and very clearly. Everybody on 183 saw it, and it made the hair stand up and the skin the skin tingle on our bodies.
+And we went out. We were so shook up. My dad said, "Stand still in the grass." And he got in the car, and he felt. He told me later that he felt like he was safe from being electrocuted because of the tires on the car. And my stepmother had almost grabbed an iron wrought staircase, and he said, "Don't touch the staircase." And this thing made the hair. It was like maybe a half a block from us. We watched it go right by us very slowly and very clearly. Everybody on 183 saw it, and it made the hair stand up and the skin tingle on our bodies.
 
 [02:17:51] Art Bell:  
 All right. Well, we're going to hold it there. That you know, it sounds like a ground version of a Foo Fighter, doesn't it?

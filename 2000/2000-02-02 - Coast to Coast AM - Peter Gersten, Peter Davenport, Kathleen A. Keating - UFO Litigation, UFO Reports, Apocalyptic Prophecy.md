@@ -2191,7 +2191,7 @@ And people will be going at odd times. There will be a mass plucking, so to spea
 Again, a harvesting.
 
 [02:13:08] Kathleen A. Keating:  
-A harvesting, exactly. And this harvesting is going to keep on going until the three days of darkness. So the best thing you can do, I guess, if you want to get out of what's happening, is to is to get your life to the point where you are free from sin.
+A harvesting, exactly. And this harvesting is going to keep on going until the three days of darkness. So the best thing you can do, I guess, if you want to get out of what's happening, is to get your life to the point where you are free from sin.
 
 [02:13:26] Art Bell:  
 Just, I used to ask on the air, just for fun, I guess. What would you do if you woke up one morning and all the born-again Christians were gone? And people would frequently give me flip answers of all kinds. But it's worth a little bit of thought.

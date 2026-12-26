@@ -80,7 +80,7 @@ So I turned with utter astonishment, rolled over, and as in that bumping against
 What an incredible experience! Now, you said that you were experimenting with some sounds or some audio in order to assist you with sleep. Can you amplify on that? What were you doing, and
 
 [00:09:01] Robert Monroe:  
-Well, this was a pattern that we had we had developed, but I hadn't done anything with it for over a year, and nobody else had had anything remotely like this particular effect.
+Well, this was a pattern that we had developed, but I hadn't done anything with it for over a year, and nobody else had had anything remotely like this particular effect.
 
 [00:09:13] Art Bell:  
 Okay, so it was not due to that, and whatever was occurring to you was utterly spontaneous.
@@ -728,7 +728,7 @@ Exactly, out of necessity, as a matter of fact, and I, I, one of the most surpri
 [01:03:58] Art Bell:  
 One has to wonder, Mr. Monroe, how many people worldwide are going through exactly what you went through, perhaps without the support system that you luckily had nearby. Mr. Monroe, we're going to break here for the news at the top of the hour and come back and open up the phone lines. How's that? All right, very good, very good. Robert Monroe from the Monroe Institute, a very unique opportunity to talk with a researcher who has been there. We'll be back.
 
-On a Sunday evening, particularly appropriate, I think this evening, the name of our program derived from its physical adjacency to that area known as Dreamland, but with dual application in the interview of Robert Monroe, who doesn't give that many interviews. It is a great pleasure, and we are going to get phone lines open this hour and let you ask quite a quite a few more questions. In that hope, let me go ahead and take care of a little commercial obligation right now, and in just a moment, Robert Monroe. Once again, Robert Monroe, Mr. Monroe.
+On a Sunday evening, particularly appropriate, I think this evening, the name of our program derived from its physical adjacency to that area known as Dreamland, but with dual application in the interview of Robert Monroe, who doesn't give that many interviews. It is a great pleasure, and we are going to get phone lines open this hour and let you ask quite a few more questions. In that hope, let me go ahead and take care of a little commercial obligation right now, and in just a moment, Robert Monroe. Once again, Robert Monroe, Mr. Monroe.
 
 [01:05:08] Robert Monroe:  
 Yes.

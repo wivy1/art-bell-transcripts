@@ -3099,7 +3099,7 @@ All right. Yes, what you have trapped there is it's known by a number of differe
 All right, sir. Does this sound like now? I've never heard of trapping one of these things this way. Does it sound logical that he could have done this?
 
 [02:43:43] Caller 23 (John):  
-Well, the reason the reason he's able to do it now, he wouldn't have been able to do it a year ago, is because the astral plane and the physical plane are now coming into alignment. They're merging, and a lot of the astral entities are being made more dense. They're densifying.
+Well, the reason he's able to do it now, he wouldn't have been able to do it a year ago, is because the astral plane and the physical plane are now coming into alignment. They're merging, and a lot of the astral entities are being made more dense. They're densifying.
 
 [02:44:01] Art Bell:  
 All right, but I've got to ask again the specific question: Does it sound logical to you that he could have trapped one of these things the way he has done it?

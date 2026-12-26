@@ -918,7 +918,7 @@ Yes,
 I've got all those notes, and I've heard your conversation about it.
 
 [00:57:38] Art Bell:  
-Yeah, well, I've got I've got a little article here. Ken Goddard was saying that rabbits are not closely related to primates, and the day after he said that, an article came out saying, "Guess what? Rabbits are closely related to primates."
+Yeah, well, I've got a little article here. Ken Goddard was saying that rabbits are not closely related to primates, and the day after he said that, an article came out saying, "Guess what? Rabbits are closely related to primates."
 
 [00:57:54] Caller 9 (Mike):  
 Yes, they are. I saw that article as well.

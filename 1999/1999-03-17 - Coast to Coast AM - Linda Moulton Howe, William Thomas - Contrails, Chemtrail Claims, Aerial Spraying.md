@@ -1645,7 +1645,7 @@ George said he'd like to come on.
 Okay.
 
 [03:09:40] Art Bell:  
-He was working on an HBO special, and he said after that he'd like to come on, and so, you know, it'll be it'll be coming up soon.
+He was working on an HBO special, and he said after that he'd like to come on, and so, you know, it'll be coming up soon.
 
 [03:09:48] Caller 10 (Patrick):  
 You know, listening to broadcasts like this, and you have the MK-Ultra LSD tests and all the other things. I would like to add.

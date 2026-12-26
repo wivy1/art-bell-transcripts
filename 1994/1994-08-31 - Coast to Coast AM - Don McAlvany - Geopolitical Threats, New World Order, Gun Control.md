@@ -668,7 +668,7 @@ Yeah, by the way, on this score, back very quickly to guns. There is at some poi
 [01:18:49] Don McAlvany:  
 We'll lose. We'll lose because right now they are packing the Supreme Court. I believe- how many is it?- two he's already put on the Supreme Court, right? And they're leftist, of course. You don't think Bill Clinton would put anything else but leftist on?
 
-And George Bush didn't do a lot better, with the exception of the who's the black man? What's his name? The black black Supreme Court justice. I think he's pretty good, but the others are not. The fact the fact is that just as Roosevelt packed the Supreme Court with leftist, so is Bill Clinton doing the same thing? And I think we're going to have more and more rulings going against us. So I wouldn't hope for the courts.
+And George Bush didn't do a lot better, with the exception of the who's the black man? What's his name? The black black Supreme Court justice. I think he's pretty good, but the others are not. The fact is that just as Roosevelt packed the Supreme Court with leftist, so is Bill Clinton doing the same thing? And I think we're going to have more and more rulings going against us. So I wouldn't hope for the courts.
 
 [01:19:26] Art Bell:  
 So you're not anxious for a test?

@@ -825,7 +825,7 @@ Art the not all of those UFO related targets were initiative on my part. Many ti
 You're telling me the NRO assigned you tasks in that area.
 
 [00:58:04] Edward A. Dames:  
-The way they did it was to hand off hand off enigmatic photographic evidence to scientists. One of them was Dr. Hal Puthoff. I would meet Hal Puthoff off campus,
+The way they did it was to hand off enigmatic photographic evidence to scientists. One of them was Dr. Hal Puthoff. I would meet Hal Puthoff off campus,
 
 [00:58:17] Art Bell:  
 Really

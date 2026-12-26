@@ -3152,7 +3152,7 @@ Summarily.
 Oh my.
 
 [02:50:12] Richard C. Hoagland:  
-And he called me shell shocked, and he said, "Dick, I, I don't know how to tell you this, but I don't have a job." Whoever these people are, they have clout. They do not want the secret out, and they will do almost anything. The only way we can we can defend ourselves and regain control is to demand the truth through the political process, and to assist investigations like ours who are attempting to find out what's going on.
+And he called me shell shocked, and he said, "Dick, I, I don't know how to tell you this, but I don't have a job." Whoever these people are, they have clout. They do not want the secret out, and they will do almost anything. The only way we can defend ourselves and regain control is to demand the truth through the political process, and to assist investigations like ours who are attempting to find out what's going on.
 
 [02:50:39] Art Bell:  
 All right. Well, what is, in a word, the secret of the mosaics? What do they prove?

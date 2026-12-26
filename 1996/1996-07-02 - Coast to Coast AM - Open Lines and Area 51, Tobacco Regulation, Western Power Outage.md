@@ -1251,7 +1251,7 @@ That's not me.
 Do you believe that a proper pick of a vice presidential candidate will make enough of a difference?
 
 [01:30:21] Art Bell:  
-No, I don't. No, I think it would create excitement, and I'm sure they're depending on the you know the convention in San Diego and the vice presidential vice presidential choice to create excitement, and it will for a bit. But in the end, the people are going to vote for either Bill Clinton or Bob Dole, just like they always do.
+No, I don't. No, I think it would create excitement, and I'm sure they're depending on the you know the convention in San Diego and the vice presidential choice to create excitement, and it will for a bit. But in the end, the people are going to vote for either Bill Clinton or Bob Dole, just like they always do.
 
 [01:30:42] Caller 22 (Ketzel):  
 Yes, and you're right. And that's probably what it will boil down to, unless something happens between now and then, as the last person said.
@@ -2527,7 +2527,7 @@ It's hopeless. It's like it's hopeless.
 [02:24:33] Caller 46 (Steve):  
 Well, yeah, and what I've done because I've felt you know that politics have been hopeless for well since you know people were announced who were running in the primaries and what I've done is I basically knew from the beginning that Bob Dole was going to be the nominee, and I knew that even though I don't particularly like Bob Dole, that I would definitely vote for him as opposed to Clinton.
 
-And so what I've done is I've already made up made up my mind, and I've stopped thinking about it, and I don't dwell on it. I just you know hear whatever's in the news and just leave it at that.
+And so what I've done is I've already made up my mind, and I've stopped thinking about it, and I don't dwell on it. I just you know hear whatever's in the news and just leave it at that.
 
 [02:25:12] Art Bell:  
 Do you remember the movie with Slim Pickens? How I stop, how I learned to stop worrying and love the bomb.

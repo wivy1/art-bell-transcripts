@@ -1368,7 +1368,7 @@ Oh yeah, it sold, but Drew, look, Drew, Drew would alter my story. I shouldn't t
 And it was all political slant.
 
 [01:57:48] Jack Anderson:  
-He would put a political slant in, but he believed in his political slant. Other than other than putting his political slant in, he was a reporter. He dug deeply. He taught me how to find my way around the back rooms of Washington, and I owe him for that. But when Drew died, I called the shots as I saw them. I did not lean. I got in trouble with both sides.
+He would put a political slant in, but he believed in his political slant. Other than putting his political slant in, he was a reporter. He dug deeply. He taught me how to find my way around the back rooms of Washington, and I owe him for that. But when Drew died, I called the shots as I saw them. I did not lean. I got in trouble with both sides.
 
 [01:58:19] Art Bell:  
 Well, really, though you did lean. How could you help but lean? You have you've just talked to me. You have strong political beliefs. How can they not affect what you write?

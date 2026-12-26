@@ -319,7 +319,7 @@ I believe that was the significant moment. That was the moment when my cellular 
 Yes.
 
 [00:20:04] Joy Gilbert:  
-That's what they looked like. They were shiny, metallic, paper thin substance that was 4 inches in diameter, and but it looked as though Art, you could. I knew that if I touched it, I could put it in my hand and crinkle it up. I knew that it was pliable. I knew that it could never really be damaged, and it would. And it was in my body. And when they removed it, or when the doctor removed it, I knew that that had been in my body in order for me to tune in, if you will, to the frequencies which they were they were on, if you will.
+That's what they looked like. They were shiny, metallic, paper thin substance that was 4 inches in diameter, and but it looked as though Art, you could. I knew that if I touched it, I could put it in my hand and crinkle it up. I knew that it was pliable. I knew that it could never really be damaged, and it would. And it was in my body. And when they removed it, or when the doctor removed it, I knew that that had been in my body in order for me to tune in, if you will, to the frequencies which they were on, if you will.
 
 [00:20:42] Art Bell:  
 Was this for you to listen to them, or them to listen to you, or both?

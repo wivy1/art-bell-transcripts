@@ -2547,7 +2547,7 @@ Okay, well, thanks anyway.
 You bet. I'm so sorry. Take care, and I'm glad you enjoyed the show. West of the Rockies, you're on the air. Hi.
 
 [02:23:05] Caller 37:  
-Yeah. News on the Canadian front here. Well, I got I got some email from a friend in Edmonton, Alberta.
+Yeah. News on the Canadian front here. Well, I got some email from a friend in Edmonton, Alberta.
 
 [02:23:13] Art Bell:  
 Yes.

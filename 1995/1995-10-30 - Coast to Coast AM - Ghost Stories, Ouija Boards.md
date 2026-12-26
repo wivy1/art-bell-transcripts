@@ -2341,7 +2341,7 @@ And I worked there.
 Huh.
 
 [02:29:48] Caller 24:  
-And there was this huge fireplace close to the kitchen, but it hadn't been used for years. There was there was no reason to, but you could. you could hear the flames crackling in it and feel heat from it, but there wasn't anything there.
+And there was this huge fireplace close to the kitchen, but it hadn't been used for years. There was no reason to, but you could. you could hear the flames crackling in it and feel heat from it, but there wasn't anything there.
 
 [02:30:09] Art Bell:  
 Oh, now that's weird.

@@ -530,7 +530,7 @@ Right, and I mean they.
 We're talking about the actual controllers here.
 
 [00:43:37] Frances Emma Barwood:  
-The guys, I mean, they were on Extra, and I was really surprised because I did not know that they had interviewed them. So it was like, wow, you know. But there were people who lived down past the airport. One man in particular, he said he was he was going to go to bed. It was eight thirty. Went to turn off the TV, and he looked out his window and he saw what he thought was a big jumbo jet going to crash.
+The guys, I mean, they were on Extra, and I was really surprised because I did not know that they had interviewed them. So it was like, wow, you know. But there were people who lived down past the airport. One man in particular, he said he was going to go to bed. It was eight thirty. Went to turn off the TV, and he looked out his window and he saw what he thought was a big jumbo jet going to crash.
 
 [00:44:03] Art Bell:  
 Huh.
