@@ -32,7 +32,7 @@ In San Francisco, California.
 San Francisco. Yes, sir.
 
 [00:31:54] Caller 1:  
-I've spoken to you once before when we talked about something to do with Colin Wilson, and I had been talking about Nostradamus with you last year.
+Yeah, I've spoken to you once before when we talked about something to do with Colin Wilson, and I had been talking about Nostradamus with you last year.
 
 [00:32:03] Art Bell:  
 Yes.
@@ -880,7 +880,7 @@ Okay, this was in the Seattle area where you lived. All right. Okay, a lot of pe
 Well, we met about 12 years ago through a mutual acquaintance, and had a common interest at the time-happened to be music-and you know just developed a friendship and a relationship, and I've been a landlord for about 15 years.
 
 [01:31:33] Art Bell:  
-What do you have? Apartments, condos?
+What do you have? Apartments, condos, what?
 
 [01:31:35] Larry Arthur:  
 No, just single family.
@@ -1045,7 +1045,13 @@ And he covered it.
 Yeah.
 
 [01:38:52] Art Bell:  
-But you are definitely witness to everything he just talked about: the ransacking, the cutting of the sofa, the removing of all the plates, and all the rest of it, a real clean job.
+But you are definitely witness to everything he just talked about.
+
+[01:38:55] Larry Arthur:  
+Absolutely.
+
+[01:38:56] Art Bell:  
+The ransacking, the cutting of the sofa, the removing of all the plates, and all the rest of it, a real clean job.
 
 [01:39:02] Larry Arthur:  
 Well, I'm a very conservative individual, and if I had not experienced something like this, I wouldn't have believed it.
@@ -1931,7 +1937,7 @@ Potentially dangerous.
 But I was not thinking clearly, and I picked it up and I looked at it and I thought, okay. So I just threw it right inside the thermal blanket, wrapped it up, and took it home. Now, one of the reasons that we previously didn't mention this was because I don't have that object. I do not any longer own or possess that.
 
 [02:35:15] Art Bell:  
-Happened? Is that one of the things that was stolen from your house?
+What happened? Is that one of the things that was stolen from your house?
 
 [02:35:18] Jonathan Reed:  
 No, it's not. It's one of the things that I took after all this happened, when this event was taking place, and after I left my house in Chamblees, I had sent this away. This was something that I had literally mailed away to myself somewhere else, and I needed to get it looked at and get it verified.
@@ -2342,7 +2348,7 @@ Of course.
 So I took my camera and I took the recorder and I turned it on. And I again opened the freezer and that's when I recorded this sound.
 
 [02:50:03] Art Bell (recording):  
-Would you would you play the sound for us once again?
+Would you would you play the sound for us once again, please?
 
 [02:50:06] Jonathan Reed (recording):  
 Yes, I will. Hold on.

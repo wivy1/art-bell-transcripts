@@ -1708,8 +1708,8 @@ They're a think tank, and are they and who are they? You know, kind of commissio
 [02:24:12] Michael Fumento:  
 No, they get most of their money. More and more of it's from the government because mostly what Hudson's doing now is international stuff, the Middle East.
 
-[02:24:25] Art Bell:  
-We may have done it. Great, absolutely great. So we've lost everybody concerned, but I, you know, every now and then this phone system does that. It just absolutely does that. So I have no choice. We're going to have to try and call him again. It's a very annoying thing, right in the middle of a very important question, which we were sort of getting an answer to. In fact, I'm curious about the whole thing, and that is to say the connection. We mentioned government money, Michael. It happened again. I'm very sorry. This phone system just occasionally boom dumps everything, and there's nothing in the world I can do about it. Again, it's very important we understand that you're not part of the industry, and you're saying you're not. But then I wasn't totally clear on. You said grants from the government, for example, and corporations, or just what?
+[02:24:24] Art Bell:  
+Okay. We may have done it. Great, absolutely great. So we've lost everybody concerned, but I, you know, every now and then this phone system does that. It just absolutely does that. So I have no choice. We're going to have to try and call him again. It's a very annoying thing, right in the middle of a very important question, which we were sort of getting an answer to. In fact, I'm curious about the whole thing, and that is to say the connection. We mentioned government money, Michael. It happened again. I'm very sorry. This phone system just occasionally boom dumps everything, and there's nothing in the world I can do about it. Again, it's very important we understand that you're not part of the industry, and you're saying you're not. But then I wasn't totally clear on. You said grants from the government, for example, and corporations, or just what?
 
 [02:25:29] Michael Fumento:  
 Well, Hudson, there's the Hudson budget, and then there's the Fumento budget. We're required, for the most part, to raise our own monies. And Hudson, I would say, I this is a guess, kind of, but it's an educated one. The plurality is government money, which is used essentially for study of Middle East projects, you know, trying to bring peace to the Middle East. I'm the only health science writer they have. Then
@@ -2009,7 +2009,13 @@ Oh, hi. How are you guys?
 Okay.
 
 [02:40:51] Caller 12:  
-Sounds like the show 24, doesn't it? Do you watch that? Oh, and the show-they're showing they have a man who's spreading a virus through Los Angeles. Anyway, could I ask you a question before I ask Michael something, Art?
+Sounds like the show 24, doesn't it? Do you watch that?
+
+[02:40:55] Art Bell:  
+No.
+
+[02:40:56] Caller 12:  
+Oh, and the show-they're showing they have a man who's spreading a virus through Los Angeles. Anyway, could I ask you a question before I ask Michael something, Art?
 
 [02:41:08] Art Bell:  
 Sure.
@@ -2018,7 +2024,13 @@ Sure.
 I someone told me that you're related to Warren Buffett. Are you? Or was it Jimmy Buffett?
 
 [02:41:16] Art Bell:  
-Let me be the rumor buster now. All right, yeah, that's one of about a million things that are on the internet. Oh. It's total bull.
+Let me be the rumor buster now. All right, yeah, that's one of about a million things that are on the internet.
+
+[02:41:25] Caller 12:  
+Oh.
+
+[02:41:25] Art Bell:  
+It's total bull.
 
 [02:41:27] Caller 12:  
 Okay, good. I don't know who he is. I thought maybe he was related to Jimmy. I thought he was some politician.

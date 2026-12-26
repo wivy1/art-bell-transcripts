@@ -872,7 +872,13 @@ So you just sent it over and said, figure it out.
 Yes, we gave it to labs.
 
 [01:08:11] Art Bell:  
-That was our labs. And once again, they weren't doing this gratis or for an investigation. You were commissioning them. You had budget money, research and development money that came along with these items you were giving them.
+That was our labs. And once again, they weren't doing this gratis or for an investigation. You were commissioning them. You had budget money.
+
+[01:08:21] Philip J. Corso:  
+Exactly.
+
+[01:08:22] Art Bell:  
+Research and development money that came along with these items you were giving them.
 
 [01:08:25] Philip J. Corso:  
 We had a budget then that was tremendous. It was about $2 billion.
@@ -1220,7 +1226,7 @@ Yeah, I don't want to say where it was because I don't want anybody looking into
 They're not prepared to come forward, though.
 
 [01:29:42] Philip J. Corso:  
-Oh, and I did get a letter from, and I don't think he's-I tell his name-he's McDonald's son, a scientist, and he confirmed to me in the letter he wrote to me before I left home when he sent me this letter. He talked to people. He was on the Jason committee, and he said that Hughes, North American, and Wright Pat people were confirmed that finally they said we filled in some of the holes that we were we wondered about all our lives. John just came to me in a letter a few days ago.
+Oh, and I did get a letter from, and I don't think he's-if I tell his name-he's McDonald's son, a scientist, and he confirmed to me in the letter he wrote to me before I left home when he sent me this letter. He talked to people. He was on the Jason committee, and he said that Hughes, North American, and Wright Pat people were confirmed that finally they said we filled in some of the holes that we were we wondered about all our lives. John just came to me in a letter a few days ago.
 
 [01:30:18] Art Bell:  
 John Alexander, Doctor Alexander, with what resources you've had, what aspects of this have you been able to confirm?
@@ -1577,7 +1583,7 @@ It was his project on artificial life. Now, I went through that file two or thre
 Artificial. When you say artificial life, what do you mean?
 
 [01:56:03] Philip J. Corso:  
-By computer, they're starting to work on that.
+By computer, they're starting to work on that now.
 
 [01:56:06] Art Bell:  
 You're talking about artificial intelligence.
@@ -1803,7 +1809,7 @@ Well, yes, it does.
 Ah, or else you've got to believe that it's a total fabrication, and I don't believe that.
 
 [02:09:51] Caller 2 (Jack):  
-And the question becomes, why would we have been kept in the dark? I lived not too far from Roswell as a kid, as a young kid.
+And the question becomes, why would we have been kept in the dark? See, I lived not too far from Roswell as a kid, as a young kid.
 
 [02:09:59] Art Bell:  
 Yes, sir.

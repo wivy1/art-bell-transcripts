@@ -494,7 +494,7 @@ People. Yes.
 They do. They kidnap people and kill them on a somewhat regular basis. So what? I mean, you must have some some few moments of reflection before you did this, about the fact that you might die.
 
 [00:59:15] Craig Winn:  
-In fact, the last words that the Mossad agent, who I came to really respect a great deal, said to me as I as I turned towards the door of the van that I was in was, "If you lift the latch of that door and walk across that border, you're a dead man. If you're not on God's mission."
+Yes. In fact, the last words that the Mossad agent, who I came to really respect a great deal, said to me as I as I turned towards the door of the van that I was in was, "If you lift the latch of that door and walk across that border, you're a dead man. If you're not on God's mission."
 
 [00:59:36] Art Bell:  
 Huh. And so you didn't like make a decision to stay in the car. I mean, someone says you're a dead man, and somebody from the Mossad says you're a dead man, and most people would stay in the car and say, "Well, okay, I get your point."

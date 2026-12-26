@@ -275,7 +275,13 @@ Okay,
 You have less to worry about with number three.
 
 [00:31:25] Caller 4 (Rob):  
-Okay. Okay. So, so the box idea probably would work. I know. Yeah, Yeah, it'll add a safe zone into this thing.
+Okay.
+
+[00:31:26] Art Bell:  
+Okay?
+
+[00:31:26] Caller 4 (Rob):  
+So, so the box idea probably would work. I know. Yeah, Yeah, it'll add a safe zone into this thing.
 
 [00:31:31] Art Bell:  
 Give it a try.

@@ -1073,7 +1073,7 @@ I wasn't convinced until Patrick Leahy got his letter. Then I was. That tipped t
 But can you rule out the fact that it was not perhaps it was domestic, but still connected in some way to Al Qaeda?
 
 [01:46:30] Candice DeLong:  
-I think what we're going to find if this person is eventually apprehended is that he took advantage of 9/11.
+No, I think what we're going to find if this person is eventually apprehended is that he took advantage of 9/11.
 
 [01:46:39] Art Bell:  
 Of the moment.

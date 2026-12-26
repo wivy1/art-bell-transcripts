@@ -478,7 +478,13 @@ They're different. In what way?
 Well, I used it in conjunction with somebody had wanted me to test out all these different ghost apps that you see for Android, iOS, things like that. And you know, for the most part, those are all gimmicks. They're all junk. But there are a few that make sense. I mean, scientifically, if you look at them, break them down, they actually make a little bit of sense. And I hate to say, worked.
 
 [00:29:50] Art Bell:  
-All right, so this gives people a new tool, and just about everybody carries around a cell phone. But again, turn it onto airplane mode, so you're not getting contamination. Right?
+All right, so this gives people a new tool, and just about everybody carries around a cell phone. But again, turn it onto airplane mode.
+
+[00:29:58] Brendan Cook:  
+Yes, please.
+
+[00:29:58] Art Bell:  
+So you're not getting contamination. Right?
 
 [00:30:01] Brendan Cook:  
 Correct.
@@ -486,8 +492,14 @@ Correct.
 [00:30:02] Art Bell:  
 Okay.
 
-[00:30:02] Barbara McBeath:  
-Okay. Basically, anything that records, you can use.
+[00:30:02] Brendan Cook:  
+Yep.
+
+[00:30:03] Art Bell:  
+Okay.
+
+[00:30:03] Barbara McBeath:  
+Basically, anything that records, you can use.
 
 [00:30:08] Art Bell:  
 Can I get you two to switch phones? You, Barbara, you're doing so well. You're loud, whereas Brendan is not, and that's so not normal. Not normal.
@@ -784,7 +796,7 @@ I think Barry took your picture.
 Just to rub salt in the wound.
 
 [00:41:05] Art Bell:  
-I fell in an open grave, they'd have to wait until I woke up to get me out.
+If I fell in an open grave, they'd have to wait until I woke up to get me out.
 
 [00:41:16] Brendan Cook:  
 No, it was a view I never want to see again. So,

@@ -1098,7 +1098,13 @@ Yeah, I actually thought you know maybe I'll try that, so I went and bought a br
 Right.
 
 [01:23:22] Caller 4 (Josh):  
-I'm exactly the one I'm holding right now, and we went there, and the first question we asked was the one that I guess they suggested you should ask first is, "Is anybody here?" kind of question. Right. And I'm sorry, I'm a little shaky right now.
+I'm exactly the one I'm holding right now, and we went there, and the first question we asked was the one that I guess they suggested you should ask first is, "Is anybody here?" kind of question.
+
+[01:23:35] Art Bell:  
+Right.
+
+[01:23:36] Caller 4 (Josh):  
+And I'm sorry, I'm a little shaky right now.
 
 [01:23:39] Art Bell:  
 No, no, no, that's all right. Just relax.
@@ -1148,8 +1154,14 @@ All right.
 [01:24:28] Caller 4 (Josh):  
 Okay, here it goes.
 
-[01:24:29] Unknown Speaker 1 (recording):  
-Anybody in here? Anybody in here?
+[01:24:32] Unknown Speaker 1 (recording):  
+Anybody in here?
+
+[01:24:37] Art Bell:  
+Ah.
+
+[01:24:39] Unknown Speaker 1 (recording):  
+Anybody in here?
 
 [01:24:44] Art Bell:  
 Oh man!

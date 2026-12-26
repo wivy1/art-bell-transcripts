@@ -1523,16 +1523,22 @@ Well, it's going to be interesting to see if the ones we've got on the way now m
 That's right, and I would advise everybody to keep an eye on that very closely, and if they make it and starts sending back images, then there that's one form of input, and if they suddenly lose contact with these, then we got another form of input.
 
 [02:32:08] Art Bell:  
-Well, you know there was a Russian probe similar to the ones that we sent, and in the case of the Russians, though, they got this really interesting image just before they lost contact with their craft, with their probe. That was the Phobos 2, I believe. And there is a photograph. I don't happen to have it. By the way, if anybody else out there has it, please send it to me by email or whatever. What's that? That photograph. I want to see that object.
+Well, you know there was a Russian probe similar to the ones that we sent, and in the case of the Russians, though, they got this really interesting image just before they lost contact with their craft, with their probe. That was the Phobos 2, I believe. And there is a photograph. I don't happen to have it. By the way, if anybody else out there has it, please send it to me by email or whatever.
+
+[02:32:35] Jim Marrs:  
+What's that?
+
+[02:32:36] Art Bell:  
+That photograph. I want to see that object.
 
 [02:32:38] Jim Marrs:  
 Look in Alien Agenda in the photograph section.
 
 [02:32:40] Art Bell:  
-Oh, you've got a photograph.
+Oh, you've got a photograph?
 
 [02:32:42] Jim Marrs:  
-Here's a picture of Marina Popovich holding up the last known photograph or one of the last.
+Yep. Here's a picture of Marina Popovich holding up the last known photograph or one of the last photographs.
 
 [02:32:47] Art Bell:  
 Give me, give me a page number.
@@ -1540,8 +1546,8 @@ Give me, give me a page number.
 [02:32:50] Jim Marrs:  
 Well, it's in the photo section.
 
-[02:32:51] Art Bell:  
-Doesn't have it.
+[02:32:51] Jim Marrs:  
+Doesn't have a-
 
 [02:32:52] Jim Marrs:  
 It's the next to the last page in the photo section.

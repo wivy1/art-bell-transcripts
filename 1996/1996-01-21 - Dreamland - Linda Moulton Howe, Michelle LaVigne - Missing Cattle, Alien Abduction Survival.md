@@ -125,7 +125,13 @@ Yeah.
 You know, or the object of our attention. But rarely is it the sky. I mean, unless there's a big jet sound or you look up, you don't look up. So a lot of people don't see them because they don't look.
 
 [00:12:23] Linda Moulton Howe:  
-Well, what is intriguing is whatever the Blocks saw actually seemed to be in formation-three in a sort of triangular pattern-and then followed by three more in that area up there. Those that Cascade Mountain range that has the-it's really wilderness in between areas that I've gotten reports everything from Bigfoot to mutilations to lights, on either side of that mountain range. Who knows what all is up there? But I sure would welcome hearing from any of our listeners who may have seen anything else, either like this report or the triangles or the rectangles or the discs or boomerangs or whatever else might be strange out there in the sky.
+Well, what is intriguing is whatever the Blocks saw actually seemed to be in formation-three in a sort of triangular pattern.
+
+[00:12:30] Art Bell:  
+Yes.
+
+[00:12:31] Linda Moulton Howe:  
+And then followed by three more in that area up there. Those that Cascade Mountain range that has the-it's really wilderness in between areas that I've gotten reports everything from Bigfoot to mutilations to lights, on either side of that mountain range. Who knows what all is up there? But I sure would welcome hearing from any of our listeners who may have seen anything else, either like this report or the triangles or the rectangles or the discs or boomerangs or whatever else might be strange out there in the sky.
 
 [00:13:09] Art Bell:  
 All right, and to do that, they can get hold of you and/or one of your publications.

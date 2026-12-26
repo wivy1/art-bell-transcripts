@@ -1115,10 +1115,25 @@ And did they?
 Yes, they did, actually.
 
 [01:22:14] Art Bell:  
-Huh. Have you ever been to the prison that's now inactive off the coast there in San Francisco, Alcatraz?
+Huh. Have you ever been to the prison that's now inactive off the coast there in San Francisco?
 
-[01:22:26] Barbara McBeath:  
-No, we haven't. We've done other prisons. So far, the ones in the one in Rawlins, is to me the atmosphere and everything in that prison just takes the cake. I would like to go to the Alcatraz.
+[01:22:25] Brendan Cook:  
+Alcatraz?
+
+[01:22:26] Art Bell:  
+Mm-hmm.
+
+[01:22:26] Brendan Cook:  
+No, we haven't.
+
+[01:22:28] Barbara McBeath:  
+We've done other prisons. So far, the ones in the one in Rawlins, is to me the atmosphere and everything in that prison just takes the cake.
+
+[01:22:43] Art Bell:  
+At Rawlins.
+
+[01:22:43] Barbara McBeath:  
+I would like to go to the Alcatraz prison.
 
 [01:22:45] Art Bell:  
 Well, that's what I was going to ask. In other words, you are here on the West Coast, right? You're up, I think, in Utah, right?
@@ -1570,6 +1585,9 @@ There was no child there.
 [01:49:56] Brendan Cook:  
 No, there wasn't.
 
+[01:49:56] Barbara McBeath:  
+Right.
+
 [01:49:57] Art Bell:  
 But this was his child's toy.
 
@@ -1578,6 +1596,9 @@ Yes.
 
 [01:50:00] Art Bell:  
 And it was sort of an offering, I guess, like an offering to this spirit.
+
+[01:50:07] Brendan Cook:  
+Yes.
 
 [01:50:07] Barbara McBeath:  
 Yes. He had seen this little ghost child in his son's room on previous occasions.
