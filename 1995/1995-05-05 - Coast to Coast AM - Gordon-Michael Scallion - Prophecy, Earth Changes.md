@@ -228,7 +228,7 @@ You, you remember all this, Gordon, in such remarkable detail. Did you have to s
 Yeah, I think if any experience in my life, this is the one that I have recalled so many times. It was it was it was like it was the closest thing that I've ever experienced to actually shock. And and I realized that later, you know, that the next day, the greatest thing I was fearful of is that that it wasn't phenomena. It wasn't that I was seeing phenomena that was bothering me as much as I felt that that my God, I really have lost it. This is this is what mental illness is like.
 
 [00:18:13] Art Bell:  
-No, all this seems so logical, and I would think exactly the same things. Sure, I'd think I was losing it, and after all, you'd lost your voice. They were asking you questions that meant they considered there was a psychological problem of some sort there, and so this would just add to that. Plus, it would it would frighten you terribly. So, there are the symbols.
+No, all this seems so logical, and I would think exactly the same things. Sure, I'd think I was losing it, and after all, you'd lost your voice. They were asking you questions that meant they considered there was a psychological problem of some sort there, and so this would just add to that. Plus, it would frighten you terribly. So, there are the symbols.
 
 [00:18:37] Art Bell:  
 All right, it's still going on. I didn't mean to stop your story. It's just that you had it in such great detail that I was wondering how that happened, whether you remembered later or it just was there?
@@ -299,7 +299,7 @@ To this date, I have beaten that horse to a pulp.
 I'm sure.
 
 [00:25:24] Gordon-Michael Scallion:  
-I still do not know. My, my current theory is that it was something that I created in my subconscious or superconscious mind to open me up or to just get my attention. You know...
+I still do not know. My current theory is that it was something that I created in my subconscious or superconscious mind to open me up or to just get my attention. You know...
 
 [00:25:41] Art Bell:  
 Maybe to throw some kind of switch.
@@ -414,7 +414,7 @@ Wow.
 [00:35:41] Gordon-Michael Scallion:  
 And so I don't know how that part of it came out, but he knew. I mean, he knew and he did it. And they left. And then I saw him again about two three months later they stop by and I immediately noticed the difference in his aura at that time, and he came in, and I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
 
-And that started the healing process for me, which which lasted up until 1991, and at that time, all of the healing work that I had done from, from, from '82 to, to '91 stopped. It just stopped abruptly.
+And that started the healing process for me, which lasted up until 1991, and at that time, all of the healing work that I had done from, from, from '82 to, to '91 stopped. It just stopped abruptly.
 
 [00:36:24] Art Bell:  
 But the word kind of got out, I guess somehow or another, underground or above ground. You might be able to tell me that, that you had this power, and people, I'm sure, began coming to you, and during that period of time, how did you handle that? What did you do?
@@ -585,7 +585,7 @@ It is. So you just you sort of put it away. I could understand how it would tota
 Yeah, sure. Let me just add a little little detail here for your listeners so they can have another point of reference.
 
 [00:51:42] Gordon-Michael Scallion:  
-The visions that I received in '79 showed the United States what it would look like in the year 2000, and it was it was kind of a general catch. Since that time, I have seen that vision thousands of times, literally, and each time it hasn't changed dramatically, but because I've seen it so often now, I'm able to draw some finer lines of what it looked like.
+The visions that I received in '79 showed the United States what it would look like in the year 2000, and it was kind of a general catch. Since that time, I have seen that vision thousands of times, literally, and each time it hasn't changed dramatically, but because I've seen it so often now, I'm able to draw some finer lines of what it looked like.
 
 And finally, in 1993, the visions there were three screens up up in the '80s. When I got to '87, there were only two screens, and then in 1993, there's only one screen. And what that tells me is that that
 
@@ -775,7 +775,7 @@ And that we ought to spend a second with that. It's true. You sent me a story, a
 [01:10:30] Gordon-Michael Scallion:  
 Yeah, it's a rarity because the conventional methodology for geology to forecast quakes is is it's not that's not their forte. Their forte is to study it, to understand it, and to give very wide berth. You know, 20, 30 years, something may happen because we tend to think of things over a long time period.
 
-But there are there are some geologists who are concerned now by the patterns because we're seeing they're seeing their data indicating that something is happening, and more recently, geologist Charles Sammis is the one who is forecasting that a quake in the magnitude of 6, 6.5 would occur in central California, and it's interesting that his window, based on his data, corresponds to the windows of my earthquake scenario. And that was between February and I believe it was July ninth, is when he forecasted this quake would occur.
+But there are some geologists who are concerned now by the patterns because we're seeing they're seeing their data indicating that something is happening, and more recently, geologist Charles Sammis is the one who is forecasting that a quake in the magnitude of 6, 6.5 would occur in central California, and it's interesting that his window, based on his data, corresponds to the windows of my earthquake scenario. And that was between February and I believe it was July ninth, is when he forecasted this quake would occur.
 
 [01:11:29] Art Bell:  
 Again, and that's
@@ -862,7 +862,7 @@ I mean, these are coming so close together, Gordon, that I can almost imagine th
 [01:17:32] Gordon-Michael Scallion:  
 It is hard, like some of the hurricanes of last year, where I broke it down as two events, but as it turned out, it was really one event. I thought they were two separate events, but the storm changed its direction, and I said, "Well, it's got to be two events. It can't be just one event." You know, the storm just doesn't do this, then reverse course, then ending up for, for Hat- for Cape Hatteras in those areas, and it really was one event.
 
-It's possible that this this can be one event. There will be, however, multiple quakes in California in the next two years. So, so whether this is one that that encompasses the whole state or whether there are others, more will come. And I see- These are only, these are only the warning signs. This quake will only fulfill the first part of the prediction, which is three quakes begin the scenario in California.
+It's possible that this can be one event. There will be, however, multiple quakes in California in the next two years. So, so whether this is one that that encompasses the whole state or whether there are others, more will come. And I see- These are only, these are only the warning signs. This quake will only fulfill the first part of the prediction, which is three quakes begin the scenario in California.
 
 [01:18:24] Art Bell:  
 I even see one predicted for within 50 miles of Portland, 7.2, and again, that could be part of this just this first series. I know it sounds incredible to people because these would be devastating, but it's only the beginning, isn't it?
@@ -902,7 +902,7 @@ Do you see numbers of dead? Do you know numbers of dead? Do you know what kind o
 [01:25:06] Gordon-Michael Scallion:  
 I do not know specific numbers, and and I think that there's so many variables. The only thing that keeps me going, doing what I'm doing, was that when I produced this map in '82 and it was rejected by by friends and peers and others, and then I reemerged it in '91 again because the visions were just so clear, and I knew initially that it would be a hard thing to present that that myself and my family would go through a lot of of negativity as a result of it.
 
-But I felt that here was a snapshot of at least what one person's visions were, and whether it was entirely accurate or not, I don't think it was as important. That even if a part of it was accurate, even if one, 1% of it was accurate, it could be valid and it could act as an early warning sign. And so I felt that that from that that point of view, it would be a valuable thing to create this this Future Map of the United States, and to that end, I'm beginning to see those kind of things happening. I'm seeing I'm seeing more people who are willing to look at it and say, "Well, I could see this. This might possibly be."
+But I felt that here was a snapshot of at least what one person's visions were, and whether it was entirely accurate or not, I don't think it was as important. That even if a part of it was accurate, even if one, 1% of it was accurate, it could be valid and it could act as an early warning sign. And so I felt that that from that that point of view, it would be a valuable thing to create this Future Map of the United States, and to that end, I'm beginning to see those kind of things happening. I'm seeing I'm seeing more people who are willing to look at it and say, "Well, I could see this. This might possibly be."
 
 [01:26:19] Art Bell:  
 Yes. You also predict a 6.7 earthquake for Southwest Nevada. I mention that since I'm in Southwest Nevada, plus or minus 0.5, and then a big one on the New Madrid Fault somewhere between '95 and '96. In other words, a little bit later, possibly, but 9.0 earthquake.
@@ -1024,7 +1024,7 @@ And the other item is to keep people informed is our newsletter. It's a monthly 
 Right.
 
 [01:36:06] Gordon-Michael Scallion:  
-Right. So it gets there. We try to get it to people so they get it anywhere in the United States around the first two days of the month. It updates the predictions, and it also covers other visions I've seen in other areas. That's a that's a valuable tool, and that's $36 for the year. And those things can be you can get those things through our our toll-free number. We have a we have operators that are that with Service Bureau are 24 hours they're on duty right now, and that number is 1-800-628-7493.
+Right. So it gets there. We try to get it to people so they get it anywhere in the United States around the first two days of the month. It updates the predictions, and it also covers other visions I've seen in other areas. That's a valuable tool, and that's $36 for the year. And those things can be you can get those things through our our toll-free number. We have a we have operators that are that with Service Bureau are 24 hours they're on duty right now, and that number is 1-800-628-7493.
 
 [01:36:43] Art Bell:  
 7493\. In other words, you've got a staff on right now.

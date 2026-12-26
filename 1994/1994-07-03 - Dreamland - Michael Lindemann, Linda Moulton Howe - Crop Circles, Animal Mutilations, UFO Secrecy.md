@@ -866,7 +866,7 @@ But I think that's where the threat of the weapons comes from: is that these sta
 Right. In other words, are they actually giving up the idea of nuclear weapons, ready to negotiate them away? Or are they just stalling for time while the fuel rods they have cool? They cannot yet extract plutonium from plutonium from them. And surely the one thing they needed was time. Is that what Jimmy Carter and this administration have now given them? Time?
 
 [01:19:02] Michael Lindemann:  
-Not necessarily. They may have given them time, yes, but what is more important? What what North Korea needs more than time is legitimacy. North Korea needs to feel that it is not the odd man out in a world ringed by enemies.
+Not necessarily. They may have given them time, yes, but what is more important? What North Korea needs more than time is legitimacy. North Korea needs to feel that it is not the odd man out in a world ringed by enemies.
 
 And if North Korea can be made to feel, if for example there is a genuine détente between North and South Korea, if North Korea is welcomed into the fold of economically developing countries in the Far East, then we may see a possibility where the North Koreans do not feel the need to develop nuclear weapons in the way they have felt, and I would call that a step in the right direction. I can't guarantee it'll happen, but I think that that is where the negotiations are headed.
 

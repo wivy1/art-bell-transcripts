@@ -2240,7 +2240,7 @@ You sound great.
 Thank you.
 
 [02:36:13] Caller 8 (Leah):  
-And Mr. Miles, I the the safe space that you're talking about, I think you said you're going to build a ship with a safe space, and then you're going to do one on land or something. To me, it kind of sounds like the community you're talking about sounds like a socialist society. And I'd like to know if that's true, and if it's not, what what what do you see as the differences?
+And Mr. Miles, I the the safe space that you're talking about, I think you said you're going to build a ship with a safe space, and then you're going to do one on land or something. To me, it kind of sounds like the community you're talking about sounds like a socialist society. And I'd like to know if that's true, and if it's not, what do you see as the differences?
 
 [02:36:42] Robert D. Miles:  
 Well, I would say it was a cooperative society,

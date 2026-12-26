@@ -761,7 +761,7 @@ Effective radiated power.
 Right, that's right, exactly right.
 
 [00:55:16] Art Bell:  
-Wow, that is really impressive. So if you were to put a serious transmitter up with oh I don't know about a hundred thousand watts say, you would have a really strong signal, wouldn't you?
+Wow, that is really impressive. So if you were to put a serious transmitter up with oh I don't know about 100,000 watts say, you would have a really strong signal, wouldn't you?
 
 [00:55:32] Seth Shostak:  
 Well, that'd be the equivalent of 10 billion watts. But in fact, there is a transmitter here, because one of the reasons they built this antenna was not just to listen, but also to broadcast. Now, not to broadcast to aliens, although that's been done on one occasion, but to do radar mapping of Venus, to do studies of the upper atmosphere and so forth. So they they have a.
@@ -2147,7 +2147,7 @@ Absolutely.
 Yes. Okay. Well, as you know, I don't think they are here. It would be great if they were, from my point of view, because after all, it would make the whole job a lot simpler. I mean, this is a pretty tough experiment here, and it's you know it's a difficult thing to do. And if we thought that maybe the extraterrestrials were nearby, buzzing the countryside, that would in many ways be a much easier experiment. And you just build a lot of radars. Sure. In fact, those radars kind of already exist, and you look for them that way, or just look at satellite data and you know sort of look down on them. So, you know, as you know, my take on this is that I don't find that evidence compelling enough. I mean, nobody really does walk into our offices with the bumper from a UFO. That would certainly get my attention, but it hasn't happened so far.
 
 [02:24:45] Art Bell:  
-You're right in that it has not happened so far. But couldn't you do the math on it and probably come up with some sort of number that would say it's as possible as our getting a signal from a hundred light years away, or other numbers on your side?
+You're right in that it has not happened so far. But couldn't you do the math on it and probably come up with some sort of number that would say it's as possible as our getting a signal from 100 light years away, or other numbers on your side?
 
 [02:25:04] Seth Shostak:  
 No, I I don't I don't know on what side the numbers are because unfortunately you know this is pretty hard to predict. It's kind of like you know asking Chris Columbus, what do you think the numbers are that you're going to run into a continent before you get to Japan? And there's no way he can really know that.
