@@ -2087,32 +2087,50 @@ I believe it's a very promising product. I have done research on it. I am a regi
 [02:09:07] Wayne Green:  
 Yes, it does take a very. I notice that the cartilage capsules that I have have approximately three quarters of a gram, and the book recommends twenty, thirty grams a day.
 
-[02:09:19] Art Bell:  
-Gram.
-
 [02:09:19] Caller 9:  
-Yes.
+Grams. Yes.
 
 [02:09:20] Wayne Green:  
 So I would run through a container of 60 capsules in two days.
 
 [02:09:25] Caller 9:  
-Right. So it's very expensive. Well, I'm not
+Right. So it gets very expensive. And the other thing is-
+
+[02:09:29] Wayne Green:  
+Well, I'm not sure.
 
 [02:09:30] Art Bell:  
-Sure. And look at for both of you. Let me add something. I've got a fax here that says number one, there has been no proof that shark cartilage does anything for cancer. Number two, it is beginning to result in a terrible shortage of sharks.
+Let me add, for both of you, let me add something. I've got a fax here that says number one, there has been no proof that shark cartilage does anything for cancer. Number two, it is beginning to result in a terrible shortage of sharks.
 
 [02:09:43] Caller 9:  
-No. No. None of those true. Part the studies Dr. Lane originally had done in Puerto Rico because it was the only place he could find where the doctors were willing to actually do the studies. In fact, I have the study. And what he did was he took the sickest people that were the closest to death. That those were the only people that the Cuban government would allow them to work with. They gave them 30 to 60 grams a day of shark cartilage, and several recovered completely. A couple did die, but the majority of them did recover and show no signs of. right,
+No.
+
+[02:09:44] Wayne Green:  
+No.
+
+[02:09:44] Caller 9:  
+Neither one of those are true, Art. The studies Dr. Lane originally had done in Puerto Rico because it was the only place he could find where the doctors were willing to actually do the studies. In fact, I have the study. And what he did was he took the sickest people that were the closest to death. That those were the only people that the Cuban government would allow them to work with.
+
+[02:10:13] Art Bell:  
+Mm-hmm.
+
+[02:10:13] Caller 9:  
+They gave them 30 to 60 grams a day of shark cartilage, and several recovered completely. A couple did die, but the majority of them did recover and show no signs of-
 
 [02:10:30] Art Bell:  
-So you both agree then that there is benefit?
+All right. So you both agree then that there is benefit?
 
-[02:10:33] Caller 9:  
+[02:10:33] Wayne Green:  
 Yeah, that's documented in the book quite well.
 
-[02:10:35] Wayne Green:  
-Yeah, as far as the shark shortage is concerned, we lose more sharks to the tuna fishermen, tuna fishers, than are being lost any other way. Sure.
+[02:10:35] Caller 9:  
+Yeah, he also-
+
+[02:10:36] Wayne Green:  
+As far as the shark shortage is concerned, we lose more sharks to the tuna fishermen, tuna fishers, than are being lost any other way.
+
+[02:10:49] Art Bell:  
+All right.
 
 [02:10:49] Caller 9:  
 The sharks that he uses now, he has a company. His sharks are bred specifically for this purpose, so that they're not depleting the supply.

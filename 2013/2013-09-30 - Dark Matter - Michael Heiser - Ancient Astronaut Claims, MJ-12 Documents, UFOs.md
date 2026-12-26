@@ -410,16 +410,34 @@ I call myself the equal opportunity offender because I'll do this with Christian
 Okay, yeah, okay, let's try this. Look, the world has been around for a very, very long time. I don't know if you saw the series on TV about After Man or After After. after man, it showed how quickly society, the buildings, the things that we see every day would be dust and gone. And the answer is pretty quickly. So, is it really beyond reason to suggest that there could have been others here from elsewhere, or there could have been civilizations prior to the one we're so proud of right now?
 
 [01:22:16] Michael Heiser:  
-Well, that's an argument that could actually be used, you know, both ways to argue that point and also to argue against that point. You know, and you know, its other problem is it's an argument from silence. Well, I don't see this. I don't see a whole lot of buildings in this place. But boy, the Earth's been around here so long, so they must have been here. Well, that's kind of really not a sound argument. I mean, in theory, you know, we have you know we have evidence of writing, which is a mark of a high civilization. People don't stop to think about how important writing is, but you need you know to preserve thoughts for the next generation on practical things, how to build things, how to make things, so on and so forth. So I would expect you know if there were like these long ago civilizations, like let's say Blavatsky talks about you know millions and millions and millions of years. Well, it's really convenient to attach that number to it because then you think that that exempts you from having any evidence. Well, it really doesn't because if you're going to make the claim, I need to know that the claim is reasonable. And I don't think that is an unreasonable thing to ask for. I can say I can sit here and say, well, it's possible. Sure, Art, it's possible. Sure, whatever you know the questioner's name was. That's possible. It's possible, maybe in the sense that I could be the next American Idol. Okay, that's possible too. I could wake up tomorrow with a bump on the head, and I wake up and I have a great voice. I audition for the show, and I, you know, I win the American Idol. Yeah, that's possible. really.
+Well, that's an argument that could actually be used, you know, both ways to argue that point and also to argue against that point. You know, and you know, its other problem is it's an argument from silence. Well, I don't see this. I don't see a whole lot of buildings in this place. But boy, the Earth's been around here so long, so they must have been here. Well, that's kind of really not a sound argument. I mean, in theory, you know, we have you know we have evidence of writing, which is a mark of a high civilization. People don't stop to think about how important writing is, but you need you know to preserve thoughts for the next generation on practical things, how to build things, how to make things, so on and so forth. So I would expect you know if there were like these long ago civilizations, like let's say Blavatsky talks about you know millions and millions and millions of years. Well, it's really convenient to attach that number to it because then you think that that exempts you from having any evidence. Well, it really doesn't because if you're going to make the claim, I need to know that the claim is reasonable. And I don't think that is an unreasonable thing to ask for. I can say I can sit here and say, well, it's possible. Sure, Art, it's possible. Sure, whatever you know the questioner's name was. That's possible. It's possible, maybe in the sense that I could be the next American Idol. Okay, that's possible too. I could wake up tomorrow with a bump on the head, and I wake up and I have a great voice. I audition for the show, and I, you know, I win the American Idol. Yeah, that's possible. Really?
 
 [01:24:01] Art Bell:  
-Well, not not based on what I've heard so far tonight. I mean, it's a great conversation, but you know, you're not singing, you're not.
+Well, not not based on what I've heard so far tonight. I mean-
+
+[01:24:05] Michael Heiser:  
+No.
+
+[01:24:05] Art Bell:  
+It's a great conversation,
+
+[01:24:06] Michael Heiser:  
+It ain't gonna happen.
+
+[01:24:07] Art Bell:  
+But you know, you're not singing, you're not-
 
 [01:24:09] Michael Heiser:  
-It ain't
+It ain't gonna ha-
 
 [01:24:09] Art Bell:  
-Doing anything. But it's possible.
+Doing anything-
+
+[01:24:11] Michael Heiser:  
+But it's possible.
+
+[01:24:11] Art Bell:  
+All that entertaining. Well.
 
 [01:24:13] Michael Heiser:  
 Stranger things have happened. I mean, you see where the conversation goes. So on the one hand, I don't have any problem saying, well, yeah, that could be, but I'm not going to base what I think or believe on a could be. I think it's more reasonable to just ask: is there one thing that you know makes this a little more concrete that takes it out of the realm of complete speculation into the realm of hey, look at this thing we have here. We need to think about this object or this text. You know, I just don't think it's unreasonable, and I know it irritates people.

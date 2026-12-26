@@ -3849,10 +3849,34 @@ Yes.
 Oh, great. Okay, but one more thing. Why do you like Shannen Doherty so much? Or just her face, or what?
 
 [03:07:52] Art Bell:  
-Yeah, it's her face actually. I mean, the rest of her is okay too. But it is her face. She has, despite her reputation, as a bad girl, she's not a bad girl. She has the most innocent, beautiful, cute face that I've ever seen in my whole life. She's up there, yeah. Although she's a Republican. She sure is. She's a dedicated Republican. So that that even adds to it. Definitely. I appreciate your call, sir. Seventy-three. Oh, there's a ham. He's a ham. Wild card line. You're on the air.
+Yeah, it's her face actually. I mean, the rest of her is okay too. But it is her face. She has, despite her reputation, as a bad girl, she's not a bad girl. She has the most innocent, beautiful, cute face that I've ever seen in my whole life.
+
+[03:08:13] Caller 33 (Scott):  
+She's up there, yeah. Also, she's a Republican.
+
+[03:08:16] Art Bell:  
+She sure is. She's a dedicated Republican. So that that even adds to it.
+
+[03:08:22] Caller 33 (Scott):  
+Definitely.
+
+[03:08:23] Art Bell:  
+I appreciate your call, sir.
+
+[03:08:24] Caller 33 (Scott):  
+Seventy-three.
+
+[03:08:25] Art Bell:  
+Oh, there's a ham. He's a ham. Wild card line. You're on the air.
 
 [03:08:29] Caller 34 (Mike):  
-Hey, Art. yes. This is Mike in Portola, California.
+Hey, Art.
+
+[03:08:30] Art Bell:  
+Yes.
+
+[03:08:31] Caller 34 (Mike):  
+This is Mike in Portola, California.
 
 [03:08:34] Art Bell:  
 Yes, Mike,
@@ -3861,7 +3885,13 @@ Yes, Mike,
 And I'm listening to you on a station in Reno. I think it's 780 or
 
 [03:08:40] Art Bell:  
-KKOH Reno. Yeah, yes.
+KKOH Reno.
+
+[03:08:42] Caller 34 (Mike):  
+Yeah.
+
+[03:08:42] Art Bell:  
+Yes.
 
 [03:08:42] Caller 34 (Mike):  
 I just wanted to say I think the only way that mankind is going to be able to control its population is by introducing a lethal disease. I think that's the only answer for controlling this just explosion of people all over the world. I mean,

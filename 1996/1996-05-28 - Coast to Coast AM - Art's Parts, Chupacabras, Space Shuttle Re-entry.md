@@ -3055,16 +3055,16 @@ Number one, nobody can give me any of this garbage because I've been homeless. I
 What garbage?
 
 [02:38:50] Caller 48:  
-Game these churches play.
+I know the game these churches play.
 
 [02:38:51] Art Bell:  
 What? What garbage?
 
 [02:38:53] Caller 48:  
-Well, you know that you know they're small congregations. You know, I've heard you call or call in before. oh we're such a small congregation, and you know let me tell you something.
+Well, you know that you know they're small congregations. You know, I've heard your caller call in before. "Oh, we're such a small congregation." And, you know, let me tell you something.
 
 [02:39:05] Art Bell:  
-Well, it's a great mixture. So there's big churches and there are small ones.
+Well, it's a great mixture, sir. There's big churches and there are small ones.
 
 [02:39:08] Caller 48:  
 Yeah, but you know, I have. Let's just say that I called a few churches when I was homeless.
@@ -3949,10 +3949,10 @@ It is beautiful.
 Is it?
 
 [03:17:53] Caller 62:  
-It's got a tail on it that's got to be, oh, miles and miles long. It is gorgeous. lighting up the whole sky. It's a nice orange color.
+It's got a tail on it that's got to be, oh, miles and miles long. It is gorgeous. It's lighting up the whole sky. It's a nice orange color.
 
 [03:18:02] Art Bell:  
-That's the color. It is all right.
+That's the color it is, all right.
 
 [03:18:04] Caller 62:  
 And it's leaving like a blue trail.

@@ -1517,22 +1517,22 @@ Yes, that's very hopeful.
 That it's you know you and I wouldn't call it physical, but the people who are there would say, I created this wonderful chair and I'm sitting in it. I can see it here. You want to sit in it? You can.
 
 [01:58:26] Art Bell:  
-God, a place where there's NFL and no baseball and no hockey and. right. Listen, we've got to go to the phones here. I promised, and people are waiting. First-time caller line, you're on the air with Bruce Moen.
-
-[01:58:37] Caller 1 (Jenny):  
-Hi.
+God, a place where there's NFL and no baseball and no hockey and- Right. All right, listen, we've got to go to the phones here. I promised, and people are waiting. First-time caller line, you're on the air with Bruce Moen. Hi.
 
 [01:58:39] Caller 1 (Jenny):  
-Hello. Hello.
+Hello.
+
+[01:58:40] Art Bell:  
+Hello.
 
 [01:58:41] Caller 1 (Jenny):  
 Hi.
 
-[01:58:41] Bruce Moen:  
-Hi, Jenny.
+[01:58:41] Art Bell:  
+Hi.
 
 [01:58:42] Caller 1 (Jenny):  
-Hi, Bruce.
+This is Jenny. Hi, Bruce.
 
 [01:58:43] Bruce Moen:  
 Hi, Jenny.
@@ -1553,13 +1553,19 @@ Art, I just wanted to say one thing real quickly, and I'd be happy to answer tha
 Thank you.
 
 [01:59:02] Caller 1 (Jenny):  
-I have a Select Comfort bed. Thank you.
+And I have a Select Comfort bed. Thank you.
 
 [01:59:04] Art Bell:  
 Aren't aren't they something?
 
 [01:59:06] Caller 1 (Jenny):  
-I've been listening to so many of these ads tonight. Yeah, they are. They're great. Yeah. I 16 months ago discovered Bruce Moen's website and began reading his first book.
+I've been listening to so many of these ads tonight. Yeah, they are. They're great.
+
+[01:59:10] Art Bell:  
+Yeah, good.
+
+[01:59:11] Caller 1 (Jenny):  
+I 16 months ago discovered Bruce Moen's website and began reading his first book.
 
 [01:59:17] Art Bell:  
 Right.
