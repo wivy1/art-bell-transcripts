@@ -2376,7 +2376,7 @@ Let me ask you a question. You are a police officer.
 Yes, I am.
 
 [02:15:10] Art Bell:  
-If somebody came to you and they sat down in in the police station, and they told you the story, and they said, "Look, I want to lead you to the bodies. I want to clear this up. It's been on my conscience all these years." What what would your inclination be?
+If somebody came to you and they sat down in the police station, and they told you the story, and they said, "Look, I want to lead you to the bodies. I want to clear this up. It's been on my conscience all these years." What what would your inclination be?
 
 [02:15:28] Caller 35 (Fred):  
 Well, absolutely, we're going to check this out, and not necessarily the possible homicide, but you know, we get calls, people see lights in the sky, you know, all kinds of things, and you know, sometimes it's easily explainable.

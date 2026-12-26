@@ -513,7 +513,7 @@ Of AP. Okay, sorry. But I called that, and and the science writer for the AP at 
 So you got Mr. Rosenthal on the phone.
 
 [00:57:42] Lindsey Tackett:  
-Oh yes, sir. The science writer leaned over or whatever, and said, "Do you know a Lindsey Tackett?" And he said, "No." And then they chatted for a few seconds, and then he passed it over to to Mr. Rosenthal, and then the rest is history.
+Oh yes, sir. The science writer leaned over or whatever, and said, "Do you know a Lindsey Tackett?" And he said, "No." And then they chatted for a few seconds, and then he passed it over to Mr. Rosenthal, and then the rest is history.
 
 [00:57:56] Art Bell:  
 All right, you said he sang like a canary.

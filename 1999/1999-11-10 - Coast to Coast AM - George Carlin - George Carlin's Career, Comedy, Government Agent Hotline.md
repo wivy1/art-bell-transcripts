@@ -163,7 +163,7 @@ Exactly.
 Does it surprise you that I know all that?
 
 [00:28:20] Caller 2:  
-No, it doesn't. I'm glad you do know know know this because a lot of people don't know it. A lot of people don't believe it. In in Texas right now, there's billboards up that saying, "Is the United States being occupied occupied by United Nations troops?"
+No, it doesn't. I'm glad you do know know know this because a lot of people don't know it. A lot of people don't believe it. In Texas right now, there's billboards up that saying, "Is the United States being occupied occupied by United Nations troops?"
 
 [00:28:37] Art Bell:  
 Well, I haven't seen any.

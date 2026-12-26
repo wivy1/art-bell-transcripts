@@ -1350,7 +1350,7 @@ There was a Twilight Zone episode about 20 years ago in which the aliens landed 
 Humans, yeah,
 
 [01:40:54] Caller 8 (Patty):  
-Yeah. Boy, the only other comment I'd like you to to touch on is you keep using what, quote, humans do, is- as if it was a justification. Well, we do experiments on animals. Well, we do this. Well, we do genetic, as if that were an excuse, as if that made it right. If it's abhorrent for humans to do it, why isn't it abhorrent for aliens to do it? And I'll get off the air and listen to your answer. Thank you very much.
+Yeah. Boy, the only other comment I'd like you to touch on is you keep using what, quote, humans do, is- as if it was a justification. Well, we do experiments on animals. Well, we do this. Well, we do genetic, as if that were an excuse, as if that made it right. If it's abhorrent for humans to do it, why isn't it abhorrent for aliens to do it? And I'll get off the air and listen to your answer. Thank you very much.
 
 [01:41:17] Katharina Wilson:  
 Yeah. Well, I don't think it's good for aliens to experiment on people. You know, I'm not saying because humans experiment on others that it's okay for aliens to experiment on us. I'm just saying that if you were visiting a planet and studying the beings or people on that planet, you're going to look at their behavior towards the other species on their planet. And all I'm saying when I bring that up is, as far as the alien to human, human to other species, is that I'm just glad that I'm not being treated as badly as I could be treated.

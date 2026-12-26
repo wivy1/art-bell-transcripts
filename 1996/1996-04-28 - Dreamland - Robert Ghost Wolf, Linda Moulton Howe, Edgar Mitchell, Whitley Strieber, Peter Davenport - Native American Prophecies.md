@@ -539,7 +539,7 @@ The most important thing that you can do understand that great spirit is simple.
 I was going to ask if there has been any deciphering of the crop circles.
 
 [01:00:25] Robert Ghost Wolf:  
-Well, actually, there was quite by accident. If one were to go to the ancient astrological symbols and the ancient Hebrew writing, what you'll find is that they give longitudes, latitudes, dates, and they relate to certain constellational occurrences in space on on those timelines, it was totally by accident, and and I sort of said, "Well, it can't really be this simple," but it was that simple. So,
+Well, actually, there was quite by accident. If one were to go to the ancient astrological symbols and the ancient Hebrew writing, what you'll find is that they give longitudes, latitudes, dates, and they relate to certain constellational occurrences in space on those timelines, it was totally by accident, and and I sort of said, "Well, it can't really be this simple," but it was that simple. So,
 
 [01:00:53] Art Bell:  
 In effect, in effect, they prophesize.

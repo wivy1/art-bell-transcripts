@@ -1204,7 +1204,7 @@ Yes, and the other thing is to get, get the information. They say now you have t
 Sure.
 
 [01:30:01] Kevin Randle:  
-And we've requested specific things. For example, the Jay West told us about a map that was at Holloman Air Force Base that supposedly showed two sites on it: the debris field and the impact site. And of course, we put a file request in at Holloman to, to get a hold of that map, and they came back and said, "We can't find any file." And if you, if you perceive this answer as being non-responsive, then you can appeal it to the Air Force. They'll look at it. If they find the same way, then you're forced into court and it costs you money.
+And we've requested specific things. For example, the Jay West told us about a map that was at Holloman Air Force Base that supposedly showed two sites on it: the debris field and the impact site. And of course, we put a file request in at Holloman to get a hold of that map, and they came back and said, "We can't find any file." And if you, if you perceive this answer as being non-responsive, then you can appeal it to the Air Force. They'll look at it. If they find the same way, then you're forced into court and it costs you money.
 
 [01:30:32] Art Bell:  
 All right, on the toll-free line, you're on the air with Kevin Randle. Hello.

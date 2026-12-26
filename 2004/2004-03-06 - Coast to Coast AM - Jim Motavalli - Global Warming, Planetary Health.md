@@ -793,7 +793,7 @@ But I think that will change very rapidly because some of these effects will bec
 Yes,
 
 [01:12:03] Jim Motavalli:  
-One of our chapters goes into this on on studies off the California coast.
+One of our chapters goes into this on studies off the California coast.
 
 [01:12:07] Art Bell:  
 What did they find?

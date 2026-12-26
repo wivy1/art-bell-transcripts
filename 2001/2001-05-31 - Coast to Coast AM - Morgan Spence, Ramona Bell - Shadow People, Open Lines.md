@@ -2363,7 +2363,7 @@ Very nice. It's actually very nice. It's a beautiful city. Beautiful city.
 You're an American woman married to a Spanish man, living in a Spanish, in a total Spanish environment. How much of a culture shock was that for you?
 
 [03:05:01] Caller 15:  
-Very, very much a shock. And I still have certain days. It'll just be like, oh, I need to get back to the states. But in general, I think I'm pretty much accustomed to, to you know, the language, the hours. It's a different lifestyle.
+Very, very much a shock. And I still have certain days. It'll just be like, oh, I need to get back to the states. But in general, I think I'm pretty much accustomed to you know, the language, the hours. It's a different lifestyle.
 
 [03:05:19] Art Bell:  
 Are women treated any differently than they are here?

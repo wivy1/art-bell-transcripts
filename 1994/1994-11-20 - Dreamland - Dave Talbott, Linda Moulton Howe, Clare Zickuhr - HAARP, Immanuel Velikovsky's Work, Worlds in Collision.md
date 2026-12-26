@@ -1085,7 +1085,7 @@ The pyramid does tie in very directly with what I believe that the solar system 
 
 You can explore that myth in great detail and see that it was not just regarded as a mountain, but as a stream of life, a river of a luminous river of fire, the north wind or south wind welling up beneath the land of the gods, which was the entire preoccupation of ancient man, and then that's why the words for mountain will merge with the words for north wind or south wind. It just depends on the nature of the respective languages, which means below, and it will mean also pillar, wind and water basically are the concepts, and it's the wind, river, mountain, pillar.
 
-Etymologically, the words are inseparably tied to each other in in more than one language, and that's because mythically they were attaching different symbols to the same celestial phenomenon.
+Etymologically, the words are inseparably tied to each other in more than one language, and that's because mythically they were attaching different symbols to the same celestial phenomenon.
 
 [01:43:27] Caller 16 (Jamie):  
 Wow! What can I say? Sounds huge. Thanks for taking my call.

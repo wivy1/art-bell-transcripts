@@ -581,7 +581,7 @@ And I assumed that when he said it to me, my immediate reaction was, oh, he's gi
 Yes.
 
 [00:52:36] Bruce Moen:  
-And when I relayed the information to to his daughter, she said, "Well, no, it's a pet name, but it's not what he called me." She said, "From the time I arrived at the hospital after his accident until he died, every time he was conscious, he made me promise I would take care of his little dog, Punky, if he died."
+And when I relayed the information to his daughter, she said, "Well, no, it's a pet name, but it's not what he called me." She said, "From the time I arrived at the hospital after his accident until he died, every time he was conscious, he made me promise I would take care of his little dog, Punky, if he died."
 
 [00:52:55] Art Bell:  
 Oh my God. Really?

@@ -837,7 +837,7 @@ Mm-hmm. And then were spread through various means, bloodborne means, and otherw
 Right. And now we have one out of every three people dying of cancer, where it used to be one out of twenty.
 
 [01:07:23] Art Bell:  
-President Clinton recently announced that all children shall be vaccinated by the year 2000, and that's a little worrisome. In in you know view of what you're saying, and you agree that it is worrisome.
+President Clinton recently announced that all children shall be vaccinated by the year 2000, and that's a little worrisome. In you know view of what you're saying, and you agree that it is worrisome.
 
 [01:07:37] Leonard G. Horowitz:  
 I'm horrified. I'm absolutely horrified. You have to be a fool not to open your eyes. You know, I'm offering people your show here tonight. I acknowledge you for hosting it. Is providing people with a flashlight to go through a very, very dark night. You can, as a listener, you can take this information and throw it out and not think anything of it, and you know you're welcome to walk into the darkness alone, or you can open your eyes to the facts. See the whole population control agenda has been furthered by the Rockefeller military medical industrial complex, and that the vaccines see that 1976 1974 experimental vaccine that I told you about earlier most plausibly brought AIDS to the world.

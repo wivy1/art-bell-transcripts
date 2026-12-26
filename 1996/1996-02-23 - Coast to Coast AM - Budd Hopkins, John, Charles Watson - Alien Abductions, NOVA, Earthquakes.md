@@ -264,7 +264,7 @@ What sounds like Carl Sagan?
 It does sound like Carl Sagan. Yes.
 
 [00:40:05] Art Bell:  
-In In fact, how much of a of part does Sagan play in the program?
+In fact, how much of a of part does Sagan play in the program?
 
 [00:40:08] Budd Hopkins:  
 Sagan plays a very major role. I would say he's the central spokesperson from the point for the point of view of the debunkers, and he comes into the program from time to time. And I have to say, sadly, that as you may know, that on a personal level, he's been extremely ill,

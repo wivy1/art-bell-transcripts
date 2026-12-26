@@ -905,7 +905,7 @@ Oh, I love that one, and that's obviously one of the newer urban legends. The st
 Right.
 
 [00:58:43] Richard Roeper:  
-So he dials up the number, and there's a ringing going on somewhere under the tree. And she goes, "Boy, it seems to be ringing right near Sparky, good old beloved Sparky, your beloved dog." And she finally realizes when she puts her ear on on Sparky's tummy that it's actually the dog is ringing. The phone itself has been swallowed by the dog, and of course she's mad at him, their boyfriend, and oh my, how could this have happened? They call the veterinarian, and he says, "You know, there's nothing we could do about this other than to simply let nature take its course. So, you know, sometime later that day, Sparky goes out to the backyard and does his duty, and there it is. This modern device of technology, and my favorite part about this story is, art. There was a, I know at least one of the tabloids actually ran a picture of a woman holding the cell phone and the dog, and she's.
+So he dials up the number, and there's a ringing going on somewhere under the tree. And she goes, "Boy, it seems to be ringing right near Sparky, good old beloved Sparky, your beloved dog." And she finally realizes when she puts her ear on Sparky's tummy that it's actually the dog is ringing. The phone itself has been swallowed by the dog, and of course she's mad at him, their boyfriend, and oh my, how could this have happened? They call the veterinarian, and he says, "You know, there's nothing we could do about this other than to simply let nature take its course. So, you know, sometime later that day, Sparky goes out to the backyard and does his duty, and there it is. This modern device of technology, and my favorite part about this story is, art. There was a, I know at least one of the tabloids actually ran a picture of a woman holding the cell phone and the dog, and she's.
 
 [00:59:34] Art Bell:  
 Oh no! You're kidding.
@@ -1232,7 +1232,7 @@ Animated films.
 Yes,
 
 [01:26:48] Richard Roeper:  
-And here's a case where you really have to say they could be true depending on your interpretation, and your listeners will probably recall some of the controversies about various Disney movies in which, if you look really closely, or if you actually, you know, freeze frame the movie itself, you'll see things. Whether it's a image of the word "sex" in the sky in in some clouds of smoke, or perhaps some naughty parts on Jessica Rabbit in the movie Who Framed Roger Rabbit, and you know, it has been kind of determined over the years that certain Disney animators like to have a little fun and maybe sneak something in there once.
+And here's a case where you really have to say they could be true depending on your interpretation, and your listeners will probably recall some of the controversies about various Disney movies in which, if you look really closely, or if you actually, you know, freeze frame the movie itself, you'll see things. Whether it's a image of the word "sex" in the sky in some clouds of smoke, or perhaps some naughty parts on Jessica Rabbit in the movie Who Framed Roger Rabbit, and you know, it has been kind of determined over the years that certain Disney animators like to have a little fun and maybe sneak something in there once.
 
 [01:27:29] Art Bell:  
 So, also, in other words, you're saying

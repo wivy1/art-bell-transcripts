@@ -319,7 +319,7 @@ If I knew that, I wouldn't be talking to you right now.
 Now, there you are. I was going to say, like, like Dan Rather, people are going to be stopping you on the street saying, "What's the frequency?" This is true. So we don't really know, but you believe that at some level it- it vibrates at a frequency.
 
 [00:34:03] David Scott:  
-Well, you see, what happens is is that when you come here to Earth, you come here with a certain agenda. To- it's personal for each individual who's ever lived, who is living now, who will live in the future. You come here with a certain agenda, and that agenda primarily is to create your own spirituality, to- to progress spiritually. And as you progress spiritually, you raise your vibrational level just a little bit, and just a little bit more, and just a little bit more, and then eventually you're going to be able to see around you the spirits that are tied to this Earth, or you're going to be able to receive direct communication from your spiritual servers or your heavenly father. And you're going to be a clear conduit in that regard. Yes, everything vibrates that way.
+Well, you see, what happens is is that when you come here to Earth, you come here with a certain agenda. To- it's personal for each individual who's ever lived, who is living now, who will live in the future. You come here with a certain agenda, and that agenda primarily is to create your own spirituality, to progress spiritually. And as you progress spiritually, you raise your vibrational level just a little bit, and just a little bit more, and just a little bit more, and then eventually you're going to be able to see around you the spirits that are tied to this Earth, or you're going to be able to receive direct communication from your spiritual servers or your heavenly father. And you're going to be a clear conduit in that regard. Yes, everything vibrates that way.
 
 [00:34:55] Art Bell:  
 Huh. So it is possible then, as you progress, to actually talk to the spirits that have gone before?
@@ -428,7 +428,7 @@ You know, and they- they live- they worship Father not because they love him, bu
 When you put your hand on a hot stove, that was a bonehead thing to do, but you're never going to do it again.
 
 [00:42:47] Art Bell:  
-Well, right. But you say this on the one hand, but on the other hand, you say, well, there are planes that equate to hell. Right. So it's as though on- on the one hand there's forgiveness, but- but maybe there isn't. I mean, maybe, in- in a sense, if you've not been good, you're headed to a lower plane.
+Well, right. But you say this on the one hand, but on the other hand, you say, well, there are planes that equate to hell. Right. So it's as though on the one hand there's forgiveness, but- but maybe there isn't. I mean, maybe, in a sense, if you've not been good, you're headed to a lower plane.
 
 [00:43:07] David Scott:  
 But what if I told you Father had absolutely nothing to do with that choice?
@@ -498,7 +498,7 @@ All right. Well, I'm a big boy. I can face up to facts the way they- they really
 For example-
 
 [00:46:09] Art Bell:  
-You- you tell me. I mean, you don't believe in the Big Bang. You, in- in essence, tell me that everything always has and always will be here, and the only constant is change. That's a very difficult concept for most people, me included. Always has been, and always will be.
+You- you tell me. I mean, you don't believe in the Big Bang. You, in essence, tell me that everything always has and always will be here, and the only constant is change. That's a very difficult concept for most people, me included. Always has been, and always will be.
 
 [00:46:29] Unknown Speaker 2:  
 Okay. Let's take one more step into what, what we mean by there's no- by change.
@@ -1436,7 +1436,7 @@ Yeah, you're seeing a light that's so much brighter than any neon sign. That wou
 And yet, though, sir, people have described the operating room revival efforts.
 
 [01:46:32] Caller 16 (Martin):  
-Those things all, those things all focused on what's happening, the people, and what's significant. I believe these experiences happen for a reason. The divine creator is doing all of this and wants us to- to be enlightened as much as we're able to. You know, these little experiments that we do to try to break it down and figure it out intellectually are really insignificant, and he wants us to focus on the spiritual things.
+Those things all, those things all focused on what's happening, the people, and what's significant. I believe these experiences happen for a reason. The divine creator is doing all of this and wants us to be enlightened as much as we're able to. You know, these little experiments that we do to try to break it down and figure it out intellectually are really insignificant, and he wants us to focus on the spiritual things.
 
 [01:47:04] Art Bell:  
 All right, that's a very good answer, a very good answer, and it's simply because- Do you accept that, David, as an answer, a reason why people might not see a neon sign? It is simply insignificant and not relevant to what the person is experiencing.

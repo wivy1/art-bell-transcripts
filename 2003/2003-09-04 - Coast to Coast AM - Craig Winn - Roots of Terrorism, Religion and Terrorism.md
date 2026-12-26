@@ -1691,7 +1691,7 @@ Also, I don't think circling an oil field is going to help. It's going to also a
 All right, you stop there. Let's take these one at a time. I mean, okay, but we'll get to it. Don't worry. Okay, great. Breath. Take a deep breath. That one's really important because that was your suggested remedy for this: that we surround the oil fields and act as though we were still holding on to the lease and had a right to be there, right?
 
 [02:23:51] Craig Winn:  
-Right. Well, the first, I recognize that it would take tremendous courage on George Bush's part to expose the truth about the fundamentalists and the direct link between fundamentalism and terrorism. But if you're going to commit hundreds of billion dollars of taxpayers' money and you're going to commit the lives of the best men and women in your country, you owe it to them to to tell them the truth. And if you don't, if you're not willing, you don't have the courage to tell them the truth, then don't go.
+Right. Well, the first, I recognize that it would take tremendous courage on George Bush's part to expose the truth about the fundamentalists and the direct link between fundamentalism and terrorism. But if you're going to commit hundreds of billion dollars of taxpayers' money and you're going to commit the lives of the best men and women in your country, you owe it to them to tell them the truth. And if you don't, if you're not willing, you don't have the courage to tell them the truth, then don't go.
 
 [02:24:19] Art Bell:  
 Then what a lot of people say, Craig, that it's all about oil.
@@ -2039,7 +2039,7 @@ Yes, I've got you.
 Craig, words that you or Dr. Bob Maury said that a billion dollars would be spent out of Saudi Arabia and the United States to spread the Muslim religion, and this is two ways: by building mosques and educating prisoners in the United States, prisoners to be disciples, and if that is the case, how will the millions of illegal immigrants in the United States play a role in terrorizing the United States? And what role are they doing in federal penitentiaries? Is it the militant Muslims that they're educating, or which branch?
 
 [02:44:36] Craig Winn:  
-Well, 80% of mosques in America are funded by and staffed by the Fahd family foundations. Which the Quran that I read from the on jihad is a quotation out of that. The reason they go into to prisons is they find a very ideal audience. The Quran says that booty is lawful and good, and it says that killing non-Muslims is good. And so, if thievery is good and killing is good, and you get babes in in paradise if if you die, and you get to keep the booty if you live. You know, Islam is a pretty seductive religion if you're going into a prison.
+Well, 80% of mosques in America are funded by and staffed by the Fahd family foundations. Which the Quran that I read from the on jihad is a quotation out of that. The reason they go into to prisons is they find a very ideal audience. The Quran says that booty is lawful and good, and it says that killing non-Muslims is good. And so, if thievery is good and killing is good, and you get babes in paradise if if you die, and you get to keep the booty if you live. You know, Islam is a pretty seductive religion if you're going into a prison.
 
 [02:45:10] Caller 14:  
 What about the millions of illegal immigrants? And when these guys get out of penitentiary, what kind of threat do they pose to us?

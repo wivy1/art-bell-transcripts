@@ -361,7 +361,7 @@ But that's not all. The quick thinking of the air traffic control personnel dire
 Yeah,
 
 [00:34:10] Caller 4 (Eric):  
-He couldn't make it, so they had to give him to an alternate site, and all he knew was this abandoned airport airstrip somewhere. Yeah, and there were being used by hot rodders to to you know go up and down the strip. They look up in the air and they see this aircraft coming at them, no lights and nothing, no power, no noise. So they all scramble to get out of the way, but they had the presence of mind to line up their cars along the strip, aim the headlights across to light it up.
+He couldn't make it, so they had to give him to an alternate site, and all he knew was this abandoned airport airstrip somewhere. Yeah, and there were being used by hot rodders to you know go up and down the strip. They look up in the air and they see this aircraft coming at them, no lights and nothing, no power, no noise. So they all scramble to get out of the way, but they had the presence of mind to line up their cars along the strip, aim the headlights across to light it up.
 
 [00:34:32] Art Bell:  
 Oh, did they really?

@@ -2215,7 +2215,7 @@ I've been to a lot of other countries. I'm getting ready to travel again. Compar
 You know what would be really nice?
 
 [01:37:21] Art Bell:  
-Wait! Don't stop me, John. I'm. I'm saying something nice for you. Compared to to other countries, the Bell System, MCI, all current of big phone companies make other countries' phone systems look like dog poop.
+Wait! Don't stop me, John. I'm. I'm saying something nice for you. Compared to other countries, the Bell System, MCI, all current of big phone companies make other countries' phone systems look like dog poop.
 
 [01:37:36] John Draper:  
 Well, the quality of the connections are definitely good. That's something nice to say.

@@ -1019,7 +1019,7 @@ Hi, I would like to discuss with Joyce. I have an acquaintance who was a nurse i
 Oh yes.
 
 [01:28:56] Caller 6 (Emily):  
-And she had brought up the idea, or she had told us that, from what she understood, there were times when, because so many soldiers had been deployed at you know such a small amount of time, they would run out of these human vaccines, and they would use vaccines that were vegetarian vaccines instead. often at times against the soldiers' wills, they you know they would give them the opportunity to to have the shot, and if they refused it, they would have two MPs hold them down and give it to them anyways.
+And she had brought up the idea, or she had told us that, from what she understood, there were times when, because so many soldiers had been deployed at you know such a small amount of time, they would run out of these human vaccines, and they would use vaccines that were vegetarian vaccines instead. often at times against the soldiers' wills, they you know they would give them the opportunity to have the shot, and if they refused it, they would have two MPs hold them down and give it to them anyways.
 
 [01:29:27] Art Bell:  
 All right, familiar with that, Joyce?

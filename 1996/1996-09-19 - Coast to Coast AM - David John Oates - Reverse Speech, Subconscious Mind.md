@@ -95,7 +95,7 @@ Right.
 I'm sure it does. I mean, I can feel the process occurring in my own brain as I'm speaking to you.
 
 [00:10:19] David John Oates:  
-Oh, sure. I track it backwards constantly. It's fairly common in reverse to see what someone has said forwards to appear backwards prior to them saying it forwards, I will frequently get a complete sentence in in reverse, and only to see that same exact same sentence repeated forwards three or four, five minutes later. And so you are actually tracking the unconscious mapping, mapping, mapping out the out the thought processes, and then transferring it to the conscious.
+Oh, sure. I track it backwards constantly. It's fairly common in reverse to see what someone has said forwards to appear backwards prior to them saying it forwards, I will frequently get a complete sentence in reverse, and only to see that same exact same sentence repeated forwards three or four, five minutes later. And so you are actually tracking the unconscious mapping, mapping, mapping out the out the thought processes, and then transferring it to the conscious.
 
 [00:10:53] Art Bell:  
 All right, that makes sense. You, as is obvious now to the audience, have varying amounts of stuttering problems. Correct. Have you had that all your life?

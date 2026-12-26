@@ -1014,7 +1014,7 @@ Yes, yes.
 [01:18:53] Glenn Campbell:  
 Well, just being a top secret, having top secret clearance, doesn't give you access to everything.
 
-Things are top secret, compartmentalized, which means that you have access only to the absolute minimum that you need to to see. This is true in all top secret projects. There's no sense in you knowing about that turret. Bob Lazar knowing about that turret, he has no business being there. He has no technical need to be there.
+Things are top secret, compartmentalized, which means that you have access only to the absolute minimum that you need to see. This is true in all top secret projects. There's no sense in you knowing about that turret. Bob Lazar knowing about that turret, he has no business being there. He has no technical need to be there.
 
 [01:19:18] Art Bell:  
 In other words, it would be risking knowledge for no gain, and they don't do that.

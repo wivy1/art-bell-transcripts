@@ -25,7 +25,7 @@ Very welcome.
 I was wanted to wanted to know if you were planning to or trying to get the real Allison DuBois on as a guest.
 
 [00:21:13] Art Bell:  
-Working on it. I actually, I'll tell you what. I found out that the quote real Allison DuBois is a fan of this show, and she very much would like to come on. And so we're actually working on on both the real and the one who plays her part. We'd like to have them on together, and that's sort of in the works.
+Working on it. I actually, I'll tell you what. I found out that the quote real Allison DuBois is a fan of this show, and she very much would like to come on. And so we're actually working on both the real and the one who plays her part. We'd like to have them on together, and that's sort of in the works.
 
 [00:21:37] Caller 1 (Yvonne):  
 Oh, that would be wonderful. Thank you.

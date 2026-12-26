@@ -1079,7 +1079,7 @@ Because of the mathematics of hyperdimensions mediated, transferred through the 
 Does it have any relationship to Tesla's work?
 
 [01:15:45] Richard C. Hoagland:  
-Yes, it's intimately connected to Tesla's work. Tesla's Tesla was not only technologically working with hyperdimensional physics, but he also was creating a terminology that is mathematically linked to hyperdimensional physics. We've talked on on your show a lot about a certain numbering system, and from time to time you'll hear me say, "Oh, that's a tetrahedral number,"
+Yes, it's intimately connected to Tesla's work. Tesla's Tesla was not only technologically working with hyperdimensional physics, but he also was creating a terminology that is mathematically linked to hyperdimensional physics. We've talked on your show a lot about a certain numbering system, and from time to time you'll hear me say, "Oh, that's a tetrahedral number,"
 
 [01:16:09] Art Bell:  
 Yes,

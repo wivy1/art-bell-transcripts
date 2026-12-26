@@ -1737,7 +1737,7 @@ Yeah, I mean, you think about the ramifications of that thing. I know. As a supe
 Yes.
 
 [02:11:17] Edward A. Dames:  
-While we're on the subject, many of the things we talked about tonight, if people want more information, they can go to to my website `remoteviewing2003.com` and and there's links to to a lot of the things we've been discussing.
+While we're on the subject, many of the things we talked about tonight, if people want more information, they can go to my website `remoteviewing2003.com` and and there's links to a lot of the things we've been discussing.
 
 [02:11:31] Art Bell:  
 All right. One of the items that you had put down was a note on World War Three, and I assume you just gave that to us with the real start of what you consider to be World War Three, or is there a further note on World War Three?

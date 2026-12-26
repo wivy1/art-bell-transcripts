@@ -506,7 +506,7 @@ Downhill and pedaling. And then so then then at some great rate of speed, you so
 My mom bought me a or I got a chemistry set from Santa Claus, and that started the whole deal. And I eventually learned how to make black powder.
 
 [00:52:10] Art Bell:  
-You know, I thought *October Sky* was maybe one of the best movies I've ever seen in in my life. I mean, it was really just a superb, superb, inspiring movie. God, it was a great movie, and you really built the rockets.
+You know, I thought *October Sky* was maybe one of the best movies I've ever seen in my life. I mean, it was really just a superb, superb, inspiring movie. God, it was a great movie, and you really built the rockets.
 
 [00:52:24] Ky Michaelson:  
 Yeah, Homer Hickam-that was his life story, and well, a number of the Rocket Boys. But yeah, I built the Miss Riley and some of the other smaller rockets for that. As a matter of fact, I have some of the original rockets right here.

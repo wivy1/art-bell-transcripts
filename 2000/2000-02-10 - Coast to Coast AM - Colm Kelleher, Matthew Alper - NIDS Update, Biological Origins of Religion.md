@@ -1053,7 +1053,7 @@ Not not in all of my exploration of books on social and cultural anthropology, w
 That's a strong argument. That's a terribly strong argument. And if God were the same God, why then the people down in the deep Amazon should be talking about Jesus and?
 
 [01:29:34] Matthew Alper:  
-That's right. Why if there's one God, why would He create a race of beings that perceive Him in so many different ways that it compels them to to you know constantly propel themselves into wars to kill one another, proving that theirs is the right one? That'd be a very whimsical and odd God.
+That's right. Why if there's one God, why would He create a race of beings that perceive Him in so many different ways that it compels them to you know constantly propel themselves into wars to kill one another, proving that theirs is the right one? That'd be a very whimsical and odd God.
 
 [01:29:56] Art Bell:  
 Yeah, there are a lot of people killed in His name.

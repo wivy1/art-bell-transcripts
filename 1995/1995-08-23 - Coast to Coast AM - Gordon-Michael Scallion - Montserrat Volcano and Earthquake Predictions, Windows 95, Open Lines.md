@@ -2234,7 +2234,7 @@ Good morning. Listen, I wanted to get to the arc, but on the Joshua Tree Toads p
 Yeah,
 
 [02:50:54] Caller 37:  
-Yeah, those polls. Yeah, they're polling America. Anyway, on the ark, you had a lady call in about some religious references to the flood. However, I think the Bible is the only reference point that specifically points out the mountains of Ararat as the resting place of the ark. So, one would have to come to the conclusion that there would be humongous support in in you know the Bible's version of the story, so to speak.
+Yeah, those polls. Yeah, they're polling America. Anyway, on the ark, you had a lady call in about some religious references to the flood. However, I think the Bible is the only reference point that specifically points out the mountains of Ararat as the resting place of the ark. So, one would have to come to the conclusion that there would be humongous support in you know the Bible's version of the story, so to speak.
 
 [02:51:25] Art Bell:  
 I do conclude that.

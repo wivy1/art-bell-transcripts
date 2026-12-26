@@ -853,7 +853,7 @@ And I think that we have to be careful not to call something hard evidence when 
 All right. I like to ask researchers this question, Doctor Mack. If you had the smoking gun that you've been talking about that we all want, how hard would you think about the advisability of making it public before you did so?
 
 [01:21:20] John Mack:  
-It depends who makes it public. I mean, again, you know, what would be a smoking gun? What would satisfy? I mean, you know, the, the, the debunkers say, "Well, we have to have a, you know, a physical artifact off of a UFO." Well, we may not get that, but if we what I was describing earlier, which was this object that was found in, in Germany, in the earth where the, which replicated in its symbols the actual shape of the crop formation.
+It depends who makes it public. I mean, again, you know, what would be a smoking gun? What would satisfy? I mean, you know, the, the, the debunkers say, "Well, we have to have a, you know, a physical artifact off of a UFO." Well, we may not get that, but if we what I was describing earlier, which was this object that was found in Germany, in the earth where the, which replicated in its symbols the actual shape of the crop formation.
 
 Now, for that to be acceptable, the pedigree of the object has to be impeccable. In other words, it has to be studied. It has to be clear that it wasn't made by somebody, and that that would take a great deal of time. But that that object seems very promising. It was, you know, it was shown on the television program Encounters, and it's been studied in Germany, and yet it's gotten very little attention.
 

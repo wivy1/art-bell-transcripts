@@ -1442,7 +1442,7 @@ Hi, this is Dan. Excuse me, from Virginia.
 Hi, Dan.
 
 [03:12:01] Caller 2 (Dan):  
-And I got three quick questions. The first one is the landings. Has there been landings? There's been reported landings in in you know Arizona on the Indian reservations with these trainer to craft. Is there any you could offer any confirmation? You know, with the people that you've talked to.
+And I got three quick questions. The first one is the landings. Has there been landings? There's been reported landings in you know Arizona on the Indian reservations with these trainer to craft. Is there any you could offer any confirmation? You know, with the people that you've talked to.
 
 [03:12:25] Art Bell:  
 Do you know of any landings, Robert?

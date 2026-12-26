@@ -345,7 +345,7 @@ Okay.
 [00:21:52] James R. Lewis:  
 Well, when I finished school back in the late '80s, I went to graduate school in religious studies at the University of North Carolina. There weren't a great number of teaching, yet regular university teaching jobs, and I just kind of found myself drifting into to writing. And I was very fortunate; I got hooked up with a reference book company that allowed me to write very interesting encyclopedias, and I've written a series.
 
-I've done one on dreams. I've done one on astrology, and this one on afterlife. And in the fall, I have one coming out on on angels. And
+I've done one on dreams. I've done one on astrology, and this one on afterlife. And in the fall, I have one coming out on angels. And
 
 [00:22:39] Art Bell:  
 Here we go again, boy. We've done a lot on angels lately, and so we'll talk about angels.
@@ -615,7 +615,7 @@ What do other cultures do, and is it successful?
 [00:40:50] James R. Lewis:  
 Well, structurally, not in terms of what's said, but in terms of structure, it's not totally dissimilar from Western exorcism.
 
-In in China, you bring in your local Taoist priest traditionally, who would address the spirit, would talk to it, and would demand that spirit leaves the person. Maybe, maybe at first they would try to persuade them, and then if they refuse, they would demand, and then there's like a fight between the will of the spirit and the will of the Taoist priest, and some of the familiar phenomena, even like objects around the you know falling off shelves or moving around the room, and the person will even get very, very heavy, and the bed will sink down, which is recorded in Western exorcisms, and there's all this very dramatic kind of phenomena that are associated with this battle of wills,
+In China, you bring in your local Taoist priest traditionally, who would address the spirit, would talk to it, and would demand that spirit leaves the person. Maybe, maybe at first they would try to persuade them, and then if they refuse, they would demand, and then there's like a fight between the will of the spirit and the will of the Taoist priest, and some of the familiar phenomena, even like objects around the you know falling off shelves or moving around the room, and the person will even get very, very heavy, and the bed will sink down, which is recorded in Western exorcisms, and there's all this very dramatic kind of phenomena that are associated with this battle of wills,
 
 [00:41:57] Art Bell:  
 Doctor. How do we even get evidence of what goes on in an exorcism, for example, does the church not hold these records very carefully and closely? How do we ever get insight?

@@ -682,7 +682,7 @@ I think there's too much consistency. Whether it's with Charles Manson and all o
 
 I think your caller is right that a positive way of looking at things does- can transcend a negative experience. We call positive thinking faith, and I think with faith you can get above that. And I don't think that we should overly dwell on evil, but you do have to expose certain problems in order to find a remedy.
 
-And I think that saying that that we construct our own reality, well, I mean it's true to a certain extent. Through the way you act in life, you create your own reality. But I think you can go a little bit too far with that. There are certain things that exist; they're time honored, whether or not they're spoken of in in Moses' time or in our own time. There are tremendous similarities in the spiritual realm, and I'm telling you right now that if the caller could have seen some of the things I've investigated, I don't think he'd have any doubt about the existence of an actual metaphysical force.
+And I think that saying that that we construct our own reality, well, I mean it's true to a certain extent. Through the way you act in life, you create your own reality. But I think you can go a little bit too far with that. There are certain things that exist; they're time honored, whether or not they're spoken of in Moses' time or in our own time. There are tremendous similarities in the spiritual realm, and I'm telling you right now that if the caller could have seen some of the things I've investigated, I don't think he'd have any doubt about the existence of an actual metaphysical force.
 
 [01:05:53] Art Bell:  
 All right. Well, if that's true, then you, you, you mentioned Charlie Manson, and I've always thought he, too. When you look at him, that man is evil. He's the embodiment of evil. There's no question about it. But then, should there not be a defense in the American justice system that basically says, “The devil made me do it”?
@@ -1267,7 +1267,7 @@ The knocks on the door will get more frequent, more urgent, and louder until the
 [01:58:28] Michael H. Brown:  
 And I think that we may well see the breakdown of our technological society.
 
-In in some ways, our society has become artificial. In many ways, it's become artificial. And I think that this artificiality, is this plasticity, this plastic way of living, is going to be broken down, and we're going to live humbler and simpler lives. And in some, and I think that there are going to be there's going to be widespread devastation through plagues and new new plagues. You know, if there's even a movie out right now called Outbreak, and I think we should pay attention to prophecy, not just from the religious realm, but also from some of our artists because they too feel this prophetic impulse.
+In some ways, our society has become artificial. In many ways, it's become artificial. And I think that this artificiality, is this plasticity, this plastic way of living, is going to be broken down, and we're going to live humbler and simpler lives. And in some, and I think that there are going to be there's going to be widespread devastation through plagues and new new plagues. You know, if there's even a movie out right now called Outbreak, and I think we should pay attention to prophecy, not just from the religious realm, but also from some of our artists because they too feel this prophetic impulse.
 
 [01:59:12] Art Bell:  
 I just read a book called The Hot Zone, and it scared the hell out of me.

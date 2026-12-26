@@ -523,7 +523,7 @@ People want to know where I pull that number from.
 Where'd you get that number?
 
 [00:28:03] Richard C. Hoagland:  
-Okay. If in a rocket, you know, the payload to to mass of the rocket is like ten to one,
+Okay. If in a rocket, you know, the payload to mass of the rocket is like ten to one,
 
 [00:28:09] Art Bell:  
 Right?

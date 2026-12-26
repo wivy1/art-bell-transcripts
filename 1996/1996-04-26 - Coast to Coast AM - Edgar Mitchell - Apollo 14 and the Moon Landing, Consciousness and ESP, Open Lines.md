@@ -2478,7 +2478,7 @@ Well, I was doing exactly, if you saw Apollo 13, I was doing exactly in the luna
 Was it as frantic as depicted in Apollo 13?
 
 [03:19:28] Edgar Mitchell:  
-Well, I'm not sure "frantic" is the right word. It was high pressure, intense, and very, very methodical. As we tested everything, we knew how to test. We used creativity to to the ultimate extent, because that particular failure, we practiced that failure, and when they gave it to us, we said, "Hey guys, you just killed us. We don't need to practice getting killed." So we never really practiced it, but we knew such a thing could happen. But when it really happened, then we had to go to work and figure out what do about it.
+Well, I'm not sure "frantic" is the right word. It was high pressure, intense, and very, very methodical. As we tested everything, we knew how to test. We used creativity to the ultimate extent, because that particular failure, we practiced that failure, and when they gave it to us, we said, "Hey guys, you just killed us. We don't need to practice getting killed." So we never really practiced it, but we knew such a thing could happen. But when it really happened, then we had to go to work and figure out what do about it.
 
 So we were just hours ahead of death all the time. These guys could have expired any time the next two or three hours. We were solving problems that were just just warding off the ultimate destiny by hours.
 

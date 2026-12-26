@@ -1894,7 +1894,7 @@ Hi, gentlemen. This is Larry from Fort Lauderdale.
 Yes, sir.
 
 [03:27:49] Caller 16 (Larry):  
-Good evening. I had two two comments and slash questions. The fact that they are doing the grid patterns tells me that it gives us the right to to say, "Hey, you're not hiding something." The the military rules and regulations that say we can't know certain things is is out the window. The minute that they do that in plain daylight in front of the entire country, has anybody gone to the Pentagon press office, knocked on the door, and says, "What's going on?"
+Good evening. I had two two comments and slash questions. The fact that they are doing the grid patterns tells me that it gives us the right to say, "Hey, you're not hiding something." The the military rules and regulations that say we can't know certain things is is out the window. The minute that they do that in plain daylight in front of the entire country, has anybody gone to the Pentagon press office, knocked on the door, and says, "What's going on?"
 
 [03:28:21] William Thomas:  
 Well, I've approached the Air Force through a DOD source and have gotten no response whatsoever. The only official response from the military has been from an Air Force spokesperson in Las Vegas saying that, "Oh, this is routine fuel dumping." There's nothing routine about dumping fuel and pathogens for hours and hours over populated areas. But the long answer to your question: No, we can't get a straight official answer.

@@ -603,7 +603,7 @@ Having said that, can you relate those golden aura areas to changes in the map?
 [00:53:24] Gordon-Michael Scallion:  
 They, I believe that that they are. There's a variable in the map of about 50 to 100 miles of where these lines draw, and I never could figure out you know what that variable was.
 
-And I realized more recently that it has to do with consciousness, how things are happening. There are many people who write me and say that these things aren't going to happen, or we can change all these things. And and I would like to to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
+And I realized more recently that it has to do with consciousness, how things are happening. There are many people who write me and say that these things aren't going to happen, or we can change all these things. And and I would like to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
 
 It's a tough thing to do because my tendency is to want to heal everything and make everything right. Yet, what I am seeing currently is that these changes are set in motion, and that these little auras I see can modify these changes somewhat. And I do believe that we will see modifications of the map. What I would love to see is the whole map be totally modified. It would require such an incredible act now for that to happen. Would love nothing better than to wake up in the morning and see a vision where all of a sudden I see two screens again. Currently, that's not the case. Another-
 
@@ -1038,7 +1038,7 @@ And the operators are probably not standing by; they're no doubt sitting there, 
 All right, Gordon. I'm going to bring you forward now to a couple of contemporary events that demand your attention. One is the horrible bombing in Oklahoma City. I mean, it was a major, catastrophic, horrible event that now, because it apparently was done internally by people in this country, is beginning to socially tear at a very important fabric. And socially, there seems to be more division, more hatred, more of all of this than I've ever seen in my life. I worry, Gordon. There may be a civil war. Do you see anything in these areas?
 
 [01:37:55] Gordon-Michael Scallion:  
-I've seen an extensive series of visions dealing with the infrastructure and the social climate of the United States. And what several of the things that we have talked about is that terrorist activities in in the United States beginning in '95, and has begun.
+I've seen an extensive series of visions dealing with the infrastructure and the social climate of the United States. And what several of the things that we have talked about is that terrorist activities in the United States beginning in '95, and has begun.
 
 [01:38:16] Art Bell:  
 Yes, it's right down here.
@@ -1669,7 +1669,7 @@ We've been testing it. The things that we've been testing is kind of a beta test
 Yes, and
 
 [02:32:59] Gordon-Michael Scallion:  
-We only found two out of the hundred that that were able to to forecast an event. Part of the problem we had back then is that we didn't have a way of instantaneously having people would have to write in their forecast, and then then we would enter it into a computer. And we found that that time delay just didn't work because so much of this is impulsive things.
+We only found two out of the hundred that that were able to forecast an event. Part of the problem we had back then is that we didn't have a way of instantaneously having people would have to write in their forecast, and then then we would enter it into a computer. And we found that that time delay just didn't work because so much of this is impulsive things.
 
 [02:33:19] Art Bell:  
 Sure.

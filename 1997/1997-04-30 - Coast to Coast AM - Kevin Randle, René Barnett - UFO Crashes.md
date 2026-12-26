@@ -1539,7 +1539,7 @@ And I think if we could see, then there would be objects behind that because eve
 Who knows? All right. Well, then, what is that going to do to the whole Big Bang theory? Does it mean there was more than one Big Bang? That there are other that there's there is something beyond? I mean, you have to imagine there is something beyond that 15 billion light year mark.
 
 [02:04:54] Kevin Randle:  
-And let's say we could see beyond that to to twenty billion light years. Well, does that mean there's something beyond that? And then we start talking about the concept of infinity, which often boggles our minds.
+And let's say we could see beyond that to twenty billion light years. Well, does that mean there's something beyond that? And then we start talking about the concept of infinity, which often boggles our minds.
 
 [02:05:07] Art Bell:  
 Ah, indeed, mine included. East of the Rockies, you're on the air with Kevin Randle.

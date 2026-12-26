@@ -2223,7 +2223,7 @@ Yes,
 [01:58:31] Richard C. Hoagland:  
 It is inescapable that a we've all been snookered, and there's a group of folks on the inside that know a great deal more about what's waiting for us in the solar system than the rest of us, and we must redress that grievance immediately.
 
-But before we get to the moon, let me pick up two things on Mars. James wanted to know why, in the NASA press release on, on Mars Surveyor, that's the one that's leaving next year, and will begin mapping in January of '98. The spacecraft, it says, will circle Mars once every two hours in a Sun-synchronous orbit. He wants to know what a Sun-synchronous orbit is. It's very simple.
+But before we get to the moon, let me pick up two things on Mars. James wanted to know why, in the NASA press release on Mars Surveyor, that's the one that's leaving next year, and will begin mapping in January of '98. The spacecraft, it says, will circle Mars once every two hours in a Sun-synchronous orbit. He wants to know what a Sun-synchronous orbit is. It's very simple.
 
 It's an orbit where, as when you come across the equator, the angle of the sun to the landscape is exactly the same orbit after orbit after orbit.
 

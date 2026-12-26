@@ -986,7 +986,7 @@ Their life income, the you know the total amount of dollars they have left to li
 I do. I have an autographed copy, actually.
 
 [01:26:06] Ronald Klatz:  
-Oh, good. Good. Well, in in Ten Weeks to a Younger You, I talk about a very simple equation by which if if anyone can do this, anyone who has 30 years and who can save roughly $2,000 a year with simple compounding interest will become a millionaire within 30 years.
+Oh, good. Good. Well, in Ten Weeks to a Younger You, I talk about a very simple equation by which if if anyone can do this, anyone who has 30 years and who can save roughly $2,000 a year with simple compounding interest will become a millionaire within 30 years.
 
 [01:26:26] Art Bell:  
 Right. You're absolutely right, but not everybody, as we all know, is responsible that way. That's why we have this social security system.

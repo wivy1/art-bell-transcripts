@@ -1619,7 +1619,7 @@ It must have been an awful shock, suddenly realizing,
 Oh.
 
 [01:37:38] Clif High:  
-I think George heard me in Florida when I discovered what I was looking at. Because first off, I saw it as validation. Bear in mind that for years, since like '97, I've been pretty much toiling in in the little garage here, not even knowing if my basic premise was successful or would be successful.
+I think George heard me in Florida when I discovered what I was looking at. Because first off, I saw it as validation. Bear in mind that for years, since like '97, I've been pretty much toiling in the little garage here, not even knowing if my basic premise was successful or would be successful.
 
 [01:37:58] Art Bell:  
 Well, when do you do you have any sense of the source in China? You probably wouldn't. I mean, is it another guy like you?

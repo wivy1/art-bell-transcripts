@@ -2290,7 +2290,7 @@ I think it'd be really neat. I could have my own radio station.
 That's right.
 
 [02:31:01] Caller 25:  
-You know, to be in in the '90s, you have to have a conspiracy theory.
+You know, to be in the '90s, you have to have a conspiracy theory.
 
 [02:31:04] Art Bell:  
 Yeah. Oh, yeah.

@@ -266,7 +266,7 @@ There's a case, they call him in.
 I see.
 
 [00:19:06] James Collier:  
-So we go to his house up in Plantation, Florida, and we go in and into his laboratory, and we put it under his microscope, and he says, "Nah, these are not forgeries." While Ken is arguing with him in his lab, I'm looking around to see what kind of books he reads in in the outer room. There, he has all his books.
+So we go to his house up in Plantation, Florida, and we go in and into his laboratory, and we put it under his microscope, and he says, "Nah, these are not forgeries." While Ken is arguing with him in his lab, I'm looking around to see what kind of books he reads in the outer room. There, he has all his books.
 
 [00:19:30] Art Bell:  
 Sure.

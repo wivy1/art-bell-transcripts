@@ -1899,7 +1899,7 @@ Newt is in New Hampshire, as I suggested. He was. Is he a candidate? Nobody know
 
 The Chinese are very upset with Taiwan because of the visit of Taiwan's president. Oh, the Chinese are really upset. They said, quote, "A belligerent act, a wanton wound inflicted on China," almost calling it an act of war. Basically, our State Department said, "Oh, come on." I mean, back to the Chinese, said, "Oh, come on," you know. It was just a private visit, not a state visit. Even if Taiwanese TV portrayed it as a state visit, it was not.
 
-So there's more in the news, but what we've had on in the last three hours is so so large in in its scope that I think that you're going to probably want to comment on that, and I'm going to allow you to do so. I'm going to hold some more of this material for the remainder of the show. We're getting a late start on just Open Lines, and so start we shall.
+So there's more in the news, but what we've had on in the last three hours is so so large in its scope that I think that you're going to probably want to comment on that, and I'm going to allow you to do so. I'm going to hold some more of this material for the remainder of the show. We're getting a late start on just Open Lines, and so start we shall.
 
 [02:17:51] Art Bell:  
 Wildcard line, you're on the air. Good morning.
