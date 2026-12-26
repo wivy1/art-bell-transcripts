@@ -1172,16 +1172,28 @@ Oh well, there were a lot of smart people out there, and they knew better.
 And it's happening now, Art. What the whistleblowers in the nuclear industry are trying to alert the public. Grigory Medvedev did the same thing. He wrote the book, The Truth About Chernobyl, and he almost gave his life. His book was too late.
 
 [01:22:47] Art Bell:  
-What is the current truth about Chernobyl? Now I know the sarcophagus they have built around it is beginning to crack, and they fear explosions. They fear all kinds of things. What's going on there now?
+What is the current truth about Chernobyl? Now I know the sarcophagus they have built around it is beginning to crack.
+
+[01:22:55] Ted Wright:  
+Yes.
+
+[01:22:56] Art Bell:  
+And they fear explosions.
+
+[01:22:58] Ted Wright:  
+Yes.
+
+[01:22:58] Art Bell:  
+They fear all kinds of things. What's going on there now?
 
 [01:23:00] Ted Wright:  
 Well, the main problem, Art, is that the meltdown occurred, went through the bottom of the reactor. They've tunneled underneath to try to put a barrier there, but the fissile material is going down into the earth. It's going down into Mother Earth. They can't stop it, and that's the major problem.
 
 [01:23:25] Art Bell:  
-So, what does it do? It just
+So it'll- what does it do? It just-
 
 [01:23:26] Ted Wright:  
-Hits water. When it hits water, it's going to explode. It's going to be a terrible situation. And incidentally, there's another side effect that is not publicised. You see, the government-well, I'm not going to say our government-but whether it's purposely or not, we are not being informed that Russian workers who work outside, farm workers, steel workers, builders, etc., are now suffering great eruptions on their skin. They're having huge breakouts on their skin because the atmosphere is so highly charged and the contaminants have all over the place, just into the soil, and it's a terrible situation.
+Well, it'll hit water. When it hits water, it's going to explode. It's going to be a terrible situation. And incidentally, there's another side effect that is not publicised. You see, the government-well, I'm not going to say our government-but whether it's purposely or not, we are not being informed that Russian workers who work outside, farm workers, steel workers, builders, etc., are now suffering great eruptions on their skin. They're having huge breakouts on their skin because the atmosphere is so highly charged and the contaminants have all over the place, just into the soil, and it's a terrible situation.
 
 [01:24:12] Art Bell:  
 Do you know below Chernobyl how far down is the water table? Do you have any idea?
@@ -1442,7 +1454,7 @@ Ah.
 And I just wanted to comment there. 1967. I was 10 years old, and I couldn't take my eyes off an article that was in the newspaper at that time, and showed miles and miles of underground storage facility at that time for the Hanford plant, and how many years you know have gone by, and Lord knows what they've got going by now there, and this is above the Columbia River. You know you're familiar with the area.
 
 [01:44:32] Ted Wright:  
-I think the important thing to remember, and you raise a very good point, caller, that Hanford, Savannah River, and these other exposures which are now being ferreted out didn't just happen yesterday. They happened in the '80s and the '70s, and they've been going on for a great number of years. So we don't know what's going on now, but public awareness and the watchdogs have managed to unearth information where this stuff was going on years ago, and it's a very serious situation. It needs that the public get up in arms about this. But when we have a public that only 30% vote in the presidential elections, less than 12% vote in municipal elections, I'm afraid we haven't got much hope until something bad happens.
+I think the important thing to remember, and you raise a very good point, caller, that Hanford, Savannah River, and these other exposures which are now being ferreted out didn't just happen yesterday. They happened in the '80s and the '70s, and they've been going on for a great number of years. So we don't know what's going on now, but public awareness and the watchdogs have managed to unearth information where this stuff was going on 20 years ago, and it's a very serious situation. It needs that the public get up in arms about this. But when we have a public that only 30% vote in the presidential elections, less than 12% vote in municipal elections, I'm afraid we haven't got much hope until something bad happens.
 
 [01:45:30] Art Bell:  
 There are two theories about that. One is that the voters in America are apathetic and don't give a damn. The other, though, is that Americans basically are happy.
@@ -3665,7 +3677,7 @@ I see. Well, all right. What organization do you represent?
 The JBI, the Jet Black Illuminati.
 
 [03:12:25] Art Bell:  
-That sounds evil. The Jet Black Illuminati.
+God, that sounds evil. The Jet Black Illuminati.
 
 [03:12:29] Caller 38:  
 The name was a bit of a joke, but it's quite appropriate for us.

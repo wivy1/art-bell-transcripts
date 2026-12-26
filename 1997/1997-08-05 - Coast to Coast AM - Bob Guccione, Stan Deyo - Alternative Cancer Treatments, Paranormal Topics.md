@@ -32,7 +32,19 @@ Yeah, yeah. I used to check newsstands. I was editing a weekly newspaper, and I 
 Yeah, isn't that funny? I mean, they say it's a great idea, but we're wary of it because nobody's done it yet. I've run into the same thing.
 
 [00:03:18] Bob Guccione:  
-Yeah, it's devastating. I traveled to Germany. I went to Canada. I came back to the States. I went to Scotland. I saw everybody that had two nickels to rub together, and finally, ultimately, no one was interested. I did it all on credit. I started it without one cent of investment, and from there to here.
+Yeah, it's devastating. I traveled to Germany. I went to Canada. I came back to the States. I went to Scotland. I saw everybody that had two nickels to rub together, and finally, ultimately, no one was interested. I did it all on credit.
+
+[00:03:35] Art Bell:  
+Uh-huh.
+
+[00:03:35] Bob Guccione:  
+I started it without one cent of investment.
+
+[00:03:40] Art Bell:  
+And from there to here.
+
+[00:03:41] Bob Guccione:  
+Yep.
 
 [00:03:43] Art Bell:  
 One of the best movies that I've seen recently, aside from Contact, which I loved.
@@ -56,7 +68,13 @@ No, not yet.
 Oh, you've got to see it. That's too bad. I was going to ask you if they portrayed Larry accurately.
 
 [00:04:03] Bob Guccione:  
-Well, I did see a copy of the script. Someone sent me a pirated version of the script before the film came out. Ah. And I have a hard time with it because I know Flynt. I know what he's done. I know the battles that he's fought, and he's always fought battles as a defendant, never as a plaintiff. The difference between Flynt and Penthouse and Playboy is that Penthouse and Playboy over the years have been plaintiffs in First Amendment battles. So we've actually gone to battle for other people, which is something Flynt never did. This really was a travesty. The Flynt film. We get hold of his head of security, who was his brother-in-law, and who has now left the Flynt empire and has done a story for us. And he said to me every single year Flynt would ask him, "What are you doing? Have you got somebody yet? Are you going to get Guccione?" And you know there was a number of years ago, maybe seven or eight years ago, there the attorney general was investigating it. So they found a hitman, a professional hitman, dead in his apartment from a heart attack. In the guy's pocket was a check for a million dollars, signed by Larry Flynt, with instructions to kill me, you, Hugh Hefner, Frank Sinatra, and Walter Annenberg.
+Well, I did see a copy of the script. Someone sent me a pirated version of the script before the film came out.
+
+[00:04:10] Art Bell:  
+Ah.
+
+[00:04:11] Bob Guccione:  
+And I have a hard time with it because I know Flynt. I know what he's done. I know the battles that he's fought, and he's always fought battles as a defendant, never as a plaintiff. The difference between Flynt and Penthouse and Playboy is that Penthouse and Playboy over the years have been plaintiffs in First Amendment battles. So we've actually gone to battle for other people, which is something Flynt never did. This really was a travesty. The Flynt film. We get hold of his head of security, who was his brother-in-law, and who has now left the Flynt empire and has done a story for us. And he said to me every single year Flynt would ask him, "What are you doing? Have you got somebody yet? Are you going to get Guccione?" And you know there was a number of years ago, maybe seven or eight years ago, there the attorney general was investigating it. So they found a hitman, a professional hitman, dead in his apartment from a heart attack. In the guy's pocket was a check for a million dollars, signed by Larry Flynt, with instructions to kill me, you, Hugh Hefner, Frank Sinatra, and Walter Annenberg.
 
 [00:05:38] Art Bell:  
 No, at least we're in good company.
@@ -134,7 +152,25 @@ She was first diagnosed two years ago, and she was diagnosed with late stage fou
 From clear to galloping in six weeks.
 
 [00:12:14] Bob Guccione:  
-Not only did she have breast cancer, but it had metastasized all over the place in six short weeks. We were in the south of France, we were at Cannes at the film fair, and she was complaining of a pain in her stomach, and we thought, well, since Kathy worked very hard, you know, she really had the job of running the company on a day to day basis, and we figured, well, women who have the same kind of stress in business that men do normally get ulcers as men do. And that's what we thought it was. As we got back to the states, you know, we didn't think of it too much, much more deeply than that. And as soon as we got back to the states, she went to a doctor. He sent her for further tests. She went to a specialist, and she had CAT scans because nobody could believe what they saw. And then when they, when her doctor got me on the side, this was at Mount Sinai. We went up to Mount Sinai and visited with several doctors. And her doctor took me aside and said, Bob, I hate to tell you this, but Kathy's got three, maybe at the most six weeks to live. Oh boy! Now you can imagine how, you know, after 30 years of marriage, Kathy and I have been together. Actually, now today we've been together 32 years. But this was two years ago, and to suddenly hear that your wife got three to six weeks to live.
+Not only did she have breast cancer, but it had metastasized all over the place in six short weeks. We were in the south of France, we were at Cannes at the film fair, and she was complaining of a pain in her stomach, and we thought, well, since Kathy worked very hard, you know, she really had the job of running the company on a day to day basis, and we figured, well, women who have the same kind of stress in business that men do normally get ulcers as men do.
+
+[00:12:44] Art Bell:  
+Sure.
+
+[00:12:45] Bob Guccione:  
+And that's what we thought it was.
+
+[00:12:47] Art Bell:  
+Natch.
+
+[00:12:47] Bob Guccione:  
+Soon as we got back to the States, you know, we didn't think of it too much, much more deeply than that. And as soon as we got back to the states, she went to a doctor. He sent her for further tests. She went to a specialist, and she had CAT scans because nobody could believe what they saw. And then when they, when her doctor got me on the side, this was at Mount Sinai. We went up to Mount Sinai and visited with several doctors. And her doctor took me aside and said, Bob, I hate to tell you this, but Kathy's got three, maybe at the most six weeks to live.
+
+[00:13:18] Art Bell:  
+Oh boy!
+
+[00:13:19] Bob Guccione:  
+Now you can imagine how, you know, after 30 years of marriage, Kathy and I have been together. Actually, now today we've been together 32 years. But this was two years ago, and to suddenly hear that your wife got three to six weeks to live.
 
 [00:13:31] Art Bell:  
 I don't think anybody can imagine that unless they've lived through it. I don't think I can. I mean it's so horrible. I don't even know mentally how you deal with that.
@@ -317,13 +353,31 @@ So you flew somebody there, put it in a suitcase, and came home.
 Brought it back. Found out that it was K three, all right. But it had an ingredient that that made it incompatible with hydrazine. So we had to continue our search. We finally, through Israel, we found out that there was a manufacturer in Italy that was making K three in a way that when you put it into the system, it becomes K two. That's how they got around the patent. So we had to send somebody to Italy because again, the Italians wouldn't send it over. And they picked up the K three, brought it to this country, and Kathy was using vitamin K three as well.
 
 [00:38:07] Art Bell:  
-Well, there you are. Bob and Kathy can afford to fly to Japan or Israel or wherever they have to go. But somebody without money, they walk into a hospital to pick up a cheap drug, and they're getting chemicals and radiation, and they're gone pretty quick. And so here it sits. That's incredible, absolutely incredible. And you say she's still, she's in remission.
+Well, there you are. Bob and Kathy can afford to fly to Japan or Israel or wherever they have to go. But somebody without money, they walk into a hospital.
+
+[00:38:14] Bob Guccione:  
+To pick up a cheap- Yeah, to pick up a cheap drug.
+
+[00:38:18] Art Bell:  
+And they're getting chemicals and radiation, and they're gone pretty quick. And so here it sits then.
+
+[00:38:25] Bob Guccione:  
+Yep.
+
+[00:38:26] Art Bell:  
+That's incredible, absolutely incredible. And you say she's still, she's in remission?
 
 [00:38:33] Bob Guccione:  
-Yep, she's healthy. If you saw Kathy today, you would never believe that she was a cancer victim. Only two years ago, and that she was given the outside six weeks to live.
+Yep, she's-
 
-[00:38:44] Art Bell:  
-You'd never believe it. Do any of the traditional doctors? Are they beginning to accept the ones who were close to Kathy's case?
+[00:38:34] Art Bell:  
+Healthy?
+
+[00:38:35] Bob Guccione:  
+Art, if you saw Kathy today, you would never believe that she was a cancer victim. Only two years ago, and that she was given the outside six weeks to live. You'd never believe it.
+
+[00:38:45] Art Bell:  
+Do any of the traditional doctors? Are they beginning to accept the ones who were close to Kathy's case?
 
 [00:38:52] Bob Guccione:  
 You know, like that fellow Lynn Ratner. We also have a doctor at Sloan Kettering. Sloan Kettering again is a big institution, huge institution, big recipient of grants from the NCI, and a bastion along with Mount Sinai to chemotherapy and the classical cancer therapies. There's a doctor there who has his patients on chemotherapy and his family on hydrazine sulfate.

@@ -163,10 +163,10 @@ I look. I do a talk show, and I don't investigate aircraft accidents. There are 
 And you've had those people on your air.
 
 [00:18:00] Art Bell:  
-Well, I also have major dames on who said that it was a mechanical problem, but you probably didn't hear that show.
+Well, I also have Major Dames on who said that it was a mechanical problem, but you probably didn't hear that show.
 
 [00:18:05] Caller 1:  
-Well, so which way do you
+Well, so which way do you lean?
 
 [00:18:07] Art Bell:  
 Goodbye, sir. I'm afraid that for you or for anybody else, I don't lean in any direction at all. I also saw the NBC picture of what was purported to be a missile, and there were 150, 200 people who thought they saw a missile. Now they say that could have been a fuel trail that that first went down and then burned from the bottom up toward the airplane and made it look like a trail of a missile. Mechanical problems, a bomb, a missile-I don't know. Any of the above are possible, and I don't think I'd care to venture a guess because that's all it would be. This

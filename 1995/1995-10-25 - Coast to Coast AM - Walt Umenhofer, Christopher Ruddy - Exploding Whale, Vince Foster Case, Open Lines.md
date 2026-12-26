@@ -296,7 +296,13 @@ Really?
 I was living in Louisville then, and they want to know, you know, if I had any objections to them doing this story on this whale. And I said, I have no objections at all. So the fellow he worked on it. I still have a copy of it somewhere, and he called me. It was midnight in Louisville, and he called me from Eugene, and he said he had just come back from Florence or wherever this George lived. And he says, "I just have to tell you what he said." And I said, "What did he say?" He says, "Well, as typical bureaucrat, he says, ' I didn't use enough powder. He says, ' If I had used more dynamite, there wouldn't have been any big."
 
 [00:20:36] Art Bell:  
-All right, it is the bottom of the hour, Walt. Hold on. When we come back, I've got a couple more questions for you, and I've got the Channel Two rendition. It'll give everybody the flavor. Flavor. Flavor. We'll be right back.
+All right, it is the bottom of the hour, Walt. Hold on. When we come back, I've got a couple more questions for you, and I've got the Channel Two rendition.
+
+[00:20:45] Walt Umenhofer:  
+Okay.
+
+[00:20:45] Art Bell:  
+It'll give everybody the flavor. Flavor. Flavor. We'll be right back.
 
 [00:22:56] Art Bell:  
 Good morning, everybody. I am Art Bell. My guest is Blubber Victim Walt Umenhofer. 25 years ago, it happened. Today, the explosion still resonates. In a moment, you will hear that explosion and the Channel Two report from Portland that describes the whole thing in impossibly funny detail. It's incredible.
@@ -1348,17 +1354,33 @@ Let's say a prayer it doesn't fall into the ocean. I'm only twenty nine. I'd lik
 Well, I'd like to be older than I am now. Yeah. And that would be nice. You know, there is some indication that should California go, why Southern Nevada might go in with it. So, you know, I could be down there with you.
 
 [01:47:52] Caller 13 (Jeff):  
-Well, hopefully, if the first part of California goes, I'll be passing you on the freeway to New Mexico.
+Well, hopefully, if the first part of California goes, I'll be passing you on the freeway to New Mexico, but-
 
 [01:47:58] Art Bell:  
-You know what bothered me more than anything else. The letter I got yesterday saying that Gordon Michael Scallion is not selling anything more than one-year editions to Earth Changes Report. Well. Or did you not hear that?
+You know what bothered me more than anything else?
+
+[01:48:00] Caller 13 (Jeff):  
+What?
+
+[01:48:00] Art Bell:  
+The letter I got yesterday saying that Gordon Michael Scallion is not selling anything more than one-year editions to Earth Changes Report.
+
+[01:48:09] Caller 13 (Jeff):  
+Well.
+
+[01:48:10] Art Bell:  
+Or did you not hear that?
 
 [01:48:12] Caller 13 (Jeff):  
 I didn't hear that. I'm a regular listener to your show.
 
 [01:48:15] Art Bell:  
-Then, then hear it now. According to Gordon Michael Scallion, he feels it would be dishonest to sell multiple-year subscriptions. Perhaps.
+Then, then hear it now. According to Gordon Michael Scallion, he feels it would be dishonest to sell multiple-year subscriptions.
 
+[01:48:27] Caller 13 (Jeff):  
+Perhaps.
+
+[01:48:30] Art Bell:  
 Well, in other words, his money is where his mouth is, and you can take that for what it's worth. Thank you, my friend. We got to take a break.
 
 [01:48:37] Caller 13 (Jeff):  

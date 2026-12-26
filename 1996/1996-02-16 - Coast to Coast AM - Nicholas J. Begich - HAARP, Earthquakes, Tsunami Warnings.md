@@ -1209,7 +1209,7 @@ Art, I'd like to criticize both of you guys for one thing, and I'd like to exalt
 Fair enough. Yep.
 
 [02:57:04] Caller 17 (Bob):  
-Okay. You guys are trying to get information that should stay in the hands of people that are that you know are our friends. In other words, that's why a guy should not come on the show and let you picking him, pick him, and open him up, and give that information out to the enemy. But you guys are sharp, both of you guys are. You are knowledgeable, you know. But think about it. I mean, we've got a lot of problems out here on this earth.
+Okay. You guys are trying to get information that should stay in the hands of people that are that you know are our friends. See? In other words, that's why a guy should not come on the show and let you picking him, pick him, and open him up, and give that information out to the enemy. But you guys are sharp, both of you guys are. You are knowledgeable, you know. But think about it. I mean, we've got a lot of problems out here on this earth.
 
 [02:57:36] Art Bell:  
 All right, sir. I guess here's the way I would respond to it. The secrets that we may or may not be discussing or disclosing here are surely known and have been known to our enemy long before they are now known to the American public. Would you agree with that, Doctor?

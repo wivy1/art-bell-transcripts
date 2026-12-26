@@ -441,6 +441,9 @@ It was a photograph of the Cydonia region that Richard has such great interest i
 [01:00:53] Art Bell:  
 Of course.
 
+[01:00:53] Charles Shults III:  
+Yes.
+
 [01:00:55] Art Bell:  
 And when the high res version became available, what shocking information was on that that would have justified the presentation of a much lower res image?
 

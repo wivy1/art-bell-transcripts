@@ -612,7 +612,7 @@ We need to do a show with Stan Tenen on the Giza complex and the pyramids specif
 Why don't you set it up and we'll do it next week?
 
 [00:57:43] Richard C. Hoagland:  
-Because this circle here, which is not a circle, the circle is the thing in the ground the stones were stuck in. I believe firmly there is more here. I've got people standing by with equipment to find it, and I'm proposing to the radio with pictures people that we do a sequel to tonight's show, and we do it here in Miami. And there may in fact be things deep underground that will put whatever Zahi showed us tonight completely in the shade.
+Okay. Because this circle here, which is not a circle, the circle is the thing in the ground the stones were stuck in. I believe firmly there is more here. I've got people standing by with equipment to find it, and I'm proposing to the radio with pictures people that we do a sequel to tonight's show, and we do it here in Miami. And there may in fact be things deep underground that will put whatever Zahi showed us tonight completely in the shade.
 
 [00:58:15] Art Bell:  
 That's tempting. What you might get them to go for is a special on archaeological sites like this that are actually all over the world, and try and tie it all together. That's something they certainly might go for.

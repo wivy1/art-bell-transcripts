@@ -539,21 +539,24 @@ Well, like I said earlier, you create your own heaven or your own hell based upo
 Well, okay then. Key question, James: When you reach out to speak to some people that you are asked to speak to, how many times do you find them in hell instead of heaven?
 
 [00:37:34] James Van Praagh:  
-Ah, well, very interesting because it depends on what you think of hell. Hell is not fire and brimstone.
+Ah, well, very interesting because it depends on what you think of hell. Hell is not fire and brimstone, right?
 
 [00:37:41] Art Bell:  
 How about just a situation they're not at all comfortable with?
 
 [00:37:44] James Van Praagh:  
-Thank you.
-
-[00:37:44] Art Bell:  
-That's hell.
+Thank you. That's hell.
 
 [00:37:45] Art Bell:  
 That's hell indeed.
 
 [00:37:46] James Van Praagh:  
+Mm-hmm.
+
+[00:37:47] Art Bell:  
+Yeah.
+
+[00:37:47] James Van Praagh:  
 They can't forgive themselves. They feel so upset about how they treated someone else on Earth that they have a hard time forgiving themselves how they treated someone, how they didn't let someone live to the expression of who they were, that they put them down, a wife treated her husband horribly. You know, they would have come back and they'd relive all that.
 
 [00:38:04] Art Bell:  
@@ -743,7 +746,7 @@ When we do this, I'm following your train of logic.
 Exactly right. Exactly right. And it's up to us have the responsibility to change that. The criminal system is so messed up. It really should be to help those people, help those souls, those poor souls, because you know they don't know any better. I believe that certain people, that consciousness, are at a certain level of consciousness, and we have to help them. You know, I must say, who are we to judge? I know it's not, of course, not right to take a human life and so forth. I don't say it is.
 
 [00:48:29] Art Bell:  
-Well, we generally now remember, James. We only generally execute the very worst. I mean, the people who have committed heinous crimes, mutilated people, raped, and done the very worst, double and triple murderers, that kind of.
+Well, we generally now remember, James. We only generally execute the very worst. I mean, the people who have committed heinous crimes, mutilated people, raped, and done the very worst, double and triple murderers, that kind of thing.
 
 [00:48:43] James Van Praagh:  
 Yes, but if we release that individual and we have released them without helping them to progress spiritually, they will be released at a very low, low, low level, and they will influence those other beings on this earth with like minds. I'll tell you, and the same thing with people's drugs and alcohol. You know, many times our alcoholics will pass over and they miss that drink. They really want that drink, and they will go to clubs and bars, and you know the aura. We talked about the aura before the electromagnetic field. If there is someone that's a substance abuser, alcoholic or drug addict,

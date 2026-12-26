@@ -659,13 +659,25 @@ Ah, you really did watch that. No, no, you're right. It is, and I certainly agre
 But well, it's a possibility. But if we understand what life is, and so far we're making some nice strides in that direction, I can't say we do, but we're making strides in that direction. It appears that life can exist elsewhere other than the planet Earth. If let me put it to another way, okay, if it turns out that this is the only planet in the whole galaxy of galaxies called the universe that we live then everything that's out there is pure illusion. There can't be anything out there. It's all a creation of somebody's bizarre fancy.
 
 [01:21:12] Art Bell:  
-Our radio and television signals certainly radio ought to be out about 38 light years or so by now. Yeah. Okay. So then, if there is life within 38 light years, we should be receiving something.
+Our radio and television signals certainly radio ought to be out about 38 light years or so by now.
+
+[01:21:19] Fred Alan Wolf:  
+Yeah.
+
+[01:21:20] Art Bell:  
+Okay. So then, if there is life within 38 light years, we should be receiving something.
 
 [01:21:27] Fred Alan Wolf:  
-Well, if it's 38 light years away, we won't hear about it for another 38 light years. Another 38 years.
+Well, if it's 38 light years away, we won't hear about it for another 38 light years. Another 38 years, right?
 
 [01:21:33] Art Bell:  
-Well, yeah, but the presumption there is that it just now is beginning to transmit. You've got to assume that there are civilizations at various stages of development.
+Well, yeah, but the presumption there is that it just now is beginning to transmit.
+
+[01:21:37] Fred Alan Wolf:  
+Yeah.
+
+[01:21:37] Art Bell:  
+You've got to assume that there are civilizations at various stages of development.
 
 [01:21:42] Fred Alan Wolf:  
 Yes.
@@ -862,7 +874,7 @@ Do you remember the movie, the last Star Trek movie?
 Well, I have them all.
 
 [01:33:44] Fred Alan Wolf:  
-Okay, the one. I'm a big Star Trek fan because
+Okay, the last one. I'm a big Star Trek fan because
 
 [01:33:47] Art Bell:  
 Yeah, so am I.
@@ -958,7 +970,7 @@ What?
 Same here.
 
 [01:37:39] Fred Alan Wolf:  
-Okay, so I think that you and I will probably see the breaking of the light barrier. I have a hunch we're going to get through that one. I think we're going to see in our lifetime we're going to see artificially truly artificially intelligent devices, which will be mimicking life so well that they deserve to be called alive. And these will be built from sand rather than carbon-based.
+Okay, so I think that you and I will probably see the breaking of the light barrier. I have a hunch we're going to get through that one. I think we're going to see in our lifetime we're going to see artificially truly artificially intelligent devices, which will be mimicking life so well that they deserve to be called alive. And these will be built from sand rather than carbon-based units.
 
 [01:38:09] Art Bell:  
 Any danger in that?

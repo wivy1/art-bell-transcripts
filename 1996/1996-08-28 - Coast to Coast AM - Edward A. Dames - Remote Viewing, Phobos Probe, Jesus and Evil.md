@@ -52,8 +52,8 @@ Fine.
 [00:03:39] Art Bell:  
 Might as well do it live here. See how it works.
 
-[00:03:45] Edward A. Dames:  
-Right, are you there?
+[00:03:46] Edward A. Dames:  
+All right, are you there?
 
 [00:03:47] Art Bell:  
 Oh, I'm here.
@@ -61,11 +61,8 @@ Oh, I'm here.
 [00:03:48] Edward A. Dames:  
 All right.
 
-[00:03:49] Edward A. Dames:  
-Okay.
-
-[00:03:50] Art Bell:  
-I can tell this is going to be much better.
+[00:03:49] Art Bell:  
+Okay. I can tell this is going to be much better.
 
 [00:03:53] Edward A. Dames:  
 How's this?
@@ -959,7 +956,7 @@ Hi. Oh, you just answered one of my questions. Was what's his website address?
 Well okay you as I say and it's been up there for quite some time because there's massive interest in it. You can just jump right over from my website.
 
 [01:25:31] Caller 10:  
-And the other question was, he speaks about these things so matter-of-factly, but I think a lot of the scientific community is very skeptical about paranormal phenomena.
+Okay. And the other question was, he speaks about these things so matter-of-factly, but I think a lot of the scientific community is very skeptical about paranormal phenomena.
 
 [01:25:42] Art Bell:  
 Sure they are.

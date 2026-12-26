@@ -394,7 +394,7 @@ Doctor, do we, in your opinion, still have a constitutional government, or is th
 Well, we have a constitutional government, absolutely. However, many of the key issues which the constitutional government should be dealing with have been sidetracked into these parallel, ultra-secret, covert programs, just as Eisenhower had warned in 1961 when he gave his last address to the nation. I believe that the only way to resolve that kind of dysfunction, which grew out of the World War II and post World War II environment, is to have a full disclosure on the subject and to essentially put a spotlight in these areas of covert dysfunction. And that's what should happen. I know that the CIA Director Woolsey told us that he really was in favor, with the end of the Cold War, of an increasing openness in government. In fact, he said so in press conferences. He said so on the radio and on television. So, what I would say is that the Clinton administration needs to act and follow through with I think what are their instincts, which are very good. I think the gut instincts of the Clinton administration were correct to try to bring around sort of more openness and trust in government by it being open and disclosing about things that no longer needed to be held secret. And our position was that with the end of the Cold War and with the vast geopolitical changes which had occurred pursuant to that, that it was not necessary to hold the entire subject of UFOs in secret. There may be technological implications that have national security impact that that may have to be evaluated, but there's no need to continue no need to continue denying the subject wholesale. And also for the military and intelligence units that are ultra secret that deal with this to withhold that information from a CIA director or the president's men, including appointees like Webster Hubbell. I mean, if the president sends someone like Webster Hubbell out to NORAD and asks questions, he should not come back empty-handed, nor should he be deceived. And that's what has happened. And I think that that is disgraceful. So those things need to be correct. I think they're fixable, but I think we're going to have to be very honest with ourselves, and I think we're going to have to confront the excesses of secrecy which have evolved over the last 50 years.
 
 [01:18:30] Art Bell:  
-All right, Doctor, let me ask you this: the president's interest in the issue apparently seemed to decline or wane a bit around about the time of the death of his counsel, Vincent Foster. Would you?
+All right, Doctor, let me ask you this: the president's interest in the issue apparently seemed to decline or wane a bit around about the time of the death of his counsel, Vincent Foster. Would you agree?
 
 [01:18:47] Steven M. Greer:  
 No, I wouldn't say that at all.
@@ -403,10 +403,10 @@ No, I wouldn't say that at all.
 You wouldn't say that at all.
 
 [01:18:50] Steven M. Greer:  
-I don't think that's the case.
+I don't think that's the case. And-
 
 [01:18:51] Art Bell:  
-And you think his interest today is still as intense?
+You think his interest today is still as intense?
 
 [01:18:54] Steven M. Greer:  
 I think he has real interest, but I think there's also real concern, and that is, if he cannot find good, credible information on the subject, or if his main p, it's not like the president can go out and kick in the doors at Nellis Air Force Base or Edwards or what have you. So basically, what can he then do? And I've had people in administration turn to me and say, you know, it's not that the emperor has no clothes, but in the sense that they have said something very similar to that, and have pointed out that what can he do to disclose something that he hasn't have full information on? And it is a very serious problem. And at this point, it's not like the president and the people who've been around him are ignorant of the subject. They, you know, you can only conclude one of two things: either they are being left out of being fully informed and empowered on this issue, or they are part of the secrecy. Either one is horrific. So, and I think it's the former. I don't want to believe it's the latter.

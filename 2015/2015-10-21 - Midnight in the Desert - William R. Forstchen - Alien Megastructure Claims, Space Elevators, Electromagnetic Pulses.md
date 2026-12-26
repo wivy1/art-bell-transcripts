@@ -1268,7 +1268,7 @@ This is Howard, and I'm listening to you on KXL 101 out of Portland, Oregon.
 Thank you. I keep wanting people to mention the affiliates they're listening to, and that's a monster.
 
 [01:54:01] Caller 3 (Howard):  
-Now I'm hearing you an hour behind your broadcast, so forgive me if I cover something that's already been covered.
+Okay. Now I'm hearing you an hour behind your broadcast, so forgive me if I cover something that's already been covered.
 
 [01:54:08] Art Bell:  
 You know what? You can't possibly make a mistake. We've covered so much. Virtually, it doesn't matter where you go. Go ahead.

@@ -487,7 +487,7 @@ And how do you click that? It's an imaginary switch. I mean,
 It's a real physical organ in the brain.
 
 [00:36:33] Art Bell:  
-It really is there, but you must concentrate and imagine that you have these switches.
+It really is there, but you must concentrate and imagine that you have these switches, right?
 
 [00:36:39] Neil Slade:  
 You have to realize that you have it. These- the amygdala comes from the Greek word meaning nut or almond, and it's one inch inside your temple. It's right between your inner ear and the back of your eyeball. Okay.
@@ -1765,7 +1765,7 @@ The frontal lobe is the front part. The parietal lobe is towards the back and th
 Right,
 
 [01:34:32] Neil Slade:  
-And there is usually a. It looks like a canyon. It's a deep crevice that separates each part of the brain. They found in Einstein's brain there was not the parietal lobe was not separated from the front part of the brain. So they believe normally there's a big crevice there that separates the frontal lobes from the parietal.
+And there is usually a. It looks like a canyon. It's a deep crevice that separates each part of the brain. They found in Einstein's brain there was not the parietal lobe was not separated from the front part of the brain. So they believe normally there's a big crevice there that separates the frontal lobes from the parietal lobe.
 
 [01:34:52] Art Bell:  
 So he had connections that we don't have.

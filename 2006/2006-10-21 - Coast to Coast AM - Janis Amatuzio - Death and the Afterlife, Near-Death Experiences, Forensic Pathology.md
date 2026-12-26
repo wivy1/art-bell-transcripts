@@ -676,7 +676,25 @@ Well, I think it goes right back to Albert Einstein, who says the most beautiful
 But I also think to get to your question, Art, I think that most sentient, conscious beings, human beings, when they reach midlife, turn their attention to, you know, the next phase. And of course, what looms out there, but you know, death. And I think that we all begin to look, and I think we begin to say, "Is this all there is? What does it all mean? How am I spending the moments of my life?" And so, it may also be just the disasters and tragedies we've had more recently, but perhaps every generation has some of those. But we look to say, "How can I make meaning out of this?" And I think the reason that we attempt to make meaning is because we realize that we can choose to grow as Rachel Naomi Remen says, bitter or better. And most beings, human beings, choose to try to find a fuller, more meaningful experience of this thing we call life. So, looking at death, I have a sense that that is what adds the urgency, the immediacy, the tension to our lives. I think.
 
 [01:04:45] Art Bell:  
-Okay, you said experience the mysterious. Now, when it comes to death, this is a key question, I guess. Do you think people are experiencing something, or do you think that it's just, you know, the long - what's the right word? The long sleep. In other words, nothingness?
+Okay, you said experience the mysterious.
+
+[01:04:48] Janis Amatuzio:  
+Mm-hmm.
+
+[01:04:49] Art Bell:  
+Now, when it comes to death, this is a key question, I guess. Do you think people are experiencing something, or do you think that it's just, you know,
+
+[01:05:03] Janis Amatuzio:  
+It's over?
+
+[01:05:03] Art Bell:  
+The long - what's the right word?
+
+[01:05:07] Janis Amatuzio:  
+Sleep?
+
+[01:05:07] Art Bell:  
+The long sleep. In other words, nothingness?
 
 [01:05:11] Janis Amatuzio:  
 Well, I can tell you after listening to families for as many years as I have, I have really begun to wonder if there isn't something else out there that is stunning. I've got to tell you, three weeks ago, I was lecturing on this subject to a group of cardiac arrest survivors. Now let me tell you what a scary audience, because these are the real deal. I mean, they came with their the paramedics who had resuscitated them, the cardiologists that had, you know, helped run the medical part of this. And I presented some of the stories and experiences that families have told me about. And a man came up to me. He must have been in his late sixties, early seventies. He had a name tag on that said "Pat - Survivor," and with tears in his eyes, he said, "How did you know?" And I looked at him, and he said, "You know, you got it right." And I said to him, "Tell me, how do you know?" And he said, "Doctor, I had a cardiac arrest on an airplane. I was gone eight and a half minutes before this." And he pointed to this big burly man next to him, this paramedic, shocked me, and the tears just streamed down his face. He was so emotional. He recomposed himself and he said, "May I tell you what it was like?" I said, "Oh, please do." He said, "Doc, you drop all religion like shedding your clothes." He said, "God isn't a man or a woman. God is bigger than that." And then he said, "I still resent coming back. It's so nice there." And he said, "You know, I saw my life, and I realized I have a mission, and that's why I'm back here." And I said, "Well, what is it?" He said, "I don't remember, but you know, it's supposed to be that way." He said, "You know, when you go there, you leave all man-made stuff behind."
