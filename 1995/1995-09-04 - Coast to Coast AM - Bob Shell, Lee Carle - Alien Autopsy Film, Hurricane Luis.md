@@ -2576,7 +2576,7 @@ We'll keep listening.
 Take care. We'll be right back.
 
 [02:37:38] Art Bell:  
-All right, I think we're up to date now from the U.S. Virgin Islands, and so I will open all lines for everybody once again. I feel as though I've been through the wringer with everything we've done this morning. This has been quite some morning, and again, it's the reason why you have live talk radio in the nighttime. There is frequently breaking news. There are frequently- in other parts of the world, for example, in the U.S. Virgin Islands, it's now coming up on six o'clock in the morning, and we appreciate the words. We appreciate the call, Lee. We certainly appreciate what you told us and your fellow islanders. And as I said, I wish you Godspeed. This is a very, very serious, very dangerous hurricane. On the wild card line, you're on the air. Good morning.
+All right, I think we're up to date now from the U.S. Virgin Islands, and so I will open all lines for everybody once again. I feel as though I've been through the wringer with everything we've done this morning. This has been quite some morning, and again, it's the reason why you have live talk radio in the nighttime. There is frequently breaking news. There are frequently- in other parts of the world, for example, in the U.S. Virgin Islands, it's now coming up on 6 o'clock in the morning, and we appreciate the words. We appreciate the call, Lee. We certainly appreciate what you told us and your fellow islanders. And as I said, I wish you Godspeed. This is a very, very serious, very dangerous hurricane. On the wild card line, you're on the air. Good morning.
 
 [02:38:35] Caller 20 (Charles):  
 Yes.
@@ -3209,7 +3209,7 @@ No, it makes sense.
 And well, it made sense to me when I thought about it. I didn't hear him say that. And
 
 [03:05:10] Art Bell:  
-by by the way, listen. Let me give you a little listener tip too. All right, when we go off at three o'clock, you might try tuning over to 890 on the dial.
+by by the way, listen. Let me give you a little listener tip too. All right, when we go off at 3 o'clock, you might try tuning over to 890 on the dial.
 
 [03:05:21] Caller 26:  
 That's what I'm on now.

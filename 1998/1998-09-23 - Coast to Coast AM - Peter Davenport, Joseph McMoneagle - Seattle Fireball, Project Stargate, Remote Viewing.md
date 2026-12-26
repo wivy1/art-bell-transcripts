@@ -1837,7 +1837,7 @@ A collective consciousness.
 Right. And I think we incarnate in that way. I don't know if that is very understandable in the limited amount of time I had to say it, but
 
 [02:37:21] Art Bell:  
-It is. We could have used more time. We can always use more time. Obviously, a show like this could go on forever and ever, and we will have you back again. But this one's over. I'm afraid we're out of time, and you're probably thankful because it must be near six o'clock in the morning back there.
+It is. We could have used more time. We can always use more time. Obviously, a show like this could go on forever and ever, and we will have you back again. But this one's over. I'm afraid we're out of time, and you're probably thankful because it must be near 6 o'clock in the morning back there.
 
 [02:37:36] Joseph McMoneagle:  
 It's 6 a.m.

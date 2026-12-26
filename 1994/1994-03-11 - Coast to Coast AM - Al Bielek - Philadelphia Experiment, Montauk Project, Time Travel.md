@@ -38,7 +38,7 @@ All right, let me first give you the telephone numbers, and these are new teleph
 
 Here we go. Here are the telephone numbers. If you'd like to chime in before we get our guest at midnight, If you're a first-time caller to the program, if you have never called before, or you're somewhere east of the Rockies, you can reach us at area code 702-727-1222. That's area code 702-727-1222, or the wild card direct dial lines at area code 702-727-1295. That's 702-727-1295, and then finally the toll-free line, won't cost you a penny, at 1-800-618-8255. That's 1-800-618-8255.
 
-Now, please remember, everybody, that when you call, we're not going to pick it up until you're ready to go on the air. We do that so you don't have to pay any money sitting on hold. Otherwise, at this time of night, after eleven o'clock, it is very inexpensive, very inexpensive to make a call. Just let it ring. We'll get to you as soon as we can. And on our toll-free line, you're on the air. Would have been on the air on the wild card line. You're on the air. Top of the morning. Hello there.
+Now, please remember, everybody, that when you call, we're not going to pick it up until you're ready to go on the air. We do that so you don't have to pay any money sitting on hold. Otherwise, at this time of night, after 11 o'clock, it is very inexpensive, very inexpensive to make a call. Just let it ring. We'll get to you as soon as we can. And on our toll-free line, you're on the air. Would have been on the air on the wild card line. You're on the air. Top of the morning. Hello there.
 
 [00:15:36] Caller 1:  
 Good morning.
@@ -1144,7 +1144,7 @@ And incidentally, I just got a fax here, which just came through. And if you hav
 Good morning. Yes, I have a cup of coffee.
 
 [01:23:45] Art Bell:  
-Ah, well, good. I'm glad to know that you're okay. It's what after a little after four o'clock in the morning in Atlanta.
+Ah, well, good. I'm glad to know that you're okay. It's what after a little after 4 o'clock in the morning in Atlanta.
 
 [01:23:52] Al Bielek:  
 That's right.

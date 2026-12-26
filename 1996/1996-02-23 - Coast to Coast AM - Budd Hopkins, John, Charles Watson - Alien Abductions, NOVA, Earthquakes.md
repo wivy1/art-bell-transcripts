@@ -637,7 +637,7 @@ All right, Budd.
 I would just say totally dishonest.
 
 [01:19:39] Art Bell:  
-Good enough. I want to thank you both for both being honest and being here at what must be nearly four o'clock in the morning, just about four o'clock in the morning in New York.
+Good enough. I want to thank you both for both being honest and being here at what must be nearly 4 o'clock in the morning, just about 4 o'clock in the morning in New York.
 
 [01:19:48] Unknown Speaker 5:  
 It is.

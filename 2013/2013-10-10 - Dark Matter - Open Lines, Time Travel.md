@@ -2263,7 +2263,7 @@ Okay, I walk to work every day. Well, a couple weeks ago, I was walking to work,
 Right.
 
 [02:44:26] Caller 48:  
-And I'm walking at 7:30. Well, I'm supposed to be there at 9. Well, I'm like, okay. I look at the clock, and I'm walking, walking to get there. It only takes about 15 minutes or so. Okay, so I get there, and everybody's like, "You're late." And I'm like, "Late? What are you talking about?" I look at the clock, and it's nine o'clock. Somehow, I skipped over that hour somewhere.
+And I'm walking at 7:30. Well, I'm supposed to be there at 9. Well, I'm like, okay. I look at the clock, and I'm walking, walking to get there. It only takes about 15 minutes or so. Okay, so I get there, and everybody's like, "You're late." And I'm like, "Late? What are you talking about?" I look at the clock, and it's 9 o'clock. Somehow, I skipped over that hour somewhere.
 
 [02:44:43] Art Bell:  
 Wow.

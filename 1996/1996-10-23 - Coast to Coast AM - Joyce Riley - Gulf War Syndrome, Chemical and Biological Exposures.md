@@ -11,7 +11,7 @@ From the high desert in the Great American Southwest, I bid you all good evening
 Good morning, Art. It's my pleasure.
 
 [00:03:58] Art Bell:  
-Really good to have you. I know it's late in Houston after one o'clock or something in the morning. Is that that email that I got? Actual email is that roughly accurate?
+Really good to have you. I know it's late in Houston after 1 o'clock or something in the morning. Is that that email that I got? Actual email is that roughly accurate?
 
 [00:04:08] Joyce Riley:  
 Yes, it is. It is probably more tragic than what has been read on the air just now. I do thank whatever listener sent that to you. I have no idea who it was, but the story that you're going to hear tonight, and your listeners are going to hear, is probably the most tragic not of the 20th century, but of America's history.

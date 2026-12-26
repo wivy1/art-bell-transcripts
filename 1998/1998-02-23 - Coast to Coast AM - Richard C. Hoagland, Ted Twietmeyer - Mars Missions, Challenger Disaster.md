@@ -1925,7 +1925,7 @@ That's right, absolutely.
 What about though, like the military? You know, the chain of command. Sometimes when you have to get things done, you go above their heads. What if we get a hold of the governments, like i.e. Canadian, American email, the White House, or just like really get on this? Everybody that's listening tonight, if we miss this opportunity, we're going back into the dark ages.
 
 [02:35:46] Art Bell:  
-Well, I think that the other two numbers you've been given, the one for Ted Koppel and John Holliman, are the insurance policy. Whether Goldin turns his fax machine off or not, or runs out of paper, and I'm sure he ran out hours ago. It won't matter, as you know. Back in New York, it's coming up on six o'clock. They'll be tending to the newsrooms of CNN and ABC, and you will get through.
+Well, I think that the other two numbers you've been given, the one for Ted Koppel and John Holliman, are the insurance policy. Whether Goldin turns his fax machine off or not, or runs out of paper, and I'm sure he ran out hours ago. It won't matter, as you know. Back in New York, it's coming up on 6 o'clock. They'll be tending to the newsrooms of CNN and ABC, and you will get through.
 
 [02:36:12] Richard C. Hoagland:  
 Let me tell you why I want to keep the pressure on Goldin. Dan Goldin has gone on record and said I will take these pictures.

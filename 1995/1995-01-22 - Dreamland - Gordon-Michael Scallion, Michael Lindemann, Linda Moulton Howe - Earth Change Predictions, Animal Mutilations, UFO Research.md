@@ -107,7 +107,7 @@ And-
 It'll take several sessions.
 
 [00:09:17] Gordon-Michael Scallion:  
-Yeah. So the next morning he calls me up bright and early. It was like, like seven o'clock. And he said, "Have you seen the morning paper?" And I said, "No." And he says, "Well," he says, "the thing on your list is here." He says, "We better talk."
+Yeah. So the next morning he calls me up bright and early. It was like, like 7 o'clock. And he said, "Have you seen the morning paper?" And I said, "No." And he says, "Well," he says, "the thing on your list is here." He says, "We better talk."
 
 [00:09:32] Art Bell:  
 I can imagine.
@@ -596,7 +596,7 @@ Yes, they did. It, you know, and the same thing is going to happen in the Bay Ar
 Gordon. Short on time, you have a newsletter. All of these predictions and much more. This sort of thing is in the newsletter. Why don't you tell them how to get it?
 
 [01:00:10] Gordon-Michael Scallion:  
-The easiest way is that you can call our eight hundred number between nine o'clock and five o'clock Eastern time, and that's one eight hundred matrix three one eight hundred six two eight seven four nine three one in a matrix three.
+The easiest way is that you can call our eight hundred number between 9 o'clock and 5 o'clock Eastern time, and that's one eight hundred matrix three one eight hundred six two eight seven four nine three one in a matrix three.
 
 Or they can write for a free information package from our institute, and they can write to Matrix P. O. Box three three six Chesterfield, New Hampshire, oh three four four three, and either one will get some information out your way.
 

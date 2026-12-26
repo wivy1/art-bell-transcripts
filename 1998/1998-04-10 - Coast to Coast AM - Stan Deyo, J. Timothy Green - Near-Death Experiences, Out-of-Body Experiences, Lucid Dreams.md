@@ -323,7 +323,7 @@ And excitement, and
 It can go either way.
 
 [00:39:20] Caller 4:  
-And anticipation, just saying, like, and I've got, I found myself the other night, tuning into one o'clock in the morning. I said I'm going to listen to Art Bell for a few minutes, then I'm going to head off to bed. I said I got to get up early in the morning. Okay, I found myself at six o'clock in the morning turning you off. Because you were through, you were finished, you were over.
+And anticipation, just saying, like, and I've got, I found myself the other night, tuning into 1 o'clock in the morning. I said I'm going to listen to Art Bell for a few minutes, then I'm going to head off to bed. I said I got to get up early in the morning. Okay, I found myself at 6 o'clock in the morning turning you off. Because you were through, you were finished, you were over.
 
 [00:39:43] Art Bell:  
 Well, I feel some guilt about that. I understand that happens, and people write me really nasty letters about it. They really do. I mean, they don't expect to get involved in hook, but somehow they do, and the next thing they know, the sun's coming up and they're in trouble, you know, because they've got to go to work.

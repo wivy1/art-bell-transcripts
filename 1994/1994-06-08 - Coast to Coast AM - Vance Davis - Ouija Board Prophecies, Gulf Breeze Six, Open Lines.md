@@ -11,7 +11,7 @@ I wonder how many of you remember a story that was circulating, a strange story 
 
 Well, this morning, this evening, this morning, whatever, we're going to do that. We're going to find out more because I have a guest who was one of the six. His name is Vance Davis. At this point, he's in New Mexico, and in a moment, it is to New Mexico we will go. So, a surprise opportunity to interview somebody that finally will tell us the real story. Stand by for that.
 
-As I said, a lot to talk about. Oh, and of course, from ten till eleven o'clock last night on ABC, Turning Point, Irresistible, and we will be talking about that.
+As I said, a lot to talk about. Oh, and of course, from 10 till 11 o'clock last night on ABC, Turning Point, Irresistible, and we will be talking about that.
 
 But right now, let us go to New Mexico, state of New Mexico, and talk to now an ex-GI. Somebody who took off because of what a Ouija board said. Vance Davis, welcome to the program and good evening. Good morning, I suppose. Well, no, again, hold on. Let me switch it and do it over here instead. Vance Davis, you're on the air.
 

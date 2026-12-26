@@ -308,10 +308,10 @@ That's correct.
 Not over till it's over.
 
 [00:34:43] Art Bell:  
-Okay, but I meant time wise. I've got 10:48 West Coast time right now. There's going to be a time between now and five o'clock Pacific time. I imagine when you're going to say, "Okay, here's where it's hitting." What time is that likely to be? If you had to guess,
+Okay, but I meant time wise. I've got 10:48 West Coast time right now. There's going to be a time between now and 5 o'clock Pacific time. I imagine when you're going to say, "Okay, here's where it's hitting." What time is that likely to be? If you had to guess,
 
 [00:35:03] Mark Sudduth:  
-I'm think by eight o'clock in the morning Eastern time, we're going to know if it's really going to go over to New Orleans or split between Gulfport and New Orleans. But it's still going to be bad in New Orleans. Maybe just not the worst case scenario. It's that fine of a line, we're really you know dancing on a razor's edge here, as to what the track just a few degrees east of north can save a world of hurt for the Crescent City.
+I'm think by 8 o'clock in the morning Eastern time, we're going to know if it's really going to go over to New Orleans or split between Gulfport and New Orleans. But it's still going to be bad in New Orleans. Maybe just not the worst case scenario. It's that fine of a line, we're really you know dancing on a razor's edge here, as to what the track just a few degrees east of north can save a world of hurt for the Crescent City.
 
 [00:35:29] Art Bell:  
 If it becomes the worst case, I take it that you also have seen on television descriptions of what might occur in New Orleans. You know, the 20 or 30 feet of water that New Orleans could be left with. Would that, if that did happen, Mark? And again, I may be asking you a question way out of your field. Would that be the end of New Orleans? I mean, with all this awful mixture that would occur of everything in a city like that, would that?

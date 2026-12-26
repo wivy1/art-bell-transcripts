@@ -1394,7 +1394,7 @@ I saw about seven or eight funnel clouds too, drop out of the sky and go back up
 A lot, a lot of times, a lot of tornadoes. Now they're finding that more and more now because of Doppler radar. Something we talked with Lynn about the other night. But there are a lot more tornadoes than are ever reported because of exactly that. They drop out of the cloud, they never touch the ground, but they definitely are there. And I'm thinking even with the additional reporting, We are entering strange times.
 
 [02:28:33] Caller 18:  
-Very well. I, I was going to say. I remember we had a tornado warning or a tornado drill in school back in, and it was eight o'clock in the morning and I was in biology class. My biology teacher said that tornadoes in the morning time are very very rare.
+Very well. I, I was going to say. I remember we had a tornado warning or a tornado drill in school back in, and it was 8 o'clock in the morning and I was in biology class. My biology teacher said that tornadoes in the morning time are very very rare.
 
 [02:28:48] Art Bell:  
 Yeah.

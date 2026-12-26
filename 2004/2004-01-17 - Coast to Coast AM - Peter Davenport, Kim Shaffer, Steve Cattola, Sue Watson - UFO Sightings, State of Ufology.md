@@ -1453,7 +1453,7 @@ At the Mullis Center in Friday Harbor. But it's where it is is really not import
 And the subject material.
 
 [02:12:51] Peter Davenport:  
-The subject material will not be politics, as much as I've been talking about them for the last hour. It will be UFOs. I've got an all-new presentation, and we'll be touching on some of the more dramatic reports that have come into the center during my nine years of tenure here, and should be a good show. A lot of interesting people there. I'm putting on a presentation Friday night at seven o'clock downtown Friday Harbor, and then a repeat performance the next day at 1 p.m. for those people who prefer not to go out at night. So the Mullis Center in downtown Friday Harbor, and really looking forward to it. There's some neat, neat people up there, and I'm looking forward to meeting them.
+The subject material will not be politics, as much as I've been talking about them for the last hour. It will be UFOs. I've got an all-new presentation, and we'll be touching on some of the more dramatic reports that have come into the center during my nine years of tenure here, and should be a good show. A lot of interesting people there. I'm putting on a presentation Friday night at 7 o'clock downtown Friday Harbor, and then a repeat performance the next day at 1 p.m. for those people who prefer not to go out at night. So the Mullis Center in downtown Friday Harbor, and really looking forward to it. There's some neat, neat people up there, and I'm looking forward to meeting them.
 
 [02:13:34] Art Bell:  
 All right, I'm sure it'll be full. About seating limited to about 150, right?

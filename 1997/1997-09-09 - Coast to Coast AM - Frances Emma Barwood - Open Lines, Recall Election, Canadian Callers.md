@@ -1007,7 +1007,7 @@ Well, I just want to say that you've got a fascinating program. I always, if I'm
 All right. I will do more of those. I love. Hey, time travel is probably my favorite subject.
 
 [01:14:49] Caller 13:  
-Yeah, it is. It's mine as well. It's always. It's always. I always get glued to either the TV set when something comes on like that, or even listening to your program about it. I think it's. You know, it's a shame I have to fall asleep at three o'clock in the morning to that. You see.
+Yeah, it is. It's mine as well. It's always. It's always. I always get glued to either the TV set when something comes on like that, or even listening to your program about it. I think it's. You know, it's a shame I have to fall asleep at 3 o'clock in the morning to that. You see.
 
 [01:15:07] Art Bell:  
 All right, my friend. Thank you very much. We'll do more on time travel.
@@ -2495,7 +2495,7 @@ Well, that's when I started getting scared. I go, well, said my buddy, we better
 Flares.
 
 [02:19:32] Caller 28:  
-Flares. We kind of because we were making a lot of noise and it was about eleven o'clock at night.
+Flares. We kind of because we were making a lot of noise and it was about 11 o'clock at night.
 
 [02:19:36] Art Bell:  
 The Phoenix of the North.

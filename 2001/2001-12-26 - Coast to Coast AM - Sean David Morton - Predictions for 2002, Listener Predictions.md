@@ -1311,7 +1311,7 @@ It certainly is. Sean David Morton is here. He said he's got a whole series of p
 All right, back now to Sean David Morton. Sean, if you have a bunch of predictions, especially specific ones that you want to get out and on the record, boy, is this ever the time?
 
 [01:37:45] Sean David Morton:  
-Okay, so here we go. Are we going till two o'clock tonight?
+Okay, so here we go. Are we going till 2 o'clock tonight?
 
 [01:37:48] Art Bell:  
 Ah, correct.

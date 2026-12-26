@@ -2205,7 +2205,7 @@ That could be the case. Exactly. Now it says here, you know. However, of course,
 Well, I think that I don't know exactly what that means, but I would say that one should examine the effect it will have on those left behind. In other words, not consider just yourself, but your family, your children, your friends, all of those who will be affected by your actions. And if you don't consider all of that, then you are committing indeed a very selfish act, aren't you? East of the Rockies, you're on the air. Hi.
 
 [02:48:41] Caller 27:  
-Yeah. Good morning. What a treat it is to hear you at six o'clock in the Philadelphia. I'll tell you, it's incredible. Thanks for the extra hours in the East Coast.
+Yeah. Good morning. What a treat it is to hear you at 6 o'clock in the Philadelphia. I'll tell you, it's incredible. Thanks for the extra hours in the East Coast.
 
 [02:48:50] Art Bell:  
 You bet.

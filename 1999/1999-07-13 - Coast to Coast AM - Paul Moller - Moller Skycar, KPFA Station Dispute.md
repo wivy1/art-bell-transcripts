@@ -1666,7 +1666,7 @@ Hi, Art, Joe from Boston.
 Hi, Joe.
 
 [01:31:23] Caller 12 (Joe):  
-Hi, Art. Before I get into my question, before we go off at five o'clock, can you give the number out a few more times? And after, I'll take it down. Hi, Professor Moller. How are you?
+Hi, Art. Before I get into my question, before we go off at 5 o'clock, can you give the number out a few more times? And after, I'll take it down. Hi, Professor Moller. How are you?
 
 [01:31:32] Paul Moller:  
 Good, thank you.

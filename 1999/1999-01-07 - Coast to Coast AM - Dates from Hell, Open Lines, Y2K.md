@@ -3199,7 +3199,7 @@ And so he says, "You can lay down next to me or sit in the chair."
 So you stay in the chair.
 
 [02:21:54] Caller 35 (Kathy):  
-And so I said, "Can I go to the bathroom again?" He's like, "I'll go with you." You know. Very bizarre. So in the morning, about ten o'clock, he gets up and he's got a station wagon, and he starts throwing all this camping gear in it, and I said, "they're really going to be worried. I mean, they're scared. I haven't come home all night. I have got to get home. I've got to call." And I was extremely calm with him. And so he said, no, we're going fishing. We're going up in the mountains. And I said, no, I don't think so. And I talked to him for a while. And I finally did get home around noon the next day. And I said, they're going to have the police out.
+And so I said, "Can I go to the bathroom again?" He's like, "I'll go with you." You know. Very bizarre. So in the morning, about 10 o'clock, he gets up and he's got a station wagon, and he starts throwing all this camping gear in it, and I said, "they're really going to be worried. I mean, they're scared. I haven't come home all night. I have got to get home. I've got to call." And I was extremely calm with him. And so he said, no, we're going fishing. We're going up in the mountains. And I said, no, I don't think so. And I talked to him for a while. And I finally did get home around noon the next day. And I said, they're going to have the police out.
 
 [02:22:37] Art Bell:  
 Yeah.
@@ -4521,4 +4521,4 @@ Yeah.
 And says to me, "You have noticeable effect on me." And I look at his lap briefly.
 
 [03:20:39] Art Bell:  
-I get the picture more than I want to get the picture. Well, folks, this has been open lines, unscreened, obviously talk radio. That's the way it goes. Tomorrow night we're going to have a whole raft of guests, and don't forget we're going to be taping Dreamland between one and four o'clock with Stanton Friedman later today. For now, that's it. That's enough. Good night.
+I get the picture more than I want to get the picture. Well, folks, this has been open lines, unscreened, obviously talk radio. That's the way it goes. Tomorrow night we're going to have a whole raft of guests, and don't forget we're going to be taping Dreamland between 1 and 4 o'clock with Stanton Friedman later today. For now, that's it. That's enough. Good night.

@@ -359,7 +359,7 @@ Go ahead. Anything. Okay. First, I'd like to say hi to all my friends out in Pou
 Okay.
 
 [00:34:01] Caller 4 (Craig):  
-And I have a little bit of a quickening deal for you. Recently, there was what looks like a five-year-old girl that was shot up at an Amoco station at eleven o'clock at night.
+And I have a little bit of a quickening deal for you. Recently, there was what looks like a five-year-old girl that was shot up at an Amoco station at 11 o'clock at night.
 
 [00:34:15] Art Bell:  
 Yeah.

@@ -1245,7 +1245,7 @@ Nary a word, huh?
 No, and there was one more light. Wait, there was a brightness, odd. There was one clear down over Bellingham. They all they were there for about 20 minutes, and silently they all zoomed more or less sideways due south, and they were just gone.
 
 [01:20:19] Art Bell:  
-Well, there you go. Another similar report, Frances. You know the phones are lit up here, and I could probably sit here and take calls from Phoenix and the area and the people who saw it from now until we want to. I go off here at four o'clock in the morning. But I think it is sufficient to already say, obviously, a lot more than five people saw it. Zillions of people saw it.
+Well, there you go. Another similar report, Frances. You know the phones are lit up here, and I could probably sit here and take calls from Phoenix and the area and the people who saw it from now until we want to. I go off here at 4 o'clock in the morning. But I think it is sufficient to already say, obviously, a lot more than five people saw it. Zillions of people saw it.
 
 [01:20:44] Frances Emma Barwood:  
 And if I could ask the people that you know wanted to call in, if they could call my office, would be real helpful. And they're keeping track for me, and you know I've taken a lot of calls at home, thirty-seven last Saturday to be exact. But this way, you know, it's documented in my office, and that would be very helpful.

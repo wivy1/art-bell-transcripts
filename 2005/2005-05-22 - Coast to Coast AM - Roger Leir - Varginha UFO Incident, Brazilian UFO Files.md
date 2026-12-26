@@ -832,7 +832,7 @@ And what they did was they eventually brought in a crane because this thing was 
 Okay.
 
 [01:08:40] Roger Leir:  
-In fact, I labeled a whole chapter in the book "rumors." In other words, these were unsubstantiated things. So what I'm going to talk about is only the things that we know because of either very sincere investigation or eyewitness testimony. So the following morning, at eight o'clock in the morning, a Brazilian contingency was seen not too far from that area, and engaged in a rather strange, strange activity. And there were officers from the intelligence service went down an embankment and captured a being, which was described by numerous people as being relatively short, between four and five feet tall, having a body that was brown-skinned, very oily, large red eyes.
+In fact, I labeled a whole chapter in the book "rumors." In other words, these were unsubstantiated things. So what I'm going to talk about is only the things that we know because of either very sincere investigation or eyewitness testimony. So the following morning, at 8 o'clock in the morning, a Brazilian contingency was seen not too far from that area, and engaged in a rather strange, strange activity. And there were officers from the intelligence service went down an embankment and captured a being, which was described by numerous people as being relatively short, between four and five feet tall, having a body that was brown-skinned, very oily, large red eyes.
 
 [01:09:42] Art Bell:  
 My God, Doctor, you know the witnesses that said all of this were they actually watching the military capture this being, or was this a description?

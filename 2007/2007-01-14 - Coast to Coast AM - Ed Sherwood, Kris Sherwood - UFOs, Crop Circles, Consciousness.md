@@ -1189,7 +1189,7 @@ Yeah. Sorry to call it just push button. Well, anyway...
 Well, I'd say I, you know, give it a try on Sunday, and I'm sure it'll probably work.
 
 [02:11:47] Caller 15 (Carolyn):  
-I figured I could always meditate from eight o'clock morning till off and on during the day and may catch the time.
+I figured I could always meditate from 8 o'clock morning till off and on during the day and may catch the time.
 
 [02:11:55] Art Bell:  
 There you go.

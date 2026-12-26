@@ -2908,7 +2908,7 @@ And on Sunday, three hours.
 That is correct.
 
 [03:08:46] Caller 27 (Floyd):  
-Okay. Yeah. Well, we get all of the Dreamland, but we don't get all. Well, I said we get all of it. We get it starting at one o'clock.
+Okay. Yeah. Well, we get all of the Dreamland, but we don't get all. Well, I said we get all of it. We get it starting at 1 o'clock.
 
 [03:08:57] Art Bell:  
 I'm on there 28 hours a week.

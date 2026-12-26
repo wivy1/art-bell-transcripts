@@ -209,7 +209,7 @@ So I called the sheriff's department.
 And what'd they say?
 
 [00:12:43] Caller 2:  
-No reports. The next morning I got a phone call about ten o'clock. A friend of mine that lives over on Thousandaire. Yes, they're horrible, right? He says, "Hey, you know, I was sitting out on the patio watching the fireworks downtown." He says, "All of a sudden-" I said, "Yeah, a green bean."
+No reports. The next morning I got a phone call about 10 o'clock. A friend of mine that lives over on Thousandaire. Yes, they're horrible, right? He says, "Hey, you know, I was sitting out on the patio watching the fireworks downtown." He says, "All of a sudden-" I said, "Yeah, a green bean."
 
 [00:13:03] Art Bell:  
 Yes, right.

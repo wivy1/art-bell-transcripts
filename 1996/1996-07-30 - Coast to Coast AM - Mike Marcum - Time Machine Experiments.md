@@ -2853,7 +2853,7 @@ Well, I didn't really think I owe a lot of it, but I've heard some. Like one of 
 Yeah.
 
 [01:45:05] Mike Marcum:  
-But anyhow, okay, this was. This wasn't too long. I forgot the utility transformers. Basically, about a week later, we, me and let's see, one two, me and three others. Let's see. Yeah, me and three other friends were, basically, like partying. Okay, a friend of mine stands on the couch, reaches over the counter, get a beer. Okay, then they go back, and that was roughly seven o'clock. Okay, at seven twenty, another friend of mine goes, "Hey, Mike, where's your couch?" And I wasn't. This was like in the room next to where I, like, the room over from where the room I was
+But anyhow, okay, this was. This wasn't too long. I forgot the utility transformers. Basically, about a week later, we, me and let's see, one two, me and three others. Let's see. Yeah, me and three other friends were, basically, like partying. Okay, a friend of mine stands on the couch, reaches over the counter, get a beer. Okay, then they go back, and that was roughly 7 o'clock. Okay, at seven twenty, another friend of mine goes, "Hey, Mike, where's your couch?" And I wasn't. This was like in the room next to where I, like, the room over from where the room I was
 
 [01:45:45] Art Bell:  
 Right?

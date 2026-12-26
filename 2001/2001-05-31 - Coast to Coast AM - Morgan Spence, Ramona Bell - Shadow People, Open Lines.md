@@ -410,7 +410,7 @@ Yes, that's what hits me because I haven't heard any of your.
 It was in a man's voice.
 
 [00:39:27] Caller 4 (Ruth):  
-Yes, I could actually, when I pulled the cover over, I knew it was right there in front of me or side of my bed, and I could see him. He leaned over and said "boo," and I was- I thought I was going to have a heart attack. Yes. And yet, none of my bolts on my door were undone. The windows were all locked, and I sat there and I thought, My God, I can't believe this! And it was about 12:30 or one o'clock in the morning.
+Yes, I could actually, when I pulled the cover over, I knew it was right there in front of me or side of my bed, and I could see him. He leaned over and said "boo," and I was- I thought I was going to have a heart attack. Yes. And yet, none of my bolts on my door were undone. The windows were all locked, and I sat there and I thought, My God, I can't believe this! And it was about 12:30 or 1 o'clock in the morning.
 
 [00:39:53] Art Bell:  
 That's really something. I have, you have no idea how I appreciate your call. Thank you. Okay. Take care. Bye. There's another one, and so they just flood, flood, flood in. I think the man who sent me this letter really has a good handle on what it is. It is by far the best technical explanation that you can glom onto that makes sense. I may read this email again. I may read it again. I wonder if we can get it posted. Let me see. Not yet. Oh, wait a minute. Let me do a reload here. No, not yet. It's likely that Keith may not have kept it. I did forward this to Keith, but it was a few days ago. So I'd love to get it up on the website and let you read it at your leisure. We'll see. I'll talk to Keith during the break. West of the Rockies. You're on the air. Good morning.

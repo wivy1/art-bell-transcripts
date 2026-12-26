@@ -489,7 +489,7 @@ Correct.
 All right. All right. Great. Thanks a lot.
 
 [00:38:21] Art Bell:  
-Thank you. My feeling is he may only listen to Dreamland. Not everybody can go for all night talk radio. So, you know, I don't even know where this occurred. There's no hint of it in the fax, and I have no way of knowing what time zone. He may be Eastern. That would make it three hours. Wait a minute. Maybe he did say in the fax. Let's see. No, he really didn't. He sure didn't. So it could be as far away as the East Coast, which would make it coming up on three o'clock in the morning. Now, west of the Rockies, you're on the air. Hi.
+Thank you. My feeling is he may only listen to Dreamland. Not everybody can go for all night talk radio. So, you know, I don't even know where this occurred. There's no hint of it in the fax, and I have no way of knowing what time zone. He may be Eastern. That would make it three hours. Wait a minute. Maybe he did say in the fax. Let's see. No, he really didn't. He sure didn't. So it could be as far away as the East Coast, which would make it coming up on 3 o'clock in the morning. Now, west of the Rockies, you're on the air. Hi.
 
 [00:38:58] Caller 9:  
 Hi.

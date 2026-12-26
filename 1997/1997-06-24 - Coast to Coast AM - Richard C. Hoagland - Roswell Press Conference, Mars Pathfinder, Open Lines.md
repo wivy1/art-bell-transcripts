@@ -1669,7 +1669,7 @@ Good morning. I talked to you a little while ago, and you were mentioning that y
 Oh yes,
 
 [02:07:48] Caller 25 (Juanita):  
-Yes. Well, I called CFUN and talked to their program director, and he said he did call and talk to your people, and he asked me to please call you and announce on the air that it's not true as far as CFUN is concerned, to let you know that you're extremely popular up here. I'm sure they got a lot of phone calls, and they are now starting your show at ten o'clock.
+Yes. Well, I called CFUN and talked to their program director, and he said he did call and talk to your people, and he asked me to please call you and announce on the air that it's not true as far as CFUN is concerned, to let you know that you're extremely popular up here. I'm sure they got a lot of phone calls, and they are now starting your show at 10 o'clock.
 
 [02:08:11] Art Bell:  
 Oh, they are. Mm-hmm.

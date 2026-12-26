@@ -473,13 +473,13 @@ All right, now let's get up one more step here to 1982, when the Republican Nati
 Right.
 
 [00:30:37] James Collier:  
-So we were told that the League of Women Voters were up in this bunker-like building in Dade County, called the data processing center out on Krome Road for you guys listening down there, and it's in the middle of the Everglades. Nobody could get out there, and that they these they were punching thousands of holes in the vote card. So we got a video camera and we followed the vote card from seven o'clock at night down to where it got counted, and it's no longer counted in the precinct. They take them out of there now. The vote card, this is the computer ballot across America. Now, what I'm telling you, I want to find if anyone can refute this. Call up Art and say, yeah, it's not true in my area. The computer ballot goes home to precinct captains' homes anywhere up to two weeks ahead of the election. Your vote is in some private partisan citizen's hand. Not only that, duplicate copies are given to them. So, let's say they have 1,000 ballots; they're given 2,000 ballots.
+So we were told that the League of Women Voters were up in this bunker-like building in Dade County, called the data processing center out on Krome Road for you guys listening down there, and it's in the middle of the Everglades. Nobody could get out there, and that they these they were punching thousands of holes in the vote card. So we got a video camera and we followed the vote card from 7 o'clock at night down to where it got counted, and it's no longer counted in the precinct. They take them out of there now. The vote card, this is the computer ballot across America. Now, what I'm telling you, I want to find if anyone can refute this. Call up Art and say, yeah, it's not true in my area. The computer ballot goes home to precinct captains' homes anywhere up to two weeks ahead of the election. Your vote is in some private partisan citizen's hand. Not only that, duplicate copies are given to them. So, let's say they have 1,000 ballots; they're given 2,000 ballots.
 
 [00:31:44] Art Bell:  
 Why?
 
 [00:31:45] James Collier:  
-Okay, they sit around and have hole punching parties, and then when the polls close at seven o'clock, and this is all on video. And I and and I finally got a video. I'm putting out within the last month. I finally got a video, and the footage that I describe, what I'm telling you right now, is described in the book. But it's also on this video. If people want to get it,
+Okay, they sit around and have hole punching parties, and then when the polls close at 7 o'clock, and this is all on video. And I and and I finally got a video. I'm putting out within the last month. I finally got a video, and the footage that I describe, what I'm telling you right now, is described in the book. But it's also on this video. If people want to get it,
 
 [00:32:07] Art Bell:  
 What actually do you have on video?
@@ -772,7 +772,7 @@ Okay, the primaries. What happened was is that in Iowa there was a caucus. It us
 Right.
 
 [00:50:31] James Collier:  
-This time they said, and now you'll know why I'm telling you about the media. This time they said no, it's going to be a paper ballot election, but it's counted after seven o'clock. If nobody votes all day, the people come in at seven o'clock,
+This time they said, and now you'll know why I'm telling you about the media. This time they said no, it's going to be a paper ballot election, but it's counted after seven o'clock. If nobody votes all day, the people come in at 7 o'clock,
 
 [00:50:44] Art Bell:  
 Right,

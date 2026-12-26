@@ -5193,7 +5193,7 @@ Good morning, Art.
 Good morning.
 
 [03:27:00] Caller 82:  
-Good morning. I want to ask a question. In 1959 and 60, I was restricted to the island of Guam by the Navy. I drove a crash truck there. In mid-afternoon one day, I was sitting on the flight line, and I had a CB on the truck. And I caught a radio station, probably the strongest at that time, from Del Rio, Texas. I don't recall the call letters. They always come on at nighttime when I was in the states. And it came over just as clear as an art bell, you know, at two o'clock in the afternoon.
+Good morning. I want to ask a question. In 1959 and 60, I was restricted to the island of Guam by the Navy. I drove a crash truck there. In mid-afternoon one day, I was sitting on the flight line, and I had a CB on the truck. And I caught a radio station, probably the strongest at that time, from Del Rio, Texas. I don't recall the call letters. They always come on at nighttime when I was in the states. And it came over just as clear as an art bell, you know, at 2 o'clock in the afternoon.
 
 [03:27:42] Art Bell:  
 Really?

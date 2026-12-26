@@ -2077,7 +2077,7 @@ That's exactly right. That's one of the reasons we're perceiving a barren earth 
 All right, first time caller line. You're on the air with Major Ed Dames and Art Bell. Good morning.
 
 [02:45:19] Caller 17:  
-Hi, Art. I'm calling from San Diego. Yes, ma'am. During your two o'clock break, we have a news break here, and on KFMB, they announced that JPL discovered an asteroid that's possibly on a collision course with Earth on January 10th. That was all the details they gave.
+Hi, Art. I'm calling from San Diego. Yes, ma'am. During your 2 o'clock break, we have a news break here, and on KFMB, they announced that JPL discovered an asteroid that's possibly on a collision course with Earth on January 10th. That was all the details they gave.
 
 [02:45:42] Art Bell:  
 On wait, wait a minute. January January 10th, they discovered it.
@@ -2092,7 +2092,7 @@ Holy smokes!
 Yeah, yeah.
 
 [02:46:06] Art Bell:  
-Was that repeated in the three o'clock hour?
+Was that repeated in the 3 o'clock hour?
 
 [02:46:09] Caller 17:  
 See, I've been on hold. You know, I've been. I have. I didn't listen to the 3 o'clock hour.

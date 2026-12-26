@@ -1492,7 +1492,7 @@ We've had a busy night too. Interesting thing happened to me about 20 years ago 
 That's right.
 
 [01:29:12] Caller 14 (Bill):  
-Well, I was cutting my teeth on the night shift there one night on the second floor, and the elevator mysteriously, around one o'clock, began to open and close and go up and down the floor. And I asked one of the aides, "Something wrong with this elevator?" He says, "No, that's George."
+Well, I was cutting my teeth on the night shift there one night on the second floor, and the elevator mysteriously, around 1 o'clock, began to open and close and go up and down the floor. And I asked one of the aides, "Something wrong with this elevator?" He says, "No, that's George."
 
 [01:29:29] Art Bell:  
 George?
@@ -1504,7 +1504,7 @@ Says George. I said, yeah, George. He used to be a resident here. He was wheelch
 Sure.
 
 [01:30:05] Caller 14 (Bill):  
-Well, there's nothing wrong with it, and it kept doing it till about four thirty in the morning. One time we had an aide, brand new aide, come in, and the elevator at one o'clock by the stroke of the hour, moving up and down. She sees what's going on. She says, "Someone coming up to the floor." Says, "No, that's George."
+Well, there's nothing wrong with it, and it kept doing it till about four thirty in the morning. One time we had an aide, brand new aide, come in, and the elevator at 1 o'clock by the stroke of the hour, moving up and down. She sees what's going on. She says, "Someone coming up to the floor." Says, "No, that's George."
 
 [01:30:25] Art Bell:  
 By now you're the one.
@@ -3100,7 +3100,7 @@ Well, this is a huge house, separate from everything. And while this is happenin
 Yes.
 
 [02:57:16] Caller 30 (Cynthia):  
-It's ringing and ringing and ringing. I'm too scared to get up and get it. Who would be calling? It's about three o'clock in the morning, because I looked at my clock, and I had just finished a book called Satan Seller. It's actually a Christian book. Maybe that opened the door, but it's a Christian book, and I was recently baptized. Get this at Applegate Christian Fellowship, where this other guy that just called in, live.
+It's ringing and ringing and ringing. I'm too scared to get up and get it. Who would be calling? It's about 3 o'clock in the morning, because I looked at my clock, and I had just finished a book called Satan Seller. It's actually a Christian book. Maybe that opened the door, but it's a Christian book, and I was recently baptized. Get this at Applegate Christian Fellowship, where this other guy that just called in, live.
 
 [02:57:42] Art Bell:  
 Yes.

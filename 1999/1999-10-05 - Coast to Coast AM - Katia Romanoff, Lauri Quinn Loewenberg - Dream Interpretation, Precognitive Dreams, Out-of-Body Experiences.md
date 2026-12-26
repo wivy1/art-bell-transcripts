@@ -285,7 +285,7 @@ What I hope you will do at some point is maybe put something like Giorgio Morode
 Yes.
 
 [00:38:56] Caller 4 (Sammy):  
-Today, while you Americans at two o'clock in the afternoon were we're listening to what the Fed would do about interest rates, and when CNN was covering the governor from Minnesota's press conference, we in Canada up here in our equivalents of MSNBC, CBC Newsworld, got a press conference on the Nasdaq Special Commission on Y2K.
+Today, while you Americans at 2 o'clock in the afternoon were we're listening to what the Fed would do about interest rates, and when CNN was covering the governor from Minnesota's press conference, we in Canada up here in our equivalents of MSNBC, CBC Newsworld, got a press conference on the Nasdaq Special Commission on Y2K.
 
 [00:39:18] Art Bell:  
 Oh, and what did they say?

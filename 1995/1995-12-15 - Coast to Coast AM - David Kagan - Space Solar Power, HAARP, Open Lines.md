@@ -2450,7 +2450,7 @@ It was on the air in Bristol, Tennessee? Well, anyway, everybody in Bristol, Ten
 9 o’clock, and it is gonna be held at the Blountville courthouse.
 
 [02:50:38] Art Bell:  
-Nine o’clock… help this guy out. Yeah. Okay. I’m trying to see here in Bristol, Tennessee. Let me see. No, we don’t have anything. Bristol, 980? 980? No, we don’t have 980. So anyway, somehow or another we’re getting to Bristol. It’s good to hear. Good luck to you, sir.
+9 o’clock… help this guy out. Yeah. Okay. I’m trying to see here in Bristol, Tennessee. Let me see. No, we don’t have anything. Bristol, 980? 980? No, we don’t have 980. So anyway, somehow or another we’re getting to Bristol. It’s good to hear. Good luck to you, sir.
 
 [02:50:59] Caller 18 (Russell):  
 Okay, I appreciate it.
@@ -3222,7 +3222,7 @@ Oh,
 I hear the music.
 
 [03:18:40] Art Bell:  
-Well, let's see, you're in Denver, so it is almost five o'clock. You absolutely get the honors. So my board operator from Denver, KHOW Radio, gets the honors tonight. You know how to say it.
+Well, let's see, you're in Denver, so it is almost 5 o'clock. You absolutely get the honors. So my board operator from Denver, KHOW Radio, gets the honors tonight. You know how to say it.
 
 [03:18:51] Caller 26 (Mike):  
 Good night, America, from KHOW in Denver.

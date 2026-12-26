@@ -2669,7 +2669,7 @@ All right. Well, you've given people all over lots to chew on, David. Stand by. 
 Talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [02:44:46] Art Bell:  
-Once again, here I am. Good morning, David Adair is my guest, rocket scientist, guy who has testified in front of Congress. And if you have a question for him, we'll try and concentrate as hard as we can on the lines in the last hour. Now back to Georgia and David Adair, where it must be after five o'clock in the morning.
+Once again, here I am. Good morning, David Adair is my guest, rocket scientist, guy who has testified in front of Congress. And if you have a question for him, we'll try and concentrate as hard as we can on the lines in the last hour. Now back to Georgia and David Adair, where it must be after 5 o'clock in the morning.
 
 [02:45:09] David Adair:  
 That it is.

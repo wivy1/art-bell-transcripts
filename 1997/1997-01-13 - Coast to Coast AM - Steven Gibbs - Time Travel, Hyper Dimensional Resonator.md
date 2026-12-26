@@ -2272,7 +2272,7 @@ Oh.
 That's interesting. All right. Okay. Thank you very much. Listen, Steven, we're coming to the top of the hour here. Are you real tired, or can you do one more hour?
 
 [01:48:20] Steven Gibbs:  
-I'm going to have to let you go pretty soon because it's four o'clock here, and I got to get to sleep.
+I'm going to have to let you go pretty soon because it's 4 o'clock here, and I got to get to sleep.
 
 [01:48:28] Art Bell:  
 Sleep, sleep. Well, listen, my friend. Thank you. Thank you. I appreciate your being here, and we'll do it again sometime, okay?

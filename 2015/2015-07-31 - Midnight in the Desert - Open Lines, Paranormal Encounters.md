@@ -2116,7 +2116,7 @@ So I watched him, and I could see just I couldn't see the numbers, but I could s
 Oh sure.
 
 [01:50:22] Caller 19:  
-And I knew I figured out which numbers he pushed, and I kind of forced myself to wake up, and I'm repeating the number over and over and over. Forced myself somehow to wake up. I turned on the light. I told my friend, "Oh my God, get me a pen. I got to write this number down." And I wrote it down, but it was like two o'clock in the morning.
+And I knew I figured out which numbers he pushed, and I kind of forced myself to wake up, and I'm repeating the number over and over and over. Forced myself somehow to wake up. I turned on the light. I told my friend, "Oh my God, get me a pen. I got to write this number down." And I wrote it down, but it was like 2 o'clock in the morning.
 
 [01:50:41] Art Bell:  
 Huh.
@@ -2777,7 +2777,7 @@ Granted, but the thing was, we were sat underneath this huge statue, and it must
 Right, a lot of statues.
 
 [02:22:19] Caller 24 (Michael):  
-So we had a great night. This thing wasn't weird at all. It didn't do anything. It didn't say anything. Following morning, one of the girls I reckon she'd left her handbag in the graveyard. And as we were off duty that day, we went back up to the graveyard to find her - a handbag. And it was still early, you know, seven o'clock in the morning. And we searched for it. We couldn't find the handbag. But even weirder, we couldn't find this statue. It wasn't there.
+So we had a great night. This thing wasn't weird at all. It didn't do anything. It didn't say anything. Following morning, one of the girls I reckon she'd left her handbag in the graveyard. And as we were off duty that day, we went back up to the graveyard to find her - a handbag. And it was still early, you know, 7 o'clock in the morning. And we searched for it. We couldn't find the handbag. But even weirder, we couldn't find this statue. It wasn't there.
 
 [02:22:57] Art Bell:  
 The whole statue was gone.

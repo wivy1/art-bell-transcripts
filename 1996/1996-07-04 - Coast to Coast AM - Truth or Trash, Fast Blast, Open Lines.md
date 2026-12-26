@@ -1591,7 +1591,7 @@ Right, right. Except you know for theater.
 Yeah.
 
 [01:09:43] Caller 42 (Reverend):  
-So I got downtown and I looked at my little timesheet of what time the performance was, and it's at three o'clock. Well, I and it was only two o'clock. Well, I said I got time. I'll stop by the magazine shop and do whatever.
+So I got downtown and I looked at my little timesheet of what time the performance was, and it's at 3 o'clock. Well, I and it was only 2 o'clock. Well, I said I got time. I'll stop by the magazine shop and do whatever.
 
 [01:09:55] Art Bell:  
 Sure.

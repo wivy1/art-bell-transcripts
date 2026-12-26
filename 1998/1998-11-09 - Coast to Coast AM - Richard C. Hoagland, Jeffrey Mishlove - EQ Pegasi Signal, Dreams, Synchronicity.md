@@ -744,7 +744,7 @@ Okay.
 But I believe it may come up at a specific interval. Something strange.
 
 [00:37:28] Richard C. Hoagland:  
-That's the other thing. Before we leave with this update, if there's any professional astronomers out there, undergraduates, you know, in the control room at three o'clock in the morning, that really want to make history, turn the dish in the direction of EQ Pegasus and listen.
+That's the other thing. Before we leave with this update, if there's any professional astronomers out there, undergraduates, you know, in the control room at 3 o'clock in the morning, that really want to make history, turn the dish in the direction of EQ Pegasus and listen.
 
 [00:37:44] Art Bell:  
 Do you want to give them- Do you happen to have the declination and-

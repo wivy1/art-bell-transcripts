@@ -7,7 +7,7 @@
 [00:00:31] Art Bell:  
 From the high desert in the Great American Southwest, I bid you all good morning, a good evening for some of you, dependent on the time zone, from Hawaii, Tahiti, out across racing across the time zones toward the east and the Caribbean. Beyond that, to South America and the North Pole. This is, nevertheless, what we continue to call "Coast to Coast AM." Welcome to the program. I'm Art Bell.
 
-There is going to be a special on CNN this this coming Sunday called, perhaps appropriately, hopefully not, "The Apocalypse Bug." It's about Ebola Zaire, and it's going to air nine to ten o'clock. That's probably Eastern Time. This coming Sunday, the 14th. I will be in China. You should not miss it. They will examine the most dangerous viruses in the world, including Ebola, and the present situation going on near now near, I say, Kikwit, Zaire.
+There is going to be a special on CNN this this coming Sunday called, perhaps appropriately, hopefully not, "The Apocalypse Bug." It's about Ebola Zaire, and it's going to air 9 to 10 o'clock. That's probably Eastern Time. This coming Sunday, the 14th. I will be in China. You should not miss it. They will examine the most dangerous viruses in the world, including Ebola, and the present situation going on near now near, I say, Kikwit, Zaire.
 
 Now, I've got a special guest this morning who's going to talk to you about Ebola and other diseases. His name may be known to you. You may have heard another show we did with him. He is researcher, author, and lecturer Lindsey Williams, and he'll be talking to us about Ebola and a very different sort of strain of the flesh-eating disease that apparently is breaking out now. The new-
 

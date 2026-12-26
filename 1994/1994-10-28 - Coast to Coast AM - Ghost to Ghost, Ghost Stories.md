@@ -87,7 +87,7 @@ Good evening, Art. It's Andrea in Vista, California.
 Welcome to the program.
 
 [00:17:48] Caller 2 (Andrea):  
-Okay. What happened was I was sleeping in this mobile home in a twin bed, and about three o'clock in the morning, I suddenly awakened, but my eyes were still closed, and I sensed kind of an energy down at my feet.
+Okay. What happened was I was sleeping in this mobile home in a twin bed, and about 3 o'clock in the morning, I suddenly awakened, but my eyes were still closed, and I sensed kind of an energy down at my feet.
 
 [00:18:08] Art Bell:  
 Down at your feet?
@@ -1762,7 +1762,7 @@ But the lady who lives here in this house built it, and I used to think with all
 I wouldn't like that.
 
 [02:02:30] Caller 25 (Jillian):  
-She's never threatened me. Every evening at ten o'clock, she comes in the front door, and every morning about-
+She's never threatened me. Every evening at 10 o'clock, she comes in the front door, and every morning about-
 
 [02:02:39] Art Bell:  
 You mean the door opens?
@@ -1840,7 +1840,7 @@ It does. Oh yes, it does.
 [02:07:02] Caller 26 (Therese):  
 Okay. And after she said my name two or three times, she just kind of vanished, and I felt at peace. I wasn't afraid, and I didn't really even think anything more about it than getting up to get a drink of water. It just seemed totally natural to me.
 
-And later on that morning, when everybody was up about nine o'clock, my mother called, and when the phone rang, I said to my brother and to my dad, "That's Mom. Grandma died last night." And they looked at me like I was nuts. And my brother said, "Yeah, sure." And he picked up the phone, and it was my mother saying my grandmother had died in New Mexico at three o'clock in the morning. Wow. While the time changed, it was exact same time I heard my name being called. Wow. And I've always felt that that was her way of making peace. And I never felt any guilt. I just felt like she understood. And it was just kind of a neat experience.
+And later on that morning, when everybody was up about 9 o'clock, my mother called, and when the phone rang, I said to my brother and to my dad, "That's Mom. Grandma died last night." And they looked at me like I was nuts. And my brother said, "Yeah, sure." And he picked up the phone, and it was my mother saying my grandmother had died in New Mexico at three o'clock in the morning. Wow. While the time changed, it was exact same time I heard my name being called. Wow. And I've always felt that that was her way of making peace. And I never felt any guilt. I just felt like she understood. And it was just kind of a neat experience.
 
 And the next one kind of has to do with an angel.
 
@@ -2751,7 +2751,7 @@ And yeah, well that was fine until we got to the Oregon Wind Caves, and I got to
 Right.
 
 [02:59:53] Caller 42:  
-Take about an hour and a half or something like that to get to the back of it. It was about three o'clock in the afternoon, and he figured that we could get in and get out before it got too dark. Well, I said, “No, I’m not going to do it. I can’t do it. This is too scary for me.” He says, “Well, fine. Then let's go up here. There's this hole. I want you to take a picture of me down, looking up at you from, you know, the top of this hole.” Sure. Where the wind blows up, and this is how the caves get their name.
+Take about an hour and a half or something like that to get to the back of it. It was about 3 o'clock in the afternoon, and he figured that we could get in and get out before it got too dark. Well, I said, “No, I’m not going to do it. I can’t do it. This is too scary for me.” He says, “Well, fine. Then let's go up here. There's this hole. I want you to take a picture of me down, looking up at you from, you know, the top of this hole.” Sure. Where the wind blows up, and this is how the caves get their name.
 
 [03:00:18] Art Bell:  
 Sure.
@@ -2771,7 +2771,7 @@ I said, “Well, what do you mean?” She goes, “Well, because Jim just- we we
 Okay, we've got to rush to a conclusion.
 
 [03:01:41] Caller 42:  
-Okay, I'll make it very quick. There was a woman that was killed in Salem, Oregon. Her body was taken to the back of the wind caves. She was found by a scouting troop that entered the caves around three o'clock in the afternoon on the Sunday that I was there with Jim. They entered just after we left. Basically, that's the end of the story. It's just-
+Okay, I'll make it very quick. There was a woman that was killed in Salem, Oregon. Her body was taken to the back of the wind caves. She was found by a scouting troop that entered the caves around 3 o'clock in the afternoon on the Sunday that I was there with Jim. They entered just after we left. Basically, that's the end of the story. It's just-
 
 [03:02:03] Art Bell:  
 Well, I was going to ask you what came out on the film.

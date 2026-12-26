@@ -3441,6 +3441,6 @@ Well, thank you, ma'am, and thank all of you. We're now out of time, utterly and
 
 I'll be telling a story, a personal story, that a lot of people have waited for about Ouija, and I'm only going to tell it once, and I'm not going to repeat it. So you'll have to be here Sunday for it.
 
-That's Dreamland. It airs from seven to ten o'clock Pacific time. If you don't yet have Dreamland, by all means, talk to your local radio station and ask them to get it. Monday morning would be a good time to do that, and maybe you'll get next week's Dreamland.
+That's Dreamland. It airs from 7 to 10 o'clock Pacific time. If you don't yet have Dreamland, by all means, talk to your local radio station and ask them to get it. Monday morning would be a good time to do that, and maybe you'll get next week's Dreamland.
 
 But for the 43 affiliates that take it, see you Sunday night. For the rest of you, see you Monday night, Tuesday morning here once again.

@@ -2085,7 +2085,7 @@ All right, stand by. We'll try and keep you on the line during this break. This 
 All right. This is kind of interesting, and I'm going to take this just before we go back to Speaking Wind. I've been getting a lot of email and faxes about "Have you seen that thing in the sky tonight?" And now I've got a caller saying that it's what you said, "Have you seen that thing in the sky," right, caller? What are you talking about, anyway?
 
 [02:20:23] Caller 15:  
-All right. I walked home from work tonight, two o'clock.
+All right. I walked home from work tonight, 2 o'clock.
 
 [02:20:27] Art Bell:  
 Well, wait a minute. Where are you?

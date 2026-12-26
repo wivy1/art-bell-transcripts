@@ -172,7 +172,7 @@ Oh my God! Thank you, thank you very much for the call. Oh, that sends shivers d
 [00:28:58] Caller 3:  
 Oh yes, Art. I had a brush with something eerie in 1956 in Pittsburgh, PA. As a young couple, my husband and I had moved into the third floor rooms of a very old house, probably built around the turn of the century, and we rented the third floor rooms. An old couple in their 80s were our landlords on the first floor. The second floor was empty, and so among our four rooms, there was one particular small room that, for some reason, I had a very strange, eerie feeling about. It just never felt right. We just used it for storage and always kept that door closed.
 
-So this one particular night, my husband traveled on business and he was away. I came home from work about six o'clock. The old couple were in their rooms downstairs, but with their doors closed, so I felt very much alone in the house. And I was up there.
+So this one particular night, my husband traveled on business and he was away. I came home from work about 6 o'clock. The old couple were in their rooms downstairs, but with their doors closed, so I felt very much alone in the house. And I was up there.
 
 Our bathroom happened to be on the second floor, which was empty. So I was up there for a couple of hours, and I kept having this terrible feeling that something or someone was in that little room, and I kept thinking, "Well, I must be being silly." So after a couple of hours, I went down to use the bathroom on the second floor, and while I'm in there, something seems to be telling me do not go back upstairs, and I had to really drag myself up there because I had this horrible feeling.
 

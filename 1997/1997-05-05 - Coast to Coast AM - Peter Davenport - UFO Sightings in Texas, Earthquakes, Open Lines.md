@@ -17,7 +17,7 @@ Good evening, Art.
 Good evening. What do we know?
 
 [00:05:50] Peter Davenport:  
-Not enough yet, but it was. It must have been a dramatic evening over Central Texas this night. We got a call from Round Rock, Texas, at about oh, it was just before seven o'clock this evening, Seattle time. A gentleman called and said that his son had just seen something in Round Rock, Texas. That's just north of Austin, about thirty or forty miles, according to my map. And this young fellow got on the line and he described what had happened to him. He was in the garage of his home and he walked outside and his attention apparently was drawn immediately to the night sky, close to directly overhead.
+Not enough yet, but it was. It must have been a dramatic evening over Central Texas this night. We got a call from Round Rock, Texas, at about oh, it was just before 7 o'clock this evening, Seattle time. A gentleman called and said that his son had just seen something in Round Rock, Texas. That's just north of Austin, about thirty or forty miles, according to my map. And this young fellow got on the line and he described what had happened to him. He was in the garage of his home and he walked outside and his attention apparently was drawn immediately to the night sky, close to directly overhead.
 
 [00:06:28] Art Bell:  
 Right.
@@ -3239,7 +3239,7 @@ Pennsylvania, right by Villanova.
 I see. Okay.
 
 [02:50:25] Caller 57 (Paul):  
-Right, and WPHT has done a wonderful job. I can hear you all the way till six o'clock. This is just great, and I just don't know what to say. It's oh, and by the way, just just as a as an interesting twist, I recent I realized in the last hour that I've been up since 1:30 on Sunday in the afternoon.
+Right, and WPHT has done a wonderful job. I can hear you all the way till 6 o'clock. This is just great, and I just don't know what to say. It's oh, and by the way, just just as a as an interesting twist, I recent I realized in the last hour that I've been up since 1:30 on Sunday in the afternoon.
 
 [02:50:47] Art Bell:  
 Really,

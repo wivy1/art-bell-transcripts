@@ -1116,7 +1116,7 @@ Hi. I wanted to know if you could maybe ask the people that are listening in Wes
 Well, I just did a whole hour on that quake.
 
 [01:14:02] Caller 9 (Barbie):  
-Oh, we they we don't get you until one o'clock here.
+Oh, we they we don't get you until 1 o'clock here.
 
 [01:14:05] Art Bell:  
 All right. Well, you will hear it. I did an hour with Charles Watson, the geologist, and I took calls from the Aleutian chain.
@@ -2897,7 +2897,7 @@ About the Freemen thing, where you said that if an average citizen was to try th
 Well, if you wrote a hot check and they came to get you, and you held them off with a gun, you tell me what would happen.
 
 [02:40:55] Caller 35 (Kevin):  
-Well, they would wait for about six hours and then hope that you gave up. And I know that for a fact because here in Kansas City, around eight o'clock last night, somebody well went off and held the police at bay for six hours.
+Well, they would wait for about six hours and then hope that you gave up. And I know that for a fact because here in Kansas City, around 8 o'clock last night, somebody well went off and held the police at bay for six hours.
 
 [02:41:16] Art Bell:  
 Six hours, huh?

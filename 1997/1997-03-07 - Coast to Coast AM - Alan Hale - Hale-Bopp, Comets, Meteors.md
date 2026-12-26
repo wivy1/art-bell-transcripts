@@ -529,7 +529,7 @@ Thank you.
 Let me ask you this, because I'm just curious. When you began hearing all of the news about the SLO, they called it Saturn-like object, the companion, spaceships following Hale-Bopp, blah blah blah. We could go on and on. How did you react?
 
 [00:42:29] Alan Hale:  
-The first indication I got of anything like this was the morning after the broadcast of your show, where this was discussed. There was a radio station in Cincinnati called me about eight o'clock that morning, and asked, "What do you think about this mysterious spacecraft that's following your comet?"
+The first indication I got of anything like this was the morning after the broadcast of your show, where this was discussed. There was a radio station in Cincinnati called me about 8 o'clock that morning, and asked, "What do you think about this mysterious spacecraft that's following your comet?"
 
 [00:42:52] Art Bell:  
 Ah, and what did you say?

@@ -1023,4 +1023,4 @@ Okie doke, thanks.
 [01:47:52] Art Bell:  
 Take care, and that's Area 2000. As I said, I'm really sorry that we don't have more time, but we don't. That's it.
 
-Thank you, folks. See you next week at eight o'clock for another Area 2000.
+Thank you, folks. See you next week at 8 o'clock for another Area 2000.

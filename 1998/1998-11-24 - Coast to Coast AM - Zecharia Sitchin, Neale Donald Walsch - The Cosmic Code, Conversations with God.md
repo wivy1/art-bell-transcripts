@@ -349,7 +349,7 @@ I was indeed.
 What was going on in your life?
 
 [00:51:05] Neale Donald Walsch:  
-In 1992, everything was falling apart for me. At the same time, my relationship with my significant other was falling apart, and it wasn't the first one to do so, but another in a long series of relationships that I didn't seem to be able to hold together. My career had bottomed out, and I had tried everything I knew to keep it on track and get it on track. And my health was failing as well. And I was just under 50 years of age, 49 years old. And I thought, what is going on? What is it that I don't know? The knowing of which would change all of this. And I was furious, and I was livid with the universe. And I stomped out of the bedroom in the middle of the night one night, literally four o'clock in the morning. Sat down on the couch in the dark and cried out to God, "All right, either give me an answer or I'm out of here. I don't want to play anymore." And with that, in fact, I did receive an answer. I found a yellow legal pad on the coffee table in front of me. I flicked on a lamp, grabbed a pen, and I began writing out my anger on this yellow legal pad. What does it take to make life work?
+In 1992, everything was falling apart for me. At the same time, my relationship with my significant other was falling apart, and it wasn't the first one to do so, but another in a long series of relationships that I didn't seem to be able to hold together. My career had bottomed out, and I had tried everything I knew to keep it on track and get it on track. And my health was failing as well. And I was just under 50 years of age, 49 years old. And I thought, what is going on? What is it that I don't know? The knowing of which would change all of this. And I was furious, and I was livid with the universe. And I stomped out of the bedroom in the middle of the night one night, literally 4 o'clock in the morning. Sat down on the couch in the dark and cried out to God, "All right, either give me an answer or I'm out of here. I don't want to play anymore." And with that, in fact, I did receive an answer. I found a yellow legal pad on the coffee table in front of me. I flicked on a lamp, grabbed a pen, and I began writing out my anger on this yellow legal pad. What does it take to make life work?
 
 [00:52:12] Art Bell:  
 Yes.
@@ -889,7 +889,7 @@ And we had come to the - excuse me - come to the brink of a real international d
 Yes.
 
 [02:04:16] Neale Donald Walsch:  
-We - to make a long story short, and on one week's notice, we pulled together an international day of meditation at the National Cathedral in Washington, D.C. with 36 states and 14 countries, having people together for five minutes in real time, whatever time of day that was. It was six o'clock Washington time on the day that we chose, which was a Saturday, and we did that, and we had that experience, and we had that experiment. What would happen if people around the world simply decided to stop for five minutes and meditate on peace in the Middle East and visualize and imagine an instant resolution, not in the long term, but an instant resolution.
+We - to make a long story short, and on one week's notice, we pulled together an international day of meditation at the National Cathedral in Washington, D.C. with 36 states and 14 countries, having people together for five minutes in real time, whatever time of day that was. It was 6 o'clock Washington time on the day that we chose, which was a Saturday, and we did that, and we had that experience, and we had that experiment. What would happen if people around the world simply decided to stop for five minutes and meditate on peace in the Middle East and visualize and imagine an instant resolution, not in the long term, but an instant resolution.
 
 [02:04:55] Art Bell:  
 I heard about it.
@@ -901,7 +901,7 @@ The Iraqi situation.
 Yep, I heard about it.
 
 [02:04:59] Neale Donald Walsch:  
-And we finished that at 6:05, and at seven o'clock on the news, they announced seven o'clock Washington time that the impasse had been broken and that the threat of real military action there had been averted.
+And we finished that at 6:05, and at 7 o'clock on the news, they announced seven o'clock Washington time that the impasse had been broken and that the threat of real military action there had been averted.
 
 [02:05:11] Art Bell:  
 Right.

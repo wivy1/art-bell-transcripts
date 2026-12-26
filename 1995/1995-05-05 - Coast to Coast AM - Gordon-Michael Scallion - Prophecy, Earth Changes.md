@@ -1606,7 +1606,7 @@ We're seeing major weather changes and we're seeing geographical changes.
 
 Now, as far as networking, I have done I've done something significant. We've been testing this for a year. In fact, anybody who is a current Earth Changes Report subscriber will receive notification of this in the June issue. We have actually created a massive database network system that operates with a regular telephone.
 
-Anybody with a telephone anywhere in the world will be able to call in a prediction. Not just mine, but anybody can predict it. And by using a simple phone, they can register it. If it's three o'clock in the morning they get a vision, and these don't have to be people who are well known. They can just be because I think most people who get visions tend to want to keep it quiet.
+Anybody with a telephone anywhere in the world will be able to call in a prediction. Not just mine, but anybody can predict it. And by using a simple phone, they can register it. If it's 3 o'clock in the morning they get a vision, and these don't have to be people who are well known. They can just be because I think most people who get visions tend to want to keep it quiet.
 
 [02:31:21] Art Bell:  
 Sure.

@@ -179,7 +179,7 @@ Hello, Mr. Bell. How you doing tonight? It's Kathy from Woodbridge, New Jersey.
 Hi, Kathy.
 
 [00:18:14] Caller 2 (Kathy):  
-I wish someday I would make it after two o'clock, so all those people on WABC would hear me.
+I wish someday I would make it after 2 o'clock, so all those people on WABC would hear me.
 
 [00:18:19] Art Bell:  
 Huh.

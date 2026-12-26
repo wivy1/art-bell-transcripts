@@ -5194,7 +5194,7 @@ Yes, there has.
 Oh, there was one.
 
 [05:16:34] Caller 45 (Bill):  
-We had approximately, or news were estimating, 10,000 people in the city of Anchorage. They had nine blocks, nine blocks, blocked off for the entertainment for the New Year. Right. And they at eleven o'clock, they had a bomb threat in the Performing Arts Building. Oh, brother. And they evacuated the Performing Arts and the Egan Center. And the fireworks to go were to go off at midnight. They postponed that for ten minutes after. Oh. And still did not let anyone in the building. Oh. Well, at least nothing actually happened, right? No, nothing did. Just a just a prank. Evidently a prank call is still being investigated, and if they catch the culprit, he will be prosecuted to the fullest.
+We had approximately, or news were estimating, 10,000 people in the city of Anchorage. They had nine blocks, nine blocks, blocked off for the entertainment for the New Year. Right. And they at 11 o'clock, they had a bomb threat in the Performing Arts Building. Oh, brother. And they evacuated the Performing Arts and the Egan Center. And the fireworks to go were to go off at midnight. They postponed that for ten minutes after. Oh. And still did not let anyone in the building. Oh. Well, at least nothing actually happened, right? No, nothing did. Just a just a prank. Evidently a prank call is still being investigated, and if they catch the culprit, he will be prosecuted to the fullest.
 
 [05:17:23] Art Bell:  
 Yeah, unusual to have that happen. I said earlier that Anchorage is kind of a close community. Yes, it is. It's now a bigger city than when I lived there, but still. Sorry to hear it. Anyway, welcome to the program. What's up?

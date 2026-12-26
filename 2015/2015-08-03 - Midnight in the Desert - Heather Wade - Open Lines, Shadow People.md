@@ -1970,7 +1970,7 @@ And then I said to my dad, "Daddy, I can't. There's no way that I can contact hi
 Mm-hmm.
 
 [02:04:24] Caller 24 (Sylvia):  
-And I wake up. It's three o'clock in the morning. I'm having a heart attack. It was such a vivid dream, and I'm thinking that was a fluke. This can't be real. But of course, curiosity got to me, and I decided to go on Facebook.
+And I wake up. It's 3 o'clock in the morning. I'm having a heart attack. It was such a vivid dream, and I'm thinking that was a fluke. This can't be real. But of course, curiosity got to me, and I decided to go on Facebook.
 
 [02:04:38] Art Bell:  
 Right.

@@ -506,7 +506,7 @@ Then 35 days later, NASA, for some reason, still not properly explained, because
 Right.
 
 [00:46:22] Richard C. Hoagland:  
-Which got me suspicious when I got into this, and that picture was taken at about let's see, four o'clock in the afternoon, a couple hours earlier local time, with the sun about 30 degrees above the horizon, still above the northwest horizon, but high enough so we could peek over the nose ridge and see, lit by both low angle sun and scattered skylight, what was on the right hand side.
+Which got me suspicious when I got into this, and that picture was taken at about let's see, 4 o'clock in the afternoon, a couple hours earlier local time, with the sun about 30 degrees above the horizon, still above the northwest horizon, but high enough so we could peek over the nose ridge and see, lit by both low angle sun and scattered skylight, what was on the right hand side.
 
 [00:46:48] Art Bell:  
 That's what gave you the feline impression.

@@ -2105,7 +2105,7 @@ Hey, I understand the feeling.
 East of the Rockies, you're on the air with Richard C. Hoagland.
 
 [03:09:09] Caller 17:  
-Hello. Hello. Yeah, I was just going to say I was listening to your program until I don't know what two o'clock, and then I fell asleep, and I just woke up again, and I heard something interesting that Richard was commenting about God, and I thought, oh, don't tell me there's going to be another person here leaving God out of the equation, and I didn't hear the whole thing, unfortunately.
+Hello. Hello. Yeah, I was just going to say I was listening to your program until I don't know what 2 o'clock, and then I fell asleep, and I just woke up again, and I heard something interesting that Richard was commenting about God, and I thought, oh, don't tell me there's going to be another person here leaving God out of the equation, and I didn't hear the whole thing, unfortunately.
 
 [03:09:28] Art Bell:  
 Did it sound to you like Richard was leaving God out of the equation?

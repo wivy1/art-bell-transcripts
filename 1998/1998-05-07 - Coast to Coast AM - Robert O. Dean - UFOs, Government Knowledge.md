@@ -1799,7 +1799,7 @@ Well, this is going to sound silly to you, but long before the movie, and long b
 No kidding, and that's
 
 [02:07:42] Robert O. Dean:  
-How you hit me like a ton of bricks about four o'clock in the morning.
+How you hit me like a ton of bricks about 4 o'clock in the morning.
 
 [02:07:45] Art Bell:  
 When was that? How long ago?

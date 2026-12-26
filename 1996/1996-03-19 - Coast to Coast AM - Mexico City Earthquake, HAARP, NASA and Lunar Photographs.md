@@ -121,7 +121,7 @@ I was. I heard you say about that the earthquake in Mexico City.
 Yes.
 
 [00:29:44] Caller 3:  
-And I was wondering if you knew what time that was because my wife and I felt a small rumble about ten o'clock tonight.
+And I was wondering if you knew what time that was because my wife and I felt a small rumble about 10 o'clock tonight.
 
 [00:29:49] Art Bell:  
 Where are you?

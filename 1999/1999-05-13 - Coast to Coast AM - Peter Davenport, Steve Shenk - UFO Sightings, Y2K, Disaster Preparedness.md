@@ -17,7 +17,7 @@ Here comes a man with the kind of dedication it takes to stay up, he likes to st
 Greetings, Art. That statement is not exactly correct. The luster of taking UFO reports died some while ago, but I do have a certain dedication to this job.
 
 [00:09:31] Art Bell:  
-Yeah, I bet it's great. At about three o'clock in the morning, the phone rings and you stumble over and, "Hey, my granddad saw one about eighty years ago. Let me tell you about it."
+Yeah, I bet it's great. At about 3 o'clock in the morning, the phone rings and you stumble over and, "Hey, my granddad saw one about eighty years ago. Let me tell you about it."
 
 [00:09:38] Peter Davenport:  
 Yeah, and they're calling from the bar.
@@ -374,7 +374,7 @@ Yeah.
 But unfortunately, the minority of the population still does. So, let's do two things. One, again, you can use donations desperately. Two, you can make reports by mail, and so let's give out the address and phone number one more time.
 
 [00:38:05] Peter Davenport:  
-Yep, our mailing address in Seattle, Washington, is P.O. Box 45623. The next line is University Station. That's the name of our post office, and the third line is Seattle, Washington, zip code 98145, and our hotline telephone number is area code 206-722-3000, and it usually operates from about seven or eight o'clock in the morning to midnight.
+Yep, our mailing address in Seattle, Washington, is P.O. Box 45623. The next line is University Station. That's the name of our post office, and the third line is Seattle, Washington, zip code 98145, and our hotline telephone number is area code 206-722-3000, and it usually operates from about 7 or 8 o'clock in the morning to midnight.
 
 [00:38:35] Art Bell:  
 All right. Have you ever been awakened at about 2 or 3 in the morning with just a cascade of calls from something hot going on somewhere?

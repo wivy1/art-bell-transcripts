@@ -643,7 +643,7 @@ Well, there's after having done. I've written like five different techniques or 
 Yes.
 
 [01:11:23] Albert Taylor:  
-If you have trouble quieting your mind, then this one helps you, and that one is called the interrupted sleep technique. And what that is is, for various reasons, you want to try to control this whole thing from beginning to end, and part of that control comes with eating early, early on, meaning before six o'clock at night. The reason you want to do that is because late at night the body is still using energy to process food, and you want to kind of free the body up from that. So go. What you want to do is go to bed maybe about nine or ten o'clock, set your alarm clock to wake up about maybe 1:30 or two o'clock in the morning, get out of bed, turn on Art Bell, and listen to Art for a while. I'm not going to say how long.
+If you have trouble quieting your mind, then this one helps you, and that one is called the interrupted sleep technique. And what that is is, for various reasons, you want to try to control this whole thing from beginning to end, and part of that control comes with eating early, early on, meaning before 6 o'clock at night. The reason you want to do that is because late at night the body is still using energy to process food, and you want to kind of free the body up from that. So go. What you want to do is go to bed maybe about 9 or 10 o'clock, set your alarm clock to wake up about maybe 1:30 or 2 o'clock in the morning, get out of bed, turn on Art Bell, and listen to Art for a while. I'm not going to say how long.
 
 [01:12:10] Art Bell:  
 Yeah.

@@ -241,7 +241,7 @@ Absolutely true. After any New York City fireman or any fireman, of course, for 
 No, okay.
 
 [00:43:05] Caller 2 (Pat):  
-At the time, I was assigned to pull a truck, which was on 48th and Eighth, 48th Street and Eighth Avenue. Anyway, he told me this story, and he said that this one particular night, he went up to into the bed, and he was lying on his stomach. And by the way, this particular bunk room is extremely dark, or it was extremely dark. Right. Pitch black. I mean, you couldn't see your hand in front of your face, and the only thing he could see was the luminescent light up on the wall. And he looked up, and he saw it was about three o'clock or so, something like that. And then all of a sudden, he felt a pressure on his ankles, like somebody grabbing his ankles.
+At the time, I was assigned to pull a truck, which was on 48th and Eighth, 48th Street and Eighth Avenue. Anyway, he told me this story, and he said that this one particular night, he went up to into the bed, and he was lying on his stomach. And by the way, this particular bunk room is extremely dark, or it was extremely dark. Right. Pitch black. I mean, you couldn't see your hand in front of your face, and the only thing he could see was the luminescent light up on the wall. And he looked up, and he saw it was about 3 o'clock or so, something like that. And then all of a sudden, he felt a pressure on his ankles, like somebody grabbing his ankles.
 
 [00:43:51] Art Bell:  
 Oh.

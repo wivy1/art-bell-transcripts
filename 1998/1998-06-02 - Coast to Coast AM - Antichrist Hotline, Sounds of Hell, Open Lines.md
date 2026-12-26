@@ -607,7 +607,7 @@ Fine. First of all, I must make a correction. Last week, when I said we had 2,06
 That's a bunch.
 
 [00:36:51] Caller 9 (Fritz):  
-Now I remember April the 26th, 1968, when the largest underground explosion took place in outside Las Vegas. I was in place at seven o'clock in the morning. I felt a.
+Now I remember April the 26th, 1968, when the largest underground explosion took place in outside Las Vegas. I was in place at 7 o'clock in the morning. I felt a.
 
 [00:37:03] Art Bell:  
 Were you?

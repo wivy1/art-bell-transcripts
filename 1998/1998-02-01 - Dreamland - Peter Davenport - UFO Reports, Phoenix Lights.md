@@ -1285,7 +1285,7 @@ Yeah.
 I don't know. I guess maybe I was in shock or something.
 
 [01:32:03] Peter Davenport:  
-That was two years ago, Doylestown, Pennsylvania. And we have many reports like this. It's not just one or two or a handful. Art. We have many reports like this. This gentleman, whom we just listened to, sounded very sincere to me. We could hear the alarm, perhaps even the shock in his voice. This call came in about one o'clock in the morning, about four o'clock his time. He could not go to sleep after this incident.
+That was two years ago, Doylestown, Pennsylvania. And we have many reports like this. It's not just one or two or a handful. Art. We have many reports like this. This gentleman, whom we just listened to, sounded very sincere to me. We could hear the alarm, perhaps even the shock in his voice. This call came in about 1 o'clock in the morning, about 4 o'clock his time. He could not go to sleep after this incident.
 
 [01:32:28] Art Bell:  
 I'm not surprised the government's knocking on your door.

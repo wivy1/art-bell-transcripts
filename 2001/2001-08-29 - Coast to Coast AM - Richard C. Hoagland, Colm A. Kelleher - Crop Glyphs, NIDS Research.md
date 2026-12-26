@@ -529,7 +529,7 @@ So when did that animal die? Out of curiosity.
 Well, the animal died on the on June the 27th.
 
 [00:58:15] Art Bell:  
-Were they able to nail it down as they can in homicide cases to say between two and four o'clock in the morning or whatever?
+Were they able to nail it down as they can in homicide cases to say between 2 and 4 o'clock in the morning or whatever?
 
 [00:58:22] Colm Kelleher:  
 That actually is still being done. And the second really interesting thing about the maggot issue is that maggots have this tendency to actually concentrate drugs or toxic substances. So, if we wanted to find out what was actually killing the animal, if the animal was sedated or if the animal was immobilized in some way, the maggots are the perfect thing to analyze. And we don't know of any other cases in the animal mutilation area where maggots are actually analyzed for the presence of toxic substances. So, we think that might be a useful way to go, and that actually is being done too.

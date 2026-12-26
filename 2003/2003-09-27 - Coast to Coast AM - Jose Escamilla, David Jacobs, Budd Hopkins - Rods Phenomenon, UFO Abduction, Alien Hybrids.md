@@ -1183,7 +1183,7 @@ Well, the concession was that she would stop doing it, and then they didn't live
 Okay, we're barely into it. We've got one more hour. Are you are you good to go?
 
 [02:07:07] David Jacobs:  
-Well, I don't know about another hour, Art. It's four o'clock in the morning here.
+Well, I don't know about another hour, Art. It's 4 o'clock in the morning here.
 
 [02:07:11] Art Bell:  
 How about another half hour?

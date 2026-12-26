@@ -418,7 +418,7 @@ Well, they basically did an offshoot from the software you just described. They 
 Right.
 
 [01:01:42] Richard C. Hoagland:  
-What they are is a mechanical device, a piece of technology, linked to a computer. The computer does the monitoring. It basically takes the place of you in front of your screen, and the device is- it is a transistor or a resistor, which generates pure white noise, just random garbage. Like if you turn on your TV and you don't have it on a channel at three o'clock in the morning,
+What they are is a mechanical device, a piece of technology, linked to a computer. The computer does the monitoring. It basically takes the place of you in front of your screen, and the device is- it is a transistor or a resistor, which generates pure white noise, just random garbage. Like if you turn on your TV and you don't have it on a channel at 3 o'clock in the morning,
 
 [01:02:08] Art Bell:  
 Yes.

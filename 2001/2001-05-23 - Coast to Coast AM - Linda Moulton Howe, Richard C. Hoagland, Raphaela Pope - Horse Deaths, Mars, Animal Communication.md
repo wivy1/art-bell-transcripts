@@ -236,7 +236,7 @@ They're not there.
 So then, Mr. Gersten has been furiously trying to get information.
 
 [00:22:31] Richard C. Hoagland:  
-Every day since we did the update on Monday, we've been calling. Peter's gotten up at seven o'clock in the morning, Arizona time, called and called back east where it's ten o'clock Washington time.
+Every day since we did the update on Monday, we've been calling. Peter's gotten up at 7 o'clock in the morning, Arizona time, called and called back east where it's 10 o'clock Washington time.
 
 [00:22:39] Art Bell:  
 And people have been gone and in meetings.

@@ -242,7 +242,7 @@ In this volume, everything in it is firsthand testimony, photographs, scientific
 [00:20:09] Art Bell:  
 So it's $39.95. $39.95. It's a big book. I should tell you all. This is a big book, probably double the size of a normal book, or very nearly double. And it is a compilation of a great deal of evidence. A lot of it in pictures. And I think it's well worth your time. And your $39.95. You ought to get hold of it.
 
-And now I've got a big surprise for all of you, for fifty lucky people out there. Thanks to the Bigelow Foundation. If you call the Bigelow Foundation at nine o'clock in the morning, not before everybody, everybody starts calling early. Nine o'clock. They won't give you a book before nine o'clock.
+And now I've got a big surprise for all of you, for fifty lucky people out there. Thanks to the Bigelow Foundation. If you call the Bigelow Foundation at 9 o'clock in the morning, not before everybody, everybody starts calling early. 9 o'clock. They won't give you a book before 9 o'clock.
 
 If you call them in the morning, there are 50 books to be given to the first fifty callers. That's really nice, isn't it, Linda? That's a big giveaway.
 
@@ -274,7 +274,7 @@ Or it's in the book. Yeah, that's how.
 How to contact the author is in the last page of the book.
 
 [00:21:42] Art Bell:  
-All right, lucky folks, the number to call in the morning at nine o'clock, not before, is area code 702-456-1606. Let me give that again: area code 702-456-1606. That's the Bigelow Foundation, and what you're vying for is one copy of Linda's brand new book, "Glimpses of Other Realities."
+All right, lucky folks, the number to call in the morning at 9 o'clock, not before, is area code 702-456-1606. Let me give that again: area code 702-456-1606. That's the Bigelow Foundation, and what you're vying for is one copy of Linda's brand new book, "Glimpses of Other Realities."
 
 And you had a segment set aside here, Linda.
 

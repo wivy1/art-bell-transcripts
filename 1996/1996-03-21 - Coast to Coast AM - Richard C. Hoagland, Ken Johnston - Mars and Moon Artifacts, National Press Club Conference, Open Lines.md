@@ -1017,7 +1017,7 @@ Wonderful, Ken. You're a brave man, Richard. So are you. I want to thank you bot
 We are two tired men.
 
 [01:23:14] Art Bell:  
-I know it's got to be what coming up on four o'clock in Washington,
+I know it's got to be what coming up on 4 o'clock in Washington,
 
 [01:23:17] Richard C. Hoagland:  
 And I have a 9 o'clock interview tomorrow morning.

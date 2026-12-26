@@ -2933,7 +2933,7 @@ Yeah, I have. I have. I now, like I said, I don't know the full details of what 
 Sure.
 
 [03:11:27] Caller 30:  
-The reason that I think there is some voter fraud, especially in Arizona, is about six thirty our time out here in the Pacific. They interrupted Larry King to say that Pat Buchanan and Steve Forbes were battled in a neck-to-neck race, but they were sure of one thing: that Bob Dole would finish third. Now, as I was leaving my house at eight o'clock, they had Pat Buchanan at 34%, Steve Forbes at 31%, and Bob Dole at 26%.
+The reason that I think there is some voter fraud, especially in Arizona, is about six thirty our time out here in the Pacific. They interrupted Larry King to say that Pat Buchanan and Steve Forbes were battled in a neck-to-neck race, but they were sure of one thing: that Bob Dole would finish third. Now, as I was leaving my house at 8 o'clock, they had Pat Buchanan at 34%, Steve Forbes at 31%, and Bob Dole at 26%.
 
 [03:12:04] Art Bell:  
 Yeah.

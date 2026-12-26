@@ -521,7 +521,7 @@ He's a friend of the family.
 And what did he say?
 
 [00:32:02] Mark Schwab:  
-He said he- I relayed everything to him. He's like, "Yep, sounds like you might have something in there." And as a Christian, you believe that they can't hurt you. They can scare you, but they can't harm you. So he, you know, he told me that, and I already knew that anyway. He basically reassured me, so yeah, that gave me enough gumption to at least go back in around seven o'clock.
+He said he- I relayed everything to him. He's like, "Yep, sounds like you might have something in there." And as a Christian, you believe that they can't hurt you. They can scare you, but they can't harm you. So he, you know, he told me that, and I already knew that anyway. He basically reassured me, so yeah, that gave me enough gumption to at least go back in around 7 o'clock.
 
 [00:32:29] Art Bell:  
 And you went back.

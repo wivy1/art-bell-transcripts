@@ -1462,7 +1462,7 @@ Denver. All right, you're going to have to yell at us a little bit here.
 Okay, no problem. Can hear now. Yeah. Okay, I'm very astounded by that Sphinx, and it's very clear, yeah, the face. I have a question though. You these pictures were taken? Two questions actually. What time of the day were these pictures and was it recently?
 
 [02:25:32] Robert Ghost Wolf:  
-In the right. They were within the last month, and they were taken at various times. I can't remember the times you took a lot of pictures. The things. But they were basically between ten o'clock in the morning and 3:30 in the afternoon.
+In the right. They were within the last month, and they were taken at various times. I can't remember the times you took a lot of pictures. The things. But they were basically between 10 o'clock in the morning and 3:30 in the afternoon.
 
 [02:25:44] Caller 13:  
 Okay, that that kind of bothers me because I'm an avid hunter here in the Colorado area, and I've hunted up and down the Rocky Mountain area there, and southern faced mountainsides are illuminated in 180 degrees between nine o'clock and three o'clock. They're fully exposed. Are you sure that that wasn't taken earlier in the morning? Because the shadows seem to be on the left side of the face, and that would have to be before 9 o'clock in the morning.

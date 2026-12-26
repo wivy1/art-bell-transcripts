@@ -19,13 +19,13 @@ Thank you, Art. Good to hear your voice. This is Tim from Colby.
 Hey, Tim.
 
 [00:15:35] Caller 1 (Tim):  
-And I just wanted to share one with you. I heard you said no one was calling on this line, so I'll tell you about a story that happened to me when I was about 15 years old. Out driving around with a friend, and it was probably about two o'clock in the morning. It was his first car, and we get pulled over because we're swerving. And the cop checks us, makes sure that we're not drinking or anything.
+And I just wanted to share one with you. I heard you said no one was calling on this line, so I'll tell you about a story that happened to me when I was about 15 years old. Out driving around with a friend, and it was probably about 2 o'clock in the morning. It was his first car, and we get pulled over because we're swerving. And the cop checks us, makes sure that we're not drinking or anything.
 
 [00:15:59] Art Bell:  
 Well, wait a minute! You're swerving. Why are you swerving?
 
 [00:16:02] Caller 1 (Tim):  
-It's two o'clock in the morning, and we're in high school, so it's we were out late just goofing around.
+It's 2 o'clock in the morning, and we're in high school, so it's we were out late just goofing around.
 
 [00:16:07] Art Bell:  
 All right. Well, sometimes you swerve for fun. I've done that.

@@ -502,7 +502,7 @@ She lived on the bottom floor, and it just it was just unbelievably loud. I said
 Sure.
 
 [00:24:46] Caller 5:  
-The manager, we finally got a hold of. This was one o'clock in the morning. We went inside, and she said, "What is the problem up here? I don't understand this." And I said, "Well, the loud thumping." And she says, "Well, no one's lived in here for about six weeks. This is where Colonel Wilson died." Oh. And I, yeah, and I said I had stepped it off from the front of her condominium to the point of the noise right above us.
+The manager, we finally got a hold of. This was 1 o'clock in the morning. We went inside, and she said, "What is the problem up here? I don't understand this." And I said, "Well, the loud thumping." And she says, "Well, no one's lived in here for about six weeks. This is where Colonel Wilson died." Oh. And I, yeah, and I said I had stepped it off from the front of her condominium to the point of the noise right above us.
 
 [00:25:16] Art Bell:  
 So you were standing about where it would have come from?
@@ -1429,7 +1429,7 @@ Sometimes the drums were right on the other side of our number ten canvas wall.
 And so you lived through the night.
 
 [01:07:19] Caller 13 (Ann):  
-Yes. About 5 o'clock, I suddenly got really tired. Five o'clock in the morning, I fell asleep with a roaring fire in the candle lantern lit. 30 minutes later, I woke up, Art, to a cold, dark tepee, and the canvas door was gone. I shook my husband, said, "My God, wake up!" He got up and looked outside the lodge, and the tepee door was twisted and leaning up against the wall of the tepee. Now that doesn't make any sense. There was no wind, and I had a heavy dowel on the bottom of that tepee door. There was no way that that thing lifted up, twisted, and was leaning against there. But the really spooky part, Art, was the fire was out. The fire was out and completely cold.
+Yes. About 5 o'clock, I suddenly got really tired. 5 o'clock in the morning, I fell asleep with a roaring fire in the candle lantern lit. 30 minutes later, I woke up, Art, to a cold, dark tepee, and the canvas door was gone. I shook my husband, said, "My God, wake up!" He got up and looked outside the lodge, and the tepee door was twisted and leaning up against the wall of the tepee. Now that doesn't make any sense. There was no wind, and I had a heavy dowel on the bottom of that tepee door. There was no way that that thing lifted up, twisted, and was leaning against there. But the really spooky part, Art, was the fire was out. The fire was out and completely cold.
 
 [01:08:00] Art Bell:  
 No, I've got you. Bad night. Thank you.
@@ -2665,7 +2665,7 @@ And that's what it did. And this was a really old, cool house, and I thought, we
 Yeah.
 
 [02:13:44] Caller 29 (Rosemary):  
-I said, "Move the handles on this shopping bag." And all of a sudden it moves the handles back and forth and back and forth. And I scrambled up those stairs to the top bedroom, like you've never seen anybody run before. I sat up in that room, and I looked out the window over the driveway, and I thought, I knew exactly at one o'clock my mom would come back from in town. It was- it wasn't one o'clock yet, and there's a bathroom upstairs, and the toilet kept going off and on and off and on, and these doors between the rooms kept opening, shutting.
+I said, "Move the handles on this shopping bag." And all of a sudden it moves the handles back and forth and back and forth. And I scrambled up those stairs to the top bedroom, like you've never seen anybody run before. I sat up in that room, and I looked out the window over the driveway, and I thought, I knew exactly at one o'clock my mom would come back from in town. It was- it wasn't 1 o'clock yet, and there's a bathroom upstairs, and the toilet kept going off and on and off and on, and these doors between the rooms kept opening, shutting.
 
 [02:14:16] Art Bell:  
 Oh my!
@@ -2977,7 +2977,7 @@ Continually kept on asking me all these questions, and then he starts out. He sa
 All right.
 
 [02:29:22] Caller 32 (Roger):  
-So I just have enough in the hold up. I go back all the way back to when I'm a private all the way up to master sergeant. And he's looking at me, kept looking at me. It got to be around nine o'clock at night, so that's four hours of intensive. And every word.
+So I just have enough in the hold up. I go back all the way back to when I'm a private all the way up to master sergeant. And he's looking at me, kept looking at me. It got to be around 9 o'clock at night, so that's four hours of intensive. And every word.
 
 [02:29:38] Art Bell:  
 By now, your leg is ready to fall off.

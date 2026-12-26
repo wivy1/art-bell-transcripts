@@ -1070,7 +1070,7 @@ Yeah, yeah, it has to be. There is someone. There's a few people in the world th
 I believe that too. Somebody here asked me to ask you. Speaking of Willie, to ask you about a song that you did with Willie, somehow how you finished it, Pancho and Lefty.
 
 [01:50:42] Merle Haggard:  
-Well, the we were recording at his recording studio in Texas. There, I think probably the story they're wanting to hear. He we really hadn't found this. We'd recorded like twenty something songs, and we really didn't have a title song. And he came into the bus at about four o'clock in the morning, and I'd been up for like five days with him fasting and recording. We were not eating. We were doing what was called a cayenne pepper fast, which is cayenne pepper, pure maple syrup, and lemon, and that's all we had to eat.
+Well, the we were recording at his recording studio in Texas. There, I think probably the story they're wanting to hear. He we really hadn't found this. We'd recorded like twenty something songs, and we really didn't have a title song. And he came into the bus at about 4 o'clock in the morning, and I'd been up for like five days with him fasting and recording. We were not eating. We were doing what was called a cayenne pepper fast, which is cayenne pepper, pure maple syrup, and lemon, and that's all we had to eat.
 
 [01:51:28] Art Bell:  
 Does the creativity get better or begin to slide as the days go by?

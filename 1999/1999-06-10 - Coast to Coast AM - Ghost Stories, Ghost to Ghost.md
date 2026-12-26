@@ -619,7 +619,7 @@ To shore.
 Yes.
 
 [00:45:13] Caller 3 (Michael):  
-Which we did, and it was kind of scary, but we did our job. And our ship, our APA, carried a second wave across. And by the time we finished that day, we got back to the ship and hoisted the LCVPs aboard the ship, and we finally hit the sack about close to midnight. Well, this is where my ghost story begins. About three o'clock in the morning, you know, we were all tired as hell, and I think when my head hit the pillow, I fell asleep immediately, and about 3 o'clock in the morning. I know it was around 3 o'clock because I looked at my watch when it happened. Nothing startled me. There was no noise. I just woke up, sat up in my bunk, and it was- Oh, I forgot to preface something. One thing I hated about the airfield, I couldn't handle the smell of the diesel exhaust. God, that nauseated me.
+Which we did, and it was kind of scary, but we did our job. And our ship, our APA, carried a second wave across. And by the time we finished that day, we got back to the ship and hoisted the LCVPs aboard the ship, and we finally hit the sack about close to midnight. Well, this is where my ghost story begins. About 3 o'clock in the morning, you know, we were all tired as hell, and I think when my head hit the pillow, I fell asleep immediately, and about 3 o'clock in the morning. I know it was around 3 o'clock because I looked at my watch when it happened. Nothing startled me. There was no noise. I just woke up, sat up in my bunk, and it was- Oh, I forgot to preface something. One thing I hated about the airfield, I couldn't handle the smell of the diesel exhaust. God, that nauseated me.
 
 [00:46:13] Art Bell:  
 Yes.
@@ -655,7 +655,7 @@ And the sweet odor was prominent.
 Yes.
 
 [00:47:15] Caller 3 (Michael):  
-And after smelling a while, realized what was happening. I looked at my watch. It was around three o'clock, and I fell back to sleep. And that was the end of the incident. And about two weeks later, I got a letter from my mother, who told me that my aunt Melanie had died on Easter Sunday in the afternoon.
+And after smelling a while, realized what was happening. I looked at my watch. It was around 3 o'clock, and I fell back to sleep. And that was the end of the incident. And about two weeks later, I got a letter from my mother, who told me that my aunt Melanie had died on Easter Sunday in the afternoon.
 
 [00:47:40] Art Bell:  
 April the 1st.
@@ -2763,7 +2763,7 @@ Yeah.
 Radio time salesman.
 
 [02:43:42] Caller 24 (Mark):  
-Well, I started out at six o'clock in the morning reading the farm report when I was 17 years old, and went into the sales manager one day and said, "I want to sell some spots after nine o'clock. I've got a free day."
+Well, I started out at 6 o'clock in the morning reading the farm report when I was 17 years old, and went into the sales manager one day and said, "I want to sell some spots after nine o'clock. I've got a free day."
 
 [02:43:54] Art Bell:  
 In other words, I want to really make some money.

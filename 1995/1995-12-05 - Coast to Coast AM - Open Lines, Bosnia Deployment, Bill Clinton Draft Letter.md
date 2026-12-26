@@ -1611,7 +1611,7 @@ Well, I don't know. I would say call KFH.
 Okay.
 
 [01:52:14] Art Bell:  
-And you know, now if you know when radio stations begin their morning show at like five o'clock, then there's not a lot you can do about it because that's when they start their morning show, and that's reasonable. But if they've got another program on in there, you might ask them to carry one more hour, and you know, if enough people ask, maybe they will do it.
+And you know, now if you know when radio stations begin their morning show at like 5 o'clock, then there's not a lot you can do about it because that's when they start their morning show, and that's reasonable. But if they've got another program on in there, you might ask them to carry one more hour, and you know, if enough people ask, maybe they will do it.
 
 [01:52:33] Caller 24:  
 I'll do that. I have several things I want to get in here, so I'll go quick.
@@ -2301,7 +2301,7 @@ Yeah, I'm sorry.
 I think he just got the wrong station.
 
 [02:19:42] Caller 32 (Judy):  
-Maybe I don't know. I catch you from San Antonio until three o'clock, and then I go to WKY.
+Maybe I don't know. I catch you from San Antonio until 3 o'clock, and then I go to WKY.
 
 [02:19:49] Art Bell:  
 I see.

@@ -3378,7 +3378,7 @@ Sometimes I think we're at the time of where it's written about that there was s
 Right.
 
 [02:30:34] Caller 16 (Lady of Knik):  
-You know, is it going to come down to the clones versus the unclone? Like, who's more evolved? You know, and I'd hate to be a clone and know that they're going to come at four o'clock to get my leg for somebody else.
+You know, is it going to come down to the clones versus the unclone? Like, who's more evolved? You know, and I'd hate to be a clone and know that they're going to come at 4 o'clock to get my leg for somebody else.
 
 [02:30:45] Art Bell:  
 Yeah, we're just. I, I've said again. I think if we proceed, we're making a terrible, terrible mistake. Just really a bad mistake.

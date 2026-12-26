@@ -364,7 +364,7 @@ Yes. And usually I would sort of run out of steam because, as I say, I was essen
 Sure.
 
 [01:08:59] Caller 5 (Bob):  
-Well, this gentleman, there was a gentleman in room three who would come over every morning at about four o'clock and drive me crazy with really inane conversation about, you know, how about them Yankees and stuff like that.
+Well, this gentleman, there was a gentleman in room three who would come over every morning at about 4 o'clock and drive me crazy with really inane conversation about, you know, how about them Yankees and stuff like that.
 
 [01:09:12] Art Bell:  
 Yeah, I know those people.
@@ -382,7 +382,7 @@ Well, he did this for maybe, you know, just about every night. But one night he 
 Sure.
 
 [01:09:58] Caller 5 (Bob):  
-Okay. So I didn't think much of it, and shortly thereafter, he was invited by his brother in Connecticut to go visit. So I thought, well, finally, we're going to get some peace and quiet here. So the time came, and he took off to Connecticut, and his room was empty, and I was looking forward to a night of peace. And it was pretty quiet until about one o'clock in the morning, and all of a sudden, the phone rang at the desk, and it indicated that there was a call coming from room number four, which of course was the room next to his.
+Okay. So I didn't think much of it, and shortly thereafter, he was invited by his brother in Connecticut to go visit. So I thought, well, finally, we're going to get some peace and quiet here. So the time came, and he took off to Connecticut, and his room was empty, and I was looking forward to a night of peace. And it was pretty quiet until about 1 o'clock in the morning, and all of a sudden, the phone rang at the desk, and it indicated that there was a call coming from room number four, which of course was the room next to his.
 
 [01:10:37] Art Bell:  
 Yes.
@@ -1090,7 +1090,7 @@ And we came in late that night. It's Sunday night, you know, and I told him, I s
 Standard instructions, yes.
 
 [02:11:49] Caller 12 (Martha):  
-Yeah, mean old mothers, 'cause we had to get up so early, you know, 'cause I had to be at work at seven o'clock and had to take them daycare before I got there. But anyway, getting back to my ghost story, like I said, it scared the pants off of me, and I still have never been able to help anybody to explain me what happened. But the television came on, and I thought he was disobeying. You know, I could see the flash of the TV. You know, the brightness on the wall. And I went in there and I told him, I said, "You turn that TV off. I told you not to watch it." "Mother, I didn't touch it." And I went over, turned the TV off. I go back to bed, and a few minutes, the light blinks again on the wall, so the TV's back on. And I was fixing to give him a spanking, and I went in there, and the TV was back on. I unplugged that booger from the wall, and it was still playing.
+Yeah, mean old mothers, 'cause we had to get up so early, you know, 'cause I had to be at work at 7 o'clock and had to take them daycare before I got there. But anyway, getting back to my ghost story, like I said, it scared the pants off of me, and I still have never been able to help anybody to explain me what happened. But the television came on, and I thought he was disobeying. You know, I could see the flash of the TV. You know, the brightness on the wall. And I went in there and I told him, I said, "You turn that TV off. I told you not to watch it." "Mother, I didn't touch it." And I went over, turned the TV off. I go back to bed, and a few minutes, the light blinks again on the wall, so the TV's back on. And I was fixing to give him a spanking, and I went in there, and the TV was back on. I unplugged that booger from the wall, and it was still playing.
 
 [02:12:51] Art Bell:  
 Say what? You unplugged it from the wall.
@@ -2192,7 +2192,7 @@ Mold. And this little gray thing about I'd say four two, four foot two.
 Oh.
 
 [04:19:11] Caller 27:  
-Come running through, limping. Honestly, I never believed in ghosts. And I had a great day, and then he started growling, and he ran up the stairs. And I'm thinking my eyes are playing tricks on me. I'm tired. And that was that. The next night, my clock at ten after eleven chimes thirteen times. If you go by army time, would be one o'clock.
+Come running through, limping. Honestly, I never believed in ghosts. And I had a great day, and then he started growling, and he ran up the stairs. And I'm thinking my eyes are playing tricks on me. I'm tired. And that was that. The next night, my clock at ten after eleven chimes thirteen times. If you go by army time, would be 1 o'clock.
 
 [04:19:34] Art Bell:  
 Right.

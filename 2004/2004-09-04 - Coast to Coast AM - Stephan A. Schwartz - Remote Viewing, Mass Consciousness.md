@@ -582,7 +582,7 @@ The reason that hurricane stalled, we got a high pressure up over Georgia and an
 Yes, yes. Well, whatever it is, it's absolutely awful for Florida, isn't it? I mean, just to have like a hurricane half on and half off land is. Well,
 
 [00:34:47] Caller 12:  
-My wife called me about eleven o'clock and said that the lights, her electricity, our electricity is off, and a friend of hers that works with my daughter, he lives about three or four or five miles east of where I live, and all the lights are out in that sector now.
+My wife called me about 11 o'clock and said that the lights, her electricity, our electricity is off, and a friend of hers that works with my daughter, he lives about three or four or five miles east of where I live, and all the lights are out in that sector now.
 
 [00:35:08] Art Bell:  
 Well, I hope that people will be careful because when the lights go out, thank you. People begin to use inevitably candles. This is one of those moments where you ought to have one of those new LED flashlights. But so people start using candles, and then of course there is the danger of fire. And fire in the middle of something like this is probably really tragic because a of the winds and b of the fact that you know the fire department people may not be able to get to you in the middle of this mess. So it's an amazing hurricane, absolutely an amazing hurricane. As it was going, last picture I saw on the Weather Channel showed it cutting a sharp left. Now I wonder how many of you saw that. In the last track, it looks like the hurricane was moving west northwest, and then suddenly went just straight west, and in she went. I'm told coming ashore actually right now at near Sewall's Point, Florida. Although I'm also told that the eye of this hurricane is about 70 miles in diameter. 70 miles in diameter. That's one gigantic eye. That means there's going to be a very calm period for some. They should be in that right now, in the eye of the hurricane. Many of you ought to be in the eye of the hurricane. It's going to be a very calm period, and you're going to think, "Aha, the storm has stopped." But indeed, you're only in the middle of the storm. So be wary of that. East of the Rockies, you're on the air. Hello.
@@ -594,7 +594,7 @@ Hi, Art. This is Donna, and I'm calling from just south of Orlando in Osceola Co
 Ah, yes.
 
 [00:36:53] Caller 13 (Donna):  
-Orlando is like a ghost town right now. It's awfully strange here. I'm about. I'm actually on Disney property, and I live in a little town called Celebration, and it's actually on the edge of Disney property. And we had an imposed curfew here at two o'clock, and no one's been able to go anywhere. But the odd thing is, is that the wind and the rain are not significant at this point, and we've been sort of waiting for this for two days.
+Orlando is like a ghost town right now. It's awfully strange here. I'm about. I'm actually on Disney property, and I live in a little town called Celebration, and it's actually on the edge of Disney property. And we had an imposed curfew here at 2 o'clock, and no one's been able to go anywhere. But the odd thing is, is that the wind and the rain are not significant at this point, and we've been sort of waiting for this for two days.
 
 [00:37:19] Art Bell:  
 Yes.

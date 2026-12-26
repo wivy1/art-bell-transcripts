@@ -51,7 +51,7 @@ Okay.
 All right, I just have two things for you, real quick. One, when Asia Rayne makes her way to you, make sure you get plenty of sleep this week.
 
 [00:16:45] Art Bell:  
-Well, you know what we're going to do? We're on this, you know, because of the work I do, we're on a stay up late, get up late kind of deal, and we've got to get up at eight o'clock on Friday morning to go in and do all this, and then, of course, obviously once Asia Rayne gets home, we're going to be up all the time. So I take a lot of meaning from what you say.
+Well, you know what we're going to do? We're on this, you know, because of the work I do, we're on a stay up late, get up late kind of deal, and we've got to get up at 8 o'clock on Friday morning to go in and do all this, and then, of course, obviously once Asia Rayne gets home, we're going to be up all the time. So I take a lot of meaning from what you say.
 
 [00:17:09] Caller 2 (Mike):  
 Yeah, I had all the warning in the world, never thought twice about it, but once my son was here, look out.

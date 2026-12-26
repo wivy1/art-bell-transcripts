@@ -478,7 +478,7 @@ Yeah, I do.
 And that's what they said. And my fiance heard it too.
 
 [00:27:46] Art Bell:  
-Oh my! Well, all right. I'll be there at eight o'clock.
+Oh my! Well, all right. I'll be there at 8 o'clock.
 
 [00:27:51] Caller 4:  
 Art, while I have you,

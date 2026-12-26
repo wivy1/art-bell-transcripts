@@ -3685,7 +3685,7 @@ Yes. Oh, hi. What can-
 [02:56:01] Caller 40 (Jim):  
 Yeah. What that caller said earlier, that that is true. Supposedly the mother was taking a shower, and when she got out, her three-and-a-half-year-old daughter was missing.
 
-And I guess this happened about, yeah, 36 hours ago, because I work right next door to where they're having the surveillance, I guess, the party to find the child. Because about nine o'clock there was a helicopter outside, and we're all, "What's going on?" We thought at first maybe a convict escaped from somewhere, and it was pretty crazy because this helicopter was about 50 feet from the ground. And-
+And I guess this happened about, yeah, 36 hours ago, because I work right next door to where they're having the surveillance, I guess, the party to find the child. Because about 9 o'clock there was a helicopter outside, and we're all, "What's going on?" We thought at first maybe a convict escaped from somewhere, and it was pretty crazy because this helicopter was about 50 feet from the ground. And-
 
 [02:56:33] Art Bell:  
 Is there any indication at all? Did anybody see her? Did anybody see anything?
@@ -4188,6 +4188,6 @@ Because Jimmy- Jimmy Carter has more rapport with North Korea than- but let me- 
 But let me just say that it's amazing you guys can talk about foreign policy being out of control because we're- under Ronald Reagan, if you'll remember, you had a guy named Poindexter and North who ran foreign policy without the president's knowledge, unless Ronald Reagan's a liar, which I assume he's not. And you guys had no problem with that, but why do you have a problem with this?
 
 [03:21:05] Art Bell:  
-All right, well, we are going to have to leave it there. That's the last word. Thanks, Charles. And I'm sorry, but we're out of time. I could use another good two hours this morning. situation in Reno, the situation in America. Good luck in Reno, everybody. I hope you find her. And we'll be here Sunday at seven o'clock with another Dreamland, and I'll be back Monday night, Tuesday morning, with a regular program. I'm going to take a day off. Don't forget tonight; it'll be Richard Hoagland. That's one that everybody wants to hear repeated. Richard Hoagland and the story of what's on the moon tonight at eleven o'clock, right here on Coast to Coast AM.
+All right, well, we are going to have to leave it there. That's the last word. Thanks, Charles. And I'm sorry, but we're out of time. I could use another good two hours this morning. situation in Reno, the situation in America. Good luck in Reno, everybody. I hope you find her. And we'll be here Sunday at 7 o'clock with another Dreamland, and I'll be back Monday night, Tuesday morning, with a regular program. I'm going to take a day off. Don't forget tonight; it'll be Richard Hoagland. That's one that everybody wants to hear repeated. Richard Hoagland and the story of what's on the moon tonight at 11 o'clock, right here on Coast to Coast AM.
 
 So, from the birthday boy, good night.

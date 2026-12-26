@@ -4354,7 +4354,7 @@ All right. Well, listen. Thank you for the call, Captain. With the end of the ho
 What time is it now?
 
 [02:39:38] Art Bell:  
-It's three o'clock almost.
+It's 3 o'clock almost.
 
 [02:39:40] John Draper:  
 So, so we got one more hour to go?

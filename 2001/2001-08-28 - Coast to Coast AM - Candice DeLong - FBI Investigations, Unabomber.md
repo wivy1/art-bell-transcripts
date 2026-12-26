@@ -503,7 +503,7 @@ I am in Mansfield, Ohio. This is Doug.
 Okay, Doug.
 
 [00:31:56] Caller 7 (Doug):  
-Yes, I am so glad I got through, and I think you will be too. Last December 28th, on the Fox News Channel, on their seven o'clock hour, they ran an around-the-world 80-second segment, and in that segment was the body of a mummy that was excavated in Pakistan, where they were some construction workers accidentally stumbled onto this tomb when they were preparing to build a strip mall.
+Yes, I am so glad I got through, and I think you will be too. Last December 28th, on the Fox News Channel, on their 7 o'clock hour, they ran an around-the-world 80-second segment, and in that segment was the body of a mummy that was excavated in Pakistan, where they were some construction workers accidentally stumbled onto this tomb when they were preparing to build a strip mall.
 
 [00:32:31] Art Bell:  
 Okay, a strip mall, really?

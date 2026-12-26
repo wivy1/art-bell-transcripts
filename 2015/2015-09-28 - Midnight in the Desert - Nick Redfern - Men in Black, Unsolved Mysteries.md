@@ -231,7 +231,7 @@ That's true. Yeah, I mean, it's one thing to investigate UFOs; it's another thin
 Ding, ding, ding.
 
 [00:42:42] Nick Redfern:  
-Yeah, so you know, I mean, you imagine most people wouldn't open the door at midnight or eleven o'clock to three creepy looking little guys with white faces, but people do let them in, and this suggests to me a degree of
+Yeah, so you know, I mean, you imagine most people wouldn't open the door at midnight or 11 o'clock to three creepy looking little guys with white faces, but people do let them in, and this suggests to me a degree of
 
 [00:42:57] Art Bell:  
 Control.

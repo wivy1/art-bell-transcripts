@@ -1022,7 +1022,7 @@ And I heard George talking about strange things occurring with birds, and I also
 That's correct. Yes, a radio station in Tennessee.
 
 [01:42:05] Caller 9 (Brooke):  
-Yes. Well, what I heard yesterday on the USA Network was thousands, a flock of thousands of birds, electrocuted themselves over Washington, D.C. What? Yes, that's what I said. And I tried calling you last night and could not get through. It was yesterday afternoon at two o'clock.
+Yes. Well, what I heard yesterday on the USA Network was thousands, a flock of thousands of birds, electrocuted themselves over Washington, D.C. What? Yes, that's what I said. And I tried calling you last night and could not get through. It was yesterday afternoon at 2 o'clock.
 
 [01:42:31] Art Bell:  
 Yes, electrocuted themselves in what fashion?

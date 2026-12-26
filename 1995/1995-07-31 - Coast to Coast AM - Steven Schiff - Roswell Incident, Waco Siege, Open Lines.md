@@ -15,7 +15,7 @@ All right, a little bit of untaken care of business, if you will. Let us begin w
 Good morning, Art. Thank you for having me on your program.
 
 [00:02:50] Art Bell:  
-Well, I think you're a good person to get up after two o'clock in the morning back there.
+Well, I think you're a good person to get up after 2 o'clock in the morning back there.
 
 [00:02:55] Steven Schiff:  
 Well, let me say first, I know we owe you one. I want to say to you and to your listeners. I apologize. I was supposed to be on last evening, and a miscommunication solely on our side.
@@ -642,7 +642,7 @@ Now, the Attorney General will testify in person
 Later today?
 
 [00:47:46] Steven Schiff:  
-Correct. Ten o'clock in the morning. That's right, before the Waco hearing, the Attorney General Reno's last witness.
+Correct. 10 o'clock in the morning. That's right, before the Waco hearing, the Attorney General Reno's last witness.
 
 [00:47:50] Art Bell:  
 Yes. Let me just interrupt and say that over the weekend, on one of the weekend Sunday shows, Meet the Press, Representative Zeliff was asked what is the most important question she's going to be asked at the hearings. He responded, "Why did she approve the plan to gas almost 90 Americans? What information was she given? Who did she share the decision with?" These are going to be critical questions. Do you agree with that?
@@ -1097,7 +1097,7 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. E
 [01:28:34] Art Bell:  
 Top of the morning from the High Desert, everybody. I'm Art Bell. We just spent, and you missed, if you're joining us at this hour, two hours with New Mexico Congressman Steven Schiff. We spent one of those hours on the Roswell GOA, GAO report, and the whole Roswell incident was fascinating, absolutely fascinating, as the congressman said he was with regard to the Roswell film. I couldn't possibly recount all he's got to say, but the upshot of it is there are records missing, permanent records that would have told us what went on at Roswell, mysteriously missing records covering a two-year period of outgoing messages from Roswell. So we spent an hour on that.
 
-Then we turned our attention. In the second hour, you see, Congressman Schiff is also on the Waco committee, and the congressman, of course, is in Washington, where it is now a little after four o'clock. He's going to have a rough day, and we talked about Waco for an hour. And those of you that heard that interview are welcome to comment. 
+Then we turned our attention. In the second hour, you see, Congressman Schiff is also on the Waco committee, and the congressman, of course, is in Washington, where it is now a little after 4 o'clock. He's going to have a rough day, and we talked about Waco for an hour. And those of you that heard that interview are welcome to comment. 
 
 Now, welcoming KVNA AM in Flagstaff, Arizona. Welcome to the network. Good to have you on board. They're a big one, 10,000 watts, 600 on the dial, in Flagstaff. WAZL AM in Hazleton, Pennsylvania. Welcome. Good to have you along. They are a thousand watts on 1490, in Hazleton, Pennsylvania, and one other, and a big one at that. WARA AM in Attleboro, Massachusetts, transmitting over very, very nicely. Thank you to Providence, Rhode Island.
 

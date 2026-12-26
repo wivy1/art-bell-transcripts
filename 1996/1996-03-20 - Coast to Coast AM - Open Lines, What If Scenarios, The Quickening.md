@@ -2338,7 +2338,7 @@ No, that's
 Fine. And you can run with it from there. All right.
 
 [02:41:47] Art Bell:  
-Thank you very much, and by all means, do that. Yeah, it's really important that we get some little ditty on FDR's name in political arguments. That is what they're supposed to run instead of Hoagland's news conference. C-SPAN was on the fence for the last two or three days, and so we don't know. The answer is we don't know. It may be covered. It may not. The news conference will occur at 9:00 a.m. Eastern time. That is six o'clock in the morning here in the West. Check your channels. East of the Rockies, you're on the air. Hello.
+Thank you very much, and by all means, do that. Yeah, it's really important that we get some little ditty on FDR's name in political arguments. That is what they're supposed to run instead of Hoagland's news conference. C-SPAN was on the fence for the last two or three days, and so we don't know. The answer is we don't know. It may be covered. It may not. The news conference will occur at 9:00 a.m. Eastern time. That is 6 o'clock in the morning here in the West. Check your channels. East of the Rockies, you're on the air. Hello.
 
 [02:42:29] Caller 37:  
 Hello, Art Bell.

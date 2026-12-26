@@ -484,7 +484,7 @@ Oh yeah. Anyways, I've been listening to the Coast to Coast show now for a coupl
 
 I joined the U.S. Navy and I went to boot camp out in Great Lakes. Now, when I flew out there, it was about 11 o'clock at night. It was only a couple-hour flight, but we'd been up all day and we're all drained. I had been in a holding thing, holding facility at a hotel for the whole day, so we got there. Needless to say, I was pretty much drained. And we took a bus. We flew into O'Hare Airport in Chicago, and the boot camp is about a good 30 miles outside the city, so it's a good long bus ride.
 
-And it was a bunch of us, all civilians, going into boot camp. And it was probably around maybe one o'clock in the morning central by this time, so I had no idea of exactly the route I had taken into the place. Getting down to the end of basic training, right before the end, about maybe a week, week and a half before, they had a big saying in the service. I don't know if you were in the military.
+And it was a bunch of us, all civilians, going into boot camp. And it was probably around maybe 1 o'clock in the morning central by this time, so I had no idea of exactly the route I had taken into the place. Getting down to the end of basic training, right before the end, about maybe a week, week and a half before, they had a big saying in the service. I don't know if you were in the military.
 
 [00:48:13] George Noory:  
 Oh, nine years, nine years Navy for me.
@@ -704,12 +704,12 @@ So, because it was one of the few objective statements, I should say it was one 
 No ways about that.
 
 [01:21:47] George Noory:  
-When did you finally stop writing during that day, that episode? You went to nine o'clock.
+When did you finally stop writing during that day, that episode? You went to 9 o'clock.
 
 [01:21:54] Neale Donald Walsch:  
-Around nine o'clock in the morning, people were starting to get up. It was a Saturday morning, fortunately for me, so it was a late arousal, arising for most people in my house, the children, and the lady that I was with, and so they started to get up around eight thirty, and I continued writing a little bit, and then I became very distracted, and I had to stop. So I put things carefully down on the coffee table in front of me, and actually went to bed because I had been up all night, and fortunately it was a Saturday, I did not have to go to work, and so I was able to sleep in.
+Around 9 o'clock in the morning, people were starting to get up. It was a Saturday morning, fortunately for me, so it was a late arousal, arising for most people in my house, the children, and the lady that I was with, and so they started to get up around eight thirty, and I continued writing a little bit, and then I became very distracted, and I had to stop. So I put things carefully down on the coffee table in front of me, and actually went to bed because I had been up all night, and fortunately it was a Saturday, I did not have to go to work, and so I was able to sleep in.
 
-I went back to bed, and I got up around twelve o'clock, and typical of how things are in most casual households, the pad of paper and the pencil were right there where I left them. Nobody even bothered to disturb them or move them, and or for that matter, read them. They were just you know there, and so I just kind of carefully moved them back into my den, into my little office that I had in the house where they were.
+I went back to bed, and I got up around 12 o'clock, and typical of how things are in most casual households, the pad of paper and the pencil were right there where I left them. Nobody even bothered to disturb them or move them, and or for that matter, read them. They were just you know there, and so I just kind of carefully moved them back into my den, into my little office that I had in the house where they were.
 
 The next night, when at 4:20 in the morning I was awakened, literally awakened out of a sound sleep.
 

@@ -2090,7 +2090,7 @@ There was a an apparent carrier wave, and that was, I believe, of extremely low 
 Yeah, seven point four six hertz at a one micron bandwidth or something like that.
 
 [03:36:59] Bob Lazar:  
-All right. At almost three o'clock in the morning, my IQ drops about fifty points.
+All right. At almost 3 o'clock in the morning, my IQ drops about fifty points.
 
 [03:37:04] Gene Huff:  
 Maybe together we could get one answer out of it.

@@ -3241,7 +3241,7 @@ Hi, Marie from Seattle. How are you doing?
 I'm doing fine. What I called about was starting Sunday here at KOMO Country. They're going to start carrying Dreamland.
 
 [03:25:14] Art Bell:  
-I- oh, thank you for saying that. I would have forgotten. Beginning this Sunday, Dreamland switches in its entirety to KOMO. 1,000, 1,000 on the radio dial, 50,000 watts, seven o'clock Sunday evening. I, I think it's- is it going to be seven?
+I- oh, thank you for saying that. I would have forgotten. Beginning this Sunday, Dreamland switches in its entirety to KOMO. 1,000, 1,000 on the radio dial, 50,000 watts, 7 o'clock Sunday evening. I, I think it's- is it going to be seven?
 
 [03:25:33] Caller 42 (Marie):  
 Pardon me.

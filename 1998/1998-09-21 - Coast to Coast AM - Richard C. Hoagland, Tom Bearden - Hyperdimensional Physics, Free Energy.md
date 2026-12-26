@@ -1300,7 +1300,7 @@ That's right. Well, if we were to arrive at the Leonid stream on November 17th a
 What is that in Pacific time?
 
 [01:18:16] Richard C. Hoagland:  
-Yeah. I was trying to figure that this afternoon. I think it's about ten o'clock in the morning here. I think. But don't hold me to that because I'm- It's late at night and I was not feeling well today, so I'll recalculate that 1900 Zulu. Somebody will fax in or whatever.
+Yeah. I was trying to figure that this afternoon. I think it's about 10 o'clock in the morning here. I think. But don't hold me to that because I'm- It's late at night and I was not feeling well today, so I'll recalculate that 1900 Zulu. Somebody will fax in or whatever.
 
 [01:18:31] Art Bell:  
 No doubt.

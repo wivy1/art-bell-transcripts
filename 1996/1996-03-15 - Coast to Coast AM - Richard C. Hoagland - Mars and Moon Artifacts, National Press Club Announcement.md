@@ -1495,7 +1495,7 @@ And yeah, really. And most people, yeah, Steve Forbes, where are you when we nee
 All right, here's another one, Richard. Art okay, but what about us without internet access? What can we do to help make sure the media promotes Hoagland's or gets to your news conference? Can I fax or phone certain places? And what would be the best place to do my damage and gain information? In other words, he's asking, as somebody without the internet access, what he can do.
 
 [01:53:06] Richard C. Hoagland:  
-Okay, what you do is you call up your local media, newspaper, radio, television, and you tell them this event that's going to happen at nine o'clock at the National Press Club in Washington on the twenty-first. They then will want to see a press release on it. You then direct them to Art Bell's web page because all these media have computers and they're all on the web.
+Okay, what you do is you call up your local media, newspaper, radio, television, and you tell them this event that's going to happen at 9 o'clock at the National Press Club in Washington on the twenty-first. They then will want to see a press release on it. You then direct them to Art Bell's web page because all these media have computers and they're all on the web.
 
 [01:53:24] Art Bell:  
 That's true.

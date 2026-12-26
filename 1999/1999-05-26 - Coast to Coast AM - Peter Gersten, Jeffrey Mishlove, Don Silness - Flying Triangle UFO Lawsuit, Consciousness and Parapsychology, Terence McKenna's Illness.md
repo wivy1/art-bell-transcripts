@@ -678,7 +678,7 @@ Why not? 5248.
 Why not? 520-
 
 [00:37:01] Peter Gersten:  
-284-5248. I just ask that the people be respectful of the times. I'm in the Pacific time zone, so it's close to eleven o'clock here. So just be considerate, and I'm sure. You can reach me sooner or later, and I will talk to you if you email me, write me, or call me. I will talk to you directly. And for those that aren't online, do not have access, we are now having, as I mentioned before, an offline, a regular newsletter that we send out to subscribers who don't have email.
+284-5248. I just ask that the people be respectful of the times. I'm in the Pacific time zone, so it's close to 11 o'clock here. So just be considerate, and I'm sure. You can reach me sooner or later, and I will talk to you if you email me, write me, or call me. I will talk to you directly. And for those that aren't online, do not have access, we are now having, as I mentioned before, an offline, a regular newsletter that we send out to subscribers who don't have email.
 
 [00:37:33] Art Bell:  
 Right.
@@ -2502,7 +2502,7 @@ Yeah, that's a wonderful idea. I think, and it's a fabulous book too. I think th
 Caller,
 
 [03:16:53] Caller 14 (Chris):  
-Well, I'm. It's it's just been so long since I read that book, but at the beginning of the conversation this morning at one o'clock my time here, you were talking about this universal intelligence that we are all very close to, and and I thought that the author of that book 25 years ago came close to that, and I just found it very interesting that the doctor here tonight is talking about those same things. So that's it. That's just the comment that I have. Thank you very much.
+Well, I'm. It's it's just been so long since I read that book, but at the beginning of the conversation this morning at 1 o'clock my time here, you were talking about this universal intelligence that we are all very close to, and and I thought that the author of that book 25 years ago came close to that, and I just found it very interesting that the doctor here tonight is talking about those same things. So that's it. That's just the comment that I have. Thank you very much.
 
 [03:17:26] Art Bell:  
 All right, good one it was. Thank you. East of the Rockies, you're on the air with Doctor Mishlove. Not a lot of time. Hi.

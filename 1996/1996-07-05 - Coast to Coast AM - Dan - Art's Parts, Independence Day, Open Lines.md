@@ -274,7 +274,7 @@ Utica. Well, I'm not real happy about having it. That's why I tried to call that
 Yeah.
 
 [00:33:03] Art Bell:  
-As a matter of fact, maybe I'll try later in the show at, say, three o'clock or something my time. That'd be six o'clock your time. So we'll see. Yeah.
+As a matter of fact, maybe I'll try later in the show at, say, 3 o'clock or something my time. That'd be 6 o'clock your time. So we'll see. Yeah.
 
 [00:33:11] Caller 4:  
 Okay, thanks, sir.
@@ -511,7 +511,7 @@ Now, in most cases, it was tube type electronics, and they were very easy to fig
 Sure, sure. So that was the conventional kind of work you did. Did you back engineer anything, shall we say, more exotic?
 
 [00:47:32] Dan:  
-There was quite a few times when all of a sudden I got a call at two o'clock or so in the morning, stating that there were people waiting for me at my front door. I, at that point, I lived in Ohio, Springfield, a little town, Springfield. And in 15 minutes they picked me up. Well, 10 to 15 minutes later the door there'd be a knock on the door, and it would typically typically be either an E8 or an E9 waiting for me to go on a trip with them.
+There was quite a few times when all of a sudden I got a call at 2 o'clock or so in the morning, stating that there were people waiting for me at my front door. I, at that point, I lived in Ohio, Springfield, a little town, Springfield. And in 15 minutes they picked me up. Well, 10 to 15 minutes later the door there'd be a knock on the door, and it would typically typically be either an E8 or an E9 waiting for me to go on a trip with them.
 
 [00:47:58] Art Bell:  
 Right.

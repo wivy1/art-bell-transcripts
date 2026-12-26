@@ -2913,7 +2913,7 @@ Thanks, Sean. Take care.
 Okay, thank you, sir.
 
 [03:26:23] Art Bell:  
-Well, sorry everybody, the clock is the clock. I will be back with Dreamland Sunday evening at seven o'clock Pacific time, or whenever it is you normally hear it.
+Well, sorry everybody, the clock is the clock. I will be back with Dreamland Sunday evening at 7 o'clock Pacific time, or whenever it is you normally hear it.
 
 I want to thank you all for copies of this tape, of this show. You can call area code 503-664-7966. Please take the number down. It's going to save me having to repeat it a million times. Area code 503-664-7966.
 

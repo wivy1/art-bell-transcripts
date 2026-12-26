@@ -191,7 +191,7 @@ There's a lot of activity. Also, last Friday there was a report of 11 objects pa
 Do you have any idea what could throw NORAD into an alert status? Do you have a guess on that one?
 
 [00:29:58] Peter Davenport:  
-You know, I've thought about that ever since I heard the news this afternoon, and of course, you and I have discussed that briefly this evening. I do not know. It could be some kind of very realistic training facility or training exercise, I should say. By the way, we had a film crew here Monday afternoon at precisely one o'clock, they arrived just on the button.
+You know, I've thought about that ever since I heard the news this afternoon, and of course, you and I have discussed that briefly this evening. I do not know. It could be some kind of very realistic training facility or training exercise, I should say. By the way, we had a film crew here Monday afternoon at precisely 1 o'clock, they arrived just on the button.
 
 [00:30:22] Art Bell:  
 Right.

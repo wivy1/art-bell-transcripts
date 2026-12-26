@@ -1689,7 +1689,7 @@ Well, you know what? I saw that movie. I was babysitting, alone. You know, the k
 Right? Right.
 
 [01:36:24] Caller 8:  
-And so of course I was frozen in horror. I could have gotten up at any time and shut the TV off, but I mean I couldn't. I was like, oh my god. I was so scared of that movie, you wouldn't believe it. So two o'clock in the morning, these people come home, and they are so drunk they can't drive me home.
+And so of course I was frozen in horror. I could have gotten up at any time and shut the TV off, but I mean I couldn't. I was like, oh my god. I was so scared of that movie, you wouldn't believe it. So 2 o'clock in the morning, these people come home, and they are so drunk they can't drive me home.
 
 [01:36:43] Art Bell:  
 Really?

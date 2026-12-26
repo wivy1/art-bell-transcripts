@@ -1679,7 +1679,7 @@ First time caller, longtime listener, and I just want to say thank you so much f
 Okay, thank you. That's Roswells.
 
 [02:37:03] Caller 12:  
-I found it fascinating. The guy called about the mirror. I had an incident my wife and I did at the house we bought here, probably about no about a year and a half ago. We was up in the bedroom, and about one o'clock in the morning, we're just laying in bed getting ready to go to sleep, and something sounded like it was wiggling the door on the closet.
+I found it fascinating. The guy called about the mirror. I had an incident my wife and I did at the house we bought here, probably about no about a year and a half ago. We was up in the bedroom, and about 1 o'clock in the morning, we're just laying in bed getting ready to go to sleep, and something sounded like it was wiggling the door on the closet.
 
 [02:37:26] Art Bell:  
 Yes.

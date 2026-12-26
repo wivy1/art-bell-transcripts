@@ -2108,7 +2108,7 @@ Okay, great. Boy, do I have a good one for you.
 Go ahead.
 
 [02:11:57] Caller 13:  
-Alrighty. Just a little bit of background. I am a musician, and one of my friends is also a musician, and he was playing for a wedding, not too far from where I live. So what ended up happening was, you know, he finished the wedding, he finished the, you know, the gig, and a couple of the people there invited him to have a drink. So he said, okay, well, let me just have a short beer, but I have to get back home because I have my wife and kids waiting for me. So, you know, time passed by, and he ended up leaving like at two o'clock in the morning. So he checked his phone, and his wife had called him like twenty times.
+Alrighty. Just a little bit of background. I am a musician, and one of my friends is also a musician, and he was playing for a wedding, not too far from where I live. So what ended up happening was, you know, he finished the wedding, he finished the, you know, the gig, and a couple of the people there invited him to have a drink. So he said, okay, well, let me just have a short beer, but I have to get back home because I have my wife and kids waiting for me. So, you know, time passed by, and he ended up leaving like at 2 o'clock in the morning. So he checked his phone, and his wife had called him like twenty times.
 
 [02:12:41] Art Bell:  
 Yeah.
@@ -2162,7 +2162,7 @@ So he ended up going, you know, back home. Next day, he said, you know what, I'm
 Right?
 
 [02:15:14] Caller 13:  
-And you know, it was like three o'clock in the morning or two o'clock.
+And you know, it was like 3 o'clock in the morning or 2 o'clock.
 
 [02:15:18] Art Bell:  
 Yes.

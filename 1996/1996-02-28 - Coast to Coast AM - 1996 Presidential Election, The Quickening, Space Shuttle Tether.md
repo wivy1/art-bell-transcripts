@@ -58,7 +58,7 @@ What is the time of your book signing at the Oregon Convention Center?
 High noon.
 
 [00:23:38] Caller 1:  
-Twelve o'clock. Okay. And it's March 16th, right?
+12 o'clock. Okay. And it's March 16th, right?
 
 [00:23:44] Art Bell:  
 Correct, Mondo.

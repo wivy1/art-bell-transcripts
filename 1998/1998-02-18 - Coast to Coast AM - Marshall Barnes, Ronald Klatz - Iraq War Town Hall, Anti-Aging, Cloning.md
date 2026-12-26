@@ -1922,7 +1922,7 @@ Sure. It's the American Academy of Anti-Aging Medicine in Chicago, and the phone
 Now, when can people call that number?
 
 [02:49:00] Ronald Klatz:  
-There should be people in the office tomorrow at ten o'clock Chicago time.
+There should be people in the office tomorrow at 10 o'clock Chicago time.
 
 [02:49:04] Art Bell:  
 And what would they expect to glean?

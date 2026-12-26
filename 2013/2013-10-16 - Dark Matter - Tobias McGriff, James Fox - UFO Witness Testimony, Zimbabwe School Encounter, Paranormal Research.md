@@ -1406,7 +1406,7 @@ Oh, wow, wow!
 I won't bore people with it again tonight. Georgia has been big state tonight. Kenneth, you're on the air.
 
 [03:01:42] Caller 11 (Kenneth):  
-Hey, Art, this is Kenneth. I just want to let you know I'm a big fan, new listener. I have a question. Back in I guess '93, I was wondering if Tobias had any reports of like, I guess they were they look like stars. I was working in Valdosta, Georgia, on a construction site. It was like one o'clock in the morning, and I looked up in the sky, and there's like three dots that look like stars up in the sky, in the stars, but they would move really, really fast from like one to the east, to the west, you know, zigzag, just back and forth, and it would be like stars.
+Hey, Art, this is Kenneth. I just want to let you know I'm a big fan, new listener. I have a question. Back in I guess '93, I was wondering if Tobias had any reports of like, I guess they were they look like stars. I was working in Valdosta, Georgia, on a construction site. It was like 1 o'clock in the morning, and I looked up in the sky, and there's like three dots that look like stars up in the sky, in the stars, but they would move really, really fast from like one to the east, to the west, you know, zigzag, just back and forth, and it would be like stars.
 
 [03:02:20] Art Bell:  
 Stars don't do that, sir.

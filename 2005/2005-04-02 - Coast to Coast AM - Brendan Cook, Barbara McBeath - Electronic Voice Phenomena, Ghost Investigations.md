@@ -436,7 +436,7 @@ Is this better?
 Yes, I think it is. All right, all right. So something started this out. I mean, you don't just get together with somebody and say, "Hey, you know, why don't we all get together and see if we can record voices of the dead?" You don't do that, right? so how did that happen?
 
 [00:51:04] Brendan Cook:  
-Well, with me, you know, I always believed in ghosts, but as far as EVP goes and recording voices of the dead, I was skeptical of it. I mean, nothing sounded crazier to me than going out into a cemetery at one o'clock in the morning and you know, basically, in essence, talking to yourself.
+Well, with me, you know, I always believed in ghosts, but as far as EVP goes and recording voices of the dead, I was skeptical of it. I mean, nothing sounded crazier to me than going out into a cemetery at 1 o'clock in the morning and you know, basically, in essence, talking to yourself.
 
 [00:51:25] Art Bell:  
 Yes,

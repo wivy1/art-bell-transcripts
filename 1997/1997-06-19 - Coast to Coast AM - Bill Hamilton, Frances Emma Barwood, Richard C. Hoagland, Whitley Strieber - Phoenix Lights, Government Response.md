@@ -95,7 +95,7 @@ That's an exact quote.
 Okay.
 
 [00:13:53] Bill Hamilton:  
-And then a reporter comes on, and he says the governor is holding a press conference right now. That was, I guess, between five and six o'clock at the Capitol building, and he says that the DPS has turned up startling new information about this case. We will have this for you later, and that's when they had one of the governor's assistants, come in. He was all dressed up in this alien costume, and he had a big laugh over like this was just a big joke.
+And then a reporter comes on, and he says the governor is holding a press conference right now. That was, I guess, between 5 and 6 o'clock at the Capitol building, and he says that the DPS has turned up startling new information about this case. We will have this for you later, and that's when they had one of the governor's assistants, come in. He was all dressed up in this alien costume, and he had a big laugh over like this was just a big joke.
 
 [00:14:25] Art Bell:  
 Okay, there's one part of the chronology you missed. At about one o'clock, Governor Symington went to federal court.
@@ -233,7 +233,7 @@ Well, he's been in court for I think about two weeks now, and it's been every da
 So there's nothing particularly unusual about this day. It was not a day of some resolution or announcement or finality or something.
 
 [00:30:26] Frances Barwood:  
-No, and as a matter of fact, the lunch press conference that he had was about another subject, and this was kind of a side issue, and he just said, you know, oh, and by the way, we're going to be looking into these lights that were over the valley, and it was you know I mean wow you know we everybody was like really excited, and then by five o'clock, it was, you know obvious that he had totally changed.
+No, and as a matter of fact, the lunch press conference that he had was about another subject, and this was kind of a side issue, and he just said, you know, oh, and by the way, we're going to be looking into these lights that were over the valley, and it was you know I mean wow you know we everybody was like really excited, and then by 5 o'clock, it was, you know obvious that he had totally changed.
 
 [00:31:06] Art Bell:  
 Can you offer any insight?

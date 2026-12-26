@@ -3328,7 +3328,7 @@ I just walked through the door. I got a pizza going and listen to your show all 
 We hope you have your earmuffs on.
 
 [02:47:49] Caller 42:  
-Oh, not in the truck. I don't need them in the truck. It's nice and warm there. I say I'd like to. I've always tried to call him, but a lot of times they get off work. It's too late to call him. He's off the air because they only run him during the week till four o'clock in the morning.
+Oh, not in the truck. I don't need them in the truck. It's nice and warm there. I say I'd like to. I've always tried to call him, but a lot of times they get off work. It's too late to call him. He's off the air because they only run him during the week till 4 o'clock in the morning.
 
 [02:48:00] Jane Bell:  
 Well, you called him on a very auspicious night with this new invention that they're inventing.

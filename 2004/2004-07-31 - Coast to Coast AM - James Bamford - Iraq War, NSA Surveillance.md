@@ -851,7 +851,7 @@ You know, this curious. I've never figured out why they would say that. There's 
 And you would think the president of the United States would have been aware of it far before that.
 
 [01:10:15] James Bamford:  
-Well, the second plane hit shortly after nine o'clock, which is around the time he went into the classroom. And the problem is he couldn't possibly have seen the first plane hit the World Trade Center, which is what he said, because he went into the classroom shortly after nine o'clock, and that video was not available until at least that night.
+Well, the second plane hit shortly after 9 o'clock, which is around the time he went into the classroom. And the problem is he couldn't possibly have seen the first plane hit the World Trade Center, which is what he said, because he went into the classroom shortly after 9 o'clock, and that video was not available until at least that night.
 
 [01:10:37] Art Bell:  
 Got you. But again, that that begs the question of why they would attempt to deceive us about how we found out.

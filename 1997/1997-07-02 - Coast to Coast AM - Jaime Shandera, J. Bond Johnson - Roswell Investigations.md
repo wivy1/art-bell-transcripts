@@ -1412,7 +1412,7 @@ My comment is pertains to something I heard earlier this evening on another stat
 Jim Bohannon.
 
 [02:28:43] Caller 2 (Katya):  
-All right. Right now, first, if you don't mind, I'll tell you the conclusion that Mr. McGaha came to at the end of their discussion. His conclusion was that the entire issue of the UFOs is a phenomenon based on ignorance and superstition. And there was a caller who was trying very earnestly to describe something that he had seen that was out of the ordinary, and Mr. Bohannon just tended to dismiss him. I found listening to him because I can't listen to you. You don't come on here until one o'clock, and he tends to patronize anyone with whom he doesn't agree. And rather than engage in an intelligent conversation, he just signs off. And he has some things to say about you and your guests, and to dismiss the whole thing as ludicrous.
+All right. Right now, first, if you don't mind, I'll tell you the conclusion that Mr. McGaha came to at the end of their discussion. His conclusion was that the entire issue of the UFOs is a phenomenon based on ignorance and superstition. And there was a caller who was trying very earnestly to describe something that he had seen that was out of the ordinary, and Mr. Bohannon just tended to dismiss him. I found listening to him because I can't listen to you. You don't come on here until 1 o'clock, and he tends to patronize anyone with whom he doesn't agree. And rather than engage in an intelligent conversation, he just signs off. And he has some things to say about you and your guests, and to dismiss the whole thing as ludicrous.
 
 [02:29:39] Art Bell:  
 Well, I'm used to that.
@@ -1700,7 +1700,7 @@ Look what the governor did. I mean, it was the most bizarre activity I've ever s
 It really was the announcement of the investigation.
 
 [02:55:23] Jaime Shandera:  
-All seriousness, they're going to investigate this. He's having a state agency to investigate this, and then by five o'clock, he's parading his chief of staff out with an alien head and a shiny.
+All seriousness, they're going to investigate this. He's having a state agency to investigate this, and then by 5 o'clock, he's parading his chief of staff out with an alien head and a shiny.
 
 [02:55:32] Art Bell:  
 Well, actually, to be specific, after a court appearance, right, right, he came out and called what he said was an emergency press conference, and then we had aliens, dressed-up aliens, bouncing around and that sort of thing, and it all got silly. I'm told this governor is not given to flights of comedy relief, or is humorous in that way, and the whole incident is very, very strange.
@@ -1739,7 +1739,7 @@ Good question. Six day gap. See, here's the problem. The remember, during an ele
 Ah.
 
 [02:57:24] Jaime Shandera:  
-When the team started out to the ranch on the sixth, it was so late when they got there, they stayed over till the seventh. It was late on the seventh when all this material got back to the base, and the base commander and others were absolutely committed to the concept that this. They didn't know what this stuff was. So the air reconnaissance occurred virtually immediately. Immediately, it was right behind it because this stuff got in late on the seventh in the evening of the seventh because you remember Jesse Marcel Jr.'s testimony. He got it. He was got. They'd got him out of bed to look at the stuff. So it was late the night of the seventh. That stuff gets in there to the base. Ten o'clock that morning, it's on its way to Fort Worth. And prior to it even leaving, another whole team is being sent with aerial reconnaissance out to the location.
+When the team started out to the ranch on the sixth, it was so late when they got there, they stayed over till the seventh. It was late on the seventh when all this material got back to the base, and the base commander and others were absolutely committed to the concept that this. They didn't know what this stuff was. So the air reconnaissance occurred virtually immediately. Immediately, it was right behind it because this stuff got in late on the seventh in the evening of the seventh because you remember Jesse Marcel Jr.'s testimony. He got it. He was got. They'd got him out of bed to look at the stuff. So it was late the night of the seventh. That stuff gets in there to the base. 10 o'clock that morning, it's on its way to Fort Worth. And prior to it even leaving, another whole team is being sent with aerial reconnaissance out to the location.
 
 [02:58:05] Art Bell:  
 Okay, well that's a good question and that's a good answer, caller.

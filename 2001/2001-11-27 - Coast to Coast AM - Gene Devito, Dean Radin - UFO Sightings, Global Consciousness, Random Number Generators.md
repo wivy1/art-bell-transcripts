@@ -1070,7 +1070,7 @@ Well, we don't know why. We can imagine that there's something like a presentime
 Oh yes.
 
 [01:07:58] Dean Radin:  
-And then this event occurred. So it is conceivable that if we're dealing with something like a mass mind, that the mass mind had a presentiment of something bad about to occur on a very large scale. But that, of course, is a wild speculation. We don't. We really don't know why. Most of the effects here actually occurred about six o'clock in the morning on Eastern Daylight Time.
+And then this event occurred. So it is conceivable that if we're dealing with something like a mass mind, that the mass mind had a presentiment of something bad about to occur on a very large scale. But that, of course, is a wild speculation. We don't. We really don't know why. Most of the effects here actually occurred about 6 o'clock in the morning on Eastern Daylight Time.
 
 [01:08:22] Art Bell:  
 And then, of course, the gigantic spike when it actually did occur.
@@ -1820,7 +1820,7 @@ Geomagnetic field.
 Okay.
 
 [02:15:36] Dean Radin:  
-It's pseudorandomly fluctuating day to day. Let's say we discovered that if the sun is in this configuration and you have a geomagnetic storm and it happens to be three o'clock in the morning and your physiological temperature is such and such, you probably should not do a remote viewing because the likelihood is it's not going to be very good.
+It's pseudorandomly fluctuating day to day. Let's say we discovered that if the sun is in this configuration and you have a geomagnetic storm and it happens to be 3 o'clock in the morning and your physiological temperature is such and such, you probably should not do a remote viewing because the likelihood is it's not going to be very good.
 
 [02:15:55] Art Bell:  
 Is that in fact evid- or advice that you would give?

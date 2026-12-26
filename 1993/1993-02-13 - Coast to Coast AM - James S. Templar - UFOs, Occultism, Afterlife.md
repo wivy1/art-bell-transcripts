@@ -2963,7 +2963,7 @@ Hello.
 Hello.
 
 [02:46:36] Caller 56:  
-Hi. I've only been listening since five o'clock, so I feel like I missed a lot of good stuff, and I'm sorry.
+Hi. I've only been listening since 5 o'clock, so I feel like I missed a lot of good stuff, and I'm sorry.
 
 [02:46:42] Art Bell:  
 You did.

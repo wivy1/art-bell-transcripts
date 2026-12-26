@@ -238,7 +238,7 @@ Hi, Art. This is Jeff, the record cat from Milwaukee, six twenty WTMJ.
 Yes, sir.
 
 [00:35:35] Caller 3 (Jeff):  
-Yeah, just wanted to inform you, just in case somebody didn't call you about the weather down here. Yesterday, topped out about 53 degrees about noonish. The temperature fell, and by about ten o'clock at night, it was about 10 degrees with a windchill about twenty five below.
+Yeah, just wanted to inform you, just in case somebody didn't call you about the weather down here. Yesterday, topped out about 53 degrees about noonish. The temperature fell, and by about 10 o'clock at night, it was about 10 degrees with a windchill about twenty five below.
 
 [00:35:52] Art Bell:  
 Huh. What about now?
@@ -3000,7 +3000,7 @@ I would have to say that humans need to look back towards the people that knew h
 That's pretty eclectic as far as a message is concerned, but I guess it'll have to do. We're coming up on the news at the top of the hour. We will continue with this next hour. I am Art Bell.
 
 [02:40:05] Art Bell:  
-Here I am. That music, you know what that is? Dreamland. I do it every week about this time to remind myself. Coming up this Sunday, all things being equal, Michelle LaVigne, author of the Alien Abduction Survival Guide. Ooh, that sounds interesting. Michelle LaVigne, author of the Alien Abduction Survival Guide, coming up this Sunday on Dreamland, which airs seven to ten o'clock Pacific Time. If your radio station does not yet carry it, call them and politely ask them to do so. They are welcome, of course, to time shift it, as opposed to shape shifting. They can record it and play it back at their leisure, and at least you get to hear it one way or the other. It is a fascinating program. On my alien immortal line, you're on the air. Would you be an alien or an immortal?
+Here I am. That music, you know what that is? Dreamland. I do it every week about this time to remind myself. Coming up this Sunday, all things being equal, Michelle LaVigne, author of the Alien Abduction Survival Guide. Ooh, that sounds interesting. Michelle LaVigne, author of the Alien Abduction Survival Guide, coming up this Sunday on Dreamland, which airs 7 to 10 o'clock Pacific Time. If your radio station does not yet carry it, call them and politely ask them to do so. They are welcome, of course, to time shift it, as opposed to shape shifting. They can record it and play it back at their leisure, and at least you get to hear it one way or the other. It is a fascinating program. On my alien immortal line, you're on the air. Would you be an alien or an immortal?
 
 [02:40:59] Caller 25:  
 Well, I have the unique distinction of being both immortal and alien.

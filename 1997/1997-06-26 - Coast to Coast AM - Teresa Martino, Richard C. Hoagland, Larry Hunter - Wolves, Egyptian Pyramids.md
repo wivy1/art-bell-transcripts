@@ -986,7 +986,7 @@ You know when they're going to start bringing them?
 I don't know.
 
 [01:08:07] Caller 4 (Colin):  
-Oh. Well, I just want to say, how many wolves do you have? Because I've just been listening from eleven o'clock.
+Oh. Well, I just want to say, how many wolves do you have? Because I've just been listening from 11 o'clock.
 
 [01:08:13] Teresa Martino:  
 I have two and a half wolves. I have one that's a half-bred and two wolves.
@@ -1661,7 +1661,7 @@ Well, that's according to information that you developed independently, and we w
 All right.
 
 [02:11:29] Richard C. Hoagland:  
-So in the fall of '96, I'm sitting literally in Ken Johnston's driveway at three o'clock in the morning, in I believe September, and I'm using this portable laptop and I'm running the calculations for when they, whoever they are, Hawass, El Baz and company, would probably attempt to go through that door with an optical probe. And I ran several dates, and the date that I picked, and I came on your
+So in the fall of '96, I'm sitting literally in Ken Johnston's driveway at 3 o'clock in the morning, in I believe September, and I'm using this portable laptop and I'm running the calculations for when they, whoever they are, Hawass, El Baz and company, would probably attempt to go through that door with an optical probe. And I ran several dates, and the date that I picked, and I came on your
 
 [02:11:58] Art Bell:  
 Yes, correct.

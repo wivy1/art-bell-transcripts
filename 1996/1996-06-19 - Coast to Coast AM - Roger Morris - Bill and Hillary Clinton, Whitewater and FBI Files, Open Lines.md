@@ -1933,7 +1933,7 @@ Yeah, that's about what you said last time I talked to you. And, you know, I sug
 When Charlie calls is the highlight of the evening?
 
 [02:09:06] Caller 28:  
-You can count on it. It's like clockwork. It's always between well, on Pacific time, it's always between midnight and maybe two o'clock at the latest.
+You can count on it. It's like clockwork. It's always between well, on Pacific time, it's always between midnight and maybe 2 o'clock at the latest.
 
 [02:09:15] Art Bell:  
 If that's the highlight of your evening, you need a life.

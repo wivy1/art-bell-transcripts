@@ -62,7 +62,7 @@ So we had been talking to Wilbur Turnick, who was the Port Commissioner at that 
 Ah,
 
 [00:09:46] Walt Umenhofer:  
-So I got the local air pollution guy, Vern Atkinson, and I had a realtor by the name of Hartwick and my 12-year-old son, and we had an appointment with Wilbur at nine o'clock in the morning. So we got in the car and we drove down to Florence, and we went to the port commissioner office, and I walked in and announced that we were there, and they said, "Well, Mr. Turnick isn't here." I said, "What do you mean he isn't here? We have an appointment at nine o'clock."
+So I got the local air pollution guy, Vern Atkinson, and I had a realtor by the name of Hartwick and my 12-year-old son, and we had an appointment with Wilbur at 9 o'clock in the morning. So we got in the car and we drove down to Florence, and we went to the port commissioner office, and I walked in and announced that we were there, and they said, "Well, Mr. Turnick isn't here." I said, "What do you mean he isn't here? We have an appointment at nine o'clock."
 
 [00:10:12] Art Bell:  
 Right.
