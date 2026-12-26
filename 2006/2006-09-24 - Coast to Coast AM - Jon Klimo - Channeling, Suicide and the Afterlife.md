@@ -53,7 +53,7 @@ No.
 Okay.
 
 [00:15:42] Art Bell:  
-No, I mean I'm giving you an honest answer. It was a wonderful experience, but I've had the opportunity, Chris, to repeat the experience because I've had this the beginning of you know what is an out of body experience. You know the being paralyzed, feeling the buzzing, this intense feeling, and I've always bailed out, Chris, at the last moment and stopped it from happening.
+No, I mean I'm giving you an honest answer. It was a wonderful experience, but I've had the opportunity, Chris, to repeat the experience because I've had this the beginning of you know what is an out-of-body experience. You know the being paralyzed, feeling the buzzing, this intense feeling, and I've always bailed out, Chris, at the last moment and stopped it from happening.
 
 [00:16:10] Caller 1 (Chris):  
 I understand that. There's nothing wrong with being patient, taking your time with this.

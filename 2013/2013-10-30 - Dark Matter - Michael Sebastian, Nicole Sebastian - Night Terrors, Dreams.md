@@ -2131,7 +2131,7 @@ Okay, for your guests, I've had a dream for several years now that I went to a g
 Wait a minute! You dreamed you were a tree?
 
 [03:23:58] Caller 20 (Rob):  
-No, no, no. I oh, dream. This dream has to do with the sycamore tree. But I'm in the very, very, very top of this tree, and I, for I don't know why I didn't climb it, but for some reason, I fall and I fall not down the tree through the branches, but away from the tree. I fall like I'm all of a sudden I'm 50 feet from the tree and I'm falling straight to the ground and I'm falling so fast that my body outruns my soul or I have you know I go into an out of body experience. I watch myself hit the ground. It's extremely loud, the thump, and I see myself roll over and I hear a moan. After that, I wake up.
+No, no, no. I oh, dream. This dream has to do with the sycamore tree. But I'm in the very, very, very top of this tree, and I, for I don't know why I didn't climb it, but for some reason, I fall and I fall not down the tree through the branches, but away from the tree. I fall like I'm all of a sudden I'm 50 feet from the tree and I'm falling straight to the ground and I'm falling so fast that my body outruns my soul or I have you know I go into an out-of-body experience. I watch myself hit the ground. It's extremely loud, the thump, and I see myself roll over and I hear a moan. After that, I wake up.
 
 [03:24:46] Art Bell:  
 Okay.

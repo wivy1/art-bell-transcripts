@@ -3191,7 +3191,7 @@ Well, yeah, okay, but I mean, just the whole idea about mapping the future, so t
 Yeah, yeah, I get the spirit of every everything you said. Yeah,
 
 [03:12:40] Caller 9 (Wolfe):  
-Is an out of body experience, or can it be actually traveling the future also, or would you call it that?
+Is an out-of-body experience, or can it be actually traveling the future also, or would you call it that?
 
 [03:12:48] Art Bell:  
 Here's what I would say: that everybody that I have spoken with regarding out of body astral travel, whatever you want to call it, says that there is not linear time nor space, as we know it in within the dimensions that we now live, so that when you're out of that, seeing the future, seeing time as depicted with this wonderful analogy of the road and what's down the road, would be entirely possible. That's all I can tell you, and that's all I know. And it was not at all like what happened to me. And only a Canadian can be laid back enough to tell a story the way he told it. And so, you know, I pushed back, and there I was in the back, and then I pushed up, and I was up on top, and then I was on the front near the headlights, and you know, sort of matter-of-factly, if you will. Canadians are so laid back about things. Me, I would have totally freaked out, completely freaked out if that happened to me. I never could have described it that way.

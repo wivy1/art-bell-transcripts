@@ -1109,7 +1109,7 @@ Thank you. Yeah, thank you. That answers it. International line, Toronto, Canada
 Yes, hi Charles. Hi, Art. My question again is about the parallel universe. How do you explain an out-of-body experience in relation to the parallel universe? If we travel out of body, where do we go, and how do we keep in this universe and not overlap into the other universes?
 
 [02:09:02] Art Bell:  
-I can probably, I bet I can answer it for Charles. He doesn't believe in out of body experiences, right, Charles?
+I can probably, I bet I can answer it for Charles. He doesn't believe in out-of-body experiences, right, Charles?
 
 [02:09:08] Charles Seife:  
 That's true. That's true.

@@ -577,7 +577,7 @@ And it's what I would call the heavenly realms. You know, honestly, I'm not a ve
 I'm not overly religious either, Preston. So I'm with you there. I have hopes, but I have no strong faith. And I wish I did. I wish I did. And it might well be that seeing what you're describing would absolutely do the trick for me. Bring me to the healing temple. Hey, I've got a bad back.
 
 [00:41:47] Preston Dennett:  
-Exactly. Well, what you do? Anyone can do this. You just meditate on this subject as you go to sleep. There's various ways of reaching the other side, and you don't have to go through all the weird exit sensations and things like this. I'm going to say about half of the out of body experiences I have, I just wake up on the other side, and you know you're fully awake by the way. Colors are much more vivid. It's the real reality. This is a pale comparison.
+Exactly. Well, what you do? Anyone can do this. You just meditate on this subject as you go to sleep. There's various ways of reaching the other side, and you don't have to go through all the weird exit sensations and things like this. I'm going to say about half of the out-of-body experiences I have, I just wake up on the other side, and you know you're fully awake by the way. Colors are much more vivid. It's the real reality. This is a pale comparison.
 
 [00:42:14] Art Bell:  
 If I can just get past the fear, I mean it really is scary, Preston, because you do go through that thing where there's a humming sound, and you may go through getting feeling paralyzed. These are frightening things to happen to a person before you get to something better. They really are scary.

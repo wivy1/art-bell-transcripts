@@ -46,7 +46,7 @@ Say again.
 Nothing. Go ahead.
 
 [00:16:35] Caller 1 (Dave):  
-We have it all: the past lives, the body, out of body experiences, all that stuff, which is stuff you cover on your show. Not so much UFOs, but I have some comments on then on them if you want. I'm willing to talk a little bit of shop and all this stuff. So, as they say, want to take a ride?
+We have it all: the past lives, the body, out-of-body experiences, all that stuff, which is stuff you cover on your show. Not so much UFOs, but I have some comments on then on them if you want. I'm willing to talk a little bit of shop and all this stuff. So, as they say, want to take a ride?
 
 [00:16:56] Art Bell:  
 Well, not a Scientologist ride, really, but I mean, I wouldn't bar you from talking about it.

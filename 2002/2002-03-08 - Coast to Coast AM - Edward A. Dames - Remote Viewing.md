@@ -151,7 +151,7 @@ Yes. And first, I watched that Maury Povich show. It was great. It was great.
 Well, do you agree then that further investigation of EVP is something that we ought to do on this program, right?
 
 [00:29:58] Caller 4 (Gerald):  
-Oh, it should be done because I know I many years ago I had a personal experience with a ghost with my late wife and it freaked me out, and I had people come in and test it but that's not the story I want to tell that I'll tell you another time but about my out of body experience can I mention a doctor's name who's now deceased?
+Oh, it should be done because I know I many years ago I had a personal experience with a ghost with my late wife and it freaked me out, and I had people come in and test it but that's not the story I want to tell that I'll tell you another time but about my out-of-body experience can I mention a doctor's name who's now deceased?
 
 [00:30:19] Art Bell:  
 Yes.

@@ -1364,7 +1364,7 @@ I think we're storing it in another dimension.
 Oh, you do.
 
 [01:57:18] Caller 2 (Daniel):  
-And like a spiritual dimension, because apparently, if you, I've seen people have out of body experiences, and I've had one that you actually take this stuff with you.
+And like a spiritual dimension, because apparently, if you, I've seen people have out-of-body experiences, and I've had one that you actually take this stuff with you.
 
 [01:57:28] Art Bell:  
 You think we've got the great hard drive in the sky?

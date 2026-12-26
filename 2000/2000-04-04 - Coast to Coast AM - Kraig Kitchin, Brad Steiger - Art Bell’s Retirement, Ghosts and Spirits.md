@@ -2171,7 +2171,7 @@ Well, keep checking. I think you know we never know with whom we're connected. W
 Do you have any ideas on me sleeping and then rising up and looking down at my legs?
 
 [02:37:49] Brad Steiger:  
-Well, that's the beginning usually of out of body travel, out of body experience. If you want it to happen, just go with it. Don't. There must be a an aspect of you that doesn't want it to happen that has a fearful. So until you're ready, until it becomes natural, because it is so natural when it happens, don't force it. And if you want to go with it, go with it. If you feel you're not quite ready yet, then keep doing what you're doing.
+Well, that's the beginning usually of out-of-body travel, out-of-body experience. If you want it to happen, just go with it. Don't. There must be a an aspect of you that doesn't want it to happen that has a fearful. So until you're ready, until it becomes natural, because it is so natural when it happens, don't force it. And if you want to go with it, go with it. If you feel you're not quite ready yet, then keep doing what you're doing.
 
 [02:38:15] Art Bell:  
 All right.

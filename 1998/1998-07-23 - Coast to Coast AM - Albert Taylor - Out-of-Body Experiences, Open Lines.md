@@ -1082,7 +1082,7 @@ Well, what we're talking about here is perception, and you perceived it to be ev
 All right, West of the Rockies, you're on the air with Al Taylor and Art Bell. Hi.
 
 [01:28:20] Caller 13:  
-Hello, Doctor Taylor and Mister Bell. I have several questions. One is, can you in your out of body experience can you go and see somebody that you know?
+Hello, Doctor Taylor and Mister Bell. I have several questions. One is, can you in your out-of-body experience can you go and see somebody that you know?
 
 [01:28:30] Albert Taylor:  
 Yeah! Oh yeah! I did that a lot in the beginning.
@@ -1214,7 +1214,7 @@ I'm in San Antonio. I'm listening to WOAI.
 Of course. Okay.
 
 [01:35:21] Caller 14:  
-And I started having these experiences when I was like 10 years old. I remember. I'm 25 years old now. And you know, I used to like lay next to my parents and you know, start having these like you know experiences, which I didn't know what was happening, and I really couldn't you know tell anyone about it. But the first time I listened to you, Doctor Taylor, on your program, you know, I realized what was it about, and I went out and bought his book the next day and read it all, and after that, I had-I mean, ever since I read the book, I started-I stopped having the you know out of body experiences.
+And I started having these experiences when I was like 10 years old. I remember. I'm 25 years old now. And you know, I used to like lay next to my parents and you know, start having these like you know experiences, which I didn't know what was happening, and I really couldn't you know tell anyone about it. But the first time I listened to you, Doctor Taylor, on your program, you know, I realized what was it about, and I went out and bought his book the next day and read it all, and after that, I had-I mean, ever since I read the book, I started-I stopped having the you know out-of-body experiences.
 
 [01:36:09] Albert Taylor:  
 You started having them?
@@ -1454,7 +1454,7 @@ Pardon me?
 Like sleep patterns?
 
 [01:47:31] Albert Taylor:  
-Yeah, yeah. To interrupt it, right? To break it up into two parts, so that you sleep four hours, wake up, and then stay up for maybe two hours, then sleep an additional four. What that does is that brings you back to consciousness, so that when you go back to sleep, the body will quickly fall asleep. Generally, if you do relaxation or something like that, and the consciousness has a better chance of sticking around and being conscious instead of drifting off into a REM state. So that's the one I recommend most often is the interrupted sleep technique because I get a lot of feedback where people are able to achieve an out of body experience from it from because of it.
+Yeah, yeah. To interrupt it, right? To break it up into two parts, so that you sleep four hours, wake up, and then stay up for maybe two hours, then sleep an additional four. What that does is that brings you back to consciousness, so that when you go back to sleep, the body will quickly fall asleep. Generally, if you do relaxation or something like that, and the consciousness has a better chance of sticking around and being conscious instead of drifting off into a REM state. So that's the one I recommend most often is the interrupted sleep technique because I get a lot of feedback where people are able to achieve an out-of-body experience from it from because of it.
 
 [01:48:06] Caller 18 (Sam):  
 I see. Well, I was I'm just totally fascinated by this. I'm it. I was wondering, have you ever experienced the as you hear you've probably heard so many times the light at the end of the tunnel type?

@@ -2493,7 +2493,7 @@ A real honor. I'd like to share an experience with you.
 Fire away. Sure.
 
 [02:35:08] Caller 7:  
-And specifically, I'd like to ask Dr. Taylor. I'd like to get his take on this to see if to determine whether it wasn't indeed an out-of-body experience or whether it was a dream. And basically, about four months ago, I had this out of body experience or whatever it was. Ironically enough, while I was listening to your show, because I tend to go to sleep to your show, so I'm in bed.
+And specifically, I'd like to ask Dr. Taylor. I'd like to get his take on this to see if to determine whether it wasn't indeed an out-of-body experience or whether it was a dream. And basically, about four months ago, I had this out-of-body experience or whatever it was. Ironically enough, while I was listening to your show, because I tend to go to sleep to your show, so I'm in bed.
 
 [02:35:34] Art Bell:  
 I get that all the time.
@@ -3283,7 +3283,7 @@ Albert, I have had two partial out-of-body experiences. First time was during th
 Right,
 
 [03:21:46] Caller 17 (Leonard):  
-And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a knee operation. By this time, I've read a lot of books on out-of-body experiences. Laveine, Maldoon, the whole no everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out of body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience."
+And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a knee operation. By this time, I've read a lot of books on out-of-body experiences. Laveine, Maldoon, the whole no everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out-of-body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience."
 
 [03:22:25] Albert Taylor:  
 Right, right.

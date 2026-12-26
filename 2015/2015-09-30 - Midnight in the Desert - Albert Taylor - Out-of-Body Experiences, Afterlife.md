@@ -1406,7 +1406,7 @@ Very good. Very good.
 And
 
 [02:15:30] Albert Taylor:  
-Yeah, I have never seen a shadow person, but I've seen spirits. But I would imagine because my five senses aren't capable of detecting the non-physical beings that are around in that area. But I would imagine, and we're not all the same. Someone who maybe turned up a little bit on the dial can sense this kind of thing. So if you turn up your dial to your sensitivity, I'm sure you're going to see images. They may not be clear, and they may seem to be darkened or whatever, or silhouettes. But I'm sure that that is definitely possible. If you have an out when you have an out of body experience, your senses are turned up to maximum. So you literally dial in on the frequency that can perceive whatever is around you.
+Yeah, I have never seen a shadow person, but I've seen spirits. But I would imagine because my five senses aren't capable of detecting the non-physical beings that are around in that area. But I would imagine, and we're not all the same. Someone who maybe turned up a little bit on the dial can sense this kind of thing. So if you turn up your dial to your sensitivity, I'm sure you're going to see images. They may not be clear, and they may seem to be darkened or whatever, or silhouettes. But I'm sure that that is definitely possible. If you have an out when you have an out-of-body experience, your senses are turned up to maximum. So you literally dial in on the frequency that can perceive whatever is around you.
 
 [02:16:17] Art Bell:  
 Well, I'd like to keep my dial set below S for shadow person. Go ahead, caller.
@@ -1418,7 +1418,7 @@ Sometimes you're born turned on. I call it, and you're just able for these thing
 Yeah, this is from a person who hit the jackpot genetically for all this. Yes, go ahead, caller.
 
 [02:16:44] Caller 9 (Master Lex):  
-Oh, I was going to say as well. I've had an astral, or I guess, an out of body experience where I remember it extremely vividly, and what stuck out most, which some people might find shocking, was that I didn't have a body. I was this little blue orb, this light in my bedroom, and as I looked around my room, it was like a three sixty view. I could see all around me, but I could direct my focus on certain things in the room, and I noticed particularly electronics. They had like this little aura around them, and I could like move around my room. And I thought, well, you know, I don't have a body. How do I move something or how do I touch something?
+Oh, I was going to say as well. I've had an astral, or I guess, an out-of-body experience where I remember it extremely vividly, and what stuck out most, which some people might find shocking, was that I didn't have a body. I was this little blue orb, this light in my bedroom, and as I looked around my room, it was like a three sixty view. I could see all around me, but I could direct my focus on certain things in the room, and I noticed particularly electronics. They had like this little aura around them, and I could like move around my room. And I thought, well, you know, I don't have a body. How do I move something or how do I touch something?
 
 [02:17:24] Art Bell:  
 Maybe as a little blue orb, you were seeing electromagnetic energy.
@@ -1472,7 +1472,7 @@ Right. Yeah. Yeah. There's a range of consciousness, meaning that you can be at 
 So you could kind of, in a way, have multiple occasions where you wake up multiple times, which is something I've experienced, where you wake up like four or five times in the same place, and you just don't know what reality is. And it's actually really interesting when you get to that stage. But yeah, thank you for that.
 
 [02:21:38] Albert Taylor:  
-A long time ago, one more thing to address that. A long time ago, one of the clues to having an out-of- that you're having an out of body experience is that you may wake up more than once. You wake up into the dream that you thought you're already awake in. So remember, there's a duality of consciousness. There's the physical consciousness, and then there's the super consciousness. So those two things can interact and can feel like you wake up twice. You wake up into the super consciousness, and then as you come out of that, you return and wake up into the physical consciousness.
+A long time ago, one more thing to address that. A long time ago, one of the clues to having an out-of- that you're having an out-of-body experience is that you may wake up more than once. You wake up into the dream that you thought you're already awake in. So remember, there's a duality of consciousness. There's the physical consciousness, and then there's the super consciousness. So those two things can interact and can feel like you wake up twice. You wake up into the super consciousness, and then as you come out of that, you return and wake up into the physical consciousness.
 
 [02:22:12] Art Bell:  
 Okay, all right. Let's go to DeLand, Florida. I guess. Hello.

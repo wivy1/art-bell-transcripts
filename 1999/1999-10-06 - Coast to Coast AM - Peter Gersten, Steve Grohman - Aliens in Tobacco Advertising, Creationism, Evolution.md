@@ -1655,7 +1655,7 @@ Mount Rainier, Washington.
 Ah, it's Walter. Yes, Walter.
 
 [01:47:46] Caller 4 (Walter):  
-Yeah, I was calling to say I've had a dream. I've had a kind of an out of body experience like you had, except mine was. I was told that I was having seizures. Well, actually, I was. I would during my sleep, I would wake up in a semi-conscious state and just flopping around like a convulsion. And anyway, I before I would wake up, sometimes I'd be like I was in a dream and I was being pulled up towards the ceiling. And I'd wake up. I know it's the same as you or similar to yours because I'd have a loud, loud roar in my head. I don't know if any if this is familiar to you.
+Yeah, I was calling to say I've had a dream. I've had a kind of an out-of-body experience like you had, except mine was. I was told that I was having seizures. Well, actually, I was. I would during my sleep, I would wake up in a semi-conscious state and just flopping around like a convulsion. And anyway, I before I would wake up, sometimes I'd be like I was in a dream and I was being pulled up towards the ceiling. And I'd wake up. I know it's the same as you or similar to yours because I'd have a loud, loud roar in my head. I don't know if any if this is familiar to you.
 
 [01:48:25] Art Bell:  
 No, I didn't have a loud roar. I had all like the only way I can put it to you is I had absolute bliss, and words do not believe me do justice to what I felt, and it was so fast.

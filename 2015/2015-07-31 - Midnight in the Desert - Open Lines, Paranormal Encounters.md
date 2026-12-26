@@ -2986,7 +2986,7 @@ The U.S. government's using High-frequency Active Auroral Research Program (HAAR
 Wow. Well, I'm going to say that's unusual, and we might hear from him again. Or we might never hear from him again. No idea who that was. Just called himself classified, classified. And I hope we hear from him again. Frankly, very quickly. I think it's Matthew. Hello. Hi. We've got very small time, Matthew. So you've got to get it out quick.
 
 [02:33:23] Caller 28 (Matthew):  
-Yes, sir. I want to give a shout out to Haunted Skeptic and to Bradley if he's listening. But I called because your out of body experience that you described when you had the call- the guest on the other day.
+Yes, sir. I want to give a shout out to Haunted Skeptic and to Bradley if he's listening. But I called because your out-of-body experience that you described when you had the call- the guest on the other day.
 
 [02:33:35] Art Bell:  
 Yes.

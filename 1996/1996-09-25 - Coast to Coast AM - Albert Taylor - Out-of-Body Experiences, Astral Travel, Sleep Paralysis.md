@@ -310,7 +310,7 @@ Okay, that's a great question that I get all the time, and they break it down to
 Well, I was thinking more like, "Might I die?"
 
 [00:34:00] Albert Taylor:  
-No, no, it has you know, and see, this is what a lot of people don't know is that 99% of us experience out of body experiences, have out of body experiences every night, but only 20% of us remember.
+No, no, it has you know, and see, this is what a lot of people don't know is that 99% of us experience out-of-body experiences, have out-of-body experiences every night, but only 20% of us remember.
 
 [00:34:14] Art Bell:  
 Yeah, but Al, a lot of people also die in their sleep.

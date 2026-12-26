@@ -1364,7 +1364,7 @@ Uh huh.
 Yes, yes, many times over many years. Most of those abductions, most of the reported abductions, are not what we are talking about tonight in terms of Project Starman. They appear to be more esoteric in nature. For instance, most abductees that we remote view, they report being physically somewhere else or in a machine, and yet when they are remote viewed by a team of professionals, we find that during the time that they reported the event, they're lying down in bed in a catatonic state and or asleep, but their minds are on this magical mystery tour. So there's actually something going on. Something is manipulating their mind, their brain, but not their bodies, and that is a typical abduction experience in terms of what of our expertise.
 
 [01:46:20] Caller 1:  
-Okay, so you think possibly that entities are forcing, say, an out of body experience,
+Okay, so you think possibly that entities are forcing, say, an out-of-body experience,
 
 [01:46:28] Edward A. Dames:  
 Something like that. All I know is that I don't understand it. As opposed to this other Starman site where we're about to have an exchange, an intelligent exchange via these windows, this other type of event that we has been come to be in the literature to be known as an abduction, we don't understand it. It appears to be almost metaphysical.

@@ -365,7 +365,7 @@ But can you give me a sample of it?
 Sounds like gibberish to me, but on the other hand, it sounds like somewhat coherent gibberish. That phrase doesn't even work, but I- I mean, it does sound like something.
 
 [00:37:08] Caller 6 (Travis):  
-And the reason I was asking is because I, with this, I've gone into in like out of body experiences, and I've seen myself move and talk in this language and do things throughout my normal day.
+And the reason I was asking is because I, with this, I've gone into in like out-of-body experiences, and I've seen myself move and talk in this language and do things throughout my normal day.
 
 [00:37:27] Art Bell:  
 In other words, your consciousness is observing the other consciousness.

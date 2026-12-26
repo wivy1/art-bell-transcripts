@@ -1948,10 +1948,10 @@ Yes.
 And I entered into like three different pyramids within itself, and it kind of spoke to me. And
 
 [02:32:20] Art Bell:  
-Okay, well, people have many, many, many different types of out-of-body experiences, but that's a good question by itself. Ed, these out of body experiences is is this something that you've looked into? Does it have a relationship to the realm in which one remote views?
+Okay, well, people have many, many, many different types of out-of-body experiences, but that's a good question by itself. Ed, these out-of-body experiences is is this something that you've looked into? Does it have a relationship to the realm in which one remote views?
 
 [02:32:38] Edward A. Dames:  
-No, remote viewing is strictly relegated to the area of the mind, the unconscious part of mind. Out-of-body experiences are something else. That's the esoteric and the occult arenas. There are things called the esoteric bodies, the etheric bodies, that kind of parts of our existence, and that's and and that's the arena in which out of bodies, out of body experiences fall, out of the bailiwick of remote viewing.
+No, remote viewing is strictly relegated to the area of the mind, the unconscious part of mind. Out-of-body experiences are something else. That's the esoteric and the occult arenas. There are things called the esoteric bodies, the etheric bodies, that kind of parts of our existence, and that's and and that's the arena in which out of bodies, out-of-body experiences fall, out of the bailiwick of remote viewing.
 
 [02:33:09] Art Bell:  
 So

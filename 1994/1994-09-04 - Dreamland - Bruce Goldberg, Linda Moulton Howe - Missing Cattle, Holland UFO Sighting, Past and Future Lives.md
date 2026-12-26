@@ -882,7 +882,7 @@ Well, I'm a Cancer also, so that might have.
 Well, that's very good. Okay, the moon's your planet, and that's a double influence, and an eclipse makes it like a quintennial influence. Okay.
 
 [01:28:20] Caller 3:  
-You know, I've done, I've had plenty of out of body experiences also, but this was, I was.
+You know, I've done, I've had plenty of out-of-body experiences also, but this was, I was.
 
 [01:28:25] Bruce Goldberg:  
 This was a very deep, very significant one. This was one where you were actually doing some plane traveling. You probably were in a different dimension. You either could have gone to the astral, mental, causal, or etheric plane, and therefore you weren't just doing an out-of-body experience on the earth plane.

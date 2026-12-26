@@ -623,7 +623,7 @@ That it wasn't until Ray Moody's book came out that literally you know he tagged
 Oh,
 
 [00:57:25] Mark Smith:  
-And he was a complete disbeliever, agnostic, if not in fact atheist. And I think that they put us together as roommates because we used to argue philosophy and theology points till wee hours in the morning. Yeah, and it was during one of those conversations that all of a sudden I went out. I just I saw myself, you know, looking through the typical out of body experience, you know,
+And he was a complete disbeliever, agnostic, if not in fact atheist. And I think that they put us together as roommates because we used to argue philosophy and theology points till wee hours in the morning. Yeah, and it was during one of those conversations that all of a sudden I went out. I just I saw myself, you know, looking through the typical out-of-body experience, you know,
 
 [00:57:50] Art Bell:  
 In the middle of a conversation.

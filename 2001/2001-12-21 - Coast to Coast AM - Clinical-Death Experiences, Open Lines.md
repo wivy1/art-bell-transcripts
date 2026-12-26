@@ -2172,7 +2172,7 @@ Yeah. Right. Well, I have something similar to this. This was back when I was si
 Yes.
 
 [03:16:33] Caller 23 (Dale):  
-And I went with my church to a beach party, actually, and I was jumping the waves, and I got a little bit too far out, and it seemed that the sand just fell, and I fell down into I don't know if it was a hole or whatever, but it was a deep fall, and I was just being thrown around in the water. Next thing I knew, I was 16 at the time. I was watching myself drown. I was it was an out of body experience. I wish this lady I could contact her because I would love to talk to her. I had this out-of-body experience. I was actually watching myself drown, and I was totally-I was freaking out. I was 16, and I saw my hair throwing around, and my eyes were bulging, and I didn't know.
+And I went with my church to a beach party, actually, and I was jumping the waves, and I got a little bit too far out, and it seemed that the sand just fell, and I fell down into I don't know if it was a hole or whatever, but it was a deep fall, and I was just being thrown around in the water. Next thing I knew, I was 16 at the time. I was watching myself drown. I was it was an out-of-body experience. I wish this lady I could contact her because I would love to talk to her. I had this out-of-body experience. I was actually watching myself drown, and I was totally-I was freaking out. I was 16, and I saw my hair throwing around, and my eyes were bulging, and I didn't know.
 
 [03:17:29] Art Bell:  
 And you could see it in a detached way. I mean, you-you were.

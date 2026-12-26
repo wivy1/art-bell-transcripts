@@ -2109,13 +2109,13 @@ Hi. Yes, this is John, Apple Valley, California.
 Yo.
 
 [01:45:25] Caller 27 (John):  
-Hey. So I wanted to share a, I guess you would say a time traveling out of body experience, kind of going with your show the other night.
+Hey. So I wanted to share a, I guess you would say a time traveling out-of-body experience, kind of going with your show the other night.
 
 [01:45:33] Art Bell:  
 Okay.
 
 [01:45:34] Caller 27 (John):  
-All right. I was eighteen at the time, living probably eighteen or twenty, and living at home. And now let me preface by saying, out of body experiences aren't something that fits my religious beliefs. It's not something I would want. So I went to sleep this particular night, and when I woke up, I realized that it was daylight, and I, my room, my bedroom, was reverting back to when I was a little boy, and I could feel myself reverting back to a child.
+All right. I was eighteen at the time, living probably eighteen or twenty, and living at home. And now let me preface by saying, out-of-body experiences aren't something that fits my religious beliefs. It's not something I would want. So I went to sleep this particular night, and when I woke up, I realized that it was daylight, and I, my room, my bedroom, was reverting back to when I was a little boy, and I could feel myself reverting back to a child.
 
 [01:46:08] Art Bell:  
 Really.

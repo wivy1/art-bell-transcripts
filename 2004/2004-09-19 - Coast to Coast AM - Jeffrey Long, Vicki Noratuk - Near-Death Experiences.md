@@ -2171,7 +2171,7 @@ Uh huh.
 Yet when I tried to explain that, and I have a number of times to my audience and to others, the word there are not words for it. There are not words for it, other than the best I can do. But that still doesn't describe it, and there just aren't words for it. That's all, and I guess that's what we're running into here with all of these folks.
 
 [02:43:00] Jeffrey Long:  
-Yeah, and that's very typical. A very high percentage of people that have near-death experiences because their thought is so speeded up, and you know things are so non ordinary. An awful lot of near death experiencers literally can't put it in words. And Art, I'm you know you certainly can have some empathy with that as much as about anybody for your own out-of-body experience.
+Yeah, and that's very typical. A very high percentage of people that have near-death experiences because their thought is so speeded up, and you know things are so non ordinary. An awful lot of near-death experiencers literally can't put it in words. And Art, I'm you know you certainly can have some empathy with that as much as about anybody for your own out-of-body experience.
 
 [02:43:22] Art Bell:  
 Yes,
@@ -2207,7 +2207,7 @@ Well, that's important, Art, because that understanding that near-death experien
 Are you looking? You mentioned communication. Communication. Well, I do shows with people who do electronic voice phenomena and other things that are very unnerving and not easily cannot easily be explained. And I've been absolutely intrigued with that. How much have you looked at?
 
 [02:47:37] Jeffrey Long:  
-Yeah, very little. I sure don't know a whole. My plate is so full with my very busy full-time practice and the you know near-death experience, after death communication, out of body experience thing. I just really wouldn't be able to comment much on some of these other phenomena. You know, I've heard of them, of course, and I think they're very important and significant. I'd love to have more time to learn about them, but gosh, Art, I just don't.
+Yeah, very little. I sure don't know a whole. My plate is so full with my very busy full-time practice and the you know near-death experience, after death communication, out-of-body experience thing. I just really wouldn't be able to comment much on some of these other phenomena. You know, I've heard of them, of course, and I think they're very important and significant. I'd love to have more time to learn about them, but gosh, Art, I just don't.
 
 [02:47:59] Art Bell:  
 Right. Okay. What about follow-ups to NDE patients? Five years, eight years, 10 years down from their experience, what do you find?

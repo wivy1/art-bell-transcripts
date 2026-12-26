@@ -1954,7 +1954,7 @@ I ah ah. You believe that?
 Yeah. You know what? I've been enlightened a couple of times.
 
 [02:07:22] Art Bell:  
-I not only that, but I think that an out of body experience could also be the product of an active human living brain.
+I not only that, but I think that an out-of-body experience could also be the product of an active human living brain.
 
 [02:07:30] Joseph DeLouise:  
 The other thing I feel is a lot of people see flying saucers.

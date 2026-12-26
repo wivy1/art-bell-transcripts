@@ -485,7 +485,7 @@ Yeah.
 And that's and you're claiming you were.
 
 [00:37:53] Caller 5:  
-Yes, and I still remember, because when I had like an out of body experience, and I happened to I don't know where I went.
+Yes, and I still remember, because when I had like an out-of-body experience, and I happened to I don't know where I went.
 
 [00:38:04] Art Bell:  
 Well, no, wait a minute, no, no, no. Go back to the dead part. How did you get dead?

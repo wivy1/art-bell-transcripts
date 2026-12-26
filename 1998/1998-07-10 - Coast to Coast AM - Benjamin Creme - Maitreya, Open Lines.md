@@ -509,7 +509,7 @@ Well, that's a little bit of a long story. I've sort of been a psychic my whole 
 Well, then why don't you have your own discussion?
 
 [00:34:55] Caller 3 (Jeff):  
-I don't use it at will. It just kind of comes onto me when it feels like it. And actually, I mean, I'm not a writer, but I plan on writing a book about like my experiences. And you probably won't believe this, but I mean, I have had like an out of body experience.
+I don't use it at will. It just kind of comes onto me when it feels like it. And actually, I mean, I'm not a writer, but I plan on writing a book about like my experiences. And you probably won't believe this, but I mean, I have had like an out-of-body experience.
 
 [00:35:14] Art Bell:  
 Me too.

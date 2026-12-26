@@ -1355,7 +1355,7 @@ All right.
 Hi, Randy.
 
 [01:08:52] Caller 5 (Randy):  
-Hi, hi, Dr. Goldberg. I'm one of those people that try and try to have an out of body experience, but been able to, but when I go to bed, quite real often, I have that sleep paralysis.
+Hi, hi, Dr. Goldberg. I'm one of those people that try and try to have an out-of-body experience, but been able to, but when I go to bed, quite real often, I have that sleep paralysis.
 
 [01:09:07] Bruce Goldberg:  
 Okay, you're describing now. This is now what's going on here. But the problem, I'm sure that one of your goals, Randy, is that you'd like to do this during the day and not just before going to bed.
@@ -1403,7 +1403,7 @@ Okay,
 Doctor, why do some religions, Christian, Islamic, consider the OBE to be evil, where some religions, Buddhism, many Asian, African, and Central American religions, aspire to the OBE state, I would appreciate your opinion.
 
 [01:11:16] Bruce Goldberg:  
-Because the Christian religions basically all came from the mystery schools, and they didn't forget their forefathers. And in the mystery schools, as well as negative uses of shamanism, there was some nasty uses of the out-of-body experience techniques. Not so much the out of body experience, but the conjuring up of black magic techniques. And they incorrectly associate all metaphysics with conjuring up evil spirits and conjuring black magic mentalities. And that's really the proverbial old wives' tale that they never really shook. Just like the idea that priests are supposed to be celibate, when the New Testament never said that. You know, I mean, it's just simply an add-on that was done to keep the masses in line. The Eastern people didn't have that problem because they believe in the incarnation and karma, and they don't have a problem with the theoretical paradigms. Although they came from mystery school too.
+Because the Christian religions basically all came from the mystery schools, and they didn't forget their forefathers. And in the mystery schools, as well as negative uses of shamanism, there was some nasty uses of the out-of-body experience techniques. Not so much the out-of-body experience, but the conjuring up of black magic techniques. And they incorrectly associate all metaphysics with conjuring up evil spirits and conjuring black magic mentalities. And that's really the proverbial old wives' tale that they never really shook. Just like the idea that priests are supposed to be celibate, when the New Testament never said that. You know, I mean, it's just simply an add-on that was done to keep the masses in line. The Eastern people didn't have that problem because they believe in the incarnation and karma, and they don't have a problem with the theoretical paradigms. Although they came from mystery school too.
 
 [01:11:59] Art Bell:  
 All right, Well, that's a good answer. Wildcard line, you're on the air with Doctor Bruce Goldberg. Hi.
