@@ -1464,7 +1464,7 @@ What are those?
 A Jersey barriers. Those are they're kind of like big chunks of concrete.
 
 [01:36:01] Art Bell:  
-Oh, like like the bomb barriers they have at the White House,
+Oh, like like the bomb barriers they have at the White House, those kind of things?
 
 [01:36:04] Mel Waters:  
 More or less. So you could squeeze maybe one vehicle through there, but it's you know definitely being controlled over there.
@@ -1476,16 +1476,22 @@ Now this is your property, right? You've got the deed to this property.
 This is well mine and the bank's.
 
 [01:36:17] Art Bell:  
-Well, you and the bank. You know, we're all in the same situation. So they won't let you on your own property, and they're claiming there was a plane that crashed. Yeah.
+Well, you and the bank. You know, we're all in the same situation. So they won't let you on your own property, and they're claiming there was a plane that crashed on it?
 
 [01:36:25] Mel Waters:  
-That was the thing, and I said, "Where's the smoke? I've seen plane crashes before. There's got to be smoke." And you know, again, I talked. I asked to talk to the officer in charge there, and I figured you know one of these military types that come up, and I don't know, maybe he was just dressed in civilian clothes because you know the nature of what happened there, but
+Yeah, that was the thing, and I said, "Well, where's the smoke? I've seen plane crashes before. There's got to be smoke." And you know, again, I talked. I asked to talk to the officer in charge there, and I figured you know one of these military types that come up, and I don't know, maybe he was just dressed in civilian clothes because you know the nature of what happened there, but-
 
 [01:36:42] Art Bell:  
-You know,
+Yeah.
 
 [01:36:43] Mel Waters:  
-You know, he told me that I won't be able to go out there until the accident's been investigated, and I was insistent about my property rights, and he seemed to indicate that this might not necessarily be my property in regards to the drug lab. So, but the problem is, I do have a sort of a lab on the property. But-
+You know, you know, he told me that I won't be able to go out there until the accident's been investigated, and I was insistent about my property rights, and he seemed to indicate that this might not necessarily be my property in regards to the drug lab. So, but the problem is, I do have-
+
+[01:37:04] Art Bell:  
+Drug lab.
+
+[01:37:05] Mel Waters:  
+I do have a sort of a lab on the property. But-
 
 [01:37:08] Art Bell:  
 Oh, no, no, wait a minute! Ooh, you have a sort of lab. What kind of lab?
@@ -1497,10 +1503,10 @@ Well, I I work or working in the alternative health field here and on the proper
 Yeah.
 
 [01:37:38] Mel Waters:  
-Anyway, so we, because of the nature of the climate, and it's very similar to northern Nevada, we thought we would cultivate these plants and then use it as cure. It's a very effective cure. It's not a narcotic,
+Anyway, so we, because of the nature of the climate, and it's very similar to northern Nevada, we thought we would cultivate these plants and then use it as cure. It's a very effective cure.
 
 [01:37:53] Art Bell:  
-Is it?
+It's not a narcotic, is it?
 
 [01:37:53] Mel Waters:  
 No, it's not narcotics.
@@ -1704,7 +1710,19 @@ That's right, Project HAARP.
 Now, HAARP is supposed to look for-
 
 [01:49:23] Art Bell:  
-Underground bunkers and tunnels and such. Yes, that's right. Now, maybe it's looking at your hole. Who knows? Here's a fax for you. The following is a theory regarding Mel's property. One, imagine two naturally occurring iron veins just happening to reach toward the Earth's surface around, help me pronounce it, Manastash,
+Underground-
+
+[01:49:25] Mel Waters:  
+Underground.
+
+[01:49:25] Art Bell:  
+Bunkers and tunnels and such, yes.
+
+[01:49:26] Mel Waters:  
+That's right.
+
+[01:49:28] Art Bell:  
+Now, maybe it's looking at your hole. Who knows? Here's a fax for you. The following is a theory regarding Mel's property. One, imagine two naturally occurring iron veins just happening to reach toward the Earth's surface around, help me pronounce it, Manastash,
 
 [01:49:44] Mel Waters:  
 Manastash,
@@ -1791,7 +1809,19 @@ No. You know that's why I was curious about the Colville hole. I did find out th
 So this is way, way beyond anything that anybody's ever heard of.
 
 [01:54:33] Mel Waters:  
-Yeah, but that's a mine. That's you know that's a mine structure. Another thing I was curious about was that channel that they built underneath the English Channel between England and France. Oh yes yes yes. How deep is- not how deep it is, but how long is it? You know, is it several miles or?
+Yeah, but that's a mine. That's you know that's a mine structure. Another thing I was curious about was that Chunnel that they built underneath the English Channel between England and France.
+
+[01:54:41] Art Bell:  
+Oh, yes, yes, yes.
+
+[01:54:42] Mel Waters:  
+How deep is-
+
+[01:54:43] Art Bell:  
+Yes.
+
+[01:54:43] Mel Waters:  
+Not how deep it is, but how long is it? You know, is it several miles or?
 
 [01:54:48] Art Bell:  
 I almost rode on it. It's funny you should mention. I almost rode on it last time I was in London, but I didn't. So I don't exactly know. I saw the entrance to it. I rode right by the entrance to it.
@@ -1824,16 +1854,34 @@ Yeah.
 And I don't have any evidence of that, but I mean you know I expect to see some smoke. But you know if they're telling people this is an accident scene, we've got to investigate. You know, FAA and all that business there.
 
 [01:56:51] Art Bell:  
-All right, did they tell you what kind of airplane, civilian, military, or what?
+All right, did they tell you what kind of airplane, civilian,
 
 [01:56:54] Mel Waters:  
 No.
 
+[01:56:54] Art Bell:  
+Military, or what?
+
+[01:56:55] Mel Waters:  
+No.
+
 [01:56:55] Art Bell:  
-No. All right. Well, are there any reports? I mean, after all, you can check on plane crashes, right?
+No.
+
+[01:56:55] Mel Waters:  
+No.
+
+[01:56:55] Art Bell:  
+All right. Well, are there any reports? I mean, after all, you can check on plane crashes, right?
 
 [01:57:00] Mel Waters:  
-Well, first of all, over here, if a kid throws a snowball at your car, yeah, winter time, then makes the newspaper. I mean, so-
+Well, first of all, over here, if a kid throws a snowball at your car-
+
+[01:57:05] Art Bell:  
+Yeah.
+
+[01:57:05] Mel Waters:  
+Winter time, then makes the newspaper. I mean, so-
 
 [01:57:09] Art Bell:  
 So there should have been big news if a plane went down.
@@ -1857,7 +1905,13 @@ Those were the exact- Those were almost verbatim the exact words they said. You 
 All right, Mel. Let's take a few calls. See if anybody has any ideas. This one has me stumped. East of the Rockies, you're on the air with Mel. Hello.
 
 [01:58:10] Caller 9 (Robert):  
-Hello there. Yes, this is Robert in Milwaukee.
+Uh-
+
+[01:58:12] Art Bell:  
+Hello there.
+
+[01:58:13] Caller 9 (Robert):  
+Yes, this is Robert in Milwaukee.
 
 [01:58:16] Art Bell:  
 Hi, Robert.
@@ -2019,10 +2073,16 @@ Yeah, I would. It- the- it, you know, it just becomes more and more mysterious. 
 I would say a darker than dark beam that seems to go straight up into the sky would be pretty strange.
 
 [02:09:31] Mel Waters:  
-That was- that to me was utterly, utterly, utterly fascinating. Yeah, there's like, you know, the hole itself is dark, but for it to send out darkness, you know, into the sky to me was just- I couldn't.
+That was- that to me was utterly, utterly, utterly fascinating.
+
+[02:09:36] Art Bell:  
+Yeah.
+
+[02:09:36] Mel Waters:  
+You know, there's like, you know, the hole itself is dark, but for it to send out darkness, you know, into the sky to me was just-
 
 [02:09:47] Art Bell:  
-Yeah, I couldn't begin to explain it.
+I couldn't. Yeah, I couldn't begin to explain it.
 
 [02:09:48] Mel Waters:  
 I mean, it was, you know, the way he described it, it was just-
@@ -2127,13 +2187,7 @@ Why?
 Maybe they see the apparition of the dead dog and it's warning them not to go there.
 
 [02:12:40] Art Bell:  
-Maybe.
-
-[02:12:40] Caller 12 (Stan):  
-Maybe.
-
-[02:12:40] Art Bell:  
-I mean, that's pure conjecture. Who knows? But no animals will go near it.
+Maybe, maybe. I mean, that's pure conjecture. Who knows? But no animals will go near it.
 
 [02:12:45] Mel Waters:  
 You know the observations I made was my dogs and other people's dogs. You know that you know that come visit. You know, they won't go- would go there. If I put them on a leash and try to drag them there, they'll dig their feet in there and it just will not budge.
@@ -2355,13 +2409,25 @@ So I don't know. I mean, maybe it's the entrance to hell. I don't know. There's-
 There's no- there isn't even an echo that comes out of this. I mean, you don't even hear anything.
 
 [02:22:57] Caller 16 (Brad):  
-That would- I mean, and as far as the animals not wanting to go near it, you know, yeah, yeah,
+And plus, that would- I mean, and as far as the animals not wanting to go near it, you know.
+
+[02:23:02] Art Bell:  
+Yeah.
+
+[02:23:02] Caller 16 (Brad):  
+I don't know, I mean-
+
+[02:23:03] Art Bell:  
+Yeah.
+
+[02:23:04] Caller 16 (Brad):  
+Sounds really bizarre.
 
 [02:23:04] Art Bell:  
 There is that. But he says there's not a sound. I mean, it's totally dead, right, Mel?
 
 [02:23:08] Mel Waters:  
-Yeah. I mean, unless you hit the side of the thing there when it's- when you drop something in and it's like close to the surface, you know, you hear it there. But after a certain point, you wouldn't hear anything anyway.
+Mm-hmm. Yeah. I mean, unless you hit the side of the thing there when it's- when you drop something in and it's like close to the surface, you know, you hear it there. But after a certain point, you wouldn't hear anything anyway.
 
 [02:23:19] Art Bell:  
 Now, when you dropped a refrigerator in, I'm curious how you can drop a refrigerator. Now, 9 feet 9 inches is pretty good size diameter. But how do you get the fridge in the middle to drop it so that you don't slam it into the sides?
@@ -2676,7 +2742,10 @@ Yeah, well, trust me, it works real well, sir. Thank you very much. It even glue
 Hi, Art and Mel.
 
 [02:41:39] Art Bell:  
-Hi. Hello.
+Hi.
+
+[02:41:39] Mel Waters:  
+Hello.
 
 [02:41:39] Caller 21 (Aaron):  
 Aaron, calling from Reno.
@@ -2684,14 +2753,14 @@ Aaron, calling from Reno.
 [02:41:41] Art Bell:  
 Yes, sir.
 
-[02:41:41] Caller 21 (Aaron):  
-Good. I have a couple of questions and a comment, Mel. Just, I don't know if anybody's asked you yet, but have you ever seen a UFO out around in that area on your property?
+[02:41:42] Mel Waters:  
+Good.
 
-[02:41:51] Mel Waters:  
-No.
+[02:41:42] Caller 21 (Aaron):  
+I have a couple of questions and a comment, Mel. Just, I don't know if anybody's asked you yet, but have you ever seen a UFO out around in that area on your property?
 
 [02:41:52] Art Bell:  
-Good question.
+Yeah, good question.
 
 [02:41:53] Mel Waters:  
 You know, out here, you're liable to see all sorts of things, and I myself have not seen anything personally. I mean, this is one of those areas that can get pretty remote in a hurry. You know, Ellensburg is like 30 miles away on either side from the nearest town.
@@ -2709,7 +2778,13 @@ And they've heard stories there about holes. So, you know, this is not that far 
 Hi, it's Fred from Sitka.
 
 [02:42:34] Art Bell:  
-Sitka, Alaska. Alaska. All right.
+Sitka,
+
+[02:42:36] Caller 22 (Fred):  
+Alaska.
+
+[02:42:36] Art Bell:  
+Alaska. All right.
 
 [02:42:38] Caller 22 (Fred):  
 Yeah, and just like to say that, geez, I thought the days of "you'll just disappear" ended with the Reagan administration, and Art, I'm very disappointed that you will not be coming to Sitka on your Alaska cruise.
@@ -2763,9 +2838,21 @@ Well, sir, wait a minute. Hold on, hold on. Look, I live out here in Nevada, and
 All you need to do is contact one of the aircraft, one of the air traffic controllers for the area, and find out if there's any record of anything in that area at that time. You can also find out. I mean, if it's an air crash, where's the NTSB? If it has anything to do with drugs, where's the DEA or the drug task force for that area, whatever it might be called? If there is anything to do with anything else, as far as the geological properties of the area, you can find all this information out from USGS. You can get satellite photos and infrared. You can get anything you want.
 
 [02:46:02] Art Bell:  
-Yeah, these are all good ideas. Although I think the plane crash story is an obvious falsehood. It's a lie, and you know, Mel. Again, they told you, look, they could find a drug lab there. So, the plane crash story was obviously a cover, and the story about the lab was obviously a threat. Yeah. Plain and simple. So, my friend, I don't know what you're going to do now. And I guess you don't know.
+Yeah, these are all good ideas. Although I think the plane crash story is an obvious falsehood. It's a lie, and you know, Mel. Again, they told you, look, they could find a drug lab there. So, the plane crash story was obviously a cover, and the story about the lab was obviously a threat.
+
+[02:46:24] Mel Waters:  
+Yeah.
+
+[02:46:25] Art Bell:  
+Plain and simple. So, my friend, I don't know what you're going to do now.
 
 [02:46:29] Mel Waters:  
+Um.
+
+[02:46:30] Art Bell:  
+And I guess you don't know.
+
+[02:46:30] Mel Waters:  
 I'm going to think about it. I'm going to, you know, I'm going to think about it. I'm going to call the realtor tomorrow for one and ask him. I would prefer not to talk to him, but talk to someone. You know.
 
 [02:46:41] Art Bell:  
