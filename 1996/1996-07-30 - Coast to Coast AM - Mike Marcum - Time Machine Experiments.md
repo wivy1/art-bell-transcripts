@@ -1766,19 +1766,25 @@ Yeah. And if you put Madman on top, that I don't know if the postman will know w
 Yeah. All right. Here's a fax for you. Oh, well, I guess I'll hold that. All right. Here's a fax, dear. If this screw went several seconds into the future, wouldn't it always be those same several seconds into the future? I don't see how this screw can exist in the present and the future. If this screw did happen to go into the future, it suggests the screw had to travel backwards in time to get to the present from the future. Could you please have Mr. Marcum elaborate?
 
 [01:03:28] Mike Marcum:  
-Well, what boils down to what I think happened is actually it went several seconds. I've been nice. I've been nice, but actually it was about just enough for me to measure. It's about roughly half a second.
+Well, what it boils down to, what I think happened is actually it wasn't several seconds. I've been nice. I've been nice, but actually it was about just enough for me to measure. It's about roughly half a second.
 
 [01:03:39] Art Bell:  
 Right.
 
 [01:03:40] Mike Marcum:  
-And what I think happened is when it went through that, well, portal vortex, whatever you want to call it.
+And what I think happened is when it went through that thing-
+
+[01:03:44] Art Bell:  
+Yeah.
+
+[01:03:47] Mike Marcum:  
+After it went through that, well, portal vortex, whatever you want to call it.
 
 [01:03:49] Art Bell:  
-Whatever it is,
+Whatever it is, yeah.
 
 [01:03:50] Mike Marcum:  
-Yeah. Basically, just went straight from basically skipped over half a second.
+Basically, just went straight from- basically it skipped over half a second.
 
 [01:03:58] Art Bell:  
 Yeah. Okay. All right. Now, now, my question: Have you considered this possibility, Madman? I mean, there are 3 million volts. We're talking serious, serious stuff here. Now, there might be those who would consider you are in effect committing suicide. Okay.
@@ -1826,7 +1832,7 @@ Yeah. She said, well, she told me on TV, but.
 Okay. Yeah. Oh, this is very interesting. Now I didn't know that you've been doing this. So now, what does she say after listening to what you've said?
 
 [01:05:07] Mike Marcum:  
-Basically, well, basically, in her opinion, I'm delusional and I'm doing other things, and she put me on Risperdal. Evidently it's not delusion because it has no effect on me, and I've been taking it for oh gee, about six months now.
+Basically, I told her, well, basically, in her opinion, I'm delusional and, among other things, and she put me on Risperdal. But evidently it's not a delusion because it has no effect on me, and I've been taking it for oh gee, about six months now.
 
 [01:05:25] Art Bell:  
 Huh. So she thinks you're delusional.
@@ -2721,10 +2727,10 @@ Well, I'm sure there'll be a percentage of people that feel that way.
 Yeah.
 
 [01:39:37] Caller 17 (Chris):  
-But like I said, you're not hurting anyone, and had you not been caught by the police, no one would have known
+But like I said, you're not hurting anyone, and had you not been caught by the police, no one would have known about it.
 
 [01:39:45] Art Bell:  
-You agree, caller, that I should videotape it?
+Don't you agree, caller, that I should videotape it?
 
 [01:39:48] Caller 17 (Chris):  
 Oh yes, certainly, and I think that you should make that videotape available to your listeners.

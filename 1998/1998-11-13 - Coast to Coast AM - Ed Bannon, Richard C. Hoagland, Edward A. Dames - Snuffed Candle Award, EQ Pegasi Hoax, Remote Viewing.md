@@ -425,10 +425,22 @@ You know what somebody else said? Here's something for you to contemplate, Richa
 Yep.
 
 [00:26:01] Art Bell:  
-Okay. If we were to attack Iraq with our super accurate GPS-guided missiles, and Leonids were to suddenly take out the GPS constellation, our missiles wouldn't be guided at all.
+Okay. If we were to attack Iraq with our super accurate GPS-guided missiles, and Leonids were to suddenly take out the GPS constellation, or enough of it, our well-guided missiles wouldn't be guided at all.
 
-[00:26:18] Richard C. Hoagland:  
-Not be well guided. No, no. This is really strange. You know the height of bizarreness because we are now about to enter an event that has not occurred for 33 years. We have 600-plus satellites, scientific and navigation and military and reconnaissance and all that upstairs. CNN has been running all day updates on the status of the military side of things, and they're not very sanguine. I have seen Air Force documentation. I've seen NORAD alerts. The NORAD people were forecasting privately. We got hold of one of their memos.
+[00:26:20] Richard C. Hoagland:  
+They would not be well guided.
+
+[00:26:21] Art Bell:  
+No.
+
+[00:26:22] Richard C. Hoagland:  
+No, this is really-
+
+[00:26:23] Art Bell:  
+Strange.
+
+[00:26:23] Richard C. Hoagland:  
+You know, the height of bizarreness because we are now about to enter an event that has not occurred for 33 years. We have 600-plus satellites, scientific and navigation and military and reconnaissance and all that upstairs. CNN has been running all day updates on the status of the military side of things, and they're not very sanguine. I have seen Air Force documentation. I've seen NORAD alerts. The NORAD people were forecasting privately. We got hold of one of their memos.
 
 [00:26:54] Art Bell:  
 Really?
@@ -629,13 +641,13 @@ Yeah, they link to us. Now, isn't that bizarre? And one to Enterprise. Why would
 Other to Enterprise. What? What do we have on the Enterprise website but the, oh my God, Pegasus story, which also involves details and data points relating to potential asteroid cometary impact.
 
 [00:37:26] Art Bell:  
-Oh, look! If we could figure all this out, we'd know who-
+Oh, look! If we could figure all this out, we'd know who killed Kennedy.
 
 [00:37:30] Richard C. Hoagland:  
-Well, give us a while.
+Well, give us a while. The point is, Art, we are involved-
 
-[00:37:33] Art Bell:  
-I mean, the plot really thickens.
+[00:37:34] Art Bell:  
+I mean, the plot really thickens, Richard.
 
 [00:37:36] Richard C. Hoagland:  
 You're involved in a high-level game. Let's call it what it is. It is a game. Now, the games have rules. The problem is that if you're an outsider, you don't know what the rules are because you're not supposed to be in the game. What was it Sagan said years ago, sir? It's not whether you're right or wrong. You're not even in the conversation. I have the distinct feeling that there is going around us tonight a high-level conversation, and we are outsiders looking in, attempting to figure out the conversation, and we're not supposed to. But some of the players want us to be included, and so they provide stupid quote hoaxes that break apart so easily, so we can go in the door and begin to figure out the clues.
@@ -797,7 +809,7 @@ No, I've wondered about that, Ed. I mean, we see story after story. I listened t
 Art, I dive every day on a reef. I can watch the destruction daily, not even weekly. I can watch the reefs dying.
 
 [00:55:22] Art Bell:  
-The scientist interviewed, you'll- everybody will hear it Sunday on Dreamland, said, you know, we were tracking two or three understood I think one of them. And now we're tracking - I forget what he said - 12 or 14 or 24 diseases, and we don't understand any of them. And the rate of destruction of the coral reefs, in some cases, has reached past 50 towards 70%.
+The scientist interviewed, you'll- everybody will hear it Sunday on Dreamland, said, you know, we were tracking two or three diseases, and we only understood, I think, one of them. And now we're tracking - I forget what he said - 12 or 14 or 24 diseases, and we don't understand any of them. And the rate of destruction of the coral reefs, in some cases, has reached past 50 towards 70%.
 
 [00:55:54] Edward A. Dames:  
 Yeah, that's really frightening information.
@@ -875,10 +887,10 @@ Well, you know, I can actually see how that would occur. In other words, the mar
 Well, it goes deeper than that. You're actually compelled and under- coerced to be- to being vaccinated because you simply can't- you can't travel, you can't get a good-paying job or perhaps any job if you don't have that vaccination because AIDS becomes such a terrible epidemic. Look at Africa today, and these are all young adults, the most economically important group. They are dying, and for the most part, and that's the group that the United States at least can't afford to lose because those are the ones that are going to pay Social Security for you and I.
 
 [01:01:18] Art Bell:  
-You know, Ed, I was just in Africa, and I've got to tell you, Ed, Africa is worse than anybody can possibly imagine. Situation, crime, anarchy. Frankly, it's anarchy. It's almost ongoing civil war. Americans have no idea what's going on in Africa right now. There are parts of Cape Town that are quite civilized, and parts that you wouldn't even think about walking in. And forget Johannesburg and parts north. I mean, it's just a disaster. Population is decreasing. AIDS is decimating that continent. And what is not being decimated by AIDS is being decimated by people.
+You know, Ed, I was just in Africa, and I've got to tell you, Ed, Africa is worse than anybody can possibly imagine. The social situation, crime, anarchy. Frankly, it's anarchy. It's almost ongoing civil war. Americans have no idea what's going on in Africa right now. There are parts of Cape Town that are quite civilized, and parts that you wouldn't even think about walking in. And forget Johannesburg and parts north. I mean, it's just a disaster. Population is decreasing. AIDS is decimating that continent. And what is not being decimated by AIDS is being decimated by people.
 
 [01:02:04] Edward A. Dames:  
-Well, that is why this idea of the desert of the nations was so important. Because you know, what do you do if you're trying to escape the domination of a new world government? You have to go somewhere, and it turns out that this wilderness of the people are physical sites that are not pre-designated. They're just places that congregations of people who do not want that mark end up and being together, like-minded people, spiritually oriented, and like-minded. And there's a sorting out. There's a sort of an exodus that occurs to these spots, and there's a sorting out that's difficult to understand. Essentially, supposedly led and executed by angels. PSI TECH has called these spots sanctuaries. They're sanctuaries in geophysical events too, and lastly, the people at those places are to receive what Revelations calls the bond of the covenant. Now, when we remote view this, we might as well be Nostradamus trying to describe a skyscraper or a Cadillac today. It is something that I do not have a lexicon for. It is the closest that I can describe this particular event. Again, that's called that's termed the bond of the covenant in any English language is something like the fundamental particles of nature coalescing into a cloud above these people. That's all I can do with that. I don't have the thesaurus, the personal memory bank, the lexicon to be able to deal with what is happening here.
+Well, that is why this idea of the desert of the nations was so important. Because you know, what do you do if you're trying to escape the domination of a new world government? You have to go somewhere, and it turns out that this wilderness of the people are physical sites that are not pre-designated. They're just places that congregations of people who do not want that mark end up and being together, like-minded people, spiritually oriented, and like-minded. And there's a sorting out. There's a sort of an exodus that occurs to these spots, and there's a sorting out that's difficult to understand. Essentially, supposedly led and executed by angels. PSI TECH has called these spots sanctuaries. They're sanctuaries in terms of geophysical events too, and lastly, the people at those places are to receive what Revelations calls the bond of the covenant. Now, when we remote view this, we might as well be Nostradamus trying to describe a skyscraper or a Cadillac today. It is something that I do not have a lexicon for. It is the closest that I can describe this particular event. Again, that's called that's termed the bond of the covenant in any English language is something like the fundamental particles of nature coalescing into a cloud above these people. That's all I can do with that. I don't have the thesaurus, the personal memory bank, the lexicon to be able to deal with what is happening here.
 
 [01:03:58] Art Bell:  
 Is this why sometimes you're close? For example, the bovine AIDS and now the mark the vaccination, but nevertheless the AIDS and still the children. In other words, you see a result, but you don't quite see the mechanism that brings it about.
@@ -986,7 +998,7 @@ Yeah, and a lot of them end up putting their gun in their mouth too.
 Actually, that's right. I guess you were once a police dispatcher.
 
 [01:12:18] Art Bell:  
-I was, yes, yes, and I was, Ed. It began to affect me. You go home at night having made life-and-death decisions for people, and that's too much weight, too much weight on your mind for whatever amount of money they want to pay you. In my estimation, it was way too much weight, and I'm the kind of person who takes my work home. I couldn't do it for my- after about a year, I had to leave. I had to leave, and I did, and I made the right decision. I could not have taken that.
+I was, yes, yes, and I was, Ed. It began to affect me. You go home at night having made life-and-death decisions for people, and that's too much weight, too much weight on your mind for whatever amount of money they want to pay you. In my estimation, it was way too much weight, and I'm the kind of person who takes my work home. I couldn't do it. For my own mental health, after about a year, I had to leave. I had to leave, and I did, and I made the right decision. I could not have taken that.
 
 [01:12:58] Edward A. Dames:  
 Well, what we- our goal is to act as a cadre to train great numbers, and we've got about 10,000 TRV tape trainees now- is to train people so that they can do this, take the monkey off our back. They can do this. People who want to work police work can work police work. People who want to work military intelligence work can do that.
@@ -1013,13 +1025,13 @@ That module, that first module, exposes people to the tool itself.
 And that is how much?
 
 [01:14:08] Edward A. Dames:  
-It's $49 or something like that.
+It's $49 or something like that. About $49.
 
-[01:14:11] Art Bell:  
-About $49. All right.
+[01:14:12] Art Bell:  
+All right.
 
 [01:14:12] Edward A. Dames:  
-The second module consists of four tapes, eight hours of instruction with checklists and those kinds of things. This is a rigorous, complex tool and has to be taught correctly. And just like I taught it in the military, this is far more evolved set of instructions than we ever used in the military. It had to be because you could not teach someone effectively using a tape unless the protocols were rigid and rigorous.
+The second module consists of four tapes, a total of eight hours of instruction with checklists and those kinds of things. This is a rigorous, complex tool and has to be taught correctly. And just like I taught it in the military, this is far more evolved set of instructions than we ever used in the military. It had to be because you could not teach someone effectively using a tape unless the protocols were rigid and rigorous.
 
 [01:14:42] Art Bell:  
 All right, I watched Module One, and I think that it is reasonable for me to tell the audience that anybody out there who's not sure whether you want to do this or not should absolutely order Module One. Spend the $49, watch that, and by the time you're done, I guarantee you will know whether you want to proceed or not. That's what Module One is good for, and it's just 49 bucks. So if you're intrigued with remote viewing, and the fact of the matter is, Ed, that virtually anybody can do it. You don't have to be a gifted psychic to do this, right?
@@ -1205,7 +1217,7 @@ Then indeed, I would say that it's a product of this control system, or maybe it
 Absolutely fascinating, and they are at the very least. I mean, I get a lot of photographs, I get a lot of stories, Ed, and I rarely get the kind of story we got the other night with the kind of supporting photographic evidence that we have. You can't trust computer-generated stuff anymore. But these were 35 millimeter. Very interesting. Here's another one. Question for Major Dames. On a previous appearance. I believe Major Dames conveyed briefly, without elaborating, that remote viewing investigation into the subject of false prophet had turned up data on what he referred to as a lot of child torture. Could you ask him please to elaborate on that?
 
 [01:33:38] Edward A. Dames:  
-No, that's not correct. That- what I said was on programs last- or anybody who has been trained in remote viewing uses the search term, this is just like going into a library.
+No, that's not correct. That- what I said was on programs last year, that when we or anybody who has been trained in remote viewing uses the search term, this is just like going into a library.
 
 [01:33:53] Art Bell:  
 Right.
@@ -2045,10 +2057,34 @@ That's not my department. I have to go into our marketing distribution, and I ha
 Right, west of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:23:35] Caller 13 (Mark):  
-Good evening, Art. Good evening, Ed. Two questions, if I may. This is Mark from Tucson, Arizona, 790 KNST News Talk. Major Ed Dames, on the semi-extinction level solar event, is it possible? Is fixed- is that a fatalistic thing, or is the future, as we hear from others, possibly in flux?
+Good evening, Art. Good evening, Ed.
+
+[02:23:38] Edward A. Dames:  
+Good evening.
+
+[02:23:38] Caller 13 (Mark):  
+Two questions, if I may. This is Mark from Tucson, Arizona, 790 KNST News Talk. Major Ed Dames, on the semi-extinction level solar event, is it possible? Is that something that is fixed? Is that a fatalistic thing, or is the future, as we hear from others, possibly-
+
+[02:24:07] Art Bell:  
+No.
+
+[02:24:07] Caller 13 (Mark):  
+In flux?
+
+[02:24:08] Art Bell:  
+Mm-hmm.
+
+[02:24:09] Caller 13 (Mark):  
+Could it be changed?
 
 [02:24:10] Edward A. Dames:  
-As far as I'm concerned, it's fixed. It's fixed. Of such magnitude that, for all intents and purposes, it appears to be fixed. Now, don't get me wrong here. I'm a firm believer in prayer, and I don't think there's anything more powerful in terms of the human-
+As far as I'm concerned, it's fixed.
+
+[02:24:12] Caller 13 (Mark):  
+It's fixed.
+
+[02:24:12] Edward A. Dames:  
+It is an event of such magnitude that, for all intents and purposes, it appears to be fixed. Now, don't get me wrong here. I'm a firm believer in prayer, and I don't think there's anything more powerful in terms of the human-
 
 [02:24:30] Caller 13 (Mark):  
 That's what I was alluding to-

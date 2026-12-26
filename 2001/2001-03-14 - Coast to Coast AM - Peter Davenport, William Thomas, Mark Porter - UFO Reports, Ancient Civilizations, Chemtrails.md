@@ -772,7 +772,7 @@ I hear you.
 Gee, we're worried that it might change the color of the sky. People might be disturbed by a milky white sky, and that was their main concern.
 
 [01:26:09] Art Bell:  
-Oh, it's interesting that you should mention milky white because I've got a whole bunch of emails from truckers. They're on the road, you know, the better part of the day every single day. Well, hold on. We're at the top of the hour. When I come back, I want to read this. It's from a trucker, and believe me, when you hear it, folks, it will curl your hair.
+Oh, it's interesting that you should mention milky white because actually I've got a whole bunch of emails from truckers. They're on the road, you know, the better part of the day every single day. Well, hold on. We're at the top of the hour. When I come back, I want to read this. It's from a trucker, and believe me, when you hear it, folks, it will curl your hair.
 
 [01:28:28] Art Bell:  
 William Thomas is my guest. We're talking about chemtrails, those evil things in the sky, or are they saving us? I'm not sure.
