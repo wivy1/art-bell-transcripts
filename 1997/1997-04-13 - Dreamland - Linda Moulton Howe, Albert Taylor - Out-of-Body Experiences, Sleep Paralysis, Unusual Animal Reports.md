@@ -1316,7 +1316,7 @@ Mm-hmm.
 He says you're simply not ready, though. He always said that, and I almost- I've been-
 
 [01:48:22] Art Bell:  
-Excuse me, a priest told you that?
+A prie- excuse me, a priest told you that?
 
 [01:48:24] Caller 4 (John):  
 Yeah, he actually did. I haven't told too many people that.

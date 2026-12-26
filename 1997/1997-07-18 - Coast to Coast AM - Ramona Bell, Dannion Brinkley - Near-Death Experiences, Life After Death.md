@@ -1369,7 +1369,7 @@ USA Radio Network News. This is Jennifer Kinsey. Packing winds up to 75 miles an
 After Opal, we just really came together as community, and it's constantly reflected any time anything comes up on this island.
 
 [02:54:29] Jennifer Kinsey:  
-The storm is expected to make landfall sometime Saturday morning near the Florida-Alabama border. Republican leaders are pressing House and Senate negotiators to get going on a final tax bill. The bill will include the first tax cut for Americans in 16 years. Senate Minority Leader Daschle wants to expand that tax cut.
+The storm is expected to make landfall sometime Saturday morning near the Florida-Alabama border. Republican leaders are pressing House and Senate negotiators to get going on a final tax bill. The bill will include the first tax cut for Americans in 16 years. Senate Minority Leader Tom Daschle wants to expand that tax cut.
 
 [02:54:47] Tom Daschle (recording):  
 We want those at the very top to benefit, but we don't want them to be the only beneficiaries. We want that beneficiary scale, that that array of benefits to be every bit as evident for somebody making $20,000 as someone making $200,000.

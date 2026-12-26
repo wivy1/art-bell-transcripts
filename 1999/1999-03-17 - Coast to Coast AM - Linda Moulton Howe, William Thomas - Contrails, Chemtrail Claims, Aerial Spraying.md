@@ -1821,29 +1821,35 @@ Okay, thank you very much.
 [03:23:25] Art Bell:  
 Thank you for the call, sir. Have a good morning. West of the Rockies, you're on the air with William Thomas and Art Bell.
 
-[03:23:30] Caller 14 (Lady of Kenai):  
-Oh, good evening, Art. This is Lady of Kenai, Alaska, KENI.
+[03:23:30] Caller 14 (Lady of Knik):  
+Oh, good evening, Art. This is Lady of Knik, Alaska, KENI.
 
 [03:23:34] Art Bell:  
 Yes, indeed.
 
-[03:23:36] Caller 14 (Lady of Kenai):  
-And yeah, hello, sir. Suggestion for some of your bumper music, maybe by Bob Dylan. That song, “you're going to have to serve somebody.”
+[03:23:36] Caller 14 (Lady of Knik):  
+And yeah, hello, sir.
+
+[03:23:38] William Thomas:  
+Hello.
+
+[03:23:38] Caller 14 (Lady of Knik):  
+Suggestion for some of your bumper music, maybe by Bob Dylan. That song, “you're going to have to serve somebody.”
 
 [03:23:44] Art Bell:  
 All right. Do you do you have a question for my guest?
 
-[03:23:46] Caller 14 (Lady of Kenai):  
-I'd like to speak at Mr. William for a minute. And sir,
+[03:23:46] Caller 14 (Lady of Knik):  
+I'd like to speak at Mr. William for a minute. And sir?
 
 [03:23:50] William Thomas:  
 Yes.
 
-[03:23:50] Caller 14 (Lady of Kenai):  
-William. They have to where you're trying to figure out these contrails and everything, and people getting sick. And what I want to say to you is that they have their own agenda, so you're not going to get any justice. Because as Art knows, I live here in Kenai, Alaska, and they put next to my property a medical waste incinerator, where we have to smell everything from body parts to car batteries, and you can go to the EPA, the DEC. You can go to borough meetings. You can call your senator, and you can't get a lawyer. Nobody wants to represent you. You can go to Americans with Disabilities, and right now they have costed me my business, work in my land. I can't sell my property unless I get sued.
+[03:23:50] Caller 14 (Lady of Knik):  
+William? They have to where you're trying to figure out these contrails and everything, and people getting sick. And what I want to say to you is that they have their own agenda, so you're not going to get any justice. Because as Art knows, I live here in Knik, Alaska, and they put next to my property a medical waste incinerator, where we have to smell everything from body parts to car batteries, and you can go to the EPA, the DEC. You can go to borough meetings. You can call your senator, and you can't get a lawyer. Nobody wants to represent you. You can go to Americans with Disabilities, and right now they have costed me my business, work in my land. I can't sell my property unless I get sued.
 
 [03:24:42] Art Bell:  
-Okay, well, you're a little off topic, but I'll tell you what, Lady of Kenai. You're going to want to go watch a movie called “Civil Action.” If you want to know why people won't take up cases like this, go watch a movie called “A Civil Action,” and I think you'll understand. And I'll just leave it at that. It'll be available soon on videotape, if not already. First time caller line, you're on the air with William Thomas.
+Okay, well, you're a little off topic, but I'll tell you what, Lady of Knik. You're going to want to go watch a movie called “Civil Action.” If you want to know why people won't take up cases like this, go watch a movie called “A Civil Action,” and I think you'll understand. And I'll just leave it at that. It'll be available soon on videotape, if not already. First time caller line, you're on the air with William Thomas.
 
 [03:25:04] Caller 15:  
 Yeah, Art, Thanks for taking the call. I wanted to ask a question to William about the lupus-like symptoms, the Mycoplasma lumitans.
