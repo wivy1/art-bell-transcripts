@@ -704,7 +704,7 @@ But even all that given, again, I said, well, I'm really serious about this audi
 By the way, Steve, you've missed only one. We only have nine questions. We need a tenth.
 
 [01:20:05] Stephen Bassett:  
-Oh, there's going to be more. This list will probably expand to thirty or forty questions over the next 30 days. I expect people to be emailing in suggestions to be more added. But the thing is that the questions are crafted. They're not just casual. There are a lot of questions you could ask about this subject that would be so easy to blow off that it would be gone and over and gone in a second. Sure, they've got to be questions that really force them to address a grounded, reality-based issue. You know, Corso did exist. He wrote a book. He's dead, but the book's still here. That kind of thing. He was a real player.
+Oh, there's going to be more. This list will probably expand to 30 or 40 questions over the next 30 days. I expect people to be emailing in suggestions to be more added. But the thing is that the questions are crafted. They're not just casual. There are a lot of questions you could ask about this subject that would be so easy to blow off that it would be gone and over and gone in a second. Sure, they've got to be questions that really force them to address a grounded, reality-based issue. You know, Corso did exist. He wrote a book. He's dead, but the book's still here. That kind of thing. He was a real player.
 
 [01:20:38] Richard C. Hoagland:  
 He was a real member of the intelligence establishment. He was an advisor to President Eisenhower. And it's no shame to get up and read the question. Sure, they start

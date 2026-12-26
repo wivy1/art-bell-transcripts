@@ -1289,7 +1289,7 @@ You know, you are. I've got to tell you, you're getting some comments on my. I g
 Well, is that an unfair assessment? Are you? Would you say of yourself, you're kind of anti-technology?
 
 [01:51:16] Donald Wulfinghoff:  
-Oh, not at all. In fact, if you look at my book, the thing is, you know, fifteen hundred pages of technology, but it's proven technology.
+Oh, not at all. In fact, if you look at my book, the thing is, you know, 1,500 pages of technology, but it's proven technology.
 
 [01:51:25] Art Bell:  
 Okay, so you're just you're a realist.
@@ -1379,7 +1379,7 @@ It would make the difference that when the crunch comes, we would have the infra
 Okay, why are we not doing it?
 
 [01:56:52] Donald Wulfinghoff:  
-Economics, primarily, and the other reason is what I mentioned a moment ago is we tend to do things in the area of alternative energy in such a dumb way that among intelligent people it discredits it. Like putting windmills where there is no wind. The other thing is there needs to be a clear distinction between alternative energy, which is very important but is somewhat in the future, and energy conservation, which is right now. And energy conservation requires no subsidies at all. Energy conservation pays for itself, and it generally pays for itself quickly. And in fact, my book, which weighs eight and a half pounds, as you have mentioned, and has fifteen hundred pages, there's nothing in there that won't pay off now.
+Economics, primarily, and the other reason is what I mentioned a moment ago is we tend to do things in the area of alternative energy in such a dumb way that among intelligent people it discredits it. Like putting windmills where there is no wind. The other thing is there needs to be a clear distinction between alternative energy, which is very important but is somewhat in the future, and energy conservation, which is right now. And energy conservation requires no subsidies at all. Energy conservation pays for itself, and it generally pays for itself quickly. And in fact, my book, which weighs eight and a half pounds, as you have mentioned, and has 1,500 pages, there's nothing in there that won't pay off now.
 
 [01:57:42] Art Bell:  
 By the way, is your book $200?

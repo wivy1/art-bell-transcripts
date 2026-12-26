@@ -1139,7 +1139,7 @@ Original reports, and I haven't seen anything since. And some guy was saying was
 Right.
 
 [01:40:41] Stanton Friedman:  
-You couldn't find anything around here with all the snow on the ground, no less Greenland. And we have a reasonable number of stuff going on. On there's a man, Lucius Farish, in Arkansas, who puts out twenty pages a month, legal size, of clippings of mostly UFO sightings every month. So there's stuff going on all the time. Lucius' address and so forth. He's one of the old timers in the field and does a good job. It'd be on the free list of materials that people get if they send me the self-addressed stamped envelope.
+You couldn't find anything around here with all the snow on the ground, no less Greenland. And we have a reasonable number of stuff going on. On there's a man, Lucius Farish, in Arkansas, who puts out 20 pages a month, legal size, of clippings of mostly UFO sightings every month. So there's stuff going on all the time. Lucius' address and so forth. He's one of the old timers in the field and does a good job. It'd be on the free list of materials that people get if they send me the self-addressed stamped envelope.
 
 [01:41:14] Art Bell:  
 Yeah, give us that address again.

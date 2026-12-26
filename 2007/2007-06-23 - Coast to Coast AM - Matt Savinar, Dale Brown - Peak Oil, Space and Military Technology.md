@@ -812,7 +812,7 @@ It it is. I'm the luckiest guy in the world to be able to do what I do. I've the
 Well, it is tough. I mean, you know, if you're Dale Brown, oh, no problem getting published there. They're screaming for you, but a first-time author, it is daunting, Dale.
 
 [02:01:36] Dale Brown:  
-Well, well, we're all first-time authors. I was a first-time author. Yeah, that was a long time ago. But but but everybody is a first-time author. You have to have the personal commitment to be able to. I mean, it is tough in the fact that that then you know to write five hundred or six hundred pages.
+Well, well, we're all first-time authors. I was a first-time author. Yeah, that was a long time ago. But but but everybody is a first-time author. You have to have the personal commitment to be able to. I mean, it is tough in the fact that that then you know to write 500 or 600 pages.
 
 [02:01:58] Art Bell:  
 Yes,

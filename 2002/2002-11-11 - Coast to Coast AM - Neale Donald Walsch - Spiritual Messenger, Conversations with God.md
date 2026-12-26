@@ -770,7 +770,7 @@ Well, that's an interesting question. I didn't pick it up in pieces. No, I didn'
 Right.
 
 [01:38:07] Neale Donald Walsch:  
-So I simply kept on mailing her pages after pages every, but every two weeks I'd mail her another forty or fifty pages, and just send them off to her and say, and with a little note saying, "I don't know if and when this will ever end, but here it is." Finally, this lady called me. She did not know me. This is a total stranger. I happened to meet in my line of work. And but she called me once finally after about and oh and I should say this too.
+So I simply kept on mailing her pages after pages every, but every two weeks I'd mail her another 40 or 50 pages, and just send them off to her and say, and with a little note saying, "I don't know if and when this will ever end, but here it is." Finally, this lady called me. She did not know me. This is a total stranger. I happened to meet in my line of work. And but she called me once finally after about and oh and I should say this too.
 
 I said to her, "I don't want to see this. I don't want to see this until I tell you that I'm ready to see it. Don't don't send it back to me." This lady calls me. Now it's I guess about two or three months after she began the initial transcription, and she said, "Neale, I got to tell you something. Where first?" She said, "Where is this stuff coming from?" I said, "Well, I said I don't know. I think I'm having a conversation with God, but God, don't tell anyone that.
 
