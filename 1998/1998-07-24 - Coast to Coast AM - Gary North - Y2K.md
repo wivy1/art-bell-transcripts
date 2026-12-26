@@ -332,4 +332,4 @@ Incredible. Alright. Well they can do several things. They can get a copy of thi
 Well, again, I would like them to go to 2000@trapped.com, and get my report because it goes into greater detail and it's free, so I can at least do that. The most important thing, Art, I think right now: One is for families to be united in this, and the second thing is, if you can get cooperation from your church, your local leaders of influence, now is the time to do it. Localism is crucial. You've got to be locally protected, and you've got to have local action.
 
 [03:59:15] Art Bell:  
-Gary, we're out of time. Obviously we are going to do this again as we grow closer and closer and closer, to kind of get an update on where we are and where you think we are. So, we'll do it again my friend. It's been another very good one. Very informative. Very scary. Thank you Gary.
+Gary, we're out of time. Obviously we are going to do this again as we grow closer and closer and closer, to kind of get an update on where we are and where you think we are. So, we'll do it again my friend. It's been another very good one. Very informative. Very scary. Thank you, Gary.

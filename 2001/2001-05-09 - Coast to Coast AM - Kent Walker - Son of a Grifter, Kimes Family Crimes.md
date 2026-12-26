@@ -269,7 +269,7 @@ I mean, they're writing about it like, oh yeah, black mold, I mean come on this 
 Could they be afraid that they could be sued if they own buildings that contain this from faulty plumbing? You know, ooh, I don't think that. Do you?
 
 [00:36:56] Art Bell:  
-Thanks Kath.
+Thanks, Kath.
 
 [00:36:57] Caller 4 (Kathy):  
 Okay, Art, bye-bye.

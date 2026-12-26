@@ -1034,7 +1034,7 @@ Oh yes.
 But when Colonel Weaver quoted the fact that was quoted as the fact that this the story was coming out, he claimed that those dummies were three to four feet in height, and that's why the mistake was made, which is again patently absurd. But you see.
 
 [01:59:56] Art Bell:  
-Okay Jaime, we will continue with you after the top of the hour. But Dr Johnson, I think we're going to be finishing with you here. All I want to say to you is this. Now, fortunately, you are still alive to tell us about the misquotes and about what didn't happen and about what really did happen. After you are gone, short of the record we're establishing right now, they will begin to say anything they want and get away with it.
+Okay, Jaime, we will continue with you after the top of the hour. But Dr Johnson, I think we're going to be finishing with you here. All I want to say to you is this. Now, fortunately, you are still alive to tell us about the misquotes and about what didn't happen and about what really did happen. After you are gone, short of the record we're establishing right now, they will begin to say anything they want and get away with it.
 
 [02:00:23] J. Bond Johnson:  
 Of course. That's fair.

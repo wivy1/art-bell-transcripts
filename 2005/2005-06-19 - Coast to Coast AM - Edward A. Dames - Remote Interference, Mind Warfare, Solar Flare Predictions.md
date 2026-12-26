@@ -544,7 +544,7 @@ That's true.
 But well, it may well be. But there are others.
 
 [00:36:03] Caller 10:  
-To show you how people are ignorant about the Bible, the Bible says there's a new heaven and a new earth, and we don't go directly to heaven. We go to a new earth. Most people, most Christians believe they're going to heaven. That is the wrong choice. You want to go to the new earth for the thousand year reign of Jesus.
+To show you how people are ignorant about the Bible, the Bible says there's a new heaven and a new earth, and we don't go directly to heaven. We go to a new earth. Most people, most Christians believe they're going to heaven. That is the wrong choice. You want to go to the new earth for the thousand-year reign of Jesus.
 
 [00:36:19] Art Bell:  
 The new earth?

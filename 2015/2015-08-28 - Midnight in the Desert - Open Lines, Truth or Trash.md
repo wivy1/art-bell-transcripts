@@ -393,7 +393,7 @@ No, that's not going to work. How can a jury judge that?
 Yeah, no, I agree. I agree. So I can bow out.
 
 [00:19:11] Art Bell:  
-All right. Thank you very much. I appreciate your candor. I wish I had a gavel. I've got my nicotine lozenges, but they don't carry very much authority. Okay, let's go to Wayne. Let's see if Wayne has a story. Wayne, hello Wayne, going once. Wayne, you have no audio. Hello Wayne, too bad. Let's go to Shane. Perhaps Shane, unlike Wayne, has audio. Hello, Shane.
+All right. Thank you very much. I appreciate your candor. I wish I had a gavel. I've got my nicotine lozenges, but they don't carry very much authority. Okay, let's go to Wayne. Let's see if Wayne has a story. Wayne, hello, Wayne, going once. Wayne, you have no audio. Hello, Wayne, too bad. Let's go to Shane. Perhaps Shane, unlike Wayne, has audio. Hello, Shane.
 
 [00:19:44] Caller 14 (Shane):  
 Hello.

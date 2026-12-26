@@ -957,7 +957,7 @@ Ah, well, I'd have I would have a ton of questions. But you see, my problem is t
 Wouldn't we all? East of the Rockies, Larry in Missouri. You're on the air with Dr. Haisch.
 
 [02:35:38] Caller 15 (Larry):  
-Oh, hi Artie. Hi Bernie. Yeah, this is Larry. You and first of all, thanks a lot for reaffirming my belief that I'm God. If you have any questions for me, Bernard, and also, what about hell? You mentioned.
+Oh, hi, Artie. Hi, Bernie. Yeah, this is Larry. You and first of all, thanks a lot for reaffirming my belief that I'm God. If you have any questions for me, Bernard, and also, what about hell? You mentioned.
 
 [02:35:59] Art Bell:  
 Okay, we actually already covered that. It is an interesting concept to squash. But if you've been listening carefully to Dr. Haisch, there really cannot be a hell. But there can be, I suppose, another life that punishes one with karma. Is that pretty close, Doctor?

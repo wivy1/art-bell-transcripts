@@ -950,7 +950,7 @@ Okay. Okay.
 Well, thanks a lot. Thank you very much. And it brings up another question, and that is the way the law will look at an incident of that sort in a car with a woman versus a man. A difference?
 
 [01:22:20] Alexander Jason:  
-Yeah, there's a difference. There always is. I mean, if you're a little 85 pound old woman in a wheelchair and some big six foot foot two guy. To make things extreme, she can get away a lot more than you can. They're going to say to you, "Why didn't you run away? Why didn't you punch him or whatever you could have done?" But someone who's clearly at a disadvantage, they'll be much more sympathetic to.
+Yeah, there's a difference. There always is. I mean, if you're a little 85-pound old woman in a wheelchair and some big six foot foot two guy. To make things extreme, she can get away a lot more than you can. They're going to say to you, "Why didn't you run away? Why didn't you punch him or whatever you could have done?" But someone who's clearly at a disadvantage, they'll be much more sympathetic to.
 
 [01:22:44] Art Bell:  
 Even in the situation at home, for example, somebody is breaking into the home. A woman is home alone. They're going to look at her shooting somebody in a different way than they are a man, aren't they?

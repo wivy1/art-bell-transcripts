@@ -2630,7 +2630,7 @@ Yeah, I was wondering. You live up there in Pahrump?
 I do.
 
 [02:57:29] Caller 20:  
-Yes. Well, they had like a, say, a hundred year centennial or something, and you know they had a contest, and the, and one of the big prizes was that two of, three of the network newsmen were going to come there, and they had grown a full beard like Abe Lincoln, and the contest was you got to shave with one of the three. Which one would you pick?
+Yes. Well, they had like a, say, a hundred-year centennial or something, and you know they had a contest, and the, and one of the big prizes was that two of, three of the network newsmen were going to come there, and they had grown a full beard like Abe Lincoln, and the contest was you got to shave with one of the three. Which one would you pick?
 
 [02:57:50] Art Bell:  
 What a weird question.

@@ -1211,7 +1211,7 @@ Do you mean Carolyn?
 Well, C-A-R-O-L-Y-N is how they spelled it.
 
 [02:10:59] Caller 14 (Carolyn):  
-Oh, okay. I didn't hear everything you said, but hi, Art, thanks for taking my call, and hi Gordon.
+Oh, okay. I didn't hear everything you said, but hi, Art, thanks for taking my call, and hi, Gordon.
 
 [02:11:05] Gordon-Michael Scallion:  
 Hi, Carolyn.

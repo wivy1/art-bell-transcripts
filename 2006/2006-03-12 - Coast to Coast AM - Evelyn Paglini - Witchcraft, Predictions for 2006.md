@@ -260,7 +260,7 @@ Won't play you on Sunday night, so I have to Streamlink you.
 What a monster!
 
 [00:20:09] Caller 5:  
-Thank you God for Streamlink, and thank you God for Art Bell, the man, the myth, the legend.
+Thank you, God, for Streamlink, and thank you, God, for Art Bell, the man, the myth, the legend.
 
 [00:20:15] Art Bell:  
 Oh please!

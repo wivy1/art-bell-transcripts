@@ -5,7 +5,7 @@
 **Topic:** Politics of the Crucifixion  
 
 [00:00:00] Art Bell:  
-Hello Jon.
+Hello, Jon.
 
 [00:00:01] Jon Voight:  
 Hey, Art, how are you?
@@ -314,7 +314,7 @@ Can I have you back sometime?
 I'd love to talk to you again, Art. I wish you the very best and I know that everybody in my office is talking about you all the time, and you're affecting many people's lives in a positive way, and I'm very grateful for you.
 
 [00:29:11] Art Bell:  
-Thank you my friend and good night.
+Thank you, my friend, and good night.
 
 [00:29:32] Art Bell:  
 From the high desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be, across this great land of ours, and it is a great land. It doesn't always do great things, but it's a great land indeed. From the Tahitian and Hawaiian Islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. Thanks to `Broadcast.com` and Intel. Don't forget, you can go to my website, get the G2 player, download it, go back to my website, and you can see me doing this program in almost TV, screaming video, I call it. All right. Well, the news of the day, the big news, of course, is that we are hitting downtown Belgrade now, dropping bombs on buildings, government-associated buildings in downtown Belgrade. It probably was the most dramatic attack in the 11 days of dropping bombs thus far. In the meantime, it doesn't really look like the air campaign is going to accomplish the goal. In fact, really the news is the Serbs are now about three or four days, or days at least, from accomplishing their goal, driving out the ethnic Albanians. Anyway, it's going to be Easter, so we will turn our attention to many other things. Good morning, everybody. And by the way, we've got some new bumpers from Ross. Glenn Kimball's coming up, and he sent me a fax way back when and said, "Hey, Art, want to take a ride for Easter?" And I thought, well, sure, why not? And then along came Ross with some new phone bumpers. Here's an example of the beginning of another one.

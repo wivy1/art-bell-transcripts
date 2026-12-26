@@ -1370,7 +1370,7 @@ Right, that's a reasonable question.
 We don't have timelines on that event. We know that it's beginning to happen now. That the jet stream is shifting southward and it's beginning to writhe like a snake, but it's also beginning to drop. And when it does, it will come close to the surface of the Earth and produce lots of microbursts and lots of very turmoil-related weather patterns, and that will really aggravate crop growing.
 
 [01:55:36] Art Bell:  
-Interesting little item for you, Major. I and I remembered what you said when I heard this about oh, I don't know, two three weeks ago. There was a report that they had experienced 120 mile per hour winds in Arizona, and I don't recall in my lifetime, other than in a tornado or perhaps you know a major hurricane, 120 mile an hour winds. That just doesn't happen.
+Interesting little item for you, Major. I and I remembered what you said when I heard this about oh, I don't know, two three weeks ago. There was a report that they had experienced 120-mile-per-hour winds in Arizona, and I don't recall in my lifetime, other than in a tornado or perhaps you know a major hurricane, 120 mile an hour winds. That just doesn't happen.
 
 [01:56:02] Edward A. Dames:  
 It hasn't happened.

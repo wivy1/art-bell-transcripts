@@ -1556,7 +1556,7 @@ Well, 300 mile an hour winds, Ed, would take everything down to the ground.
 Not everything, but it would take a lot down to the ground. And I don't know where if the entire planet, I don't think the entire planet would be subjected to 300 mile an hour winds because that's not the way you know. It would depend. I suppose.
 
 [02:04:33] Art Bell:  
-I suppose in our country something would survive, but I've been on islands in the Pacific hit by 200 mile per hour typhoons, and believe me, Ed, it took most stuff to the ground.
+I suppose in our country something would survive, but I've been on islands in the Pacific hit by 200-mile-per-hour typhoons, and believe me, Ed, it took most stuff to the ground.
 
 [02:04:47] Ed Dames:  
 Yeah, Hawaii was like that several years ago.

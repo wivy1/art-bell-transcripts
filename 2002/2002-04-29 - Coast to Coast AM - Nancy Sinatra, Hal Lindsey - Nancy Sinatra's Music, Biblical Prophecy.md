@@ -764,7 +764,7 @@ You know it's the kind of place you move to get away from the city and that sort
 Yeah, boy. Well, you know, something comes to mind right away. I always see things in the light of how the ancient prophets predicted things would come together in a scenario just before the end of time as we know it, and there's a there is a prophecy in Second Timothy, chapter 3 that talks about this very thing.
 
 [01:11:43] Art Bell:  
-That's why I read. It starts out with weather, and I could spend the rest of the whole show on that. I won't. I will say though that today in Maryland, of all places, they had an F5 tornado. Now there has never been in all of history in all of history, Hal. There's never been an F5 tornado, 260 mile per hour winds recorded in the state of Maryland ever. But that's just today's story. We get stories every. I mean, the poles are melting north and south.
+That's why I read. It starts out with weather, and I could spend the rest of the whole show on that. I won't. I will say though that today in Maryland, of all places, they had an F5 tornado. Now there has never been in all of history in all of history, Hal. There's never been an F5 tornado, 260-mile-per-hour winds recorded in the state of Maryland ever. But that's just today's story. We get stories every. I mean, the poles are melting north and south.
 
 [01:12:16] Art Bell:  
 Yeah. The Navy's anticipating a new sea at the North Pole and trying to figure out how they're going to cover it. We have got major ice breakoffs from Larsen B went into the water down in the Antarctic. Changes are occurring rapidly now, rapidly all over the world, weatherwise.

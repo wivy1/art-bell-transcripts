@@ -1793,7 +1793,7 @@ Yes.
 Hi, Dr. Lopez. I wondered if it's true that it takes 1 million years for energy to go from the core before it leaves the surface of the sun. And I had another question.
 
 [02:25:54] Ramon E. Lopez:  
-Yeah, the million year number is probably the most widely accepted number. There was a paper a few years ago that argued that it was much shorter, like maybe fifty or hundred thousand years. But I think that most solar scientists are sticking with the million year number at this point.
+Yeah, the million-year number is probably the most widely accepted number. There was a paper a few years ago that argued that it was much shorter, like maybe fifty or hundred thousand years. But I think that most solar scientists are sticking with the million-year number at this point.
 
 [02:26:10] Caller 3:  
 That's kind of amazing.

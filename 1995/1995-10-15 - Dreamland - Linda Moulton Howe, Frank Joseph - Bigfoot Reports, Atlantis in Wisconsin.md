@@ -131,7 +131,7 @@ St. Paul, excellent. Well, all right. This is one that I'm not very familiar wit
 It's a traditional story, and it is the correct one. Oh, the idea behind the title for my book, Atlantis in Wisconsin, is to show that not the city of Atlantis was located there, but that the Atlanteans in fact came to American shores and specifically used a spot in Wisconsin, which I'll talk about later, as a very important part of the copper trade or the Bronze Age. The actual city of Atlantis itself, all indications show, that it was a very great and splendid and powerful city located about 200 miles due west of the Straits of Gibraltar. It was not a continent; it was a large size island which over time sank. And in its final destruction, was a very violent volcanic eruption which destroyed the island totally and sank the island. That is what I believe Atlantis really was.
 
 [00:22:06] Art Bell:  
-Okay, before we leave the original Atlantis, I really would like to know something about it. I my I always thought, sorry Frank, that Atlantis was mythology, was not real. What evidence is there to indicate Atlantis even ever really was?
+Okay, before we leave the original Atlantis, I really would like to know something about it. I my I always thought, sorry, Frank, that Atlantis was mythology, was not real. What evidence is there to indicate Atlantis even ever really was?
 
 [00:22:25] Frank Joseph:  
 Well, that is a very excellent question. It is like trying to prove a murder case without the body, you've got a lot of circumstantial evidence, but the body is missing.

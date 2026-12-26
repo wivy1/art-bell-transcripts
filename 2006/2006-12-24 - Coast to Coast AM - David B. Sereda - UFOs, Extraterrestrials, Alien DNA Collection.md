@@ -918,7 +918,7 @@ And there's ultraviolet, near ultraviolet, far, and ultraviolet extreme. So to b
 No, no, that's very interesting, and it's something I had not yet considered. That we're moving into a realm of photography now that is literally almost out of this world, and may begin to capture things that are literally out of this world, west of the Rockies. You're on the air with David Sereda.
 
 [01:54:48] Caller 11 (Tim):  
-Hello. Hi Dave and Art.
+Hello. Hi, Dave and Art.
 
 [01:54:50] Art Bell:  
 Hi.

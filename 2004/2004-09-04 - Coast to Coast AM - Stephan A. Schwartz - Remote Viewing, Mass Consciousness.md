@@ -2147,7 +2147,7 @@ And so I guess this caller then wanted to know your reaction to that. I mean, th
 Well, I have two reactions. One is there may that particular body of material is so problematic. I mean, there's I have not personally seen it, and so I'm not altogether comfortable expressing an opinion. But from what I have read, this is that is all highly problematic evidence, and so I don't quite know what to make of it. I mean, I guess that's the best thing I can say is I don't know how to make I don't know what to make of it. The there is a possibility that some well we know that there are creatures there are certain kinds of fish for instance that date back to that period.
 
 [02:22:40] Art Bell:  
-Well Stephan there is a problem in the regression you know when they put the skulls together and they're going back you know supposedly we evolve from apes right well there is a problem in that sequence and there's a couple few holes they haven't quite filled in yet in that sequence to prove it absolutely and there are people who have the view that there may have been an intervention of some kind.
+Well, Stephan, there is a problem in the regression you know when they put the skulls together and they're going back you know supposedly we evolve from apes right well there is a problem in that sequence and there's a couple few holes they haven't quite filled in yet in that sequence to prove it absolutely and there are people who have the view that there may have been an intervention of some kind.
 
 [02:23:07] Stephan A. Schwartz:  
 Yes Arthur Koestler thought that there had been an intervention.
