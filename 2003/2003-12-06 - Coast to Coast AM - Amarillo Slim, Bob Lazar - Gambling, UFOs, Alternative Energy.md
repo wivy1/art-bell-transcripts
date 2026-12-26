@@ -194,7 +194,7 @@ Well, yeah, see, those kind of people aren't on any budget. Well, so that would 
 No, I know it isn't. I know I've been watching some of these World Series of Poker tournaments, and I want to talk to you about that. It's insane.
 
 [00:15:33] Amarillo Slim:  
-Well, we get a stack of hundred dollar bills out there. The show dog couldn't jump over. You know, when I left the World Series last year and went to the host opening of a new casino in Colorado, I put $8,320,000 in hundred-dollar bills on the end of that poker table.
+Well, we get a stack of $100 bills out there. The show dog couldn't jump over. You know, when I left the World Series last year and went to the host opening of a new casino in Colorado, I put $8,320,000 in $100 bills on the end of that poker table.
 
 [00:15:49] Art Bell:  
 Oh my God!

@@ -701,10 +701,10 @@ Well, to use a term, what is your confidence level of this information?
 100.
 
 [01:09:27] Art Bell:  
-A hundred percent.
+100%.
 
 [01:09:29] Sean David Morton:  
-Hundred percent. This stuff is there.
+100%. This stuff is there.
 
 [01:09:31] Art Bell:  
 Sean, if we do something like that, it will start a war.
