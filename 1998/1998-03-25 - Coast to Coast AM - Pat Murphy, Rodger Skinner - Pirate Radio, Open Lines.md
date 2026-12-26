@@ -2535,7 +2535,7 @@ It's interesting. The FCC has focused on the FM micro-power broadcasters in the 
 Yeah, and I don't understand that because it's probably the most innocuous of them all. In other words, FM is local; it's line of sight mostly. It's low power. It's probably not nearly as bothersome as something ingressing into the AM band or having big television.
 
 [02:03:56] Pat Murphy:  
-All right, you got to think like a Fed, and the FM broadcasters are tied down to one location. There was a phenomenon I wrote about here about two years ago for one of the hobby magazines, where the pirates have come up with this little ten-watt AM transmitter that they use on 6955 kilohertz.
+All right, you got to think like a Fed, and the FM broadcasters are tied down to one location. There was a phenomenon I wrote about here about two years ago for one of the hobby magazines, where the pirates have come up with this little 10-watt AM transmitter that they use on 6955 kilohertz.
 
 [02:04:14] Art Bell:  
 All right, that's really an important frequency. That is the current popular pirate frequency, right?
@@ -2547,7 +2547,7 @@ Yes, 6955 in AM or even in sideband.
 Which is it mostly, or is it both?
 
 [02:04:26] Pat Murphy:  
-Well, it's both. They've come up with this tiny transmitter that will fit in the palm of your hand. That's ten watts, and you think ten watts? That won't go anywhere.
+Well, it's both. They've come up with this tiny transmitter that will fit in the palm of your hand. That's 10 watts, and you think 10 watts? That won't go anywhere.
 
 [02:04:35] Art Bell:  
 Oh yes.
@@ -2562,10 +2562,10 @@ Yes, I know.
 In South Africa,
 
 [02:04:41] Art Bell:  
-And listen - the sunspot cycle is beginning to improve, and as it does, ten watts eventually could be heard worldwide on a fairly regular basis.
+And listen - the sunspot cycle is beginning to improve, and as it does, 10 watts eventually could be heard worldwide on a fairly regular basis.
 
 [02:04:50] Pat Murphy:  
-When I did the article for Popular Communications on this, I went back to school pretty much and started looking into propagation and things. And ten watts will bounce 300 miles on the first bounce.
+When I did the article for Popular Communications on this, I went back to school pretty much and started looking into propagation and things. And 10 watts will bounce 300 miles on the first bounce.
 
 [02:05:02] Art Bell:  
 Oh yes.

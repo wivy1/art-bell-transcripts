@@ -1728,7 +1728,7 @@ All right. Go ahead and describe, if you would, the hole we're talking about her
 Okay. I haven't seen it for a few years, but what I remembered as a child, when my brother and I would, we were allowed by the time we were old enough. I mean, when you were young, you were not allowed to go near the thing, till we were about maybe thirteen or fourteen. Then we were supposedly supposed to be smart enough, you know, not to do anything stupid. But I and now I saw it a couple years ago, but it's about probably closer to 30 feet. It's very round.
 
 [01:58:25] Art Bell:  
-Thirty-foot round hole.
+30-foot round hole.
 
 [01:58:27] Caller 9 (Kimberly):  
 Yeah, and it's over the years the family has just let it get bushy. I don't know if you can see it from the air. I don't know. I mean, that's a fair-sized hole. The walls are. I had said to you on the phone earlier, like a marble, and my daughter was listening, and she said, "Mom, you don't know that's marble." And I said, "Well, yeah, I know, but the only way I could describe it."

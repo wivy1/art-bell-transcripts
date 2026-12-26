@@ -509,7 +509,7 @@ And then apply how much voltage?
 Oh, put about 30 volts on it.
 
 [00:43:50] Art Bell:  
-Thirty volts.
+30 volts.
 
 [00:43:51] Wayne Green:  
 Mm-hmm.

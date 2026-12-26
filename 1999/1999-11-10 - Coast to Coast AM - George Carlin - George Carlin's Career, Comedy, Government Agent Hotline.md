@@ -1681,7 +1681,7 @@ Well, I just rode out a seven here a few weeks ago, and I don't care to do that 
 How far is Pahrump? How far is Pahrump from Las Vegas?
 
 [01:56:12] Art Bell:  
-Sixty-five miles west.
+65 miles west.
 
 [01:56:14] George Carlin:  
 I didn't realize it was that far.
@@ -1693,7 +1693,7 @@ I can look to the east, and the entire sky is lit up with the glow of all the li
 Ah, yeah, the light dome. Yep. Well, I'm over here under the light dome, Art, and I can see Jupiter. At least I can see Jupiter. That's my favorite object in the sky.
 
 [01:56:35] Art Bell:  
-Well, you get sixty-five miles away from that city, and you will see stars. You'll see the Milky Way from one side, all the way to the other side of the horizon.
+Well, you get 65 miles away from that city, and you will see stars. You'll see the Milky Way from one side, all the way to the other side of the horizon.
 
 [01:56:44] George Carlin:  
 Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and take a good look. I do know about the names of about 65 stars. I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as something unchanging that I can find it from Cleveland. I can find it from Manila, and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.

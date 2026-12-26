@@ -1324,7 +1324,7 @@ Right, I think it's going crazy out there with drones everywhere.
 But a drone has been used by the BFRO. They've tried that, and the concept of putting a thermal on a drone and sending it out, as long as the drone isn't making a lot of noise, you could probably.
 
 [01:42:50] Caller 5:  
-Well, just it reminds me of that YouTube footage of those human tribes that are over there in Amazon, where they're holding those spears, getting ready to chuck it at those airplanes, those feral human beings in the Amazon. So there might be a possibility that you know, with the use of drones or with this Idaho State University blimp, forty-eight-foot blimp, that we might be able to capture these images and be able to give this to the world. This evidence, this empirical evidence that we need to prove that this creature exists.
+Well, just it reminds me of that YouTube footage of those human tribes that are over there in Amazon, where they're holding those spears, getting ready to chuck it at those airplanes, those feral human beings in the Amazon. So there might be a possibility that you know, with the use of drones or with this Idaho State University blimp, 48-foot blimp, that we might be able to capture these images and be able to give this to the world. This evidence, this empirical evidence that we need to prove that this creature exists.
 
 [01:43:25] Art Bell:  
 All right, hold it right there. Thank you very much, caller. My guest is Michael Rugg, co-founder of the Bigfoot Discovery Project, and he knows a lot about this creature. He's our guy. This is Midnight in the Desert. I'm Art Bell.

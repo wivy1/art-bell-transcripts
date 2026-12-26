@@ -1862,7 +1862,7 @@ Yeah, SETI League. Absolutely, SETI League plug time.
 `www.setileague.org` or drop us an email to `radio@setileague.org`. Leave your name and postal address. We'll be happy to send you a brochure showing how you, as an ordinary citizen, can become involved in the direct search for radio evidence. Perhaps not the only evidence, but certainly a compelling tool for seeking our place in the cosmic community.
 
 [02:01:56] Art Bell:  
-Now, to do that, you would ideally have a satellite dish, maybe one of the big C-band twelve-foot satellite dishes, and that would be enough, right? Along with some few conversions or something.
+Now, to do that, you would ideally have a satellite dish, maybe one of the big C-band 12-foot satellite dishes, and that would be enough, right? Along with some few conversions or something.
 
 [02:02:07] H. Paul Shuch:  
 Well, that's what our hundred and fifteen stations around the world are using right now: converted backyard satellite TV dishes in the three to five meter diameter range, that's 10 to 15 feet or so. You add some electronics, which we help our members to construct,

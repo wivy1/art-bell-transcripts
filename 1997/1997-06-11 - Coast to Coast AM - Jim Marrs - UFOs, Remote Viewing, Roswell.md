@@ -668,7 +668,7 @@ Well, I'll be the first to tell you that this is not an independent state craft.
 Oh yes,
 
 [01:21:16] Jim Marrs:  
-That's why I like. For instance, I live out here in the about eighty miles northwest of the Dallas Fort Worth area, and I'm out in Springtown, my rural area, and I've got some incredible skies out here. I also happen to be right near the northwest corner of what they call the box, which is where the airlines gather and to be vectored into the DFW airport. And so I'm used to seeing all these little lights and things twinkling and things moving in the night sky. Sure. And but I'm the last one that's going to point to one of those and say that must be a UFO because lights moving in the sky has never impressed me that much.
+That's why I like. For instance, I live out here in the about 80 miles northwest of the Dallas Fort Worth area, and I'm out in Springtown, my rural area, and I've got some incredible skies out here. I also happen to be right near the northwest corner of what they call the box, which is where the airlines gather and to be vectored into the DFW airport. And so I'm used to seeing all these little lights and things twinkling and things moving in the night sky. Sure. And but I'm the last one that's going to point to one of those and say that must be a UFO because lights moving in the sky has never impressed me that much.
 
 [01:21:54] Art Bell:  
 Same here. Same here.

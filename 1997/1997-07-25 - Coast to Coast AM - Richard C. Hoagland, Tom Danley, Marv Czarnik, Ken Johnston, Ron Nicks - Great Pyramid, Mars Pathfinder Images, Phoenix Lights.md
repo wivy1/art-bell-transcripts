@@ -29,7 +29,7 @@ Apparently not till now. Other thing, and I'm not an expert in this, but I would
 Night. Well, not only that, but there are two other interesting anomalies. You mentioned the two air controllers from the tower. Yes. There was a pilot of a commercial jet. I think it was a 737 leaving from Sky Harbor, who reported that the V-shaped object with the lights was right above him. That's correct. And there was no, not only no transponder, but at that close range, the tower should have painted on A-10s, which is what the National Guard is claiming they were flying. What they call skin track, radar signals literally off the metal of the airplane skin.
 
 [00:12:01] Art Bell:  
-Well, I think that they're trying to claim that the flares were dropped at the Barry Goldwater Air Force Range, sixty miles southwest of Phoenix. Well, how does that explain the airline pilot seeing the object directly above him at Sky Harbor? I don't know. I guess they are figuring these flares drifted in precise formulation all those miles. I don't know. It seems to me there should have been some radar, even if it was that far away. There should have been transponders operating. Well, no.
+Well, I think that they're trying to claim that the flares were dropped at the Barry Goldwater Air Force Range, 60 miles southwest of Phoenix. Well, how does that explain the airline pilot seeing the object directly above him at Sky Harbor? I don't know. I guess they are figuring these flares drifted in precise formulation all those miles. I don't know. It seems to me there should have been some radar, even if it was that far away. There should have been transponders operating. Well, no.
 
 [00:12:31] Richard C. Hoagland:  
 Look, this is as silly as the Air Force dummy thing for Roswell. Yeah. This is getting worse and worse. If these are the people charged our national defense, we're in trouble. And you know, it's the same caliber of Saturday Night at the Movies or Keystone Cops that we're going to talk about in the next hour or two regarding the operations of the Pathfinder mission. All right, which is why we have Marvin and Ken coming on in an hour from now or so because professional people who do what they do in their daily activities cannot be this incompetent or this you know out of touch unless someone is mandating that they appear to be.
@@ -146,7 +146,7 @@ Good morning, Tom.
 Don't everybody speak twice. Well. Do you want to? Do you want to? We only have a couple of minutes here, a minute or so before the break. But you confirm what Richard just said-that in fact you crawled up there yourself.
 
 [00:19:21] Tom Danley:  
-Yes, I. In the process of doing the measurements, was in all of the chambers, and there is a tunnel that goes, oh gosh, I would guess about fifty feet at the time that I was there. And it's interesting that you bring up the possibility of a ceremony or something, because in two places in that tunnel, it is expanded out to be something like, well, a small room enough to get perhaps 10 or 12 people in.
+Yes, I. In the process of doing the measurements, was in all of the chambers, and there is a tunnel that goes, oh gosh, I would guess about 50 feet at the time that I was there. And it's interesting that you bring up the possibility of a ceremony or something, because in two places in that tunnel, it is expanded out to be something like, well, a small room enough to get perhaps 10 or 12 people in.
 
 [00:19:52] Art Bell:  
 Really?

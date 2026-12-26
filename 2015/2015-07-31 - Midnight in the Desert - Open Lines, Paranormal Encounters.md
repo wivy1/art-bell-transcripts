@@ -2777,7 +2777,7 @@ Now this might sound a bit spooky, but it wasn't. It was a beautiful, beautiful 
 Okay, Michael, we're short on time here, so we've got to get to it.
 
 [02:21:58] Caller 24 (Michael):  
-Granted, but the thing was, we were sat underneath this huge statue, and it must have been eleven foot tall, of an angel holding a laurel wreath which is quite common in Britain because most war memorials look like that.
+Granted, but the thing was, we were sat underneath this huge statue, and it must have been 11 foot tall, of an angel holding a laurel wreath which is quite common in Britain because most war memorials look like that.
 
 [02:22:18] Art Bell:  
 Right, a lot of statues.

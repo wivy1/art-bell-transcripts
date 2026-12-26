@@ -897,7 +897,7 @@ Ah, not necessarily.
 Really?
 
 [00:53:04] Roy A. Tucker:  
-Let me explain. Let's say you're driving along in a car and you're approaching a crossroads, basically a ninety-degree crossroads.
+Let me explain. Let's say you're driving along in a car and you're approaching a crossroads, basically a 90-degree crossroads.
 
 [00:53:12] Art Bell:  
 All right.

@@ -265,7 +265,7 @@ All right, what are they seeing in the Zond photographs, exactly? What are they 
 [00:22:53] Richard C. Hoagland:  
 Well, the Zond photographs are two images taken in 1965 on July 20th at a distance of approximately 6,000 miles from the center of the Moon by a spacecraft that was flying by, sent by the Russians, and they are part of a 28-frame sequence.
 
-We have been able to secure now two of those 28 frames, and the first frame shows in the upper right-hand portion of the curved lunar limb, the edge of the moon, at about the one thirty-two o'clock position, if you're thinking of the moon as a clock, a tower, a striking twenty-mile-high tower. That's right, twenty miles, and it is pointed straight up and down. So that if you follow that long part down, it would eventually go through the center of the moon. In other words, this artifact, this thing on the photo, knows where the local lunar vertical is. It knows the gravity of the moon. It knows where down is.
+We have been able to secure now two of those 28 frames, and the first frame shows in the upper right-hand portion of the curved lunar limb, the edge of the moon, at about the one thirty-two o'clock position, if you're thinking of the moon as a clock, a tower, a striking 20-mile-high tower. That's right, 20 miles, and it is pointed straight up and down. So that if you follow that long part down, it would eventually go through the center of the moon. In other words, this artifact, this thing on the photo, knows where the local lunar vertical is. It knows the gravity of the moon. It knows where down is.
 
 [00:23:59] Art Bell:  
 You're saying it is precisely vertical.

@@ -366,7 +366,7 @@ How narrow do you think the beam width at the point back on Earth would be? Do y
 Well, they're saying, like, I think... My memory serves me, it's about 30 degrees.
 
 [00:47:35] Art Bell:  
-Thirty degrees. All right. Well, listen, everybody. Again, we're talking about radiation in frequencies between 1 and 30 hertz, which has a distinct biological effect on human beings. It confuses them. It we really don't quite altogether know what it does, but it affects the biological human being. Physiologically affects you.
+30 degrees. All right. Well, listen, everybody. Again, we're talking about radiation in frequencies between 1 and 30 hertz, which has a distinct biological effect on human beings. It confuses them. It we really don't quite altogether know what it does, but it affects the biological human being. Physiologically affects you.
 
 [00:47:58] Nicholas J. Begich:  
 I think we do know what it is. I mean, it will definitely disrupt mental function. There's no question. The literature is clear, and we lay that literature out in a very pragmatic way as we approach it. And we only cite military documents and mainstream science, mainstream media, because that's all you need. There's enough things.

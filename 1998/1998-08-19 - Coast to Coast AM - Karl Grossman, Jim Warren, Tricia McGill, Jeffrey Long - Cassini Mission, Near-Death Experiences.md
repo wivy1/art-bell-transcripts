@@ -44,7 +44,7 @@ Right. That is correct. Yep.
 Okay, Karl Grossman, you're an author. You're an investigative journalist. You have a master's in journalism. How did if you wouldn't mind, just before you read this for us, how did you get involved in this? In other words, did Jim get this and probably, as I would have done, freak out and call you for some sort of investigation?
 
 [00:07:45] Karl Grossman:  
-Yeah, exactly. And this has been an area. In fact, I was on the program with you just before the launch of the Cassini space probe with seventy-two pounds of plutonium back in October.
+Yeah, exactly. And this has been an area. In fact, I was on the program with you just before the launch of the Cassini space probe with 72 pounds of plutonium back in October.
 
 [00:07:59] Art Bell:  
 That's right. Oh, by the way, Karl, before we move forward, since you mentioned that Cassini is due to come, when is Cassini coming?
@@ -65,7 +65,7 @@ In other words, they're going to use Earth as a slingshot, gravity wise, to laun
 Well, the final destination of Cassini is Saturn, and its moons, particularly Titan, and the rings it's supposed to arrive, if the slingshot works, in the year 2004.
 
 [00:09:09] Art Bell:  
-But for us, it would be our point of concern, our date of concern. If the slingshot is successful, then bye bye Cassini. We wouldn't have to worry about it again. The big if is, but if it isn't successful, should it re-enter the atmosphere with seventy two pounds of plutonium? Karl, what do you imagine will occur?
+But for us, it would be our point of concern, our date of concern. If the slingshot is successful, then bye bye Cassini. We wouldn't have to worry about it again. The big if is, but if it isn't successful, should it re-enter the atmosphere with 72 pounds of plutonium? Karl, what do you imagine will occur?
 
 [00:09:33] Karl Grossman:  
 Well, it isn't even imagination. That what I was working on when Jim called was a new report that is just obtained. It's a safety evaluation report done by the Interagency Nuclear Safety Review Panel. This is a government panel. This is a report to the White House before the launch, July 1997. The launch was in October, and what this was obtained, this document, by Dr. Earl Budin of UCLA. He's a radiology professor.

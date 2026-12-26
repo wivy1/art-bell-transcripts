@@ -35,7 +35,7 @@ But the most intriguing report we have comes from just about 30 miles south of C
 When you say vehicles, you mean law enforcement?
 
 [00:11:13] Peter Davenport:  
-Official vehicles of some capacity, and were trying to identify them. If we have any listeners who live south of Chicago or who were south about thirty miles south in New Lenox Township, who may have been witness to this collection of vehicles near Parker Road, I think it was near Francis and Parker Road, we would like to hear from those individuals. And most of all, if they were witness to anything last night in that area, we'd like to take a brief report from them either over our website or over our hotline out here in Seattle.
+Official vehicles of some capacity, and were trying to identify them. If we have any listeners who live south of Chicago or who were south about 30 miles south in New Lenox Township, who may have been witness to this collection of vehicles near Parker Road, I think it was near Francis and Parker Road, we would like to hear from those individuals. And most of all, if they were witness to anything last night in that area, we'd like to take a brief report from them either over our website or over our hotline out here in Seattle.
 
 [00:11:47] Art Bell:  
 All right, Peter, you said one of the things you mentioned is image. Why did you say that? Did they see substance?
