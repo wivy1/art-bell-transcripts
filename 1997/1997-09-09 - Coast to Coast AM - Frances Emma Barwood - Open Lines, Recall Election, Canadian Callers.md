@@ -701,7 +701,13 @@ I appreciate your call, sir.
 Thank you very much, Art.
 
 [00:56:54] Art Bell:  
-Take care. Yeah. Oh, that's right. Well, you know, we had to celebrate Canada. We had to celebrate Canada. Maybe I will open the lines just for Canada next hour. We're all over Canada now, all over Canada, and I haven't even really celebrated that fact. So I'll do that. Next hour, we'll have a Canadian hour, both on the east and west of the Rockies line and the international line. I'll close it off, and we'll have Canada only, eh? But see, now we're into the people who say that, eh? They're kind of in the west, and we're on the air now from actually. Let me tell you, from Nova Scotia to Montreal to London, and it just marches right across Canada. We're on the air all over the place up there now. That man's first idea was pretty good-a baghead nuclear video. East of the Rockies, call us toll-free at 1-800-618-8255. Okay, we're going to have to start all over again. One of the only rules that we've got on the show, Ed, is that we're not allowed to use last names. So let's try it again. You're Ed, and you're in Youngstown.
+Take care. Yeah. Oh, that's right. Well, you know, we had to celebrate Canada. We had to celebrate Canada. Maybe I will open the lines just for Canada next hour. We're all over Canada now, all over Canada, and I haven't even really celebrated that fact. So I'll do that. Next hour, we'll have a Canadian hour, both on the east and west of the Rockies line and the international line. I'll close it off, and we'll have Canada only, eh? But see, now we're into the people who say that, eh? They're kind of in the west, and we're on the air now from actually. Let me tell you, from Nova Scotia to Montreal to London, and it just marches right across Canada. We're on the air all over the place up there now. That man's first idea was pretty good-a baghead nuclear video. East of the Rockies-
+
+[00:58:07] Unknown Speaker 1 (recording):  
+Call us toll-free at 1-800-618-8255.
+
+[00:58:12] Art Bell:  
+Okay, we're going to have to start all over again. One of the only rules that we've got on the show, Ed, is that we're not allowed to use last names. So let's try it again. You're Ed, and you're in Youngstown.
 
 [00:58:23] Caller 10 (Ed):  
 Right.
@@ -2722,7 +2728,7 @@ Yeah.
 [02:27:48] Art Bell:  
 I appreciate the call, sir. Thank you. From Vince in Minneapolis, regarding the suitcase-sized nuclear bombs. Again, it's like we have to deal with the world governments like they're children. So let's ask: Where did you have them last? I mean, how the hell do you lose 100 warheads? Where did you have them last? Where did you last see them? Like like keys, you know. Where did you last see them? He's right about that. How do you lose 100? Well, the answer is, you don't lose 100 warheads. They are sold. They are pilfered. They are whatevered. But the used to be Soviet Union and Russia now needs money desperately. Hard currency. The mafia is in control of a major portion of what goes on there, and so that really is the answer to your question. Somebody needed the money. They're small. They're easily concealed, and obviously they were sold. You know what you've got to wonder: how many rubles they went for, and then you've got to wonder who paid for them. Then you've got to wonder whoever got them probably wants to make a profit on them because, really, you can only use a nuclear weapon is, unless you're talking about a terrorist, is only useful as a deterrent. Of course, if you're a terrorist, you have a use for it. Otherwise, you don't. Nearly as I can tell. I'm Art Bell, and from the High Desert, this is Coast to Coast AM.
 
-[02:30:36] Unknown Speaker 1 (recording):  
+[02:30:36] Unknown Speaker 2 (recording):  
 And once again, here's Art.
 
 [02:30:38] Art Bell:  

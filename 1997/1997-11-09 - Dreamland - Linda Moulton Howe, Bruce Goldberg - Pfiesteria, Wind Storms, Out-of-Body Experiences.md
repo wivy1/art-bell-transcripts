@@ -845,13 +845,16 @@ Right.
 Looked up, and they can click on to be there. And just for a couple things too, your Art Bell Chat Club in Los Angeles. I'm going to be giving a talk on December 7th on Pearl Harbor Day to the Art Bell Chat Club in Woodland Hills, which is where the location will be at the Mandarin Walk to Woodland Hills, a Chinese restaurant. How do they find out about that? Well, they can call Roger Lockwood, who is the your representative in Los Angeles at area code 213-965-5537, and he'll handle all the reservations for December 7th. I will be demonstrating at that talk. By the way, all three kinds of out of body experiences. You'll actually see people going through, including a woman who consciously died. She actually did die, but you'll see how she describes her last moments. Very interesting.
 
 [01:42:13] Art Bell:  
-All right, that's all good information. East of the Rock. Call us toll free at 1-800-618-8255.
+All right, that's all good information. East of the Rock-
+
+[01:42:16] Unknown Speaker 2 (recording):  
+Call us toll free at 1-800-618-8255.
 
 [01:42:22] Caller 2 (John):  
-Okay,
+Art?
 
-[01:42:23] Art Bell:  
-John. We're going to have to eliminate that. I'm sorry, my friend. You're not allowed to use your last name.
+[01:42:22] Art Bell:  
+Okay, John, we're going to have to eliminate that. I'm sorry, my friend. You're not allowed to use your last name. So-
 
 [01:42:27] Caller 2 (John):  
 Oh, I'm sorry.

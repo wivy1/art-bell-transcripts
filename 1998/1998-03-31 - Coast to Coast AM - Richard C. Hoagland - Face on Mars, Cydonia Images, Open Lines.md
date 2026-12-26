@@ -263,13 +263,28 @@ I'm in Alaska. My name is Mike, and I just had a question for you.
 Okay, what part of Alaska are you in, Mike?
 
 [00:37:48] Caller 7 (Mike):  
-I'm in Big Lake, Alaska. Okay. Me and my brother listen to you about every night. He's down here. I actually just ran upstairs to hear me on the radio. Okay, but I had a question about one of the planets, and I thought maybe you could answer it for me.
+I'm in Big Lake, Alaska.
 
-[00:38:01] Art Bell:  
+[00:37:49] Art Bell:  
+Okay.
+
+[00:37:50] Caller 7 (Mike):  
+Me and my brother listen to you about every night. He's down here. I actually just ran upstairs to hear me on the radio.
+
+[00:37:54] Art Bell:  
+Mm-hmm.
+
+[00:37:55] Caller 7 (Mike):  
+Okay, but I had a question about one of the planets, and I thought maybe you could answer it for me.
+
+[00:38:01] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
-[00:38:07] Caller 7 (Mike):  
-I yes, there are. Have beans for soap or something like that?
+[00:38:07] Art Bell:  
+I, uh, yes, there are.
+
+[00:38:10] Caller 7 (Mike):  
+Have beans for supper or something like that?
 
 [00:38:12] Art Bell:  
 Yeah, absolutely.
@@ -1135,7 +1150,7 @@ It only takes a few.
 [02:02:59] Art Bell:  
 I nobody understands it. I understand. I acknowledge that. If we are to imagine a conspiracy as small as you imagine it to be, then you must also imagine it is extremely sophisticated. So that certainly, if they wanted to fake the photographs, they would get it done without the average, honest NASA console worker having the slightest idea of what occurred. Richard, we're going to have to pick this up on the other side of the news. Coming up next, we will pick up on that exact point. This is Coast to Coast AM.
 
-[02:03:42] Unknown Speaker 1 (recording):  
+[02:03:42] Unknown Speaker 2 (recording):  
 AM 1500 KSTP.
 
 [02:03:44] Ross Mitchell (recording):  

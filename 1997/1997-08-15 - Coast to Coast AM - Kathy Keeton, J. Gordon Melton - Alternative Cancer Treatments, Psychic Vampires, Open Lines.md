@@ -2656,7 +2656,13 @@ I understand. I'm with you.
 I mean, it's a fair thing. I got through. You know, I'm prepared to just go for a minute. You know, I would have loved to ask the vampire guy a couple questions. One thing I want to know is what are the top ten signs that you may be a vampire?
 
 [02:17:32] Art Bell:  
-All right. On that note, Mr. Fidget, we'll call it a call. He is doing what he claims he can do, isn't he? What are the top ten signs that you might be a vampire? Call us toll free at 1-800-618-8255. All right. Well, Wildcard Line, you're on the air. Hello.
+All right. On that note, Mr. Fidget, we'll call it a call. He is doing what he claims he can do, isn't he? What are the top ten signs that you might be a vampire? Hmm.
+
+[02:17:52] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[02:17:58] Art Bell:  
+All right. Well, Wildcard Line, you're on the air. Hello.
 
 [02:18:01] Caller 25 (Tim):  
 Yeah. Hi, Art. This is Tim in Ground Zero.
