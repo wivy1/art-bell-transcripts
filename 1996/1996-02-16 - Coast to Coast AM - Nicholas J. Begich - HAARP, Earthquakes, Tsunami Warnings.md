@@ -387,7 +387,7 @@ Yes, that's what he said. Now the question becomes: Is that effective radiated p
 All right, let me cover or ask one question about the biological effects. We human beings are electromagnetic creatures. I mean, we have small electrical impulses that literally drive everything that we do, from our brain to the movement of our hands and our feet, and every little twitch and muscle, and everything's connected and it's all electrical. So, an obvious question is: What are the possible biological effects of a directed high-powered HAARP emission?
 
 [01:26:35] Nicholas J. Begich:  
-Okay, let's let's talk about a couple of different different effects. First, let's talk about the testing that's going on this year, which is this Earth penetrating tomography experimentation. And what's going to happen there is they're going to create an extremely low frequency that comes down to the Earth. It's a pulsed radio frequency going up and a long wave coming back, and it's going to pulse in the range of one to twenty hertz or pulses or cycles per second.
+Okay, let's let's talk about a couple of different different effects. First, let's talk about the testing that's going on this year, which is this Earth penetrating tomography experimentation. And what's going to happen there is they're going to create an extremely low frequency that comes down to the Earth. It's a pulsed radio frequency going up and a long wave coming back, and it's going to pulse in the range of 1 to 20 hertz or pulses or cycles per second.
 
 [01:27:02] Art Bell:  
 Oh my, that's very low.

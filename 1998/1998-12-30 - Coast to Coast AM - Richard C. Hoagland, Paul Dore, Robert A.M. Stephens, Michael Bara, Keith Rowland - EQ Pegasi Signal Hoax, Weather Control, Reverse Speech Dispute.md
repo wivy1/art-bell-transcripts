@@ -1553,7 +1553,7 @@ Do you know what those are, Richard?
 Haven't a clue.
 
 [01:06:44] Paul Dore:  
-That's all right, but you can ask the same question. What purpose for that? Yes, but the thing is, all these numbers, etc., differences in frequency, thirty-three megahertz, etc. Now they all fit; they're quite convenient, aren't they?
+That's all right, but you can ask the same question. What purpose for that? Yes, but the thing is, all these numbers, etc., differences in frequency, 33 megahertz, etc. Now they all fit; they're quite convenient, aren't they?
 
 [01:06:58] Art Bell:  
 Yes, and I'm not sure. I'm not sure

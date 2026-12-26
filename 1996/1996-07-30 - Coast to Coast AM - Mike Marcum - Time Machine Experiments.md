@@ -2317,13 +2317,13 @@ Yeah.
 So Madman may have an advantage.
 
 [01:19:43] Mike Marcum:  
-Oh, actually, basically, I don't know. I'm thinking what could have been part of that is they might have been some like low frequencies in there, and well, your brainwaves are anywhere from point one to ten hertz, and it just so happens that's the same frequencies I'm playing with. So basically, I made this sheet metal like sheet pin helmet over my head.
+Oh, actually, basically, I don't know. I'm thinking what could have been part of that is they might have been some like low frequencies in there, and well, your brainwaves are anywhere from 0.1 to 10 hertz, and it just so happens that's the same frequencies I'm playing with. So basically, I made this sheet metal like sheet pin helmet over my head.
 
 [01:20:03] Art Bell:  
 You're actually going to be using frequencies akin to the ones that the HAARP transmitter is using.
 
 [01:20:10] Mike Marcum:  
-Yeah, basically it's anywhere from point one to thirty hertz.
+Yeah, basically it's anywhere from 0.1 to 30 hertz.
 
 [01:20:14] Art Bell:  
 Oh man.

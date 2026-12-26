@@ -800,7 +800,7 @@ That's the start of it.
 AC, DC?
 
 [00:48:08] William A. Tiller:  
-Well, because you have oscillators, its output is in- These oscillators are in the frequency range of one to ten megahertz.
+Well, because you have oscillators, its output is in- These oscillators are in the frequency range of 1 to 10 megahertz.
 
 [00:48:18] Art Bell:  
 Okay.

@@ -967,7 +967,7 @@ There are several things pointing us in that direction. First of all, the techno
 Wow!
 
 [01:37:18] H. Paul Shuch:  
-So that's a range of the spectrum where the maturity of the technology makes super performance very affordable. That's item one. Item two is if we look at the sky, at low frequencies we have a lot of galactic noise, and at high frequencies we have a lot of quantum noise, and in between is the quiet part of the spectrum. We call it the microwave window, and it goes from about one to about ten gigahertz.
+So that's a range of the spectrum where the maturity of the technology makes super performance very affordable. That's item one. Item two is if we look at the sky, at low frequencies we have a lot of galactic noise, and at high frequencies we have a lot of quantum noise, and in between is the quiet part of the spectrum. We call it the microwave window, and it goes from about 1 to about 10 gigahertz.
 
 [01:37:48] Art Bell:  
 Okay.

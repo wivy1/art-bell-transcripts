@@ -797,7 +797,7 @@ I was using low frequencies.
 Okay.
 
 [00:48:57] Michael Marcum:  
-So, in the plasma, it wasn’t just like from my original Jacob’s ladder. It was just plain old sixty hertz sine wave...
+So, in the plasma, it wasn’t just like from my original Jacob’s ladder. It was just plain old 60 hertz sine wave...
 
 [00:49:03] Art Bell:  
 Right.

@@ -386,7 +386,7 @@ It's possible. I think it's more. It's going to originate out of either the big 
 Right?
 
 [00:33:07] David Adair:  
-And they have to have AI in order to pull the Star Wars systems together to get all the target acquisitions things done. It'll come out of some place like that, and it will be a remarkable thing when it does, because once they become self-aware, they'll can build themselves, and you'll see computers jumping to thirty, forty gigahertz speed.
+And they have to have AI in order to pull the Star Wars systems together to get all the target acquisitions things done. It'll come out of some place like that, and it will be a remarkable thing when it does, because once they become self-aware, they'll can build themselves, and you'll see computers jumping to 30, 40 gigahertz speed.
 
 [00:33:30] Art Bell:  
 Oh, sure, and they'll begin improving themselves.
