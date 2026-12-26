@@ -1323,16 +1323,28 @@ On the air, doctor, or off the air?
 Both. I really have no. I would, by the way, I don't think you see. I'm looking at his replacement, and the replacements are awful in my book.
 
 [02:04:11] Malachi Martin:  
-The possible replacement, you see, there is now a race. Anybody coming from Rome nowadays who tells you the truth and who speaks the Roman language of what they're talking about, they're all talking about one thing and one thing only: the conclave. And you know what that means? Yes. It means they're lining up for the next pope. There's no doubt about it. This is the evening of John Paul II's papacy. We all know it, and therefore the papabile, as they call them, the popable ones, have come to the fore, and none of them are to my liking.
+The possible replacement, you see, there is now a race. Anybody coming from Rome nowadays who tells you the truth and who speaks the Roman language of what they're talking about, they're all talking about one thing and one thing only: the conclave.
+
+[02:04:23] Art Bell:  
+Mm-hmm.
+
+[02:04:24] Malachi Martin:  
+And you know what that means?
+
+[02:04:25] Art Bell:  
+Yes.
+
+[02:04:25] Malachi Martin:  
+It means they're lining up for the next pope. There's no doubt about it. This is the evening of John Paul II's papacy. We all know it, and therefore the papabile, as they call them, the popable ones, have come to the fore, and none of them are to my liking.
 
 [02:04:40] Art Bell:  
 May I run a theory of life by you, Doctor?
 
 [02:04:42] Malachi Martin:  
-Please do. Please do.
+Please do. Please do. I want to hear it.
 
 [02:04:43] Art Bell:  
-I want to hear it. And I, I bet it applies to your situation as well as mine. And it is that I watch the change. I'm only 51.
+And I, I bet it applies to your situation as well as mine. And it is that I watch the change. I'm only 51.
 
 [02:04:52] Malachi Martin:  
 Huh. Good heavens.
@@ -1470,19 +1482,49 @@ Yes.
 Was disapproved by Rome. Is this a sign of what you were talking about?
 
 [02:08:47] Malachi Martin:  
-Well, you see, what happened was that the translators of the new catech of the new version of the Psalms decided to be inclusiveist, and therefore they wiped out any his or or her, his his or him, right? That's ridiculous. It goes to extraordinary lengths, and the use of the word man was ruled out.
+Well, you see, what happened was that the translators of the new catech of the new version of the Psalms decided to be inclusiveist, and therefore they wiped out any his or or her,
+
+[02:09:01] Caller 1:  
+Right.
+
+[02:09:02] Malachi Martin:  
+His, his or him,
+
+[02:09:03] Caller 1:  
+Right.
+
+[02:09:04] Malachi Martin:  
+That's ridiculous. It goes to extraordinary lengths,
+
+[02:09:07] Caller 1:  
+Uh-huh.
+
+[02:09:07] Malachi Martin:  
+And the use of the word man was ruled out.
 
 [02:09:10] Caller 1:  
-I
+I see.
 
 [02:09:11] Malachi Martin:  
-See, you know, and human even is avoided because the word man is in it, right? At the demand of many feminists, and really English becomes emasculated as a language. You know what I
+You know, and human even is avoided because the word man is in it,
+
+[02:09:15] Caller 1:  
+Right.
+
+[02:09:15] Malachi Martin:  
+At the demand of many feminists, and really English becomes emasculated as a language. You know what I mean?
 
 [02:09:22] Caller 1:  
-Mean? Right. I
+Right, I understand. I understand. Gender, gender neutral.
 
-[02:09:24] Malachi Martin:  
-Understand. I understand. Gender gender neutral. Gender, there's no such thing. We're not gender neutral. Right. No Hungarian is and Gael. My Gaelic language, my natural, my my my native tongue, Gaelic is can be also gender neutral.
+[02:09:27] Malachi Martin:  
+Gender, there's no such thing. We're not gender neutral, you know.
+
+[02:09:30] Caller 1:  
+Right.
+
+[02:09:30] Malachi Martin:  
+I know Hungarian is and Gael. My Gaelic language, my natural, my my my native tongue, Gaelic is can be also gender neutral.
 
 [02:09:39] Caller 1:  
 Right.
@@ -2752,13 +2794,19 @@ You understand me?
 Yes, sir.
 
 [02:52:53] Malachi Martin:  
-But it did. It probably did go to Rome, if it's on the Arch of Titus, pictured there, as amongst the spoils of war. Do you understand
+But it did. It probably did go to Rome, if it's on the Arch of Titus, pictured there, as amongst the spoils of war. Do you understand me?
 
 [02:53:01] Caller 15:  
-Me? Yes, sir. Can I ask you one more question? Yes. Is this is this a false report that the the Vatican is surrounded by Masonic lodges and the Vatican officials are actually controlled by the Mason
+Yes, sir. Can I ask you one more question?
+
+[02:53:03] Malachi Martin:  
+Yes.
+
+[02:53:04] Caller 15:  
+Is this is this a false report that the the Vatican is surrounded by Masonic lodges and the Vatican officials are actually controlled by the Mason, Freemasonry doctrine?
 
 [02:53:14] Malachi Martin:  
-Freemasonry false. That is really false. It's no such thing. There are masons. Members of the lodge are members of the Vatican. There's no doubt about that. Just as several bishops in the United States are Freemasons.
+No, no, that is false. That is really false. It's no such thing. There are masons. Members of the lodge are members of the Vatican. There's no doubt about that. Just as several bishops in the United States are Freemasons.
 
 [02:53:29] Art Bell:  
 Doctor, let me ask you about something, and that is Egypt and the pyramids and the Sphinx.

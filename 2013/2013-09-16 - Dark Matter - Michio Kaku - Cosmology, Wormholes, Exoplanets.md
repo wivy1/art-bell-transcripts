@@ -293,7 +293,25 @@ Well, that's what we're fearful of. You know, cesium, strontium, and iodine occu
 Okay, professor, if you were a one man committee in charge of deciding what the world needs to do with nuclear power and nuclear power plants, and where we go as a world from here for energy, what would your advice to the world be with respect to nuclear power?
 
 [00:57:31] Michio Kaku:  
-Well, I think every country has to decide for itself, but the Germans have decided, and they've thrown in the towel. Nuclear power is going to be phased out in Germany. Also, Switzerland; they both have phased out nuclear energy. Italy is is teetering. Japan. Every poll shows that the people do not want nuclear, but of course something has to replace it, right? Yes. And right now there's no single white knight. We would like to go with solar and renewable technology and clean technology, but solar is more expensive, and we're going to have to reduce the cost of solar. Now, further down the line, I think maybe within 5 to 10 years, in that framework, solar power gets cheaper and cheaper and slowly becomes more competitive with oil and coal. But on a ten-year time frame, fusion becomes possible. The French are bidding the store on the ITER fusion reactor that will hopefully go online in ten years or so. It'll be
+Well, I think every country has to decide for itself, but the Germans have decided, and they've thrown in the towel. Nuclear power is going to be phased out in Germany. Also, Switzerland; they both have phased out nuclear energy. Italy is is teetering. Japan. Every poll shows that the people do not want nuclear,
+
+[00:57:49] Art Bell:  
+Right.
+
+[00:57:49] Michio Kaku:  
+But of course something has to replace it, right?
+
+[00:57:51] Art Bell:  
+Yes.
+
+[00:57:51] Michio Kaku:  
+And
+
+[00:57:52] Art Bell:  
+Right.
+
+[00:57:52] Michio Kaku:  
+Right now there's no single white knight. We would like to go with solar and renewable technology and clean technology, but solar is more expensive, and we're going to have to reduce the cost of solar. Now, further down the line, I think maybe within 5 to 10 years, in that framework, solar power gets cheaper and cheaper and slowly becomes more competitive with oil and coal. But on a ten-year time frame, fusion becomes possible. The French are bidding the store on the ITER fusion reactor that will hopefully go online in ten years or so. It'll be
 
 [00:58:30] Art Bell:  
 Safe.
@@ -338,10 +356,28 @@ Okay, we haven't even talked about the stuff you came on the air to talk about y
 I love to talk about anything with you.
 
 [01:01:54] Art Bell:  
-I do too. Exoplanets. My goodness! In just a short years that we have not talked, they have discovered so many planets that are kind of like Earth, huh? Yeah. It's amazing how many of them.
+I do too. Exoplanets. My goodness! In just a short years that we have not talked, they have discovered so many planets
+
+[01:02:04] Michio Kaku:  
+That's right.
+
+[01:02:04] Art Bell:  
+That are kind of like Earth, huh?
+
+[01:02:06] Michio Kaku:  
+Yeah.
+
+[01:02:06] Art Bell:  
+It's amazing how many of them.
 
 [01:02:08] Michio Kaku:  
-That's right. Well, two a week, right?
+That's right.
+
+[01:02:09] Art Bell:  
+Well,
+
+[01:02:09] Michio Kaku:  
+Two a week, right?
 
 [01:02:11] Art Bell:  
 Oh my God, two a week.

@@ -491,16 +491,28 @@ No, no, I.
 I mean, is it Do you have a light on over your phone?
 
 [00:38:34] Steven Gibbs:  
-Yeah. Let me turn it off. Okay.
+Yeah. Let me turn it off.
+
+[00:38:37] Art Bell:  
+Okay.
+
+[00:38:38] Steven Gibbs:  
+Does that help?
 
 [00:38:39] Art Bell:  
-Does that help? No, it didn't make any difference.
+No, it didn't make any difference.
 
 [00:38:41] Steven Gibbs:  
 It could be the fact that. I had to mention.
 
 [00:38:47] Art Bell:  
-I'll tell you what. Move your phone a little bit. Can you do that? Yeah. Just move it. Something's affecting that phone.
+I'll tell you what. Move your phone a little bit. Can you do that?
+
+[00:38:51] Steven Gibbs:  
+Yeah.
+
+[00:38:52] Art Bell:  
+Just move it. Something's affecting that phone.
 
 [00:38:54] Steven Gibbs:  
 I got a coffee pot going, but I don't know if that would be the. Would interfere with it.
@@ -800,7 +812,13 @@ Ah.
 Okay. Maybe I'm jumping too fast there.
 
 [00:52:10] Art Bell:  
-Well, you might be. You might be. All right, I'll tell you what. We're coming to a break, so let's pick up on that point right after the break. All right? Okay. All right, hold it right where you are. And by the way, don't forget to check out that photograph on my website, the one that says Art wants to know who this girl is. See if you can figure out who is for me. From the high desert, this is Coast to Coast AM. I'm Art Bell.
+Well, you might be. You might be. All right, I'll tell you what. We're coming to a break, so let's pick up on that point right after the break. All right?
+
+[00:52:20] Steven Gibbs:  
+Okay.
+
+[00:52:20] Art Bell:  
+All right, hold it right where you are. And by the way, don't forget to check out that photograph on my website, the one that says Art wants to know who this girl is. See if you can figure out who is for me. From the high desert, this is Coast to Coast AM. I'm Art Bell.
 
 [00:53:14] Ross Mitchell (recording):  
 The Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
@@ -809,7 +827,13 @@ The Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area c
 It certainly is. Top of the morning to you. Morning now in most time zones. My guest is the Wild Man of the Prairie, Steven Gibbs. He produces, he makes, constructs time machines. No kidding, folks. I really mean no kidding, and we'll get the rest of the description of the machine's operation here in a moment.
 
 [00:56:39] Art Bell:  
-All right, once again, Steven Gibbs, Wild Man from the Prairie. All right, let's see, where were we? Time coils wrapped around. We've rubbed the rubbing plate in one direction or the other. Set the dials. Then there is the electromagnet. Now, you're applying voltage. This is an external electromagnet, right? Yeah. And you're applying 117 volts, or actually more, I guess.
+All right, once again, Steven Gibbs, Wild Man from the Prairie. All right, let's see, where were we? Time coils wrapped around. We've rubbed the rubbing plate in one direction or the other. Set the dials. Then there is the electromagnet. Now, you're applying voltage. This is an external electromagnet, right?
+
+[00:57:10] Steven Gibbs:  
+Yeah.
+
+[00:57:10] Art Bell:  
+And you're applying 117 volts, or actually more, I guess.
 
 [00:57:15] Steven Gibbs:  
 Well, yeah, the dial step it up a little bit.
@@ -1583,7 +1607,13 @@ How so?
 Well, I was harassed by some government people when I went over to Calgary, Canada, at an earlier date to help these people activate a time portal. And I was interrogated for three hours when I went through immigration.
 
 [01:36:34] Art Bell:  
-Oh, you mean about your machine? Yeah. They probably said, "What the hell is this?"
+Oh, you mean about your machine?
+
+[01:36:36] Steven Gibbs:  
+Yeah.
+
+[01:36:36] Art Bell:  
+They probably said, "What the hell is this?"
 
 [01:36:39] Steven Gibbs:  
 Well, they didn't want any information to be let out in Canada. See, they're really a bunch of SOBs because a lot of people in Canada listen to you right now.

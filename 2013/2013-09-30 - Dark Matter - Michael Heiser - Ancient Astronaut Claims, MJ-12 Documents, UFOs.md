@@ -1049,10 +1049,22 @@ Fine, Billy.
 Good. I got a couple. I got a couple questions. I got a point that I got a point to make. And first of all, you've read that you're all over the we're all over the page here. First thing you know, first thing we get. First we get we got a creator, which is the Lord, right? Okay. So you want you need a biological point. Well, let's just say here, if an alien kidnapped us and was dissecting us, would you think that he would need a biological point too? You know, everything is molecular and made up by molecular. And if you have a creator, the creator lets made the molecular thing for it. You know what I'm saying?
 
 [02:39:05] Art Bell:  
-Okay, Mike. This is your your Mike. If you're breathing into the phone,
+Okay, Mike.
+
+[02:39:05] Michael Heiser:  
+This is-
+
+[02:39:05] Art Bell:  
+You're, you're-
+
+[02:39:06] Michael Heiser:  
+This is-
+
+[02:39:07] Art Bell:  
+Mike, you're, Mike, if you're breathing into the phone,
 
 [02:39:11] Michael Heiser:  
-Okay.
+Oh, okay.
 
 [02:39:12] Art Bell:  
 Okay, there you go. Go ahead, Mike.

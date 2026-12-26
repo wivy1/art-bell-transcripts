@@ -1236,10 +1236,16 @@ It's not, as I mentioned. It's in case of Tunguska phenomenon. I do think, in my
 Did you hear what he said? The bottom of the oceans, sir. Now, would that be important to you, caller?
 
 [01:59:53] Caller 1 (Paul):  
-Oh, to me? Yes. Yes.
+Oh, to me?
+
+[01:59:53] Art Bell:  
+Yes, yes.
+
+[01:59:54] Caller 1 (Paul):  
+Well,
 
 [01:59:54] Art Bell:  
-Well, I mean, if you thought there was something at the bottom of the oceans.
+I mean, if you thought there was something at the bottom of the oceans.
 
 [01:59:58] Caller 1 (Paul):  
 Well, personally, you mentioned the concern about Christians. Well, I'm a Christian, and so my observation of this regarding the UFO phenomena, I find that people who believe, and groups that believe that UFOs are of extraterrestrial origin, also tend to also believe in the Ouija board, and spirit guides and similar type phenomena.
@@ -1836,7 +1842,25 @@ Yeah, all right. That woman is hilarious.
 Well, you know, it's not hilarious. It's really kind of sad. I understand she's driven to do that, but I'm not going to have it night after night after night.
 
 [02:44:31] Caller 11:  
-Yeah, I know. That's all. By the way, souffle? It's actually souffle. Sou souffle? Yeah. That souffle. Nuclear souffle.
+Yeah, I know.
+
+[02:44:31] Art Bell:  
+That's all there is to it. That's all.
+
+[02:44:32] Caller 11:  
+By the way, suffle? It's actually souffle.
+
+[02:44:35] Art Bell:  
+Sou- souffle?
+
+[02:44:36] Caller 11:  
+Yeah.
+
+[02:44:37] Art Bell:  
+That's souffle?
+
+[02:44:37] Caller 11:  
+Nuclear souffle.
 
 [02:44:38] Art Bell:  
 Nuclear souffle.
@@ -2090,10 +2114,28 @@ And to me, if they came, they'd be from one of those two groups, and they could 
 Then why would there be a difference if it was His image somewhere else?
 
 [02:59:29] Caller 15:  
-Well, what I'm saying is they don't all look Scandinavian here on Earth, right? I mean, there's a tribe in Africa that's over 7 feet tall on average, and then there's pygmies, and we all.
+Well, what I'm saying is they don't all look Scandinavian here on Earth, right? I mean, there's a tribe in Africa that's over 7 feet tall on average, and then there's pygmies, and
+
+[02:59:39] Art Bell:  
+Yeah.
+
+[02:59:40] Caller 15:  
+We, and we all-
 
 [02:59:41] Art Bell:  
-I know, but there's still a basic configuration, right? Right. A couple of legs, a couple of arms, a couple of eyes, nose, mouth, all that sort of thing, right?
+I know, but there's still a basic configuration, right?
+
+[02:59:44] Caller 15:  
+Right.
+
+[02:59:45] Art Bell:  
+A couple of legs, a couple of arms, a couple of eyes, nose,
+
+[02:59:48] Caller 15:  
+Right.
+
+[02:59:48] Art Bell:  
+Mouth, all that sort of thing, right?
 
 [02:59:51] Caller 15:  
 Yeah, and if they were humans, that's they that's what form they would have. You're right. I see what you're saying. If there's something else.

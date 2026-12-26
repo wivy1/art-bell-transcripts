@@ -92,10 +92,22 @@ I am, but I'm on the West Coast line.
 Well, that's okay.
 
 [00:15:09] Caller 3 (Stephen):  
-My name is Stephen. Yes. And I had three points to bring up, and they'll take some thought. So I'll take my answer or your replies off the air. The first thing I wanted to bring up in the light of the past months is, at least through the media, hasn't FEMA been awful quiet? Yes. I believe that through the establishment of FEMA, they do have the power to declare national emergency for many reasons, including public health threat. With that, they have the power to declare martial law and perhaps assume executive powers. There's the first point.
+My name is Stephen.
+
+[00:15:10] Art Bell:  
+Yes.
+
+[00:15:10] Caller 3 (Stephen):  
+And I had three points to bring up, and they'll take some thought. So I'll take my answer or your replies off the air. The first thing I wanted to bring up in the light of the past months is, at least through the media, hasn't FEMA been awful quiet?
+
+[00:15:24] Art Bell:  
+Yes.
+
+[00:15:24] Caller 3 (Stephen):  
+I believe that through the establishment of FEMA, they do have the power to declare national emergency for many reasons, including public health threat. With that, they have the power to declare martial law and perhaps assume executive powers. There's the first point. Second point.
 
 [00:15:40] Art Bell:  
-Second point. You could see that happen here.
+You could see that happen here.
 
 [00:15:42] Caller 3 (Stephen):  
 It's a possibility.
@@ -116,7 +128,13 @@ The second point is, I advocate for your caution in your collective consciousnes
 Yes.
 
 [00:16:05] Caller 3 (Stephen):  
-Albeit good and in the light, through using technology, there are influences and sources that we may or may not be aware of. That's right. And I advocate your caution. And the third thing was that if you think about Plato in his geometry, he had a geometrical form for every element, and one of them was a dodecahedron, which is for ether or prana, and if you took a dodecahedron on scale and put it on the planet, certain points would fall, you know, geographically in certain plants, certain parts of the planet. Anyways, one of them, a huge one, was the Pentagon, and in fact, every U.S. military base is very near, if not on, one of those points.
+Albeit good and in the light, through using technology, there are influences and sources that we may or may not be aware of.
+
+[00:16:13] Art Bell:  
+That's right.
+
+[00:16:13] Caller 3 (Stephen):  
+And I advocate your caution. And the third thing was that if you think about Plato in his geometry, he had a geometrical form for every element, and one of them was a dodecahedron, which is for ether or prana, and if you took a dodecahedron on scale and put it on the planet, certain points would fall, you know, geographically in certain plants, certain parts of the planet. Anyways, one of them, a huge one, was the Pentagon, and in fact, every U.S. military base is very near, if not on, one of those points.
 
 [00:16:48] Art Bell:  
 Have you been studying under Richard C. Hoagland?
@@ -1778,10 +1796,22 @@ Yeah, I think you did. As I listen to you, I think that's right. First time call
 Yeah, I was wondering what backgrounds are your teachings from?
 
 [01:48:36] Evelyn Paglini:  
-Genesian. I am strega. I'm a Tuscany witch. It's one of the most ancient religions on the planet, long before the Druids and the Celts of Northern Europe, Southern Europe had its own traditions, and one of them was the strega. Really. And I am very proud of the heritage that I have.
+Genesian. I am strega. I'm a Tuscany witch.
+
+[01:48:41] Caller 16:  
+All right.
+
+[01:48:41] Evelyn Paglini:  
+It's one of the most ancient religions on the planet, long before the Druids and the Celts of Northern Europe, Southern Europe had its own traditions, and one of them was the strega. Really. And I am very proud of the heritage that I have.
 
 [01:49:01] Caller 16:  
-Do you? Is there any anything in that background relevant to Sirius? Yes. Okay, you know the Dog Star?
+Do you? Is there any anything in that background relevant to Sirius?
+
+[01:49:06] Evelyn Paglini:  
+Yes.
+
+[01:49:07] Caller 16:  
+Okay, you know the Dog Star?
 
 [01:49:09] Evelyn Paglini:  
 Yes, I do.
@@ -1793,10 +1823,22 @@ Okay, do you have any idea what the relation between Sirius and the occult is?
 There is a lot to do with it. There is higher intelligence manifestations and occupations of this planet. We have had DNA tampering by extraterrestrials, and we are now finding out that we have been on this planet. That history will have to be pushed back a minimum of 575,000 years, and you are going to find that one of the people, extraterrestrials, came from the Dog Star.
 
 [01:49:53] Caller 16:  
-All right, that's what I wanted to hear. That's why. That's why I had assumed, in a way. Really? Yeah. Been doing a lot of reading into the occult and Crowley and magic, and things like that.
+All right, that's what I wanted to hear. That's what, that's what I had assumed, in a way.
+
+[01:49:58] Art Bell:  
+Really?
+
+[01:49:58] Caller 16:  
+Yeah. Been doing a lot of reading into the occult and Crowley and magic, and things like that.
 
 [01:50:04] Evelyn Paglini:  
-Yeah, get into Mathers and Agrippa and Crowley. Yeah. And then get into Regardie.
+Yeah, get into Mathers and Agrippa and Crowley.
+
+[01:50:07] Caller 16:  
+Yeah.
+
+[01:50:07] Evelyn Paglini:  
+And then get into Regardie.
 
 [01:50:10] Caller 16:  
 Yeah, Israel Regardie.

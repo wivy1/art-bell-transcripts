@@ -125,7 +125,13 @@ But I have a 3.8-meter dish in my backyard now, and I'm getting static about tha
 Are you? Yeah. Well.
 
 [00:14:46] Art Bell:  
-Yeah. Well, not from neighbors. My wife walks out and goes, "Oh my God." And anyway, so 42 telescopes now. Again, a technical question. These are kind of in parallel in the sense that they turn simultaneously and focus on the same point in space. And is their gain then therefore collective?
+Yeah.
+
+[00:14:47] Seth Shostak:  
+Well,
+
+[00:14:47] Art Bell:  
+Not from neighbors. My wife walks out and goes, "Oh my God." And anyway, so 42 telescopes now. Again, a technical question. These are kind of in parallel in the sense that they turn simultaneously and focus on the same point in space. And is their gain then therefore collective?
 
 [00:15:11] Seth Shostak:  
 Well, it is. They don't have to do that. It's not that they're you know kind of chained together and they all have to all point in the same direction. I don't know. It's sort of like a chorus line in a way. You know, they're all doing the same thing. They're all kicking at the same time, turning around, whatever at the same time. But they don't have to. And the same with these antennas. They could be pointed individually, but the general scheme is indeed to have them work as a team. They all point in the same direction in the sky, and they're spread out over about I don't know maybe 3,000 feet of landscape up there. The idea is, you know, you could build one giant antenna, and that would collect a lot of cosmic static just because it's big.
