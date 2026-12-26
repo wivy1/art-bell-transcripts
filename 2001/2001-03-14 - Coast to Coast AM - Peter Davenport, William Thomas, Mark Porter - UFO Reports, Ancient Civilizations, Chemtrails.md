@@ -984,13 +984,13 @@ Hold on, Will. We'll be right back. This is Coast to Coast AM.
 If you want to know what chemtrails look like versus contrails, then you go to my website right now. It's Easy. Go to my website. Put your cursor over on the left where it says "Program Tonight's Guest Info," and then click on "Contrails from Around the Country." So, you know, if if you're curious, if if you wonder whether you've seen these things, you'll know right away. You look at this half dozen photographs that we've got on the website right now, provided by well, you'll know right away. There'll be no question in your mind, or you'll say, "Nah, I've never seen anything like that." These, ladies and gentlemen, are chemtrails. This is what they look like. So, it's your opportunity to see. It's all at `www.artbell.com`. In addition, we've got a number of other links for you that are related, including the story: conspiracy theories find menace in contrails. The USA Today story I read for you, and a lot more. So, in a moment, we'll bring Will Thomas back, and we'll begin to take calls from all of you out there. Oh look, Ma, it's raining. Well, but the rain isn't clear. Welcome back, everybody. Here's once again William Thomas. Before we go to take calls, there's a bit of information that I'd like to get on the air from William. William, I know that you've got you've got a video for one thing, and you've got an eight hundred number, I think. What is the video? What do you have available?
 
 [02:12:16] William Thomas:  
-All right, this is important, Art, because this is a broadcast quality documentary video on the chemtrails, and I am urging people to take this video to their local cable and network television station and get this on the air, or take their own footage and photographs. Of course, this is a visual story. Let's get this out on television so that people can start looking up. And this video is available at this number. Please call during business hours. It's one eight hundred eight nine eight zero two eight four, and that same number will get you to my book, which was revised, by the way, in January of this year.
+All right, this is important, Art, because this is a broadcast quality documentary video on the chemtrails, and I am urging people to take this video to their local cable and network television station and get this on the air, or take their own footage and photographs. Of course, this is a visual story. Let's get this out on television so that people can start looking up. And this video is available at this number. Please call during business hours. It's 1-800-898-0284, and that same number will get you to my book, which was revised, by the way, in January of this year.
 
 [02:12:58] Art Bell:  
 Oh, really?
 
 [02:12:59] William Thomas:  
-With 13 color photographs, real denial-breaking photographs, probing the chemtrails conundrum. Also available from one eight hundred eight nine eight zero two eight four.
+With 13 color photographs, real denial-breaking photographs, probing the chemtrails conundrum. Also available from 1-800-898-0284.
 
 [02:13:12] Art Bell:  
 How much is the video?
@@ -1011,7 +1011,7 @@ Same, same price.
 Same availability.
 
 [02:13:24] Art Bell:  
-All right, that's one eight hundred eight nine eight zero two eight four. Now, I want to do what I've always done when I have done shows with you, William, and that is, I want the regular press to have an opportunity to contact you, if they want to try and actually find write your conspiratorial story, if you want, but at least include the facts in your story, and if somebody in the press out there wants to do that, how do they get hold of you, William? What's a, what's a get hold of William type address?
+All right, that's 1-800-898-0284. Now, I want to do what I've always done when I have done shows with you, William, and that is, I want the regular press to have an opportunity to contact you, if they want to try and actually find write your conspiratorial story, if you want, but at least include the facts in your story, and if somebody in the press out there wants to do that, how do they get hold of you, William? What's a, what's a get hold of William type address?
 
 [02:13:55] William Thomas:  
 They can email me at willthomas@telus.net. That's t e l u s dot net. Will Thomas, one word, at Telus t e l u s dot net.
@@ -1326,7 +1326,7 @@ All right, folks. If you would like the video, a professionally produced video o
 Probing the Chemtrails Conundrum."
 
 [02:34:38] Art Bell:  
-All right. So you've got a book. You've got a video. You can order either one or both at one eight hundred eight nine eight zero two eight four. Now that's a daytime number, probably nine to five, something like that. That's it. One eight hundred eight nine eight zero two eight four. All right, back to the phone lines. West of the Rockies, you're on the air with William Thomas. Hello.
+All right. So you've got a book. You've got a video. You can order either one or both at 1-800-898-0284. Now that's a daytime number, probably nine to five, something like that. That's it. 1-800-898-0284. All right, back to the phone lines. West of the Rockies, you're on the air with William Thomas. Hello.
 
 [02:34:58] Caller 12 (Mark):  
 Good morning, Art. Good morning, Will. My name is Mark, and I'm in Newport, Oregon.

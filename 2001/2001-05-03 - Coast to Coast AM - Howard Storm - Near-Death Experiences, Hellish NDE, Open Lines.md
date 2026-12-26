@@ -125,7 +125,7 @@ That must have been a very special number.
 Well, I have it, man. If you ever want it, I'll give it to you. But now they have terminated it, and they don't. One of the words I heard: we don't want the public to know about this, or something. And they just clicked it right off. And it's only on when the military or the regular astronauts go up, and that's so unfair.
 
 [00:31:02] Art Bell:  
-All right. Well, it's just thank you. It's just an indicator to me of the whole attitude about this, and I don't, I don't get it. And by the way, if somebody at NASA is bristling right now and would love to come on the air and explain it, by all means, my airwaves are open to you. Oh yes, indeed. I would just love to hear why this attitude. So if if you're bristling at this and you want to say something, NASA, you get hold of me, my network offices in Oregon at area code five four one, six six four eight eight two nine, and you're welcome on the air. But until I hear differently, I'm embarrassed for us. The way we're acting. Embarrassed for us. Why? Well, I’m...
+All right. Well, it's just thank you. It's just an indicator to me of the whole attitude about this, and I don't, I don't get it. And by the way, if somebody at NASA is bristling right now and would love to come on the air and explain it, by all means, my airwaves are open to you. Oh yes, indeed. I would just love to hear why this attitude. So if if you're bristling at this and you want to say something, NASA, you get hold of me, my network offices in Oregon at area code 541-664-8829, and you're welcome on the air. But until I hear differently, I'm embarrassed for us. The way we're acting. Embarrassed for us. Why? Well, I’m...
 
 [00:31:56] Caller 3 (Caleb):  
 Mr. Bell?

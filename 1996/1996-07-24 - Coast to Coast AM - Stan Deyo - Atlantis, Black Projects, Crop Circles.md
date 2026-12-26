@@ -709,7 +709,7 @@ It's the grapes of wrath, Steinbeck's grapes of wrath again.
 Stan, I've got somebody here who desperately would like an address, a telephone number, and/or a postal address to get in touch with you, or an email address. What can you give People to get in touch with you?
 
 [00:57:47] Stan Deyo:  
-Well, if they need a phone number, they can ring international six one nine two nine one eight one five four. If you have a fax, you can fax on international six one nine two nine one seven two five two. But you need to ring me on the other number first to tell me to get off the internet because that's my internet line as well. I put that's that's accomplishing something. My postal address is P O Box seven one Kalamunda. That's K A L A M for Mary U N for Nelly D A, Kalamunda, West Australia, Australia 6076. We only have four digits in our postcodes or zip codes 6076. The email is Stan Deyo without any blanks. S T A N D E Y O at sign i i n e t dot n e t dot n e dot a u. Sorry, i i n e t dot n e t dot a u, and that'll get to me here in Australia. If you get to me here that way, I'll show you. I'll give you the web page address later because it gets longer.
+Well, if they need a phone number, they can ring international 61-9-291-8154. If you have a fax, you can fax on international 61-9-291-7252. But you need to ring me on the other number first to tell me to get off the internet because that's my internet line as well. I put that's that's accomplishing something. My postal address is P O Box seven one Kalamunda. That's K A L A M for Mary U N for Nelly D A, Kalamunda, West Australia, Australia 6076. We only have four digits in our postcodes or zip codes 6076. The email is Stan Deyo without any blanks. S T A N D E Y O at sign i i n e t dot n e t dot n e dot a u. Sorry, i i n e t dot n e t dot a u, and that'll get to me here in Australia. If you get to me here that way, I'll show you. I'll give you the web page address later because it gets longer.
 
 [00:59:14] Art Bell:  
 All right, very good, Stan. Hold on, we're not done. We'll do at least another 30 minutes. Very interesting stuff. Stay right where you are, okay?
@@ -1431,7 +1431,7 @@ Okay.
 I'd rather do it the other way around. Let David contact you. Give your telephone number one more time in Australia, there, would you please?
 
 [01:37:51] Stan Deyo:  
-All right. Country code six one nine two nine one eight one five four. Obviously, the line is busy right now.
+All right. Country code 61-9-291-8154. Obviously, the line is busy right now.
 
 [01:38:01] Art Bell:  
 Obviously, and from America, you've got to dial, I believe, zero one one. Prior to all of that,
@@ -1935,7 +1935,7 @@ Oh well, quickly. I yes, I have done experiments with those. It's been a number 
 All right, Stan. One last time, your phone's about to ring because we're about to terminate here. What is your phone number again? Do it
 
 [02:00:05] Stan Deyo:  
-From the United States. It would be zero one one six one nine two nine one eight one five four.
+From the United States. It would be 011-61-9-291-8154.
 
 [02:00:17] Art Bell:  
 All right, Stan. As always, it has been a great pleasure, and I might add, a great surprise having you on the air this morning. I suppose it's what time is it there now?

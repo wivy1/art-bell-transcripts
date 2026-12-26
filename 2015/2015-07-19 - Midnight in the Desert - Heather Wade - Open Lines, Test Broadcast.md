@@ -2263,7 +2263,7 @@ Okay, because I wanted to start off by saying, you know, Mr. Bell, how dare you?
 Well, if we can keep things. Internet-wise. But that's where we're having trouble. Thank you very, very much for the call away from Japan. And we're going to take a break here and a very deep breath. I'm Art Bell. This is Midnight in the Desert.
 
 [02:23:14] Unknown Speaker 5 (recording):  
-Attention, Dark Matter Radio listeners! Did you know that when you're on the road with limited data or Wi-Fi, you can still listen to every minute of the Dark Matter Radio network by calling 605-562-4444. No smartphone app or internet is needed. Saves your data plan and no extra cost if you have unlimited minutes. Dial six zero five five six two double four double four to listen to the Dark Matter Radio Network on any phone, any time, anywhere.
+Attention, Dark Matter Radio listeners! Did you know that when you're on the road with limited data or Wi-Fi, you can still listen to every minute of the Dark Matter Radio network by calling 605-562-4444. No smartphone app or internet is needed. Saves your data plan and no extra cost if you have unlimited minutes. Dial 605-562-4444 to listen to the Dark Matter Radio Network on any phone, any time, anywhere.
 
 [02:24:16] Unknown Speaker 6:  
 Imagine no longer being tied down to your computer, but having the freedom to take live talk radio with you anywhere you go. Talkstream Live introduces our first ever iPhone application. The talk shows you follow now follow you and your iPhone is now the fastest and easiest way to stay connected to the best talk radio on the internet. Talkstream Live transforms the way you listen to radio. Listen to live talk shows 24 hours a day, seven days a week.

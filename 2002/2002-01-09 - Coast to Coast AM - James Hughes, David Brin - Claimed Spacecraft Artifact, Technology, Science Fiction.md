@@ -769,7 +769,7 @@ Well, no, I've got that. I would let's give out the number. All right.
 Okay.
 
 [00:37:06] Art Bell:  
-In Florida, then the number is three two one five zero four three zero eight nine. Is that correct?
+In Florida, then the number is 321-504-3089. Is that correct?
 
 [00:37:14] James Hughes:  
 That's correct.
@@ -781,7 +781,7 @@ I've got in the ad here. Let me give that again so everybody gets it. And you an
 I answer personally.
 
 [00:37:23] Art Bell:  
-Personally. All right. Area code three two one five zero four three zero eight nine. Now, suppose somebody calls you and says, "Look, I might have the money or part of the money for you, at least some millions, if you're willing to allow me to do this test or that test on it, you know, before I buy."
+Personally. All right. Area code 321-504-3089. Now, suppose somebody calls you and says, "Look, I might have the money or part of the money for you, at least some millions, if you're willing to allow me to do this test or that test on it, you know, before I buy."
 
 [00:37:45] James Hughes:  
 Well, what we want to do is having a good relation with this potential buyer. I will go, or maybe Paul will go, and we will kind of safeguard the.
