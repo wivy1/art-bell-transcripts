@@ -3231,10 +3231,16 @@ Right.
 I was thinking, time. There's no time without light. So as soon as he- soon as he made light-
 
 [02:23:07] Art Bell:  
-As soon as there was light, that's correct. Exactly right. That's the point I was trying to make. He was probably referring to the Holy Spirit. Ah. But yes, isn't that? Yeah, that was a brainstorm.
+As soon as there was light, that's correct. Exactly right. That's the point I was trying to make. He was probably referring to the Holy Spirit.
+
+[02:23:14] Caller 82 (Matthew):  
+Ah.
+
+[02:23:15] Art Bell:  
+But, but, but yes, isn't that something to think about?
 
 [02:23:17] Caller 82 (Matthew):  
-I heard you say. I was all sitting there by myself. I'm like, the angels. Whoa, that was a great answer.
+Yeah, that was a brain cell. I heard you say. I was all sitting there by myself. I'm like, the angels. Whoa, that was a great answer.
 
 [02:23:23] Art Bell:  
 It was the best I could do quickly.
@@ -3674,7 +3680,19 @@ Yes.
 And then when you asked him where he was planning on going, he said
 
 [02:36:06] Art Bell:  
-Time is short. West and south from where is that in California? That's right. Yes, yes, yes. And I'd also be interested in knowing what. Why did you repeat that to me? I know what he said. First time caller line, you're on the air.
+Time is short. Say-
+
+[02:36:08] Caller 117 (Randy):  
+West and south from where he's at in California.
+
+[02:36:09] Art Bell:  
+That's right. That's right. Yes, yes, yes.
+
+[02:36:11] Caller 117 (Randy):  
+And I'd also be interested in knowing what-
+
+[02:36:14] Art Bell:  
+Why did you repeat that to me? I know what he said. First time caller line, you're on the air.
 
 [02:36:18] Caller 118 (the Seeker):  
 Art, this is the seeker from IRC.

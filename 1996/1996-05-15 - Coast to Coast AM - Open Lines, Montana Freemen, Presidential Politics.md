@@ -1318,31 +1318,43 @@ Yeah. Fire away.
 Okay. Well, one, you did say that the you're quite well convinced that those lien drafts and so on like that are in essence in essence fraudulent and
 
 [01:29:56] Art Bell:  
-Well, they're fraudulent in the sense that if you issue a lien and then you write a check against an account that is empty, without the lean money having been put in it. You have, sir, written a hot check.
+Well, they're fraudulent in the sense that if you issue a lien and then you write a check against an account that is empty, without the lien money having been put in it-
+
+[01:30:07] Caller 22:  
+Uh-huh.
+
+[01:30:08] Art Bell:  
+You have, sir, written a hot check.
 
 [01:30:10] Caller 22:  
-Well, excuse me, but can I give you some information here? The account was not empty. In fact, it was opened by Panama Paul Hatfield, the judge, the federal judge up there,
+Well, excuse me, but can I give you some information here?
+
+[01:30:13] Art Bell:  
+Mm.
+
+[01:30:13] Caller 22:  
+The account was not empty. In fact, it was opened by Panama Paul Hatfield, the judge, the federal judge up there,
 
 [01:30:20] Art Bell:  
-Sir. But
+Sir, but if-
 
 [01:30:21] Caller 22:  
-At Northwest Bank, who then turned it over to the Treasury Department, it no longer then was a certified banker's check, but became a lean draft. You say this is the same thing the Federal Reserve is doing? Is pulling money out of the air on the full? Yeah,
+At Northwest Bank, who then turned it over to the Treasury Department, it no longer then was a certified banker's check, but became a lien draft. You see, this is the same thing the Federal Reserve is doing, is pulling money out of the air on the full faith and credit of the United States.
 
 [01:30:36] Art Bell:  
-I know that argument, sir. I look, people argue that argument all the time. Fine.
+Yeah, I know that argument, sir. I- Look, people argue that argument all the time. Fine.
 
 [01:30:39] Caller 22:  
-Well, listen, okay, all
+Well, listen, okay, Art, listen.
 
 [01:30:41] Art Bell:  
-Right, listen. I have one thing
+Fine. I-
 
 [01:30:42] Caller 22:  
-To say. So far, I'm.
+I've got one thing to say. So far on your-
 
 [01:30:43] Art Bell:  
-Sir, wait a minute, sir. Is sir, sir, is the look? I'm going to shut you down until you listen. Is the Federal Reserve wrong in what they're doing? Huh? Is the Federal Reserve wrong in what they're doing? Now he's gone. Goodbye. You know, I'm sick to death of this. We can argue until we're blue in the face about the Federal Reserve. Okay? We can argue until we're blue in the face about it, but there's no way in hell that two wrongs make a right. So even if you think the Federal Reserve is out to lunch, you don't make any damn case at all by calling up here and saying, "Well, they can do it if the Federal Reserve can do it." You're the one with the incongruity. If the Federal Reserve is wrong, then so are they, and that doesn't make it right, does it? And I'm not. I'm not even saying the Fed is wrong. They may be doing some things I don't like, and they may, in effect, be creating money. But they're constitutionally, no. Let me rephrase that. They are, by Congress, charged with doing what they're doing. Now you may screech about the Constitution, and you may be right technically, but that doesn't mean that people can sit in Montana or anywhere else, become a law unto themselves, and begin to write hot checks that just don't wash. Wildcard line, you're on the air.
+Sir, sir, is- Oh, wait a minute, sir. Is it- Sir, sir, is the- Look, I'm going to shut you down until you listen. Is the Federal Reserve wrong in what they're doing? Huh? Is the Federal Reserve wrong in what they're doing? Now he's gone. Goodbye. You know, I'm sick to death of this. We can argue until we're blue in the face about the Federal Reserve. Okay? We can argue until we're blue in the face about it, but there's no way in hell that two wrongs make a right. So even if you think the Federal Reserve is out to lunch, you don't make any damn case at all by calling up here and saying, "Well, they can do it if the Federal Reserve can do it." You're the one with the incongruity. If the Federal Reserve is wrong, then so are they, and that doesn't make it right, does it? And I'm not. I'm not even saying the Fed is wrong. They may be doing some things I don't like, and they may, in effect, be creating money. But they're constitutionally, no. Let me rephrase that. They are, by Congress, charged with doing what they're doing. Now you may screech about the Constitution, and you may be right technically, but that doesn't mean that people can sit in Montana or anywhere else, become a law unto themselves, and begin to write hot checks that just don't wash. Wildcard line, you're on the air.
 
 [01:32:14] Caller 23 (Matt):  
 Good evening, Art. Hello. This is Matt calling from Dos Palos, California.

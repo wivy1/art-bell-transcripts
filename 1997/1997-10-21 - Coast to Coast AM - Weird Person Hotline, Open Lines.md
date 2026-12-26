@@ -1591,7 +1591,13 @@ And was using was on one of those ferry boat rides.
 Yes.
 
 [01:34:13] Caller 15 (Dakota):  
-And was using high speed photography just to take you know a picture of the scenery and da da da da da, and just took a picture in the afternoon time, and he got home and developed it, and all of a sudden there was this craft right in the middle of it that was just splitting the wind in two, and you could see like four huge jets coming out of the back of it. This guy didn't see it. He didn't hear it. Nothing. Zelt is just a chance in a million, right?
+And was using high speed photography just to take you know a picture of the scenery and da da da da da, and just took a picture in the afternoon time, and he got home and developed it, and all of a sudden there was this craft right in the middle of it that was just splitting the wind in two, and you could see like four huge jets coming out of the back of it.
+
+[01:34:32] Art Bell:  
+Yeah.
+
+[01:34:32] Caller 15 (Dakota):  
+This guy didn't see it. He didn't hear it. Nothing. Zilch. Is just a chance in a million, right?
 
 [01:34:37] Art Bell:  
 A phantom craft.

@@ -2258,7 +2258,22 @@ Yeah. Well, thank you.
 All right. Thank you. East of the Rockies, you're on the air with David Oates. Good morning.
 
 [02:49:15] Caller 3:  
-Yeah. How you doing? All right. David, I have a question for you. Yeah. I did call you and got some information from you, and I did take advice and got myself a Yak Bak.
+Yeah. How you doing?
+
+[02:49:16] Art Bell:  
+All right.
+
+[02:49:17] David John Oates:  
+Hi, sir.
+
+[02:49:18] Caller 3:  
+David, I have a question for you.
+
+[02:49:19] David John Oates:  
+Yeah.
+
+[02:49:22] Caller 3:  
+I did call you and got some information from you, and I did take your advice and got myself a Yak Bak.
 
 [02:49:29] David John Oates:  
 All right. Okay.

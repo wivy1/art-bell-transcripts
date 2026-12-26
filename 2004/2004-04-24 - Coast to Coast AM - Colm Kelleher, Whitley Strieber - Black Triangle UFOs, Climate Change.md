@@ -1318,16 +1318,40 @@ Final conclusion on that was there was a compound called oxindole that was found
 Yes, thank you.
 
 [02:42:18] Colm Kelleher:  
-What is it? Oxindole is a at high levels is a sedative. It will cause animals or humans to lose consciousness. So, one possibility of that of finding oxindole in that animal was that the oxindole was used as a sedative. Now, I should also mention that at very low levels, oxindole is present in these animals, but not at the levels that we found at us.
+What is it? Oxindole is a at high levels is a sedative. It will cause animals or humans to lose consciousness. So, one possibility of that of finding oxindole in that animal was that the oxindole was used as a sedative. Now, I should also mention that at very low levels, oxindole is present in these animals, but not at the levels that we found it at.
 
 [02:42:49] Caller 8:  
 Have you ever communicated with Paul Levengood, Doctor Paul Levengood?
 
 [02:42:53] Colm Kelleher:  
-You mean Lefty Levengood? Yeah, yeah. I assume we're talking about the same. Yes, I have.
+You mean Lefty, Lefty Levengood?
+
+[02:42:58] Art Bell:  
+Yeah.
+
+[02:42:58] Caller 8:  
+Paul Levengood.
+
+[02:42:58] Art Bell:  
+I-
+
+[02:42:59] Colm Kelleher:  
+Yeah, I assume-
+
+[02:43:00] Art Bell:  
+Yes.
+
+[02:43:00] Colm Kelleher:  
+We're talking about the same. Yes, I have.
 
 [02:43:02] Art Bell:  
-Yes, of course, Doctor Levengood. And how do you regard his research, specifically with his ability to delineate between crop circles that have been hoaxed and those that he regards as genuine?
+Yes. Yes, of course, Doctor Levengood.
+
+[02:43:03] Colm Kelleher:  
+Yes, I have.
+
+[02:43:05] Art Bell:  
+And how do you regard his research, specifically with his ability to delineate between crop circles that have been hoaxed and those that he regards as genuine?
 
 [02:43:20] Colm Kelleher:  
 I think there the what Doctor Levengood has done is extremely interesting. I don't think it's an open and shut case that microwaves are used on in these plants. I think there may be other forms of energy that are used that have not been examined. But I think Dr. Levin, I think Dr. Levengood has done some really interesting work.
