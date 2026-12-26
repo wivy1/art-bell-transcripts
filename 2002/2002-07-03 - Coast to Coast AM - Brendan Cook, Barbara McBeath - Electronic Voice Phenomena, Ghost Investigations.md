@@ -887,7 +887,7 @@ Right. It has. It really has nothing to do with what was said there.
 Now, what percentage would you say, of your EVPs, are in fact obviously responsive to something you've said or one of your members has said, versus those EVPs that you have no connection for?
 
 [01:04:02] Barbara McBeath:  
-I. I just guessing. We haven't really looked at it and done a percentage of them, but I would say, just off the top of my head, probably 60 to 70% are interacting with us. We'll talk about what we're doing or what we're saying.
+I- I- just guessing. We haven't really looked at it and done a percentage of them, but I would say, just off the top of my head, probably 60 to 70% are interacting with us. We'll talk about what we're doing or what we're saying, and-
 
 [01:04:25] Art Bell:  
 Boy, that's a high percentage.
@@ -896,7 +896,16 @@ Boy, that's a high percentage.
 Yes, it is.
 
 [01:04:27] Brendan Cook:  
-In fact, the next voice is a really good example of that.
+In fact, the next voice is a really good-
+
+[01:04:30] Barbara McBeath:  
+This is-
+
+[01:04:30] Brendan Cook:  
+Example of that.
+
+[01:04:31] Barbara McBeath:  
+Mm-hmm.
 
 [01:04:32] Art Bell:  
 Okay, then next it shall be number four.

@@ -1478,7 +1478,13 @@ Yeah, nineteen or twenty one, and it was the second piece that was the most had 
 What is your point?
 
 [02:20:55] Caller 12:  
-I'm trying to make a point that that the. The shock waves from that explosion from that comet attacking Jupiter not attacking but exploding them yes much of those shock waves have been entering the Earth's atmosphere for the last couple of months
+I'm trying to make a point that, that the, the shock waves from that explosion, from that comet attacking Jupiter, not attacking but exploding there-
+
+[02:21:10] Art Bell:  
+Yes.
+
+[02:21:11] Caller 12:  
+Much of those shock waves have been entering the Earth's atmosphere for the last couple of months.
 
 [02:21:16] Art Bell:  
 Oh, there's no question about it. Like a stone thrown into the center of a pond, the ripples extend outward. There's no question about that. Now, there's certainly lots of room for argument about whether those shock waves as they hit Earth you know there was some speculation about setting off some sort of chain reaction vibratory response on Earth that would shatter things, but that doesn't seem to have been the case. A more interesting argument is what would have occurred had those, had Shoemaker-Levy 9, even one piece of it, crashed instead of into Jupiter into Earth. You know, we'd be somebody's future petroleum, and maybe that's the way things go. Maybe it's a race to see if we can develop enough technology to prevent something like that from occurring before we are turned into petroleum. I don't know. West of the Rockies, you're on air.

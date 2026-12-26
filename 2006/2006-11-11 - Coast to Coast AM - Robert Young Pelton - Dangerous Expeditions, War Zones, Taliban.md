@@ -345,13 +345,37 @@ Oh, that's for sure.
 And I take trips, and we've got just a fascinating culture and just wonderful people. We have almost 300 villages, and most of them at one time were 80% subsistence, and they moved around a lot. And when they built the schools in the '50s, they all settled in, and they required more government help. And there's all different degrees of problems, but I trace it all back to the demoralizing effects of socialism, where you give people something and help them out, and they don't have to do anything for it.
 
 [00:29:15] Art Bell:  
-It just never works. It never, never, ever works. And it's even worse. The givers, whoever they are, are inevitably hated eventually for their act.
+It just never works. It never-
+
+[00:29:17] Caller 6 (Chuck):  
+Never.
+
+[00:29:18] Art Bell:  
+Ever works. And-
+
+[00:29:19] Caller 6 (Chuck):  
+No.
+
+[00:29:19] Art Bell:  
+It's even worse. The givers, whoever they are, are inevitably hated eventually for their act.
 
 [00:29:28] Caller 6 (Chuck):  
-Exactly. And you know, it was funny because I when I flew out of this village, I was on this small plane. I was talking to a gentleman, and I was saying what happened. And he, I said, you know, I think it was socialism. And he said, well, we've always had socialism because they really, the people really take care of the elders, and they really. And I said, but not this kind of socialism, where people, you know, give people something for nothing. And he, you know, and I found out that he was like the leader in the area, and he agreed with me. He said, yeah, you know, you got a point. He said that, but there are just some incredible people. I and you want to talk a little bit about climate change. One of my favorite villages is just in the middle of nowhere, and they've collected fossils for me for 20 years, and they gather, still gather, over 80% of their food. You know, and they speak the language, the Yupik language, and but their village is washing away. It's actually they're in the process of moving it, and I don't. You know, I a lot of it they used to build in places that probably aren't. You know, what we'd consider suitable, but there is. I get to see a lot more than most people, and there is definite, definite warming and climate change. Some of it, I kind of welcome. I mean, let's see what is right now. It's. It's fit nine belows off.
+Exactly. And you know, it was funny because I when I flew out of this village, I was on this small plane. I was talking to a gentleman, and I was saying what happened. And he, I said, you know, I think it was socialism. And he said, well, we've always had socialism because they really, the people really take care of the elders, and they really. And I said, but not this kind of socialism, where people, you know, give people something for nothing. And he, you know, and I found out that he was like the leader in the area, and he agreed with me. He said, yeah, you know, you got a point. He said that, but there are just some incredible people. I and you want to talk a little bit about climate change. One of my favorite villages is just in the middle of nowhere, and they've collected fossils for me for 20 years, and they gather, still gather, over 80% of their food. You know, and they speak the language, the Yupik language.
+
+[00:30:16] Art Bell:  
+Sure.
+
+[00:30:16] Caller 6 (Chuck):  
+And, but their village is washing away. It's actually they're in the process of moving it, and I don't. You know, I a lot of it they used to build in places that probably aren't. You know, what we'd consider suitable, but there is. I get to see a lot more than most people, and there is definite, definite warming and climate change. Some of it, I kind of welcome. I mean, let's see what is right now. It's- oh, it's fit- nine below's all.
 
 [00:30:42] Art Bell:  
-It's nine below. Well, I know, but to see areas where there was virtual permanent ice turning into virtual permanent ocean-in fact, ocean that can be navigated by ships-is pretty scary. I mean, I don't think we're supposed to see these kinds of changes in one lifetime.
+It's nine below.
+
+[00:30:43] Caller 6 (Chuck):  
+Yeah.
+
+[00:30:43] Art Bell:  
+Well, I know, but to see areas where there was virtual permanent ice turning into virtual permanent ocean-in fact, ocean that can be navigated by ships-is pretty scary. I mean, I don't think we're supposed to see these kinds of changes in one lifetime.
 
 [00:31:02] Caller 6 (Chuck):  
 Well, I don't know. You know, I kind of deal in fossils and stuff, and we find things that you know. There's there was dinosaurs here. There's been climate changes. I think that we probably have, and I kind of look at it from a biblical perspective that man has gone about things in the wrong way, and it says in the Bible that the Earth will even suffer for it. And I think that's what's happening.

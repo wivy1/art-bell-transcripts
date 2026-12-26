@@ -3135,22 +3135,52 @@ Let me stop you for a second, Stan. There are these incredible peace talks going
 I know, I know, I can't believe that.
 
 [03:15:37] Art Bell:  
-And here we've got the presidents of these, some of them, frankly, to be indicted war criminals. I suspect sitting down at a table at a place where it is said we have collected, who knows what at Wright Patt. I believe that to be the case. I do believe that myself. Yeah, me too. What do you think's going on there?
+And here we've got the presidents of these, some of them, frankly, to be indicted war criminals, I suspect-
+
+[03:15:46] Stan Deyo:  
+Yep.
+
+[03:15:46] Art Bell:  
+Sitting down at a table at a place where it is said we have collected, who knows what at Wright-Patt. I believe that to be the case. I do believe that myself. What-
+
+[03:15:57] Stan Deyo:  
+Yeah, me too.
+
+[03:15:57] Art Bell:  
+What do you think's going on there?
 
 [03:15:58] Stan Deyo:  
-Well, look. Obviously, they're having a peace talk. The housing accommodations for the delegates is military and Spartan. I think they have cable TV in the rooms and Air Force Chow and whatever. But it is not your normal billet for heads of state and you know wonderful relaxed talks.
+Well, look. Obviously, they're having a peace talk. The housing accommodations for the delegates is military and Spartan. I think they have cable TV in the rooms and-
+
+[03:16:11] Art Bell:  
+That's-
+
+[03:16:11] Stan Deyo:  
+Air Force chow and whatever. But-
+
+[03:16:12] Art Bell:  
+Yep.
+
+[03:16:12] Stan Deyo:  
+It is not your normal billet for heads of state and you know wonderful relaxed talks.
 
 [03:16:17] Art Bell:  
 Right.
 
 [03:16:17] Stan Deyo:  
-There must be something else going on. Now, the interesting thing about the prophecies dealing with this day say that a false Messiah or savior of the world will come. Superpowers. He will emerge as a great peacemaker. Now, if someone can solve Bosnia, if someone can solve the Arab Western world conflict, this person can write his own ticket. I don't care whether it's Uri Geller or Bob Geldof or Ronald Reagan or whoever they say is going to be. Whoever does this is going to be the man of the hour and the one we're told to watch out for because it'll be solving the earth's problems of peace and security. Apparently, apparently, so going to to write write pad to Air Force Base where they have all this stuff stored and the hardware that we're talking about. I mean, I've got reports that that were printed, actual reports, not photocopies, reports out of Write Pad on the anti gravity research that was being done there in 1955, '56. You know, I've got the papers.
+There must be something else going on. Now, the interesting thing about the prophecies dealing with this day say that a false Messiah or savior of the world will come. Superpowers. He will emerge as a great peacemaker. Now, if someone can solve Bosnia, if someone can solve the Arab Western world conflict, this person can write his own ticket. I don't care whether it's Uri Geller or Bob Geldof or Ronald Reagan or whoever they say is going to be. Whoever does this is going to be the man of the hour and the one we're told to watch out for because it'll be solving the earth's problems of peace and security. Apparently.
+
+[03:16:57] Art Bell:  
+Apparently.
+
+[03:16:58] Stan Deyo:  
+And so going to, to Wright Air- Wright-Patt Air Force Base where they have all this stuff stored and the hardware that we're talking about. I mean, I've got reports that that were printed, actual reports, not photocopies, reports out of Wright-Patt on the antigravity research that was being done there in 1955, '56. You know, I've got the papers.
 
 [03:17:15] Art Bell:  
 It was Mr. Hoagland's contention that they are going to take the parties in secret, and this is, believe me, the talks have gone deep secret. They're going to take these guys down on a long elevator ride somewhere, and they're going to show them something that will basically blow their Bosnian minds. And they're going to say, "Look, guys, either you get it together or else." And Richard Hoagland was frankly hoping that, as the parties leave the peace talks, that cameras could get a good photograph of their faces, which he calculates will be somewhat pale and in shock. Well, we'll probably never see camera images like that. But is that what you imagine might occur?
 
 [03:17:58] Stan Deyo:  
-I suspect so, and I have no other reason other than just suspicion. Richard may have access to more data on that, but look, it is highly unusual to have it at Wright Pat. I mean, I just can't I can't fathom that. There's got to be something more to it. They've got to be showing them hardware or something that will tell them, look, guys, you either behave or or else what's going to happen.
+I suspect so, and I have no other reason other than just suspicion. Richard may have access to more data on that, but look, it is highly unusual to have it at Wright-Patt. I mean, I just can't I can't fathom that. There's got to be something more to it. They've got to be showing them hardware or something that will tell them, look, guys, you either behave or or else what's going to happen.
 
 [03:18:21] Art Bell:  
 That's right. It just seems so unlikely. You could think of Camp David. You could think of a million other places where they might take people like this and other atmospheres, where, as you say, it wouldn't be Spartan. It would be a level or two above that. I mean, just so many other places before Wright-Patterson that many of us are suspicious and-

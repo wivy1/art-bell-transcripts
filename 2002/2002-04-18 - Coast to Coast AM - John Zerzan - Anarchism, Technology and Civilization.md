@@ -845,7 +845,7 @@ I doubt that.
 If he is listening to you tonight, is he disappointed?
 
 [01:35:35] John Zerzan:  
-Well, I'm not sure. He might be. I mean, in terms of doing a radio show like this.
+Well, I'm not sure. He might be. You mean in terms of doing a radio show like this?
 
 [01:35:40] Art Bell:  
 Yeah, absolutely.
@@ -854,7 +854,13 @@ Yeah, absolutely.
 I don't know. It hasn't really come up.
 
 [01:35:47] Art Bell:  
-If you get another letter from him, mention to him, you're on a national radio show, and see how he takes it. Okay. Okay. I. I wonder what kind of world it would be, and especially since even if we accept your argument academically that at one time things were chaotic but very nice with lots of leisure time, everybody was laying around and it was love, peace, and whatever. Even if we accept that argument, you must admit that now we do have civilization, like it or not. In your case, not. We've got it, and to attempt to go to anarchy now would result in the things that you were talking about. You know, raping, plundering, killing, all of the rest of that. I mean, that certainly would be a product of an immediate switch, or even a fairly slow switch to a state of anarchy, wouldn't it?
+If you get another letter from him, mention to him, you're on a national radio show, and see how he takes it.
+
+[01:35:52] John Zerzan:  
+Okay. Okay.
+
+[01:35:55] Art Bell:  
+I- I wonder what kind of world it would be, and especially since even if we accept your argument academically that at one time things were chaotic but very nice with lots of leisure time, everybody was laying around and it was love, peace, and whatever. Even if we accept that argument, you must admit that now we do have civilization, like it or not. In your case, not. We've got it, and to attempt to go to anarchy now would result in the things that you were talking about. You know, raping, plundering, killing, all of the rest of that. I mean, that certainly would be a product of an immediate switch, or even a fairly slow switch to a state of anarchy, wouldn't it?
 
 [01:36:51] John Zerzan:  
 Well, I don't. I think that involves a whole lot of assumptions there. I think the question of the material deprivation, the people in the cities, if somebody just pulled the plug overnight, of course. I mean, I don't think any of us are imagining that, or that is embracing that kind of picture. But there are, I think, there are ways to begin thinking about other alternatives and other directions that

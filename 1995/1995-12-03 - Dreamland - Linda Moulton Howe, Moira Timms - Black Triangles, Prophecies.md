@@ -656,10 +656,16 @@ Well, I think what she's saying is, it's a mixture of what Jesus has said in the
 I think she said that.
 
 [01:06:50] Caller 1:  
-Well, at least no offense. I didn't. I didn't pick up on it, and I'm. I'm sure she's a wonderful person. I just can't. You know that to me, it's a lot of doublespeak, and as a Christian, I don't. I don't really think that's something someone can get a handle on. You can read what she's talking about in the New
+Well-
 
-[01:07:08] Moira Timms:  
-Testament. May I just address the caller?
+[01:06:51] Art Bell:  
+At least that-
+
+[01:06:52] Caller 1:  
+No offense. I didn't. I didn't pick up on it, and I'm. I'm sure she's a wonderful person. I just can't. You know that to me, it's a lot of doublespeak, and as a Christian, I don't. I don't really think that's something someone can get a handle on. You can read what she's talking about in the New Testament.
+
+[01:07:11] Moira Timms:  
+May I just address the caller?
 
 [01:07:13] Art Bell:  
 Yes.
