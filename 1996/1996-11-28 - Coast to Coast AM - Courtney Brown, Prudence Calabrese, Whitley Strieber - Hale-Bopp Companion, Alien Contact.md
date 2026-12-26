@@ -721,7 +721,7 @@ That's correct.
 And so this is coming from another unidentified, but reliable source. I'll put a question mark at the end of that.
 
 [01:09:42] Prudence Calabrese:  
-Yeah, we believe it's a reliable source. We this is someone who's unknown to us, but but that's known to this astronomer, and apparently it is a professional, a degree professional who has tracked this signal on two different occasions, and I believe that they're now trying to decode it.
+Yeah, we believe it's a reliable source. We this is someone who's unknown to us, but that's known to this astronomer, and apparently it is a professional, a degree professional who has tracked this signal on two different occasions, and I believe that they're now trying to decode it.
 
 [01:10:04] Prudence Calabrese:  
 Decode it exactly.

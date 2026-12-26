@@ -628,7 +628,7 @@ Oh, everybody goes to war with saying God's on my side.
 Yeah, right. Everybody does. What are you going to do? You know. So anyway, but yeah, as I say, it's very simple. Hey, let's let's stop stop killing each other and start talking and and have respect for other people and respect their opinions and their beliefs. Well,
 
 [00:51:36] Art Bell:  
-You know, you mentioned earlier that thousands of people have had the experience or or one like you had, and that's absolutely true. Well, obviously the reason you're heard is because here you come from the L.A. Times, right? I mean, that's going to get you in the door right there, and you're saying something, you know, to a lot of people. It's absolutely incredible, unbelievable, what you're saying that you were up in an alien ship and had meetings and imparted all this information. I mean, that's pretty far out there for most people.
+You know, you mentioned earlier that thousands of people have had the experience or one like you had, and that's absolutely true. Well, obviously the reason you're heard is because here you come from the L.A. Times, right? I mean, that's going to get you in the door right there, and you're saying something, you know, to a lot of people. It's absolutely incredible, unbelievable, what you're saying that you were up in an alien ship and had meetings and imparted all this information. I mean, that's pretty far out there for most people.
 
 [00:52:05] Phillip H. Krapf:  
 That's pretty wild.
@@ -1323,7 +1323,7 @@ I definitely have come to that conclusion.
 So have I. But the one thing.
 
 [01:32:56] Caller 7 (John):  
-The one thing, though, that I've been rolling around in my brain for a long time, and I don't know whether it's a comfort to the families or whether it's a comfort to myself or or what have you, but, and and when I say this, I'm not talking about the FBI or the CIA. I've always, in almost the days days after it happened, I sat there and I said, this is like an event like the Titanic. This is an event like Pearl Harbor. This is an event
+The one thing, though, that I've been rolling around in my brain for a long time, and I don't know whether it's a comfort to the families or whether it's a comfort to myself or what have you, but, and and when I say this, I'm not talking about the FBI or the CIA. I've always, in almost the days days after it happened, I sat there and I said, this is like an event like the Titanic. This is an event like Pearl Harbor. This is an event
 
 [01:33:24] Art Bell:  
 Like

@@ -1312,7 +1312,7 @@ It's not. It's real. For example, Social Security, Cheryl.
 Now that's the serious one that I don't have the answer for, because that involves once again the society who you're asking to who's saying I don't accept this.
 
 [01:52:47] Caller 18 (Max):  
-But then you know then we're I guess then we're a minority. 10% is the number that that I always hear. You know we're 10% of Americans and we're part of that society and we're paying taxes and we're you know we're taking out college loans and going to college and graduating and being contributing members of society. You know running for public office and all those kinds of things and and you know being productive members of society, but then you know, we're not going to be able to reap the same benefits that heterosexuals are.
+But then you know then we're I guess then we're a minority. 10% is the number that that I always hear. You know we're 10% of Americans and we're part of that society and we're paying taxes and we're you know we're taking out college loans and going to college and graduating and being contributing members of society. You know running for public office and all those kinds of things and you know being productive members of society, but then you know, we're not going to be able to reap the same benefits that heterosexuals are.
 
 [01:53:22] Caller 19 (Cheryl):  
 Yeah, I, I, I mean, I can understand that that is a problem. And and, but who? I mean, I think maybe if we could even sit down and people could figure out a way where even that aspect of it could be settled outside of the fact, you know, like maybe the person, you know, you get. I, I understand. I understand.

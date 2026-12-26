@@ -1376,7 +1376,7 @@ On the other hand, I just sent you a an email, so you can actually see the times
 Oh,
 
 [01:27:08] George Ure:  
-And and I forwarded to you a timestamp copy of of which which was sent back to me at my request by some friends in the military, and I forwarded that to you. Please don't use their name or or which unit and so forth. But it documents that we forecast what seemed like well appears to have been the northeast power outage 45 days before it took place. The timestamp that you have is July two at 1:50 p.m.
+And and I forwarded to you a timestamp copy of of which which was sent back to me at my request by some friends in the military, and I forwarded that to you. Please don't use their name or which unit and so forth. But it documents that we forecast what seemed like well appears to have been the northeast power outage 45 days before it took place. The timestamp that you have is July two at 1:50 p.m.
 
 [01:27:41] Art Bell:  
 What did you at that time say was going to happen. You looked at all the information and concluded that there was going to be a power outage.
@@ -1679,7 +1679,7 @@ Oh, correct. There was nothing at all like that. They were attempting to probe a
 Well, what did their attacks? So their attacks told you that it was all an attempt to crack.
 
 [01:41:59] Clif High:  
-Correct. They wanted to see what was on my hard disk, and they were attempting to specifically look for source code relating to DLL in a compiled or or exposed C form.
+Correct. They wanted to see what was on my hard disk, and they were attempting to specifically look for source code relating to DLL in a compiled or exposed C form.
 
 [01:42:10] Art Bell:  
 Oh brother! All right, this is fascinating stuff. George Ure and Clif are my guests, and what they've walked into. My goodness. From the high desert, I'm Art Bell. And roaring through the nighttime, this is Coast.

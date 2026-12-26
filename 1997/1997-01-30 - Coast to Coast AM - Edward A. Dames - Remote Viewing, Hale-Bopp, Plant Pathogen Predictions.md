@@ -598,7 +598,7 @@ I'll have more to say about that in a moment.
 Now, when obviously, if food becomes short, the supplies to the rest of the world will be the first to suffer.
 
 [01:04:45] Ed Dames:  
-The lesser developed countries will starve first, yes. But but I think this sets the stage for Hale-Bopp.
+The lesser developed countries will starve first, yes. But I think this sets the stage for Hale-Bopp.
 
 [01:04:54] Art Bell:  
 Okay.
@@ -2641,7 +2641,7 @@ And don't worry about your instinct. You know, use use these training courses, s
 Well, it's been real strange because over the past few years, my family's been telling me I'm crazy because I have had a picture in my mind of where I needed to be, where we needed to be to survive. I didn't know survive what, but I've had a very distinct picture, and I've spent the last many years creating that place. I want you to know, though, I did order your tapes as soon as I heard the as soon as I heard the announcement tonight.
 
 [03:17:53] Ed Dames:  
-I said, you know, I hear a lot of times people we know as remote viewers what we should do, but many people will say, I know I should move or I know I should go here, but and they give all these reasons why they shouldn't. And many times it's a move that the universe supports. It's kind of like it's a groove that is supported by the cosmos. I won't go into. I won't wax long and draw on about that. But but there's excuses for not doing it all the time.
+I said, you know, I hear a lot of times people we know as remote viewers what we should do, but many people will say, I know I should move or I know I should go here, but and they give all these reasons why they shouldn't. And many times it's a move that the universe supports. It's kind of like it's a groove that is supported by the cosmos. I won't go into. I won't wax long and draw on about that. But there's excuses for not doing it all the time.
 
 [03:18:20] Caller 27:  
 Well,

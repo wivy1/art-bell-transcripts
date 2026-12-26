@@ -269,7 +269,7 @@ And I said, I'll lay. It was called the SETI challenge, and I said, I'll lay all
 Now, let me stop you for just one second. When I interview, for example, Seth Shostak from SETI, and I've done it a number of times, we inevitably get to the point in the conversation where I say, "Come on, Seth. If something is really received, if something really comes down, are we going to hear about it, or you know, is it going to sort of get locked up and bogged down in the government before we ever get our hands on it?" And he always said, "Oh no, no, no, no, no. Look, everything's so open these days. We've got the internet. I guarantee it's going to be flashed across the internet before we can even call the first government guy." Do you believe that?
 
 [00:50:14] James Gilliland:  
-Not at all. The information concerning UFOs has a higher you know security clearance than nuclear arms. So they've got it very very locked down. And there's all kinds of people in NASA and SETI both that are starting to blow the whistle on this. And and Steven Greer's doing some great work in this area. And you know I've heard too as well from some other sources that I know of that they've had about enough and they're about ready to blow the whistle on this whole cover up.
+Not at all. The information concerning UFOs has a higher you know security clearance than nuclear arms. So they've got it very very locked down. And there's all kinds of people in NASA and SETI both that are starting to blow the whistle on this. And Steven Greer's doing some great work in this area. And you know I've heard too as well from some other sources that I know of that they've had about enough and they're about ready to blow the whistle on this whole cover up.
 
 [00:50:46] Art Bell:  
 No kidding. You just said that the whole UFO thing is has got a higher security clearance than for example our nuclear program or nuclear whatever. Can can you actually prove that.
@@ -526,7 +526,7 @@ Yes
 Quite as quite a simple matter, but certainly there are a number of nations in the world right now that perhaps combined have the ability to end life on Earth as we know it.
 
 [01:16:25] James Gilliland:  
-Oh, they do, and the interesting thing about that is they also know that all of that is going to be rendered inactive; that they're not even going to be able to use it. So, you know, they've seen countless demonstrations of, of you know, silos and installations being shut down and taken over, and you know, by these craft. And and they've actually knocked a lot of their little rockets out of the sky. So,
+Oh, they do, and the interesting thing about that is they also know that all of that is going to be rendered inactive; that they're not even going to be able to use it. So, you know, they've seen countless demonstrations of, of you know, silos and installations being shut down and taken over, and you know, by these craft. And they've actually knocked a lot of their little rockets out of the sky. So,
 
 [01:16:50] Art Bell:  
 Well, I've talked. I've talked. Listen, I've talked with airmen who were in silos while contact went on, while there was some kind of craft literally over the silo here in the U.S. We had missiles disabled in the Soviet Union, the old Soviet Union. They had them actually activated, and be they began to count down. They scared the hell out of us. So they related to you that all of this is true, and they have been doing that.
@@ -937,7 +937,7 @@ No, I don't. There has been a lot of upbreeding, you might say, and a lot of pos
 Well, that's because it goes to motive. Everybody wants to understand why they're here, and if the primary reason they're here is genetics. Gee, I don't know. Well,
 
 [01:59:19] James Gilliland:  
-Two reasons: the genetics they're getting to up upbreed themselves because we have the genes of the gods, basically, but they're just inactive and they're not activated. We we can activate them through technology and spiritual practices, and that's what they're here for. And and you know, on the other line, they're actually helping us to activate you know other DNA lines and you know clean up our consciousness here and things of that level. So it's not just to take genetics; they're actually adding. There's higher benevolent groups that are actually upgrading humanity at the same time.
+Two reasons: the genetics they're getting to up upbreed themselves because we have the genes of the gods, basically, but they're just inactive and they're not activated. We we can activate them through technology and spiritual practices, and that's what they're here for. And you know, on the other line, they're actually helping us to activate you know other DNA lines and you know clean up our consciousness here and things of that level. So it's not just to take genetics; they're actually adding. There's higher benevolent groups that are actually upgrading humanity at the same time.
 
 [01:59:57] Art Bell:  
 Are you now making your living doing this, James? In other words, you hold conferences and you talk to people. Are you able to make a living doing this, or do you make your living otherwise?

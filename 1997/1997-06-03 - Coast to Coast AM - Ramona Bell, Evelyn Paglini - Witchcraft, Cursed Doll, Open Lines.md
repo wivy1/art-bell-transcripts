@@ -1478,7 +1478,7 @@ Well, you know, just kind of, kind of a little northeast of Orlando.
 Northeast, right? Well, I think that's what they do. I don't know. I would have to get a look at their pattern. That's you know part of why we're doing this, trying to figure out where it is they go and where they don't.
 
 [01:52:15] Caller 14 (Terry):  
-Yeah, because because I was, you know, like I said, I start out in the morning. I you know come to work. I have to listen to BZ out of Charlotte, and then I have to pick it up on NDB, which is okay. But there's people that are calling them and saying they don't want to have Art Bell on in that in the evening anymore, and this and that, you know, because they're a bunch of old fuddy duddies that don't want to listen to this kind of radio program.
+Yeah, because I was, you know, like I said, I start out in the morning. I you know come to work. I have to listen to BZ out of Charlotte, and then I have to pick it up on NDB, which is okay. But there's people that are calling them and saying they don't want to have Art Bell on in that in the evening anymore, and this and that, you know, because they're a bunch of old fuddy duddies that don't want to listen to this kind of radio program.
 
 [01:52:34] Art Bell:  
 Where and what station?

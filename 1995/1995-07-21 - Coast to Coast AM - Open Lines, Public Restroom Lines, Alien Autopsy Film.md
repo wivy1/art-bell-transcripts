@@ -222,7 +222,7 @@ Hi, my name is Pat, and I'm from San Diego.
 Hi, Pat.
 
 [00:38:11] Caller 4 (Pat):  
-Hi. I'm a huge fan of the show. I've been listening for a long time, and something you said tonight when I was driving home, my friend's house, reminded me of something. I grew up in Alaska, and lived through a lot of the earthquakes. The major one that hit up there, and, and ever since I went through that experience, I was real young when it happened. But I mean, it would be really strange, like I sense like an earthquake or a,
+Hi. I'm a huge fan of the show. I've been listening for a long time, and something you said tonight when I was driving home, my friend's house, reminded me of something. I grew up in Alaska, and lived through a lot of the earthquakes. The major one that hit up there, and ever since I went through that experience, I was real young when it happened. But I mean, it would be really strange, like I sense like an earthquake or a,
 
 [00:38:40] Art Bell:  
 Sure.
@@ -1211,7 +1211,7 @@ Well.
 Talk about. I mean, go find another job. Anybody else, throw them in jail for 10 years.
 
 [01:57:51] Caller 19 (Bob):  
-He knows about aberrant behavior and and how you know if you get away with it as governor you ought to be able to get away with it as president and so you go find another job.
+He knows about aberrant behavior and how you know if you get away with it as governor you ought to be able to get away with it as president and so you go find another job.
 
 Other concern I have is that I'm convinced that there's a lot of rotten fish regarding Vince Foster and Whitewater and everything else. But my concern is if we find that and get rid of Clinton, per chance, then the Democrats might come up with somebody respectable to run. And I'm not sure the Republicans have anybody. I mean, I'm very Republican, but I'm not impressed with the Republican field. And I'm concerned about what's going to happen in '96.
 
@@ -2191,7 +2191,7 @@ Yeah, I guess you got a controversy.
 [02:35:21] Art Bell:  
 Yeah. All right. Thank you very much for the call. Yeah, there was some guy thought I was the Antichrist. Really, seriously, thought I was the Antichrist.
 
-Can you imagine? One day, you know, your hairline starts receding. And, and you see a little something there, you know, a little number, and you part of a number, you know, and you pull a little more of your hair back. There it is. Three sixes, on your receding forehead. Well, actually, your scalp.
+Can you imagine? One day, you know, your hairline starts receding. And you see a little something there, you know, a little number, and you part of a number, you know, and you pull a little more of your hair back. There it is. Three sixes, on your receding forehead. Well, actually, your scalp.
 
 But you don't learn until you get, say, into your mid-40s or early 50s, where your hairline is. My hair has not receded, by the way. I've got more hair. God, my hair grows so fast. But I mean, a lot of men have receding hairlines, and all of a sudden it recedes to the point where you begin to see the number. Ooh, wouldn't that be something?
 

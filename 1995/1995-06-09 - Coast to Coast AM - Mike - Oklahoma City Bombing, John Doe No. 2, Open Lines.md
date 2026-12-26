@@ -316,7 +316,7 @@ All right. Before we move on, let me ask you this: Why are you talking to me ton
 I don't think it's a- I don't think it's a matter of refusing to or not being allowed to. I think it's a matter. Art is. We live here in this town. We want this to go. We want it to go right. The reason I'm calling you is I wanted to clear some things up. I had heard comments. I've- some comments made on your show last night, I believe. I have a list of the people that I'm aware of. You know, I guess there were some questions on why isn't it going public? Why isn't it going national? It is going public. It is going national. Just for instance, WNBC, the NBC.
 
 [00:26:43] Art Bell:  
-Okay, but Mike, before we go on again, you haven't really exactly answered my question. The question is kind of, why is Jayna not doing interviews now? Is it just her personal choice? She just doesn't want to do interviews. In other words, it's her story, and it's your story, I guess. And you would think that she would want to get it out and and get it out accurately. And I'll accept that as your reason for being here. I'm just asking, why isn't Jayna?
+Okay, but Mike, before we go on again, you haven't really exactly answered my question. The question is kind of, why is Jayna not doing interviews now? Is it just her personal choice? She just doesn't want to do interviews. In other words, it's her story, and it's your story, I guess. And you would think that she would want to get it out and get it out accurately. And I'll accept that as your reason for being here. I'm just asking, why isn't Jayna?
 
 [00:27:10] Mike:  
 I do not really know. Jayna is still employed by the news channel. The story isn't completely over. We're kind of looking for a finish to the story. We, we like a resolve. The big question in our mind is, once this is resolved, with a yes, it could be him, or yes, we've arrested him, or yes, we've cleared him, we've questioned him, then it's over. It can go either way.
@@ -445,7 +445,7 @@ It sure did break slowly, Mike, very interesting, and I wonder if some of the sa
 [00:35:09] Mike:  
 Follow you. I, the, the, you know, I- all I can say from my experience in this is it takes, it takes a lot of nerve. It takes both from an individual all the way up to news channel, news station. You know, KFOR-TV in Oklahoma City, the NBC affiliate, just swept number one across the board in Oklahoma, in the Oklahoma City market, so they're number one without a question, and with definite, you know, definition in their number one standing.
 
-So it took a lot of nerve, and it- and the detail that had to go into this, the second sourcing, it is- it's remarkable. And, and the majority of the witnesses we have, both you know on camera and the ones that just are too scared to go even with their voices and face, you know, in disguise, have- a number of them have been, have been interviewed by the FBI.
+So it took a lot of nerve, and it- and the detail that had to go into this, the second sourcing, it is- it's remarkable. And the majority of the witnesses we have, both you know on camera and the ones that just are too scared to go even with their voices and face, you know, in disguise, have- a number of them have been, have been interviewed by the FBI.
 
 But you have to remember, most of the interviews came within hours or within a day or so of the bombing. The first videotape I took of this John Doe No. 2 lookalike wasn't until April 24, which was five days after the bombing. So at that time, you know they wouldn't have the stills and the videos we provided to, to produce in a photo lineup.
 
@@ -1822,7 +1822,7 @@ Absolutely not. Absolutely not. Matter of fact, we have turned absolutely everyt
 And there's quite a bit that has not been on, you know, put on the show public yet that that they do have. So we're cooperating 100. They have our assurances on that. They can call us any time, and they have.
 
 [02:09:00] Art Bell:  
-All right, you've alluded to how much bigger this story is, and, and, and all that we don't know, and that you're unable to tell us. Can you tell me this? When, your best estimation, will some of these larger events begin to be public?
+All right, you've alluded to how much bigger this story is, and all that we don't know, and that you're unable to tell us. Can you tell me this? When, your best estimation, will some of these larger events begin to be public?
 
 [02:09:15] Mike:  
 I will tell you this: if number two is taken- if number two look-alike is taken into question- for questioning or arrested, they will be put public then.
@@ -2790,7 +2790,7 @@ Well, I, I think I know where you're leading with this.
 Oh, no, it's a fair question.
 
 [03:02:43] Caller 33 (Mike):  
-No, I mean, it's a fair question, and, and, and I think you can't do anything. I think that, you know, you can't just prohibit a factory from moving.
+No, I mean, it's a fair question, and I think you can't do anything. I think that, you know, you can't just prohibit a factory from moving.
 
 [03:02:50] Art Bell:  
 That's right.

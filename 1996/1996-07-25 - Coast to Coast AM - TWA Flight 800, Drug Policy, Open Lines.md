@@ -171,7 +171,7 @@ What's her address?
 No, no, no, no, we don't need addresses. Remember, targets are provided by mere random numbers. I would just say here, Ramona, take this number and hurt this person, will you?
 
 [00:30:01] Caller 2:  
-And another thing, we got for an idea for a test Is maybe come up with 10 or 15 subjects and and label them with numbers,
+And another thing, we got for an idea for a test Is maybe come up with 10 or 15 subjects and label them with numbers,
 
 [00:30:13] Art Bell:  
 And
@@ -3361,7 +3361,7 @@ That happens, yeah.
 Yeah.
 
 [02:39:11] Caller 41 (Kendra):  
-Well, that's okay, but you know, I also want to tell you that I would like to strangle that woman the other night. That was quite rude to you, and didn't have a clue, and proceeded to tell you what you thought, and and I thought that was like way out of line, and I would have slapped her if I could have found her.
+Well, that's okay, but you know, I also want to tell you that I would like to strangle that woman the other night. That was quite rude to you, and didn't have a clue, and proceeded to tell you what you thought, and I thought that was like way out of line, and I would have slapped her if I could have found her.
 
 [02:39:31] Art Bell:  
 I like the word strangulation.
@@ -3589,7 +3589,7 @@ Yeah, well, we live close to the U.S. border here. We have no problems. You know
 Well, we're grateful to have you two there.
 
 [02:47:15] Caller 44 (James):  
-And and I've been listening to you for about a year, and just thought I'd call. I work a lot of graveyard shifts and and stuff like that. And I don't know. It's kind of nice to have you on the air there through the night.
+And and I've been listening to you for about a year, and just thought I'd call. I work a lot of graveyard shifts and stuff like that. And I don't know. It's kind of nice to have you on the air there through the night.
 
 [02:47:27] Art Bell:  
 I'm glad you're there too. Thank you, sir.
