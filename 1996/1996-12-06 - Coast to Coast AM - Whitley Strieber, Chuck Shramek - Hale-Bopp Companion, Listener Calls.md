@@ -1060,7 +1060,7 @@ That's going to create a stir if it comes out from behind the sun and it's left 
 That'll get attention. East of the Rockies. You're on the air with Whitley Strieber and Art Bell. Hello.
 
 [01:15:23] Caller 16:  
-Hi, Art. Hi Whitley. How's it going? Yeah, I'm calling from Canada. Yes, sir. I just like to touch on a point. The astronomer you guys are talking about that is releasing this information. If something were to happen that his career be discredited, or you know what, you know, you understand what I'm saying? Yeah, sure. Don't you think? Come April, when this thing is passing, that it's going to be so huge, everyone's just going to look up the night sky and there it is? Well, I'm sure you'd be able to see it with the naked eye. It's
+Hi, Art. Hi, Whitley. How's it going? Yeah, I'm calling from Canada. Yes, sir. I just like to touch on a point. The astronomer you guys are talking about that is releasing this information. If something were to happen that his career be discredited, or you know what, you know, you understand what I'm saying? Yeah, sure. Don't you think? Come April, when this thing is passing, that it's going to be so huge, everyone's just going to look up the night sky and there it is? Well, I'm sure you'd be able to see it with the naked eye. It's
 
 [01:15:53] Whitley Strieber:  
 Not clear that the Hale-Bopp comet is going to be that big. Remember, it's going to be very far away. We'll know by about January the 15th if you can see the comet with a tail with the naked eye on the eastern horizon, about 12 degrees above the eastern horizon, about an hour before dawn by January the 15th, then you will be able to see it with the naked eye through April.

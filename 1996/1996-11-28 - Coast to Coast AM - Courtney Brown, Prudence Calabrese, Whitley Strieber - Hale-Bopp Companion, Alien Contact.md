@@ -1021,7 +1021,7 @@ Exactly. We really don't have a say in the matter, considering the size of this 
 All right, let's keep moving. Wildcard line, you're on the air with Prudence Calabrese and Art Bell.
 
 [01:31:51] Caller 2:  
-Hi. Hey, Art. Hey Prudence. How's it going? Hey.
+Hi. Hey, Art. Hey, Prudence. How's it going? Hey.
 
 [01:31:55] Art Bell:  
 Where are you, sir?

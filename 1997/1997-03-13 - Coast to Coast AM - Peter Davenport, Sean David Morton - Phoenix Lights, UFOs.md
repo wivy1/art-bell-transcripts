@@ -1104,7 +1104,7 @@ Pyramid. I don't know that much about them. I mean, the structures in Peru that 
 A lot of news lately about Cusco in Peru. As a matter of fact, a wild card line. You're on the air with Sean Morton. Hi.
 
 [02:18:23] Caller 2 (John):  
-Hey, Art. Good morning, Art. Good morning Sean.
+Hey, Art. Good morning, Art. Good morning, Sean.
 
 [02:18:26] Art Bell:  
 Hi.

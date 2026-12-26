@@ -1717,13 +1717,13 @@ They're huge. Yep. No paleontologist now worth his salt has thought of the obvio
 Right. All right, Wildcard Line, you're on the air with Richard C. Hoagland. Hi.
 
 [01:50:14] Caller 4:  
-Hi, hi Richard. Hi there. Yeah, hi, Art.
+Hi, hi, Richard. Hi there. Yeah, hi, Art.
 
 [01:50:18] Art Bell:  
 Yes, sir.
 
 [01:50:18] Caller 4:  
-Hi Richard. Sorry if I'm kind of talking too not too loud here. I just want to say it's a pleasure to be on the air with both of you.
+Hi, Richard. Sorry if I'm kind of talking too not too loud here. I just want to say it's a pleasure to be on the air with both of you.
 
 [01:50:26] Art Bell:  
 Sure, where are you?

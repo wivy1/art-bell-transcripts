@@ -2643,7 +2643,7 @@ Yeah, half and half.
 That's me.
 
 [02:50:56] Caller 45 (Archie):  
-Yeah, we got to switch over at what is it, one o'clock?
+Yeah, we got to switch over at what is it, 1 o'clock?
 
 [02:50:58] Art Bell:  
 1 a.m.
@@ -3004,7 +3004,7 @@ I'm not on KVI now.
 You know that-that's one thing I don't understand. Some mornings, it seems like every other day you're on KVI, and then you're on KOMO, then you're on KVI, then you're on KOMO.
 
 [03:05:57] Art Bell:  
-Oh, now you're mixing me up. See, I thought we were on KVI until one o'clock in the morning, and then after one, we're on KOMO.
+Oh, now you're mixing me up. See, I thought we were on KVI until 1 o'clock in the morning, and then after one, we're on KOMO.
 
 [03:06:03] Caller 50 (Ken):  
 Maybe you are, because sometimes I listen to you at some different times. Sometimes I listen to you earlier. Sometimes I listen to you later in the evening, depending on when I finish my homework.

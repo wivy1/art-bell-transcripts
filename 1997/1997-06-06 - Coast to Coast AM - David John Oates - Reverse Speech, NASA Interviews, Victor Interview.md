@@ -1532,7 +1532,7 @@ Oh God!
 And we'll do it again. Nuke it! They're all saying it's out there. What's out there? Nuke it! They're all saying it's out there. And there we go.
 
 [02:00:14] Art Bell:  
-Oh, David! Oh David! That's NASA reversals. Nuke it! They're all saying it's out there. Are you still with us?
+Oh, David! Oh, David! That's NASA reversals. Nuke it! They're all saying it's out there. Are you still with us?
 
 [02:00:24] David John Oates:  
 Huh? Yeah, I am barely.

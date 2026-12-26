@@ -1188,7 +1188,7 @@ Nope. There's no no not as it's defined in the usual way. Okay.
 All right, all right. Dark Matter. You're on the air with Seth. Hello.
 
 [02:16:21] Caller 2:  
-Hey, Art. Hey Seth. How are y'all?
+Hey, Art. Hey, Seth. How are y'all?
 
 [02:16:24] Art Bell:  
 Fine. Go ahead, sir.
