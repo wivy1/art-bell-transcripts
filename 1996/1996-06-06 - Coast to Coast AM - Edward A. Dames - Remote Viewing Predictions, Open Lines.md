@@ -2867,16 +2867,22 @@ Well, I'm going to be a real dummy. I'm going to say what fight?
 The Chavez-De La Hoya fight tomorrow night at Caesars Palace.
 
 [02:33:55] Art Bell:  
-Really? Is it supposed to be a good one?
+Really? Is it-
+
+[02:33:56] Caller 40 (Jeff and Tom):  
+Yeah.
+
+[02:33:57] Art Bell:  
+Is it supposed to be a good one?
 
 [02:33:58] Caller 40 (Jeff and Tom):  
 It's supposed to be great, and we are picking you up on AM 840 right now. We are coming up on State Line, so I wonder what that may be.
 
 [02:34:07] Art Bell:  
-Well, the 840 is Las Vegas, so it's going to get stronger and stronger.
+Well, the 840 is Las Vegas, so it's going to get stronger and stronger and stronger and stronger.
 
 [02:34:12] Caller 40 (Jeff and Tom):  
-Okay, well, we've enjoyed the show, but I got to tell you, we're long-time listeners. We have heard some scary things on this show, but I don't think I heard anything more scary than when you played the Pointer Sisters earlier.
+Okay, well, we've enjoyed the show, but I got to tell you, we're long-time listeners. We have heard some scary things on this show, but I don't think I heard anything more scary than when you played the Pointer Sisters earlier, Art.
 
 [02:34:24] Art Bell:  
 That scared you?
