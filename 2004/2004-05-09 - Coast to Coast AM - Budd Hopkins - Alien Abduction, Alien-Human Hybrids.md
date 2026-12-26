@@ -1495,7 +1495,7 @@ Yeah.
 And how do you make that brutal decision, or is it after all these years now easy for you?
 
 [02:40:11] Budd Hopkins:  
-Well, it's I think it's easier all the time, of course, because the symptoms of egomania or of mental illness or publicity seeking or whatever, all of those things sort of emerge pretty quickly when you're dealing with somebody, and it's we're really not. Although we do run into it, the issue of hoaxing, but luckily in the abduction field, it's very very rare. Hoaxes, of course, turn up all the time with UFO photographs and with crop circles, but not here, because you're really saying something very private about your own inner self, rather than creating a false artifact. But I think that what we do run into, of course, are people who are mentally ill, and that's the hardest. Well, that's the largest group of people who we have to avoid.
+Well, it's I think it's easier all the time, of course, because the symptoms of egomania or of mental illness or publicity seeking or whatever, all of those things sort of emerge pretty quickly when you're dealing with somebody, and it's we're really not. Although we do run into it, the issue of hoaxing, but luckily in the abduction field, it's very, very rare. Hoaxes, of course, turn up all the time with UFO photographs and with crop circles, but not here, because you're really saying something very private about your own inner self, rather than creating a false artifact. But I think that what we do run into, of course, are people who are mentally ill, and that's the hardest. Well, that's the largest group of people who we have to avoid.
 
 [02:41:11] Art Bell:  
 Well, maybe the hardest too.

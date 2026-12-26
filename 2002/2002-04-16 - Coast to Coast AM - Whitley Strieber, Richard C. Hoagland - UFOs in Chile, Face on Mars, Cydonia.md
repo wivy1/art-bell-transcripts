@@ -644,7 +644,7 @@ Right. And then now the next ice that breaks off of that area is shelf ice. It's
 Yeah, from the beginning of I don't know if it'd be Ross or not, but one of the big on land masses, and that means folks, it's not like ice cubes in the water anymore. It's like putting ten more ice cubes in the water.
 
 [00:45:49] Whitley Strieber:  
-The other thing, yeah, and it will raise sea levels. The other thing, though, that this ice breaking off in these massive quantities means is that there is a tremendous amount of fresh water down in the Antarctic, and this means that this water is conducting heat to temperature very very differently than the salt water that was there.
+The other thing, yeah, and it will raise sea levels. The other thing, though, that this ice breaking off in these massive quantities means is that there is a tremendous amount of fresh water down in the Antarctic, and this means that this water is conducting heat to temperature very, very differently than the salt water that was there.
 
 [00:46:13] Art Bell:  
 Right.

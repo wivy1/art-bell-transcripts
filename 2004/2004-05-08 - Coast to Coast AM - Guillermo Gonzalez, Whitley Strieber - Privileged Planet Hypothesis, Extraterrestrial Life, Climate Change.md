@@ -2184,7 +2184,7 @@ So you're saying that it may be a small probability, but the gain that you would
 I guess that's what he's saying.
 
 [02:48:56] Guillermo Gonzalez:  
-Yeah, yeah, that's a that's probably the strongest argument in favor of continuing to search and listen to that, even if the probability is very very small.
+Yeah, yeah, that's a that's probably the strongest argument in favor of continuing to search and listen to that, even if the probability is very, very small.
 
 [02:49:03] Art Bell:  
 And you would simply argue, I guess, it's so small that it's economically folly.

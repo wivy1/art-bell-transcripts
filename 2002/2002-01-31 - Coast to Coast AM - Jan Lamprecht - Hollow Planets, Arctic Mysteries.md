@@ -56,7 +56,7 @@ And you know what? There was a quote from a scientist, an American scientist at 
 Jan, we were just talking about conspiracies in the hour before you got on the air. Believe me, plenty of people here believe in conspiracies. Just one little note for you, and I also mentioned this in the first hour. There is a very interesting issue of the journal Science, very well respected. A couple of archaeologists report finding two stones near the mouth of a small seaside Blombos Cave in South Africa, there where you are. And what they say about this is pretty interesting. They say that if this is correct, then when they the time when they thought man came to Earth, well, they could be wrong by as much as 40,000 years, 40,000 years, Jan. So what the scientists think, you know, Tuesday is not necessarily what they think Wednesday, and they're not missing it by a little. They're missing it by a lot.
 
 [00:08:28] Jan Lamprecht:  
-That is an excellent point, and that is and that kind of thinking is very very important to this. You know, people think, oh well, we have solid earth. We have we know this about gravity. We know that about the magnetic field. And the point you make is so true. In one day, they could discover one fact, and that could change and have such a ripple effect on all of physics.
+That is an excellent point, and that is and that kind of thinking is very, very important to this. You know, people think, oh well, we have solid earth. We have we know this about gravity. We know that about the magnetic field. And the point you make is so true. In one day, they could discover one fact, and that could change and have such a ripple effect on all of physics.
 
 [00:08:54] Art Bell:  
 Yeah.

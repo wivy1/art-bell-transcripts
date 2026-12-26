@@ -2252,7 +2252,7 @@ I'm not allowed to do that anymore.
 Yeah, I guess not. Doctor?
 
 [02:15:43] Katia Romanoff:  
-Part of your brain was asleep, and part of it was awake. Believe it or not, that does happen. So part of you, you were like in a trance state. It's a very very powerful state to be in. Lots of good things can happen, but in that case, you were just frozen in a trance-like state because part of the brain was awakened, part was asleep.
+Part of your brain was asleep, and part of it was awake. Believe it or not, that does happen. So part of you, you were like in a trance state. It's a very, very powerful state to be in. Lots of good things can happen, but in that case, you were just frozen in a trance-like state because part of the brain was awakened, part was asleep.
 
 [02:16:04] Lauri Quinn Loewenberg:  
 The part of your brain that senses outside influences had not shut down yet. You probably had not gone deep enough into sleep for that to happen, so you were still aware of the teacher approaching.

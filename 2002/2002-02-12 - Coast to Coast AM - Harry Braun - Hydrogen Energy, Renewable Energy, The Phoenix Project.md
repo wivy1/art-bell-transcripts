@@ -57,7 +57,7 @@ Yes.
 His name is Doctor Carl Baugh, and he has a television show on TBN. It's called Creation in the 21st Century.
 
 [00:13:19] Art Bell:  
-I'm going to have another creationist, sir, on very shortly. I'll put him on the list as well. But I've got a creationist, one of the better ones, who's been on the program, who I will not name right now, who makes a very very strong argument that man has only been on Earth for 6,000 years, and that everything happened precisely as stated in the Bible. Now I know that's very a conservative position, we'll say, but it makes for very very interesting arguments. And who knows the real truth? Personally, I think the real truth is being uncovered all around the world right now. Whether or not in our lifetimes it'll be recognized and taught, you know, as a real truth, I think that one's up for debate. First-time caller line, you are on the air. Good morning.
+I'm going to have another creationist, sir, on very shortly. I'll put him on the list as well. But I've got a creationist, one of the better ones, who's been on the program, who I will not name right now, who makes a very, very strong argument that man has only been on Earth for 6,000 years, and that everything happened precisely as stated in the Bible. Now I know that's very a conservative position, we'll say, but it makes for very, very interesting arguments. And who knows the real truth? Personally, I think the real truth is being uncovered all around the world right now. Whether or not in our lifetimes it'll be recognized and taught, you know, as a real truth, I think that one's up for debate. First-time caller line, you are on the air. Good morning.
 
 [00:14:20] Caller 2:  
 Good morning.

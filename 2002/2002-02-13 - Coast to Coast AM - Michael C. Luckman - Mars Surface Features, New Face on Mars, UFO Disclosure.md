@@ -1135,7 +1135,7 @@ Michael, I won't do it.
 Oh, why not?
 
 [01:16:48] Art Bell:  
-Because I, I'll tell you. You really want to know? I'll tell you. It's I'll consider it, but I don't think I'll do it because I've been doing these mind experiments, Michael. I don't know how much of a listener you've been in the past, but I've done a series of very very very serious mind experiments, some which have been measured on graphs by random number generators. I mean, serious stuff here, and I believe this is real. And I'm going to be very frank with you and the audience, Michael. If we did something like that, I'd say there's a fair chance we might get some actual response.
+Because I, I'll tell you. You really want to know? I'll tell you. It's I'll consider it, but I don't think I'll do it because I've been doing these mind experiments, Michael. I don't know how much of a listener you've been in the past, but I've done a series of very, very, very serious mind experiments, some which have been measured on graphs by random number generators. I mean, serious stuff here, and I believe this is real. And I'm going to be very frank with you and the audience, Michael. If we did something like that, I'd say there's a fair chance we might get some actual response.
 
 [01:17:25] Michael C. Luckman:  
 And I can tell you, Art, that I did this on a local radio show here in New York some years ago.

@@ -2888,7 +2888,7 @@ Yeah, I thought you did.
 Yeah, no, we're practitioners of capitalism. We also have a lot more socialistic kinds of things that happen here.
 
 [02:33:23] Art Bell:  
-Well, yeah, very very high taxes. But what's cool about that? What's cool about that?
+Well, yeah, very, very high taxes. But what's cool about that? What's cool about that?
 
 [02:33:27] Caller 15 (Bruce):  
 Well, a medical system where you don't have to worry about not being able to pay for your medical care.

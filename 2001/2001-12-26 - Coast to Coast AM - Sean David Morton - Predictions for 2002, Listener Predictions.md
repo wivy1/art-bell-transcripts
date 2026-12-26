@@ -634,7 +634,7 @@ Caesars Palace here.
 Real style.
 
 [00:42:57] Sean David Morton:  
-We, it's very very nice. We came out here actually because USC and the University of Utah were actually playing what became the Las Vegas Bozo Bowl out here.
+We, it's very, very nice. We came out here actually because USC and the University of Utah were actually playing what became the Las Vegas Bozo Bowl out here.
 
 [00:43:07] Art Bell:  
 I see.

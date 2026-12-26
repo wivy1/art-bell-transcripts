@@ -710,7 +710,7 @@ You know, I think I do too. I'm trying to think of it. But the point is made tha
 Yes, and during this very same time, there are these people, as a story I read at the beginning here, that are endeavoring to hook up even today's computers to our brains. So when these infinitely powerful computers come along, which and we're well on our way, then I don't know, Michael, who's boss?
 
 [01:11:10] Michael Fumento:  
-Well, you're right. I mean, on the anything can happen. I see two scenarios myself. One is that basically every problem we have, along with a lot of problems we don't even consider problems or haven't conceived of, might in a very very short time span be fixed. By that I mean every single cancer outright cured.
+Well, you're right. I mean, on the anything can happen. I see two scenarios myself. One is that basically every problem we have, along with a lot of problems we don't even consider problems or haven't conceived of, might in a very, very short time span be fixed. By that I mean every single cancer outright cured.
 
 [01:11:37] Art Bell:  
 Wow.

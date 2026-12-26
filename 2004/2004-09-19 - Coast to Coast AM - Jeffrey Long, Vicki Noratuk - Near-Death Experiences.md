@@ -803,7 +803,7 @@ There were beings and there were monsters and there were they seemed to be harmi
 In a high percentage of the cases of those who face hell, they do change their lives.
 
 [01:00:48] Jeffrey Long:  
-Absolutely, the people that have had these and again, it's a very very small percentage that even of the people that have frightening near death experiences actually have hellish near death experiences, and they are horrific. I mean, really horrific. But of those that do, they change and they change positively. It takes often years for them to come to grips with what they had experienced, but over time, they ultimately come to believe that the ruling force in this universe is love. That they sort of face their very darkness, but at the end of that passageway of coming to grips with the darkness they face, they see the light and they understand that there really is love. That's really the endpoint for all of us in this world.
+Absolutely, the people that have had these and again, it's a very, very small percentage that even of the people that have frightening near death experiences actually have hellish near death experiences, and they are horrific. I mean, really horrific. But of those that do, they change and they change positively. It takes often years for them to come to grips with what they had experienced, but over time, they ultimately come to believe that the ruling force in this universe is love. That they sort of face their very darkness, but at the end of that passageway of coming to grips with the darkness they face, they see the light and they understand that there really is love. That's really the endpoint for all of us in this world.
 
 [01:01:32] Art Bell:  
 In all cases, I think that we've had on the air when we take audience calls, people ask about somebody who might not be sighted. That's why tonight's guest, Vicki Noratuk, I think it is, right?
@@ -1937,7 +1937,7 @@ Yeah, but most of them aren't going to share that immediately because I mean the
 Ultimately, whenever we hear about it, doctor, how often, how frequently does a full life experience, you know, the movie of your life unrolling before you, like here it is, baby, your life, this is your life.
 
 [02:23:34] Jeffrey Long:  
-That's a so-called life review. Vicki had a very detailed life review where she saw everything from the moment of her birth to the time of accident, and then further sensed what everybody else was sensing and feeling that interacted with her. Those are among the most detailed of life reviews. Those are relatively uncommon, probably in the 10 or 20% range. Most life reviews that I've seen involve just seeing images of your life. There can be often moving at a very very rapid pace, and that's a more typical life review. But it's often the highlights of the life that you lived.
+That's a so-called life review. Vicki had a very detailed life review where she saw everything from the moment of her birth to the time of accident, and then further sensed what everybody else was sensing and feeling that interacted with her. Those are among the most detailed of life reviews. Those are relatively uncommon, probably in the 10 or 20% range. Most life reviews that I've seen involve just seeing images of your life. There can be often moving at a very, very rapid pace, and that's a more typical life review. But it's often the highlights of the life that you lived.
 
 [02:24:10] Art Bell:  
 Highlights would be good.

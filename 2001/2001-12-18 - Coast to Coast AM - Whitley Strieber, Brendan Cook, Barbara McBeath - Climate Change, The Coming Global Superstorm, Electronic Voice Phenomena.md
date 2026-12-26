@@ -1440,7 +1440,7 @@ Yeah. Boy, I wish I could learn more about the other side. Maybe we're not meant
 I don't think we will probably ever know. I don't think that we can comprehend what lies in wait for us. Well, it's probably a good thing that we don't know.
 
 [01:49:13] Art Bell:  
-Maybe it is. I am though beginning to certainly believe there absolutely is something. The evidence to me is mounting very very heavily on the side that there is. There is something after this physical death, and what you all are doing here certainly adds to that. All right, number thirteen.
+Maybe it is. I am though beginning to certainly believe there absolutely is something. The evidence to me is mounting very, very heavily on the side that there is. There is something after this physical death, and what you all are doing here certainly adds to that. All right, number thirteen.
 
 [01:49:33] Brendan Cook:  
 All right. Well, this one was recorded in the same military fort in Salt Lake City, and we believe it just simply says he's scared.

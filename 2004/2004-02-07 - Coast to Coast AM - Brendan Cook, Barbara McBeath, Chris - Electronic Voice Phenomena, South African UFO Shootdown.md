@@ -1409,7 +1409,7 @@ Okay, here we go.
 Here comes somebody else.
 
 [01:23:34] Art Bell:  
-That's going to be very very hard for somebody. But perhaps some sort of Indian language.
+That's going to be very, very hard for somebody. But perhaps some sort of Indian language.
 
 [01:23:42] Jenny Nielsen (recording):  
 Well, here comes somebody else.
@@ -2177,7 +2177,7 @@ There's obviously laws still to learn about that we have no concept of.
 What percentage of the EVPs do one of you go? Oh my God, did you hear that? Or something like that, where you actually did hear a portion of it.
 
 [02:07:15] Brendan Cook:  
-It's very very rare. I would. There's been the occasions, but maybe 1 or 2% would be it.
+It's very, very rare. I would. There's been the occasions, but maybe 1 or 2% would be it.
 
 [02:07:23] Art Bell:  
 Is it as rare as seeing a spirit?

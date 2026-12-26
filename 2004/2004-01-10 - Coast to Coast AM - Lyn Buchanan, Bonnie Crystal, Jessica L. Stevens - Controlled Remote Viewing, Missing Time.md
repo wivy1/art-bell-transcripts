@@ -701,7 +701,7 @@ Yes, I believe he lives in Las Vegas. Doggone it! Well, it'll come to me in a mo
 Are you talking about Dean Radin?
 
 [00:50:33] Art Bell:  
-No, no, no, no, no. I'm not. And doggone it! Anyway, somebody will blast it to me. I can assure you in a few moments. At any rate, he's a very very talented psychic and apparently quite a remote viewer. So they do. I mean, they do sort of mix and match a little bit, don't they? If you're a good-
+No, no, no, no, no. I'm not. And doggone it! Anyway, somebody will blast it to me. I can assure you in a few moments. At any rate, he's a very, very talented psychic and apparently quite a remote viewer. So they do. I mean, they do sort of mix and match a little bit, don't they? If you're a good-
 
 [00:50:55] Lyn Buchanan:  
 Yes, absolutely, they do.

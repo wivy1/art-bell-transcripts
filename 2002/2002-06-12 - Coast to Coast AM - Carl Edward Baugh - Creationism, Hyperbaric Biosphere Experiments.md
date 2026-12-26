@@ -659,7 +659,7 @@ Now, in biological nature, the only creatures other than marine creatures that h
 I can just see you coming through customs trying to explain that one.
 
 [01:00:59] Carl Edward Baugh:  
-Well, if you have the permit in advance, it shouldn't be a real problem. But a greater problem is dealing with the microbes in these ecological contexts. You know, we're dealing with a lot of bugs, and by bugs I mean microbes. Yes. That can be rather harmful and lethal. So we have to be very very careful. This project may never be realized, but at least it's underway.
+Well, if you have the permit in advance, it shouldn't be a real problem. But a greater problem is dealing with the microbes in these ecological contexts. You know, we're dealing with a lot of bugs, and by bugs I mean microbes. Yes. That can be rather harmful and lethal. So we have to be very, very careful. This project may never be realized, but at least it's underway.
 
 [01:01:27] Art Bell:  
 Again, you know, even with a permit these days, we live in pretty strange times. And if you talk about eggs of something prehistoric and little bugs and things that might be very dangerous for humans, you wouldn't want to say all that as you came through. You just want to hand them the permit and say, "Listen, try not to drop that egg, huh?"

@@ -2181,7 +2181,7 @@ I don't know.
 You know, it's stupid. It's right. I mean, you can't. So there are a lot of people that are living on the edges right now, and it's going to get worse.
 
 [02:47:53] Art Bell:  
-Yep. All right, Gerald. I very very very much appreciate your being here tonight. We're out of show, out of time. Your new book, What Zizi Gave Homeboy,
+Yep. All right, Gerald. I very, very, very much appreciate your being here tonight. We're out of show, out of time. Your new book, What Zizi Gave Homeboy,
 
 [02:48:04] Gerald Celente:  
 Honeyboy. Honeyboy from the South Bronx.

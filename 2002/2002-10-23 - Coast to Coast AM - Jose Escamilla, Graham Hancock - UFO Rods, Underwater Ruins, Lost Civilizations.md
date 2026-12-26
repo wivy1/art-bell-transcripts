@@ -383,7 +383,7 @@ And in some places it just might not be in their strategic interest to talk too 
 And as you mentioned, not just there, but perhaps sites that we haven't even discovered yet, that we don't even know about. Certainly, the military would be aware of them.
 
 [00:49:58] Graham Hancock:  
-Indeed, there's a very very good chance that they are, and precisely because they are military, that that knowledge is military. There's also a very good chance that it would not be made public, because were it made public, then that would reveal how much is known about the whole sea.
+Indeed, there's a very, very good chance that they are, and precisely because they are military, that that knowledge is military. There's also a very good chance that it would not be made public, because were it made public, then that would reveal how much is known about the whole sea.
 
 [00:50:12] Art Bell:  
 Do you think, other than strictly military reasons, Graham, there would be other reasons, and for them not to make such a thing public? I mean, even if there was no military secrecy reason for it, would there be other reasons you can think of?

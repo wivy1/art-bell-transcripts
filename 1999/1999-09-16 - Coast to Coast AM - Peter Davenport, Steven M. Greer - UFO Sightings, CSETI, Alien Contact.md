@@ -893,7 +893,7 @@ No, no. Well, I think no. I mean, it's sort of a *Clockwork Orange*. I really no
 Well, perhaps not. But to walk into a psychiatrist's office and sit down and suggest that you communicate with beings or take rides on spacecraft or whatever else is probably, in the general practitioner's office, going to get some quick notes made.
 
 [02:39:04] Steven M. Greer:  
-Well, sure. And in fact, there are people who are genuinely mentally ill who would who make such claims? But it doesn't mean that everyone who has had such an experience is mentally ill. You know, it's like two non-intersecting groups for the most part. I mean, there may be some overlap, but I think very very little.
+Well, sure. And in fact, there are people who are genuinely mentally ill who would who make such claims? But it doesn't mean that everyone who has had such an experience is mentally ill. You know, it's like two non-intersecting groups for the most part. I mean, there may be some overlap, but I think very, very little.
 
 [02:39:21] Art Bell:  
 I see our ecological problems coming to a head. I think very much in the way you do. In other words, I don't think that Mother Earth, as one caller said to me recently, gets mad. She doesn't get mad. She gets even. And so, it's just a natural course of events. Finally, when the burden is shifts the scales too far, there will be an event that will kind of be a reset button.

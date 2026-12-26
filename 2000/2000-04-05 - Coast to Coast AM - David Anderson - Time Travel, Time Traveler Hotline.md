@@ -2183,7 +2183,7 @@ Well, you would be creating you would be obviously creating such a large field t
 Yeah, we would see Dopplering of the electromagnetics coming in and out.
 
 [02:12:52] Art Bell:  
-But it is very very interesting.
+But it is very, very interesting.
 
 [02:12:54] David Anderson:  
 In fact, there's probably ways we could take that. Maybe Mike has given us the idea for another new project to put on the board in some way, shape, or form.
@@ -2636,7 +2636,7 @@ I think it's the latter. I think it's the same example, and I always fall back t
 Can you explain what the three components do to the space? I mean, theoretically, around the or inside the field. What do the lasers and the gas and the rotating electromagnetic field actually do theoretically to the space around or to the sea of energy around the object?
 
 [02:50:07] David Anderson:  
-Well, I can do it briefly. This could be very very technical. But the gaseous reagent is used in conjunction with the lasers to create the amount of energy that we need to induce the field. We learned very quickly that using a rotational magnetic field, it kept it a little more stable and predictable. So once we initiate the field, that's the operation between the two. The gaseous reagent is injected through what we call our injector sensor arrays. It's injected once the field is initiated. We don't use the injectors; don't fire after that. It's just really the lasers that are used to maintain and modulate the field. But the power on the lasers comes down significantly after it's started.
+Well, I can do it briefly. This could be very, very technical. But the gaseous reagent is used in conjunction with the lasers to create the amount of energy that we need to induce the field. We learned very quickly that using a rotational magnetic field, it kept it a little more stable and predictable. So once we initiate the field, that's the operation between the two. The gaseous reagent is injected through what we call our injector sensor arrays. It's injected once the field is initiated. We don't use the injectors; don't fire after that. It's just really the lasers that are used to maintain and modulate the field. But the power on the lasers comes down significantly after it's started.
 
 [02:50:53] Art Bell:  
 So it's really moving. You start it, but it continues, and you're simply modulating it with the lasers, or sustaining it to some degree with the lasers, but not the majority of the power.

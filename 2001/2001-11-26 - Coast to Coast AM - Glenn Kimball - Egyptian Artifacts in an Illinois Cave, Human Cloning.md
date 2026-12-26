@@ -995,7 +995,7 @@ Who had been sold these artifacts by the people who had obviously looted the cav
 Holy smokes! All right, so I can't quite. In other words, it's very clear what I'm seeing, but I don't know what it is. It's a photograph of a person.
 
 [01:14:50] Glenn Kimball:  
-Well, we don't know either, with the exception of the dress, is very very typical of you know. It's hard for me to put 7,000 photos on the site, but it's illustrative of a variety of a very common type of dress, and we're going to see several of the common types of dress. There's really three three separate motifs here. One is a very Palestinian motif with the Jewish locks and the hair and the headdress, which is very Jewish. You go down to the very bottom of that very same page.
+Well, we don't know either, with the exception of the dress, is very, very typical of you know. It's hard for me to put 7,000 photos on the site, but it's illustrative of a variety of a very common type of dress, and we're going to see several of the common types of dress. There's really three three separate motifs here. One is a very Palestinian motif with the Jewish locks and the hair and the headdress, which is very Jewish. You go down to the very bottom of that very same page.
 
 [01:15:23] Art Bell:  
 Yes,

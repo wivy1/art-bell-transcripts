@@ -473,7 +473,7 @@ But it was good and it was bad.
 But you saw a lot of good in people. I mean, a lot of people turning out to help.
 
 [00:38:17] Caller 7 (Moody):  
-Yeah, that was a big surprise. The way they turned out, how they got water up to the fire lines-they were there were too many people helping at times, but it was just very very well done.
+Yeah, that was a big surprise. The way they turned out, how they got water up to the fire lines-they were there were too many people helping at times, but it was just very, very well done.
 
 [00:38:27] Art Bell:  
 Moody, you're an honorary police chief there, aren't you?

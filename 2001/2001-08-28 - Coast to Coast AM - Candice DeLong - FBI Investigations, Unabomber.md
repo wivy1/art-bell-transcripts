@@ -1019,7 +1019,7 @@ And however, in answer to your question, yes, sometimes we do have informants un
 And boy, that's one fine line.
 
 [00:56:35] Candice DeLong:  
-Well, yes, it is, and there's I, you know, I mean the bureau has policies set up for this kind of thing, and all kinds of you know hierarchy, you know, authorities and has to be granted and goes all the way up to the Department of Justice. Very very complex, and in fact, it almost never happens. That I mean, and because we are sworn officers, we are sworn to prevent crime, but then there's crimes, and then there's crimes.
+Well, yes, it is, and there's I, you know, I mean the bureau has policies set up for this kind of thing, and all kinds of you know hierarchy, you know, authorities and has to be granted and goes all the way up to the Department of Justice. Very, very complex, and in fact, it almost never happens. That I mean, and because we are sworn officers, we are sworn to prevent crime, but then there's crimes, and then there's crimes.
 
 [00:56:59] Art Bell:  
 I know, but when you're after a really big crime that you've been put there to really go after, some smaller crimes on the way there almost might have to be committed so that the gang you're with understands you're committed, right?

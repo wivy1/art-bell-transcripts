@@ -1824,7 +1824,7 @@ You found a way to use the tides to generate energy.
 Right. Unlimited, unlimited energy. You don't need fossil. Well, it's
 
 [03:03:49] Eugene Mallove:  
-Not exactly. No, it is. It's very very large. It's unlimited. What you're talking about is very large. In fact, tidal power has been speculated to be used, for example, in the Bay of Fundy up in Canada, where I think that's Canada, where you maybe it's Maine, no, it's Canada, I think, and the eastern coast. And this Bay of Fundy has huge tides, right? And if you dam it up, and you you know, so you catch the tide when it's in there, close it up, and then let the water fall down like a dam, so to speak. That's how you get energy, one way or the other. Whether your device is easy to use on lower heads of tide, or who knows?
+Not exactly. No, it is. It's very, very large. It's unlimited. What you're talking about is very large. In fact, tidal power has been speculated to be used, for example, in the Bay of Fundy up in Canada, where I think that's Canada, where you maybe it's Maine, no, it's Canada, I think, and the eastern coast. And this Bay of Fundy has huge tides, right? And if you dam it up, and you you know, so you catch the tide when it's in there, close it up, and then let the water fall down like a dam, so to speak. That's how you get energy, one way or the other. Whether your device is easy to use on lower heads of tide, or who knows?
 
 But yes, there is a lot of tidal energy, but you need a lot of coast probably for what you're trying to do to make it work.
 

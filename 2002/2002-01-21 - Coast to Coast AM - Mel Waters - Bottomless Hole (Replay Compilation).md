@@ -1774,7 +1774,7 @@ Well, we talked about that over coffee with the guy that told me about the stone
 Yeah, this is your hole, not theirs.
 
 [01:06:13] Mel Waters:  
-And you know we're I mean you know very very militant about that. And they say you know how can they do that here? The you know the truth is you know if they say a plane crashed on property, you know, and I don't have any evidence of that, but I mean you know I expect to see some smoke. But you know if they're telling people this is an accident scene, we've got to investigate. You know, FAA and all that business there.
+And you know we're I mean you know very, very militant about that. And they say you know how can they do that here? The you know the truth is you know if they say a plane crashed on property, you know, and I don't have any evidence of that, but I mean you know I expect to see some smoke. But you know if they're telling people this is an accident scene, we've got to investigate. You know, FAA and all that business there.
 
 [01:06:37] Art Bell:  
 All right, did they tell you what kind of airplane, civilian,
@@ -4722,7 +4722,7 @@ Well, I really want to I want to know if something, if that priest will contact 
 I want anyone that knows any of the people from back then that had to do with you and the hole.
 
 [03:04:36] Mel Waters:  
-That's right. The Hungarian man I'm very very very anxious to get hold of and I do believe he would get in touch with me.
+That's right. The Hungarian man I'm very, very, very anxious to get hold of and I do believe he would get in touch with me.
 
 [03:04:44] Art Bell:  
 Well, Mel, I'm so sorry all this has happened to you. We're running out of time here, but I'm you will never know how sorry I am that all this has happened to you, and

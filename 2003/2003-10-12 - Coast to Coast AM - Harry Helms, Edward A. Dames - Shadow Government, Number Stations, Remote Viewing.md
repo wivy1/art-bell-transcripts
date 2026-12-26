@@ -1331,7 +1331,7 @@ Oh this will be interesting. Okay, well, so you're right about China. They're ec
 Now they're going into space soon.
 
 [01:37:57] Art Bell:  
-Very very soon, by hook or by crook. Yeah, by actually very soon they're going to have a man in space. Perhaps even in the next few days there'll be a big headline, or or he'll not make it. Whatever
+Very, very soon, by hook or by crook. Yeah, by actually very soon they're going to have a man in space. Perhaps even in the next few days there'll be a big headline, or or he'll not make it. Whatever
 
 [01:38:08] Edward A. Dames:  
 They're doing that for one reason, it's a new space race out there. That's the new strategic high ground because they know what the U.S. plans are in space and they cannot afford to be left behind. Or
@@ -1436,7 +1436,7 @@ Correct. Yeah.
 By letting loose something like that, but you do honestly believe you know they have such a weapon now.
 
 [01:44:07] Edward A. Dames:  
-I know it via remote viewing, and I also know what's possible because of my own involvement in defensive biological warfare programs, for instance, you it is as you know the so-called ethnic bomb is possible. I could I could right now genetic engineering has reached a point where you could tag on to any particular pathogen or virus something that would attack only blonde people or people who are susceptible to Tay-Sachs disease or whatever you want. But that's much more difficult to do than to take out wheat crops. And our wheat is very very fragile now. The immune system of our crops in America is really really undenied. So it's a very very viable thing, very viable, and there's easily easy easily easy plausible denial on this weapon.
+I know it via remote viewing, and I also know what's possible because of my own involvement in defensive biological warfare programs, for instance, you it is as you know the so-called ethnic bomb is possible. I could I could right now genetic engineering has reached a point where you could tag on to any particular pathogen or virus something that would attack only blonde people or people who are susceptible to Tay-Sachs disease or whatever you want. But that's much more difficult to do than to take out wheat crops. And our wheat is very, very fragile now. The immune system of our crops in America is really really undenied. So it's a very very viable thing, very viable, and there's easily easy easily easy plausible denial on this weapon.
 
 [01:44:56] Art Bell:  
 Yeah, well, I can see, for example, that the Chinese as a state would certainly not directly do something like that, but would they put it in the hands of some terrorist who would just love to see the U.S. economy go up in flames and starving people and whatever it would produce?
@@ -2108,7 +2108,7 @@ Okay, so you're talking about right now. That's true. That's true. But right now
 Your answer is a good one, Ed. In other words, right now, yes, they economically are dependent on us to continue the growth process and fulfill this portion of the 50-year plan. At the point they no longer need us, then something else could become true.
 
 [02:36:13] Edward A. Dames:  
-Yes, step by step by step, methodically and systematically. Yes, they have burps of their own, but they really stick to these plans, aren't they? Very very quiet, and you don't know what hits you until it's over.
+Yes, step by step by step, methodically and systematically. Yes, they have burps of their own, but they really stick to these plans, aren't they? Very, very quiet, and you don't know what hits you until it's over.
 
 [02:36:28] Art Bell:  
 The answer makes sense. First time caller line, you're on the air with Major Ed Dames. Hello.

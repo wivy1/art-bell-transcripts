@@ -608,7 +608,7 @@ No, we weren't getting through it at all.
 Not oh, not even through the membrane.
 
 [00:55:23] Roger Leir:  
-No, no, you couldn't cut through this biological tissue, which was very very strange. So here you got a patient, you know, with an open wound on a table. You can't spend all day fiddling with the thing that you just took out.
+No, no, you couldn't cut through this biological tissue, which was very, very strange. So here you got a patient, you know, with an open wound on a table. You can't spend all day fiddling with the thing that you just took out.
 
 [00:55:36] Art Bell:  
 Right.
@@ -644,7 +644,7 @@ And we went on to the other side, right? And took out a little cantaloupe seed s
 All right. Well, if I remember high school biology correctly, if a foreign object gets in your body, the white cells think of it as the enemy, right? And it goes through some sort of rejection procedure, and the body attacks it in some way. Is that right?
 
 [00:56:32] Roger Leir:  
-You got it right. It's very very simple. It's either an acute or a chronic inflammatory reaction, and the white cells are definitely involved. They migrate to the area and they try and remove it. And if it's the wrong kind of stuff, they don't remove it, but they'll wall it off in what we call an inclusion cyst or a foreign body inclusion cyst, which is fibrous tissue, you know, like shrapnel that's been in a wound for 100 years.
+You got it right. It's very, very simple. It's either an acute or a chronic inflammatory reaction, and the white cells are definitely involved. They migrate to the area and they try and remove it. And if it's the wrong kind of stuff, they don't remove it, but they'll wall it off in what we call an inclusion cyst or a foreign body inclusion cyst, which is fibrous tissue, you know, like shrapnel that's been in a wound for 100 years.
 
 [00:57:01] Art Bell:  
 Okay, and but you're convinced that what you encountered that we're talking about could not possibly have been that.

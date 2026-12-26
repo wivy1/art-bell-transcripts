@@ -2666,7 +2666,7 @@ No, not really. I'm a very clinical, analytical person. I still am. I believe th
 I wonder if that would be, and I've wondered about this in recent days, whether that would be a good thing if we conclusively, scientifically prove that consciousness not only continues, but is enhanced following physical death. What kind of effect that's going to have on the world and all the people in it?
 
 [02:02:23] Pamela Reynolds:  
-Well, I don't see a whole lot of difference there because we're in school here, and education is very very important. And I believe that you have to have a certain level of education in order to move on.
+Well, I don't see a whole lot of difference there because we're in school here, and education is very, very important. And I believe that you have to have a certain level of education in order to move on.
 
 [02:02:36] Art Bell:  
 In school,

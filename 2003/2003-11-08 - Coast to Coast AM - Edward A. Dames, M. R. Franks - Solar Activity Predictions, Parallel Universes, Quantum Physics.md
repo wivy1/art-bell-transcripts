@@ -170,7 +170,7 @@ I do have a member of my team who has a very high IQ.
 Well, I was about to ask if you were a scientist who studied the sun and you were a remote viewer, would that give you a better chance of understanding the dynamics when they came to you?
 
 [00:31:14] Edward A. Dames:  
-Almost always, almost always, because I'm a trained generalist. I'm a trained observer. I'm a very very good observer. I'd have to take my data and my sketches to a solar physicist and say what is this and he or she may not have enough information in my data. They may need more. They may have to ask me. Ask me. I do this with doctors too. Well, I need to know more about this aspect in your sketch. Exactly. I go back, get more detail until a threshold value is reached, to where the scientist knows what they're dealing with and can say what that is. And I might not have ever heard that word before.
+Almost always, almost always, because I'm a trained generalist. I'm a trained observer. I'm a very, very good observer. I'd have to take my data and my sketches to a solar physicist and say what is this and he or she may not have enough information in my data. They may need more. They may have to ask me. Ask me. I do this with doctors too. Well, I need to know more about this aspect in your sketch. Exactly. I go back, get more detail until a threshold value is reached, to where the scientist knows what they're dealing with and can say what that is. And I might not have ever heard that word before.
 
 [00:31:53] Art Bell:  
 This cycle that you refer to, this 11,000-year cycle, were you able to look back and virtually see that at one other point in our history, everything was virtually sterilized? It was

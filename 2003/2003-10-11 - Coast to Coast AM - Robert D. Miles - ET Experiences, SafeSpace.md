@@ -528,7 +528,7 @@ Yeah, but it actually began to seem like there wasn't a lot to it, and I started
 And this perfect island that I'm on, with an absolute paradise at my fingertips, the beautiful women in bikinis, the boats, the surfing. God, there's got to be more to life. But what?
 
 [00:53:56] Robert D. Miles:  
-But what? Yeah. And being able to live for basically 50¢ a day because there was lots of food and there was you know lots of opportunity to eat dinner and those kind of things, but I finally decided that I wanted to sell the boat and I, my partner and I agreed to do that and we had made the decision to sell the boat and I was about to deliver the boat and the morning that we were to deliver the boat, I woke up very very early. I woke up about four thirty in the morning.
+But what? Yeah. And being able to live for basically 50¢ a day because there was lots of food and there was you know lots of opportunity to eat dinner and those kind of things, but I finally decided that I wanted to sell the boat and I, my partner and I agreed to do that and we had made the decision to sell the boat and I was about to deliver the boat and the morning that we were to deliver the boat, I woke up very, very early. I woke up about four thirty in the morning.
 
 [00:54:25] Art Bell:  
 Yes.
@@ -717,7 +717,7 @@ Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-82
 Robert D. Miles took a ride. In a moment, you're going to hear all about it. I'm Art Bell in the nighttime. This is Coast to Coast AM. When you get people like Robert, you better listen to them because this is happening all over the world. The kind of thing that happened to Robert is happening all over the world. Robert, when you touched this woman, you said she said, "Go ahead and touch me," and and yourself to make sure you're awake and alert and alive, and you know you are. When you touched her, was she, well, did she appear to your eyes to be human?
 
 [01:06:08] Robert D. Miles:  
-Yes, she did. Or, or the energy field was not human, but the but her physical shape was very human and very very solid.
+Yes, she did. Or, or the energy field was not human, but the but her physical shape was very human and very, very solid.
 
 [01:06:22] Art Bell:  
 And when you touched her?

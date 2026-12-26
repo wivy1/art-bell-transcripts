@@ -467,7 +467,7 @@ People that do these kinds of things generally are not the same kind of individu
 What are the odds he'll be caught?
 
 [00:34:42] Candice DeLong:  
-Well, this is a very very difficult crime to solve. If I would imagine, it's if he gets caught, it may be because he makes a mistake. It could be because he's going to be actually seen doing something that he's doing, or someone is that's paying attention. The media is going to go, you know, this. I think the person that's doing this could be
+Well, this is a very, very difficult crime to solve. If I would imagine, it's if he gets caught, it may be because he makes a mistake. It could be because he's going to be actually seen doing something that he's doing, or someone is that's paying attention. The media is going to go, you know, this. I think the person that's doing this could be
 
 [00:35:09] Art Bell:  
 So and so,

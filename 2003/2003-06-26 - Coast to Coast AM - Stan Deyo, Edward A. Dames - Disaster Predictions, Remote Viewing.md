@@ -559,7 +559,7 @@ I'm sorry. I use precursors differently as an old biological chemical warfare.
 Oh yes, of course. Different meanings. Chemicals. Yes, but I meant as a precursor to the event.
 
 [01:02:51] Edward A. Dames:  
-Yes, that this is what it would be. So when we see that, we know we're very very close. But to nail it down specifically, there are ways of doing it, but it's so much work that we can't engage in it practically. But this is close enough for government work to do something like that. For instance, for instance, I wanted to know what would presage the shifting of the planet's poles, which we firmly believe is a reality in the not too distant future.
+Yes, that this is what it would be. So when we see that, we know we're very, very close. But to nail it down specifically, there are ways of doing it, but it's so much work that we can't engage in it practically. But this is close enough for government work to do something like that. For instance, for instance, I wanted to know what would presage the shifting of the planet's poles, which we firmly believe is a reality in the not too distant future.
 
 [01:03:18] Art Bell:  
 Did you hear Stan Deyo part of the program?

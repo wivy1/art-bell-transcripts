@@ -686,7 +686,7 @@ I would think if any plane had been shot down, that we would that'd be really bi
 It and that's it. And the other thing too is the I know that I heard as a news story about, and again, you're right. You're talking about the news stories that you hear coming out that that plane in Pennsylvania, in fact, was shot down.
 
 [00:49:43] Art Bell:  
-Oh well, I've never heard that in a news story. It's something that crossed my mind. I mean, knowing that what had happened in New York already, knowing the trajectory of that plane, knowing, and certainly the controllers knew where that plane was headed after it made its 180-degree turn. They knew exactly where it was coming, or very very close to where it was coming. And so,
+Oh well, I've never heard that in a news story. It's something that crossed my mind. I mean, knowing that what had happened in New York already, knowing the trajectory of that plane, knowing, and certainly the controllers knew where that plane was headed after it made its 180-degree turn. They knew exactly where it was coming, or very, very close to where it was coming. And so,
 
 [00:50:07] Caller 15:  
 Yeah,

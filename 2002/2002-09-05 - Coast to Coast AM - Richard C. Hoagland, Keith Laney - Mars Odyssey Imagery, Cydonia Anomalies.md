@@ -596,7 +596,7 @@ We're seeing fissures between them. We're seeing the tops brighter than the side
 Okay, that's a pretty good argument that the IR is doing what you say it's doing. Okay. Yeah, yeah, okay.
 
 [00:28:30] Richard C. Hoagland:  
-And the reason is that this is a very long wavelength. I mean, to the particles that were that are there, the dust particles, which are very very tiny, this is like transparent. This energy goes right around them. Now, do you notice that there appears to be a kind of a bluish cast to the top of the image?
+And the reason is that this is a very long wavelength. I mean, to the particles that were that are there, the dust particles, which are very, very tiny, this is like transparent. This energy goes right around them. Now, do you notice that there appears to be a kind of a bluish cast to the top of the image?
 
 [00:28:48] Art Bell:  
 Yes, I do.

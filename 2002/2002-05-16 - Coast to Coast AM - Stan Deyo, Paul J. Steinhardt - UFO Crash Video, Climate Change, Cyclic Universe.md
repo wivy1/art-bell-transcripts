@@ -1448,7 +1448,7 @@ Gravitational field? But most, but we, but a lot of the black holes. In fact, th
 The next cycle. So in other words, it wouldn't begin to get so sparse, would it? Be that some black holes might not survive the cycle, that some black holes would become so bereft of material to digest that they wouldn't survive the change.
 
 [02:20:38] Paul J. Steinhardt:  
-No, they're self-sustaining. In other words, it's one thing to say they can't eat things and grow. It's another thing to say that by themselves they would disappear. There is a very very slow process at which they slowly disappear, which is known as Hawking radiation. But that effect is much slower than the duration of these cycles, so they would more or less live into the next cycle and cycle.
+No, they're self-sustaining. In other words, it's one thing to say they can't eat things and grow. It's another thing to say that by themselves they would disappear. There is a very, very slow process at which they slowly disappear, which is known as Hawking radiation. But that effect is much slower than the duration of these cycles, so they would more or less live into the next cycle and cycle.
 
 [02:21:08] Art Bell:  
 So then black holes are the survivors, pretty much of everything.

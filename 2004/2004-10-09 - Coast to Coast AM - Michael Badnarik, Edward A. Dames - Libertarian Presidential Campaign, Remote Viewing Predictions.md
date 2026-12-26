@@ -1810,7 +1810,7 @@ That could very be very good. I want to just point out one other thing too. Yeah
 I'm sure that's right, and it will be interesting to follow the lives of these children.
 
 [02:25:13] Ed Dames:  
-They're beautiful children, beautiful. You should see them. I mean, multiracial, multicultural. The school was a multinational school, very very very highly educated, and not exposed to contemporary Western media.
+They're beautiful children, beautiful. You should see them. I mean, multiracial, multicultural. The school was a multinational school, very, very, very highly educated, and not exposed to contemporary Western media.
 
 [02:25:29] Art Bell:  
 Your planet is dying. West of the Rockies, you're on the air with Major Ed Dames. Good morning.

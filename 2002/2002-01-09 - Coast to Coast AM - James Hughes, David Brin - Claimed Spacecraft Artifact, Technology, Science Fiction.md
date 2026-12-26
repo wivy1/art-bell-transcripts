@@ -589,7 +589,7 @@ Even that'd be all right. If you fire me a link, I'll get that up.
 Yeah, the link that I'm talking about has to do with indium antimonide, and one one of the uses that I looked up yesterday on the internet talks about using it for semiconductors. But the article that I was reading about today talks about using it in layers, and that's what caught my attention in the article was that they're talking about nanotechnology and layering to such a degree that so so micro so micro that that it's like four four atoms wide.
 
 [00:29:10] Art Bell:  
-You know, I have a very similar piece, is very very interesting, and I've had that for years. It is also a layered piece, and it's a whole other story. Anyway, I if you could get me some JPEGs and get me that link, we'll get up the information on all of this.
+You know, I have a very similar piece, is very, very interesting, and I've had that for years. It is also a layered piece, and it's a whole other story. Anyway, I if you could get me some JPEGs and get me that link, we'll get up the information on all of this.
 
 [00:29:32] Paul:  
 Okay, sure, no problem. I'll put I'll put Jim back on.
@@ -853,7 +853,7 @@ That's a very interesting analogy about our society versus others. Most are cert
 I think it should be on our flag. I think it's a symbol of what we the thing that we have the most to be proud of, and it has nothing to do with the day to day agendas of Democrats and Republicans.
 
 [00:45:09] Art Bell:  
-That's very very insightful. I'm going to remember that forever and steal it from you if I can.
+That's very, very insightful. I'm going to remember that forever and steal it from you if I can.
 
 [00:45:14] David Brin:  
 That's that. You're welcome to it.
@@ -1758,7 +1758,7 @@ Go on.
 Well, actually, I just told you why they like him when I made the analogy to the Air Force presentation.
 
 [01:45:24] David Brin:  
-Well, perhaps I know the guy to be very very smart.
+Well, perhaps I know the guy to be very, very smart.
 
 [01:45:28] Art Bell:  
 Well, of course he's a bright guy, but he takes off on some tangents that have those who would believe smirking.
@@ -2294,7 +2294,7 @@ Say, huh? Another 2,000 years. I'd have to go back to school a few times, I gues
 Why the difference in those at Home Depot?
 
 [02:25:33] David Brin:  
-This is very very interesting because it's one of the few cases in which I'm rendered completely speechless. I have no theory to explain why men and women give this different answer. I'm at a loss.
+This is very, very interesting because it's one of the few cases in which I'm rendered completely speechless. I have no theory to explain why men and women give this different answer. I'm at a loss.
 
 [02:25:46] Art Bell:  
 Well, I'm more interested in the Home Depot people.

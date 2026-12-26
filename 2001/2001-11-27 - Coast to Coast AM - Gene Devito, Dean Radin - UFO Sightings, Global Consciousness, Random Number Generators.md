@@ -959,7 +959,7 @@ In all of the experiments involving random systems, no one has ever detected any
 Very small. The effect very large.
 
 [00:58:07] Dean Radin:  
-The effect is very very large. So we might be dealing with something like that. A very tiny informational spin put into a system can create a massive energetic response.
+The effect is very, very large. So we might be dealing with something like that. A very tiny informational spin put into a system can create a massive energetic response.
 
 [00:58:18] Art Bell:  
 Have you heard of people who do what's called cloud busting?
@@ -2033,7 +2033,7 @@ I haven't done experiments like that, and the closest I can think of experiments
 So then the answer to her question is perhaps yes.
 
 [02:33:19] Dean Radin:  
-It would cancel out. That seems to be what would happen. Yes. Either that, or in terms of a plant, you get a very very confused plant.
+It would cancel out. That seems to be what would happen. Yes. Either that, or in terms of a plant, you get a very, very confused plant.
 
 [02:33:25] Art Bell:  
 Are you aware of the experiment she discussed with regard to the seeds?

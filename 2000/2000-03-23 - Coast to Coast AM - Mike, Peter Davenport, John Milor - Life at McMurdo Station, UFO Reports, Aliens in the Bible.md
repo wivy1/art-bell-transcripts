@@ -149,7 +149,7 @@ You use your smarts and you stay safe till then, because you know things can hap
 Then your life support systems have got to be really good ones, and I'm sure very redundant. What kind of buildings are you in?
 
 [00:11:33] Mike:  
-We're actually in buildings that remind me of a military base, or you know, I was born and raised in Pennsylvania, and it looks to me often like a kind of a Pennsylvania mining town. Just very very plain buildings, very functional. It was largely built in the '50s by the U.S. Navy. It was originally a U.S. Naval station, so it's that government look. It's got some Quonset huts, some dormitory-looking buildings.
+We're actually in buildings that remind me of a military base, or you know, I was born and raised in Pennsylvania, and it looks to me often like a kind of a Pennsylvania mining town. Just very, very plain buildings, very functional. It was largely built in the '50s by the U.S. Navy. It was originally a U.S. Naval station, so it's that government look. It's got some Quonset huts, some dormitory-looking buildings.
 
 [00:12:04] Art Bell:  
 Do they retain the heat pretty well?
@@ -1412,7 +1412,7 @@ Yeah.
 Yeah. I mean, there's a lot of destruction done in the name of.
 
 [01:53:05] John Milor:  
-That's true, and I think that's because humanity is involved. As long as you're going to have people, you're going to have mistakes. You're going to have things that just are not going right, and it's a learning experience, especially for like a missionary that's in a situation like that. Man, I really have a heart for a person like that because that's a tough job. I mean, you see these people, and your heart cries out for them, and you want them to know that God actually came to Earth as a human being, and showed Himself to humanity as a being who loves us, and who's reaching out to us. And yet, you know, how do you do that without, you know, disrupting everything that's part of their life? It would be a very very difficult task.
+That's true, and I think that's because humanity is involved. As long as you're going to have people, you're going to have mistakes. You're going to have things that just are not going right, and it's a learning experience, especially for like a missionary that's in a situation like that. Man, I really have a heart for a person like that because that's a tough job. I mean, you see these people, and your heart cries out for them, and you want them to know that God actually came to Earth as a human being, and showed Himself to humanity as a being who loves us, and who's reaching out to us. And yet, you know, how do you do that without, you know, disrupting everything that's part of their life? It would be a very, very difficult task.
 
 [01:53:55] Art Bell:  
 John, what's you know what astral projection is, right?

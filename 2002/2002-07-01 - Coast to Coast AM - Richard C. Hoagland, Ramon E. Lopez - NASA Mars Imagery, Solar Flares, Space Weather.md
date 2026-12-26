@@ -854,7 +854,7 @@ That's right. We have magnetic field, and then we also have the atmosphere, and 
 Oh, really? Really? How much less protection would there be on Mars than Earth?
 
 [01:08:10] Ramon E. Lopez:  
-Well, on Mars, you're almost like you were out in space. The Martian atmosphere is very thin, and again, there's essentially no magnetic field on Mars, so you've got very very little protection.
+Well, on Mars, you're almost like you were out in space. The Martian atmosphere is very thin, and again, there's essentially no magnetic field on Mars, so you've got very, very little protection.
 
 [01:08:21] Art Bell:  
 Why is there no? I thought a magnetic field was a function of mass, and Mars has some mass, not arguably as much as we do, right? But it does have some mass, so should it not have an equivalent magnetic field?
@@ -1691,7 +1691,7 @@ Oh, very good. How long, as a matter of curiosity, do the scientists, do you fel
 I don't know, not my area of expertise. I have read some things about it saying that they're that the freon and those things will cycle out of the atmosphere, but I don't remember the timescales by which that would happen. But that is independent of any solar cycle effect. And again, as the sunspot number increases, it seems that there's some kind of effect on.
 
 [02:21:24] Art Bell:  
-Well, again, though that would depend on whether you're under one of these holes. I mean, if there's if the solar cycle is very very active and you happen to be under one of these holes, wouldn't there be a possibility of getting an increased amount of radiation? I mean, even above and beyond what you're getting because you're under the hole.
+Well, again, though that would depend on whether you're under one of these holes. I mean, if there's if the solar cycle is very, very active and you happen to be under one of these holes, wouldn't there be a possibility of getting an increased amount of radiation? I mean, even above and beyond what you're getting because you're under the hole.
 
 [02:21:45] Ramon E. Lopez:  
 Well, you will get an increased amount of ultraviolet radiation, yeah, and that translates directly into increased skin cancer rates.

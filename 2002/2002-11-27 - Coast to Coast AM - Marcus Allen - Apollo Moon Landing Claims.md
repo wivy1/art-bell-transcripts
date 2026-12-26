@@ -2278,7 +2278,7 @@ My question is: What kind of proof do you need to say that we have been to the m
 Well, no, actually, it's a pretty good question, Marcus. If you were to set out to try and prove the opposite of what you've been discussing tonight, and you were going to try and prove we've been to the moon other than television and the photographs that were taken, what evidence would you cite that we have been to the moon? If you were trying to set out to prove the opposite argument, what would you use?
 
 [02:23:20] Marcus Allen:  
-Right, very very good question. It's a point which I do get asked, so I have been asked in the past, and it's very valid because I will always answer it exactly the same way.
+Right, very, very good question. It's a point which I do get asked, so I have been asked in the past, and it's very valid because I will always answer it exactly the same way.
 
 [02:23:31] Art Bell:  
 Yes.
@@ -2428,7 +2428,7 @@ Hello, world! I am Art Bell, and this is it's Thanksgiving. Happy Thanksgiving, 
 All right, once again, Marcus Allen. Marcus, a very interesting story that I read to the audience in the first hour about some scientists here that actually fairly soon now are going to create life for the first time. They actually it's in the Washington Post, just in the Washington Post on November 21st, they're actually going to create a living cell, and then when they create this cell, this new thing, of course they don't know, you know, it might not be a good thing, and so they're going to hobble it, actually going to hobble it so that should it somehow escape from the petri dish, which will be its little universe, and it should get out into the oxygen in the world, it will die. It will be designed to be hobbled so that should it, you know, escape somehow, it will immediately die. Right. Now, you were saying just before the break that you thought that perhaps we're not intended to go to space, and I had somebody who sent me a little message on the computer earlier saying that yes, you know, and God hobbled man in the same way that we intend to hobble, hopefully, this little one-celled wonder, so that we cannot leave the planet and live. That we can do what we're going to do here on the planet, but we're hobbled and can't leave the planet.
 
 [02:34:06] Marcus Allen:  
-That is a very very interesting point. Very good point. If you look at the environment of space as we've described it, it is lethal to humans. Whether you talk about levels of radiation or not, even if background radiation is not particularly unpleasant, solar flares are deadly.
+That is a very, very interesting point. Very good point. If you look at the environment of space as we've described it, it is lethal to humans. Whether you talk about levels of radiation or not, even if background radiation is not particularly unpleasant, solar flares are deadly.
 
 [02:34:28] Art Bell:  
 They are very unpleasant. Yes.

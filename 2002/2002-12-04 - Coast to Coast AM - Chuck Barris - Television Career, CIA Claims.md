@@ -1424,7 +1424,7 @@ You do get a lot of threats.
 Oh yeah, yeah. You know, I guess because in a sense, I mean, the Gong Show dealt with a certain amount of the lunatic fringe. I mean, these people were creating acts. I mean, there was a the majority were just terrific, but there was this fringe group that were creating these funny acts from these mentally whacked out minds that went up on the stage and they were funny or they were you know they were gongable or what have you, and they were airable, but they came from very strange minds. And the group, the stormtroopers or whatever we used to call the kids that saw the first wash of people that came in, they were just the, you know, some of them were really dangerous. And in that sense, I think there are a lot of dangerous minds wandering around.
 
 [01:25:59] Art Bell:  
-Yeah, very very very unusual people. Yeah, you're right. I mean, in my audience as well, the great majority of them are quite literate, quite interested in learning the truth about the kind of things that we talk about here. But there's also, of course, the lunatic fringe. They're always there, and so if you deal with them, at least in part, you tend to get threatened a lot, and you have to be very careful because it could go to more than that. It could be more than a threat. You could get killed.
+Yeah, very, very, very unusual people. Yeah, you're right. I mean, in my audience as well, the great majority of them are quite literate, quite interested in learning the truth about the kind of things that we talk about here. But there's also, of course, the lunatic fringe. They're always there, and so if you deal with them, at least in part, you tend to get threatened a lot, and you have to be very careful because it could go to more than that. It could be more than a threat. You could get killed.
 
 [01:26:29] Chuck Barris:  
 Yeah, you can. I mean, that's not unusual in I guess in show business with all its variations.
@@ -2237,7 +2237,7 @@ Well, it would appear as though we have an enemy who really doesn't want a lot f
 That's right.
 
 [02:18:35] Art Bell:  
-Uh huh. Very very quickly because we're out of time. One last question. East of the Rockies, you're on the air with Chuck Barris. Hello.
+Uh huh. Very, very quickly because we're out of time. One last question. East of the Rockies, you're on the air with Chuck Barris. Hello.
 
 [02:18:39] Caller 12:  
 Hello.

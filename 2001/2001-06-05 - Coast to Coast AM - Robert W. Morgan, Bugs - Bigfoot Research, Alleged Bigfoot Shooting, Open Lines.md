@@ -1264,7 +1264,7 @@ It's been how many years?
 It's this is 1976.
 
 [01:30:08] Robert W. Morgan:  
-Right. '76. It's possible, but probably I would say that you know I'm going to sound very very weird here for a second. If you would go out on the edge of that and hold your hands open and open to your side, where they can see you have no weapon whatsoever, and this is going to sound strange to you, talk to them. Just talk whenever you have a feeling they're out there. Go out and just let yourself go. Tell them what you think and what you made a mistake. You know it's going to it doesn't hurt anyone. It could help you, and God only knows they might understand. I don't know. I certainly would try.
+Right. '76. It's possible, but probably I would say that you know I'm going to sound very, very weird here for a second. If you would go out on the edge of that and hold your hands open and open to your side, where they can see you have no weapon whatsoever, and this is going to sound strange to you, talk to them. Just talk whenever you have a feeling they're out there. Go out and just let yourself go. Tell them what you think and what you made a mistake. You know it's going to it doesn't hurt anyone. It could help you, and God only knows they might understand. I don't know. I certainly would try.
 
 [01:30:48] Bugs:  
 I don't even own a weapon anymore. This when after this happened, I quit hunting. I got like I say, I can't. I couldn't even pull a trigger now, even probably to defend myself.

@@ -1640,7 +1640,7 @@ That's part of all this complex. Yeah. Part of everything that's going on.
 Is are all of these areas as many have? I mean, we did talk about underground a little while ago, John. But are all of these sensitive areas tied together underground?
 
 [02:42:25] John Lear:  
-Yeah, most of them. Some of them have. Some of them are strictly to do with, you know, current Air Force and Navy technology. Some of them with strictly civilian technology. Now, the whoever the government is pulled a real slick one here, about oh maybe eight years ago, because of all the stuff that was going on in ufology close to Las Vegas, they decided to take a number of top officials to a secret area out in north of the test site where the 737s go, which has nothing to do with UFOs. It's strictly you know a radar installation, but it is underground and it's very very secret. And they took them there for the express purpose to say, hey, look, you know this is what we're going on. All that UFO stuff is BS. It was a very very smart move.
+Yeah, most of them. Some of them have. Some of them are strictly to do with, you know, current Air Force and Navy technology. Some of them with strictly civilian technology. Now, the whoever the government is pulled a real slick one here, about oh maybe eight years ago, because of all the stuff that was going on in ufology close to Las Vegas, they decided to take a number of top officials to a secret area out in north of the test site where the 737s go, which has nothing to do with UFOs. It's strictly you know a radar installation, but it is underground and it's very, very secret. And they took them there for the express purpose to say, hey, look, you know this is what we're going on. All that UFO stuff is BS. It was a very, very smart move.
 
 [02:43:26] Art Bell:  
 East of the Rockies, you're on the air with John Lear. Where are you, please?
@@ -1652,7 +1652,7 @@ I'm in Jacksonville, Florida.
 Okay, Robert.
 
 [02:43:35] Caller 16 (Robert):  
-I find it's a very fascinating subject. I commend you, sir. You and Bob Lazar and Art Bell and Richard Hoagland and all you people, because we have the entity that's the subversive group of people. Those people like you that are working on the other side of it to make us aware of what we are, with the trail that we are going down. I find it very very fascinating. I'd love to see when the Chinese get up to the moon and the other places. What's going to happen?
+I find it's a very fascinating subject. I commend you, sir. You and Bob Lazar and Art Bell and Richard Hoagland and all you people, because we have the entity that's the subversive group of people. Those people like you that are working on the other side of it to make us aware of what we are, with the trail that we are going down. I find it very, very fascinating. I'd love to see when the Chinese get up to the moon and the other places. What's going to happen?
 
 [02:44:11] Art Bell:  
 Yes,

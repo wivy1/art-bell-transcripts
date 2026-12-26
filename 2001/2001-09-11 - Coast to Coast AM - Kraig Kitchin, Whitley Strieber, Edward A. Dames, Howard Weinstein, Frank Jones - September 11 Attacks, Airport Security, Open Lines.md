@@ -708,7 +708,7 @@ Closed too.
 Closed too. So, how does that make you feel being down in middle Mexico and hearing all of that and knowing that you really couldn't come home if you wanted to?
 
 [00:56:48] Caller 10 (Eli):  
-Well, right now I have Mexico as my home, but what I feel is I have a tremendous amount of empathy for the Americans because I feel United States as a home. It's as almost the same as in Canada, with very very little difference. Is the only difference is in the government. Other than that, our cultures are almost basically the same. Language is the same. So we are sister countries, and Mexico is a sister country to United States as well, and we all depend on one another.
+Well, right now I have Mexico as my home, but what I feel is I have a tremendous amount of empathy for the Americans because I feel United States as a home. It's as almost the same as in Canada, with very, very little difference. Is the only difference is in the government. Other than that, our cultures are almost basically the same. Language is the same. So we are sister countries, and Mexico is a sister country to United States as well, and we all depend on one another.
 
 [00:57:27] Art Bell:  
 I appreciate your call, sir. You take care.

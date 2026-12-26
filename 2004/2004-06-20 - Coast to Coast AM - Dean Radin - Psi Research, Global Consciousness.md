@@ -1797,7 +1797,7 @@ Right.
 But the weather would be a system like the ones you're describing, wouldn't it?
 
 [02:01:52] Dean Radin:  
-Yes. Yes, and unintended consequences are can be very very serious. That's why, I mean, we occasionally I will do an experiment that will freak me out too, and immediately have to wonder about what are the consequences of this. And I actually think that one of the reasons why this I mean this field has been studied in a scientific way for over a century, and it is not mainstream by any stretch of the imagination. It's been relegated to the far fringe for a long time.
+Yes. Yes, and unintended consequences are can be very, very serious. That's why, I mean, we occasionally I will do an experiment that will freak me out too, and immediately have to wonder about what are the consequences of this. And I actually think that one of the reasons why this I mean this field has been studied in a scientific way for over a century, and it is not mainstream by any stretch of the imagination. It's been relegated to the far fringe for a long time.
 
 [02:02:26] Art Bell:  
 Yes.

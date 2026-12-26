@@ -392,7 +392,7 @@ Right. It is inspired by The Coming Global Superstorm. It's called The Day After
 And so that tells you what kind of class film it's going to be, folks.
 
 [00:47:48] Whitley Strieber:  
-Very very big film. It's the talk of Hollywood right now. Actually, it's a.
+Very, very big film. It's the talk of Hollywood right now. Actually, it's a.
 
 [00:47:53] Art Bell:  
 And so that's actually like underway, or either underway or about to be underway?
@@ -911,7 +911,7 @@ Well, the rumor was that one of these beings in Varginha underwent an autopsy, a
 Well, many, many. Can you give us the overall on this case? In other words, what happened? When did it happen? What was reported? What was seen? Blah blah.
 
 [01:16:41] Roger Leir:  
-It was 1996, January the 20th has been the agreed date, although there is some discussion as to whether that's accurate, but it's been accepted as to January the 20th. A craft was seen coming down very very early in the morning, and impacted with the ground. It was described as a cylindrical vehicle with a piece missing out of the rear end of it, trailing some smoke or vapor. There were a couple of witnesses. One was a farmer and his wife. Another one was another individual who was asked to leave the area. And he, instead of doing exactly what he was told, he kind of turned around and parked in a place where he couldn't be seen and described some events that were going on with the arrival of the military police and the fire department for a clean up. The largest piece that was described was about as big as a Volkswagen bus. It was also rumored this was very light. That's not true. It was extremely heavy. They had to bring a crane in to get this large piece out. Put it on the back of a truck. Military people spread out, went across the field with metal detectors, filling bags with the debris. They were all put on trucks and taken away.
+It was 1996, January the 20th has been the agreed date, although there is some discussion as to whether that's accurate, but it's been accepted as to January the 20th. A craft was seen coming down very, very early in the morning, and impacted with the ground. It was described as a cylindrical vehicle with a piece missing out of the rear end of it, trailing some smoke or vapor. There were a couple of witnesses. One was a farmer and his wife. Another one was another individual who was asked to leave the area. And he, instead of doing exactly what he was told, he kind of turned around and parked in a place where he couldn't be seen and described some events that were going on with the arrival of the military police and the fire department for a clean up. The largest piece that was described was about as big as a Volkswagen bus. It was also rumored this was very light. That's not true. It was extremely heavy. They had to bring a crane in to get this large piece out. Put it on the back of a truck. Military people spread out, went across the field with metal detectors, filling bags with the debris. They were all put on trucks and taken away.
 
 [01:18:10] Art Bell:  
 You know, Doctor, just I'm going to just ask you a what if. But during those years, there were a couple of spacecraft that we had up there that I believe they thought might have crashed somewhere in South America. Now, I'm not saying that's what it was. I'm just wondering if something like that could have occurred, which certainly would be plenty of heavy metal, you know, if it made it to ground, and then could the story have grown from there?

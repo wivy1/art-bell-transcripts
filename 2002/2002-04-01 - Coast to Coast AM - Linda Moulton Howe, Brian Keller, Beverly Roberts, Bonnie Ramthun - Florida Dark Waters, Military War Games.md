@@ -662,7 +662,7 @@ How expensive is it to harden a satellite against EMP?
 I believe it's very expensive. That's one of the reasons the Army and the Air Force always seem to cost so much more when they put their birds up in the air, as well as the fact that they don't tell anybody that it's going up. That's another. That's a whole other can of worms. When they put those birds up in the air, you say, Hey, what's that sound on the horizon? I didn't know there was a launch today.
 
 [01:01:56] Art Bell:  
-Ah, yes. You were in a very very strange business, Bonnie.
+Ah, yes. You were in a very, very strange business, Bonnie.
 
 [01:02:02] Bonnie Ramthun:  
 It was very odd.
@@ -1940,7 +1940,7 @@ And my question for Bonnie is: In your expert opinion, is Oak Ridge are they doi
 I don't believe so. Although in a you know in a large scale attack, yes, Oak Ridge would definitely take a hit. But we don't really see those kind of large scale attacks happening anymore. You would see more of the you know the major sites again as in Nevada. You don't knock over the pawns. You just try and take out the major chess pieces.
 
 [02:16:23] Art Bell:  
-Very very relieving for you and I, sir.
+Very, very relieving for you and I, sir.
 
 [02:16:26] Caller 3 (Doug):  
 Yes, thank you.

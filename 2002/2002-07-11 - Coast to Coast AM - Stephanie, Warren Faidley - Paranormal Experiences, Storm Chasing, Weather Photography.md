@@ -815,7 +815,7 @@ Yeah, I interviewed them.
 Yeah, I just I know that you had interviewed them years ago. I wondered if you had done a recent one or not.
 
 [00:31:00] Art Bell:  
-No. The story I appreciate the call, but the story hasn't changed. It was a very strange story involving a Ouija board and soldiers that went AWOL ended up in Florida, and I interviewed them years ago. And there's not been a change to that story yet. It was weird then. It's weird now. Very very strange story. First time caller line. You're on the air. Hello.
+No. The story I appreciate the call, but the story hasn't changed. It was a very strange story involving a Ouija board and soldiers that went AWOL ended up in Florida, and I interviewed them years ago. And there's not been a change to that story yet. It was weird then. It's weird now. Very, very strange story. First time caller line. You're on the air. Hello.
 
 [00:31:22] Caller 8:  
 Hello, Art.

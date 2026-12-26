@@ -644,7 +644,7 @@ Who do you think would invade?
 Well, I there's a very fine line between who it would be. I'm thinking either the Chinese or the Koreans, and I'm feeling they're coming from they'll come from the south and the north. It won't be a single place that they come in at, and I think they've already in here and already setting up for their Partners or whatever coming from the outside.
 
 [01:16:32] Art Bell:  
-Yes, I've got it. All right, thank you very very much. An attempt to invade the U.S. I too don't think that would be successful, but I do agree that a series of difficulties like additional attacks, biological, chemical, nuclear, whatever, would certainly tank the economy and bring on the monster of control. That could certainly occur. Wildcard line, you're on the air. Hello.
+Yes, I've got it. All right, thank you very, very much. An attempt to invade the U.S. I too don't think that would be successful, but I do agree that a series of difficulties like additional attacks, biological, chemical, nuclear, whatever, would certainly tank the economy and bring on the monster of control. That could certainly occur. Wildcard line, you're on the air. Hello.
 
 [01:17:00] Caller 10 (Bryn Marie):  
 Art Bell.
@@ -1055,7 +1055,7 @@ I was in Moscow. As a matter of fact, interestingly, I was in standing in Red Sq
 Oh yes, we've taken the tour and done all the tourist things. We've been here a year now, and they were quite busy last night. They had a record amount of people turn up at Red Square.
 
 [01:38:25] Art Bell:  
-I can imagine. As a matter of fact, I think I saw a shot of it on CNN. It was very very impressive.
+I can imagine. As a matter of fact, I think I saw a shot of it on CNN. It was very, very impressive.
 
 [01:38:32] Caller 18:  
 Yes, it is. They do a lot with fireworks. That has been going on all night long. It scared my cat. I have a Russian Blue.

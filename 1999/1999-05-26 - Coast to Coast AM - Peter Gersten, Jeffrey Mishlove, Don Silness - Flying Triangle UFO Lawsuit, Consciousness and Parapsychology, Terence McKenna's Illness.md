@@ -2058,7 +2058,7 @@ I in favor of cloning?
 Is just the whole idea of cloning. I'm asking.
 
 [02:48:24] Jeffrey Mishlove:  
-Well, I think for sure it's in our future that there there's some thought that we ought to go very slowly and think it through carefully, and I agree with that. But undoubtedly, that technology will be part of the human future, and I think what we'll see is that we will begin to consciously modify our own genetic structure. We will begin to consciously participate in the process of evolution itself, and that is likely to get very strange. Things things are in store for us in the human future that are very very hard to even imagine right now.
+Well, I think for sure it's in our future that there there's some thought that we ought to go very slowly and think it through carefully, and I agree with that. But undoubtedly, that technology will be part of the human future, and I think what we'll see is that we will begin to consciously modify our own genetic structure. We will begin to consciously participate in the process of evolution itself, and that is likely to get very strange. Things things are in store for us in the human future that are very, very hard to even imagine right now.
 
 [02:49:06] Art Bell:  
 You want to hear an interesting story that's just clearing?

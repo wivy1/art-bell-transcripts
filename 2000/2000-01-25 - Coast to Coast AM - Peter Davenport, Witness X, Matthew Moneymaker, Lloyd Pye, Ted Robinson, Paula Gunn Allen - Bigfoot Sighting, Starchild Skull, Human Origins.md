@@ -1808,7 +1808,7 @@ All right. Is that a separate from your website, or
 No? They're listed on my website, or they can all be gotten at Amazon dot com or whatever.
 
 [02:23:03] Art Bell:  
-All right, Doctor. Thank you so very very much for coming on tonight and passing all this on to us.
+All right, Doctor. Thank you so very, very much for coming on tonight and passing all this on to us.
 
 [02:23:09] Paula Gunn Allen:  
 Okay. Thanks. Thanks.

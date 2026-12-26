@@ -632,7 +632,7 @@ Yes.
 But you have only grown two weeks older. Two weeks older.
 
 [01:00:09] Lawrence M. Krauss:  
-Absolutely. That's the gist. That you know that's been used by many science fiction writers for lots of good stories. Planet of the Apes. Lots of famous science fiction stories are based on that idea. But it's not science fiction. It's really true. Of course, you have to be traveling very very very close to the speed of light in order to do that. And there's the rub because to travel very very close to the speed of light requires unbelievable amounts of energy. Einstein also unfortunately told us that the faster you're going, the closer you're getting to the speed of light. When as you get closer and closer, not only do your clocks slow down, but something else happens. You act like you're heavier and heavier. Okay, your mass actually appears to increase. And again, we measure that for elementary particles. Those muons, when they're traveling very, very close to the speed of light, act much heavier than muons that are at rest.
+Absolutely. That's the gist. That you know that's been used by many science fiction writers for lots of good stories. Planet of the Apes. Lots of famous science fiction stories are based on that idea. But it's not science fiction. It's really true. Of course, you have to be traveling very, very, very close to the speed of light in order to do that. And there's the rub because to travel very, very close to the speed of light requires unbelievable amounts of energy. Einstein also unfortunately told us that the faster you're going, the closer you're getting to the speed of light. When as you get closer and closer, not only do your clocks slow down, but something else happens. You act like you're heavier and heavier. Okay, your mass actually appears to increase. And again, we measure that for elementary particles. Those muons, when they're traveling very, very close to the speed of light, act much heavier than muons that are at rest.
 
 [01:01:01] Art Bell:  
 But professor, wouldn't it be possible, for example, with an atomic rocket, to build toward the speed of light, come pretty doggone close to the speed of light, and continued acceleration?
@@ -1076,7 +1076,7 @@ Well, I don't know where almost definitely is, but I'd say if you ask me, I bet 
 Maybe the dinosaurs weren't just given a long enough run.
 
 [01:38:21] Lawrence M. Krauss:  
-Exactly, that's true. We don't know. It could have been that if they had been, they'd be watching I Love Lucy now. But we don't know. And so I'm willing to believe, even if intelligence, however, is very very rare, that there's still intelligent civilizations out there. I think that's not unlikely. What, however, is extremely unlikely. In fact, so unlikely as to be virtually impossible to imagine is that those intelligent civilizations are coming here, right now, or have in the time we've been cognizant.
+Exactly, that's true. We don't know. It could have been that if they had been, they'd be watching I Love Lucy now. But we don't know. And so I'm willing to believe, even if intelligence, however, is very, very rare, that there's still intelligent civilizations out there. I think that's not unlikely. What, however, is extremely unlikely. In fact, so unlikely as to be virtually impossible to imagine is that those intelligent civilizations are coming here, right now, or have in the time we've been cognizant.
 
 [01:38:55] Art Bell:  
 Why is that hard to imagine?

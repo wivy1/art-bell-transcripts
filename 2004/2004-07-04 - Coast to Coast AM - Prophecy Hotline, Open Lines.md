@@ -661,7 +661,7 @@ Well, that's because visions are good with graphics. So marshmallow destroys New
 Yes, and I don't know what's happening after that. I think the big.
 
 [00:55:08] Art Bell:  
-Well, I mean, God knows they've been through everything else in New York, so why not destruction by marshmallow? A giant, angry marshmallow. New Yorkers have kind of an attitude, you know. They're a very special breed. New Yorkers, very very special breed. That's why so many television shows are done around New York, you know, NYPD Blue. I could go on and on and on. They're around New York because New Yorkers are a breed apart. They really are. So New Yorkers, get ready to deal with it, marshmallow monsters. West of the Rockies, you're on the air. Hello.
+Well, I mean, God knows they've been through everything else in New York, so why not destruction by marshmallow? A giant, angry marshmallow. New Yorkers have kind of an attitude, you know. They're a very special breed. New Yorkers, very, very special breed. That's why so many television shows are done around New York, you know, NYPD Blue. I could go on and on and on. They're around New York because New Yorkers are a breed apart. They really are. So New Yorkers, get ready to deal with it, marshmallow monsters. West of the Rockies, you're on the air. Hello.
 
 [00:55:46] Caller 11:  
 Hey, Art. I think it's time to have Hal Lindsey on. His record's been pretty good, from what I've seen.

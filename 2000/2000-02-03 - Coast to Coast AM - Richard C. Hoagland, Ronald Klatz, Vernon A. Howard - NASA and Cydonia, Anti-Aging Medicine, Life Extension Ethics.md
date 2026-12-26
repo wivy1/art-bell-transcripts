@@ -1360,7 +1360,7 @@ Yeah, yeah, they came in when he died, and they confiscated every scrap of every
 That's what happened with Tesla.
 
 [01:53:32] Ronald Klatz:  
-Well, you know, Art, I don't know. I don't. All I can do is just do what I'm doing, and that's to keep pushing the science, and keep pushing society, and keep working towards this goal of a bright future and an ageless society, you know, continue until such time as I'm stopped. Hopefully, I won't be stopped very very soon. But you might be right. This, you know, there might be a knock on the door one day.
+Well, you know, Art, I don't know. I don't. All I can do is just do what I'm doing, and that's to keep pushing the science, and keep pushing society, and keep working towards this goal of a bright future and an ageless society, you know, continue until such time as I'm stopped. Hopefully, I won't be stopped very, very soon. But you might be right. This, you know, there might be a knock on the door one day.
 
 [01:54:03] Art Bell:  
 Doctor Howard, you think of this sort of thing. Do you think that a government, a whatever government there would be or leadership we would have at a time that such an advance was made, would they be able to stay out of it?
@@ -1825,7 +1825,7 @@ The fact is that the that conception takes place at all is something of a miracl
 Doctor Klatz?
 
 [02:34:25] Ronald Klatz:  
-Well, I think so. I think we're not too far away from it. Perhaps not complete reversal, but restoration of function certainly is possible. I mean, think of this: there are people with Alzheimer's disease right now who have ravaged brains, where they have dead brain cells, and many of them who are receiving injections of new brain cells that are grown in a laboratory. They're stem cells. They're you know they used to be fetal cells. Now we're using you know laboratory cultured stem cells and reimplanting new brain tissue into the brains of people who have Alzheimer's disease. And this is very very early on research. I mean, it's not widely published, but it appears to be working.
+Well, I think so. I think we're not too far away from it. Perhaps not complete reversal, but restoration of function certainly is possible. I mean, think of this: there are people with Alzheimer's disease right now who have ravaged brains, where they have dead brain cells, and many of them who are receiving injections of new brain cells that are grown in a laboratory. They're stem cells. They're you know they used to be fetal cells. Now we're using you know laboratory cultured stem cells and reimplanting new brain tissue into the brains of people who have Alzheimer's disease. And this is very, very early on research. I mean, it's not widely published, but it appears to be working.
 
 [02:35:14] Art Bell:  
 We have an ex-president, Ronald Reagan, who is in the advanced stages of Alzheimer's now, and one would think that if there was a treatment that worked, he would be getting it.

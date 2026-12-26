@@ -134,7 +134,7 @@ But only for a limited period of time. And unless you validate in terms of the D
 It's a very good point, Ed, and you know the fact that it went on for 20 years, I could understand that it would go on for a year or two or three or four even, but if there were no results worthy being yielded, they absolutely would not have kept going 20 years in my opinion.
 
 [00:11:29] Edward A. Dames:  
-No, no, it was. Well, there was another reason it lasted so long. The reason that the unit was so close hold that very very few people in the government knew of its existence. I dare say that if that had not been the case, we would not have lasted as long.
+No, no, it was. Well, there was another reason it lasted so long. The reason that the unit was so close hold that very, very few people in the government knew of its existence. I dare say that if that had not been the case, we would not have lasted as long.
 
 [00:11:45] Art Bell:  
 Well, here's a point.
@@ -2189,7 +2189,7 @@ No, there is not.
 Where they - those - you astrally project, you won't be detected.
 
 [02:18:03] Edward A. Dames:  
-No, no, there's no. Now another human being who is very very psychically attuned could know.
+No, no, there's no. Now another human being who is very, very psychically attuned could know.
 
 [02:18:10] Caller 18 (Gordon):  
 Yeah,
@@ -2201,7 +2201,7 @@ I could know.
 All right, I'm a yogi and I've had experience with that. I just wondered about you know it's probably just a rumor. Well, I really enjoy your show very much.
 
 [02:18:20] Art Bell:  
-Thank you, sir, and have a very very good morning. What's left of it, that is. Listen, everybody, we are now in the beginning hour between now and dawn wherever you are, of being able to see probably the best part of the meteor shower, though even the next few days will be interesting. If you have an opportunity to get outside and spend a few minutes looking at the sky, you'll get a real treat. West of the Rockies, you're on the air with Major Ed Dames. Hi.
+Thank you, sir, and have a very, very good morning. What's left of it, that is. Listen, everybody, we are now in the beginning hour between now and dawn wherever you are, of being able to see probably the best part of the meteor shower, though even the next few days will be interesting. If you have an opportunity to get outside and spend a few minutes looking at the sky, you'll get a real treat. West of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:18:53] Caller 19 (Mike):  
 Yes, this is Mike. I'm calling from Seattle. I listen on KOMO 1000 Talk Radio,
@@ -2300,7 +2300,7 @@ It's a very interesting thing. Very interesting indeed. You know, I'll give you 
 That actually is an approach I've heard from several quarters lately, that the immune system itself might be the key, rather than trying to defeat the virus, build the immune system.
 
 [02:27:01] Edward A. Dames:  
-Yes, I believe that. That I absolutely believe that. And my approach is a biophysical approach rather than a pharmacological approach, using biophysics to affect that. And it looks really good, Art. Looks very very good.
+Yes, I believe that. That I absolutely believe that. And my approach is a biophysical approach rather than a pharmacological approach, using biophysics to affect that. And it looks really good, Art. Looks very, very good.
 
 [02:27:16] Art Bell:  
 You never fail to amaze me. Never never never. Every program. First time-

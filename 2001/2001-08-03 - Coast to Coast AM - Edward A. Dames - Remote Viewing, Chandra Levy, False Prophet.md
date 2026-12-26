@@ -858,7 +858,7 @@ Correct. Not where she her body is now, but in another place. But the body is he
 Wow. Okay.
 
 [01:05:07] Edward A. Dames:  
-So now what we do is we will get a very very detailed profile on the murderer's workplace. We've already started that process, and then we'll look at the nearest recognizable feature to the workplace, right? Okay, and we'll get a very very detailed sketches and descriptions of that, and then we'll go down and see and match that with knowns and say, okay, this is what we've got. We've identified this as a significant feature in this particular city, and now we know that this particular place, let's say it's a gas station or a florist, is near this place here, and then we can hone in on the area within the matter within a thousand meters or so, and our search becomes easier that way. And then we go down with a ground team, a Sandman team, I call it, and then the Sandman team goes in and conducts a reconnaissance of the area, taking driving around or walking around and taking the sketches of the remote viewing task force. In most cases, it's a Goldeneye task force because we're looking for missing children and their killers. But in the Chandra Levy case, it's novel. We go in with our sketches and we compare our sketches with the recognizable feature and with the facades on the buildings where the murderer works. We do that.
+So now what we do is we will get a very, very detailed profile on the murderer's workplace. We've already started that process, and then we'll look at the nearest recognizable feature to the workplace, right? Okay, and we'll get a very, very detailed sketches and descriptions of that, and then we'll go down and see and match that with knowns and say, okay, this is what we've got. We've identified this as a significant feature in this particular city, and now we know that this particular place, let's say it's a gas station or a florist, is near this place here, and then we can hone in on the area within the matter within a thousand meters or so, and our search becomes easier that way. And then we go down with a ground team, a Sandman team, I call it, and then the Sandman team goes in and conducts a reconnaissance of the area, taking driving around or walking around and taking the sketches of the remote viewing task force. In most cases, it's a Goldeneye task force because we're looking for missing children and their killers. But in the Chandra Levy case, it's novel. We go in with our sketches and we compare our sketches with the recognizable feature and with the facades on the buildings where the murderer works. We do that.
 
 [01:06:30] Art Bell:  
 Okay.
@@ -1226,7 +1226,7 @@ Yes. And when you look at where your chest is, when you're working with this mac
 True. True.
 
 [01:43:18] Edward A. Dames:  
-And the software that controls is very very sensitive, extremely sensitive to very very small fluctuations in magnetic and electric fields. And I'm telling you that as a remote viewer, you can see the heart affecting that software.
+And the software that controls is very, very sensitive, extremely sensitive to very, very small fluctuations in magnetic and electric fields. And I'm telling you that as a remote viewer, you can see the heart affecting that software.
 
 [01:43:32] Art Bell:  
 The hardware.
@@ -1388,7 +1388,7 @@ Yes, she won the Oscar for best documentary.
 Can you put her? Can you send me some information so I can get in touch with her?
 
 [01:58:45] Edward A. Dames:  
-I'd be glad to. Yes, and she is the spearhead for this effort in a lot of areas of the world. You know, trying to show where the Navy has killed yet another pod of dolphins or a group of whales. It's very real and it's very very sad. But you know, Art, I was the project manager once on some big projects, and you know what? I didn't care about civilians or about whales and things like that because I was a military officer and I had a mission, and the mission came first.
+I'd be glad to. Yes, and she is the spearhead for this effort in a lot of areas of the world. You know, trying to show where the Navy has killed yet another pod of dolphins or a group of whales. It's very real and it's very, very sad. But you know, Art, I was the project manager once on some big projects, and you know what? I didn't care about civilians or about whales and things like that because I was a military officer and I had a mission, and the mission came first.
 
 [01:59:15] Art Bell:  
 Yeah,
@@ -1496,13 +1496,13 @@ See, that's the only conclusion I could come to, right? It's beyond my ken, and 
 Well, well, remote viewers many times. You know, I really would like to know about animals, Ed. I've been on this quest for a long time, and I've been very disappointed with the animal communicators that I've had on. I really would like to understand a little bit of what animals think, what they care about, what they perceive, how they see us, how they see each other, how they see the world. I would love to know that. I don't know if there's any application in remote viewing to try and find that out. But
 
 [02:03:36] Edward A. Dames:  
-Oh yes, there is. I've done it for dolphins in support of dolphin projects, and learned very very new things. And that's the only time I've done this for dolphins. But it was a very, very high payoff project, and it resulted in lots of new knowledge about the way the dolphins see the world, the way they process information. Very much different than the way scientists had thought.
+Oh yes, there is. I've done it for dolphins in support of dolphin projects, and learned very, very new things. And that's the only time I've done this for dolphins. But it was a very, very high payoff project, and it resulted in lots of new knowledge about the way the dolphins see the world, the way they process information. Very much different than the way scientists had thought.
 
 [02:03:58] Art Bell:  
 What can you tell us?
 
 [02:04:00] Edward A. Dames:  
-Well, they're very they're extremely visual creatures. We think because they communicate sonically, acoustically a lot, that verbally, vocally that that's where all the beef is. But that is not necessarily true. They are extremely discerning when it comes to very very small changes visually. So that if you use photographs, and the advice I gave to a research team was take a photograph of yourself, waterproof photograph,
+Well, they're very they're extremely visual creatures. We think because they communicate sonically, acoustically a lot, that verbally, vocally that that's where all the beef is. But that is not necessarily true. They are extremely discerning when it comes to very, very small changes visually. So that if you use photographs, and the advice I gave to a research team was take a photograph of yourself, waterproof photograph,
 
 [02:04:28] Art Bell:  
 Right?

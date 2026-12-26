@@ -65,7 +65,7 @@ And from the plume. Well, this wasn't one of those because there was just one sp
 A chem- a chemtrail. What we're calling chemtrails. It was a chemtrail.
 
 [00:08:54] Mike Castle:  
-Yeah, there was no question. And some very very severe weather followed that just east of where I seen that, as I spoke to Richard Hogan about it, he in fact pointed that out. No, that there was some really bad stuff that happened in north and east, or excuse me, northwestern Ohio, and then along the Great Lakes. Just half of that entire sequence. Of course, I only seen one.
+Yeah, there was no question. And some very, very severe weather followed that just east of where I seen that, as I spoke to Richard Hogan about it, he in fact pointed that out. No, that there was some really bad stuff that happened in north and east, or excuse me, northwestern Ohio, and then along the Great Lakes. Just half of that entire sequence. Of course, I only seen one.
 
 [00:09:19] Art Bell:  
 All right. Well, that's all it really takes. You've seen one that was obviously not a real contrail, but some sort of chemtrail, for lack of a better phrase. Now, you've done an awful lot of environmental work for, I guess, all your life or your adult life.

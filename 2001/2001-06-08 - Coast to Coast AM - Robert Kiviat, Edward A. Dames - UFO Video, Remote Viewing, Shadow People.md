@@ -614,7 +614,7 @@ You don't really know the natural talents are that the kit that we are putting o
 Yeah, I know. I love that kit. By the way, we'll talk about
 
 [00:55:47] Ed Dames:  
-I love it. But if I can train anyone to be a very very good remote viewer, better than the best natural psychic. Truly anyone,
+I love it. But if I can train anyone to be a very, very good remote viewer, better than the best natural psychic. Truly anyone,
 
 [00:55:58] Art Bell:  
 Truly anyone, Ed, or are there duds in the world?

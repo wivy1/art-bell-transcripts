@@ -479,7 +479,7 @@ Yeah.
 And then, so you wait the appropriate amount of time and push the damn button.
 
 [00:32:12] Caller 9:  
-That works too, man. But I figured if it was something of really high importance that they would think you know could be very very useful to them, that they would obviously take it and it would be taken to the leaders to Bin Laden or whatever.
+That works too, man. But I figured if it was something of really high importance that they would think you know could be very, very useful to them, that they would obviously take it and it would be taken to the leaders to Bin Laden or whatever.
 
 [00:32:25] Art Bell:  
 Absolutely, another good idea, sir. All right, hit the button. I like it. Thank you very much. A very, very, very good idea. Yes, sure. Although I think they would be suspicious of an American nuke, they would probably figure a Russian nuke. Now, one of those could somehow be lying around, and then you wait until, of course, the lieutenants would rush it to Bin Laden. Look, look, boom. I don't know those kinds of ideas. First time caller line. You're on the air.

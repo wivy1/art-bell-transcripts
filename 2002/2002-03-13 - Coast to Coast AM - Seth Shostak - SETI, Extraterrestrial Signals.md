@@ -264,7 +264,7 @@ Yeah, it it's the whole thing's been freaking me out for a couple weeks.
 [00:33:14] Art Bell:  
 Well, you know, people say, God, what trash, what baloney, what tabloid stuff. But you know what? abcnews.com has a big story about it. There is something apparently. There was a story about it in an Australian newspaper.
 
-Yeah. So why did I bring it up? I bring it up because I'm very very interested in it. There is something out there, and if it backs up an ancient story about you know big time Earth changes and why they occur on a certain schedule, then it bears investigation, doesn't it?
+Yeah. So why did I bring it up? I bring it up because I'm very, very interested in it. There is something out there, and if it backs up an ancient story about you know big time Earth changes and why they occur on a certain schedule, then it bears investigation, doesn't it?
 
 [00:33:47] Caller 3:  
 Yeah, well, yeah, and especially if astronomers think it's there. And even if it's half right, some of the stuff we're hearing about the effects of it. Yeah, I think the most foolish thing to do is completely rule it out. And I know there are a lot of people out there who, you know, have got a whole lot of knowledge about it. You know, you think you're getting any of those people on your show?
@@ -2080,7 +2080,7 @@ Yes,
 And that there's only one of them that has anything very interesting happening. I mean, is that comforting or is that a little?
 
 [02:46:52] Art Bell:  
-Well, I don't know. It depends on how you look at it. In one sense, it would make us very very special.
+Well, I don't know. It depends on how you look at it. In one sense, it would make us very, very special.
 
 [02:46:58] Seth Shostak:  
 Indeed, indeed. I personally would find that a rather scary to think that all the eggs of the universe were in one very small basket.

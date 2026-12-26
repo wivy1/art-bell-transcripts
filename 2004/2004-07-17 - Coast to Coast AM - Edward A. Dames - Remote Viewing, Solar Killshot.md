@@ -1568,7 +1568,7 @@ Yeah.
 You sure as hell did. And so, are we talking about mad cow? Ed,
 
 [02:14:56] Edward A. Dames:  
-I think that we are. Either that or a bovine tuberculosis, Art. It's one or the other or a new one, something like that. The point is that right now the two diseases that are paramount in the bovine world are bovine spongiform encephalopathy, with its human, you know, its human counterpart, Creutzfeldt-Jakob's disease, mad cow disease, and bovine TB, which is a very very serious killer to bovine tuberculosis. Those two diseases and some minor ones that could become major apparently kill all the cows, infect all of America's dairy cows.
+I think that we are. Either that or a bovine tuberculosis, Art. It's one or the other or a new one, something like that. The point is that right now the two diseases that are paramount in the bovine world are bovine spongiform encephalopathy, with its human, you know, its human counterpart, Creutzfeldt-Jakob's disease, mad cow disease, and bovine TB, which is a very, very serious killer to bovine tuberculosis. Those two diseases and some minor ones that could become major apparently kill all the cows, infect all of America's dairy cows.
 
 [02:15:44] Art Bell:  
 This is my absolute nightmare. You're talking about it. This is my nightmare. I cannot imagine life without beef. I just can't.

@@ -2714,7 +2714,7 @@ Upside down,
 And you'll see a valley system with sand dunes.
 
 [02:39:28] Art Bell:  
-All right, listen, I've got to scoot. Thank you very very much for the call, and I'm sorry. Once you get into turning them upside down, hey, let's have it the way it is, huh? I didn't take my break. Let's do it. Well, I almost blew off that break completely. One more call, maybe. East of the Rockies, you're on the air. Hi.
+All right, listen, I've got to scoot. Thank you very, very much for the call, and I'm sorry. Once you get into turning them upside down, hey, let's have it the way it is, huh? I didn't take my break. Let's do it. Well, I almost blew off that break completely. One more call, maybe. East of the Rockies, you're on the air. Hi.
 
 [02:40:08] Caller 18 (Joe):  
 Hi, Art. How you doing today?

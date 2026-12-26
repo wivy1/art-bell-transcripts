@@ -2215,7 +2215,7 @@ Yes, it is.
 It's like this way or no way, my way or no way, and yet here we have these other major religions saying virtually the same thing.
 
 [02:24:30] Stewart Best:  
-Well, I think the human race is very very subconsciously aware that the time of the end is approaching.
+Well, I think the human race is very, very subconsciously aware that the time of the end is approaching.
 
 [02:24:40] Art Bell:  
 That I agree with,

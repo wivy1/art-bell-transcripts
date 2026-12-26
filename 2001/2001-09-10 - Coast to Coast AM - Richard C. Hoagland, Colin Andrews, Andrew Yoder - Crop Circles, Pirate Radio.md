@@ -2352,7 +2352,7 @@ All right.
 That's okay. My fault. I've heard a few of them over the years, and some are okay, you know. But I've heard a couple very crude ones, you know, especially the offshore ones.
 
 [02:36:57] Art Bell:  
-Well, now of course I did not. You're absolutely right. I mean, there are a number of very very very crude ones. Very crude, and that's because they're pirates.
+Well, now of course I did not. You're absolutely right. I mean, there are a number of very, very, very crude ones. Very crude, and that's because they're pirates.
 
 [02:37:08] Caller 6:  
 Yeah, yeah, they can say what they want.

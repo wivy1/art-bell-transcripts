@@ -1480,7 +1480,7 @@ The only thing that I've never heard about a rod is that it makes noise. Rods ha
 Yeah, I was watching a TV show, and I think I might have seen one. It was a live show, and it looked like one. It just you know passed through the screen.
 
 [01:43:54] Art Bell:  
-That's right. So that's how Jose has found many of those the rods that he has documented on TV shows and movies. The camera catches them before the human eye. Right. Then of course you can slow it down, and you can see the rods. So the answer to your question is, of course, I think he has a very very, very compelling case. Jose Escamilla is a very interesting person. He has made what I consider to be a valid discovery about an apparent life form that coexists on this planet with us, all around us. Increasingly, people begin are beginning to see these things as well, or catch glimpses of them. Wildcard line, you're on the air. Hello.
+That's right. So that's how Jose has found many of those the rods that he has documented on TV shows and movies. The camera catches them before the human eye. Right. Then of course you can slow it down, and you can see the rods. So the answer to your question is, of course, I think he has a very, very, very compelling case. Jose Escamilla is a very interesting person. He has made what I consider to be a valid discovery about an apparent life form that coexists on this planet with us, all around us. Increasingly, people begin are beginning to see these things as well, or catch glimpses of them. Wildcard line, you're on the air. Hello.
 
 [01:44:38] Caller 28 (Susan):  
 Hi, Art. This is Susan from Denver. KHOW 630.

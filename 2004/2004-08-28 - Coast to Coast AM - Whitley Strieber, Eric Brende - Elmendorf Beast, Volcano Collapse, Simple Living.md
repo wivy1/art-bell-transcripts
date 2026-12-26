@@ -184,7 +184,7 @@ And I have. We need a clear picture of this animal alive and on the ground befor
 All right, but we do have some really hard evidence here. So, how much will the genetics tell us? Do you know? I mean, how specific can it be?
 
 [00:17:26] Whitley Strieber:  
-They'll tell us everything that they can, and they can tell us certainly if this is in the what species range it is in. If it is in fact a definite specific subspecies, they can tell us right down to the breed that it is. If it's a dog, for example, they can tell us what a coyote and what type of coyote. They can get very very detailed and very specific.
+They'll tell us everything that they can, and they can tell us certainly if this is in the what species range it is in. If it is in fact a definite specific subspecies, they can tell us right down to the breed that it is. If it's a dog, for example, they can tell us what a coyote and what type of coyote. They can get very, very detailed and very specific.
 
 [00:17:55] Art Bell:  
 I have a question, Whitley. Maybe you will not have the answer to this, but is it legal in this country to genetically manipulate animals and create essentially new breeds? Are we are allowed, aren't we? I think to tamper with the genetics of animals at that level.

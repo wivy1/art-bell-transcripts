@@ -2156,7 +2156,7 @@ Yes. Good man.
 Yes, I sensed your love for him.
 
 [02:39:54] Kent Walker:  
-Very very much so. I'm very proud to be his son.
+Very, very much so. I'm very proud to be his son.
 
 [02:39:57] Caller 11:  
 Now, Art mentioned early on in the show about a mentor and influence on your mother. I do a lot of writing here. I work with the Reno Gazette-Journal. I've also worked with John Doherty, as a private investigator in L.A., and I worked with Alice McQuillan with the New York Daily News.

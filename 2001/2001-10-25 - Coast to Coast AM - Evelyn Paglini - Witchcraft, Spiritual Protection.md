@@ -785,7 +785,7 @@ Oh yes.
 Well then, by all means, because there are a lot of people so suffering.
 
 [00:51:41] Evelyn Paglini:  
-Well, first of all, what they should do is find a release, and one very very good release is to get into a meditation to remove all of the anxiety and pressure and tension and then to concentrate on revitalizing and rejuvenating the body. Another to calm their fears is because people want to know how can I protect the nation, how can I protect myself, my loved ones, as well as our servicemen and women in the armed forces. Well, there's a way to do that.
+Well, first of all, what they should do is find a release, and one very, very good release is to get into a meditation to remove all of the anxiety and pressure and tension and then to concentrate on revitalizing and rejuvenating the body. Another to calm their fears is because people want to know how can I protect the nation, how can I protect myself, my loved ones, as well as our servicemen and women in the armed forces. Well, there's a way to do that.
 
 [00:52:15] Art Bell:  
 And how is that?
@@ -1757,7 +1757,7 @@ Because while we are here manifesting in the physical plane of existence, that i
 Yeah, that's the choice, all right. West of the Rockies. You're on the air with Doctor Paglini. Hello. No, I didn't push the button. West of the Rockies. Now you're on the air. Hi.
 
 [01:45:54] Caller 15:  
-Hello. I'm catching you on KGA in Spokane, and if I want an 18-minute delay, I go down to KFI in Los Angeles and pick you up. I get both of them. A quick comment on the visualization with the super candle, actually. Yes. You might use a punch bowl and set it in a punch bowl and sprinkle some water. Water is a very very good factor in these things.
+Hello. I'm catching you on KGA in Spokane, and if I want an 18-minute delay, I go down to KFI in Los Angeles and pick you up. I get both of them. A quick comment on the visualization with the super candle, actually. Yes. You might use a punch bowl and set it in a punch bowl and sprinkle some water. Water is a very, very good factor in these things.
 
 [01:46:22] Evelyn Paglini:  
 Well, of course it's and it's the element of water. Oh yes, yes, absolutely. And carry your intent upon the water, but what is even nicer is when you use the element of air, which you can use with smoke or incense, and you can send and focus your intent using the element of air. See, when you call in the elements, darling, you can use them to enhance any ritual. Yes. Now you're magnifying the forces and the energies.

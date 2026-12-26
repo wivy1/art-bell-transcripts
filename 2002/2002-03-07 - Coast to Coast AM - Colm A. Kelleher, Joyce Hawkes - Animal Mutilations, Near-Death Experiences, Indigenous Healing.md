@@ -44,7 +44,7 @@ So yeah, we were not.
 Well, I'm glad you cleared that up because the lack of any footprints within a mile around these things big problem.
 
 [00:06:27] Colm A. Kelleher:  
-Yeah, it certainly is, and we think that the vast majority of the cults that are being investigated in the 1970s and 1980s, especially, we're very well aware of the kinds of law enforcement investigations that went on in Montana, not to mention New Mexico and Utah and Colorado, and in each of these cases, law enforcement went after the local cults, and in all of the cases, nobody was caught or charged. And most of the cults have a totally different modus operandi. They tend to focus on chickens and goats and other small animals. So, if you want to go into a pasture and tackle a 2,000-pound bull who can be very very ornery, most I think most you would say normal cults, so to speak, would shy away from that.
+Yeah, it certainly is, and we think that the vast majority of the cults that are being investigated in the 1970s and 1980s, especially, we're very well aware of the kinds of law enforcement investigations that went on in Montana, not to mention New Mexico and Utah and Colorado, and in each of these cases, law enforcement went after the local cults, and in all of the cases, nobody was caught or charged. And most of the cults have a totally different modus operandi. They tend to focus on chickens and goats and other small animals. So, if you want to go into a pasture and tackle a 2,000-pound bull who can be very, very ornery, most I think most you would say normal cults, so to speak, would shy away from that.
 
 [00:07:19] Art Bell:  
 And if they didn't, they definitely want to have the very largest of the cult members do the work.
@@ -326,7 +326,7 @@ Yeah.
 All right. And now there's another case. Yet an even more recent case.
 
 [00:31:19] Colm A. Kelleher:  
-Yeah, there was an even more recent case at the end of December, and this again happened in Northern California. It happened just before New Year's Eve Northern California, about ten miles, ten to fifteen miles away from this the second case that I've just been talking about. And this was a premature seven-month-old Charolais calf. It was found by the ranchers. Now the unusual thing about this was that the entire head of the animal had been removed, which is again not the usual type of mutilation that NIDS is used to receiving. But the extraordinary thing about this case was that the hide had been removed very very carefully from the head of the animal prior to the removal of the head. In other words, it had been decapitated after the skin was removed, and the entire skin of the head was attached to the remainder of the animal as it lay on the ground.
+Yeah, there was an even more recent case at the end of December, and this again happened in Northern California. It happened just before New Year's Eve Northern California, about ten miles, ten to fifteen miles away from this the second case that I've just been talking about. And this was a premature seven-month-old Charolais calf. It was found by the ranchers. Now the unusual thing about this was that the entire head of the animal had been removed, which is again not the usual type of mutilation that NIDS is used to receiving. But the extraordinary thing about this case was that the hide had been removed very, very carefully from the head of the animal prior to the removal of the head. In other words, it had been decapitated after the skin was removed, and the entire skin of the head was attached to the remainder of the animal as it lay on the ground.
 
 [00:32:16] Art Bell:  
 All right, all right. Fast question for you: Does any of this, Colm, to those who know about these things, the experts you have, does any of it make sense from a research point of view? If there was some kind of sampling going on, does the forensic M.O. here match any anything that your scientists can tell you looks like research?
@@ -1526,7 +1526,7 @@ You tell me, since you were the scientist and still are, how can we test this, D
 I almost think it needs a non-human system at this point, like a cell, a culture system, so that there's no psychology in the middle of it. What happens to the cells when, say, you grow cancer cells and you have healers work on the cancer cells? Look at the biochemical changes. Look at the electron microscopy. Is there a structural change in the cell?
 
 [01:57:31] Art Bell:  
-That would be one very very good approach. In other words, at the petri dish level.
+That would be one very, very good approach. In other words, at the petri dish level.
 
 [01:57:37] Joyce Hawkes:  
 Petri dish level.

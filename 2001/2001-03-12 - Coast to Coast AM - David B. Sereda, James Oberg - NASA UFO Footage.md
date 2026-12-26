@@ -1558,7 +1558,7 @@ No, I said he was in charge of the plas. You must have misheard me, or I said th
 Let's not. Hold it! Hold it! Hold it! Hold it! Hold it! Let's not get hung up in semantics. Yeah, or accuracy. This, but all right, for accuracy, fine. But this is obviously somebody a pretty big heavyweight who is agreeing. This certainly is extremely anomalous. You wouldn't even go that far, James.
 
 [02:10:00] James Oberg:  
-Why? Why would pictures are pretty extraordinary. But you have to know about the space shuttle and the space shuttle cameras to understand what they're probably being caused by. And frankly, Frank didn't work with the space shuttle, so he's certainly understandable why he'd be puzzled, like everyone else is puzzled, because they are extraordinary pictures. They are very very impressive visual images.
+Why? Why would pictures are pretty extraordinary. But you have to know about the space shuttle and the space shuttle cameras to understand what they're probably being caused by. And frankly, Frank didn't work with the space shuttle, so he's certainly understandable why he'd be puzzled, like everyone else is puzzled, because they are extraordinary pictures. They are very, very impressive visual images.
 
 [02:10:22] Art Bell:  
 Well, then why don't you allow for the possibility that they might be something other than what you're proffering here?

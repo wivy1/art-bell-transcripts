@@ -1718,7 +1718,7 @@ Well, that's you know, with an unruly customer, that's like the last resort. If 
 If I wanted to come and kick in your door, could I do it?
 
 [02:30:38] Caller 24 (Mark):  
-The door is made of aluminum. It's very very flimsy, and it's actually made way, just because of weight problems, the kind of doors that people were describing on your show earlier that they think ought to be on airplanes really would add a great deal of weight to the airplane.
+The door is made of aluminum. It's very, very flimsy, and it's actually made way, just because of weight problems, the kind of doors that people were describing on your show earlier that they think ought to be on airplanes really would add a great deal of weight to the airplane.
 
 [02:30:55] Art Bell:  
 Well, they would add weight, but it may be a trade-off that we'll have to make.

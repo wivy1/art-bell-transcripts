@@ -613,7 +613,7 @@ Well, over the last 12 months, we've had a few calls, mostly late night calls, f
 Would you compare the two sightings though favorably? Would you say it was the same sort of thing with the sightings in Phoenix?
 
 [00:43:54] Colm A. Kelleher:  
-Yeah, probably not because the sightings in Phoenix were very very spectacular. This is the March 13th, 1997, sightings that we're talking about here, and we're estimating that hundreds of people actually saw a large triangular object, beginning at about 8:50 p.m. on the 13th of March, 1997, beginning in Henderson, Nevada, and then moving down the valley over Phoenix and then ending up in Tucson. That's what we call a spectacular sighting. And you know that then there was the various video cameras that got probably from three different angles a whole bunch of lights down there over the South Mountain over Phoenix. Now we're not sure if they're the same phenomenon that happened, but we were fairly sure that several eyewitnesses actually saw an object, a large triangular shaped object. That's right.
+Yeah, probably not because the sightings in Phoenix were very, very spectacular. This is the March 13th, 1997, sightings that we're talking about here, and we're estimating that hundreds of people actually saw a large triangular object, beginning at about 8:50 p.m. on the 13th of March, 1997, beginning in Henderson, Nevada, and then moving down the valley over Phoenix and then ending up in Tucson. That's what we call a spectacular sighting. And you know that then there was the various video cameras that got probably from three different angles a whole bunch of lights down there over the South Mountain over Phoenix. Now we're not sure if they're the same phenomenon that happened, but we were fairly sure that several eyewitnesses actually saw an object, a large triangular shaped object. That's right.
 
 [00:44:58] Art Bell:  
 Well, it was awfully coincidental time-wise. If it wasn't the same,
@@ -870,7 +870,7 @@ Yes.
 John's been a friend of mine for many years, and he talked a lot about subjects of subject of UFOs, and it cost him a job a long time ago. And hopefully, we've moved past that point now, where people lose their jobs over this sort of thing. You think so?
 
 [01:04:52] Colm A. Kelleher:  
-Well, we were very impressed, as I mentioned, at that meeting in Washington, when it became obvious with multiple people sitting around the table, there was no kind of giggle factor. This was a serious discussion about science, about analysis, about procedure. There was no caution. There was no giggle factor. So, we thought that was from all of the FAA personnel that were present in the room at that time. We thought that was a very very positive sign.
+Well, we were very impressed, as I mentioned, at that meeting in Washington, when it became obvious with multiple people sitting around the table, there was no kind of giggle factor. This was a serious discussion about science, about analysis, about procedure. There was no caution. There was no giggle factor. So, we thought that was from all of the FAA personnel that were present in the room at that time. We thought that was a very, very positive sign.
 
 [01:05:25] Art Bell:  
 Well, I was about to ask, what was the what do you imagine the FAA attitude if you had any private conversations with the people there about the fact that, well, my gosh, not only are there incredible sightings, but in Mexico near Mexico City, as I'm sure you're aware, there have actually been collisions with UFOs. So it would be it seems to me, if nothing else, a matter of straight out air safety to be trying to figure out what's going on here.
@@ -945,7 +945,7 @@ That was really the beginning of our interest in these large triangle or wedge s
 Do you have any personal best guesses about whether we're dealing with aircraft that our military has designed, or aircraft that our military may have designed, with help?
 
 [01:13:40] Colm A. Kelleher:  
-No, that's not an easy question to answer because essentially you run out of data very very quickly. I mean, the easiest thing in the world is to overinterpret the data, and that's, you know, that's where that is going. But we think if we publicize the findings that I've just described from the three separate databases, that if this is an unacknowledged aircraft, then people are refueling it, people are flying it, people are maintaining these aircraft all around the country. So somebody's going to come forward at some stage to admit it.
+No, that's not an easy question to answer because essentially you run out of data very, very quickly. I mean, the easiest thing in the world is to overinterpret the data, and that's, you know, that's where that is going. But we think if we publicize the findings that I've just described from the three separate databases, that if this is an unacknowledged aircraft, then people are refueling it, people are flying it, people are maintaining these aircraft all around the country. So somebody's going to come forward at some stage to admit it.
 
 [01:14:20] Art Bell:  
 Is it fair to say that if these are our unacknowledged aircraft, that we have mastered the ability to defy apparently gravity?
@@ -1124,7 +1124,7 @@ There is activity still ongoing at the ranch. It's sporadic and it goes up and d
 Colm, how much reason would there be for people to take at least a percentage of UFO sightings and put them in the paranormal category?
 
 [01:32:34] Colm A. Kelleher:  
-It's really very very difficult to separate. In our experience, it's very difficult to separate. In other words, to draw a line between the actual sightings of what we would term, for want of a better word, nuts and bolts type craft, from this continuum of paranormal phenomena, and that includes balls of light. It includes discarnate voices. It includes black amorphous objects. It includes creatures. So there's a whole variety of, and then there's the smells. There's strong pungent odors associated with these phenomena. There's transient magnetic fields that we've measured six or seven times in association with these phenomena.
+It's really very, very difficult to separate. In our experience, it's very difficult to separate. In other words, to draw a line between the actual sightings of what we would term, for want of a better word, nuts and bolts type craft, from this continuum of paranormal phenomena, and that includes balls of light. It includes discarnate voices. It includes black amorphous objects. It includes creatures. So there's a whole variety of, and then there's the smells. There's strong pungent odors associated with these phenomena. There's transient magnetic fields that we've measured six or seven times in association with these phenomena.
 
 [01:33:26] Art Bell:  
 What? What? Let me stop you. What kind of odors?
@@ -1174,7 +1174,7 @@ Yeah, likewise. Yeah, I've got a dental appointment tomorrow. I'm looking forwar
 I understand. That's horrible. Absolutely horrible.
 
 [01:39:10] Colm A. Kelleher:  
-Yeah, and the left eye as well is missing as well as the eyelid. And according to the rancher and the law enforcement guy that we've been working with, this animal was very very healthy. Its rectum and genitalia were removed in a very very clean incision. So we've got that animal as well as the tongue. The tongue was removed from deep back in the animal's mouth, apparently. So we're going to conduct as thorough a forensic examination of this as possible.
+Yeah, and the left eye as well is missing as well as the eyelid. And according to the rancher and the law enforcement guy that we've been working with, this animal was very very healthy. Its rectum and genitalia were removed in a very, very clean incision. So we've got that animal as well as the tongue. The tongue was removed from deep back in the animal's mouth, apparently. So we're going to conduct as thorough a forensic examination of this as possible.
 
 [01:39:52] Art Bell:  
 That's where I was going next. Any idea of what sort of instrument was used to remove all this?

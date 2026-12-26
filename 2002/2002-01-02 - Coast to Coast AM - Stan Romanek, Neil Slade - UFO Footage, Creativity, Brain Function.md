@@ -107,7 +107,7 @@ Right?
 Cars were passing. I almost got run over a few times because I was.
 
 [00:09:31] Art Bell:  
-It's very very dangerous to just stop.
+It's very, very dangerous to just stop.
 
 [00:09:34] Stan Romanek:  
 It is. It is extremely. While I wasn't paying attention, I was more interested in what the heck this thing was. No, I was pretty scared.

@@ -2037,7 +2037,7 @@ Basically, most of my days when I'm in the desert, I'm standing in that booth.
 Other other people would ask, but you must not have a life.
 
 [02:07:21] Chad Martin:  
-I have a very very very busy life. I just I find time. You know, I have to have like a week or two weeks off at a time just to be away from everything.
+I have a very, very, very busy life. I just I find time. You know, I have to have like a week or two weeks off at a time just to be away from everything.
 
 [02:07:30] Art Bell:  
 Yeah.

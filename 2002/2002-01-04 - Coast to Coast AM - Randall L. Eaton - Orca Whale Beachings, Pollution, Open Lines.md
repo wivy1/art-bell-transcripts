@@ -1438,7 +1438,7 @@ Well, let's come right out and ask it, sir. Do you think? Obviously, you also th
 I don't. I'm not so sure. He's he may be in the lead, but he's losing his lead. And I think there's especially since September 11th, you really feel the momentum of the game changing. Oh yeah, yeah, certainly.
 
 [01:49:27] Art Bell:  
-Well, that's definitely the half full glass of water point of view, but September 11th in time was not very very long ago, was it? But I think the discussion goes far beyond what happened September 11th. Evil as that was, it's more about sort of a general who's winning, who's losing kind of deal. And I think that you might imagine it, you know, if you don't mind football analogies, as the fourth quarter, and maybe even in overtime, for all we know, and one team is driving down the field toward a field goal. And believe me, it's guys in red. East of the Rockies, you're on the air. Hello.
+Well, that's definitely the half full glass of water point of view, but September 11th in time was not very, very long ago, was it? But I think the discussion goes far beyond what happened September 11th. Evil as that was, it's more about sort of a general who's winning, who's losing kind of deal. And I think that you might imagine it, you know, if you don't mind football analogies, as the fourth quarter, and maybe even in overtime, for all we know, and one team is driving down the field toward a field goal. And believe me, it's guys in red. East of the Rockies, you're on the air. Hello.
 
 [01:50:17] Caller 20 (Adam):  
 Hello, Art Bell.

@@ -335,7 +335,7 @@ Well, Linda, when you have an do an experiment in a lab and you have a petri dis
 And we don't want that to happen, which is why all of these scientists they boil their work down to that they are all submitting papers now that are going to an international consortium that is putting together now on a four- to five-year cycle a book having to do with global weather change and climate change. The third one will come out next year, and what I'm beginning to hear for the first time is that political entities are now urging, almost demanding, that the scientists get data to them, because we are coming to points where insurance companies could pull back on insurance in areas where there are constantly tornadoes and hurricanes and floods, and they can't support it anymore.
 
 [01:15:27] Art Bell:  
-All right, Linda, we've got a break here at the bottom there. Listen, I wanna broach a couple of other unrelated topics with you very very quickly when we come back, and then go to the phones. Is that all right?
+All right, Linda, we've got a break here at the bottom there. Listen, I wanna broach a couple of other unrelated topics with you very, very quickly when we come back, and then go to the phones. Is that all right?
 
 [01:15:37] Linda Moulton Howe:  
 Absolutely.

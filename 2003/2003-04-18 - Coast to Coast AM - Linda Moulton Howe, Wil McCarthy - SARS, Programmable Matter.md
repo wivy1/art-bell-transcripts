@@ -450,7 +450,7 @@ Talking about programmable matter, which involves no moving parts other than ele
 Right, all unnatural, sort of. But with nanotechnology, little machines. Now, what are you concerned? I've heard about gray goo, for example.
 
 [00:56:40] Wil McCarthy:  
-Right, and that was first proposed by Eric Drexler as a concern with nanotechnology because the problem is these machines are so small they can manipulate things on a very very tiny scale, which is good, but that's not very noticeable to us here in the real world unless you have a very large number of these machines that are doing that. If you wanted them to produce sugar, for example, one machine producing sugar molecules, it could produce sugar, you know, for a million years and you wouldn't notice because it's so small. The amount of sugar that it's producing would be small. So, the idea that a lot of people talk about with nanotechnology is to have this machine first build many copies of itself. So the machine would go into a reproduction cycle, where it would make multiple copies of itself, and then once there were enough of these machines around, then they would start to produce the actual product that you were interested in, whether it's sugar or some other molecule or
+Right, and that was first proposed by Eric Drexler as a concern with nanotechnology because the problem is these machines are so small they can manipulate things on a very, very tiny scale, which is good, but that's not very noticeable to us here in the real world unless you have a very large number of these machines that are doing that. If you wanted them to produce sugar, for example, one machine producing sugar molecules, it could produce sugar, you know, for a million years and you wouldn't notice because it's so small. The amount of sugar that it's producing would be small. So, the idea that a lot of people talk about with nanotechnology is to have this machine first build many copies of itself. So the machine would go into a reproduction cycle, where it would make multiple copies of itself, and then once there were enough of these machines around, then they would start to produce the actual product that you were interested in, whether it's sugar or some other molecule or
 
 [00:57:38] Art Bell:  
 Even billions of little sugar makers, and all with instructions to duplicate themselves. Now, of course, I guess the slip would come if the duplication order wasn't quite clear to the little machine. And
@@ -1098,7 +1098,7 @@ Well, they overlap in a way. Nanotechnology, strictly speaking, just means techn
 So then, would nanotechnology then pave the way for, or make it easier in some way for manipulation of atoms at the scale you've been talking about?
 
 [01:43:23] Wil McCarthy:  
-Yes, absolutely. Because if you have the ability to move to pick and place individual atoms, not necessarily through molecular nanotechnology. Using very very small machines is one way to do that. There are a lot of other ways to do that, but certainly that is one of the technologies that could make it easier to design and fabricate and even mass produce these programmable substances.
+Yes, absolutely. Because if you have the ability to move to pick and place individual atoms, not necessarily through molecular nanotechnology. Using very, very small machines is one way to do that. There are a lot of other ways to do that, but certainly that is one of the technologies that could make it easier to design and fabricate and even mass produce these programmable substances.
 
 [01:43:49] Art Bell:  
 So nanotechnology then may just be a sort of a pavement on the route to the real magic.
@@ -1200,7 +1200,7 @@ Oh, absolutely, yeah.
 Big time app.
 
 [01:52:58] Wil McCarthy:  
-Right now, when we build magnets, we're very very limited by the kinds of atoms that we find in nature. Again, we have only 92 atoms on the periodic table that are stable that we can work with.
+Right now, when we build magnets, we're very, very limited by the kinds of atoms that we find in nature. Again, we have only 92 atoms on the periodic table that are stable that we can work with.
 
 [01:53:12] Art Bell:  
 Right.
@@ -1338,13 +1338,13 @@ If they're smaller than a proton, as proton being, you know, the basic unit of a
 So you would only create a really teeny black hole.
 
 [02:04:04] Wil McCarthy:  
-Right, and this very very teeny black hole is, for the most part, incapable of doing the kind of damage that people are afraid of.
+Right, and this very, very teeny black hole is, for the most part, incapable of doing the kind of damage that people are afraid of.
 
 [02:04:12] Art Bell:  
 What have you done? If you create an atomic-size black hole, if you actually manage to do that, what would you potentially unleash, or would you unleash nothing? I mean, would you? What would you have achieved?
 
 [02:04:27] Wil McCarthy:  
-Well, you have the potential to manipulate space-time, very very strong gravitational fields, alter the properties of the space around them. One of the things
+Well, you have the potential to manipulate space-time, very, very strong gravitational fields, alter the properties of the space around them. One of the things
 
 [02:04:39] Art Bell:  
 You're talking about the possibility of time travel, for example.
@@ -1380,7 +1380,7 @@ Sure, sure. That's time travel.
 It's good beginning. I know there's another argument about returning in time, but you are suggesting though that forward time travel, for example, could be a product of the creation of a black hole.
 
 [02:05:20] Wil McCarthy:  
-Very definitely, and what we find using relativity theory is that as you get close to a very very strong gravitational field, time does in fact slow down for you. So the outside universe would appear to go a lot faster. So you would be traveling into the future that way. Another thing that you can potentially manipulate this way is the speed of light. This is right at the cutting edge of physics right now.
+Very definitely, and what we find using relativity theory is that as you get close to a very, very strong gravitational field, time does in fact slow down for you. So the outside universe would appear to go a lot faster. So you would be traveling into the future that way. Another thing that you can potentially manipulate this way is the speed of light. This is right at the cutting edge of physics right now.
 
 [02:05:48] Art Bell:  
 The speed of.

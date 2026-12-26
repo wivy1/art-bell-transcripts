@@ -1823,7 +1823,7 @@ It's an odd name, but these essentially were a group of beings who claimed to li
 Would you go as far as say, like a hive mentality?
 
 [02:22:40] Bruce Moen:  
-Yes, and and I would say that that my understanding of what telepathic meant was very very thin and watery compared to what it's really like. These individuals essentially, because of the evolutionary path of consciousness they chose, essentially all used and had access to the same mind, and it required that their existence be a very cooperative existence in which none of them expressed strong individual thoughts or experiences, they disturb that that mind they all shared. So hive mentality, as long as we keep the Borg out of it, yeah, it's similar.
+Yes, and and I would say that that my understanding of what telepathic meant was very, very thin and watery compared to what it's really like. These individuals essentially, because of the evolutionary path of consciousness they chose, essentially all used and had access to the same mind, and it required that their existence be a very cooperative existence in which none of them expressed strong individual thoughts or experiences, they disturb that that mind they all shared. So hive mentality, as long as we keep the Borg out of it, yeah, it's similar.
 
 [02:23:26] Art Bell:  
 There are going to be a lot of people, Bruce, who are going to want to know more about what you do. We have an obvious link on our website to your website. That would be a beginning point. You have books. We also have a link that would take people to like `amazon.com` or whatever, and they can get your books. Or do you have an email address that you would care to give out? Think hard before you do that.

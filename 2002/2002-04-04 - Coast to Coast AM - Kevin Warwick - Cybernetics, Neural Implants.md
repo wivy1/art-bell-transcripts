@@ -1136,7 +1136,7 @@ But so we had to substantiate that the positive points with going through these 
 Well, how did you, out of curiosity, how did you justify the jump to a human, even yourself? Well, in other words, there must have been an argument saying why aren't we doing this at the animal level? Why do you feel that you, even doing it, you know, to yourself, have to move at this high a level?
 
 [01:18:39] Kevin Warwick:  
-Well, I think there have been quite a few animal studies now with this particular type of array, but of course, with the with any animal, a non human animal that is, you don't really get the same sort of feedback. You can't really say is that hurting or how does it feel or can you move your fingers around, let's or your claws or whatever it is, and what does that feel like in terms of what are you sensing? If and hence the whole investigations are very very restricted. You don't even know whether the animal is in pain or not. I mean, could be, and this was a big question for us.
+Well, I think there have been quite a few animal studies now with this particular type of array, but of course, with the with any animal, a non human animal that is, you don't really get the same sort of feedback. You can't really say is that hurting or how does it feel or can you move your fingers around, let's or your claws or whatever it is, and what does that feel like in terms of what are you sensing? If and hence the whole investigations are very, very restricted. You don't even know whether the animal is in pain or not. I mean, could be, and this was a big question for us.
 
 [01:19:16] Art Bell:  
 That's true.
@@ -2093,7 +2093,7 @@ Fascinating topic, Professor Warwick. I've talked to individuals. I'm a research
 All right. Well, that's getting pretty far out there. But professor.
 
 [02:39:17] Kevin Warwick:  
-Yeah. No, I have had quite a few people contact me with the same lines. I have to admit, technically, from what we understand at the moment, it is very very very unlikely. I mean, this is the scientist in me not saying it's 100% untrue, but you know, you always allow a certain element of doubt. But I am very very skeptical.
+Yeah. No, I have had quite a few people contact me with the same lines. I have to admit, technically, from what we understand at the moment, it is very, very, very unlikely. I mean, this is the scientist in me not saying it's 100% untrue, but you know, you always allow a certain element of doubt. But I am very, very skeptical.
 
 [02:39:43] Art Bell:  
 Yeah, but professor, my own government has a history of being exceptionally interested in mind control to the degree that they used guinea pigs in chemical experiments with LSD and all kinds of incredible things that nobody would have believed until they made it public. If they were that interested in mind control, then obviously the technology that you're now immersed in would be, it seems to me, an irresistible temptation for them.

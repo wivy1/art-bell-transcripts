@@ -588,7 +588,7 @@ So it was poison.
 It was poison. Now where it came from, you know, the witch took credit for it or the demon.
 
 [01:05:40] Art Bell:  
-People have to remember, 1821. That was a different world. Don't relate what you're hearing to today's world. 1821 folks, you know, Andrew Jackson time, very very different world. No forensic labs, none of that baloney.
+People have to remember, 1821. That was a different world. Don't relate what you're hearing to today's world. 1821 folks, you know, Andrew Jackson time, very, very different world. No forensic labs, none of that baloney.
 
 [01:05:56] Neal Sibley:  
 No,

@@ -917,7 +917,7 @@ So if you can have a transparent, super strong, nanofiber reinforced coating on 
 You would simply go into the buildings that would be strong enough to withstand whatever would be thrown at them.
 
 [02:08:14] Douglas Mulhall:  
-That's correct, and it could be most buildings because if you have self-assembling nanoscale materials, their construction costs are very very low. It's the impacts on the cost of construction that is going to be one of the revolutionary impacts of nanotechnology.
+That's correct, and it could be most buildings because if you have self-assembling nanoscale materials, their construction costs are very, very low. It's the impacts on the cost of construction that is going to be one of the revolutionary impacts of nanotechnology.
 
 [02:08:36] Art Bell:  
 In that world, who makes the money?
@@ -1223,7 +1223,7 @@ Art, as with many of these things, I am not the expert, but rather am reflecting
 And his other question was whether he could actually volunteer and be of some use to an organization of that sort experimentally.
 
 [02:45:49] Douglas Mulhall:  
-There actually are a lot of volunteers. For example, there were seven original volunteers that did the artificial retina program in the last three years, and so that type of thing is very very active in the medical community. So yes, the answer is yes, there are things that can be done.
+There actually are a lot of volunteers. For example, there were seven original volunteers that did the artificial retina program in the last three years, and so that type of thing is very, very active in the medical community. So yes, the answer is yes, there are things that can be done.
 
 [02:46:08] Art Bell:  
 And that would be the path you would follow.

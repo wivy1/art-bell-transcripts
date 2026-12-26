@@ -266,7 +266,7 @@ It's been a little slow coming because it turned out to be, obviously, like most
 Well, sure it is. But wait a minute, back up a little bit. You say you were actually on board one of these yourself. I didn't know that.
 
 [00:34:14] Paul Moller:  
-Oh yes, in 1989, I flew a vehicle looks just like the Jetsons' vehicle, a bubble domed two passenger vehicle, and everybody was there from Good Morning America to you know all of the Hollywood magazines and People magazine was there and did an extensive article on it. So we had, yeah, we had a very very successful flight in '89, but the vehicle was not really a vehicle that could that was designed to go quite quickly. It was about a hundred miles an hour vehicle, which may seem fast enough for a lot of people, but you burn the same amount of fuel with this design at 100 miles an hour as you do 300 miles an hour.
+Oh yes, in 1989, I flew a vehicle looks just like the Jetsons' vehicle, a bubble domed two passenger vehicle, and everybody was there from Good Morning America to you know all of the Hollywood magazines and People magazine was there and did an extensive article on it. So we had, yeah, we had a very, very successful flight in '89, but the vehicle was not really a vehicle that could that was designed to go quite quickly. It was about a hundred miles an hour vehicle, which may seem fast enough for a lot of people, but you burn the same amount of fuel with this design at 100 miles an hour as you do 300 miles an hour.
 
 [00:34:53] Art Bell:  
 Oh, really?

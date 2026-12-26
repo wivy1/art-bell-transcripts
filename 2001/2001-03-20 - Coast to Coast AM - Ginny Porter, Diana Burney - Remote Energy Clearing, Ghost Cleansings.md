@@ -1238,7 +1238,7 @@ And it's taken me quite a while to get the confidence and the clarity to do that
 Do you think it's a talent inherent in all human beings at some level or another?
 
 [01:14:57] Ginny Porter:  
-I don't think I'll answer that, Art. And I actually do not think that's necessarily true. I think that everyone actually has psychic gifts, and it's a matter of exploring those. But psychic gifts is like the whole football field, and you can choose different ones. And but as far as let's say using dowsing as an example, I've tried dowsing, and I actually it's very very difficult for me because it's just something that I've realized it's not appropriate for me, and I get information in different ways. So I think that it's a matter of determining or figuring out what it is that you do best, and then doing that, and really putting your energy behind that.
+I don't think I'll answer that, Art. And I actually do not think that's necessarily true. I think that everyone actually has psychic gifts, and it's a matter of exploring those. But psychic gifts is like the whole football field, and you can choose different ones. And but as far as let's say using dowsing as an example, I've tried dowsing, and I actually it's very, very difficult for me because it's just something that I've realized it's not appropriate for me, and I get information in different ways. So I think that it's a matter of determining or figuring out what it is that you do best, and then doing that, and really putting your energy behind that.
 
 [01:15:44] Art Bell:  
 And what is it you do best?
@@ -1613,7 +1613,7 @@ So, my personal belief is that when I said that the soul could fragment, it frag
 Yes. Has there been a case that you have not been able to do anything about?
 
 [01:40:29] Ginny Porter:  
-Oh yes, occasionally we would not receive permission because we only do any anything that we do. We must have permission from the person, and then Diana dowses before we do any work to make sure that the higher self gives us permission. So in a couple cases, and it's very very very rare, but we have received that information that we can't go forward.
+Oh yes, occasionally we would not receive permission because we only do any anything that we do. We must have permission from the person, and then Diana dowses before we do any work to make sure that the higher self gives us permission. So in a couple cases, and it's very, very, very rare, but we have received that information that we can't go forward.
 
 [01:40:58] Art Bell:  
 Ah, you mean to say you could not clear an entity without permission?

@@ -1436,7 +1436,7 @@ That's right.
 Tours to the control deck. You know where everything, where the captain is. You can go on these various tours, and I guess you could do that, couldn't you?
 
 [02:09:42] Robert Bigelow:  
-That's right. And it also could be described. They would- might describe to you the next generation of ship that's under construction or under design. So there are lots of things. Right now, we're just in a very very embryonic stage of, Art, of even trying to craft what this overall experience is like. Our focus and concentration is on trying to make it affordable within some kind of reason. Certainly, trying to make it safe and trying to make it user-friendly, so that a person when they exit that experience, they would love to do it again.
+That's right. And it also could be described. They would- might describe to you the next generation of ship that's under construction or under design. So there are lots of things. Right now, we're just in a very, very embryonic stage of, Art, of even trying to craft what this overall experience is like. Our focus and concentration is on trying to make it affordable within some kind of reason. Certainly, trying to make it safe and trying to make it user-friendly, so that a person when they exit that experience, they would love to do it again.
 
 [02:10:21] Art Bell:  
 On the third day, you'd be in lunar orbit. Now, how long would you actually roughly be able to observe the moon or be close enough so that you'd be having the moon experience?

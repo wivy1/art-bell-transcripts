@@ -1061,7 +1061,7 @@ That's the story as it goes. But you know, I've yet to track down the laws speci
 By the way, I've been watching a lot of CBC lately. They are a very, very good news outlet.
 
 [01:40:03] Nicholas J. Begich:  
-Yeah, I mean, in terms of information, there's a lot out there. But same time, at the in terms of alternative media, a lot of what's reported in the mainstream is reported very very late. I mean, look at the mainstream looking at HAARP today, where it's been in at least in many people's radar screens for six years.
+Yeah, I mean, in terms of information, there's a lot out there. But same time, at the in terms of alternative media, a lot of what's reported in the mainstream is reported very, very late. I mean, look at the mainstream looking at HAARP today, where it's been in at least in many people's radar screens for six years.
 
 [01:40:26] Art Bell:  
 Ah, sure. All these six years we've been talking about on this show, and finally it hits MSNBC. That's right. That's right. It's something I said going into the break, and that is that all of these things that we've been talking about on this program, or many of them, that have sounded like silly science fiction for years, are now well in use and absolutely true. So you have to be very careful. I mean, I know that what you're talking about right now is research underway, or even in use.

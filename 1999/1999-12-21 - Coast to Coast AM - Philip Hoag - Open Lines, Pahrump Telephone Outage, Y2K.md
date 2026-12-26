@@ -647,7 +647,7 @@ Wow!
 So the switch is a- it's a fair sized machine that's in here. That's a computer, but you know it has a lot of functions going on simultaneously as your desktop does. Sure. And if you get one glitch in there, you know they can isolate it to one area. It could affect just the trunking portion of the switch. It could affect local dial tone.
 
 [00:33:25] Art Bell:  
-Have you ever seen it? I too noticed that in the last couple of days, for very very short periods, it would go out. But not more than about 30 minutes at the longest. It's been out since about 5:30 tonight now.
+Have you ever seen it? I too noticed that in the last couple of days, for very, very short periods, it would go out. But not more than about 30 minutes at the longest. It's been out since about 5:30 tonight now.
 
 [00:33:39] Caller 7 (Roger):  
 So yeah, I'm. You know, it sounds like there's been some kind of you know major interruption for in and outbound traffic. Now, I we haven't received any out of town calls this evening.

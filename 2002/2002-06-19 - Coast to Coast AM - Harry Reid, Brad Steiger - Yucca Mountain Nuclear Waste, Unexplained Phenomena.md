@@ -473,7 +473,7 @@ And maybe the greater society will always turn a deaf ear. Maybe that's the way 
 Right. But still, that's the central.
 
 [00:47:47] Brad Steiger:  
-Yeah, yeah. I mean, I was saying that very very simply. You know, that we are just more than physical beings, and that we have a spirit, and that a contact with a higher intelligence. There is someone out there who cares, and interacts with us.
+Yeah, yeah. I mean, I was saying that very, very simply. You know, that we are just more than physical beings, and that we have a spirit, and that a contact with a higher intelligence. There is someone out there who cares, and interacts with us.
 
 [00:48:03] Art Bell:  
 There is increasing evidence, Brad, with a city about 2,200 feet under the water off the coast of Cuba, and boy, I'll tell you, I could just rattle them off around the world. All these discoveries being made, that civilization may have been here before, and I mean even perhaps some sort of technological civilization, and then even before that and before that, in other words, a man or beings like men could have come and gone on this planet many times. This evidence is roundly pretty much being ignored.

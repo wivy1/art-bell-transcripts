@@ -295,7 +295,7 @@ It's going to take planetary awareness and action, not just talk. Action. I mean
 That we might not even be aware of.
 
 [00:42:38] Albert Taylor:  
-Right. So we're going to have to give. We may have to give up some things that we've become very very comfortable with.
+Right. So we're going to have to give. We may have to give up some things that we've become very, very comfortable with.
 
 [00:42:43] Art Bell:  
 Albert, hold on. We're at the bottom of the hour. We'll be right back. The wind, the rain, and the chain. This seems fitting, doesn't it? Listen carefully.

@@ -1007,7 +1007,7 @@ And it's rather ironic that the thing I was afraid they were using is some kind 
 Hypnosis. Why hypnosis? Did they manage to engender some sort of great fear in the person?
 
 [01:12:20] Cleve Backster:  
-Well, by suggestion, you can by mere suggestion you can create an emotional surge in the person by bringing up something that they're very very very terrorized of, and the power of suggestion that you have available to you and when using hypnosis allows you to turn this on and off almost like a faucet.
+Well, by suggestion, you can by mere suggestion you can create an emotional surge in the person by bringing up something that they're very, very, very terrorized of, and the power of suggestion that you have available to you and when using hypnosis allows you to turn this on and off almost like a faucet.
 
 [01:12:37] Art Bell:  
 Okay. Well, the communication part of it, which is instantaneous through time and space, is hard enough to buy, but now we're getting down to, I mean, after all, Cleve, a plant doesn't have a brain, and we're talking about memory of an event that plant learned and then didn't react the same way second time. So what are we talking about here?
@@ -1754,7 +1754,7 @@ And when I did this, and then I started to transfer the information about what w
 Oh no, it can happen.
 
 [01:59:52] Cleve Backster:  
-So my partner's wife would roast a chicken and send in the chicken with my partner in the polygraph school, and I'd pull off a little of this roasted chicken each day to feed the cat, and I would put it under a heating lamp. And in this particular occasion, when I disturbed the after the chicken carcass got pretty old after being in the refrigerator a number of days, pulling off some of the chicken each day, there was a bacterial buildup on the chicken, and I was disturbing this bacteria when I pulled chunks of it off, and the yogurt that was being tested, another kind of bacteria up in the front room, was showing this very very dramatically, and the charts on that are in the book, and then you'll see that when I put the after I got done disturbing the bacteria on the surface of this chicken, I put it under the heating lamp, and then there was another big surge of reactivity that showed up on the yogurt at the other end of the lab.
+So my partner's wife would roast a chicken and send in the chicken with my partner in the polygraph school, and I'd pull off a little of this roasted chicken each day to feed the cat, and I would put it under a heating lamp. And in this particular occasion, when I disturbed the after the chicken carcass got pretty old after being in the refrigerator a number of days, pulling off some of the chicken each day, there was a bacterial buildup on the chicken, and I was disturbing this bacteria when I pulled chunks of it off, and the yogurt that was being tested, another kind of bacteria up in the front room, was showing this very, very dramatically, and the charts on that are in the book, and then you'll see that when I put the after I got done disturbing the bacteria on the surface of this chicken, I put it under the heating lamp, and then there was another big surge of reactivity that showed up on the yogurt at the other end of the lab.
 
 [02:00:51] Art Bell:  
 And all of this means so much, Cleve. But you know, it's God. It's so incredible, and it means so much. But we don't know what, do we?

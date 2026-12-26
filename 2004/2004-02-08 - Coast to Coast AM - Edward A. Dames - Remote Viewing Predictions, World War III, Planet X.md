@@ -1256,7 +1256,7 @@ Oh yes.
 Okay. Come on.
 
 [01:40:10] Edward A. Dames:  
-Yeah, they're attempting. They have a very very dynamic, remote viewing program, but they also have a dynamic what you would call remote influencing program, the psychokinesis too. It's essentially they do the same thing that we wanted to do, and that's to interfere with the electronics on sensitive electronics on defense systems, U.S. defense systems.
+Yeah, they're attempting. They have a very, very dynamic, remote viewing program, but they also have a dynamic what you would call remote influencing program, the psychokinesis too. It's essentially they do the same thing that we wanted to do, and that's to interfere with the electronics on sensitive electronics on defense systems, U.S. defense systems.
 
 [01:40:35] Art Bell:  
 Can they do it?

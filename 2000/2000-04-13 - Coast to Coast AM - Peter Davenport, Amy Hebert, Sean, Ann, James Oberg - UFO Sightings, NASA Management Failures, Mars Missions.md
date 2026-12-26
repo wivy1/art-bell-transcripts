@@ -1571,7 +1571,7 @@ Okay, question number two: Don't you agree that Michael Malin apparently degrade
 All right, sir. Certainly, that first photograph of the face was terrible. That's true, James.
 
 [02:14:05] James Oberg:  
-I don't think people degrade photographs. I think people get this information. I don't. I don't. I've seen too many accusations of cover-ups and distortions against people who that these accusations are made to satisfy other people's agendas, and so I react very very negatively to those kinds of accusations and that kind of tone of voice.
+I don't think people degrade photographs. I think people get this information. I don't. I don't. I've seen too many accusations of cover-ups and distortions against people who that these accusations are made to satisfy other people's agendas, and so I react very, very negatively to those kinds of accusations and that kind of tone of voice.
 
 [02:14:26] Caller 3 (Bill):  
 Okay, third question. Richard Hoagland believes that Mars Polar Lander, in fact, landed at Cydonia, and Mars Climate Orbiter is working as a relay for MPL downlink to Earth. What do you think of that?

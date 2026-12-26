@@ -955,7 +955,7 @@ And finally, he asked about The Matrix and whether you could, for example, be gi
 Yeah, I think the answer's sort of yes, but I don't know that we'd actually need that because if your brain is hooked up a machine brain. I think it'd be a case of you learning how to access what that machine has got, so that if you were in a situation you wanted to or you needed to fly a plane, you wouldn't actually need it to be downloaded. But as long as you knew how to access it, you'd be able to access it from your brain in real time.
 
 [01:19:05] Art Bell:  
-Nevertheless, though, that sort of downloading could be very very valuable indeed. In other words, you could sit down in a machine, and it could essentially download to you the knowledge to be a real crack top gun pilot.
+Nevertheless, though, that sort of downloading could be very, very valuable indeed. In other words, you could sit down in a machine, and it could essentially download to you the knowledge to be a real crack top gun pilot.
 
 [01:19:21] Kevin Warwick:  
 Oh no question. Yes, I mean the big question. Then yeah, I would agree with the statement. There's not a problem with that. The big question is physically, you may well be different to other people, and therefore could you physically cope with it? I mean, another example might be downloading the ability to play golf like Tiger Woods, for example.

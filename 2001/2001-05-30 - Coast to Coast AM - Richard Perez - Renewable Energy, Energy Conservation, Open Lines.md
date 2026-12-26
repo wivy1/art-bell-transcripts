@@ -965,7 +965,7 @@ Almost immediately, yes.
 And the consumer wouldn't know the difference. It's still 60 watts of light with 16 watts being used, but we're not doing that. What's the logic of that?
 
 [01:02:46] Richard Perez:  
-Well, up until lately, there has been no incentive to conserve or even to be efficient. I mean, you have to take a look at a very very big picture here, and that's America's utility structure. These power plants are enormous devices, watched over by crews of technicians and lots of money and capital invested in here. And when they spin up, they're very similar to that home generator we were talking about earlier. When they spin up, they want to use it all.
+Well, up until lately, there has been no incentive to conserve or even to be efficient. I mean, you have to take a look at a very, very big picture here, and that's America's utility structure. These power plants are enormous devices, watched over by crews of technicians and lots of money and capital invested in here. And when they spin up, they're very similar to that home generator we were talking about earlier. When they spin up, they want to use it all.
 
 [01:03:21] Art Bell:  
 Okay.

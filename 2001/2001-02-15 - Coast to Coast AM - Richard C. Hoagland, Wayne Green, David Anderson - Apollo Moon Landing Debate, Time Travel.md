@@ -281,7 +281,7 @@ Well, the testimony that I've heard from the astronauts in near space say that t
 Yeah, that's too right though, and they certainly would be. But if you included an object like the moon, which would be very bright, then you wouldn't see the stars.
 
 [00:12:49] Richard C. Hoagland:  
-You know, if you're on a bright sun-drenched surface, even though it's the moon, and the fact that there's a black sky is what fools all of these amateurs who have never taken a picture into not understanding the simple physics that you cannot take with a small latitude film, which the color film was. You cannot take a picture simultaneously of a very very very dim object, a star, and a very bright object, a sun-drenched landscape. All right, have the two come out?
+You know, if you're on a bright sun-drenched surface, even though it's the moon, and the fact that there's a black sky is what fools all of these amateurs who have never taken a picture into not understanding the simple physics that you cannot take with a small latitude film, which the color film was. You cannot take a picture simultaneously of a very, very, very dim object, a star, and a very bright object, a sun-drenched landscape. All right, have the two come out?
 
 [00:13:15] Art Bell:  
 All right, let's leave that. Let's go to the next one.
@@ -791,7 +791,7 @@ Yeah.
 One of your readers. One swallow makes a summer.
 
 [00:39:12] Wayne Green:  
-This fellow was the head of information technology at NASA. A couple of years later, he did a thesis on Apollo 11, so he was very very familiar with it.
+This fellow was the head of information technology at NASA. A couple of years later, he did a thesis on Apollo 11, so he was very, very familiar with it.
 
 [00:39:24] Richard C. Hoagland:  
 And in his thesis, did he claim that it didn't exist? It didn't happen?
@@ -1196,7 +1196,7 @@ It's yeah. Actually, it's a phenomenon of general relativity called frame draggi
 Field, a frame dragging.
 
 [01:14:36] David Anderson:  
-Yeah, it's a classical physics term, frame dragging. It just means that a massive body will actually twist space and time to a very very small degree around it. A body the size of the Earth or the Moon will twist it to a very small degree.
+Yeah, it's a classical physics term, frame dragging. It just means that a massive body will actually twist space and time to a very, very small degree around it. A body the size of the Earth or the Moon will twist it to a very small degree.
 
 [01:14:50] Art Bell:  
 Now, obviously, the very large planets would to a larger degree.

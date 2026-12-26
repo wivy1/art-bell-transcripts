@@ -2018,7 +2018,7 @@ Yeah. With your feelings, visions, just whatever you get, go with it, and it nev
 It is so close to what it seems like remote viewers do.
 
 [02:05:28] James Van Praagh:  
-Very similar. Well, of course, it's very very similar.
+Very similar. Well, of course, it's very, very similar.
 
 [02:05:31] Art Bell:  
 Sure. So you all are really working in the same realm. Is that way?

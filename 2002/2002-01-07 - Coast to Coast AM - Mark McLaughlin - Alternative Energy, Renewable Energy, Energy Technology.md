@@ -110,7 +110,7 @@ I didn't call for the devil issue, but I will answer that if I were the
 Just leap at the opportunity. Yes, I understand. Go ahead.
 
 [00:23:19] Caller 4:  
-If I were the devil, I would become a minister and a very very highly influential minister.
+If I were the devil, I would become a minister and a very, very highly influential minister.
 
 [00:23:25] Art Bell:  
 Maybe even the pope.

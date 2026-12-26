@@ -1880,7 +1880,7 @@ The wrong way, correct. And as a matter of fact, I just noticed here this is kin
 So all that heat is about to explode.
 
 [02:33:30] Warren Faidley:  
-Your winds are going up there. As a matter of fact, a lot of people probably don't know what high risk means, but I'll tell you that's the very very rare rating that the Storm Prediction Center gives. You see only a handful of these, maybe one or two a year.
+Your winds are going up there. As a matter of fact, a lot of people probably don't know what high risk means, but I'll tell you that's the very, very rare rating that the Storm Prediction Center gives. You see only a handful of these, maybe one or two a year.
 
 [02:33:45] Art Bell:  
 Oh, really?

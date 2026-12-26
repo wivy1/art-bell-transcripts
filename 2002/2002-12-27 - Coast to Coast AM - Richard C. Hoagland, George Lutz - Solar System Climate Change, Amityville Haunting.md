@@ -536,7 +536,7 @@ Either way, a long time.
 Well, the reason that that is important is because that number is referenced in some bizarre channelings that were done in Kentucky some 25 or 30 years ago in connection with Mars. That 75,000 years and this cyclic apparition of Mars, when it comes closer than it is at any other time, and we're not talking by a lot. We're talking by maybe half a million miles, but it's literally symbolically closer than it has been for an immense period of time. 75,000 years is three precessional cycles. That's an immense amount of time. If there was a group following these rituals, following the symbolism, then this would be following their connections.
 
 [00:35:41] Art Bell:  
-Would be very very important to them.
+Would be very, very important to them.
 
 [00:35:43] Richard C. Hoagland:  
 This would be very important. And what I find inexplicable in terms of mainstream reactions is how we can have a country like North Korea, which is obviously led by a madman, obviously very destabilizing, obviously intent on doing some very nasty things, obviously has the technology to do it. Is starting reactors to process more fuel, so they can, you know, basically begin to build an assembly line for weapons.

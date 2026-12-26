@@ -1538,7 +1538,7 @@ Not very far. Mainly, the one I protect. There is a time cave up around Republic
 Whoa, a time? Did you say time?
 
 [02:02:28] Red Elk:  
-Yeah, it's very very tiny. Two people can get in it. Maybe three if there's no fat people there.
+Yeah, it's very, very tiny. Two people can get in it. Maybe three if there's no fat people there.
 
 [02:02:36] Art Bell:  
 And

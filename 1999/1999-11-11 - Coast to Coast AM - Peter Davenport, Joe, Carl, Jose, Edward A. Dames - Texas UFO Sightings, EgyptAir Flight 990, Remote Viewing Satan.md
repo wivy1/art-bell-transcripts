@@ -966,7 +966,7 @@ At least from my point of view, yes, they did.
 I agree with that. They were all on one rheostat, and somebody was just turning down the rheostat.
 
 [01:06:59] Jose:  
-Basically, somebody went down the stairs and turned them all down at the same time. That's what it appeared from our talk that that yes, they all just started dimming. It did. It's not like a quick out and they're gone. It dimmed very very slowly, and you if you if your eyesight's still pretty good, you could see it for a little bit longer. But yes, it dimmed very very slowly.
+Basically, somebody went down the stairs and turned them all down at the same time. That's what it appeared from our talk that that yes, they all just started dimming. It did. It's not like a quick out and they're gone. It dimmed very, very slowly, and you if you if your eyesight's still pretty good, you could see it for a little bit longer. But yes, it dimmed very, very slowly.
 
 [01:07:27] Captain Carl:  
 Yeah, I agree with that.
@@ -1868,7 +1868,7 @@ Mm-hmm.
 Is that still ahead of us, Ed?
 
 [02:26:49] Edward A. Dames:  
-Yes, this particular solar max will just keep ratcheting up, and there will either be one or two very violent storms, or there'll be a number to the degree that weather changes will be affected very very rapidly.
+Yes, this particular solar max will just keep ratcheting up, and there will either be one or two very violent storms, or there'll be a number to the degree that weather changes will be affected very, very rapidly.
 
 [02:27:07] Art Bell:  
 That's where I was going to go. I was going to ask these what's going on with the sun.

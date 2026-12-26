@@ -291,7 +291,7 @@ Well, again, I think it's probably not UFO related. I think it's probably a natu
 Why do you think the United States is so predisposed to I don't know being such skeptics about any of this sort of material? Why do you suppose that is? We are that way, and other countries are not.
 
 [00:38:09] Whitley Strieber:  
-There's a culture of denial connected very that's very powerful in this country. Well, like example is a good example is in archaeology, in India the Indian archaeological community is working hard to do undersea archaeology on this extraordinary apparent city that was found submerged in the Indian Ocean. American archaeologists won't touch it because it violates established theory. It shouldn't be there, and we have another case, a very very fascinating case of a skull that has been in the archaeological museum in Mexico City for a very long time, since the '50s of an apparently it looks like an Ainu skull, a Japanese skull. It's carbon dated to about 13,000 years ago, suggesting heresy of heresies that seafarers from Japan came to Mexico that long ago.
+There's a culture of denial connected very that's very powerful in this country. Well, like example is a good example is in archaeology, in India the Indian archaeological community is working hard to do undersea archaeology on this extraordinary apparent city that was found submerged in the Indian Ocean. American archaeologists won't touch it because it violates established theory. It shouldn't be there, and we have another case, a very, very fascinating case of a skull that has been in the archaeological museum in Mexico City for a very long time, since the '50s of an apparently it looks like an Ainu skull, a Japanese skull. It's carbon dated to about 13,000 years ago, suggesting heresy of heresies that seafarers from Japan came to Mexico that long ago.
 
 [00:39:14] Art Bell:  
 Oh yes.
@@ -745,7 +745,7 @@ Unmanned aerial vehicles. In other words, the kinds of the Predator and the Glob
 Ah, indeed, yes.
 
 [01:41:26] Colm Kelleher:  
-And we've had several cases where people have reported to us very very small sort of six inch to a foot type objects that are obviously intelligently controlled and they fly in very very unusual ways. Are they UFOs or are they UAVs? You know, that's a question that we look at.
+And we've had several cases where people have reported to us very, very small sort of six inch to a foot type objects that are obviously intelligently controlled and they fly in very, very unusual ways. Are they UFOs or are they UAVs? You know, that's a question that we look at.
 
 [01:41:57] Art Bell:  
 Of the various stories of contact over the years that have manifested, Colm, and when I say contact, I mean people who claim to have been taken aboard craft, people who claim to have had close encounters of the third type, at least. Are there any that NIDS particularly regards as credible?
@@ -988,7 +988,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 What you're hearing tonight in the night- that's what we do- is run in the night. Here is no bull. It's just the straight on facts. No physical evidence. That's fact. No physical evidence yet. No smoking gun. Yet at the same time, you just heard a man describe something that crawled out of a hole. It was seen with night vision and to a lesser degree with other equipment. Absolutely incredible stuff. Incredible, but still, in all, no physical evidence. Not yet. I wonder if it didn't crawl out of that glowing hole in the dark and slowly move away, only later to become the governor of California. Okay, welcome back, Colm. Here's where I want to go now, very quickly. I do want to get to phones, let people ask questions here in a minute. But you know, I mean, you just told me some pretty wild stuff, and yet I know it to be true. And I also know what I saw and have seen to be true. So, I mean, this stuff is on the one hand going on. On the other hand, we don't have the physical evidence. So, it demands that we start looking at. It seems like to me things like the possibility of other dimensions, the possibility of life after death, and some influence coming from that behind that curtain, or even time travel. Some of these pretty esoteric, strange things. But hey, they've got to be considered, don't they?
 
 [02:12:00] Colm Kelleher:  
-Yeah, and you know the ranch also had physical, you know, dead cows on the ranch. So I mean that was pretty physical too. So one of the things that we were able to do was look at you know there was a calf that had been killed over a very very short period of time.
+Yeah, and you know the ranch also had physical, you know, dead cows on the ranch. So I mean that was pretty physical too. So one of the things that we were able to do was look at you know there was a calf that had been killed over a very, very short period of time.
 
 [02:12:27] Art Bell:  
 Yes.

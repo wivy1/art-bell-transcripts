@@ -571,7 +571,7 @@ Yeah, an animal will pick a dog, for instance. As I mentioned before, if you're 
 And you just shake your head and you go, you know, what is that dope seeing?
 
 [00:55:10] Edward A. Dames:  
-But they are seeing something, and it's beyond our spectrum. They're seeing a shape, a form that has to think of it as a very, very light plasma, very, very light, and yet, think of it as a balloon or a clear balloon. If I took a transparent balloon put it in the middle of your room, okay? No strings attached. You would probably not notice it at all, even its outline, okay? Even if I shone a light through it, you probably would not see it, and yet it would cast a big shadow against the wall behind you, okay? Now your dog may be looking at the shadow as well, not just the presence of the of this form, but that when ghosts do that and they and use what we can see very very clearly. In fact, in the case of the balloon, which is a good example to use, you do see a very large shadow on the wall moving, but you can't see that balloon in front of you because it's so clear, and yet if it blocks some light, and so casts the shadow, that's what shadow people, the so-called shadow people, are. They're shadows of ghosts.
+But they are seeing something, and it's beyond our spectrum. They're seeing a shape, a form that has to think of it as a very, very light plasma, very, very light, and yet, think of it as a balloon or a clear balloon. If I took a transparent balloon put it in the middle of your room, okay? No strings attached. You would probably not notice it at all, even its outline, okay? Even if I shone a light through it, you probably would not see it, and yet it would cast a big shadow against the wall behind you, okay? Now your dog may be looking at the shadow as well, not just the presence of the of this form, but that when ghosts do that and they and use what we can see very, very clearly. In fact, in the case of the balloon, which is a good example to use, you do see a very large shadow on the wall moving, but you can't see that balloon in front of you because it's so clear, and yet if it blocks some light, and so casts the shadow, that's what shadow people, the so-called shadow people, are. They're shadows of ghosts.
 
 [00:56:24] Art Bell:  
 What is it, Ed, that's letting us get more of a glimpse of them? In some cases, even a solid look at them, than once was. I mean, this was not as big. This is much bigger than it once was, and so something is changing in us or in our environment or something that's letting us.
@@ -1327,7 +1327,7 @@ Okay. The so-called chemtrails are they are one of the two key components of an 
 One of two key components of a weapon system.
 
 [01:47:52] Edward A. Dames:  
-Yeah, very very effective, very sophisticated.
+Yeah, very, very effective, very sophisticated.
 
 [01:47:55] Art Bell:  
 Ours or theirs?

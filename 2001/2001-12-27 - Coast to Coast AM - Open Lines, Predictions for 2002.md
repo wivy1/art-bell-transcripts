@@ -2074,7 +2074,7 @@ Now, I get a hero's welcome.
 Yeah, you're in demand now, right?
 
 [02:13:09] Caller 30:  
-They dust off the seat; they're ready for me. So it's been very very nice in that aspect. But a lot more people are going to start traveling a lot more. And another problem you're going to see is at the security checkpoints. You're
+They dust off the seat; they're ready for me. So it's been very, very nice in that aspect. But a lot more people are going to start traveling a lot more. And another problem you're going to see is at the security checkpoints. You're
 
 [02:13:24] Art Bell:  
 You hear the guy talk about his togas?
@@ -2908,7 +2908,7 @@ All right.
 And my prediction is, I've noticed that even now, people are becoming a little more spiritually aware. They're kind of trying to figure out what they need to do to, you know, help make peace, and I think we're going to see a lot more of that. And I think that goes along with you know the going back to the churches and synagogues and things like that.
 
 [02:48:09] Art Bell:  
-It does. I have had several now predictions, just like the one you're making right now. However, most of the people making the predictions think that the spiritual revolution is going to come about because of some very very tragic event driving people back to churches and spiritual behavior.
+It does. I have had several now predictions, just like the one you're making right now. However, most of the people making the predictions think that the spiritual revolution is going to come about because of some very, very tragic event driving people back to churches and spiritual behavior.
 
 [02:48:33] Caller 43 (Judy):  
 Has it not already? I mean, in some forms, it may continue to happen for you know the next number of years.

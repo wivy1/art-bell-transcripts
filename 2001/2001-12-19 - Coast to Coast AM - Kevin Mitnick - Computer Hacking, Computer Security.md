@@ -1808,7 +1808,7 @@ I,
 I mean, could you work for them after what you've been through?
 
 [02:28:20] Kevin Mitnick:  
-I rather not work for the Department of Justice because I don't agree with some of the way they handle certain things. But any other parts of the government is fine by me, and I haven't. Usually, when they make somebody an example, because I'm really the hacker poster boy, if you will, they usually they can't do it because they can't save face. So I don't expect it to happen, and if it did, I think it would be kept very very quiet. You know, you never know. I could be working for them now. I just can't tell you.
+I rather not work for the Department of Justice because I don't agree with some of the way they handle certain things. But any other parts of the government is fine by me, and I haven't. Usually, when they make somebody an example, because I'm really the hacker poster boy, if you will, they usually they can't do it because they can't save face. So I don't expect it to happen, and if it did, I think it would be kept very, very quiet. You know, you never know. I could be working for them now. I just can't tell you.
 
 [02:28:56] Art Bell:  
 Ah, you know, I was going to ask about that, and that is absolutely true, isn't it? I hadn't even thought about that. You wouldn't be able to tell me a word about that, would you?

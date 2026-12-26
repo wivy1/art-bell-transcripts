@@ -933,7 +933,7 @@ That's definitely true, and that's because of the strongest emission laws in the
 We've been cleaning up our cities to a large degree. The rest of the world isn't doing it, but we have done that, and it's noticeable.
 
 [01:20:54] Jim Motavalli:  
-Yeah, and I think five states in the Northeast now follow the California emission laws and require cars to have very very clean exhaust. You can now buy in California what's called a PZEV or partial zero-emission vehicle. Very few people are aware of this technology.
+Yeah, and I think five states in the Northeast now follow the California emission laws and require cars to have very, very clean exhaust. You can now buy in California what's called a PZEV or partial zero-emission vehicle. Very few people are aware of this technology.
 
 [01:21:12] Art Bell:  
 I'm one of them. What is it?
@@ -1193,7 +1193,7 @@ And one way that that manifests itself is what's called coral bleaching, which m
 As a result of what?
 
 [01:40:06] Jim Motavalli:  
-As a result of warmer warmer water. The coral is very very sensitive to climate change and to warmer water. And a temperature of just one or two degrees Fahrenheit warmer can affect this change.
+As a result of warmer warmer water. The coral is very, very sensitive to climate change and to warmer water. And a temperature of just one or two degrees Fahrenheit warmer can affect this change.
 
 [01:40:22] Art Bell:  
 Uh huh.
@@ -2099,7 +2099,7 @@ No, but this is not one that you could buy.
 But I mean, why not make this device available to all ecologically conscious people who would wish to order it?
 
 [02:48:22] Jim Motavalli:  
-Well, I believe the Ford Focus PZEV is available nationwide, and you can. I think that may be the only one you can get just about anywhere. And that's a very very good car that I spent quite a bit of time in myself.
+Well, I believe the Ford Focus PZEV is available nationwide, and you can. I think that may be the only one you can get just about anywhere. And that's a very, very good car that I spent quite a bit of time in myself.
 
 [02:48:37] Art Bell:  
 All right.

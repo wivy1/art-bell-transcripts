@@ -1202,7 +1202,7 @@ Yeah, that's a very famous. It was called. It was by Stephen Hawking, the Britis
 Where are the time travelers? They're right here. And occasionally we even get photographs.
 
 [00:44:06] David Anderson:  
-Yeah. There's another commonly held belief too now in the scientific community that possibly you know any physicist will tell you that time travel may be very very difficult, but it certainly doesn't violate the laws of our math and physics. The work we're doing, the work we've seen by Dr. Wang from NEC within the last year in superluminal light propagation, shows that this is possible.
+Yeah. There's another commonly held belief too now in the scientific community that possibly you know any physicist will tell you that time travel may be very, very difficult, but it certainly doesn't violate the laws of our math and physics. The work we're doing, the work we've seen by Dr. Wang from NEC within the last year in superluminal light propagation, shows that this is possible.
 
 [00:44:28] Art Bell:  
 Well, all right. A good example is Dr. Michio Kaku. He's one of our nation's foremost theoretical physicists.

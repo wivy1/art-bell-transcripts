@@ -1461,7 +1461,7 @@ Yep, yep, right.
 Now, right after Christmas, last Christmas, 2001, Deep Sky started calling around every time his radar was degraded to ask other controllers what was happening with them. Have they seen this on their scopes? And what had they been told? So now we're expanding the investigation, and over the past couple of months, he has called O'Hare Airport, all three airports in New York.
 
 [01:28:41] Art Bell:  
-Okay, let's be clear about what degraded means. Now, if there was particulate, very very small particulate matter in the atmosphere, you would get, for example, with military chaff when they drop that, you get actual returns, and it looks like a big blotted out white area. What he's talking about is sort of a degraded return, which is going through something that is some sort of reflective material over a wide space, a wide area. So he now began checking with other air traffic controllers in what cities?
+Okay, let's be clear about what degraded means. Now, if there was particulate, very, very small particulate matter in the atmosphere, you would get, for example, with military chaff when they drop that, you get actual returns, and it looks like a big blotted out white area. What he's talking about is sort of a degraded return, which is going through something that is some sort of reflective material over a wide space, a wide area. So he now began checking with other air traffic controllers in what cities?
 
 [01:29:19] William Thomas:  
 He called the, I assume, a senior, but the air traffic controllers at O'Hare in Chicago.

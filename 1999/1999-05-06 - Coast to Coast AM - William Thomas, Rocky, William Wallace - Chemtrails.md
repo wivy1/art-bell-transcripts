@@ -1421,7 +1421,7 @@ And I just wanted to say that I kind of agree with what Rocky said earlier to an
 Right. Let me ask you this: since you've been flying for that long, is there any way that you would suggest to us that, over the years that you've been watching contrails and no doubt producing them,
 
 [02:18:19] Caller 8:  
-and really close too? I mean, we're sometimes we pass 2,000 feet underneath another contrail. Sometimes we actually fly through them, and I mean we get so close that as the wings make vortices or horizontal tornadoes, and it just takes that contrail and whips into a tornado, and it's very very interesting to look at.
+and really close too? I mean, we're sometimes we pass 2,000 feet underneath another contrail. Sometimes we actually fly through them, and I mean we get so close that as the wings make vortices or horizontal tornadoes, and it just takes that contrail and whips into a tornado, and it's very, very interesting to look at.
 
 [02:18:40] Art Bell:  
 Have you noticed any difference at all in the nature of contrails in the years that you've been flying?

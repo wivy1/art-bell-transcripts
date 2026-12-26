@@ -2072,7 +2072,7 @@ But I'd really rather. I mean, I'm not. I'm not certainly not trashing this oppo
 But with anarchy on the airwaves, this conversation wouldn't be happening.
 
 [03:43:02] John Zerzan:  
-Well, not on a national coast to coast deal, but that's not the ideal. I mean, if we're and I am talking about an extremely decentralized, localized thing, and if there was the technology for it at all, I mean, I could well imagine that there's a lot of little tiny, low powered ones that are not that that can cooperate in some way and still be very very localized instead of one voice that booms across the whole country. I'm frankly uncomfortable with that.
+Well, not on a national coast to coast deal, but that's not the ideal. I mean, if we're and I am talking about an extremely decentralized, localized thing, and if there was the technology for it at all, I mean, I could well imagine that there's a lot of little tiny, low powered ones that are not that that can cooperate in some way and still be very, very localized instead of one voice that booms across the whole country. I'm frankly uncomfortable with that.
 
 [03:43:33] Art Bell:  
 But you know what I'm doing. It's the only way. But it is the only way, and the reason you're doing it is because it's the only way you can get your message to be received by millions-an absolute necessity in today's civilization.
@@ -2084,7 +2084,7 @@ Well, that's true. But I'm also-I mean, I just-I'm a bundle of contradictions he
 Well, so then, if you're being on this program tonight, succeeded in converting millions of people to your point of view, that would be a bad thing.
 
 [03:44:27] John Zerzan:  
-For me, well, no, and I would be out of business in terms of this role very very happily because I'm I am uncomfortable with the contradictions of it. I mean, I'm not inflating my importance or anything, but you know, if that's part of the goal, though, is to break this all down to where you don't have this massified, nationalized culture where just a couple of people get heard.
+For me, well, no, and I would be out of business in terms of this role very, very happily because I'm I am uncomfortable with the contradictions of it. I mean, I'm not inflating my importance or anything, but you know, if that's part of the goal, though, is to break this all down to where you don't have this massified, nationalized culture where just a couple of people get heard.
 
 [03:44:49] Art Bell:  
 But okay, but John, gotta get past that. But John, doesn't the fact that you are being heard legitimately without being torn apart here, doesn't that validate the system in a way? I mean, the amount of freedom-you know, this great First Amendment thing we have. Here you are, a gigantic contrarian with even some violent tendencies, perhaps, and you're on the air speaking.

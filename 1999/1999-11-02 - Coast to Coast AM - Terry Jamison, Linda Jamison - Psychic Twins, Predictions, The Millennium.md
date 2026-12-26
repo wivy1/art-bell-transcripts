@@ -794,7 +794,7 @@ Maybe you. Maybe there's another way you could explain this to me. Woo-woo stuff
 Yes, talking to discarnate spirits. spirits who have passed on into the third astral entry level plane. That's usually where we communicate to that immediate astral plane, which is right here. It's right here, right in a band around Earth. It's really not way far up in the skies, people think heaven to be. It's really right here on a different vibration. It's vibrating at a much higher rate, and therefore we cannot see the beings on that level. But it's right here, and we and we can't access certain spirits. We don't always want to access certain spirits because you know perhaps they've just died in a traumatic accident. Their spirit has not really recovered and been healed, so we feel sometimes it's an invasion of their privacy, but in certain instances, I think the spirits are happy to come through to loved ones and communicate through us as a conduit.
 
 [01:03:10] Art Bell:  
-Are most spirits happy, or do you encounter a lot of very very sad spirits?
+Are most spirits happy, or do you encounter a lot of very, very sad spirits?
 
 [01:03:17] Unknown Speaker 2:  
 I would not say most are happy. Now, I would say probably half and half.

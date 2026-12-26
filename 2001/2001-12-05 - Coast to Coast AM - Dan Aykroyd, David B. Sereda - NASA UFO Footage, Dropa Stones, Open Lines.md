@@ -1537,7 +1537,7 @@ Look at the waves. And I think that's what these UFOs. Again, another benevolent
 Well, I think we're on to this technology to some degree. I just think that it's being suppressed for obvious reasons.
 
 [02:24:40] David B. Sereda:  
-Hutchison has had McDonnell Douglas, Lockheed Martin, all of the defense contractors come up and try to study his technology and try to duplicate it, and I think they're on to him, and I think we're heading in the right direction, but again, we're very slow. We're very very slow.
+Hutchison has had McDonnell Douglas, Lockheed Martin, all of the defense contractors come up and try to study his technology and try to duplicate it, and I think they're on to him, and I think we're heading in the right direction, but again, we're very slow. We're very, very slow.
 
 [02:24:57] Art Bell:  
 All right, you two, hold on. We'll be right back. I'm Art Bell. Dan Aykroyd and David Sereda are here. This is Coast to Coast AM, roaring through the nighttime like a freight train. Stay right there.

@@ -32,7 +32,7 @@ Okay.
 But let's throw the first question to Hank. Hank, for those in my audience, and that would be some number perhaps, who have not yet seen Dead Like Me, how would you describe the program?
 
 [00:03:36] Hank Cohen:  
-Well, first of all, Art, I just I'd like to take the opportunity while we're on the show to thank you for all the nice words. It's you know it's funny. This is one show. You know, when you're an executive, you love all your shows, but this one in particular, I just I think it's so special, and I think it speaks to so many people on an emotional level that I am very very proud of it, and I appreciate your support.
+Well, first of all, Art, I just I'd like to take the opportunity while we're on the show to thank you for all the nice words. It's you know it's funny. This is one show. You know, when you're an executive, you love all your shows, but this one in particular, I just I think it's so special, and I think it speaks to so many people on an emotional level that I am very, very proud of it, and I appreciate your support.
 
 [00:03:59] Art Bell:  
 You have every right to be proud of it. It's something different, and there's so much that's just sort of the same old junk on TV that this is so different. So I mean, how would you describe it to someone who doesn't?
@@ -1324,7 +1324,7 @@ Okay.
 And it could hover. It hovered across. I'd say maybe 300 units, you know, and above where they built cinder blocks, hovered there and then went back. And now that place is no longer there. But they were prototype place that developed things for different companies.
 
 [01:21:48] Art Bell:  
-Yeah, that's pretty weird. All right, thank you very very much, and again, thank you for sending all of that. And she sent actually more than that. Other mementos from her father's amateur radio station. It was pretty incredible. And so I'll be a good care person for them until I find a museum. West of the Rockies, you're on the air.
+Yeah, that's pretty weird. All right, thank you very, very much, and again, thank you for sending all of that. And she sent actually more than that. Other mementos from her father's amateur radio station. It was pretty incredible. And so I'll be a good care person for them until I find a museum. West of the Rockies, you're on the air.
 
 [01:22:10] Caller 5:  
 Hi, Art.
@@ -1585,7 +1585,7 @@ No, I'm completely serious. It was my first job working for a division of Sony P
 Well, you know that is like about one of my favorite movies, as you well know. What an incredible motion picture! Yes.
 
 [01:36:57] Caller 8 (Jason):  
-And it was a really interesting experience working on it. I have to say, very very interesting.
+And it was a really interesting experience working on it. I have to say, very, very interesting.
 
 [01:37:02] Art Bell:  
 What was the atmosphere like?

@@ -1256,7 +1256,7 @@ Well, they're different exposures. That's why you're getting slightly different 
 All right. Well, you can clearly see the size of the center strip.
 
 [01:14:27] Richard C. Hoagland:  
-Oh yeah. And what's important about the center strip? In fact, you actually honed in on it. This thing has five or six buttresses, depending on how you count them. And they look very very geometric. The one on the bottom right, the one in the center photo strip.
+Oh yeah. And what's important about the center strip? In fact, you actually honed in on it. This thing has five or six buttresses, depending on how you count them. And they look very, very geometric. The one on the bottom right, the one in the center photo strip.
 
 [01:14:47] Art Bell:  
 Yes.

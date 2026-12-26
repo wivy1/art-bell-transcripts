@@ -1004,7 +1004,7 @@ Yeah, I think you will. HF will be up worldwide. Satellites will be gone. That s
 BPL. I'm sorry. Couldn't resist. I mean, once the satellites are out, there is this thing proposed called broadband over power lines, and they're going to screw up shortwave with it big time. That's another whole story. So I was just sort of pausing.
 
 [01:35:36] Edward A. Dames:  
-No, I mean this stuff will all come back eventually, but when you know we're going to have to rebuild, and I have a sneaking suspicion that this is not the first time this has happened on Terra Firma. It just it's very very suspicious. But the nations that will really be eminently survivable will be the ones that do not count on high technology, and just have guns. You know, so China is really, really poised. You know, even now as our factory to become the top of the heap.
+No, I mean this stuff will all come back eventually, but when you know we're going to have to rebuild, and I have a sneaking suspicion that this is not the first time this has happened on Terra Firma. It just it's very, very suspicious. But the nations that will really be eminently survivable will be the ones that do not count on high technology, and just have guns. You know, so China is really, really poised. You know, even now as our factory to become the top of the heap.
 
 [01:36:22] Art Bell:  
 Yeah, if you go back to the Stone Age, then the people with the stones are the immediate survivors, right?
@@ -1514,7 +1514,7 @@ Would have.
 Yes. Oh, yes. That many people would begin to have the same dream. Wasn't that it, Ed?
 
 [02:12:22] Edward A. Dames:  
-Many people be yeah as we as this as large very large life threatening events come up over the event horizon where people's lives are in danger, especially people who are gifted psychically with long psychic antennas, so to speak. Too, they'll be the ones to first pick this up and start having dreams, and those dreams will be very very similar one to another.
+Many people be yeah as we as this as large very large life threatening events come up over the event horizon where people's lives are in danger, especially people who are gifted psychically with long psychic antennas, so to speak. Too, they'll be the ones to first pick this up and start having dreams, and those dreams will be very, very similar one to another.
 
 [02:12:44] Art Bell:  
 Do you actually understand what the content of the dreams would? Well, caller, you've obviously, or you wouldn't be saying this. You've probably had a dream, right?
@@ -1988,7 +1988,7 @@ Okay, it just seems to me that 2,000 years later, we're still talking about Jesu
 I think that's what Ed's saying, isn't it, Ed? That this planetary body comes so close as to perturb the present state of the Earth.
 
 [02:41:14] Edward A. Dames:  
-Either number one that yes, the gravitational effects start the wobble, or two, that the rapid the coincident series of very very large sun flares causes a heating in the Earth and a rapid melting of the polar ice cap and other ice, and that shift and begins the wobble, that rapid melting.
+Either number one that yes, the gravitational effects start the wobble, or two, that the rapid the coincident series of very, very large sun flares causes a heating in the Earth and a rapid melting of the polar ice cap and other ice, and that shift and begins the wobble, that rapid melting.
 
 [02:41:43] Art Bell:  
 And you know, short of the wobble, as for the rest of it, rapid global climate change is so much a part of our history. It's like scientists worldwide are suddenly waking up to this fact. We're hearing it all over the place. Sudden climate change. Well, now all of a sudden, scientists are saying, "Well, yes, sure, it could happen. It's happened lots of times before, but it's just sort of dawning on the world's people that yeah, this kind of thing can occur."

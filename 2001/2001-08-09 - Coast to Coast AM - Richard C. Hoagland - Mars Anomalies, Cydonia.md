@@ -239,7 +239,7 @@ All right. Well, just keep trying those lower end stations, and you'll find us. 
 Oh, I will, especially now that you've got so many more stations coming up, it's getting easier and easier to find you.
 
 [00:14:50] Art Bell:  
-In excess of 500 and building. Actually, we're chasing Rush right now, and whether or not we make it is really immaterial to me. Going in excess of 500 affiliates nationwide really is some kind of record for a long form radio show, and I'm very very very proud of that. East of the Rockies, you're on the air. Good morning.
+In excess of 500 and building. Actually, we're chasing Rush right now, and whether or not we make it is really immaterial to me. Going in excess of 500 affiliates nationwide really is some kind of record for a long form radio show, and I'm very, very, very proud of that. East of the Rockies, you're on the air. Good morning.
 
 [00:15:15] Caller 3 (Rich):  
 Hi, how are you?

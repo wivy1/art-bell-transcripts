@@ -899,7 +899,7 @@ Yes, it is. You hold on to it and it goes. It takes you. It's very quiet. There'
 Can you see whether you sit on it or whether you stand on it, or?
 
 [01:14:45] Ed Dames:  
-You can do either. It depends on how you make it. You can do. It can be. It can be made either way. But once you turn it on, it's extremely stable. It's like riding. Well, it's like has shades of a gyroscope and a yo-yo, very very stabilized and very quiet.
+You can do either. It depends on how you make it. You can do. It can be. It can be made either way. But once you turn it on, it's extremely stable. It's like riding. Well, it's like has shades of a gyroscope and a yo-yo, very, very stabilized and very quiet.
 
 [01:15:04] Art Bell:  
 Does it move on the ground or does it levitate in some manner?
@@ -1217,7 +1217,7 @@ There's lots of incidences recorded on satellite photography of these kinds of t
 Go right ahead.
 
 [01:36:54] Ed Dames:  
-There's some intervention that has occurred, very very strange intervention, and I'm going to get into the consequence to what this might mean after I talk about it.
+There's some intervention that has occurred, very, very strange intervention, and I'm going to get into the consequence to what this might mean after I talk about it.
 
 [01:37:03] Art Bell:  
 This would be very highly classified, wouldn't it?

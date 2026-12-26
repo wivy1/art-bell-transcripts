@@ -416,7 +416,7 @@ Yes.
 I subscribed to your newsletter and about a month ago, and I haven't received it, and I'm really really wanted to see it. I bought it actually for a present for my wife for Mother's Day.
 
 [00:41:02] Art Bell:  
-Well, it'll certainly be on the way. We've had very very good luck. Sometimes it does take a while to process, but I guarantee you will certainly begin to get it, and you'll get the back issues too.
+Well, it'll certainly be on the way. We've had very, very good luck. Sometimes it does take a while to process, but I guarantee you will certainly begin to get it, and you'll get the back issues too.
 
 [00:41:13] Caller 7:  
 Great. Well, I'm glad to get it anyway. Or I will get it anyway.

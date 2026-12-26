@@ -2114,7 +2114,7 @@ Boy, you know we have just chewed up the time, Nancy. We're going to have you ba
 Yes, Z-E-T-A-T-A-L-K dot com.
 
 [02:40:21] Art Bell:  
-We've got links there and to your other websites, and all I can say is thank you so very very much for appearing tonight.
+We've got links there and to your other websites, and all I can say is thank you so very, very much for appearing tonight.
 
 [02:40:28] Nancy Lieder:  
 It's been my pleasure and honor, and I'm looking forward to coming back.

@@ -1212,7 +1212,7 @@ Yeah.
 And when you begin to hear these stories and you see our scientists and climatologists talking now about rapid climate change, boy, are they running a lot of stories about rapid climate change?
 
 [02:04:21] Graham Hancock:  
-Yeah, we're in a we clearly are in a period of very very rapid climate change at the moment.
+Yeah, we're in a we clearly are in a period of very, very rapid climate change at the moment.
 
 [02:04:26] Art Bell:  
 Well, if all of this ice were to melt, that would be very bad news. And it-
@@ -1224,7 +1224,7 @@ Well, if all of the ice in Antarctica were to melt, you would look at virtually 
 Yes, indeed. And so, is it possible in your mind that thousands and thousands of years could pass after an event like this should it occur, and some future civilization would be digging down or diving down and finding these remarkable cities that once existed. Interesting thought. New York and San Francisco.
 
 [02:05:10] Graham Hancock:  
-I think that if you take our culture today, what's distinctive about it is its global spread. We are all over the world. I mean, the signature of modern industrial society is not quite everywhere. It's not yet in the Brazilian rainforest, fortunately, although it is in some ways. But you know, it's not. It's very very widely distributed, and therefore it would take more than global floods flooding millions of square miles of coastline to completely eliminate all traces of us. It would take something of the order of a of an asteroid or a comet strike, I think, to do that. But an earlier civilization that had confined itself to coastlines, that had chosen to live on the coast, which is a very sensible thing to do during an ice age, when the inland areas are extremely cold and unpleasant and almost inhabitable. That such a civilization would be selectively wiped out by flooding.
+I think that if you take our culture today, what's distinctive about it is its global spread. We are all over the world. I mean, the signature of modern industrial society is not quite everywhere. It's not yet in the Brazilian rainforest, fortunately, although it is in some ways. But you know, it's not. It's very, very widely distributed, and therefore it would take more than global floods flooding millions of square miles of coastline to completely eliminate all traces of us. It would take something of the order of a of an asteroid or a comet strike, I think, to do that. But an earlier civilization that had confined itself to coastlines, that had chosen to live on the coast, which is a very sensible thing to do during an ice age, when the inland areas are extremely cold and unpleasant and almost inhabitable. That such a civilization would be selectively wiped out by flooding.
 
 [02:06:11] Art Bell:  
 So while we see the signs of some major change, or we might be on the precipice of a major change. That's fair speculation, certainly.

@@ -2896,7 +2896,7 @@ Hey,
 Right, you are.
 
 [04:44:48] Caller 24 (Ray):  
-I definitely did not mean it that way. Don't want you to take me out of context. Okay. I think your shows are very very interesting. Although I don't agree with everything I hear. Neither do I. You know, I'm a very open-minded person.
+I definitely did not mean it that way. Don't want you to take me out of context. Okay. I think your shows are very, very interesting. Although I don't agree with everything I hear. Neither do I. You know, I'm a very open-minded person.
 
 [04:45:01] Art Bell:  
 I do. That's the whole point. I don't agree with everything I hear either.

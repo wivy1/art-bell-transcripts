@@ -793,7 +793,7 @@ Five yesterday, five today, probably to celebrate your announcement. Three yeste
 But you're certainly nothing if not consistent. You've been saying this for a long time, and your new information is basically that this will occur over a several day period of time,
 
 [01:49:32] Ed Dames:  
-Probably around five or six days. It's going to be a big one. It's going to be a long duration flare or a series of back to back, very very powerful flares.
+Probably around five or six days. It's going to be a big one. It's going to be a long duration flare or a series of back to back, very, very powerful flares.
 
 [01:49:43] Art Bell:  
 I am told by scientists. I am told by scientists that our magnetic field could in fact collapse. That could happen, and if that did happen, then our protection against what would come next is kind of like shields down. That's right. Is that a fair analogy?
@@ -826,7 +826,7 @@ God, I hope not.
 Premature. Yeah, it's coming. But the most important thing I have to say, particularly now since we are not going to be here together in this venue again, the most important thing that I want to leave you with is this: Earth's ozone layer is not going to repair itself. It is decaying at a rate now that's beyond the threshold for self-repair. This ozone layer that took 2.5 billion years to establish on Earth is not going to repair itself in 50 years, no matter what anybody says about discontinuing the use of CFCs and all those catalysts that destroy the ozone layer. It's coming down, and that is the most serious information that the librarian in this grand library in the sky is pointing out to mankind. Anybody that's trained in technical vocabulary, tens of thousands of people now, turn your attention. The most important or most valuable information, most vital message that mankind needs to know. You'll come up with the same thing, and that is destruction of Earth's ozone layer, and that is more serious than anything we can deal with, including nuclear war.
 
 [01:52:01] Art Bell:  
-And the sun is maybe approaching a peak. I don't know. Over the next six months, year, I don't know, and they don't really know either. They sort of guess. They know only when we have passed the peak that the peak has occurred. So they don't really know. But you think this series of flares, very very serious flares, is coming? How soon? I know timelines are the most difficult, but best guess.
+And the sun is maybe approaching a peak. I don't know. Over the next six months, year, I don't know, and they don't really know either. They sort of guess. They know only when we have passed the peak that the peak has occurred. So they don't really know. But you think this series of flares, very, very serious flares, is coming? How soon? I know timelines are the most difficult, but best guess.
 
 [01:52:31] Ed Dames:  
 The only marker that I have in terms of time is that when we attempted to determine whether Y2K, what the result of the so-called Y2K event would be.
@@ -988,7 +988,7 @@ Ah, very different, very different indeed. Lucifer could be described as a brill
 What about some of the other angels?
 
 [02:12:02] Ed Dames:  
-The only other ones I looked at were Satan and a lieutenant of Satan's. The lieutenant I think is called in the vernacular the devil, and other many languages have names for him. They're nothing like Lucifer. They're different in form. And although we can't perceive the form of angels, we have ideas about them, and the ideas that about Satan and its lieutenant. I don't know if the angels are sexed, but its lieutenant and Lucifer were very very different.
+The only other ones I looked at were Satan and a lieutenant of Satan's. The lieutenant I think is called in the vernacular the devil, and other many languages have names for him. They're nothing like Lucifer. They're different in form. And although we can't perceive the form of angels, we have ideas about them, and the ideas that about Satan and its lieutenant. I don't know if the angels are sexed, but its lieutenant and Lucifer were very, very different.
 
 [02:12:39] Art Bell:  
 Does that help you? Caller. I don't know where the caller. Somehow are. Somehow we lost the caller.

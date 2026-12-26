@@ -1388,7 +1388,7 @@ How do you spell that?
 K Y N T H I A dot net.
 
 [01:51:13] Art Bell:  
-Well, I want to thank you for all the very very good work you've done for Richard.
+Well, I want to thank you for all the very, very good work you've done for Richard.
 
 [01:51:17] Kynthia:  
 Thank you.

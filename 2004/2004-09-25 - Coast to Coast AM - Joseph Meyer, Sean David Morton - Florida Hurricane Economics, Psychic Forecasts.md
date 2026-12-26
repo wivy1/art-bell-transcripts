@@ -127,7 +127,7 @@ Joe, do you think there are people who are so weary along the Gold Coast of thes
 I think we're going to see a lot of that, and I think we're going to see a lot of people that were contemplating moving into the state of Florida seriously rethink their position.
 
 [00:13:06] Art Bell:  
-I would imagine so. All right, Joe Meyer, thank you very very much for coming on the air this early morning with us and giving us your thoughts.
+I would imagine so. All right, Joe Meyer, thank you very, very much for coming on the air this early morning with us and giving us your thoughts.
 
 [00:13:16] Joseph Meyer:  
 Thank you so much for having me.
@@ -1024,7 +1024,7 @@ And cautionary people, yes, indeed. But that you know, the power of I think the 
 But you're suggesting there could be some kind of magic involved in what happened.
 
 [01:12:31] Sean David Morton:  
-I'm thinking that once again that I think the spiritual nature of the people in Jamaica and I think their faith and I think the power of their faith I believe managed to drive it away from the island. At least that's what many of the people that I know there claim that they prayed very very hard and that miraculously Jamaica was in fact spared.
+I'm thinking that once again that I think the spiritual nature of the people in Jamaica and I think their faith and I think the power of their faith I believe managed to drive it away from the island. At least that's what many of the people that I know there claim that they prayed very, very hard and that miraculously Jamaica was in fact spared.
 
 [01:12:51] Art Bell:  
 Then, by extension, those with let's say a lack of great faith are open targets for this kind of thing.

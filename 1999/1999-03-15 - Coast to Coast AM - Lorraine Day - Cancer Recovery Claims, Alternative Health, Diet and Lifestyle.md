@@ -83,7 +83,7 @@ That's the best of my knowledge. Now there could have been something that I perh
 Yeah, I'd really like to hear that man again. That was fascinating. The technology they were working on.
 
 [00:23:31] Art Bell:  
-Oh yes, very advanced math and very very interesting stuff. And he just disappeared. It's true. If I hear anything, I'll let you know. West of the Rockies, you're on the air.
+Oh yes, very advanced math and very, very interesting stuff. And he just disappeared. It's true. If I hear anything, I'll let you know. West of the Rockies, you're on the air.
 
 [00:23:42] Caller 2 (Andrew):  
 Hi, Art.
@@ -1441,7 +1441,7 @@ That's the city. It's P.O. Box 8 in the city of Thousand Palms, California. 9227
 Palms, California. Okay. Just one other quick question, and I wonder if you've done any research in this area, Doctor. We've been getting a lot of information lately from people who claim that our own government is experimenting on us. Now, this is kind of going far afield from where we've been, and I won't take you there very long. But there is some admitted evidence that our government has done this. That areas have been sprayed. That toxins. That experiments have been run to see how quickly a bio warfare agent might be able to be spread, that sort of thing, that civilian populations have been experimented on. Do you know anything about any of that?
 
 [02:03:08] Lorraine Day:  
-Yes, I do, and it's true. I know quite a bit about it firsthand. When I was an intern, we had a lot of patients dying in the hospital from an organism that was very very rare. And as an intern, I just thought that this was happening maybe everywhere, but it turns out it was only happening in San Francisco. And it wasn't until 10 to 15 years later, it actually came out in a newspaper article. The government admitted that they had dumped this organism in the San Francisco Bay, just to see what would happen, and to see how many people would get it. Now we also have evidence in the medical literature of the Tuskegee syphilis study.
+Yes, I do, and it's true. I know quite a bit about it firsthand. When I was an intern, we had a lot of patients dying in the hospital from an organism that was very, very rare. And as an intern, I just thought that this was happening maybe everywhere, but it turns out it was only happening in San Francisco. And it wasn't until 10 to 15 years later, it actually came out in a newspaper article. The government admitted that they had dumped this organism in the San Francisco Bay, just to see what would happen, and to see how many people would get it. Now we also have evidence in the medical literature of the Tuskegee syphilis study.
 
 [02:03:58] Art Bell:  
 Oh, of course.
@@ -1684,7 +1684,7 @@ I said there is fat in the vessels, which is, of course, what plaque is.
 Okay, and perhaps what else? What else could there be? Maybe like predisposition, your history, your family's history, that kind of thing. Would that be part of it, doctor?
 
 [02:16:27] Lorraine Day:  
-Well, that's very small part of it. There's very very little. There's very little blood pressure that is genetic.
+Well, that's very small part of it. There's very, very little. There's very little blood pressure that is genetic.
 
 [02:16:33] Caller 16:  
 Heart disease. The biggest. The biggest thing in heart disease is your history, your family.
@@ -1963,7 +1963,7 @@ Okay, first of all, the people who now live to a ripe old age, and you'll find p
 I am saying that. I'm asking that.
 
 [02:31:20] Lorraine Day:  
-Right. First of all, when they were being raised, remember, in the early 1900s, if somebody say 100 years old now. They were eating out of their gardens. They ate much less flesh food then. They didn't eat sugar. They didn't drink sodas. They weren't under the stresses that we are under now, as far as civilization is concerned. And a lot of those people have maintained some of those healthy lifestyles. And even if they've smoked on top of that, if they're still say eating out of their gardens or they're eating very healthfully, they can survive. If you have a person who is, you know, 50 years old, and they have been eating all wrong, and they have been had a good attitude, not getting angry, frequently they can overcome wrong eating habits by their attitude. I know a woman who is 75 years old. She is grossly overweight, but she has the world's greatest attitude. Most people who are grossly overweight don't live to be 75, but she does not get angry. She has peace in her heart, and she is doing very very well. I also know of another person, actually a distant relative of mine, who is a very angry lady, but she eats right and she exercises every day. She should have been dead a long time ago, but she's still going.
+Right. First of all, when they were being raised, remember, in the early 1900s, if somebody say 100 years old now. They were eating out of their gardens. They ate much less flesh food then. They didn't eat sugar. They didn't drink sodas. They weren't under the stresses that we are under now, as far as civilization is concerned. And a lot of those people have maintained some of those healthy lifestyles. And even if they've smoked on top of that, if they're still say eating out of their gardens or they're eating very healthfully, they can survive. If you have a person who is, you know, 50 years old, and they have been eating all wrong, and they have been had a good attitude, not getting angry, frequently they can overcome wrong eating habits by their attitude. I know a woman who is 75 years old. She is grossly overweight, but she has the world's greatest attitude. Most people who are grossly overweight don't live to be 75, but she does not get angry. She has peace in her heart, and she is doing very, very well. I also know of another person, actually a distant relative of mine, who is a very angry lady, but she eats right and she exercises every day. She should have been dead a long time ago, but she's still going.
 
 [02:32:51] Art Bell:  
 So there's really no single answer, is there?

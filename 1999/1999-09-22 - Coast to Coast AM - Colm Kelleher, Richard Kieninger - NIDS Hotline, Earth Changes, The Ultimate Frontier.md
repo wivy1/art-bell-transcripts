@@ -279,7 +279,7 @@ That's correct.
 So, in other words, there could be a whole world out there coexisting with our world that does exist and we don't see.
 
 [00:37:38] Colm Kelleher:  
-That's true, and one of the reasons that we try to take dogs with us if we're in a particular hot spot is because dogs are superb biological sensors. They can pick up changes in the environment that may be the start of a phenomenon way before we're we humans are aware of anything. So we found that in our experience, dogs regardless of breed appear to be very very alert and they can let us know a long time before something is happening.
+That's true, and one of the reasons that we try to take dogs with us if we're in a particular hot spot is because dogs are superb biological sensors. They can pick up changes in the environment that may be the start of a phenomenon way before we're we humans are aware of anything. So we found that in our experience, dogs regardless of breed appear to be very, very alert and they can let us know a long time before something is happening.
 
 [00:38:18] Art Bell:  
 How much do we know about what a dog can see and hear and sense that we can't? They've done some really interesting experiments with dogs that they've had on big shows like 20/20, where they showed that a dog knows its owner is on the way home, even if the owner starts home at an odd, bizarre time of day. The dog gets agitated. They showed it on TV and knows. Now I don't know how it knows, but it knows. So, do we have any idea of what a dog sees, what a dog feels and hears, and knows that we don't?
@@ -771,7 +771,7 @@ Well, I it's been tampered with. I mean, matter of fact, just trying to translat
 For what reason? For what reason? Or reasons? In other words, why change the word?
 
 [01:19:03] Richard Kieninger:  
-To make it fit the theology. One of the big problems that happen and happens with most beliefs that are developed by say very very intelligent founders, if you would, it's become institutionalized, and then in order to preserve it, they have to say, well, this is the truth, and any variation from that is from the devil. So you better believe it, or you know you're going to go to hell.
+To make it fit the theology. One of the big problems that happen and happens with most beliefs that are developed by say very, very intelligent founders, if you would, it's become institutionalized, and then in order to preserve it, they have to say, well, this is the truth, and any variation from that is from the devil. So you better believe it, or you know you're going to go to hell.
 
 [01:19:36] Art Bell:  
 Well, that's what they say.

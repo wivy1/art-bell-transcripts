@@ -1598,7 +1598,7 @@ Everybody does. We're only human. Definitely, I agree with you. But at the same 
 Well, it's really easy to hear. I can hear it all over your voice when you start really talking about the things that happened. The emotion is almost overwhelming for you.
 
 [01:58:16] Whitley Strieber:  
-It's very very much so.
+It's very, very much so.
 
 [01:58:18] Art Bell:  
 Yeah.

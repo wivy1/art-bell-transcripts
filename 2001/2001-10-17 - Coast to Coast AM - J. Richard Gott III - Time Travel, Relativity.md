@@ -323,7 +323,7 @@ I hope so.
 Yeah, I bracket my workday.
 
 [00:30:37] Art Bell:  
-Now we are not exactly ideological twins, mind you. Not even close. Not even close. But background in radio, very very similar, and you know, for this to happen to that poor man at the zenith of his career, can you imagine? Can you imagine to lose your being a radio personality and losing your hearing? At the top of his game, the past six months to a year.
+Now we are not exactly ideological twins, mind you. Not even close. Not even close. But background in radio, very, very similar, and you know, for this to happen to that poor man at the zenith of his career, can you imagine? Can you imagine to lose your being a radio personality and losing your hearing? At the top of his game, the past six months to a year.
 
 [00:31:00] Caller 6:  
 Yeah, I know. And the other thing, okay, this is not being rushed, but that's why I'm glad I didn't miss out on the big experiment. I wound up having odd situation a week or two ago, and I missed the fact Barbara took over that night.

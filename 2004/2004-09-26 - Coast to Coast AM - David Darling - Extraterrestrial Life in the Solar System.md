@@ -1859,7 +1859,7 @@ Yeah, that's right. Yeah, so Gary Schwartz, Arizona, and a few others.
 Oh yes, some of it's quite remarkable.
 
 [02:06:51] David Darling:  
-Some of it's and it's very very remarkable, and I'm fascinated by it. And what I'm trying to do is to look at the methodology. I really want to know how they gather their data because I want to exclude all possibility of you know of extraneous.
+Some of it's and it's very, very remarkable, and I'm fascinated by it. And what I'm trying to do is to look at the methodology. I really want to know how they gather their data because I want to exclude all possibility of you know of extraneous.
 
 [02:07:06] Art Bell:  
 Boy, some of it sure does seem like hard science.

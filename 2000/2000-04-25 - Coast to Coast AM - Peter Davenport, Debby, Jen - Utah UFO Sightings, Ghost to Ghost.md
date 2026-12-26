@@ -923,7 +923,7 @@ I'm absolutely positive and without doubt, and I can tell you how.
 Please.
 
 [00:47:56] Caller 4 (Jean):  
-In 1957, my brother Jim was killed in an accident. He was only 23, and he had been in the army and a local police officer. And it was a very tragic thing, as you can well imagine. And as the years passed, you know, he was sadly missed. And more years passed, and my mother became very very ill. And in 1983, we lost her to cancer. So the house was sold.
+In 1957, my brother Jim was killed in an accident. He was only 23, and he had been in the army and a local police officer. And it was a very tragic thing, as you can well imagine. And as the years passed, you know, he was sadly missed. And more years passed, and my mother became very, very ill. And in 1983, we lost her to cancer. So the house was sold.
 
 [00:48:24] Art Bell:  
 Right.
@@ -959,7 +959,7 @@ So anyway, my sister and I went over, and the gentleman's father was very upset,
 Oh my!
 
 [00:49:22] Caller 4 (Jean):  
-So within the year they sold the house. They got the hell out of there. They were very very uncomfortable. So about two years passed. The next new owners of the house tracked us down.
+So within the year they sold the house. They got the hell out of there. They were very, very uncomfortable. So about two years passed. The next new owners of the house tracked us down.
 
 [00:49:35] Art Bell:  
 Really?

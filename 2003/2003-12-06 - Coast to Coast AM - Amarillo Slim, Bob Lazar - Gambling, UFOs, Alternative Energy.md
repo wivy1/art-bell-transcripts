@@ -104,7 +104,7 @@ Yeah, because I couldn't, you know, I couldn't tie it to him or something. So no
 How much money was on table over this?
 
 [00:11:14] Amarillo Slim:  
-Oh man, we bet enough hundred dollar bills to burn up thirty wet mules. This everybody in the joint bet me. But see, you take an empty Coca-Cola bottle and snap the cap back on it. Just hit it with your hand. There's a very very slight minute indentation where you open it. It raises the edge on that cap.
+Oh man, we bet enough hundred dollar bills to burn up thirty wet mules. This everybody in the joint bet me. But see, you take an empty Coca-Cola bottle and snap the cap back on it. Just hit it with your hand. There's a very, very slight minute indentation where you open it. It raises the edge on that cap.
 
 [00:11:35] Art Bell:  
 Yeah.

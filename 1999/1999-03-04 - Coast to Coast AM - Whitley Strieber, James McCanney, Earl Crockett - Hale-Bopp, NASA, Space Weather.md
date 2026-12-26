@@ -1289,7 +1289,7 @@ All right, then. I guess it's going to be hard to ask you about motivations of a
 Yeah, which would have saved his bacon.
 
 [01:00:01] Earl Crockett:  
-Well, I think if someone works for NASA in astronomy and they've taken money in grants, they've also signed a non-disclosure agreement that has very very severe penalties to it. And if they're found out, there are implications beyond I think what we could even talk about.
+Well, I think if someone works for NASA in astronomy and they've taken money in grants, they've also signed a non-disclosure agreement that has very, very severe penalties to it. And if they're found out, there are implications beyond I think what we could even talk about.
 
 [01:00:19] Art Bell:  
 So you're saying you believe this was sourced within the government, passed on to Courtney Brown, and protected by these secret agreements? Is that correct?
