@@ -1205,7 +1205,7 @@ You know, and I definitely do believe that when you hear these voices tonight, e
 And that is where we're going to begin it. What is it? The first ten or eleven of these?
 
 [00:59:48] Brendan Cook:  
-Yeah, the first eleven tracks are from a prison in Rawlins, Wyoming.
+Yeah, the first 11 tracks are from a prison in Rawlins, Wyoming.
 
 [00:59:52] Art Bell:  
 Rawlins, Wyoming. Now, as a matter of interest, why would a prison? Why would well, I guess I'm answering my own question as I'm thinking about it. People who had been incarcerated, and had nothing to do but think and be inside themselves all the time.

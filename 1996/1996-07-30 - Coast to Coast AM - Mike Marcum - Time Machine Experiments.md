@@ -1030,7 +1030,7 @@ Well, if you basically this thing's like lying flat because these things are lik
 Yeah.
 
 [00:33:59] Mike Marcum:  
-I mean, okay, I told you there was seven circles. Each circle had twenty-four electromagnets.
+I mean, okay, I told you there was seven circles. Each circle had 24 electromagnets.
 
 [00:34:06] Art Bell:  
 Yes, sir.

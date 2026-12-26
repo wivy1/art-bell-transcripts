@@ -2195,7 +2195,7 @@ That's right. We had talked about how human growth hormone has just been approve
 All right, look, a lot of people out there are sitting there saying, "Okay, sounds good," but I go into my doctor, I make an appointment. What do I say when I get in there? What do I say to my doctor?
 
 [03:08:14] Ronald Klatz:  
-Ask your doctor if he's a member of the American Academy of Anti-Aging Medicine, and if he's not, then have him call us in Chicago and have him join up. We have over 4,000 physicians and scientists in forty countries around the world.
+Ask your doctor if he's a member of the American Academy of Anti-Aging Medicine, and if he's not, then have him call us in Chicago and have him join up. We have over 4,000 physicians and scientists in 40 countries around the world.
 
 [03:08:27] Art Bell:  
 Oh no, I understand, but I mean, if I want a, I want to get out of my doctor's office with a prescription for anti-aging hormone. Yes. So what do I say to him, other than have him call and join? If I just want to get out of there with a prescription.

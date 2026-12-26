@@ -1336,7 +1336,7 @@ Well, you're talking about Nana chewing up oil and this kind of thing.
 Yeah, yeah, oh, that-that's.
 
 [01:47:19] Charles Ostman:  
-And so one of my friends who's online right now-I've got about ten windows going here-he's asking about can Nanta deal with nuclear waste? Yeah, just the kind of stuff that I think could be done if the desire, if the dollars and the focus were put in that direction.
+And so one of my friends who's online right now-I've got about 10 windows going here-he's asking about can Nanta deal with nuclear waste? Yeah, just the kind of stuff that I think could be done if the desire, if the dollars and the focus were put in that direction.
 
 [01:47:32] Art Bell:  
 Well, you know, thank you, ma'am. A very good question. You know, right now they want to haul all this high-level nuclear waste out to near me.

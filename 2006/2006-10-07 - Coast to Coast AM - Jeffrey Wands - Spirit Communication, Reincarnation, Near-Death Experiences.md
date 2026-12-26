@@ -158,7 +158,7 @@ And she is very healthy.
 Well, that's good to hear.
 
 [00:25:07] Caller 3 (Allie):  
-Ten fingers, ten toes, and a very big smile.
+10 fingers, 10 toes, and a very big smile.
 
 [00:25:10] Art Bell:  
 Well, her name is going to be Asia, and it seems totally appropriate. She was made in Hong Kong.

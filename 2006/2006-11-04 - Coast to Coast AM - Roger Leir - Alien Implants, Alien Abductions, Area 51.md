@@ -491,7 +491,7 @@ Oh yes, I'm sure they will. It's a long cry from Orson Welles.
 Well, you've chosen to enter a particularly controversial aspect of ufology, and that is there are people who believe that they have been abducted and that they have been implanted with some sort of device. Actually, you could tell me more about it than I could certainly make sit here and make statements. What do most people who believe they have been abducted think that their implant is doing? Is it some sort of monitoring device or what?
 
 [00:53:22] Roger Leir:  
-Well, if they have any thoughts as to why it's there at all, most of them think it's a yes. It's some kind of monitoring device or controlling device, but that's probably not what it is at all. You know, human logic may not be exactly the same as logic from, let's say, intelligences from elsewhere that may be thousands or millions of years older than we are. So we can only look at things in terms of the human logic. And I've had the occasion to be in forty-two countries in the last seven years, excuse me, and you know it's not much different. You get a translator and you listen to what they have to say, and in Egypt or Poland or South America or wherever, stories are about the same. It's certainly not every individual abductee who has even claim or any knowledge that they might have an implant, but the stories of the abduction situation are relatively the same. I mean,
+Well, if they have any thoughts as to why it's there at all, most of them think it's a yes. It's some kind of monitoring device or controlling device, but that's probably not what it is at all. You know, human logic may not be exactly the same as logic from, let's say, intelligences from elsewhere that may be thousands or millions of years older than we are. So we can only look at things in terms of the human logic. And I've had the occasion to be in 42 countries in the last seven years, excuse me, and you know it's not much different. You get a translator and you listen to what they have to say, and in Egypt or Poland or South America or wherever, stories are about the same. It's certainly not every individual abductee who has even claim or any knowledge that they might have an implant, but the stories of the abduction situation are relatively the same. I mean,
 
 [00:54:34] Art Bell:  
 Really, is there almost a generic abduction story? It is interesting that you've been in all those different countries, and they're very similar. If you were to tell a generic story made up from all you've heard, what would the abduction be like?
@@ -1134,7 +1134,7 @@ Can happen.
 I guess.
 
 [02:00:11] Roger Leir:  
-So you got you know ten fingers. So I put one finger on the first place, the second finger on the other place, and I touched it, and it went in another 90 degrees. And so, what it would do, basically, it would go anywhere within about a circle of a diameter about two and a half inches.
+So you got you know 10 fingers. So I put one finger on the first place, the second finger on the other place, and I touched it, and it went in another 90 degrees. And so, what it would do, basically, it would go anywhere within about a circle of a diameter about two and a half inches.
 
 [02:00:31] Art Bell:  
 Holy mackerel!

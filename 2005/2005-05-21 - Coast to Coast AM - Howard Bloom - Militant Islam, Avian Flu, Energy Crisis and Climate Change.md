@@ -742,7 +742,7 @@ When I first came out with the first manuscript of The Lucifer Principle, my fir
 God.
 
 [01:02:37] Howard Bloom:  
-So every as of a year and a half ago, the Pakistanis had built a minimum of forty nuclear devices. Every single one of them was a warhead.
+So every as of a year and a half ago, the Pakistanis had built a minimum of 40 nuclear devices. Every single one of them was a warhead.
 
 [01:02:47] Art Bell:  
 Do you know what megatonnage or kilotonnage?

@@ -560,7 +560,7 @@ Thank you from the bottom of my heart. I appreciate what you're saying. Second, 
 I know.
 
 [01:15:24] Dannion Brinkley:  
-Right in that area, right in that area, and I think it's in the place where the Valley of the Kings is. That there is a series of chambers there. After they found these fifty new graves, they've done sound wave tests, and there's at least seven more rooms below these rooms, and I know that one of the parts that's going to really transform our knowledge of stuff is the discovery of these records. And I don't know if it's Atlantis, but I know that history as we now record it will have to be radically changed in the next two years. I
+Right in that area, right in that area, and I think it's in the place where the Valley of the Kings is. That there is a series of chambers there. After they found these 50 new graves, they've done sound wave tests, and there's at least seven more rooms below these rooms, and I know that one of the parts that's going to really transform our knowledge of stuff is the discovery of these records. And I don't know if it's Atlantis, but I know that history as we now record it will have to be radically changed in the next two years. I
 
 [01:16:01] Art Bell:  
 Believe it. I believe it.

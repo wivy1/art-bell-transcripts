@@ -5548,7 +5548,7 @@ Well, I was given a map by the salesman to follow, right this road, right?
 Yes.
 
 [03:31:29] Caller 103 (John):  
-We had ten copiers on the truck. Okay.
+We had 10 copiers on the truck. Okay.
 
 [03:31:33] Art Bell:  
 Ten what?

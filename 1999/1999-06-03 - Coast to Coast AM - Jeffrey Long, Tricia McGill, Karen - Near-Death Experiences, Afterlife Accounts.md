@@ -308,7 +308,7 @@ That indeed has a very poor prognosis. The fact that they were able to get that 
 Sure.
 
 [00:16:02] Jeffrey Long:  
-The Gamma Knife is actually a series of over a hundred different arrays of a radioactive source beaming a radiation down to a focused area. It's something that I do with my radiation oncology practice, and it's a good way to treat tumors.
+The Gamma Knife is actually a series of over 100 different arrays of a radioactive source beaming a radiation down to a focused area. It's something that I do with my radiation oncology practice, and it's a good way to treat tumors.
 
 [00:16:15] Art Bell:  
 I thought you might be familiar with it.

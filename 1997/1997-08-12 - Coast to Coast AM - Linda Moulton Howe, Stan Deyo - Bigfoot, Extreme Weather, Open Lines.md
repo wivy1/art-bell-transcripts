@@ -1004,7 +1004,7 @@ Everybody should know that fidgets are a unique little item that allows one to t
 Yes. Indeed, forward and potentially backwards. Although I've never met anybody that could give me conclusive evidence, but there have been many claims, as you've heard on the air.
 
 [01:19:31] Art Bell:  
-I bet I had a hundred emails on fidgets.
+I bet I had 100 emails on fidgets.
 
 [01:19:34] Caller 12 (Mr. Fidget):  
 Wow! I'm stoked.

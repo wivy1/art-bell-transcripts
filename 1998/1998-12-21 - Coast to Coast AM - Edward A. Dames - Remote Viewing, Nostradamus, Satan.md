@@ -197,7 +197,7 @@ That obelisk was faked. I want to tell you how it was faked. It was done pretty 
 Mm-hmm.
 
 [00:16:46] Edward A. Dames:  
-So on, let's say, n number of frames, say oh maybe a hundred frames of a motion picture roll, you have this lit obelisk, and then the camera was allowed to run. The film was rewound, and the camera was taken into the clearing that you see in the photo.
+So on, let's say, n number of frames, say oh maybe 100 frames of a motion picture roll, you have this lit obelisk, and then the camera was allowed to run. The film was rewound, and the camera was taken into the clearing that you see in the photo.
 
 [00:17:06] Art Bell:  
 Yes.

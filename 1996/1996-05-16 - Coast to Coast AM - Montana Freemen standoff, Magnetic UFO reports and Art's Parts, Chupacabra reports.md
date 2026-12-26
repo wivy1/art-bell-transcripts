@@ -1140,7 +1140,7 @@ Well, on April tenth last year, I was in Lenin's tomb looking at Lenin.
 Is that right? It's
 
 [01:31:25] Caller 19 (John):  
-A once in a lifetime. I've been in nineteen countries. You will not regret it. But don't travel alone. Don't travel alone at night. And don't fly Aeroflot.
+A once in a lifetime. I've been in 19 countries. You will not regret it. But don't travel alone. Don't travel alone at night. And don't fly Aeroflot.
 
 [01:31:35] Art Bell:  
 How did Lenin seem to you?

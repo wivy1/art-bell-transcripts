@@ -1334,7 +1334,7 @@ Missile.
 With what kind of hit rate?
 
 [02:40:15] Russell Targ:  
-See, we did this sometime. The one we did with the MX missile, we were right on the money a couple of times, and that we may have actually played a part in killing the MX missile program because we were able to tell which of ten silos the simulated missile was hiding in, remote viewers in a case like that can be right two thirds of the time. Well, I wouldn't want to bet my life on one occurrence, but you can definitely increase your likelihood greatly that you'll be able to scan the ship and tell if there's something hidden in it.
+See, we did this sometime. The one we did with the MX missile, we were right on the money a couple of times, and that we may have actually played a part in killing the MX missile program because we were able to tell which of 10 silos the simulated missile was hiding in, remote viewers in a case like that can be right two thirds of the time. Well, I wouldn't want to bet my life on one occurrence, but you can definitely increase your likelihood greatly that you'll be able to scan the ship and tell if there's something hidden in it.
 
 [02:40:56] Art Bell:  
 What is the likelihood that our government will begin to use the services of people like that for that purpose?

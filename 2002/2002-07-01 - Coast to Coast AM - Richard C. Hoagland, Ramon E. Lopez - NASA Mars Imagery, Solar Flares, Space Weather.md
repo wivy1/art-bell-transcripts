@@ -101,7 +101,7 @@ That was a year plus ago.
 So naturally, you we put our heads
 
 [00:13:10] Richard C. Hoagland:  
-Together collectively, and a lot of brain power went into it. And across a week or two, we created a list of ten targets: five prime and five backup, which we submitted formally in June of two thousand one.
+Together collectively, and a lot of brain power went into it. And across a week or two, we created a list of 10 targets: five prime and five backup, which we submitted formally in June of two thousand one.
 
 [00:13:22] Art Bell:  
 Right,

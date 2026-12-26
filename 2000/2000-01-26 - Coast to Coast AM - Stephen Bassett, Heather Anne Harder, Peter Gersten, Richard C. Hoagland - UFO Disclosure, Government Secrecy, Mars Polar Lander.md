@@ -733,7 +733,7 @@ What? So I what?
 Are you serious?
 
 [01:22:53] Peter Gersten:  
-Yeah, I put in a call to him to find out what agency he was from or they were from, and so that he hasn't called me back. He was it was his day off today, but I'm going to follow up on that. And you know what I would like in court on the seventh? I would like some of the witnesses who submitted the affidavits. And if I can't get the witnesses who submitted the affidavits, I must have included about thirty five affidavits, including yours, are
+Yeah, I put in a call to him to find out what agency he was from or they were from, and so that he hasn't called me back. He was it was his day off today, but I'm going to follow up on that. And you know what I would like in court on the seventh? I would like some of the witnesses who submitted the affidavits. And if I can't get the witnesses who submitted the affidavits, I must have included about 35 affidavits, including yours, are
 
 [01:23:16] Art Bell:  
 Yes,

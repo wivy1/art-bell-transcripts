@@ -533,7 +533,7 @@ Yep.
 And also, I, quite frankly, I value my privacy, and I'm paying a price that I don't particularly like.
 
 [00:41:23] Art Bell:  
-People rarely understand. People in the audience don't understand that I'm now on four hundred radio stations across the country, and when you become, when you achieve some certain level of notoriety, everybody out there thinks, "Oh, wouldn't that be great? Love to do that." And I'm I tell them all the time, Phillip, be careful what you wish for, because there really is a very serious price you pay for becoming so public.
+People rarely understand. People in the audience don't understand that I'm now on 400 radio stations across the country, and when you become, when you achieve some certain level of notoriety, everybody out there thinks, "Oh, wouldn't that be great? Love to do that." And I'm I tell them all the time, Phillip, be careful what you wish for, because there really is a very serious price you pay for becoming so public.
 
 [00:41:51] Phillip H. Krapf:  
 Yes, I'm finding that out, and it's not pleasant. I don't like it. It affects you psychologically. It affects you physically. That's right. That's right.

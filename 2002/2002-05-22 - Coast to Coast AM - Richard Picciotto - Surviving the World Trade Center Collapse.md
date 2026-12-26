@@ -1127,7 +1127,7 @@ In the interior of one of the piles of debris, the stairway was, you know, remai
 And how much was on top of you?
 
 [01:33:38] Richard Picciotto:  
-There was a lot on top of us, but what happened? Most of the debris spread out, and you know, I don't know if you saw pictures recently of that big excavation. The towers were sitting in the middle of the this big big hall that you know they had a sub plaza and a mall. And when the towers fell, they spread out so the debris, even though you had a hundred floors of towers, the debris filled in this big area that they called the bathtub. And you know, I don't know how because it didn't happen in the South Tower, but in the North Tower, just one little area remained standing with debris all over us.
+There was a lot on top of us, but what happened? Most of the debris spread out, and you know, I don't know if you saw pictures recently of that big excavation. The towers were sitting in the middle of the this big big hall that you know they had a sub plaza and a mall. And when the towers fell, they spread out so the debris, even though you had 100 floors of towers, the debris filled in this big area that they called the bathtub. And you know, I don't know how because it didn't happen in the South Tower, but in the North Tower, just one little area remained standing with debris all over us.
 
 [01:34:24] Art Bell:  
 Well, after the eight seconds, I mean, lights out. Sure, it's black, but I'm sure you firemen had light.

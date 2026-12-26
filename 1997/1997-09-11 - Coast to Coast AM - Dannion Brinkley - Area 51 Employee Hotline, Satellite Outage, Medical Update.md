@@ -1133,13 +1133,13 @@ Right. I saw that on the, on your web page. But anyway, there's a place called K
 I did. God, I love that movie.
 
 [01:10:23] Caller 3:  
-You're talking about dishes that were lined up for probably-I would probably say about thirty dishes, and that's in Morocco, Kenitra.
+You're talking about dishes that were lined up for probably-I would probably say about 30 dishes, and that's in Morocco, Kenitra.
 
 [01:10:33] Art Bell:  
 Well, when you do that, what you saw in Contact was accurate. In other words, you can put up a field of dishes, and each one gives you about a 3 dB gain and a more, and it creates a narrower beam width. So you can listen to more distant, weaker signals. That's how it works. And Contact was accurate in that regard.
 
 [01:10:54] Caller 3:  
-Okay, and but not only was there about thirty dishes in Kenitra.
+Okay, and but not only was there about 30 dishes in Kenitra.
 
 [01:10:59] Art Bell:  
 Yeah.

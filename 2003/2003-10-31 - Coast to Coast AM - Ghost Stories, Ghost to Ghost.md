@@ -3052,7 +3052,7 @@ And I'm guessing it's about ten to twelve thousand square feet. Huge building. I
 Right.
 
 [02:55:07] Caller 30 (Cynthia):  
-About forty bedrooms, and my floor was on the third floor, overlooking the Millrace. It's this river that runs through campus, kind of up in the trees. And my room had a bed that was built up, kind of built in. It was about 4 feet off the ground.
+About 40 bedrooms, and my floor was on the third floor, overlooking the Millrace. It's this river that runs through campus, kind of up in the trees. And my room had a bed that was built up, kind of built in. It was about 4 feet off the ground.
 
 [02:55:22] Art Bell:  
 Yeah.

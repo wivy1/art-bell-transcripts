@@ -317,7 +317,7 @@ And so, anyways, I did my investigation, and got everything done, bottled it up,
 Yeah.
 
 [00:32:32] Caller 4 (James):  
-Well, Singapore has the same kind of thing, and they caught me with more than twenty cigarettes. And nowhere else in the world I've traveled is more than a two cartons a problem.
+Well, Singapore has the same kind of thing, and they caught me with more than 20 cigarettes. And nowhere else in the world I've traveled is more than a two cartons a problem.
 
 [00:32:48] Art Bell:  
 Yeah.
@@ -326,10 +326,10 @@ Yeah.
 But I
 
 [00:32:49] Art Bell:  
-Twenty cigarettes. Why are they bothering you about twenty cigarettes?
+20 cigarettes. Why are they bothering you about 20 cigarettes?
 
 [00:32:52] Caller 4 (James):  
-Well, it was more than twenty. I had twenty in a pack sealed.
+Well, it was more than 20. I had 20 in a pack sealed.
 
 [00:32:56] Art Bell:  
 Yeah.

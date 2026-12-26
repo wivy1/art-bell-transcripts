@@ -1651,7 +1651,7 @@ That are emerging after 70 years of communist rule.
 If you're in an apartment in L.A. or New York or Chicago, boy, do you notice?
 
 [01:57:49] Dannion Brinkley:  
-Oh yeah, it's going to be no problem that we will notice that. But see, the Y2K combined-it's a time for everybody to look forward to taking stock in their lives and know that disruption is going to be a part, and to get our heads out of the sand. Then there's also the other part. There is the Federal Emergency Preparedness Act. There's FEMA. Suspends the Constitution. The government takes possession of everything. It suspends the Senate. It suspends all your local representation, and the United States is divided into like ten districts.
+Oh yeah, it's going to be no problem that we will notice that. But see, the Y2K combined-it's a time for everybody to look forward to taking stock in their lives and know that disruption is going to be a part, and to get our heads out of the sand. Then there's also the other part. There is the Federal Emergency Preparedness Act. There's FEMA. Suspends the Constitution. The government takes possession of everything. It suspends the Senate. It suspends all your local representation, and the United States is divided into like 10 districts.
 
 [01:58:26] Art Bell:  
 Well, I tell you, Dan, there's a lot of forks in the road, and they're not far down the road. I mean, they're just down the street a little bit. We're coming up on them real quick. We're also coming up on the top of the hour, so we'll take a break and be right back. This is Coast to Coast AM.

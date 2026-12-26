@@ -1318,7 +1318,7 @@ KOMO News Time 1:29. Good morning. I'm Eric Kirschner. An early opinion poll say
 I was driving. Yeah, yeah. I don't know. I looked up. Saw the monorail come over. Then massive bang. Came off. Just one flat tire. Scary.
 
 [01:15:25] Eric Kirschner:  
-Long's rental car and a parked vehicle was struck by the bouncing tire, but no one was injured. Seattle Center spokesman Michael Constantine says the trains, which each have a total of sixty-four tires, are routinely inspected.
+Long's rental car and a parked vehicle was struck by the bouncing tire, but no one was injured. Seattle Center spokesman Michael Constantine says the trains, which each have a total of 64 tires, are routinely inspected.
 
 [01:15:36] Michael Constantine:  
 We do morning and evening checks on these trains on all the tires. We do periodic maintenance. We look at the tires all the time and to the best of our ability, nobody ever saw this. This one was in a state of failure.

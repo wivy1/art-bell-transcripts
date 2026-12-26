@@ -35,7 +35,7 @@ Implication was that there was some connection between this red UFO at the gate 
 Yes, there was some. So this was very unusual. We reported it. We we got got maintenance crews to go out there, and while we're still down there, before we were relieved, we got another call from another flight, and this was Echo Flight. That the same thing had happened at their flight, and all of their missiles shut down. All ten missiles of their ten missiles shut down.
 
 [00:03:45] Linda Moulton Howe (recording):  
-This on the same day, March 16th, 1967? Yes. So you're saying that maybe at least five in your command, and ten and another, so for a total of at least fifteen missiles went down.
+This on the same day, March 16th, 1967? Yes. So you're saying that maybe at least five in your command, and ten and another, so for a total of at least 15 missiles went down.
 
 [00:03:57] Robert Salas (recording):  
 Yes. That Air Force has been on record, and I've got copies of what they have stated that no UFO incident has ever had any impact on the national security of the United States. And that that is false. That is false. Absolutely. And this was a statement made by the Air Force in 1969. This happened in 1967.

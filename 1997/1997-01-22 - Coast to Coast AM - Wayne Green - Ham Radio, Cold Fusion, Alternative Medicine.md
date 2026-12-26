@@ -2094,7 +2094,7 @@ Gram.
 Yes.
 
 [02:09:20] Wayne Green:  
-So I would run through a container of sixty capsules in two days.
+So I would run through a container of 60 capsules in two days.
 
 [02:09:25] Caller 9:  
 Right. So it's very expensive. Well, I'm not

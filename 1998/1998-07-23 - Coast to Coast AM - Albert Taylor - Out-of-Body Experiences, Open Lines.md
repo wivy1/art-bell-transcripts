@@ -1646,7 +1646,7 @@ Okay. Well, that's really a good question, and we're woefully out of time, but A
 Okay, real quick. What he described is extremely rare, because if someone were to touch you while you were out of body, you would be instantly recalled. So the fact that they were able to relocate his physical body without him being pulled back in is very rare. Matter of fact, I don't hear about that hardly at all.
 
 [01:56:25] Art Bell:  
-All right, listen, my friend, your well-deserved break is underway right now. Your book comes out August 25th. You're going to have about fifteen cities or something.
+All right, listen, my friend, your well-deserved break is underway right now. Your book comes out August 25th. You're going to have about 15 cities or something.
 
 [01:56:35] Albert Taylor:  
 15 cities. New York. You name it: Cincinnati, Detroit.

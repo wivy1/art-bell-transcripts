@@ -1953,7 +1953,7 @@ And so you know the runic letters are you know that's for a lot of people they c
 Yes.
 
 [01:41:11] Caller 29:  
-But I came across something very interesting in a are you familiar with the Man Myth and Magic series, it's like twenty-four volumes of different
+But I came across something very interesting in a are you familiar with the Man Myth and Magic series, it's like 24 volumes of different
 
 [01:41:19] Art Bell:  
 Esoteric and mystical. Yes, I have seen it. Yes. Okay.

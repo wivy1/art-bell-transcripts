@@ -922,7 +922,7 @@ Yes, impression. Hundreds, hundreds.
 Was it really?
 
 [01:13:01] Dannion Brinkley:  
-I am not nothing exceptional, Gary. Okay, I have when that first happened to me because it was so long ago, you know. And but there I have come across people, you know. I've researched this for 22 years and looked at it, and I've been in ten countries and talked to more than 600 people. I've been a hospice volunteer for 19 years and been with 160 people and more than 250 people in various stages of leaving this world. The commonalities and like, I've heard the center program that I was talking about earlier.
+I am not nothing exceptional, Gary. Okay, I have when that first happened to me because it was so long ago, you know. And but there I have come across people, you know. I've researched this for 22 years and looked at it, and I've been in 10 countries and talked to more than 600 people. I've been a hospice volunteer for 19 years and been with 160 people and more than 250 people in various stages of leaving this world. The commonalities and like, I've heard the center program that I was talking about earlier.
 
 [01:13:35] Caller 8 (Gary):  
 Yes,

@@ -632,7 +632,7 @@ Or how about this? After they have returned, frequently they exhibit paranormal 
 Sure. So I guarantee you that the woman you're describing had some sort of a near-death experience or profound spiritual experience that opened up that area of the brain.
 
 [00:48:20] Art Bell:  
-Yeah, but suppose, doctor, after that was on the air, I were to tell you I had a thousand emails from people who have had unusual experiences with MRI.
+Yeah, but suppose, doctor, after that was on the air, I were to tell you I had 1,000 emails from people who have had unusual experiences with MRI.
 
 [00:48:30] Melvin Morse:  
 Yeah, it doesn't surprise me at all. You know, the MRI scanner is very interesting. You know, it actually listens to the sound. It's actually a, you know, they listen to the sounds of different, you know, the differences in your body, and then it's only through computer software that those sounds are converted to visual images.

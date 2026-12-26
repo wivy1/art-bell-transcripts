@@ -824,7 +824,7 @@ Salt in your diet.
 That's right. We really have to straighten this diet out, guy. So that's that. That's where computers are headed, ultimately.
 
 [00:56:08] Michio Kaku:  
-Computers are going to disappear. The word "computer" could actually disappear from the English language. We don't talk about motors anymore, and yet our car has something like twenty motors in it.
+Computers are going to disappear. The word "computer" could actually disappear from the English language. We don't talk about motors anymore, and yet our car has something like 20 motors in it.
 
 [00:56:18] Art Bell:  
 Sure,

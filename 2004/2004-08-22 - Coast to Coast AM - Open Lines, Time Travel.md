@@ -1324,7 +1324,7 @@ I was on my back in the middle of the night watching television with a cat curl 
 Yes.
 
 [01:56:04] Caller 19 (Peter):  
-She woke up suddenly. I guess my body tensed up at a tense moment on the TV show, and next thing I know, she lashed ten claws around my eyes.
+She woke up suddenly. I guess my body tensed up at a tense moment on the TV show, and next thing I know, she lashed 10 claws around my eyes.
 
 [01:56:13] Art Bell:  
 Oh my God.

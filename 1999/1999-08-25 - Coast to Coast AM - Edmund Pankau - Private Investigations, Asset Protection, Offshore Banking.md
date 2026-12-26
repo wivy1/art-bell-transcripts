@@ -76,7 +76,7 @@ Would you encase them in gold?
 No, I mean the. They weren't saying that about the other thousands, though, right?
 
 [00:22:16] Art Bell:  
-They were just saying that about the hundred. Well, you would presume yes, because they found a hundred and ten mummies. It says encased in gold, with possibly it says ten thousand more, yet buried at the same site.
+They were just saying that about the hundred. Well, you would presume yes, because they found 110 mummies. It says encased in gold, with possibly it says ten thousand more, yet buried at the same site.
 
 [00:22:27] Caller 1 (Chris):  
 Right.

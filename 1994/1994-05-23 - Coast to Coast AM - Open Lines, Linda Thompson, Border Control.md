@@ -3742,7 +3742,7 @@ Also, on the magazine issue that the gentleman has brought up earlier,
 Yes,
 
 [02:36:46] Caller 47 (Jeff):  
-Underneath the new people crime bill that we have, they all that magazines that hold more than ten rounds are considered weapons.
+Underneath the new people crime bill that we have, they all that magazines that hold more than 10 rounds are considered weapons.
 
 [02:36:57] Art Bell:  
 Considered weapons?

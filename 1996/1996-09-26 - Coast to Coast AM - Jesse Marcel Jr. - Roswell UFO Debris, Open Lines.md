@@ -2616,7 +2616,7 @@ Yes, I thought that was very sad.
 Gratitude for you.
 
 [02:15:42] Caller 24:  
-Right, but there's like ten different snapshots. There's a panorama, a map of Florida, Moon Fountain, Nine Ton Gate, Polaris Telescope, Part Shaped Table, Giant Obselis, Mars, Saturn, and Crescent Bedroom and Bath, and Sundial. And it was very strange because he lived, you know, the Sundial. They said that that's the way he lived. He was like from the Dark Ages or something.
+Right, but there's like 10 different snapshots. There's a panorama, a map of Florida, Moon Fountain, Nine Ton Gate, Polaris Telescope, Part Shaped Table, Giant Obselis, Mars, Saturn, and Crescent Bedroom and Bath, and Sundial. And it was very strange because he lived, you know, the Sundial. They said that that's the way he lived. He was like from the Dark Ages or something.
 
 [02:16:08] Art Bell:  
 Well, there are a lot of things we don't understand.

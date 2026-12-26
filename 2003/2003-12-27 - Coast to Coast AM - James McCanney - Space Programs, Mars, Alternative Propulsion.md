@@ -92,7 +92,7 @@ Okay, I'll make it real quick.
 What happened to the man?
 
 [00:20:24] Caller 2:  
-Couple weeks later, he let some guy in to use the phone. Guy broke a knife out. He got fifty-seven stitches right down his arm, right where he held it up.
+Couple weeks later, he let some guy in to use the phone. Guy broke a knife out. He got 57 stitches right down his arm, right where he held it up.
 
 [00:20:34] Art Bell:  
 Well, you know what, sir? It may be that you experienced a precog had a precognitive thought about what was going to happen to him, just like that little girl who kissed her dad four times in Iran the other night. And he asked her why four kisses, and she said, "Because I may never see you again." Clearly, for a little child of what four years of age, that's precognitive. I'm sure she, thankfully, didn't know that it was going to be because she wasn't going to be here because of what was about to happen. But somehow she knew, from somewhere deep inside her core, she knew, and she was just a little child, so she blurted it right out. This is Coast.

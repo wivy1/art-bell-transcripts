@@ -80,13 +80,13 @@ Well, my history in the church generally was that I became at 18. I entered a re
 Father, that's very interesting. What you have just described, I'm sure, is was even tougher than certainly what I went through. I was in the air force and I went through basic training at Lackland, and their job was to almost try and break you. Maybe that's the wrong way to put it. In other words, they would instill in you discipline, and if you could not conform, you were out of there.
 
 [00:10:26] Malachi Martin:  
-You had to go. I know. It's the same. It was the same thing basically in basic training. For instance, the first job I had, it was always physical labor with an amount of spiritual reading and contemplation. The first physical job I had, I was cleaning three hundred glasses, tumblers, you know, for drinking water.
+You had to go. I know. It's the same. It was the same thing basically in basic training. For instance, the first job I had, it was always physical labor with an amount of spiritual reading and contemplation. The first physical job I had, I was cleaning 300 glasses, tumblers, you know, for drinking water.
 
 [00:10:45] Art Bell:  
 Sure. Sure.
 
 [00:10:45] Malachi Martin:  
-And have you ever tried to clean three hundred glasses by hand? No dishwasher. This is all done by hand.
+And have you ever tried to clean 300 glasses by hand? No dishwasher. This is all done by hand.
 
 [00:10:52] Malachi Martin:  
 And in the middle of that labor, it was a labor. The a young novice, like me, but a second year man, came in and said, "Brother Martin, you need it outside in the garden." So, usefully, I went outside in the garden, and I was given a hoe. And the paths were grown with moss, and I was ordered to clean paths. in the middle of that, Brother Walsh, the master of works, the other novice, came and said, "Brother Martin, what are you doing here?" I said, "I'm hoeing the moss." He said, "Didn't I tell you to clean the glasses this morning?" I got my first reaction was, "Yes, but."

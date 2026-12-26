@@ -1493,7 +1493,7 @@ Again, for the same reason. So, you know, there's a whole oh, there's another on
 Yes. Oh, yes.
 
 [01:55:44] Stanton T. Friedman:  
-The there's a book, Enemies Within: The Culture of Conspiracy in Modern America, by Dr. Robert Alan Goldberg, a professor of history at University of Utah, and he's got one chapter. It's only forty some pages on Roswell. Now there's over a hundred footnotes, a hundred and forty references. He talked to me. He talked to a couple of other researchers, but he still can't get it right. The only evidence we have is those three newspaper articles in Roswell papers. What? Where'd that come from? I've got front page headlines from the Chicago Daily News, the Los Angeles Herald Express.
+The there's a book, Enemies Within: The Culture of Conspiracy in Modern America, by Dr. Robert Alan Goldberg, a professor of history at University of Utah, and he's got one chapter. It's only forty some pages on Roswell. Now there's over 100 footnotes, 140 references. He talked to me. He talked to a couple of other researchers, but he still can't get it right. The only evidence we have is those three newspaper articles in Roswell papers. What? Where'd that come from? I've got front page headlines from the Chicago Daily News, the Los Angeles Herald Express.
 
 [01:56:23] Art Bell:  
 Yep, they all picked it up.

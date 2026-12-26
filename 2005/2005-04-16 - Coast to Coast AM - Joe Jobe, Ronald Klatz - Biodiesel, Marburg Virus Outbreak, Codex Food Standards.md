@@ -638,7 +638,7 @@ My question is: is why would we have it under any circumstances in such quantity
 Well, I don't know that the quantity is tremendous that would need to have. You'd only need a really, you know, viruses are so small that a few grains of the equivalent of a few grains of sand.
 
 [01:09:20] Art Bell:  
-Okay, but thousands of labs in eighteen countries. That's
+Okay, but thousands of labs in 18 countries. That's
 
 [01:09:23] Ronald Klatz:  
 Still it's a little piece, isn't it?

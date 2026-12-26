@@ -281,7 +281,7 @@ You never know what may come up. Yes, and that is my dire fear, and it goes alon
 Not only there is a difference, though, between the last caller and I know yourself too and myself, and that is, I know what the possibilities are. That doesn't stop me from throwing the dice. Well, in your case, you don't want to throw the dice, right, Bill?
 
 [00:23:36] Caller 7 (Bill):  
-I am scared of the ultimate worst thing that the what could come up. We're not only World War III; that's the worst. But B, let's say something short of World War III, where you have nuclear attacks in our country, biological, chemical, as well as nuclear, biological, chemical attacks in the Middle East, because Russia- I mean, excuse me, Israel has eighty nuclear weapons, and Pakistan has nuclear weapons.
+I am scared of the ultimate worst thing that the what could come up. We're not only World War III; that's the worst. But B, let's say something short of World War III, where you have nuclear attacks in our country, biological, chemical, as well as nuclear, biological, chemical attacks in the Middle East, because Russia- I mean, excuse me, Israel has 80 nuclear weapons, and Pakistan has nuclear weapons.
 
 [00:23:56] Art Bell:  
 All of that is possible. The only so going to stop you, Bill. If you were in charge, it always comes down to this with you folks. So I'll ask you: If you were in charge, what would you do, Bill?

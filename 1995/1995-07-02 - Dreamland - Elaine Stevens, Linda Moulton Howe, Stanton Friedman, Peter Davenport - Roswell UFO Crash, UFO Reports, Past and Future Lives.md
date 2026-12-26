@@ -145,7 +145,7 @@ Where?
 [00:19:12] Peter Davenport:  
 From Jacksonville, Florida, up to Washington, D.C., out to Jefferson City, Missouri, Illinois, and Jackson, Tennessee. That was all in 12 minutes. It was streaking overhead at a low altitude.
 
-Most recently, we took a call from Adair County in Southwest Iowa. Two young gentlemen were chasing up to twelve lights that were seen to land on farmland. The next day, we took calls from Cameron, Missouri, from specifically from the police out there. They had a sighting that was so, so bizarre that an emergency response team...
+Most recently, we took a call from Adair County in Southwest Iowa. Two young gentlemen were chasing up to 12 lights that were seen to land on farmland. The next day, we took calls from Cameron, Missouri, from specifically from the police out there. They had a sighting that was so, so bizarre that an emergency response team...
 
 [00:19:47] Art Bell:  
 All right, I actually that one I want to hear about. All right, hold on, stay right where you are, Peter Davenport. We'll be right back to you. Packing a lot into tonight's Dreamland. Listen, a very special issue of our newsletters coming out. If you don't order it by midnight tonight, you won't get it. The number is 1-800-917-4278. 1-800-917-4278.

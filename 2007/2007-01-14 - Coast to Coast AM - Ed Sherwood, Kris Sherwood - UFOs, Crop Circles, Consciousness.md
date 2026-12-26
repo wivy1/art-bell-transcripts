@@ -526,7 +526,7 @@ This is an image from a piece of footage from Mexico that was shot in June of 20
 Interesting. All right. Now you say a flying humanoid. I don't get that necessarily out of the picture, but it looks like a big flying something. How do you get humanoid out of that?
 
 [01:02:06] Ed Sherwood:  
-Well, I've seen the footage. I've seen both pieces of footage. I've seen more than fifteen clips of flying humanoid footage from Mexico and watching this object in the most general way I could describe it flying over a rooftop. It just looks like a humanoid something sitting on something which has a luminous red light discharge, perhaps out of the back of it. And this thing clearly flies over the rooftop. I can't obviously show you that in a still image, and I don't.
+Well, I've seen the footage. I've seen both pieces of footage. I've seen more than 15 clips of flying humanoid footage from Mexico and watching this object in the most general way I could describe it flying over a rooftop. It just looks like a humanoid something sitting on something which has a luminous red light discharge, perhaps out of the back of it. And this thing clearly flies over the rooftop. I can't obviously show you that in a still image, and I don't.
 
 [01:02:42] Art Bell:  
 Is this a humanoid form with wings?

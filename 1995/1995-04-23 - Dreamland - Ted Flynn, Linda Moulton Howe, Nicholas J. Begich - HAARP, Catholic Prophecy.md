@@ -292,7 +292,7 @@ Okay.
 [00:29:35] Ted Flynn:  
 You mentioned 1.5 million here. We've had what is estimated since Roe v. Wade in 1973 over 35 million plus. But that's just here in the United States.
 
-In the former Soviet Union, where I was in and out of over 14 to 15 times for up to a month at a clip in 1990 through 1994, very frequently, because of some projects I was involved in. The average number of abortions in the former Soviet Union, those fifteen republics of about 285 million people, the average number of abortions per woman is seven.
+In the former Soviet Union, where I was in and out of over 14 to 15 times for up to a month at a clip in 1990 through 1994, very frequently, because of some projects I was involved in. The average number of abortions in the former Soviet Union, those 15 republics of about 285 million people, the average number of abortions per woman is seven.
 
 [00:30:15] Art Bell:  
 Oh my God!
@@ -424,7 +424,7 @@ As a matter of fact, nothing is going to turn Mexico around.
 That's right. Far gone. That's right. The 20 billion didn't even. There was a one-day spike in the Mexican stock market, and the peso kept right on falling.
 
 [00:46:13] Ted Flynn:  
-I just came back last Wednesday from being in Puerto Rico, Santo Domingo in the Dominican Republic, Costa Rica, and Panama. I spent 14 days in those four places cumulatively, and the stories that I was hearing about Mexico were almost unbelievable economically. To where in one state in Mexico alone, five thousand restaurants are closing. More closed. And this is the man that I was with in Panama, who was born and brought up in Mexico. His family still in Mexico, and he is a very large distributor of goods in the Canal Zone, up in the Colón area.
+I just came back last Wednesday from being in Puerto Rico, Santo Domingo in the Dominican Republic, Costa Rica, and Panama. I spent 14 days in those four places cumulatively, and the stories that I was hearing about Mexico were almost unbelievable economically. To where in one state in Mexico alone, 5,000 restaurants are closing. More closed. And this is the man that I was with in Panama, who was born and brought up in Mexico. His family still in Mexico, and he is a very large distributor of goods in the Canal Zone, up in the Colón area.
 
 And the stage is set economically, politically, socially, for you know, and financially, to where we're all tied in. And when one goes, the other has to prop them up.
 

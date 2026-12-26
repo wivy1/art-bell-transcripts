@@ -670,16 +670,16 @@ Any reports of cats?
 No reports of cats yet.
 
 [00:57:07] Caller 13 (Jay):  
-Well, I was wondering because I have seventeen.
+Well, I was wondering because I have 17.
 
 [00:57:10] Art Bell:  
-You have seventeen cats?
+You have 17 cats?
 
 [00:57:12] Caller 13 (Jay):  
 Yes, unfortunately.
 
 [00:57:13] Art Bell:  
-Have you lost your mind? I have three cats, and these guys eat and eliminate at a rate that I simply couldn't in my mind project to seventeen. I mean, how do you handle that?
+Have you lost your mind? I have three cats, and these guys eat and eliminate at a rate that I simply couldn't in my mind project to 17. I mean, how do you handle that?
 
 [00:57:29] Caller 13 (Jay):  
 Well, I think three cats is probably about two and a half too many. But I make do.

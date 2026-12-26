@@ -380,7 +380,7 @@ In the past five years, Brigham Young has gone to this site in Guatemala, and it
 Doctor. If we were to get the Hall of Records said to exist beneath the Sphinx, under the Sphinx, or the one in Central America, what would you imagine? What kind of information would you imagine to be contained therein?
 
 [00:25:52] Gregory Little:  
-Well, Cayce said real specifically what it was. He said there were twenty-four tablets, and on these tablets was engraved the history of Atlantis from the beginning of time when humans descended into matter and became physical beings until the demise of Atlantis in about 10,014 BC, and it tells of this battle between the Sons of Belial and the Children of the Law of One, and it talks about what we really are.
+Well, Cayce said real specifically what it was. He said there were 24 tablets, and on these tablets was engraved the history of Atlantis from the beginning of time when humans descended into matter and became physical beings until the demise of Atlantis in about 10,014 BC, and it tells of this battle between the Sons of Belial and the Children of the Law of One, and it talks about what we really are.
 
 [00:26:25] Art Bell:  
 So they had a kind of something that we in modern America might call a technology, although it was really more like a magic. But maybe at that time a natural magic, but today it would be regarded by us, would it not, as magic?
@@ -934,7 +934,7 @@ It is, isn't it? It's quite paradoxical. It's like I can I have been in situatio
 How long did you work in prisons?
 
 [01:05:30] Gregory Little:  
-Well, I still do. I have programs within prisons in forty-two different states, and I've been in the prison system.
+Well, I still do. I have programs within prisons in 42 different states, and I've been in the prison system.
 
 [01:05:36] Art Bell:  
 Is that how you began doing work in prisons, or

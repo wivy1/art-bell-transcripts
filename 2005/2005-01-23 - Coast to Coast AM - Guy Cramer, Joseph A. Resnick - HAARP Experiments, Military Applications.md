@@ -622,13 +622,13 @@ Can I interject for a second?
 Sure.
 
 [00:55:45] Guy Cramer:  
-In the Vancouver area, about six months ago, they had to kill about fifteen million birds up here because of the bird flu. And I don't know if that news got down to your area, but that that falcon may be associated with that as well.
+In the Vancouver area, about six months ago, they had to kill about 15 million birds up here because of the bird flu. And I don't know if that news got down to your area, but that that falcon may be associated with that as well.
 
 [00:56:00] Art Bell:  
 How many?
 
 [00:56:01] Guy Cramer:  
-Fifteen million.
+15 million.
 
 [00:56:04] Joseph A. Resnick:  
 There are outbreaks all over the country.

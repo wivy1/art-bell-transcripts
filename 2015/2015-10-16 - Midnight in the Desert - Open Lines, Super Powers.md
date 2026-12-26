@@ -1762,13 +1762,13 @@ So it's not the greatest thing to have. I can also dream.
 All right. Well, let me stop you at that one. Let me stop you at that one. If you can predict somebody to have well a horrible accident like that, the next question is, can you stop it? Can you intervene? Can you say, look, I'm looking at you right now, and I'm telling you that within the next week or so,
 
 [01:40:52] Caller 25:  
-No, no, impossible. I'll tell you, I dreamt my son when he was three years old was going to fall down fifteen stairs the next day.
+No, no, impossible. I'll tell you, I dreamt my son when he was three years old was going to fall down 15 stairs the next day.
 
 [01:41:01] Art Bell:  
 Yes.
 
 [01:41:01] Caller 25:  
-When I have dreams that are in color, they always come true. I told my wife, whatever you do, keep an eye on him. Do not let him out of your sight. He was standing right next to me the next day. The door to the going down to the basement was closed, and I turned to the left. I looked somewhere. I turned to the right. He was three. He disappeared. All of a sudden, I hear my wife screaming. She was downstairs in the basement. He went down fifteen stairs, head over heels, not a scratch.
+When I have dreams that are in color, they always come true. I told my wife, whatever you do, keep an eye on him. Do not let him out of your sight. He was standing right next to me the next day. The door to the going down to the basement was closed, and I turned to the left. I looked somewhere. I turned to the right. He was three. He disappeared. All of a sudden, I hear my wife screaming. She was downstairs in the basement. He went down 15 stairs, head over heels, not a scratch.
 
 [01:41:28] Art Bell:  
 Oh my God!

@@ -445,13 +445,13 @@ Well, remember, we are quite uniquely, individually spiritual beings, and there 
 All right, let's try this question. I would think a very interesting study, Dannion, would be people who, while they were here, were very spiritual people versus those who were not, and then and then compare the percentages of those two groups that reported near death experiences. Wouldn't that be interesting?
 
 [00:49:43] Dannion Brinkley:  
-Oh, there's been like nine of those studies done in ten countries.
+Oh, there's been like nine of those studies done in 10 countries.
 
 [00:49:47] Art Bell:  
 Oh,
 
 [00:49:47] Dannion Brinkley:  
-The near death experience it has a universal it has universal anomalies, things that are continuously, regardless if you were a Christian, Buddhist, Hindu, if you were atheist, communist. I mean, I've been the you know I've been in ten countries and talked to 1,000 people because I had to figure the thing out, Art. I had to know what it was.
+The near death experience it has a universal it has universal anomalies, things that are continuously, regardless if you were a Christian, Buddhist, Hindu, if you were atheist, communist. I mean, I've been the you know I've been in 10 countries and talked to 1,000 people because I had to figure the thing out, Art. I had to know what it was.
 
 [00:50:06] Art Bell:  
 Okay, is there a correlation between earthly spirituality and experiencing and recalling a near death experience?

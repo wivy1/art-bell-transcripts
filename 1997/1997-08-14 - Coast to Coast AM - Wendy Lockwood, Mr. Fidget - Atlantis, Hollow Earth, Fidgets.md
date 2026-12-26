@@ -2157,10 +2157,10 @@ How many? How many fidgets do you usually carry on your person?
 Oh well, you know I don't want to go out usually without twenty.
 
 [02:05:12] Art Bell:  
-Twenty fidgets.
+20 fidgets.
 
 [02:05:13] Mr. Fidget:  
-Yeah, twenty fidgets. That's going to be a healthy night of experience for me. You know I can only make this amazing contact with so many people a day before I burn up. You know.
+Yeah, 20 fidgets. That's going to be a healthy night of experience for me. You know I can only make this amazing contact with so many people a day before I burn up. You know.
 
 [02:05:22] Art Bell:  
 Yeah, I understand. I yesterday when they came in, we put them. We of course. Well, actually, I'm not. I don't even know if I'm ready to go into that right now. But cats like fidgets. I can tell you that much. Two of them disappeared, and I thought, oh my god. But it was my cats. Now how they managed to carry away these things, I don't know, but they did. What I would like to do is, I guess, let you talk to my audience and let them ask questions. Let's do it. All right. Listen, everybody. For a little while longer, I'm going to leave this photograph up on the studio cam of the fidgets. I put it up there prior to airtime, and so let's just go to the phone and see what happens. This is just all too weird. West of the Rockies, you're on the air with the fidget guy.
@@ -2349,7 +2349,7 @@ I've known I could do it for five years, Art, and I've just been waiting for the
 You don't want to make money on fidgets. You're going to make a non-profit. You're going to put together some kind of nonprofit deal.
 
 [02:13:01] Mr. Fidget:  
-Well, what I want to do, because there's a lot of people that want to buy fidgets and pay a fair price, and I've experienced this in the last six years. I'm going to find a format in which there's a company that I work with as a consultant or as the creator of the devices in a consulting manner, not in a hands-on logistical management. See, I run away from numbers. I'm afraid of two and five, even though I know it's seven. And times two is fourteen. You know, I'm afraid of that because it limits a certain part of my brain I depend on for creativity. So I'm going to go into the nonprofit field and earn a salary for my work and have my costs in doing business paid and operate in a philanthropic manner to help people who've gone through the stuff that I've gone through. Art, I'm a survivor of three sets of foster parents in addition to my real parents. I've been on the road since I was four years old. I've been on the road by myself since I was 16, and I'm 29 years old. I don't have any answers. I got a lot of questions. I got a lot of experiences. I can give traffic directions in ten states, you know, but I'm not.
+Well, what I want to do, because there's a lot of people that want to buy fidgets and pay a fair price, and I've experienced this in the last six years. I'm going to find a format in which there's a company that I work with as a consultant or as the creator of the devices in a consulting manner, not in a hands-on logistical management. See, I run away from numbers. I'm afraid of two and five, even though I know it's seven. And times two is fourteen. You know, I'm afraid of that because it limits a certain part of my brain I depend on for creativity. So I'm going to go into the nonprofit field and earn a salary for my work and have my costs in doing business paid and operate in a philanthropic manner to help people who've gone through the stuff that I've gone through. Art, I'm a survivor of three sets of foster parents in addition to my real parents. I've been on the road since I was four years old. I've been on the road by myself since I was 16, and I'm 29 years old. I don't have any answers. I got a lot of questions. I got a lot of experiences. I can give traffic directions in 10 states, you know, but I'm not.
 
 [02:14:08] Art Bell:  
 And give me, you gave me quite a an interesting history of your work history. Do that for me one more time. What is it you've done?
@@ -3000,7 +3000,7 @@ Ah, you're all out of them, then, huh?
 Well, for the moment, I've got about you know thousands of them at home, but I just don't have any with me. I only go out with about twenty each night because they're heavy. You know, they accumulate weight.
 
 [02:34:54] Art Bell:  
-And yeah, I can attest to that. Twenty fidgets would be pretty hefty.
+And yeah, I can attest to that. 20 fidgets would be pretty hefty.
 
 [02:34:57] Mr. Fidget:  
 Yeah, I mean, I carry a good amount of weight in my jacket. Let me ask you something, there, Mr. Security Guard.
@@ -3912,7 +3912,7 @@ It is. Well, when they're in front of me, you know, and when I hear, you know, I
 All right. Well, if everybody out there would cooperate and hang up on all lines, which are all ringing, and only those people who actually already have a fidget would call. And by the way, what's fidget delivery time?
 
 [03:11:02] Mr. Fidget:  
-I'm gonna say that I'll start. Oh golly, Art! I wish I knew for sure. I've got six guys here in Santa Cruz that are willing to help me put together fidgets on a moment's notice. And I, my biggest order ever was twenty thousand fidgets, and I got them all shipped in two weeks. So I'm gonna say two to four weeks.
+I'm gonna say that I'll start. Oh golly, Art! I wish I knew for sure. I've got six guys here in Santa Cruz that are willing to help me put together fidgets on a moment's notice. And I, my biggest order ever was 20,000 fidgets, and I got them all shipped in two weeks. So I'm gonna say two to four weeks.
 
 [03:11:21] Art Bell:  
 Two to four weeks.

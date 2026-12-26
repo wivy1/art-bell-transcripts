@@ -284,7 +284,7 @@ Well, we have a president over there tonight in a very touchy situation.
 Yeah, I don't think you ought to be there.
 
 [00:21:01] Richard C. Hoagland:  
-We have from Lebed a hundred nukes, suitcase nukes, somewhere running around the Soviet Union. All it would take is one, and suddenly we are decapitated.
+We have from Lebed 100 nukes, suitcase nukes, somewhere running around the Soviet Union. All it would take is one, and suddenly we are decapitated.
 
 [00:21:12] Art Bell:  
 Yeah.

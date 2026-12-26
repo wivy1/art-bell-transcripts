@@ -1566,7 +1566,7 @@ And so, and what they found was that when they were staring at the television, t
 Right.
 
 [01:40:34] Garland Landrith:  
-They found a small but very significant effect on. With, I think it was done in thirty some odd times in about sixteen different laboratories. Now the effect was small. I mean, but it was still significant. It wasn't a huge effect. But here's the other thing they did. Again, that somebody had the brilliant idea. Let's find out what the EEGs tell us. Excuse me, the GSRs. You know, again back to the old GSR machines, like the lie detector. Again, we talked about earlier.
+They found a small but very significant effect on. With, I think it was done in thirty some odd times in about 16 different laboratories. Now the effect was small. I mean, but it was still significant. It wasn't a huge effect. But here's the other thing they did. Again, that somebody had the brilliant idea. Let's find out what the EEGs tell us. Excuse me, the GSRs. You know, again back to the old GSR machines, like the lie detector. Again, we talked about earlier.
 
 [01:41:03] Art Bell:  
 Yes.
@@ -2037,7 +2037,7 @@ Well, I wanted to get a background before I went into those because they're so f
 Oh yes.
 
 [02:13:28] Garland Landrith:  
-And what they did is they took a series. They took about four or five cities. They randomly chose one, and these were cities that had, on the average, 1,000 shells per year hitting the town over the past three years. Okay, we took one city. We taught about 1% of them to meditate, and then what happened was the next year, no shells hit that city. But meanwhile, they continued shelling the other four cities, which are about a couple miles away. They continued shelling them for the next year for about a thousand shells. You know, the same way.
+And what they did is they took a series. They took about four or five cities. They randomly chose one, and these were cities that had, on the average, 1,000 shells per year hitting the town over the past three years. Okay, we took one city. We taught about 1% of them to meditate, and then what happened was the next year, no shells hit that city. But meanwhile, they continued shelling the other four cities, which are about a couple miles away. They continued shelling them for the next year for about 1,000 shells. You know, the same way.
 
 [02:14:03] Art Bell:  
 See, I had no idea any of this was going on. Well, that's not true. I knew some research was going on, but not at the levels that you've quoted tonight.

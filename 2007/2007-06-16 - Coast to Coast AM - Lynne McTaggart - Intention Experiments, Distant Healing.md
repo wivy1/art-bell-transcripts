@@ -47,7 +47,7 @@ Yeah, that's right, birds and bees. All right, what about the bees?
 Well, I haven't found any shortage of bees where I've normally seen them from year to year down in that area. We're a high agricultural area, you know. You would think that if it had anything to do with biological farming or pesticides, you know, we would be in grave danger of less bees. But we seem to be flourishing down there. Just don't give you enough.
 
 [00:12:25] Art Bell:  
-Well, I guess there are certain areas where the bees remain, but the areas where they're hard hit, and that now includes I don't know what the last I heard was twenty three states or more. They're virtually gone. Just gone. And as far as I know, I have heard no. Now somebody out there may update me, but I've heard no update. I've heard a lot of guesses, educated guesses by educated people, but nothing nailed down as to why they're gone and where they are. Wildcard line, you're on the air.
+Well, I guess there are certain areas where the bees remain, but the areas where they're hard hit, and that now includes I don't know what the last I heard was 23 states or more. They're virtually gone. Just gone. And as far as I know, I have heard no. Now somebody out there may update me, but I've heard no update. I've heard a lot of guesses, educated guesses by educated people, but nothing nailed down as to why they're gone and where they are. Wildcard line, you're on the air.
 
 [00:13:01] Caller 2:  
 Oh, hello, Art.

@@ -1010,7 +1010,7 @@ And it ended up being aimed at high school students. A number of teachers here h
 Right.
 
 [01:54:00] Gene Meyers:  
-And we were so swamped by inquiries from teachers and students about projects that they wanted to develop to see what it would be like to live aboard these stations that we couldn't come close to keeping up with the volume. We had 3,000 schools in forty countries that had anywhere from one hundred to two hundred, actually one hundred to five hundred students in each school that were developing projects on this. One group was figuring out one group in Kansas in De Soto, Kansas was figuring out how you could grow wheat and corn and chickens on board, which is something that Kansas farmers like. They were competing with another high school in Taiwan.
+And we were so swamped by inquiries from teachers and students about projects that they wanted to develop to see what it would be like to live aboard these stations that we couldn't come close to keeping up with the volume. We had 3,000 schools in 40 countries that had anywhere from one hundred to two hundred, actually one hundred to five hundred students in each school that were developing projects on this. One group was figuring out one group in Kansas in De Soto, Kansas was figuring out how you could grow wheat and corn and chickens on board, which is something that Kansas farmers like. They were competing with another high school in Taiwan.
 
 [01:54:39] Art Bell:  
 Well, Gene, listen to me. I've got the king of all webmasters, Keith Rowland, and he could put something together for you.

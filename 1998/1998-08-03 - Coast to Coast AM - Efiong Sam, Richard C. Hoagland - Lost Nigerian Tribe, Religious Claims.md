@@ -230,7 +230,7 @@ And it's a certain fleshy feeling. You can see a certain coloration under a blac
 Well, let me tell you something I've never told anybody before. This means nothing. I have no memory. As far as I know, I have never been abducted, but I do have a scoop mark on my leg.
 
 [00:35:19] Caller 3:  
-You know what's funny? I came back to the store, showed it to my buddy, and he has one. And not only that, you know, it's even a little weirder. I have fifty scars in my body. I can tell you every scar where it came from. That's the only one I have. Do not have a clue.
+You know what's funny? I came back to the store, showed it to my buddy, and he has one. And not only that, you know, it's even a little weirder. I have 50 scars in my body. I can tell you every scar where it came from. That's the only one I have. Do not have a clue.
 
 [00:35:34] Art Bell:  
 Yeah, I appreciate your call, and I appreciate your triggering my saying that. And I've never said it publicly before, because people, of course, are going to jump to all kinds of conclusions. But I have a scoop mark. It's not a scar. It's just like somebody took a little scoop, and scooped out a little bit of skin, and the skin is perfectly smooth. Now, what that means, it may mean nothing. It may mean that people have scoop marks. I don't know, but I do have a scoop mark. It's a definite scoop mark. I have no memory of anything ever occurring. I'm pretty sure that I've never been abducted. Of course, my memory might be erased. What do I know? But I do have a scoop mark, and I've never said that publicly before. First time caller line, you're on the air. Hello.

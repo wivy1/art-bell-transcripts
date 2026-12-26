@@ -1415,7 +1415,7 @@ And I just caught a brief snippet that Richard was talking about. There might be
 No, he gave me no more than you heard. Now, I have had some email responses indicating that people believe that is the new AudioNet site in Dallas.
 
 [02:47:25] Caller 8:  
-Okay, because there's actually only ten dishes on top of the building.
+Okay, because there's actually only 10 dishes on top of the building.
 
 [02:47:29] Art Bell:  
 That's quite a few.

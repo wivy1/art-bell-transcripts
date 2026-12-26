@@ -35,7 +35,7 @@ This is your off stage announcer Ross Mitchell in Reno, and it seems as though y
 Hi, Art. Happy 52nd and a hundred more. Love ya, Linda.
 
 [00:03:56] Brian Jennings (recording):  
-Hello, Art. It's Brian Jennings, the Super Talk Radio Consultants Inc. Guy, and just happy birthday. Many, many, many great wishes to you because I've known you for a number of years. We've put you on over 20 stations that I consult and work with in their programming departments. And frankly, if I had a hundred and twenty stations, I would put you on all of them. You're terrific. You've really lit up the night, so to speak, coast to coast. Happy birthday, Art. Take care now.
+Hello, Art. It's Brian Jennings, the Super Talk Radio Consultants Inc. Guy, and just happy birthday. Many, many, many great wishes to you because I've known you for a number of years. We've put you on over 20 stations that I consult and work with in their programming departments. And frankly, if I had 120 stations, I would put you on all of them. You're terrific. You've really lit up the night, so to speak, coast to coast. Happy birthday, Art. Take care now.
 
 [00:04:28] Caller 3 (Stan and Holly) (recording):  
 Hi, old artichoke from the sunny shores of Far West Australia. This is your older Texan friend and his lady, wishing you well for your 52nd birthday. We tried to arrange an earthquake for you, but well, we could only arrange some bad weather. Sorry. Anyway, from Stan and Holly, happy birthday.

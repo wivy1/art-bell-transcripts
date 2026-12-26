@@ -372,7 +372,7 @@ That suddenly all these sightings started, and they went on for a year from Febr
 Isn't that something? I, you know, there have been. I'm sure you're aware there have been many sightings over silos, and it's gone further than that, Cameron. They've actually gone into launch sequence.
 
 [00:38:38] Grant Cameron:  
-Yeah, and then when you take a look at some of the stuff now we know behind the scenes is, for example, the big one was the Malmstrom one, the ten missiles that were shut down at Malmstrom Air Force Base in 1967.
+Yeah, and then when you take a look at some of the stuff now we know behind the scenes is, for example, the big one was the Malmstrom one, the 10 missiles that were shut down at Malmstrom Air Force Base in 1967.
 
 [00:38:48] Art Bell:  
 Yes, sir.
