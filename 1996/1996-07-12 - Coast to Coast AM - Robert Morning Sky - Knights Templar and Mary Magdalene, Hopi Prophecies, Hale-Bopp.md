@@ -2011,10 +2011,25 @@ My understanding. There are several writings, and I writings I mean books. Appar
 And does he say anything about Christ's relationship with Buddhism when he was there?
 
 [02:36:39] Robert Morning Sky:  
-Yes, as a matter of fact, it appears that many of his teachings were very similar to Buddhism, and that's why even now, I mean, Buddha, yeah, do hold Christ in high esteem as a teacher. Exactly, and I believe that part of what has happened, and and with great apologies to the church, I think it's been self serving as opposed to self empower the church by, I believe, twisting what was actually said, which were much more Buddhist in their inclination than is portrayed, you know, even to this day. For example, apparently in the earliest of writings, Jesus did believe in incarnation, which is obviously a very Buddhist thought, but that did not make it into the Bible. I'm sure people can come up with numerous stories of the count of Council of Nicaea and and others who rewrote the Bible in order to perpetuate the myth, and so I apologize. I don't recall the author's name. If you want to call the office in the next couple of days, we can look up the individual who wrote the book on the teachings of Isa, remarkable man who lived in India just after the. Isa. A. I. S. A. That's correct.
+Yes, as a matter of fact, it appears that many of his teachings were very similar to Buddhism, and that's why even now, I mean, Buddha, yeah, do hold Christ in high esteem as a teacher. Exactly, and I believe that part of what has happened, and and with great apologies to the church, I think it's been self serving as opposed to self empower the church by, I believe, twisting what was actually said, which were much more Buddhist in their inclination than is portrayed, you know, even to this day. For example, apparently in the earliest of writings, Jesus did believe in incarnation, which is obviously a very Buddhist thought, but that did not make it into the Bible. I'm sure people can come up with numerous stories of the count of Council of Nicaea and and others who rewrote the Bible in order to perpetuate the myth, and so I apologize. I don't recall the author's name. If you want to call the office in the next couple of days, we can look up the individual who wrote the book on the teachings of Issa, remarkable man who lived in India just after the-
 
-[02:37:48] Art Bell:  
-Okay. All right. Thank you. Thank you, and have a good morning, West of the Rockies. You're on the air with Robert Morning Sky.
+[02:37:44] Caller 39:  
+This is I-S-S-A?
+
+[02:37:46] Robert Morning Sky:  
+I-S-S-A, that's correct.
+
+[02:37:48] Caller 39:  
+Okay.
+
+[02:37:49] Art Bell:  
+All right.
+
+[02:37:50] Caller 39:  
+Thank you.
+
+[02:37:50] Art Bell:  
+Thank you, and have a good morning. West of the Rockies. You're on the air with Robert Morning Sky.
 
 [02:37:56] Caller 40 (Sparkster):  
 Hello, Robert. This is the Sparkster.

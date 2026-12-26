@@ -52,7 +52,13 @@ Oh, of course.
 Yeah, I did the similar thing to what he did, and since it's getting near Y2K-
 
 [00:14:30] Art Bell:  
-You did, Joe? You used a blue box?
+You did, Joe?
+
+[00:14:31] Caller 1 (Joe):  
+Yes.
+
+[00:14:31] Art Bell:  
+You used a blue box?
 
 [00:14:33] Caller 1 (Joe):  
 Not a blue box. A long time ago.
@@ -61,10 +67,10 @@ Not a blue box. A long time ago.
 You use a whistle? You-
 
 [00:14:36] Caller 1 (Joe):  
-It was similar. It was similar. I was involved with kids.
+It was similar. It was similar. I was involved with kids. And I paid my-
 
 [00:14:39] Art Bell:  
-You cheated the phone company.
+You cheated the phone company?
 
 [00:14:41] Caller 1 (Joe):  
 I paid my dues to society, like he did.
@@ -94,7 +100,13 @@ The phone company.
 Accidentally, and I paid my dues, but I- You know what they're trying to do? They're trying to deny me a phone for my life, and I was wondering whether you'd be interested.
 
 [00:15:01] Art Bell:  
-They're trying to deny you a phone for life because of what you did?
+They're trying to deny you a phone for life-
+
+[00:15:03] Caller 1 (Joe):  
+Yes.
+
+[00:15:03] Art Bell:  
+Because of what you did?
 
 [00:15:05] Caller 1 (Joe):  
 Yes.

@@ -2485,10 +2485,10 @@ Well, it was just that. I really hope it works. If there's a way that we can get
 Well, listen, we're coming to the end of our, actually, the entire program. You've really been a trooper, sticking it out through the whole program. It's got to be, well, the sun has to be up back there, huh?
 
 [03:33:50] Lyn Buchanan:  
-Yes, looking up. Wonder it is.
+Yes, looking out the window, it is. Uh-huh.
 
-[03:33:52] Art Bell:  
-Huh. All right, my friend. Well, I suspect you're going to have a lot of email to answer, and this will keep you busy for a while. It has been a distinct pleasure, Lyn, and we will do it again one day if you're up for it.
+[03:33:53] Art Bell:  
+All right, my friend. Well, I suspect you're going to have a lot of email to answer, and this will keep you busy for a while. It has been a distinct pleasure, Lyn, and we will do it again one day if you're up for it.
 
 [03:34:05] Lyn Buchanan:  
 I have really enjoyed it. I don't get the Art Bell show because I live in a very steep little valley, and our local radio station has the wattage of a light bulb.

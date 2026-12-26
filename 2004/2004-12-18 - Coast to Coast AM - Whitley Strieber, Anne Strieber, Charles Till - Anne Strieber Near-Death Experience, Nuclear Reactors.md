@@ -53,7 +53,13 @@ Something.
 Double vision, or other symptoms that suggest this. But we didn't. She didn't have any symptoms.
 
 [00:11:00] Art Bell:  
-Well, again, long story short, you got her to the hospital. We began to get reports, and of course, we had people do a mass prayer. And also, I guess there was some actual medical assistance as a result of your being on the program, right?
+Well, again, long story short, you got her to the hospital. We began to get reports, and of course, we had people do a mass prayer.
+
+[00:11:11] Whitley Strieber:  
+Well-
+
+[00:11:12] Art Bell:  
+And also, I guess there was some actual medical assistance as a result of your being on the program, right?
 
 [00:11:17] Whitley Strieber:  
 Well, that's right, Art, and that's one of the reasons we're here tonight. Is both of us want to thank you and the listeners because, first of all, there were two nurses. We made a desperate appeal on that night. I did for help because here we were in the middle of Los Angeles, a city we don't really know very well, at a strange hospital with no knowledge of how it worked, and I knew only that my wife was in tremendous jeopardy. And I got on the air, and God love 'em, two crucially important nurses heard this, threw their clothes on, and came over to the hospital and acted as ombudsman for us all through that night and helped us in every way. And a wonderful doctor. The hospital was the Kaiser Permanente on Sunset, and I have to tell you that they performed superbly well in stabilizing Anne and getting her out of immediate danger. Throughout the whole thing, the medical care we've received in Los Angeles has been fantastic.

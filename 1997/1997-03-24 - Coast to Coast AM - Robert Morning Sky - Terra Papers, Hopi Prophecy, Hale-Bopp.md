@@ -2305,64 +2305,103 @@ Well, that just takes a lot of work.
 Yeah, the whole undertaking-you know-that he would have had to go through-it's just kind of an idea.
 
 [03:10:03] Art Bell:  
-Think about. All right. Well, I appreciate it. Thank you. I think an ark could have been built. They had craftsmen capable of that even then. I guess. First time caller line, you're on the air. Hi. Hi. Hello. Turn your radio off, please.
+Think about. All right. Well, I appreciate it. Thank you. I think an ark could have been built. They had craftsmen capable of that even then. I guess. First time caller line, you're on the air. Hi.
 
-[03:10:22] Caller 33 (Wayne):  
+[03:10:17] Caller 33:  
+Hi.
+
+[03:10:18] Art Bell:  
+Hello. Turn your radio off, please. There you go.
+
+[03:10:22] Caller 33:  
 This is Wayne from Smith River.
 
 [03:10:24] Art Bell:  
 Smith River, what?
 
-[03:10:26] Caller 33 (Wayne):  
+[03:10:26] Caller 33:  
 California.
 
 [03:10:27] Art Bell:  
 Okay.
 
-[03:10:27] Caller 33 (Wayne):  
-We like the show a lot down here. Thank you. I just wanted to make a comment about Mel's Hole.
+[03:10:27] Caller 33:  
+We like the show a lot down here.
+
+[03:10:30] Art Bell:  
+Thank you.
+
+[03:10:32] Caller 33:  
+I just wanted to make a comment about Mel's Hole.
 
 [03:10:36] Art Bell:  
 Mel's Hole?
 
-[03:10:38] Art Bell:  
-What station do you listen to?
+[03:10:37] Caller 33:  
+Yes.
 
-[03:10:40] Caller 33 (Wayne):  
+[03:10:37] Art Bell:  
+What st- I'm curious. What station do you listen to?
+
+[03:10:40] Caller 33:  
 Art Bell.
 
 [03:10:41] Art Bell:  
 No, that's the program. What station do you listen to?
 
-[03:10:44] Caller 33 (Wayne):  
-It's something like KABC. K O K O H K O G.
+[03:10:44] Caller 33:  
+It's something like-
+
+[03:10:52] Art Bell:  
+KABC?
+
+[03:10:55] Caller 33:  
+K O K O H K O G.
 
 [03:10:58] Art Bell:  
 KKOH?
 
-[03:11:00] Caller 33 (Wayne):  
+[03:11:00] Caller 33:  
 Yeah.
 
 [03:11:01] Art Bell:  
 That's Reno.
 
-[03:11:02] Caller 33 (Wayne):  
-Yeah, it's Reno, right. Okay.
+[03:11:02] Caller 33:  
+Yeah, it's Reno, right.
 
-[03:11:05] Art Bell:  
-See, you could do it. But anyway, what about Mel's Hole?
+[03:11:04] Art Bell:  
+Okay. See, you could do it.
 
-[03:11:10] Caller 33 (Wayne):  
+[03:11:08] Caller 33:  
+But-
+
+[03:11:09] Art Bell:  
+Anyway, what about Mel's Hole?
+
+[03:11:10] Caller 33:  
 You know what? I think they should send some McDonald's hamburgers down there, and some of that Kentucky Fried Chicken.
 
 [03:11:18] Art Bell:  
-Well, they did. They did. They sent a whole cow down.
+Well, they did.
 
-[03:11:22] Caller 33 (Wayne):  
+[03:11:19] Caller 33:  
+They did?
+
+[03:11:19] Art Bell:  
+They sent a whole cow down.
+
+[03:11:22] Caller 33:  
 Oh well, I'm glad because I think that whatever it is down there is probably getting tired of getting stoves and refrigerators down there all the time.
 
 [03:11:28] Art Bell:  
-Yeah, it's got to count. Yeah. You know, so I assume that it constructed what burgers or whatever it wanted. Maybe, maybe like tossing virgins into volcanoes. Anyway, east of the Rockies, you're on the air. Hi.
+Yeah, it's got a cow.
+
+[03:11:30] Caller 33:  
+Yeah.
+
+[03:11:31] Art Bell:  
+You know, so I assume that it constructed what burgers or whatever it wanted. Maybe, maybe like tossing virgins into volcanoes. Anyway, east of the Rockies, you're on the air. Hi.
 
 [03:11:41] Caller 34 (Mike):  
 Hi, Art, Mike, and Blair, Nebraska.
