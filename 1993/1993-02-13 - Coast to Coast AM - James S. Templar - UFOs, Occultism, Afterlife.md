@@ -1615,33 +1615,39 @@ St. Louis. I'm sorry, calling from Seattle, Washington.
 All right.
 
 [01:31:45] Caller 31:  
-And this is the one talking about UFOs.
+And this is the one talking about UFOs?
 
 [01:31:49] Art Bell:  
 Yes.
 
 [01:31:50] Caller 31:  
-Okay. Do I have a question? Right. Okay. I'm surprised that I got through.
+Okay. Do I- I have a question, right? Okay. I'm surprised that I got through.
 
 [01:31:56] Art Bell:  
 I understand. Just gather yourself together and go ahead and ask.
 
 [01:32:00] Caller 31:  
-Okay. What I want is that Okay. Like I have been having dreams and nightmares, okay, and like I know it's something around me, but I don't know what it is. But the dream that I had, like I was going down my steps, and in and when I was going down steps, like it was God, he had his arms around me, but it was this big black dog, and this black dog was looking at me, and I told the dog, if you was a good person, you can be with God also too.
+Okay. What I want is that- Okay, like I have a- I have been having dreams and nightmares, okay, and like I know it's something around me, but I don't know what it is. But the dream that I had, like I was going down my steps, and in and when I was going down steps, like it was God, he had his arms around me, but it was this big black dog, and this black dog was looking at me, and I told the dog, if you was a good person, you can be with God also too.
 
 And then God said that that couldn't possibly be my child, and the dog looked at me, but then after that the dog came all the way through the back of my window, okay. Then after that it opened my door, my door is always locked, so I don't know how the dog got in, but I was dreaming that the dog was over me, and I was talking in my dream, you know, and I could hear myself talking to trying to wake up, but I was saying that the dog was saying, "I will get you, I will get you. You're not ready to fight. I will get you."
 
 [01:32:55] Art Bell:  
-All right. There's one aspect of it that I didn't understand. Are you saying that your dream actually turned into reality? That there actually was a dog in your room?
+All right. There's one aspect of it that I didn't understand. Are you saying that your dream
+
+[01:33:00] Caller 31:  
+Mm.
+
+[01:33:00] Art Bell:  
+Actually turned into reality? That there actually was a dog in your room?
 
 [01:33:04] Caller 31:  
-No, I said no.
+No, I said- no. Okay, l-
 
 [01:33:06] Art Bell:  
-Okay, so this was all a dream.
+So this was all a dream.
 
 [01:33:07] Caller 31:  
-Right, but see, at the same time I woke up, I was I could hear myself talking in my sleep, like you try and wrestling, trying to wake up.
+Right, but see, at the same time I woke up, I was I could hear myself talking in my sleep, like you try- I'm wrestling, trying to wake up.
 
 [01:33:14] Art Bell:  
 Sure, sure, Mr. Templar.
