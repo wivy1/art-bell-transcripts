@@ -1644,10 +1644,13 @@ Chicago. Okay.
 Didn't you have somebody who had just written a book at one time or two mentioned the fact that Menzel was a government agent, I believe? That who was Menzel from Harvard? I know I read that. I know I did read that, but because I remember.
 
 [02:08:57] Kevin Randle:  
-Well, actually, actually, if you go back, Thornton Page and Carl Sagan did a book. They had arranged a symposium at an AIAA meeting about UFOs. And in the course of Menzel's lecture, he mentioned that he had been, of course, working for the government in a decrypting capability during the Second World War. And I don't find that particularly heinous. I mean, anybody who was a science, any kind of scientific capability in the Second World War, I think, contributed to our effort to win the war. All
+Well, actually, actually, if you go back, Thornton Page and Carl Sagan did a book. They had arranged a symposium at an AIAA meeting about UFOs. And in the course of Menzel's lecture, he mentioned that he had been, of course, working for the government in a decrypting capability during the Second World War. And I don't find that particularly heinous. I mean, anybody who was a science, any kind of scientific capability in the Second World War, I think, contributed to our effort to win the war.
 
-[02:09:28] Caller 16:  
-Right, as I remember, excuse me, I remember hearing the person who wrote this book say that he went to the home of Menzel after he was dead, introduced himself to the guy's wife, said he was writing a book and he wanted to include him. She was very flattered and allowed him to delve into personal papers. And there, in the papers, he found this one paper which identified him as having been hired by the government, so to speak, to debunk UFOs.
+[02:09:29] Art Bell:  
+All right, as we-
+
+[02:09:29] Caller 16:  
+I remember, excuse me, I remember hearing the person who wrote this book say that he went to the home of Menzel after he was dead, introduced himself to the guy's wife, said he was writing a book and he wanted to include him. She was very flattered and allowed him to delve into personal papers. And there, in the papers, he found this one paper which identified him as having been hired by the government, so to speak, to debunk UFOs.
 
 [02:09:54] Kevin Randle:  
 I don't think any evidence that he was hired by the government to debunk UFOs. Although he did do that, and if you go back and you take a look at the Project Blue Book files, although he's never listed as one of the consultants, you see throughout the Project Blue Book files Menzel's Menzel's handiwork. In fact, the Project Blue Book files, as they are now, they've expunged all the names of the witnesses. And there's a letter, and the letterhead says Harvard Observatory, and of course the name of the author has been blanked out and the signature's been blanked out. But at the bottom it says D H M, which is Donald H Menzel, which you know it's clearly it's Menzel writing this letter explaining some UFO case. So he had an active role in debunking UFOs for the government. But I think it was more, as we talked about, I think in the last hour, it was just something that he felt compelled to do. That he just didn't want anybody to believe in UFOs. I even have a letter from Menzel where he suggested people who see UFOs or claim to see UFOs are just damn liars.

@@ -1313,25 +1313,34 @@ These peaks are not Twin Peaks. That's kind of a cute name because they're not a
 Yes. Well, by the way, while we're at it, what is the likelihood of that? If this was all a floodplain at one time?
 
 [01:54:37] Ron Nicks:  
-I will talk about that. All right. That's an excellent question, and it's a question that remains as such. If you take a look at it, I called Richard. I said, Richard, on the right peak or the flat topped peak, I said if you look right at the middle of that face on, there is a pattern in there that is very clear. It's almost oval and it looks like three terraces with a ramp up the middle. It's a an oval shape kind of that covers the side of the hill. Yes. It I thought well now, how interesting. It's a difference in coloration is all I can see on the photo.
+I will talk about that. All right. That's an excellent question, and it's a question that remains as such. If you take a look at it, I called Richard. I said, Richard, on the right peak or the flat topped peak, I said if you look right at the middle of that face on, there is a pattern in there that is very clear. It's almost oval and it looks like three terraces with a ramp up the middle. It's a an oval shape kind of that covers the side of the hill.
+
+[01:55:05] Art Bell:  
+Yes.
+
+[01:55:06] Ron Nicks:  
+It- I thought well now, how interesting. It's a difference in coloration is all I can see on the photo.
 
 [01:55:11] Richard C. Hoagland:  
 This is on the color photo.
 
 [01:55:12] Ron Nicks:  
-This is on the color photo.
+This is on the color photo. That's correct.
+
+[01:55:13] Art Bell:  
+Right.
 
 [01:55:14] Richard C. Hoagland:  
-That's correct. Part of the so called presidential panorama taken on the twentieth.
+Part of the so called presidential pan taken on the twentieth.
 
-[01:55:18] Ron Nicks:  
-And let me just back up a second. I prefer to use those types of photos because those photos look like hills and rocks.
+[01:55:17] Ron Nicks:  
+Yes. And let me just back up a second. I prefer to use those types of photos because those photos look like hills and rocks.
 
 [01:55:24] Art Bell:  
 Yes.
 
 [01:55:24] Ron Nicks:  
-If you take the very high resolution blown up photos, you begin to tests in various tones of gray and what have you, and whether or not I agree with the linearity that I can see in those, I find it difficult to convince people with that type of photograph.
+If you take the very high resolution blown up photos, you begin to look like Rorschach tests in various tones of gray and what have you, and whether or not I agree with the linearity that I can see in those, I find it difficult to convince people with that type of photograph.
 
 [01:55:41] Art Bell:  
 In other words, you prefer raw data.

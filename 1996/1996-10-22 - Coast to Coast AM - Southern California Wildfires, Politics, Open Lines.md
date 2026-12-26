@@ -3438,10 +3438,16 @@ Yeah, that was very, very chilling and very fascinating. I think he was right on
 Really?
 
 [02:23:44] Caller 47 (Italian Stallion):  
-Yeah. I said, "Oh no, I want to hear this part because that was a really good question." And anyway, I wanted to ask you: Do you know anything about that? The Turkish government? How come they don't want to let the newer expedition teams or the latest expedition teams up to go up to that ark because they've got some real high tech equipment that could?
+Yeah. I said, "Oh no, I want to hear this part because that was a really good question." And anyway, I wanted to ask you: Do you know anything about that? The Turkish government? How come they don't want to let the newer expedition teams or the latest expedition teams up to go up to that ark because they've got some real high tech equipment that could-
 
 [02:24:06] Art Bell:  
-I'm not exactly sure what you're talking about. The Turkish government. I know the Egyptian government is is having some a war with people who want to come in, the antiquities people in Egypt, is that what you're talking about?
+I'm not exactly sure what you're talking about.
+
+[02:24:08] Caller 47 (Italian Stallion):  
+On the-
+
+[02:24:08] Art Bell:  
+The Turkish government. I know the Egyptian government is is having some a war with people who want to come in, the antiquities people in Egypt, is that what you're talking about?
 
 [02:24:20] Caller 47 (Italian Stallion):  
 No, I'm talking about the Noah's Ark up in Ararat.

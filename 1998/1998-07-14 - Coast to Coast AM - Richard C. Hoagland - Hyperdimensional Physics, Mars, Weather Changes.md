@@ -1777,13 +1777,16 @@ Uh, it's a- it's a variation that pilots use to correct for magnetic disturbance
 Right. The north magnetic pole is located somewhere around Hudson's Bay, as opposed to the actual inertial pole of the rotation of the Earth.
 
 [01:51:11] Art Bell:  
-Right,
+Right.
 
-[01:51:11] Richard C. Hoagland:  
-And it drifts, doesn't it? Towards the west, slowly drifting.
+[01:51:11] Caller 4:  
+And it drifts, doesn't it, toward the west?
+
+[01:51:13] Richard C. Hoagland:  
+It's slowly drifting, yes.
 
 [01:51:15] Caller 4:  
-Yes, towards west is it, or is it like is is there is excuse me, is there a direction that it is going toward?
+Toward the west, is it? Or is it like is is there is excuse me, is there a direction that it is going toward?
 
 [01:51:23] Richard C. Hoagland:  
 Yeah. It absolutely is, and I don't remember whether it's east or west, but I know that pilots need to do corrections for magnetic compasses based on reports given by the government as to how much the drift is.

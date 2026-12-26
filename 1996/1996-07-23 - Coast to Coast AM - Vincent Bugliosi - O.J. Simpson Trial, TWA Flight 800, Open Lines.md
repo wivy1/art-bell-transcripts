@@ -202,7 +202,7 @@ But not collected that night.
 No, it was not collected because Dennis Fung was the criminalist, and he did not pick it up that night. And things like that happen. That's just incompetence too. He was picking up blood everywhere. I mean, it was awash in blood there. He did not pick up the evidence from the rear gate. It was seen that night. There was even a photograph of two of the three blood stains that night, taken by the LAPD that night. Now, they claimed that the stains on the rear gate were planted. I'm talking about the defense. That's right. They claimed that the glove at Rockingham was planted. They claimed that blood in the Bronco was planted. They claimed that that the socks in Simpson's bedroom were planted. But even these defendants, who I mean defense attorneys who possess the gonads of 10,000 elephants, even they, even they, did not have the guts to allege that the five blood drops, in four of which were immediately to the left of the killer's bloody shoe prints, leaving the crime scene, even they did not allege that they were planted. Here's what they alleged: they alleged that those blood drops there were exposed to the elements and lost all of their DNA because they were exposed to the element, bacteria, sunlight, what have you. And later on, when they were on a cotton swatches at SID, Scientific Investigation Division of the LAPD at Piper Tech, that those five blood drops became contaminated with blood from Simpson's reference vial. They had no proof of that, no evidence, but they said that the the SID was a cesspool of contamination, and possibly it happened, which is nonsense. They had no evidence. In any event, in any event, Marcia Clark then did not come back and make two very, very obvious arguments. I'm no expert on DNA, but I know enough about DNA to tell you this: that that if if in fact if in fact there had been cross contamination, and she didn't make these arguments, those five blood drops would have had EDTA in them. EDTA is an anticoagulant; it's a preservative that is added to blood taken from a suspect's arm. Right. Put in the reference vial, then they put EDTA in it. These five blood drops did not have EDTA in them. She didn't tell the jury that in her summation. It came out at the trial, but she did not argue that in her final summation that there could not have been cross contamination because if there had been, there would have been EDTA. Number two, if there had been cross contamination, this is a separate independent reason why there was not cross contamination. DNA would have been a lot higher on those five blood drops because if if the blood came from the if if the blood on those cotton swatches actually if the DNA on those blood on the cotton swatches came from the reference vial there wouldn't have been any degradation at all. Whereas the blood drops taken from the scene had in fact degraded because of the sunlight, the moisture, the bacteria. In fact, only a PCR DNA test was conducted on four of the blood drops, and an RFLP, the more precise type, was conducted on the fifth. So there had been degradation, but if there was cross contamination and it actually was the blood from the reference vial, there would have been no degradation, and the DNA would have been very, very high. She didn't make these two obvious arguments. So what I'm telling you is that every single time the defense made an argument to try to explain away evidence, the DA didn't respond in kind. It was mind boggling incompetence.
 
 [00:29:26] Art Bell:  
-Mind boggling. All right. In the final summations, the race card was played, obviously. And how, if you were to switch positions, hard for you, I'm sure.
+Mind boggling, huh? All right. In the final summations, the race card was played, obviously. And how, if you were to switch positions, hard for you, I'm sure.
 
 [00:29:38] Vincent Bugliosi:  
 Right.
@@ -2361,10 +2361,10 @@ Well, I have a couple of observations about that. The first is that most of our 
 That's true.
 
 [02:42:09] Caller 28:  
-And we're being hit on the ground rather than the air. So I don't know why we should spend billions of dollars on an air defense missile system, which we do not know will work anyway. When our enemies know that they can just walk into any city with a nuclear device on their backs and detonate it, no,
+And we're being hit on the ground rather than the air. So I don't know why we should spend billions of dollars on an air defense missile system, which we do not know will work anyway. When our enemies know that they can just walk into any city with a nuclear device on their backs and detonate it. So-
 
 [02:42:29] Art Bell:  
-it's not quite that simple.
+No, it's not quite that simple.
 
 [02:42:31] Caller 28:  
 Well,
@@ -3227,13 +3227,25 @@ I mean, just people who have quit. You know?
 Yeah. Well, I'm one of those people. I kind of move on, move from job to job, place to place, but I want to kind of settle in.
 
 [03:27:47] Art Bell:  
-Well, that's broadcasting, my friend. It, you know, it's a career that I did it for many, many, many, many years, all over the place, all over the world, in fact, in broadcasting, and I'm not sorry about it. But there came a point in my life where I'd had enough. Yeah.
+Well, that's broadcasting, my friend. It, you know, it's a career that I did it for many, many, many, many years, all over the place, all over the world, in fact, in broadcasting, and I'm not sorry about it. But there came a point in my life where I'd had enough.
 
-[03:28:07] Caller 41:  
-So I'd be worried about getting zapped by all the EMFs too.
+[03:28:06] Caller 41:  
+Yeah.
+
+[03:28:07] Art Bell:  
+So, um, if-
+
+[03:28:09] Caller 41:  
+I'd be worried about getting zapped by all the EMFs too.
 
 [03:28:14] Art Bell:  
-Yeah, worry more about your job. Yeah. All right. Have a good morning, sir. I don't know how to advise you except broadcasting is a rough business. You know, it's like acting. There's a million for every person who does well. There are probably hundreds who are starving. And listen, I'm not telling you not to get into it because if it's your passion, go for it. But I'm just issuing you that warning. I know I've been there, I've done that for a lot of my life, hand to mouth, and it's the nature of broadcasting. Still, though, I wouldn't change it in the world. But you've got to have that passion inculcated in you. If not, then go do something and make some real money. Wildcard line, you're on the air. Hello.
+Yeah, worry more about your job.
+
+[03:28:16] Caller 41:  
+Yeah.
+
+[03:28:17] Art Bell:  
+All right. Have a good morning, sir. I don't know how to advise you except broadcasting is a rough business. You know, it's like acting. There's a million for every person who does well. There are probably hundreds who are starving. And listen, I'm not telling you not to get into it because if it's your passion, go for it. But I'm just issuing you that warning. I know I've been there, I've done that for a lot of my life, hand to mouth, and it's the nature of broadcasting. Still, though, I wouldn't change it in the world. But you've got to have that passion inculcated in you. If not, then go do something and make some real money. Wildcard line, you're on the air. Hello.
 
 [03:29:10] Caller 42 (Victoria):  
 Hi, this is Victoria in Fairbanks.

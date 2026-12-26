@@ -1175,7 +1175,13 @@ Okay,
 Let's say you're a preloader in the morning. You go in from what do they start? Two in the morning, three in the morning, and they work till about eight. Okay, now if they're going to make the guys full time, that means they'd have to have that guy go home for about eight hours and have him come back in the p.m. and work the sort. That doesn't make any sense. You know, if the if that's the only way they can convert those part-time jobs into full-time jobs, and that's just not feasible for UPS. Now I'm all for more full-time jobs, but you got to admit, with the in the last two years, and my I don't know about your center, but in my center, they've hired about 15 new drivers in about a year and a half, full time drivers.
 
 [01:12:32] Caller 8 (Byron P. Moore):  
-Now, okay, there's the problem. My center is different from yours. They haven't hired anybody in the last two months.
+Now,
+
+[01:12:33] Caller 12:  
+Okay?
+
+[01:12:33] Caller 8 (Byron P. Moore):  
+There's the problem. My center is different from yours. They haven't hired anybody in the last two months.
 
 [01:12:39] Caller 12:  
 Well, yeah,
@@ -1922,10 +1928,10 @@ Well, that no, that's an average. There are people who make more than that, $17 
 Well, when they talk about the part time wage, though,
 
 [02:16:07] Art Bell:  
-That was an average, right?
+That was an average.
 
-[02:16:11] Caller 20 (Sean):  
-And well, the main focus of this strike is for more part-time jobs. It's for the part time to be converted to full time. I'm sorry, and you've got guys out there that are driving the brown trucks around the country, and they're driving it for half the time that the full timers do, and they're getting half the wage for doing the same job.
+[02:16:08] Caller 20 (Sean):  
+Right. And well, the main focus of this strike is for more part-time jobs. It's for the part time to be converted to full time. I'm sorry, and you've got guys out there that are driving the brown trucks around the country, and they're driving it for half the time that the full timers do, and they're getting half the wage for doing the same job.
 
 [02:16:32] Art Bell:  
 Right.
