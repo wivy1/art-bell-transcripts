@@ -4033,48 +4033,57 @@ Like what?
 I don't know what.
 
 [02:33:59] Unknown Speaker 31 (recording):  
-Yes, I don't want to connect ambulance.
+All right, hold on, let me connect the ambulance.
+
+[02:34:07] Unknown Speaker 32 (recording):  
+Fire Department.
 
 [02:34:08] Caller 22 (recording):  
-Yes, I don't know what is going on, but something is growing. Things are growing in my mouth.
+Oh, yes. I don't know what is going on, but something is growing. Things are growing in my mouth.
 
-[02:34:16] Unknown Speaker 31 (recording):  
-Things are growing in your mouth.
+[02:34:16] Unknown Speaker 32 (recording):  
+Things are growing in your mouth?
 
 [02:34:25] Caller 22 (recording):  
 Yes, I don't know what is going on. I was in the bed and now things are growing in my mouth.
 
-[02:34:33] Unknown Speaker 31 (recording):  
-Things are growing in your mouth.
+[02:34:33] Unknown Speaker 32 (recording):  
+Things are growing in your mouth?
 
 [02:34:36] Caller 22 (recording):  
 Yes.
 
-[02:34:36] Unknown Speaker 31 (recording):  
+[02:34:36] Unknown Speaker 32 (recording):  
 What kind of things are growing in your mouth?
 
 [02:34:40] Caller 22 (recording):  
 I don't know what they are. I can't see them.
 
-[02:34:44] Unknown Speaker 31 (recording):  
-Can you feel them?
+[02:34:44] Unknown Speaker 32 (recording):  
+Can you feel them? Feel them?
 
 [02:34:44] Caller 22 (recording):  
-Feel them? Well, yes, I feel them in my mouth, but I don't know what they are.
+Well, yes, I feel them in my mouth, but I don't know what they are.
 
-[02:34:48] Unknown Speaker 31 (recording):  
-What do they feel? Do they feel like trees or just limbs or what?
+[02:34:48] Unknown Speaker 32 (recording):  
+What do they feel? Do they feel like trees, or-
+
+[02:34:51] Caller 22 (recording):  
+Or just-
+
+[02:34:52] Unknown Speaker 32 (recording):  
+Limbs or what?
 
 [02:34:53] Caller 22 (recording):  
 Like circles.
 
-[02:34:55] Unknown Speaker 31 (recording):  
-Like circles.
+[02:34:55] Unknown Speaker 32 (recording):  
+Like circles?
 
 [02:34:57] Caller 22 (recording):  
 Oh, like little balls or something. I don't know what they are.
 
-[02:35:09] Unknown Speaker 31 (recording):  
+[02:35:09] Unknown Speaker 32 (recording):  
 Have you looked in the mirror?
 
 [02:35:10] Caller 22 (recording):  
@@ -4169,76 +4178,101 @@ It's cute and funny.
 [02:37:48] Art Bell:  
 All right, twelve it is. Here we go, ladies and gentlemen.
 
-[02:37:51] Leland Gregory:  
-What?
+[02:37:51] Unknown Speaker 33 (recording):  
+One?
 
 [02:37:52] Caller 23 (recording):  
 This isn't really an emergency, but it is sort of one to this little old lady. I've been terribly upset, and I thought the only thing I could do-I don't think of sleep pills and all of that-I went out and bought myself a couple of small bottles of beer. I thought that would relax me.
 
-[02:38:08] Unknown Speaker 32 (recording):  
+[02:38:08] Unknown Speaker 33 (recording):  
 What's the problem?
 
 [02:38:10] Caller 23 (recording):  
 The problem is I can't open the bottle. Could you send a man over, and I'll be downstairs and have him open the bottle.
 
-[02:38:17] Unknown Speaker 32 (recording):  
+[02:38:17] Unknown Speaker 33 (recording):  
 Okay, now wait a minute. Okay, wait a minute. Am I correct that you can't sleep? So you went out and bought two bottles of beer and you want a policeman to come by and open them for you?
 
 [02:38:28] Caller 23 (recording):  
-Yes, please, because I don't have any equipment here that seems to handle that kind of a top, and I have never gone in. I think I had a ketchup bottle once and a neighbor broke the top off. Oh,
+Yes, please, because I don't have any equipment here that seems to handle that kind of a top, and I have never gone in. I think I had a ketchup bottle once and a neighbor broke the top off.
 
-[02:38:41] Unknown Speaker 32 (recording):  
-Well, listen, I'm going to get you someone out there to open those beer bottles. Well, you just stay in your apartment, then, and I'll send him up to the apartment. What's your phone number?
+[02:38:41] Unknown Speaker 33 (recording):  
+Aw. Well, listen, I'm going to get you someone out there to open those beer bottles. Well, you just stay in your apartment now-
+
+[02:38:47] Caller 23 (recording):  
+Yeah.
+
+[02:38:47] Unknown Speaker 33 (recording):  
+And I'll send him up to the apartment. What's your phone number?
 
 [02:38:50] Caller 23 (recording):  
 Well, I take a look at it. It's a new one and I don't remember it very well. Well, if I can hardly see it, it's all blotted and blurred. It looks like a I can't see it without a magnifying glass.
 
-[02:39:02] Unknown Speaker 32 (recording):  
+[02:39:02] Unknown Speaker 33 (recording):  
 Okay, you can't see it without a magnifying glass. That's okay that I don't know your phone number now.
 
 [02:39:08] Caller 23 (recording):  
-Well, it looks like it. It's it has been put in by the operator or the one that put the phone in, and it's down below and that is was it. And then they put another one on the top and it's sort of overblurred. I'm sorry, Paul.
+Well, it looks like it. It's it has been put in by the operator or the one that put the phone in, and it's down below and that is was it. And then they put another one on the top and it's sort of overblurred. I'm sorry to bother-
 
-[02:39:22] Unknown Speaker 32 (recording):  
-That's okay. I'll just get it.
+[02:39:22] Unknown Speaker 33 (recording):  
+Aw, that's okay. I'll just get it.
 
 [02:39:25] Caller 23 (recording):  
-I'm cold sober and I.
+I'm cold sober and I-
 
-[02:39:27] Unknown Speaker 32 (recording):  
+[02:39:27] Unknown Speaker 33 (recording):  
 I know you are.
 
 [02:39:28] Caller 23 (recording):  
-Yeah, and I don't have any bad intent or anything. I just want to be able to go to sleep.
+Yeah, and I don't have any bad intent or anything. I just-
 
-[02:39:34] Unknown Speaker 32 (recording):  
-I know. Well, we'll get you in and out there. Don't open that beer bottle.
+[02:39:32] Unknown Speaker 33 (recording):  
+I know.
+
+[02:39:33] Caller 23 (recording):  
+Want to be able to go to sleep.
+
+[02:39:34] Unknown Speaker 33 (recording):  
+I know. Well, we'll get you a unit out there to open that beer bottle.
 
 [02:39:37] Caller 23 (recording):  
-Thank you.
+Thank you kindly, dear.
 
-[02:39:38] Unknown Speaker 32 (recording):  
+[02:39:38] Unknown Speaker 33 (recording):  
 You're welcome. Uh-huh.
 
 [02:39:39] Caller 23 (recording):  
 Shall I hang up?
 
-[02:39:40] Unknown Speaker 32 (recording):  
+[02:39:40] Unknown Speaker 33 (recording):  
 Yes.
 
 [02:39:40] Caller 23 (recording):  
-Okay. Okay.
+Okay.
 
-[02:39:41] Unknown Speaker 32 (recording):  
+[02:39:41] Unknown Speaker 33 (recording):  
+Okay. Bye-bye.
+
+[02:39:42] Caller 23 (recording):  
 Bye-bye.
 
-[02:39:45] Unknown Speaker 33 (recording):  
+[02:39:45] Unknown Speaker 34 (recording):  
 Affirmative.
 
-Who are you calling? To affirmative. It's the elderly female. The female
+[02:39:46] Unknown Speaker 35 (recording):  
+Who are you calling?
 
-[02:39:51] Unknown Speaker 33 (recording):  
-What? Charlie. She has been okay. Per the lieutenant, we prefer not to give the code out on there. Okay.
+[02:39:47] Unknown Speaker 34 (recording):  
+To affirmative. Assist the elderly female.
+
+[02:39:51] Unknown Speaker 35 (recording):  
+Assist her to do what?
+
+[02:39:56] Unknown Speaker 34 (recording):  
+Charlie, she has been okayed per the lieutenant. We'd prefer not to give the code out on the air.
+
+[02:40:04] Unknown Speaker 35 (recording):  
+Okie dokie.
 
 [02:40:05] Leland Gregory:  
 So apparently they have a code to help old ladies open their bottles.
