@@ -1631,13 +1631,13 @@ That's right. That's where they come from.
 A Lego block White House.
 
 [01:46:16] Paul Niskanen:  
-That's right.
+That's right. From
 
-[01:46:17] Art Bell:  
-From Aarhus,
+[01:46:19] Art Bell:  
+All right.
 
-[01:46:18] Paul Niskanen:  
-we go up to the capital of Norway, which of course is Oslo. We sail into the Oslo Fjord.
+[01:46:20] Paul Niskanen:  
+Aarhus, we go up to the capital of Norway, which of course is Oslo. We sail into the Oslo Fjord.
 
 [01:46:26] Art Bell:  
 Oh,

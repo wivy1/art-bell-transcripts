@@ -1703,7 +1703,13 @@ We’ll be right back. Meow.
 Well, you know what? I think I just saw the comet. I saw what looked to be a kind of a blurry star, a fairly bright star with corona about it. Now that was with my quickly trying to adjust eyes, but I do think I may have seen it, and this is the first time. Anyway, from Dennis in Kansas City: Hi, Art, you're not alone. Haven't been able to locate the comet either. Of course, I don't have the nice clear skies you've got. Grin. You're right about the disruption it would cause in the religious community, not just religious, but scientific as well if Hoagland’s evidence were validated. But it’s because people don’t study their Bibles. People and clerics rely on man's doctrines rather than God's. To discover an ancient Earth-based civilization or an extraterrestrial civilization does not go against the teachings of the Bible, but getting people to believe that is even a more Herculean task than Hoagland is up against, probably. And then this: “Dear Art, I'm one of the gloating vegetarians. I am a lifelong vegetarian. Between the salmonella in chicken, antibiotics, hormones, and so forth, this and now maybe mad cow disease, it's the beginning of the animals' revenge.” Signed, Liberal Sue in Illinois. You're back on the air again. Thank you for waiting.
 
 [02:27:33] Caller 12 (Shane):  
-Yeah, actually, I had two comments, but back to the original comment, I was making real quick. We're talking basically about challenging people's beliefs. Right. Really, what it boils down to, and your opinion was the world isn't ready as of yet because of the vast amount of differences in
+Yeah, actually, I had two comments, but back to the original comment I was making real quick. We're talking basically about challenging people's beliefs
+
+[02:27:42] Art Bell:  
+Right.
+
+[02:27:42] Caller 12 (Shane):  
+is really what it boils down to, and your opinion was the world isn't ready as of yet because of the vast amount of differences in
 
 [02:27:51] Art Bell:  
 That's right.

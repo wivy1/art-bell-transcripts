@@ -523,10 +523,10 @@ Well, yeah. As we get to the 21st century, do you think that the politicians and
 Well, I came to my conclusion. I think more lies and cover-ups. I came to my conclusion, but I'm not very happy about it for three reasons. Number one, when you have major suppression of scientific evidence by the media, you know, as far as these researchers go, very credible researchers with very well documented evidence, like Mr. Hoagland,
 
 [00:50:19] Art Bell:  
-You
+Mm-hmm.
 
-[00:50:19] Caller 13 (Mike):  
-Know, and they're treated like they are in the press. And number two, you have very suspicious; they cast suspicion upon themselves in this bomb, this airplane bombing. The press has,
+[00:50:20] Caller 13 (Mike):  
+you know, and they're treated like they are in the press. And number two, you have very suspicious; they cast suspicion upon themselves in this bomb, this airplane bombing. The press has,
 
 [00:50:33] Art Bell:  
 Yes,

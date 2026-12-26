@@ -2362,10 +2362,10 @@ sir. You're rambling.
 Islam condone killing.
 
 [02:33:36] Art Bell:  
-Okay, well, don't
+Okay, well, look.
 
 [02:33:37] Caller 27:  
-ask me. Come on, instead of you know, just hanging up.
+D- then ask me. Come on, instead of you know, just hanging up.
 
 [02:33:40] Art Bell:  
 I'm gonna. If you don't pause, I am gonna hang up. If you don't pause, I am gonna hang up. Do you want me to hang up on you? Goodbye.

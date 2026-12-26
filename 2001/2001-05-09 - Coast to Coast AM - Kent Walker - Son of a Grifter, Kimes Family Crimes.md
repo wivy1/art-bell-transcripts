@@ -719,10 +719,16 @@ Kimes?
 Yes.
 
 [01:06:11] Kent Walker:  
-No, I am a product of Sante's, my mother's second marriage. Kenny is my half brother from his millionaire stepfather,
+No, I am a product of Sante's, my mother's second marriage. Kenny is my half brother from his millionaire stepfather, Ken Kimes.
 
 [01:06:20] Art Bell:  
-Kent Kimes. Ah, yeah. Okay. Any idea at all how your mom, obviously before you were born, got to be the way she is?
+Ah.
+
+[01:06:22] Kent Walker:  
+Yeah.
+
+[01:06:22] Art Bell:  
+Okay. Any idea at all how your mom, obviously before you were born, got to be the way she is?
 
 [01:06:34] Kent Walker:  
 That's a question that has haunted me for years, and it's obviously one of the most prevalent questions we have now. And it's the answer is elusive. There's very few facts that we can find on her, you know, her very early years. Once she's about eight years old, it's pretty easy to track her, but all the stories are different.

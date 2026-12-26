@@ -1567,16 +1567,10 @@ Yeah. This is Joe from Milwaukee.
 Yes.
 
 [02:00:32] Caller 24 (Joe):  
-Yes, I was wondering, how how would be that somebody could get in from? I mean,
+Yes, I was wondering, how how would be that somebody could get in from, I mean, get through a truck through the border like that?
 
-[02:00:39] Art Bell:  
-Through a truck
-
-[02:00:40] Scott Portzline:  
-Through
-
-[02:00:40] Art Bell:  
-The border like that. All right. Well, I'll tell you what. You visit his web page, and the answer is going to be staring you right in the face. That's what I would suggest.
+[02:00:41] Art Bell:  
+All right. Well, I'll tell you what. You visit his web page, and the answer is going to be staring you right in the face. That's what I would suggest.
 
 [02:00:50] Scott Portzline:  
 Can I describe the intrusion? Do I have time to do that?

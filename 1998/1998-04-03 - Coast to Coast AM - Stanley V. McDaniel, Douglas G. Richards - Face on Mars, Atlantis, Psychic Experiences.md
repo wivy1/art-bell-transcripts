@@ -1270,8 +1270,23 @@ And so every now and then you'll find someone where, whenever they're around, th
 [02:30:42] Art Bell:  
 The monster from the id.
 
-[02:30:44] Art Bell:  
-Yep. Right, there you are, Col. I beg your pardon. The second question? Yes.
+[02:30:44] Douglas G. Richards:  
+Yep.
+
+[02:30:45] Art Bell:  
+All right, there you are, call-
+
+[02:30:46] Caller 2 (Richard):  
+Second question?
+
+[02:30:47] Art Bell:  
+I beg your pardon?
+
+[02:30:48] Caller 2 (Richard):  
+The second question?
+
+[02:30:49] Art Bell:  
+Yes.
 
 [02:30:49] Caller 2 (Richard):  
 Okay. Does ARE's psychic research project include divination practices as well as, I guess, purely psychic phenomenon? Divination using tools as opposed to just speaking what comes into the mind.

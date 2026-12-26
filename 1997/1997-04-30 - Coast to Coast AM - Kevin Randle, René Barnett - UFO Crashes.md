@@ -1270,10 +1270,22 @@ Okay. Yeah. Good evening, Art and Kevin. Yeah, I can I can tell you this, Kevin,
 Oh, absolutely. Yes.
 
 [01:49:16] Caller 11:  
-Yeah. Well, I think that I just wondered if you had any, in other words, you could validate his efforts or whatever. All right. I think he'd be a great guest. All right. Who is Major Keoh? He was he was ahead of the Project Blue Book. He was assigned there either in late fifties or. Oh,
+Yeah. Well, I think that I just wondered if you had any, in other words, you could validate his efforts or whatever.
+
+[01:49:25] Art Bell:  
+All right, well...
+
+[01:49:25] Caller 11:  
+I think he'd be a great guest.
+
+[01:49:27] Art Bell:  
+All right. Who is Major Keyhoe?
+
+[01:49:29] Caller 11:  
+He was he was ahead of the Project Blue Book. He was assigned there either in late fifties or early...
 
 [01:49:35] Kevin Randle:  
-He was not the head of Blue Book. He was the head of NICAP, the National Investigations Committee on Aerial Phenomena.
+Oh, he was not the head of Blue Book. He was the head of NICAP, the National Investigations Committee on Aerial Phenomena.
 
 [01:49:39] Caller 11:  
 Well, I was considered a Blue Book, but anyway, I read some of his the writings, and I really never got too much off of it because I could get other information that was much better than than what I got out of Project Blue Book and so forth.
