@@ -1983,7 +1983,13 @@ I hear you. I understand what you're saying.
 Yeah.
 
 [01:49:06] Caller 19 (Tysha):  
-Okay, so I know that you did the Ghost to Ghost on the Coast to Coast, and I have kind of a creepy story. Okay, it's kind of a short and.
+Okay, so I know that you did the Ghost to Ghost on the Coast to Coast, and I have kind of a creepy story.
+
+[01:49:16] Art Bell:  
+Okay.
+
+[01:49:16] Caller 19 (Tysha):  
+It's kind of a short and...
 
 [01:49:19] Art Bell:  
 Okay, you've still got it on, don't you? You're not going to make sense as long as you have that on in the background.
@@ -1992,10 +1998,10 @@ Okay, you've still got it on, don't you? You're not going to make sense as long 
 I need to.
 
 [01:49:26] Art Bell:  
-Yeah, it's going to very. It's going to confuse you. I'm. Yes, now it's even louder.
+Yeah, it's going to very. It's going to confuse you. I'm telling you. Now, now it's even louder.
 
 [01:49:31] Caller 19 (Tysha):  
-Okay, can you hear me? Okay.
+Okay, can you hear me okay?
 
 [01:49:33] Art Bell:  
 No, now I'm hearing myself. Okay, we're going to have to terminate this. Let that. I'm sorry we missed your creepy story, Trisha, but here's the deal. Because of well the delay between here and you, it amounts to about 30 seconds. So if you leave your device, whatever your device is, on in the background, you are going to sound so confused. You're never going to be able to tell a story. You're never going to be able to sound like you know what you're talking about because you can't help yourself. I'm no different. Trust me. If I began to hear myself 30 seconds ago, I would probably come to a dead stop. I couldn't handle it. So when you actually get on the air, you've got to turn that off immediately. You've got to be prepared to turn it off immediately. We have a time traveler. Hello there. You are on midnight.

@@ -2022,10 +2022,19 @@ Yeah. This is Will in Spokane. The original, I think, mad scientist when I was p
 I was in a- about two years ago. I was actually was from November '91. About a year and a half later, I was like majoring in electrical engineering.
 
 [01:18:22] Caller 11 (Will):  
-Oh, major! Jesus, you're only 21. Yeah. Wow.
+Oh, major! Jesus, you're only 21.
+
+[01:18:24] Michael Marcum:  
+Yeah.
+
+[01:18:25] Caller 11 (Will):  
+Wow. Wow.
 
 [01:18:26] Michael Marcum:  
-Wow. I, like, graduated when I was 17.
+I, like, graduated when I was 17.
+
+[01:18:28] Caller 11 (Will):  
+Mm-hmm.
 
 [01:18:28] Art Bell:  
 So what would you recommend, Michael? Would you say keep going or stop now?
@@ -2046,10 +2055,10 @@ All- All right, I'll give it to you now. You want it?
 Yeah, I do.
 
 [01:18:47] Art Bell:  
-Area code 816. 8-1-
+Area code 816.
 
 [01:18:49] Caller 11 (Will):  
-6, huh?
+8-1-6, uh-huh.
 
 [01:18:50] Art Bell:  
 232\.
@@ -2061,7 +2070,10 @@ Area code 816. 8-1-
 4019\.
 
 [01:18:54] Caller 11 (Will):  
-4019\. Okay, my name's Will, and maybe I'll give you a call, huh? Okay.
+4019\. Okay, my name's Will, and maybe I'll give you a call, huh?
+
+[01:18:59] Michael Marcum:  
+Okay.
 
 [01:18:59] Art Bell:  
 All right, there you have it. West of the Rockies, you're on the air with Michael Marcum. Good morning.

@@ -2004,7 +2004,13 @@ How many of those astronauts have died of cancer?
 None that I know of.
 
 [02:18:13] Richard C. Hoagland:  
-You're wrong. Well, I think one did. Yeah, James Swigert.
+You're wrong.
+
+[02:18:13] James Collier:  
+Well, I think one did. Yeah.
+
+[02:18:14] Richard C. Hoagland:  
+James Swigert.
 
 [02:18:15] James Collier:  
 Swigert, right? That's right.
@@ -2016,10 +2022,40 @@ Died on Apollo 13. He came home, ran for Congress, and died of cancer.
 Correct.
 
 [02:18:21] Richard C. Hoagland:  
-So one out of 20. How many? 21. Right. So in a random sample of people in your neighborhood in America tonight, is one out of every 21 people dying of cancer, or is the statistic much greater? In other words, my gut feeling is that the death rate from cancer for astronauts as a unit, as a population study group is much higher than the average population, meaning that they did suffer some kind of deleterious environmental effect.
+So one out of 20. How many? 21?
+
+[02:18:24] James Collier:  
+Right.
+
+[02:18:25] Richard C. Hoagland:  
+So in a random sample of people in your neighborhood in America tonight, is one out of every 21 people dying of cancer, or is the statistic much greater? In other words, my gut feeling is that the death rate from cancer for astronauts as a unit, as a population study group is much higher than the average population, meaning that they did suffer some kind of deleterious environmental effect.
 
 [02:18:54] Art Bell:  
-Point well made, Richard. But I have a question for both of you. Right. If you agree on the dangers of radiation, Richard thinks they withstood it or took some damage from it. Right. You think we didn't go at all, and it would have killed them. And the Russians, but both of you, I would ask, what's going to happen when we go to Mars?
+Point well made, Richard. But I have a question for both of you.
+
+[02:18:57] James Collier:  
+Right.
+
+[02:18:58] Art Bell:  
+If you agree on the dangers of radiation, Richard thinks they withstood it or took some damage from it.
+
+[02:19:05] James Collier:  
+Right.
+
+[02:19:05] Art Bell:  
+You think we didn't go at all, and it would have killed them.
+
+[02:19:08] James Collier:  
+And the Russians...
+
+[02:19:08] Art Bell:  
+But both of you, I would ask,
+
+[02:19:10] James Collier:  
+Right.
+
+[02:19:10] Art Bell:  
+what's going to happen when we go to Mars?
 
 [02:19:12] James Collier:  
 We're not going for that reason, and in the last Discovery magazine, that's exactly what they wrote. They said Goldin's biggest problem is he doesn't know how to solve it.

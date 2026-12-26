@@ -2447,6 +2447,12 @@ Yeah,
 [02:13:53] Tish Owen:  
 We'd love to hear it. Right? Okay.
 
+[02:13:55] Caller 12 (Scott):  
+Okay.
+
+[02:13:55] Tish Owen:  
+Awesome.
+
 [02:13:55] Art Bell:  
 Okay. Thanks, Scott. I'm that way, Tish. I if something is you know I live a I'm a real A type personality, and if I get stressed, I cannot sleep, and I can take strong sleeping pills.
 
@@ -2499,7 +2505,16 @@ Hello, Art. Wonderful show.
 Thank you.
 
 [02:15:25] Caller 13:  
-Tish, I would like to know two things. I'm a little bit agnostic about spells and hypnotism. Would it be possible? Would it be possible for somebody to hypnotize me if I don't totally believe in it, or put a spell on me if I don't really believe in it? Right.
+Tish, I would like to know two things. I'm a little bit agnostic about spells and hypnotism.
+
+[02:15:33] Tish Owen:  
+Okay.
+
+[02:15:33] Caller 13:  
+Would it be possible? Would it be possible for somebody to hypnotize me if I don't totally believe in it, or put a spell on me if I don't really believe in it?
+
+[02:15:43] Art Bell:  
+Right.
 
 [02:15:43] Tish Owen:  
 Yeah, I think that a lot of times with spells, hexes, curses, it's really helpful if the person that you're spelling, cursing, or hexing believes in it, so you can, you know, they can buy into it and suck that energy up. But is it possible? Yes, it is possible.

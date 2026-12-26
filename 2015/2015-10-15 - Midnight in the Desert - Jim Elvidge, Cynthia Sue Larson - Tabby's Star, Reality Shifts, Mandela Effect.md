@@ -1189,7 +1189,19 @@ I don't know the details exactly on how they do it with diamonds.
 Are you suggesting a quantum sharing with diamonds?
 
 [01:56:27] Cynthia Sue Larson:  
-Well, this would be in answer to the question: How do you entangle something? Yeah.
+Well, this would be in answer to the question: How do you
+
+[01:56:30] Art Bell:  
+Right.
+
+[01:56:30] Cynthia Sue Larson:  
+entangle
+
+[01:56:31] Art Bell:  
+That's right.
+
+[01:56:31] Cynthia Sue Larson:  
+something? Yeah.
 
 [01:56:32] Art Bell:  
 But I wasn't aware of the diamonds, but maybe they do.
@@ -1222,10 +1234,10 @@ Where are you, Richard?
 I'm in Yokohama, Japan.
 
 [01:57:33] Art Bell:  
-Okay, all right, doctor. Time travel? Yes.
+Okay, all right, doctor. Time travel?
 
 [01:57:36] Cynthia Sue Larson:  
-Well, it's this again. We were talking earlier about time gates in quantum logic going two directions. So, some people have noticed things like the vardøger situation, which is common in Norway, where people are noticed arriving before they get there.
+Yes. Well, it's this again. We were talking earlier about time gates in quantum logic going two directions. So, some people have noticed things like the vardøger situation, which is common in Norway, where people are noticed arriving before they get there.
 
 [01:57:55] Caller 5 (Richard):  
 Yokohama, Japan.

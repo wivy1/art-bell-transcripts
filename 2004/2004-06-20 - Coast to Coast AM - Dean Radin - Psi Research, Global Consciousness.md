@@ -1266,10 +1266,16 @@ Back when I was probably some degree recklessly experimenting with this newfound
 Yes. In August of 2000, I launched a website called gotpsi.com, in which we have a suite of psi games, little games that people can take to see if they might be psychic.
 
 [01:29:17] Art Bell:  
-All right, again, that's GotPsi. That's G O T P S I, right? Right.
+All right, again, that's GotPsi. That's G O T P S I, right?
 
-[01:29:22] Dean Radin:  
-It's a takeoff on the Got Milk campaign.
+[01:29:21] Dean Radin:  
+Right. It's a takeoff on the Got Milk
+
+[01:29:23] Art Bell:  
+Yeah.
+
+[01:29:23] Dean Radin:  
+campaign. Got psi.
 
 [01:29:25] Art Bell:  
 Got psi. GotPsi.
@@ -2106,10 +2112,10 @@ I'm asking you in the real world whether you have any idea or have you wondered?
 Do people pay attention to this work? Yes.
 
 [02:22:41] Art Bell:  
-Well, I guess I meant more like, do you think you might have been surveilled when paying attention? Surveilling?
+Well, I guess I meant more like, do you think you might have been surveilled when paying attention? Surveilling? I. I mean, you know, when somebody's watching you very closely.
 
 [02:22:55] Dean Radin:  
-I. I mean, you know, when somebody's watching you very closely, well, I'm not sure I'm paranoid enough to have worried about it. Let's put it this way: I live a clean life, and so if someone were doing that, that's fine. I don't care, you know. And if someone can learn something, that's great. I have given talks to people who would be in a position to be interested in this, and there is interest.
+Well, I'm not sure I'm paranoid enough to have worried about it. Let's put it this way: I live a clean life, and so if someone were doing that, that's fine. I don't care, you know. And if someone can learn something, that's great. I have given talks to people who would be in a position to be interested in this, and there is interest.
 
 [02:23:17] Art Bell:  
 Yes.

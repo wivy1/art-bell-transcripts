@@ -1779,7 +1779,13 @@ Well, this is with regard to Benjamin Creme and Lord Maitreya.
 Yeah. What did Benjamin Creme say? I didn't.
 
 [02:34:00] Art Bell:  
-Well, he said that when the world is ready or requests to, that this Maitreya will make himself known through some large broadcast media to the world.
+Well, he said that when the world is ready or requests to,
+
+[02:34:05] Malachi Martin:  
+Yes.
+
+[02:34:06] Art Bell:  
+that this Maitreya will make himself known through some large broadcast media to the world.
 
 [02:34:12] Malachi Martin:  
 Oh, see, see. Well, if he said that, well, let's wait and see.

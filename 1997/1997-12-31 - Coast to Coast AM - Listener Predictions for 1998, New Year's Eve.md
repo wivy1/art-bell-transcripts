@@ -34,7 +34,13 @@ Once again, here I am. Good morning, and a good New Year to you. If you're in a 
 I'm talking gridlock in just by Times Square.
 
 [00:18:58] Art Bell:  
-Ah, so I've got my Times Square call. Yep. You were there at midnight.
+Ah, so I've got my Times Square call.
+
+[00:19:01] Caller 1:  
+Yep.
+
+[00:19:02] Art Bell:  
+You were there at midnight.
 
 [00:19:03] Caller 1:  
 Yeah.
@@ -49,7 +55,7 @@ I just heard that. I don't know if that's true. I know it was cold. I'm from Mic
 Well, so then you hardly even noticed that kind of thing, I suppose, huh?
 
 [00:19:22] Caller 1:  
-What? Oh no.
+What? Oh no. I noticed.
 
 [00:19:24] Art Bell:  
 Well, what was the crowd? What? Tell me, what was the crowd like there?

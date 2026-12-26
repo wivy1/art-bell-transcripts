@@ -633,25 +633,49 @@ All right. Thank you. God, What a great question, though. In a way, good questio
 Yes, I can't. I'm not aware of any agency that would do anything like that. I would never want to.
 
 [00:28:22] Art Bell:  
-Do you ever hear something? You ever hear of the Tuskegee experiments, Ken? Yeah, yeah. So I don't know that your statement's operative.
+Do you ever hear something? You ever hear of the Tuskegee experiments, Ken?
+
+[00:28:27] Ken Goddard:  
+Yeah, yeah.
+
+[00:28:28] Art Bell:  
+So I don't know that your statement's operative.
 
 [00:28:30] Ken Goddard:  
 Yeah, I'd like to think we're more civilized and intelligent than a few other things. Maybe I'm being optimistic.
 
 [00:28:36] Art Bell:  
-Well, then I do believe also there was the announcement by a member of this administration that they fed plutonium to some children. That sort of thing. Recently? No, no, no, no. In the past. Oh, yes. Yeah, I'm sadly very much aware of that. I don't think we talk about recent stuff. You know, that's 20 years from now. Yeah. But I mean, if we were doing that kind of thing 20 years ago, I wonder what the hell we're doing now.
+Well, then I do believe also there was the announcement by a member of this administration that they fed plutonium to some children. That sort of thing.
+
+[00:28:47] Ken Goddard:  
+Recently?
+
+[00:28:48] Art Bell:  
+No, no, no, no.
+
+[00:28:49] Ken Goddard:  
+Oh, in the past. Oh, yes. Yeah, I'm sadly very much aware of that.
+
+[00:28:53] Art Bell:  
+I don't think we talk about recent stuff. You know, that's 20 years from now.
+
+[00:28:57] Ken Goddard:  
+Yeah.
+
+[00:28:58] Art Bell:  
+But I mean, if we were doing that kind of thing 20 years ago, I wonder what the hell we're doing now.
 
 [00:29:08] Ken Goddard:  
 Yeah. We're. I think we're in an era where we hold people accountable. I hope we are. We ought to be able to find things like this out.
 
 [00:29:16] Art Bell:  
-Well, what about now? You're a government agency, so I assume that you are very carefully regulated. But I mean,
+Well, what about now? You're a government agency, so I assume that you are very carefully regulated. But
 
 [00:29:26] Ken Goddard:  
-What I what we do and say? You bet.
+I mean, what I what we do and say?
 
 [00:29:27] Art Bell:  
-Well, no, not what you do and say. What what you do, not so much what you say, because you've been very open with us.
+You bet. Well, no, not what you do and say. What what you do, not so much what you say, because you've been very open with us.
 
 [00:31:10] Ken Goddard:  
 Oh, I make fun of government employees. All I have government bad guys in my books.
@@ -1250,7 +1274,16 @@ One question.
 All right, where are you calling from?
 
 [01:10:36] Caller 14 (Matt):  
-Oh, this is Matt from Eugene, Oregon. All right. Oh, okay. Okay, Ken. How much time and effort does your department spend on tracking down and investigation of the poaching of deer? All right.
+Oh, this is Matt from Eugene, Oregon.
+
+[01:10:39] Art Bell:  
+All right.
+
+[01:10:39] Caller 14 (Matt):  
+Oh, okay. Okay, Ken. How much time and effort does your department spend on tracking down and investigation of the poaching of deer?
+
+[01:10:49] Art Bell:  
+All right.
 
 [01:10:51] Ken Goddard:  
 Oh, okay. The we have 220 special agents out there throughout the United States. I would guess between duck, duck, waterfowl hunting and deer, that's probably two thirds to three quarters of the work. Not counting the state fishing game people, we support all those folks.

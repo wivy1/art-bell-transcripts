@@ -1725,10 +1725,10 @@ Good life, yeah.
 I would like to know. Now, see, I'm a person that's disabled, and if one is in such a state as I, could I essentially retire to Belize and
 
 [01:32:54] Art Bell:  
-And continue to get your disability?
+And continue to get your disability check?
 
 [01:32:56] Caller 12:  
-Continue to get my disability? Yes.
+And continue to get my disability? Yes.
 
 [01:32:58] Art Bell:  
 Good question.

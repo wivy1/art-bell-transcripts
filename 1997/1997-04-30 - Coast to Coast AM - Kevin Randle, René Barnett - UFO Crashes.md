@@ -1464,10 +1464,10 @@ Hey, Kevin Randle, this is Joseph from LA. How you doing?
 Pretty good.
 
 [02:00:51] Caller 14 (Joseph):  
-Hey, how's the other side of the parallel universe look to you? Is it somewhat obscure over there? All right.
+Hey, how's the other side of the parallel universe look to you? Is it somewhat obscure over there?
 
 [02:01:00] Art Bell:  
-Well, I don't know what that means, but Kevin, it is a good question regarding where these things come from. Is it in your mind equally possible that instead of coming from another place through space, as we imagine transit at the speed of light or even greater, or is it equally possible they come from another parallel dimension of some sort?
+All right. Well, I don't know what that means, but Kevin, it is a good question regarding where these things come from. Is it in your mind equally possible that instead of coming from another place through space, as we imagine transit at the speed of light or even greater, or is it equally possible they come from another parallel dimension of some sort?
 
 [02:01:29] Kevin Randle:  
 My personal belief is it's more likely they are from another planet in our dimension in our galaxy. I think it is less plausible, less likely that they are interdimensional. I think it's less likely than that that they might be time travelers from our future. It just seems to me the evidence seems to suggest they are from our dimension outside of our solar system. But these other answers, until we have a final explanation for what UFOs are, can't be ruled out. Can't be ruled out. They're just not as likely as the extraterrestrial hypothesis.

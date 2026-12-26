@@ -1385,10 +1385,10 @@ Probably one of the first, huh?
 Well, we've had ships at sea before.
 
 [01:44:41] Caller 15:  
-Really? Yeah.
+Really?
 
 [01:44:42] Art Bell:  
-But you know, you're fairly unusual.
+Yeah. But you know, you're fairly unusual.
 
 [01:44:45] Caller 15:  
 Well, when you were talking earlier about the EPA and making its comment about they're going to make a ruling on how much water we're going to be able to drink, and no, no, no, no, no, how much weed killer is fit for human consumption? Right. Too bad they don't have that that same little analogy on how much it's going to take for the fish to survive. Of course, you know that Louisiana's probably one of the areas in the world where we have some of the largest fish kills. I know. A little over a couple of thousand square miles of dead zones, and it's phenomenal that the number of fish and the oxygen being depleted from the water down there. It's you know it's just getting larger and larger, larger and larger every year.

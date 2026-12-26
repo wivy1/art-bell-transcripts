@@ -484,16 +484,25 @@ People are telling me they're having the experience, and that experience. Okay. 
 All right.
 
 [01:17:19] Russell Targ:  
-Does that make sense? All right.
+Does that make sense?
 
 [01:17:21] Art Bell:  
-It does. It's in my opinion not. It's not absolute proof.
+All right. It does. It's in my opinion not. It's not absolute proof.
+
+[01:17:26] Russell Targ:  
+A scientist...
 
 [01:17:26] Art Bell:  
 It's not absolute proof.
 
 [01:17:28] Russell Targ:  
-Well, what it proves is that a lot of people have this experience of transcendence, and we feel that these people appear to be onto something. With regard to survival after death, I think the evidence for that is becoming very strong. There are two sources of information that make me pretty confident that some aspect of ourselves survive. Part of that is the work with mediums from the previous century, where people like F. W. Myers would write about experiments he did with mediums. One that I write about that I'm very familiar with from his book Human Personality, where he sent his servant with the name of a person in an envelope and went to the medium who was Mrs. Verrall in London. This is 1900 or so, and the servant said, "My master would like you to contact the person in the envelope," and she said, "Oh yes, I see him. He tells me to remind Myers of dinner they had in Paris and the view, and he remembers that Myers was very fond of a walking stick that he had, that the guy had, that had a knife blade concealed in it." And the spirit said to the medium, "I don't need that anymore, but if you tell Myers to go to my mother's house, it's in the back of the closet." And that was the end. So that sounded to me like a long distance phone call from the dead. Myers went to the person's mother's house. The cane was in the closet, and she gave it to him. So this is a case where the medium couldn't have known all this information. She didn't know who the person Myers was looking for, and she was able to enact and replicate the behavior and mode of speaking of Myers' deceased friend.
+Well, what it proves is that a lot of people have this experience of transcendence, and we feel that these people appear to be onto something. With regard to survival after death, I think the evidence for that is becoming very strong. There are two sources of information that make me pretty confident that some aspect of ourselves survive. Part of that is the work with mediums from the previous century, where people like F. W. Myers would write about experiments he did with mediums.
+
+[01:17:50] Art Bell:  
+Right.
+
+[01:17:50] Russell Targ:  
+One that I write about that I'm very familiar with from his book Human Personality, where he sent his servant with the name of a person in an envelope and went to the medium who was Mrs. Verrall in London. This is 1900 or so, and the servant said, "My master would like you to contact the person in the envelope," and she said, "Oh yes, I see him. He tells me to remind Myers of dinner they had in Paris and the view, and he remembers that Myers was very fond of a walking stick that he had, that the guy had, that had a knife blade concealed in it." And the spirit said to the medium, "I don't need that anymore, but if you tell Myers to go to my mother's house, it's in the back of the closet." And that was the end. So that sounded to me like a long distance phone call from the dead. Myers went to the person's mother's house. The cane was in the closet, and she gave it to him. So this is a case where the medium couldn't have known all this information. She didn't know who the person Myers was looking for, and she was able to enact and replicate the behavior and mode of speaking of Myers' deceased friend.
 
 [01:19:32] Art Bell:  
 What about electronic voice phenomena? I've done an awful lot of work and I've looked at some people's work in this area, Russell, and it's incredible. It really is incredible. I wonder if you've looked at it at all and what your impression is.

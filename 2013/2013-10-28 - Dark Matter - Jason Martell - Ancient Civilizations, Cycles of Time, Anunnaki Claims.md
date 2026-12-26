@@ -498,7 +498,13 @@ Well, you know, there's lots of theories out there, Art. I couldn't stick to jus
 Well, I don't know if it was self induced psychological or because of the unusual conditions, but I'll talk about it some other time. But I definitely felt something strong. Now there are others who feel that the purpose of it and the alignment was to launch one's soul onto its journey. Right.
 
 [01:12:28] Jason Martell:  
-Well, and you know we have these various shafts and things that there's a shaft in the king's chamber and in the queen's chamber that are very specific that point to a star constellation, one of the belt stars of Orion, the star system Sirius. And I'm sure you noticed that when you were in the king's chamber and the queen's chamber, if this was a tomb, where are all the hieroglyphs? Right.
+Well, and you know we have these various shafts and things that
+
+[01:12:33] Art Bell:  
+Oh, yeah.
+
+[01:12:33] Jason Martell:  
+there's a shaft in the king's chamber and in the queen's chamber that are very specific that point to a star constellation, one of the belt stars of Orion, the star system Sirius. And I'm sure you noticed that when you were in the king's chamber and the queen's chamber, if this was a tomb, where are all the hieroglyphs? Right.
 
 [01:12:54] Art Bell:  
 Right.

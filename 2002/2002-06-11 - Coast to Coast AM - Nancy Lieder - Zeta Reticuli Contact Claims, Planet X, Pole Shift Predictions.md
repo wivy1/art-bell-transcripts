@@ -881,7 +881,7 @@ Oh, a lot. I was actually a participant in the hybrid program.
 Your telephone's breaking up. Are you on a portable?
 
 [01:14:46] Nancy Lieder:  
-I'm not. I'm on a landline. Can you hear me? Okay.
+I'm not. I'm on a landline. Can you hear me okay?
 
 [01:14:49] Art Bell:  
 Yeah. Every now and then I'm just gonna one of those things.

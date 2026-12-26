@@ -1763,16 +1763,16 @@ It's an excellent one. I wish we had time to discuss it.
 And then I want to talk about the clones without souls. Yeah, they'll be used as false prophets. So, if you could also mention the head of the EU confederation will be the Antichrist.
 
 [03:37:02] Art Bell:  
-Well, we're probably up to about 15 hours by now. Yeah, right.
+Well, we're probably up to about 15 hours by now.
 
-[03:37:06] Hal Lindsey:  
-Let me just say this. May I introduce this? I have a news website. Is it okay to give that website? I didn't.
+[03:37:05] Hal Lindsey:  
+Yeah, right. Let me just say this. May I introduce this? I have a news website. Is it okay to give that website? I didn't...
 
 [03:37:12] Art Bell:  
-No, for you it certainly is.
+No, for you it certainly is. Yes.
 
 [03:37:14] Hal Lindsey:  
-I know what you meant about the other guy.
+Yeah, I know what you meant about the other guy.
 
 [03:37:15] Art Bell:  
 Right.
