@@ -345,34 +345,34 @@ USA Radio Network News. This is Heather Fraley. Since 1993, Israel has handed ov
 [00:54:33] John Kasich:  
 The message here today is that people working together with a great goal in mind, they can be successful, and that this House works.
 
-[00:54:45] Unknown Speaker 2:  
-Is trying to wrap up work on the plan to balance the budget and cut taxes before they begin a month-long vacation Friday. Evacuations continue through the eastern plains of Colorado Wednesday after storms brought flooding in Sterling. Police Corporal Jim Coody says they're starting to tell people to move to higher ground.
+[00:54:45] Heather Fraley:  
+Congress is trying to wrap up work on the plan to balance the budget and cut taxes before they begin a month-long vacation Friday. Evacuations continue through the eastern plains of Colorado Wednesday after storms brought flooding in Sterling. Police Corporal Jim Coody says they're starting to tell people to move to higher ground.
 
-[00:55:01] Unknown Speaker 3:  
+[00:55:01] Unknown Speaker 2:  
 We're advising everybody that's in danger to move west. Some people are willing to go. Most are. Some aren't.
 
-[00:55:11] Unknown Speaker 2:  
+[00:55:11] Heather Fraley:  
 You're listening to USA Radio News.
 
-[00:56:14] Unknown Speaker 2:  
-Prosecutors have charged Columbia HCA officials with cheating Medicare in an indictment unsealed Wednesday. USA's John Becker reports.
+[00:56:14] Heather Fraley:  
+Prosecutors have charged Columbia HCA officials with cheating Medicare in an indictment unsealed Wednesday. USA's Jon Decker reports.
 
-[00:56:23] John Becker:  
-Two regional Columbia officials and one headquarters executive each face charges of conspiracy and making false statements. The fraud indictment marks phase one of the government's sweeping investigation of Medicare and Medicaid overbilling. The first criminal defendants were named within two weeks of a dramatic seven-state raid of 35 Columbia and affiliated sites on July 16th. According to the indictment, Robert Whiteside, J. Jarrell, and Michael Neve conspired to overbill Medicare by requesting reimbursement for capital expenses. John Becker, USA Radio News, Washington.
+[00:56:23] Jon Decker:  
+Two regional Columbia officials and one headquarters executive each face charges of conspiracy and making false statements. The fraud indictment marks phase one of the government's sweeping investigation of Medicare and Medicaid overbilling. The first criminal defendants were named within two weeks of a dramatic seven-state raid of 35 Columbia and affiliated sites on July 16th. According to the indictment, Robert Whiteside, J. Jarrell, and Michael Neve conspired to overbill Medicare by requesting reimbursement for capital expenses. Jon Decker, USA Radio News, Washington.
 
-[00:56:56] Unknown Speaker 2:  
+[00:56:56] Heather Fraley:  
 Senator Fred Thompson says he won't cooperate with the White House on campaign fundraising, the White House revealed Wednesday that an Asian tycoon who gave the DNC hundreds of thousands of laundered dollars visited the White House at least 10 times from 1994 to 1996. This is U.S.A. Radio News.
 
-[00:57:46] Unknown Speaker 2:  
-Of a strike by New Jersey state prison guards is over after Governor Christie Whitman agreed to buy them protective vests. The officers had threatened a walkout when one of their colleagues was stabbed to death by a prisoner with a homemade knife. This guard at Northern State Prison in Newark is unhappy that it took a death to get the state to act.
+[00:57:46] Heather Fraley:  
+The threat of a strike by New Jersey state prison guards is over after Governor Christie Whitman agreed to buy them protective vests. The officers had threatened a walkout when one of their colleagues was stabbed to death by a prisoner with a homemade knife. This guard at Northern State Prison in Newark is unhappy that it took a death to get the state to act.
 
-[00:58:04] Unknown Speaker 4:  
+[00:58:04] Unknown Speaker 3:  
 I was devastated, being the fact that I'm an officer and it's something that could have happened to me. It just came down on me as devastation.
 
 [00:58:13] Heather Fraley:  
 Union officials have been pressing for body armor to be supplied to their members since February. 15 Mexican prison guards needed hospital treatment Wednesday after inmates who cooked their meals spiked the food with drugs in a failed escape plan. None of the inmates at the prison managed to escape. Most of the guards were treated and released, but one remains in the hospital. It's a tradition for inmates to prepare the meals for the guards, but this was the first escape attempt of its kind. Heather Fraley, USA Radio Network.
 
-[00:58:46] Unknown Speaker 5 (recording):  
+[00:58:54] Unknown Speaker 4 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:00:07] Ross Mitchell (recording):  
@@ -665,28 +665,28 @@ Don't know, but I'm going to ride the story out and see what happens. But in ans
 [01:53:29] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. Middle East peace talks have been called off by Israel following two suicide bombings in West Jerusalem that left 15 people dead. Speaking in the West Bank town of Jericho, Palestinian President Yasser Arafat condemned the bombings.
 
-[01:54:03] Unknown Speaker 6:  
+[01:54:03] Yasser Arafat (recording):  
 I condemn completely this terrorist activity.
 
-[01:54:08] Unknown Speaker 2:  
+[01:54:08] Heather Fraley:  
 The U.S. is pointing the finger of blame towards Arafat. House Speaker Newt Gingrich says it's time to recognize that terror is being used as a political and propaganda weapon against Israel.
 
-[01:54:19] Unknown Speaker 7:  
+[01:54:19] Newt Gingrich (recording):  
 Every American needs to look at this two-sided game that is being played. First, we see in the media that the Palestinian Liberation Organization has suffered some diplomatic slights, and we're told that Israel should make more concessions. Then Israelis died, but no one is responsible.
 
-[01:54:37] Unknown Speaker 2:  
+[01:54:37] Heather Fraley:  
 The militant Muslim Hamas group is claiming responsibility and has given Israel until 2 p.m. on Sunday to release all Palestinian prisoners. A federal express plane crashed early Thursday morning at Newark Airport in New Jersey. Officials say no one was injured or killed, but the airport is closed and is causing many delays around the country. Authorities are still investigating the cause of the crash. Defense Secretary William Cohen reportedly will punish the commander of U.S. operations in Saudi Arabia for failure to tighten security at the Khobar Towers barracks, where a bomb killed 19 U.S. airmen last year. U.S.A. News.
 
-[01:56:16] Unknown Speaker 2:  
-Landslide at a popular Australian ski resort demolished two lodges, but rescue workers are unable to search for survivors because the area is so unstable. Senior Constable John Perry says police and fire rescue squads are standing by to go in as soon as experts figure out how to keep the mountain slide from continuing to slide.
+[01:56:16] Heather Fraley:  
+A landslide at a popular Australian ski resort demolished two lodges, but rescue workers are unable to search for survivors because the area is so unstable. Senior Constable John Perry says police and fire rescue squads are standing by to go in as soon as experts figure out how to keep the mountain slide from continuing to slide.
 
-[01:56:35] Unknown Speaker 8:  
+[01:56:35] Unknown Speaker 5:  
 It caused two stop ski lodges, one called Carinya and one called Bimbadeen, ski lodges to collapse on each other, and as a result, there are a number of people trapped. We think about 20 people.
 
-[01:56:49] Unknown Speaker 2:  
+[01:56:49] Heather Fraley:  
 Eyewitnesses said they initially heard voices from beneath the rubble, but police said no contact had been made. Saudi bombing suspect Hani Al Sayyur has pulled out of a plea deal with U.S. prosecutors, under which he would have helped the investigation into last year's bombing at a U.S. military base in Saudi Arabia, the suspect instead pleaded innocent to charges of plotting an earlier attack, which was never carried out. This is USA News.
 
-[01:57:44] Unknown Speaker 2:  
+[01:57:44] Heather Fraley:  
 USA's Dale Cordier reports: One of the more outspoken proponents of California's new medicinal marijuana law is behind bars.
 
 [01:57:53] Dale Cordier:  
@@ -695,7 +695,7 @@ Police raided a five-story, multi-million-dollar mansion in exclusive Bel Air, w
 [01:58:23] Heather Fraley:  
 A new study says women may be able to reduce their risk of breast cancer by adopting a Japanese-style diet rich in fish oils, vegetables, and soy products, researchers say that women were able to change the composition of their breast tissue and plasma after three months on the altered diet. This is Heather Fraley on the USA Network.
 
-[01:58:53] Unknown Speaker 5 (recording):  
+[01:58:53] Unknown Speaker 4 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:00:40] Art Bell:  
@@ -753,12 +753,18 @@ And so the ghost dance comes.
 The ghost dance comes, and we hope that we can raise the spirits of everyone, and right now it seems to be working throughout the world, and hopefully it'll become a global vision.
 
 [02:21:54] Art Bell:  
-All right, hold tight. We'll be right back to you, and we're going to go to the phones. Everybody wants to talk to you. So coming next, folks, if you want to talk to Robert Ghost Wolf, this is your opportunity. I'm Art Bell from the High Desert. This is CBC, and by the way, this is Cusco, Ghost Dance. Of the guests on Coast to Coast AM are so interesting that they have listeners spellbound for as much as four or five hours. Hello, I'm Art Bell. My rules for guests are simple. They have to be entertaining to me, and if they are, they're probably entertaining to you too. Join me and my entertaining guests on Coast to Coast AM. You'll find us on the country's great radio stations. There such a thing as life beyond this life? That's one of the questions forming the basis of a program called Dreamland. I'm the host, Art Bell.
+All right, hold tight. We'll be right back to you, and we're going to go to the phones. Everybody wants to talk to you. So coming next, folks, if you want to talk to Robert Ghost Wolf, this is your opportunity. I'm Art Bell from the High Desert. This is CBC, and by the way, this is Cusco, Ghost Dance.
 
-[02:23:24] Unknown Speaker 9:  
+[02:22:46] Art Bell (recording):  
+Some of the guests on Coast to Coast AM are so interesting that they have listeners spellbound for as much as four or five hours. Hello, I'm Art Bell. My rules for guests are simple. They have to be entertaining to me, and if they are, they're probably entertaining to you too. Join me and my entertaining guests on Coast to Coast AM. You'll find us on the country's great radio stations.
+
+[02:23:16] Art Bell (recording):  
+Is there such a thing as life beyond this life? That's one of the questions forming the basis of a program called Dreamland. I'm the host, Art Bell.
+
+[02:23:25] Unknown Speaker 6 (recording):  
 On Dreamland this weekend, Jim and Pat Fregia, authors of Know Your Dreams, Know Yourself. Don't you dare miss it!
 
-[02:23:32] Art Bell:  
+[02:23:32] Art Bell (recording):  
 Wow! If you're as curious about this kind of stuff as I am, join me right here for Dreamland.
 
 [02:27:44] Ross Mitchell (recording):  
@@ -1058,29 +1064,29 @@ Yeah, they're exactly right. The news reports. Stay where you are, Robert. We'll
 [02:53:44] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. Newark International Airport was closed early Thursday after a Federal Express cargo plane crashed on approach. This worker named Mike describes the location of the crash.
 
-[02:53:59] Unknown Speaker 10:  
+[02:53:59] Unknown Speaker 7:  
 About 200 feet away from Terminal B, Delta Airlines. Okay, thanks. So it's I mean right by the main terminal here.
 
-[02:54:09] Unknown Speaker 2:  
+[02:54:09] Heather Fraley:  
 Authorities say none of the seven people on board was hurt. The airport is remaining closed indefinitely, causing delays around the country. Officials say they're still investigating the cause of the crash. After passing the balanced budget deal in one day, the House plans to debate and vote on a tax-cutting plan Thursday. Representative Mark Neumann of Wisconsin, a leading deficit hawk, celebrated the balanced budget plan.
 
 [02:54:31] Mark Neumann:  
 We will pass the first tax reduction in 16 years, 16 long years, and for the first time, that tax burden on American families, on American workers, it's about to come down.
 
-[02:54:41] Unknown Speaker 2:  
+[02:54:41] Heather Fraley:  
 The Senate began debating the spending bill Wednesday, and a vote is expected Thursday. Congress is trying to pass the deal by Friday, when they begin a month-long vacation. Police say about 20 people were inside two popular Australian ski lodges when a landslide hit on Wednesday. Eyewitnesses reported hearing voices from the rubble shortly after the landslide, but police using fiber optic cameras in their search said they had seen no sign of life in the past 15 hours. Police say more landslides are virtually inevitable. This is USA Radio News.
 
-[02:56:14] Unknown Speaker 2:  
-Officials from Russia's intelligence service have come to America to spy on U.S. military installations. U.S.A.'s Alastair Rankin has more from Moscow.
+[02:56:14] Heather Fraley:  
+Officials from Russia's intelligence service have come to America to spy on U.S. military installations. U.S.A.'s Alastair Wanklyn has more from Moscow.
 
-[02:56:24] Unknown Speaker 11:  
-There are a group of politicians and officers from Russia's secret intelligence service, and they'll be photographing some of America's highest security installations. It's a symbol of goodwill before both sides sign an open skies agreement, in which NATO and former communist countries will be able to fly over each other's land and check that neither side is preparing for war. Today, the Russians are at the Wright Patterson Air Force Base. Later, they'll fly over the Robins Air Force Base in Georgia and in Florida. Alastair Rankin, U.S.A. Radio News, Moscow.
+[02:56:24] Alastair Wanklyn:  
+There are a group of politicians and officers from Russia's secret intelligence service, and they'll be photographing some of America's highest security installations. It's a symbol of goodwill before both sides sign an open skies agreement, in which NATO and former communist countries will be able to fly over each other's land and check that neither side is preparing for war. Today, the Russians are at the Wright Patterson Air Force Base. Later, they'll fly over the Robins Air Force Base in Georgia and in Florida. Alastair Wanklyn, U.S.A. Radio News, Moscow.
 
-[02:56:58] Unknown Speaker 2:  
+[02:56:58] Heather Fraley:  
 Israel vowed on Thursday to re-enter areas it handed over to the Palestinians in order to seize terrorists. If Palestinian President Yasser Arafat's forces fail to do the job, the decision comes a day after two bombings killed 13 people. This is USA News.
 
-[02:57:45] Unknown Speaker 2:  
-Researchers say treating prostate cancer with a hormone blocker along with radiation treatment could help slow down the spread of the disease. A study indicates that the majority of patients treated with the combination showed significant signs of improvement. But Dr. Paul Lang, chair of the urology department at the University of Washington, says more questions remain.
+[02:57:45] Heather Fraley:  
+French researchers say treating prostate cancer with a hormone blocker along with radiation treatment could help slow down the spread of the disease. A study indicates that the majority of patients treated with the combination showed significant signs of improvement. But Dr. Paul Lang, chair of the urology department at the University of Washington, says more questions remain.
 
 [02:58:05] Paul Lange:  
 There's no question that the blocking agent plus the radiation is better than the radiation alone. Whether the blocking agent alone would have given the same result is unknown.
@@ -1088,14 +1094,14 @@ There's no question that the blocking agent plus the radiation is better than th
 [02:58:18] Heather Fraley:  
 Dr. Lang co-authored an editorial accompanying the study, which appears in the latest edition of the New England Journal of Medicine. A Florida judge ruled Wednesday that tobacco companies cannot use public knowledge of the dangers of smoking as a defense. The decision comes two days before the trial of Florida's billion-dollar Medicaid lawsuit. Lawyers for the tobacco industry are now stripped of their key defense. This is Heather Fraley, USA Network.
 
-[02:58:52] Unknown Speaker 5 (recording):  
+[02:58:52] Unknown Speaker 4 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [03:00:36] Art Bell:  
 Good morning, everybody. My guest is Native American Robert Ghost Wolf. And I'll tell you what, we'll get back to him and your phone calls in a moment. First of all, though, a couple of quick items. Tomorrow night's program is one you don't want to miss. Believe me, trust me. I cannot disclose right now who it's going to be and what it's going to be about, but I can tell you this: it will be about events that may shape and change the earth. Don't miss it. Friday night, John Oates, David John Oates, and reversals on Colonel Corso and more. That's ahead tonight. Robert Ghost Wolf and one more little item. How about coming to chat for a little while? Since I've got Robert's last cry manuscript as a photograph, I'm otherwise occupying a computer right now, and I'm in the Grassy Knoll. Do you know where that is? It's on America Online. If you'd like to join us for a chat, come on in. Now, how do you get to the Grassy Knoll? It's simple. You log on to America Online and go up there and just punch keyword. And when you get keyword, type in my name, Art Bell, A-R-T-B-E-L-L. When you get there, you'll see a little thing says Grassy Knoll. Click on it. In there, you will find people saying many things about many things. That's the Grassy Knoll chat going on right now. Love to see you in there.
 
-[03:03:17] Unknown Speaker 12 (recording):  
-What could be more cutting edge than Art's unique gifts or his phenomenal website? The answer, you. Now, you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artwork, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art articles as well as stories and pictures you send in. You won't want to miss a single issue. Subscribe, call 1-800-917-4278, or send $39.95, four and a little more to P.O. Box 3130, Central Point, Oregon 97502. Send your submissions to the same address. Articles must be typed. Do not send originals or photo or art. All submissions become property of CBC. Subscribe now. Call 1-800-917-4278.
+[03:03:17] Unknown Speaker 8 (recording):  
+What could be more cutting edge than Art's unique guests or his phenomenal website? The answer, you. Now, you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artwork, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278, or send $39.95, foreign a little more, to P.O. Box 3130, Central Point, Oregon 97502. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property of CBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
 
 [03:04:15] Art Bell:  
 Give me a minute to tell you about Ruthie and Larry Brown. You know I've given GMX my personal endorsement for a long time now. In fact, this month I think I begin my third year working with the Browns. I like their GMX water conditioner, and I guess you do too, because we sure sold a bunch of them. But for all their success, the Browns are as real as their product. They have an office in their home in Colorado, talking to folks, sending information, and GMX magnetic units all across America. GMX is the way to eliminate hard water problems. You know that ugly white buildup known as scale, calcium, alkali, whatever you want to call it. It is ugly and damaging to your plumbing. It's easy. No salt. No electricity. No ongoing costs. And GMX magnetic units come with a 90-day money-back, iron-clad guarantee and a lifetime warranty. You really should give them a call at 1-800-406-0469. Once you've experienced the spectacular benefits of GMX magnetic water conditioning, you may want to go into business for yourself, and Larry and Ruthie can help you. That's 1-800-406-0469. Tell them Art Bell told you to call. That's 1-800-406-0469. All right. Once again, my guest Robert Ghost Wolf. Robert, react to this. Believe it or not, your Native American guests' beliefs strongly parallel the first laws of theoretical physics. In other words, reality is in the mind of the observer. What he is saying tends to unite physical law, philosophy, religious belief, which many physicists consider impossible. Your guest is incredibly interesting. Is that what it does, Robert?
@@ -1561,22 +1567,22 @@ Ah, so we shall then. I'm Art Bell. Robert Ghost Wolf is my guest, and this is G
 [03:53:31] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. A federal express airplane crashed on landing at Newark International Airport around 1:30 this morning. All seven on board did get out alive. Two pilots and five other people suffered unspecified injuries and were taken to local hospitals. The airport was closed immediately as rescue crews raced to the crash site. Cause of the crash has not yet been determined. Israel has called a halt to peace talks with Palestinians following a double suicide bombing which killed 15 people. World leaders are calling for the work to continue. On the House floor, Speaker Newt Gingrich pointed the finger at Palestinian President Yasser Arafat for failing to rein in terrorists.
 
-[03:54:27] Unknown Speaker 13:  
+[03:54:27] Newt Gingrich (recording):  
 Let it be very clear: for at least seven months, Yasser Arafat and the Palestinian Liberation Authority have consistently failed to pursue and lock up terrorists. They have released convicted terrorists. They have put back on the street people guilty of murder.
 
-[03:54:45] Unknown Speaker 2:  
-Minister Benjamin Netanyahu says he's prepared to send troops into Palestinian areas to seize terrorists if Yasser Arafat doesn't do his job. A car bomb killed eight people and wounded 25 in the Algerian capital late Wednesday, bringing the death toll over the past week to 170 civilians. Muslim rebels went on killing raids over the weekend, attacking families and even bombing homes that wouldn't let them in the door. This is USA Radio News.
+[03:54:45] Heather Fraley:  
+Israeli Prime Minister Benjamin Netanyahu says he's prepared to send troops into Palestinian areas to seize terrorists if Yasser Arafat doesn't do his job. A car bomb killed eight people and wounded 25 in the Algerian capital late Wednesday, bringing the death toll over the past week to 170 civilians. Muslim rebels went on killing raids over the weekend, attacking families and even bombing homes that wouldn't let them in the door. This is USA Radio News.
 
-[03:56:15] Unknown Speaker 2:  
-Ambassador Richard Holbrooke, who brokered the agreement that ended the Bosnian Civil War, will return to the Balkans next week to stress the need for all parties to stick to the accord. USA's Jon Decker has more.
+[03:56:15] Heather Fraley:  
+U.S. Ambassador Richard Holbrooke, who brokered the agreement that ended the Bosnian Civil War, will return to the Balkans next week to stress the need for all parties to stick to the accord. USA's Jon Decker has more.
 
 [03:56:27] Jon Decker:  
 A State Department announcement said that Richard Holbrooke will be part of an interagency mission led by Robert Gelbard, the administration's point man for the Balkans. The mission will visit Bosnia, Serbia, and Croatia. Holbrooke left government service in February of '96, but the administration has become increasingly anxious about the slow progress of implementing the Dayton Peace Agreement since it was signed in December of '95 in Paris. Jon Decker, USA Radio News, Washington.
 
-[03:56:54] Unknown Speaker 2:  
+[03:56:54] Heather Fraley:  
 The White House disclosed yesterday that an Asian tycoon who gave the Democratic Party hundreds of thousands of laundered dollars visited the White House at least 10 times from 1994 to 96. Senator Fred Thompson has responded by suspending his policy of cooperating with the White House concerning campaign fundraising. USA News.
 
-[03:57:45] Unknown Speaker 2:  
+[03:57:45] Heather Fraley:  
 NASA says astronaut Wendy Lawrence will not replace Michael Foale aboard the Russian Mir space station in September. NASA's John Lawrence, who is no relation, says she's too small for the suit to be used in the spacewalk to fix one of Mir's modules.
 
 [03:57:59] John Lawrence:  
@@ -1585,8 +1591,8 @@ It's very handy, very prudent to have a crew member on board who can act as a ba
 [03:58:14] Heather Fraley:  
 NASA says Lawrence will still fly on this U.S. shuttle mission to pick up Michael Foale, but Dr. David Wolf will remain aboard Mir for the extended stay. The Justice Department says three Columbia HCA healthcare executives have been charged with fraud in a federal probe into an alleged billing scam, a federal grand jury in Florida indicted the executives on five counts of alleged conspiracy to submit false cost reports under U.S. healthcare programs, Medicare fraud, and making false statements. Heather Fraley, USA Network.
 
-[03:58:43] Unknown Speaker 5 (recording):  
-You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[03:58:53] Unknown Speaker 4 (recording):  
+You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:00:34] Art Bell:  
 It is. I'm Art Bell, and this is yet another cut from a fir mat tree. Nobody's got their hands on this one yet, but I do. Thanks to Hierarchus. The name of this cut is Grump. Thank you very much, Michael Holm. It's called Grump Big Water. Good morning, everybody. Robert Ghost Wolf will be right back. He's going to hand it to the people at Wireless Communications Corporation. They've already completed actually the first two cities. So if you've been considering this investment opportunity, I would not wait a moment longer. In the 1980s, people made fortunes investing in cellular technology. Now there is prepaid cellular. This means people will be able to use cell phones at their convenience, even though they have no credit, because they'll pay cash, and there'll be a pre amount of use loaded into the cell phone. So people who otherwise would never get them can. For you, it represents a very important investment decision, which involves some pre qualifying and a minimum participation of $8,400. But you can evaluate the risk and the rewards for yourself by getting their free investment kit and video cassette outlines the whole thing. It could provide a yearly income for you for the rest of your life. Call and get the material. It's 1-800-444-1050. Yes, it can be part of your IRA or retirement account. That number again, 1-800-444-1050.
