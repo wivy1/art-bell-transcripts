@@ -450,12 +450,6 @@ Okay. Well, I just I had talked with one other friend of mine that listens to yo
 [00:41:33] Art Bell:  
 All right. Well, my suggestion is begin turning off devices one at a time. If the hum finally doesn't go away when you get everything off, then it's probably on the station. I'm Art Bell. This is Coast.
 
-[00:43:16] Unknown Speaker 1:  
-Wildest
-
-[00:43:23] Unknown Speaker 2:  
-Dreams.
-
 [00:44:04] Art Bell:  
 Now this should be very interesting, and let me tell you what I'm hoping for to begin with. I'm hoping for some form of a intelligent debate. That means that, Well, you're about to hear who I'm going to have on, and he is a creationist. He's the creationist creationist, I guess. And therefore, I think it would be very interesting to hear from those of you out there who are not creationists, who are evolutionists, and you know that'll make it zippy and interesting. The guest certainly is zippy and interesting. Dr. Carl Baugh, a Baugh, has been invited as a guest lecturer at NASA headquarters in Greenbelt, Maryland, as a result of his independent research on the world's first hyperbaric biosphere. This biosphere is a simulation of the original ecospheric conditions of planet Earth. In his pioneering role as an independent researcher in this field, he is president and CEO of Creation Research Systems Inc. More than 30 years of his life have been spent researching Earth's atmospheric conditions before the Genesis flood. From this research, he has synthesized the Creation in Symphony model. 
 
@@ -675,9 +669,6 @@ You're right. When I was obtaining the permit through the U.S. Department of Agr
 
 [01:02:05] Art Bell:  
 At least you've got the permit. Hold on, Doctor. We're at the bottom of the hour. Doctor Carl Baugh is my guest. His website is `creationevidence.org`, and and we've got a link up on my website right now under program tonight's guest info. If you want to read more about all of this, I'm Art Bell, and you're listening to Coast to Coast AM.
-
-[01:02:45] Unknown Speaker 1:  
-Through the night, through the night. Through
 
 [01:04:56] Art Bell:  
 Dr. Carl Edward Baugh is my guest, and he is a creationist. And I've got a bunch of rapid-fire questions for him coming up in a moment. And there is going to be an opportunity for you tonight to engage Dr. Baugh. I think it'd be very, very interesting to do so. So that coming up, it may have started just about like this.
@@ -999,26 +990,8 @@ Yes.
 [01:23:50] Art Bell:  
 Listen, hold hold on. We're we're here at the top of the hour, so right. Hold on, Doctor Baugh. Doctor Carl Edward Baugh is my guest. He's a creationist. How about you? Fascinating stuff. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:24:20] Unknown Speaker 1:  
-Up me, gonna dance the day away. Jenny
-
-[01:24:27] Unknown Speaker 3:  
-Was
-
-[01:24:32] Unknown Speaker 1:  
-Sweet. She always smiled for the people she knew. On troubled streets, she had be a rolling stone, you know. If the cause was right, I'd
-
-[01:25:26] Unknown Speaker 4:  
-Leave to find it, and I'm so on the road.
-
-[01:25:29] Unknown Speaker 1:  
-Had. Well,
-
-[01:26:11] Unknown Speaker 1:  
-Baby.
-
 [01:26:48] Art Bell:  
-My guest is Dr. Carl Edward Baugh. He's a creationist, big time man, popped here along with the Earth and everything else that is 6,000 years ago. Hardcore, huh? So obviously I'm going to want a lot of you on the other side, and I have feeling I wouldn't have a hard time getting that. We'll get phone lines open as soon as possible because I think it's going to be very interesting, very interesting.
+My guest is Dr. Carl Edward Baugh. He's a creationist, big time. Man popped here along with the Earth and everything else that is 6,000 years ago. Hardcore, huh? So obviously I'm going to want a lot of you on the other side, and I have feeling I wouldn't have a hard time getting that. We'll get phone lines open as soon as possible because I think it's going to be very interesting, very interesting.
 
 [01:27:35] Art Bell:  
 All right, once again, Dr. Carl Edward Baugh. Dr. Baugh, we have now a revived Hubble telescope, and you know it's our deep space version that we have in orbit that is able to look back in time. You know you mentioned light and God and light and the word light and all that. They can look back. They say 15 billion years and maybe a little better better than that right now with the newly revived telescope. At least that far, 15 billion years. Now you're maintaining that everything was was created 6,000 years ago, and they're saying they can look back 15 billion years. That's a big big difference.
@@ -1227,13 +1200,7 @@ Obviously, you do.
 The biosphere. So as we explore the earth, we come up with incredible objects.
 
 [01:45:02] Art Bell:  
-All right, I'm sorry. I've got to hold it here. We're at the bottom of the hour. Doctor Carl Edward Baugh is with me. I'm Art Bell. This, of course, is Coast Roaring Through the Nighttime. And by the way, we're about to call. So if you have questions for Doctor Baugh, and I just bet you do, then bring it on.
-
-[01:46:27] Unknown Speaker 1:  
-With that?
-
-[01:46:29] Unknown Speaker 5:  
-I like
+All right, I'm sorry. I've got to hold it here. We're at the bottom of the hour. Doctor Carl Edward Baugh is with me. I'm Art Bell. This, of course, is Coast Roaring Through the Nighttime. And by the way, we're about to take calls. So if you have questions for Doctor Baugh, and I just bet you do, then bring it on.
 
 [01:47:16] Art Bell:  
 We have a very serious creationist on our hands here, Dr. Carl Edward Baugh. Everything was made, everything 6,000 years ago. Nothing older than that anywhere. Time, space, light, man, dinosaurs, desks, telephones. I'm getting carried away, but the idea is everything began 6,000 years ago, all at once. Six days, God did it exactly as it is said in the Bible in six earth days. Have a problem with that? You might want to speak with Dr. Baugh. It should be very interesting.
@@ -1481,9 +1448,6 @@ He wasn't using much of it at that time. But it was there for him to use. All 20
 [02:06:40] Art Bell:  
 Too bad our bodies are not. Doctor, hold on. We're at the top of the hour. I promise we'll be more into the phones this coming hour from the High Desert. I'm Art Bell. This is Coast.
 
-[02:09:01] Unknown Speaker 6:  
-So I'll do the drowning when we're all
-
 [02:09:38] Art Bell:  
 Definitely a hardcore creationist, Carl Edward Baugh, Dr. Baugh is my guest, and if you have questions for him, and I bet you do, then come on, let's rock!
 
@@ -1633,9 +1597,6 @@ Essentially slept through the trip, but I've done research on Noah's Ark. Ed Dav
 
 [02:27:02] Art Bell:  
 All right, all right, hold on, Dr. Baugh. This is incredible stuff. You've got to admit, and I guess it's all right back where we started from, and we will be back.
-
-[02:28:36] Unknown Speaker 7:  
-Couldn't
 
 [02:29:40] Art Bell:  
 My guest is Dr. Carl Edward Baugh, a very serious creationist. Everything happened 6,000 years ago in six days. That's a pretty serious creationist. All right, we'll get right back to him.

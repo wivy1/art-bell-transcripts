@@ -858,10 +858,13 @@ Well, not part of the collective after death, or well, in other words, not immed
 I tend to believe that we're all connected, even in this life, even though we're in separate containers and separate vessels. I think we're all we all, in some way that maybe we can't fathom, we are all collective. We all influence this thing. We are.
 
 [01:19:17] Art Bell:  
-All right, I'll try and sharpen that question when we get back. Stay right there. I'm Art Bell.
+All right, I'll try and sharpen that question
 
-[01:21:47] Unknown Speaker 1:  
-Hand in that life.
+[01:19:20] Joel Rothschild:  
+Okay.
+
+[01:19:20] Art Bell:  
+When we get back. Stay right there. I'm Art Bell.
 
 [01:21:58] Art Bell:  
 Well, this is interesting. I guess not totally unexpected. Here's a fax that just came in in the last hour. Simply says, " Please get the fag off the air. He can have his time on the radio in hell." And with all due respect, screw you. We're going to do exactly what we want to do here, and this gentleman is here with a poignant and important story. If you don't care about your afterlife, that's your business. And if you carry a prejudice of this kind, in my opinion, you better be worried about your afterlife. All right, I'm trying to pursue a path to the truth, which is what I told Joel before the broadcast. He said, " What are you looking for?" I said, " The truth." Looking for the truth, and there are various ways of looking for the truth. One is with the kind of forensic evidence that I've got up on the website tonight. You might take a look. There is an image on this man's on the front of his jacket that you've got to see. It's one of those classic photographs. I would suggest you take a look at my website at `www.artbell.com`. The other is life after life. It's probably the biggest question that man faces, because without something after this life, then what are the motions that we are going through? What do they mean? And toward the end of the hour, I was asking about the collective versus the individual. And Joel, you're back on the air again. Here's what I mean. It seems as though ghosts, if you want to call them that, for lack of a better name, or spirits departed, are able to be in you know rather direct contact many times in the way contact was apparently made with you, but then at some point pass into another realm, or the contact ceases for whatever reason. That's why I said, I wonder if there's a period of time where that kind of contact is possible, probable, whatever, and then something changes in the afterlife.
@@ -1399,14 +1402,11 @@ Sure.
 [01:59:16] Art Bell:  
 All right. Well, the phones are stacked, so we'll do one more hour. I'm Art Bell. We'll be right back.
 
-[02:00:07] Unknown Speaker 2:  
-Dreams.
-
-[02:00:52] Unknown Speaker 3:  
-Disagree?
-
 [02:01:46] Art Bell:  
-It is indeed. Good morning, everybody. My guest is Joel Rothschild. He'll be back in a moment. We're into open lines now with Joel, and this is kind of interesting, aren't I? I recently read Joel's book Signals. Apparently, a lot of people have. And what's amazing about the book is that it transcends sexuality, and the fact that it was written by a gay man. The book is for everyone. Joel hasn't said much this evening about his psychic experiences since Albert's death, but for me, it was like reading those accounts of his psychic experiences in the book that have made me realize how much more there is than just the tangible things that we can see or hear. His book is one of the most significant things I've ever read. This is interesting. By the way, he says, when I was trying to find time to read signals, which I really needed spiritually at the time, there was a hummingbird outside my window for a long time, and it stayed there until I finally sat down and read the book. The following is from Gale in Las Vegas, and Gale says, " Aren't you know? Before Albert's suicide, Joel had no faith in God, no hope of any kind. What a wonderful gift Albert left behind. It doesn't sound like he was escaping. It sounds like he was lighting the way. Interesting. Beautiful point.
+It is that. Good morning, everybody. My guest is Joel Rothschild. He'll be back in a moment. We're into open lines now with Joel, and this is kind of interesting. "Art, I recently read Joel's book Signals." Apparently, a lot of people have. And what's amazing about the book is that it transcends sexuality, and the fact that it was written by a gay man. The book is for everyone. Joel hasn't said much this evening about his psychic experiences since Albert's death, but for me, it was like reading those accounts of his psychic experiences in the book that have made me realize how much more there is than just the tangible things that we can see or hear. His book is one of the most significant things I've ever read. This is interesting. By the way, he says, when I was trying to find time to read signals, which I really needed spiritually at the time, there was a hummingbird outside my window for a long time, and it stayed there until I finally sat down and read the book. The following is from Gale in Las Vegas, and Gale says, "Art, you know, before Albert's suicide, Joel had no faith in God, no hope of any kind. What a wonderful gift Albert left behind. It doesn't sound like he was escaping. It sounds like he was lighting the way." Interesting.
+
+[02:03:17] Joel Rothschild:  
+Beautiful point.
 
 [02:03:18] Art Bell:  
 All right, to the phones. First time caller line, you're on the air with Joel Rothschild. Hi.

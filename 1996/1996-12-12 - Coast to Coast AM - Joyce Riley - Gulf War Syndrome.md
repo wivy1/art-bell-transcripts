@@ -325,17 +325,11 @@ Yeah, don't blame you. Hold on, we're at the top of the hour, and we will be rig
 [00:43:33] Art Bell:  
 What? Syndrome? Disaster? There'll be more.
 
-[00:43:57] Unknown Speaker 1:  
-Oh, please
-
 [00:44:56] Art Bell:  
 Joyce Riley, RN, is reading a classified document, and she has some concerns about doing that. And I may have some concerns about her doing that here on the program. But what the hell? Life is short, right, folks? Get back to where we started from. I don't think so anymore. I think we're way past the point of no return.
 
 [00:45:21] Art Bell:  
-Anyway, good morning. Back to Joyce Riley and that document in the morning, in a moment, in the morning, in a moment.
-
-[00:45:27] Unknown Speaker 2:  
-Ha ha ha.
+Anyway, good morning. Back to Joyce Riley and that document in the morning, in a moment, in the morning, in a moment. Ha ha ha.
 
 [00:47:53] Art Bell:  
 All right, back now to Joyce Riley. Joyce, you've got a classified document. The document seems to be saying there were biological agents in the field in the Gulf War that killed Iraqi soldiers in a location where our troops were. It's a bombshell if it's true. Would you go ahead and read it, please?
@@ -503,8 +497,8 @@ Hi.
 
 I sent you an email about 10 days ago, and kind of talked about what I was going through. I pretty much agree with everything that's been said on the show. As far as me, what happened to me was kind of weird. Before I went over there, I took a physical for reenlistment and was in perfect shape. There was no nothing abnormal. When I came back, I was really sick, and they said they'd lost my paperwork and wanted me to redo the blood test. And the weird thing was, I came back. My RPR was reactive for syphilis, and I had no symptoms. Hadn't had sex with anybody. There wasn't really any women over there to have sex with anyway. But and ever since then, I've been really sick. And they send me down to the hospital about every six months, give me a bunch of antibiotics. They can't seem to cure it. And another thing that's really weird is it stays in really low levels in the blood, but it went straight to the brain within three years.
 
-[01:09:47] Unknown Speaker 3:  
-Boy,
+[01:09:47] Art Bell:  
+Boy.
 
 [01:09:49] Joyce Riley:  
 Have you been on the doxycycline?
@@ -695,8 +689,8 @@ It sure is.
 [01:22:24] Joyce Riley:  
 Out of the 28 coalition countries, I have been told by Dr. Nicolson now that 27 of those 28 coalition countries now report sick and dying Gulf War veterans. The only country that does not report dying Gulf War veterans is France.
 
-[01:22:42] Unknown Speaker 4:  
-France
+[01:22:42] Art Bell:  
+France.
 
 [01:22:42] Joyce Riley:  
 France did two things differently. They did not inoculate their troops, number one, and second, they gave prophylactic, preventative doxycycline on a daily basis. Now, I've talked with those that served under the French flag, and they told me they were given 400 milligrams of doxycycline in the morning and 500 at night. It's a huge, huge dose, and they told me they had to eat three MREs, the meals ready to eat, just to keep it down. But they seem to be pretty clear of the disease. Now, did they know something? Well, I think they did, and they are the only ones not reporting sick or dying Gulf War veterans. Now, Britain has a real problem right now. Out of the 50,000 troops that they sent, 3,500 of them are now ill. I don't have a number of the ones that have died right now, but I know they're having a serious problem in Britain. I've been talking with the British Gulf War Veterans Association there, and they're fighting the issue now. The British Gulf War veterans have filed a lawsuit collectively against the Ministry of Defense. They have sued their government for having placed them in harm's way. I don't know how that particular case is coming out, but as you know in the U.S. you can't do that, so they have sued the makers of all the biological and chemical agents. I'm glad you're doing well, and I hope you continue to do well. Just let me ask you, do you have the night sweats?
@@ -746,10 +740,13 @@ Well, there were a lot of scuds blown up over the Riyadh area as well, or that w
 Oh yes, there were many, many scuds. Let me say that the area that we find that is affected with this disease now goes into United Arab Emirates, Bahrain, all around the theater of operations. Even people that were in Germany and Turkey are now ill. So this disease did not keep itself right there in the central area. That equipment is now spreading the disease. Many of those that took care of the patients or the equipment coming out of that area are also sick. You know, he said he has been afraid to speak about this disease. I need to address this because a lot of the active duty military are not allowed to talk about it. They cannot mention Gulf War illness. He just mentioned the primary symptoms: chronic fatigue, the rash. They get lymph node swelling, night sweats, migraine headaches, memory loss, concentration loss, and then it goes into more significant things after that. But this is not a disease. It's just a rash.
 
 [01:26:52] Art Bell:  
-Yeah, but it's so much like AIDS. Joyce, hold on. We'll do another hour. Stay right where you are. Joyce Riley is my guest. We're talking about the Gulf War mess, and oh, it is a mess in more ways than one.
+Yeah, but it's so much like AIDS. Joyce...
 
-[01:27:14] Unknown Speaker 5:  
-Nineteen Riley.
+[01:26:55] Joyce Riley:  
+Yes.
+
+[01:26:56] Art Bell:  
+Hold on. We'll do another hour. Stay right where you are. Joyce Riley is my guest. We're talking about the Gulf War mess, and oh, it is a mess in more ways than one.
 
 [01:28:49] Art Bell:  
 Good morning, everybody. I'm Art Bell. My guest is Joyce Riley. The calling lines restricted to veterans of the Gulf War or their families. So if that's you, give us a call. If not, sit back, relax, and listen to one sorry, sorry story. And we'll get back to Joyce in a moment.
@@ -791,16 +788,19 @@ Oh, there's. I can't give you any estimate. I don't know because a lot of this h
 She has a few. One of the ones I do have is night sweats. She's really complained about that. She has expressed some concern to you.
 
 [01:35:36] Joyce Riley:  
-Yeah, night sweats is spread from husband to wife by the perspiration, and literally both of you will develop it if you don't already have it. It goes into the joint pain, and then the fevers, and on and on. This is the disease that is passing throughout the general population, and it doesn't even you know limit itself to Gulf War families. America, we're talking about a disease. We're talking about a holocaust. We're talking about an epidemic. And here I am saying this on a national news, a national radio program, and what is happening? They're continuing to suffer and continuing to die. And go call me and get the information so that you all can get treated. Okay,
+Yeah, night sweats is spread from husband to wife by the perspiration, and literally both of you will develop it if you don't already have it. It goes into the joint pain, and then the fevers, and on and on. This is the disease that is passing throughout the general population, and it doesn't even you know limit itself to Gulf War families. America, we're talking about a disease. We're talking about a holocaust. We're talking about an epidemic. And here I am saying this on a national news, a national radio program, and what is happening? They're continuing to suffer and continuing to die. And go call me and get the information so that you all can get treated.
 
 [01:36:09] Caller 8 (Matthew):  
-What was the name of the drug again, please? And then
-
-[01:36:11] Unknown Speaker 6:  
-The.
+Okay, what was the name of the drug again, please? And then the phone number.
 
 [01:36:11] Joyce Riley:  
-Well, doxycycline. Doxycycline is a tetracycline antibiotic. D O X Y C Y C L I N E.
+Well, doxycycline.
+
+[01:36:13] Caller 8 (Matthew):  
+I'm sorry?
+
+[01:36:13] Joyce Riley:  
+Doxycycline is a tetracycline antibiotic. D O X Y C Y C L I N E.
 
 [01:36:18] Art Bell:  
 Is that a broad spectrum antibiotic?
@@ -1165,11 +1165,17 @@ No, once you exercise, they're okay.
 [02:04:02] Joyce Riley:  
 Right, exactly. Once you move around. Now, I had that problem terribly. It drives you up a wall.
 
-[02:04:06] Unknown Speaker 7:  
+[02:04:06] Caller 15 (Mike):  
 Right.
 
 [02:04:07] Joyce Riley:  
-But hopefully, yours won't get any worse. Mine did get better, and I'm fine now. So, I hope it works for you too.
+But hopefully, yours won't get any worse. Mine did get better, and I'm fine now. So...
+
+[02:04:12] Caller 15 (Mike):  
+Mm-hmm.
+
+[02:04:12] Joyce Riley:  
+I hope it works for you too.
 
 [02:04:13] Caller 15 (Mike):  
 Right. Also, I read something or I heard it on the radio. I'm not sure. A letter that's supposed to go out to veterans of the Gulf War to go seek medical attention from the VA hospital. I haven't received one myself, and I'm retired. Like I said,
@@ -1571,10 +1577,7 @@ These are open lines. You talk about anything you want.
 Okay. Well, you know about the bubonic plague that was acquired by this gentleman that.
 
 [02:31:19] Art Bell:  
-Yes, the man who bought the bubonic plague from a lab. Yes.
-
-[02:31:23] Unknown Speaker 8:  
-Huh.
+Yes, the man who bought the bubonic plague from a lab. Yes, uh-huh.
 
 [02:31:23] Caller 26:  
 Well, you know, there's still no law against buying it that way.
@@ -1795,14 +1798,11 @@ Okay, there's your first example. That was a pneumonic plague virus. It's the sa
 [02:47:22] Art Bell:  
 Sir.
 
-[02:47:22] Unknown Speaker 9:  
-U.S.
-
 [02:47:23] Caller 32:  
-Policy
+U.S. policy as far as spraying.
 
 [02:47:24] Art Bell:  
-Far and strange, sir. Doesn't it bother you a little bit that there's U.S. codes saying they can do this to civilians?
+Doesn't it, doesn't it, doesn't it, sir? Doesn't it bother you a little bit that there's U.S. codes saying they can do this to civilians?
 
 [02:47:31] Caller 32:  
 Oh, Art, it's your own quickening here. It's all about you know power and who shall rule.
@@ -2762,13 +2762,16 @@ Well, the reason I was calling is that woman in Seattle had mentioned about the 
 Yes,
 
 [03:35:43] Caller 54:  
-And I believe they used that supposedly because of their gasoline fumes and so forth. They used that additive that supposedly brings down the the in the air. Well, they did that up here in Alaska. You know
-
-[03:35:57] Unknown Speaker 10:  
-That
+And I believe they used that supposedly because of their gasoline fumes and so forth. They used that additive that supposedly brings down the the poisons in the air. Well, they did that up here in Alaska, up here in Fairbanks.
 
 [03:35:58] Art Bell:  
-That stuff smells absolutely foul. I mean, it is horrible smelling. I used to kind of like the smell of gasoline.
+You know, that's the... that stuff smells absolutely foul. I mean, it is horrible smelling.
+
+[03:36:03] Caller 54:  
+Oh, yeah. Well, we...
+
+[03:36:04] Art Bell:  
+I used to kind of like the smell of gasoline, but...
 
 [03:36:06] Caller 54:  
 Well, they tried it. They used it up here, you know, and within two weeks we had the hospital with a bunch of people in it, really sick. Their lungs were burning, and they couldn't figure what the problem was. And they
