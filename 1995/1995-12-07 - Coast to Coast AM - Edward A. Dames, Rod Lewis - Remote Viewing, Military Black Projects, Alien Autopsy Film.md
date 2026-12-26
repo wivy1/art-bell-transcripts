@@ -485,7 +485,7 @@ The signal is that little weak voice, if you will, that is associated with the t
 Is there a way, or you may not want to, and I don't want to push into it, but is there a way to briefly describe to us the methods that methodology you use?
 
 [00:53:58] Edward A. Dames:  
-Yes, I'll give you an overview, without going into. The course is a nine-day, very intensive course, and so I'll skip a lot, including lectures.
+Yes, I'll give you an overview, without going into- the course is a nine-day, very intensive course, and so I'll skip a lot, including lectures.
 
 [00:54:07] Art Bell:  
 Okay.

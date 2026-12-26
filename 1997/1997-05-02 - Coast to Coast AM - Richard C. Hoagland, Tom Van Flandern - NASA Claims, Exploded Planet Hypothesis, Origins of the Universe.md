@@ -447,7 +447,7 @@ Well, disincentive. They can't examine the data because they don't have access t
 But even after six months, then it the the that the instrument builders are so far ahead and have exhaustively already taken most of what there is out of the data that there's just not enough incentive to for other people to come up on the curve and do all that would be needed to reanalyze that data.
 
 [00:44:40] Art Bell:  
-All right. Well, I'm just a taxpayer. And I understand that I'm paying for that grant money. It's public money, and I'm paying for NASA with my tax dollar. And so I got a bunch of. I'll tell you, some of the faxes were so angry that I would not dare read them on the air for the language used. Now, Richard, you have thought over the years that this change in the way we do things gives people an opportunity to either cover up or mask or change data that comes back. And of course,
+All right. Well, I'm just a taxpayer. And I understand that I'm paying for that grant money. It's public money, and I'm paying for NASA with my tax dollar. And so I got a bunch of- I'll tell you, some of the faxes were so angry that I would not dare read them on the air for the language used. Now, Richard, you have thought over the years that this change in the way we do things gives people an opportunity to either cover up or mask or change data that comes back. And of course,
 
 [00:45:16] Richard C. Hoagland:  
 It does.

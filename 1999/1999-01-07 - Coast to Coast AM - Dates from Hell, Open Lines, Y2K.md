@@ -3613,7 +3613,7 @@ Waiting for me, and I turned, and as I did, she gave me a karate kick. I mean, j
 What? She gave you a karate kick?
 
 [02:37:15] Caller 38 (Ray):  
-Oh yeah, right on the shin, you know, and it really hurt. So she had on winter boots. I had on a pair of. We were all wearing western boots at that time in New York for some reason. It was just a thing, a fad.
+Oh yeah, right on the shin, you know, and it really hurt. So she had on winter boots. I had on a pair of- we were all wearing western boots at that time in New York for some reason. It was just a thing, a fad.
 
 [02:37:27] Art Bell:  
 Yeah.

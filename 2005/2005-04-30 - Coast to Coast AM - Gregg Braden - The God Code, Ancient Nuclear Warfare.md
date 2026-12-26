@@ -2063,7 +2063,7 @@ Yes.
 A heart within a heart. God within our bodies. All sort of the same thing.
 
 [02:53:08] Caller 22:  
-Yeah. By the way, I'm a Catholic, and we sing lots of. We have many hymns to Yahweh. By the way.
+Yeah. By the way, I'm a Catholic, and we sing lots of- we have many hymns to Yahweh. By the way.
 
 [02:53:14] Gregg Braden:  
 Well, you do. You find almost universally, and again, Art, comes back. Many listeners may be familiar with Heinrich Schliemann, the amateur archaeologist, the 19th century. He read the book, The Iliad, that was believed to be fictional. He simply said, "What if these are literal instructions to an ancient civilization?" He followed them step by step, and he found and excavated the ancient city of Troy. My question is, could the same thing be possible? All the texts that say, "If you want to know who you are, look within, seek within, and you shall find," Sefer Yetzirah tells a step by step how to do that. My question was, what if we take it literally? Where will it lead us? And where it led us is God eternal within the body. Thus far, we'll see where it goes.

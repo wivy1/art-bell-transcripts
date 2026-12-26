@@ -200,7 +200,7 @@ Oh, great! I wish you'd have a best of night. I don't know how the format would 
 Oh yes, well they do run best of for you know streaming purposes.
 
 [00:32:49] Caller 5:  
-Yeah, well, kind of like a recap. You've actually done a lot of. You've done a great summary on quantum mechanics and relativity, you when you that big hype on the ginger, you had a detective on there who worked I think for a current affair, and he was describing how all these millionaire investors were in there, and you quickly went to how, well, how did you get in here? And he commented on how his friend always tries this and gets whisked in a limousine, but he is able at the airport to shake president's hand. And
+Yeah, well, kind of like a recap. You've actually done a lot of- you've done a great summary on quantum mechanics and relativity, you when you that big hype on the ginger, you had a detective on there who worked I think for a current affair, and he was describing how all these millionaire investors were in there, and you quickly went to how, well, how did you get in here? And he commented on how his friend always tries this and gets whisked in a limousine, but he is able at the airport to shake president's hand. And
 
 [00:33:26] Art Bell:  
 Yeah, there have been a lot of thank you. There have been a lot of very good programs, and they do, of course, a best of for streaming. I suppose you could put together a show with you know, which would encompass years and years and years of. A lot of it was breaking and very interesting news. You could do that. First-time caller line, you're on the air. Hi.

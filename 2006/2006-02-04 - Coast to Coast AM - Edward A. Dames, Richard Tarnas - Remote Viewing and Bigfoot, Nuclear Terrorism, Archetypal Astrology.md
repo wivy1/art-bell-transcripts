@@ -56,7 +56,7 @@ A device, yes.
 Now that doesn't sound like the hairy creature we've all come to know and imagine. We love.
 
 [00:05:36] Edward A. Dames:  
-It's intimately connected and associated with this phenomenon that we call Bigfoot, which led me to believe that this device that we've seen before, in conjunction also with chupacabra, el chupacabra, this thing actually serves as some type of. We thought at the time as some type of a projector assembler, taking carbon out of the- That's this was our theory that it takes carbon somehow and reformats it into something that looks like this thing that we call Bigfoot, and the device itself is connected with entities in a place that is very, very distant.
+It's intimately connected and associated with this phenomenon that we call Bigfoot, which led me to believe that this device that we've seen before, in conjunction also with chupacabra, el chupacabra, this thing actually serves as some type of- we thought at the time as some type of a projector assembler, taking carbon out of the- That's this was our theory that it takes carbon somehow and reformats it into something that looks like this thing that we call Bigfoot, and the device itself is connected with entities in a place that is very, very distant.
 
 [00:06:15] Art Bell:  
 Wait, entities. I've got to stop you there. When you say entities, do you mean as in extraterrestrial, or do you mean as in what we would consider spiritual?

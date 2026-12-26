@@ -752,7 +752,7 @@ I was about maybe seven or eight. Also, just to preface this, we lived in a smal
 You saw yourself.
 
 [01:36:35] Caller 3 (Stephen):  
-The thing is, that's like what I said to myself, like at the time. What I saw was I saw a shadow of. It wasn't like a shadow, like a shadow person, like you saw, like a person, like standing in the room. It was the shadow. It was a shadow, like on the ground, as if I was the actual person, like but I was invisible. Say, walking out of my parents' room, and just my shadow was on the floor. It was going and it was walking right into my room. It was a shadow of like a little boy about like my age, walking from their room into my room.
+The thing is, that's like what I said to myself, like at the time. What I saw was I saw a shadow of- it wasn't like a shadow, like a shadow person, like you saw, like a person, like standing in the room. It was the shadow. It was a shadow, like on the ground, as if I was the actual person, like but I was invisible. Say, walking out of my parents' room, and just my shadow was on the floor. It was going and it was walking right into my room. It was a shadow of like a little boy about like my age, walking from their room into my room.
 
 [01:37:06] Art Bell:  
 Yes.

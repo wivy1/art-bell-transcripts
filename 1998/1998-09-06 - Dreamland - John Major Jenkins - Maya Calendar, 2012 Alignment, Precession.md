@@ -134,7 +134,7 @@ Oh, that's not really so alien. Everything is a cycle of life and death. Everyth
 Yeah, and if we look at our times, and in your book, The Quickening, I know you were pointing out many examples of this. It seems like you know our culture and our civilization, and the rate of change and the way that things are happening, it seems to be accelerating and converging on some point in the near future, at which some profound event is bound to happen.
 
 [00:17:52] Art Bell:  
-I'm past considering that. I think it may be occurring, which was when I wrote The Quickening, what I was observing. I am now well into. We're right in the middle of it, folks. It's absolutely happening. A lot of what I wrote about has unfolded, sadly, exactly as I wrote about it. Now, maybe it is not a sad thing, and maybe you need to take a much larger view about the natural course of events, as perhaps Maya did, to not be sad about something ending and something else beginning. Is that right?
+I'm past considering that. I think it may be occurring, which was when I wrote The Quickening, what I was observing. I am now well into- we're right in the middle of it, folks. It's absolutely happening. A lot of what I wrote about has unfolded, sadly, exactly as I wrote about it. Now, maybe it is not a sad thing, and maybe you need to take a much larger view about the natural course of events, as perhaps Maya did, to not be sad about something ending and something else beginning. Is that right?
 
 [00:18:32] John Major Jenkins:  
 Right.

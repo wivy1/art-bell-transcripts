@@ -860,7 +860,7 @@ I because of the popularity of the first book, and I have to say that you have b
 Well, in what way is it different? How?
 
 [01:12:44] Albert Taylor:  
-Well, I left a lot of. There were some things in the beginning that I didn't understand because I was, you know, the first time I experienced it. But oh, and that was-you got to think about this. I wrote Soul Traveler almost four years ago,
+Well, I left a lot of- there were some things in the beginning that I didn't understand because I was, you know, the first time I experienced it. But oh, and that was-you got to think about this. I wrote Soul Traveler almost four years ago,
 
 [01:12:55] Art Bell:  
 Right?

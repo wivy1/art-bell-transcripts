@@ -2535,7 +2535,7 @@ Exactly. Yeah. Part of the rules, and also in DARPA's rules, by the way, we're n
 I wonder what kind of. I wonder how they actually measure that. I mean, is DARPA going to have teams out there following these individual vehicles, documenting their performance?
 
 [01:57:10] Ron Fink:  
-Yes, actually, they're doing this in cooperation with SCORE, which is the Southern California Off Road Racing Enthusiasts. It's a quite a. I don't even know if I got the acronym right, but it's a and a very venerable and respected off-road vehicle association, and they do a lot of. They're involved in a lot of off-road events, and they have a lot of experience. And those people, SCORE is setting up chase vehicles that will be manned by one SCORE person and one person from DARPA, and they will stay within range of their particular subject vehicle. And if the vehicle gets out of range, then the e-stop will go into effect and stop the vehicle until they can catch up.
+Yes, actually, they're doing this in cooperation with SCORE, which is the Southern California Off Road Racing Enthusiasts. It's a quite a. I don't even know if I got the acronym right, but it's a and a very venerable and respected off-road vehicle association, and they do a lot of- they're involved in a lot of off-road events, and they have a lot of experience. And those people, SCORE is setting up chase vehicles that will be manned by one SCORE person and one person from DARPA, and they will stay within range of their particular subject vehicle. And if the vehicle gets out of range, then the e-stop will go into effect and stop the vehicle until they can catch up.
 
 [01:58:02] Art Bell:  
 And I hope they race them through Pahrump.

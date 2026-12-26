@@ -1980,7 +1980,7 @@ I work with something that I invented recently, which is called nonlinear capaci
 Aren't you talking about a sort of a crystal?
 
 [01:54:52] Caller 3 (George):  
-Well, yeah, in a fashion. I'm speaking more or less of. I'll tell you. I'm speaking more or less of a certain type of diode configuration.
+Well, yeah, in a fashion. I'm speaking more or less of- I'll tell you. I'm speaking more or less of a certain type of diode configuration.
 
 [01:55:02] Art Bell:  
 Well, you're look. You're getting far too deep for most of the listeners. Okay, but this is very interesting. And if you would send Wayne information on this and send me some, I would love to know more about that.

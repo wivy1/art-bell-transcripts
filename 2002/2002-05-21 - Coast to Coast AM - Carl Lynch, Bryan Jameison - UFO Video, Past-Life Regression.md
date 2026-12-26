@@ -1565,7 +1565,7 @@ Those would be post-Council Nicaea Bibles?
 I'm sorry, I can't.
 
 [01:44:42] Art Bell:  
-Those would be after the council. I was, it was a joke. I'm sorry. Bryan, give me a percentage of. In other words, you've done this many regressions. So, are you 50% sure that this is real? That reincarnation is real. Are you 75% sure? 90% sure?
+Those would be after the council. I was, it was a joke. I'm sorry. Bryan, give me a percentage of- in other words, you've done this many regressions. So, are you 50% sure that this is real? That reincarnation is real. Are you 75% sure? 90% sure?
 
 [01:45:03] Bryan Jameison:  
 I'm about 100%. As close to 100% as you can get. I'd be a fool. You know, I'd be the biggest charlatan in the world if I kept regressing people in past lives and I didn't believe in it. And there's not that much money involved in it, quite frankly.

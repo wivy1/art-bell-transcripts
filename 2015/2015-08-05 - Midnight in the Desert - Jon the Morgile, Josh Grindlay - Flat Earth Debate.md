@@ -2300,7 +2300,7 @@ And I stayed over here. You know, I met a girl and fell in love.
 Ah, yes.
 
 [02:22:30] Caller 12 (Steve):  
-And I've been listening to Dark Matter for a long time, and I used to listen to what's her name, Kerry Cassidy, on Project Camelot, and Steven Greer. I'm really into. I've been following this stuff on UFOs.
+And I've been listening to Dark Matter for a long time, and I used to listen to what's her name, Kerry Cassidy, on Project Camelot, and Steven Greer. I'm really into- I've been following this stuff on UFOs.
 
 [02:22:45] Art Bell:  
 Oh man, I can't. I cannot wait to have Steven Greer on again. I did you hear the statement I played that Steve Greer made?

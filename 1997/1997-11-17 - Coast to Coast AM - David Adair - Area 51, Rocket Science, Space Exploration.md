@@ -2006,7 +2006,7 @@ Okay, David, I like to ask you two two things. When are we going to have? I was 
 All right, well, that's pretty well. All right, that's an awfully diverse question. Sorry, I'm going to ignore B and go for A. He's right about that. I mean, the kind of engine that you're talking about, if it really was under control, would produce the kind of cars that they have in the Jetsons, right?
 
 [02:12:57] David Adair:  
-Yeah, they would. Now, I don't know whether they're going to fold up into a briefcase like George has got and walk off with it, but it's a different technological problem. But the way they're flying around, there's a machine right now being made by a guy named Moller, and his Moller machine is very similar to a Jetsons-type craft. And he is so far along with it that the FAA is trying to figure out how to terminal license for it because the thing can fly, land, pull into. He did a demonstration, pulled into a driveway at a McDonald's, drove off into a parking lot, took off and flew away. Now, is it a DMV license or is it an FAA license? See, there's all kinds of confusion here. So, but yeah, we're closing in on that type of technology.
+Yeah, they would. Now, I don't know whether they're going to fold up into a briefcase like George has got and walk off with it, but it's a different technological problem. But the way they're flying around, there's a machine right now being made by a guy named Moller, and his Moller machine is very similar to a Jetsons-type craft. And he is so far along with it that the FAA is trying to figure out how to terminal license for it because the thing can fly, land, pull into- he did a demonstration, pulled into a driveway at a McDonald's, drove off into a parking lot, took off and flew away. Now, is it a DMV license or is it an FAA license? See, there's all kinds of confusion here. So, but yeah, we're closing in on that type of technology.
 
 [02:13:43] Art Bell:  
 So the answer is soon, huh?
@@ -3179,7 +3179,7 @@ I'm from Dallas.
 Dallas, Texas, Cliff Country. All right.
 
 [03:05:14] Caller 19:  
-Yeah, I wanted to ask him about this article that I got some years ago from the Dallas Public Library here, and I heard about it over shortwave. It was two articles in June and July of. It was in Mechanix Illustrated of June and July 1957. So I want to get this out there for other people to look at. The first article was kind of intriguing because it was written by a G. Harry Stine, who it says here was chief Navy Range Operations at White Sands Proving Grounds.
+Yeah, I wanted to ask him about this article that I got some years ago from the Dallas Public Library here, and I heard about it over shortwave. It was two articles in June and July of- it was in Mechanix Illustrated of June and July 1957. So I want to get this out there for other people to look at. The first article was kind of intriguing because it was written by a G. Harry Stine, who it says here was chief Navy Range Operations at White Sands Proving Grounds.
 
 [03:05:42] David Adair:  
 That's right.

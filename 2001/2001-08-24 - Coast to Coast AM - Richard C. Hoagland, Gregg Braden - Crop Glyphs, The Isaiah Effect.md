@@ -305,7 +305,7 @@ If you understand now that this is well, all right. Let me go back down. Go to i
 Right. Yes. Yes.
 
 [00:12:11] Richard C. Hoagland:  
-The standing grain is the dark stuff because you're looking down between the stalks. So it's like having a bunch of. Trying to think how to optically describe this, but the light gets trapped. So if you're hovering overhead in a helicopter or plane, the standing wheat is going to be dark, and the lay down stuff is going to be light.
+The standing grain is the dark stuff because you're looking down between the stalks. So it's like having a bunch of- trying to think how to optically describe this, but the light gets trapped. So if you're hovering overhead in a helicopter or plane, the standing wheat is going to be dark, and the lay down stuff is going to be light.
 
 [00:12:30] Art Bell:  
 Yeah. So as I said, this is a

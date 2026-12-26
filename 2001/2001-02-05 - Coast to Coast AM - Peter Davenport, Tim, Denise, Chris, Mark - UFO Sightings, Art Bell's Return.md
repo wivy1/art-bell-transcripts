@@ -1986,7 +1986,7 @@ And by the way, folks, Peter's website address is on my website right now, as th
 There, that's true. It's not like we have banks of people waiting for phone calls like those fundraising efforts. But one person I would like to mention is a dedicated webmaster, Christian Stepien has been our webmaster gratis for the last five or six years. Done a wonderful job. The website really is his bailiwick. I don't know enough about computers to be able to both do my job as director here and also craft that website. And if people would like to send a deserving person a note, a compliment or a note of gratitude, `webmaster@ufocenter.com`, Christian Stepien. He no more than one or two lines is all it takes. But let him know how much you enjoy that website because that is his work. It is not mine, and he does a great job at it.
 
 [03:17:13] Art Bell:  
-That's a lot of. That's a lot of donated time and work.
+That's a lot of- that's a lot of donated time and work.
 
 [03:17:16] Peter Davenport:  
 Yeah, sure is, and he is one of the few who keeps me on an even keel. This is the hardest job I have ever, ever had in my life, or even dreamed about having. Art, and if it were not for people like the chat club and some of the MUFON folks up here, and the people who attend our monthly meetings when we're having monthly meetings, and webmaster, I would have been plowed under long ago. I'll tell you.

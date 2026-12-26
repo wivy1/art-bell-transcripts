@@ -1129,7 +1129,7 @@ Actually, let's let me do this. Let me just let's dispense with Osama bin Laden 
 And where do you believe he is now?
 
 [01:22:03] Sean David Morton:  
-Right now, I think he's in. I think that he's gone into. Let me see if I can say it. Kyrgyzstan, and I think that he's near. He's in a specific area called Pamir. It's a little bit. It's probably about 300 miles south of Tajikistan. But he's going to move. He's actually north and east of where everybody thinks he is now. I don't know what the hell they're doing in Tora Bora, but he's moved up into Kyrgyzstan. I'm saying it right here.
+Right now, I think he's in. I think that he's gone into- Let me see if I can say it. Kyrgyzstan, and I think that he's near. He's in a specific area called Pamir. It's a little bit. It's probably about 300 miles south of Tajikistan. But he's going to move. He's actually north and east of where everybody thinks he is now. I don't know what the hell they're doing in Tora Bora, but he's moved up into Kyrgyzstan. I'm saying it right here.
 
 [01:22:33] Art Bell:  
 Well, they think they cut off his escape routes and pinned him in Tora Bora.

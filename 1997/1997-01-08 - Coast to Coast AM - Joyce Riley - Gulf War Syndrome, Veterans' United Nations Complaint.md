@@ -987,7 +987,7 @@ I just received a call, and I'm thrilled you're on the air out here now. I've be
 That's right. And I reviewed that with Joyce earlier in the day.
 
 [01:44:58] Art Bell:  
-Huh. This is information being developed by an attorney, not by Joyce. And I am in the process of. As I made some calls today, instead of having Joyce present the material, I think the attorney filing the case would be the appropriate presentation. So that's what I am proceeding with.
+Huh. This is information being developed by an attorney, not by Joyce. And I am in the process of- as I made some calls today, instead of having Joyce present the material, I think the attorney filing the case would be the appropriate presentation. So that's what I am proceeding with.
 
 [01:45:19] Caller 11 (Ann):  
 Okay. Well, thanks, love. Stay on the air. We need you. Okay. Okay.

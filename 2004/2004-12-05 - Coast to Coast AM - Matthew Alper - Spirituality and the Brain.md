@@ -1158,7 +1158,7 @@ Oh, war! Yeah,
 Just like we do with each other.
 
 [01:33:02] Art Bell:  
-War. Yeah, that's a big deal these days. War. War because of. Would you say most wars have been religiously well, or that religion and belief has been a strong part of the reason for a lot of wars?
+War. Yeah, that's a big deal these days. War. War because of- Would you say most wars have been religiously well, or that religion and belief has been a strong part of the reason for a lot of wars?
 
 [01:33:17] Matthew Alper:  
 Not all of them. A lot of them are just strictly territorial.

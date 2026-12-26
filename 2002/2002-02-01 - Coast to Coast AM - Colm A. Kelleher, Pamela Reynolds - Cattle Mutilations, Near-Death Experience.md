@@ -83,7 +83,7 @@ Well, it was packed on ice, and it was really, really well packed, so there was 
 Okay, so you get cow's head, and
 
 [00:09:57] Colm Kelleher:  
-Then we got cow's head in the mail, and we immediately stuck it into. We've got a minus 85-degree freezer here that we use for that kind of thing, so that we can really make sure that decomposition stops. Because the whole essence of this game is to get in before decomposition happens.
+Then we got cow's head in the mail, and we immediately stuck it into- we've got a minus 85-degree freezer here that we use for that kind of thing, so that we can really make sure that decomposition stops. Because the whole essence of this game is to get in before decomposition happens.
 
 [00:10:16] Art Bell:  
 Fresh meat,

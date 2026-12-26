@@ -1127,7 +1127,7 @@ There is, but you know, there are more stars we can see with our telescopes. All
 Doctor, we're right up against the clock here. But recent discoveries with regard to planets that we have found around some stars extended out, multiplied. What then are the odds? How many Earth-like planets are there out there within the look-back distance we can presently see?
 
 [01:25:57] Seth Shostak:  
-Well, probably you know you got to make an estimate of what fraction of. Never mind. I'll cut to the chase. The chase is this: probably in our galaxy, the number is tens of billions. And
+Well, probably you know you got to make an estimate of what fraction of- Never mind. I'll cut to the chase. The chase is this: probably in our galaxy, the number is tens of billions. And
 
 [01:26:09] Art Bell:  
 Good lord!

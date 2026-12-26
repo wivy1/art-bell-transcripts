@@ -261,7 +261,7 @@ What do you think? What kind of evil do you imagine?
 Well, in referencing the movie, when I talk about what I was referring to, Kevin Bacon basically created the science to create invisibility, and turn around, he went on a rampage of rape and murder.
 
 [00:25:06] Art Bell:  
-That seems to be in the mind of. It seems to be in the mind of many, sir. Most of the responses yesterday included sexual matters and money.
+That seems to be in the mind of- it seems to be in the mind of many, sir. Most of the responses yesterday included sexual matters and money.
 
 [00:25:15] Caller 6 (Mike):  
 Yeah, what you my thing about that? That's the great responsibility that would be required of such a thing, because I one of yesterday's one of the callers mentioned about well, if we develop it, terrorists will develop it. And my

@@ -1533,7 +1533,7 @@ That's what he said.
 Only in cycles, supposed to be 11-year cycles and 22-year cycles.
 
 [01:43:08] Art Bell:  
-Well, this particular cycle, you know, the one we're in right now, cycle twenty-three, is a little bit unusual. We've had a double peak in this cycle. Normally, a cycle will peak and then there'll be a slow decline over several years, and that's the way it works. It's kind of like climbing a mountain, going down the other side. This time, though, it looks like there have been two mountains there, and we've had an unusual number of. We went through a storm of flares. That'd be a good way to put it.
+Well, this particular cycle, you know, the one we're in right now, cycle twenty-three, is a little bit unusual. We've had a double peak in this cycle. Normally, a cycle will peak and then there'll be a slow decline over several years, and that's the way it works. It's kind of like climbing a mountain, going down the other side. This time, though, it looks like there have been two mountains there, and we've had an unusual number of- we went through a storm of flares. That'd be a good way to put it.
 
 [01:43:42] Caller 11 (Sandy):  
 And then you had the lady on that talked about the invisibility phenomena.

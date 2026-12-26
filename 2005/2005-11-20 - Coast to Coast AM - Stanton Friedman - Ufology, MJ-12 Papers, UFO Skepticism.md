@@ -974,7 +974,7 @@ Well, yeah. Phil Klass passed away.
 That's right.
 
 [01:35:22] Stanton Friedman:  
-We've got a couple of. I've got a couple of stories.
+We've got a couple of- I've got a couple of stories.
 
 [01:35:24] Art Bell:  
 Have you commented publicly on his passing?

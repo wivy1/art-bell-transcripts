@@ -1950,7 +1950,7 @@ And you know, I've really been pretty numb today. I mean, my dad actually passed
 That's exactly what we're here for. Exactly what you're doing.
 
 [02:38:29] Caller 34 (Andy):  
-And you know, I'm actually getting into. I've invested in the PSI TECH program recently, and I'm really interested in what they've kind of found. Hopefully, you know, I don't know. I just
+And you know, I'm actually getting into- I've invested in the PSI TECH program recently, and I'm really interested in what they've kind of found. Hopefully, you know, I don't know. I just
 
 [02:38:41] Art Bell:  
 That's something we're going to thank you very much. We're going to try to get up on the website. Dames has provided me with a drawing of exactly where this bunker is, and I'm going to get that up on the website. We'll try and do it shortly. I will do a shortened show tonight, as I've been doing recently because of my back, and I can tell you, my back is kind of misbehaving right now, and I think it's probably the way I internalize this sort of news. You know, it's extremely stressful, and I sort of hold it all inside, which, as I said earlier, is probably not a good thing. But it's very-you can't exactly adjust the way you are. A lot of people can sit down and have a really good cry about something like this, and then somehow it helps. And I understand that. I don't know why I can't do that. I've never been able to quite do that. East of the Rockies, you're on the air. Hello.

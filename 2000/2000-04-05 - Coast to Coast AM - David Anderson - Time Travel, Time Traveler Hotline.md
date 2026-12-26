@@ -2372,7 +2372,7 @@ I understand.
 I don't give a lot of thought to it, but at times it does cross the mind. And the other question, maybe I can anticipate. A lot of people say, if you ever do expand the technology and to a point a human can step inside and go anywhere, where would you go in time? And I don't know the answer to that one either.
 
 [02:29:08] Art Bell:  
-Is there any reason why that couldn't happen that you can imagine? And in other words, as we imagine the power that you can't account for, perhaps coming from other experiments you have performed in the same rough place a year or two years or 10 years from now, then we might also imagine the possibility of. In other words, could it happen? Could you come back, providing yourself a quantum leap in technology, or would that be disallowed, with what we understand or think we might know about the nature of time?
+Is there any reason why that couldn't happen that you can imagine? And in other words, as we imagine the power that you can't account for, perhaps coming from other experiments you have performed in the same rough place a year or two years or 10 years from now, then we might also imagine the possibility of- In other words, could it happen? Could you come back, providing yourself a quantum leap in technology, or would that be disallowed, with what we understand or think we might know about the nature of time?
 
 [02:29:47] David Anderson:  
 I do not think. I hold firmly my ground, and I think if you put the top 20 physicists in the room, 19 or 20 of them would agree, is that it is not precluded.

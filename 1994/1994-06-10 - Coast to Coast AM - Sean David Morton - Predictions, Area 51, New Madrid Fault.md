@@ -1702,7 +1702,7 @@ Good morning, Mr. Morton. You're a biblical scholar, sir.
 Yes.
 
 [02:13:24] Caller 12:  
-You mentioned earlier about the Pleiadian contact name of. I'm going to mispronounce this. I'm sorry, Art. Semiaza. Okay, are you familiar with the uncanonized book of Enoch, sir?
+You mentioned earlier about the Pleiadian contact name of- I'm going to mispronounce this. I'm sorry, Art. Semiaza. Okay, are you familiar with the uncanonized book of Enoch, sir?
 
 [02:13:37] Sean David Morton:  
 I am, and it's actually very interesting because I know exactly what you're going to say. I knew it before you even started.

@@ -2335,7 +2335,7 @@ Yeah, it can. Well, okay. Skeptics don't fly planes into buildings. You know, re
 Oh, yeah,
 
 [02:44:28] Michael Shermer:  
-Okay. But it's really again, skepticism is not a thing. It's not a noun. It's a verb. It's just it's science. It's a way of. Think of it as science. It's a way of living.
+Okay. But it's really again, skepticism is not a thing. It's not a noun. It's a verb. It's just it's science. It's a way of- Think of it as science. It's a way of living.
 
 [02:44:37] Art Bell:  
 Yes, east of the Rockies, you're on the air with Dr. Michael Shermer.

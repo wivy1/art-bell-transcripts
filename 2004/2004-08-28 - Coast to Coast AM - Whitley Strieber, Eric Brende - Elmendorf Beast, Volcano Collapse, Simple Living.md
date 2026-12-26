@@ -52,7 +52,7 @@ It's just a.
 I know, and Whitley, the Bush administration, as of today, actually has acknowledged that there is apparently some human element, or they now are beginning to believe there is some human element involved in global warming-that's like a gigantic step for the administration. So there's all kinds of breaking news about this. You're right. I look-we don't have a lot of time. We got a lot of ground we've got to cover. Any time there's a report of a beast, it's our kind of story here and your kind of story. And I understand it's number one right now in Unknown Country, right top of the hit list there.
 
 [00:07:06] Whitley Strieber:  
-Right. You go to Unknown Country, and the mystery of the Elmendorf Beast is the lead story. There are some great pictures there of. But let me back up a little bit and tell you the story of the Elmendorf Beast.
+Right. You go to Unknown Country, and the mystery of the Elmendorf Beast is the lead story. There are some great pictures there of- but let me back up a little bit and tell you the story of the Elmendorf Beast.
 
 [00:07:18] Art Bell:  
 Yeah, back up all the way, would you? Because this is the very beginning. Thank you.

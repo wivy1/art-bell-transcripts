@@ -911,7 +911,7 @@ You know. Personally, I don't think so.
 Really?
 
 [01:02:05] Mark Eberhart:  
-When they talk about peak oil, they're talking about what is called conventional oil, and every year, unconventional sources become more useful. Right now, we get most our biggest supplier of oil outside of this country is actually Canada, and that's coming from oil resources that 10 years ago we didn't count. They said they didn't exist. Now they do because those come from tar sands. In right now in Colorado, Utah, Wyoming, we have more oil shale than any place in the world. We have 800 billion gallons of. I'm not. I'm sorry, not gallons. Barrels. 800 billion barrels of oil in those in the oil shale there. Now that, that is expensive to extract, but when the price gets up where it is now-
+When they talk about peak oil, they're talking about what is called conventional oil, and every year, unconventional sources become more useful. Right now, we get most our biggest supplier of oil outside of this country is actually Canada, and that's coming from oil resources that 10 years ago we didn't count. They said they didn't exist. Now they do because those come from tar sands. In right now in Colorado, Utah, Wyoming, we have more oil shale than any place in the world. We have 800 billion gallons of- I'm not. I'm sorry, not gallons. Barrels. 800 billion barrels of oil in those in the oil shale there. Now that, that is expensive to extract, but when the price gets up where it is now-
 
 [01:02:58] Art Bell:  
 How expensive? In other words, at what point will it be competitive with pick a price?

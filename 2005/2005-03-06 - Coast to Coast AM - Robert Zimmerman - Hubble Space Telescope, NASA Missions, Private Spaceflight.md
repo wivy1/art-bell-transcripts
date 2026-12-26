@@ -842,7 +842,7 @@ The political atmosphere at the time was just not into it. And the first of all,
 But that's right.
 
 [00:57:14] Robert Zimmerman:  
-That's changing. I have looked into. I've talked to a lot of astronomers and a lot of scientists, and there's still that knee jerk opposition.
+That's changing. I have looked into- I've talked to a lot of astronomers and a lot of scientists, and there's still that knee jerk opposition.
 
 [00:57:23] Art Bell:  
 Well -

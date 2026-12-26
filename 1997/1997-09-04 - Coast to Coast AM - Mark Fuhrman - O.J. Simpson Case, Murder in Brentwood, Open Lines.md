@@ -158,7 +158,7 @@ Well, not only the gangs, but you just gave a an injection into organized crime.
 Okay.
 
 [00:15:50] Mark Fuhrman:  
-You legalize it, that pure ounce now becomes cheaper, a lot cheaper. Now he's dealing in pounds because now he can afford it. Now, now where that is, now you have drugs that are controlled by the state. When they're controlled by the state, there's a lot of. There's going to be a lax attitude towards the enforcement of even though the illegal sale, and not only that is you look at all the people, that maybe are standing on the fence, and the only thing that keeps them from using narcotics is the law,
+You legalize it, that pure ounce now becomes cheaper, a lot cheaper. Now he's dealing in pounds because now he can afford it. Now, now where that is, now you have drugs that are controlled by the state. When they're controlled by the state, there's a lot of- there's going to be a lax attitude towards the enforcement of even though the illegal sale, and not only that is you look at all the people, that maybe are standing on the fence, and the only thing that keeps them from using narcotics is the law,
 
 [00:16:26] Art Bell:  
 Sure.

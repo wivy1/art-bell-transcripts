@@ -1141,7 +1141,7 @@ I had several inquiries about that, also about stocks and personal gain. We have
 Right.
 
 [01:52:54] Russell Targ:  
-So we have started a investment club using psychic abilities. And we're looking for it's an invitational club. We've been going on for a number of months, and we're looking for people who are experienced remote viewers who've been trained by somebody who've gone through a training program, and there are a number of. What's happened is that Ingo Swann trained Hal and me, then Hal and I trained six other army people, and those six other army people trained the world. So there's dozens and dozens of remote viewing trainers out there right now, and what we're looking for. We've got about 50 people working with us forecasting Standard and Poor's up or down, and we're doing that pretty successfully.
+So we have started a investment club using psychic abilities. And we're looking for it's an invitational club. We've been going on for a number of months, and we're looking for people who are experienced remote viewers who've been trained by somebody who've gone through a training program, and there are a number of- what's happened is that Ingo Swann trained Hal and me, then Hal and I trained six other army people, and those six other army people trained the world. So there's dozens and dozens of remote viewing trainers out there right now, and what we're looking for. We've got about 50 people working with us forecasting Standard and Poor's up or down, and we're doing that pretty successfully.
 
 [01:53:44] Art Bell:  
 Well, I was going to ask, has it been going on long enough to establish any sort of even small track record yet?

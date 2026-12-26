@@ -66,7 +66,7 @@ Well, emissions as a general rule, Whitley, when you're talking about energy emi
 Exactly. I mean, setting up a smokestack is something that they're not selling.
 
 [00:09:30] Art Bell:  
-It's waste. It's just a waste of. In other words, it's energy going up in smoke.
+It's waste. It's just a waste of- in other words, it's energy going up in smoke.
 
 [00:09:36] Whitley Strieber:  
 Right. Yeah. So the question of whether or not it would cost a great deal of money is really an open one. It might not. It might mean that a lot of companies could use this as a means of getting much more efficient, and maybe getting a government subsidy to do it.

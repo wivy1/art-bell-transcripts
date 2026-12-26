@@ -1307,7 +1307,7 @@ And the North Tower was just a group of us.
 But I mean, at the time, you know, everybody was on edge for any word, any possibility of any survivors. So I'm surprised when that radio contact was made that it didn't flash across and somehow get out, but it didn't.
 
 [01:45:22] Richard Picciotto:  
-Yeah, well, you know what it was too. It was a whole. It was a total of. We were out of there, you know, five hours later. So after us, there was no one else got out. So we were in, you know, the beginning. You know, when it was all pandemonium outside.
+Yeah, well, you know what it was too. It was a whole. It was a total of- we were out of there, you know, five hours later. So after us, there was no one else got out. So we were in, you know, the beginning. You know, when it was all pandemonium outside.
 
 [01:45:44] Art Bell:  
 You did you have any way of knowing how much debris was around you? In other words, whether you were totally hopelessly buried or there was some. You said he didn't even know what tower you were in.
