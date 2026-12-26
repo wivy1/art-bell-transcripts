@@ -1068,10 +1068,10 @@ It certainly is. Jan Newcombe Hodges is my guest. He's a well, I don't know. I h
 Yeah, you know, the problem on this, Art, is money.
 
 [01:07:45] Art Bell:  
-You know, Jan. Again, your telephone is not coming through at all. Well, at all, buddy. You're going to a
+You know, Jan. Again, your telephone is not coming through at all well, at all, buddy. You're going to have to-
 
 [01:07:52] Jan Newcombe Hodges:  
-Little bit.
+Up a little bit?
 
 [01:07:52] Art Bell:  
 Yeah, try that.
@@ -2616,10 +2616,10 @@ Aloha.
 Aloha.
 
 [02:24:31] Caller 15:  
-Aloha, Art and Professor Hodges. A couple quick questions. One, do you have any job opportunities for people like me living in Hawaii? I'll
+Aloha, Art and Professor Hodges. A couple quick questions. One, do you have any job opportunities for people like me living in Hawaii?
 
 [02:24:41] Jan Newcombe Hodges:  
-Get on a boat and head over to Singapore.
+Get on a boat and head over to Singapore?
 
 [02:24:45] Caller 15:  
 No, okay. The other is, I looked in my Japanese dictionary. Your website `tamashii.biz`, tamashii in my dictionary reads soul.

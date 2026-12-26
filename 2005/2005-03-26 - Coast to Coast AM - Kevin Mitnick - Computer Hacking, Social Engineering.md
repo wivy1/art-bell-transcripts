@@ -914,7 +914,19 @@ Well, you know, they're chipping credit cards these days, and in fact, in Europe
 Really?
 
 [01:19:22] Kevin Mitnick:  
-So, yeah. Think about in America. Like, why would you want to bother yourself having to use all these fancy you know devices to prove who you are. When at the end of the day, it doesn't cost you a dime if you're defrauded. It costs the bank. So you know people really you know don't care. But in Eastern European countries, you know it's the opposite. It's where the consumer takes the risk. So now they're interested in these you know better forms of authentication, and they're really pushing for it because they don't want to take the loss.
+So, yeah. Think about in America. Like, why would you want to bother yourself having to use all these fancy you know devices to prove who you are. When at the end of the day, it doesn't cost you a dime if you're defrauded. It costs the bank. So you know people really you know don't care. But in Eastern European countries, you know it's the opposite. It's where the consumer takes the risk. So now they're interested in these you know better forms of authentication, and they're
+
+[01:19:47] Art Bell:  
+Sure.
+
+[01:19:47] Kevin Mitnick:  
+really pushing for it because
+
+[01:19:48] Art Bell:  
+Sure.
+
+[01:19:49] Kevin Mitnick:  
+they don't want to take the loss.
 
 [01:19:52] Art Bell:  
 Fascinating. All right, we should be on some sort of track here, and I want to talk a little bit social engineering. I know you do anyway. What do you mean by what? Explain your definition of social engineering.
@@ -1043,19 +1055,31 @@ Yeah.
 What are the chances that somebody you know, you know, that was in the elevator or whomever is going to take that back to their computer and just do a quick check? What do their bosses make? What do their colleagues make? They put in the CD. It comes up with like an Excel, an Excel document. They click on it, and nothing happens. It says it's corrupted or whatever.
 
 [01:25:20] Art Bell:  
-They
+They forget it.
 
 [01:25:20] Kevin Mitnick:  
-Forget it. Toss the CD, or they give it to human resources.
+They either toss the CD, or they give it to human resources.
 
 [01:25:23] Art Bell:  
-They say, "What a bunch of bull! Somebody stupid joke." But what? But what
+Or they say, "What a bunch of bull! Somebody's stupid joke." But what? Somebody else-
 
 [01:25:26] Kevin Mitnick:  
-Happens is, what do they do after clicking that document and install the piece of malicious software on their computer that can essentially do anything the bad guy wants. That's because under Windows, usually everyone runs with administrator rights.
+So what happens is, what do they do? After clicking that document, it installed a piece of malicious software
+
+[01:25:31] Art Bell:  
+Yeah.
+
+[01:25:31] Kevin Mitnick:  
+on their computer that can essentially do anything the bad guy wants. That's because under Windows, usually everyone runs with administrator rights.
 
 [01:25:38] Art Bell:  
-Good. So God, this is diabolical.
+Good
+
+[01:25:38] Kevin Mitnick:  
+So-
+
+[01:25:39] Art Bell:  
+God, this is diabolical.
 
 [01:25:40] Kevin Mitnick:  
 Right. So then you have a keystroke logger that's sitting there, you know, basically installed a wiretap on the victim's computer that clicked on that spreadsheet, or worse yet, is it's a program that attempts to connect out from that person's computer to the internet to another machine, that another computer that the bad guy had compromised, so now they could use that as a tunnel into Premiere Radio Networks network.
@@ -1235,10 +1259,10 @@ Oh, that's right. They wouldn't let you anywhere near a computer.
 Right they wouldn't let me anything near a transistor really if it had solid state you know I had to get permission to use it was it was quite it was quite interesting because again the government played me up as such a threat you know that I could start a world war by whistling into a telephone that scared the you know the
 
 [01:38:12] Art Bell:  
-I can almost hear what the prosecutor was saying. Judge, this man is so dangerous; he cannot be let near a seven-transistor radio, or the entire national defense could be. Well, I
+I can almost hear what the prosecutor was saying. Judge, this man is so dangerous; he cannot be let near a seven-transistor radio, or the entire national defense could be at risk.
 
 [01:38:24] Kevin Mitnick:  
-Couldn't even use a fax machine. You know, it's like I had to call and get permission to use a fax machine. Eventually, that lasted about six months, and then they got tired of it because they realized how ludicrous it was. And then in the end, I even had permission to use a computer a lot sooner than the public had known about, and under the condition that I not tell the media about it, because it was all about. They were all most most of the concern was, you know, their public image. You know, the government's public image in this case. So a lot of things that I had to keep secret, as, in exchange for them lightening up on a lot of the restrictions that they had, so it's really about the.
+Oh, I couldn't even use a fax machine. You know, it's like I had to call and get permission to use a fax machine. Eventually, that lasted about six months, and then they got tired of it because they realized how ludicrous it was. And then in the end, I even had permission to use a computer a lot sooner than the public had known about, and under the condition that I not tell the media about it, because it was all about. They were all most most of the concern was, you know, their public image. You know, the government's public image in this case. So a lot of things that I had to keep secret, as, in exchange for them lightening up on a lot of the restrictions that they had, so it's really about the.
 
 [01:39:05] Art Bell:  
 Well, they must have had a great interest in lightening up on those restrictions. What was pushing them to lighten up to the point where they'd break you-you know-the rules of your whatever parole?
@@ -1655,10 +1679,10 @@ And
 There's a lot of different programs out there. Microsoft has released one, a free one that people can use. But I've tested a lot of these, and what I did is I took there's a program, a company called SpectorSoft. SpectorSoft is the biggest commercial spyware vendor. What they do is they market products like eBlaster. It's basically a program you install on somebody's computer, and it will monitor everything they do and it will email it to you. And how they market it to get away with it is if you're an employer and want to watch your employees, or if you're
 
 [02:03:54] Art Bell:  
-A parent
+Oh yes, sure.
 
 [02:03:55] Kevin Mitnick:  
-And you want to watch your kids.
+a parent and you want to watch your kids.
 
 [02:03:56] Art Bell:  
 Right.
@@ -1667,10 +1691,16 @@ Right.
 But you know who's buying those programs, right? The people that are buying those programs are like people that want to watch their significant other.
 
 [02:04:02] Art Bell:  
-And
+Huh.
 
 [02:04:03] Kevin Mitnick:  
-Get this, all right. This is what's really scary. You go out and you buy a copy of SpectorSoft, right? Which is malicious code. It's basically used to spy on people. And you install it like on your computer. Your AVG, or if you're running Norton Antivirus 2005, and all these programs that claim to identify spyware.
+And get this, Art. This is what's really scary. You go out and you buy a copy of SpectorSoft, right?
+
+[02:04:08] Art Bell:  
+Yeah.
+
+[02:04:09] Kevin Mitnick:  
+Which is malicious code. It's basically used to spy on people. And you install it like on your computer. Your AVG, or if you're running Norton Antivirus 2005, and all these programs that claim to identify spyware.
 
 [02:04:23] Art Bell:  
 Right.
@@ -1730,13 +1760,19 @@ Maybe no. Yes. Did they did they ever
 Stop and ask, Kevin? I'm not violating violating anything by doing this, am I?
 
 [02:07:55] Kevin Mitnick:  
-No, they never did because it was it was very, yeah. A lot of a lot of times they would do a lot of the research and they'd come to me and say, Hey, this is kind of a current event, and you know, they you know, my producer would also give give give me ideas of what I should cover in the show. So it
+No, they never did because it was it was very, yeah. A lot of a lot of times they would do a lot of the research and they'd come to me and say, Hey, this is kind of a current event, and you know, they you know, my producer would also give give give me ideas of what I should cover in the show. So it was-
 
 [02:08:11] Art Bell:  
-Sounds
+Sounds like-
 
 [02:08:12] Kevin Mitnick:  
-Like it wasn't like I was giving them like enter the you know here go to `www.cia.gov` and oh no, and enter this long string of characters.
+It wasn't like I was giving them like enter the you know here go to `www.cia.gov`
+
+[02:08:16] Art Bell:  
+Right.
+
+[02:08:16] Kevin Mitnick:  
+and oh no, and enter this long string of characters.
 
 [02:08:20] Art Bell:  
 Still, it sounds like a don't ask, don't tell policy, sort of.
@@ -2048,19 +2084,25 @@ There, exactly, exactly. Just like if you make an interstate phone call in the f
 Yes, got it. West of the Rockies, you're on the air with Kevin Mitnick. Hi.
 
 [02:23:51] Caller 10:  
-Hello. Hello. Good morning, Art Bell. How you doing?
+Hello?
+
+[02:23:52] Art Bell:  
+Hello.
+
+[02:23:52] Caller 10:  
+Good morning, Art Bell. How you doing?
 
 [02:23:54] Art Bell:  
 All right, sir.
 
 [02:23:54] Caller 10:  
-That's good. I'm calling from KGL. Yes,
+That's good. I'm calling from KGL.
 
 [02:23:57] Art Bell:  
-Six
+Yes.
 
 [02:23:57] Caller 10:  
-Hundred.
+Six hundred?
 
 [02:23:57] Art Bell:  
 Yes, sir.
@@ -2078,7 +2120,7 @@ Oh, okay.
 Or morning, yeah, that's right. It's one twenty.
 
 [02:24:05] Caller 10:  
-Yeah, it's twenty ten. My question to you: What I mean, I have hobbies, and one of my hobbies when I was a kid, about your age, was listen to like scanners and learn about different frequencies on the scanners and stuff like that.
+Yeah, it's morning time. My question to you: What I mean, I have hobbies, and one of my hobbies when I was a kid, about your age, was listen to like scanners and learn about different frequencies on the scanners and stuff like that.
 
 [02:24:17] Kevin Mitnick:  
 Yeah, I used to do the same thing.

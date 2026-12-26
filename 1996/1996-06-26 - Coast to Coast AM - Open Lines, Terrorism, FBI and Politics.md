@@ -229,22 +229,34 @@ I think the American people realize too that the Republicans are just a bunch of
 I think if you were to ask the American people and poll them, they would say that the the Democrats are every bit as pathetic and worthless and corrupt as the Republicans. Now, what do you think about that?
 
 [00:29:58] Caller 3 (American Observer):  
-I think. Be honest now. I think you're correct, but you know the Republicans seem to be be willing to go to any lengths, including this thing with Mrs. Clinton consulting a guru. They seem to be willing to go to any lengths to discredit this presidency. Now let
+I think-
+
+[00:30:00] Art Bell:  
+Be honest now.
+
+[00:30:01] Caller 3 (American Observer):  
+I think you're correct, but you know the Republicans seem to be be willing to go to any lengths, including this thing with Mrs. Clinton consulting a guru. They seem to be willing to go to any lengths to discredit this presidency. I remember-
 
 [00:30:21] Art Bell:  
-Me let me try and remember back to the business about the astrologer and Nancy Reagan. There's something about that, wasn't there?
+Now let me let me try and remember back to the business about the astrologer and Nancy Reagan. There's something about that, wasn't there?
 
 [00:30:30] Caller 3 (American Observer):  
 Was there big- Was there big to-do about it in the press?
 
 [00:30:33] Art Bell:  
-Wasn't there big to-do? Didn't the Democrats have a lot to say about that? I seem to recall. I don't
+Wasn't there big to-do? Didn't the Democrats have a lot to say about that? I seem to recall they did.
 
 [00:30:37] Caller 3 (American Observer):  
-Even recall that
+I don't even recall that incident.
 
 [00:30:38] Art Bell:  
-Incident. You don't. Well, that's what a lot of Democrats say, especially in front of congressional committees. I don't recall. It's their favorite. Talk
+You don't?
+
+[00:30:39] Caller 3 (American Observer):  
+No, I-
+
+[00:30:39] Art Bell:  
+Well, that's what a lot of Democrats say, especially in front of congressional committees. I don't recall. It's their favorite sentence.
 
 [00:30:44] Caller 3 (American Observer):  
 Talk to you later, Art.
@@ -253,10 +265,10 @@ Talk to you later, Art.
 Goodbye, sir. I don't recall. First-time caller line. You're on the air. Hi.
 
 [00:30:53] Caller 4 (Bob):  
-Hi, Art. This is Bob in
+Hi, Art. This is Bob in Minneapolis.
 
 [00:30:54] Art Bell:  
-Minneapolis. Hello, Bob.
+Hello, Bob.
 
 [00:30:55] Caller 4 (Bob):  
 A few things. First of all, I'm trying to get Norio Hayakawa's book, Secrets from Dreamland.
@@ -1151,13 +1163,25 @@ Yeah, he's more a figurehead, and it's what's going on behind the scenes that's 
 I believe that may be so, sir. So maybe we all worry too much about who is president. Maybe it doesn't matter that much.
 
 [01:22:09] Caller 18 (George):  
-I've been wondering about that too. That that it's not the politics or the politicians that are running the country. It's the people behind them. I had a friend that was up in Alaska. He was a doctor of economics, and they wanted him to run for governor. And he said, " No way. I can lead far better from behind. And he wouldn't run.
+I've been wondering about that too. That that it's not the politics or the politicians that are running the country. It's the people behind them. I had a friend that was up in Alaska. He was a doctor of economics, and they wanted him to run for governor. And he said, "No way.
+
+[01:22:30] Art Bell:  
+Mm-hmm.
+
+[01:22:30] Caller 18 (George):  
+I can lead far better from behind."
+
+[01:22:33] Art Bell:  
+Mm-hmm.
+
+[01:22:34] Caller 18 (George):  
+And he wouldn't run.
 
 [01:22:35] Art Bell:  
-I don't. I
+I don't-
 
 [01:22:36] Caller 18 (George):  
-Think it's the same story.
+And I think it's the same story.
 
 [01:22:37] Art Bell:  
 I don't blame him. I don't blame him. People have called me and said, "Thank you. Why don't you run? Want to run? Don't want to be a politician. Wouldn't want to have to do what they do. Couldn't do what they do. And I'm far happier doing what I do."
@@ -1951,21 +1975,31 @@ Well,
 I agree. But man-love boy association, give me a break. We're talking about children here. The right to assault children-that's idiotic.
 
 [02:19:33] Caller 30:  
-But if you're going to castigate doctor-assisted suicide, one issue like
+But if you're going to castigate doctor-assisted suicide, one issue like that-
 
 [02:19:39] Art Bell:  
-That-I just picked it as an example we could talk about. You know, I said I-it's a
+I just picked it as an example we could talk about. You know, I said I-
 
 [02:19:43] Caller 30:  
-Good example. You're right.
+It's a good example. You're right.
 
 [02:19:45] Art Bell:  
-Okay, then I just-in other words, I don't want to be told by anybody else those.
+Well, okay, then I just-in other words, I don't want to be told by anybody else those personal-
 
 [02:19:51] Caller 30:  
-The government tells us what to do, Mr. Bell, every single day.
+But the government tells us what to do, Mr. Bell, every single day.
 
-I don't drive too fast. I don't throw dope. I mean, the government imposes its morality on us day after day.
+[02:19:55] Art Bell:  
+I know.
+
+[02:19:55] Caller 30:  
+Don't drive too fast.
+
+[02:19:56] Art Bell:  
+I know, sir.
+
+[02:19:56] Caller 30:  
+Don't throw dope. I mean, the government imposes its morality on us day after day.
 
 [02:20:00] Art Bell:  
 I know it does, and to some degree, any civilization's got to have some of that, or you don't have civilization.
@@ -2041,10 +2075,10 @@ And I contacted the police. I contacted the DA, the welfare office, and told eve
 Well, so why don't you go back to court and say, "Look, here's the child. Here's my tax records. She's been in my custody all this time. I want the child support payments that have been made to be deducted from the future alimony payments."
 
 [02:24:41] Caller 32 (Clyde):  
-Well, the problem is, is that since since all these years, the mother's been in trouble twice with a welfare fraud in the state of New York. Has nothing to do with the
+Well, the problem is, is that since since all these years, the mother's been in trouble twice with a welfare fraud in the state of New York.
 
 [02:24:50] Art Bell:  
-Fact that you've been paying something you don't know.
+Has nothing to do with the fact that you've been paying something you don't owe.
 
 [02:24:54] Caller 32 (Clyde):  
 Right, but they're still coming after me for $30,000 that I can't pay.
@@ -2130,10 +2164,10 @@ I have a couple of comments.
 Okay.
 
 [02:30:32] Caller 34 (Rafael):  
-Okay. First thing is about the. You you must
+Okay. First thing is about the-
 
 [02:30:35] Art Bell:  
-Be listening to our new affiliate KERN.
+You you must be listening to our new affiliate KERN.
 
 [02:30:37] Caller 34 (Rafael):  
 You are correct. I'm very happy because it carries the full Dreamland.

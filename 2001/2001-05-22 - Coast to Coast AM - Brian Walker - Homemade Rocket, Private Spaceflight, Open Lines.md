@@ -1301,13 +1301,13 @@ And when I was in Russia, I went in their centrifuge and was got up to six Gs. I
 Why would you want to go until you black out? Blacking out is not a really.
 
 [01:32:57] Brian Walker:  
-Well, I say that not. I said that's a little bit tongue in cheek. In other words, I would have liked to take it to the edge of where I felt I was.
+Well, I say that not. I said that's a little bit tongue in cheek. In other words, I would have liked to take it to the edge of where I felt I was at-
 
 [01:33:05] Art Bell:  
 Going to lose it.
 
 [01:33:07] Brian Walker:  
-Exactly. I, you know, I don't mean that quite in the.
+Yeah, exactly. I, you know, I don't mean that quite in the.
 
 [01:33:11] Art Bell:  
 Okay, I've got you. So then, what have we here?
@@ -2105,7 +2105,13 @@ Well, not
 Until our five miles an hour.
 
 [02:14:31] Brian Walker:  
-Right. Well, when I like, I recently took up skydiving because that's part of my training for this, and I've managed just so far have all except one of a stand up landing. The capsule itself does not have landing gear per se, but just before I land, there's a big inflatable bag that comes out from beneath the capsule to absorb the impact of the landing.
+Right. Well, when I like, I recently took up skydiving because that's part of my training for this, and I've managed just so far have all except one of a stand up landing. The capsule itself does not have landing gear per se, but just before I land, there's a big inflatable bag that comes out from beneath the capsule to absorb the impact
+
+[02:14:53] Caller 8:  
+Oh.
+
+[02:14:53] Brian Walker:  
+of the landing.
 
 [02:14:54] Caller 8:  
 Oh, I didn't hear you say that earlier.
@@ -2117,7 +2123,19 @@ Well, I didn't go into. I. It's impossible for me to
 Go into all the details.
 
 [02:15:00] Brian Walker:  
-Go into all the details. Right. No, there's a little panel that pops away from the bottom of the capsule, the bottom that is when it's in the landing configuration.
+Go into all the details.
+
+[02:15:01] Caller 8:  
+Right.
+
+[02:15:02] Brian Walker:  
+No, there's-
+
+[02:15:03] Caller 8:  
+Right.
+
+[02:15:03] Brian Walker:  
+there's a little panel that pops away from the bottom of the capsule, the bottom that is when it's in the landing configuration.
 
 [02:15:11] Caller 8:  
 Oh, I see.
@@ -3119,10 +3137,16 @@ That's right.
 The pictures in the background of the guy flying in the jet, and I just used to love to. It always was a treat to me if I was actually up late enough and awake to be able to catch "High Flight."
 
 [03:02:34] Art Bell:  
-What was the line at the end to reach out and touch the
+What was the line at the end? To reach out and touch the face of God,
 
 [03:02:37] Brian Walker:  
-Face of God, and that's kind of like been always part of this thing too. Is that I have a very strong faith in God, and that what makes this a little bit more palatable to do is I've already reconciled the fact that yes, I will die someday. I concluded that, and although I don't plan to go in this method at this point in time, in the terms in relative terms,
+Touch the face of God.
+
+[03:02:39] Art Bell:  
+I believe.
+
+[03:02:39] Brian Walker:  
+And that's kind of like been always part of this thing too. Is that I have a very strong faith in God, and that what makes this a little bit more palatable to do is I've already reconciled the fact that yes, I will die someday. I concluded that, and although I don't plan to go in this method at this point in time, in the terms in relative terms,
 
 [03:03:03] Art Bell:  
 How old are you?
@@ -3344,10 +3368,10 @@ Well, from what I understand, they're quite certain that there's large deposits.
 Oh no, I didn't mean that. I was referring to the things that they don't want seen.
 
 [03:17:49] Brian Walker:  
-Oh, I don't know. We no. I personally no. I personally don't think. I think that it's a big rock. The
+Oh, I don't know. We no. I personally no. I personally don't think. I think it's just a big rock.
 
 [03:17:58] Art Bell:  
-Moon.
+The moon?
 
 [03:17:58] Brian Walker:  
 The moon.

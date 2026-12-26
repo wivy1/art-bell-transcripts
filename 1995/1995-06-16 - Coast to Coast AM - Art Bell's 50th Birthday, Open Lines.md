@@ -399,16 +399,16 @@ Well, what does a time card mean? I mean, don't they have big strict rules and w
 Yeah, well, it just may not be the interest of the United States of being a rockin' that's involved in this too. Yeah,
 
 [00:37:27] Art Bell:  
-I have lost all track of. I really can't say that I believe Channel Four. Can't say that I believe ABC, NBC, CBS, CNN. Any of I don't even know what to believe anymore. And oh, let me throw in the FBI.
+I have lost all track of. I really can't say that I believe Channel Four. Can't say that I believe ABC, NBC, CBS, CNN. Any of 'em. I don't even know what to believe anymore. And oh, let me throw in the FBI.
 
 [00:37:41] Caller 6 (Randy):  
 Yes, I know.
 
 [00:37:43] Art Bell:  
-So I
+So-
 
 [00:37:43] Caller 6 (Randy):  
-Agree.
+I agree.
 
 [00:37:44] Art Bell:  
 I mean, where are you with all of this?
@@ -952,22 +952,28 @@ I know it's great stuff.
 It really is. Anyway, as I sit here looking at the San Diego Union-Tribune, today's, and I'm, and I've nearly half a page on these militias. And again, the thought occurred to me that occurred to me last night as I listened to you as I try to put myself in their mindset and just try to get inside their heads, and it's scary. But what has me concerned is, is as, as they begin to perceive, there seems to be a growing tide of perception that we are somehow now a people with a government turned against us
 
 [01:08:01] Art Bell:  
-Okay, I want to - the reason I held you on is I want to take you back for a second. You referred to a government that gave us a - what was your figure, seven trillion? Five?
+Okay, I want to - the reason I held you on is I want to take you back for a second. You referred to a government that gave us a - what was your figure, seven trillion dollars?
 
 [01:08:13] Caller 13 (JV):  
-Trillion dollars
+Five trillion dollar debt.
 
 [01:08:14] Art Bell:  
-$5 trillion number they're
+Five trillion dollar debt.
 
 [01:08:15] Caller 13 (JV):  
-Kicking around
+That's the number they're kicking around.
 
 [01:08:16] Art Bell:  
-All right, five trillion. But see, here's the way I look at it. This thing we call the government is not some - it's really not some shadowy entity. In other words, the government is us, so to speak. And I
+All right.
+
+[01:08:16] Caller 13 (JV):  
+We have a five trillion dollar-
+
+[01:08:17] Art Bell:  
+But see, here's the way I look at it. This thing we call the government is not some - it's really not some shadowy entity. In other words, the government is us, so to speak. And-
 
 [01:08:28] Caller 13 (JV):  
-Think that's a little idealistic.
+I think that's a little idealistic, but in principle-
 
 [01:08:30] Art Bell:  
 Well, no, no, it is not. Look, where'd the money go? The money, for the most part, went to defense. Granted, we were building the hell out of the armed services.
@@ -2700,10 +2706,10 @@ Oh, really?
 Yeah. Usually she just lays here and listens, but doesn't get too excited. But when they came on,
 
 [02:31:50] Art Bell:  
-You know, that's kind of... Well, then I'm going to start paying. You're not the first person to say this, and so I'm going to get the cats, and I'm going to use the cats from some time to time. Oh no! The
+You know, that's kind of... Well, then I'm going to start paying. You're not the first person to say this, and so I'm going to get the cats, and I'm going to use the cats from some- time to time.
 
 [02:32:01] Caller 38:  
-Cat will jump up and run around and start meowing again.
+Oh no! My cat will jump up and run around and start meowing again.
 
 [02:32:05] Art Bell:  
 You know, it must have taken somebody a zillion years to put all those cat meows together into a semi-tuneful presentation.
@@ -3305,19 +3311,25 @@ Now you know I'm on the air in San Francisco.
 Well, I mean,
 
 [02:53:15] Art Bell:  
-I mean, I really am. I'm on the air in San Francisco, and you're talking about them deserving it to be blown.
+I mean, I really am. I'm on the air in San Francisco, and you're talking about them deserving it to be blown
 
 [02:53:21] Caller 47:  
-Well, no, no,
+Well, no, no, it's all the people.
 
 [02:53:21] Art Bell:  
-It's all nuclear devices. Yeah, the people. I'm talking about the people too. I mean, that's really not a nice thing to say.
+with a nuclear device. Yeah, the people.
+
+[02:53:24] Caller 47:  
+Well-
+
+[02:53:24] Art Bell:  
+I'm talking about the people too. I mean, that's really not a nice thing to say.
 
 [02:53:28] Caller 47:  
-Well, I know, but I
+Well, I know, but I mean-
 
 [02:53:29] Art Bell:  
-Mean, I mean, I think of the tiny, tiny percentage of people in San Francisco that would be involved in anything like that, and a nuclear bomb would destroy millions, sir.
+I mean, I think of the tiny, tiny percentage of people in San Francisco that would be involved in anything like that, and a nuclear bomb would destroy millions, sir.
 
 [02:53:41] Caller 47:  
 Oh, I know, but you know, I mean.

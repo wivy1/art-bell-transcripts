@@ -379,10 +379,10 @@ Oh, not a bumper, no, sir. There, that's NBC advertising on my program.
 Well, now let me play ignorant for a moment. I work with an NBC affiliate, and that is an actual promo.
 
 [00:39:13] Art Bell:  
-That's an actual advertisement for Dark Skies. Yeah, okay, a
+That's an actual advertisement for Dark Skies. Yeah, they're-
 
 [00:39:16] Caller 6 (Larry):  
-Promo for NBC.
+Okay, a promo for NBC.
 
 [00:39:17] Art Bell:  
 Not a promo, a commercial. We're being paid to play that.
@@ -394,7 +394,13 @@ Oh, okay, I see. Because I had not seen that as a promo on the network.
 No,
 
 [00:39:26] Caller 6 (Larry):  
-But you're being paid to carry that. Yeah. Well, it sounds like probably one a very intriguing show.
+But you're being paid to carry that.
+
+[00:39:27] Art Bell:  
+Yeah.
+
+[00:39:28] Caller 6 (Larry):  
+Well, it sounds like probably one a very intriguing show.
 
 [00:39:31] Art Bell:  
 Oh, it is. I've got the first two hour episode. Ha ha ha! They sent it to me.
@@ -718,7 +724,10 @@ Pretty much you don't. That's the idea.
 Well, werewolves, though. I mean, they occasionally. They they don't they attack people and, eat them.
 
 [00:58:22] Caller 10 (Maja):  
-No, it's a. Old wives' tale.
+No, it's a-
+
+[00:58:24] Art Bell:  
+Old wives' tale?
 
 [00:58:25] Caller 10 (Maja):  
 Actually, it's a vampire propaganda.
@@ -727,10 +736,10 @@ Actually, it's a vampire propaganda.
 Vampire propaganda.
 
 [00:58:29] Caller 10 (Maja):  
-Mm-hmm. a
+Mm-hmm.
 
 [00:58:30] Art Bell:  
-Sort of a kind of a jealousy or a hatred or
+Sort of a- sort of a kind of a jealousy or a hatred or
 
 [00:58:37] Caller 10 (Maja):  
 Yeah, pretty much. It's the most they can do to get us found out or just just basically get the general populace after us is a plus on their side.
@@ -739,13 +748,19 @@ Yeah, pretty much. It's the most they can do to get us found out or just just ba
 Have you ever been identified by a vampire?
 
 [00:58:52] Caller 10 (Maja):  
-Actually, that's an interesting story because just about two three weeks ago, a guy came up to a friend of mine at school and pegged me and two other members of my clan as werewolves.
+Actually, that's an interesting story because just about two three weeks ago, a guy came up to a friend of mine at school
+
+[00:59:01] Art Bell:  
+Yeah.
+
+[00:59:01] Caller 10 (Maja):  
+and pegged me and two other members of my clan as werewolves.
 
 [00:59:07] Art Bell:  
-That's
+That's bad.
 
 [00:59:07] Caller 10 (Maja):  
-Bad. And he wasn't a vampire. He because he pegged three vampires that go to that school.
+And he wasn't a vampire. He because he pegged three vampires that go to that school.
 
 [00:59:12] Art Bell:  
 Well, I guess that's lucky for you.
@@ -1713,13 +1728,13 @@ Mm-hmm.
 And now, now he, now she listens like it's a religion, and she won't leave the house. She said, " Well, she made my son and her both carry mace. They both carry mace.
 
 [01:46:35] Art Bell:  
-I mean, she would use mace against the chupacabra. I
+I mean, she would use mace against the chupacabra?
 
 [01:46:38] Caller 22 (Cletus):  
-Don't know. Do
+I don't know!
 
 [01:46:39] Art Bell:  
-You know what? Do you have any idea what the Do you have any idea what the people would say about that?
+Do you know what the- do you have any idea what the- do you have any idea what the PETA people would say about that?
 
 [01:46:43] Caller 22 (Cletus):  
 I have no idea.
@@ -1947,22 +1962,22 @@ Yeah, but they they look they they either look through or X-ray and more your ca
 Okay. The other rumor I heard was that there were two men that that rented a boat and they brought it back later after the explosion.
 
 [01:59:34] Art Bell:  
-Yes. The FBI has been looking into that. They've had people swarming over that side of Long Island, interviewing people, trying to get information about that. And and look, they've said themselves they know more than they are telling us. Oh
+Yes. The FBI has been looking into that. They've had people swarming over that side of Long Island, interviewing people, trying to get information about that. And and look, they've said themselves they know more than they are telling us.
 
 [01:59:49] Caller 25:  
-Really?
+Oh, really?
 
 [01:59:49] Art Bell:  
-Oh
+Oh yeah.
 
 [01:59:50] Caller 25:  
-Yeah. Oh.
+Oh.
 
 [01:59:51] Art Bell:  
-They're not telling. They're not telling us the
+They're not telling. They're not telling us the whole story.
 
 [01:59:53] Caller 25:  
-Whole story. Let me ask you: if if there are men that are suspicious, why don't they put out some composite sketches where where you know they could help with you know witnesses identifying.
+Let me ask you: if if there are men that are suspicious, why don't they put out some composite sketches where where you know they could help with you know witnesses identifying.
 
 [02:00:02] Art Bell:  
 Well, I think the answer is they don't have they haven't gotten to that stage. Thank you. They don't have anybody like that, or they would have certainly done so by now. Or at least one would hope they would have done so by now. Wildcard line, you're on the air. Hi.
@@ -2361,13 +2376,19 @@ Well, it'll keep changing.
 Yeah.
 
 [02:15:42] Art Bell:  
-You know, you don't ever want something to stay the same all the time. Well, no, but it's
+You know, you don't ever want something to stay the same all the time. That gets boring.
 
 [02:15:46] Caller 29 (Steve):  
-Easy and accessible to get around. You know.
+Well, no, but it's easy and accessible to get around. You know.
 
 [02:15:48] Art Bell:  
-Well, you know what? It depends on what kind of browser you've got. I really like the new web page much better. Really?
+Well, you know what? It depends on what kind of browser you've got. I really like the new web page much better.
+
+[02:15:54] Caller 29 (Steve):  
+Mm-hmm.
+
+[02:15:54] Art Bell:  
+Really.
 
 [02:15:55] Caller 29 (Steve):  
 Yeah.
@@ -2376,7 +2397,7 @@ Yeah.
 You'll learn.
 
 [02:15:57] Caller 29 (Steve):  
-Well, no, I'll learn, but it's just the point that you know, it's just a little bit. Also, the
+Well, no, I'll learn, but it's just the point that you know, it's just a little bit. Also, the music-
 
 [02:16:04] Art Bell:  
 If you want to know, I like my web page the way I like my show. Never the same.
@@ -2737,10 +2758,10 @@ Tell me this: Why is it the big business sucks up to the Democratic Party? Why i
 They're in power.
 
 [02:31:36] Caller 33 (Ben):  
-All the CEOs and and stuff of the big companies supported the Democratic Party during the ninety. They
+All the CEOs and and stuff of the big companies supported the Democratic Party during the ninety-four election.
 
 [02:31:41] Caller 32 (Socialist from Kansas City):  
-Had the power. That's the reason they got the money.
+They had the power. That's the reason they got the money.
 
 [02:31:44] Caller 33 (Ben):  
 What's that?
@@ -2887,13 +2908,28 @@ What are you talking about? What kind of crap?
 Well, look. If I had that extra $700 a month, I could invest that. I could be making way more interest than just giving it to the government for free interest. What? What? That's not taking care of me. That's screwing me. And that's what big government is like.
 
 [02:38:56] Caller 32 (Socialist from Kansas City):  
-Society. Okay. Number one, it's a complex problem. You might be, you might say, okay, give me my money now, give me my money now. But but what what happens when the boats come to your state, you know, and where you're in a gamble? Oh my gosh, I'm hooked on gambling. Well, there goes your 401. Well, then when you reach 65 and you're laying out in the excuse me, I have morals. You know what are we supposed to do with you when you took your 401 and spent it on boats? That's
+Society. Okay. Number one, it's a complex problem. You might be, you might say, okay, give me my money now, give me my money now. But but what what happens when the boats come to your state, you know, and where you're in a gamble? Oh my gosh, I'm hooked on gambling. Well, there goes your 401. Well, then when you reach 65 and you're laying out in the ditch,
+
+[02:39:18] Caller 33 (Ben):  
+Excuse me, I have-
+
+[02:39:19] Caller 32 (Socialist from Kansas City):  
+you know, what are we supposed to do with you
+
+[02:39:20] Caller 33 (Ben):  
+I'm not hooked on gambling because I have morals, see?
+
+[02:39:21] Caller 32 (Socialist from Kansas City):  
+when you took your 401 and spent it at the boats, huh?
 
 [02:39:23] Caller 33 (Ben):  
-Where you're all backwards and stuff.
+That's where you're all backwards and stuff.
+
+[02:39:26] Caller 32 (Socialist from Kansas City):  
+How am I backwards?
 
 [02:39:26] Caller 33 (Ben):  
-How am I backwards? I feel that I can take better care of my money than the government can. Period. That's it. I mean, I was the one that earned it. I'm the one that worked the job.
+I feel that I can take better care of my money than the government can. Period. That's it. I mean, I was the one that earned it. I'm the one that worked the job.
 
 [02:39:36] Caller 32 (Socialist from Kansas City):  
 I thought we already established that, buddy boy. You aren't creating money out of nothing. You're dependent on our society. You're dependent on the government regulating the banks and the financial institutions, and providing medicine, and and and all the other millions of things that government does for us.
