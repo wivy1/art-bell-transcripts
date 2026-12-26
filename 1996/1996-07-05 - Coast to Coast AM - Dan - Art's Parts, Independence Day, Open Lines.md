@@ -1503,7 +1503,7 @@ It was okay on a special effects scale, it was awesome, but on an acting scale, 
 Why- Why do you think that so many people have so many different opinions? I mean, some people thought it was superb, even in the acting category. Others, like you, have said.
 
 [01:47:08] Caller 17 (Pat):  
-I think because well, I really like sci fi films. I used to be a member of the Sci Fi Academy,
+I think because well, I really like sci-fi films. I used to be a member of the Sci Fi Academy,
 
 [01:47:14] Art Bell:  
 Mm-hmm.

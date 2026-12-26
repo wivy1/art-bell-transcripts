@@ -20,7 +20,7 @@ Thank you. The pleasure is mine.
 Preston, I don't have any sort of biographical sketch on you, so why don't you tell me, tell everybody who you are?
 
 [00:02:01] Preston Nichols:  
-I'm essentially electrical engineer. Graduated from University of Tampa. Attended Polytechnic Institute of New York. I've worked in the military industrial establishment for a number of years. Worked on many secret projects, including the Montauk Project.
+I'm essentially electrical engineer. Graduated from University of Tampa. Attended Polytechnic Institute of New York. I've worked in the military-industrial establishment for a number of years. Worked on many secret projects, including the Montauk Project.
 
 [00:02:21] Art Bell:  
 Okay, are you now, are you retired now?

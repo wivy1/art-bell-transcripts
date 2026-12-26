@@ -677,7 +677,7 @@ And I offer it as a gift, certainly not as a criticism, but I offer it as a prof
 How do you expect that to occur? By the way?
 
 [01:33:19] Andrew D. Basiago:  
-Under proper presidential leadership, if I or somebody else has to bring it, I think it's going to require a president committed to doing it to declassifying life advantaging technologies rather than keeping them secret and pent up in the war machine and the military industrial complex that President Eisenhower warned us about in his January '61 farewell address.
+Under proper presidential leadership, if I or somebody else has to bring it, I think it's going to require a president committed to doing it to declassifying life advantaging technologies rather than keeping them secret and pent up in the war machine and the military-industrial complex that President Eisenhower warned us about in his January '61 farewell address.
 
 [01:33:41] Art Bell:  
 So you think it will take a president who decides this is the time is now?

@@ -1080,7 +1080,7 @@ Wow, that really is a wow. Okay, just for the sake of time here, let me move on.
 Okay.
 
 [01:52:07] Art Bell:  
-There have been study after study after study showing, interestingly, that when a group of people pray for somebody, it has a measurable actual effect. Now these are double blind studies, and I wonder how that information gets digested by Matthew Alper.
+There have been study after study after study showing, interestingly, that when a group of people pray for somebody, it has a measurable actual effect. Now these are double-blind studies, and I wonder how that information gets digested by Matthew Alper.
 
 [01:52:32] Matthew Alper:  
 I would put it into the category of charlatanism. Anybody who suggests that there's a study that if everyone prays there are consequences would not explain the fact that every one of us continues to die. And you tell me one person who prays that isn't praying that we live longer. Oh please, don't take my father. Please don't let this-

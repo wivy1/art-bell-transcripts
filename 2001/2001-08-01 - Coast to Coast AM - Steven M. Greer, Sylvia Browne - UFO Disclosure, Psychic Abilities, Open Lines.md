@@ -991,7 +991,7 @@ That really has been proven, hasn't it?
 Oh, absolutely, it has.
 
 [01:32:13] Art Bell:  
-They've done a lot of double blind tests. I know.
+They've done a lot of double-blind tests. I know.
 
 [01:32:16] Sylvia Browne:  
 Absolutely, they have.

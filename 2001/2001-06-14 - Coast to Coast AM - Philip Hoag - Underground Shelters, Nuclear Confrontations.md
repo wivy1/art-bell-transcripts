@@ -2000,7 +2000,7 @@ The point is that they're pointing out that all of the things that Philip Hoag w
 Either way, it would be overwhelming.
 
 [02:34:11] Caller 17:  
-Yeah. Yes, and that this whole cover story that this ABM missile defense is defensive is nothing but that a cover story put out by the people around this military industrial complex. Like
+Yeah. Yes, and that this whole cover story that this ABM missile defense is defensive is nothing but that a cover story put out by the people around this military-industrial complex. Like
 
 [02:34:25] Art Bell:  
 I agree with you. TRW. Anything they would say, they'd get up there that they would say is defensive. Yeah, probably could be used defensively or offensively. And you and I both damn well know they know that and are planning for that. So sure.

@@ -131,7 +131,7 @@ You made a prediction about the sun, our sun, on the program, I can't remember h
 Right.
 
 [00:10:05] Art Bell:  
-Now, regarding the timing of that, you may already-if I'm-I don't know if I'm remembering correctly, Ed, but you may already be wrong about the timing of that. Now, what I do know is that there's big time disruptions going on now on our sun. We've been having X class flare after X class flare. We've been having ejecta. We've been having solar storms. I'm getting reports of compass deviations, but there certainly has not been what would yet be called a kill shot. So, what is your prediction timeline for that? Has the shot over the bow been fired, or did you simply miss the timeline on that one a little bit?
+Now, regarding the timing of that, you may already-if I'm-I don't know if I'm remembering correctly, Ed, but you may already be wrong about the timing of that. Now, what I do know is that there's big time disruptions going on now on our sun. We've been having X-class flare after X-class flare. We've been having ejecta. We've been having solar storms. I'm getting reports of compass deviations, but there certainly has not been what would yet be called a kill shot. So, what is your prediction timeline for that? Has the shot over the bow been fired, or did you simply miss the timeline on that one a little bit?
 
 [00:10:50] Ed Dames:  
 We don't think that the shot over the bow has been fired. We, in our estimate, sometime between late December of last year and late spring of this year, there would be what we called a precursor event.

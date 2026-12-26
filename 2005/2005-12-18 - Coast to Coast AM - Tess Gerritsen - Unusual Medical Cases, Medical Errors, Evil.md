@@ -331,7 +331,7 @@ And that's exactly what it was. I think that if I had, you know, been allowed to
 What is there? You must have some insight then into the Chinese way of looking at things. I mean, we the way we look at the paranormal, for example, or what we think of as paranormal, or the strange stuff you talk about versus the way the Chinese culture does. I've never had anybody explain that to me. Do they believe as we believe, or profoundly differently?
 
 [00:42:01] Tess Gerritsen:  
-You know, I don't know enough about it because I was raised so thoroughly in Western medicine, you know, in the belief that things can be proven, that there are double, you know, double blind studies that can show whether something works or not.
+You know, I don't know enough about it because I was raised so thoroughly in Western medicine, you know, in the belief that things can be proven, that there are double, you know, double-blind studies that can show whether something works or not.
 
 [00:42:13] Art Bell:  
 All science.

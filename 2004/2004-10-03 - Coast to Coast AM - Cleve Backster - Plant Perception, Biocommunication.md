@@ -1337,7 +1337,7 @@ Well, you know, Dorothy Retallack that started all this music and plants was a f
 Really?
 
 [01:34:58] Cleve Backster:  
-Really. And the thing that I used to, my only complaint with her is that they really had to double blind the experiment to where the consciousness of the researcher didn't contaminate the experiment. Because if you have a bunch of people running that experiment that hate classical music, it may not be the music that bothers the plant. It may be the negative attitude of the experimenter.
+Really. And the thing that I used to, my only complaint with her is that they really had to double-blind the experiment to where the consciousness of the researcher didn't contaminate the experiment. Because if you have a bunch of people running that experiment that hate classical music, it may not be the music that bothers the plant. It may be the negative attitude of the experimenter.
 
 [01:35:20] Art Bell:  
 Well, that could be. It could be. Did they? So they did not have those.

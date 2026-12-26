@@ -719,7 +719,7 @@ Well, we went around the circle. Well, about just about time we were going to ge
 I'm following. Let me see if I've got this straight. What you're really saying is that back engineered vehicles, things that we have probably out here at Area 51 or wherever they're kept these days, were going to be used to stage a mock invasion, destroying F-16s or you know tanks or whatever satellites, whatever. And it was going there was going to be a mock invasion. Is that correct?
 
 [01:15:02] Steven M. Greer:  
-That they could be used for that, and just a backup scenario, and it's a control drama that has been played out. That is, I think, a very dangerous one. And that is, look, if you're on life support as a military industrial sector, and you know peace is breaking out, the Soviet Union is no more. The quote evil empire has dissolved,
+That they could be used for that, and just a backup scenario, and it's a control drama that has been played out. That is, I think, a very dangerous one. And that is, look, if you're on life support as a military-industrial sector, and you know peace is breaking out, the Soviet Union is no more. The quote evil empire has dissolved,
 
 [01:15:25] Art Bell:  
 Yes,

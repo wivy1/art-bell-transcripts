@@ -454,10 +454,10 @@ Well, I've said forever that that the last great war is going to be against the 
 When? When? When?
 
 [00:54:00] Sean David Morton:  
-In 2020 to 2025. It's another 20 years, but you know that's why it's just so obscene that we're handing them weapons and nuclear arms and submarines and technology and giving them our databases and our patent databases. I think it's just it's obscene that we're arming them as another enemy. Now that the Russians have collapsed, the military industrial complex is trying to bring the Red Chinese back up to parity so that they can start the Cold War all over again because the Cold War is the best of all possible scenarios because you're spending billions, trillions of dollars on defense without actually having a war.
+In 2020 to 2025. It's another 20 years, but you know that's why it's just so obscene that we're handing them weapons and nuclear arms and submarines and technology and giving them our databases and our patent databases. I think it's just it's obscene that we're arming them as another enemy. Now that the Russians have collapsed, the military-industrial complex is trying to bring the Red Chinese back up to parity so that they can start the Cold War all over again because the Cold War is the best of all possible scenarios because you're spending billions, trillions of dollars on defense without actually having a war.
 
 [00:54:37] Art Bell:  
-The military industrial complex depends on it.
+The military-industrial complex depends on it.
 
 [00:54:39] Sean David Morton:  
 Yes.

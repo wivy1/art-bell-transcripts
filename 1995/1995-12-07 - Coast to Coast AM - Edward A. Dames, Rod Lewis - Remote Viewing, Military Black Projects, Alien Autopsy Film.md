@@ -1570,7 +1570,7 @@ Hi, and and I have a degree at UCSD in cognitive science. We study the nature of
 Right. So- excuse me, where are you going with this?
 
 [02:18:36] Caller 12 (Steve):  
-Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about this stuff. How could you convince somebody with hard science in terms of double blind studies, research results available, say on the internet or wherever else that we could look at data that could support in terms of the nature of the studies and the science behind it all to convince somebody at UCSD that this is not like my fiance and I reading each other's minds when we just know each other really well?
+Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about this stuff. How could you convince somebody with hard science in terms of double-blind studies, research results available, say on the internet or wherever else that we could look at data that could support in terms of the nature of the studies and the science behind it all to convince somebody at UCSD that this is not like my fiance and I reading each other's minds when we just know each other really well?
 
 [02:19:13] Art Bell:  
 All right. Well, I'll let you answer it, Doctor.

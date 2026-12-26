@@ -2194,7 +2194,7 @@ Hello. Hello. Here's a magazine. The latest issue of Extra, and the latest issue
 Excuse me, Covert Action Quarterly.
 
 [02:44:40] Caller 34:  
-Yes, and Extra, and this Extra is a media watchdog group that really documents how the corporate establishment media has been really suppressing any kind of evidence that would embarrass the CIA, the military industrial complex that really interlocks and runs that very same media. Some of the stuff you've been talking about over the years-the chemical and biological experiments by the CIA and the Pentagon on people-and the latest here is this CIA crack cocaine Contra link, where the San Jose Mercury News brought.
+Yes, and Extra, and this Extra is a media watchdog group that really documents how the corporate establishment media has been really suppressing any kind of evidence that would embarrass the CIA, the military-industrial complex that really interlocks and runs that very same media. Some of the stuff you've been talking about over the years-the chemical and biological experiments by the CIA and the Pentagon on people-and the latest here is this CIA crack cocaine Contra link, where the San Jose Mercury News brought.
 
 [02:45:18] Art Bell:  
 Yeah, but whatever happened to that story?

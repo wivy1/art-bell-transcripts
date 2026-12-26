@@ -774,7 +774,7 @@ I believe that it's likely, but not certain yet, that something did happen in th
 Right.
 
 [01:28:02] Joe Firmage:  
-If it did, it occurred in a black and white world that had just emerged from the brink of another extinction called World War II, where we were, where a government and military industrial complex was built to win a global war. That's the machine that would have had to make the decisions that I'm talking about, into the white picket fence world portrayed in Pleasantville.
+If it did, it occurred in a black and white world that had just emerged from the brink of another extinction called World War II, where we were, where a government and military-industrial complex was built to win a global war. That's the machine that would have had to make the decisions that I'm talking about, into the white picket fence world portrayed in Pleasantville.
 
 [01:28:31] Art Bell:  
 It occurred.
@@ -846,7 +846,7 @@ Well, exactly, exactly. And I'm going to tell you one more story tonight that I 
 Fire away.
 
 [01:34:00] Joe Firmage:  
-It'll be later. So, the perspective that I have is that when you're confronted, if you are confronted with something of that order, you respond in some pretty fundamental ways. And I think that whether or not anything fundamental happened that year, it is not reasonable to argue that we began a love affair with the military industrial complex that lasted for a long, long, long time. So. There is, I think, the beginning of the story. But let's jump back to my own life because we've gone way ahead of ourselves.
+It'll be later. So, the perspective that I have is that when you're confronted, if you are confronted with something of that order, you respond in some pretty fundamental ways. And I think that whether or not anything fundamental happened that year, it is not reasonable to argue that we began a love affair with the military-industrial complex that lasted for a long, long, long time. So. There is, I think, the beginning of the story. But let's jump back to my own life because we've gone way ahead of ourselves.
 
 [01:34:41] Art Bell:  
 Sure.

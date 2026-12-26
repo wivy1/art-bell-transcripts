@@ -402,7 +402,7 @@ I know.
 And I think that part of that may be that the defense establishment puts a lot of fake abductees out there, and I'm not sure whether they're able to tell the real ones from the fake ones.
 
 [00:25:07] Art Bell:  
-Now, you want to roll by that one again? The defense structure, right? The defense industry wants us to believe that with Eisenhower, the military industrial complex is actually feeding abductees out, no doubt, to go on programs just like mine, yes, and scare the hell out of people.
+Now, you want to roll by that one again? The defense structure, right? The defense industry wants us to believe that with Eisenhower, the military-industrial complex is actually feeding abductees out, no doubt, to go on programs just like mine, yes, and scare the hell out of people.
 
 [00:25:27] Bruce Rux:  
 Yes, that is my belief. The Pentagon, for instance, was hyping Fire in the Sky when that came out in their own newsletter, Pentagram. They were talking about what a great movie it was. Go see this. They were hyping.

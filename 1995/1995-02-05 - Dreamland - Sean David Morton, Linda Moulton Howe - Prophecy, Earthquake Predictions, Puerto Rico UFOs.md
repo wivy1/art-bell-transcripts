@@ -1307,7 +1307,7 @@ I think you're going to see the same type of thing, the same things that made Na
 Yeah, sure, and where do you see China? And I'll just hang up and listen, right?
 
 [01:48:44] Sean David Morton:  
-Specifically the role that China has to play in this is going to be that there are only two world power structures economically that are not aligned with the Rothschild Rockefeller economic military industrial complex, and those are China specifically and Islam. They are the only two basically power blocks left that are not into the interest banking Western Rothschild run system. And eventually, the West and China and Islam must eventually come to blows because of the diametrically opposed economic systems of these two structures.
+Specifically the role that China has to play in this is going to be that there are only two world power structures economically that are not aligned with the Rothschild Rockefeller economic military-industrial complex, and those are China specifically and Islam. They are the only two basically power blocks left that are not into the interest banking Western Rothschild run system. And eventually, the West and China and Islam must eventually come to blows because of the diametrically opposed economic systems of these two structures.
 
 [01:49:20] Art Bell:  
 I have always believed that myself, Sean. West of the Rockies, you're on the air with Sean David Morton. Hi.

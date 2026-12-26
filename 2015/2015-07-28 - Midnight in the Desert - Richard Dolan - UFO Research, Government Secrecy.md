@@ -1111,13 +1111,13 @@ But I wrote it in a book, which is available on Amazon.
 Shameless plug. All right, what's the name of the book?
 
 [02:20:02] Caller 8 (Ronald):  
-The Second Coming of the Messiah about a Pentagon analyst who comes up with a solution to stop the global military industrial complex and eradicate the monetary system, and the global military industrial complex is all of the governments that are actually posing as governments that are really corporations, and the word "government" actually translates into mind control. So the five-step solution is this: Everybody, step one is on planet Earth, all human beings, because this is a human problem, especially with what's going on in Fukushima. All human beings, step one, secure their certificate of live birth. That gives us all control over our vessel again.
+The Second Coming of the Messiah about a Pentagon analyst who comes up with a solution to stop the global military-industrial complex and eradicate the monetary system, and the global military-industrial complex is all of the governments that are actually posing as governments that are really corporations, and the word "government" actually translates into mind control. So the five-step solution is this: Everybody, step one is on planet Earth, all human beings, because this is a human problem, especially with what's going on in Fukushima. All human beings, step one, secure their certificate of live birth. That gives us all control over our vessel again.
 
 [02:20:37] Art Bell:  
 Right.
 
 [02:20:37] Caller 8 (Ronald):  
-Step two. Step two, we all secure the manufacturer's statement of origin for our automobiles. That gives us control over our vehicles. They can't tow those away from us anymore. When you buy your car, you just get a certificate of title and you sign away the MSO. Step three, everybody gets the grant deed for their land. Now their land can no longer be taken away. Now, on one day, everybody, even military and police, on step four tear up their national ID card. This gets rid of the global military industrial complex because there are no more corporations because we have they have no more employees.
+Step two. Step two, we all secure the manufacturer's statement of origin for our automobiles. That gives us control over our vehicles. They can't tow those away from us anymore. When you buy your car, you just get a certificate of title and you sign away the MSO. Step three, everybody gets the grant deed for their land. Now their land can no longer be taken away. Now, on one day, everybody, even military and police, on step four tear up their national ID card. This gets rid of the global military-industrial complex because there are no more corporations because we have they have no more employees.
 
 [02:21:09] Art Bell:  
 And step five.

@@ -1825,7 +1825,7 @@ Yes.
 So large they'd never seen anything like it. The meters weren't. The satellites weren't calibrated to even measure anything this big. If that had hit the Earth, what would have happened?
 
 [02:23:09] James McCanney:  
-Well, and this again, I just want to reiterate that the X class flare. There was no X class in the mid-'90s. The X class was actually added to allow for what they thought were the bigger flares then, and this is off scale.
+Well, and this again, I just want to reiterate that the X-class flare. There was no X class in the mid-'90s. The X class was actually added to allow for what they thought were the bigger flares then, and this is off scale.
 
 [02:23:22] Art Bell:  
 Yes,

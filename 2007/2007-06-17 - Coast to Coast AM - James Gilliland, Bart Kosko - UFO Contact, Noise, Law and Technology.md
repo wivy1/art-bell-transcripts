@@ -1018,7 +1018,7 @@ But what about turn it around? We cannot crack terrorist codes now if they use p
 Right, right. I guess that's great for the military, but I mean, for the people listening right now, what kind of products can they expect that will change their lives?
 
 [01:45:15] Bart Kosko:  
-In the case of nanotech, I think ultimately we have devices that would enable you to build things, or at least to compute things. But to build things, out of them, the classic sci fi example is you take a bunch of dirt, throw it into the nano machine, heat it up with some energy, give it instructions, and like Aristotle, who said you can combine a blueprint with cement and get a building, out pops a hamburger. I mean, that kind of thing. I mean, that's a bit off, and there's all kind of problems overcome in the atoms, but the first order, we can strengthen materials so that you don't have to worry about a side impact collision in a car, for example.
+In the case of nanotech, I think ultimately we have devices that would enable you to build things, or at least to compute things. But to build things, out of them, the classic sci-fi example is you take a bunch of dirt, throw it into the nano machine, heat it up with some energy, give it instructions, and like Aristotle, who said you can combine a blueprint with cement and get a building, out pops a hamburger. I mean, that kind of thing. I mean, that's a bit off, and there's all kind of problems overcome in the atoms, but the first order, we can strengthen materials so that you don't have to worry about a side impact collision in a car, for example.
 
 [01:45:51] Art Bell:  
 Well, wait, come back to the hamburger. Yeah, I like burgers. What, what would, how would that work? I mean, remember Star Trek with the replicator?

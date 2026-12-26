@@ -794,7 +794,7 @@ That's wonderful.
 At the time, I think he was considered to be the most talented natural psychic remote viewer. Was that true?
 
 [01:06:05] Joseph McMoneagle:  
-Yeah. Well, he's always been a great remote viewer. You know, there are some true greats that existed as a result of the research done at SRI. Pat Price, of course, was the first one. Ingo Swann was doing remote viewing at Maimonides in New York long before he came to SRI, and before any of them was a man named Warcollier, René Warcollier, who was a Frenchman who did remote viewing for 30 years with his daughter, and he presented his work at the Sorbonne in 1946. So, you know, there's a whole string of extraordinarily great remote viewers, psychics that have demonstrated their ability to do this in basically double blind scenarios that are unquestionably good.
+Yeah. Well, he's always been a great remote viewer. You know, there are some true greats that existed as a result of the research done at SRI. Pat Price, of course, was the first one. Ingo Swann was doing remote viewing at Maimonides in New York long before he came to SRI, and before any of them was a man named Warcollier, René Warcollier, who was a Frenchman who did remote viewing for 30 years with his daughter, and he presented his work at the Sorbonne in 1946. So, you know, there's a whole string of extraordinarily great remote viewers, psychics that have demonstrated their ability to do this in basically double-blind scenarios that are unquestionably good.
 
 [01:07:02] Art Bell:  
 Okay. Since you're obviously one of them, the next question I find very interesting, and that is, how far into the future, and we'll get more specific, can or into the past, are you able to remote view? Is there a limit?

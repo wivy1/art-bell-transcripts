@@ -2438,7 +2438,7 @@ Huh. You know, it very well could be true.
 Yeah. But right now, what's happening? It's horrible. Obama said the worst thing. He wants to shut down the war. And remember, the military complex, industrial complex, they're more powerful than the president. So he's up against a big team right now. They're probably going to really try to force him out of the White House if he really tries to shut down this war because there's trillions of dollars at stake, and he's just the president.
 
 [02:24:44] Art Bell:  
-Well, yeah, but he's got his going in Afghanistan, so that should be some satisfaction for the military industrial complex.
+Well, yeah, but he's got his going in Afghanistan, so that should be some satisfaction for the military-industrial complex.
 
 [02:24:53] Caller 52 (Bob):  
 But what he's doing, he's building up the forces, so he's closing on Osama bin Laden, shut down their network, decapitate the snake, so to speak, and then get the hell out of there. That's what he's doing. He wants to rush in there, kick the butts, and get it.
@@ -2447,7 +2447,7 @@ But what he's doing, he's building up the forces, so he's closing on Osama bin L
 That makes yeah, but that makes sense to me.
 
 [02:25:07] Caller 52 (Bob):  
-Yeah, but the military industrial complex knows what he's doing. They're going, oh my god, this is going to be the end of our cash cow.
+Yeah, but the military-industrial complex knows what he's doing. They're going, oh my god, this is going to be the end of our cash cow.
 
 [02:25:15] Art Bell:  
 Ah, there's always a war if you need a war. There's always a war. All right, thank you very much. It's a decent enough. Obama gets Osama. Yeah, I you know that is a very likely outcome in 2010, and certainly he's gone after him, and them, in Afghanistan, and we should have done that a long time ago. We instead, of course, went to Iraq, and I won't really comment on that. But I mean, going to Afghanistan and neighbors, because you know we're doing that when they run away to adjacent countries, we always go after them. We may not publicize that, but it occurs. And that's the right thing to do. Why didn't we do it before? As far as I'm concerned, it's right thing to do. Go get them, for God's sakes! It's been too long. He shouldn't be taking any additional breaths. Wildcard line, you're on the air.

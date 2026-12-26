@@ -579,7 +579,7 @@ And should go the distance, but not if he's not going to level. And one of the q
 Well, we've got the audience that'll do it. I guarantee that it'll be interesting to see what occurs. I poor Senator McCain has enough troubles right now, though, as you well know, he's involved in this big, stupid brouhaha about abortion and what he would do or not do with his daughter.
 
 [01:05:48] Richard C. Hoagland:  
-No, but this is distraction. John McCain says he wants to reform the electoral process. He wants to take the soft money out, make it more streamlined, make it more direct, so that undue influence is not exerted. He wants to streamline the defense establishment, the military industrial complex. Well, it starts with telling the truth and the big truths. I mean, you had Nick Begich on the other night,
+No, but this is distraction. John McCain says he wants to reform the electoral process. He wants to take the soft money out, make it more streamlined, make it more direct, so that undue influence is not exerted. He wants to streamline the defense establishment, the military-industrial complex. Well, it starts with telling the truth and the big truths. I mean, you had Nick Begich on the other night,
 
 [01:06:10] Art Bell:  
 Right?
@@ -591,7 +591,7 @@ Who had a shattering, fearful litany of patents that have been filed under this 
 You bet.
 
 [01:06:22] Richard C. Hoagland:  
-Now that's been paid for in part with DoD money. A lot of this research is going on in the military industrial sector, and the American people, notwithstanding the Bell Show, would never even know about it. A candidate who says he wants to clean house and reform the process and wants to restore confidence in the military should be asked the hard questions about what has military money been used for how is it possibly going to subvert the American constitutional process if it goes on unchecked?
+Now that's been paid for in part with DoD money. A lot of this research is going on in the military-industrial sector, and the American people, notwithstanding the Bell Show, would never even know about it. A candidate who says he wants to clean house and reform the process and wants to restore confidence in the military should be asked the hard questions about what has military money been used for how is it possibly going to subvert the American constitutional process if it goes on unchecked?
 
 [01:06:51] Stephen Bassett:  
 And I think if you don't want to pick on John McCain, let's not forget that one of the candidates on the other side is the Vice President of the United States, has been for eight years. Al Gore. Yes. Here's an example of a question I think that would be a really good one for Vice President Gore. Are you aware of the briefings provided to President Clinton on the UFO ET issues by Laurance Rockefeller, as well as UFO ET briefings provided by others to high level administration officials between 1993 and 1998? Our government claims the UFO ET matters of no consequence. If so, why would such briefings have taken place? That's you know only the beginning. There will be more questions added to this list. We expect your listeners will probably email in other suggestions, and it'll continue to grow. But this is campaign season. You know, John McCain may have been able to maneuver away from Frances Barwood's demands, but that wasn't under the cameras, and that wasn't in the middle of a presidential campaign.

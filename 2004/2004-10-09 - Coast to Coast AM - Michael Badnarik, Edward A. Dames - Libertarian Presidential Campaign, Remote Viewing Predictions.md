@@ -1018,7 +1018,7 @@ Okay.
 Yes.
 
 [01:31:09] Ed Dames:  
-We use a blind and actually a double blind method. After we determine what our target is, let's say Osama bin Laden or Amelia Earhart's Electra, a Lockheed Electra.
+We use a blind and actually a double-blind method. After we determine what our target is, let's say Osama bin Laden or Amelia Earhart's Electra, a Lockheed Electra.
 
 [01:31:21] Art Bell:  
 Okay. Yes.

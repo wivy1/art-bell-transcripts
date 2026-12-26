@@ -815,10 +815,10 @@ A whoosh, a big whoosh out of the sun.
 That comes out of yeah, it's an ejected structure. Maintains a pretty, you know, maintains a structure. If it didn't, it'd be dispersed by the time it got here, and would hardly affect us.
 
 [01:03:54] Art Bell:  
-Then I see these notices on the internet about X class events.
+Then I see these notices on the internet about X-class events.
 
 [01:04:01] Charles Cagle:  
-X class flares.
+X-class flares.
 
 [01:04:02] Art Bell:  
 Flares, yeah. What are they?

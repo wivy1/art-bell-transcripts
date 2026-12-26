@@ -274,7 +274,7 @@ One of these or some of these were at Stanford?
 Oh yeah, Stanford. It - actually at SRI International. It's not called Stanford Research Institute any longer, but SRI International at Science Applications International Corporation.
 
 [00:27:27] Art Bell:  
-How would a test like that go? Can you describe what a double blind test of this sort would be like?
+How would a test like that go? Can you describe what a double-blind test of this sort would be like?
 
 [00:27:35] Joseph McMoneagle:  
 Well, yeah, I can talk about what was what we term an intelligence simulation. We had an agency come to us and they essentially said, "We have some targeting material for you," and they gave us a black and white photograph of an individual that no one in the lab knew.

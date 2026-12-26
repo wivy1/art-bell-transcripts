@@ -1621,7 +1621,7 @@ It's a- it's really good. Came out like maybe three years ago or so.
 Right. Don't. I really don't think I've seen it, and I thought I've seen every time travel movie that was ever out there. Apparently, not.
 
 [01:06:55] Caller 17 (Jason):  
-It's a. It's really good. It's not you know super sci fi. It's more like a. It's romantic movie and tells a good story and everything too. So real, real, real good movie. Right.
+It's a. It's really good. It's not you know super sci-fi. It's more like a. It's romantic movie and tells a good story and everything too. So real, real, real good movie. Right.
 
 [01:07:08] Art Bell:  
 Well, there was also another romantic one called Somewhere in Time. You know about that, right?

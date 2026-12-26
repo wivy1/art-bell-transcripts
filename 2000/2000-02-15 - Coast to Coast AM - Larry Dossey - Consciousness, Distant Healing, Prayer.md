@@ -1589,7 +1589,7 @@ Chisholm, Minnesota. Glad to have you.
 Well, I'm glad to be on. Calling because your guest kind of makes the way he feels is kind of like the the Bible has no credibility, and
 
 [02:13:45] Art Bell:  
-Well, all right, let's back up a little bit. How would you argue with the scientific studies that he laid out? You know, the ones at Duke, the double blind studies, the all the rest of it that you heard tonight. Pretty hard to argue with the science part of that.
+Well, all right, let's back up a little bit. How would you argue with the scientific studies that he laid out? You know, the ones at Duke, the double-blind studies, the all the rest of it that you heard tonight. Pretty hard to argue with the science part of that.
 
 [02:14:05] Caller 15:  
 No, I wouldn't argue at all with it. I mean, if you read the Bible in the Tower of Babel,

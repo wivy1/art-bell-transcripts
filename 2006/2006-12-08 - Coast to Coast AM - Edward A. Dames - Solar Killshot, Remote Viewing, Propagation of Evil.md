@@ -20,7 +20,7 @@ Unfortunately, I can help you out with that.
 I thought perhaps you might.
 
 [00:06:55] Edward A. Dames:  
-By the way, that first flare was an X9, just short of a mega flare that Active Region 930 produced. The second one was an X6, just your regular X class flare.
+By the way, that first flare was an X9, just short of a mega flare that Active Region 930 produced. The second one was an X6, just your regular X-class flare.
 
 [00:07:07] Art Bell:  
 There's anything in the X class is gigantic.

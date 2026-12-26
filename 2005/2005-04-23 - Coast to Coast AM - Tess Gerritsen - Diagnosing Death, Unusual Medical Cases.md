@@ -2414,7 +2414,7 @@ All that fine top line medical treatment.
 All that fine top. Yeah, they might. And you know, one of the worst examples of all of harm that we have done has to do with puerperal fever. I don't know if you're aware of this, but in the 1800s, 17 and 1800s, scores of I mean, just how many women would die from childbirth because of infections that were given to them by doctors? They're saying that in Europe, a woman had a 10 to 20% chance of dying, not from the childbirth, but from the infection that came afterwards. So now there a great deal of harm was done, but I would agree with you that you know most things do get better with time without any medical intervention.
 
 [02:42:33] Art Bell:  
-So that little sugar pill really, really does work. Actually, it works so well that you'd think in double blind tests it would pass all the FDA requirements to kill to cure whatever.
+So that little sugar pill really, really does work. Actually, it works so well that you'd think in double-blind tests it would pass all the FDA requirements to kill to cure whatever.
 
 [02:42:49] Tess Gerritsen:  
 Placebos actually work pretty well. I think I've seen a statistic that 30% of the time placebos seem to work.

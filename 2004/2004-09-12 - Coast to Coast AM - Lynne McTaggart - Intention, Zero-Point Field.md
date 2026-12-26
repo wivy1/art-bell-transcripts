@@ -913,7 +913,7 @@ Proven science that remote viewing works,
 Or any other area that's sort of over the edge of, for example, human intent and influence on something physical or even non-physical, another human being, anything that shows us that working through that field actually does happen.
 
 [01:13:24] Lynne McTaggart:  
-Okay. Well, I have a really interesting thing to answer that with, Art. I was just chatting with scientist Rupert Sheldrake, over the weekend, and he was telling me about a really interesting thing he had done recently. Because he was tired of skeptics saying there's no evidence for psychic ability, and he looked at he has studied the medical literature, scientific literature to see how many studies are truly scientific, which means they're blinded, they're double blind, so that the experimenter and the people being experimented on don't know who is having the experiment and who isn't.
+Okay. Well, I have a really interesting thing to answer that with, Art. I was just chatting with scientist Rupert Sheldrake, over the weekend, and he was telling me about a really interesting thing he had done recently. Because he was tired of skeptics saying there's no evidence for psychic ability, and he looked at he has studied the medical literature, scientific literature to see how many studies are truly scientific, which means they're blinded, they're double-blind, so that the experimenter and the people being experimented on don't know who is having the experiment and who isn't.
 
 [01:14:01] Art Bell:  
 Right.

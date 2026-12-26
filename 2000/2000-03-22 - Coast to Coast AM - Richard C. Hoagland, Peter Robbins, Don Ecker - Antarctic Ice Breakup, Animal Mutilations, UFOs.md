@@ -377,7 +377,7 @@ All right, thank you so very much, and good night.
 Thank you, Art.
 
 [00:21:08] Art Bell:  
-Good night. All right, there you go from the NBC affiliate up in Bend, Oregon. Oh my. And oh, by the way, we just had a monstrous X class flare, and it may be affecting some satellites. So there's more news breaking than we can handle all at once here. Are you on the internet? Well, all right, Richard. Thank you for being patient. I wanted to get that on here.
+Good night. All right, there you go from the NBC affiliate up in Bend, Oregon. Oh my. And oh, by the way, we just had a monstrous X-class flare, and it may be affecting some satellites. So there's more news breaking than we can handle all at once here. Are you on the internet? Well, all right, Richard. Thank you for being patient. I wanted to get that on here.
 
 [00:21:42] Richard C. Hoagland:  
 That was fascinating. You know, really, a field report.
@@ -413,7 +413,7 @@ I really don't. I just in case it's human based, which I think it probably is. I
 That's a good idea.
 
 [00:22:20] Art Bell:  
-Listen, all right, we had an X class flare, a major flare. If you've looked at the charts, they're just-it's going right off the chart.
+Listen, all right, we had an X-class flare, a major flare. If you've looked at the charts, they're just-it's going right off the chart.
 
 [00:22:29] Richard C. Hoagland:  
 Well, we're supposed to be nearing the peak of Cycle 23, the sunspot cycle, and it's looking more and more interesting. In fact, it may outdo the Cycle 19, which was the one in '57.

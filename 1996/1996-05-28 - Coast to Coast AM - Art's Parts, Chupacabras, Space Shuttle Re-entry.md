@@ -430,10 +430,10 @@ And it looked like a joke, and then I had a I looked on a another computer with 
 Yes.
 
 [00:40:42] Caller 7 (Jamie):  
-And so at first I thought it was like something from a bad sci fi movie.
+And so at first I thought it was like something from a bad sci-fi movie.
 
 [00:40:46] Art Bell:  
-Well, it looks like something from a bad sci fi movie, but it is scary. It is evil. It is about the ugliest thing I've ever seen my whole life. He's talking about the photograph, the alleged photograph, of the chupacabra. By the way, we've also put it on our bulletin board. So if you don't have access to the World Wide Web, you can call our bulletin board at area code 702-727-1709, 702-727-1709. Download a photograph called Chupa. Dot gif. First-time caller line, you're on the air.
+Well, it looks like something from a bad sci-fi movie, but it is scary. It is evil. It is about the ugliest thing I've ever seen my whole life. He's talking about the photograph, the alleged photograph, of the chupacabra. By the way, we've also put it on our bulletin board. So if you don't have access to the World Wide Web, you can call our bulletin board at area code 702-727-1709, 702-727-1709. Download a photograph called Chupa. Dot gif. First-time caller line, you're on the air.
 
 [00:41:32] Caller 8 (Scott):  
 Hey, Art.

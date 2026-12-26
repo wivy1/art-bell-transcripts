@@ -1691,7 +1691,7 @@ We're discussing arrangements to get the software produced and developed. This d
 No, a very well taken point. In other words, it is not the human ear hearing what it wants to hear, but rather a computer actually able to identify the process that is occurring as reverse speech occurs. Absolutely correct. I've got it. No, I've got it. That's tremendous, David. Congratulations. Another big step.
 
 [02:19:28] David John Oates:  
-I'm very, very excited. And of course the next step from this now is the actual get speech recognition circuitry to decipher reverse phrases itself, and then we are really moving into high tech sci fi.
+I'm very, very excited. And of course the next step from this now is the actual get speech recognition circuitry to decipher reverse phrases itself, and then we are really moving into high tech sci-fi.
 
 [02:19:40] Art Bell:  
 All right, you've got some more for us, I believe.
