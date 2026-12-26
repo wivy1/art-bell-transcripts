@@ -197,7 +197,7 @@ Well, wait a minute. You said it wasn't very far away. You said thirty thousand 
 About thirty thousand light years away.
 
 [00:23:20] Art Bell:  
-All right. Well, we still don't know that we can travel faster than light. So that means that to get there would take something in excess of thirty thousand years. Now that is not exactly a trip to 7-Eleven.
+All right. Well, we still don't know that we can travel faster than light. So that means that to get there would take something in excess of 30,000 years. Now that is not exactly a trip to 7-Eleven.
 
 [00:23:32] Michio Kaku:  
 That's right. That's if you go the old-fashioned way, you know, via flying saucer or something. The new-fashioned way is via the contact mechanism that was in that movie when Jodie Foster went into that device. That's a wormhole machine.
@@ -581,7 +581,7 @@ Because of random fluctuations. You realize that our galaxy is headed for a coll
 You know what? I just heard that the other day. I'm a little concerned about that. We're going to be colliding with another galaxy here. When?
 
 [00:45:31] Michio Kaku:  
-In about ten billion years, it's going to be a hostile takeover. Andromeda is much bigger than the Milky Way. We're going to be gobbled up, just like a big fish eats a little fish.
+In about 10 billion years, it's going to be a hostile takeover. Andromeda is much bigger than the Milky Way. We're going to be gobbled up, just like a big fish eats a little fish.
 
 [00:45:40] Art Bell:  
 Yeah, but weren't they talking about a smaller galaxy that is in very close Proximity now to ours, that's about to collide with ours. I heard the other day somewhere there was a smaller galaxy.
@@ -593,7 +593,7 @@ There are smaller globular clusters and smaller things, but Andromeda is a big o
 So what's liable to happen when we collide with it?
 
 [00:46:07] Michio Kaku:  
-Well, we have beautiful photographs, again taken by the Hubble Space Telescope, of colliding galaxies, and it's going to be a hostile takeover. The Andromeda galaxy is going to gobble up the Milky Way galaxy, so that the night sky, you know, ten billion years from now, if you were to wake up and look at the night sky, you would see not just one sash of light, but two sashes of light, and this means that the two galaxies would collide. But it doesn't mean that stars are going to collide. You know, galaxies are basically made out of nothing, out of vacuum. So even though the two galaxies collide, it doesn't mean that stars are going to collide very frequently. They may only collide -
+Well, we have beautiful photographs, again taken by the Hubble Space Telescope, of colliding galaxies, and it's going to be a hostile takeover. The Andromeda galaxy is going to gobble up the Milky Way galaxy, so that the night sky, you know, 10 billion years from now, if you were to wake up and look at the night sky, you would see not just one sash of light, but two sashes of light, and this means that the two galaxies would collide. But it doesn't mean that stars are going to collide. You know, galaxies are basically made out of nothing, out of vacuum. So even though the two galaxies collide, it doesn't mean that stars are going to collide very frequently. They may only collide -
 
 [00:46:48] Art Bell:  
 Occasionally.
@@ -728,7 +728,7 @@ $10,000 a pound.
 A pound, right. Imagine a space shuttle made out of solid gold. That's the price of space travel. In the future, that's going to come down to the point where it may only cost $100,000 to put you in orbit, and then perhaps only $1,000 to put you in orbit. So, a new generation of spacecraft called the RLVs are going online, and again, this year and next year, we're going to be testing the first generations of these things. We have, for example, the Astroliner, K-1, the Roton, the Pathfinder. There are four different types of RLVs now being experimented with that will go into space next year.
 
 [00:57:09] Art Bell:  
-Doctor, would you rather be alive a thousand years from now if you were able to be suddenly alive a thousand years from now? Would that suit you?
+Doctor, would you rather be alive 1,000 years from now if you were able to be suddenly alive 1,000 years from now? Would that suit you?
 
 [00:57:18] Michio Kaku:  
 I think so because by then we'll be a mature Type One civilization, and that would be fantastic.
@@ -863,7 +863,7 @@ Yeah. However, you can see it already. I mean, almost everything that affects th
 Well, then, what do you say to the nationalists, the people who say, "By God, this is America. America is not going to have anything to do with Bangladesh. We're not going to share the wealth. This is a rich and lucky and God-blessed country, and it's going to remain an independent sovereign nation until time ends."
 
 [01:07:33] Michio Kaku:  
-Well, I have no problems with nations existing as nations. But remember that nations are actually fairly young on the historical scale. Nations are only three, four hundred years old. Even during the Middle Ages, there was really no such thing as Germany. There was no such thing as Italy. Italy and Germany are only a little more than a hundred years old, in fact.
+Well, I have no problems with nations existing as nations. But remember that nations are actually fairly young on the historical scale. Nations are only three, four hundred years old. Even during the Middle Ages, there was really no such thing as Germany. There was no such thing as Italy. Italy and Germany are only a little more than 100 years old, in fact.
 
 [01:07:53] Art Bell:  
 Yes, but as a natural course of what you predict will need to occur to move toward Type One, national boundaries will have to disappear.

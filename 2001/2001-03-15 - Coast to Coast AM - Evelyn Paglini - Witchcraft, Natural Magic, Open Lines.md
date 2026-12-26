@@ -2186,7 +2186,7 @@ Okay. And a reversal, and then putting up a shield of protection.
 It's nice to hear somebody like be honest. I mean, like most people don't usually say, "Oh, there's no such thing as good luck and bad luck." Again, if you're a Keith, you completely know what bad luck is. You know what I mean? And every day it seems to be a trigger of six or seven events. You know, I'm a nice guy. I'd give the shirt off my back. Yet it seems I always lose.
 
 [02:34:25] Evelyn Paglini:  
-I would clean you. I would clean your environment. I would put up a shield of protection, and then after that has been done, then you can start doing an attraction ritual for love, prosperity, better business, etc. But the first thing to do is to cleanse you. It can be done. I've taken curses off that have been over a hundred years old. So,
+I would clean you. I would clean your environment. I would put up a shield of protection, and then after that has been done, then you can start doing an attraction ritual for love, prosperity, better business, etc. But the first thing to do is to cleanse you. It can be done. I've taken curses off that have been over 100 years old. So,
 
 [02:34:46] Caller 18 (Keith):  
 What's the best way to look into that?

@@ -1277,7 +1277,7 @@ Okay, I was well. I do a little security work here, and I guess I must have miss
 Well, they did. They went down a long ways, and they didn't find his body. I didn't think they buried people that deep that long ago.
 
 [01:17:40] Caller 18 (Jim):  
-Well, I mean, what's the point? I mean, you know, this is something that happened. What was a hundred years ago?
+Well, I mean, what's the point? I mean, you know, this is something that happened. What was 100 years ago?
 
 [01:17:46] Art Bell:  
 Yep.

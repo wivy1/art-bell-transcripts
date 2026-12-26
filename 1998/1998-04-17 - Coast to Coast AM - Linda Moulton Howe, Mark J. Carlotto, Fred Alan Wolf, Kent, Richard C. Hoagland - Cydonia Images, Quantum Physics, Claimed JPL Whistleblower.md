@@ -257,7 +257,7 @@ You mean a nuclear burst knocking us all off at some point?
 Yes, sir.
 
 [00:40:47] Fred Alan Wolf:  
-No, I don't think so. I think that we have a long history ahead of us. If I look at the nature of the universe as a whole, and I look at it from two points of view, both from my deepest scientific understanding, which includes what theoretical physics can bring to that understanding, the table of understanding, and my mystical and spiritual traditions that I've studied with almost as much fervor as I've studied theoretical physics. I come to the conclusion that the universe is a very young child. It's only at best fifteen billion years old, and more likely around ten. It's a growing child. It's expanding. It's moving to an ever increased size. In fact, it seems to be expanding even faster than we originally thought.
+No, I don't think so. I think that we have a long history ahead of us. If I look at the nature of the universe as a whole, and I look at it from two points of view, both from my deepest scientific understanding, which includes what theoretical physics can bring to that understanding, the table of understanding, and my mystical and spiritual traditions that I've studied with almost as much fervor as I've studied theoretical physics. I come to the conclusion that the universe is a very young child. It's only at best 15 billion years old, and more likely around ten. It's a growing child. It's expanding. It's moving to an ever increased size. In fact, it seems to be expanding even faster than we originally thought.
 
 [00:41:42] Art Bell:  
 You embrace the Big Bang theory.

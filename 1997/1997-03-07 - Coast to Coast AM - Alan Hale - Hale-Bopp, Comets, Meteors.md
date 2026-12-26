@@ -418,7 +418,7 @@ Yes, it is what we're seeing. I mean, of course, the star formation process is s
 Yes.
 
 [00:34:51] Alan Hale:  
-So, and if we were able to come back and look at that exact same part of the sky five million years from now, we would see it looking quite a bit different. We'd see stars there that we don't really see right now because those stars will have formed, will started to blow some of their dust envelopes away, and so on. I mean, this again, this is a process which, on our human timescales, takes an enormously long amount of time, although on an astronomical timescale, it's actually not that long.
+So, and if we were able to come back and look at that exact same part of the sky 5 million years from now, we would see it looking quite a bit different. We'd see stars there that we don't really see right now because those stars will have formed, will started to blow some of their dust envelopes away, and so on. I mean, this again, this is a process which, on our human timescales, takes an enormously long amount of time, although on an astronomical timescale, it's actually not that long.
 
 [00:35:19] Art Bell:  
 Doctor, in the universe, do you think it more likely that life is prolific or non-existent on the scale that we have it here on Earth?
@@ -1888,7 +1888,7 @@ You bet.
 And for us to receive that, some other species would have to be in that kind of a span, right at the exact same time we are.
 
 [02:00:24] Art Bell:  
-And of course, we may well pass the need for that kind of communication radiation within another hundred years or so,
+And of course, we may well pass the need for that kind of communication radiation within another 100 years or so,
 
 [02:00:32] Alan Hale:  
 Doctor. Yeah, and there's no way to know that. And how how typical are we? We don't know that either.

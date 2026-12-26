@@ -415,7 +415,7 @@ Are you married now?
 Yeah, you
 
 [00:32:55] Art Bell:  
-Are. Yeah. Ah, how does that work? I mean, two hundred days.
+Are. Yeah. Ah, how does that work? I mean, 200 days.
 
 [00:32:58] Willie Nelson:  
 Well, I've been married four times now, so.

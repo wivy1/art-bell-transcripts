@@ -407,7 +407,7 @@ Now coming up in a moment, I'm going to ask Dr. Paglini about the economy. I rea
 Well, all right, Evelyn. With regard to the economy, continuing to improve-if that's what's happening right now-or a double dip, or a depression ahead. How do you see the economy?
 
 [01:01:01] Evelyn Paglini:  
-I had said that there was a thousand days before the economic engine would really start to take off, and right now we're still on target. I don't feel that there's going to be any lifting as far as Main Street is concerned until the late spring of 2012.
+I had said that there was 1,000 days before the economic engine would really start to take off, and right now we're still on target. I don't feel that there's going to be any lifting as far as Main Street is concerned until the late spring of 2012.
 
 [01:01:22] Art Bell:  
 Wow.

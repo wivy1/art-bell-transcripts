@@ -313,10 +313,10 @@ Yes.
 When?
 
 [00:16:12] Lee Shargel:  
-Four thousand years ago.
+4,000 years ago.
 
 [00:16:16] Art Bell:  
-Four thousand years. And why were they here then?
+4,000 years. And why were they here then?
 
 [00:16:22] Lee Shargel:  
 They were here then because there were others here who didn't belong here, and they would have upset the normal progression of our civilization.

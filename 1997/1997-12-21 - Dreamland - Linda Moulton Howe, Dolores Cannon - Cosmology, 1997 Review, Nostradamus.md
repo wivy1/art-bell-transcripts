@@ -605,7 +605,7 @@ Okay.
 And I hate to be negative myself, but as I watch the direction of mankind right now, I don't think we're yet headed in a direction that is going to have us living out the best of the possibilities.
 
 [00:53:02] Dolores Cannon:  
-Not yet. Now he said we have to get through the worst. He calls this the time of troubles. Get through the time of troubles first, then you go into the thousand years of peace.
+Not yet. Now he said we have to get through the worst. He calls this the time of troubles. Get through the time of troubles first, then you go into the 1,000 years of peace.
 
 [00:53:11] Art Bell:  
 The time of troubles. All right. Well, that's what's coming next, folks. After the break, here at the bottom of the hour. What do you think lies ahead? Do you want to know? If not, you should turn off your radio right now. If you want to know, that's coming up next. This is Dreamland.

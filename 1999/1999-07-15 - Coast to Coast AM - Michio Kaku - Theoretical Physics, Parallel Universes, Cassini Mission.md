@@ -1238,7 +1238,7 @@ That was actually not the face of God at all. The media went crazy over that pic
 Yes.
 
 [01:39:46] Michio Kaku:  
-We know that the galaxies started about a billion years after the Big Bang, and that depends on how much dark matter there was in the universe, and we're still calculating how much dark matter there is. Dark matter, by the way, makes up perhaps 90% of the universe. It is dark. It is invisible. If I had a piece of it in my hand and dropped it on your foot, you'd feel it, but it's invisible. Okay, some of it is made out of neutrinos, but the other part of dark matter is yet unknown.
+We know that the galaxies started about 1 billion years after the Big Bang, and that depends on how much dark matter there was in the universe, and we're still calculating how much dark matter there is. Dark matter, by the way, makes up perhaps 90% of the universe. It is dark. It is invisible. If I had a piece of it in my hand and dropped it on your foot, you'd feel it, but it's invisible. Okay, some of it is made out of neutrinos, but the other part of dark matter is yet unknown.
 
 [01:40:18] Art Bell:  
 You would feel something invisible.

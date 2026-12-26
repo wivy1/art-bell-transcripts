@@ -2789,7 +2789,7 @@ And I mean, people. I'm always open to you know something else, like maybe Satan
 No, no, no. They were here. I mean, the Earth was here thousands of hundreds of thousands of years before man was, and you had creatures like the Cro-Magnon and whatever, and they were here. And but they did not develop into Adam and Eve.
 
 [02:43:42] Kathleen A. Keating:  
-The creation belief is that God did create two human beings with souls. There were beings beforehand that didn't have souls, but Adam and Eve were they were given a soul, and the creation process of the birds and whatever was over a thousand years per day according to the Bible.
+The creation belief is that God did create two human beings with souls. There were beings beforehand that didn't have souls, but Adam and Eve were they were given a soul, and the creation process of the birds and whatever was over 1,000 years per day according to the Bible.
 
 [02:44:02] Art Bell:  
 As you would believe, Kathleen, that animals do not have souls.
@@ -3334,7 +3334,7 @@ Okay, I can sort of see where you're going with that, but that sort of goes towa
 Well, if you don't believe it now, I think you will believe it when in the warning because God's going to make it abundantly clear, and again in the miracle as to who is who and why and why, and so that there will be no doubts. In fact, there will be many, many healings that will occur with the miracle, so that people that have been sick all their lives do do not make a choice for God or the Antichrist because they're encumbered with an illness. For instance, it's all going to become very apparent.
 
 [03:06:17] Caller 19:  
-Well, my personally, having been all my life told as a Christian of I can't remember which denomination I was taught in when I went to private school when I was younger, taught that you know we were put here to praise God. Maybe it's just my twenty year old defiant side, but if I was created to praise something, I'm not going to go with either of them. I'm not going to go with the Antichrist or Satan, and I'm not going to go with God. The question of is it better to serve in heaven or reign in hell doesn't apply to me because I don't agree with either.
+Well, my personally, having been all my life told as a Christian of I can't remember which denomination I was taught in when I went to private school when I was younger, taught that you know we were put here to praise God. Maybe it's just my 20 year old defiant side, but if I was created to praise something, I'm not going to go with either of them. I'm not going to go with the Antichrist or Satan, and I'm not going to go with God. The question of is it better to serve in heaven or reign in hell doesn't apply to me because I don't agree with either.
 
 [03:06:51] Art Bell:  
 Kathleen,

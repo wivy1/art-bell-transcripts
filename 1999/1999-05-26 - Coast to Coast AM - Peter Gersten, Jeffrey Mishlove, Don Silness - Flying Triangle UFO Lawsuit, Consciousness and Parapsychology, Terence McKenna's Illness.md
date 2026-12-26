@@ -2397,7 +2397,7 @@ Thank you.
 What is your view of the whole remote viewing thing?
 
 [03:11:35] Jeffrey Mishlove:  
-Well, I'm I've been studying remote viewing for over 20 years. I think that it's a marvelous field. It has enormous potential, and I expect that in the next hundred years or so, our culture will develop remote viewing. It'll be someday. It'll be as big as the internet.
+Well, I'm I've been studying remote viewing for over 20 years. I think that it's a marvelous field. It has enormous potential, and I expect that in the next 100 years or so, our culture will develop remote viewing. It'll be someday. It'll be as big as the internet.
 
 [03:11:56] Art Bell:  
 With probably even more problems than the internet has now.

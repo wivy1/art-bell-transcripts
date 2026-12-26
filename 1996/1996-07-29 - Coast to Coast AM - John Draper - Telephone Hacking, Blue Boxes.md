@@ -2452,7 +2452,7 @@ Hello. Hello. This is the Doctor Don from Oregon.
 Yes, sir.
 
 [01:48:34] Caller 7 (Doctor Don):  
-And my question is, I listened earlier when when Captain Crunch, you were talking about the technology's been here for quite some time to tap phone lines instantly, like six years, he said. There's nothing. And my question is, well, I just saw something on the news the other night on CNN, where President Clinton was dating this new supercomputer that IBM commissioned to build, and they said that it's amazing speed. Now, now, don't quote me because I can't remember exactly what he said, but he said the calculation time in one second would be equivalent to someone with a hand calculator to do the same task would take like over thirty thousand years.
+And my question is, I listened earlier when when Captain Crunch, you were talking about the technology's been here for quite some time to tap phone lines instantly, like six years, he said. There's nothing. And my question is, well, I just saw something on the news the other night on CNN, where President Clinton was dating this new supercomputer that IBM commissioned to build, and they said that it's amazing speed. Now, now, don't quote me because I can't remember exactly what he said, but he said the calculation time in one second would be equivalent to someone with a hand calculator to do the same task would take like over 30,000 years.
 
 [01:49:22] Art Bell:  
 Yeah, I heard this. They were about to come out with a computer a hundred thousand times faster, something.

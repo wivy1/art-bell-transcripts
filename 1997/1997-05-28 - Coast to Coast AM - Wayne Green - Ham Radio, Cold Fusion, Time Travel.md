@@ -161,7 +161,7 @@ Let me be a board director from the ARRL for a moment.
 Mm-hmm.
 
 [00:11:08] Art Bell:  
-Oh, that's heresy. CW is important; always has been important, and it will continue for a hundred years, it will continue to keep the riffraff out of ham radio. We must have CW. This no code business must go.
+Oh, that's heresy. CW is important; always has been important, and it will continue for 100 years, it will continue to keep the riffraff out of ham radio. We must have CW. This no code business must go.
 
 [00:11:21] Wayne Green:  
 Right, and I'm all for having the riffraff in there.

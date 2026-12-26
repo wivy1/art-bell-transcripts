@@ -974,7 +974,7 @@ Yeah, actually, it was based on a technology that he developed. That rumor was b
 That was it.
 
 [01:44:20] Nick Begich:  
-And then that I-beam that was, you know, then deep into the earth, it was just a small oscillator that created an oscillation in harmony with the earth at that particular point, causing that resonance effect, and supposedly broke glass for several, you know, in buildings surrounding this event. Now I never saw anything that confirms that. I keep seeing it in the literature, but this again is the kind of thing that speaks to exactly what Secretary of Defense Cohen was saying a hundred years later.
+And then that I-beam that was, you know, then deep into the earth, it was just a small oscillator that created an oscillation in harmony with the earth at that particular point, causing that resonance effect, and supposedly broke glass for several, you know, in buildings surrounding this event. Now I never saw anything that confirms that. I keep seeing it in the literature, but this again is the kind of thing that speaks to exactly what Secretary of Defense Cohen was saying 100 years later.
 
 [01:44:50] Art Bell:  
 Exactly.

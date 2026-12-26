@@ -566,7 +566,7 @@ So time travel actually already, in the sense that I think you're thinking about
 Yes.
 
 [00:58:09] Anthony Rizzi:  
-And then waking up a hundred years later. We already have that in some sense, and any every time somebody takes one of these little embryos and sticks them in liquid nitrogen for five years, let's just take a hypothetical case of somebody who had cloned an embryo. So you have two identical embryos.
+And then waking up 100 years later. We already have that in some sense, and any every time somebody takes one of these little embryos and sticks them in liquid nitrogen for five years, let's just take a hypothetical case of somebody who had cloned an embryo. So you have two identical embryos.
 
 [00:58:28] Art Bell:  
 Right.
@@ -590,7 +590,7 @@ So the idea to move forward in time without yourself being affected is to slow d
 Yes.
 
 [00:59:17] Anthony Rizzi:  
-And what happens in special relativity is just that: is that you that if you travel fast enough, apparently you decouple yourself somehow, and so now you can do the same analogy with the famous thing of the traveling twins, where one twin is like a guy that likes to stay at home, the other one likes to travel. He goes off, and he comes back and finds his twin a hundred years older. And that's because as he's traveling, he's somehow decoupling himself from the motions of the universe. Less things happen to him than his stay-at-home twin.
+And what happens in special relativity is just that: is that you that if you travel fast enough, apparently you decouple yourself somehow, and so now you can do the same analogy with the famous thing of the traveling twins, where one twin is like a guy that likes to stay at home, the other one likes to travel. He goes off, and he comes back and finds his twin 100 years older. And that's because as he's traveling, he's somehow decoupling himself from the motions of the universe. Less things happen to him than his stay-at-home twin.
 
 [00:59:47] Art Bell:  
 Huh. But I am talking about the kind of device that you referenced. In other words, the ability to, and I understand the parallels you've drawn with the embryo, for example. It's a kind of time travel, sure, but I really do mean creating some device or something that would actually allow somebody to move, presumably, by what you're saying, permanently and irrevocably into the future.

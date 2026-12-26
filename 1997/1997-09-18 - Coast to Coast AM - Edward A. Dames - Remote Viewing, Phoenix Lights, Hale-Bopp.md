@@ -275,7 +275,7 @@ Right, but the changes I'm talking about, beside the weather, is going to be unf
 What makes you think the weather is not changing because of what we have done?
 
 [00:36:20] Caller 5:  
-Well, I think that's something within that's you know changes that have happened in the past are just basically repeating again things that might have happened ten thousand years ago or longer.
+Well, I think that's something within that's you know changes that have happened in the past are just basically repeating again things that might have happened 10,000 years ago or longer.
 
 [00:36:31] Art Bell:  
 Well, the trouble is, for example, already according to CNN, this El Nino is so big that we have no reference in all recorded history.

@@ -2009,7 +2009,7 @@ This you will hear if we're able to play the next three or four cuts. Absolutely
 Oh, give it. Well, okay, absolutely. Go right ahead.
 
 [02:13:49] Peter Davenport:  
-Let me go to the next cut. It's about a hundred seconds long. I think.
+Let me go to the next cut. It's about 100 seconds long. I think.
 
 [02:13:53] Art Bell:  
 That's fine.

@@ -1287,10 +1287,10 @@ What a big surprise! And I'm sorry to say it, but when you track the history of 
 Okay, but again, we digress a little, William. What exactly is going to happen when the King of Terror returns?
 
 [01:37:12] William Henry:  
-They're gonna embark on the creation of a new city of peace, which appears to be sort of a temple school where people will be able to come to absorb the new teachings that will align us with the central point in heaven, which is where the ancients believed our souls came from. So, to put it simply, we're going to see the construction of a. It's described in the Book of Revelation as a 1,500 mile square city, where people will come from all over the world to even perhaps even have a meet and greet with this figure, and this is where this thousand years of peace is going to originate.
+They're gonna embark on the creation of a new city of peace, which appears to be sort of a temple school where people will be able to come to absorb the new teachings that will align us with the central point in heaven, which is where the ancients believed our souls came from. So, to put it simply, we're going to see the construction of a. It's described in the Book of Revelation as a 1,500 mile square city, where people will come from all over the world to even perhaps even have a meet and greet with this figure, and this is where this 1,000 years of peace is going to originate.
 
 [01:37:51] Art Bell:  
-So, the arrival of the King of Terror is the beginning of the thousand years of peace.
+So, the arrival of the King of Terror is the beginning of the 1,000 years of peace.
 
 [01:37:57] William Henry:  
 Yes.

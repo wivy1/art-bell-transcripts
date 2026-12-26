@@ -110,7 +110,7 @@ Well, you know, my maybe I'm naive. Sometimes I feel like Mr. Smith goes to Wash
 Well, you know, before we even get deeply into this, we're about to spend a trillion dollars here in the U.S. on upgrading our nuclear arsenal. A trillion dollars. Do you know how nice our interstates would be if we devoted even a little portion of a trillion to the interstates? My God,
 
 [00:15:38] Steven Starr:  
-That's right. You know, my kids went to an elementary school. It's supposed to be one of the best ones, and Columbia is supposed to have good public schools in it. It was a hundred years old. It didn't have air conditioning. They have to close it when it gets too hot. You know, I mean, there's just such a there's a disconnect between the reality of what we're doing with our public school systems and our infrastructure and our healthcare, as opposed to the enormous military budgets that go out virtually, you know, unattended every year. That's rubber stamped.
+That's right. You know, my kids went to an elementary school. It's supposed to be one of the best ones, and Columbia is supposed to have good public schools in it. It was 100 years old. It didn't have air conditioning. They have to close it when it gets too hot. You know, I mean, there's just such a there's a disconnect between the reality of what we're doing with our public school systems and our infrastructure and our healthcare, as opposed to the enormous military budgets that go out virtually, you know, unattended every year. That's rubber stamped.
 
 [00:16:07] Art Bell:  
 Yeah. All right. Well, anyway, what is the exact extent of the current global nuclear arsenal? And by the way, Professor, you don't have any classified information that you could mistakenly give away here, do you?

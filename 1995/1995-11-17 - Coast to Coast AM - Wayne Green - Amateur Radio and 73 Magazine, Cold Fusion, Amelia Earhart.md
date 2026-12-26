@@ -870,7 +870,7 @@ Lawsuits would be in the trillions.
 Make the silicone breast thing look like nothing.
 
 [00:58:08] Wayne Green:  
-Exactly. You see, this started over a hundred years ago, and they have no way to really stop it. Now the dentists are having over twice as many tumors as other occupations because they're handling this mercury all the time.
+Exactly. You see, this started over 100 years ago, and they have no way to really stop it. Now the dentists are having over twice as many tumors as other occupations because they're handling this mercury all the time.
 
 [00:58:24] Art Bell:  
 Yeah, well, so are ham radio operators, according to stats.

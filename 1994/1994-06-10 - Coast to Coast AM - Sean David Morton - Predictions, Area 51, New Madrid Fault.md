@@ -1747,7 +1747,7 @@ I'm. How do you know?
 Well, my aspect. I mean, having having studied demonology. I mean, when you're talking about aspects of demonology, you're talking about someone or something that has the detriment of the evolution of mankind involved. Who attacks the spirit and attacks the soul? My whole gist of my teachings is to get people to return to the original laws of the Old Testament, the first five books of the Old Testament.
 
 [02:15:59] Art Bell:  
-Nevertheless, with a lot of what you're saying, a hundred years ago, we'd have been building a fire under you.
+Nevertheless, with a lot of what you're saying, 100 years ago, we'd have been building a fire under you.
 
 [02:16:03] Sean David Morton:  
 This is true. This is true because I also believe in reincarnation, and I also believe in certain spiritual concepts which are still found in the Great Pyramid, which are still found in the original text. And I believe that that much of modern Christianity was was corrupted by the Roman Catholic Church when many of the New Testament scriptures were rewritten. When anybody who disagreed with the church was killed for many thousands of years. Well, for the last two thousand year epic. We've been under a lot of imprisonment by a lot of theos, a lot of theology that simply just doesn't work because it's not in tune with the first five books of the Old Testament and the original initial Mosaic code. And I know exactly what that gentleman's saying.
@@ -1971,7 +1971,7 @@ Ah, Kate.
 Hi, Kate.
 
 [02:38:04] Caller 14 (Kate):  
-I have a question to ask you. Do you believe that according to the biblical scriptures In the Bible, that when it's all when after all the battle Armageddon, that Jesus Christ will set up his theocracy on Earth and reign a thousand years.
+I have a question to ask you. Do you believe that according to the biblical scriptures In the Bible, that when it's all when after all the battle Armageddon, that Jesus Christ will set up his theocracy on Earth and reign 1,000 years.
 
 [02:38:33] Art Bell:  
 In other words, will it happen as the Bible says?
@@ -2100,7 +2100,7 @@ Yes.
 Anyway, I was curious with this thing about the church and everything. What if there is no millennium as as spoken of in the Bible, according to what Christian teaching says, what will be the first 500 years? Will the Lion truly lay down with the Lamb?
 
 [02:45:10] Sean David Morton:  
-No, I didn't say that. I said I said that the true millennium is not going to begin for another thousand years. That we that we're in a pre-millennial period right now, and that the true millennium where the foursquare city of Jerusalem actually physically lands happens. I mean, and if you look at the spacing in the Bible, doesn't happen for almost another thousand years. So there will be a millennial period. It just doesn't. It's just not going to happen right away.
+No, I didn't say that. I said I said that the true millennium is not going to begin for another thousand years. That we that we're in a pre-millennial period right now, and that the true millennium where the foursquare city of Jerusalem actually physically lands happens. I mean, and if you look at the spacing in the Bible, doesn't happen for almost another 1,000 years. So there will be a millennial period. It just doesn't. It's just not going to happen right away.
 
 [02:45:35] Art Bell:  
 All right.

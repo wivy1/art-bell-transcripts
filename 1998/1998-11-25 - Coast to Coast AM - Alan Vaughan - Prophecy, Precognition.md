@@ -1522,7 +1522,7 @@ That's very intriguing.
 Yeah.
 
 [02:00:45] Alan Vaughan:  
-Well, certainly the literature I've read said that says that when the magnetic field goes to zero, that of course we will be bombarded by radiation from the sun, which will kill everything. But I, you know, I disagree with the theory that oh, this is going to last for a hundred years or so. I don't think so.
+Well, certainly the literature I've read said that says that when the magnetic field goes to zero, that of course we will be bombarded by radiation from the sun, which will kill everything. But I, you know, I disagree with the theory that oh, this is going to last for 100 years or so. I don't think so.
 
 [02:01:11] Art Bell:  
 A lot of Israeli scientists now believe the dinosaurs were killed not by a big rock slamming into Earth, but rather by exactly what we just talked. Yeah.
@@ -1558,7 +1558,7 @@ Yeah, and I feel that war is going to be brought under control. That you'll have
 Well, the trouble is we've got to keep stepping and stepping and stepping.
 
 [02:03:02] Alan Vaughan:  
-That's right. It's part of, I would say, the evolution of human consciousness. The things are actually a lot better now than they were, or say, a thousand years ago, for instance, where war was the accepted way, and this wasn't any concept of life without war.
+That's right. It's part of, I would say, the evolution of human consciousness. The things are actually a lot better now than they were, or say, 1,000 years ago, for instance, where war was the accepted way, and this wasn't any concept of life without war.
 
 [02:03:26] Art Bell:  
 So you think wars will be fewer?

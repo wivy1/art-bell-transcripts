@@ -1010,7 +1010,7 @@ Almost certainly.
 That's a big wake-up, man. When your power goes off, especially at night, a house is a tomb. It's nothing more than a tomb.
 
 [01:08:59] Richard Perez:  
-Yeah, and what you said about the necessity of air conditioning in hot climates. I recently spoke to a 78-year-old lady outside of San Diego who was experiencing blackouts. And what she wanted was very simple, and she couldn't get it. She wanted a fan that ran on some flashlight batteries, and wasn't able to find it. We were able to hook her up with a 12-volt RV fan and a little rechargeable battery, and that was fine. We sort of semi-solved her problem. But you know, electricity a hundred years ago, it didn't exist. Now it's an essential element. We can't store our food, we can't cook our food, we can't communicate, we can't light our house, and in many, many cases, we can't do any work.
+Yeah, and what you said about the necessity of air conditioning in hot climates. I recently spoke to a 78-year-old lady outside of San Diego who was experiencing blackouts. And what she wanted was very simple, and she couldn't get it. She wanted a fan that ran on some flashlight batteries, and wasn't able to find it. We were able to hook her up with a 12-volt RV fan and a little rechargeable battery, and that was fine. We sort of semi-solved her problem. But you know, electricity 100 years ago, it didn't exist. Now it's an essential element. We can't store our food, we can't cook our food, we can't communicate, we can't light our house, and in many, many cases, we can't do any work.
 
 [01:09:48] Art Bell:  
 That's right.

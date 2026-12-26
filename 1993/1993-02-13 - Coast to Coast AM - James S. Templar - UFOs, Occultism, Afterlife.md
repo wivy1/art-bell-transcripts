@@ -541,7 +541,7 @@ Oh, who does he think the creator is?
 Good question. What about it, Mr. Templar?
 
 [00:29:59] James S. Templar:  
-Well, it isn't a two thousand year old belief system. I mean, some of these belief systems go back to Atlantis and fifty, you know, fifty thousand years. I mean, it's a little new religion that is only a really small part of the population.
+Well, it isn't a 2,000 year old belief system. I mean, some of these belief systems go back to Atlantis and fifty, you know, fifty thousand years. I mean, it's a little new religion that is only a really small part of the population.
 
 [00:30:14] Art Bell:  
 I'm waiting too. Who is the creator, Mr. Templar?
@@ -1982,7 +1982,7 @@ Yeah.
 Okay, so if you just if you don't believe in the biblical spirit world, where the spirit world could there be?
 
 [01:51:40] James S. Templar:  
-Well, you know, there's a whole spirit world. Christianity is only two thousand years old. I mean, you're talking about religions that go back you know fifty thousand years if you want to really go ancient. So these are nothing new about any of these philosophies.
+Well, you know, there's a whole spirit world. Christianity is only 2,000 years old. I mean, you're talking about religions that go back you know 50,000 years if you want to really go ancient. So these are nothing new about any of these philosophies.
 
 [01:51:54] Caller 37:  
 Okay, because I'm thinking about like the Israelites were commanded not to go after other gods, and if a prophet or a dreamer of dreams said, "Let's go after these other gods," that that person would be stoned to death. And I kind of you didn't know how to label yourself as to what you should be called.

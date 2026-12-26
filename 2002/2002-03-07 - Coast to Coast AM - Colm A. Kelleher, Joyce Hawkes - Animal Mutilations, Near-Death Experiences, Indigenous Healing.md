@@ -110,7 +110,7 @@ That's right.
 Oh my God! So this just happened. Not only that, but excuse me, was this a long-time dog? They'd had a long time.
 
 [00:11:04] Colm A. Kelleher:  
-This was there was about a forty-five-minute interval between when they tagged the animal and when they returned to the animal.
+This was there was about a 45-minute interval between when they tagged the animal and when they returned to the animal.
 
 [00:11:13] Art Bell:  
 Yes, yes. This dog had it been a pet a long time?

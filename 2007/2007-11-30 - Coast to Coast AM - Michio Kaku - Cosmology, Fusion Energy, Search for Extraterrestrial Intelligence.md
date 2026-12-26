@@ -866,7 +866,7 @@ We would expect to have made contact with some of them that are you know a few t
 Okay, you said there are many scientists who believe that there is life out there, that it's abundant life. Are you one of them?
 
 [01:30:10] Michio Kaku:  
-Oh yeah, I think so. I think a minority says that the Earth is quite rare, and that life is so precious that it probably is has only sprung up a few times in the history of the galaxy. First of all, there are 100 billion galaxies, and our own galaxy has 100 billion stars. So I think the probability of intelligent life being in outer space is almost 100%. I think it's a no-brainer. Okay, the question, of course, is the distance. The distance between these stars is vast. Our own galaxy is 100,000 light years across. It takes 100,000 years for a telegram going at the speed of light from one end of the galaxy to the other end of the galaxy. And but again, the universe is quite old. The universe is 13.7 billion years. We know that number now to within 1% accuracy. Let me say that again: the universe is 13.7 billion years old. And for us, it only took us 100,000 years since modern humans walked the surface of the Earth to create all this technology that we have today. Most of it created just within the last hundred years.
+Oh yeah, I think so. I think a minority says that the Earth is quite rare, and that life is so precious that it probably is has only sprung up a few times in the history of the galaxy. First of all, there are 100 billion galaxies, and our own galaxy has 100 billion stars. So I think the probability of intelligent life being in outer space is almost 100%. I think it's a no-brainer. Okay, the question, of course, is the distance. The distance between these stars is vast. Our own galaxy is 100,000 light years across. It takes 100,000 years for a telegram going at the speed of light from one end of the galaxy to the other end of the galaxy. And but again, the universe is quite old. The universe is 13.7 billion years. We know that number now to within 1% accuracy. Let me say that again: the universe is 13.7 billion years old. And for us, it only took us 100,000 years since modern humans walked the surface of the Earth to create all this technology that we have today. Most of it created just within the last 100 years.
 
 [01:31:19] Art Bell:  
 Okay, let me ask this again: What are the chances that incidental transmissions of the kind that we're making, perhaps the one transmission from Arecibo aside, was very short. What are the chances of those incidental transmissions being detected out many, many, many, many light years? I'm only asking this so that I can imagine the reverse.
@@ -950,7 +950,7 @@ But let's be real about this. Okay, it could set off a panic. It could set off a
 Or even probably superior to us.
 
 [01:40:47] Michio Kaku:  
-Probably they will be because our technology is only three hundred years old. You know, 300 years ago we didn't have much technology to talk about at all, and in outer space, 300 years is nothing. Even a million years is nothing when you look at the age of the galaxy. You know, the galaxy is about ten billion years old. So the chances are that they these civilizations could be a million years ahead of us.
+Probably they will be because our technology is only 300 years old. You know, 300 years ago we didn't have much technology to talk about at all, and in outer space, 300 years is nothing. Even a million years is nothing when you look at the age of the galaxy. You know, the galaxy is about 10 billion years old. So the chances are that they these civilizations could be 1 million years ahead of us.
 
 [01:41:13] Art Bell:  
 How much do you know about the protocols?
@@ -1118,7 +1118,7 @@ Well, I would say you know, stay away. You know, they're basically you know they
 Sure.
 
 [01:55:43] Michio Kaku:  
-You know, a hundred thousand years ago, modern humans didn't even exist. So I would figure that if they listened, if they eavesdropped on our history channel, and saw all the footage from World War II,
+You know, 100,000 years ago, modern humans didn't even exist. So I would figure that if they listened, if they eavesdropped on our history channel, and saw all the footage from World War II,
 
 [01:55:55] Art Bell:  
 Yes,

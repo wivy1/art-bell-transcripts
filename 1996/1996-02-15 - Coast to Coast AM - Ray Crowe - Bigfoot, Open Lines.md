@@ -508,7 +508,7 @@ And the other thing was maybe something that might poke a hole in the alien auto
 Yes.
 
 [01:13:52] Caller 1:  
-As meticulous as the army has been through that, I guess it's a twenty-minute segment that they have been showing on video that they've done. I- you never saw a still photographer in the room.
+As meticulous as the army has been through that, I guess it's a 20-minute segment that they have been showing on video that they've done. I- you never saw a still photographer in the room.
 
 [01:14:05] Art Bell:  
 I think in the second video that you have not yet seen, there is a still photographer.

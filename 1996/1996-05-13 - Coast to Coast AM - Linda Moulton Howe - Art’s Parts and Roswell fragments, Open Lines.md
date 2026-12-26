@@ -2140,7 +2140,7 @@ And something I just heard on the news.
 What?
 
 [02:25:30] Caller 46 (Sean):  
-They said that another eighteen-year or eighteen-month-old baby got killed by a ten-year-old babysitter.
+They said that another eighteen-year or eighteen-month-old baby got killed by a 10-year-old babysitter.
 
 [02:25:41] Art Bell:  
 What?
@@ -2155,7 +2155,7 @@ Where was this?
 I didn't actually hear that.
 
 [02:25:52] Art Bell:  
-All right, I'll check into it. Thank you for the report. An eighteen-month-old killed by a ten-year-old babysitter. Yeah, lots of questions there. What the hell is a ten-year-old doing babysitting an eighteen-month-old in the first place? But the bigger question is, why are our children killing our children? Man, oh man, oh man. Well, I'll just hope that one is not true. East of the Rockies, you're on the air. Hi.
+All right, I'll check into it. Thank you for the report. An eighteen-month-old killed by a ten-year-old babysitter. Yeah, lots of questions there. What the hell is a 10-year-old doing babysitting an eighteen-month-old in the first place? But the bigger question is, why are our children killing our children? Man, oh man, oh man. Well, I'll just hope that one is not true. East of the Rockies, you're on the air. Hi.
 
 [02:26:25] Caller 47 (Chris):  
 Good morning, Art.
@@ -2610,7 +2610,7 @@ Okay. I just wanted to say that story is true about the little eighteen-month-ol
 Oh no.
 
 [02:40:15] Caller 54 (Diane):  
-There was a nineteen-year-old in the house. She died on the way to the hospital with brain injuries and internal injuries.
+There was a 19-year-old in the house. She died on the way to the hospital with brain injuries and internal injuries.
 
 [02:40:22] Art Bell:  
 This was a story just breaking tonight.

@@ -1441,7 +1441,7 @@ You're sure of all this?
 Absolutely.
 
 [01:37:58] Art Bell:  
-It wasn't the imagination of a ten-year-old who had been locked up.
+It wasn't the imagination of a 10-year-old who had been locked up.
 
 [01:38:01] Caller 12 (Martha):  
 Absolutely no, absolutely not. My son thinks that too. And I also have something I want to say to Linda Moulton Howe about how this silver thing is made.

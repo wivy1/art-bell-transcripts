@@ -1633,7 +1633,7 @@ No, I think he left after a private $1,000-a-pop dinner tonight.
 I see. Attended well, I suppose?
 
 [01:59:24] Caller 22 (Otis):  
-Well, I didn't get a chance to make it down. Being a twenty-four-year-old, I don't really have $1,000 to blow.
+Well, I didn't get a chance to make it down. Being a 24-year-old, I don't really have $1,000 to blow.
 
 But you know, one of the things that bothered me - I've been keeping a track on the news - and me and a buddy of mine were listening to the comments that I came across on KMOX.
 

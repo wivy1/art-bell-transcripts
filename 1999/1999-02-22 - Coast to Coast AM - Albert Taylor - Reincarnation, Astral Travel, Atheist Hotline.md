@@ -250,7 +250,7 @@ So I- But I did get to, you know, I- You know, I'm from being from California an
 We're newborns.
 
 [00:15:09] Albert Taylor:  
-I discovered some ruins up in the top of the Dictean Mountains that I thought were about a thousand years old.
+I discovered some ruins up in the top of the Dictean Mountains that I thought were about 1,000 years old.
 
 [00:15:15] Art Bell:  
 Sure.

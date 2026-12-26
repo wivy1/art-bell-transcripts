@@ -1591,7 +1591,7 @@ I mean, I tried. You know, I was actually I was signing books, and I was like in
 Again, leaning toward the concept that the pyramid is or was a machine.
 
 [01:36:52] Richard C. Hoagland:  
-A machine, a reactor. I'm thinking nuclear reactor, which would have left radioactive sand. It would have needed to be cushioned. Okay, and are you aware the pyramid is a thousand years younger at the top than the bottom?
+A machine, a reactor. I'm thinking nuclear reactor, which would have left radioactive sand. It would have needed to be cushioned. Okay, and are you aware the pyramid is 1,000 years younger at the top than the bottom?
 
 [01:37:09] Art Bell:  
 No, I'm not.
@@ -1693,7 +1693,7 @@ And for that, you only need like a millionth of a gram.
 Okay. And so now it's so much more sophisticated. The two studies' results?
 
 [01:40:20] Richard C. Hoagland:  
-Ah, the two studies that resulted were that in his spiral path of samples from the bottom to the top, the samples taken from the top were literally a thousand years older than the samples at the bottom, which is impossible.
+Ah, the two studies that resulted were that in his spiral path of samples from the bottom to the top, the samples taken from the top were literally 1,000 years older than the samples at the bottom, which is impossible.
 
 [01:40:38] Art Bell:  
 Was it a linear change, Richard?

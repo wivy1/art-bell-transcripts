@@ -2079,7 +2079,7 @@ Well, it changes and it's known to change. And the cause of the wobble itself is
 And occasionally, even stops for a while. Is that correct?
 
 [02:13:18] James McCanney:  
-Yes. And there's not a lot of exact data on this. It's like any geological phenomenon. We may only have a hundred years of data, and not all of that is the greatest.
+Yes. And there's not a lot of exact data on this. It's like any geological phenomenon. We may only have 100 years of data, and not all of that is the greatest.
 
 [02:13:30] Art Bell:  
 That's a good point.

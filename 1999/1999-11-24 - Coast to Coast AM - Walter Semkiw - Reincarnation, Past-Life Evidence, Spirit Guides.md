@@ -1235,7 +1235,7 @@ Listen to this. This is the kicker. The Pope at the time, his name was Pope Vigi
 Yes.
 
 [01:47:25] Walter Semkiw:  
-This was like one of the biggest meetings in a hundred years. It was one of the Ecumenical Council meetings, and he was so upset at what Justinian was doing that he boycotted the meeting. I mean, can you imagine if the Pope today boycotted the biggest meeting at the Vatican and in a hundred years?
+This was like one of the biggest meetings in 100 years. It was one of the Ecumenical Council meetings, and he was so upset at what Justinian was doing that he boycotted the meeting. I mean, can you imagine if the Pope today boycotted the biggest meeting at the Vatican and in 100 years?
 
 [01:47:45] Art Bell:  
 Hardly. Let's hold this story. We're at the bottom of the hour. This one is for you, Doctor, and Nadia as well. Really couldn't resist. I'm Art Bell. This is Coast to Coast AM.

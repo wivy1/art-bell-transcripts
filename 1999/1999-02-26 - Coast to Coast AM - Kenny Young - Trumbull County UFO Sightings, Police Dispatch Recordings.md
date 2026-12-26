@@ -1547,7 +1547,7 @@ Right. Right.
 And she wanted something to say on the radio. To her credit, she turned around and didn't say something that he didn't say.
 
 [01:12:49] Kenny Young:  
-We haven't. The next segment is about a fourteen-minute segment. Do we have time for that?
+We haven't. The next segment is about a 14-minute segment. Do we have time for that?
 
 [01:12:53] Art Bell:  
 No, we don't have fourteen clear minutes. Okay. Okay. We sure don't. So that's going to be a hot segment. Yeah. Anyway, there's lots we can do here. I would like to set up a period of time where some people in the audience would have an opportunity to give you their observations. I mean, people are going to be itching to say what they think about this. So I might just sit here and take a couple of calls.
@@ -1562,7 +1562,7 @@ You want to do that?
 Sure thing.
 
 [01:13:22] Art Bell:  
-All right. I don't want to interrupt a fourteen-minute segment, so I'm going to pick up a couple of lines here and see what people have to say. West of the Rockies, you're on the air with Kenny Young and Art Bell. Hi. I didn't push the button. Sorry, Kenny. Now you're on the air, west of the Rockies.
+All right. I don't want to interrupt a 14-minute segment, so I'm going to pick up a couple of lines here and see what people have to say. West of the Rockies, you're on the air with Kenny Young and Art Bell. Hi. I didn't push the button. Sorry, Kenny. Now you're on the air, west of the Rockies.
 
 [01:13:38] Caller 1:  
 Hello.

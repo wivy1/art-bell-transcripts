@@ -1230,7 +1230,7 @@ Let's say, for instance, the U.S. had a a secret project to assassinate the lead
 No, but I think it would be more likely France.
 
 [01:34:43] Edward A. Dames:  
-Don't get me started. Right. Okay. Even better example. That's what I mean. Those kinds of things too. And in the case of China, the most secret weapons program is similar to that. It's very diabolical and it's very brilliant, as one might guess. But it's like that. It's something that is not as powerful as a nuclear weapon, but its existence telegraphs and indicates what it the extent that that country is willing to go to to become number one in the world, China makes fifty-year plans. We make ten.
+Don't get me started. Right. Okay. Even better example. That's what I mean. Those kinds of things too. And in the case of China, the most secret weapons program is similar to that. It's very diabolical and it's very brilliant, as one might guess. But it's like that. It's something that is not as powerful as a nuclear weapon, but its existence telegraphs and indicates what it the extent that that country is willing to go to to become number one in the world, China makes 50-year plans. We make ten.
 
 [01:35:21] Art Bell:  
 Yeah,

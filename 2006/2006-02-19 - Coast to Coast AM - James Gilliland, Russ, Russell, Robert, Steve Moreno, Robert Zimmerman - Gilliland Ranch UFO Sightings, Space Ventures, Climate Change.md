@@ -647,7 +647,7 @@ They would find on a year to year basis it very unpredictable what channels woul
 Well, our Navy -
 
 [00:44:42] Robert Zimmerman:  
-Going to take another decade to really have a sense of this, and even then, it's only a thirty-year time frame in global periods. You see changes like this, climate changes like this, take a long time to show themselves, and you can have fluctuations over a thirty-year period that might have nothing to do with a real global change, and so you need time to really know. And the scientists know this.
+Going to take another decade to really have a sense of this, and even then, it's only a 30-year time frame in global periods. You see changes like this, climate changes like this, take a long time to show themselves, and you can have fluctuations over a 30-year period that might have nothing to do with a real global change, and so you need time to really know. And the scientists know this.
 
 [00:45:09] Art Bell:  
 Why do you think the U.S. Navy is presently laying out plans to navigate because it's all going to be water and no ice?
@@ -659,7 +659,7 @@ I, my, I, you know, the Navy. If they're smart, they're taking no chances. They'
 There you are. Now, if we're going to have massive climate change, if that's in the cards as a possibility sooner than you think, then kind of like the Navy, shouldn't we be preparing as best we can with agriculture and other things that will change and affect our ability to eat and you know things like that?
 
 [00:45:54] Robert Zimmerman:  
-You know, Art, I like I always used to joke about this because even in the 60 Minutes they talked about how you know it'll go up a foot for our children and another foot for our grandchildren and then you know a foot a generation. Well, we're not going to be standing on the shore drowning as the water comes in over generations. That takes time, and you adapt as things happen. That's on the worst case scenarios. It's still going to take a hundred years. That's a lot of time. One of the issues about the global warming controversy over the decades is how a lot of the pro-global warming scientists, the partisan ones, the ones who want to push it, they like to paint the Democrat, the Republican Party's position as if they're ignoring global warming, when because Bush refuses to sign the Kyoto Accords, and that's an example of partisan position.
+You know, Art, I like I always used to joke about this because even in the 60 Minutes they talked about how you know it'll go up a foot for our children and another foot for our grandchildren and then you know a foot a generation. Well, we're not going to be standing on the shore drowning as the water comes in over generations. That takes time, and you adapt as things happen. That's on the worst case scenarios. It's still going to take 100 years. That's a lot of time. One of the issues about the global warming controversy over the decades is how a lot of the pro-global warming scientists, the partisan ones, the ones who want to push it, they like to paint the Democrat, the Republican Party's position as if they're ignoring global warming, when because Bush refuses to sign the Kyoto Accords, and that's an example of partisan position.
 
 [00:46:55] Art Bell:  
 Okay, let me say this:
@@ -695,7 +695,7 @@ If it is happening, we still are not completely clear on why. There are a lot of
 Oh, we did.
 
 [00:49:41] Robert Zimmerman:  
-And that was done on 60 Minutes, and that was a perfect example of misstating what is known because the meteorologists are very clear on this. Hurricanes have very clearly followed a forty-year cycle since they've been studying them. They go up and they go down. You have heavy seasons and you have light periods.
+And that was done on 60 Minutes, and that was a perfect example of misstating what is known because the meteorologists are very clear on this. Hurricanes have very clearly followed a 40-year cycle since they've been studying them. They go up and they go down. You have heavy seasons and you have light periods.
 
 [00:49:58] Art Bell:  
 Un momento, Robert. Un momento. They did happen to mention that the ocean temperatures in that area are higher than they've ever recorded. Now -
@@ -1933,7 +1933,7 @@ Every 11 years, the sun reaches its peak output about the same time that Jupiter
 Okay, got it. What do you think, Robert?
 
 [02:27:00] Robert Zimmerman:  
-Well, the issue of this: Jupiter and Saturn are not really a factor in this, but the Sun's solar cycle could be, and they don't really know yet that solar cycle's long-term history. For example, we when Galileo first looked at the Sun four hundred five hundred years ago, four hundred years ago, there were no he saw a few sunspots. The next like seventy five eighty years there were no sunspots at all, and then suddenly the solar cycle began again. Why there was a period of almost a hundred years where you had no solar cycle, we do not understand. No sunspots for almost a hundred years, and there have been now every 11 years we have a cycle where the Sun peaks with sunspots, and there is a fluctuation in its radiation budget where it increases slightly and decreases slightly, very not very much, but like 0.1%. But it happens. But is it getting more or less? There, they're not sure because we've only been measuring it very precisely since 1970.
+Well, the issue of this: Jupiter and Saturn are not really a factor in this, but the Sun's solar cycle could be, and they don't really know yet that solar cycle's long-term history. For example, we when Galileo first looked at the Sun four hundred five hundred years ago, four hundred years ago, there were no he saw a few sunspots. The next like seventy five eighty years there were no sunspots at all, and then suddenly the solar cycle began again. Why there was a period of almost 100 years where you had no solar cycle, we do not understand. No sunspots for almost a hundred years, and there have been now every 11 years we have a cycle where the Sun peaks with sunspots, and there is a fluctuation in its radiation budget where it increases slightly and decreases slightly, very not very much, but like 0.1%. But it happens. But is it getting more or less? There, they're not sure because we've only been measuring it very precisely since 1970.
 
 [02:27:59] Art Bell:  
 All right, look, the show is over. What do you want to plug?

@@ -2681,7 +2681,7 @@ Yeah,
 Take care. Do you mind the phrase "brilliant nut"?
 
 [02:12:10] James Cox:  
-You know, I'm thinking if you go back a hundred years ago at the turn of the last century, how many pioneers that we had who made radical transformations in the transportation industry? Think of Henry Ford developing the automobile, the Wright brothers developing the airplane, and later on during the war, the development of the jet engine and Robert Goddard of the liquid fuel rocket. All of these happened a hundred years.
+You know, I'm thinking if you go back 100 years ago at the turn of the last century, how many pioneers that we had who made radical transformations in the transportation industry? Think of Henry Ford developing the automobile, the Wright brothers developing the airplane, and later on during the war, the development of the jet engine and Robert Goddard of the liquid fuel rocket. All of these happened 100 years.
 
 [02:12:35] Art Bell:  
 And they all came.

@@ -110,10 +110,10 @@ Yes.
 When did Lemuria and Atlantis exist?
 
 [00:14:19] Wendy Lockwood:  
-Okay, Atlantis sank fifty thousand years ago.
+Okay, Atlantis sank 50,000 years ago.
 
 [00:14:24] Art Bell:  
-Fifty thousand years ago.
+50,000 years ago.
 
 [00:14:27] Wendy Lockwood:  
 And when it sank, some of the great beings who were the leaders of Atlantis fled Atlantis in their great cigar ships to Egypt.
@@ -152,10 +152,10 @@ Yes, it did exist, but it was shaped differently because the great upheavals tha
 The Christians out there, Doctor, believe that man showed up on Earth what about six?
 
 [00:15:57] Wendy Lockwood:  
-Yeah, about six thousand years.
+Yeah, about 6,000 years.
 
 [00:15:58] Art Bell:  
-Six thousand years ago, and you're talking about an event that occurred fifty thousand years ago.
+6,000 years ago, and you're talking about an event that occurred 50,000 years ago.
 
 [00:16:04] Wendy Lockwood:  
 I mean, I was raised a Christian too, but I don't find this contrary to the teachings personally.
@@ -179,7 +179,7 @@ I'm open to truth.
 And I know you are.
 
 [00:16:26] Art Bell:  
-Sure I am, but fifty thousand years ago, what? There is no physical evidence to back any of this. Presently, is there, or is there?
+Sure I am, but 50,000 years ago, what? There is no physical evidence to back any of this. Presently, is there, or is there?
 
 [00:16:39] Wendy Lockwood:  
 Yes, they found some ruins off the shore of Florida. They found some ruins. They found a highway there, and so forth. So, yes, indeed, there there's evidence, and in some of the ancient archives, there's there are there's evidence, and as we move forward, and during the next three years, a lot of this is going to come forward, and a lot of the real evidence is going to be given to us. But there's nothing like seeing for our own.
@@ -512,7 +512,7 @@ You're talking about the Mayan.
 Yes, in Mexico.
 
 [00:43:55] Wendy Lockwood:  
-Mm-hmm. That was a colony, Atlantean colony, and it was it was it was established before the fall of Atlantis, which would date it back to probably a hundred thousand years.
+Mm-hmm. That was a colony, Atlantean colony, and it was it was it was established before the fall of Atlantis, which would date it back to probably 100,000 years.
 
 [00:44:10] Caller 1 (Jean):  
 Yeah, I. That's one thing. That's what I'm trying to go down there because I've noticed the same brass tie-ins on their blocks, the same that they have in Egypt, and that's just an coincidence.
@@ -551,7 +551,7 @@ And she wrote a book when she was twelve.
 Yes, she was quite a genius woman.
 
 [00:45:36] Caller 2 (Bruce):  
-Yes, one of the comments that was made was that for being a twelve-year-old, she knew a lot. She had a lot of insight into things that most adult—it would take an adult to know—and a lot of people say. And she doesn't say it dogmatically, but she did say it could be that she had had a past life experience in Atlantis, because she does report a lot of detail about it. And that was one of the books that really intrigued me.
+Yes, one of the comments that was made was that for being a 12-year-old, she knew a lot. She had a lot of insight into things that most adult—it would take an adult to know—and a lot of people say. And she doesn't say it dogmatically, but she did say it could be that she had had a past life experience in Atlantis, because she does report a lot of detail about it. And that was one of the books that really intrigued me.
 
 [00:46:04] Wendy Lockwood:  
 Yes, yes.
@@ -728,7 +728,7 @@ Right, that's so true, and it's going to increase pace.
 But at the same time, there is another group of people, doctor, that are not.
 
 [00:51:24] Wendy Lockwood:  
-They're not. Those are the like the generation that we find the younger generation. A lot of them are in from up from Mars and some of the lower planets, farther out, and they're more they're less evolved, and they're coming here as part of the cosmic law. They don't have any choice, and they're not very evolved. They're not-they're what we call the young souls. They're not the old souls, and they don't have any wisdom. They don't have much wisdom at all, and they're like little children in there. Even though the fall of man came ten million years ago, they still haven't evolved any. They're stuck. They were stuck in this muck, so to speak.
+They're not. Those are the like the generation that we find the younger generation. A lot of them are in from up from Mars and some of the lower planets, farther out, and they're more they're less evolved, and they're coming here as part of the cosmic law. They don't have any choice, and they're not very evolved. They're not-they're what we call the young souls. They're not the old souls, and they don't have any wisdom. They don't have much wisdom at all, and they're like little children in there. Even though the fall of man came 10 million years ago, they still haven't evolved any. They're stuck. They were stuck in this muck, so to speak.
 
 [00:52:06] Art Bell:  
 All right, west of the Rockies. You're on the air with Dr. Lockwood. Hello.

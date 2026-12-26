@@ -98,7 +98,7 @@ Well, like the abductions that we have evidence of recently, you know, people sa
 True.
 
 [00:33:11] Caller 2 (Dave):  
-I mean, it took like ten million years from like a horse to get from the size of a dog to the size of it is now, and like, and you know, just throwing some figures around, like two million years for the human to evolve from.
+I mean, it took like 10 million years from like a horse to get from the size of a dog to the size of it is now, and like, and you know, just throwing some figures around, like 2 million years for the human to evolve from.
 
 [00:33:22] Art Bell:  
 Yes, but I'm not sure.

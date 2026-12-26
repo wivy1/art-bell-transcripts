@@ -491,7 +491,7 @@ Oh, I, I, you know, you can't stop the inevitable flow of creation moving. You k
 What about the sexual aspect of it, Joy? Is there one?
 
 [00:33:59] Joy Gilbert:  
-Well, there's a manufacturing of bodies occurring, which has been occurring since the beginning. You know, I mean, we look around and we think that this planet, you know, has only populated, been only populated by human beings in the last what four to five million years. In essence, you know, it's like more like sixty-six million years.
+Well, there's a manufacturing of bodies occurring, which has been occurring since the beginning. You know, I mean, we look around and we think that this planet, you know, has only populated, been only populated by human beings in the last what four to five million years. In essence, you know, it's like more like 66 million years.
 
 [00:34:18] Art Bell:  
 The manufacturing of bodies.

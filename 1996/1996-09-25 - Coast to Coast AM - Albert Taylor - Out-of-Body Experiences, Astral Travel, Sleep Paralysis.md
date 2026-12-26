@@ -2074,7 +2074,7 @@ Yes.
 And just because I mean, people did it in the Bible and in other books in the past. That doesn't mean that that is only for people who've lived thousands of years ago, no, we are still the same spiritual beings. Yes, we can still do these things. This is nothing new. This subject has been hidden in the occult category for so long, and that's where it got all these fearful condemnations. But it's out of that category now, and now into a new category, and it's okay. As a matter of fact, I think it would reconfirm any spiritual beliefs or religious beliefs that you may have.
 
 [03:19:54] Art Bell:  
-Well, you know, Al, about a hundred years ago, we'd have put you up on this big piece of wood, and we'd put kindling wood under you, and we'd have lit you up.
+Well, you know, Al, about 100 years ago, we'd have put you up on this big piece of wood, and we'd put kindling wood under you, and we'd have lit you up.
 
 [03:20:05] Albert Taylor:  
 And the worst thing that would have happened to me is I would have ended up in a permanently out of body state.

@@ -2612,7 +2612,7 @@ A sheer awesome and power. That's the best way to describe it. And to be honest,
 Sir, it seems illogical to me that there is not a higher force behind it.
 
 [02:50:22] Caller 28 (Nick):  
-Yeah, it's incredible. It's just amazing. This actual seven thousand years ago. You know, where are we, where are we 7,000 years from now? So
+Yeah, it's incredible. It's just amazing. This actual 7,000 years ago. You know, where are we, where are we 7,000 years from now? So
 
 [02:50:29] Art Bell:  
 Yeah, I... it's wonderful. I mean, it's almost like a 2010 where you know something wonderful is going to happen. Well, that photograph is almost something wonderful.

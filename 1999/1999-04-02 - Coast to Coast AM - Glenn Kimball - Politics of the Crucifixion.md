@@ -469,7 +469,7 @@ We are exactly where they were then. History has repeated itself as a mirror ima
 I know. I see that happening now. I just - there is this cycle going on of religious and ethnic hatreds and killing that I'm starting to think is never going to end. Glenn, do you have any thoughts on that?
 
 [00:52:00] Glenn Kimball:  
-I do indeed. We - prophecy records long before, millennium before Jesus, that the ending, the 7,000th year will be the millennium of the year of peace where no man will shed another man's blood. And so we're right on the doorstep, Art, of the legacy that we have hoped for for thousands of years for our children. And in fact, maybe our children will live in that time when no man will shed the blood of another man, and that's prophecy. It is the secret of the end of the seven years of apocalyptic era that we are about to face. The ending condition of that will usher us into a new millennium of peace. We look at the records from the Mayan text, the cosmogenesis of the Mayan calendar. The interesting wording in that for the year 2012 is that they are celebrating the beginning of a new world, the ushering in of a new thousand years of peace. The Mayans, I've sat amongst the heirs to the throne of the Incas, and they say exactly the same thing.
+I do indeed. We - prophecy records long before, millennium before Jesus, that the ending, the 7,000th year will be the millennium of the year of peace where no man will shed another man's blood. And so we're right on the doorstep, Art, of the legacy that we have hoped for for thousands of years for our children. And in fact, maybe our children will live in that time when no man will shed the blood of another man, and that's prophecy. It is the secret of the end of the seven years of apocalyptic era that we are about to face. The ending condition of that will usher us into a new millennium of peace. We look at the records from the Mayan text, the cosmogenesis of the Mayan calendar. The interesting wording in that for the year 2012 is that they are celebrating the beginning of a new world, the ushering in of a new 1,000 years of peace. The Mayans, I've sat amongst the heirs to the throne of the Incas, and they say exactly the same thing.
 
 [00:53:12] Art Bell:  
 Now, wait a minute. You're beginning to put some timelines together here. So then, if you back up from that new beginning, and you look at what's going to be coming to us between now and then, when does the show begin?
@@ -909,7 +909,7 @@ No, no, there's not. I think we won't have time to develop that technology befor
 It's getting close.
 
 [01:34:47] Glenn Kimball:  
-We are getting close, and perhaps the very reason that there will be a millennium, a thousand years of peace, will be because of a DNA change of some sort. That is an interesting speculation.
+We are getting close, and perhaps the very reason that there will be a millennium, 1,000 years of peace, will be because of a DNA change of some sort. That is an interesting speculation.
 
 [01:34:57] Art Bell:  
 Oh, it sure is. Wildcard line, you're on the air with Doctor Glenn Kimball. Hi.

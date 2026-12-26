@@ -806,7 +806,7 @@ Correct. Yeah.
 On the other side, but still, from the point of view of the regressionist, I would think that you could sort of document a linear period of time. In other words, if you jump to the last life, was it immediately from a linear time point of view prior to this life, or was there a buffer zone in there?
 
 [01:01:46] Bryan Jameison:  
-That depends on the individual. When I began my work, it was not unusual because we'd be going thousands of years back. You know, it wasn't at all unusual for somebody to be out of body for a thousand years, because there wasn't much going on. I mean, you wake up in the morning, you go out, kill something to eat, and have a kid or two, and you die. So there just wasn't much happening for thousands and thousands of years.
+That depends on the individual. When I began my work, it was not unusual because we'd be going thousands of years back. You know, it wasn't at all unusual for somebody to be out of body for 1,000 years, because there wasn't much going on. I mean, you wake up in the morning, you go out, kill something to eat, and have a kid or two, and you die. So there just wasn't much happening for thousands and thousands of years.
 
 [01:02:08] Art Bell:  
 So do you think there really were thousands of years that passed, or do you think that you might have missed some incarnations and just jumped?
@@ -2576,7 +2576,7 @@ Yeah.
 A lot of people are sort of going to dive into this and are going to be intrigued enough by this program to go and get your book, and so they'll be able to digest what you wrote.
 
 [02:34:44] Bryan Jameison:  
-I think so. Yeah, it's I wrote it to a twelve-year-old. Because my assumption is, if a twelve-year-old understands it, anybody can. I don't use any big words.
+I think so. Yeah, it's I wrote it to a 12-year-old. Because my assumption is, if a 12-year-old understands it, anybody can. I don't use any big words.
 
 [02:34:52] Art Bell:  
 Well, what a pleasure it has been to have you on the air. Your views are interesting and extremely different, and we're going to have you back. Thank you, Bryan.

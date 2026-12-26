@@ -633,7 +633,7 @@ So, how is it you're still alive? You're where exactly again? Please,
 I am in Nashville, Tennessee.
 
 [00:40:13] Art Bell:  
-Nashville. Well, maybe there's protection in the music. Otherwise, you're in the south, and you know, if this were a hundred years ago and there was still radio, you wouldn't last the show.
+Nashville. Well, maybe there's protection in the music. Otherwise, you're in the south, and you know, if this were 100 years ago and there was still radio, you wouldn't last the show.
 
 [00:40:23] Tish Owen:  
 Art, I've been held at gunpoint with shotguns. So,

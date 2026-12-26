@@ -1601,7 +1601,7 @@ Yes, we do.
 What is it?
 
 [01:45:47] Glenn Kimball:  
-It's a form of pidgin Hebrew. It is not exactly Hebrew because some of the symbols are transposed, and a little bit cockeyed. And if you ask Jim Long, who's Mendel Jones' sidekick, he has a term for it, but I'm not quite sure that's accurate at this moment. I call it pidgin Hebrew because it has it. It appears to me that it was originally Hebrew that has evolved over a hundred years.
+It's a form of pidgin Hebrew. It is not exactly Hebrew because some of the symbols are transposed, and a little bit cockeyed. And if you ask Jim Long, who's Mendel Jones' sidekick, he has a term for it, but I'm not quite sure that's accurate at this moment. I call it pidgin Hebrew because it has it. It appears to me that it was originally Hebrew that has evolved over 100 years.
 
 [01:46:11] Art Bell:  
 Do we know what that means? What it says?

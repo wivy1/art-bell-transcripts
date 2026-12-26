@@ -883,7 +883,7 @@ Okay, so here we are with this time problem. You're giving me right now the way 
 That's we have to bracket it that way, the same way we used to do with targets on the ground, and that's changed. But-
 
 [01:18:27] Art Bell:  
-But who's to say that the shuttle being forced down by a meteor shower might not happen next year or next week? Well, pull it back next week, and then maybe the kill shot doesn't happen for another hundred years.
+But who's to say that the shuttle being forced down by a meteor shower might not happen next year or next week? Well, pull it back next week, and then maybe the kill shot doesn't happen for another 100 years.
 
 [01:18:46] Ed Dames:  
 The nearest recognizable event in terms of our protocols are newsworthy types of events. The shuttles are grounded until at least late spring next year.

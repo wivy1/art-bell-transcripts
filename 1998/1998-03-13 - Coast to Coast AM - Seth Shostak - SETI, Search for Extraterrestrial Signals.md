@@ -83,7 +83,7 @@ Well, it is. I mean, there's sort of a an expanding ball of information about us
 That we've been broadcasting.
 
 [00:10:01] Seth Shostak:  
-That we've been broadcasting with really powerful high frequency transmitters. I mean, there has been radio for a hundred years, but sure. So it's the last 50 years, and you know that's something to think about for people who think that the aliens might be trying to get in touch because that means they'd have to be pretty nearby to have any real reason to get in touch. Because if they're more than 50 light years away, of course they won't know we're here.
+That we've been broadcasting with really powerful high frequency transmitters. I mean, there has been radio for 100 years, but sure. So it's the last 50 years, and you know that's something to think about for people who think that the aliens might be trying to get in touch because that means they'd have to be pretty nearby to have any real reason to get in touch. Because if they're more than 50 light years away, of course they won't know we're here.
 
 [00:10:23] Art Bell:  
 Actually, let's assume they're fifty light years out. That means at 50 light years, the first signals from Earth are just arriving. If I've got this correct,
@@ -983,7 +983,7 @@ ETs and the ETs were likely to hear are not going to be at our level. They're go
 So that the way they would probably do it is to put up some sort of beacon frequency or pilot frequency that would be transmitting the key to the algorithm.
 
 [01:13:20] Seth Shostak:  
-For example, yes, that's the kind of strategy we hope is being used. Obviously, it's a little dangerous to you know kind of second guess strategies from a civilization that might be a you know five hundred thousand years more advanced than we are, sure. And you know maybe you can't do that, but it's true that the simplest kind of signal to get is in fact a kind of narrowband signal that we're looking for. And if ET's not helping us out, as it were, by saying, "Hey, look, here's the hailing frequency and the hailing signal," and all it does is tell you where to find you know the real info, if he's not doing that, then it's going to be very hard to find him.
+For example, yes, that's the kind of strategy we hope is being used. Obviously, it's a little dangerous to you know kind of second guess strategies from a civilization that might be a you know 500,000 years more advanced than we are, sure. And you know maybe you can't do that, but it's true that the simplest kind of signal to get is in fact a kind of narrowband signal that we're looking for. And if ET's not helping us out, as it were, by saying, "Hey, look, here's the hailing frequency and the hailing signal," and all it does is tell you where to find you know the real info, if he's not doing that, then it's going to be very hard to find him.
 
 [01:13:59] Art Bell:  
 All right, what do you think would be the most likely kind of signal that you would find? Again, I'll go back to Contact. It was that whoop whoop whoop, which was only what you and I were just discussing. Essentially, the pilot frequency. Then they found, oh my God, there's television. Oh my God, in between the scanning lines, there's more information. Is that how you think? If you discovered the real thing, that it would develop, that you would be only at the surface level, and then you would dig deeper and deeper and deeper, and find more and more.
@@ -1478,7 +1478,7 @@ You did. Okay. Did we implant put some kind of data there where to have the ETs 
 Oh, that's an interesting question. In that data, was there any suggested contact frequency? If there wasn't, why not?
 
 [01:43:21] Seth Shostak:  
-Yeah. Well, in fact, those are you know as I say, kind of greeting cards, and do keep in mind there in Tennessee that those things are about 6 billion miles from Tennessee right now, they're about one and a half times as far as Pluto, but the time they will take to get to the nearest star is about seventy thousand years. And by the way, they're not aimed at the nearest star, so you know don't expect them to actually establish contact. But at least on the Pioneer plaques, now you're talking about the Voyager records, but the Pioneer plaques did have a reference to the hydrogen atom, and that implies a natural radio frequency, which turns out to be at one point four gigahertz, just the frequency that Art named earlier in the program.
+Yeah. Well, in fact, those are you know as I say, kind of greeting cards, and do keep in mind there in Tennessee that those things are about 6 billion miles from Tennessee right now, they're about one and a half times as far as Pluto, but the time they will take to get to the nearest star is about 70,000 years. And by the way, they're not aimed at the nearest star, so you know don't expect them to actually establish contact. But at least on the Pioneer plaques, now you're talking about the Voyager records, but the Pioneer plaques did have a reference to the hydrogen atom, and that implies a natural radio frequency, which turns out to be at one point four gigahertz, just the frequency that Art named earlier in the program.
 
 [01:44:00] Art Bell:  
 One point four.
@@ -1688,13 +1688,13 @@ Well, that last one's probably got me stumped, but I can maybe attack some of th
 Hale-Bopp?
 
 [02:00:11] Seth Shostak:  
-Hale-Bopp. That came from the you know pretty far out. Probably not the Oort cloud, but occasionally things will come from the Oort cloud. Now there's one more point here, and that is, it seems when you look in the historical record here on Earth that just about every thirty million years you get a big extinction of animals on the Earth. You know, sixty-five million years ago the dinos bought it, and 75% of all the other species did too.
+Hale-Bopp. That came from the you know pretty far out. Probably not the Oort cloud, but occasionally things will come from the Oort cloud. Now there's one more point here, and that is, it seems when you look in the historical record here on Earth that just about every 30 million years you get a big extinction of animals on the Earth. You know, 65 million years ago the dinos bought it, and 75% of all the other species did too.
 
 [02:00:33] Art Bell:  
 Right.
 
 [02:00:33] Seth Shostak:  
-That seems to happen on a regular basis, and people have speculated that well, that's because something is out there shaking up this Oort cloud and kicking comets in our direction every thirty million years, and some of those hit the Earth and caused these extinctions. And they proposed, for example, a companion star to the Sun called Nemesis that might be doing that. The only trouble is, when people look for that star, they never find it. So there's still some mysteries there.
+That seems to happen on a regular basis, and people have speculated that well, that's because something is out there shaking up this Oort cloud and kicking comets in our direction every 30 million years, and some of those hit the Earth and caused these extinctions. And they proposed, for example, a companion star to the Sun called Nemesis that might be doing that. The only trouble is, when people look for that star, they never find it. So there's still some mysteries there.
 
 [02:01:00] Art Bell:  
 Okay, east of the Rockies, you're on the air with Seth and Art. Hi.
@@ -1781,7 +1781,7 @@ Okay. There's just so much to talk about, and you're such an interesting person.
 Well, they just discovered it was in the papers today. Found a galaxy that's about oh 90% to 95% of the way back to the Big Bang.
 
 [02:05:22] Art Bell:  
-Oh my gosh! And you're estimating that to be what? About fifteen billion years.
+Oh my gosh! And you're estimating that to be what? About 15 billion years.
 
 [02:05:27] Seth Shostak:  
 That's a good number. Yeah, somewhere between ten and fifteen billion years. So this is 95% of the way back to that.
@@ -1835,7 +1835,7 @@ Well, all I can do is, you know, in astronomy, astronomy's it's an old science, 
 Right.
 
 [02:11:27] Seth Shostak:  
-Okay. So you run it back seven billion years or so, and how is the universe different? Well, all the galaxies are more or less half as far away as they are now.
+Okay. So you run it back 7 billion years or so, and how is the universe different? Well, all the galaxies are more or less half as far away as they are now.
 
 [02:11:35] Art Bell:  
 So it's crowded.
@@ -1889,7 +1889,7 @@ So it's going to take twenty one thousand years minus what twenty four years to 
 Darn.
 
 [02:14:37] Seth Shostak:  
-And if there's anybody there who deigns to reply, that's another 21,000 years for the answer to get back here. Forty two thousand years will go by before we get any answer from those guys, and by then you know my personal interest in the project will be
+And if there's anybody there who deigns to reply, that's another 21,000 years for the answer to get back here. 42,000 years will go by before we get any answer from those guys, and by then you know my personal interest in the project will be
 
 [02:14:50] Art Bell:  
 Yeah, that's very depressing.

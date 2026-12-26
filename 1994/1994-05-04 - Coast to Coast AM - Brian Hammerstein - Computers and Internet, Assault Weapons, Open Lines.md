@@ -2688,7 +2688,7 @@ Incredible. What needs absolutely incredible? Yeah, yeah. I was mesmerized. I wa
 
 The reason I called, I was trying to get through for that debate. I boy, you know, I the thing that kind of bugged me about the argument is all they were arguing about is well, you shouldn't ban them because the clips. You shouldn't ban them because of this. Well, what about the reasons? I think what's more important is the reasons why we need these guns. And everybody keeps saying you don't need them, you don't need them.
 
-But I think if anybody took a little bit of time to study a little bit of history beyond just this country, because we all know that this country is a baby; it's only two hundred years old.
+But I think if anybody took a little bit of time to study a little bit of history beyond just this country, because we all know that this country is a baby; it's only 200 years old.
 
 [02:19:50] Art Bell:  
 Right.

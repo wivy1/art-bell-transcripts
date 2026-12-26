@@ -322,7 +322,7 @@ That's correct. There's a situation going on relating to something that we now c
 Uh huh.
 
 [00:34:26] Robert Ghost Wolf:  
-So now we're talking about actual fact of this is what we're feeling as as a quickening. As as that's occurring, we're also feeling it consciously because consciously, what I try to impress on people is that thought literally creates, and everything that we have around us is a result of that thought. In the Native American cultures, we all have stories of how we emerged from the inner earth. It's a commonality. Also, we all have stories of this time. The Hopi prophecies, which which are very accurate at deter telling us about this time, are well over ten thousand years old, and they're so accurate it's frightening. And they describe social changes that we're talking about right now. They're talking about the social unrest. They're talking about the agitation of people, and the agitation of people is basically a result of being separated from their spiritual side.
+So now we're talking about actual fact of this is what we're feeling as as a quickening. As as that's occurring, we're also feeling it consciously because consciously, what I try to impress on people is that thought literally creates, and everything that we have around us is a result of that thought. In the Native American cultures, we all have stories of how we emerged from the inner earth. It's a commonality. Also, we all have stories of this time. The Hopi prophecies, which which are very accurate at deter telling us about this time, are well over 10,000 years old, and they're so accurate it's frightening. And they describe social changes that we're talking about right now. They're talking about the social unrest. They're talking about the agitation of people, and the agitation of people is basically a result of being separated from their spiritual side.
 
 [00:35:30] Art Bell:  
 All right. Here's an example. I work a lot with current events. A six-year-old is accused of murder in the Bay Area, possibly even premeditated murder in killing a thirty-day-year-old infant. Two eight-year-olds involved released now, just on burglary charges. But our children killing our children from, or in the last decade, I should say, Robert, children's crime has increased about 300% the last ten years. Robert, you can't nobody can ignore that something's happening.
@@ -440,7 +440,7 @@ They're still doing it today, and and we now have so many of these artificial ti
 Lake Havasu.
 
 [00:51:20] Robert Ghost Wolf:  
-Yes, and and they're questioning their own sanity about it, and it's that everything here. If we go back to the indigenous understanding, let's call it the indigenous understanding, because native people that I speak about and indigenous people that I speak about are not just what we stereotype as the Indian. It's not necessarily dancers with wolves in that image. What we're dealing with is the indigenous people of the globe who still hold the original teachings, the memory of the original teachings that they have perpetuated well over 10,000 years. Well over ten thousand years.
+Yes, and and they're questioning their own sanity about it, and it's that everything here. If we go back to the indigenous understanding, let's call it the indigenous understanding, because native people that I speak about and indigenous people that I speak about are not just what we stereotype as the Indian. It's not necessarily dancers with wolves in that image. What we're dealing with is the indigenous people of the globe who still hold the original teachings, the memory of the original teachings that they have perpetuated well over 10,000 years. Well over 10,000 years.
 
 [00:51:53] Art Bell:  
 Well, it doesn't surprise me that, as you suggest, that technology is still being experimented with. If the original story was true, and I believe the photo of the experiment did indeed occur, I've always felt that nobody would just file that technology away and stop playing with it. So, you think that things are literally almost sort of blinking in and out?
@@ -644,7 +644,7 @@ I've been listening to your program for a few weeks now. I am a Hasidic Jew, and
 All right. Robert, that would be a different perspective, but again, it sounds like the same thing.
 
 [01:09:51] Robert Ghost Wolf:  
-Well, it is and it's not. The, the Hopi referred to the emergence of the fifth world, which is what we're going into now. And it's called when when man walks upright, when man returns to his spiritual nature, when man becomes one against one again with the Creator, when he unites with his spiritual side. What's happening all over the globe now is sort of a free form ecumenical council between the spiritual understandings. We are becoming one race. We are becoming one understanding. There's too many ties between the different sides of the globe, the different cultures, and every every religious writing that's ever occurred before two thousand years ago-they're all pointing to the same thing. They're all pointing to a unity. There is writing in Peru on the side of buildings that is Egyptian hieroglyphics. I have artifacts that I have that were given to me to hold and trust and share that come from pyramids in Illinois that have carved carved figures of Horus.
+Well, it is and it's not. The, the Hopi referred to the emergence of the fifth world, which is what we're going into now. And it's called when when man walks upright, when man returns to his spiritual nature, when man becomes one against one again with the Creator, when he unites with his spiritual side. What's happening all over the globe now is sort of a free form ecumenical council between the spiritual understandings. We are becoming one race. We are becoming one understanding. There's too many ties between the different sides of the globe, the different cultures, and every every religious writing that's ever occurred before 2,000 years ago-they're all pointing to the same thing. They're all pointing to a unity. There is writing in Peru on the side of buildings that is Egyptian hieroglyphics. I have artifacts that I have that were given to me to hold and trust and share that come from pyramids in Illinois that have carved carved figures of Horus.
 
 [01:11:00] Art Bell:  
 Where in Illinois?
@@ -773,7 +773,7 @@ I've never heard of that county.
 Nor have I. But I can look up the radio or the TV station call letters, and I will find out. So, God, fascinating. What's going on? Listen again. The what they're calling a massacre in Australia, the young children killing each other in this country. Chicago, a child dropping another child out a window because it wouldn't steal for the other child. There was a movie I saw called The Seventh Sign. I think it was with Demi Moore. In it, it was suggested that the guff, that place that holds the souls for those that enter the world, became empty. And I'm not saying that's happened, Robert, but it's as though we have some soulless beings with us
 
 [01:20:07] Robert Ghost Wolf:  
-On many different levels. Yes, we have soulless beings that are being cloned by our government, we also have soulless beings that are being cloned by the Grays. It's all connected to the cattle mutilations, and they have been able to take human genetics and mix it with their genetics. But what happens is they create a hybrid, and the hybrid does not have a soul; it is a clone, and the life force, which is spirit, only great spirit can create life. And these beings, basically, they cannot keep them alive past a certain period of time. So the continued abductions and the mutilations are to try to take the life force and feed it to these hybrids. This again is nothing new. Unfortunately, it's been going on for over thirty five thousand years.
+On many different levels. Yes, we have soulless beings that are being cloned by our government, we also have soulless beings that are being cloned by the Grays. It's all connected to the cattle mutilations, and they have been able to take human genetics and mix it with their genetics. But what happens is they create a hybrid, and the hybrid does not have a soul; it is a clone, and the life force, which is spirit, only great spirit can create life. And these beings, basically, they cannot keep them alive past a certain period of time. So the continued abductions and the mutilations are to try to take the life force and feed it to these hybrids. This again is nothing new. Unfortunately, it's been going on for over 35,000 years.
 
 [01:21:06] Art Bell:  
 All right, here is a fax from J T. in Morgan Hill. Please ask Mister Ghost Wolf this about his reference to our spiritual ability to create through dreams. The Australian Aborigines have an oral tradition of a time before the creation of the world, and they call it the Dream Time. Does he see us returning to this point? And if so, what was the whole point of our existence in this plane?
@@ -1159,13 +1159,13 @@ Yes, and that same kind of phenomenon is going to happen in Alaska.
 In Alaska, what will happen in Alaska? You have many listeners now in Alaska. You're
 
 [01:41:13] Robert Ghost Wolf:  
-Going to have a because of the warming and because of shifting that that's occurring up there, which is it's pretty exciting if you watch it, it must be having four or five earthquakes a week. It's going to disclose some ancient cities, ancient places where where civilization will it'll be undeniable about our connection to the extraterrestrials and the fact that we're a lot older than five thousand years old.
+Going to have a because of the warming and because of shifting that that's occurring up there, which is it's pretty exciting if you watch it, it must be having four or five earthquakes a week. It's going to disclose some ancient cities, ancient places where where civilization will it'll be undeniable about our connection to the extraterrestrials and the fact that we're a lot older than 5,000 years old.
 
 [01:41:38] Art Bell:  
 Many say that have have we has man been here before, been and gone?
 
 [01:41:45] Robert Ghost Wolf:  
-Yes, he has. He's been here for well over well over a hundred thousand years.
+Yes, he has. He's been here for well over well over 100,000 years.
 
 [01:41:52] Art Bell:  
 West of the Rockies, you're on the air with Robert Ghost Wolf. Hello.

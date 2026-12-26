@@ -1129,7 +1129,7 @@ Maybe because the electricity came back the next day, and there was no headline 
 But Matthew,
 
 [01:44:26] Matthew Alper:  
-Worked for a hundred years, but now we realize that the fundamentals of the science of electricity and electron flow were completely mistaken, and there will never be an electric light ever again. You and I know that that will never happen.
+Worked for 100 years, but now we realize that the fundamentals of the science of electricity and electron flow were completely mistaken, and there will never be an electric light ever again. You and I know that that will never happen.
 
 [01:44:39] Art Bell:  
 Matthew, apply it to the world. For example, let's say the problem was overpopulation, and the solution had to come from science. And science was like religion; it was the law, as in the world that you're imagining for us. In a way, the solution might be well, all the people above a certain age have to proceed to the euthanasia chamber. Everybody else will take birth controls on the following schedule.

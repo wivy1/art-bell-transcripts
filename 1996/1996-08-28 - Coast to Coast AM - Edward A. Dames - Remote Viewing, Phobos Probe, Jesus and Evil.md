@@ -815,7 +815,7 @@ It's true, and all through the Midwest, of course, the wheat it's been devastate
 This is the CBC Radio Network.
 
 [01:15:13] Art Bell:  
-I was just thinking about this, Major. About a hundred years ago, they would have burned you at the stake.
+I was just thinking about this, Major. About 100 years ago, they would have burned you at the stake.
 
 [01:15:20] Edward A. Dames:  
 I've been burned pretty badly.

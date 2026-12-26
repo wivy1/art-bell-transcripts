@@ -965,7 +965,7 @@ Not all of the Vatican, and I don't hold the Holy Father accountable for that, b
 But wouldn't the Pope have had ultimate authority over any release of the third secret?
 
 [00:54:17] Kathleen A. Keating:  
-He does, to the point of directing something to be done. That doesn't mean that people are obedient to him. In May, when he was in Fatima, he gave us a very big clue that the dragon was raising its ugly head, and that was straight out of the Book of Revelation to tell us. And that's part of the Fatima secret: the rise of the Antichrist. He tried to tell us there, and when the secret came out, the false secret in June, it was so so much like Pabulum that it was hard to imagine that John the Twenty Third passed out when he read it, or that a ten year old would be frightened.
+He does, to the point of directing something to be done. That doesn't mean that people are obedient to him. In May, when he was in Fatima, he gave us a very big clue that the dragon was raising its ugly head, and that was straight out of the Book of Revelation to tell us. And that's part of the Fatima secret: the rise of the Antichrist. He tried to tell us there, and when the secret came out, the false secret in June, it was so so much like Pabulum that it was hard to imagine that John the Twenty Third passed out when he read it, or that a 10 year old would be frightened.
 
 [00:54:54] Art Bell:  
 No, that's quite true, and I can, yeah, you know that Father Martin said, and he said on the air about the third secret that if you can imagine the worst, this is, is it's much worse than that. It's beyond your imagination of awful.

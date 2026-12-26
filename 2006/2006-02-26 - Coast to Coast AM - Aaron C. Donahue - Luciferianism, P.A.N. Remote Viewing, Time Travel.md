@@ -80,7 +80,7 @@ Right? And you would know that he had always said that Jesus was the master and 
 Why not? I'd rather. Then why not quote the master? Why quote Cayce? Quote the master. Well, you want to combat Lucifer, go to the big guy.
 
 [00:17:10] Caller 1:  
-Well, I think that's somebody that we all, at least your listeners, could relate to. I see somebody from the past hundred years.
+Well, I think that's somebody that we all, at least your listeners, could relate to. I see somebody from the past 100 years.
 
 [00:17:20] Art Bell:  
 Are you thinking Jesus has been gone too long to relate to anymore?

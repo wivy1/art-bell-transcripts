@@ -937,7 +937,7 @@ We're coming around finally. The pharmaceutical industry, the medical industry, 
 Doctor, you feel that eventually, not today, but someday, a five thousand year human lifespan could be possible?
 
 [01:29:51] Ronald Klatz:  
-Boy, that's a tough one. You know, bristlecone pines live maybe five thousand years.
+Boy, that's a tough one. You know, bristlecone pines live maybe 5,000 years.
 
 [01:29:57] Art Bell:  
 Yeah,
@@ -976,10 +976,10 @@ But when I got started talking about life expectancies of a hundred years of age
 Okay.
 
 [01:30:43] Ronald Klatz:  
-Today, living to be a hundred is no big deal. There's 80,000 Americans age one hundred and above in the United States. There's one point nine million Americans over the age of 65, and the fastest growing segment of our population is eighty-five. So talking about a hundred years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be one hundred and twenty to one hundred and fifty.
+Today, living to be a hundred is no big deal. There's 80,000 Americans age one hundred and above in the United States. There's one point nine million Americans over the age of 65, and the fastest growing segment of our population is eighty-five. So talking about 100 years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be one hundred and twenty to one hundred and fifty.
 
 [01:31:05] Art Bell:  
-Well, if you could, if you could live, I mean, it is one of the points that you sent me. You mentioned the five thousand year mark. If you could live to be five thousand years old, doctor, then you could potentially, it seems, be immortal. Yes, immortal. I mean, five thousand, five million. Once you've lived that far beyond what we can live now, what's the diff?
+Well, if you could, if you could live, I mean, it is one of the points that you sent me. You mentioned the five thousand year mark. If you could live to be 5,000 years old, doctor, then you could potentially, it seems, be immortal. Yes, immortal. I mean, five thousand, five million. Once you've lived that far beyond what we can live now, what's the diff?
 
 [01:31:26] Ronald Klatz:  
 There is probably once you get past a couple hundred years, there's no reason there's no reason why you have to die. Frankly, there are very plausible methods by which you could achieve practical immortality today. I'll tell you about a couple of them if you're interested.
@@ -2148,7 +2148,7 @@ Roughly how it goes.
 That's how it goes. But with an under an anti-aging scenario where life expectancies are a hundred, one hundred and twenty, one hundred and fifty years, people can spend the first 30 years of that of their life being minstrels, traveling the planet, living, you know, just living for the sake of life before ever having to start a career and then train for a career, work in it for five years, retire for a year, two years, retrain in another career, work in it for a few years, etc. Also, there's another issue, and that's technology, and that's what's. I mean, there's a lot of things going to change.
 
 [02:39:52] Art Bell:  
-Well, there would be positive things. For example, right now, I don't think people really particularly pay attention to ecological problems that will manifest themselves, for example, in a hundred years, because
+Well, there would be positive things. For example, right now, I don't think people really particularly pay attention to ecological problems that will manifest themselves, for example, in 100 years, because
 
 [02:40:06] Ronald Klatz:  
 They don't think they're going to be around to worry about.
@@ -2271,7 +2271,7 @@ Hey, Art. Just real quick, I want to say I'm glad that you're back on the air. F
 Thank you.
 
 [02:43:59] Caller 12:  
-We missed you. And second of all, my question originally was about the coral reef calcium supplement and keeping the body and with the whole acid base balance, keeping the body more alkaline than acidic, and if that helped with fighting off diseases and such, but in listening to you talk, I wanted just to have a quick comment, and then I'll break off here about the whole growing older and everybody you know three hundred years old and all that. Imagine an Einstein that's three hundred years old. You know, all that other stuff will work itself out as far as like where we're going to put these people and where we're going to you know where the food's going to come from and all that. But I think that it boils down to survival instinct.
+We missed you. And second of all, my question originally was about the coral reef calcium supplement and keeping the body and with the whole acid base balance, keeping the body more alkaline than acidic, and if that helped with fighting off diseases and such, but in listening to you talk, I wanted just to have a quick comment, and then I'll break off here about the whole growing older and everybody you know 300 years old and all that. Imagine an Einstein that's 300 years old. You know, all that other stuff will work itself out as far as like where we're going to put these people and where we're going to you know where the food's going to come from and all that. But I think that it boils down to survival instinct.
 
 [02:44:39] Art Bell:  
 Okay,
@@ -2289,7 +2289,7 @@ All right, this caller makes a very good point, and that is about a 30, a 300 ye
 Yeah.
 
 [02:45:10] Ronald Klatz:  
-Or how about a hundred year old Hewlett Packard? I mean, you know, Hewlett and Packard created an incredible amount of technology that has changed the world in very positive ways.
+Or how about a 100 year old Hewlett Packard? I mean, you know, Hewlett and Packard created an incredible amount of technology that has changed the world in very positive ways.
 
 [02:45:21] Art Bell:  
 That's for sure.

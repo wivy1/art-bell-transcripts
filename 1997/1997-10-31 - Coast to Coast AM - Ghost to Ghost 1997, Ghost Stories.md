@@ -2416,7 +2416,7 @@ It's called The Cremation of Sam McGee. There are strange things done in the mid
 Hold it right there.
 
 [03:54:58] Heather Fraley:  
-USA Radio Network News. This is Heather Fraley. Nineteen-year-old Louise Woodward was convicted Friday of murdering eight-month-old Matthew Eappen. Woodward is a British au pair, which is different from a nanny. Sheilagh Roth is the executive director of the English Nanny and Governess School in Chagrin Falls, Ohio. She says there's a big difference between the two occupations.
+USA Radio Network News. This is Heather Fraley. 19-year-old Louise Woodward was convicted Friday of murdering eight-month-old Matthew Eappen. Woodward is a British au pair, which is different from a nanny. Sheilagh Roth is the executive director of the English Nanny and Governess School in Chagrin Falls, Ohio. She says there's a big difference between the two occupations.
 
 [03:55:22] Sheilagh Roth:  
 If a mother is working, it is so important to children that they don't have caregivers changing in their lives. When this happens, they don't bond with the caregiver. They have been hurt so many times that they seem to go into a shell, and they don't want to be affectionate with anybody.
@@ -2668,7 +2668,7 @@ Yeah, sorry.
 Yes.
 
 [04:21:37] Caller 33:  
-Hey, I'm calling from Central California driving a truck. My story involves a probably about a hundred years ago comes from my father through his father, and the story goes that my grandfather's great uncle was out hunting rabbits with his brother, and they come across this old lady who lived in the area. They called her Aunt Polly, and the folklore was that she was a witch. Well, she was out in her front yard and she was making apple butter, which apparently I've never made it, but apparently if you make apple butter, it wants to pop and boil over on you pretty rapidly. Well, they told her they said Aunt Polly, you better watch apple butter; it's going to get you. And apparently she looked at him and just sort of smiled. Says, "Oh, that can hurt me." And she pulled over the and stuck arm and started stir it with her arm.
+Hey, I'm calling from Central California driving a truck. My story involves a probably about 100 years ago comes from my father through his father, and the story goes that my grandfather's great uncle was out hunting rabbits with his brother, and they come across this old lady who lived in the area. They called her Aunt Polly, and the folklore was that she was a witch. Well, she was out in her front yard and she was making apple butter, which apparently I've never made it, but apparently if you make apple butter, it wants to pop and boil over on you pretty rapidly. Well, they told her they said Aunt Polly, you better watch apple butter; it's going to get you. And apparently she looked at him and just sort of smiled. Says, "Oh, that can hurt me." And she pulled over the and stuck arm and started stir it with her arm.
 
 [04:22:33] Art Bell:  
 Oh my goodness! And this is a relative of yours?

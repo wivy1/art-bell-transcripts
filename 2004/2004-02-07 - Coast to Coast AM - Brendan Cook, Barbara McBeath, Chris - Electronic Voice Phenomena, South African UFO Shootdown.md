@@ -488,7 +488,7 @@ No, I didn't take a look at the hatch this morning. The morning was breaking alr
 A child?
 
 [00:27:09] Chris:  
-Yeah, because the object, the thing inside was like the size of a ten-year-old child. You know, small in body structure.
+Yeah, because the object, the thing inside was like the size of a 10-year-old child. You know, small in body structure.
 
 [00:27:19] Art Bell:  
 Yes.
@@ -503,7 +503,7 @@ Gray.
 Yeah, because he thought that there was a fire inside, and they got you know the bodies got charred, you know, from the fire.
 
 [00:27:37] Art Bell:  
-Yes, yes, yes, of course. So you had small, apparent ten-year-old, chronologically beings that were gray in color. You your man thought charred.
+Yes, yes, yes, of course. So you had small, apparent 10-year-old, chronologically beings that were gray in color. You your man thought charred.
 
 [00:27:48] Chris:  
 Yeah, and he thought they were charred, and we. I said, well, a few minutes later, I said, well, we got to clean up this mess. I got to go back to the base, and but there was one thing about it while this thing was glowing, and that the patrol truck, which came up to secure the perimeter around it was a gas truck. It also cut out and had problems moving anyway. And then I said, "Well, we can't lift this thing up ourselves. We have to call the engineers in with an engineering truck."

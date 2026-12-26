@@ -2216,13 +2216,13 @@ Let's talk facts.
 All right.
 
 [02:22:23] Caller 21:  
-They ark six thousand years ago.
+They ark 6,000 years ago.
 
 [02:22:27] Art Bell:  
 The ark.
 
 [02:22:28] Caller 21:  
-I said they ark six thousand years ago.
+I said they ark 6,000 years ago.
 
 [02:22:31] Art Bell:  
 Are you talking about Noah's ark?
@@ -2234,7 +2234,7 @@ You are all six thousand years behind the times. And they've been building up ci
 I don't know what you're talking about.
 
 [02:22:48] Caller 21:  
-That is, there was a thermonuclear war six thousand years ago. The Cro-Magnons ark six thousand years ago.
+That is, there was a thermonuclear war 6,000 years ago. The Cro-Magnons ark 6,000 years ago.
 
 [02:22:55] Art Bell:  
 Now, the Cro-Magnons had a thermonuclear war.

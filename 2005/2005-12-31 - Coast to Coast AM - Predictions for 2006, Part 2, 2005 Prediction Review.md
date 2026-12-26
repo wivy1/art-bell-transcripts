@@ -74,7 +74,7 @@ Yeah, you remember that thinking, man? Can you imagine making it to 2000?
 2000 exactly. And boys, man, time flies so fast. It's so.
 
 [00:08:39] Art Bell:  
-Well, it does. And how many people get to be around for a thousand-year change? Not too many.
+Well, it does. And how many people get to be around for a 1,000-year change? Not too many.
 
 [00:08:45] Caller 2:  
 You're right. Exactly. Okay. Well, on to my prediction.

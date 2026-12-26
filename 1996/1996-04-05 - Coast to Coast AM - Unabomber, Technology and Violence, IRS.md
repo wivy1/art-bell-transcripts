@@ -2835,7 +2835,7 @@ Well, why not? Well, of
 Course.
 
 [02:53:43] Art Bell:  
-Why not? Why not just a full series? You know, showing the FBI getting close, closing in as they do in these series. The Unabomber just barely escaping. It could be a full seventeen-year run.
+Why not? Why not just a full series? You know, showing the FBI getting close, closing in as they do in these series. The Unabomber just barely escaping. It could be a full 17-year run.
 
 [02:53:56] Caller 50 (Matt):  
 My question is, who would play the Unabomber? As far as in the college setting and in his hermit days, who do you think would make a good Unabomber?

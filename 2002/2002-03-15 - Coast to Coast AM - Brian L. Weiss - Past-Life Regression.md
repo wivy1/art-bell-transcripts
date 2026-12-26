@@ -1055,7 +1055,7 @@ Yes. What she did was interesting. She would then take people to discrete years 
 Do you can you recall in what kind of areas? I mean, that's really interesting.
 
 [01:39:23] Brian L. Weiss:  
-I remember the five - the ones that were short term, like the next hundred years. There was still a lot of turmoil, but there was it seemed to me, as I'm recalling, much more peacefulness. That's what I remember. Some somewhere like 500 years out, but a great technological progress as well, and somehow, although this seems like a difficult situation right now, somehow we had caught up spiritually or morally or ethically with our technology. That is, we weren't just abusing it for destructive purposes.
+I remember the five - the ones that were short term, like the next 100 years. There was still a lot of turmoil, but there was it seemed to me, as I'm recalling, much more peacefulness. That's what I remember. Some somewhere like 500 years out, but a great technological progress as well, and somehow, although this seems like a difficult situation right now, somehow we had caught up spiritually or morally or ethically with our technology. That is, we weren't just abusing it for destructive purposes.
 
 [01:40:03] Art Bell:  
 Well, I hope that's out there. I worry a lot, reading the headlines every day, that it will not be

@@ -2132,7 +2132,7 @@ First of all, well, I don't mind about the military. They'll find out anything t
 Here we go.
 
 [02:06:03] Caller 6:  
-As my giving glory to the Lord for giving me the strength to make this call in the first place. My wife and I, we've been together for 13 years. We have a five-year-old daughter, and she's just lovely. And she had a fourteen-year-old son. He's fourteen now. Our entire time together has been one big alien extravaganza. We've witnessed UFOs together. I videotaped them. I never send them out anywhere though, because they're
+As my giving glory to the Lord for giving me the strength to make this call in the first place. My wife and I, we've been together for 13 years. We have a five-year-old daughter, and she's just lovely. And she had a 14-year-old son. He's fourteen now. Our entire time together has been one big alien extravaganza. We've witnessed UFOs together. I videotaped them. I never send them out anywhere though, because they're
 
 [02:06:41] Art Bell:  
 Come on. We got to get to the bottom line.

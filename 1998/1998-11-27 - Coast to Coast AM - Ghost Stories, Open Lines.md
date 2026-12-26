@@ -565,10 +565,10 @@ Well, thank you, Art.
 You're about to tell me that you have had ghosts call 911.
 
 [00:44:42] Caller 6:  
-In a way, yeah. It was basically to- Oh gee, it would be well over a hundred-year-old emergency, I would say, of a dying woman in a small Mexican village on the banks of the Santa Ana River.
+In a way, yeah. It was basically to- Oh gee, it would be well over a 100-year-old emergency, I would say, of a dying woman in a small Mexican village on the banks of the Santa Ana River.
 
 [00:44:55] Art Bell:  
-My God, a hundred-year-old emergency!
+My God, a 100-year-old emergency!
 
 [00:44:58] Caller 6:  
 Mm-hmm. Middle 1800s, 1864 to be exact. So it's a time travel story as well as a ghost story.
@@ -637,7 +637,7 @@ Except for you know differences, the variations of a river as it changes over th
 Yes.
 
 [00:48:35] Caller 6:  
-Kind of like an adobe little house, like you would see part of a ranch or a very small village. And this woman appeared in the door, and she was what you would call old. She's probably about a twenty-year-old, really beautiful señorita. I mean, she was just gorgeous with long, flowing hair, and a smile that would melt your heart. I mean, this was like, wow, you know what's going on. Anyway, she beckoned to me to come to the door, and as soon as my foot hit the threshold of this little house, I was kind of transported into her, if you know what I mean. It's like she melded with me, for want of a better word.
+Kind of like an adobe little house, like you would see part of a ranch or a very small village. And this woman appeared in the door, and she was what you would call old. She's probably about a 20-year-old, really beautiful señorita. I mean, she was just gorgeous with long, flowing hair, and a smile that would melt your heart. I mean, this was like, wow, you know what's going on. Anyway, she beckoned to me to come to the door, and as soon as my foot hit the threshold of this little house, I was kind of transported into her, if you know what I mean. It's like she melded with me, for want of a better word.
 
 [00:49:12] Art Bell:  
 Mmm.

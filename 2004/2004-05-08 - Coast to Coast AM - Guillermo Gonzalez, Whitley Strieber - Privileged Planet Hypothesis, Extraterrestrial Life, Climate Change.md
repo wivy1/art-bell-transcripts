@@ -593,7 +593,7 @@ Now that's a possibility because life may only be possible in one way, and so DN
 So then, I guess from your point of view, bringing back samples from Mars, if they contained microscopic life, wouldn't conceivably be a danger to Earth because it would be a similar a DNA structure. There are scientists who worry that bringing back a sample from Mars might not be a brilliant thing to do.
 
 [00:54:39] Guillermo Gonzalez:  
-Now that's been separated from Earth life for a long time, because most of the transfer from Earth occurred over three billion years ago. In the more recent history, there have been far fewer impacts on the Earth, and so far fewer fragments have been blasted off the Earth in recent history. And so there's been a quarantine, so to speak.
+Now that's been separated from Earth life for a long time, because most of the transfer from Earth occurred over 3 billion years ago. In the more recent history, there have been far fewer impacts on the Earth, and so far fewer fragments have been blasted off the Earth in recent history. And so there's been a quarantine, so to speak.
 
 [00:55:00] Art Bell:  
 So there could be. You're agreeing there could be a danger.
@@ -1134,7 +1134,7 @@ So my personal belief, because now even though there could be, if the universe i
 Let's for a second just imagine that we do receive such a signal. What conclusions might you begin to jump to on the basis of that? Would we be facing a civilization that is very much likely, more likely to be very much more advanced than we are scientifically and perhaps in every way? Would you?
 
 [01:37:53] Guillermo Gonzalez:  
-I would say yes, because civilization on Earth has only existed about 8,000 or 9,000 years, and the ability to build radio telescopes has only existed for about a hundred years. And the probability of another civilization, if it's out there, is that it would be considerably older than us.
+I would say yes, because civilization on Earth has only existed about 8,000 or 9,000 years, and the ability to build radio telescopes has only existed for about 100 years. And the probability of another civilization, if it's out there, is that it would be considerably older than us.
 
 [01:38:15] Art Bell:  
 It got the signal to us.

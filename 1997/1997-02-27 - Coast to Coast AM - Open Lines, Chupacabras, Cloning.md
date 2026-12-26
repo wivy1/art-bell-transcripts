@@ -4109,7 +4109,7 @@ I don't know if you knew or not. The unexplained-they had Gantenbrink with the p
 Yes.
 
 [03:24:14] Caller 85:  
-And they actually went up the south chamber first time in forty-two thousand years.
+And they actually went up the south chamber first time in 42,000 years.
 
 [03:24:20] Art Bell:  
 No kidding.

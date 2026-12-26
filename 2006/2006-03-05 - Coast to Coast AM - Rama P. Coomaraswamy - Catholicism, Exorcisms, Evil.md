@@ -320,7 +320,7 @@ Yeah.
 I.
 
 [00:25:27] Art Bell:  
-Five hundred years ago.
+500 years ago.
 
 [00:25:28] Caller 6:  
 Well, you know, I I it certainly it came from across the seas. I mean, the people who were living here 500 years ago, and for much time before that, were people who recognized that the earth was here, that that we were interconnected with it, and to that they were not all perfect people either, but they recognized that there was that that we had to take care of everything, that take care of it for the next seven generations.

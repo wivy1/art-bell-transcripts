@@ -984,7 +984,7 @@ Yes, I did. I camcorded it too.
 What have you done with that film?
 
 [01:16:01] Caller 3 (Bill):  
-I still have that, but you know, I have never been able to find part of the incident where I saw a UFOs. The next day, we will be heading back to New York City. We're in Canaan Valley in West Virginia, and that's a ten-hour trip. And because of our encounters, we didn't get into the next morning at 4:30 in the morning. We could not account for all our time, yet from the excitement of the ensuing encounters we had with UFO, we had multiple encounters. It was printed in the MUFON UFO Journal of 1990.
+I still have that, but you know, I have never been able to find part of the incident where I saw a UFOs. The next day, we will be heading back to New York City. We're in Canaan Valley in West Virginia, and that's a 10-hour trip. And because of our encounters, we didn't get into the next morning at 4:30 in the morning. We could not account for all our time, yet from the excitement of the ensuing encounters we had with UFO, we had multiple encounters. It was printed in the MUFON UFO Journal of 1990.
 
 [01:16:40] Art Bell:  
 Oh right.
@@ -1977,7 +1977,7 @@ And stated that he would never be able to eat and would be confined to a bed and
 That's a pretty grim prognosis.
 
 [02:08:35] Caller 10 (Jeannie):  
-Very, very, very grim. The firefighters and paramedics were there, though, at the hospital every single day of our sixty-day hospital stay till we went to another city to go to rehab. Andrew started calling his visitors his angel, and his also his grade school had a fundraiser for us, and they sold Andrew's Angels cookbooks.
+Very, very, very grim. The firefighters and paramedics were there, though, at the hospital every single day of our 60-day hospital stay till we went to another city to go to rehab. Andrew started calling his visitors his angel, and his also his grade school had a fundraiser for us, and they sold Andrew's Angels cookbooks.
 
 [02:08:56] Art Bell:  
 And so, what happened with him? I mean, with such a grim prognosis.

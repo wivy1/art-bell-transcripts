@@ -1361,7 +1361,7 @@ Something like that. All I know is that I don't understand it. As opposed to thi
 I see. So, and these also these windows are strictly for looking, but not necessarily stepping through or coming here.
 
 [01:47:00] Edward A. Dames:  
-No, they are strictly they're strictly for looking. They're just windows. They this technology that appears to be in use by many civilizations does not lend itself toward rematerialization somewhere. I don't discount that, but maybe instead of being a you know a thousand years ahead, you have to be a hundred thousand years ahead to be able to do that. I don't know. I'm very happy with what we found, but it is a communications exchange medium and a remote sensing medium, and not a rematerialization portal.
+No, they are strictly they're strictly for looking. They're just windows. They this technology that appears to be in use by many civilizations does not lend itself toward rematerialization somewhere. I don't discount that, but maybe instead of being a you know a thousand years ahead, you have to be 100,000 years ahead to be able to do that. I don't know. I'm very happy with what we found, but it is a communications exchange medium and a remote sensing medium, and not a rematerialization portal.
 
 [01:47:36] Caller 1:  
 I see.

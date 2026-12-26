@@ -170,7 +170,7 @@ Yeah.
 So the water, whether it's seawater or even not, absorbs methane and holds it. Is that correct?
 
 [00:20:10] Whitley Strieber:  
-Yeah. Well, the it's held in soils underneath the water. It absorbs it and is held in soils, and then it can be. And then, when the soils are heated, it's released. And this has happened before. It happened, I think, 7,000 years ago. There was a big methane spike, and 15,000 years ago, a methane spike ended the last ice age. The temperature at the Arctic, at the North Pole, at one point went up to 85 degrees, and one fine day, all hell broke loose. This gigantic storm occurred, and the world was plunged back into ice age-like conditions for about a thousand years, but not enough to make a permanent ice age.
+Yeah. Well, the it's held in soils underneath the water. It absorbs it and is held in soils, and then it can be. And then, when the soils are heated, it's released. And this has happened before. It happened, I think, 7,000 years ago. There was a big methane spike, and 15,000 years ago, a methane spike ended the last ice age. The temperature at the Arctic, at the North Pole, at one point went up to 85 degrees, and one fine day, all hell broke loose. This gigantic storm occurred, and the world was plunged back into ice age-like conditions for about 1,000 years, but not enough to make a permanent ice age.
 
 [00:20:58] Art Bell:  
 All right, Whitley, hold it right there. We're at a break point at the bottom of the hour. So the Earth, in effect, would have a, I don't know, a giant gaseous incident, and we might be the victims.
@@ -652,7 +652,7 @@ Well, well, sure. You could, in a way, equate archons with angels, but the real 
 All right. Of all these texts that were produced, I guess let's see, written texts produced 600 BC and 400 AD.
 
 [01:09:03] John Lash:  
-That's right. For about a thousand years between 600 BC, which was the time of the great Greek philosophers, and 400 AD, when really the Alexandrian Library was destroyed and many others, you have a thousand years in which these pagan initiates and teachers wrote many, many books on science, physics, geometry, biology. It's known. This is not something that is a marginal piece of information.
+That's right. For about a thousand years between 600 BC, which was the time of the great Greek philosophers, and 400 AD, when really the Alexandrian Library was destroyed and many others, you have 1,000 years in which these pagan initiates and teachers wrote many, many books on science, physics, geometry, biology. It's known. This is not something that is a marginal piece of information.
 
 [01:09:33] Art Bell:  
 What percentage of them do you think were destroyed?

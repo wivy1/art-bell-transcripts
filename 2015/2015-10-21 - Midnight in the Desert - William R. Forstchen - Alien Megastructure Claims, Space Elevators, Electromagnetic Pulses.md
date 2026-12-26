@@ -119,7 +119,7 @@ Yeah, right. I mean, we like to nation build. Maybe they like to, you know, plan
 Well, it'll be fun to watch the planet building from fifteen hundred light years away as we figure it out.
 
 [00:29:32] Art Bell:  
-Well, here's one little problem I see. As you just mentioned, fifteen hundred light years out, there they are, fifteen hundred years ago, harnessing the power of a sun because that's what we're seeing, fifteen hundred years ago. So if they were doing that, then oh, just imagine what they're doing now. I mean, just even if you project technology increase at only the pace of us, right? Look at the last-I don't care-50 years. Where were we then? Where are we now? In fact, that-that's a big deal going on right now. Today is supposed to be some special day. It's what did the president call it, or the White House? I think it's the. What do they call it? Anyway, it's about that movie, Back to the Future, right? So, oh
+Well, here's one little problem I see. As you just mentioned, fifteen hundred light years out, there they are, 1,500 years ago, harnessing the power of a sun because that's what we're seeing, 1,500 years ago. So if they were doing that, then oh, just imagine what they're doing now. I mean, just even if you project technology increase at only the pace of us, right? Look at the last-I don't care-50 years. Where were we then? Where are we now? In fact, that-that's a big deal going on right now. Today is supposed to be some special day. It's what did the president call it, or the White House? I think it's the. What do they call it? Anyway, it's about that movie, Back to the Future, right? So, oh
 
 [00:30:31] William R. Forstchen:  
 Yes, October 21st, 2015 is supposed to be the day from Back to the Future.

@@ -1445,7 +1445,7 @@ All right.
 I forgot what I was going to say. I was just wondering, have you heard the Institute of Christian Research? Because they've been saying for decades that the further back you go in time, the more advanced civilization gets, and that is a Christian organization. So not all Christians would be shocked by this.
 
 [02:15:25] Art Bell:  
-Most would. Most would. Most Christians believe, I think, that modern civilization is about six thousand years old.
+Most would. Most would. Most Christians believe, I think, that modern civilization is about 6,000 years old.
 
 [02:15:35] Caller 6:  
 Well, yeah, that would be Ussher's chronology. But I'm just saying the Institute for Christian Research, which believes in a 10,000-year time period, does say the further back you go in time, the more advanced the civilization gets, and the theory being, you know, God created us advanced to begin with, and we degraded.

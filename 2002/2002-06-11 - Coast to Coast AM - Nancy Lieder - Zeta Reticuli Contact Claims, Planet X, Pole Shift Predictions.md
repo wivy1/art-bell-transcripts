@@ -755,7 +755,7 @@ Before around the time of Roswell, 1950 or so, in fact, contacts were in the con
 Do you know whether they have attempted whether they've attempted to contact our government?
 
 [01:06:15] Nancy Lieder:  
-Oh well, they definitely contacted our government, and this, which is why MJ12, which very was very real. I can tell you many experiences I had with MJ12. The reason it developed was just we're due for a transformation during the coming Earth changes. There is going to be a large die-off of the population of the world, and we are going to move into what Jesus described as the thousand years of peace when He's going to return. Well, this is an analogy to say the good people are going to come. You know, it's going to be a home for good people. So there was a vote, which everyone pretty much knew which way it would go, as to whether the Earth should be a reform school for the bad guy or one of these very pleasant places, which 95% of worlds become. And of course, we chose that route because the people on Earth are generally good-hearted folk and care about each other.
+Oh well, they definitely contacted our government, and this, which is why MJ12, which very was very real. I can tell you many experiences I had with MJ12. The reason it developed was just we're due for a transformation during the coming Earth changes. There is going to be a large die-off of the population of the world, and we are going to move into what Jesus described as the 1,000 years of peace when He's going to return. Well, this is an analogy to say the good people are going to come. You know, it's going to be a home for good people. So there was a vote, which everyone pretty much knew which way it would go, as to whether the Earth should be a reform school for the bad guy or one of these very pleasant places, which 95% of worlds become. And of course, we chose that route because the people on Earth are generally good-hearted folk and care about each other.
 
 [01:07:10] Art Bell:  
 What do you mean we chose that? Who specifically?
@@ -773,7 +773,7 @@ Exactly, and they must live with each other, which is what hell is.
 Well, when are they going?
 
 [01:07:51] Nancy Lieder:  
-It's going to happen over a period of a hundred years as they die off, and it's happening actually now. It's occurring where people die and their souls are incarnating or being you know taken away to incarnate in these reform schools. The good-hearted souls are reincarnating on Earth. You notice how many democracies are popping up.
+It's going to happen over a period of 100 years as they die off, and it's happening actually now. It's occurring where people die and their souls are incarnating or being you know taken away to incarnate in these reform schools. The good-hearted souls are reincarnating on Earth. You notice how many democracies are popping up.
 
 [01:08:10] Art Bell:  
 Oh yes, that's fair. That is fair.
@@ -791,7 +791,7 @@ Yes, it's described as polarization on the increase. The bad guys that are going
 That's true. That's all true. But you're saying that ultimately, at a reincarnated soul level, there has been essentially a vote or a tally taken, and that we're headed to be eventually a good planet. But sometime between now and then, a lot's going to happen.
 
 [01:10:24] Nancy Lieder:  
-Oh yes, it's a roll of a hundred years. You get to live out your lifetime, and so you have to assume our lifespan and go out a hundred years, and the world is going to be a very different place. But it's a process, and it will change region by region, depending on regional readiness. When we have a passage of Planet X and we have another pole shift, everyone's life is going to be turned upside down. There'll be a lot of changes then.
+Oh yes, it's a roll of 100 years. You get to live out your lifetime, and so you have to assume our lifespan and go out 100 years, and the world is going to be a very different place. But it's a process, and it will change region by region, depending on regional readiness. When we have a passage of Planet X and we have another pole shift, everyone's life is going to be turned upside down. There'll be a lot of changes then.
 
 [01:10:54] Art Bell:  
 Clearly, you talk about understanding. You asked these Zeta Reticulans the origin of the human species. You mentioned Jesus a little while ago, and yet you maintain the origin of the human species is extraterrestrial. Eh?
@@ -1154,7 +1154,7 @@ People go out because of cancer. Oh yeah, and we have human slavery practices. S
 Wait, wait. The ocean level will rise 675 feet?
 
 [01:34:33] Nancy Lieder:  
-Boy, Russia disappears. I'm telling you, Siberia is lowland, and the Amazon basin, the Mississippi basin, underwater. But you know, and it changes the life over. Life will become different, like a hundred years ago. Oh, you know, like the Amish live today, or third world countries do.
+Boy, Russia disappears. I'm telling you, Siberia is lowland, and the Amazon basin, the Mississippi basin, underwater. But you know, and it changes the life over. Life will become different, like 100 years ago. Oh, you know, like the Amish live today, or third world countries do.
 
 [01:34:56] Art Bell:  
 And the major part of our population, of course, is on the east and the west coast.

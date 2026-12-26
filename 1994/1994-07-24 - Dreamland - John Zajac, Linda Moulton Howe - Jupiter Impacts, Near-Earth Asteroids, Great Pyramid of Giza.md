@@ -43,7 +43,7 @@ What is more likely to kill you in a lifetime: a hurricane, a flood, a volcano, 
 Wow.
 
 [00:04:03] Linda Moulton Howe:  
-Yeah, and in addition to the fact that what has just happened on Jupiter could happen in our lifetime or maybe in the next thousand years to this Earth with yet unknown consequences, as the violence has subsided on Jupiter, it has raised even more mysteries now, with scientists who have some really interesting questions to solve.
+Yeah, and in addition to the fact that what has just happened on Jupiter could happen in our lifetime or maybe in the next 1,000 years to this Earth with yet unknown consequences, as the violence has subsided on Jupiter, it has raised even more mysteries now, with scientists who have some really interesting questions to solve.
 
 And among those are: What is all the black stuff at the impact sites? It might be sulfur, but no one knows for certain. How long will these big dark bruises stay on Jupiter's face now? And the answer is maybe months, and that they will be visible for amateur telescope watchers. So anyone listening who still wants to see these dark spots on Jupiter's face, they are visible through amateur telescopes right now.
 

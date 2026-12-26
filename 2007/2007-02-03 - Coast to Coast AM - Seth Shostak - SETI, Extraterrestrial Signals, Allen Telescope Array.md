@@ -548,13 +548,13 @@ Well, the Allen Telescope Array is for radio, so it's antennas. Now, as I say, i
 From a personal point of view, Seth, do you think that the signal, when it comes, if we assume it's going to come, will come by light and not radio? Have you made that transition?
 
 [00:56:57] Seth Shostak:  
-Well, I think that you know, looking at the way we send information around here on Earth, you know, we've always assumed in the SETI community it's going to be a radio signal because you know it's what you see in the movies, if nothing else. And but it's also the case that we developed radio technology first, right? Marconi's a hundred years ago. Well, lasers and the idea of using optical fibers and communicating by light - that's only 50 years old.
+Well, I think that you know, looking at the way we send information around here on Earth, you know, we've always assumed in the SETI community it's going to be a radio signal because you know it's what you see in the movies, if nothing else. And but it's also the case that we developed radio technology first, right? Marconi's 100 years ago. Well, lasers and the idea of using optical fibers and communicating by light - that's only 50 years old.
 
 [00:57:26] Art Bell:  
 Right?
 
 [00:57:27] Seth Shostak:  
-So you know, there's this history here that kind of prejudices us to look first at radio. But it turns out that actually that prejudice might not be completely unjustified because radio is a very inexpensive way in terms of the energy to send bits of information around, and you could say, "Well, yes, but as a civilization gets more advanced, and presumably these aliens are pretty advanced, any that might get in touch with us, they're going to move from radio up to optical or whatever." But look at the Earth, you know, there's still AM radio. This show is proof of that. This is a technology that goes back almost a hundred years, right? At least to 1920, and we still use it. In fact, we use more of it than ever.
+So you know, there's this history here that kind of prejudices us to look first at radio. But it turns out that actually that prejudice might not be completely unjustified because radio is a very inexpensive way in terms of the energy to send bits of information around, and you could say, "Well, yes, but as a civilization gets more advanced, and presumably these aliens are pretty advanced, any that might get in touch with us, they're going to move from radio up to optical or whatever." But look at the Earth, you know, there's still AM radio. This show is proof of that. This is a technology that goes back almost 100 years, right? At least to 1920, and we still use it. In fact, we use more of it than ever.
 
 [00:58:10] Art Bell:  
 You betcha. AM radio is not dead. Talk radio brought AM back, and AM's going to be with us for a long time.
@@ -866,7 +866,7 @@ Yeah, in principle, they could. Zeta Reticuli is what thirty-five light years aw
 Right, without two thousand whatever feet of or some giant antenna. In other words, something reasonable. Could they put up a radio telescope the size, let's say, of Arecibo and be getting our television or know that we're transmitting?
 
 [01:22:51] Seth Shostak:  
-No, no. The simple answer to that is that's not quite big enough. Yeah, you need something bigger than Arecibo. But look, we've gone from Marconi to Arecibo in a hundred years. You know, what kind of antenna could we build if we were a hundred years farther along? I mean, I don't begrudge the aliens the possibility of building really big antennas because, after all, it's not so hard to do it if somehow we made that a national priority to build a huge antenna, we could do it. And in fact, the astronomical community is also planning to build something called the Square Kilometer Array, once again demonstrating their singular imagination in naming telescopes. But the Square Kilometer Array will be a square kilometer in size. That's ten times the size of Arecibo, and we're going to build that in the next 15 years. So, you know, the aliens might have a huge antenna, and then they could maybe pick up our television. Actually, the stronger signals are not television; they're the military radars, but they're you know somewhat less entertaining to listen to.
+No, no. The simple answer to that is that's not quite big enough. Yeah, you need something bigger than Arecibo. But look, we've gone from Marconi to Arecibo in 100 years. You know, what kind of antenna could we build if we were 100 years farther along? I mean, I don't begrudge the aliens the possibility of building really big antennas because, after all, it's not so hard to do it if somehow we made that a national priority to build a huge antenna, we could do it. And in fact, the astronomical community is also planning to build something called the Square Kilometer Array, once again demonstrating their singular imagination in naming telescopes. But the Square Kilometer Array will be a square kilometer in size. That's ten times the size of Arecibo, and we're going to build that in the next 15 years. So, you know, the aliens might have a huge antenna, and then they could maybe pick up our television. Actually, the stronger signals are not television; they're the military radars, but they're you know somewhat less entertaining to listen to.
 
 [01:23:54] Art Bell:  
 Indeed. Let me give you question number ten, and you'll see why I was chuckling at this. Question number ten for Seth is: Can you describe, Seth, any examples of compelling evidence that extraterrestrial visitors have visited Earth?
@@ -1331,7 +1331,7 @@ I have another comment to make.
 Okay.
 
 [02:01:04] Caller 10 (Bill):  
-This search for extraterrestrial life with electromagnetic waves, I think, is quite ridiculous. We're dealing possibly with aliens a million years ahead, and they're not communicating with smoke signals.
+This search for extraterrestrial life with electromagnetic waves, I think, is quite ridiculous. We're dealing possibly with aliens 1 million years ahead, and they're not communicating with smoke signals.
 
 [02:01:20] Seth Shostak:  
 Well, Bill, what would you recommend?

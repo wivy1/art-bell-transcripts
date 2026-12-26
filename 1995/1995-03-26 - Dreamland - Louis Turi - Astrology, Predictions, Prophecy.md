@@ -270,7 +270,7 @@ All right. Again, I want to understand how serious these dates are. How much ene
 [00:20:38] Louis Turi:  
 Okay. We have been since the beginning of time, including California, suffering earthquakes. Okay. Okay. So those energy coming down will be no more and no less. Okay. We had that terrible earthquake in Japan, of course.
 
-But you have to remember also that we kept record of these earthquakes for less than a hundred years. Millions of years have elapsed before then, and how many earthquakes that haven't been reported? So the energy will not be worse than what it is. It has always been always been from a 3.5 to 8.2 maximum. It's not going to go higher than that. And those dates I'm giving you have the potential of being from a 4.5 to obviously a 6.5 earthquake.
+But you have to remember also that we kept record of these earthquakes for less than 100 years. Millions of years have elapsed before then, and how many earthquakes that haven't been reported? So the energy will not be worse than what it is. It has always been always been from a 3.5 to 8.2 maximum. It's not going to go higher than that. And those dates I'm giving you have the potential of being from a 4.5 to obviously a 6.5 earthquake.
 
 [00:21:24] Art Bell:  
 4.5 to 6.5. That's

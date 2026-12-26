@@ -157,7 +157,7 @@ The EM effect, the electromagnetic effects, I believe, in terms of the physics t
 Okay.
 
 [00:09:57] Richard C. Hoagland:  
-Because it turns out that the electromagnetic spectrum that we deal with is only half of the true electromagnetic spectrum which exists and which was modeled by people like Clerk Maxwell, James Clerk Maxwell, about a hundred years ago, and people that came after him, physicists who are cited very ably by people like Bearden.
+Because it turns out that the electromagnetic spectrum that we deal with is only half of the true electromagnetic spectrum which exists and which was modeled by people like Clerk Maxwell, James Clerk Maxwell, about 100 years ago, and people that came after him, physicists who are cited very ably by people like Bearden.
 
 We're going to be posting in the physics lab of Enterprise experiments and papers and actual video clips from people who have done a remarkable job of documenting this physics, without in many cases knowing what they were documenting. And one of the most remarkable to me is well, it came to me about three or four years ago from the work of Dr. Bruce DePalma, a name that I'm sure we have discussed on your show from time to time.
 

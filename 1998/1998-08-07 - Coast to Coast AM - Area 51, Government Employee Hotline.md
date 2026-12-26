@@ -253,7 +253,7 @@ You're telling me the government employs people 13 years old?
 Mm-hmm. Because we're the new people. The new people. And they teach us early, basically, to go out and kill and destroy.
 
 [00:15:53] Art Bell:  
-The government is teaching thirteen-year-olds to kill and destroy?
+The government is teaching 13-year-olds to kill and destroy?
 
 [00:15:57] Caller 2:  
 You betcha.
@@ -265,7 +265,7 @@ Well, now that I ponder recent headlines, that might make some perverted sense.
 Yeah. Funny, I just took out a missile silo.
 
 [00:16:11] Art Bell:  
-You took out a missile silo. Pretty ambitious for a thirteen-year-old.
+You took out a missile silo. Pretty ambitious for a 13-year-old.
 
 [00:16:16] Caller 2:  
 Oh, I know. It's fun too. And the guy he's had on talking about the ray guns. Yeah. He's on the money.

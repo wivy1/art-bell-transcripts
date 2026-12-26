@@ -591,7 +591,7 @@ May I bring up a new subject?
 Okay.
 
 [00:55:44] Caller 9 (Bob):  
-When in a thousand years, if we launch rockets to the east,
+When in 1,000 years, if we launch rockets to the east,
 
 [00:55:52] Art Bell:  
 To where?
@@ -651,7 +651,7 @@ Well, yeah, but I'm talking about you get down to fine points. Even micro forces
 I have no idea what you're talking about. Well, I
 
 [00:56:31] Caller 9 (Bob):  
-Wanted to tell you when after a thousand years, all the accumulated forces of the rocket launchings would make the Earth slow. Oh, we don't know by a millisecond or what.
+Wanted to tell you when after 1,000 years, all the accumulated forces of the rocket launchings would make the Earth slow. Oh, we don't know by a millisecond or what.
 
 [00:56:44] Art Bell:  
 I've got you. All right, thank you. I see what he's saying now. He's saying that rockets launching themselves from the Earth's surface on a consistent basis, attaining escape velocity, will act sort of like retro rockets for the Earth, slowing the Earth itself. Finally, I grasped what he was trying to tell me there. I, I'm, I'm unsure exactly, frankly, how to respond. That. Interesting. Very interesting. I suppose it could be. Anything could be, right? We'll be back in just one. Yeah, I don't know whether we're slowing up the Earth or not. That sort of-will you know, Art? If man had been meant to go out into space, God would have strapped rockets to his butt, or something. So I don't know. They've measured any slowing of the Earth as a result of all the rockets we fired. Be interesting to know. West of the Rockies, you're on the air. Hi.

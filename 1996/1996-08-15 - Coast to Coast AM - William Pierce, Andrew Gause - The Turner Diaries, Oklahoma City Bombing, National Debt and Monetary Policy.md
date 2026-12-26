@@ -890,7 +890,7 @@ On the basis of figure this out, as Ross Perot so adroitly pointed out in the ca
 Right.
 
 [01:34:25] Andrew Gause:  
-Now the number of Treasury bond auctions scheduled for the coming three months is absolutely staggering. I was watching during the third leg of the refunding yesterday when they were selling the thirty-year bond.
+Now the number of Treasury bond auctions scheduled for the coming three months is absolutely staggering. I was watching during the third leg of the refunding yesterday when they were selling the 30-year bond.
 
 [01:34:38] Art Bell:  
 There was moderate interest. They called it a moderate interest in the bonds, and so they were happy about that. And they say that's why the market went up. Would you agree with that?
@@ -1907,7 +1907,7 @@ I like credit unions only because it's honest banking. Commercial banks create m
 Okay.
 
 [02:36:08] Andrew Gause:  
-I would suggest if you have money in a credit union, understand that it's tied to your neighbor's thirty-year mortgage. If you don't mind having money in there for 30 years, it's a great place to put it. But if you're looking for a short-term out, you might get caught in a squeeze if a bunch of depositors start requesting their money back from a credit union and the credit union has it all loaned out in thirty-year bonds or thirty-year.
+I would suggest if you have money in a credit union, understand that it's tied to your neighbor's 30-year mortgage. If you don't mind having money in there for 30 years, it's a great place to put it. But if you're looking for a short-term out, you might get caught in a squeeze if a bunch of depositors start requesting their money back from a credit union and the credit union has it all loaned out in thirty-year bonds or thirty-year.
 
 [02:36:29] Caller 11:  
 Right. So what? What are you saying that for a small, very small? For I own my own home. Does that matter?

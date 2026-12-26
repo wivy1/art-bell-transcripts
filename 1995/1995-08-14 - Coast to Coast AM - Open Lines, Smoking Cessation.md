@@ -131,7 +131,7 @@ Kind of want to get live.
 Well, what's on sports?
 
 [00:26:11] Caller 2 (Sean):  
-No, actually, I can't remember. Not that great. But anyway, you had a twenty-one-year-old a few nights ago that was talking about Japan, making some really stupid comments as far as the H bomb.
+No, actually, I can't remember. Not that great. But anyway, you had a 21-year-old a few nights ago that was talking about Japan, making some really stupid comments as far as the H bomb.
 
 [00:26:24] Art Bell:  
 Yes.

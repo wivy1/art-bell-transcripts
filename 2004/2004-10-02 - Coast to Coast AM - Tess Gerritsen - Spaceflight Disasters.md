@@ -157,7 +157,7 @@ And you know, it just always idealistically, it always irks me when I hear about
 Well, all right, let's just for grins, right now, let us say there is a land connection between Greenland and the North Pole. Would that, for you, make Denmark's case that they basically own it.
 
 [00:29:18] Caller 2:  
-Well, not necessarily. The way the maps have been drawn for hundreds of years, or you know, at least a hundred years, Denmark ends at you know the current boundary.
+Well, not necessarily. The way the maps have been drawn for hundreds of years, or you know, at least 100 years, Denmark ends at you know the current boundary.
 
 [00:29:30] Art Bell:  
 Yes.

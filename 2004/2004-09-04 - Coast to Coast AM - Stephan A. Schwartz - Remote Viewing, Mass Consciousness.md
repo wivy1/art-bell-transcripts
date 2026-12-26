@@ -933,7 +933,7 @@ And then he kept one chip, and he sent the other five chips off to scientists wh
 Yes.
 
 [01:02:56] Stephan A. Schwartz:  
-And then he asked. Then he had a computer randomly select out of that long period of time that he had been recording these clicks to select just a particular thirty-minute period during all those months.
+And then he asked. Then he had a computer randomly select out of that long period of time that he had been recording these clicks to select just a particular 30-minute period during all those months.
 
 [01:03:09] Art Bell:  
 Yes.

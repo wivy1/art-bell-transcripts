@@ -65,7 +65,7 @@ Right.
 Is that accurate?
 
 [00:10:27] Gregg Braden:  
-There are subtexts that suggest that there are many halls of records, and that particular one under the Sphinx may contain a continuous record of human history for the last fifty thousand years or so, prior to its closing around the ice age about ten thousand five hundred years ago. So, if and that's a perfect example, if that were done in front of live public scrutiny, you know, covered by CNN and the Fox networks, which are proposing to do just that.
+There are subtexts that suggest that there are many halls of records, and that particular one under the Sphinx may contain a continuous record of human history for the last 50,000 years or so, prior to its closing around the ice age about 10,500 years ago. So, if and that's a perfect example, if that were done in front of live public scrutiny, you know, covered by CNN and the Fox networks, which are proposing to do just that.
 
 [00:11:00] Art Bell:  
 Oh yes.
@@ -113,16 +113,16 @@ In Egypt.
 What do you think that would do to those who take the word of the Bible literally?
 
 [00:13:27] Gregg Braden:  
-Well, this is again, Art. This is a perfect lead-in for what we're doing tonight, because what happened, and this is the key, and why I've really put a lot of thought into the way we can approach this tonight. Seventeen hundred years ago, Art, key elements of our most sacred texts were taken out of the open literature, and the technology, the belief systems, the history, the science that we have developed since that time are based at very best they're based in incomplete understandings of our relationship with our world and with one another.
+Well, this is again, Art. This is a perfect lead-in for what we're doing tonight, because what happened, and this is the key, and why I've really put a lot of thought into the way we can approach this tonight. 1,700 years ago, Art, key elements of our most sacred texts were taken out of the open literature, and the technology, the belief systems, the history, the science that we have developed since that time are based at very best they're based in incomplete understandings of our relationship with our world and with one another.
 
 [00:14:03] Art Bell:  
-All right, seventeen hundred years ago, right?
+All right, 1,700 years ago, right?
 
 [00:14:05] Gregg Braden:  
-Seventeen hundred years ago.
+1,700 years ago.
 
 [00:14:06] Art Bell:  
-Why do you think? Why do you think seventeen hundred years ago they got real revisionist? Why do you think that?
+Why do you think? Why do you think 1,700 years ago they got real revisionist? Why do you think that?
 
 [00:14:13] Gregg Braden:  
 Ah, you know. I've gone back and forth. I've looked the text to see exactly why this was in the year 325 A.D. during the time of Constantine.
@@ -152,7 +152,7 @@ Then I would have to say okay, fine. Why?
 Well, why?
 
 [00:15:38] Art Bell:  
-Why revise history at about seventeen hundred years? Why?
+Why revise history at about 1,700 years? Why?
 
 [00:15:41] Gregg Braden:  
 You know, I don't know why that particular date. I don't know.
@@ -161,7 +161,7 @@ You know, I don't know why that particular date. I don't know.
 No, I'm not asking that. Why do it at all? What's the motivation?
 
 [00:15:48] Gregg Braden:  
-Well, the intent in the open literature, the intent was that there were redundant texts. They were confusing. They were mysterious. They didn't make sense to the common people, and that's exactly what we're seeing today: is people believing that they can interpret our experience of life for us. So, so 1,700 years ago, they were saying, you know, the average man really isn't capable of understanding this kind of material. Let's make it simple for him. We're kind of seeing that that same thing again today. And one of the places where, on the one hand, this happened. On the other hand, it may not make that much difference now because those texts were also the basis for what later became the Dead Sea Scrolls, they were the basis for the Nag Hammadi libraries, the great libraries in Lhasa. By the way, we're going there in April, and next time we do a show, I hope to have some new information directly from those libraries to share with you, because the information was so key; it wasn't relegated to a single text, Art. It was very well known before seventeen hundred years ago. So at the very best, and this is what leads us right into our discussion tonight. At the very best, our view of our world today, our science, our technology, our history is based in incomplete information. So what I'd say to people who are adamant about looking at the text, I agree 100%. Go back pre 1700 years ago and look at the original text. And
+Well, the intent in the open literature, the intent was that there were redundant texts. They were confusing. They were mysterious. They didn't make sense to the common people, and that's exactly what we're seeing today: is people believing that they can interpret our experience of life for us. So, so 1,700 years ago, they were saying, you know, the average man really isn't capable of understanding this kind of material. Let's make it simple for him. We're kind of seeing that that same thing again today. And one of the places where, on the one hand, this happened. On the other hand, it may not make that much difference now because those texts were also the basis for what later became the Dead Sea Scrolls, they were the basis for the Nag Hammadi libraries, the great libraries in Lhasa. By the way, we're going there in April, and next time we do a show, I hope to have some new information directly from those libraries to share with you, because the information was so key; it wasn't relegated to a single text, Art. It was very well known before 1,700 years ago. So at the very best, and this is what leads us right into our discussion tonight. At the very best, our view of our world today, our science, our technology, our history is based in incomplete information. So what I'd say to people who are adamant about looking at the text, I agree 100%. Go back pre 1700 years ago and look at the original text. And
 
 [00:17:24] Art Bell:  
 Incomplete, Gregg. How about willfully incorrect? Would you go for that?
@@ -305,7 +305,7 @@ It was not accurate. We were just there. We came home in December, and to the be
 I am answering as Zahi would. I didn't say that was necessarily what I believed. Zahi would say no, and then I asked him another question. I've got it on videotape when I was there. I said, Doctor Hawass, what evidence is there that at one time this may have been Atlantis? And his answer, in good, strong Egyptian-accented voice, was, "Art, never one drop of sand has ever indicated Atlantis was anywhere near here."
 
 [00:26:28] Gregg Braden:  
-You know, Art, this ties back to the first question you asked me when we came on almost an hour ago. If we were to confirm this face on Mars, which by some estimates is being dated at over fifty thousand years old, which incidentally is the same age that the Hall of Records, the continuous record of human history, over fifty thousand years. Or if,
+You know, Art, this ties back to the first question you asked me when we came on almost an hour ago. If we were to confirm this face on Mars, which by some estimates is being dated at over 50,000 years old, which incidentally is the same age that the Hall of Records, the continuous record of human history, over 50,000 years. Or if,
 
 [00:26:53] Art Bell:  
 By the way, how do we know that? How do we know it's that old?
@@ -332,10 +332,10 @@ He is a creationist, and as a matter of fact, I think they're going to repeat th
 No, I'm not familiar with his work.
 
 [00:29:20] Art Bell:  
-He thinks that we are six thousand years old, not a year older. Six thousand years.
+He thinks that we are 6,000 years old, not a year older. Six thousand years.
 
 [00:29:27] Gregg Braden:  
-You know, this is a synchronicity again, Art. I was just going to say those exact words because you add the implications. There are some belief systems that believe Earth is exactly six thousand years old. And then we look at the Aboriginal oral traditions that go back many thousands of years. We look at their DNA that goes back thirty five thousand years. We look at the implications in our own history, and we believe that we're pretty liberal here in the West in some respects. And we look at what happened with John West and Robert Schoch trying to date the Sphinx at only eight thousand years old, and we're talking about now dating that pre ice age. The implications. I believe this is the generation where all this changes. That this is the generation where we are living the past paradigm, and we're developing a new one. And what's happening in the presence of one another in this generation, next generation, it'll be a little easier because the new ideas now have been offered. This is the generation. I think history will look back at this generation, Art, and they're going to say this is where the choices were made to embrace the inner technology rather than giving our power away to the machines that we've built. This is the generation that chose to really embrace the history and the heritage that that we have behind us and carry it forward.
+You know, this is a synchronicity again, Art. I was just going to say those exact words because you add the implications. There are some belief systems that believe Earth is exactly 6,000 years old. And then we look at the Aboriginal oral traditions that go back many thousands of years. We look at their DNA that goes back 35,000 years. We look at the implications in our own history, and we believe that we're pretty liberal here in the West in some respects. And we look at what happened with John West and Robert Schoch trying to date the Sphinx at only 8,000 years old, and we're talking about now dating that pre ice age. The implications. I believe this is the generation where all this changes. That this is the generation where we are living the past paradigm, and we're developing a new one. And what's happening in the presence of one another in this generation, next generation, it'll be a little easier because the new ideas now have been offered. This is the generation. I think history will look back at this generation, Art, and they're going to say this is where the choices were made to embrace the inner technology rather than giving our power away to the machines that we've built. This is the generation that chose to really embrace the history and the heritage that that we have behind us and carry it forward.
 
 [00:30:54] Art Bell:  
 Gregg, what social signs could you point to for me to substantiate that that this generation is going to be the one?
@@ -671,7 +671,7 @@ He said, "Let's count the number of layers of silt on top of this." And he said,
 I believe, Gregg, that it that in fact there were prior high, technologically achieving civilizations on Earth that may have come and gone many times. I believe that almost without question.
 
 [00:49:59] Gregg Braden:  
-I believe that as well, Art, and that's precisely where the rest of our conversation tonight is going to lead to. Because up until seventeen hundred years ago, we knew pretty much what they knew. We understood fundamental key relationships between ourselves, our world, the way that we function within our world, and when those left, when they were taken out of our texts 1,700 years ago, we developed a science, a mathematics, a technology that it's the best we could do with what we had, and it's based on incomplete information. Now, even though those texts were taken from us, as we're going back into the great libraries in Lhasa, in Tibet, for example, or through the Nag Hammadi Library, or the Dead Sea Scrolls, or the Gnostic traditions, or wherever the in Ethiopia, the translations in Ethiopia, wherever they're coming from, they're telling us about they're reminding us of what I think many people always felt inside-that's just what you're saying, Art-that that our history predates what our texts are saying to us, and that we lived our lives much differently then than we do now. The reason this is important is because I know you've had many guests on your show, and I certainly have people that come to my conferences and my seminars, and they're saying, "Well, Gregg, what about the breakdown of the ozone layer and high-frequency ultraviolet light?"
+I believe that as well, Art, and that's precisely where the rest of our conversation tonight is going to lead to. Because up until 1,700 years ago, we knew pretty much what they knew. We understood fundamental key relationships between ourselves, our world, the way that we function within our world, and when those left, when they were taken out of our texts 1,700 years ago, we developed a science, a mathematics, a technology that it's the best we could do with what we had, and it's based on incomplete information. Now, even though those texts were taken from us, as we're going back into the great libraries in Lhasa, in Tibet, for example, or through the Nag Hammadi Library, or the Dead Sea Scrolls, or the Gnostic traditions, or wherever the in Ethiopia, the translations in Ethiopia, wherever they're coming from, they're telling us about they're reminding us of what I think many people always felt inside-that's just what you're saying, Art-that that our history predates what our texts are saying to us, and that we lived our lives much differently then than we do now. The reason this is important is because I know you've had many guests on your show, and I certainly have people that come to my conferences and my seminars, and they're saying, "Well, Gregg, what about the breakdown of the ozone layer and high-frequency ultraviolet light?"
 
 [00:51:26] Art Bell:  
 Just before we're going to get to specifics, but just before we delve into that, Gregg, you must know of Professor Michio Kaku.
@@ -1051,7 +1051,7 @@ But these aren't yogis. What they're finding, and they've taken this even
 No no, but with the yogis, it has been so well documented.
 
 [01:16:56] Gregg Braden:  
-Well, sure. And the point is, we're not all yogis, and we all have emotion, and emotion has been so overlooked in the Western world for the first time. Art and I've witnessed, documented. We show this in our seminars, and I've been part of the research. We've actually documented emotion as a physical waveform, and that waveform we've actually documented. Now I've seen documented how that waveform either turns off or turns on key genetic sequences on DNA, and that is a technology, and that's the technology I believe one of four key technologies that was lost seventeen hundred years ago.
+Well, sure. And the point is, we're not all yogis, and we all have emotion, and emotion has been so overlooked in the Western world for the first time. Art and I've witnessed, documented. We show this in our seminars, and I've been part of the research. We've actually documented emotion as a physical waveform, and that waveform we've actually documented. Now I've seen documented how that waveform either turns off or turns on key genetic sequences on DNA, and that is a technology, and that's the technology I believe one of four key technologies that was lost 1,700 years ago.
 
 [01:17:44] Art Bell:  
 Wouldn't you agree, though, that if they had actually documented genetic change, that it would be front page news in lay newspapers, much less medical?
@@ -1288,7 +1288,7 @@ Art, it's more than belief, and I'm going to be really clear. I'm not suggesting
 I understand,
 
 [01:35:58] Gregg Braden:  
-And I have to be really clear about that again. Seventeen hundred years ago, these traditions that we knew before this time reminded us of our relationship with our world and with one another, and they left us the keys, the codes to embrace the elements of nature.
+And I have to be really clear about that again. 1,700 years ago, these traditions that we knew before this time reminded us of our relationship with our world and with one another, and they left us the keys, the codes to embrace the elements of nature.
 
 [01:36:20] Art Bell:  
 All right, hold it.
@@ -1363,7 +1363,7 @@ Okay, and that's a question for me.
 You bet, not me.
 
 [01:41:26] Gregg Braden:  
-Okay, well, Thomas, what I believe we're seeing our history in the last seventeen hundred years. I'm going to keep going back to this. Seventeen hundred years ago, we began to separate our spiritual outlook of life from everything else in life, and prior to that time, we did not. What I believe we're seeing now is a breakdown of the boundaries between what we consider to be spiritual and non-spiritual. The answer is yes. Science is being forced to define now actually what consciousness is, because it's consciousness within the cell that's allowing these changes to come about. So, in a nutshell, that's what I believe is happening. We can certainly expand on that, but I certainly see that happening when we go back into the ancient texts, the Egyptian traditions, the Mayan traditions, Native American, or the ancient Essenes. It's their spiritual understanding of honoring life within our bodies and honoring our relationship with the earth that brings about these changes.
+Okay, well, Thomas, what I believe we're seeing our history in the last 1,700 years. I'm going to keep going back to this. 1,700 years ago, we began to separate our spiritual outlook of life from everything else in life, and prior to that time, we did not. What I believe we're seeing now is a breakdown of the boundaries between what we consider to be spiritual and non-spiritual. The answer is yes. Science is being forced to define now actually what consciousness is, because it's consciousness within the cell that's allowing these changes to come about. So, in a nutshell, that's what I believe is happening. We can certainly expand on that, but I certainly see that happening when we go back into the ancient texts, the Egyptian traditions, the Mayan traditions, Native American, or the ancient Essenes. It's their spiritual understanding of honoring life within our bodies and honoring our relationship with the earth that brings about these changes.
 
 [01:42:32] Art Bell:  
 All right,
@@ -1420,7 +1420,7 @@ No, no. Just give us your first name.
 Nancy.
 
 [01:46:28] Gregg Braden:  
-Nancy. Nancy. What I'd like to say, I've had people speak to me about the same thing, and what I, first of all, I'll say that I would never choose to convince or persuade anyone of anything because that's not what this is all about. We're simply offering possibilities, and when we go back into those original texts, pre-1,700 years ago, they're very much aligned with everything that we're saying now. It's only after the distortions of seventeen hundred years ago, and then later in the fifteenth century.
+Nancy. Nancy. What I'd like to say, I've had people speak to me about the same thing, and what I, first of all, I'll say that I would never choose to convince or persuade anyone of anything because that's not what this is all about. We're simply offering possibilities, and when we go back into those original texts, pre-1,700 years ago, they're very much aligned with everything that we're saying now. It's only after the distortions of 1,700 years ago, and then later in the fifteenth century.
 
 [01:47:00] Art Bell:  
 You know, Gregg, I don't think that either Nancy nor myself are arguing with you with regard to your belief in an ancient civilization, or for that matter, a lot of the rest of the stuff that you've said. What we're saying is that we believe that a good 20% or less or more, whatever you want to assign percentage-wise, of people would not be able to begin to accept it. Would regard this as from the devil. Absolutely. And there would be violence on a scale that you can't imagine at this time.

@@ -1109,7 +1109,7 @@ Right, I know, it's very confusing.
 It is very confusing, and it's very hard on program directors and radio stations that are trying to schedule things and have contracts to carry shows. They have to then shift it twice a year, and it just it's very very difficult. So I don't know how that's going to be resolved, but maybe people down in Arizona could call KFYI and see what—ask them to. But I don't know what they can do.
 
 [01:56:39] Caller 19 (Lloyd):  
-Well, see, you said I believe it was last Thursday, wasn't it, when you was going to play the rerun, the nineteen-minute tape of him.
+Well, see, you said I believe it was last Thursday, wasn't it, when you was going to play the rerun, the 19-minute tape of him.
 
 [01:56:47] Art Bell:  
 Yeah, it was in the second hour,

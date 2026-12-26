@@ -1156,7 +1156,7 @@ That there was
 This all. But that word itself. But the word itself is the same word. Word I've used, and that was independent of me. The end of time, and that's what I've been saying in the last few weeks to my crew. All right. I feel it's the end of time. When she said that, I was really enjoying listening to her. I don't necessarily agree with everything, but she's very enjoyable to listen to.
 
 [01:07:52] Art Bell:  
-Ray from Trenton, New Jersey, says Happy Holidays. Time, will it end? Did it ever begin? Is there a present, past, future, or just an eternal here and now that's always been and always will be? What does Ed Dames see when he remote views the concept of time? What does he see happening on the Earth a thousand years from now? What does he see happening on the Earth a million years from now? And the answer is you also hit some kind of wall.
+Ray from Trenton, New Jersey, says Happy Holidays. Time, will it end? Did it ever begin? Is there a present, past, future, or just an eternal here and now that's always been and always will be? What does Ed Dames see when he remote views the concept of time? What does he see happening on the Earth 1,000 years from now? What does he see happening on the Earth 1 million years from now? And the answer is you also hit some kind of wall.
 
 [01:08:21] Edward A. Dames:  
 I'm not worried about a million or 50,000 or five years from now. We're looking at 2003, and I have, as far as I'm concerned, the bridge is out ahead, and I. That's why it was enjoyable to listen to Sylvia until she said that, and now you know she's that struck a really responsive chord because I had planned on a national workshop tour, teach remote viewing. I have three months of workshops, but I have not. I don't have any workshops planned past March because I something wicked this way comes. I do not feel
@@ -1567,7 +1567,7 @@ Living things.
 Are they designed living?
 
 [01:36:25] Edward A. Dames:  
-They're designed. They're designed living things. They're not an evolved life form. They're a designed life form. I know you think you get you gotta you've got let's say you have a civilization that's nominally a hundred million years ahead of us. This is not a problem to make something like this, Art, especially when I tell you about the Roswell event and what went down there. You'll see that making something like a rod that gathers intelligence and is not a problem.
+They're designed. They're designed living things. They're not an evolved life form. They're a designed life form. I know you think you get you gotta you've got let's say you have a civilization that's nominally 100 million years ahead of us. This is not a problem to make something like this, Art, especially when I tell you about the Roswell event and what went down there. You'll see that making something like a rod that gathers intelligence and is not a problem.
 
 [01:36:58] Art Bell:  
 Ah, Ed, what sort of entity manufactured these to gather the intelligence?

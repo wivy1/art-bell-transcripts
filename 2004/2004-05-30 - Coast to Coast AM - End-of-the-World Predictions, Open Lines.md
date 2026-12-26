@@ -3019,13 +3019,13 @@ But see, you know, the same book you're talking about says we are not to know th
 Yeah, that's true. Not the day or the hour, but the seasons and the time.
 
 [02:26:05] Art Bell:  
-Yeah. So. So. So will we? But you think another thousand years, huh?
+Yeah. So. So. So will we? But you think another 1,000 years, huh?
 
 [02:26:11] Caller 42 (Ann):  
 Well, that's the eighth day. You know that, or rather, the seventh day, so we're coming to the end of the sixth day.
 
 [02:26:18] Art Bell:  
-How do you know we haven't already just about run past the thousand years of peace?
+How do you know we haven't already just about run past the 1,000 years of peace?
 
 [02:26:23] Caller 42 (Ann):  
 Well, no, we're not into peace yet. We're headed for war. We're headed for war. I think the dynamics are in place, and all the sixes. By the way, all the sixes are coming up: six, six, six, eleven, six, twelve, and six, thirteen next month. Oh, and Election Day's on Mexican Day of the Dead.

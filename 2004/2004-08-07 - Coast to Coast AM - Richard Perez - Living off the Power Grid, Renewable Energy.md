@@ -286,7 +286,7 @@ Good to be here.
 You were talking about the war earlier, and you know we have a born again Christian as a president, and he knows that we're living in the last days. And if you notice, we've been going through some pretty bad weather, and we're supposed to be going through some famines that's going to come about, and we're going to have a lot of people dying and a lot of people sick. And they said that they have to lower the population because of this. And as you know, I guess I don't know if you've been told, but a lot of our soldiers are sick now, and many of the people there in Iraq are.
 
 [00:27:46] Art Bell:  
-A lot of people are sick in Iraq, my dear, because of the depleted uranium shells that we. On top of, of course, what the shells did, but the depleted uranium shells that were used, it'll be around for a thousand years or so, and there are claims that there are many, many sick already. So that certainly is true. West of the Rockies, you're on the air. Hello, hello,
+A lot of people are sick in Iraq, my dear, because of the depleted uranium shells that we. On top of, of course, what the shells did, but the depleted uranium shells that were used, it'll be around for 1,000 years or so, and there are claims that there are many, many sick already. So that certainly is true. West of the Rockies, you're on the air. Hello, hello,
 
 [00:28:12] Caller 6 (John):  
 Hello. This is John.
@@ -1434,7 +1434,7 @@ So here we have free electricity for them. In a-
 Let's think about this for a second. If they're forced to buy at the same rate that you pay, in other words, retail, they're actually-I mean-that's got to be a losing proposition for them because, like every other business, they buy electricity at a certain rate and then resell it at an inflated rate. Hence, that's how they make their money, their profit. That's where their profit comes from. So, I just can't see how you would convince them that for them it would be a good deal.
 
 [01:33:41] Richard Perez:  
-Well, it's going to require a change in the utilities mentality. All right, you know, utilities a hundred years from now are not going to be power producers. They're going to be power brokers. In fact, they are this already.
+Well, it's going to require a change in the utilities mentality. All right, you know, utilities 100 years from now are not going to be power producers. They're going to be power brokers. In fact, they are this already.
 
 [01:33:58] Art Bell:  
 Yeah, they really are now. That's why I asked you the question. In other words, how? What argument do you make to make it attractive for them?

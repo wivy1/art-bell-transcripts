@@ -806,7 +806,7 @@ Let me make a prediction. I want to make one prediction here. First of all, I do
 Well, then maybe we ought to shift our discussion. Richard, you want to say something?
 
 [01:35:30] Richard C. Hoagland:  
-Yeah, I've been extraordinarily patient and quiet here, which is a characteristic. Let me say a couple things. Sure. You know, Gene's analogy with the history of flight is only good up to a point, because the history of flight was building on a well-developed science of aerodynamics, fluid dynamics, etc., that was literally a hundred years old. It was a very mature science. It was a very immature technology, and immature engineering, but it was based on a very mature science.
+Yeah, I've been extraordinarily patient and quiet here, which is a characteristic. Let me say a couple things. Sure. You know, Gene's analogy with the history of flight is only good up to a point, because the history of flight was building on a well-developed science of aerodynamics, fluid dynamics, etc., that was literally 100 years old. It was a very mature science. It was a very immature technology, and immature engineering, but it was based on a very mature science.
 
 [01:36:05] Eugene Mallove:  
 Richard, I would just differ a little on that. I don't think the science of aerodynamics was that mature when the Wright brothers flew. In fact, they built their own wind tunnel and had to make their own measures.
@@ -1061,7 +1061,7 @@ What?
 But it will be so irrefutable by the processes demonstrated in the concrete experiment. It will be so irrefutable that there will be no choice but to get on the wagon and say, "Look, clearly there is a profound energy source in space." You know, it won't be any choice. Okay, for those who do the experiments now. Obviously, I am not predicting the scientific establishment caving in under any circumstances. But I am telling you, my good friends, that when you properly do some rather simple experiments, okay, when you do them, you see the genie. He's there. He's been here for a hell of a long time, and he is ready to come out.
 
 [01:55:35] Richard C. Hoagland:  
-Art, do you remember on your show, however many times I have said that about a hundred years ago, in the heyday of Maxwell and those other giants of classical physics of the nineteenth century, we somehow took a wrong turn.
+Art, do you remember on your show, however many times I have said that about 100 years ago, in the heyday of Maxwell and those other giants of classical physics of the nineteenth century, we somehow took a wrong turn.
 
 [01:55:50] Art Bell:  
 Yes, and we went in the wrong direction.

@@ -1118,13 +1118,13 @@ I agree with that.
 You do?
 
 [02:16:10] Russell Targ:  
-Especially looking at things back in time is very complicated. In a nutshell, if you describe what happened a hundred years ago, nobody knows whether it's true until you verify it. Of course.
+Especially looking at things back in time is very complicated. In a nutshell, if you describe what happened 100 years ago, nobody knows whether it's true until you verify it. Of course.
 
 [02:16:26] Art Bell:  
 Right.
 
 [02:16:27] Russell Targ:  
-So one of the places you could have gotten the information is looking backwards a hundred years in time. An easier place to get it is from the verification in your future. So it's just very hard to tell whether somebody actually looked back in time. But looking forward in time is very easy to verify. If we decide to show you an object of a particular kind, if the silver market goes up, we'll show you a different object if it goes down, and nobody on earth knows what those objects could be because silver doesn't trade until tomorrow. And you say it looks to me like a soda bottle with a pink top. Silver goes up, and we show you the target that the judge had chosen, and you get to see a soda bottle. That target had not been chosen until the future event occurred. So we know for a fact that the only place you could have gotten that information, time after time, is by looking into your future.
+So one of the places you could have gotten the information is looking backwards 100 years in time. An easier place to get it is from the verification in your future. So it's just very hard to tell whether somebody actually looked back in time. But looking forward in time is very easy to verify. If we decide to show you an object of a particular kind, if the silver market goes up, we'll show you a different object if it goes down, and nobody on earth knows what those objects could be because silver doesn't trade until tomorrow. And you say it looks to me like a soda bottle with a pink top. Silver goes up, and we show you the target that the judge had chosen, and you get to see a soda bottle. That target had not been chosen until the future event occurred. So we know for a fact that the only place you could have gotten that information, time after time, is by looking into your future.
 
 [02:17:31] Art Bell:  
 And as a matter of interest, in such controlled experiments, Russell, what percentage of time were the people able to discern the gold market's following day's movement?

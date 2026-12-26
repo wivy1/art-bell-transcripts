@@ -590,7 +590,7 @@ Barring that possibility,
 Frankenstein.
 
 [01:06:08] Paul Davids:  
-Yes, and maybe a thousand years in the future. But we've recovered very solid specimens of woolly mammoths from long, long ago. So why not a human brain?
+Yes, and maybe 1,000 years in the future. But we've recovered very solid specimens of woolly mammoths from long, long ago. So why not a human brain?
 
 [01:06:21] Art Bell:  
 Well, let me stop you right there.
@@ -2571,7 +2571,7 @@ Mm-hmm.
 But maybe at the end of the week, like Friday night, Saturday, I may have Dr. Frank on. All I can tell you is, I'm working on it.
 
 [03:09:39] Caller 27 (Jeff):  
-Oh, there's one book that you may want to pick up. I think it's something called the Starflight Handbook, and I forgot what this is on, but there is a star that's going to be coming within one third of a light year of our solar system, in about eight hundred thousand years. So that might be something for a future topic.
+Oh, there's one book that you may want to pick up. I think it's something called the Starflight Handbook, and I forgot what this is on, but there is a star that's going to be coming within one third of a light year of our solar system, in about 800,000 years. So that might be something for a future topic.
 
 [03:09:55] Art Bell:  
 Well, it's away in the future, huh? All right. Thank you very much for the call. I appreciate that. Thank you. And let me tell you, there, boy, there are some astoundingly controversial things going on with regard to Egypt. God, I mean, so astoundingly controversial that even I would think before broadcasting them. But I'm going to do it. That may be coming up this week. Dr. Frank is being approached by an intermediary about coming on the show. I'd love to have him on. Joyce Riley has some startling information to relay to you. That's coming up. David Oates has done reversals on the NASA guys. He says they're so startling that he's afraid to put a lot of them on the air. I'm going to encourage him to do that. He said they're amazingly clear. There are also reversals on Victor, and he is presently working on those. I've got a lot of things potentially coming up this week, and I'm going to have to. I haven't scheduled anything, you know, not a hard schedule yet because I'm not sure of where the priorities are going to where they're going to be. So as they come up, you'll hear about it. West of the Rockies, you're on the air. Hi.

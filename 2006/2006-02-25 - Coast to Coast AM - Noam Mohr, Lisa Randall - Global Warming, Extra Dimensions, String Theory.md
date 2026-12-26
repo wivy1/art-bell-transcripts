@@ -983,7 +983,7 @@ You know, that's a real question. Is it at a runaway point? I mean, what scienti
 Have you seen the photographs? We talked of this earlier of the North Ice Cap. Have you seen what's happened to it in the last few years?
 
 [01:23:25] Lisa Randall:  
-Yeah, I actually just saw a presentation by Al Gore, which is really quite. Whatever you think of politics, I know some of your listeners agree and disagree. It's a very effective presentation. You see just pictures of what has been happening, and you see scientific evidence in the form of ice cores, which I think is one of the most significant results that really tell us that over the thousand years we are in a very different era. We really do have different temperatures and different levels of carbon dioxide than we've seen in a thousand years. Of course, we can say we don't know what happened before that, but it's clear it's not some minor phenomena. This is a major phenomena that's going to have global effects on our planet, and unless we do something soon, we will see disastrous consequences, I believe.
+Yeah, I actually just saw a presentation by Al Gore, which is really quite. Whatever you think of politics, I know some of your listeners agree and disagree. It's a very effective presentation. You see just pictures of what has been happening, and you see scientific evidence in the form of ice cores, which I think is one of the most significant results that really tell us that over the 1,000 years we are in a very different era. We really do have different temperatures and different levels of carbon dioxide than we've seen in 1,000 years. Of course, we can say we don't know what happened before that, but it's clear it's not some minor phenomena. This is a major phenomena that's going to have global effects on our planet, and unless we do something soon, we will see disastrous consequences, I believe.
 
 [01:24:10] Lisa Randall:  
 So I think it's important that we really start paying attention to this issue.
@@ -1787,7 +1787,7 @@ He did mention the folding effect, and there have been many that theorize that o
 Yeah, I guess move through space. You know, some people want shortcuts. You'd need dramatic amounts of energy to do that. So again, it's something we haven't observed. We see no evidence for so far in the cosmological data. But who knows what's out there in those extra dimensions?
 
 [02:17:13] Art Bell:  
-Yes, who knows? And certainly we don't have the kind of energy you're talking about. But one could imagine, with another thousand years of technological advance, we might manipulate that kind of energy.
+Yes, who knows? And certainly we don't have the kind of energy you're talking about. But one could imagine, with another 1,000 years of technological advance, we might manipulate that kind of energy.
 
 [02:17:26] Lisa Randall:  
 Yes, 1,000 years is a long time. So, you're right. Who knows what will happen in 1,000 years?

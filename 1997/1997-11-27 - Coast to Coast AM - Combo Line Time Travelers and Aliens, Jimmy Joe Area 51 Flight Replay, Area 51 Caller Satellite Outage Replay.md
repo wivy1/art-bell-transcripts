@@ -103,7 +103,7 @@ Okay. When I was a kid, till I was old enough to get out on my own, I lived out 
 Well, that was like all of us, you know.
 
 [00:14:29] Caller 2 (Jessie):  
-Yeah, well, I but we were deep out in the bush. In order to get in, you had it was like a twenty-minute ride. My dad had to pick me up from the bus. Blah blah blah. We lived quite a ways out.
+Yeah, well, I but we were deep out in the bush. In order to get in, you had it was like a 20-minute ride. My dad had to pick me up from the bus. Blah blah blah. We lived quite a ways out.
 
 [00:14:37] Art Bell:  
 You see, this could be the very genesis of your werewolfness.
@@ -238,7 +238,7 @@ Once again, here I am. Actually, anything more than three pages never will print
 Thirty-eight.
 
 [00:22:10] Art Bell:  
-Thirty-eight-year-old young lady living by herself in the bush.
+38-year-old young lady living by herself in the bush.
 
 [00:22:14] Caller 2 (Jessie):  
 Not by myself. I live with my kid.

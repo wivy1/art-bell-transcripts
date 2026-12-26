@@ -755,7 +755,7 @@ Amazing, isn't it?
 Yes, it is amazing.
 
 [00:33:45] Kathy Keeton:  
-A million people a year are going to die of cancer by the year two thousand, and just think of being able to save more than half. By the way, that number of 65% comes from studies on hydrazine that were done over a seventeen-year period in Russia.
+A million people a year are going to die of cancer by the year two thousand, and just think of being able to save more than half. By the way, that number of 65% comes from studies on hydrazine that were done over a 17-year period in Russia.
 
 [00:34:05] Art Bell:  
 Where do people get hydrazine sulfate?
@@ -3667,7 +3667,7 @@ How old, actually, physiologically, are you?
 Sixty, but I look like I'm in my twenties.
 
 [02:47:44] Art Bell:  
-You have the wisdom of a sixty-year-old.
+You have the wisdom of a 60-year-old.
 
 [02:47:46] Caller 31:  
 But I look like I'm only in my twenties.

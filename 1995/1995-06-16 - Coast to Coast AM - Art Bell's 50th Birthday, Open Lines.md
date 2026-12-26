@@ -2274,7 +2274,7 @@ But get away from that. I wanted you to know something that someone told me when
 In other words, in my regression.
 
 [02:14:44] Caller 30 (Jacqueline):  
-No, seventy-year-old, they all think of you as the teenager.
+No, 70-year-old, they all think of you as the teenager.
 
 [02:14:48] Art Bell:  
 Yeah,

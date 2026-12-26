@@ -2119,7 +2119,7 @@ Well, it may or may not. It's not very clear as a sign of Revelation, Beverly. I
 Titus.
 
 [02:31:22] Malachi Martin:  
-Titus. Oh, it does. It's a confirmation that the man existed, because a hundred years ago, many scholars were denying that Caiaphas ever existed, and they were denying that he was the one of the high priests. Now this comes to confirm it, and it just illustrates something, Beverly, which is very funny and which is a backward procedure. The older we get and the further we are removed from the sources of the Bible, the more confirmation we're getting. For instance, it's only nowadays we found out a stone on which the name of Pontius Pilate was written. There were scholars, and their books were still on the shelves in the last century and the beginning of this century, who denied there was ever such a man.
+Titus. Oh, it does. It's a confirmation that the man existed, because 100 years ago, many scholars were denying that Caiaphas ever existed, and they were denying that he was the one of the high priests. Now this comes to confirm it, and it just illustrates something, Beverly, which is very funny and which is a backward procedure. The older we get and the further we are removed from the sources of the Bible, the more confirmation we're getting. For instance, it's only nowadays we found out a stone on which the name of Pontius Pilate was written. There were scholars, and their books were still on the shelves in the last century and the beginning of this century, who denied there was ever such a man.
 
 [02:32:05] Caller 7 (Beverly):  
 I see.
@@ -2824,7 +2824,7 @@ Yes, I'm told it. I'm told it. Yes. I don't know much about it because I remembe
 What is your sense of those monuments?
 
 [02:54:01] Malachi Martin:  
-They are marvelous monuments to the religious instinct of man. That the entire civilization of Pharaonic Egypt, which is the marvelous civilization, and started way back three thousand years before Christ, by the way, contemporaneously with the Chinese civilization in three thousand four thousand B.C. That that could attain, could be built on the idea of death. Everything centered around dying and immortality in the Pharaonic religion, and it was an amazing achievement. And the Book of the Dead, one of their famous more famous books, is full of this very sublime truths. And they had a beautiful civilization. It also has it has its faults, as we say. You know, it has its faults.
+They are marvelous monuments to the religious instinct of man. That the entire civilization of Pharaonic Egypt, which is the marvelous civilization, and started way back 3,000 years before Christ, by the way, contemporaneously with the Chinese civilization in three thousand four thousand B.C. That that could attain, could be built on the idea of death. Everything centered around dying and immortality in the Pharaonic religion, and it was an amazing achievement. And the Book of the Dead, one of their famous more famous books, is full of this very sublime truths. And they had a beautiful civilization. It also has it has its faults, as we say. You know, it has its faults.
 
 [02:54:49] Art Bell:  
 So they knew some things before they knew.

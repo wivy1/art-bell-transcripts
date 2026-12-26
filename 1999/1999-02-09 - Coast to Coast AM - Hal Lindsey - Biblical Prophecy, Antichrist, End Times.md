@@ -2711,7 +2711,7 @@ I have a question for you. You were talking about the Jesus coming back to Earth
 Well, the Antichrist is not supposed to reign for a thousand years. It's Jesus who's supposed to reign for a thousand years.
 
 [02:47:29] Art Bell:  
-A thousand years of peace, right?
+1,000 years of peace, right?
 
 [02:47:31] Hal Lindsey:  
 Right. But how will the Antichrist know he's the Antichrist?

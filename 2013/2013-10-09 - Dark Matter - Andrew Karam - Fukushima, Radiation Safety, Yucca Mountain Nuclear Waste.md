@@ -799,7 +799,7 @@ And several thousand years to a different civilization might mean something like
 Total science fiction.
 
 [01:19:43] Andrew Karam:  
-Yeah, but then another question to ask is: Is that million year standard something that's reasonable? And that's an answer I can't really give you an answer to that one either. I know that a million years or even something safe for a million years is going to give us a higher degree of safety than designing something to keep us safe for a hundred thousand years. But I honestly can't tell you how much the radioactive decay or how much radioactivity will be left in a hundred thousand years versus a million years.
+Yeah, but then another question to ask is: Is that million year standard something that's reasonable? And that's an answer I can't really give you an answer to that one either. I know that a million years or even something safe for a million years is going to give us a higher degree of safety than designing something to keep us safe for 100,000 years. But I honestly can't tell you how much the radioactive decay or how much radioactivity will be left in a hundred thousand years versus a million years.
 
 [01:20:12] Art Bell:  
 Sure.
@@ -811,7 +811,7 @@ I just can't give you a good answer on that.
 Well, let's talk about the EPA's number. I mean, they say a million years. It's got to be kept safe for a million years. Why does it have to be kept safe for a million years, or even a hundred thousand?
 
 [01:20:29] Andrew Karam:  
-That's a really good question, and I, in all honesty, I think that that comes out to be well. Well, first of all, the hundred thousand years. That number was chosen because it was felt that after a hundred thousand years, the radioactivity in the nuclear waste will have decayed to the point where really it will not pose a risk. Because yeah, like I mentioned before, ten half lives, you're down to about 0.1% of radioactivity that you started with. Well, for a low level or a low amount of radioactivity, ten half lives will do the trick, but for a lot of radioactivity, you might want to go a lot more than that. And so people went through; they did the calculations as far as how much radioactivity is in the radioactive waste, and they said, okay, after a hundred thousand years, this should be at the point where it really does not pose a significant risk to people.
+That's a really good question, and I, in all honesty, I think that that comes out to be well. Well, first of all, the hundred thousand years. That number was chosen because it was felt that after 100,000 years, the radioactivity in the nuclear waste will have decayed to the point where really it will not pose a risk. Because yeah, like I mentioned before, ten half lives, you're down to about 0.1% of radioactivity that you started with. Well, for a low level or a low amount of radioactivity, ten half lives will do the trick, but for a lot of radioactivity, you might want to go a lot more than that. And so people went through; they did the calculations as far as how much radioactivity is in the radioactive waste, and they said, okay, after a hundred thousand years, this should be at the point where it really does not pose a significant risk to people.
 
 And again, I'm using kind of a weasel word. I'm saying significant. What's significant to me might not be significant to somebody else, and vice versa. But they calculated some numerical risk estimate, and they say, okay, when it gets down to this point where it poses this level of risk, you know, whether it's one in a million or one in ten million or whatever, at that point, then it should be all right. So that's where the hundred thousand years came from.
 
@@ -839,21 +839,21 @@ Well, using the term loosely.
 Very.
 
 [01:22:57] Andrew Karam:  
-Yeah. So that takes us to about a thousand years or so. Ten thousand years, we're getting to the point where a lifetime of exposure to the thing and you know like household level proximity to a single spent fuel rod is probably not going to give you that much risk, but you wouldn't want to have an entire spent fuel bundle underneath your house. When you get to a hundred thousand years, that's to the point at which basically the radioactivity decays away to the point where you probably could spend the better part of a lifetime in reasonably close proximity to a bunch of it, and the risk from that would probably be no greater than the risk of driving.
+Yeah. So that takes us to about 1,000 years or so. 10,000 years, we're getting to the point where a lifetime of exposure to the thing and you know like household level proximity to a single spent fuel rod is probably not going to give you that much risk, but you wouldn't want to have an entire spent fuel bundle underneath your house. When you get to a hundred thousand years, that's to the point at which basically the radioactivity decays away to the point where you probably could spend the better part of a lifetime in reasonably close proximity to a bunch of it, and the risk from that would probably be no greater than the risk of driving.
 
 [01:23:33] Art Bell:  
-Alrighty, then let's use the hundred thousand year figure. It's what ten times less than what the EPA said. What the heck? Let's use a hundred thousand years. Kind of dangerous for a hundred thousand years. Agreed?
+Alrighty, then let's use the hundred thousand year figure. It's what ten times less than what the EPA said. What the heck? Let's use 100,000 years. Kind of dangerous for 100,000 years. Agreed?
 
 [01:23:47] Andrew Karam:  
 Yeah.
 
 [01:23:50] Art Bell:  
-It just doesn't seem to me, Andy, that we can come even close to guaranteeing anything at all for a hundred thousand years.
+It just doesn't seem to me, Andy, that we can come even close to guaranteeing anything at all for 100,000 years.
 
 [01:24:01] Andrew Karam:  
-It's hard to do, but let me, or let me talk about something else, though. And this gets more into the geologic suitability, or just being able to lock something away geologically for a long period of time. There was a natural nuclear reactor that formed in what's now the nation of Gabon. It's in the western Africa, and this thing it actually operated as a nuclear reactor for about a hundred thousand years or so, and in the course of doing that, it produced a lot of radioactive waste.
+It's hard to do, but let me, or let me talk about something else, though. And this gets more into the geologic suitability, or just being able to lock something away geologically for a long period of time. There was a natural nuclear reactor that formed in what's now the nation of Gabon. It's in the western Africa, and this thing it actually operated as a nuclear reactor for about 100,000 years or so, and in the course of doing that, it produced a lot of radioactive waste.
 
-What's interesting, especially from the standpoint of a geologist, is that the conditions that were required for this to form was that it be surrounded by water, and that it be in porous media, you know, sandstone that could hold that water. And in two billion years, that's the length of time it's been since the thing shut down. Almost all the radionuclides are still present in that location. They've accounted for just about everything that formed during fission from that, in spite of the fact that it's been submerged underwater for in rock with a lot of fractures and pore spaces and everything for that length of time. And I did say virtually all the radioactive material. Some of it did escape, but not all that much. The reason why that's encouraging to me is that it suggests that deep geologic burial is going to keep the radioactive material locked up. So there's that- or that lesson that we can draw from it.
+What's interesting, especially from the standpoint of a geologist, is that the conditions that were required for this to form was that it be surrounded by water, and that it be in porous media, you know, sandstone that could hold that water. And in 2 billion years, that's the length of time it's been since the thing shut down. Almost all the radionuclides are still present in that location. They've accounted for just about everything that formed during fission from that, in spite of the fact that it's been submerged underwater for in rock with a lot of fractures and pore spaces and everything for that length of time. And I did say virtually all the radioactive material. Some of it did escape, but not all that much. The reason why that's encouraging to me is that it suggests that deep geologic burial is going to keep the radioactive material locked up. So there's that- or that lesson that we can draw from it.
 
 [01:25:32] Art Bell:  
 You know I'm close to Yucca Mountain, right?
@@ -958,7 +958,7 @@ Yeah, but that's not that long. I mean, when you're talking even a hundred thous
 True, but then we're switching between the geologic time frame and the congressional time frame, and I don't know that we can trust Congress to stay interested in something for 20 years.
 
 [01:35:21] Art Bell:  
-Ah, well then, but and yet you're saying that, I mean, how can we trust them to be good oversight people for a hundred thousand years?
+Ah, well then, but and yet you're saying that, I mean, how can we trust them to be good oversight people for 100,000 years?
 
 [01:35:31] Andrew Karam:  
 I don't know that I trust Congress to be good on oversight for the next three months.
@@ -1208,13 +1208,13 @@ Yes. Yeah, but as to how it works, I haven't the foggiest. You know, or at least
 I feel the same way about my phone system here. I'm going to give it a try. Let's see. This would be New Mexico and Jerry. Jerry, hello. No, it's not Jerry. This is Jerry. Hi, Jerry.
 
 [01:47:24] Caller 6 (Jared):  
-Jared, actually, but anyways, actually going off the zero point energy that kind of burns off, and your first caller segues into what I got to say is that Michio Kaku talked about how you know nuclear fusion, probably about a hundred years off, and the nuclear rods could actually be the spent nuclear fission rods could actually be burned. E equals mc squared in a fusion reactor into essentially nothing.
+Jared, actually, but anyways, actually going off the zero point energy that kind of burns off, and your first caller segues into what I got to say is that Michio Kaku talked about how you know nuclear fusion, probably about 100 years off, and the nuclear rods could actually be the spent nuclear fission rods could actually be burned. E equals mc squared in a fusion reactor into essentially nothing.
 
 [01:47:53] Andrew Karam:  
-Well, and actually that brings up something really interesting, and I meant to mention it earlier. So I'm glad you asked that here the spent reactor fuel, if we can expose that to a high dose of neutrons, those neutrons can change some of the radioactive materials in there into something that's still radioactive, but that will decay away a lot faster. So there have been thoughts I hadn't heard about it in a fusion reactor, although those produce a lot of neutrons too. But I have read about possibly starting up a different type of nuclear reactor that works on thorium and using that also to burn up the spent fuel to transmute it to something that's shorter lived and yeah, maybe that'll be gone in a hundred years instead of tens or hundreds of thousands.
+Well, and actually that brings up something really interesting, and I meant to mention it earlier. So I'm glad you asked that here the spent reactor fuel, if we can expose that to a high dose of neutrons, those neutrons can change some of the radioactive materials in there into something that's still radioactive, but that will decay away a lot faster. So there have been thoughts I hadn't heard about it in a fusion reactor, although those produce a lot of neutrons too. But I have read about possibly starting up a different type of nuclear reactor that works on thorium and using that also to burn up the spent fuel to transmute it to something that's shorter lived and yeah, maybe that'll be gone in 100 years instead of tens or hundreds of thousands.
 
 [01:48:36] Caller 6 (Jared):  
-Right. So kind of just you know eliminates the idea of having to store this stuff for a hundred thousand years because well you know I mean by that time I don't, you know, if humanity hasn't killed each other off by then, then you know, I think we'd have the power to, you know, we've have evolved the technology to get to that point because, I mean, it was only 150 years ago we had electricity, and 75 years ago that we got the first nuclear power, and you know, 150 years from now, who knows? You know.
+Right. So kind of just you know eliminates the idea of having to store this stuff for 100,000 years because well you know I mean by that time I don't, you know, if humanity hasn't killed each other off by then, then you know, I think we'd have the power to, you know, we've have evolved the technology to get to that point because, I mean, it was only 150 years ago we had electricity, and 75 years ago that we got the first nuclear power, and you know, 150 years from now, who knows? You know.
 
 [01:49:07] Art Bell:  
 Yes, you're right. 150 years from now, who knows? And so, 100,000 or a million.
@@ -1331,7 +1331,7 @@ Yeah, that was a really big factor, and that is where they-they just made a mist
 Right, they scrammed at the appropriate time, but if the generators were up higher, it would have. I heard a lot about this when it first happened, and then nothing months after that. Is it TEPCO? The generators should have been higher up, or.
 
 [01:56:45] Andrew Karam:  
-Yeah, there were a couple things they could have done differently. You know, one is they could have put a bigger wall around the generators. They could have built a bigger seawall to shield it against a higher tsunami, or they could have put the generators higher up. And that's one of those things. In retrospect, they probably should have done one or more of all of those. But again, it's getting back to what I mentioned early on: is that they just didn't think that it was necessary because that height tsunami is supposed to only happen once every maybe ten thousand years or so.
+Yeah, there were a couple things they could have done differently. You know, one is they could have put a bigger wall around the generators. They could have built a bigger seawall to shield it against a higher tsunami, or they could have put the generators higher up. And that's one of those things. In retrospect, they probably should have done one or more of all of those. But again, it's getting back to what I mentioned early on: is that they just didn't think that it was necessary because that height tsunami is supposed to only happen once every maybe 10,000 years or so.
 
 [01:57:14] Art Bell:  
 Andy, a question for you: if the generators had been in a safe place, I know safe. But if they'd been in a place where they would have continued running, let me put it that way: would that have kept everything okay?

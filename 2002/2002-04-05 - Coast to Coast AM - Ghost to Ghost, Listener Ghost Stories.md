@@ -1363,7 +1363,7 @@ Scratchy, but it's very uncanny that my story is just kind of real suitable afte
 Oh sure.
 
 [02:12:50] Caller 12:  
-But I would like to preface my story by saying that I've had many, many encounters with ghosts or other weird things throughout my life, and I also have been a thirty-year practitioner of meditation, which gives me kind of a deeper understanding of the mechanics of ghosts and what they are.
+But I would like to preface my story by saying that I've had many, many encounters with ghosts or other weird things throughout my life, and I also have been a 30-year practitioner of meditation, which gives me kind of a deeper understanding of the mechanics of ghosts and what they are.
 
 [02:13:09] Art Bell:  
 Right.

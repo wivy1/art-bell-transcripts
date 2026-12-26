@@ -1885,7 +1885,7 @@ Oh.
 Oh, I was heartbroken.
 
 [01:26:37] Art Bell:  
-Oh, that-that you know that-that could truly scar a sixteen-year-old for life.
+Oh, that-that you know that-that could truly scar a 16-year-old for life.
 
 [01:26:41] Caller 21:  
 Well, I'm thirty now, and I've survived it. I'm married happily, and.

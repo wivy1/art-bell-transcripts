@@ -877,7 +877,7 @@ Well, and it's fortunate that in all these thousands of years of recorded histor
 Well, ask the dinosaurs.
 
 [01:17:29] John Hogue:  
-Well, yeah, that's sixty-five million years, so that's a bit longer period of time. But you know, back to what you're saying about the kids that are listening, right around.
+Well, yeah, that's 65 million years, so that's a bit longer period of time. But you know, back to what you're saying about the kids that are listening, right around.
 
 [01:17:37] Art Bell:  
 Yeah, but you know what? You know what, John?
@@ -892,7 +892,7 @@ My wife went up to a local casino where we had a very nice meal the other day, a
 Wow.
 
 [01:17:51] Art Bell:  
-Yeah. So, sixty-five million years ago, cool, fun.
+Yeah. So, 65 million years ago, cool, fun.
 
 [01:17:57] John Hogue:  
 But you know, yeah, I mean, I agree with you. At any time, life is so tenuous. But the, but I would tell those young people that there's something just around the corner that's that is going to affect their lives, and that's like the fossil fuel super system collapse in 2010, the potable water collapse by the 2020s, the rain belts collapse.
@@ -1051,7 +1051,7 @@ Well, unfortunately, in the medium that we're currently working in, and also in 
 Thirty years, yeah, thirty years.
 
 [01:36:48] John Hogue:  
-Amazing things. We got to get over this thirty-year hump. Childhood is coming to an end for humanity, and if we can get through this growing pain period, we've got. I mean, there's a whole list of things that are fantastic about us going into space. I mean, Nostradamus even described in his old French a phrase which can only mean people will be living in Aquarius and Cancer, i.e. constellations of Aquarius and Cancer. That when the world is blown up in 3797, it's sort of a who cares. We're out there so much, and we're living and meeting what he calls dog face people and strange, fantastic, demonic people. Of course, he's trying to describe something he can't understand from the 1500s. Perhaps he's describing the fantastic looking creatures or
+Amazing things. We got to get over this 30-year hump. Childhood is coming to an end for humanity, and if we can get through this growing pain period, we've got. I mean, there's a whole list of things that are fantastic about us going into space. I mean, Nostradamus even described in his old French a phrase which can only mean people will be living in Aquarius and Cancer, i.e. constellations of Aquarius and Cancer. That when the world is blown up in 3797, it's sort of a who cares. We're out there so much, and we're living and meeting what he calls dog face people and strange, fantastic, demonic people. Of course, he's trying to describe something he can't understand from the 1500s. Perhaps he's describing the fantastic looking creatures or
 
 [01:37:40] Art Bell:  
 Human dog faces and demonic looking. Yeah, monsters. Now, now try and just don't sugarcoat it for us here.
@@ -1075,7 +1075,7 @@ Genetic engineering, and also not only the aliens that are currently visiting no
 Monsters of our own creation, you mean?
 
 [01:39:05] John Hogue:  
-Well, the other thing is that we the big hurdle coming in the more distant future is humanity dealing with its with genetic revolutions. And it you know it's sort of there are certain things that happen in future history that are sort of unavoidable because of certain steps we've taken. For instance, a hundred years ago, if we were sitting at the blacksmith's thinking about the future of the horse and buggy industry, we might think, wow, you know, isn't it terrible that the car is coming? And you know, for better or worse, it couldn't be stopped, and people tried to stop it in those days.
+Well, the other thing is that we the big hurdle coming in the more distant future is humanity dealing with its with genetic revolutions. And it you know it's sort of there are certain things that happen in future history that are sort of unavoidable because of certain steps we've taken. For instance, 100 years ago, if we were sitting at the blacksmith's thinking about the future of the horse and buggy industry, we might think, wow, you know, isn't it terrible that the car is coming? And you know, for better or worse, it couldn't be stopped, and people tried to stop it in those days.
 
 [01:39:42] Art Bell:  
 Well, let me put you through a test. All right. Well, let's say that you, John Hogue, could have a being, a human being, minus emotion, minus even perhaps some degree of self-awareness, minus a lot of human traits, and yet still of a human body, which would be an absolute, virtual. Don't worry about it. Rest of your life, slave for you, a genetically created slave, which would do your bidding, do your work, provide you with everything you wanted. Would you accept that?
@@ -1441,10 +1441,10 @@ Yes, I'm sure it will.
 All right, when we get back, some more of the predictions, one thousand of them, for two thousand, and then we'll open up the phone lines and we'll let you talk with John Hogue. I'm Art Bell.
 
 [02:12:07] Art Bell:  
-I've always been a fan of sax and that thing wails. John Hogue, Nostradamus, your calls, more predictions for the coming thousand years. John actually has a thousand of them.
+I've always been a fan of sax and that thing wails. John Hogue, Nostradamus, your calls, more predictions for the coming 1,000 years. John actually has a thousand of them.
 
 [02:13:50] Art Bell:  
-`Digitalchainsaw.com`. Now, let's think about that name a little bit. It makes me want to ask John, with regard to the next thousand years. We think we're connected now. We have a very young, as of yet, internet. Although, it's already changed the world. What happens in the next thousand years with regard to connectivity?
+`Digitalchainsaw.com`. Now, let's think about that name a little bit. It makes me want to ask John, with regard to the next thousand years. We think we're connected now. We have a very young, as of yet, internet. Although, it's already changed the world. What happens in the next 1,000 years with regard to connectivity?
 
 [02:14:19] John Hogue:  
 Well, we interface. Internet's just it won't be in the box on the screen. Maybe not even in another century will pass before we're all like Johnny Mnemonic. Or actually, that's what I was saying earlier about the fascination repulsion that we have often through the metaphorical Borg of the Star Trek universe, or maybe the attraction repulsion we have to Darth Vader. You know, the cyber human is an issue that we're going to have to deal with, and they deal with it much sooner than anyone imagines. So it actually brings the challenge of us being more responsible and more aware of our consciousness as we become more interfaced with our reality and our machinery. The issue of who we are, our soul, our being, becomes even more important than it really is now.
@@ -1507,7 +1507,7 @@ Yeah, I know. It's very hard for the ego, for the conceit, you know, that we hav
 Maybe we were like Sitchin said, you know, just put here to dig gold, not made too bright. We do only use about 10% of brain capacity. You know.
 
 [02:18:50] John Hogue:  
-Yeah, and that brings a whole other issue of what the real final frontier may be for the human race in the next thousand years. May not be going into space, although we'll do that. It may be just understanding the capacity of that other 90% of the brain we don't use.
+Yeah, and that brings a whole other issue of what the real final frontier may be for the human race in the next 1,000 years. May not be going into space, although we'll do that. It may be just understanding the capacity of that other 90% of the brain we don't use.
 
 [02:19:06] Art Bell:  
 That might be it. All right, let's see what's out there. First time caller line. You're on the air with John Hogue.

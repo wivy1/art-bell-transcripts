@@ -1724,7 +1724,7 @@ I know, Vince. I don't disagree with you. I just don't know that I am prepared t
 Welcome to the program, those of you who joined at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it.
 
 [02:35:42] Art Bell:  
-All right, Art. The hostage situation in Japan is now resolved. A forty one year old in custody, nobody hurt. He was a disgruntled leftist who claimed other countries were stealing Japan's money. That's Dale in Port Washington. Thank you, Dale. Really, other countries stealing Japan's money? Well, if that sort of thing was a reason for taking hostages, the New York Stock Exchange would have been out of. Boy, think how many years people have been disgruntled in this country about Japan's lopsided trading practices with the U.S. There'd be no trading here if we'd done as they, as he did there. East of the Rockies, you're on the air. Good morning.
+All right, Art. The hostage situation in Japan is now resolved. A 41 year old in custody, nobody hurt. He was a disgruntled leftist who claimed other countries were stealing Japan's money. That's Dale in Port Washington. Thank you, Dale. Really, other countries stealing Japan's money? Well, if that sort of thing was a reason for taking hostages, the New York Stock Exchange would have been out of. Boy, think how many years people have been disgruntled in this country about Japan's lopsided trading practices with the U.S. There'd be no trading here if we'd done as they, as he did there. East of the Rockies, you're on the air. Good morning.
 
 [02:36:39] Caller 24:  
 Good morning.

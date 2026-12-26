@@ -19,7 +19,7 @@ He also, I should add, in his behalf, he offers to pay whatever it takes to move
 The problem is that every archaeologist and every ethnologist and every group which has looked at this, ranging from Native Americans to the Commission itself, the Dade County Commission, are all universally against this option because it in essence destroys what is an ancient cathedral, an ancient sacred temple, a point of land at the mouth of the Miami River, that for at least 2,000 years, judging from the artifacts that Bob Carr has turned up, and probably a lot longer, given some of the information we're going to talk about later tonight.
 
 [00:05:30] Art Bell:  
-Two thousand years, but at minimum, that's at the birth of Christ.
+2,000 years, but at minimum, that's at the birth of Christ.
 
 [00:05:33] Richard C. Hoagland:  
 Absolutely, that's not. And I mean, this is like trying to move St. Paul's, or cutting up the Sistine Chapel.
@@ -148,13 +148,13 @@ He is the chief archaeologist. He's part of the preservation group appointed by 
 All right, what is Bob Carr's main argument now? I mean, what's he saying about the circle?
 
 [00:15:56] Richard C. Hoagland:  
-Well, he is believing that it's at least two thousand years old.
+Well, he is believing that it's at least 2,000 years old.
 
 [00:16:00] Art Bell:  
 Oh boy!
 
 [00:16:01] Richard C. Hoagland:  
-And that it could be much older. He acknowledged tonight that it could be much older. He showed close-ups of the basins. He showed how they have a remarkable pattern that they are recurring around the circle. In other words, there appears to be certain geometry to the basins and certain parts of the circle that are duplicated on the opposite side of the circle. So, whoever did this was a very sophisticated cartographic and engineering expert or experts. And the minimum, I mean, he affirmed everything I said the other night about this being at the mouth of the delta, where the river, you know, and hurricanes tend to destroy the ground cover. So that what you basically have is a stripped area, that has new stuff that comes down, and by new we mean two thousand years. It could be much older. He acknowledges now that some of his own people are saying it could be much older, and there could be more. Everyone now admits freely, that while giving lip service to preserving and investigating, Baumann has restricted Bob and his colleagues to only that 50 square foot circle.
+And that it could be much older. He acknowledged tonight that it could be much older. He showed close-ups of the basins. He showed how they have a remarkable pattern that they are recurring around the circle. In other words, there appears to be certain geometry to the basins and certain parts of the circle that are duplicated on the opposite side of the circle. So, whoever did this was a very sophisticated cartographic and engineering expert or experts. And the minimum, I mean, he affirmed everything I said the other night about this being at the mouth of the delta, where the river, you know, and hurricanes tend to destroy the ground cover. So that what you basically have is a stripped area, that has new stuff that comes down, and by new we mean 2,000 years. It could be much older. He acknowledges now that some of his own people are saying it could be much older, and there could be more. Everyone now admits freely, that while giving lip service to preserving and investigating, Baumann has restricted Bob and his colleagues to only that 50 square foot circle.
 
 [00:17:04] Art Bell:  
 All right, Richard.
@@ -2483,7 +2483,7 @@ And everybody, please listen to that show. Sylvia Browne, I've met her a couple 
 But I don't do readings on the air. I talk about these things. I think it's fascinating for the masses to talk about them. But when you do individual readings for most people out there, it's really boring. I mean, that's something you do if you wish to volunteer to do it on your own time. But I don't think it's proper for broadcast.
 
 [02:52:06] Dannion Brinkley:  
-Well, I don't know. A twenty-six-year-old boa constrictor. I'd be, you know, it's I don't know, but you know, I'm glad you had them for as long as you had them, and you know, everybody prayed for the boa constrictor.
+Well, I don't know. A 26-year-old boa constrictor. I'd be, you know, it's I don't know, but you know, I'm glad you had them for as long as you had them, and you know, everybody prayed for the boa constrictor.
 
 [02:52:17] Art Bell:  
 Yeah, and boa will live on in your mind.

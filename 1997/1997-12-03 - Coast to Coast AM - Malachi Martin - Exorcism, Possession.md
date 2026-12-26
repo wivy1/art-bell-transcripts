@@ -2287,7 +2287,7 @@ And then went ahead and did it. It was it's as I said earlier, indecipherable. S
 Yes, and the difficulty we the normal public have is this: that princes in New York, when something takes place, something horrid, something bloody, something murderous, and Satanism, as they call it, as the general term, involved, the police will not tell that to the public. They have a rule. They have a rule.
 
 [02:03:05] Art Bell:  
-Then I must ask you this, Father. This in the Paducah case, of course, was a fourteen-year-old child, and this child will be no doubt charged as a juvenile at fourteen. But if this was an older person, then how many people do you suppose, Father, go to the electric chair or are ultimately punished, receive capital punishment for something that is of demonic origin rather than human origin?
+Then I must ask you this, Father. This in the Paducah case, of course, was a 14-year-old child, and this child will be no doubt charged as a juvenile at fourteen. But if this was an older person, then how many people do you suppose, Father, go to the electric chair or are ultimately punished, receive capital punishment for something that is of demonic origin rather than human origin?
 
 [02:03:37] Malachi Martin:  
 That's difficult to answer. I know that when we did a survey of prisons, lifers and people confined for thirty, thirty-five, forty years for horrible crimes. A good one-third of them were obviously possessed.

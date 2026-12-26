@@ -1106,7 +1106,7 @@ Well, of course it would be. It would be. You know, Mr. Anderson's one step for 
 That's why I carefully use the word time control technology. Like I said, we all here have a passion that someday we might be able to build that great machine of fiction. But for now, we see the short term applications being very very different.
 
 [00:55:27] Art Bell:  
-If you look fifty years, a hundred years ahead. If you project your research out a hundred years, would there be, could there be, a time machine?
+If you look fifty years, a hundred years ahead. If you project your research out 100 years, would there be, could there be, a time machine?
 
 [00:55:40] David Anderson:  
 I think the answer. I think the answer to that is yes, or I wouldn't be doing what I'm doing.

@@ -1181,7 +1181,7 @@ Right.
 Oh boy!
 
 [01:22:34] Art Bell:  
-And there are a lot of Chinese, and they're turning into a monstrous industrial nation and technological nation, and it seems like nothing's going to get in the way of that. So, being realistic, Peter, this process is going to keep going, and I'm just saying, how what do we look forward to, and how soon? A hundred years, but you know, stuff is going to begin happening between now and then. In fact, it's already begun. So, I guess I'd like to know the stages in another 10 or 20 years. Most of us can realistically look at at least that. What's going to happen?
+And there are a lot of Chinese, and they're turning into a monstrous industrial nation and technological nation, and it seems like nothing's going to get in the way of that. So, being realistic, Peter, this process is going to keep going, and I'm just saying, how what do we look forward to, and how soon? 100 years, but you know, stuff is going to begin happening between now and then. In fact, it's already begun. So, I guess I'd like to know the stages in another 10 or 20 years. Most of us can realistically look at at least that. What's going to happen?
 
 [01:23:10] Peter Ward:  
 Well, the scariest point, as you well know, is that if it isn't gasoline that really controls the world and its wealth right now. It's going to be fresh water, and the biggest threat to fresh water is going to be the inevitable rise of sea level. With every meter that sea level goes up, in a vertical sense, yes, an awful lot of rivers upriver now have salt injected into them.
@@ -1658,7 +1658,7 @@ Oh, I'm all for that. Let's hear the good news.
 The good news is we're living on a much safer planet than we had considered previously. The good news is the rate at which rocks from space are falling down on us is much lower than we had worried about 10 years ago.
 
 [01:57:43] Peter Ward:  
-But the bad news is that a number of us who study rocks from space falling on the planet as a danger are trying to get a conduit to politicians. And here's why: in 1908, as you know, there was a big event in Siberia around the place called Tunguska, and this was a 50 meter wide meteor which exploded in the atmosphere, knocked down a huge amount of forest around there. It's called the Tunguska event. Right. We now know is caused by again a small asteroid, a big meteor, whatever you want to call it. It was an airburst, and the airburst had enough energy to the equivalent to several Hiroshima size atomic bombs. Now we can expect things that size to hit the atmosphere about once every hundred years, and since that was about 100 years ago, all things being equal, we should expect another such event. Had that air burst happened over a big city,
+But the bad news is that a number of us who study rocks from space falling on the planet as a danger are trying to get a conduit to politicians. And here's why: in 1908, as you know, there was a big event in Siberia around the place called Tunguska, and this was a 50 meter wide meteor which exploded in the atmosphere, knocked down a huge amount of forest around there. It's called the Tunguska event. Right. We now know is caused by again a small asteroid, a big meteor, whatever you want to call it. It was an airburst, and the airburst had enough energy to the equivalent to several Hiroshima size atomic bombs. Now we can expect things that size to hit the atmosphere about once every 100 years, and since that was about 100 years ago, all things being equal, we should expect another such event. Had that air burst happened over a big city,
 
 [01:58:39] Art Bell:  
 Yes.
@@ -2120,7 +2120,7 @@ Well, the worst case of runaway we know of is Venus, and that's called a runaway
 Yes.
 
 [02:23:46] Peter Ward:  
-Now, where greenhouse is of course the warming effect produced by carbon dioxide, and Venus is 800 degrees at the surface because of a thick carbon dioxide atmosphere. Venus was like the Earth. We're pretty sure that three billion years ago, Venus had oceans, probably had life, an exactly a an Earth-like world.
+Now, where greenhouse is of course the warming effect produced by carbon dioxide, and Venus is 800 degrees at the surface because of a thick carbon dioxide atmosphere. Venus was like the Earth. We're pretty sure that 3 billion years ago, Venus had oceans, probably had life, an exactly a an Earth-like world.
 
 [02:24:06] Art Bell:  
 Now that's something to think about.

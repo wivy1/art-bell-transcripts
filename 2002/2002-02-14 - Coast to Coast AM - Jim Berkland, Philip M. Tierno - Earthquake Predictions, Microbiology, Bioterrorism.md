@@ -754,7 +754,7 @@ We're finally uncovering the deepest biochemical and genetic workings of germs. 
 So, in other words, we could become the engineers of our own evolutionary.
 
 [01:06:46] Philip M. Tierno:  
-Exactly, and that's the way we're exploring a gargantuan potential of germs, and that may sound ridiculous, but it is in fact true. We can harness their power for the good of mankind. And isn't it strange, right now, that the future of nature's greatest creature, man, depends upon an intimate cooperation with nature's least, the germ? Nobody gives germs a second thought except when they cause disease. But we're harnessing their genetic. Don't forget, there's something that we're missing here, and that is that germs were around long before man hit Earth. If we look at Earth as being four and a half billion years old, germs have originated in the very beginning, around four billion years ago. We have, in fact, indirect evidence of their existence. The first prototypical cells being around 3.8 to 4 billion years ago.
+Exactly, and that's the way we're exploring a gargantuan potential of germs, and that may sound ridiculous, but it is in fact true. We can harness their power for the good of mankind. And isn't it strange, right now, that the future of nature's greatest creature, man, depends upon an intimate cooperation with nature's least, the germ? Nobody gives germs a second thought except when they cause disease. But we're harnessing their genetic. Don't forget, there's something that we're missing here, and that is that germs were around long before man hit Earth. If we look at Earth as being four and a half billion years old, germs have originated in the very beginning, around 4 billion years ago. We have, in fact, indirect evidence of their existence. The first prototypical cells being around 3.8 to 4 billion years ago.
 
 [01:07:49] Art Bell:  
 Then, in some sense, scientifically, we owe our existence to them.
@@ -1222,7 +1222,7 @@ Dr. Philip M. Tierno Jr., one of our nation's leading microbiologists, is my gue
 Well, once again, Dr. Philip M. Tierno Jr., whose books are out there. One you might want to get right away: Protect Yourself Against Bioterrorism, or the hardback, "The Secret Life of Germs: Observations and Lessons from a Microbe Hunter," and I even wrote one before that called "Staying Healthy in a Risky Environment." Well, the environment certainly has become riskier since that book. Doctor, I'm going to ask you something kind of weird and strange, but it's another thing that I've been wanting to ask somebody of your stature about. I've been watching these interesting shows on TV that show these archaeologists going into various places and digging up dead folk. People have died long, long ago, even mummified folk, and you know, I just have this vision in my mind of some casket and opening it and hearing, you know, I mean something from thousands of years ago that it hasn't been around tickling us for thousands of years. Suddenly coming loose from one of these damn expeditions. Is there anything to that?
 
 [02:09:08] Philip M. Tierno:  
-Well, when you consider the fact that organisms, like I say, have been around for about four billion years.
+Well, when you consider the fact that organisms, like I say, have been around for about 4 billion years.
 
 [02:09:17] Art Bell:  
 Oh yes.

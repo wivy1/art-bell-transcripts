@@ -1431,7 +1431,7 @@ Most people don't know that. Yes, every 10,000 years it switches.
 Well, people that listen to Art Bell do know it.
 
 [00:59:18] Vance Davis:  
-Good, great. Hey, that's great. It's interesting. They were telling me we're about a thousand years overdue.
+Good, great. Hey, that's great. It's interesting. They were telling me we're about 1,000 years overdue.
 
 [00:59:25] Caller 4 (Carrie):  
 Well, yeah, according to R. W., that's probably true. But what I wanted to ask you, Vance, is have you ever read the book Messages from Michael?
@@ -2853,7 +2853,7 @@ Well, okay. When I was 11 years old, I got a ham radio license, and I had to tak
 Yes,
 
 [01:56:20] Caller 20 (Chris):  
-And I found listening to shortwave and also to ham radio, that the propagation at certain times of the night, certain times of the day, and it varied over an eleven-year cycle.
+And I found listening to shortwave and also to ham radio, that the propagation at certain times of the night, certain times of the day, and it varied over an 11-year cycle.
 
 [01:56:36] Art Bell:  
 That is correct.

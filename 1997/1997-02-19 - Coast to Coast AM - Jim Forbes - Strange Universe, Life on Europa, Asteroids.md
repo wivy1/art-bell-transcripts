@@ -822,7 +822,7 @@ There hasn't been any organized accusation. Individuals will always accuse. Indi
 That's right.
 
 [01:09:42] Jim Forbes:  
-The caller earlier, the suggestion that Asteroid was a government plot. Well, last I knew, the United States government was not programming NBC. I think Warren Littlefield would be surprised to find that out. I think we had kind of run out of disaster genre movies, and probably Shoemaker-Levy 9 sparked someone in Hollywood. Hey, there's one we haven't touched yet. But I do think the threat of the asteroids and comets, as we said, are real, as real today as they are a million years from now.
+The caller earlier, the suggestion that Asteroid was a government plot. Well, last I knew, the United States government was not programming NBC. I think Warren Littlefield would be surprised to find that out. I think we had kind of run out of disaster genre movies, and probably Shoemaker-Levy 9 sparked someone in Hollywood. Hey, there's one we haven't touched yet. But I do think the threat of the asteroids and comets, as we said, are real, as real today as they are 1 million years from now.
 
 [01:10:11] Art Bell:  
 But it's not a master plan.

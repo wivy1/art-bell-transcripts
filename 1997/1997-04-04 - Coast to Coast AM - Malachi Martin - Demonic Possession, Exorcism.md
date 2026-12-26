@@ -1538,7 +1538,7 @@ Yes. Yes, it is. Now, when we say in the Vatican, it's at a certain level, and t
 So, Father, is it because this is such a holy place that it makes it a number one target for Lucifer, or is it that there is a disease or a cancer within the Vatican? Makes it sound like Watergate.
 
 [02:22:58] Malachi Martin:  
-I'll tell you what I think, Art. It is that amongst Luciferian organisations, there is a prophecy that if they can invade the Citadel, and that's their name for the Vatican, they will have power for a thousand years.
+I'll tell you what I think, Art. It is that amongst Luciferian organisations, there is a prophecy that if they can invade the Citadel, and that's their name for the Vatican, they will have power for 1,000 years.
 
 [02:23:19] Art Bell:  
 How close are they?
@@ -1547,7 +1547,7 @@ How close are they?
 Very close. Very close.
 
 [02:23:25] Art Bell:  
-I've heard about that thousand years. I've heard about that thousand years.
+I've heard about that 1,000 years. I've heard about that thousand years.
 
 [02:23:29] Malachi Martin:  
 Frighteningly close. And only I tell you quite honestly, to be quite frank with you, only Christ can save this organization or can save the church, because the organization is shot, as far as I'm concerned. And I'm a very faithful Roman Catholic priest, but I know we're in, as I said before, to make it easy to hear it. We're in deep doo doo.
@@ -1850,7 +1850,7 @@ Yes. Oh yes, Father.
 So I think there's a question of what use you make of them, and are you submissive to God?
 
 [02:39:26] Art Bell:  
-How will we know? How will you know? If the church is literally taken over and that thousand years begins, how will we know?
+How will we know? How will you know? If the church is literally taken over and that 1,000 years begins, how will we know?
 
 [02:39:37] Malachi Martin:  
 We will know by this, a series of facts which amounts to the following: that the basic beliefs of Christianity are played down to ground zero, and do not matter any longer in the normal life of society and of nations, where those who are supposed to be the custodians, supposed to be the administrators of the Word, and distributors of His grace, where they have stopped all that and have taken to completely secular terms, will know it by that, and rather overnight, Art, as far as I can see, the quickening. It's such a well-chosen word. It suddenly will dawn on people: Hey, hey, this thing has gone completely awry.

@@ -65,7 +65,7 @@ I had never heard that, so that would be news to me.
 I see. All right, let's define what it is Dr. Hansen believes, and then the difference in what you believe.
 
 [00:07:49] Roy Spencer:  
-Okay, basically, what Jim believes-I mean, I hate to speak for him, but I always try to be able to present the other side as well as I can. I think basically what Jim Hansen believes is that the current warm period we're in, the warming that we've seen in the last hundred years, can largely be explained, especially let's say since the 1940s, through both aerosols that have been produced by mankind through pollution,
+Okay, basically, what Jim believes-I mean, I hate to speak for him, but I always try to be able to present the other side as well as I can. I think basically what Jim Hansen believes is that the current warm period we're in, the warming that we've seen in the last 100 years, can largely be explained, especially let's say since the 1940s, through both aerosols that have been produced by mankind through pollution,
 
 [00:08:19] Art Bell:  
 Yes,
@@ -107,7 +107,7 @@ Yeah, well, they're going through their industrial revolution that you know we w
 That's right.
 
 [00:11:35] Roy Spencer:  
-It's very messy early on because countries that go through this process aren't that concerned about pollution early on, and then as they build wealth, they can start to afford to you know clean up after themselves more, which we've been doing for quite a while now, and also now you know to the extent that we can transfer technology, the things that we've learned to the developing countries, so that they can do things more cleanly than we did a hundred years ago. That's a big benefit too, and that's one of the things I think that is part of Bush's plan. is is It's sort of technology based.
+It's very messy early on because countries that go through this process aren't that concerned about pollution early on, and then as they build wealth, they can start to afford to you know clean up after themselves more, which we've been doing for quite a while now, and also now you know to the extent that we can transfer technology, the things that we've learned to the developing countries, so that they can do things more cleanly than we did 100 years ago. That's a big benefit too, and that's one of the things I think that is part of Bush's plan. is is It's sort of technology based.
 
 [00:12:14] Art Bell:  
 I had an opportunity to go to Bangkok once as well, and there about 40% of the the policemen who direct traffic in the street have lung disease. Lung disease.
@@ -239,7 +239,7 @@ Well, that's always happened. You know, they're called rapidening, deepening, de
 Is there any way to predict how long the cycle of back, as you put it, will or might remain?
 
 [00:26:38] Roy Spencer:  
-All they can tell is like just from the this past century, we really only have statistics for let's say the last hundred years. So there's like two cycles in there of hurricane activity. Two at the most that are like twenty five, thirty five years long. So all they can do is just sort of take a guess that you know there's probably this twenty to forty year cycle, and we're in the upswing of it now. And we're going to have higher than normal activity. That doesn't mean we couldn't have a year with below normal activity. Just that, you know, on average, year after year, we should be above normal now for quite a few years.
+All they can tell is like just from the this past century, we really only have statistics for let's say the last 100 years. So there's like two cycles in there of hurricane activity. Two at the most that are like twenty five, thirty five years long. So all they can do is just sort of take a guess that you know there's probably this twenty to forty year cycle, and we're in the upswing of it now. And we're going to have higher than normal activity. That doesn't mean we couldn't have a year with below normal activity. Just that, you know, on average, year after year, we should be above normal now for quite a few years.
 
 [00:27:16] Art Bell:  
 Well, if you were in the Senate, in front of the Senate, testifying, and they were to ask you about the advisability of rebuilding New Orleans at the same location and not getting the levees past the protection point where they failed in this last large hurricane, and you were to speak to them from a scientific point of view, what would you tell them?
@@ -281,7 +281,7 @@ Okay. Well, if I'm right, I think we're going to see some modest warming in the 
 But not not really. I mean, you know, when you're talking about say, I don't know, 40 or 50 years, that seems like a lot of time to a mortal man, because we don't last that long. But in the wider sort of whole Earth type picture, I mean, you think of things happening in tens of thousands, hundreds of thousands, millions of years.
 
 [00:31:00] Roy Spencer:  
-Oh yeah, there's no question that if this were to happen, if this does happen, if Jim Hansen is right, it is happening faster than the Earth has ever let's say the Earth has ever seen it before. I'm pretty skeptical of what we know has happened in the past. I think we have a hard enough time trying to figure out how the heck the climate system works in the last hundred years, let alone figuring out what happened 10,000 years ago based on sediments in some remote part of the Earth.
+Oh yeah, there's no question that if this were to happen, if this does happen, if Jim Hansen is right, it is happening faster than the Earth has ever let's say the Earth has ever seen it before. I'm pretty skeptical of what we know has happened in the past. I think we have a hard enough time trying to figure out how the heck the climate system works in the last 100 years, let alone figuring out what happened 10,000 years ago based on sediments in some remote part of the Earth.
 
 [00:31:29] Art Bell:  
 All right, well that brings on another question: How good are ice cores in telling us what has happened in the past?
@@ -461,7 +461,7 @@ And he's worked on this a long time and put a lot of work into his model, so I c
 Well, is there any objective evidence that it is the best? I've seen it referred to as the best by some. Is that likely?
 
 [00:44:39] Roy Spencer:  
-Well, I don't know how you would say best because you know if the trouble is is that you know we've had some up and down temperature fluctuations in the last hundred years. Just a few, they can be explained in probably an infinite number of ways, but since we really don't know the natural variability, what we do is we use the tools that we have, which is basically increasing carbon dioxide, changes in aerosols, either man-made aerosols or volcanic aerosols, and a few other processes that we think we understand. And if you put them together in a certain way, you can pretty much explain what's happened in the last hundred years globally, for the global average temperature fluctuations. Now, is that really what caused it? We don't know. You know, you come up with one possible explanation, but the system is the climate system. I think is so complex. I don't have a whole lot of faith that that is the the what's going on. Also, even and even if it is, it could be that in the future, once we warm up a certain amount more, that some unknown feedback kicks in and brings us back toward equilibrium. I think that there's just a lot of uncertainty.
+Well, I don't know how you would say best because you know if the trouble is is that you know we've had some up and down temperature fluctuations in the last 100 years. Just a few, they can be explained in probably an infinite number of ways, but since we really don't know the natural variability, what we do is we use the tools that we have, which is basically increasing carbon dioxide, changes in aerosols, either man-made aerosols or volcanic aerosols, and a few other processes that we think we understand. And if you put them together in a certain way, you can pretty much explain what's happened in the last 100 years globally, for the global average temperature fluctuations. Now, is that really what caused it? We don't know. You know, you come up with one possible explanation, but the system is the climate system. I think is so complex. I don't have a whole lot of faith that that is the the what's going on. Also, even and even if it is, it could be that in the future, once we warm up a certain amount more, that some unknown feedback kicks in and brings us back toward equilibrium. I think that there's just a lot of uncertainty.
 
 [00:45:55] Art Bell:  
 Well, I've heard it say Mother Nature doesn't get angry; she gets even. And you know,
@@ -1255,13 +1255,13 @@ A lot of what is being put out regarding global warming and climate change does 
 You think what? That it is political?
 
 [01:39:16] Caller 8 (John):  
-Well, ultimately, yes. If I were to say to you, I could take three months worth of data, three months worth of data, and project twelve million and extrapolate theories about twelve million years worth of climate cycles.
+Well, ultimately, yes. If I were to say to you, I could take three months worth of data, three months worth of data, and project twelve million and extrapolate theories about 12 million years worth of climate cycles.
 
 [01:39:34] Art Bell:  
 Yeah,
 
 [01:39:35] Caller 8 (John):  
-That would be utterly ridiculous. But we have less, well, roughly a hundred years of meaningful climatological data.
+That would be utterly ridiculous. But we have less, well, roughly 100 years of meaningful climatological data.
 
 [01:39:42] Art Bell:  
 That's true.
@@ -1270,7 +1270,7 @@ That's true.
 In a four and a half billion year old planet.
 
 [01:39:45] Art Bell:  
-That's true, but sir, you know that that one can tip either way. I mean, you're absolutely right. We have less than a hundred years of good, accurate measurements, but that could either mean that we could have a gigantic change and we wouldn't know why from anything historical at all, or it could mean the exact opposite that there's no change coming at all and we're all blowing smoke with these models. It could go either way.
+That's true, but sir, you know that that one can tip either way. I mean, you're absolutely right. We have less than 100 years of good, accurate measurements, but that could either mean that we could have a gigantic change and we wouldn't know why from anything historical at all, or it could mean the exact opposite that there's no change coming at all and we're all blowing smoke with these models. It could go either way.
 
 [01:40:10] Caller 8 (John):  
 Well, either way, obviously we're in a warming cycle. You can't question that. It has been getting warmer, you know, incrementally for the last decade.
@@ -1282,7 +1282,7 @@ Yeah, well, there were a lot of people questioning that, sir. I think they've pr
 Conclusions that you could scientifically draw from that are almost nil, other than to say yes, we're warming, and that's about all you can say. You can extrapolate if we continue to warm this way, what would happen? But where I get upset is when they start trying to project causes and putting out things. I mean, a couple of your callers have touched on certain things. We're in a heightened time of solar flare activity. We know that we're in a period of time where we've measured the Earth's magnetic field has been weakening incrementally.
 
 [01:40:57] Art Bell:  
-Actually, actually, sir, actually, we're at a solar minimum right now, right, right, almost at this very moment. We're at a solar minimum in terms of the eleven-year cycle.
+Actually, actually, sir, actually, we're at a solar minimum right now, right, right, almost at this very moment. We're at a solar minimum in terms of the 11-year cycle.
 
 [01:41:07] Caller 8 (John):  
 At this very moment, yes. Over the last decade,

@@ -463,10 +463,10 @@ Extraordinary proof, exactly. And I understand what I'm saying is totally unbeli
 So that said, what do you got?
 
 [00:35:22] Caller 5:  
-A newspaper. I could bring you back a newspaper from a hundred years ago. I could bring you back something from World War II.
+A newspaper. I could bring you back a newspaper from 100 years ago. I could bring you back something from World War II.
 
 [00:35:32] Art Bell:  
-Wait, wait, wait! You could get a newspaper from a hundred years ago. Could be done. Be ancient. Could be done. But I'd rather have one. I would rather have one from 2036. Give me that; I'll be impressed.
+Wait, wait, wait! You could get a newspaper from 100 years ago. Could be done. Be ancient. Could be done. But I'd rather have one. I would rather have one from 2036. Give me that; I'll be impressed.
 
 [00:35:45] Caller 5:  
 That's spoilers.

@@ -274,7 +274,7 @@ Oh, I'm in fine shape. I got creeks on both sides. It's about a foot, about two 
 I know.
 
 [00:28:00] Caller 5 (Waldron):  
-It's a hundred-year flood and then some, huh?
+It's a 100-year flood and then some, huh?
 
 [00:28:02] Art Bell:  
 All right, sir. Thank you. A hundred, yeah, and then some. I think that's what it is. I too have heard this. The countdown going on on 940. Well, I think it's probably a publicity stunt and a good one, because it gets everybody saying, "What's that? 940? It's 940 on that. What is that?" And all you hear is a countdown. Well, it's a good idea, but that's just my guess. They're counting down to a new format, or something considerably more spectacular. Consider if that is what they're doing- a publicity stunt. And then at the end of their countdown, something really horrible happens, like a gigantic California earthquake, right at the very end of their countdown. How would they ever, ever, ever explain that? Wonder if they thought of that possibility. First-time caller line, you're on the air.

@@ -419,7 +419,7 @@ Well,
 And before you know it, they're going to be eating Ed Dames' survival.
 
 [00:35:46] Caller 5:  
-Well, it causes like it's extremely serious. Like another, and that's partly why I think it's, you know, we have alternate energy sources, and we've had alternate energy sources for over a hundred years. It's amazing that I get to talk to you because a lot of people are familiar with these things, like Tesla, came up with free energy a hundred years ago.
+Well, it causes like it's extremely serious. Like another, and that's partly why I think it's, you know, we have alternate energy sources, and we've had alternate energy sources for over 100 years. It's amazing that I get to talk to you because a lot of people are familiar with these things, like Tesla, came up with free energy 100 years ago.
 
 [00:36:06] Art Bell:  
 We have fuel cells. Listen, listen.

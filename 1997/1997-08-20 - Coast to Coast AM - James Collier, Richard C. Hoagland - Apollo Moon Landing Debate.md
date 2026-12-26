@@ -1288,7 +1288,7 @@ Includes the shipping,
 And when you're done viewing this, you'll know we never went to the moon. Right.
 
 [01:29:13] James Collier:  
-It's a ninety-minute tape, and nobody has ever seen it, including hard-boiled newsmen I've shown it to, who ever again believed that we went to the moon.
+It's a 90-minute tape, and nobody has ever seen it, including hard-boiled newsmen I've shown it to, who ever again believed that we went to the moon.
 
 [01:29:22] Art Bell:  
 All right, hold on. Now, to be fair, Richard,
@@ -2142,13 +2142,13 @@ Side by side, I put the anomalous object seen from the shuttle in September of 1
 I know,
 
 [02:29:35] Richard C. Hoagland:  
-But here's what I mean. A ninety-minute tape is not cheap. I know, because I've done a few.
+But here's what I mean. A 90-minute tape is not cheap. I know, because I've done a few.
 
 [02:29:38] James Collier:  
 Yeah.
 
 [02:29:39] Richard C. Hoagland:  
-So how can you put out a ninety-minute tape and not provide the best evidence?
+So how can you put out a 90-minute tape and not provide the best evidence?
 
 [02:29:43] James Collier:  
 Wait, I'll give you what I've got. Believe me, this tape is just the beginning of my investigation. Because remember, I did it to send to NASA. So what I've got is the analysis. What I do have, and several of the things I do have, we've already talked about the shadows that obviously show you that keep altering themselves on the moon surface, and when they walk out from outside the LM, their shadow, the LM is one time its length, and they go to three, and then it goes to less than their leg. But that isn't the thing now.

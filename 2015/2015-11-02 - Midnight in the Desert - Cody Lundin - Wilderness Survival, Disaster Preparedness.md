@@ -263,7 +263,7 @@ Probably, because of the way things are now. You know, if you'd have asked this 
 Very, very different, yeah.
 
 [00:29:30] Cody Lundin:  
-A hundred years ago, a different answer.
+100 years ago, a different answer.
 
 [00:29:31] Art Bell:  
 You're right about that.

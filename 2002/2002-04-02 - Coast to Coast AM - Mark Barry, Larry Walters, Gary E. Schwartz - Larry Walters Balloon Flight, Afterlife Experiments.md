@@ -822,7 +822,7 @@ Yes.
 What we're actually seeing and what physics tells us is we're actually seeing a history of the starlight. In fact, this starlight may have traveled thousands or millions of years.
 
 [00:52:20] Art Bell:  
-Yeah, we're looking into time. Actually, in other words, if something is 100 light years away, relatively very close, we are seeing the light. We're seeing is a hundred years old.
+Yeah, we're looking into time. Actually, in other words, if something is 100 light years away, relatively very close, we are seeing the light. We're seeing is 100 years old.
 
 [00:52:34] Gary E. Schwartz:  
 That's right.

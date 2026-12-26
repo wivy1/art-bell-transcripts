@@ -447,7 +447,7 @@ I think- well, we might get an answer in that they said they thought it would be
 How disappointing!
 
 [00:38:04] Randolph Winters:  
-It is for us right now, but then on another hand, that's pretty quick, really. We're accelerating tremendously fast right now. You know, look where we've come in a hundred years, and we're right on the verge now of joining up with the family of man throughout the universe and finding our place and things. So, you know, for the next hundred years here on Earth are going to be tremendous. You know, the history books that report this time period are going to look back a hundred years and we won't believe what life will be like on this planet. You know, down the road just a hundred years.
+It is for us right now, but then on another hand, that's pretty quick, really. We're accelerating tremendously fast right now. You know, look where we've come in 100 years, and we're right on the verge now of joining up with the family of man throughout the universe and finding our place and things. So, you know, for the next 100 years here on Earth are going to be tremendous. You know, the history books that report this time period are going to look back 100 years and we won't believe what life will be like on this planet. You know, down the road just a hundred years.
 
 [00:38:34] Art Bell:  
 Okay, Randolph. What about the crop circles, the UFO sightings, the abduction cases, all of modern current ufology? What is it that we are experiencing? Is it something or is it nothing?

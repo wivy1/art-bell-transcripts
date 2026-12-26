@@ -267,7 +267,7 @@ Well, first, there are not many of them here. That is very, very clear. If you s
 Well, when I talk to scientists who have interviewed abductees and others who have had you know interaction with them, yourself, an awful lot of what we might imagine their motives to be appears to be aimed toward our reproductive capability.
 
 [00:36:56] Whitley Strieber:  
-Absolutely, I think genes are a huge issue. I suspect that this is a very old species. I think it's a pre-sexual species. I think it comes from before there was there were species with two sexes that it works differently. And it maybe it's a billion years old, Art. Maybe older. And I think that something is played out. I think that basically species can die of old age, and what they're after is our youth.
+Absolutely, I think genes are a huge issue. I suspect that this is a very old species. I think it's a pre-sexual species. I think it comes from before there was there were species with two sexes that it works differently. And it maybe it's 1 billion years old, Art. Maybe older. And I think that something is played out. I think that basically species can die of old age, and what they're after is our youth.
 
 [00:37:27] Art Bell:  
 That's extremely interesting. A species can die of old age.
@@ -285,7 +285,7 @@ Plays out.
 And wow!
 
 [00:37:39] Whitley Strieber:  
-And look at what we're doing now genetically. The little bit that we've begun to do. If we were a billion years old, and you looked at the human genome, what you would see would be a mass of artificial genes, of real genes. You would find the genetic signatures for various organ groups and organs playing out and being replaced by artificial material. It would be we would be a very peculiar combination of artificial life, of biological life and of mechanism, by then, and maybe, in that process, we would have lost something essential about being human, and I have a feeling that that's what they have lost, and that's what they want from us.
+And look at what we're doing now genetically. The little bit that we've begun to do. If we were 1 billion years old, and you looked at the human genome, what you would see would be a mass of artificial genes, of real genes. You would find the genetic signatures for various organ groups and organs playing out and being replaced by artificial material. It would be we would be a very peculiar combination of artificial life, of biological life and of mechanism, by then, and maybe, in that process, we would have lost something essential about being human, and I have a feeling that that's what they have lost, and that's what they want from us.
 
 [00:38:30] Art Bell:  
 God, it's already beginning for us, Whitley. I've talked to scientists who have begun to connect computers to their nervous systems. I've talked to people who are doing implants, and the plans for that sort of thing are really frightening in a way. And so we're already moving towards sort of a, I don't know, a joining with the mechanism.
@@ -647,7 +647,7 @@ Oh, I'll tell you. Here's the truth about yourself. I'll tell you what. We could
 Apparently so, which goes back to your "the brain is sort of everywhere" contention, right?
 
 [01:20:43] Bruce Lipton:  
-Every cell has a brain, and that's the important thing. And that in your community of cells, that there's a distribution of the workload. I mean, that's what the nature of a community is to share awareness. That's why the first three billion years of life on this planet, there was three billion years of living things. You know what? They were all single cells. They were like yeast and bacteria and amoebas and some paramecia and algae.
+Every cell has a brain, and that's the important thing. And that in your community of cells, that there's a distribution of the workload. I mean, that's what the nature of a community is to share awareness. That's why the first three billion years of life on this planet, there was 3 billion years of living things. You know what? They were all single cells. They were like yeast and bacteria and amoebas and some paramecia and algae.
 
 [01:21:06] Art Bell:  
 So then, doctor, in this headless chicken,
@@ -1240,7 +1240,7 @@ Yeah, this is has been a historic perspective that people have always known abou
 That's where I wanted to go with this.
 
 [02:40:27] Bruce Lipton:  
-There's research for a hundred years about electromagnetic fields and pulsing fields, turning cells on and off their DNA synthesis, RNA protein synthesis, their differentiation, their cell divisions, their behaviors, neural growth, on and on and on again. A lot of these references are all on my website. And why is it relevant? Is because all these are published in mainstream scientific journals about energy fields influencing the fate of cells.
+There's research for 100 years about electromagnetic fields and pulsing fields, turning cells on and off their DNA synthesis, RNA protein synthesis, their differentiation, their cell divisions, their behaviors, neural growth, on and on and on again. A lot of these references are all on my website. And why is it relevant? Is because all these are published in mainstream scientific journals about energy fields influencing the fate of cells.
 
 [02:40:57] Art Bell:  
 All right, doctor. Then what about the effect of brutish electromagnetic fields? You know, broadcasting, cellular towers, high frequency radio, that sort of thing. What about brutish fields like that? How do they affect us?

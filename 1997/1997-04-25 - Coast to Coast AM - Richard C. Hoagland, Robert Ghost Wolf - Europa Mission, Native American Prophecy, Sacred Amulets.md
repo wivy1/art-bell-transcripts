@@ -813,7 +813,7 @@ What I see is one of the wing beings wearing a helmet, and again, this correlate
 Yes.
 
 [01:22:38] Robert Ghost Wolf:  
-And these are at least ten thousand years old. We don't know how old beyond that they are. The petroglyphs which reflect that stone because it's okay to see something once, but when you start to see something fifty times in fifty different areas, you start to go now. Wait a minute. This culture is showing this. This culture is showing this, and this culture is showing this.
+And these are at least 10,000 years old. We don't know how old beyond that they are. The petroglyphs which reflect that stone because it's okay to see something once, but when you start to see something fifty times in fifty different areas, you start to go now. Wait a minute. This culture is showing this. This culture is showing this, and this culture is showing this.
 
 [01:22:59] Art Bell:  
 Is there any way they can actually scientifically date these?
@@ -837,7 +837,7 @@ This week on Dreamland, Brad Steiger, author of Totems and co-author of Mother M
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:29:45] Art Bell:  
-Good morning. My guest is Robert Ghost Wolf. There are two of the strangest stones slash amulets, whatever they are, and we've got photographs on our website of them, courtesy of Robert Ghost Wolf. You've got to see these, and I'd be very interested in your interpretation. They're ten thousand years old, and we're going to relate again where they came from. A minimum of ten thousand years old. What it, what, what do you suppose these are depicting? It's a fairly important question, particularly in view of the first hour we did, and we're going to try to garner the ABC News Nightline number for you, the fax number, as well as that of CNN in Atlanta. Somebody really, really has to follow up on why NASA has decided not to go to Europa. All things in the world they might do not to go to Europa is pretty strange. To perhaps not rephotograph Cydonia is very strange. Could it actually tie in to what we're seeing when we look at these ten thousand year old stones? Maybe so. I will get back to Robert Ghost Wolf in a moment.
+Good morning. My guest is Robert Ghost Wolf. There are two of the strangest stones slash amulets, whatever they are, and we've got photographs on our website of them, courtesy of Robert Ghost Wolf. You've got to see these, and I'd be very interested in your interpretation. They're ten thousand years old, and we're going to relate again where they came from. A minimum of 10,000 years old. What it, what, what do you suppose these are depicting? It's a fairly important question, particularly in view of the first hour we did, and we're going to try to garner the ABC News Nightline number for you, the fax number, as well as that of CNN in Atlanta. Somebody really, really has to follow up on why NASA has decided not to go to Europa. All things in the world they might do not to go to Europa is pretty strange. To perhaps not rephotograph Cydonia is very strange. Could it actually tie in to what we're seeing when we look at these 10,000 year old stones? Maybe so. I will get back to Robert Ghost Wolf in a moment.
 
 [01:34:15] Art Bell:  
 All right, these are amazing photographs. You can see them at `www.artbell.com`. My guest again, Robert Ghost Wolf. Robert, one more time, just because this is so amazing to me, these stones. Please tell us again where they came from. They didn't come from Egypt. They came from a pyramid located where?
@@ -1514,7 +1514,7 @@ Yes, sir.
 And you know, just a quick, interesting fact that the city in Cahokia, from what I understand, at the time that it was at its peak, it was larger than any city that was in Europe at the same time. It was really quite massive, from what I understand. I don't know, maybe Mr. Ghost Wolf knows something about that.
 
 [03:17:22] Robert Ghost Wolf:  
-No, it was larger than anything that we had, even a hundred years ago.
+No, it was larger than anything that we had, even 100 years ago.
 
 [03:17:27] Caller 4 (Gordon):  
 Yeah. Okay. So anyway, well, first of all, if I could get a little latitude, one time there was one night I think I figured out, Robert, that then I have a question, this very serious question. After this, I think I figured out that everything that we do physically, as far as making a sound, painting a picture, any kind of well, really anything we do is really just an attempt for our soul to replicate itself in the physical world. I mean, it's all about replication, from what I can gather about life in general, and so whenever you make a sound, it's really a piece of your soul trying to just replicate itself. Well, it's interesting. It's anyway what you're saying makes a lot of sense to me. Here's my question. I don't know. You haven't talked about spirit guides a whole lot, but

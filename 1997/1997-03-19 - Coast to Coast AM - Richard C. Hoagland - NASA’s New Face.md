@@ -548,7 +548,7 @@ Meta meaning the whole. When you say metaphysics to most people in the latter pa
 I know. I know.
 
 [00:52:21] Richard C. Hoagland:  
-In fact, if the hyperdimensional model is is true, and there's more and more observational, laboratory, and astronomical evidence that it is that we have rediscovered where physics would have gone a hundred years ago, were it not for a very quirky left-hand turn that science took back in the late 1800s.
+In fact, if the hyperdimensional model is is true, and there's more and more observational, laboratory, and astronomical evidence that it is that we have rediscovered where physics would have gone 100 years ago, were it not for a very quirky left-hand turn that science took back in the late 1800s.
 
 [00:52:45] Art Bell:  
 Right. Well, the New Agers have a bad name or a bad rap, but the fact of the matter is, if hyperdimensional physics is a reality, then a lot of what they talk about in New Age is really based on that, even if they don't know it
@@ -2429,7 +2429,7 @@ That's right. But why has Arthur changed his mind when there's no new data? I do
 Okay.
 
 [03:02:52] Richard C. Hoagland:  
-To this site, and we will provide details, we'll provide background, we'll provide photographs to, in a nutshell, encapsulate what I'm trying to say is, in this family history, which has been passed down in this family, unbroken for at least the last thousand years, and we suspect it's much longer, is contained the representation of the history of mankind since the catastrophe which destroyed the planet Van Flandern is talking about.
+To this site, and we will provide details, we'll provide background, we'll provide photographs to, in a nutshell, encapsulate what I'm trying to say is, in this family history, which has been passed down in this family, unbroken for at least the last 1,000 years, and we suspect it's much longer, is contained the representation of the history of mankind since the catastrophe which destroyed the planet Van Flandern is talking about.
 
 [03:03:29] Art Bell:  
 You should make some good reading.

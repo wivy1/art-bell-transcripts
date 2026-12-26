@@ -630,7 +630,7 @@ This is Kevin from Wilkes-Barre, Pennsylvania.
 Yes, Kevin.
 
 [00:55:41] Caller 8 (Kevin):  
-Yeah. You know, I just like to point out something that that I think is real obvious and how pathetic we are as a society these days. We've been around in existence as a human society for thousands of years. We've only depended on oil for a hundred years. And why there's a crisis and why people would kill or steal or whatever because we can't find we can't be look be more futuristic and look into other opportunities is pathetic. Well, okay. It shows how pathetic we are.
+Yeah. You know, I just like to point out something that that I think is real obvious and how pathetic we are as a society these days. We've been around in existence as a human society for thousands of years. We've only depended on oil for 100 years. And why there's a crisis and why people would kill or steal or whatever because we can't find we can't be look be more futuristic and look into other opportunities is pathetic. Well, okay. It shows how pathetic we are.
 
 [00:56:15] Art Bell:  
 That's pretty general. Be more specific. We are dependent on oil now, look around you, sir. Your yeah,
@@ -2188,7 +2188,7 @@ Yeah, if it wasn't for that, I wouldn't be able to listen at all.
 Right.
 
 [02:19:25] Caller 25 (Sean):  
-But I think the what we're getting ready here in the short term to have to face up to is the result of short-sightedness on the part of humanity as a whole. You know, back a hundred years or so ago, when you know the combustion engines and the world started getting itself addicted on oil, and you know we're all in love with the power and the way that it eased our lives and everything, and no one ever stopped to consider what
+But I think the what we're getting ready here in the short term to have to face up to is the result of short-sightedness on the part of humanity as a whole. You know, back 100 years or so ago, when you know the combustion engines and the world started getting itself addicted on oil, and you know we're all in love with the power and the way that it eased our lives and everything, and no one ever stopped to consider what
 
 [02:20:05] Caller 25 (Sean):  
 the long-term ramifications of building up a world economy that depends on this fuel source would be. And I mean, it's not just, you know.
@@ -2714,7 +2714,7 @@ All right. Thank you. I wanted to talk concerning the oil thing. You say there's
 What I said was that oil is now a world commodity. The price of oil is determined by the entire world, not just what the U.S. is willing to pay. China, India, all these other countries-they're bidding for the same barrels that we're using, sir.
 
 [02:47:05] Caller 33:  
-For some years, like the man said, for a hundred years before we have been depending on oil. And if we've learned anything from history, we must have learned from the Indians, but we don't still kill. We take the animals out in the forest, which we would survive by, but we wouldn't need necessarily oil for that. But we would need horses. I mean, that's what we started off with. That's what George Washington drove in on. I mean, he was the first president of the United States.
+For some years, like the man said, for 100 years before we have been depending on oil. And if we've learned anything from history, we must have learned from the Indians, but we don't still kill. We take the animals out in the forest, which we would survive by, but we wouldn't need necessarily oil for that. But we would need horses. I mean, that's what we started off with. That's what George Washington drove in on. I mean, he was the first president of the United States.
 
 [02:47:34] Art Bell:  
 So are you? Are you ready to saddle up?

@@ -410,13 +410,13 @@ The more extraordinary possibility, and I'm going to get into some very extraord
 They've already been there, done that.
 
 [00:33:54] Richard C. Hoagland:  
-Maybe a hundred years ago.
+Maybe 100 years ago.
 
 [00:33:55] Art Bell:  
-A hundred years ago?
+100 years ago?
 
 [00:33:56] Richard C. Hoagland:  
-Sure. The Middle East opened up about a hundred years ago. We discovered in the 1700s. You know, Napoleon was interested in Egypt, and when was it that Champollion, you know, broke the code of hieroglyphics?
+Sure. The Middle East opened up about 100 years ago. We discovered in the 1700s. You know, Napoleon was interested in Egypt, and when was it that Champollion, you know, broke the code of hieroglyphics?
 
 [00:34:10] Art Bell:  
 Yes.
@@ -440,7 +440,7 @@ Oh,
 We seem to be evoking interesting feelings this morning.
 
 [00:35:09] Art Bell:  
-Well, there's more substantial faxes, but I can't resist the fun. We'll get to those. Richard, somebody may have been in the Sphinx chambers a hundred years ago.
+Well, there's more substantial faxes, but I can't resist the fun. We'll get to those. Richard, somebody may have been in the Sphinx chambers 100 years ago.
 
 [00:35:18] Richard C. Hoagland:  
 Well, even earlier. I have a couple of faxes here from some of our own sources, and they point out that the Middle East has been combed over and crawled over by people ever since the Crusades, who were fanatically and frantically looking for the Holy Grail. And when you're really on a mission, and you're financed by various kings and princes, and under the banners of religion and taking back the Holy Land and all that, who knows what could have been found and squirreled away and saved? I mean, we all know those rumors of all the things in the catacombs under the Vatican, the so-called libraries.

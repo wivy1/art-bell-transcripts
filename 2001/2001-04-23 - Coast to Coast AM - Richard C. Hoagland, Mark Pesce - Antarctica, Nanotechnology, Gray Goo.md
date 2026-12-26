@@ -1190,7 +1190,7 @@ Or to play with a Slinky,
 Or to make a- or to have a tool and- or to make a tool or use a tool, part of intelligence. You've got to have dexterity.
 
 [01:14:13] Mark Pesce:  
-You've got to have dexterity because you have to have interactivity. Part of the theory that underlies both Cog and Kismet was developed a hundred years ago by a French-Swiss psychologist named Jean Piaget. Piaget watched his children as they were growing up, and what he learned from them was that children learn about the world by interacting with the world. That in fact, what happens is as children play with the world, they learn the rules of the world. And so these robots are constructed to be able to play in the world, so that they can learn from the world and grow into intelligence within the world.
+You've got to have dexterity because you have to have interactivity. Part of the theory that underlies both Cog and Kismet was developed 100 years ago by a French-Swiss psychologist named Jean Piaget. Piaget watched his children as they were growing up, and what he learned from them was that children learn about the world by interacting with the world. That in fact, what happens is as children play with the world, they learn the rules of the world. And so these robots are constructed to be able to play in the world, so that they can learn from the world and grow into intelligence within the world.
 
 [01:14:51] Art Bell:  
 Do we really want to do this?
@@ -2111,7 +2111,7 @@ I think you should be. I think it's going to be very interesting, and this is ag
 But how are people going to break away from this? How will this not be an irresistible narcotic that will make television look like kid stuff?
 
 [02:32:18] Mark Pesce:  
-Five hundred years ago, Art, all across Europe, theologians, priests, preachers, decried a new narcotic that had come out and was destroying the best minds in Europe. Do you know what it was? The novel.
+500 years ago, Art, all across Europe, theologians, priests, preachers, decried a new narcotic that had come out and was destroying the best minds in Europe. Do you know what it was? The novel.
 
 [02:32:34] Art Bell:  
 Oh, the novel?

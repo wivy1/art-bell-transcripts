@@ -575,7 +575,7 @@ Yes, we would. Oh, definitely.
 Right.
 
 [00:51:32] Brendan Cook:  
-The only problem is a lot of the places that we go, and I'm not saying all, but a lot of the places that we go are very old historic buildings, and some of the people that are supposedly haunting these buildings died a hundred years ago.
+The only problem is a lot of the places that we go, and I'm not saying all, but a lot of the places that we go are very old historic buildings, and some of the people that are supposedly haunting these buildings died 100 years ago.
 
 [00:51:47] Art Bell:  
 When you could not have obtained a recording.

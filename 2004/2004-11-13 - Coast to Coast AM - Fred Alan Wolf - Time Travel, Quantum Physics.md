@@ -586,7 +586,7 @@ It is?
 Yes, people are thinking about it already. There's one famous physicist who is you might call the father figure of quantum computers. His name is David Deutsch, and in order for him to build quantum computers, he is already positing and writing the groundwork papers, the seminal papers right now on how time travel is an integral part of how these computers are going to operate. Another physicist is doing work in the lab trying to create artificial gravitational fields that are strong enough that they would squelch and distort time, slowing it down. So there's a number of real efforts going on here.
 
 [01:04:11] Art Bell:  
-Do you believe that a device will be created that would allow- Within the next hundred years?
+Do you believe that a device will be created that would allow- Within the next 100 years?
 
 [01:04:15] Fred Alan Wolf:  
 I'm not sure when.
@@ -814,7 +814,7 @@ Well, let's not worry about all that kind of you know where this bada bada bada 
 Right.
 
 [01:19:18] Fred Alan Wolf:  
-And we build it, and we open the door, and maybe something's going on, maybe not. But let's say that that device is allowed to exist for ten years, a hundred years, a thousand years, whatever. Okay, when nobody destroys it during the time that it's existing, then if it's still existing a thousand years from now in the future, somebody could enter that device in that year one thousand years from now and travel back through time to our present time and come out.
+And we build it, and we open the door, and maybe something's going on, maybe not. But let's say that that device is allowed to exist for ten years, a hundred years, a thousand years, whatever. Okay, when nobody destroys it during the time that it's existing, then if it's still existing 1,000 years from now in the future, somebody could enter that device in that year 1,000 years from now and travel back through time to our present time and come out.
 
 [01:19:49] Art Bell:  
 So you're saying time travel will be possible from the moment it's invented,
@@ -823,7 +823,7 @@ So you're saying time travel will be possible from the moment it's invented,
 Aha,
 
 [01:19:57] Art Bell:  
-And then forward. So as long as the machine is around for a thousand years, you could travel within that thousand years, actually physically travel within that thousand years.
+And then forward. So as long as the machine is around for 1,000 years, you could travel within that 1,000 years, actually physically travel within that 1,000 years.
 
 [01:20:08] Fred Alan Wolf:  
 Yes, then you could travel back in time from what would be our future time.
@@ -1537,7 +1537,7 @@ Well, that is a thought. The and as you said, what are the driving factors? The 
 Okay. Wildcard line, you're on the air with Professor Wolf. Hello.
 
 [02:22:52] Caller 10:  
-Hi. I just have a question about the time machine. If we assume that the time machine, once invented, lasts a thousand years, like you said, and time travel could only exist within that thousand-year period, in the exact moment we realize that the time machine is working, when someone from the future should they pop out of the time machine with like a bunch of upgrades for our machine? Therefore the first test that the time machine works would simply be just opening the door to see if someone's sitting there, right?
+Hi. I just have a question about the time machine. If we assume that the time machine, once invented, lasts 1,000 years, like you said, and time travel could only exist within that 1,000-year period, in the exact moment we realize that the time machine is working, when someone from the future should they pop out of the time machine with like a bunch of upgrades for our machine? Therefore the first test that the time machine works would simply be just opening the door to see if someone's sitting there, right?
 
 [02:23:23] Art Bell:  
 Yeah,

@@ -443,7 +443,7 @@ Yeah, we. It is a new cycle, definitely. All right. A new millennium.
 Right.
 
 [00:52:24] Caller 1 (Laura):  
-A thousand years of peace and prosperity and new creations and inventions. Know, and others will disappear from the earth, and a lot of us Christians are saying, well, they're going to say, well, you know, the UFOs will take us away. It's what the people here on Earth will say about us, right? You know that story.
+1,000 years of peace and prosperity and new creations and inventions. Know, and others will disappear from the earth, and a lot of us Christians are saying, well, they're going to say, well, you know, the UFOs will take us away. It's what the people here on Earth will say about us, right? You know that story.
 
 [00:52:48] John Major Jenkins:  
 Exposed to the light of truth, the illusions will squirm away.
@@ -878,7 +878,7 @@ Yeah, right. It is strange that our own calendar is fomenting this millennial fe
 Well, the neat thing is, I'm 53 now, and I'm going. Most of us on Earth now, the majority of us, are going to get to see 2012. Right. We may look at it through dimmed eyes, some of us, but nevertheless, we're going to get to see 2012 if we're lucky, and we're going to get to live through this. So the old curse of living in interesting times may be dead on.
 
 [01:33:50] John Major Jenkins:  
-That is very true. That is very very true. We're in it now. I mean, the effects of this kind of alignment are so spread out that you know, like I said, fifty years on either side of 2012 might apply. But nevertheless, you know, a hundred year period in the life of the Earth is just a nanosecond, and the for the Earth to transform itself over a period of a hundred years into something completely different is a-
+That is very true. That is very very true. We're in it now. I mean, the effects of this kind of alignment are so spread out that you know, like I said, fifty years on either side of 2012 might apply. But nevertheless, you know, a hundred year period in the life of the Earth is just a nanosecond, and the for the Earth to transform itself over a period of 100 years into something completely different is a-
 
 [01:34:15] Art Bell:  
 Do you expect a climactic moment in 2012 of major change and then additional change 50 years out, or do you think it's just an ongoing process that moves through 2012. I'm asking you to, I know to get together.

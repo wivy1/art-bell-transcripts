@@ -177,7 +177,7 @@ Well, I don't know if I've ever talked to you about this, but I'm interested, of
 So you're saying it's actually a part of and a continuing part of evolution itself.
 
 [00:31:10] Terence McKenna:  
-That's right, and the important thing for modern people is "a continuing part of." So when you talk about drugs, you know, today we're focusing on the drug of the day, whatever it is, heroin or Methedrine. But in fact, over the past thousand years, it's been drugs that have built the empires that created Western civilization: sugar, tobacco, alcohol, opium, tea, chocolate. These are the drugs that shaped civilization.
+That's right, and the important thing for modern people is "a continuing part of." So when you talk about drugs, you know, today we're focusing on the drug of the day, whatever it is, heroin or Methedrine. But in fact, over the past 1,000 years, it's been drugs that have built the empires that created Western civilization: sugar, tobacco, alcohol, opium, tea, chocolate. These are the drugs that shaped civilization.
 
 [00:31:44] Art Bell:  
 Coffee.
@@ -468,7 +468,7 @@ Oh, I think we're mastering energy. We're mastering our genetic code, time and s
 What great examples of spikes up out of the noise in novelty would you cite in the past?
 
 [01:15:23] Terence McKenna:  
-Oh well, the Italian Renaissance, the Greek Enlightenment that gave us Plato and Aristotle and mathematical theories of nature, eras where invention, movements of people, and the birth of ideas were very concentrated. You know, there was a forty-year period in the fifth century BC, when Lao Tzu, Mencius, Confucius, Parmenides, Ezekiel, and several other luminaries - all, if they had air tickets, could have had a dinner party together. Well, that's phenomenal.
+Oh well, the Italian Renaissance, the Greek Enlightenment that gave us Plato and Aristotle and mathematical theories of nature, eras where invention, movements of people, and the birth of ideas were very concentrated. You know, there was a 40-year period in the fifth century BC, when Lao Tzu, Mencius, Confucius, Parmenides, Ezekiel, and several other luminaries - all, if they had air tickets, could have had a dinner party together. Well, that's phenomenal.
 
 [01:16:05] Art Bell:  
 It is phenomenal. And are we able, in any way, based on what has occurred in the past with regard to these spikes, able to predict where this particular cycle is going? What, in other words, what's coming?
@@ -540,7 +540,7 @@ It sounds like he's sort of working off some of the theories of Julian Jaynes. H
 Do you believe that travel in time in any direction, actual travel in time, will be possible, or perhaps even go out on a limb and suggest that not only is it possible, but no doubt we are being visited now?
 
 [01:23:56] Terence McKenna:  
-Well, I certainly believe it's possible to travel in the forward direction. I think Kurt Gödel, as early as 1949, pretty well nailed that down. The mind is- Cultures create our mental confinement in time. This goes back to the psychedelic statement that psychedelics dissolve boundaries. Really, a shaman is a human mind capable of traveling in time. So I think when we understand our own consciousness, phenomena like time travel will be a part of that understanding. It will just kick out as a natural part of it. I'm sure you've probably discussed on your program these quantum teleportation experiments over the past couple of years. Well, that's way-out science, but nobody expected that for a thousand years.
+Well, I certainly believe it's possible to travel in the forward direction. I think Kurt Gödel, as early as 1949, pretty well nailed that down. The mind is- Cultures create our mental confinement in time. This goes back to the psychedelic statement that psychedelics dissolve boundaries. Really, a shaman is a human mind capable of traveling in time. So I think when we understand our own consciousness, phenomena like time travel will be a part of that understanding. It will just kick out as a natural part of it. I'm sure you've probably discussed on your program these quantum teleportation experiments over the past couple of years. Well, that's way-out science, but nobody expected that for 1,000 years.
 
 [01:24:54] Art Bell:  
 Yes, a lot of people may not know, but IBM actually has done some very crude teleportation. They've actually moved- Can you describe what they did?
@@ -1155,7 +1155,7 @@ So what sort of implications does that have for us? What's supposed to happen th
 Good question.
 
 [02:14:42] Terence McKenna:  
-Well, you know, very little of the literature of the Maya survives, so we don't know whether they- The best guess is that for the Maya, the end of the 13th baktun indicated the beginnings of the first moments of true creation. So rather than seeing it as the end of the world, they saw it as some kind of beginning of an era of perfection, sort of like the thousand years of the millennium predicted in Revelation. So I think we can't know, but what we can know is that if you wanted to peg your calendar to the largest cosmic cycle that human beings have observed affecting the Earth, you would choose this 26,000-year precessional cycle, and they chose it with great accuracy, even though their own civilization didn't live to see the coming of that particular time. But we will.
+Well, you know, very little of the literature of the Maya survives, so we don't know whether they- The best guess is that for the Maya, the end of the 13th baktun indicated the beginnings of the first moments of true creation. So rather than seeing it as the end of the world, they saw it as some kind of beginning of an era of perfection, sort of like the 1,000 years of the millennium predicted in Revelation. So I think we can't know, but what we can know is that if you wanted to peg your calendar to the largest cosmic cycle that human beings have observed affecting the Earth, you would choose this 26,000-year precessional cycle, and they chose it with great accuracy, even though their own civilization didn't live to see the coming of that particular time. But we will.
 
 [02:15:45] Art Bell:  
 How's that?
@@ -1500,7 +1500,7 @@ We could be on the brink of engineering something like that as a human mode of c
 It's really- We live in really incredible times. Do you think all these prophecies and all these things set in place from the past are ways for us to actually be moving into this new dimension, this new paradigm?
 
 [02:40:29] Terence McKenna:  
-Well, we're at the end of a thousand-year period, and we're at the climax of the agenda of modern science, and we're moving off the planet, and we're going digital. There are so many transformative tendencies in play that I think you would have to really be resisting the tide to not see that we're ready to make some kind of leap.
+Well, we're at the end of a 1,000-year period, and we're at the climax of the agenda of modern science, and we're moving off the planet, and we're going digital. There are so many transformative tendencies in play that I think you would have to really be resisting the tide to not see that we're ready to make some kind of leap.
 
 [02:40:55] Caller 13 (Eric):  
 It's incredible. I mean, I really see that this paradigm of thought is overtaking the old paradigm, and the old paradigm needs to firmly hold control. And I just think, just keep what we're doing, keep doing like with Art's show. Everything's gonna be all right.

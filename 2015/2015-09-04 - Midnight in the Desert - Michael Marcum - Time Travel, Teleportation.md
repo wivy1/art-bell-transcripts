@@ -1154,7 +1154,7 @@ Well, that's the thing. I figured if I'd think about too long, I'm going to chic
 So.
 
 [01:08:51] Michael Marcum:  
-I mean, a lot of twenty year olds are like that. So.
+I mean, a lot of 20 year olds are like that. So.
 
 [01:08:53] Art Bell:  
 They are. And and a lot of them never make thirty.
@@ -2205,7 +2205,7 @@ What I.
 Oh, I see. I see. I see. I see. I've got you. So you're saying even though it was two years,
 
 [02:24:33] Michael Marcum:  
-Mike. Well, well, keep in mind the sun's not staying put in one spot in space compared to it depends on what your point of reference is. Even there's like every it takes like twelve thousand five hundred years technically to be in the same spot, but you got to remember the whole Milky Way galaxy is also rotating.
+Mike. Well, well, keep in mind the sun's not staying put in one spot in space compared to it depends on what your point of reference is. Even there's like every it takes like 12,500 years technically to be in the same spot, but you got to remember the whole Milky Way galaxy is also rotating.
 
 [02:24:48] Art Bell:  
 Were you gone? It's a good question. Were you gone exactly two years? Do you know?

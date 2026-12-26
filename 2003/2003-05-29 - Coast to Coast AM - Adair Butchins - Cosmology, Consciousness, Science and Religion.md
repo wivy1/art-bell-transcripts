@@ -1118,7 +1118,7 @@ I mean, when you think
 Putting our cards on the table.
 
 [01:56:25] Adair Butchins:  
-When you think of how much money has been spent and how much and how many resources have been exhausted in the fifty-year battle between the Jews and the Arabs in the Middle East.
+When you think of how much money has been spent and how much and how many resources have been exhausted in the 50-year battle between the Jews and the Arabs in the Middle East.
 
 [01:56:36] Art Bell:  
 Yes.
@@ -1630,7 +1630,7 @@ Ah, Planet X! I see it. It's coming. It's coming.
 Maybe we'll see. Okay,
 
 [02:34:39] Caller 9:  
-Three quick questions. If the Virgo supercluster, our supercluster, is 180 million light years across, and you shrink that down to the size of your thumbnail, now does that mean the universe is, say, the size of your average suburban house lot? And a second question: If you have these superclusters, and you were talking about observing their magnitude and distance, can you observe for the amount of matter in the universe. Can you observe through the superclusters and get an accurate count? Third question: If it's fifteen billion years old,
+Three quick questions. If the Virgo supercluster, our supercluster, is 180 million light years across, and you shrink that down to the size of your thumbnail, now does that mean the universe is, say, the size of your average suburban house lot? And a second question: If you have these superclusters, and you were talking about observing their magnitude and distance, can you observe for the amount of matter in the universe. Can you observe through the superclusters and get an accurate count? Third question: If it's 15 billion years old,
 
 [02:35:28] Art Bell:  
 You know what, you better pause and take some of the answers here.

@@ -468,7 +468,7 @@ That when animals die, they don't come back the next day. And animals do not lik
 Right.
 
 [00:36:58] Michio Kaku:  
-Twins age at the same rate. And strings can pull, but strings cannot push. Now, how do you know that? How do you know that mothers are older than their daughters? How do we know that twins age at the same rate, or that water is wet? Because we've seen water, we've seen mothers, we've seen animals. They don't like pain, but robots have not. Robots have to be told all these lines of common sense. Now, how many lines of common sense are there? So far, mathematicians have found over a hundred million lines of common sense that a ten-year-old child understands, but a robot doesn't.
+Twins age at the same rate. And strings can pull, but strings cannot push. Now, how do you know that? How do you know that mothers are older than their daughters? How do we know that twins age at the same rate, or that water is wet? Because we've seen water, we've seen mothers, we've seen animals. They don't like pain, but robots have not. Robots have to be told all these lines of common sense. Now, how many lines of common sense are there? So far, mathematicians have found over a hundred million lines of common sense that a 10-year-old child understands, but a robot doesn't.
 
 [00:37:32] Art Bell:  
 But when you're talking about the development of molecular, of molecular computers,
@@ -495,13 +495,13 @@ That's correct. Yeah, the internet is unpluggable because it's decentralized.
 Precisely. And wouldn't an intelligent machine put itself as soon as it could in the same sort of unpluggable position?
 
 [00:38:39] Michio Kaku:  
-Well, now we're talking a hundred years in the future, right? At that point, when when robots will be self-aware to the point they may actually want to take over.
+Well, now we're talking 100 years in the future, right? At that point, when when robots will be self-aware to the point they may actually want to take over.
 
 [00:38:47] Art Bell:  
 Yeah.
 
 [00:38:48] Michio Kaku:  
-At that point, some scientists have claimed that we should merge with them. Again, this is now at least a hundred years in the future. Instead of competing with robots, we should merge with them.
+At that point, some scientists have claimed that we should merge with them. Again, this is now at least 100 years in the future. Instead of competing with robots, we should merge with them.
 
 [00:38:58] Art Bell:  
 Merge.
@@ -948,13 +948,13 @@ Yeah, Mars kind of died. It's a frozen desert. Most of its surface is below the 
 What would force us off?
 
 [01:13:44] Michio Kaku:  
-Well, you know, the Earth will eventually die. This is a law of physics. Nothing lasts forever. All things must pass, according to George Harrison of the Beatles. And it means that within a scale of tens of thousands of years, we'll have another ice age. On a scale of millions of years, a comet could destroy life on Earth. And on the scale of five billion years, the Sun will eat up the Earth. Five billion years from now, we'll have the last nice day on Earth. The sky will be on fire as the Sun expands, the oceans will boil, the mountains will melt and vaporize, and just like the Bible says,
+Well, you know, the Earth will eventually die. This is a law of physics. Nothing lasts forever. All things must pass, according to George Harrison of the Beatles. And it means that within a scale of tens of thousands of years, we'll have another ice age. On a scale of millions of years, a comet could destroy life on Earth. And on the scale of 5 billion years, the Sun will eat up the Earth. 5 billion years from now, we'll have the last nice day on Earth. The sky will be on fire as the Sun expands, the oceans will boil, the mountains will melt and vaporize, and just like the Bible says,
 
 [01:14:23] Art Bell:  
 I was about to say that sounds rather biblical to me.
 
 [01:14:26] Michio Kaku:  
-That's right. We're talking about from Stardust we came and Stardust we'll go back. We came from the sun and we'll go back into the sun five billion years from now, which means that we have no choice. Humans must eventually leave the Earth. It's a law of physics, and then of course we're talking you know thousands, millions of years in the future.
+That's right. We're talking about from Stardust we came and Stardust we'll go back. We came from the sun and we'll go back into the sun 5 billion years from now, which means that we have no choice. Humans must eventually leave the Earth. It's a law of physics, and then of course we're talking you know thousands, millions of years in the future.
 
 [01:14:45] Art Bell:  
 But we're not making very good progress right now.
@@ -1008,7 +1008,7 @@ That's right. In fact, the sea level is already beginning to rise because simply
 Right.
 
 [01:16:21] Michio Kaku:  
-So, just the rise of one degree in ocean water temperature over the last hundred years has expanded the oceans and has risen sea level rise, caused sea level rise, but now as the glaciers begin to melt and as parts of Alaska begin to thaw out, and as the glaciers begin to recede in the Andes and other places around the Earth, then I think we're going to start to see sea level rise. 
+So, just the rise of one degree in ocean water temperature over the last 100 years has expanded the oceans and has risen sea level rise, caused sea level rise, but now as the glaciers begin to melt and as parts of Alaska begin to thaw out, and as the glaciers begin to recede in the Andes and other places around the Earth, then I think we're going to start to see sea level rise. 
 
 And this does not mean that cities will be underwater. It'll mean that hurricanes, monster storms, will then take advantage of the sea level rise to put water into the cities in a major storm.
 
@@ -1288,7 +1288,7 @@ And yeah, in the computer program, we have this tremendous burst of energy, and 
 Like two low-pressure systems joining.
 
 [01:40:08] Michio Kaku:  
-That's right. And remember that in our own Milky Way, we have a black hole at the center, and in Andromeda, the closest galaxy, we also have a black hole. And these two galaxies appeared to be on a collision course. We appeared to be. We have what is called a blue shift toward Andromeda, and there's a chance that we could collide with Andromeda in the future, and Andromeda is bigger than our galaxy. Will have a hostile takeover of our galaxy. Will be eaten up basically by Andromeda, and the two black holes at the center will probably collide. So this could actually happen even in our own backyard, even in our own Milky Way galaxy. Of course, it'll be about ten billion years from now, so don't hold your breath. But we could see the merger of two black holes even in our own galaxy.
+That's right. And remember that in our own Milky Way, we have a black hole at the center, and in Andromeda, the closest galaxy, we also have a black hole. And these two galaxies appeared to be on a collision course. We appeared to be. We have what is called a blue shift toward Andromeda, and there's a chance that we could collide with Andromeda in the future, and Andromeda is bigger than our galaxy. Will have a hostile takeover of our galaxy. Will be eaten up basically by Andromeda, and the two black holes at the center will probably collide. So this could actually happen even in our own backyard, even in our own Milky Way galaxy. Of course, it'll be about 10 billion years from now, so don't hold your breath. But we could see the merger of two black holes even in our own galaxy.
 
 [01:40:57] Art Bell:  
 That would not be good.
@@ -1408,7 +1408,7 @@ Right. So that was not a very flattering portrayal of scientists in that
 Movie. All right. Here's something that should concern us today. We all talked about the weather, apparent climate change that's underway right now. Obviously, there would be thinking about efforts to remediate the change or even control the weather. Do you suppose that's going on right now, or will be shortly?
 
 [01:50:05] Michio Kaku:  
-Well, a Type One civilization, by definition, could control or manipulate the weather because they control planetary forces. But we are maybe a hundred years away from attaining Type One status. You can just do the math on a sheet of paper. We don't have the energy output to do that, which means that we're going to be at the mercy of a lot of climate change into the next decade without the ability to change it.
+Well, a Type One civilization, by definition, could control or manipulate the weather because they control planetary forces. But we are maybe 100 years away from attaining Type One status. You can just do the math on a sheet of paper. We don't have the energy output to do that, which means that we're going to be at the mercy of a lot of climate change into the next decade without the ability to change it.
 
 [01:50:34] Art Bell:  
 There's an interesting Air Force website where they actually claim we will own the weather.

@@ -2093,7 +2093,7 @@ So one day he said. that he was going to go out of state, and I didn't agree. He
 Right.
 
 [02:34:09] Caller 35:  
-So a year later, he got in a car accident, and he passed away. Christmas. We lived in an old old farm house over a hundred years old. The doorbell was not connected, and the door these doors were jammed. The one door was never open. All two days after he died, doorbell rang, and the doors flew open, and you could smell roses. Oh, he had come back to say goodbye.
+So a year later, he got in a car accident, and he passed away. Christmas. We lived in an old old farm house over 100 years old. The doorbell was not connected, and the door these doors were jammed. The one door was never open. All two days after he died, doorbell rang, and the doors flew open, and you could smell roses. Oh, he had come back to say goodbye.
 
 [02:34:41] Art Bell:  
 Oh, and you smelled roses.

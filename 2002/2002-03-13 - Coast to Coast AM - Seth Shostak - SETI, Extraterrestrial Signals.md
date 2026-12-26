@@ -1086,7 +1086,7 @@ And since we've only checked out 600, not 600 million, but 600, obviously we're 
 So then, the people who are critical of SETI and say, "Look, you've been looking all these years, haven't found anything. You have only just begun." Is the is the real truth?
 
 [01:38:15] Seth Shostak:  
-Know, Karen Carpenter was right. We've only just begun, and you might say, well, look at the rate you're going, it's going to take twenty thousand years before you find a needle.
+Know, Karen Carpenter was right. We've only just begun, and you might say, well, look at the rate you're going, it's going to take 20,000 years before you find a needle.
 
 [01:38:24] Art Bell:  
 Yeah.
@@ -1455,7 +1455,7 @@ Yeah, something happened to Mars, but you know, its orbit doesn't seem to have b
 All right.
 
 [02:00:04] Seth Shostak:  
-It's how often is he claiming it's coming to the inner solar system? Every three thousand six hundred years?
+It's how often is he claiming it's coming to the inner solar system? Every 3,600 years?
 
 [02:00:10] Art Bell:  
 Something like that, yes.
@@ -1644,7 +1644,7 @@ It does. It does. But it's life on this planet, not necessarily intelligent life
 Right.
 
 [02:18:45] Seth Shostak:  
-If you had looked at the Earth, you know, 100 years ago during the time of the Victorians, or just at the end of the Victorian era, you would not know there was any intelligence on Earth. If you were far away, you couldn't tell that, right? Because there were no signals going out into space that would tell you, hey, there's some characters down there that are technically sophisticated. But for something like two billion years, we've been broadcasting the fact that there is life on Earth because of, as I said, the oxygen in our atmosphere, for example. Okay, so that kind of signal has been coming off the Earth for billions of years, and I think that that's what Roger Angel is trying to tell you.
+If you had looked at the Earth, you know, 100 years ago during the time of the Victorians, or just at the end of the Victorian era, you would not know there was any intelligence on Earth. If you were far away, you couldn't tell that, right? Because there were no signals going out into space that would tell you, hey, there's some characters down there that are technically sophisticated. But for something like 2 billion years, we've been broadcasting the fact that there is life on Earth because of, as I said, the oxygen in our atmosphere, for example. Okay, so that kind of signal has been coming off the Earth for billions of years, and I think that that's what Roger Angel is trying to tell you.
 
 [02:19:20] Art Bell:  
 Right.
@@ -1668,7 +1668,7 @@ Well, it's a possibility. I mean, got to admit it. It is a possibility. I think 
 It is. It certainly would be profound. Of course, it would.
 
 [02:21:35] Seth Shostak:  
-I mean, to know that you're the only kid on the block is simultaneously indeed depressing and important to know. I actually wouldn't draw that conclusion if we did this for, say, another fifty or a hundred years and didn't find something. The conclusion I would probably draw, if I were around to draw it, is not that we're alone, but that we're somehow barking up the wrong tree. That we are using the wrong kind of physics, the wrong kind of technology. You know that that could be. Physics changes. A hundred fifty years ago, you wouldn't be using radio to hunt for cosmic company because you didn't know anything about it. So, you know, maybe a hundred years from now, we'll have found something else. I mean, that's always possible. But I don't think I would give up on their existence.
+I mean, to know that you're the only kid on the block is simultaneously indeed depressing and important to know. I actually wouldn't draw that conclusion if we did this for, say, another fifty or a hundred years and didn't find something. The conclusion I would probably draw, if I were around to draw it, is not that we're alone, but that we're somehow barking up the wrong tree. That we are using the wrong kind of physics, the wrong kind of technology. You know that that could be. Physics changes. 150 years ago, you wouldn't be using radio to hunt for cosmic company because you didn't know anything about it. So, you know, maybe a hundred years from now, we'll have found something else. I mean, that's always possible. But I don't think I would give up on their existence.
 
 [02:22:25] Art Bell:  
 Well, the Big Bang occurred conservatively. How how long ago?
@@ -2053,7 +2053,7 @@ Hello.
 Yes, sir.
 
 [02:45:34] Caller 14:  
-Yes, I'd like to explore a little bit further what you were talking about before you went to the break. About what if we go through this for the next three hundred thousand years and nothing happens.
+Yes, I'd like to explore a little bit further what you were talking about before you went to the break. About what if we go through this for the next 300,000 years and nothing happens.
 
 [02:45:46] Art Bell:  
 And nothing. All right. Well, I can even expand on that. Actually, he's right. It's a good question. Wally in Duluth, Minnesota says, "Remember, we were saying, well, you know, hundred years goes by, nothing. The possibility that we're all alone." He says, "Wally says, depressing? Not. It would prove how important each human being really is, unlike what evolutionists teach." And so, can you understand, Dr. Shostak, that creationists and people of a religious bent would find that very comforting, actually?

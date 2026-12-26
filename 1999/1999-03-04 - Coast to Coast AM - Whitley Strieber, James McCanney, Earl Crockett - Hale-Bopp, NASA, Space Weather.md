@@ -146,7 +146,7 @@ Well, that's where they say things like, "Well, that's a ridiculous question. Th
 Right.
 
 [00:08:17] Earl Crockett:  
-But the fact is, is that the story goes on to say that five billion years after the creation, there was a supernova explosion, or many of them, creating carbon-based heavy metals and such, that became, eventually, vast clouds of frozen dust. These vast clouds of frozen dust then began to congeal, and when they got massive enough, the gravity by gravity alone is remember all we're dealing with is Newton, and all Newton dealt with was gravity. When they got enough, then they created nuclear fusion and became like our sun, and the other ones who didn't get enough mass became planets, and then even other ones who didn't quite even get that point became dirty snowballs,
+But the fact is, is that the story goes on to say that 5 billion years after the creation, there was a supernova explosion, or many of them, creating carbon-based heavy metals and such, that became, eventually, vast clouds of frozen dust. These vast clouds of frozen dust then began to congeal, and when they got massive enough, the gravity by gravity alone is remember all we're dealing with is Newton, and all Newton dealt with was gravity. When they got enough, then they created nuclear fusion and became like our sun, and the other ones who didn't get enough mass became planets, and then even other ones who didn't quite even get that point became dirty snowballs,
 
 [00:09:15] Art Bell:  
 Comets.
@@ -440,7 +440,7 @@ What it was doing on a daily basis was pumping up the sun. Now you have to under
 Pumping up the sun, or the sun was pumping up Hale-Bopp?
 
 [00:24:57] James McCanney:  
-Well, both. Now the sun has built up this capacitor over a period of eons because we haven't had any big comets in the solar system for at least a hundred years, not the size of Hale-Bopp. And so this capacitor was built up, and Hale-Bopp came in, and was draining that capacitor, and that energy was going back into the sun via the current sheet that connected Hale-Bopp to the sun. And so that's why we have been experiencing all of this incredible weather on Earth. Just want to insert one fact here. Also, we now know that the sun produces far more energy electrically than it does in the form of visible light. So, if you're looking for our weather to be explained in terms of visible light or light coming off the sun,
+Well, both. Now the sun has built up this capacitor over a period of eons because we haven't had any big comets in the solar system for at least 100 years, not the size of Hale-Bopp. And so this capacitor was built up, and Hale-Bopp came in, and was draining that capacitor, and that energy was going back into the sun via the current sheet that connected Hale-Bopp to the sun. And so that's why we have been experiencing all of this incredible weather on Earth. Just want to insert one fact here. Also, we now know that the sun produces far more energy electrically than it does in the form of visible light. So, if you're looking for our weather to be explained in terms of visible light or light coming off the sun,
 
 [00:25:44] Art Bell:  
 Yes.

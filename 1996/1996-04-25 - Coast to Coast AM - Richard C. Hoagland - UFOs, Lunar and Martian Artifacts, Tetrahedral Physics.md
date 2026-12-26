@@ -91,7 +91,7 @@ Just one little kink in that scheme.
 Well, let me finish my thought.
 
 [00:08:22] Art Bell:  
-Well, no, let me kink it first, and then you can answer that if you want. I mean, a lot of the religious faithful, Richard, will tell you, without question and with utter faith, that all of this is no more than six thousand years old.
+Well, no, let me kink it first, and then you can answer that if you want. I mean, a lot of the religious faithful, Richard, will tell you, without question and with utter faith, that all of this is no more than 6,000 years old.
 
 [00:08:36] Richard C. Hoagland:  
 So
@@ -100,7 +100,7 @@ So
 Man's not well.
 
 [00:08:38] Richard C. Hoagland:  
-Let's assume they're only six thousand years old.
+Let's assume they're only 6,000 years old.
 
 [00:08:40] Art Bell:  
 They're still not born yesterday.
@@ -1046,7 +1046,7 @@ All it is is the mediating transfer medium. The ZPF, the zero-point function, th
 Yes, why do they?
 
 [01:14:34] Richard C. Hoagland:  
-Because of the mathematics of hyperdimensions mediated, transferred through the medium of the zero point energy vacuum. I mean, if you want to get technical. So really, Mitchell and I are saying the same thing. Now, what Mitchell will not tell you, unless you push him, is this is not new stuff. James Clerk Maxwell. Remember James Maxwell? I talk about him a lot. Of course. He a hundred years ago was talking about hyperdimensional physics. What he said, Maxwell talking now, not Dick Hoagland. Maxwell said the physics of the universe that we see, electromagnetic radiation, light, radio waves, things that make stars shine, that make atoms decay, and all that, is really coming from an invisible set of forces in dimensions we can't see, coming through a medium called the ether. What Mitchell is is calling the zero point medium or zero point energy is really ether by another name.
+Because of the mathematics of hyperdimensions mediated, transferred through the medium of the zero point energy vacuum. I mean, if you want to get technical. So really, Mitchell and I are saying the same thing. Now, what Mitchell will not tell you, unless you push him, is this is not new stuff. James Clerk Maxwell. Remember James Maxwell? I talk about him a lot. Of course. He 100 years ago was talking about hyperdimensional physics. What he said, Maxwell talking now, not Dick Hoagland. Maxwell said the physics of the universe that we see, electromagnetic radiation, light, radio waves, things that make stars shine, that make atoms decay, and all that, is really coming from an invisible set of forces in dimensions we can't see, coming through a medium called the ether. What Mitchell is is calling the zero point medium or zero point energy is really ether by another name.
 
 [01:15:42] Art Bell:  
 Does it have any relationship to Tesla's work?
@@ -1224,7 +1224,7 @@ The idea of individual liberty.
 New. It's a new idea.
 
 [01:27:01] Richard C. Hoagland:  
-Brand new. It is a two hundred year old, you know, almost born as a baby idea, in a six thousand year turbulent history of people killing each other and oppressing each other and torturing each other and holding each other in slavery and in bondage to a tiny oligarchical few. Right.
+Brand new. It is a 200 year old, you know, almost born as a baby idea, in a six thousand year turbulent history of people killing each other and oppressing each other and torturing each other and holding each other in slavery and in bondage to a tiny oligarchical few. Right.
 
 [01:27:19] Art Bell:  
 Yes.
@@ -2397,7 +2397,7 @@ Well, I mean, this is an interesting idea. It's certainly something that should 
 Right?
 
 [02:37:01] Richard C. Hoagland:  
-And we're now seeing a series of rather remarkable technological developments in the normal thirty-year duty cycle of example to mature technology. Let me give you two rather controversial, you know, indications of that.
+And we're now seeing a series of rather remarkable technological developments in the normal 30-year duty cycle of example to mature technology. Let me give you two rather controversial, you know, indications of that.
 
 [02:37:18] Art Bell:  
 All right.
@@ -3086,7 +3086,7 @@ Well, it's all right. Let me go back to the early part of the century. An astron
 Right,
 
 [03:08:17] Richard C. Hoagland:  
-And it orbits 6,000 miles above Mars, so it was presumed that it would be flying around like clockwork. In fact, they found over the years that the predicted position of Phobos was slightly different than the observed position. When we got to the Viking era, when the Viking spacecraft, to leap to the end of the story, went to Mars and carried out its own photographic measurements by means of its cameras, and those were correlated with the Douglas and Sharpless observations, the telescopes from Earth, the discrepancy really became apparent, and it was obvious that Phobos is slowly spiraling in to where, in the next 10 to 40 million years, I underscore 40 million years, it will crash onto the surface of Mars. Now, the problem we have with this is that this means that the human race essentially is living in the last few ticks of the clock of the lifespan of a natural moon of the solar system, which is-it just can't happen. Statistically, it just doesn't make sense, unless, in our model, the technological civilization that came to Mars and put down the stuff at Cydonia and other places we see also gently moved a couple of asteroids from the belt into orbit around Mars to furnish them the raw materials to provide the stuff on the surface that was needed. And in that case, if you put the numbers in, it turns out that the rate of deceleration of Phobos, the spiraling in due to tidal effects, gives us a date when all that happened of about two hundred thousand years ago, which of course coincides beautifully with a number of other dates for when Cydonia died.
+And it orbits 6,000 miles above Mars, so it was presumed that it would be flying around like clockwork. In fact, they found over the years that the predicted position of Phobos was slightly different than the observed position. When we got to the Viking era, when the Viking spacecraft, to leap to the end of the story, went to Mars and carried out its own photographic measurements by means of its cameras, and those were correlated with the Douglas and Sharpless observations, the telescopes from Earth, the discrepancy really became apparent, and it was obvious that Phobos is slowly spiraling in to where, in the next 10 to 40 million years, I underscore 40 million years, it will crash onto the surface of Mars. Now, the problem we have with this is that this means that the human race essentially is living in the last few ticks of the clock of the lifespan of a natural moon of the solar system, which is-it just can't happen. Statistically, it just doesn't make sense, unless, in our model, the technological civilization that came to Mars and put down the stuff at Cydonia and other places we see also gently moved a couple of asteroids from the belt into orbit around Mars to furnish them the raw materials to provide the stuff on the surface that was needed. And in that case, if you put the numbers in, it turns out that the rate of deceleration of Phobos, the spiraling in due to tidal effects, gives us a date when all that happened of about 200,000 years ago, which of course coincides beautifully with a number of other dates for when Cydonia died.
 
 [03:10:03] Art Bell:  
 All right, first time caller line, you're on the air with Richard C. Hoagland.

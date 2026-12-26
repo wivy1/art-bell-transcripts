@@ -1868,7 +1868,7 @@ Yeah, I would say there could be several explanations for that. One is quite lit
 Of course.
 
 [02:46:26] Carol Bowman:  
-You know, maybe a hundred years later in the same location. Another explanation could be that she was picking up some psychic impressions.
+You know, maybe 100 years later in the same location. Another explanation could be that she was picking up some psychic impressions.
 
 [02:46:32] Art Bell:  
 Okay.
@@ -2183,7 +2183,7 @@ I have two daughters by two different marriages, and one's in their forties, and
 Oh, I can't either.
 
 [03:03:34] Caller 19:  
-Well, okay. Anyway, and this followed her through life. You know, she's quite adult now. But anyway, when she was in her late twenties, I kind of suggested maybe she could take some classes, meditation classes or something, to get rid of this fear, something to get rid of the fear. Anyway, she took a therapy class and a meditation class, and she actually was able to pull it up. And what it was, it apparently in some lifetime she describes the place and the clothing of the day. When I think I she doesn't have a date, but probably a hundred years ago or so, she came into the room as a young woman, and there was a man in the closet. He came out, and I guess she screamed, and as she turned around, he stabbed her and he killed her.
+Well, okay. Anyway, and this followed her through life. You know, she's quite adult now. But anyway, when she was in her late twenties, I kind of suggested maybe she could take some classes, meditation classes or something, to get rid of this fear, something to get rid of the fear. Anyway, she took a therapy class and a meditation class, and she actually was able to pull it up. And what it was, it apparently in some lifetime she describes the place and the clothing of the day. When I think I she doesn't have a date, but probably 100 years ago or so, she came into the room as a young woman, and there was a man in the closet. He came out, and I guess she screamed, and as she turned around, he stabbed her and he killed her.
 
 [03:04:24] Art Bell:  
 That would do it.

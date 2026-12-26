@@ -86,7 +86,7 @@ I see it's interesting, almost universally the ancient traditions, the ancient t
 Yes,
 
 [00:05:40] Gregg Braden:  
-And I believe that this unopening or the opening of this chamber of the Sphinx is contributing to that phenomenon. As if we're to believe those texts, we witness the collective history of humanity for the last fifty thousand years or so.
+And I believe that this unopening or the opening of this chamber of the Sphinx is contributing to that phenomenon. As if we're to believe those texts, we witness the collective history of humanity for the last 50,000 years or so.
 
 [00:05:56] Art Bell:  
 I spoke earlier today with Dannion Brinkley. It is his firm belief that the sleeping prophet, Edgar Cayce, as you know, predicted that there would be this chamber beneath the Sphinx, and that I believe it would be opened in 1998. Dannion firmly believes that. I think there's a high probability. How do you feel?
@@ -420,10 +420,10 @@ Yes, the composite magnetics of the Earth.
 On a scale of one to ten, we were at ten. How long ago?
 
 [00:35:00] Gregg Braden:  
-Two thousand years ago, we had a peak.
+2,000 years ago, we had a peak.
 
 [00:35:02] Art Bell:  
-Two thousand years ago.
+2,000 years ago.
 
 [00:35:04] Gregg Braden:  
 We had a peak, and that number has declined.
@@ -480,7 +480,7 @@ We call this the base pulse of the Earth, or the base resonance of the Earth, an
 Now, what do you mean by that? Do you mean a resonant frequency?
 
 [00:37:51] Gregg Braden:  
-That's what it is. Every one second, Art, that we experience our lives, Earth pulses a certain number of times. And historically, now about a hundred years ago, that pulse was first measured, and it hovered around 7.8 cycles per second, or 7.8 hertz.
+That's what it is. Every one second, Art, that we experience our lives, Earth pulses a certain number of times. And historically, now about 100 years ago, that pulse was first measured, and it hovered around 7.8 cycles per second, or 7.8 hertz.
 
 [00:38:09] Art Bell:  
 Right.
@@ -1622,7 +1622,7 @@ Is that going to that's going to come over a gradual period of time?
 You're living it right now. We stated earlier in the show, 2,000 years ago we had the strongest magnetics that we have known in recorded human history. The magnetics have fallen consistently, and we're now at about a one to one point five on a scale of one to ten.
 
 [02:19:09] Art Bell:  
-We were at a ten two thousand years ago. We're now at one to one point five, and the decrease has been exponential in say the last hundred years.
+We were at a ten two thousand years ago. We're now at one to one point five, and the decrease has been exponential in say the last 100 years.
 
 [02:19:17] Gregg Braden:  
 Hundred years. That's from the Geo Monitor organization out of Pacific Northwest is the one that's tracking that, right? Okay.

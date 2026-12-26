@@ -496,7 +496,7 @@ Okay. The it's called the Paulding Light. It's in Paulding, Michigan.
 Right.
 
 [00:35:04] Caller 10:  
-And it's over a hundred years old. It's been there for over a hundred years. They believe that it's from an engineer that got killed during the logging days.
+And it's over 100 years old. It's been there for over 100 years. They believe that it's from an engineer that got killed during the logging days.
 
 [00:35:13] Art Bell:  
 You mean that it's a? It's truly a ghost light.

@@ -700,7 +700,7 @@ Yes, we do.
 Somehow, most humans would have thought that aliens would have somehow progressed past the concept of a life for a life or something of that sort. But you're saying it's the very same thing on your planet.
 
 [00:47:50] Caller 9:  
-Yeah, so we did about a hundred years ago. We had this liberal phase we went through, and crime went up through the roof, and it did not work in that. Obvious.
+Yeah, so we did about 100 years ago. We had this liberal phase we went through, and crime went up through the roof, and it did not work in that. Obvious.
 
 [00:47:58] Art Bell:  
 You mean liberalism is not common to only this planet? It infests the rest of the solar system and the cosmos.

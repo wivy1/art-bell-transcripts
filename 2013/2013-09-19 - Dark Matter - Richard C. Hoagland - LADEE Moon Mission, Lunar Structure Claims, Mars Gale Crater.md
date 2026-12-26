@@ -12,7 +12,7 @@ Extraterrestrial Radio, actually broadcast from my home in Pahrump, Nevada, imme
 
 Then I got a lot of emails about how are all the ABs. They're very well, thank you. And that's Art Bell, Airyn Bell, Asia Bell, and then at least as many about my cats. My cats are fine. This is pretty incredible. Yeti, who I'm sure you all remember, is now check it out, 22 years old. A lot of you will have been listening way back when, when he bounded into our yard. Yeti is now 22 years old, and his bones are stiff, but he motivates around, and when he has to, he can run at about 1,000 miles an hour. Abby is fine. Dolly is fine. All three of these cats have been around the world now. One, two, three times. They've been around the world three times. That's right. I shipped them back and forth, and they had to go through Europe, Scandinavia, actually. So, leave that to get to the Philippines. Remember, folks, if you want to wish me well, I'm stealing from Rush here. If you want to wish me well, it's Roswells. Roswells, Art. That means welcome back. Happy to have you. If not, then just don't say a word. You know, have nothing good to say. Don't say anything.
 
-From the Times of India, and this is really, really sad. There were predictions that 2013 would see an upsurge in solar activity. The sun would be going nuts, and geomagnetic storms abounding, communication systems afallen. You know, just we'd really get it. Well, it hasn't worked out that way. Something went wrong. Something terribly wrong. This is the weakest solar cycle that we have had in a hundred years. I repeat, a hundred years. Now I don't know if my Canadian callers are on there or not. Oh yes, I guess. I guess. Okay, let's find out, shall we? Very quickly. I'm very curious. And Dark Matter. There, I think we've done it. You are on the air. Hello. Okay, I'm not getting good vibes yet. Was that a Canadian? Hello there.
+From the Times of India, and this is really, really sad. There were predictions that 2013 would see an upsurge in solar activity. The sun would be going nuts, and geomagnetic storms abounding, communication systems afallen. You know, just we'd really get it. Well, it hasn't worked out that way. Something went wrong. Something terribly wrong. This is the weakest solar cycle that we have had in 100 years. I repeat, 100 years. Now I don't know if my Canadian callers are on there or not. Oh yes, I guess. I guess. Okay, let's find out, shall we? Very quickly. I'm very curious. And Dark Matter. There, I think we've done it. You are on the air. Hello. Okay, I'm not getting good vibes yet. Was that a Canadian? Hello there.
 
 [00:07:22] Caller 1:  
 Hello.
@@ -399,7 +399,7 @@ That's a huge amount of time to have all kinds of things happen, which the archa
 Oh yes, very good.
 
 [00:25:08] Richard C. Hoagland:  
-And they show how rapidly, how incredibly rapidly, like in a couple of centuries, everything we think of as amazing is gone. And in a thousand years, it's dust underfoot, and you'd only find it by some kind of chemical assay or digging in the ground for stuff that was protected and buried. The difference is on the moon, where there's no air, no oxygen, no rusting, no degradation, and the only erosion is from micrometeorites.
+And they show how rapidly, how incredibly rapidly, like in a couple of centuries, everything we think of as amazing is gone. And in 1,000 years, it's dust underfoot, and you'd only find it by some kind of chemical assay or digging in the ground for stuff that was protected and buried. The difference is on the moon, where there's no air, no oxygen, no rusting, no degradation, and the only erosion is from micrometeorites.
 
 [00:25:39] Art Bell:  
 Structures, right? But Richard, yeah, but you're saying, just to be clear, that this was a prior civilization that got wiped out by whatever means that had attained space travel from Earth. Earthlings put it there, and that's what we're seeing.
@@ -2181,7 +2181,7 @@ Oh, and it's nuclear powered. Do you know the Voyagers are nuclear powered, and 
 I'd like to know. What are they?
 
 [02:19:30] Richard C. Hoagland:  
-Over a hundred years.
+Over 100 years.
 
 [02:19:33] Art Bell:  
 Wow.

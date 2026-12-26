@@ -643,7 +643,7 @@ No. I do think, though. I've always felt that when someone says why do ETS look 
 Okay, well, surely there is a time in evolution that was very very fast, a time they cannot account for, when an awful lot of fast things happened. That's probably what you're talking about.
 
 [01:20:20] Ed Sherwood:  
-Thirty-five thousand years ago, just suddenly humanity had fire and was drawing pictures in cave walls and seemed to be developing a simple religion.
+35,000 years ago, just suddenly humanity had fire and was drawing pictures in cave walls and seemed to be developing a simple religion.
 
 [01:20:29] Art Bell:  
 All right, the two of you have been a long time crop circle investigators.

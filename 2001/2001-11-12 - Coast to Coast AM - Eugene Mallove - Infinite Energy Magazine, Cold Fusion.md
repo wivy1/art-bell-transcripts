@@ -803,13 +803,13 @@ All right, but this is where I'm headed, and then we'll come right back. Right. 
 Alien civilization? Yeah, absolutely. No question about it. In my opinion,
 
 [01:22:07] George Noory:  
-Life is everywhere. If there's a civilization out there that's a million years ahead of us,
+Life is everywhere. If there's a civilization out there that's 1 million years ahead of us,
 
 [01:22:12] Eugene Mallove:  
 Right?
 
 [01:22:13] George Noory:  
-Would they be using cold fusion in part, or do you think, or would they have used it a million years ago?
+Would they be using cold fusion in part, or do you think, or would they have used it 1 million years ago?
 
 [01:22:20] Eugene Mallove:  
 They might still be using it because it's very convenient. It makes heat. Another thing that cold fusion does that we didn't even discuss yet is it appears to be a new class of reactions that changes elements. Okay, some of the so-called cold fusion cells, with different types of reactant materials and what have you, have been shown to transmute elements. This is very much like alchemy, except it's modern alchemy, and it's working, and it's detected by corporations like Mitsubishi Heavy Industries, top research labs at Hokkaido University, for example, in Japan, many other places. So, I think an advanced civilization might be using cold fusion-like processes for transmuting elements.

@@ -2585,7 +2585,7 @@ I've got you. Listen, I've got to run, but beautiful story. Thank you.
 Okay, bye.
 
 [02:32:14] Art Bell:  
-Thirteen-year-old girls, boy, I'll tell you, they cause a lot of trouble. Thirteen-year-old girls do. Frequently associated with paranormal occurrences. There's something about them. We'll be back.
+13-year-old girls, boy, I'll tell you, they cause a lot of trouble. 13-year-old girls do. Frequently associated with paranormal occurrences. There's something about them. We'll be back.
 
 [02:34:05] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.

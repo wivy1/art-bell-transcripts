@@ -684,7 +684,7 @@ Okay. Well, let me be him for a second. All right.
 Okay.
 
 [00:45:17] Art Bell:  
-I'll be him. Well, you say it's how many million years? Five. About five million. Five million years. Okay. Well, you say that, but you know how the hell do you really know? I mean, what what is it? You're carbon dating. We don't trust carbon dating. Carbon dating is really wrong. That's how I'd come back at you.
+I'll be him. Well, you say it's how many million years? Five. About five million. 5 million years. Okay. Well, you say that, but you know how the hell do you really know? I mean, what what is it? You're carbon dating. We don't trust carbon dating. Carbon dating is really wrong. That's how I'd come back at you.
 
 [00:45:35] Hank Wesselman:  
 Really. Well, this I actually explained to him the fine points of potassium-argon dating, and this is a very interesting way of dating fossil rocks where you have these fossils, which are interred between volcanic layers of sediment, ashes that have been belched out of a volcano sometime in the remote past.
@@ -747,7 +747,7 @@ Well, what you do is you step heat the crystal so you burn off any contaminating
 I understand that, but I'm saying the original argon got in the rock in some through some other process.
 
 [00:48:07] Hank Wesselman:  
-Well, it wouldn't because it's a particular isotope of argon, argon forty, which stems from potassium forty, which is breaking down through time. And so this is the way in which a lot of rocks are dated. Of course, there are other methods as well. We have thermoluminescence now and fission-track dating. It's become a very exact science. And in fact, the potassium-argon dating method used to be useful only up to you know it really began about half a million years ago. So anything less than half a million years old was very difficult to date with it. Since that time, folks at the Berkeley Geochronology Center have developed a very very, I guess you could say it's almost like magic. It's almost like alchemy, in which they can actually date rocks that came out of Vesuvius, which are only about two thousand years old, using this method. So this is the way in which we actually find out how old fossils actually are.
+Well, it wouldn't because it's a particular isotope of argon, argon forty, which stems from potassium forty, which is breaking down through time. And so this is the way in which a lot of rocks are dated. Of course, there are other methods as well. We have thermoluminescence now and fission-track dating. It's become a very exact science. And in fact, the potassium-argon dating method used to be useful only up to you know it really began about half a million years ago. So anything less than half a million years old was very difficult to date with it. Since that time, folks at the Berkeley Geochronology Center have developed a very very, I guess you could say it's almost like magic. It's almost like alchemy, in which they can actually date rocks that came out of Vesuvius, which are only about 2,000 years old, using this method. So this is the way in which we actually find out how old fossils actually are.
 
 [00:49:06] Art Bell:  
 All right. So what did the guy on the airplane say to you? I mean, he got he got. Hold on, sorry, holding that in his hand. What did he say?
@@ -798,7 +798,7 @@ Wow.
 And this was a very interesting site in the sense that it preserved the fossilized remains of creatures like baboons and colobus monkeys and carnivores and herbivores.
 
 [00:50:55] Art Bell:  
-You did just say back six million years.
+You did just say back 6 million years.
 
 [00:50:59] Hank Wesselman:  
 Yeah.
@@ -822,7 +822,7 @@ Well, the reason it's interesting is that the biomolecular type people have reve
 Well, here's a question.
 
 [00:51:58] Hank Wesselman:  
-Maybe as recently as six million years ago, maybe as old as eight million years ago. But it's in this magic time.
+Maybe as recently as six million years ago, maybe as old as 8 million years ago. But it's in this magic time.
 
 [00:52:02] Art Bell:  
 Okay. Well, here's a question for you then. When when I hear people say the kinds of things you're saying right now, usually, you know, we end up comparing the way apes act and think and are able to, you know, they can do sign language and stuff. It's really amazing what they can do. But we compare them to humans. I wonder, with all that shared genetic material, what do humans do that's really, really ape-like?
@@ -975,7 +975,7 @@ I thought so.
 Well, you know,
 
 [01:01:27] Art Bell:  
-I'm listen. I'm with you. You know, the science is pretty hard, and you know, it does appear that's the way it was. It really does appear that way. I don't see how it can be denied. I, you know, but I mean, you can't tamper with faith. There, on the other hand, well, you can, I guess, if you have an eighteen-hour plane flight. I, all right, look, we came here to talk about other things anyway, and so I have a series of questions. One about transformational community. What, what are, what's the transformational community, and what is that?
+I'm listen. I'm with you. You know, the science is pretty hard, and you know, it does appear that's the way it was. It really does appear that way. I don't see how it can be denied. I, you know, but I mean, you can't tamper with faith. There, on the other hand, well, you can, I guess, if you have an 18-hour plane flight. I, all right, look, we came here to talk about other things anyway, and so I have a series of questions. One about transformational community. What, what are, what's the transformational community, and what is that?
 
 [01:02:02] Hank Wesselman:  
 Well, you know, there's something very interesting going on in Western society. There's a general awakening. You could call it a spiritual awakening, which is happening among a very disparate group of people. These are people who are found in every walk of life, in every community. This is a sort of a-you could call it a cultural revitalization movement in which a large number of people are aware of the fact that our old story isn't working so well anymore, and that we need to write a new story.
@@ -1675,7 +1675,7 @@ Yeah. Well, to get back to this cave in South Africa, we have several pieces of 
 Uh huh.
 
 [01:46:17] Hank Wesselman:  
-And for people who've had visionary experience, and I'm one of those people, these grids are something that you perceive in altered states of consciousness. You see these interesting visual hallucinations-these spots of light and lines and vortices, and something that looks like a great spider web or a grid, which is spread out across what you know looks like space and time combined. And this grid is the great field, the unitive field throughout which everything is connected to everything else, everywhere and every when. You can't see it in your ordinary state of consciousness, but those people who can vision can see it. And we, you know, we see the first evidence for this in a symbolic expression at about seventy-seven thousand years ago in South Africa. That's getting back there now.
+And for people who've had visionary experience, and I'm one of those people, these grids are something that you perceive in altered states of consciousness. You see these interesting visual hallucinations-these spots of light and lines and vortices, and something that looks like a great spider web or a grid, which is spread out across what you know looks like space and time combined. And this grid is the great field, the unitive field throughout which everything is connected to everything else, everywhere and every when. You can't see it in your ordinary state of consciousness, but those people who can vision can see it. And we, you know, we see the first evidence for this in a symbolic expression at about 77,000 years ago in South Africa. That's getting back there now.
 
 [01:47:08] Art Bell:  
 Ah, it certainly is.

@@ -1428,7 +1428,7 @@ Okay, it's just
 The numbers don't match.
 
 [01:21:03] Jan Newcombe Hodges:  
-You got some cross frequency modulation that's like nails on a chalkboard. So let's say we're going a little bit deeper in this thing. Let's say when those five-year-olds went into that chamber and they started tracking all these numbers, storing these numbers on and on and on for three hundred years. All of a sudden, a child is born, sits down, three years old, and plays the piano. Where in the heck did that come from?
+You got some cross frequency modulation that's like nails on a chalkboard. So let's say we're going a little bit deeper in this thing. Let's say when those five-year-olds went into that chamber and they started tracking all these numbers, storing these numbers on and on and on for 300 years. All of a sudden, a child is born, sits down, three years old, and plays the piano. Where in the heck did that come from?
 
 [01:21:34] Art Bell:  
 Uh huh.

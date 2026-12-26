@@ -1759,7 +1759,7 @@ Let me answer. Let me answer some questions for you, Art.
 Go.
 
 [02:04:16] Caller 15 (Robert):  
-You go back to two thousand, 2,500,000 years ago. That is the end of Lemuria. You can go forward to 2012. There was a cataclysm on the planet 2,500,000 years ago, that had to do with the sliding into a new time dimension that we are in now. It was a cataclysm at the end of the Lemurian civilization, which had lasted about three million years. So, if you were to go back, if you could traverse that wall, which you cannot, it's a different race. It's actually a different type of time and a different type of dimension.
+You go back to two thousand, 2,500,000 years ago. That is the end of Lemuria. You can go forward to 2012. There was a cataclysm on the planet 2,500,000 years ago, that had to do with the sliding into a new time dimension that we are in now. It was a cataclysm at the end of the Lemurian civilization, which had lasted about 3 million years. So, if you were to go back, if you could traverse that wall, which you cannot, it's a different race. It's actually a different type of time and a different type of dimension.
 
 [02:04:51] Art Bell:  
 Is it another cataclysm at 2012? Do we know anything of the nature?

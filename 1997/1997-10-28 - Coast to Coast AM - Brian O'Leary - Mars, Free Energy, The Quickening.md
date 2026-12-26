@@ -146,7 +146,7 @@ Hi, Art.
 Hi, Doctor. I'm kind of curious. Your PhD is in astronomy, and my favorite question to ask somebody like yourself has always been, and maybe always will be, until I get an answer I understand. You believe? Do you believe? How do you believe everything got started? Was it a big bang? Was there one little tiny dot of energy that exploded into everything that now is?
 
 [00:20:24] Brian O'Leary:  
-That's an amazing question, and that's one that some astronomers like Stephen Hawking and Carl Sagan believe that it all happened with a big bang fifteen billion years ago, and I happen to think that that's partially true, but not the whole story, because our consciousness, just our ability to create out of nothing. And that's really what my whole story has been about, Miracle in the Void. That's my book. In other words, there's more to the story than just that.
+That's an amazing question, and that's one that some astronomers like Stephen Hawking and Carl Sagan believe that it all happened with a big bang 15 billion years ago, and I happen to think that that's partially true, but not the whole story, because our consciousness, just our ability to create out of nothing. And that's really what my whole story has been about, Miracle in the Void. That's my book. In other words, there's more to the story than just that.
 
 [00:21:07] Art Bell:  
 Well, okay. Are you suggesting then that a consciousness, a consciousness as in God consciousness, in effect created the Big Bang?

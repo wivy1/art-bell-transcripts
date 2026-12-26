@@ -405,7 +405,7 @@ Oh well, if you saw the movie 2001, it's based on the premise that a civilizatio
 Obelisk. Mm-hmm.
 
 [01:09:08] Michio Kaku:  
-That's when the aliens realized that yes, humans have arrived. They're type one. They have an operating moon base. We are about a hundred years away from that technology. Arthur C. Clarke was, I think, off by about a hundred years. It's not going to be 2001. It'll be 2100 when we have an operating moon base capable of scanning the entire moon for the presence of a monolith. And the whole purpose of that monolith was to make contact with a type one civilization.
+That's when the aliens realized that yes, humans have arrived. They're type one. They have an operating moon base. We are about 100 years away from that technology. Arthur C. Clarke was, I think, off by about 100 years. It's not going to be 2001. It'll be 2100 when we have an operating moon base capable of scanning the entire moon for the presence of a monolith. And the whole purpose of that monolith was to make contact with a type one civilization.
 
 [01:09:37] Art Bell:  
 That's very depressing that it's going to be that long until we get a base on the moon. I was-
@@ -1464,7 +1464,7 @@ Well, the problems are tougher. And remember, Einstein had experimental clues th
 So again, my question is: Are we getting our quota of people who can handle this stuff?
 
 [02:27:26] Michio Kaku:  
-Well, these people come around once every hundred years or so. It took 200 years between Newton and Einstein. So sometimes we get impatient, just like you know, we get impatient for the next Hollywood movie star and the next hit movie.
+Well, these people come around once every 100 years or so. It took 200 years between Newton and Einstein. So sometimes we get impatient, just like you know, we get impatient for the next Hollywood movie star and the next hit movie.
 
 [02:27:40] Art Bell:  
 Yes.

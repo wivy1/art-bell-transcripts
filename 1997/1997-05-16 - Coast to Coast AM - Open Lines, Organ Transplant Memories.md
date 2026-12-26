@@ -1206,7 +1206,7 @@ Perhaps so.
 Not actually attached to those organs, but maybe has been hanging around as a caretaker in a sense.
 
 [01:18:17] Art Bell:  
-Oh man, that's kind of wild. It is. Thank you. Thank you very much for the call. It's kind of wild. I mean, what if you were to wake up? I can only relate to myself, so I will. But if I were to wake up, say, in the body of a twelve-year-old girl, man, knowing what I know, for one thing, I can tell you this: my attitude about men, it'd be poor, very poor. I mean, knowing what I know about myself, under those circumstances, I would not be. It'd be quite a terror. West of the Rockies, you're on the air. Hello.
+Oh man, that's kind of wild. It is. Thank you. Thank you very much for the call. It's kind of wild. I mean, what if you were to wake up? I can only relate to myself, so I will. But if I were to wake up, say, in the body of a 12-year-old girl, man, knowing what I know, for one thing, I can tell you this: my attitude about men, it'd be poor, very poor. I mean, knowing what I know about myself, under those circumstances, I would not be. It'd be quite a terror. West of the Rockies, you're on the air. Hello.
 
 [01:19:03] Caller 17 (Trudy):  
 Hi, Art. It's Trudy.
@@ -3041,7 +3041,7 @@ Yeah. Honestly, I swear.
 I mean, I could understand it if they were ingesting lighter fluid, stuff like that. But I mean, how does shredded wheat put you into flames? Especially if you- I mean, nobody can take shredded wheat without milk, right?
 
 [02:46:34] Caller 33 (Cindy):  
-He didn't say. He just said that that seemed to be the only thing that all the people had in common was that they ate shredded wheat, and most of them ate a lot of it. This even happened to a seventeen-year-old schoolgirl walking home from school one day. She just burst into flames.
+He didn't say. He just said that that seemed to be the only thing that all the people had in common was that they ate shredded wheat, and most of them ate a lot of it. This even happened to a 17-year-old schoolgirl walking home from school one day. She just burst into flames.
 
 [02:46:53] Art Bell:  
 I don't want to believe that can occur.

@@ -1545,7 +1545,7 @@ That's right. The nearest galaxy to ours is only 2 million light years away, and
 Really.
 
 [02:34:16] Michio Kaku:  
-And if you take a look at Andromeda, actually our closest neighbor, you actually see two blips in the center, which means that Andromeda probably ate up another smaller galaxy years ago. And by the way, our galaxy may be on a collision course with Andromeda, and the future of our own Milky Way galaxy may be to have a hostile takeover. And the atoms of our body may very well wind up in the center of Andromeda, orbiting around the black hole at the center. So Andromeda apparently has eaten other objects in the past, and we see that in the belly of the galaxy with our radio X-ray telescopes. And that's where we may wind up eventually if you know in ten billion years we actually collide with Andromeda, which is about twice as big as our galaxy.
+And if you take a look at Andromeda, actually our closest neighbor, you actually see two blips in the center, which means that Andromeda probably ate up another smaller galaxy years ago. And by the way, our galaxy may be on a collision course with Andromeda, and the future of our own Milky Way galaxy may be to have a hostile takeover. And the atoms of our body may very well wind up in the center of Andromeda, orbiting around the black hole at the center. So Andromeda apparently has eaten other objects in the past, and we see that in the belly of the galaxy with our radio X-ray telescopes. And that's where we may wind up eventually if you know in 10 billion years we actually collide with Andromeda, which is about twice as big as our galaxy.
 
 [02:35:02] Art Bell:  
 If a collision of that sort occurred, I take it we would see it coming for a you know a very long time.
@@ -1569,7 +1569,7 @@ Oh, it would be very gradual. You know,
 Very gradual.
 
 [02:36:57] Michio Kaku:  
-Our sun will probably turn into a red giant in five billion years, and so way before that, way before we get eaten up by Andromeda, our sun will actually begin to get larger, and the sky will be on fire. So it's not going to be pleasant when the oceans boil, the mountains melt, and the skies on fire. And even within a scale of one billion years, the nearest astronomical catastrophe is when the Earth's wobble around the sun starts to get larger and larger. You see, the moon is leaving us slowly but surely, and the moon helps to stabilize the spin of the Earth. If it wasn't for the moon, the Earth would have spun like a gyroscope, that's out of control.
+Our sun will probably turn into a red giant in 5 billion years, and so way before that, way before we get eaten up by Andromeda, our sun will actually begin to get larger, and the sky will be on fire. So it's not going to be pleasant when the oceans boil, the mountains melt, and the skies on fire. And even within a scale of 1 billion years, the nearest astronomical catastrophe is when the Earth's wobble around the sun starts to get larger and larger. You see, the moon is leaving us slowly but surely, and the moon helps to stabilize the spin of the Earth. If it wasn't for the moon, the Earth would have spun like a gyroscope, that's out of control.
 
 [02:37:38] Art Bell:  
 No, I knew. I know about the moon, but I didn't know it was leaving.

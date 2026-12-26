@@ -1404,7 +1404,7 @@ There's faith, and people. These are different components of culture that people
 Sure, sure there are. And there's it's interesting actually that the current pope seems to be kind of moving religion, perhaps more toward science ever so small steps at a time, and science sometimes moves toward you know the theory of how it all began, not in seven days, but nobody knows. I mean, there is that instant one second before the Big Bang, we have no idea what happened, right? Or do we?
 
 [01:38:32] John Dvorak:  
-Well, that's right. We have to- I forget what it is. We go down to 10 to the minus 20 seconds and we know the physics to that point, but not before. One thing that has to be said is that as you establish truth in science that has changed over time. What was considered a way of getting scientific truth a hundred years ago is not the way that scientific truth is established today. So science the way we do it and the way we accept research and truth has changed over time.
+Well, that's right. We have to- I forget what it is. We go down to 10 to the minus 20 seconds and we know the physics to that point, but not before. One thing that has to be said is that as you establish truth in science that has changed over time. What was considered a way of getting scientific truth 100 years ago is not the way that scientific truth is established today. So science the way we do it and the way we accept research and truth has changed over time.
 
 [01:39:05] Art Bell:  
 All right.

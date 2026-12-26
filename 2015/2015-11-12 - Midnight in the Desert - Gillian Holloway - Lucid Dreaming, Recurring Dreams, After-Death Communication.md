@@ -1292,13 +1292,13 @@ I've just never had a dream like that ever in my life, and I've never heard anyb
 Yeah, that's a wild one. That I love it, though. I love it.
 
 [01:32:22] Art Bell:  
-The sun, by the way, doctor goes in eleven-year cycles.
+The sun, by the way, doctor goes in 11-year cycles.
 
 [01:32:30] Gillian Holloway:  
 Wow!
 
 [01:32:31] Art Bell:  
-Or at least, at least it has been. There's some recent information very concerning about that, but generally, it goes in eleven-year cycles. A full year, a full cycle being 22 years, actually, but it'll be very active for 11 years and then not so active for 11 years.
+Or at least, at least it has been. There's some recent information very concerning about that, but generally, it goes in 11-year cycles. A full year, a full cycle being 22 years, actually, but it'll be very active for 11 years and then not so active for 11 years.
 
 [01:32:47] Gillian Holloway:  
 Okay,

@@ -1550,7 +1550,7 @@ Megawatts and megawatts and megawatts of electrical power.
 Yes, sir.
 
 [01:46:34] Richard C. Hoagland:  
-And they do it for the forty-year life of the boat.
+And they do it for the 40-year life of the boat.
 
 [01:46:36] Art Bell:  
 Yes, sir. Fine. So apply that out of space.

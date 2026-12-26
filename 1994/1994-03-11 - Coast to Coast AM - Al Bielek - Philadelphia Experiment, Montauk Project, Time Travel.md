@@ -2739,7 +2739,7 @@ Yes.
 [03:07:48] Al Bielek:  
 Ah, no further back than the 1927 thing, as Al Bielek. What else may have been accomplished at Montauk? I still have not pulled all my memories on that, and there were many projects going on I had no connection with.
 
-But we do know from data at Montauk that they were capable of going at least 100,000 years into the past, and it is said by those who worked on the project a million years into the future, perhaps they could go further. We don't know. They had a capability of going very far into the past or the future. I did not engage in any of those far out trips, not to my knowledge.
+But we do know from data at Montauk that they were capable of going at least 100,000 years into the past, and it is said by those who worked on the project 1 million years into the future, perhaps they could go further. We don't know. They had a capability of going very far into the past or the future. I did not engage in any of those far out trips, not to my knowledge.
 
 [03:08:27] Caller 25:  
 Had you ever caused or altered the course of history?

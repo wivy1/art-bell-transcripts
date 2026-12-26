@@ -213,7 +213,7 @@ Correct. As the sun shrinks.
 Yes. huh.
 
 [00:34:06] Caller 3 (Ken):  
-And just a little perspective: if, for instance, it were growing at the rate of one foot in a thousand years, which is reasonable, I would think, then that means, since its inception five billion years ago, the Earth's diameter has gone from six to eight thousand miles.
+And just a little perspective: if, for instance, it were growing at the rate of one foot in a thousand years, which is reasonable, I would think, then that means, since its inception 5 billion years ago, the Earth's diameter has gone from six to eight thousand miles.
 
 [00:34:29] Art Bell:  
 Yes.

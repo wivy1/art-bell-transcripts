@@ -120,7 +120,7 @@ And I still don't quite understand where that number comes from or why it's base
 Well, nobody else does either, Art, and that's what the key is. There's some people say, well, it's because of a 52-year cycle in the Pleiades, but I'm going to tell you a crop circle sequence, okay? Based on that number two, is it started? I'm in Seattle, by the way.
 
 [00:22:08] Art Bell:  
-Oh, Seattle. All right. All right. So anyway, the bottom line is we've got to make things simple. Nobody knows why it's. You say it was the Mayan calendar began began three thousand years before Christ.
+Oh, Seattle. All right. All right. So anyway, the bottom line is we've got to make things simple. Nobody knows why it's. You say it was the Mayan calendar began began 3,000 years before Christ.
 
 [00:22:20] Krsanna Duran:  
 Yes. Uh huh. Three. Three one one three B C.

@@ -689,7 +689,7 @@ Oh, in the movie.
 Yeah, yeah.
 
 [01:18:59] John Zerzan:  
-Well, I think that they're according to the literature, people had the same intelligence. Speaking of intelligence, that we do about a million years ago, or probably a lot further back than that. Because, for example, people were cooking with fire. They were cooking fibrous vegetables almost two million years ago. The data goes back to 1.9 million, and people were sailing or somehow navigating way outside of the sight of land, hundred thousand years ago. So you know, if you want to look at the actual record, Homo or whatever we call humans back then, had a lot of intelligence. They didn't. They didn't put it to building, you know, bombs and other things like that, or monuments and so forth for a long time. Really, only until about 10,000 years ago. It's just.
+Well, I think that they're according to the literature, people had the same intelligence. Speaking of intelligence, that we do about 1 million years ago, or probably a lot further back than that. Because, for example, people were cooking with fire. They were cooking fibrous vegetables almost 2 million years ago. The data goes back to 1.9 million, and people were sailing or somehow navigating way outside of the sight of land, hundred thousand years ago. So you know, if you want to look at the actual record, Homo or whatever we call humans back then, had a lot of intelligence. They didn't. They didn't put it to building, you know, bombs and other things like that, or monuments and so forth for a long time. Really, only until about 10,000 years ago. It's just.
 
 [01:19:56] Art Bell:  
 But the history of the human race is one of conflict and war, like it or not.

@@ -3388,7 +3388,7 @@ A lot to it.
 Yep.
 
 [02:37:57] Wayne Green:  
-And that's why when we have this SETI, the SETI project of trying to detect radio signals from other plant from other solar systems, I think that's a waste of time and money because I believe that we're already they're already here and in contact with us, and I think that radio transmission is something that we will use for a hundred years or so, and then go on to something much better and faster.
+And that's why when we have this SETI, the SETI project of trying to detect radio signals from other plant from other solar systems, I think that's a waste of time and money because I believe that we're already they're already here and in contact with us, and I think that radio transmission is something that we will use for 100 years or so, and then go on to something much better and faster.
 
 [02:38:24] Art Bell:  
 All right, Wayne, it has been wonderful having you here. I want to give you a chance to give your address once again, so people can get in touch with you, and we'll have you on the air again.
@@ -3610,7 +3610,7 @@ The occult. You heard the little story I read. What do you want to say about the
 Didn't hear the story you
 
 [02:49:24] Art Bell:  
-Read. You didn't. Well, it's it involves some boys in San Luis Obispo who tortured, raped, and murdered a fifteen-year-old girl so they might get a ticket to hell.
+Read. You didn't. Well, it's it involves some boys in San Luis Obispo who tortured, raped, and murdered a 15-year-old girl so they might get a ticket to hell.
 
 [02:49:34] Caller 27:  
 Well, that's Satanism.
@@ -4129,7 +4129,7 @@ It was under his watch, and the bottom line is this: Bill Clinton, by historians
 Well, historians are like economists, Charlie. You can find one to say about anything.
 
 [03:09:34] Caller 35 (Charlie):  
-Well, well, you know, I think the bottom line is this: you know, a lot of you conservatives do not want to give Bill Clinton the credit, and I think right now he's beyond being good. He's getting into the president that a hundred years from now, when people think of the twentieth century, they're going to think of maybe four presidents, and that's going to be Kennedy and both Roosevelt and probably Clinton, and not Reagan, which I think is fair. Ronald Reagan was-he wasn't as terrible as people thought he would be, but he wasn't. I do not consider Ronald Reagan to be a great president. I think personally, he was-he was okay. He was okay. You know,
+Well, well, you know, I think the bottom line is this: you know, a lot of you conservatives do not want to give Bill Clinton the credit, and I think right now he's beyond being good. He's getting into the president that 100 years from now, when people think of the twentieth century, they're going to think of maybe four presidents, and that's going to be Kennedy and both Roosevelt and probably Clinton, and not Reagan, which I think is fair. Ronald Reagan was-he wasn't as terrible as people thought he would be, but he wasn't. I do not consider Ronald Reagan to be a great president. I think personally, he was-he was okay. He was okay. You know,
 
 [03:10:08] Art Bell:  
 You were here not more than about a month ago, praising Reagan.

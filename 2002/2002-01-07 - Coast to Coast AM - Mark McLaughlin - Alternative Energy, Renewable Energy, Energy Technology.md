@@ -1490,7 +1490,7 @@ Yeah, and the beauty of it is, Art, is the fact. I mean, I sound like a shill fo
 No, no, go right ahead. I want to know about these.
 
 [01:35:22] Mark McLaughlin:  
-Yeah, no. The thing about them is, it's a, it's basically it's a hybrid of the kind of technology that we've been using for a hundred years, and they've just tweaked it up a little bit by making it much more energy efficient with the electric backup system.
+Yeah, no. The thing about them is, it's a, it's basically it's a hybrid of the kind of technology that we've been using for 100 years, and they've just tweaked it up a little bit by making it much more energy efficient with the electric backup system.
 
 [01:35:37] Art Bell:  
 Okay. And

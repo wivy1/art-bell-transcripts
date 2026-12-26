@@ -1189,7 +1189,7 @@ That could actually be reality in another parallel existence.
 There are some people that say what you think up in your mind is a parallel reality.
 
 [00:59:25] Caller 5 (Charlie):  
-Ah, that's very that's very interesting. One last point. Now, I had been in a debate with a fellow. I think it was a Christian or something. Anyway, he was under the impression that the Earth was very young, about six thousand years old.
+Ah, that's very that's very interesting. One last point. Now, I had been in a debate with a fellow. I think it was a Christian or something. Anyway, he was under the impression that the Earth was very young, about 6,000 years old.
 
 [00:59:42] Caller 5 (Charlie):  
 Clarify this up. You're a scientist.

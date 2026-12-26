@@ -1594,7 +1594,7 @@ Okay.
 It's a big problem.
 
 [02:06:34] Ronald Klatz:  
-Well, it is, except that we have some experience in this area. In the last hundred years, life expectancy in the first world has increased over 20 years. Okay. Average life expectancy has increased over 20 years over the last hundred years.
+Well, it is, except that we have some experience in this area. In the last 100 years, life expectancy in the first world has increased over 20 years. Okay. Average life expectancy has increased over 20 years over the last hundred years.
 
 [02:06:51] Art Bell:  
 Yes.
@@ -2338,7 +2338,7 @@ Oh, Art, it's always a pleasure.
 It is indeed a pleasure. Thanks a million for being here.
 
 [02:51:04] Ronald Klatz:  
-It was. It's my favorite thing, Art, and that's why I want you to be part of the Ageless Society so we can do it for another hundred years.
+It was. It's my favorite thing, Art, and that's why I want you to be part of the Ageless Society so we can do it for another 100 years.
 
 [02:51:11] Art Bell:  
 Totally, excellent night.

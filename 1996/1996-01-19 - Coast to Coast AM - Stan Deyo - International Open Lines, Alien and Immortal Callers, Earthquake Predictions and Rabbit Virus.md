@@ -1502,7 +1502,7 @@ there, and then we're bound for Helsinki, Finland.
 Helsinki, Finland.
 
 [01:39:02] Paul Niskanen:  
-Helsinki was at one time controlled by the Swedes, and then for a hundred years controlled by the Russians. So, it's a mixture of architecture, a very friendly place, and a very beautiful city. And it'll be fun after Saint Petersburg to come out to this modern, friendly city.
+Helsinki was at one time controlled by the Swedes, and then for 100 years controlled by the Russians. So, it's a mixture of architecture, a very friendly place, and a very beautiful city. And it'll be fun after Saint Petersburg to come out to this modern, friendly city.
 
 [01:39:20] Art Bell:  
 And when you get to cities like this, you can either I should tell everybody, go for the traditional sightseeing tours of the truly beautiful places, or you can go out and find the nightlife. Or you know, it's kind of like you're not tied to any sort of tour. You can go out and venture venture on your own.
@@ -2267,10 +2267,10 @@ Absolutely.
 And you claim to be how old?
 
 [02:20:07] Caller 19:  
-One thousand years.
+1,000 years.
 
 [02:20:09] Art Bell:  
-One thousand years old. One thousand years old. So you've seen a lot.
+1,000 years old. One thousand years old. So you've seen a lot.
 
 [02:20:17] Caller 19:  
 Quite a bit, actually.
@@ -2725,7 +2725,7 @@ Well, my name is John.
 Okay.
 
 [02:30:01] Caller 22 (John):  
-And I'm about two thousand years old.
+And I'm about 2,000 years old.
 
 [02:30:05] Art Bell:  
 You mean you're the real thing, and they're the fakes?

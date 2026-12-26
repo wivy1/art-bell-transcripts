@@ -412,7 +412,7 @@ I mean, my college classmate Carl Sagan, in a terrible article in Parade magazin
 Mr. Friedman, how likely is it that the physics of some other planet would be so different that some piece of anything that we would find would be unrecognizable in terms of the element table that we know?
 
 [00:47:27] Stanton Friedman:  
-Well, we expect physics to be the same everywhere. But if you go back a hundred years on our planet, we didn't know about radioactivity, we didn't know about the nuclear world at all, and a whole bunch of other things. We could not, if you'd given somebody smartest people in the world even 50 years ago a chip from one of today's desktop computers, they couldn't have analyzed what was in it. Our analytical capabilities were simply inadequate to the task.
+Well, we expect physics to be the same everywhere. But if you go back 100 years on our planet, we didn't know about radioactivity, we didn't know about the nuclear world at all, and a whole bunch of other things. We could not, if you'd given somebody smartest people in the world even 50 years ago a chip from one of today's desktop computers, they couldn't have analyzed what was in it. Our analytical capabilities were simply inadequate to the task.
 
 If you took a cheap Timex wristwatch back 50 years, people used it. They'd know it was telling time and that it worked by a battery, but could they have built another one? No way, not at that time.
 

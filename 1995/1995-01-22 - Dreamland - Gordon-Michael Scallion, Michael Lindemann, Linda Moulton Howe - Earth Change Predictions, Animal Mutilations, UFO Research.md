@@ -890,7 +890,7 @@ The first thing I learned, however, was that I was flat broke because I hadn't h
 Right.
 
 [01:29:55] Michael Lindemann:  
-And the first thing I found out was we had a twelve-hour power outage. Well, you know, people have to realize is a lot of things go haywire right away when the electric grid goes down.
+And the first thing I found out was we had a 12-hour power outage. Well, you know, people have to realize is a lot of things go haywire right away when the electric grid goes down.
 
 [01:30:07] Art Bell:  
 Yes.

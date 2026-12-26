@@ -575,7 +575,7 @@ How far?
 Well, that depending on the actual expansion rate of the universe, that could be about twelve or thirteen billion light years. Okay,
 
 [01:19:33] Don Savage:  
-And there is some controversy, I might add, about just how old the universe is, and Hubble is is helping to try to resolve that. And we hope in a few years maybe we will have a pretty good answer. Is the universe you know eight billion years old? Is it twelve? Is it fifteen? So you know that's that bears on your question. In fact,
+And there is some controversy, I might add, about just how old the universe is, and Hubble is is helping to try to resolve that. And we hope in a few years maybe we will have a pretty good answer. Is the universe you know 8 billion years old? Is it twelve? Is it fifteen? So you know that's that bears on your question. In fact,
 
 [01:19:53] Art Bell:  
 All right, my question continues in this way. What is NASA doing to test challenges to the Big Bang? For example, Markarian two hundred five is a high redshift quasar with an apparent luminous bridge to a low redshift galaxy, and has the potential to falsely even the basic idea that the universe is expanding. Why is that luminous bridge not yet inspected with the Hubble telescope to determine?

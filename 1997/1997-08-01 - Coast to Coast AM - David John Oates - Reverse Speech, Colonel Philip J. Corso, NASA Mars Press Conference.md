@@ -1543,7 +1543,7 @@ Absolutely.
 So you've been actually applying this to casework you're doing.
 
 [01:59:01] Caller 1 (Dennis Gersten):  
-I have been initially. It actually wasn't David's transcription. It was one of his not sure what to call them transcriptionists, one of his experts. And I had not spent enough time finding out what to do with the information, and I sat down and read it to this lady, and basically blew her mind. I mean, pretty seriously. So this information must be provided carefully, and David has worked this out in a very stepwise process, which is about you know a ten-week therapy process, very well thought-out process.
+I have been initially. It actually wasn't David's transcription. It was one of his not sure what to call them transcriptionists, one of his experts. And I had not spent enough time finding out what to do with the information, and I sat down and read it to this lady, and basically blew her mind. I mean, pretty seriously. So this information must be provided carefully, and David has worked this out in a very stepwise process, which is about you know a 10-week therapy process, very well thought-out process.
 
 [01:59:34] Art Bell:  
 We of course on the air concentrate on the clear, simple reversals. We tend not to get into the metaphoric side of things because it's very difficult for the audience to embrace unless they've had a lot more training. But I understand that would be the primary, I would suppose, use that you would look toward in therapy.

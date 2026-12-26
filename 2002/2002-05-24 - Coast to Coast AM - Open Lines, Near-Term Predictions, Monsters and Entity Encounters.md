@@ -889,7 +889,7 @@ Yes, and they've had the glacier up on the mountain.
 I wonder how much actual warning they would get, if any.
 
 [01:04:38] Caller 9:  
-Well, twice in the past eight months, they've been under ninety-day warning.
+Well, twice in the past eight months, they've been under 90-day warning.
 
 [01:04:43] Art Bell:  
 Really?

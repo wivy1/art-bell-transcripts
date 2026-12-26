@@ -1643,7 +1643,7 @@ And in addition to the mounting, I don't want to seem flip about it, but the mou
 Oh yes, let's not forget that. You're quite right.
 
 [02:00:18] Caller 9 (Eric):  
-And the other thing I have to say is you've spoken very early on. You spoke about a secularizing tendency in the Vatican, and I'm just wondering if you're not looking at the past through sepia-colored glasses. Yeah. Leaving aside the Borgia popes and all that, I mean, in the last hundred years, you know, there was a sort of up until very recently, kind of a cozy relationship in with the Church in Italy and the Mafia. You had the relationship with the Vatican and Mussolini that established the Vatican State in 1929, and then you had the fact of the Vatican accused of running Nazi war criminals on their way through to South America.
+And the other thing I have to say is you've spoken very early on. You spoke about a secularizing tendency in the Vatican, and I'm just wondering if you're not looking at the past through sepia-colored glasses. Yeah. Leaving aside the Borgia popes and all that, I mean, in the last 100 years, you know, there was a sort of up until very recently, kind of a cozy relationship in with the Church in Italy and the Mafia. You had the relationship with the Vatican and Mussolini that established the Vatican State in 1929, and then you had the fact of the Vatican accused of running Nazi war criminals on their way through to South America.
 
 [02:01:04] Malachi Martin:  
 Yes. Yes.

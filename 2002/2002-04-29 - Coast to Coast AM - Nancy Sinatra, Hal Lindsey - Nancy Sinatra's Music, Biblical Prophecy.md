@@ -1931,10 +1931,10 @@ It's true, and I believe that that is true.
 You do,
 
 [03:47:04] Hal Lindsey:  
-Yeah. I mean, their history is certainly older than what Bishop Ussher used to say four thousand years, four thousand and four years before. I think it was the birth of Abraham, but history is certainly older than that. The Bible doesn't say anything that would lead us to believe that it's limited to that. I mean, I think the that man is probably fifty thousand years old or something like that. From time of
+Yeah. I mean, their history is certainly older than what Bishop Ussher used to say four thousand years, four thousand and four years before. I think it was the birth of Abraham, but history is certainly older than that. The Bible doesn't say anything that would lead us to believe that it's limited to that. I mean, I think the that man is probably 50,000 years old or something like that. From time of
 
 [03:47:41] Art Bell:  
-History, there are many Christians who believe six thousand years is it.
+History, there are many Christians who believe 6,000 years is it.
 
 [03:47:45] Hal Lindsey:  
 No, there's nothing in the Bible that demands that. There are genealogies, but you know that doesn't necessarily mean there aren't gaps in the tracing of those genealogies? For instance, Jesus is called the son of David. Well, look how many generations are between David and Jesus.

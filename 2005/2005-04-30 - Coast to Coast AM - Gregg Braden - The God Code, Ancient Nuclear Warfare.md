@@ -839,7 +839,7 @@ We're looking for their equivalents in the alphabets of ancient languages, and w
 So help us out here a little bit, you know, those of us who don't quite get all this yet. How do you read a DNA strand as words? It has something to do with numbers. I've got that.
 
 [01:13:22] Gregg Braden:  
-Well, before we even get that far, I'm just going to make a statement. A lot of our live audiences are surprised by this next statement, and I had to research it pretty extensively when I was writing the book. All languages I have yet to find a single language that does not fall into the category that we're about to describe here. All languages, ancient and modern, have always had mystical numbers linked to every letter of every alphabet. The numbers are precise; they're mysterious. Some of them are five thousand years old. They never change. We're not even sure where they came from. What we're beginning to understand, though, is that those numbers do, in fact, have a basis in what today we're calling the science of chemistry.
+Well, before we even get that far, I'm just going to make a statement. A lot of our live audiences are surprised by this next statement, and I had to research it pretty extensively when I was writing the book. All languages I have yet to find a single language that does not fall into the category that we're about to describe here. All languages, ancient and modern, have always had mystical numbers linked to every letter of every alphabet. The numbers are precise; they're mysterious. Some of them are 5,000 years old. They never change. We're not even sure where they came from. What we're beginning to understand, though, is that those numbers do, in fact, have a basis in what today we're calling the science of chemistry.
 
 [01:14:08] Art Bell:  
 That's a big, broad statement. How do you prove it?
@@ -863,7 +863,7 @@ There is it is called the 32 rabbinical rules of the science that we're speaking
 Okay.
 
 [01:15:53] Gregg Braden:  
-So, and we document this in the book. It's on the website as well. So I'm saying this so that we know that the use of numbers and letters interchangeably is nothing new. It's been used by many traditions, much of the world, for much of our history. Granted, okay. Four hundred years, we've stopped using.
+So, and we document this in the book. It's on the website as well. So I'm saying this so that we know that the use of numbers and letters interchangeably is nothing new. It's been used by many traditions, much of the world, for much of our history. Granted, okay. 400 years, we've stopped using.
 
 [01:16:11] Art Bell:  
 Granted, I mean I agree with you. Certainly, that's true. So.
@@ -1913,7 +1913,7 @@ Well, the two very big, broad questions.
 Yes.
 
 [02:47:02] Gregg Braden:  
-The I'm wondering if we can combine the two of them together. The idea of marrying science and spirituality-they are two information systems, and again, I'm looking at this from a scientific perspective, and looking at it as a unifying principle without the cultural implications. I'm I am agreeing, acknowledging those cultural implications are there. For me, the focus is a focus of peace. We find ourselves in a world today where peace is a strategic imperative. It's no longer a nice philosophical concept. We've got to find a way to become greater than our differences. We need a something a unifying principle that excludes no one to do that. Spirituality is an information system that has been around for at least 8,000 years, and it is a very complete information system that uses a different language. Science, Western science, is only about four hundred years old. It's good. It simply is incomplete. When we marry those two kinds of information together, it yields a wisdom greater than either one do individually. And I think it behooves us to do that. I believe that that is the ultimate wisdom of where we're going with it.
+The I'm wondering if we can combine the two of them together. The idea of marrying science and spirituality-they are two information systems, and again, I'm looking at this from a scientific perspective, and looking at it as a unifying principle without the cultural implications. I'm I am agreeing, acknowledging those cultural implications are there. For me, the focus is a focus of peace. We find ourselves in a world today where peace is a strategic imperative. It's no longer a nice philosophical concept. We've got to find a way to become greater than our differences. We need a something a unifying principle that excludes no one to do that. Spirituality is an information system that has been around for at least 8,000 years, and it is a very complete information system that uses a different language. Science, Western science, is only about 400 years old. It's good. It simply is incomplete. When we marry those two kinds of information together, it yields a wisdom greater than either one do individually. And I think it behooves us to do that. I believe that that is the ultimate wisdom of where we're going with it.
 
 [02:48:19] Art Bell:  
 How were you struck by that article, The God Gene?

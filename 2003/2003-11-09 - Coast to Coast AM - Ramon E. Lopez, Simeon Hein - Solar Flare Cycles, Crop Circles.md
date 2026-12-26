@@ -61,7 +61,7 @@ We don't know until we see it.
 We don't know as much as we might about the sun. Period, huh?
 
 [00:10:13] Ramon E. Lopez:  
-That's right. We don't know why the sunspot cycle is 11 years long. We don't know why sometimes it gets stronger and weaker. We don't know why the solar magnetic activity seems to have been increasing for the past hundred years, and we don't know why, in the 1600s, solar magnetic activity more or less shut off during a period called the Maunder Minimum.
+That's right. We don't know why the sunspot cycle is 11 years long. We don't know why sometimes it gets stronger and weaker. We don't know why the solar magnetic activity seems to have been increasing for the past 100 years, and we don't know why, in the 1600s, solar magnetic activity more or less shut off during a period called the Maunder Minimum.
 
 [00:10:37] Art Bell:  
 Yeah, I just read an article last night from the New Scientist that indicates that over the last 1,150 years, and they found this out by measuring the amount of beryllium-10 that they found in ice core samples. That for the last 1,150 years, the solar activity in general has been very very low. I mean, it's not like this is just sort of a repeat cycle of something that's even common in the last 1,150 years. The sun just has not in that period of time, according to this beryllium-10 thing. The sun is really misbehaving at the moment. I mean, compared to what we know about the past,
@@ -223,7 +223,7 @@ That's true, but we can look back to the geologic records, and we don't see any 
 Yeah.
 
 [00:25:24] Ramon E. Lopez:  
-And actually, it is kind of interesting because you've got to wonder what exactly is going on with the sun because the solar cycle does seem to have been intensifying over the past hundred years. There's evidence that the solar wind magnetic field has been getting stronger, in fact doubling over the past hundred years. And maybe this kind of activity at what we normally call solar minimum is just part of this a little bit more magnetically active sun, and that has direct implications for our technology because we depend on electricity and magnetism for everything.
+And actually, it is kind of interesting because you've got to wonder what exactly is going on with the sun because the solar cycle does seem to have been intensifying over the past 100 years. There's evidence that the solar wind magnetic field has been getting stronger, in fact doubling over the past 100 years. And maybe this kind of activity at what we normally call solar minimum is just part of this a little bit more magnetically active sun, and that has direct implications for our technology because we depend on electricity and magnetism for everything.
 
 [00:26:03] Art Bell:  
 And there are many people who believe that comets are to some degree responsible. And there are stories going around that comets are causing this a disturbance on the sun. Comets actually hitting the sun?
@@ -289,7 +289,7 @@ There's evidence and there's also physical mechanisms. How would this work? That
 Indeed. And do you have any thoughts?
 
 [00:30:07] Ramon E. Lopez:  
-I don't know. But I do. I am pretty convinced that some of the global warming that we have seen over the past hundred years is solar in origin.
+I don't know. But I do. I am pretty convinced that some of the global warming that we have seen over the past 100 years is solar in origin.
 
 [00:30:18] Art Bell:  
 I mean, even the common person sort of puts that together easily. More activity from the sun, more radiation, more effect on Earth. The sun does affect us, after all. And if it's got a lot more energy, then it's transferring it one way or the other to Earth, and it gets warmer here. Duh.
@@ -1413,7 +1413,7 @@ Yeah, I mean there is something very strange going on in those fields. I haven't
 Oh,
 
 [01:52:48] Simeon Hein:  
-Yes, they didn't even seem to belong. He couldn't barely understand what they were saying. It seems all wrong, like something out of a totally different time period, like a thousand years.
+Yes, they didn't even seem to belong. He couldn't barely understand what they were saying. It seems all wrong, like something out of a totally different time period, like 1,000 years.
 
 [01:52:57] Art Bell:  
 Like he went through another dimension,
@@ -1545,7 +1545,7 @@ You know, at the Institute for Resonance, we go to England every summer to make 
 No.
 
 [02:03:07] Simeon Hein:  
-Well, this is something that actually I think they discovered about a hundred years ago. Is that if you take, you know, like a pile of sand on a metal plate, and you broadcast sound into the plate,
+Well, this is something that actually I think they discovered about 100 years ago. Is that if you take, you know, like a pile of sand on a metal plate, and you broadcast sound into the plate,
 
 [02:03:18] Art Bell:  
 Yes,

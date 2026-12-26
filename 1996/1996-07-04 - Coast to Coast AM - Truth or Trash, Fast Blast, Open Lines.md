@@ -1310,7 +1310,7 @@ So you hit something?
 Yeah.
 
 [00:58:48] Art Bell:  
-All right. Well, that is not going to the panel. Sixteen-year-olds hit things driving all the time. Yeah. Not putting that one to the panel. If you want to tell a truth or trash story, and it's good enough to be submitted to a panel, I mean that was just you know you something sixteen-year-olds hit something all the time. First time a truth or trash line. You're on the air. Hello.
+All right. Well, that is not going to the panel. 16-year-olds hit things driving all the time. Yeah. Not putting that one to the panel. If you want to tell a truth or trash story, and it's good enough to be submitted to a panel, I mean that was just you know you something 16-year-olds hit something all the time. First time a truth or trash line. You're on the air. Hello.
 
 [00:59:08] Caller 30 (RC):  
 Yeah. Art. This is RC in Seattle.
@@ -1409,7 +1409,7 @@ It's trash, Art.
 Thank you. They the panel wins again.
 
 [01:03:35] Art Bell:  
-And we are playing Truth or Trash. Your story can be the absolute truth or an absolute lie. And your job, your mission, is to fool the panel. And so far, the panel is, I don't know, they're pretty close to even. Not quite even, but pretty close to even. Wrong once more than right, I believe. Maybe I'm not keeping careful enough track. Now, folks, I want quality weirdness. Sixteen-year-olds hitting things-that's normal. It's not weird. We need weird stories. Things that Rod Serling would be proud of. That sort of thing. Going now to our next on our Truth or Trash line. You're on the air. Where are you calling from?
+And we are playing Truth or Trash. Your story can be the absolute truth or an absolute lie. And your job, your mission, is to fool the panel. And so far, the panel is, I don't know, they're pretty close to even. Not quite even, but pretty close to even. Wrong once more than right, I believe. Maybe I'm not keeping careful enough track. Now, folks, I want quality weirdness. 16-year-olds hitting things-that's normal. It's not weird. We need weird stories. Things that Rod Serling would be proud of. That sort of thing. Going now to our next on our Truth or Trash line. You're on the air. Where are you calling from?
 
 [01:04:15] Caller 37 (Lance):  
 Houston, Texas.

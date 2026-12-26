@@ -778,7 +778,7 @@ So what I'm asking is, where is the science that would suggest that such an even
 Well, the basis for the scientific conclusion is that ever in the order of the universe there are events of certain magnitude on a time scale that is repetitive. For example, every hundred million years, some cataclysmic event occurs that is civilization destroying.
 
 [00:56:44] Art Bell:  
-That's interesting because Giganotosaurus, the one they were talking about yesterday, was exactly they suggest a hundred million years ago walking around on the planet.
+That's interesting because Giganotosaurus, the one they were talking about yesterday, was exactly they suggest 100 million years ago walking around on the planet.
 
 [00:56:53] Larry Wilson:  
 Right. Well, science takes as its basis the chart of events against the time axis, so that on a on a and in calculating risk over a function of time, this is how you predict how many plane crashes there are going to be in a period of three years. This is how you predict
@@ -1111,7 +1111,7 @@ Hi. I'm a Christian. Been a Christian about eight years, and I've studied prophe
 Yeah, go ahead, Larry. How do you answer that? I mean, he wants to know how you have concluded all of this based on what you've studied in the Bible. There is no real time. How do you know it has begun or is about to begin? I'm sorry.
 
 [01:15:51] Larry Wilson:  
-Well, in Bible prophecy, there are, as I find them, about twelve to fifteen specific time periods. For example, in Revelation 13:5, there's a time period of 42 months. In Daniel, there's a time period of 70 weeks. In Revelation 20, there's a time period of a thousand years. But my point is, is that when you add all of the prophetic time periods together, they produce and reveal a large pattern, the same kind of pattern that scientists use. Not the same pattern, but the same type of pattern.
+Well, in Bible prophecy, there are, as I find them, about twelve to fifteen specific time periods. For example, in Revelation 13:5, there's a time period of 42 months. In Daniel, there's a time period of 70 weeks. In Revelation 20, there's a time period of 1,000 years. But my point is, is that when you add all of the prophetic time periods together, they produce and reveal a large pattern, the same kind of pattern that scientists use. Not the same pattern, but the same type of pattern.
 
 [01:16:31] Art Bell:  
 Caller, that is what's unnerved me. I, you know the way I feel about this quickening thing.

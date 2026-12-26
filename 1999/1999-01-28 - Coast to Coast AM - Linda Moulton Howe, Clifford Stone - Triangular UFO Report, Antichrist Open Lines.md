@@ -775,7 +775,7 @@ Your recent computer problems. Well, again, the computers are just another aspec
 Of course, they are.
 
 [01:11:25] Caller 4:  
-The housewife, for example, spends as much time doing housework as she did a hundred years ago. Nothing has changed. It's all the same. The only thing that has changed is the amount of time that people spend thinking about things that have absolutely nothing to do with nothing.
+The housewife, for example, spends as much time doing housework as she did 100 years ago. Nothing has changed. It's all the same. The only thing that has changed is the amount of time that people spend thinking about things that have absolutely nothing to do with nothing.
 
 [01:11:47] Art Bell:  
 And that-that is your mission in life. That's your mission in life. In other words, these eventually will be your subjects.

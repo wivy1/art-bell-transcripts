@@ -818,7 +818,7 @@ Of course, and not just the average person, but everyone does. It's hard. It's i
 Are there words you could give us that would attempt to describe how something the size of a baseball becomes all that is and can be seen?
 
 [01:16:06] Lawrence M. Krauss:  
-Well, I can. We can try and follow it back step by step and see what happens. I mean, the configurations you have to achieve are kind of amazing. For example, if you took the mass of our sun and compressed it down to say the size of Manhattan, okay, then you could show that just a teaspoonful of material will weigh about 100 billion tons. Okay, and you might say that's just crazy. I can never imagine doing that, but nature does it all the time. When stars explode, the inside of a star, the size of our sun, collapses into an object the size of Manhattan in a period of a second, and we see it. When a star explodes and forms a supernova explosion, it happens about once every hundred years per galaxy.
+Well, I can. We can try and follow it back step by step and see what happens. I mean, the configurations you have to achieve are kind of amazing. For example, if you took the mass of our sun and compressed it down to say the size of Manhattan, okay, then you could show that just a teaspoonful of material will weigh about 100 billion tons. Okay, and you might say that's just crazy. I can never imagine doing that, but nature does it all the time. When stars explode, the inside of a star, the size of our sun, collapses into an object the size of Manhattan in a period of a second, and we see it. When a star explodes and forms a supernova explosion, it happens about once every 100 years per galaxy.
 
 [01:16:55] Art Bell:  
 Right.
@@ -1106,7 +1106,7 @@ Exactly.
 Now that's a lot of time relative to that 15-billion-year mark. There's a lot of material way the hell out there that's been around for a lot longer than we have.
 
 [01:39:53] Lawrence M. Krauss:  
-Exactly. Our sun is only five billion years old. So we're newcomers.
+Exactly. Our sun is only 5 billion years old. So we're newcomers.
 
 [01:39:57] Art Bell:  
 So there would have been lots of time for. Yeah.
@@ -1250,7 +1250,7 @@ Exactly. I mean, so the stars in our night sky are not moving away from us. They
 Pretty optimistic.
 
 [01:58:03] Lawrence M. Krauss:  
-Yeah, but well maybe it's optimistic, but in that time frame in a hundred billion years most of the rest of the universe will disappear, and in fact the longer we look, we used to think the longer we look the more we'd see, we now know in a hundred billion years from now astronomers will be you know sort of be out of business in the sense that they won't be able to see anything outside of our own galaxy. That's the bad news. The good news is of course I've tried to argue to Congress that we should fund astronomy now while we have a chance to do it.
+Yeah, but well maybe it's optimistic, but in that time frame in a hundred billion years most of the rest of the universe will disappear, and in fact the longer we look, we used to think the longer we look the more we'd see, we now know in 100 billion years from now astronomers will be you know sort of be out of business in the sense that they won't be able to see anything outside of our own galaxy. That's the bad news. The good news is of course I've tried to argue to Congress that we should fund astronomy now while we have a chance to do it.
 
 [01:58:31] Art Bell:  
 Using that argument,
@@ -1382,7 +1382,7 @@ Well, you actually for most of these objects you probably do. If you if but what
 That's pretty - well, those are good odds for us, but cosmically they're pretty bad odds.
 
 [02:09:16] Lawrence M. Krauss:  
-And well, they're pretty bad in the sense that we will definitely be hit in the future. And it's you know there's going to be a lot of things in the future that are going to be challenges for life. And an impact by a comet or an asteroid is certainly one of the long-term potential disasters. There are a lot more if you actually think about it. In one of my books, I sort of start thinking about all those things, and it's kind of amazing we're still around with all the different disasters that are going to happen. If we escape that one, and if you're willing to wait, oh, just a mere two billion years, then we're in for a much worse experience because the sun will be 15% hotter, and we will experience a runaway greenhouse effect and look like Venus and have a temperature of 1,000 degrees.
+And well, they're pretty bad in the sense that we will definitely be hit in the future. And it's you know there's going to be a lot of things in the future that are going to be challenges for life. And an impact by a comet or an asteroid is certainly one of the long-term potential disasters. There are a lot more if you actually think about it. In one of my books, I sort of start thinking about all those things, and it's kind of amazing we're still around with all the different disasters that are going to happen. If we escape that one, and if you're willing to wait, oh, just a mere 2 billion years, then we're in for a much worse experience because the sun will be 15% hotter, and we will experience a runaway greenhouse effect and look like Venus and have a temperature of 1,000 degrees.
 
 [02:10:00] Art Bell:  
 Oh.
@@ -1520,7 +1520,7 @@ Okay, thank you. Right. Yeah, I had some questions for Professor Krauss.
 Yes.
 
 [02:26:07] Caller 7 (Jeff):  
-Okay. First of all, the idea of life transporting around not so much intergalactically but within our galaxy has actually been proposed by Marshall T. Savage. He reckons it could be done with about a thousand years. Well, maybe yes, maybe no. But I certainly believe that we could travel to somewhere like Alpha Centauri fairly quickly because it would only take us about a year to reach light speed if we accelerated at 1g.
+Okay. First of all, the idea of life transporting around not so much intergalactically but within our galaxy has actually been proposed by Marshall T. Savage. He reckons it could be done with about 1,000 years. Well, maybe yes, maybe no. But I certainly believe that we could travel to somewhere like Alpha Centauri fairly quickly because it would only take us about a year to reach light speed if we accelerated at 1g.
 
 [02:26:34] Lawrence M. Krauss:  
 If you accelerate continuously at 1g, it would take, you know, of order a year or two to reach light speed. That's a true statement.
@@ -1655,7 +1655,7 @@ Yeah, I know.
 I'm sure you know. And he maintains that, you know, when you really press him to the wall, I mean, everybody tries to be an optimist, but he maintains when you press him to the wall that the odds of mankind surviving the discovery of element 92 and then on from there, you know, are really terrible. What do you think?
 
 [02:38:05] Lawrence M. Krauss:  
-Well, I think in order to imagine surviving and maintaining the kind of society we live in, for any length of time, is going to require a kind of concerted organization that I've never seen in human history before. I mean, we can't even get our act together, and in response to global warming, we have an administration that you know can't even look beyond the next few years. And we're and as a civilization, we're going to have to deal with in a hundred years a loss of fossil fuels. And so it's hard to. I hope that humanity will be able to coordinate itself, but it's easy to imagine many ways that it won't. And so yeah, it's easy to be pessimistic.
+Well, I think in order to imagine surviving and maintaining the kind of society we live in, for any length of time, is going to require a kind of concerted organization that I've never seen in human history before. I mean, we can't even get our act together, and in response to global warming, we have an administration that you know can't even look beyond the next few years. And we're and as a civilization, we're going to have to deal with in 100 years a loss of fossil fuels. And so it's hard to. I hope that humanity will be able to coordinate itself, but it's easy to imagine many ways that it won't. And so yeah, it's easy to be pessimistic.
 
 [02:38:54] Art Bell:  
 Uh huh. All right. Back to the lines. Wildcard line. Hello. You're on the air with Professor Krauss.

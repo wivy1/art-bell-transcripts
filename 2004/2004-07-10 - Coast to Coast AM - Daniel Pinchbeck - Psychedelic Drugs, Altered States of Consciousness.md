@@ -1334,7 +1334,7 @@ Well, from the Mayan perspective, it means that they were basically, if you look
 Oh, yes.
 
 [02:12:19] Daniel Pinchbeck:  
-That was discovered recently. Yes, by astronomers. So it's pretty interesting that the Mayans had this idea, you know, over a thousand years ago, and basically it's kind of like a you'd say a vibrational step up or reintegration point, a kind of reconnection with the cosmic center, with the kind of you know, intelligent force, guiding force behind the whole situation we're in.
+That was discovered recently. Yes, by astronomers. So it's pretty interesting that the Mayans had this idea, you know, over 1,000 years ago, and basically it's kind of like a you'd say a vibrational step up or reintegration point, a kind of reconnection with the cosmic center, with the kind of you know, intelligent force, guiding force behind the whole situation we're in.
 
 [02:12:48] Art Bell:  
 Okay, then is that this evolutionary jump point that we were talking about, Daniel?

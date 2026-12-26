@@ -959,7 +959,7 @@ Well, as I said in the last hour, there may have been more than one. I'm sure th
 Right.
 
 [02:05:25] Douglas G. Richards:  
-In last week's Chronicle of Higher Education, which is the very staid, serious educational magazine, one of the lead articles talked about now the acceptance of a forty thousand year old date as being pretty much mainstream.
+In last week's Chronicle of Higher Education, which is the very staid, serious educational magazine, one of the lead articles talked about now the acceptance of a 40,000 year old date as being pretty much mainstream.
 
 [02:05:39] Art Bell:  
 Mm-hmm.

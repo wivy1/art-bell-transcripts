@@ -825,13 +825,13 @@ Right? Is there a power greater than us? Absolutely, that is the case. And I'm t
 Not a whole lot.
 
 [01:07:21] Dean Radin:  
-Yeah, as compared to what is left to learn, we know almost nothing. So, is there a possibility of other life in the universe that knows much more simply because they've been around for a few billion years more? Almost certainly. But that those people to use a word that because I don't know what else to call them if they're. I mean, imagine what we know now through science, and just a thousand years in the future today, and where we were a thousand years ago.
+Yeah, as compared to what is left to learn, we know almost nothing. So, is there a possibility of other life in the universe that knows much more simply because they've been around for a few billion years more? Almost certainly. But that those people to use a word that because I don't know what else to call them if they're. I mean, imagine what we know now through science, and just 1,000 years in the future today, and where we were 1,000 years ago.
 
 [01:07:51] Art Bell:  
 Sure,
 
 [01:07:51] Dean Radin:  
-We're going to know much, much more about everything. We might, if somebody from a thousand years in the future came back and gave us a lecture, we would understand almost nothing, and somebody might then mistake them for being divine.
+We're going to know much, much more about everything. We might, if somebody from 1,000 years in the future came back and gave us a lecture, we would understand almost nothing, and somebody might then mistake them for being divine.
 
 [01:08:04] Art Bell:  
 It irritates the hell out of me that I know I'm going to die and not be able to be around to know these things.

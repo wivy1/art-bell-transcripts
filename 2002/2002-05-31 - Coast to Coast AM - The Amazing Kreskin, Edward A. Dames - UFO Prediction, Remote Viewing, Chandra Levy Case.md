@@ -1474,7 +1474,7 @@ Shake and shake and bake. I don't know necessarily about sterilize, but shake an
 Well, there's lots of Israeli scientists who have a really, really good theory about what killed the dinosaurs, and they don't think it was big rock crashing into the Earth. They think it was astronomers now know that suns like ours, relatively stable suns, all of a sudden can misbehave. They don't know why it happens, but a passage of a big planetary body would be one really good guess. And the Israeli scientists think that the sun did a big spit toward Earth and killed all the dinosaurs that way, not with a big rock.
 
 [01:51:16] Edward A. Dames:  
-So, well, in terms of geological time, that's a whole long time ago-Jurassic, ninety-eight million years ago. Oh yes, but if you look at that city that's off the coast of that alleged city, that's at 2,200 feet off the coast of Cuba, and we talked about that before. And it's really there. There's pyramids on the bottom of the ocean. It's really a city. The only way that could be there is if the Earth tilted. It's the only way.
+So, well, in terms of geological time, that's a whole long time ago-Jurassic, 98 million years ago. Oh yes, but if you look at that city that's off the coast of that alleged city, that's at 2,200 feet off the coast of Cuba, and we talked about that before. And it's really there. There's pyramids on the bottom of the ocean. It's really a city. The only way that could be there is if the Earth tilted. It's the only way.
 
 [01:51:41] Art Bell:  
 It's not the only one they're finding Under the ocean.

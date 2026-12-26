@@ -983,10 +983,10 @@ Now, there are people who say it occurred not as a natural consequence of evolut
 Now, that again, I come back to this concept. We're talking now. We're way out on the lunatic fringe of UFO research. I admit that. I think that we have very little evidence in support of this, but at the same time, we have huge conundrums that have no easy answer. Is it possible that Homo sapiens is at least in part the product of genetic engineering? And the answer there is well, doggone it, just maybe the answer is yes, and we have to take that seriously. Now, for example, we go back to the Sumerians, as I talked earlier.
 
 [01:25:50] Art Bell:  
-I'll tell you something, Michael. A hundred years ago, we'd burn you for that.
+I'll tell you something, Michael. 100 years ago, we'd burn you for that.
 
 [01:25:53] Michael Lindemann:  
-Yes, yes, indeed. And you know, a hundred years from now, well, they might burn us for that. They might. We are facing a very - there's a very serious religious challenge here, Art.
+Yes, yes, indeed. And you know, 100 years from now, well, they might burn us for that. They might. We are facing a very - there's a very serious religious challenge here, Art.
 
 [01:26:03] Art Bell:  
 All right, there are also a million calls, Michael. We've got to get to them. On the wild card line, you're on the air with Michael Lindemann. Hi.

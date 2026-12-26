@@ -434,7 +434,7 @@ Oh gosh, it's great to have you back. I've been really looking forward to this. 
 I would say four or five years ago.
 
 [00:41:39] Art Bell:  
-At least that long, right? It's hard to know where to begin, but I'm going to begin here. The way I've heard it, my grandpa told me, and my science teacher, that the dinosaurs bit the big one back 65 million years ago when an asteroid came crashing into the planet, and just ruined their home. Now that was sixty-five million years ago, and you think that not only, but you think that that's all wrong, don't you?
+At least that long, right? It's hard to know where to begin, but I'm going to begin here. The way I've heard it, my grandpa told me, and my science teacher, that the dinosaurs bit the big one back 65 million years ago when an asteroid came crashing into the planet, and just ruined their home. Now that was 65 million years ago, and you think that not only, but you think that that's all wrong, don't you?
 
 [00:42:15] Kent Hovind:  
 Oh yes, that's totally wrong.
@@ -746,7 +746,7 @@ At the time of Christ, there was only a fourth of a billion. Well, plot those nu
 Forty-four hundred years.
 
 [00:56:34] Kent Hovind:  
-That'd be about twenty-four hundred BC. Which you get is Noah and his family getting off the ark about forty-four hundred years ago. You have highly intelligent people living four hundred years for the first few generations, so the accumulated knowledge would not be lost so quickly like it is today. You know.
+That'd be about twenty-four hundred BC. Which you get is Noah and his family getting off the ark about forty-four hundred years ago. You have highly intelligent people living 400 years for the first few generations, so the accumulated knowledge would not be lost so quickly like it is today. You know.
 
 [00:56:53] Art Bell:  
 By the way, Doctor, have they found the ark? Is it that thing on Ararat? Is the ark found?
@@ -1169,7 +1169,7 @@ All right.
 But I would like to ask your guest if anybody's ever, or if he has ever used some of the examples in Josephus to corroborate other writings that point to the fact that the Earth was extremely different not long, long ago, but fairly recently.
 
 [01:20:11] Kent Hovind:  
-Yes, sir. Josephus mentioned that I believe he's the one that mentioned what they the Greeks used to call the golden age, and he mentioned it again. He said there was a time when people used to live to be almost a thousand years old. Quite a few of the ancient writers, the Sumerians, the Babylonians, and you know, record this. The Bible says 969 is the oldest anybody got. That was Methuselah, and there's some common sense reasons for how they could have done that. We cover that on our videotape number two of our seminar series, which is 14 hours long.
+Yes, sir. Josephus mentioned that I believe he's the one that mentioned what they the Greeks used to call the golden age, and he mentioned it again. He said there was a time when people used to live to be almost 1,000 years old. Quite a few of the ancient writers, the Sumerians, the Babylonians, and you know, record this. The Bible says 969 is the oldest anybody got. That was Methuselah, and there's some common sense reasons for how they could have done that. We cover that on our videotape number two of our seminar series, which is 14 hours long.
 
 [01:20:41] Art Bell:  
 How?
@@ -1247,7 +1247,7 @@ Yes, sir. As far as what would happen, there was a family in Canada back in the 
 Right.
 
 [01:23:19] Kent Hovind:  
-And they developed very slowly. When they're 18 years old, they still look like they're nine or ten. Otherwise, extremely intelligent, just very slow maturation. Somebody just sent me the book here a couple weeks ago, and I read through it. It's amazing. They're called the Attic Children from Toronto area. So I suspect before the flood came, this canopy of ice or water, whatever was up there, would cause them to mature much more slowly. And that's why, if you read through the scriptures, they didn't even have kids till they're you know they're 100. Jack Cuozzo, the dentist in New Jersey, has spent 30 years studying the growth of the human face. He says your face bones never stop growing, and the people before the flood, or even shortly after the flood, were still living to be four hundred. That's probably where the Neanderthals come in. These are people who are living to be four hundred years old, and the eyebrow ridge grows continually. People really do get thick-headed in old age, and they would have these huge eye sockets or eyebrow ridges. Their brains the same size as actually Neanderthals' brains are bigger than ours, 13% bigger on average.
+And they developed very slowly. When they're 18 years old, they still look like they're nine or ten. Otherwise, extremely intelligent, just very slow maturation. Somebody just sent me the book here a couple weeks ago, and I read through it. It's amazing. They're called the Attic Children from Toronto area. So I suspect before the flood came, this canopy of ice or water, whatever was up there, would cause them to mature much more slowly. And that's why, if you read through the scriptures, they didn't even have kids till they're you know they're 100. Jack Cuozzo, the dentist in New Jersey, has spent 30 years studying the growth of the human face. He says your face bones never stop growing, and the people before the flood, or even shortly after the flood, were still living to be four hundred. That's probably where the Neanderthals come in. These are people who are living to be 400 years old, and the eyebrow ridge grows continually. People really do get thick-headed in old age, and they would have these huge eye sockets or eyebrow ridges. Their brains the same size as actually Neanderthals' brains are bigger than ours, 13% bigger on average.
 
 [01:24:31] Art Bell:  
 Yeah, you're right about the bones in the face continuing to grow. They do seem to do that. You're right.
@@ -2495,7 +2495,7 @@ Okay, back to the ark.
 Yeah, back to the ark. I got so many questions. I love debating. Just pick your creationist. Pick your best one. Okay. How many? How long did he get to build the ark? I can't remember. I it's been a long time since I've read the Bible or listened heard this.
 
 [02:25:01] Kent Hovind:  
-So the Bible doesn't say, but Noah was six hundred when the flood started. And some people have said when God said their days shall be a hundred and twenty years that that was the warning that you have a hundred twenty years till the flood comes. The Bible simply doesn't say clearly, but I suspect he probably took a hundred years to build it or so.
+So the Bible doesn't say, but Noah was six hundred when the flood started. And some people have said when God said their days shall be a hundred and twenty years that that was the warning that you have a hundred twenty years till the flood comes. The Bible simply doesn't say clearly, but I suspect he probably took 100 years to build it or so.
 
 [02:25:16] Caller 15 (Bill):  
 So my question, one of my questions is, if he was given this warning that he needed to do this, how did he get all the way around the world and pick up all of these species like polar bears that are only in the north and penguins that are only in the south and bring them all together. At one point, and then after the flood, put them all back to where they were supposed to be.

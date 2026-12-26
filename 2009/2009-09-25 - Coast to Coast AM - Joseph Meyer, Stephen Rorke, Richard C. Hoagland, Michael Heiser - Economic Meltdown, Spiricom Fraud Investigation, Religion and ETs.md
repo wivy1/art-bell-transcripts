@@ -99,7 +99,7 @@ I saw the pictures taken from the Philippines, but I was more curious about who 
 Yes, I did. That's Anna Lynn, our yaya. She lives here and has been, I think, living with us for six months and takes care of Asia and cleans and all that kind of stuff.
 
 [00:21:25] Ian Punnett:  
-I totally get that now. Okay, well, either way, you have a nice view, and it's good to see her again. And coming up tomorrow night, the Antikythera mechanism. It's the latest research on this 2,000-year-old computer found about a hundred years ago in a shipwreck, and we're still not entirely sure what it's capable of, and there seems to be some controversy about this research. So we'll hear the latest about the world's original computer and what it can do in helping us to decode the heavens. Coming up tomorrow night on Coast to Coast.
+I totally get that now. Okay, well, either way, you have a nice view, and it's good to see her again. And coming up tomorrow night, the Antikythera mechanism. It's the latest research on this 2,000-year-old computer found about 100 years ago in a shipwreck, and we're still not entirely sure what it's capable of, and there seems to be some controversy about this research. So we'll hear the latest about the world's original computer and what it can do in helping us to decode the heavens. Coming up tomorrow night on Coast to Coast.
 
 [00:22:02] Art Bell:  
 So that would have been before my Commodore 64, right?

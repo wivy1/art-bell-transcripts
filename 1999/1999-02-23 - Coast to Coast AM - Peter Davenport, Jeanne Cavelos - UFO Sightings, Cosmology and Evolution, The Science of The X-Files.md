@@ -1064,7 +1064,7 @@ Yes, still weighing on me, and I realize there actually is evidence that you cou
 Yeah, there is. Yeah,
 
 [02:20:53] Jeanne Cavelos:  
-Yeah. In the '70s, two scientists, Stephen Jay Gould and Niles Eldredge were very troubled by the fact that in the fossil record, what they would find is not the slow, gradual evolution from one species to another over tens of thousands of years, which is what the standard theory of Darwin tells us. Instead, they would find a species whose bones seem to remain the same for a long, long period of time, and then in a very short period of time, maybe about a thousand years, would suddenly evolve into a new species.
+Yeah. In the '70s, two scientists, Stephen Jay Gould and Niles Eldredge were very troubled by the fact that in the fossil record, what they would find is not the slow, gradual evolution from one species to another over tens of thousands of years, which is what the standard theory of Darwin tells us. Instead, they would find a species whose bones seem to remain the same for a long, long period of time, and then in a very short period of time, maybe about 1,000 years, would suddenly evolve into a new species.
 
 [02:21:34] Art Bell:  
 Poof! And that's not easily explained, is it?

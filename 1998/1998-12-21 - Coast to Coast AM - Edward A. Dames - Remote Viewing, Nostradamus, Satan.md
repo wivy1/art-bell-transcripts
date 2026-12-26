@@ -788,7 +788,7 @@ I know, but
 I think that it's more importantly, it's time to leave behind something, to shine a light in these dark corners and see what's there hiding that may have been a cancer culturally or a meme that should not have sprouted to begin with. Any we don't know what we're going to, what we're in store for.
 
 [00:56:33] Art Bell:  
-And our mortal life is really short, even cosmically almost meaningless. Boom, we're here and gone. You know, a hundred years at best, and that's stretching it, we don't make it usually that long. Past eighty, you know, you're on borrowed time, and so it's very short. Mortal life is short, but that's not what's on the table here. That's not what you're throwing into the kitty. If you're going after Satan, really going to do that, you're throwing the whole thing. You're throwing your eternal soul in.
+And our mortal life is really short, even cosmically almost meaningless. Boom, we're here and gone. You know, 100 years at best, and that's stretching it, we don't make it usually that long. Past eighty, you know, you're on borrowed time, and so it's very short. Mortal life is short, but that's not what's on the table here. That's not what you're throwing into the kitty. If you're going after Satan, really going to do that, you're throwing the whole thing. You're throwing your eternal soul in.
 
 [00:57:03] Edward A. Dames:  
 I don't know that to be sure. I- That could be true. I don't know. What I'm telling you now is the first thing that I am going to be looking at, and that my team is going to be tasked to look at. That it's on a volunteer basis. Where are Satan's failures, especially recent ones within this century?

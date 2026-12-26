@@ -105,7 +105,7 @@ Hey, your voice is heard everywhere. If that's not magic, I don't know what is.
 It is kind of magic, actually.
 
 [00:04:43] Denny Sargent:  
-It is. It's magic. A hundred years ago, they would have said it was unbelievable magic.
+It is. It's magic. 100 years ago, they would have said it was unbelievable magic.
 
 [00:04:48] Art Bell:  
 They'd have burned me with you.

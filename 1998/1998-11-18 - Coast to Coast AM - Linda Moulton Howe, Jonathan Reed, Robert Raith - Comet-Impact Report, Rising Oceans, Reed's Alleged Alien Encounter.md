@@ -2707,7 +2707,7 @@ Believe me, I didn't walk away and just sit on it. I did everything I could.
 Oh no, no, I'm talking about the girlfriend.
 
 [03:28:25] Jonathan Reed:  
-Right, right, but I mean, with her, I was. This was a long-term relationship. In fact, we had been very seriously talking about being married, but this was kind of like the last straw, and she didn't want to have anything to do with it. She was afraid of what was going on because I did keep in contact with her during this ten-day period, and you know she was being followed, her family was being followed. It was a nightmare.
+Right, right, but I mean, with her, I was. This was a long-term relationship. In fact, we had been very seriously talking about being married, but this was kind of like the last straw, and she didn't want to have anything to do with it. She was afraid of what was going on because I did keep in contact with her during this 10-day period, and you know she was being followed, her family was being followed. It was a nightmare.
 
 [03:28:57] Caller 24:  
 Oh, how scary! Well, okay. Well, I was just curious. So you are still in contact with her?
@@ -3336,7 +3336,7 @@ Regular news. Let me see. Starr makes case against Clinton. I guess Ken Starr is
 This is from Earthweek, and I think Linda should hear it. It's very short, Linda. I'm going to read this to you just as a get started deal. You've been talking about this a long time. The long predicted rise in ocean levels due to global warming appears to be already affecting some low-lying islands in the Pacific. The Samoa-based intergovernment agency told reporters last week that some culturally and spiritually important sites on the island chain were quote, "crumbling," end quote, into the ocean. Farmers on many atolls are being forced now to move their crops to higher ground where available. Salt water has begun to seep into low-lying fields, making them too saline to grow staple crops. So, what we've been talking about, Linda, is beginning. Earth science investigator, winner of awards for her documentaries on the environment from Philadelphia, Pennsylvania. Here is Linda Moulton Howe. How about that, Linda?
 
 [04:19:15] Linda Moulton Howe:  
-Well, Art, you know that scientist I had on just about a month and a half or two ago, looking at the whole global issue of sea level rise and global warming, said that within the next hundred years, that they're expecting at least from computer projections about an 18- to 20-inch rise. It could be higher, and when people hear that, they think that that doesn't sound like a lot. But he said you have to look at this in terms of what happens as water creeps up, the swells get greater, and that he has been predicting, and as all scientists have, that exactly the kind of story that you just read would be in now and will be increasing as we move into the 21st century.
+Well, Art, you know that scientist I had on just about a month and a half or two ago, looking at the whole global issue of sea level rise and global warming, said that within the next 100 years, that they're expecting at least from computer projections about an 18- to 20-inch rise. It could be higher, and when people hear that, they think that that doesn't sound like a lot. But he said you have to look at this in terms of what happens as water creeps up, the swells get greater, and that he has been predicting, and as all scientists have, that exactly the kind of story that you just read would be in now and will be increasing as we move into the 21st century.
 
 [04:20:05] Art Bell:  
 Here it is. Source, by the way, the San Francisco Chronicle.
@@ -3423,7 +3423,7 @@ Yes, that's exactly why we're here. NASA formed the Near-Earth Object Program Of
 Is there anything out there that gives you any concern in terms of projection of orbits into the future, whether it's asteroid or comet?
 
 [04:27:23] Donald Yeomans (recording):  
-Well, we- every- on a daily basis we update all the orbits of the comets and asteroids that can get close to the Earth orbit and run them out for a hundred years. And at least for the objects that we know about, there is no concern whatever in the next hundred years. But of course, we only know 15% of the population, so that the discovery teams are working to discover the rest, and as soon as we do that, we'll have most of the population well in hand, and we can keep an eye on them.
+Well, we- every- on a daily basis we update all the orbits of the comets and asteroids that can get close to the Earth orbit and run them out for 100 years. And at least for the objects that we know about, there is no concern whatever in the next 100 years. But of course, we only know 15% of the population, so that the discovery teams are working to discover the rest, and as soon as we do that, we'll have most of the population well in hand, and we can keep an eye on them.
 
 [04:27:57] Linda Moulton Howe (recording):  
 And that's the population of asteroids as well as comets. I guess the question is, are there or can there be surprises in terms of orbiting comets?
@@ -3570,7 +3570,7 @@ Yeah, that's- it's almost like okay, so it's a century beyond, and it's not in o
 Well, we're kind of short-term thinkers, aren't we?
 
 [04:47:25] Linda Moulton Howe:  
-Well, that's right. A hundred years is really not that far down the pike.
+Well, that's right. 100 years is really not that far down the pike.
 
 [04:47:29] Art Bell:  
 That's right. Well, all right. So, what else is going on that we should be talking about? Earthweek, A Diary of a Planet in the San Francisco Chronicle. That story I read you of islands now beginning to be inundated by rising ocean levels. That's pretty serious. And you know, the people who care about this thing, for example, the people who live in New Orleans.
@@ -3588,10 +3588,10 @@ That's right.
 When there's a storm, if you had an 18-inch rise in sea level, you wouldn't have New Orleans anymore.
 
 [04:48:05] Linda Moulton Howe:  
-That's right. You either have to keep building enormous, enormous, enormous dikes, or you just give up to the fact that you've got to move the city. And that's exactly what the scientist said a couple of months ago that we may be faced with what are now coastal settlements and environments that are going to have to move inland. And of course, the repercussions politically and economically may be huge. And we're talking in only four generations from now if we go out a hundred years. So people who are living in coastal areas have to be thinking about their children, and they have to be thinking about the families and what they're going to be coping with as we move into this next century. It is serious. This is not something that is going to be transitory.
+That's right. You either have to keep building enormous, enormous, enormous dikes, or you just give up to the fact that you've got to move the city. And that's exactly what the scientist said a couple of months ago that we may be faced with what are now coastal settlements and environments that are going to have to move inland. And of course, the repercussions politically and economically may be huge. And we're talking in only four generations from now if we go out 100 years. So people who are living in coastal areas have to be thinking about their children, and they have to be thinking about the families and what they're going to be coping with as we move into this next century. It is serious. This is not something that is going to be transitory.
 
 [04:48:53] Art Bell:  
-Oh, I know. It's also something that this generation isn't going to worry about any more than they worry about something a hundred years out that would destroy the entire planet.
+Oh, I know. It's also something that this generation isn't going to worry about any more than they worry about something 100 years out that would destroy the entire planet.
 
 [04:49:04] Linda Moulton Howe:  
 That long-term plan and planning, thinking-I think that's part of what has got to change in our whole political and national character. And I think that there are many people in this current election. I know I had some discussions with people in Philadelphia about the fact that our priorities have seemed to be as limited and superficial as some of the subjects that have been covered this year, and that if we don't shift, if we don't do what the Oriental philosophers always said, you have got to make policies today for the children of tomorrow, and that is a problem when you've got five-year or three-year plans for corporations.

@@ -1697,7 +1697,7 @@ Publications relating to Area 51. Just drop me a line at Area 51 Research Center
 All right. Well, that's a great offer. All right. East of the Rockies, you're on the air with Glenn Campbell. Hi.
 
 [01:47:48] Caller 18:  
-Yes, I'm calling from Columbia, Missouri. I'm a sixteen-year-old science student here, and I have a couple topics I'd like to discuss.
+Yes, I'm calling from Columbia, Missouri. I'm a 16-year-old science student here, and I have a couple topics I'd like to discuss.
 
 The first, the crop circles. I just heard them mentioned. The producers of the crop circles have already come forth. There's a bunch of punk teenagers. I mean, me personally, I believe in UFOs and other intelligence, but I think this is one topic that needs to be put to rest.
 

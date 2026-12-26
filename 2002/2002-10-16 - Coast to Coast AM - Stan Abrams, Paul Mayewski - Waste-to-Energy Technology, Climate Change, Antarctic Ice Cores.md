@@ -722,7 +722,7 @@ Well, this is exactly what our research is directed toward. We're trying to unde
 Right.
 
 [00:57:07] Paul Mayewski:  
-So studying the problem might have been a little bit easier. As of the last hundred years, we've had an increase in temperature. The big question, of course, is: is that due to human activities? How much of it's due to human activities? And we're trying to understand the natural cycles of climate and the extremes in climate under the natural system to see whether or not humans have, in fact, had an impact in the last hundred years.
+So studying the problem might have been a little bit easier. As of the last 100 years, we've had an increase in temperature. The big question, of course, is: is that due to human activities? How much of it's due to human activities? And we're trying to understand the natural cycles of climate and the extremes in climate under the natural system to see whether or not humans have, in fact, had an impact in the last hundred years.
 
 [00:57:33] Art Bell:  
 Have you made any determination yet? What do you think?
@@ -824,10 +824,10 @@ Yeah, I think your analogy for a threshold effect is very very important. It may
 Okay, well you essentially admitted it yourself earlier, but natural cycles, well and good. Ice cores, of course, because the human part or equation of this is so new, don't take into account, I understand, about 2 billion pounds of greenhouse gases injected into the atmosphere every year. That's a lot. That's really a lot. Now,
 
 [01:16:03] Paul Mayewski:  
-Yeah, your point is correct. We really don't have in the even in the ice core record an absolute analog for what's happened in the last hundred years. The levels of greenhouse gases, CO2 and methane, have risen far more rapidly in the last hundred years than they have in tens of thousands, if not a couple of million years. So our best bet for understanding what will happen in the future is to understand all of the natural patterns
+Yeah, your point is correct. We really don't have in the even in the ice core record an absolute analog for what's happened in the last 100 years. The levels of greenhouse gases, CO2 and methane, have risen far more rapidly in the last 100 years than they have in tens of thousands, if not a couple of million years. So our best bet for understanding what will happen in the future is to understand all of the natural patterns
 
 [01:16:33] Paul Mayewski:  
-that occurred. Be able to subtract those away from what we know has happened in the last hundred years. Figure out the effect that humans have placed on that, and then allow climate modelers to predict into the future based on an understanding of these natural cycles, which are not small cycles, but one could get literally to the proverbial straw that broke the camel's back, the threshold effect. And there's no doubt at all, I think, in the minds of many scientists, certainly me included, that adding a new potentially dramatic control on climate, as we have, as humans have, is simply making the climate system that much more complicated to understand in the future. It's not the only important thing that's happening, though. There, along with increased levels of greenhouse gases, also dramatic changes in air quality and water quality, and those are very very important. They may not be part of what we, as a population, normally think of the climate cycle, but climate's made up not only of physical things, temperature, precipitation. It's also made up of chemistry, and that chemistry can affect our health, and it can also affect physical components of climate.
+that occurred. Be able to subtract those away from what we know has happened in the last 100 years. Figure out the effect that humans have placed on that, and then allow climate modelers to predict into the future based on an understanding of these natural cycles, which are not small cycles, but one could get literally to the proverbial straw that broke the camel's back, the threshold effect. And there's no doubt at all, I think, in the minds of many scientists, certainly me included, that adding a new potentially dramatic control on climate, as we have, as humans have, is simply making the climate system that much more complicated to understand in the future. It's not the only important thing that's happening, though. There, along with increased levels of greenhouse gases, also dramatic changes in air quality and water quality, and those are very very important. They may not be part of what we, as a population, normally think of the climate cycle, but climate's made up not only of physical things, temperature, precipitation. It's also made up of chemistry, and that chemistry can affect our health, and it can also affect physical components of climate.
 
 [01:17:46] Art Bell:  
 Mm-hmm. You most recently have been to Mount Everest. Is that correct?
@@ -875,7 +875,7 @@ Yes, I think it depends what a threshold event means and how big a response that
 But I'd push it away too. Well, very controversial.
 
 [01:20:14] Paul Mayewski:  
-I think we've complicated the climate system more than it has ever been complicated in the last several tens or hundreds of thousands of years, if not longer. And we shouldn't be surprised if we find a big change occurring over several year periods. For example, and I'm not saying that this is because of human activity, but one of the big things that's happened in the last hundred years is that the frequency of El Niño has increased in the 1990s.
+I think we've complicated the climate system more than it has ever been complicated in the last several tens or hundreds of thousands of years, if not longer. And we shouldn't be surprised if we find a big change occurring over several year periods. For example, and I'm not saying that this is because of human activity, but one of the big things that's happened in the last 100 years is that the frequency of El Niño has increased in the 1990s.
 
 [01:20:43] Art Bell:  
 Oh yes.
@@ -893,7 +893,7 @@ It's very likely. This period of intensified El Niños of the 1990s is certainly
 Really? Because you know people tend to say, well, you know, it's just the media. I mean, the media suddenly is swinging around, wielding words like El Niño, and it was always there. You know, big deal. Now we just talk more about it. But you're saying really that's not so. That El Niño is in fact more frequent, so it's not just the media wielding the word more frequently.
 
 [01:21:49] Paul Mayewski:  
-Now, in the '90s, the El Niño was more frequent than it has been for the last hundred years.
+Now, in the '90s, the El Niño was more frequent than it has been for the last 100 years.
 
 [01:21:56] Art Bell:  
 Ah.
@@ -917,7 +917,7 @@ What controls El Niño and the El Niño pattern is usually something that recurs
 That you'll make sense of it?
 
 [01:23:40] Paul Mayewski:  
-That's what. That's certainly what we're striving towards. We would perhaps, if we found in a time period a thousand years ago when there were a couple of decades of more frequent El Niños, we would be able to find out what else was happening at that time in the climate system. But if you depend only on the observed record, the record of where there's stations that have recorded temperature and wind speed, etc. In the northern hemisphere, it only goes back a little over a hundred years, and in the southern hemisphere and throughout the oceans, it barely goes back a few decades. So you need longer records to see this.
+That's what. That's certainly what we're striving towards. We would perhaps, if we found in a time period 1,000 years ago when there were a couple of decades of more frequent El Niños, we would be able to find out what else was happening at that time in the climate system. But if you depend only on the observed record, the record of where there's stations that have recorded temperature and wind speed, etc. In the northern hemisphere, it only goes back a little over 100 years, and in the southern hemisphere and throughout the oceans, it barely goes back a few decades. So you need longer records to see this.
 
 [01:24:16] Art Bell:  
 And so that's where ice cores come in.
@@ -1463,7 +1463,7 @@ Well, in effect, we have, but they aren't necessarily. Well, we have found drama
 Well, we're experiencing right now all across the U.S., and this is very underpublicized. But there is a really severe drought progressing right across the middle of the country, very important part of the country. All across America, we have this drought condition underway, and then of course in some places we have severe flooding. But we do have an abnormal amount of drought going on. We're not going to turn into some sort of desert, are we?
 
 [02:38:01] Paul Mayewski:  
-No, we're not going to turn into a desert. But it may very well be part of a 20 to 25 year drought cycle that we've gone through for the last several hundred years, based on our ice core records and by looking at the observed records, we can demonstrate that it's it has happened certainly the last hundred years.
+No, we're not going to turn into a desert. But it may very well be part of a 20 to 25 year drought cycle that we've gone through for the last several hundred years, based on our ice core records and by looking at the observed records, we can demonstrate that it's it has happened certainly the last 100 years.
 
 [02:38:22] Art Bell:  
 Is that what the Dust Bowl was?

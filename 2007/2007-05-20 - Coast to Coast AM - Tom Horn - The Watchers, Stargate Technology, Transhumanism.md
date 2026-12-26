@@ -299,7 +299,7 @@ Yeah, I want to know. Please, I want to know if the Earth's getting bigger becau
 You want to know if the Earth is getting bigger?
 
 [00:24:55] Caller 5:  
-Yeah, because over a thousand years, all these trees grow and we're cutting them down, and they keep putting it in. I want to know if the Earth is getting bigger.
+Yeah, because over 1,000 years, all these trees grow and we're cutting them down, and they keep putting it in. I want to know if the Earth is getting bigger.
 
 [00:25:06] Art Bell:  
 I don't think so.

@@ -336,7 +336,7 @@ That's what easily could happen, and like I've been following this for many year
 That is astonishing. So this then represents their capability, what they are capable of doing, and preparing to do, in fact.
 
 [00:28:17] Jeffrey Nyquist:  
-Yeah, when I talked to Colonel Stanislav Lunev, I spoke together with him in February in Washington, and he made a very striking statement. He said that in his thirty-year career in the Soviet and Russian military, they were preparing the whole time for a future war against America, not a future war against China, not a future war against Western Europe, but a future war against America. And he said when the Soviet Union collapsed and it became the Russian Federation, that did not change.
+Yeah, when I talked to Colonel Stanislav Lunev, I spoke together with him in February in Washington, and he made a very striking statement. He said that in his 30-year career in the Soviet and Russian military, they were preparing the whole time for a future war against America, not a future war against China, not a future war against Western Europe, but a future war against America. And he said when the Soviet Union collapsed and it became the Russian Federation, that did not change.
 
 [00:28:55] Art Bell:  
 Now there are those who would say Lunev and others like him are tools of the old guard right wing in America trying to scare the hell out of people, and that this stuff is just being said so that we buy more weapons, bolster our military, feed the industrial, you know, the industrial complex that gets so happy when we start dropping bombs because then you got to have new bombs and all the rest of it. That's the accusation they would make - that it's propaganda.

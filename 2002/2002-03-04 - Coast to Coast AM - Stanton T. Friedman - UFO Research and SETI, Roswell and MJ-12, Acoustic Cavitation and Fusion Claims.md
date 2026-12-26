@@ -257,7 +257,7 @@ Hey, I don't talk to the squirrels in my backyard. Their technology, if they're 
 All right,
 
 [00:31:16] Stanton T. Friedman:  
-Where they speak out and about which they know nothing. One, interstellar travel. That's an aeronautics problem, an engineering problem. The history of the last hundred years is littered with false claims by astronomers about the impossibility of flight in airplanes, about putting things in orbit, about going to the moon. I won't go into lots of detail. It's in some of my papers, but because they don't know anything about these areas, they think you can start with basic physics and that'll show you can or you can't. Well, you can't do that because everything depends on the how, the specifics, on things like cosmic freeloading. You know, our spacecraft out in deep space, we use the gravitational field of Venus for the Cassini spacecraft, for example, and we send it back past Earth, get a free kick, then out past Jupiter, and it's going to wind up at Saturn.
+Where they speak out and about which they know nothing. One, interstellar travel. That's an aeronautics problem, an engineering problem. The history of the last 100 years is littered with false claims by astronomers about the impossibility of flight in airplanes, about putting things in orbit, about going to the moon. I won't go into lots of detail. It's in some of my papers, but because they don't know anything about these areas, they think you can start with basic physics and that'll show you can or you can't. Well, you can't do that because everything depends on the how, the specifics, on things like cosmic freeloading. You know, our spacecraft out in deep space, we use the gravitational field of Venus for the Cassini spacecraft, for example, and we send it back past Earth, get a free kick, then out past Jupiter, and it's going to wind up at Saturn.
 
 [00:32:08] Art Bell:  
 Oh, incidentally, some of our early deep spacecraft are running into this rubber band effect. You've been hearing about that.
@@ -671,7 +671,7 @@ Yeah, but they would have known we're here for a million years, Art. We're alrea
 Right.
 
 [00:56:15] Stanton T. Friedman:  
-And you could directly observe planets around all the stars in the neighborhood. So a million years ago, they could have done this because what I was going to say was Zeta One and Zeta Two Reticuli, which we can't see unfortunately. You got to go down near the equator before you can. Our two stars are less than a light year apart, so they're not isolated out in the boondocks as the Sun is. Next star over four and a half light years, you know, they're less than a light year apart, and perhaps much more interesting is the fact that they're one cool billion years older than the Sun. That's billion with the B, not million. So they've had plenty of time. Give them a thousand year lead on us. You know, let's be really conservative. Billion years, they could be pure energy beings. I mean, I think everybody would agree that they would know some things that we don't know. At least look back a hundred years for ourselves. You know, heck, when I started working industry, I was using a slide rule.
+And you could directly observe planets around all the stars in the neighborhood. So 1 million years ago, they could have done this because what I was going to say was Zeta One and Zeta Two Reticuli, which we can't see unfortunately. You got to go down near the equator before you can. Our two stars are less than a light year apart, so they're not isolated out in the boondocks as the Sun is. Next star over four and a half light years, you know, they're less than a light year apart, and perhaps much more interesting is the fact that they're one cool billion years older than the Sun. That's billion with the B, not million. So they've had plenty of time. Give them a thousand year lead on us. You know, let's be really conservative. Billion years, they could be pure energy beings. I mean, I think everybody would agree that they would know some things that we don't know. At least look back a hundred years for ourselves. You know, heck, when I started working industry, I was using a slide rule.
 
 [00:57:17] Art Bell:  
 Yeah, they could be on their way to Star Trek Q status. You know, by then,
@@ -707,7 +707,7 @@ But why communicate when you can go? Now, the SETI specialists will say, "Well, 
 I understand.
 
 [01:00:46] Stanton T. Friedman:  
-You know, so a there's no reason to assume that we know what their means of communication is. We've had radio for give it a hundred years. You know, 150 years ago, would you say the best means for long distance communication is smoke signals? Obviously. Yeah. You see what I'm getting at. So if they're you know a measly 10,000 years ahead of us, you're going to tell me they're still stuck at the level of radio?
+You know, so a there's no reason to assume that we know what their means of communication is. We've had radio for give it 100 years. You know, 150 years ago, would you say the best means for long distance communication is smoke signals? Obviously. Yeah. You see what I'm getting at. So if they're you know a measly 10,000 years ahead of us, you're going to tell me they're still stuck at the level of radio?
 
 [01:01:13] Art Bell:  
 No, probably not. But
@@ -1271,13 +1271,13 @@ Right on.
 So I would tend to agree with you, although there are a number of scientists, Stanton, who have said that we should not send out signals as we once did at Arecibo. By the way, yeah, yeah, that it's a dumb thing to do because we have no way of knowing really whether we're going to be sending these signals to somebody who will like us or regard us as breakfast toasters or something.
 
 [01:32:38] Stanton T. Friedman:  
-Well, you know, there again, it's the short-sighted thinking, though. Art, think about this for a minute. If we can, within the next 20 years, to be able to observe planets all over the place, and certainly within the next hundred years, to go throughout the local neighborhood, somebody, some,
+Well, you know, there again, it's the short-sighted thinking, though. Art, think about this for a minute. If we can, within the next 20 years, to be able to observe planets all over the place, and certainly within the next 100 years, to go throughout the local neighborhood, somebody, some,
 
 [01:32:55] Art Bell:  
 I'm sorry, you got cut off. Somebody what?
 
 [01:32:57] Stanton T. Friedman:  
-Could have done that a million years ago? Every library in the neighborhood lists Earth. Nice place to visit. Wouldn't want to live there. Yeah.
+Could have done that 1 million years ago? Every library in the neighborhood lists Earth. Nice place to visit. Wouldn't want to live there. Yeah.
 
 [01:33:06] Art Bell:  
 Well, if they are presently observing us, they are seeing. Of course, they saw what occurred September 11th. They're seeing our reaction to that now. They're watching, no doubt, the carnage in the Middle East that's increasing on a daily basis.

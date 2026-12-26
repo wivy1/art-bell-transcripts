@@ -1564,7 +1564,7 @@ Mhm. Okay. Thank you. Another thing, the point I wanted to make about the show w
 Yes.
 
 [02:22:28] Caller 12 (Christoph):  
-There might be a way actually because we're always thinking like it takes over a thousand years to get there. When Nassim talked about these entangled particles, that if we can separate them, we can move them anywhere.
+There might be a way actually because we're always thinking like it takes over 1,000 years to get there. When Nassim talked about these entangled particles, that if we can separate them, we can move them anywhere.
 
 [02:22:41] Art Bell:  
 Yes.

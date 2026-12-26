@@ -1397,7 +1397,7 @@ Yeah, they're meatballs. These are chunks of walrus meat, and it's wrapped up in
 How are you able to tell the age? How do you determine?
 
 [01:18:08] Caller 2 (Chuck):  
-Well, the way we can tell, and I got a video of all this. You know, I took a video camera and I videoed the guy pulling this out of the hole. We went the village, like I say, is two thousand years old, and we went to the oldest. This came out of one of the oldest sites of the village where these people hadn't lived or anybody had anything to do with it for you know like 500 years. And the ground is, as you know, up here is permanently frozen.
+Well, the way we can tell, and I got a video of all this. You know, I took a video camera and I videoed the guy pulling this out of the hole. We went the village, like I say, is 2,000 years old, and we went to the oldest. This came out of one of the oldest sites of the village where these people hadn't lived or anybody had anything to do with it for you know like 500 years. And the ground is, as you know, up here is permanently frozen.
 
 [01:18:32] Art Bell:  
 Yes.
@@ -1499,13 +1499,13 @@ They were fine yesterday.
 Well, in years.
 
 [01:22:49] Caller 2 (Chuck):  
-Well, the the the paleontologists say twenty thousand years.
+Well, the the the paleontologists say 20,000 years.
 
 [01:22:53] Art Bell:  
 Oh, just twenty thousand.
 
 [01:22:54] Caller 2 (Chuck):  
-But the they have found evidence in Russia, like on Wrangel Island, three thousand years, and there's legends of people that would say that it's been within the last twelve fifteen hundred years. Some of these things. These and there were so many more animals.
+But the they have found evidence in Russia, like on Wrangel Island, 3,000 years, and there's legends of people that would say that it's been within the last twelve fifteen hundred years. Some of these things. These and there were so many more animals.
 
 [01:23:09] Art Bell:  
 I know, but I know, but Christ was, you know, just right two 2002. Right, so you're talking about 20,000 years, and it was still maybe a blink in cosmic time. But I'm telling you, 20,000 years evolutionary, and in terms of the world's history as we know it, say since Christ, gosh, folks, that's a pretty ancient animal and a pretty modern world. And why do I always think something like this is going to go wrong?

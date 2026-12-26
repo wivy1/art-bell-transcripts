@@ -1111,7 +1111,7 @@ The bottom two, the upper one of the bottom two is a wide angle, and you click o
 It does look like that, yes.
 
 [01:00:59] Richard C. Hoagland:  
-It looked like, and I'll tell you what it looked like to me. It looked like a ship that's been sitting at the bottom of the ocean for about a hundred years, with sea organisms crawling all over it and growing out of you know, cabin hatches and portholes and things like that.
+It looked like, and I'll tell you what it looked like to me. It looked like a ship that's been sitting at the bottom of the ocean for about 100 years, with sea organisms crawling all over it and growing out of you know, cabin hatches and portholes and things like that.
 
 [01:01:13] Art Bell:  
 Maybe that's exactly what it is.

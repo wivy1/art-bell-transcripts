@@ -293,7 +293,7 @@ Located all over the world, and we publish our books. We nurture those who are i
 When does the Aquarian Age begin?
 
 [00:32:46] Elizabeth Clare Prophet:  
-Well, you know, ages seem to crisscross. It seems like the Piscean Age has been coming for the last four hundred years. It gets stronger and stronger and stronger, and overlapping it is the Aquarian Age that is also coming in, but has had its beginnings earlier. So, so there is that overlapping when Pisces and Aquarius move together, and then finally Pisces is concluded, and we really feel the winds of Aquarius for what they are.
+Well, you know, ages seem to crisscross. It seems like the Piscean Age has been coming for the last 400 years. It gets stronger and stronger and stronger, and overlapping it is the Aquarian Age that is also coming in, but has had its beginnings earlier. So, so there is that overlapping when Pisces and Aquarius move together, and then finally Pisces is concluded, and we really feel the winds of Aquarius for what they are.
 
 [00:33:15] Art Bell:  
 So we're in that period of change now.
@@ -773,7 +773,7 @@ They haven't had as much time to make negative karma as people have been here lo
 Right. My traditional understanding of reincarnation was that you get it better, or you're supposed to be trying to get it better each time. But the way you've explained it seems to suggest that the older souls are the more evil of the souls, they have had time to learn the evil ways, or is it is there a great curve where a soul becomes more evil and then begins to correct for that with karma?
 
 [01:15:14] Elizabeth Clare Prophet:  
-I don't distinguish quantities of karma between those of who have been on the earth longer as opposed to those who have been on the earth at a lesser length of time. What I'm saying here is that if you come in as as a younger soul because you have reincarnated reincarnated for the first time in the Piscean age, that gives you two thousand years period of having been on Earth. If you were began to be born during this Piscean Age, so what we're saying here is souls are younger; they may have less experience, they may have less development in certain areas. It's not a question of good and bad so much as it is what is their momentum of service to God and what is their momentum to service to life. So,
+I don't distinguish quantities of karma between those of who have been on the earth longer as opposed to those who have been on the earth at a lesser length of time. What I'm saying here is that if you come in as as a younger soul because you have reincarnated reincarnated for the first time in the Piscean age, that gives you 2,000 years period of having been on Earth. If you were began to be born during this Piscean Age, so what we're saying here is souls are younger; they may have less experience, they may have less development in certain areas. It's not a question of good and bad so much as it is what is their momentum of service to God and what is their momentum to service to life. So,
 
 [01:16:08] Art Bell:  
 All right, east of the Rockies, you're on the air with Elizabeth Clare Prophet. Hi, where are you, please?

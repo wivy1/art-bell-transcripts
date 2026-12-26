@@ -2364,7 +2364,7 @@ I do follow you now.
 All right, good. I've got a break here at the end of the hour. We will be right back in some markets.
 
 [02:34:29] Art Bell:  
-Good morning, everybody. Isn't it going to be strange? I mean, we're only a few days from the change, the thousand-year change, whatever it's going to bring, it's coming on, and we're all going to meet it-or most of us, anyway. Are you looking forward to it? Dreading it? How do you feel about it? A lot of people with a lot of different emotions out there. I understand that.
+Good morning, everybody. Isn't it going to be strange? I mean, we're only a few days from the change, the 1,000-year change, whatever it's going to bring, it's coming on, and we're all going to meet it-or most of us, anyway. Are you looking forward to it? Dreading it? How do you feel about it? A lot of people with a lot of different emotions out there. I understand that.
 
 [02:35:22] Art Bell:  
 Know, here I sit on `Amazon.com` right now, looking at my book, and they even have a thing here you can click on if you have a computer. It says, "Need this by December 24th? Select second day or next day air." So you can select the way you want it sent. You can get it by Christmas, and they give you a 30% discount. That really got me thinking tonight about what's going to happen to bookstores, what's going to happen to retailers, what's going to happen to mail order companies. You know, the ones that send out catalogs. Kind of like C. Crane. If you can do it, maybe they will make the shift, and they'll all move to the web. And maybe catalogs eventually will be a thing of the past, and all your shopping will be on the web, and your arms will hang slack at your side. West of the Rockies, you're on the air.

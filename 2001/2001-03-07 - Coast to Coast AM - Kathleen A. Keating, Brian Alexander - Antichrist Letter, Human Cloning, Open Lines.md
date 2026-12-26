@@ -1373,7 +1373,7 @@ How old were you when you were told this?
 The first time I was, it was told to me was when I was fifteen.
 
 [01:31:01] Art Bell:  
-What a hell of a thing to tell a fifteen-year-old.
+What a hell of a thing to tell a 15-year-old.
 
 [01:31:03] Caller 15 (Christie):  
 Well, it was kind of an unusual situation, and later it was elaborated on by my mom slightly.

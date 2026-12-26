@@ -742,7 +742,7 @@ Right.
 Finally she could breathe, and she felt a sense of relief.
 
 [00:36:03] Art Bell:  
-Well, during a fifteen-minute period, she had to catch her breath there too.
+Well, during a 15-minute period, she had to catch her breath there too.
 
 [00:36:07] Caller 8 (Anisha):  
 Oh yeah.
@@ -2221,7 +2221,7 @@ Yeah, I don't know what it is. But my scariest story is when a ghost yelled at m
 Yelled at me. Yelled at you.
 
 [01:51:46] Caller 24 (Debbie):  
-Yes, and a friend of mine, an ex-roommate, who is a chiropractor, and his name happens to also be Art, invited me over to this hundred-year-old house that he wanted me to see because he knows that I love antiques, and this house is in the Sellwood district of Portland, where I'm originally from. And this house was really a weird house. That the base of the house scooped out like a skirt, and all of the archways in the house were in the shape of huge skeleton keyholes. It was really a weird house.
+Yes, and a friend of mine, an ex-roommate, who is a chiropractor, and his name happens to also be Art, invited me over to this 100-year-old house that he wanted me to see because he knows that I love antiques, and this house is in the Sellwood district of Portland, where I'm originally from. And this house was really a weird house. That the base of the house scooped out like a skirt, and all of the archways in the house were in the shape of huge skeleton keyholes. It was really a weird house.
 
 [01:52:21] Art Bell:  
 Ooh, that is weird.

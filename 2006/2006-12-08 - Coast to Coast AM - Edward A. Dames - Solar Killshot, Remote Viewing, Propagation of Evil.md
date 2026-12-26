@@ -172,7 +172,7 @@ A lot before this particular event happened, just prior to it happening too, and
 When you say before, you refer to how how long ago?
 
 [00:28:06] Edward A. Dames:  
-The last civilization. Well, in remote viewing, we have a difficult time at judging time, so I'm going to have to surmise that it was just prior to that last eleven thousand five hundred years cycle, which I thought was the big solar cycle. Well, it is, but it's a cosmic cycle that's driving the sun to outdo itself and to drive protons down to the earth and and drive the land to become fallow for a while.
+The last civilization. Well, in remote viewing, we have a difficult time at judging time, so I'm going to have to surmise that it was just prior to that last 11,500 years cycle, which I thought was the big solar cycle. Well, it is, but it's a cosmic cycle that's driving the sun to outdo itself and to drive protons down to the earth and and drive the land to become fallow for a while.
 
 [00:28:34] Art Bell:  
 Have you done any hard recent work on where we where we're going with this? In other words, is this going to be bad now from the sun, and is it going to get a lot worse before it gets better, or are there going to be brief intervals where things are okay? Or what? In other words, I guess I'm asking you to give kind of a forecast.

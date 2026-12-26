@@ -314,7 +314,7 @@ That caught your attention, and you read that
 Immeasurable time. I'm beginning to believe there is indeed you know perhaps a dimension or another place of being other than ours where time is simply not measured nor is it cared about. So it's a good, it's pretty good question, isn't it?
 
 [00:30:39] Caller 7 (Mike):  
-Yeah, it's a good point. And the thing is, when you go to the other side, I mean, what does it matter? What is a moment? What is a thousand years? What is a million years? And what is forever? Is it all the same thing?
+Yeah, it's a good point. And the thing is, when you go to the other side, I mean, what does it matter? What is a moment? What is 1,000 years? What is a million years? And what is forever? Is it all the same thing?
 
 [00:30:50] Art Bell:  
 Maybe

@@ -363,7 +363,7 @@ Now, and through a number of unrelated events, ultimately became came to the poi
 Well, I was going to ask about that, and I was going to ask how do you account for the dating and the fossil record that would seem to indicate hundreds of thousands, millions of years of mankind, as opposed to the much shorter amount that you believe.
 
 [00:37:57] Hugh Ross:  
-Well, there's no problem with millions of years for primitive life up through birds and mammals. The Bible would simply say that humanity is recent, and so there's certainly no problem with life being abundant on the planet for the past four billion years. fact, Fuz and I see that as supportive of a testable creation model.
+Well, there's no problem with millions of years for primitive life up through birds and mammals. The Bible would simply say that humanity is recent, and so there's certainly no problem with life being abundant on the planet for the past 4 billion years. fact, Fuz and I see that as supportive of a testable creation model.
 
 [00:38:20] Art Bell:  
 But not, but not, not man as we even remotely know him. Is that correct?
@@ -463,7 +463,7 @@ In fact, though, actually, I've got an article here that I cannot explain. This 
 The discovery 2 years ago that the expansion of the universe is in fact speeding up.
 
 [00:52:04] Hugh Ross:  
-Yes, it's been speeding up for the last six billion years.
+Yes, it's been speeding up for the last 6 billion years.
 
 [00:52:07] Art Bell:  
 How is that possible?
@@ -761,7 +761,7 @@ Well, keep in mind that God is creating a planet. His purpose is to maximize the
 I can't I mean, it just doesn't make sense to, at least to my mind, anyway. Why, on one hand, he would create one animal, and then on the other hand, create other animals that would prey upon the lesser of the animals, destroying its life and probably giving it a terrible death to be eaten or disease.
 
 [01:28:56] Hugh Ross:  
-Well, given the laws of physics, if you take away the predators, is life better for the herbivores? What you discover is that's not true. The herbivores really need the predators in order to maintain their quality of life at an optimal level. It's also necessary in order to have human beings rewarded with the maximum resources to sustain their civilization. I mean, we're talking four billion years of life history upon the face of the Earth, and this is why we got so much oil and coal and natural gas, topsoil, and you know, ultimately it's simply a matter of degree. When animals eat plants, the plants are the prey. I mean, we are the predators. So as vegetarians, we're predators as well. But keep in mind that this whole system of life on planet Earth for the last 3.86 billion years is enabling us human beings to sustain the very high standard of living that we do.
+Well, given the laws of physics, if you take away the predators, is life better for the herbivores? What you discover is that's not true. The herbivores really need the predators in order to maintain their quality of life at an optimal level. It's also necessary in order to have human beings rewarded with the maximum resources to sustain their civilization. I mean, we're talking 4 billion years of life history upon the face of the Earth, and this is why we got so much oil and coal and natural gas, topsoil, and you know, ultimately it's simply a matter of degree. When animals eat plants, the plants are the prey. I mean, we are the predators. So as vegetarians, we're predators as well. But keep in mind that this whole system of life on planet Earth for the last 3.86 billion years is enabling us human beings to sustain the very high standard of living that we do.
 
 The other point I was going to make is that God does not declare this creation perfect. He says it is good, but that it's not perfect. The perfect creation will come in the future. In other words, this whole system of predators and parasites and the death over 3.86 billion years is all preparatory to the perfect creation that will come. These laws of physics and this system of predation and parasites enables us to set up the means by which God can work through us human beings to rapidly conquer the problem of evil.
 

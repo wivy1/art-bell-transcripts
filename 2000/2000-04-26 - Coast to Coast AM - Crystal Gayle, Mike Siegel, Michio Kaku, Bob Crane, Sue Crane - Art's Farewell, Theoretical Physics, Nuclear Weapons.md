@@ -1335,7 +1335,7 @@ So the Bible says, "From dust to dust, ashes to ashes." Physicists say, "From st
 Yes.
 
 [02:22:02] Michio Kaku:  
-And we could collide in three billion years. So even before our sun dies, we could collide with our nearest galaxy, which by the way is visible almost with binoculars. Look in the direction of the constellation Andromeda, and you'll see a smudge, which is our nearest galaxy, our nearest neighbor, about 2 million light years from Earth. Right. We are headed toward that that galaxy, and it's going to be it's not going to be pretty. It's going to be a hostile takeover. The Andromeda galaxy is going to eat up our Milky Way galaxy because it's bigger. The Andromeda galaxy is much bigger than our galaxy,
+And we could collide in 3 billion years. So even before our sun dies, we could collide with our nearest galaxy, which by the way is visible almost with binoculars. Look in the direction of the constellation Andromeda, and you'll see a smudge, which is our nearest galaxy, our nearest neighbor, about 2 million light years from Earth. Right. We are headed toward that that galaxy, and it's going to be it's not going to be pretty. It's going to be a hostile takeover. The Andromeda galaxy is going to eat up our Milky Way galaxy because it's bigger. The Andromeda galaxy is much bigger than our galaxy,
 
 [02:22:38] Art Bell:  
 But still that's billions of years away.

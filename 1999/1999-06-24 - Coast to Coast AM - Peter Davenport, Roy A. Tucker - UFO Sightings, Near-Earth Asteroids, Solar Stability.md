@@ -801,7 +801,7 @@ Yeah, I think the. I'm not an expert in seismology. I think the way the Richter 
 Right.
 
 [00:48:33] Roy A. Tucker:  
-The eye responds to light logarithmically, sort of like and the magnitude scale was developed by a English astronomer by the name of Pogson about a hundred years ago, and is basically for visual estimates. And he was sort of trying to get an idea of you know star A is approximately twice as bright as star B. And the way it worked out when they started developing photoelectric photometry in the early part of this century, it turned out that the magnitudes were turning out to be about 2.5, or they're about a factor of 2.5 per magnitude. So to make the mathematics work out nice and neatly, they just call it the fifth root of one hundred, or 2.514.
+The eye responds to light logarithmically, sort of like and the magnitude scale was developed by a English astronomer by the name of Pogson about 100 years ago, and is basically for visual estimates. And he was sort of trying to get an idea of you know star A is approximately twice as bright as star B. And the way it worked out when they started developing photoelectric photometry in the early part of this century, it turned out that the magnitudes were turning out to be about 2.5, or they're about a factor of 2.5 per magnitude. So to make the mathematics work out nice and neatly, they just call it the fifth root of one hundred, or 2.514.
 
 [00:49:14] Art Bell:  
 Okay. All right. So how do you see these things?
@@ -1131,7 +1131,7 @@ Such an object would not be a global catastrophe; it would be more of a regional
 Right.
 
 [01:11:34] Roy A. Tucker:  
-And perhaps it's a more likely type of object to worry about. That's the sort of thing you might have hit once every thousand years or so, and it's the sort of thing that you know would wipe out a region like a good part of Europe or something like that. You might try to divert it enough to where it would strike in the middle of the ocean. Sure, you'd have tsunamis and such, but it might not be so dreadful as having it hit a heavily populated area.
+And perhaps it's a more likely type of object to worry about. That's the sort of thing you might have hit once every 1,000 years or so, and it's the sort of thing that you know would wipe out a region like a good part of Europe or something like that. You might try to divert it enough to where it would strike in the middle of the ocean. Sure, you'd have tsunamis and such, but it might not be so dreadful as having it hit a heavily populated area.
 
 [01:12:04] Art Bell:  
 So you're saying you really couldn't divert it from hitting altogether. You might be able to shape- Boy, that'd be a pretty dicey gamble, wouldn't it?
@@ -1854,7 +1854,7 @@ In the solar system.
 Yes.
 
 [02:11:12] Roy A. Tucker:  
-And one of the surprising suggestions was that because of a resonance between the motion of Saturn and the motion of the Earth's poles, the precession and such, he projected that it was possible that in about two billion years, the tilt of the Earth's axis to its orbit, which is now about 23 and a half degrees and explains our seasons, would suddenly increase to about 60 degrees. We would have extraordinary seasons, simply because of the exchange of energy between various motions of Saturn in its orbit and the Earth's motion.
+And one of the surprising suggestions was that because of a resonance between the motion of Saturn and the motion of the Earth's poles, the precession and such, he projected that it was possible that in about 2 billion years, the tilt of the Earth's axis to its orbit, which is now about 23 and a half degrees and explains our seasons, would suddenly increase to about 60 degrees. We would have extraordinary seasons, simply because of the exchange of energy between various motions of Saturn in its orbit and the Earth's motion.
 
 [02:11:56] Art Bell:  
 All right, so that is though explainable with conventional orbital mechanics?

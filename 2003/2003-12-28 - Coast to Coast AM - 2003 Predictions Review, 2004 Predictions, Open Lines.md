@@ -19,10 +19,10 @@ I'm in Portland.
 Portland, Oregon. Okay.
 
 [00:06:53] Caller 1:  
-Ten-year listener, first-time caller.
+10-year listener, first-time caller.
 
 [00:06:55] Art Bell:  
-A ten-year listener makes me feel old. All right. All right. I bet you have a prediction.
+A 10-year listener makes me feel old. All right. All right. I bet you have a prediction.
 
 [00:07:02] Caller 1:  
 I do, indeed.

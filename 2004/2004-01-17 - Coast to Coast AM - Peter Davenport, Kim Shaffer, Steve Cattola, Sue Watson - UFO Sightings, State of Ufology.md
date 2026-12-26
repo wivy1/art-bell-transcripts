@@ -953,7 +953,7 @@ Sure. That is clearly the case. I think the same thing has happened to journalis
 Yes.
 
 [01:13:44] Peter Davenport:  
-Our press has become principally a business, principally a commercial process, whereas I think a hundred years ago it was principally a process to inform the American people.
+Our press has become principally a business, principally a commercial process, whereas I think 100 years ago it was principally a process to inform the American people.
 
 [01:14:03] Art Bell:  
 Well, it has become a business, Peter. It's more infotainment now than it is hard news.
@@ -1408,16 +1408,16 @@ I would engage in a lot of astronomy, near-Earth work, but sending men to Mars i
 Yes.
 
 [02:04:14] Peter Davenport:  
-And plus, let it be said that the way technology is unfolding, Art, we saw an unprecedented explosion of technology over the last hundred years. I mean, a hundred years ago, first airplane flew, obviously. Hundred years ago, first trip across this country in a car. The next hundred years is going to be even more breathtaking, if we can keep things together. If we don't blow ourselves to smithereens, consequently we have no idea what those new technologies will allow us to do much more cheaply, much more efficiently. Just as the computer has allowed us to reduce the amount of diesel fuel and cast iron we have to throw at a problem today.
+And plus, let it be said that the way technology is unfolding, Art, we saw an unprecedented explosion of technology over the last 100 years. I mean, 100 years ago, first airplane flew, obviously. Hundred years ago, first trip across this country in a car. The next 100 years is going to be even more breathtaking, if we can keep things together. If we don't blow ourselves to smithereens, consequently we have no idea what those new technologies will allow us to do much more cheaply, much more efficiently. Just as the computer has allowed us to reduce the amount of diesel fuel and cast iron we have to throw at a problem today.
 
 [02:05:01] Art Bell:  
-Actually, you know something, Peter. When you think about it, you mentioned the last hundred years, right?
+Actually, you know something, Peter. When you think about it, you mentioned the last 100 years, right?
 
 [02:05:07] Peter Davenport:  
 Yeah.
 
 [02:05:09] Art Bell:  
-One might even suggest, and it's hard to get a historical view when you're in that time, and we're in that time of this accelerated technological adventure we're all on. But you know historically, when people look back on it, don't you think they might say, "Hey, you know, maybe the obelisk came down about a hundred years ago, and we just didn't see it." In other words, history will view this period of time as so odd as to prove intervention of some sort. How could we have come this far in a hundred years?
+One might even suggest, and it's hard to get a historical view when you're in that time, and we're in that time of this accelerated technological adventure we're all on. But you know historically, when people look back on it, don't you think they might say, "Hey, you know, maybe the obelisk came down about a hundred years ago, and we just didn't see it." In other words, history will view this period of time as so odd as to prove intervention of some sort. How could we have come this far in 100 years?
 
 [02:05:47] Peter Davenport:  
 I look at my society today, and I'm overwhelmed by how odd some aspects of it are. Many aspects of it are. So I wouldn't be surprised if people look back on it and recognize how odd it is by some kind of absolute standard, some absolute measuring stick. But yeah, the one thing we can't predict is the direction that technology is going to take, or our society in general. And I think we can forego some of those projects, space projects, you allude to. I don't think we have to send men to Mars, not given the number of problems we're facing with pollution, maldistribution of wealth. That's one of the things that can really threaten a society such as ours, is the rich getting richer and the poor getting poorer.

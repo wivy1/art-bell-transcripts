@@ -703,7 +703,7 @@ You're right.
 Who was it that said- Oliver Wendell Holmes- that said, "If all the materia medica were dumped into the sea, it would be all the better for mankind and all the worse for the fishes."
 
 [00:56:34] Lorraine Day:  
-Well, that's right. You know that the only time in the last hundred years that the health of the American people has improved, it's continually gone downhill, except during one period of time, and that was during World War II, when the sugar was in short supply, meat was in short supply, and people had to live out of their victory gardens in the backyard.
+Well, that's right. You know that the only time in the last 100 years that the health of the American people has improved, it's continually gone downhill, except during one period of time, and that was during World War II, when the sugar was in short supply, meat was in short supply, and people had to live out of their victory gardens in the backyard.
 
 [00:56:53] Art Bell:  
 You know, Doctor Day, there is a statistic out showing that men, since World War II, are experiencing about 300 more non-smoking related cancer. Yeah, that's a remarkable statistic. 300%.

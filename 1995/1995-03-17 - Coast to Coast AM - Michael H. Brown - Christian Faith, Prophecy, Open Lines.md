@@ -388,7 +388,7 @@ Although as I, you know, as I look at our present direction, I see no change of 
 And more so, and more so, Europe and other parts of the world, even in the United States. But it's really becoming flagrant here, and we better shift course, or I think the Lord is going to shift course for us.
 
 [00:37:03] Art Bell:  
-You also wrote, whether you're a believer or disbeliever, Catholic or Protestant, Gentile or Jew, you're about to enter a series of unearthly events. Call them alleged events, unlike any reported in two thousand years. Now, there's always a lot of jitters, I guess, when centuries turn the page, and you know, I forget what they call it - the millennium madness, I think.
+You also wrote, whether you're a believer or disbeliever, Catholic or Protestant, Gentile or Jew, you're about to enter a series of unearthly events. Call them alleged events, unlike any reported in 2,000 years. Now, there's always a lot of jitters, I guess, when centuries turn the page, and you know, I forget what they call it - the millennium madness, I think.
 
 [00:37:25] Michael H. Brown:  
 Yeah.

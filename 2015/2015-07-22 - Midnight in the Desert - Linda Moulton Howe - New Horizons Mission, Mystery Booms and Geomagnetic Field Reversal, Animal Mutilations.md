@@ -240,7 +240,7 @@ If they made us, they must know how violent we are, and that we have to get past
 Well, do you think they made us in their image? And if so, then I don't know. We better think pretty hard before getting into too many trade agreements.
 
 [00:47:14] Linda Moulton Howe:  
-Well, the evolutionary truth about why the standing up primates emerged the way they did two million years ago and kept evolving in different types, and why was Neanderthal replaced by Homo sapiens sapien when Neanderthal never had a clue it was being replaced by Homo sapiens sapien? What is it that Homo sapiens sapien brought to the extraterrestrial table that Neanderthal did not? When we are learning that Neanderthal had a bigger capacity skull for a brain, that they buried their dead, that they put flowers on graves, and now there is even a kind of reanalysis on some of the beautiful cave painting-not some of the grander ones, but a lot of the cave paintings on the France, Spain, that area border-they have always been ascribed to evolving Homo sapiens sapien. And now there's a whole new set of data that suggests that some of it was Neanderthal. That meant that they were creative, that they were painting and communicating in caves, and as I said, spiritual.
+Well, the evolutionary truth about why the standing up primates emerged the way they did 2 million years ago and kept evolving in different types, and why was Neanderthal replaced by Homo sapiens sapien when Neanderthal never had a clue it was being replaced by Homo sapiens sapien? What is it that Homo sapiens sapien brought to the extraterrestrial table that Neanderthal did not? When we are learning that Neanderthal had a bigger capacity skull for a brain, that they buried their dead, that they put flowers on graves, and now there is even a kind of reanalysis on some of the beautiful cave painting-not some of the grander ones, but a lot of the cave paintings on the France, Spain, that area border-they have always been ascribed to evolving Homo sapiens sapien. And now there's a whole new set of data that suggests that some of it was Neanderthal. That meant that they were creative, that they were painting and communicating in caves, and as I said, spiritual.
 
 [00:48:39] Art Bell:  
 Right.
@@ -630,7 +630,7 @@ Hello. Hello. How copy?
 Just fine. Go ahead.
 
 [02:18:31] Caller 4 (Charlie):  
-Okay. Good. This is Charlie in Thailand. Okay. I'm calling in just to say that the realized Buddhist masters for over a thousand years have known, not guessed, but known, 99% of what is being discussed on this show and other places. And secondly, the other comment I wanted to make is, I don't care if Pluto is a planet or not. It does not have its own solar system. It has its own moons. But who cares? Let's call it, you know, an X if we want.
+Okay. Good. This is Charlie in Thailand. Okay. I'm calling in just to say that the realized Buddhist masters for over 1,000 years have known, not guessed, but known, 99% of what is being discussed on this show and other places. And secondly, the other comment I wanted to make is, I don't care if Pluto is a planet or not. It does not have its own solar system. It has its own moons. But who cares? Let's call it, you know, an X if we want.
 
 [02:19:12] Art Bell:  
 I guess. Not the X planet.

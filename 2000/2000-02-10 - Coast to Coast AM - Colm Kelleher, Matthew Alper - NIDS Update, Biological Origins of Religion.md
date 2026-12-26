@@ -2015,7 +2015,7 @@ Well, you know, then I would argue then that if evolution is true, if biological
 Yes,
 
 [02:37:54] Caller 6:  
-Then epistemological evolution is also true. That is, that our knowledge is constantly changing. Now, if that is the case, we have no metaphysical basis for making any value judgments on anything because our intellectual content is constantly morphing. How can we possibly make sense of anything? A hundred years down the road, this whole conversation is irrelevant. Truth is laid waste in the whole process of things. It doesn't make any. Give this
+Then epistemological evolution is also true. That is, that our knowledge is constantly changing. Now, if that is the case, we have no metaphysical basis for making any value judgments on anything because our intellectual content is constantly morphing. How can we possibly make sense of anything? 100 years down the road, this whole conversation is irrelevant. Truth is laid waste in the whole process of things. It doesn't make any. Give this
 
 [02:38:23] Matthew Alper:  
 Man a pulpit. He's good at saying it, but I don't know what he's saying.

@@ -230,7 +230,7 @@ He sounded credible. He sounded credible.
 And all right, Karl, have you heard the tape?
 
 [00:26:07] Karl Grossman:  
-Heard the tape, and this is not a fourteen-year-old kid or some crazy caller. This sounds like a serious,
+Heard the tape, and this is not a 14-year-old kid or some crazy caller. This sounds like a serious,
 
 [00:26:15] Art Bell:  
 Legitimate caller?

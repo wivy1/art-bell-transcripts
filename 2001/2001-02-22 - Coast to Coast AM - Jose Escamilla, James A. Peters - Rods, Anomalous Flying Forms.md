@@ -1649,7 +1649,7 @@ You know, I play this for certain people who should be very careful of the games
 Thank you very much. Thank you.
 
 [01:47:31] Art Bell:  
-First of all, and I'm going to jump around a little bit because I just can't help it. I've got to get all this early, while we're still early into the show, so I'm sure everybody gets it. But these photographs from Argentina, these rock, the petroglyphs from Argentina, a thousand years old. You know them to be about a thousand years old.
+First of all, and I'm going to jump around a little bit because I just can't help it. I've got to get all this early, while we're still early into the show, so I'm sure everybody gets it. But these photographs from Argentina, these rock, the petroglyphs from Argentina, 1,000 years old. You know them to be about 1,000 years old.
 
 [01:47:50] Jose Escamilla:  
 Yes, that's the information we got.
@@ -1688,7 +1688,7 @@ Yeah, and the other significance is it's not that the rods are there by themselv
 Oh, really? Who discovered this?
 
 [01:48:43] Jose Escamilla:  
-That was sent to me by one of the archaeologists who I met in Mexico City when I was with Jaime Maussan, and he stayed in touch with me. And he said, "Jose, you'll never guess what I found." And he sent me these photos, man, and it just totally blew me away. And it's an area in Argentina. I can't pronounce the name, and it's one of these towns, Bla Bla Argentina. But it's at an area there where it's definitely you know like a unique archaeological area where they don't let people just traverse and you know do graffiti on the rocks. I mean, it's against the law there, so it's definitely a pristine environment. And I'm telling you, man, when I saw this stuff, I go, man, this is the most amazing thing. Over a thousand years old, you know.
+That was sent to me by one of the archaeologists who I met in Mexico City when I was with Jaime Maussan, and he stayed in touch with me. And he said, "Jose, you'll never guess what I found." And he sent me these photos, man, and it just totally blew me away. And it's an area in Argentina. I can't pronounce the name, and it's one of these towns, Bla Bla Argentina. But it's at an area there where it's definitely you know like a unique archaeological area where they don't let people just traverse and you know do graffiti on the rocks. I mean, it's against the law there, so it's definitely a pristine environment. And I'm telling you, man, when I saw this stuff, I go, man, this is the most amazing thing. Over 1,000 years old, you know.
 
 [01:49:27] Art Bell:  
 Of course, it's there's no question about it. It's a rod, and that's where they went to have their spiritual experience, right?

@@ -1934,7 +1934,7 @@ Ah, yeah, yeah. In other words, we were here with the dinosaurs, Mike. We were h
 No.
 
 [01:55:02] Art Bell:  
-Six thousand years ago.
+6,000 years ago.
 
 [01:55:03] Michael Heiser:  
 On Tuesday night here on Coast, George is going to have Hugh Ross on, and Hugh Ross is a very well known old Earth creationist, PhD astronomer, blah blah blah blah blah.

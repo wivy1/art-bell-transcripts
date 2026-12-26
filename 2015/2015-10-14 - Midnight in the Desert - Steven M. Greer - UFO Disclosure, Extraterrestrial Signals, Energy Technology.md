@@ -32,7 +32,7 @@ Well, I mean, my reaction to it is, first of all, it doesn't surprise me. But se
 Sorry, sorry.
 
 [00:14:10] Steven M. Greer:  
-You know, resembling advanced civilization for a hundred years, it's a statistical certainty that there are civilizations out there that are on the order of hundreds of thousands to millions of years, technologically more developed than we are. Therefore, it would follow. Now, what's interesting about this is that-
+You know, resembling advanced civilization for 100 years, it's a statistical certainty that there are civilizations out there that are on the order of hundreds of thousands to millions of years, technologically more developed than we are. Therefore, it would follow. Now, what's interesting about this is that-
 
 [00:14:29] Art Bell:  
 I know you don't think you're a funny man, but I almost swallowed my tongue.

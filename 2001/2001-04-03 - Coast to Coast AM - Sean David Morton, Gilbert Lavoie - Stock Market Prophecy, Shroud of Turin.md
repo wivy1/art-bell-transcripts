@@ -74,7 +74,7 @@ Right, and that's the first scenario, which was below 1,700. This is what I thin
 Yeah, the Chinese are downloading new information too.
 
 [00:39:00] Sean David Morton:  
-A massive amount of it, and there is usually about a ten-year lag. And if you remember, you know, way back in the good old days in 1990, 1991, when we were talking about the DNA supercomputers and the computers out of Area 51 that they called the Beast computers,
+A massive amount of it, and there is usually about a 10-year lag. And if you remember, you know, way back in the good old days in 1990, 1991, when we were talking about the DNA supercomputers and the computers out of Area 51 that they called the Beast computers,
 
 [00:39:16] Art Bell:  
 Oh sure,

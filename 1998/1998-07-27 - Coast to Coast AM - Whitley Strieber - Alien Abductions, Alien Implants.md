@@ -1096,7 +1096,7 @@ Oh, it's quite accurate.
 Quite accurate.
 
 [00:55:27] Whitley Strieber:  
-It's but it's all it's a much bigger scale calendar than people think, because we have actually gone back on two thousand years ago. Somebody who had to do with the birth of Christ put us back on the astrological calendar, and the symbol of Christ, the fish, became the symbol of this age of Pisces that we have just gone through.
+It's but it's all it's a much bigger scale calendar than people think, because we have actually gone back on 2,000 years ago. Somebody who had to do with the birth of Christ put us back on the astrological calendar, and the symbol of Christ, the fish, became the symbol of this age of Pisces that we have just gone through.
 
 [00:55:49] Art Bell:  
 Okay.
@@ -2417,7 +2417,7 @@ The first one, without getting into religion per se, but to make a note that it'
 Yes.
 
 [02:38:34] Caller 16 (Matt):  
-So that gives a perspective wherever the Creator is. A thousand years to us is equal to a day to him, and I happen to believe that all of us have spirit guides, and I've been told by mine that the dimension in which he exists, his timeline is five years to one of our days.
+So that gives a perspective wherever the Creator is. 1,000 years to us is equal to a day to him, and I happen to believe that all of us have spirit guides, and I've been told by mine that the dimension in which he exists, his timeline is five years to one of our days.
 
 [02:38:57] Art Bell:  
 Your spirit guide?

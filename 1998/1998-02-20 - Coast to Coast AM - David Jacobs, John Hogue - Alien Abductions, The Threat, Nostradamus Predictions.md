@@ -187,7 +187,7 @@ Okay, well, thank you very much.
 All right, thank you, caller. Doctor, I'm curious. You may recall the Heaven's Gate suicides. Yeah. There is breaking news that Chuck Humphrey, is a man I interviewed as a matter of fact not long ago, has now followed on purple shroud, appropriate dress and all, and has committed suicide. Do you have any comment on the Heaven's Gate suicides, and does it have any relationship whatsoever, in your opinion, to what's going on?
 
 [00:22:56] David Jacobs:  
-Well, I don't, but I mean I don't really have a comment, and I don't think it has any relation to what's going on. But in a larger sense, I think that what we're seeing here is the effects of this phenomenon that has been with us for at least in public awareness since 1947, and probably for the past hundred years, that is all pervasive. That is consistent, as persistent, is global, and just will not go away, and has no relation to the society. And then what you see is that you're going to get a large spectrum of reactions to it.
+Well, I don't, but I mean I don't really have a comment, and I don't think it has any relation to what's going on. But in a larger sense, I think that what we're seeing here is the effects of this phenomenon that has been with us for at least in public awareness since 1947, and probably for the past 100 years, that is all pervasive. That is consistent, as persistent, is global, and just will not go away, and has no relation to the society. And then what you see is that you're going to get a large spectrum of reactions to it.
 
 [00:23:30] Art Bell:  
 Exactly. That's that was where I was going. In other words, is this in the possible spectrum of abhorrent reactions?

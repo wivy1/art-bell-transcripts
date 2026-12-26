@@ -390,7 +390,7 @@ Now, now remember where this came from.
 Okay, it's an.
 
 [00:48:23] Dannion Brinkley:  
-This is a twenty-year-old.
+This is a 20-year-old.
 
 [00:48:23] Art Bell:  
 Well, I was going to just ask. Gordon Michael has a newsletter. I haven't followed your life well enough to know the predictions that you made, and they're not really predictions. I'm sorry.

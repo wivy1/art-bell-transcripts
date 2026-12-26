@@ -55,7 +55,7 @@ Yes.
 Oh my God! All right, all right. Okay. So now you've got this 16-year-old girl inside of you, huh?
 
 [00:22:12] Caller 1:  
-Well, I don't think it was really a sixteen-year-old girl, but it-it she jumped up, spun around.
+Well, I don't think it was really a 16-year-old girl, but it-it she jumped up, spun around.
 
 [00:22:17] Art Bell:  
 Yeah.

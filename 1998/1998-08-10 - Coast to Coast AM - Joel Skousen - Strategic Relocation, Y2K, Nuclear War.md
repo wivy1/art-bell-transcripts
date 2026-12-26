@@ -1118,7 +1118,7 @@ Yeah.
 Can't believe that anybody else is being straightforward, and they can't believe that they'd really be so stupid to disarm. So the Russians are really, you know, kind of a mixed up ball of ruthlessness and bewilderment, and it's not a good situation.
 
 [01:29:08] Caller 6 (Chad):  
-Well, look at their history over the thousand years. I mean, how can you blame them in a way? But I hope it doesn't happen. So,
+Well, look at their history over the 1,000 years. I mean, how can you blame them in a way? But I hope it doesn't happen. So,
 
 [01:29:16] Art Bell:  
 Boy, that makes all of us. All right, caller, thank you very much. So again, the word is get away from military bases, get away from major population centers, and do so for some shorter period of time. I mean, it's not like you're going to grab your family, camping equipment, and go up into the mountains or something. But you're saying just get out of targeted areas.

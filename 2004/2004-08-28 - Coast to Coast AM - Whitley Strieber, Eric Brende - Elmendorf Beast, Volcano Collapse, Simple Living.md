@@ -436,7 +436,7 @@ Well, you know, back in the toward the end of the Roman Empire, people were sick
 Yes,
 
 [00:41:00] Whitley Strieber:  
-And they kind of walked away from it. Two hundred years later, there were no roads. There was not even any money in use. Most people couldn't read or write. The lifespan had declined from 45 years to 26 years. It was not fun, and that would be the sort of thing that was on the cards if we had a collapse that profound and that sudden, because we would not have the infrastructure available to fix it.
+And they kind of walked away from it. 200 years later, there were no roads. There was not even any money in use. Most people couldn't read or write. The lifespan had declined from 45 years to 26 years. It was not fun, and that would be the sort of thing that was on the cards if we had a collapse that profound and that sudden, because we would not have the infrastructure available to fix it.
 
 [00:41:32] Art Bell:  
 We would not. Clearly, countries like the United States that are, I guess, we're the most dependent on technology of any country on Earth. We would be the hardest hit.

@@ -1450,7 +1450,7 @@ Yeah,
 And I knew he was going to hit my car.
 
 [01:53:49] Jennifer Ouellette:  
-You know, it's funny because I think every single one of us has had something like that happen where we just felt the inevitability of something, and then it happened. I would not. I would be very careful of saying that I dismiss things that you normally talk about on your show. I would just not ascribe it to magic. To me, the world is not magic. The world is more wonderful than magic. Just because we can't explain it now doesn't mean we won't be able to explain it. Because after all, things like radio waves. You know, if you took a radio back, you know, a thousand years, people would think it was demon possessed.
+You know, it's funny because I think every single one of us has had something like that happen where we just felt the inevitability of something, and then it happened. I would not. I would be very careful of saying that I dismiss things that you normally talk about on your show. I would just not ascribe it to magic. To me, the world is not magic. The world is more wonderful than magic. Just because we can't explain it now doesn't mean we won't be able to explain it. Because after all, things like radio waves. You know, if you took a radio back, you know, 1,000 years, people would think it was demon possessed.
 
 [01:54:23] Art Bell:  
 I don't call it magic. I call it precognition, and it absolutely happened. Period. It just happened. Now it's never happened again. I couldn't make it happen if I wanted to. I didn't want it to happen when it did, but it happened.

@@ -1934,7 +1934,7 @@ Oh yeah, many times. Unfortunately, he pushed himself too hard and had a stroke 
 Well, that's fantastic. Thank you. I'll definitely check him out. I'm writing a thesis right now, and some of the academic powers that be don't think that this music is has enough merit to carry along academic research. But
 
 [02:17:44] Eric Burdon:  
-It's only been around a hundred years.
+It's only been around 100 years.
 
 [02:17:46] Caller 12 (Steve):  
 Yeah, yeah, exactly, exactly. Can I put that as a blurb on the front of it?

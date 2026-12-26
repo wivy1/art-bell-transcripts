@@ -3212,7 +3212,7 @@ Looking at this from like a biblical aspect, it seems to make some sense. Reason
 Yes.
 
 [03:03:42] Caller 16 (David):  
-And where was I going? To be prepared for all this and to you know make sure you're ready and all that fun stuff. Well, some of the weird things that happen, of course, with the stock market and the weather changes and the earth changes, and how in the last hundred years we've advanced more technologically than in the last 10,000 years. And this is all prophesied in the Bible, and you know I'm sure every other religion has had the same prophecies. And the question I had, which continues on with what I'm saying, is how the end of the earth is supposed to be destroyed by fire. And he was mentioning the dim sun or the dark star. Yes. Is that related to like a heat exchange, a heat burst, some kind of? Oh,
+And where was I going? To be prepared for all this and to you know make sure you're ready and all that fun stuff. Well, some of the weird things that happen, of course, with the stock market and the weather changes and the earth changes, and how in the last 100 years we've advanced more technologically than in the last 10,000 years. And this is all prophesied in the Bible, and you know I'm sure every other religion has had the same prophecies. And the question I had, which continues on with what I'm saying, is how the end of the earth is supposed to be destroyed by fire. And he was mentioning the dim sun or the dark star. Yes. Is that related to like a heat exchange, a heat burst, some kind of? Oh,
 
 [03:04:24] Art Bell:  
 actually, if I recall correctly, I think that Paul said that the earth would pass through virtually a tongue of flame from the sun, or a portion of the sun that was ripped away when this thirty-three thousand year boomerang comes back. Right. Right. Is that right? Correct. Yes.
@@ -3455,7 +3455,7 @@ Okay, yeah. Let's see. I just wanted to ask Paul. I find this extremely believab
 That's correct.
 
 [03:18:29] Caller 19:  
-Yeah. Okay. Fantastic. Good. And have you ever heard of Zecharia Sitchin and read any of his works? He speaks of a planet that will come through approximately every thirty-six thousand years that does a lot of havoc on our universe, and that might be something that would also tie you.
+Yeah. Okay. Fantastic. Good. And have you ever heard of Zecharia Sitchin and read any of his works? He speaks of a planet that will come through approximately every 36,000 years that does a lot of havoc on our universe, and that might be something that would also tie you.
 
 [03:18:51] Art Bell:  
 It sounds very Sitchin, doesn't it? Yeah.

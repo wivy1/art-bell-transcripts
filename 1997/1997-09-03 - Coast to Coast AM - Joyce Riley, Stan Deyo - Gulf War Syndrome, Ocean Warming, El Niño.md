@@ -1046,7 +1046,7 @@ Well, sorry, they just call it Bahana, meaning generically non-Hopi.
 I understand. First time caller line. You're on the air with Stan Deyo in Perth, Australia. Hello.
 
 [01:59:00] Caller 3 (Diana):  
-Hi, this is Diana, and I'm calling from Victoria, British Columbia, on Vancouver Island. And this is very interesting. By the way, Art, I want to apologize for that gentleman, so to speak, who faxed you that note. It was ridiculous, but I guess there are jerks everywhere. And Stan, we had a dreadful snowstorm in Victoria this past January, the worst in a hundred years. I went out to feed the birds, and I was chest high in snow. And I'm wondering if you have any kind of knowledge about what we may expect. We had a report tonight that there were Tropical fish being caught off our island.
+Hi, this is Diana, and I'm calling from Victoria, British Columbia, on Vancouver Island. And this is very interesting. By the way, Art, I want to apologize for that gentleman, so to speak, who faxed you that note. It was ridiculous, but I guess there are jerks everywhere. And Stan, we had a dreadful snowstorm in Victoria this past January, the worst in 100 years. I went out to feed the birds, and I was chest high in snow. And I'm wondering if you have any kind of knowledge about what we may expect. We had a report tonight that there were Tropical fish being caught off our island.
 
 [02:00:05] Stan Deyo:  
 I believe that you will see more of that, Diana. From looking at the map, the thermal map right here, this cold center of that great huge circular thermal storm I was talking about is pointed straight at you, and it's probably about as far away from you as it is from you down to Oregon on the coast.

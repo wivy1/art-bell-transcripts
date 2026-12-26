@@ -1042,7 +1042,7 @@ Great question. And before I can answer that, I need to lay some ground informat
 Sure.
 
 [01:26:04] Alex Collier:  
-Okay. Now, Earth has been visited, colonized, been an outpost on a very consistent basis for the last twenty-two million years. All right.
+Okay. Now, Earth has been visited, colonized, been an outpost on a very consistent basis for the last 22 million years. All right.
 
 [01:26:18] Art Bell:  
 Okay.
@@ -2269,7 +2269,7 @@ How could anybody not be? What a radio!
 Oh yes, it is, and it goes with me everywhere. And the other comment I have is, woohoo! It's about time this has happened. I am completely getting sick of being lied to. I'm tired of the suppression and denial. I'm tired of it. It's getting old, and I see, you know, I know a lot of other people that feel the same way that I do, and I hope I speak for a lot of other people out there that I don't know. I'm sick of it, and it's got to end, because I do not want to see. I don't want to see nothing bad happen. You see what I'm saying? And my question is for your guest. I do. Have they taken into consideration that when they make their presence known, will they be ready to deal with, let's say, either our government or some other government that decides to do something stupid? You know, when they're when the flyovers are happening.
 
 [02:51:47] Alex Collier:  
-Sir, let me tell you something. They are ten thousand years technologically more advanced.
+Sir, let me tell you something. They are 10,000 years technologically more advanced.
 
 [02:51:53] Caller 15 (Bob):  
 Huh.
@@ -2533,7 +2533,7 @@ Yeah, yeah, I have said that.
 Oh, what groups are they?
 
 [03:10:54] Alex Collier:  
-Oh God, there are many. There are many from governments and those even below the church. The Catholic Church has suppressed this type of information for a thousand years.
+Oh God, there are many. There are many from governments and those even below the church. The Catholic Church has suppressed this type of information for 1,000 years.
 
 [03:11:08] Caller 21:  
 Oh, we

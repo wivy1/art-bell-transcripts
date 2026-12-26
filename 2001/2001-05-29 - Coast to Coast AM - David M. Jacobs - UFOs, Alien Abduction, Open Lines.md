@@ -269,7 +269,7 @@ It does appear that way, and let me say, Art, that this is not a position that I
 A more dramatic word would be invasion, which might not be inaccurate at all.
 
 [00:35:41] David M. Jacobs:  
-Well, in a sense, I, you know, I think that that the UFO phenomenon is an invasion. I think that we've already been invaded. I think we're looking at it right now. It's not an occupation, but it is an invasion. I think, and I think that that this has been going on for maybe a hundred years, maybe less, maybe a little bit more, but around that time, and so so so this is, and I think that ultimately the occupation may be coming later.
+Well, in a sense, I, you know, I think that that the UFO phenomenon is an invasion. I think that we've already been invaded. I think we're looking at it right now. It's not an occupation, but it is an invasion. I think, and I think that that this has been going on for maybe 100 years, maybe less, maybe a little bit more, but around that time, and so so so this is, and I think that ultimately the occupation may be coming later.
 
 [00:36:06] Art Bell:  
 They say that we will love it, that we will all be together and lovey dovey and living happily ever after, and all of that.

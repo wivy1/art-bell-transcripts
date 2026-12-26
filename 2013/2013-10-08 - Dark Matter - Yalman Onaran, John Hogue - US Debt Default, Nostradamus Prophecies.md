@@ -1108,7 +1108,7 @@ Thank you.
 I have two questions for John. The first one is: What is the most long-reaching or the furthest-out prediction that you have that you're comfortable talking about?
 
 [02:33:12] John Hogue:  
-Wow, let's see. Wow. Well, yes, the five evolutions of human politics that will expand the next thousand years. The...
+Wow, let's see. Wow. Well, yes, the five evolutions of human politics that will expand the next 1,000 years. The...
 
 [02:33:26] Art Bell:  
 I didn’t mean to laugh.
@@ -1171,13 +1171,13 @@ No, I. Let me finish my sentence.
 Go ahead.
 
 [02:35:12] John Hogue:  
-I am laying out a picture. You guys want it freeze-dried. I'm going to talk about a thousand years of political evolution. Give me at least a minute of that thousand years, so that I can bring this down to an understandable form, rather than talk for a hundred thousand words. We what we have is mobocracy. It's going to go through a crisis. It's already going through it, and it will end in fascism, which will then bring us to a republic, a true sense of what this country and what democracies have always aimed to have and have not had. A republica based on humanitarian and democratic values. It is a system based on law; those of the law will rule. In about 200 years after that, it will evolve into what is called meritocracy, and not this meritocracy of preppies of Harvard, but it is where those who have the knowledge and the skill rule. They will rule, and it will be balanced so that it doesn't become another kind of benevolent fascism. They will be ruling because they will, with each step in the learning of how to wield power, they will also learn how to wield compassion and meditation. That will be followed in a few hundred years by dharmaocracy. That is, those who are enlightened, those who are mystics, those are Christs and Buddhas and Socrates and Pythagoras and Rabia's, they shall rule a governed system, which eventually leads to what I call anarocracy, which is a form of true anarchy, not the way it's been completely destroyed by people who think burning things down is anarchy. It means
+I am laying out a picture. You guys want it freeze-dried. I'm going to talk about 1,000 years of political evolution. Give me at least a minute of that 1,000 years, so that I can bring this down to an understandable form, rather than talk for a hundred thousand words. We what we have is mobocracy. It's going to go through a crisis. It's already going through it, and it will end in fascism, which will then bring us to a republic, a true sense of what this country and what democracies have always aimed to have and have not had. A republica based on humanitarian and democratic values. It is a system based on law; those of the law will rule. In about 200 years after that, it will evolve into what is called meritocracy, and not this meritocracy of preppies of Harvard, but it is where those who have the knowledge and the skill rule. They will rule, and it will be balanced so that it doesn't become another kind of benevolent fascism. They will be ruling because they will, with each step in the learning of how to wield power, they will also learn how to wield compassion and meditation. That will be followed in a few hundred years by dharmaocracy. That is, those who are enlightened, those who are mystics, those are Christs and Buddhas and Socrates and Pythagoras and Rabia's, they shall rule a governed system, which eventually leads to what I call anarocracy, which is a form of true anarchy, not the way it's been completely destroyed by people who think burning things down is anarchy. It means
 
 [02:37:05] Caller 8 (Derek):  
 Where individuals are able to govern themselves.
 
 [02:37:08] John Hogue:  
-Yeah, that's right. Where it is understood the perfect balance between individual and community freedom and responsibility. So that's in a nutshell. What's our future in the next thousand years?
+Yeah, that's right. Where it is understood the perfect balance between individual and community freedom and responsibility. So that's in a nutshell. What's our future in the next 1,000 years?
 
 [02:37:22] Art Bell:  
 Can I say something now?

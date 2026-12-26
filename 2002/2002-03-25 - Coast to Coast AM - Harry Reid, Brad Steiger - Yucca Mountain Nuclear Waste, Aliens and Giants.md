@@ -41,7 +41,7 @@ What are the options? What else could be done besides sending it out here to us?
 Let me say two things. First of all, these nuclear utilities, which have spent in the last three years $30 million lobbying Congress, giving campaign contributions, flying people to Las Vegas to take them up to Yucca Mountain for two hours and put them up here for three or four days. What we have found is that they say, well, we have to have it in one spot, so bring it to Nevada. Well, that's so ridiculous. Of the approximately hundred and ten generating facilities we have in America today, you're never going to get rid of the nuclear waste because they continue generating it. So to say there's only going to be one spot is simply illogical. What do you do with it? Leave it where it is. That's what they're doing in various places around America today. Calvert Cliffs outside Boston, they're putting it in what they call dry cask storage containers. The scientists say it would be safe there for 100 years. It's cheap. It would be easier to secure it there than trying to haul it. Each one of these containers would weigh 135 tons. It would take 100,000 truckloads, 20,000 train loads. That's 120,000 targets of opportunity for terrorists. So leave it where it is. It would be safe. It would be secure, and you wouldn't have to worry about transporting.
 
 [00:08:19] Art Bell:  
-And that is a solution for at least the next hundred years. And of course, we're always looking to technology to save our butts somehow. So maybe by then we'd figure something out. Is that the idea?
+And that is a solution for at least the next 100 years. And of course, we're always looking to technology to save our butts somehow. So maybe by then we'd figure something out. Is that the idea?
 
 [00:08:30] Harry Reid:  
 That's absolutely right. We're we've made progress. Remember, this act that they're trying to put the stuff in Nevada based upon is 20 years old. A lot of things have happened in that 20 years. The only thing that hasn't happened is the Department of Energy, the bureaucrats down in the bowels of the Department of Energy. There may be administrations change, but the bureaucrats don't. And they have been pell-mell toward fulfilling that 1982 act, which by now is antiquated.
@@ -71,7 +71,7 @@ Holy mackerel, 43 states. Yep. And
 And there will be about 75 million people within a stone's throw of this. This will travel by the schoolyards, people's businesses, and of course their homes.
 
 [00:10:40] Art Bell:  
-How much additional facility is there for storage left to cover the next hundred years? Is it sufficient if it stayed where it was?
+How much additional facility is there for storage left to cover the next 100 years? Is it sufficient if it stayed where it was?
 
 [00:10:49] Harry Reid:  
 What they would do is take them out of the cooling ponds, as I said at Calvert Cliffs, what they're doing-they're taking out of the cooling ponds, put them in dry cask storage containers, which is on-site storage. And certainly, we've already spent at Yucca Mountain $8 billion, and it's estimated that by the time that's finished, it would be upwards of $80 billion. Some say $100 billion. Whereas you can store them on-site for an average of maybe $10 million or $15 million per site. Think of how the savings of that to the American people and the safety factor involved. I mean, realistically, you're not going to be able to ship 135 ton casks all over America. People aren't going to allow that to happen. We have learned in years past that any time the federal government starts talking about you're okay with things nuclear, you go back to the early part of last century where they had these over the counter drugs that people used for arthritis and toothaches and stuff, rotted out people's bones and killed some. We know that X-rays. They said that was safe. My father in law died as a 53 years old from leukemia as a result of having worked as an X-ray technician as a young man, we know the above-ground nuclear tests here in Nevada were extremely dangerous, made lots of people sick and killed people. So when the federal government comes to us and said, "Don't worry, don't worry, everything is going to be just fine. We're going to haul this stuff, and nobody has to worry about a thing," we're dealing with the most poisonous substance known to man, plutonium, and you can't haul it safely, especially with terrorists waiting around every corner.
@@ -80,13 +80,13 @@ What they would do is take them out of the cooling ponds, as I said at Calvert C
 And how long will this stuff have to be safely stored?
 
 [00:12:26] Harry Reid:  
-Ten thousand years, the way they have it now.
+10,000 years, the way they have it now.
 
 [00:12:28] Art Bell:  
 Ten thousand years.
 
 [00:12:29] Harry Reid:  
-Ten thousand years. That's why leaving it where it is and letting the scientists work on it. I mean, we have a number of very interesting proposals. Senator Domenici, a Republican from the state of New Mexico, and I do work together on the Energy and Water Subcommittee and Appropriations, we appropriate $22 billion a year every year. Some of that goes to a lot of research at the labs. New Mexico has two labs. California has one. There are a number of other ones, and we think there's some really interesting things that can be done. We had a great program at Clinch River in Tennessee during the '70s and early '80s. That was knocked out because they were afraid plutonium would get in the hands of the Soviets. Had we stayed on that program, we wouldn't need Nevada Test Site. I mean, I'm sorry, Yucca Mountain.
+10,000 years. That's why leaving it where it is and letting the scientists work on it. I mean, we have a number of very interesting proposals. Senator Domenici, a Republican from the state of New Mexico, and I do work together on the Energy and Water Subcommittee and Appropriations, we appropriate $22 billion a year every year. Some of that goes to a lot of research at the labs. New Mexico has two labs. California has one. There are a number of other ones, and we think there's some really interesting things that can be done. We had a great program at Clinch River in Tennessee during the '70s and early '80s. That was knocked out because they were afraid plutonium would get in the hands of the Soviets. Had we stayed on that program, we wouldn't need Nevada Test Site. I mean, I'm sorry, Yucca Mountain.
 
 [00:13:17] Art Bell:  
 Yucca Mountain. No. Okay, where are we? Realistically, politically, is it all over, or what are the options that are ahead of us, if any?

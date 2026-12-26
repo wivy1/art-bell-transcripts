@@ -92,7 +92,7 @@ That's right,
 Hit Earth, yes.
 
 [00:05:13] Richard C. Hoagland:  
-And Yeomans, with great confidence and aplomb, and you know the full weight of NASA behind him, said, "Oh no, it's going to be 350 million miles away on the other side of the sun." Well, look, guys, if within a space of a couple of days you can't predict when we're going to cross the comet by 19-plus hours, how the heck can you know where it's going to be in a hundred years?
+And Yeomans, with great confidence and aplomb, and you know the full weight of NASA behind him, said, "Oh no, it's going to be 350 million miles away on the other side of the sun." Well, look, guys, if within a space of a couple of days you can't predict when we're going to cross the comet by 19-plus hours, how the heck can you know where it's going to be in 100 years?
 
 [00:05:35] Art Bell:  
 Beats the hell out of me.

@@ -320,7 +320,7 @@ This is really important. The hyperdimensional model, and if you want me, I will
 All right, I'm timing you. Begin now.
 
 [00:22:16] Richard C. Hoagland:  
-Okay. When we tripped over the stuff at Cydonia, the thing that struck me was its geometric regularity. When Torun from Defense Mapping came on board this project in '88, he found by measuring the internal geometry of one of the objects, the D&M Pyramid, that five sided big guy down there, that there was a specific geometry. And then we both kind of checked each other's findings, and I calculated or measured that this geometry was operative all over the complex. This is the geometry that Greenberg doesn't like me for. Okay, that mathematician in University Washington, and that wonder of wonders, the geometry was not only specific, but it was specific in the literature. In other words, we were able to go to papers going back a hundred years to the work of people like Maxwell and Ampere and Kelvin and other physicists and mathematicians, and find this Cydonia geometry, the geometry of the monuments of Mars, replicated in the origins of the science of physics here on Earth.
+Okay. When we tripped over the stuff at Cydonia, the thing that struck me was its geometric regularity. When Torun from Defense Mapping came on board this project in '88, he found by measuring the internal geometry of one of the objects, the D&M Pyramid, that five sided big guy down there, that there was a specific geometry. And then we both kind of checked each other's findings, and I calculated or measured that this geometry was operative all over the complex. This is the geometry that Greenberg doesn't like me for. Okay, that mathematician in University Washington, and that wonder of wonders, the geometry was not only specific, but it was specific in the literature. In other words, we were able to go to papers going back 100 years to the work of people like Maxwell and Ampere and Kelvin and other physicists and mathematicians, and find this Cydonia geometry, the geometry of the monuments of Mars, replicated in the origins of the science of physics here on Earth.
 
 [00:23:17] Art Bell:  
 Time's up.
@@ -332,7 +332,7 @@ All right.
 You see, there is a constant in talk radio, and that is that Richard C. Hoagland cannot get through such an explanation in one minute. There is no way.
 
 [00:23:30] Richard C. Hoagland:  
-Well, I actually almost did. The conclusion is that we were looking at the geometry of the physics. That somebody who'd done this stuff on Mars. I'm going to say very clearly tonight and emphatically. And I want to get to the Mars stuff in a few minutes. Yep. There is stuff on Mars, and there are folks that are hiding that stuff from you because of the physics we are discussing and the implications of that physics, which has not arisen in polite circles of discussion, science or otherwise, for about a hundred years. Because what we discovered was that this geometry, linked to this physics, was not brand new. It wasn't alien. It wasn't foreign. It wasn't you know hot off the presses. It was old. We humans had literally been walking down this path. Some of the giants of the founding of the science of physics a hundred years ago had begun the first baby steps down this path of hyperdimensional reality. And Kaku covers this very elegantly in his book.
+Well, I actually almost did. The conclusion is that we were looking at the geometry of the physics. That somebody who'd done this stuff on Mars. I'm going to say very clearly tonight and emphatically. And I want to get to the Mars stuff in a few minutes. Yep. There is stuff on Mars, and there are folks that are hiding that stuff from you because of the physics we are discussing and the implications of that physics, which has not arisen in polite circles of discussion, science or otherwise, for about a hundred years. Because what we discovered was that this geometry, linked to this physics, was not brand new. It wasn't alien. It wasn't foreign. It wasn't you know hot off the presses. It was old. We humans had literally been walking down this path. Some of the giants of the founding of the science of physics 100 years ago had begun the first baby steps down this path of hyperdimensional reality. And Kaku covers this very elegantly in his book.
 
 [00:24:32] Art Bell:  
 He does.
@@ -872,13 +872,13 @@ All right, gotcha. But anyway, the reason you're going through all of this to ex
 That galaxy at 12 billion light years out may not be 12 billion light years out. Therefore, the gamma ray burst may not be as huge and humongous and energetic as everybody has been assuming, and in fact, it could be much, much, much, much, much closer, which would make it a pretty interesting event, but not a humongous event. So you can see how one assumption affects so much, Art.
 
 [01:01:00] Art Bell:  
-Well, how wrong could they be? Really, really wrong. Our lookback time, they say, is about twelve billion years.
+Well, how wrong could they be? Really, really wrong. Our lookback time, they say, is about 12 billion years.
 
 [01:01:07] Richard C. Hoagland:  
 They don't let you follow.
 
 [01:01:08] Art Bell:  
-Moving on toward fifteen billion years.
+Moving on toward 15 billion years.
 
 [01:01:11] Richard C. Hoagland:  
 Now, now, see, one problem is that we have models for stellar evolution. You know how a star is formed, how long it lives, how fast it burns its fuel, and how it dies.
@@ -923,7 +923,7 @@ then everything that we have assumed is dependent on standard models, standard e
 Right.
 
 [01:06:15] Richard C. Hoagland:  
-That it's shining because deep in the interior, in the core, at about 20 million degrees, you have protons fusing, smashing into each other at high velocity, and turning into helium and various other elements. And that a small percentage of the mass defect in that process works its way over about two million years, tortuously from the center of the sun to the surface, then escapes and flies at the speed of light to the Earth where we see it. And that's been going on for billions and billions of years. All right?
+That it's shining because deep in the interior, in the core, at about 20 million degrees, you have protons fusing, smashing into each other at high velocity, and turning into helium and various other elements. And that a small percentage of the mass defect in that process works its way over about 2 million years, tortuously from the center of the sun to the surface, then escapes and flies at the speed of light to the Earth where we see it. And that's been going on for billions and billions of years. All right?
 
 [01:06:50] Art Bell:  
 Okay.

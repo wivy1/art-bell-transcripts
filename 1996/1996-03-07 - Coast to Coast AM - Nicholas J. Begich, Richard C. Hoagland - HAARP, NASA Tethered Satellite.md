@@ -268,7 +268,7 @@ Yes.
 When you're gone, are you going to be a repeat on the radio? Are you a repeater on the cruise?
 
 [00:51:40] Art Bell:  
-Oh, we haven't decided yet. You know, it's still. That how long August third. It's a twelve-day cruise.
+Oh, we haven't decided yet. You know, it's still. That how long August third. It's a 12-day cruise.
 
 [00:51:46] Caller 5:  
 I hate to have to repeat all that time.

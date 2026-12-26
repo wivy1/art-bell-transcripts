@@ -2360,7 +2360,7 @@ Now you had these creatures in the moon, these Selenites, who are spookily resem
 They probably ought to be called Moonies.
 
 [02:58:00] Caller 23 (Pete):  
-Yeah, and they had craters. They were living in craters in the moon that were covered with glass. And it's kind of like is life imitating art now? You know, a kind of patterning seems to be showing up here. You have H. G. Wells writing a story almost a hundred years ago, and now we're discovering all sorts of strange things going on.
+Yeah, and they had craters. They were living in craters in the moon that were covered with glass. And it's kind of like is life imitating art now? You know, a kind of patterning seems to be showing up here. You have H. G. Wells writing a story almost 100 years ago, and now we're discovering all sorts of strange things going on.
 
 [02:58:23] Art Bell:  
 Yep.

@@ -194,7 +194,7 @@ It can't be that. And I'm not sure it can be exactly any single thing. I just in
 Exactly, and that's why I talk about levels and degrees of happiness. I mean, you know, it's like sort of astrology. You can get ten Libras in the room, and maybe they're all somewhat like balanced. But then from then on, you go into all kinds of different variations. You and I could be in the same room, but maybe your level of degree of intelligence, happiness, awareness is far deeper than mine. But just by glance, no one would know. So I think that- I guess it's like Melville said that you know within every man carries his heaven or hell, and I think that's also on the other side. So there's certain degrees and levels. But I think again, quoting a very very old sort of adage or whatever, isn't the thimble as full as the pitcher? Of course it is, and the thimble doesn't know it isn't as full as the pitcher.
 
 [00:18:33] Art Bell:  
-That's true. It doesn't, does it? All right, we are at the bottom of the hour, so hold on, Sylvia, and we'll be right back. All of you should know Sylvia Browne. She is a spiritual teacher. She is a psychic. Sylvia Browne is known internationally, I think, as one of the very best. And we've got a lot to talk to her about. For example, I have in front of me from Sylvia Browne predictions for the next hundred years. You just heard her say, in about 40 years or so, we're all going to be living, or I guess our children's children, or perhaps some of you younger ones, in domed cities. I'm Art Bell and this is Coast to Coast AM.
+That's true. It doesn't, does it? All right, we are at the bottom of the hour, so hold on, Sylvia, and we'll be right back. All of you should know Sylvia Browne. She is a spiritual teacher. She is a psychic. Sylvia Browne is known internationally, I think, as one of the very best. And we've got a lot to talk to her about. For example, I have in front of me from Sylvia Browne predictions for the next 100 years. You just heard her say, in about 40 years or so, we're all going to be living, or I guess our children's children, or perhaps some of you younger ones, in domed cities. I'm Art Bell and this is Coast to Coast AM.
 
 [00:19:46] Art Bell:  
 Hello, welcome back.
@@ -1925,7 +1925,7 @@ Hi. Am I online now?
 You are indeed. Yes.
 
 [02:14:40] Caller 19:  
-Thank you very much. I'm grateful to be able to get through. I'm really anxious to see Sylvia's lecture on August 21st in Albuquerque, and I had a question in regards to MS. She had mentioned like in the next hundred years there would be a cure for this, and I have a relative afflicted by this, and I'm wondering if there's anything coming up sooner. Therapy seems to be.
+Thank you very much. I'm grateful to be able to get through. I'm really anxious to see Sylvia's lecture on August 21st in Albuquerque, and I had a question in regards to MS. She had mentioned like in the next 100 years there would be a cure for this, and I have a relative afflicted by this, and I'm wondering if there's anything coming up sooner. Therapy seems to be.
 
 [02:15:03] Sylvia Browne:  
 Oh honey, there's a marvelous drug that's just been developed, and it's called. It's out of Johns Hopkins, and I don't know the name of it because I'm not a doctor. But they call it the ABC drug, and.

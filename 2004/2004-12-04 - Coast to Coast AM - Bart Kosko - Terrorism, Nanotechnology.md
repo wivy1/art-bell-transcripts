@@ -843,7 +843,7 @@ You know, if it turns out, and I hope it doesn't, if nanotechnology and things l
 Let us have you use your imagination, since you know a lot about nanotechnology. For example, describe for me how somebody might make a nanotechnological bomb, and what that bomb could do.
 
 [01:15:30] Bart Kosko:  
-Well, that's obviously. You think of bomb, you think of an explosion, but it doesn't have to be an explosion, Art. It could be something that weaves its way into the Missouri River, Mississippi River, and into the Gulf, and wipes out the fishing industry off the coast of America for the next hundred years, or all creatures or building structures in a city have maybe not, maybe won't be poisonous, but can contain particles that can be released that, with a certain probability, you'll get a brain tumor, and things like that are quite worrisome.
+Well, that's obviously. You think of bomb, you think of an explosion, but it doesn't have to be an explosion, Art. It could be something that weaves its way into the Missouri River, Mississippi River, and into the Gulf, and wipes out the fishing industry off the coast of America for the next 100 years, or all creatures or building structures in a city have maybe not, maybe won't be poisonous, but can contain particles that can be released that, with a certain probability, you'll get a brain tumor, and things like that are quite worrisome.
 
 [01:16:05] Art Bell:  
 So you're telling me they could. Just bear with me as I use the phrase " set something off," that would destroy all life in the oceans near our shores. It wouldn't destroy all life in all of the oceans, or so it could be a surgical ocean strike like that.
@@ -1014,7 +1014,7 @@ Absolutely. I don't think it's likely, but possible.
 Okay. With nanotechnology and stem cell research, if we don't do it, if we, well, if they win and we don't, what do we lose?
 
 [01:31:52] Bart Kosko:  
-Yeah, the engine of creation, as Eric Drexler called it, the fountain of technology that drives the world economy. It's really come out of America. I mean, it's really hard to point to innovations, Art, that have come from other than the U.S. and Europe in the past hundred years.
+Yeah, the engine of creation, as Eric Drexler called it, the fountain of technology that drives the world economy. It's really come out of America. I mean, it's really hard to point to innovations, Art, that have come from other than the U.S. and Europe in the past 100 years.
 
 [01:32:07] Art Bell:  
 You're correct.
@@ -1374,7 +1374,7 @@ Cigar.
 Right. Right. Right. We all do a lot of things. I guess we know we ought not. I mean, is it? Let's put it this way. Do you consider, and I hate to even give these cell phones break because I hate the damn things, but would you say it's okay for the average person? It's a calculated, reasonable risk to take to enjoy, you know, 21st century communications.
 
 [01:59:09] Bart Kosko:  
-Being a student of the law, I'm going to hedge this answer. I would first off the studies only show finding for substantial use over a ten-year period. No evidence whatsoever, and have been many other studies for short-term use. So short-term is likely, but you know, if you were a company manufacturing a new cell phone gadget,
+Being a student of the law, I'm going to hedge this answer. I would first off the studies only show finding for substantial use over a 10-year period. No evidence whatsoever, and have been many other studies for short-term use. So short-term is likely, but you know, if you were a company manufacturing a new cell phone gadget,
 
 [01:59:28] Art Bell:  
 Yes.

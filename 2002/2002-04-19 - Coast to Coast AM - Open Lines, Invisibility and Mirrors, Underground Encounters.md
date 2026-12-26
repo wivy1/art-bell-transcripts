@@ -1150,7 +1150,7 @@ And in my own experiences with the mirrors, in my own house is haunted, and it i
 You swear? You swear to me this is true?
 
 [01:20:38] Caller 11 (Tom):  
-Absolutely, absolutely. My wife has seen it. I have seen it. Her mother has seen it. As a matter of fact, the home that I live in has been in my wife's family for nearly a hundred years. Her father was actually born in that house, and he passed away in that house.
+Absolutely, absolutely. My wife has seen it. I have seen it. Her mother has seen it. As a matter of fact, the home that I live in has been in my wife's family for nearly 100 years. Her father was actually born in that house, and he passed away in that house.
 
 [01:20:56] Art Bell:  
 Can you describe the image that you see or have seen?
@@ -1763,7 +1763,7 @@ Yeah, of course.
 Well, I was sitting there. I was about 12 years old, and of course, you know, at that age, you're looking at what you can do to your hair and all of that kind of thing. And then all of a sudden, it's like I felt this change in energy. It was very strange, and it really kind of frightened me.
 
 [01:50:44] Art Bell:  
-Twelve-year-old girls have a lot of energy.
+12-year-old girls have a lot of energy.
 
 [01:50:47] Caller 22 (Trace):  
 Ah, and I remember hearing this voice, and it wasn't.
@@ -2434,7 +2434,7 @@ Definitely did not recognize them, and but they were there was something very, I
 It's a good guess.
 
 [02:34:26] Caller 28 (Jeremy):  
-These faces were very. There's something about them that, I mean, it almost looked there was a kind of an uncivilized look to some of these faces, and it just made me think of like, you know, like some pauper or a peasant from a thousand years ago, or and it would switch from male to female to like a totally uncivilized runt to some like Asian, you know, king or so. I mean, it was just everything totally all across the board, and it was like flip, flip, flip, flip, flip. I was staring into my eyes, and it was like the face around my eyes was just constantly changing, and I was completely, like I said, transfixed. I stopped and when my feet were too tired from standing there, I was pretty blown away by it.
+These faces were very. There's something about them that, I mean, it almost looked there was a kind of an uncivilized look to some of these faces, and it just made me think of like, you know, like some pauper or a peasant from 1,000 years ago, or and it would switch from male to female to like a totally uncivilized runt to some like Asian, you know, king or so. I mean, it was just everything totally all across the board, and it was like flip, flip, flip, flip, flip. I was staring into my eyes, and it was like the face around my eyes was just constantly changing, and I was completely, like I said, transfixed. I stopped and when my feet were too tired from standing there, I was pretty blown away by it.
 
 [02:35:11] Art Bell:  
 How long do you think you were standing there?

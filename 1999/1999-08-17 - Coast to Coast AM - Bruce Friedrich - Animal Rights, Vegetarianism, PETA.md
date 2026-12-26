@@ -2083,7 +2083,7 @@ It was only 140 years ago that we had slavery.
 But Bruce, I honestly do view people and animals, much as I love them, in a different category.
 
 [02:09:20] Bruce Friedrich:  
-Well, I understand that, and society tends to view them in a different category as well. But I would posit that in a hundred years, we're going to look back on our present day treatment of animals with the same horror and revulsion that we presently reserve for the way we look back at.
+Well, I understand that, and society tends to view them in a different category as well. But I would posit that in 100 years, we're going to look back on our present day treatment of animals with the same horror and revulsion that we presently reserve for the way we look back at.
 
 [02:09:36] Art Bell:  
 That may well be, but Bruce, I don't think they're going to have a bill of rights.

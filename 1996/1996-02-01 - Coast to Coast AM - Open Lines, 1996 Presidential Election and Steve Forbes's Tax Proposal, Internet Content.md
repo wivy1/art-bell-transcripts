@@ -2150,7 +2150,7 @@ So you could run.
 Yeah, I think I could do the job.
 
 [01:45:07] Art Bell:  
-And what would Jeremiah's fifteen-year-old platform be?
+And what would Jeremiah's 15-year-old platform be?
 
 [01:45:11] Caller 21 (Jeremiah):  
 Go back to the Constitution. No, just forget about all this political garbage.

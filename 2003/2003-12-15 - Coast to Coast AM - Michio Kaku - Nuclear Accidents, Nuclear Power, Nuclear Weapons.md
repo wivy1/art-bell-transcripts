@@ -1286,7 +1286,7 @@ Type one.
 Yeah, type one. Our chances have got to be really bad.
 
 [01:44:32] Michio Kaku:  
-Well, we are embarking as I mentioned before on this show the greatest transition in all of human history, the transition from type zero to type one, and it's taken you know us humans a hundred thousand years ever since modern humans emerged to reach the stage of being on the threshold of type one, and we could blow it. We could easily blow it because of designer germs, because of designer nuclear weapons, and because of the designer chemicals.
+Well, we are embarking as I mentioned before on this show the greatest transition in all of human history, the transition from type zero to type one, and it's taken you know us humans 100,000 years ever since modern humans emerged to reach the stage of being on the threshold of type one, and we could blow it. We could easily blow it because of designer germs, because of designer nuclear weapons, and because of the designer chemicals.
 
 [01:45:02] Art Bell:  
 Well, how optimistic are you, or pessimistic? Really, cutting to the chase.

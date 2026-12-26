@@ -365,7 +365,7 @@ Think it's a distraction. I really do. I listened carefully to your guest last n
 Yes,
 
 [00:34:49] Richard C. Hoagland:  
-That the war we're in with these characters, since we have traced it back a thousand years, is an incredibly symbolic war about the foundations of the republic, the foundations of our very democracy. And as I've been telling a lot of people who I know around the country who are concerned about this, you know, because they get mail and all that, I'm really telling them to calm down. That this is not what I see happening.
+That the war we're in with these characters, since we have traced it back 1,000 years, is an incredibly symbolic war about the foundations of the republic, the foundations of our very democracy. And as I've been telling a lot of people who I know around the country who are concerned about this, you know, because they get mail and all that, I'm really telling them to calm down. That this is not what I see happening.
 
 [00:35:16] Art Bell:  
 All right, but you said it's a distraction, which means a distraction. Yeah, you must see then it being a distraction for something else.
@@ -497,7 +497,7 @@ So that level of planning is-we know it's two or three years in the making. We k
 Right.
 
 [00:39:19] Richard C. Hoagland:  
-So if you're going after this incredible symbolic foundations of the republic, which is what they did in New York by hitting the trade towers, by hitting the Pentagon, doing it on the dates and the times and those windows and all that. If you read the article, it's incredibly symbolic and it goes back to the Templar Crusade, assassin confrontation a thousand years ago in Jerusalem, when this all began, actually 911 years ago. All right, 911. If they're following that modality, that's their logic. Then the only place that it would make sense to strike would be Washington D.C. It would be the only thing that you could do to follow up on your supreme success of 9/11.
+So if you're going after this incredible symbolic foundations of the republic, which is what they did in New York by hitting the trade towers, by hitting the Pentagon, doing it on the dates and the times and those windows and all that. If you read the article, it's incredibly symbolic and it goes back to the Templar Crusade, assassin confrontation 1,000 years ago in Jerusalem, when this all began, actually 911 years ago. All right, 911. If they're following that modality, that's their logic. Then the only place that it would make sense to strike would be Washington D.C. It would be the only thing that you could do to follow up on your supreme success of 9/11.
 
 [00:40:02] Art Bell:  
 Yeah, they probably concluded that themselves.

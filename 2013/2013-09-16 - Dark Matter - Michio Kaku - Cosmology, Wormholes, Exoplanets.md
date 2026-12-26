@@ -158,7 +158,7 @@ But we do deserve to call ourselves a civilization, Yes.
 Yes, we are Type Zero, and we're about a hundred years from being Type One. If you just get a calculator and calculate the energy output of the Earth, we're about a Type Zero, and about a hundred years will be Type One. So we are now making the historic transition to Type One. So what is the Internet? The Internet is a Type One telephone system. We're privileged to be alive to see the birth of a beginning of a Type One technology called the Internet. The language that these people will speak. Well, today the two dominant languages of the Internet are English and Mandarin. So we are already beginning to see a Type One language. Soccer and the Olympics is the beginning of a Type One sports. The European Union, NAFTA, we see the beginning of a Type One economy.
 
 [00:39:53] Art Bell:  
-Quick question: Do you think that in a hundred years, English will still be part of a Type One civilization?
+Quick question: Do you think that in 100 years, English will still be part of a Type One civilization?
 
 [00:40:01] Michio Kaku:  
 Probably be the dominant language everywhere I go around the world. People speak English to each other. I could go to Vietnam and see Chinese, Vietnamese, and Laotian physicists, and they all speak English to each other because there's no common language in Asia other than English. And the same thing in Europe. You can go to a conference in Europe among scientists, and they all speak English. Business, finance, arts, everyone speaks English.
@@ -311,7 +311,7 @@ And
 Right.
 
 [00:57:52] Michio Kaku:  
-Right now there's no single white knight. We would like to go with solar and renewable technology and clean technology, but solar is more expensive, and we're going to have to reduce the cost of solar. Now, further down the line, I think maybe within 5 to 10 years, in that framework, solar power gets cheaper and cheaper and slowly becomes more competitive with oil and coal. But on a ten-year time frame, fusion becomes possible. The French are bidding the store on the ITER fusion reactor that will hopefully go online in 10 years or so. It'll be
+Right now there's no single white knight. We would like to go with solar and renewable technology and clean technology, but solar is more expensive, and we're going to have to reduce the cost of solar. Now, further down the line, I think maybe within 5 to 10 years, in that framework, solar power gets cheaper and cheaper and slowly becomes more competitive with oil and coal. But on a 10-year time frame, fusion becomes possible. The French are bidding the store on the ITER fusion reactor that will hopefully go online in 10 years or so. It'll be
 
 [00:58:30] Art Bell:  
 Safe.
@@ -335,7 +335,7 @@ Well, there's always something going wrong, but not on the scale of fission. You
 Well, with Russia in mind, and before you know, before Fukushima, I was kind of a proponent of nuclear energy, and I think, if you'll excuse the expression, it was beginning to gather steam again until Fukushima. But right now, I think most people are probably going to say no, thank you, which means we better get moving on something else, eh?
 
 [01:00:17] Michio Kaku:  
-Yeah, I think so. I think we should start to look at other forms of energy. I think for the next 10 years, there's going to be a flux. No one single white knight is going to emerge in the next 10 years. Right now, fossil fuels are as cheap as they've been because of you know shale and fracking. So that's given some industrial nations breathing space. But I think that eventually, in a ten-year time frame, renewables, solar, hydrogen will become competitive with fossil fuels, and again, 10 years from now, fusion starts to be in the mix, and so I think in the next 10 years we're going to see chaos. The atmosphere is going to get worse with global warming. We're going to dump more carbon dioxide in the atmosphere. But in a ten-plus year time frame, there's some good news in the sense that renewable technology becomes cheaper, and fusion becomes a possibility in that time frame.
+Yeah, I think so. I think we should start to look at other forms of energy. I think for the next 10 years, there's going to be a flux. No one single white knight is going to emerge in the next 10 years. Right now, fossil fuels are as cheap as they've been because of you know shale and fracking. So that's given some industrial nations breathing space. But I think that eventually, in a 10-year time frame, renewables, solar, hydrogen will become competitive with fossil fuels, and again, 10 years from now, fusion starts to be in the mix, and so I think in the next 10 years we're going to see chaos. The atmosphere is going to get worse with global warming. We're going to dump more carbon dioxide in the atmosphere. But in a ten-plus year time frame, there's some good news in the sense that renewable technology becomes cheaper, and fusion becomes a possibility in that time frame.
 
 [01:01:12] Art Bell:  
 Is fracking safe?

@@ -752,7 +752,7 @@ Hi, Mike.
 Hi. I wanted to ask the opinion of your guests on something that I've been thinking about for a long time. Art's in a really unique position right now. He's got this new webcam that he's been using, and it's a lot of fun. And I think it would be a neat idea if he would do a psychokinetic experiment on the air with his webcam, where he could have all of his listeners try to bend a fork or something of that nature, and oh, you know I do that. You know I would catch it on film on your webcam.
 
 [00:59:26] Lynn Schroeder:  
-It sounds to be like somebody been looking at Uri Geller's site. I don't know if you have, but he lives in England and he has a site, and you can win $1 million unless I get there first, where they have a fork or a spoon, one or the other, in a vault, and it's got a cam on it, and you have to register for the fifteen-minute thing, and if you can move it.
+It sounds to be like somebody been looking at Uri Geller's site. I don't know if you have, but he lives in England and he has a site, and you can win $1 million unless I get there first, where they have a fork or a spoon, one or the other, in a vault, and it's got a cam on it, and you have to register for the 15-minute thing, and if you can move it.
 
 [00:59:46] Art Bell:  
 Well, that's not Uri Geller, is it? That's what's his name.

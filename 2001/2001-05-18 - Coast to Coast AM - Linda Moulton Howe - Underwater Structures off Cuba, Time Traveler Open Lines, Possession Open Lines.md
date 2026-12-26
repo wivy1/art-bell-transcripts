@@ -686,7 +686,7 @@ Oh, you really sound fit for 400 plus.
 I probably look like I'm 50. Do you? They're 40, 50.
 
 [01:03:30] Art Bell:  
-I don't know. That's superb. Listen, I got to run. Thank you. All right. Yeah. Take care. Wow. Four hundred years old. What do you say, folks? Thumbs up or thumbs down? We'll be right back.
+I don't know. That's superb. Listen, I got to run. Thank you. All right. Yeah. Take care. Wow. 400 years old. What do you say, folks? Thumbs up or thumbs down? We'll be right back.
 
 [01:05:27] Art Bell:  
 Well, hang on to your seats. I just have this feeling about tonight. I don't know exactly what it is, but I know it's going to be strange.

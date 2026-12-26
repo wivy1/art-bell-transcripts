@@ -626,7 +626,7 @@ Yes.
 Would there be a tactical advantage as far as military, a spiritual advantage? What advantages would there be for us to get down into these areas and make contact?
 
 [01:22:20] Red Elk:  
-Well, like the longwalkers that I spoke of before, the advantage is escaping the wither with effect that is going to go on very soon, and that started, you know, not too long ago in the first place. Everything, the Earth will flip or roll, if you want. It will be in a three-jerk, jerk, mind you, stage over a ten-month period, and Sweden will end up being the South Pole. And if you have a globe, put your finger where Sweden is, we'll put it above the South Pole.
+Well, like the longwalkers that I spoke of before, the advantage is escaping the wither with effect that is going to go on very soon, and that started, you know, not too long ago in the first place. Everything, the Earth will flip or roll, if you want. It will be in a three-jerk, jerk, mind you, stage over a 10-month period, and Sweden will end up being the South Pole. And if you have a globe, put your finger where Sweden is, we'll put it above the South Pole.
 
 [01:22:57] Art Bell:  
 And you're saying that's where the North Pole is going?

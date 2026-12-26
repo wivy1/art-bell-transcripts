@@ -1688,7 +1688,7 @@ All right. In July, a little over a year ago, we published on Enterprise a photo
 I do indeed.
 
 [01:26:42] Richard C. Hoagland:  
-Of erosion that looked like it could have been maybe a million years ago.
+Of erosion that looked like it could have been maybe 1 million years ago.
 
 [01:26:46] Art Bell:  
 Sure.
@@ -2408,7 +2408,7 @@ And you accept.
 Okay. I'm there.
 
 [01:49:51] Richard C. Hoagland:  
-All right. The next graphic shows a schematic version of what we think happened. Mars got captured sometime between the origin of the solar system five billion years ago and X time, you know, back in time millions of years.
+All right. The next graphic shows a schematic version of what we think happened. Mars got captured sometime between the origin of the solar system 5 billion years ago and X time, you know, back in time millions of years.
 
 [01:50:06] Art Bell:  
 Right.

@@ -1683,7 +1683,7 @@ Cold shot of electricity shoot up my arm, and then I'm backed towards backed awa
 What did your wife say?
 
 [01:28:15] Caller 19 (Ed):  
-You're seeing things. You know, you work twelve-hour shifts. The light's playing tricks on you. You know, any excuse you could think of. Of course, she didn't stay, as if she didn't believe me.
+You're seeing things. You know, you work 12-hour shifts. The light's playing tricks on you. You know, any excuse you could think of. Of course, she didn't stay, as if she didn't believe me.
 
 [01:28:23] Art Bell:  
 Right.

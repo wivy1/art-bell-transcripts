@@ -882,7 +882,7 @@ Yeah, and a lot of them are self-made, understandably, because they can make an 
 Mm-hmm.
 
 [01:31:55] Caller 2 (Michelle):  
-So, anyways, I took. I was pretty modest about it because you know I have enough of my own hallucinations, you could say, on Earth to deal with, and I didn't need to get all screwed up with a whole bunch of ayahuasca. But anyways, I found it very enlightening, and it creates sort of an energetic feeling in you that you could get, say, in a ten-day vipassana sit. Okay, something you actually have to work hard for to bring yourself into the same sort of sensitive mind space that ayahuasca takes you to. Say?
+So, anyways, I took. I was pretty modest about it because you know I have enough of my own hallucinations, you could say, on Earth to deal with, and I didn't need to get all screwed up with a whole bunch of ayahuasca. But anyways, I found it very enlightening, and it creates sort of an energetic feeling in you that you could get, say, in a 10-day vipassana sit. Okay, something you actually have to work hard for to bring yourself into the same sort of sensitive mind space that ayahuasca takes you to. Say?
 
 [01:32:35] Art Bell:  
 Yeah.

@@ -1361,7 +1361,7 @@ Oh sure, I'm just responding to that.
 Okay, I find it very grateful. This is our time, but the events that are coming, there will be also another time.
 
 [02:15:40] Caller 12:  
-Yes, after the thousand years.
+Yes, after the 1,000 years.
 
 [02:15:42] Harlot the Witch:  
 And when that time comes, our people will raise their ugly head, and like I told Mr. Mr. Bell earlier, what Charles Manson did is putrid in every form. It's just a sick human being. We're not going to hallucinate. We're not going to have people just run out and do our dirty work. We are all going to do our dirty work, and when the evil begins, we will have mercy on no one. You know, many times through biblical history, God's people failed. God had to punish His own people time and time again. This time, when that one, when this all takes place, they better had be on the right track.
@@ -1484,7 +1484,7 @@ And I looked up at him, and I just went, "I don't know." And I ran and crawled i
 Here's another fax. This is the most important question you could ever ask the harlot. Ask her how will God in the end time smite Satan, the devil, and all his followers. She will not know the answer.
 
 [02:25:08] Harlot the Witch:  
-He will smite us down in the end when the angel comes down from heaven with the keys in his hand. And those keys will be the keys of the bottomless pit that that angel will open. First he would be cast there for a thousand years and placed there, and then the angels will come down and loose him. And for a thousand years, for a little season, he will be able to roam once again, in order to establish the satanic rebellion on Earth, greater than ever anyone could ever fathom right now. And in the end, fire shall come out of the mouth of God, and it shall devour us. Satan shall be cast and thrown into the pit, where the Antichrist and the false prophet already are.
+He will smite us down in the end when the angel comes down from heaven with the keys in his hand. And those keys will be the keys of the bottomless pit that that angel will open. First he would be cast there for 1,000 years and placed there, and then the angels will come down and loose him. And for a thousand years, for a little season, he will be able to roam once again, in order to establish the satanic rebellion on Earth, greater than ever anyone could ever fathom right now. And in the end, fire shall come out of the mouth of God, and it shall devour us. Satan shall be cast and thrown into the pit, where the Antichrist and the false prophet already are.
 
 [02:25:57] Art Bell:  
 Actually, I think you did get it right. The answer is that in less than a blink of an eye, all the evil that they have done unto mankind will be thrust upon them, burning them and leaving them only the pain and hell that they have created for others. Their karma will be complete.

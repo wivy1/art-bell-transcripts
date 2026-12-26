@@ -289,7 +289,7 @@ You know that I've heard the same speculation, and it's possible. It would take 
 Yes, sir.
 
 [00:42:50] Nicholas J. Begich:  
-There's been four, or actually three, magnetic shifts in the last say eighty thousand years. You know, at one point the the magnetic north was sitting somewhere in the Yukon about eighty thousand years ago.
+There's been four, or actually three, magnetic shifts in the last say 80,000 years. You know, at one point the the magnetic north was sitting somewhere in the Yukon about 80,000 years ago.
 
 It shifted out to just off the coast of Norway, and then 50,000 years ago it shifted to the Hudson Bay area, and then 15,000 years ago, approximately, it shifted to its current location. How what all caused that is, you know, subject to some speculation. Okay, I was
 

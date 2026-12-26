@@ -2320,7 +2320,7 @@ Hi. You haven't got there yet, but I made a prediction last year. I think it was
 Hold on a sec.
 
 [02:24:09] Caller 34 (Gary):  
-It didn't exactly come true, but it sort of did because if you remember right, Putin and the Chinese premier signed a twenty-year friendship pact.
+It didn't exactly come true, but it sort of did because if you remember right, Putin and the Chinese premier signed a 20-year friendship pact.
 
 [02:24:17] Art Bell:  
 Well, what I recorded for number seventy was Russian crime mafia joins with the Chinese.

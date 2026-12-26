@@ -1681,7 +1681,7 @@ Imagine taking two big plates of steel, very smooth, very smooth together, and r
 Very low. Yes.
 
 [02:04:43] Caller 23:  
-Okay. Now I've heard the frequency has gone up in the last hundred years. It's now about eight hertz. And the higher the frequency, the easier it is to move these steel plates. So what I'm getting to is plate tectonics.
+Okay. Now I've heard the frequency has gone up in the last 100 years. It's now about eight hertz. And the higher the frequency, the easier it is to move these steel plates. So what I'm getting to is plate tectonics.
 
 [02:04:58] Art Bell:  
 I understand.

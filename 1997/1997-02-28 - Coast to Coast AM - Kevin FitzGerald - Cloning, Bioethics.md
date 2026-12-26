@@ -816,7 +816,7 @@ Oh, in the grief, absolutely, and and but you would say then that this isn't thi
 All right, “Hi, Art.” I believe Dr. FitzGerald said that the maximum age a human being could reach with our genetic characteristics was 120 to 150. Since he is a Jesuit priest as well, what does he have to say about the biblical figures who were said to have lived close to 900 years of age?
 
 [01:42:42] Kevin FitzGerald:  
-Right. Well, I mean, the way that different cultures and all keep track of time, the way that time is expressed in different languages and this sort of thing, and also in the sense of when you write something down, there, there, even in the Bible, I mean, you can go to the texts that tell you and explain how this particular passage got there and and what it means. There's there's a there's a message being given at this point that the goodness of these people lead to longevity of life. I mean, this was one way in which people saw God rewarding you for being good. So I don't think you have to take as literal in English, you know, 900 years for us that that's what this meant that they actually lived as we reckon at nine hundred years.
+Right. Well, I mean, the way that different cultures and all keep track of time, the way that time is expressed in different languages and this sort of thing, and also in the sense of when you write something down, there, there, even in the Bible, I mean, you can go to the texts that tell you and explain how this particular passage got there and and what it means. There's there's a there's a message being given at this point that the goodness of these people lead to longevity of life. I mean, this was one way in which people saw God rewarding you for being good. So I don't think you have to take as literal in English, you know, 900 years for us that that's what this meant that they actually lived as we reckon at 900 years.
 
 [01:43:41] Art Bell:  
 All right. Did you see the movie Jurassic Park, Doctor?
@@ -1368,7 +1368,7 @@ Two weeks ago in Phoenix,
 Yeah,
 
 [02:41:08] Caller 14 (Poker Dave):  
-a fourteen-year-old girl was abducted and gang raped, gang raped by 30 teenagers from a local neighborhood gang. They just rounded them up today.
+a 14-year-old girl was abducted and gang raped, gang raped by 30 teenagers from a local neighborhood gang. They just rounded them up today.
 
 [02:41:21] Art Bell:  
 Well, it's just I'll tell you, it's just more of a sort of a disregard for the sanctity of life.

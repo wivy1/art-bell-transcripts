@@ -50,7 +50,7 @@ You said the exception to the exception.
 Yeah.
 
 [00:14:55] Caller 1:  
-Every hundred years, though, there's no February 29th. There's no leap day in every year ending in zero zero, except if that hundredth year is also a multiple of four hundred. So there was a leap year in 1600, and there was a leap year in 1996. There was no leap year in 1900. Do you understand?
+Every 100 years, though, there's no February 29th. There's no leap day in every year ending in zero zero, except if that hundredth year is also a multiple of four hundred. So there was a leap year in 1600, and there was a leap year in 1996. There was no leap year in 1900. Do you understand?
 
 [00:15:23] Art Bell:  
 Maybe. Okay,
@@ -905,13 +905,13 @@ Well, I happen to agree with that. Actually, there are two points here. The firs
 But
 
 [01:07:35] Seth Shostak:  
-Roughly four billion years ago, there was a big hunk of rock, a big asteroid. I mean, this was the mother of all asteroids. It was about the size of Mars or larger. That slammed into the Earth.
+Roughly 4 billion years ago, there was a big hunk of rock, a big asteroid. I mean, this was the mother of all asteroids. It was about the size of Mars or larger. That slammed into the Earth.
 
 [01:07:46] Art Bell:  
 Well, that's not an asteroid. That's a collision of planets.
 
 [01:07:48] Seth Shostak:  
-Well, you could call it that. That's right. It's kind of a semantic argument at that point, but that's right. And the consequence of this ungodly collision four billion years ago is the Moon. Now, that's that was just chance, of course. And what these gentlemen are saying is that look, that means that planets with big moons like this, you know, rocky planets with big moons like our own, are going to be rare because this accident isn't going to happen very often.
+Well, you could call it that. That's right. It's kind of a semantic argument at that point, but that's right. And the consequence of this ungodly collision 4 billion years ago is the Moon. Now, that's that was just chance, of course. And what these gentlemen are saying is that look, that means that planets with big moons like this, you know, rocky planets with big moons like our own, are going to be rare because this accident isn't going to happen very often.
 
 [01:08:15] Art Bell:  
 May I ask a question? Stupid one, probably, but one that a lot of the audience would ask. If something that big smashed into Earth, okay, a big piece of Earth kind of breaks off, I guess, and it becomes a moon. But the moon is round, and it doesn't seem logical to me that something smashing into the Earth, blasting something out into space to orbit the Earth, would be round. It would be really irregular.
@@ -1328,7 +1328,7 @@ Yes, I now I get it. In other words, they're going to be pointed past us toward 
 Well, it's certainly one of the most interesting places to study in our galaxy. You know, for natural phenomena, and of course, they might pick up our signal. Hey, we're here.
 
 [01:33:35] Art Bell:  
-What interesting reasoning! You're absolutely right. Now, is there are there any interesting star systems that we would reach before twenty thousand years doing that.
+What interesting reasoning! You're absolutely right. Now, is there are there any interesting star systems that we would reach before 20,000 years doing that.
 
 [01:33:47] Seth Shostak:  
 Oh yeah, well if you just aim you know, blast it out in the direction opposite the galaxy. It depends on how big an antenna you use. This antenna might be too big for something like that because, you know, it's so big it has a really really narrow beam. So it'd be like shining a
@@ -1352,10 +1352,10 @@ Right.
 Then that means that the nearest other civilization is roughly a thousand light years away. Maybe five hundred, maybe seven hundred, but you know, hundreds of light years, maybe a thousand light years away.
 
 [01:35:01] Art Bell:  
-This, folks, just simply means if you were to try to travel there, it would take you, going at the speed of light, a thousand years to get there.
+This, folks, just simply means if you were to try to travel there, it would take you, going at the speed of light, 1,000 years to get there.
 
 [01:35:10] Seth Shostak:  
-That's right, and it also means that our signal would take a thousand years to get there, and if those aliens deign to reply, it'd take another thousand years for their answer to get back here.
+That's right, and it also means that our signal would take 1,000 years to get there, and if those aliens deign to reply, it'd take another 1,000 years for their answer to get back here.
 
 [01:35:21] Art Bell:  
 Right.
@@ -1367,7 +1367,7 @@ So now 2,000 years have gone by, and my personal interest in the project will be
 Yes.
 
 [01:35:27] Seth Shostak:  
-And who knows what the funding will be like? So nobody's interested in winning the Nobel Prize 2,000 years from now, of course. So that's another reason it's not done. And then there's a third thought, and it's a bit more philosophical. So I don't know how this is going to strike you, but it's that look. We've had radio for roughly a hundred years.
+And who knows what the funding will be like? So nobody's interested in winning the Nobel Prize 2,000 years from now, of course. So that's another reason it's not done. And then there's a third thought, and it's a bit more philosophical. So I don't know how this is going to strike you, but it's that look. We've had radio for roughly 100 years.
 
 [01:35:48] Art Bell:  
 Yes.
@@ -1604,7 +1604,7 @@ Well, maybe I don't know. That's a whole separate argument, but at least it cert
 Well, obviously, I agree, and everybody who does this sort of work also agrees. We wouldn't do it otherwise. If astronomy has taught us nothing else in the past 450 years, it's taught us that every time we thought we were special, we were wrong. So
 
 [01:50:39] Art Bell:  
-Well, here since you brought up possibly being wrong, everybody believes that the speed of light cannot be exceeded. Now, if that was wrong somehow, that the speed of light can indeed be exceeded in some manner, then the equation radically changes. If it doesn't take, say, twenty thousand years to get to your destination, but if you can do it virtually instantly or close to, then you've got a whole different ballgame, right?
+Well, here since you brought up possibly being wrong, everybody believes that the speed of light cannot be exceeded. Now, if that was wrong somehow, that the speed of light can indeed be exceeded in some manner, then the equation radically changes. If it doesn't take, say, 20,000 years to get to your destination, but if you can do it virtually instantly or close to, then you've got a whole different ballgame, right?
 
 [01:51:10] Seth Shostak:  
 That's correct.
@@ -1709,7 +1709,7 @@ Mind you, it's not such a concern to me that signals that we're looking for here
 Hundred thousand years to get there at the speed. Yeah,
 
 [01:57:05] Seth Shostak:  
-It took a hundred thousand years to get here, so this is kind of old news. But for us, it's still new news. It'd be like reading Julius Caesar, and that's old news, but it's still interesting. But this is a hundred thousand years old, but that's okay because the galaxy, right, is a hundred times that old. So you know, there's been plenty of time for that for those guys to have developed and sent that signal. I mean, you don't have to worry about that.
+It took 100,000 years to get here, so this is kind of old news. But for us, it's still new news. It'd be like reading Julius Caesar, and that's old news, but it's still interesting. But this is 100,000 years old, but that's okay because the galaxy, right, is a hundred times that old. So you know, there's been plenty of time for that for those guys to have developed and sent that signal. I mean, you don't have to worry about that.
 
 [01:57:29] Art Bell:  
 Right.
@@ -2312,7 +2312,7 @@ Okay, and and so yeah, that could happen, and and maybe that has happened, and m
 All right, that's as far. That's good. That's as far as I've heard you go. Listen, SETI is not funded by our government, as you pointed out, thanks in part to the actions of my senator here in Nevada. So, it operates, I guess, on donations from what industry, individuals. How do you guys eat?
 
 [02:36:58] Seth Shostak:  
-Right. Well, down here, rather carefully, because a lot of bones in the chicken. But in fact, the Institute SETI activities are funded by indeed private donations, and they're almost all not almost all, are individual donations. In other words, they're not from corporations in general. They're from individuals, people who just think that this is an interesting thing to do. Because after all, you know, a hundred years ago we could have been having this conversation about whether there's somebody up there in space looking down on us, but we wouldn't be having it on the radio. We wouldn't have had the technology to do that.
+Right. Well, down here, rather carefully, because a lot of bones in the chicken. But in fact, the Institute SETI activities are funded by indeed private donations, and they're almost all not almost all, are individual donations. In other words, they're not from corporations in general. They're from individuals, people who just think that this is an interesting thing to do. Because after all, you know, 100 years ago we could have been having this conversation about whether there's somebody up there in space looking down on us, but we wouldn't be having it on the radio. We wouldn't have had the technology to do that.
 
 [02:37:34] Art Bell:  
 That's right.
@@ -2561,7 +2561,7 @@ You're gonna have the you know the world's best cryptographers, I suppose, would
 Yes,
 
 [02:55:35] Seth Shostak:  
-That's one possibility. I don't think that's so likely, but it could happen, and maybe that's sort of what'll happen to us. We suddenly get in contact with an advanced civilization. We benefit from that. The other possibility is that you don't figure it out, sort of like you know the Indians-they got these books, and it's clearly due to some sort of advanced society on the other side of the ocean, but they don't actually figure out what the books mean. And then what happens? Well, you can say that's still profoundly interesting because now they at least know that there's somebody else out there, and I think that would be interesting. And maybe you know, who knows? The books become the object of study for a hundred years. Maybe we would be studying these bits from space for a hundred years. All the best minds in the world working away on it. You know, maybe various religious cults would would come into being. You know, the
+That's one possibility. I don't think that's so likely, but it could happen, and maybe that's sort of what'll happen to us. We suddenly get in contact with an advanced civilization. We benefit from that. The other possibility is that you don't figure it out, sort of like you know the Indians-they got these books, and it's clearly due to some sort of advanced society on the other side of the ocean, but they don't actually figure out what the books mean. And then what happens? Well, you can say that's still profoundly interesting because now they at least know that there's somebody else out there, and I think that would be interesting. And maybe you know, who knows? The books become the object of study for 100 years. Maybe we would be studying these bits from space for 100 years. All the best minds in the world working away on it. You know, maybe various religious cults would would come into being. You know, the
 
 [02:56:20] Art Bell:  
 There'd be cults, all right, but there would also be the mainstream world of theology, and you know, theologians would-I don't know what they do, frankly-but they'd be busy.
@@ -2798,7 +2798,7 @@ Yeah, I do. But the string theory, for example, does postulate that maybe the un
 Yes, I do.
 
 [03:14:24] Seth Shostak:  
-Those other dimensions all wrapped up in those strings, where you can't really get at them. So it seems that the physics we know, and of course the physics we know is always only the physics we know. But that suggests that look, if you want to send information around, you're kind of limited to you know four dimensions. And not only that, but if you want to send it around inexpensively and quickly, then you're kind of limited to electromagnetic waves, which means light or radio. So, an answer to the caller: Yeah, it may be that there are some ways of communicating. I mean, this gets back to new physics that we're just unaware of, and that are being widely used. In a hundred years from now, this approach may look kind of quaint. There's always that possibility, and would be you know naive to suggest otherwise. But on the other hand, you have to go with what you know.
+Those other dimensions all wrapped up in those strings, where you can't really get at them. So it seems that the physics we know, and of course the physics we know is always only the physics we know. But that suggests that look, if you want to send information around, you're kind of limited to you know four dimensions. And not only that, but if you want to send it around inexpensively and quickly, then you're kind of limited to electromagnetic waves, which means light or radio. So, an answer to the caller: Yeah, it may be that there are some ways of communicating. I mean, this gets back to new physics that we're just unaware of, and that are being widely used. In 100 years from now, this approach may look kind of quaint. There's always that possibility, and would be you know naive to suggest otherwise. But on the other hand, you have to go with what you know.
 
 [03:15:17] Art Bell:  
 Yep.

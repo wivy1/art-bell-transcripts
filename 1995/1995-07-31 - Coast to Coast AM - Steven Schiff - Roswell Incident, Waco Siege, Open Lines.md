@@ -2726,7 +2726,7 @@ Oh hi, Greg from Sacramento, K-S-
 T, 650. Yes, sir.
 
 [03:15:59] Caller 30 (Greg):  
-First of all, Susan Smith, you know, she got 30 years, obviously, and she's under what a thirty-day suicide watch right now. And so, evidently, going to Sacramento Bee today, she'll be able to thirty days, she'll be able to get a cafeteria job or something. And I just can't imagine what the African American women are going to do to her. Number one, in any prison, male or female, crime against children,
+First of all, Susan Smith, you know, she got 30 years, obviously, and she's under what a 30-day suicide watch right now. And so, evidently, going to Sacramento Bee today, she'll be able to thirty days, she'll be able to get a cafeteria job or something. And I just can't imagine what the African American women are going to do to her. Number one, in any prison, male or female, crime against children,
 
 [03:16:26] Art Bell:  
 Sir,

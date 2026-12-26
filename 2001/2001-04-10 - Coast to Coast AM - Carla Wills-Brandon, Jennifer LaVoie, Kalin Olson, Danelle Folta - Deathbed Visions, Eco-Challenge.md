@@ -1877,7 +1877,7 @@ It was.
 All right, all right. Well, listen, thank you very much for relating that. I wish I knew what it was really like on the other side. I wish I knew a lot of things. I wish I knew why relatives seem to. This almost moves into the what some are going to call the ghost area, but some seem to leave this earthly plane right away. While a million ghost stories, Doctor, that I could share with you, that I've heard over the years, and I bet you've heard on this program too, would indicate that not everybody leaves quite on schedule.
 
 [02:21:27] Carla Wills-Brandon:  
-Well, on this island, a hundred years ago, we suffered the greatest natural disaster. A hurricane killed 9,000 people.
+Well, on this island, 100 years ago, we suffered the greatest natural disaster. A hurricane killed 9,000 people.
 
 [02:21:35] Art Bell:  
 Yes.

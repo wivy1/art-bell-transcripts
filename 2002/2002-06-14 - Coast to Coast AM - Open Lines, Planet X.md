@@ -152,7 +152,7 @@ I've been having bad nightmares about nuclear war.
 It would be. Tinker would be. You know, would be. Remember, during the Cold War, I mean, Tinker had a big X right across it.
 
 [00:31:35] Caller 3 (Kathy):  
-Oh man, I didn't know that. Of course, I wasn't born yet, but oh yeah, I was. Anyway, okay. Before I answer your question, I have to tell you about somebody becoming invisible. I've been trying to reach you since that show that you had. There's a written account. It's two thousand years old. During the ministry of Christ, he ministered for three and a half years before being crucified. A couple of times, he made the Sadducees and Pharisees really angry. One time, they wanted to stone him, and another time, they were going to throw him off a cliff. And he made himself invisible and walked through their midst, and it's written in the Bible.
+Oh man, I didn't know that. Of course, I wasn't born yet, but oh yeah, I was. Anyway, okay. Before I answer your question, I have to tell you about somebody becoming invisible. I've been trying to reach you since that show that you had. There's a written account. It's 2,000 years old. During the ministry of Christ, he ministered for three and a half years before being crucified. A couple of times, he made the Sadducees and Pharisees really angry. One time, they wanted to stone him, and another time, they were going to throw him off a cliff. And he made himself invisible and walked through their midst, and it's written in the Bible.
 
 [00:32:09] Art Bell:  
 Oh, so there's even a case of invisibility in the Bible.
@@ -1118,7 +1118,7 @@ Thanks. Thank goodness. Well, one guy had talked, and he had said that you know,
 Do you think? Let me ask you this, sir. Do you think? And there are so many people in your category who believe it. Do you think that all generations have thought the world would end in their lifetimes, and you know they're all fooled so far. I mean, here it is, still going around. I wonder if they've all thought that, or if this is a-I mean, to some degree they have, but it's out of control now. So many people believe it; it's not even funny, and so it must mean something, huh?
 
 [01:17:34] Caller 16:  
-I think that we live in much more chaotic times now than we used to live in, than than people used to live in, you know, for centuries beyond this. Think of how much perspectives have changed just in the past hundred years. Where even just on the notions-I'm not saying that I'm you know for slavery or anything like that, but just even to think of slavery as a nasty, dirty, vile thing now, when for hundreds and you know millennia it was a commonplace.
+I think that we live in much more chaotic times now than we used to live in, than than people used to live in, you know, for centuries beyond this. Think of how much perspectives have changed just in the past 100 years. Where even just on the notions-I'm not saying that I'm you know for slavery or anything like that, but just even to think of slavery as a nasty, dirty, vile thing now, when for hundreds and you know millennia it was a commonplace.
 
 [01:17:57] Art Bell:  
 Yeah.

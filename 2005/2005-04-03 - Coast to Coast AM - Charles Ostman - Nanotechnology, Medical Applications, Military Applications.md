@@ -1593,7 +1593,7 @@ So that was talking about.
 And you know, this is not the first time this has been done. You know, sometimes people in their little political empires all they want to do is see a result that suits their political interest. Not really interested in the larger picture. And this is a classic example of just that kind of you know unfortunate aspect.
 
 [01:56:38] Art Bell:  
-Unfortunate aspect. This is material we're going to have to keep safe for a minimum of ten thousand years. We haven't done anything for ten thousand years.
+Unfortunate aspect. This is material we're going to have to keep safe for a minimum of 10,000 years. We haven't done anything for 10,000 years.
 
 [01:56:48] Charles Ostman:  
 I know, and in fact, if you want to see a good example of how bad things can go, just try visiting Chernobyl. Because I bring, I have friends that actually have been to the Ukraine and they've gone there for that very reason. Chernobyl is a kind of a very unfortunate but very viable sort of a testament, like a petri dish, to show what can happen when a lot of nuclear waste suddenly gets dumped into the

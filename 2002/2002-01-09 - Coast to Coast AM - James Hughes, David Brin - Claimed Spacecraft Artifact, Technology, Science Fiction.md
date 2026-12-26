@@ -1464,7 +1464,7 @@ Oh no, no, I'm not. I believe that there are a lot of reasons to think that life
 Just very rare, not common.
 
 [01:28:52] David Brin:  
-Well, it pretty much has to be. For one thing, take a look at time. There is about two billion years, a window of about two billion years, during which the Earth had an oxygen atmosphere and life in the oceans, and yet, and and nobody on the planet who would object to a colony. I mean, we've only been around for half a million years. That's two billion years during which anybody who came along would have found a beautiful, virgin world and could have put an industrial civilization here. We would see signs of that in the rocks. There's absolutely no trace of anything like that. And during those two billion years, or during the first one and a half billion of those,
+Well, it pretty much has to be. For one thing, take a look at time. There is about two billion years, a window of about 2 billion years, during which the Earth had an oxygen atmosphere and life in the oceans, and yet, and and nobody on the planet who would object to a colony. I mean, we've only been around for half a million years. That's 2 billion years during which anybody who came along would have found a beautiful, virgin world and could have put an industrial civilization here. We would see signs of that in the rocks. There's absolutely no trace of anything like that. And during those two billion years, or during the first one and a half billion of those,
 
 [01:29:37] Art Bell:  
 But how do you know we are considered an idyllic atmosphere by somebody who may live on a planet that has life based on an entirely different, you know, not not like ours at all?
@@ -1488,7 +1488,7 @@ Well, it's likely. It might look in my science fiction. I wear two hats when I t
 You don't believe that?
 
 [01:30:59] David Brin:  
-Well, no, I believe it's possible. I believe they may be out there, but the life forms that we're likely to bump into are the life forms that like Earth-like planets, and that think roughly the way we do. They make radios, that sort of thing. Look, this is a complicated subject, and I don't mean to say that just because the Earth doesn't seem to have ever been touched in two billion years that that means automatically that we're the first. But there are about forty or fifty explanations for the obvious fact that most of us aren't aware of being in contact right now. And I go through a bunch of them, and some I illustrate some with some short stories, some very entertaining short stories. One of them, one of the short stories, is about a late night talk radio host who taunts UFO aliens on the air.
+Well, no, I believe it's possible. I believe they may be out there, but the life forms that we're likely to bump into are the life forms that like Earth-like planets, and that think roughly the way we do. They make radios, that sort of thing. Look, this is a complicated subject, and I don't mean to say that just because the Earth doesn't seem to have ever been touched in 2 billion years that that means automatically that we're the first. But there are about forty or fifty explanations for the obvious fact that most of us aren't aware of being in contact right now. And I go through a bunch of them, and some I illustrate some with some short stories, some very entertaining short stories. One of them, one of the short stories, is about a late night talk radio host who taunts UFO aliens on the air.
 
 [01:31:54] Art Bell:  
 Oh, taunts them?
@@ -2282,7 +2282,7 @@ Men who are behind the cash register.
 Yes.
 
 [02:25:13] David Brin:  
-Say, huh? Another two thousand years. I'd have to go back to school a few times, I guess. Trade in the old body. Sounds good. Thanks. Women, except for the women who work at Home Depot, women universally say, God, I hope not.
+Say, huh? Another 2,000 years. I'd have to go back to school a few times, I guess. Trade in the old body. Sounds good. Thanks. Women, except for the women who work at Home Depot, women universally say, God, I hope not.
 
 [02:25:30] Art Bell:  
 Why the difference in those at Home Depot?

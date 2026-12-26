@@ -515,7 +515,7 @@ Okay, the scientists, the archaeologists, who got a quick look at it.
 Yes.
 
 [00:32:40] Caller 7 (Doug):  
-Okay, said that this mummy was the body of a female, and that she dated back approximately five thousand years.
+Okay, said that this mummy was the body of a female, and that she dated back approximately 5,000 years.
 
 [00:32:51] Art Bell:  
 Okay.

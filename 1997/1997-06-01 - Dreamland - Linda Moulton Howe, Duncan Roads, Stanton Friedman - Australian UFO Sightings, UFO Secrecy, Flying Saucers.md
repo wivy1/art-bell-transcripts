@@ -362,7 +362,7 @@ Well, the difficulty with answering the question is that certainly the amount of
 Real black budget
 
 [01:08:58] Stanton Friedman:  
-Yeah, real black budget. I mean, stealth aircraft was built. Fifty-two of them, I think it was, were built. Over $10 billion was spent in something like a fifteen-year period before anything was said to the public about it. So, what I'm trying to say is not that there haven't been strange leaps, but on the most sophisticated technology, we really have no way to judge whether the new developments per billion dollars spent is high or low.
+Yeah, real black budget. I mean, stealth aircraft was built. Fifty-two of them, I think it was, were built. Over $10 billion was spent in something like a 15-year period before anything was said to the public about it. So, what I'm trying to say is not that there haven't been strange leaps, but on the most sophisticated technology, we really have no way to judge whether the new developments per billion dollars spent is high or low.
 
 [01:09:27] Art Bell:  
 I follow you.
@@ -578,7 +578,7 @@ Yeah, and the thing is, you don't know how much of this is new communications, s
 Oh yes.
 
 [01:29:37] Stanton Friedman:  
-Oh yes. And so I think that something is happening. Now I'm not going to link it with the millennium is not significant in the Jewish calendar. It isn't the millennium in the Chinese calendar. It isn't the millennium. You know, two thousand years, okay, but that's not what it is in all these other calendars. But certainly there are periods in even just the last thousand years know the number of sunspots, which do affect weather down here, had changed drastically over a short period of time. Something may well be going on, and we don't fully understand it. Partly because if it's an unusual event, meaning maybe it happens only every hundred years, let's say, or five hundred years, you haven't been around a long time to have anything to compare it to. You know, we don't have a history of measurements that can say, hey, when this happens, then this happens.
+Oh yes. And so I think that something is happening. Now I'm not going to link it with the millennium is not significant in the Jewish calendar. It isn't the millennium in the Chinese calendar. It isn't the millennium. You know, 2,000 years, okay, but that's not what it is in all these other calendars. But certainly there are periods in even just the last 1,000 years know the number of sunspots, which do affect weather down here, had changed drastically over a short period of time. Something may well be going on, and we don't fully understand it. Partly because if it's an unusual event, meaning maybe it happens only every hundred years, let's say, or five hundred years, you haven't been around a long time to have anything to compare it to. You know, we don't have a history of measurements that can say, hey, when this happens, then this happens.
 
 [01:30:31] Art Bell:  
 That's fair. We don't know. All right,

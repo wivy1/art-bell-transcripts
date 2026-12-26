@@ -1890,7 +1890,7 @@ I I really think on the other end.
 Yeah. In other words, it's not going to be the end. There will be survivors of whatever occurs. And so, what kind of system? What kind of government? What kind of structure, social social or economic, will we have on the other side?
 
 [02:02:18] Caller 24 (Italian Stallion):  
-I believe if when that happens, I believe that's going to be the thousand-year peace that Nostradamus talked about. Because computers, as it is, what scares me about computers, and my aim at computers is that the way we can, there's theft and our ICBMs and and billions of dollars are being stolen through computers and computers. I think are our disaster. I really, I hate computers. I hate people that use them.
+I believe if when that happens, I believe that's going to be the 1,000-year peace that Nostradamus talked about. Because computers, as it is, what scares me about computers, and my aim at computers is that the way we can, there's theft and our ICBMs and and billions of dollars are being stolen through computers and computers. I think are our disaster. I really, I hate computers. I hate people that use them.
 
 [02:02:46] Art Bell:  
 Really,

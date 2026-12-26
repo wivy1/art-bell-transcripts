@@ -1166,7 +1166,7 @@ So there's the water's there. The water tends to sublimate directly into a gas, 
 You could be right. With very rapid changes, why you just never know.
 
 [01:09:37] Robert Zimmerman:  
-Yes, exactly. I mean, if something happens fast, it happens. You could have taken a picture of it a week after it happens, and you might not be able to tell it happened only a week ago. And there are there is evidence of what looks like water flows that could have happened 100,000 years ago, and might have happened a million years ago. It's hard to tell at this point.
+Yes, exactly. I mean, if something happens fast, it happens. You could have taken a picture of it a week after it happens, and you might not be able to tell it happened only a week ago. And there are there is evidence of what looks like water flows that could have happened 100,000 years ago, and might have happened 1 million years ago. It's hard to tell at this point.
 
 [01:09:53] Art Bell:  
 Have you seen that's what the rope is all about? So you've been a pretty good student of the photograph so far.

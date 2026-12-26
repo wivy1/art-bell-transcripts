@@ -855,7 +855,7 @@ I say that's about right. I think one of the things that one of the messages tha
 Well, I have not a big problem with the fact that there are corporations. Corporations are not intrinsically evil, and they have built a good life for us. But somewhere there has got to be a balance, and we are not in balance right now.
 
 [02:38:59] Robert Ghost Wolf:  
-No, we're not, and I think that you know. 500 years ago, we had kings. Five hundred years before that, we had emperors. Five hundred years before that, we had pharaohs, and now we have bankers.
+No, we're not, and I think that you know. 500 years ago, we had kings. Five hundred years before that, we had emperors. 500 years before that, we had pharaohs, and now we have bankers.
 
 [02:39:11] Art Bell:  
 We have bankers. That's a good answer. First time caller line. No wild card line. You're on the air with Robert Ghost Wolf. Hi.
@@ -1379,7 +1379,7 @@ What then comes next is the purifier. The purifier is the red comet that will be
 Yeah, that's right.
 
 [03:41:32] Robert Ghost Wolf:  
-It's where we now going through the next stage of growth. This is where the whole new dream occurs. Perhaps everything that we've been told for the last five thousand years, especially the last two thousand years, in sanctioned religion, perhaps has to do with a whole bigger story that is about to unfold and is unfolding as we walk through it.
+It's where we now going through the next stage of growth. This is where the whole new dream occurs. Perhaps everything that we've been told for the last five thousand years, especially the last 2,000 years, in sanctioned religion, perhaps has to do with a whole bigger story that is about to unfold and is unfolding as we walk through it.
 
 [03:41:55] Art Bell:  
 So when you say the dream is over, you could also say, and the dream is about to begin.

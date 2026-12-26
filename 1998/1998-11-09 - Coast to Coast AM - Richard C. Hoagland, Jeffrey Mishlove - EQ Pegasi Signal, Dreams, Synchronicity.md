@@ -1552,7 +1552,7 @@ Hi, Jeffrey. I'm Alan from Reno.
 Yes, sir.
 
 [01:46:28] Caller 3 (Alan):  
-Yeah, you're talking about the weather, and I just saw in the Nevada State Journal that '98 is supposed to be the warmest year in the last thousand years.
+Yeah, you're talking about the weather, and I just saw in the Nevada State Journal that '98 is supposed to be the warmest year in the last 1,000 years.
 
 [01:46:40] Art Bell:  
 Really?

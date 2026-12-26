@@ -221,7 +221,7 @@ $24 billion was sent back in refunds, mailed to their houses, mailed to their wh
 Okay.
 
 [00:26:56] Caller 6:  
-That leaves a net of $25 billion that was added into the treasury in a ten-year period, which is approximately $2.5 billion on average. Now, with an income that comes into this country of I think was what $3 trillion a year. What is $2.5 billion? Is it worth it when you consider?
+That leaves a net of $25 billion that was added into the treasury in a 10-year period, which is approximately $2.5 billion on average. Now, with an income that comes into this country of I think was what $3 trillion a year. What is $2.5 billion? Is it worth it when you consider?
 
 [00:27:18] Art Bell:  
 I thought you said $25 billion.

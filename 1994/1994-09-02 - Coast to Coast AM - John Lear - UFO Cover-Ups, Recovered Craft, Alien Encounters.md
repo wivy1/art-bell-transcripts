@@ -2730,7 +2730,7 @@ Right.
 [02:51:06] Caller 35 (Mike):  
 Well, are you aware that the patriarchs in the early part of the second century, in their letters and apologetics, had already included almost all the verses of the New Testament in their letters?
 
-This is more than a hundred years before Constantine, and so that we can find almost all the New Testament just in their letters of writing to each other and apologetics. Okay, now there were, and that there has been a copy of the whole Book of Mark found in Egypt, dated at the 125 after Christ, after A.D. And they they when they calculate how long it would have taken to get that deep into Egypt, it would have existed before the turn of the century.
+This is more than 100 years before Constantine, and so that we can find almost all the New Testament just in their letters of writing to each other and apologetics. Okay, now there were, and that there has been a copy of the whole Book of Mark found in Egypt, dated at the 125 after Christ, after A.D. And they they when they calculate how long it would have taken to get that deep into Egypt, it would have existed before the turn of the century.
 
 [02:51:50] John Lear:  
 Okay, now the changes I'm talking about are 325 A.D. during the First Council of Nicaea.

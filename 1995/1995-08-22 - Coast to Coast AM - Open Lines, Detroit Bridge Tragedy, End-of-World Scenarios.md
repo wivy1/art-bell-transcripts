@@ -1160,10 +1160,10 @@ Yeah, They're all wet, huh?
 [01:31:12] Caller 15 (Charlie):  
 Well, let's put it. Let's put it this way: their human society is not in any. There are two things that could take society out: a full-scale nuclear war and a comet or, or meteorite or something like that. Both those things are extremely unlikely.
 
-As far as environmental problems, yeah, they're going to be a problem. They're going to be a serious problem into the next century. But there's nothing imminent that could take human beings out. Human beings, human society is going to be around for the next hundred years, probably. Now, whether society deteriorates and we live in a Mad Max type of society, that's possible.
+As far as environmental problems, yeah, they're going to be a problem. They're going to be a serious problem into the next century. But there's nothing imminent that could take human beings out. Human beings, human society is going to be around for the next 100 years, probably. Now, whether society deteriorates and we live in a Mad Max type of society, that's possible.
 
 [01:31:49] Art Bell:  
-You said a hundred years. That's, that's not very long.
+You said 100 years. That's, that's not very long.
 
 [01:31:52] Caller 15 (Charlie):  
 Well, no, it's not very long. But people who say that people that say human existence is on the brink of being gone, I think they're out of line in saying that. I think human beings are going to be around for a while.
@@ -1280,7 +1280,7 @@ You asked for proof that aliens were tampering with human evolution.
 Well, I said there is none. Now, are you going to prove me wrong?
 
 [01:37:00] Caller 17 (Jim):  
-Yes. Well, there is a article in this month's Scientific American, and that was about an asteroid that hit the Earth - a very large one - that hit the Earth only two million years ago.
+Yes. Well, there is a article in this month's Scientific American, and that was about an asteroid that hit the Earth - a very large one - that hit the Earth only 2 million years ago.
 
 [01:37:12] Art Bell:  
 So, how does that prove alien intervention?
@@ -1298,7 +1298,7 @@ Now that is probably more a larger asteroid than the one that killed the dinosau
 Okay.
 
 [01:37:30] Caller 17 (Jim):  
-So. so what? Now there was no major extinction two million years ago of animal species on the planet. So why the difference?
+So. so what? Now there was no major extinction 2 million years ago of animal species on the planet. So why the difference?
 
 [01:37:44] Art Bell:  
 I don't see. I'm sorry, I don't see how the asteroid or comet or anything else that's plowed into Mother Earth proves alien intervention. Now, now maybe I've missed something here.
@@ -1307,12 +1307,12 @@ I don't see. I'm sorry, I don't see how the asteroid or comet or anything else t
 Yeah, yeah, the asteroid that killed the dinosaurs 65 million years ago was a large asteroid. This one is probably larger, but there were no major extinctions after this.
 
 [01:38:09] Art Bell:  
-Well maybe maybe there was no major life two million years ago.
+Well maybe maybe there was no major life 2 million years ago.
 
 Well you know they say there was, but I mean I mean who knows, sir? I don't. You know, you started out the conversation by saying you don't believe, and so here's the proof. What's it proof of?
 
 [01:38:26] Caller 17 (Jim):  
-It's proof that the aliens operated differently two million years ago. Instead of they replaced all the major species after they exterminated all life on Earth, as opposed to what they did 65 million years ago, they did not replace the dinosaurs.
+It's proof that the aliens operated differently 2 million years ago. Instead of they replaced all the major species after they exterminated all life on Earth, as opposed to what they did 65 million years ago, they did not replace the dinosaurs.
 
 [01:38:39] Art Bell:  
 Uh-huh. All right, sir. I'm converted. Thanks for the call. God. I mean, how is that supposed to prove anything? I'm very interested, of course, as you know, in looking toward trying to get proof of something. But a call like that discourages me. I mean, first of all, I don't know about what has or hasn't plowed into the Earth, but I fail to see how aliens have anything to do with it.
@@ -1711,13 +1711,13 @@ Yeah, I have a lot of empathy for you with the gentleman that called in and comp
 Oh yeah.
 
 [02:03:21] Caller 24:  
-I mean, hasn't he ever heard of inflation? You know, I subscribe to Harper's. I pay like ten, twelve dollars a year. New Yorker. I pay like 33¢ in the issue. They've been in business for a hundred years. You're trying to put out something new. Yep. You know, what I wanted to talk to you about was, you know, the woman in Detroit.
+I mean, hasn't he ever heard of inflation? You know, I subscribe to Harper's. I pay like ten, twelve dollars a year. New Yorker. I pay like 33¢ in the issue. They've been in business for 100 years. You're trying to put out something new. Yep. You know, what I wanted to talk to you about was, you know, the woman in Detroit.
 
 [02:03:46] Art Bell:  
 Yes.
 
 [02:03:47] Caller 24:  
-Thirty-three-year-old. You recall Kitty Genovese in New York City?
+33-year-old. You recall Kitty Genovese in New York City?
 
 [02:03:54] Art Bell:  
 I do. Yes.
@@ -2719,7 +2719,7 @@ Well, they would still need prophylactics, sir, because even aliens of a single 
 [02:52:30] Art Bell:  
 Well, this is just what I needed to top off my morning. It's from Martin, up in KOMO country, KVI Country, Wheel of Fortune Country. Can't believe it. Hi, Art. I just heard on the three a.m. news that several teenagers are being held on charges of animal cruelty. Apparently, they hung two cats at a cemetery in the Queen Anne Hill area of Seattle. Maybe they're related to Stephen King, of Pet Sematary fame. In any event, the quickening moves on. However, for these kids, it may be the slowing. Washington state laws makes deliberate acts of cruelty to animals a felony. And so it should be.
 
-You know, if I were to add up the stories I've had throughout the night tonight and read them all at once as a ten-minute newscast. I would leave you in tears. I'm serious. The cruelty of human beings, human beings, and to animals and everything around them, has grown to the point where you could take a night like tonight, combine the stories, put them all together, and probably take some of the strongest people out there to tears. They're saying now this girl didn't jump; she was pushed off the bridge. East of the Rockies, you're on the air,
+You know, if I were to add up the stories I've had throughout the night tonight and read them all at once as a 10-minute newscast. I would leave you in tears. I'm serious. The cruelty of human beings, human beings, and to animals and everything around them, has grown to the point where you could take a night like tonight, combine the stories, put them all together, and probably take some of the strongest people out there to tears. They're saying now this girl didn't jump; she was pushed off the bridge. East of the Rockies, you're on the air,
 
 [02:54:12] Caller 39:  
 Mr. Bell.

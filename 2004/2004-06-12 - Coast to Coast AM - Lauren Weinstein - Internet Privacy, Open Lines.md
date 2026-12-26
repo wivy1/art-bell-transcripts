@@ -367,7 +367,7 @@ Well, I'm fascinated with time travel. Any movies, any stories about time travel
 That makes it two of us. I'm right there with you.
 
 [00:37:15] Caller 6:  
-Right. And the other thing I wanted to say too is something that always crosses my mind is how far can we go before we have to go back to the beginning? Like athletes, they're running so much faster now. They're running, you know, and they keep setting records. They keep setting records. A hundred years from now, are they going to be running 65 miles an hour?
+Right. And the other thing I wanted to say too is something that always crosses my mind is how far can we go before we have to go back to the beginning? Like athletes, they're running so much faster now. They're running, you know, and they keep setting records. They keep setting records. 100 years from now, are they going to be running 65 miles an hour?
 
 [00:37:34] Art Bell:  
 I don't know. There must be the equivalent of the wall in processing speeds for athletes running, but you never know.

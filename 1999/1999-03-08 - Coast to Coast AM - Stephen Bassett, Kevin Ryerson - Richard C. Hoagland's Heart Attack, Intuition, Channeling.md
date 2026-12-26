@@ -417,7 +417,7 @@ Well, I could agree with him that it was done by Egyptians and Atlantis and Atla
 You wouldn't say Atlanteans?
 
 [01:19:26] Kevin Ryerson:  
-Well, I would. I would have to point out that you're not. There's a lot of pride on the part of indigenous peoples as to their accomplishments, and I don't think that you're demoting indigenous peoples by acknowledging that it may have been intercooperative with other cultures. And it's quite singular that the geology of the Sphinx confers upon it a greater age. Even the ARE's radiocarbon dating of the pyramid made it at least a thousand years older than the oldest date that they have for it.
+Well, I would. I would have to point out that you're not. There's a lot of pride on the part of indigenous peoples as to their accomplishments, and I don't think that you're demoting indigenous peoples by acknowledging that it may have been intercooperative with other cultures. And it's quite singular that the geology of the Sphinx confers upon it a greater age. Even the ARE's radiocarbon dating of the pyramid made it at least 1,000 years older than the oldest date that they have for it.
 
 [01:19:53] Art Bell:  
 Yes, I know.
@@ -839,7 +839,7 @@ You get 1,556.
 Mm-hmm.
 
 [01:47:11] Caller 5 (Dawson):  
-Okay. Now you have to add another hundred years in there because it's a hundred years further till the flood, and Graham had said the precession math is very often hidden with flood stories.
+Okay. Now you have to add another 100 years in there because it's 100 years further till the flood, and Graham had said the precession math is very often hidden with flood stories.
 
 [01:47:24] Art Bell:  
 Hmm.
@@ -986,13 +986,13 @@ All right. I'll look forward to that. Do you have a question for Kevin Ryerson?
 Yes. In the Atlantis, the research that he's done in Atlantis, does he have any estimate as to the age of the Atlantis?
 
 [01:53:57] Kevin Ryerson:  
-Oh, do I have any estimates? Well, in the channelings and most esoteric histories, you must have remember Atlantis had several phases to it. The classic Atlantean period, the Cayce addresses, which culminated around say about 10,000 to 12,000 BC, places the that classic Atlantean period is around 25,000 years. But before that, Cayce traces the history of Atlantis back at least 240,000 years, and then traces the precursor civilization of Lemuria back almost a million years before that. And we do now have some anthropological evidence suggesting very, very, very advanced achievements on the part of humanity, and perhaps even much more advanced concepts of humans, human evolution dating back to those periods of time.
+Oh, do I have any estimates? Well, in the channelings and most esoteric histories, you must have remember Atlantis had several phases to it. The classic Atlantean period, the Cayce addresses, which culminated around say about 10,000 to 12,000 BC, places the that classic Atlantean period is around 25,000 years. But before that, Cayce traces the history of Atlantis back at least 240,000 years, and then traces the precursor civilization of Lemuria back almost 1 million years before that. And we do now have some anthropological evidence suggesting very, very, very advanced achievements on the part of humanity, and perhaps even much more advanced concepts of humans, human evolution dating back to those periods of time.
 
 [01:54:57] Art Bell:  
 That would fall into the category of forbidden archaeology. And there certainly is a lot of it. In other words, there have been a lot of finds made that don't fit into what archaeologists and scientists believe about us, and so they just sort of, when they find something like that, they don't present it. And the people who do present it generally suffer loss of their careers. Are you aware of that?
 
 [01:55:21] Kevin Ryerson:  
-Definitely. There's the intriguingly enough, even traditional anthropology is being put under a lot of pressure, and a fellow intuitive of mine whose name was Abrahamson actually had pressed back the arrival of humanity here in the North American continent by some almost twenty five thousand years by a classic site found as Flagstaff, and he was sponsored by Jeffrey Goodman, and that is now actually accepted as the new carbon dating as to the how long human beings have been here in the North American continent.
+Definitely. There's the intriguingly enough, even traditional anthropology is being put under a lot of pressure, and a fellow intuitive of mine whose name was Abrahamson actually had pressed back the arrival of humanity here in the North American continent by some almost 25,000 years by a classic site found as Flagstaff, and he was sponsored by Jeffrey Goodman, and that is now actually accepted as the new carbon dating as to the how long human beings have been here in the North American continent.
 
 [01:56:02] Art Bell:  
 All right, West of the Rockies, you're on the air with Kevin Ryerson. Top of the morning to you.

@@ -721,7 +721,7 @@ And then they go away, and by the next morning, they've convinced themselves tha
 Here's just a couple of faxes, and we'll go to the phones. "Dear Art, In Joe's first book entitled Mind Trek, he drew as well as described his impressions of the Cydonia region of Mars. Richard Hoagland sits straight up. Would you please ask him to describe the impressions of the Cydonia region of Mars as well as his impressions of its former inhabitants?"
 
 [01:07:29] Joseph McMoneagle:  
-Oh actually, within the book, I drew a picture of what I think were the former inhabitants, and they are very humanoid-like, and they probably stood about 12 feet. I have a personal conviction that the people who actually built the ruins that exist, which I believe exist in the Cydonia region, probably existed a million years ago, and in some way might even be our ancestors. In other words, there's a very real possibility that we're aliens to the planet we live on.
+Oh actually, within the book, I drew a picture of what I think were the former inhabitants, and they are very humanoid-like, and they probably stood about 12 feet. I have a personal conviction that the people who actually built the ruins that exist, which I believe exist in the Cydonia region, probably existed 1 million years ago, and in some way might even be our ancestors. In other words, there's a very real possibility that we're aliens to the planet we live on.
 
 [01:08:05] Art Bell:  
 We are Martians.

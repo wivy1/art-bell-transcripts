@@ -158,7 +158,7 @@ Hi, Art. This is Wade. I'm calling from Louisa, Kentucky. Listening to you on 11
 Yes, sir. Okay.
 
 [00:18:17] Caller 3 (Wade):  
-I guess I got two or three things for you. First off, you was talking about how all the weather was messed up, and I just happen to remember many years ago. This was back the exact 1986. Dan Rather did a report on the evening news of an environmental report predicting that within a hundred years, the environmental changes would allow palm trees to grow in Kansas. And our weather here, you know, it's almost turned tropical within the last couple years. It rains usually every two out of three days. A lot of times, hard cloud bursts, and it's been detrimental to the, a lot of the local small farmers around here.
+I guess I got two or three things for you. First off, you was talking about how all the weather was messed up, and I just happen to remember many years ago. This was back the exact 1986. Dan Rather did a report on the evening news of an environmental report predicting that within 100 years, the environmental changes would allow palm trees to grow in Kansas. And our weather here, you know, it's almost turned tropical within the last couple years. It rains usually every two out of three days. A lot of times, hard cloud bursts, and it's been detrimental to the, a lot of the local small farmers around here.
 
 [00:18:58] Art Bell:  
 Well, we're not alone. What I was trying, the point I was really trying to make was, it's happening everywhere.

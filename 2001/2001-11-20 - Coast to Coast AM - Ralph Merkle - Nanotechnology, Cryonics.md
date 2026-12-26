@@ -1411,7 +1411,7 @@ What that means is I don't want current medical technology to be applied.
 No heroics.
 
 [01:36:43] Ralph Merkle:  
-No heroics. Even if it could revive me for a little bit, I don't want that. Now, when we think about where medical technology is going in the future, a hundred years from now, I think we'll have a very different definition of death.
+No heroics. Even if it could revive me for a little bit, I don't want that. Now, when we think about where medical technology is going in the future, 100 years from now, I think we'll have a very different definition of death.
 
 [01:36:58] Art Bell:  
 May I ask you a hard question? You're good. You're good at evading them. So let's see how you do with this one. If you had the ability to instruct your physicians that you wished, at your command, to be cryogenically separated from your yes, yes, have your head separated and cryogenically preserved prior to clinical death, if you were legally able to instruct them in that manner? Would you do so?
@@ -1462,7 +1462,7 @@ So, if you had some sort of fatal disease and you had come to that point, would 
 It would depend on the legal circumstances and on the conditions. Obviously, the closer this comes and the more favorable legal conditions, the more likely that one would pursue that. There might be other aspects of it that would argue against it. It's going to be expensive. It's going to require work, and also it requires. Well, when you're terminally ill, sometimes you don't have the stamina to go through that kind of thing. So there are a number of factors. There was a case several years ago, someone who.
 
 [01:39:12] Art Bell:  
-Doctor, this is fascinating. We're at the bottom of the hour. We'll pick this up right on the other side. All right. Okay. Stay right there. I'm already thinking of him in a sort of a detached way. I'm Art Bell. This is Coast to Coast AM, and you can tell he is absolutely serious. Would you do it, coming back a thousand years in the future?
+Doctor, this is fascinating. We're at the bottom of the hour. We'll pick this up right on the other side. All right. Okay. Stay right there. I'm already thinking of him in a sort of a detached way. I'm Art Bell. This is Coast to Coast AM, and you can tell he is absolutely serious. Would you do it, coming back 1,000 years in the future?
 
 [01:39:54] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -1660,7 +1660,7 @@ Yes.
 And clearly, if you physically preserve the structure of the brain, that will make most people. That will persuade most people. Yes, that's something that if you preserve it and you can restore function, that is you. That is a preservation of a human life. As you go into more abstract issues, more and more people start to lose interest. So as you start to discuss, well, if you had loss of information, if you were to model things computationally, fewer and fewer people have an interest in that. So I think right now the primary interest in cryonics, of course, is to define a common basis that provides a broad range of agreement, and if we preserve the physical structure of the brain, I think most people will say yes. If you preserve the physical structure of the brain, if you restore the function of the brain, if you are able to do that, then yes, you have preserved life. So I think mostly you stick with that as a more conservative approach than going into the sort of the exotic things that might be possible, but where there is greater philosophical disagreements.
 
 [01:53:04] Art Bell:  
-Well, on the practical side, wouldn't you be concerned that if more time passed than you thought, a thousand years, say, and you were brought back in some reasonable manner, you would be so out of it, you would be like a caveman, and certainly in a thousand years, you would be like a caveman.
+Well, on the practical side, wouldn't you be concerned that if more time passed than you thought, a thousand years, say, and you were brought back in some reasonable manner, you would be so out of it, you would be like a caveman, and certainly in 1,000 years, you would be like a caveman.
 
 [01:53:22] Ralph Merkle:  
 Well, he has some advantages. Clearly, first off, I think that in fact the timeframes are going to be more rapid than that. Secondly, if you wake up in that future, then you know a couple of things. One of the things you know is that someone went to the effort of keeping you in suspension all that time, presumably Alcor, because that's Alcor's stated purpose.
@@ -1945,7 +1945,7 @@ You know they're going to recycle more.
 Well, I hope they'll change their behavior. I hope they'll be a little bit more careful about committing those crimes. They'll think twice. And also, I think there's something we've lost. One of the things that I feel I've lost. I have a hard time understanding one area, and I like to pick a few others. We've lost the Renaissance man. We've lost the idea of a person who can study all the different arts and all the different sciences, and can write a play, and do research, and understand the human body. We don't have that concept because we don't have it because life is too short. We just don't have time to learn all about the all the different fields and all the different things that people can do.
 
 [02:11:54] Caller 10:  
-But with replicators and no hunger and no poverty, and a greatly extended life. Health cures coming down the line. You know, even I think even the death penalty is a problem that we should address today. You know, when you're sanctioning death penalty, you're saying it doesn't matter. This person might have a hundred thousand years of life available to them in 10 years.
+But with replicators and no hunger and no poverty, and a greatly extended life. Health cures coming down the line. You know, even I think even the death penalty is a problem that we should address today. You know, when you're sanctioning death penalty, you're saying it doesn't matter. This person might have 100,000 years of life available to them in 10 years.
 
 [02:12:24] Art Bell:  
 No, you're saying we don't care. We want them to die now. I don't care whether they have a year or a hundred thousand.
@@ -2137,7 +2137,7 @@ Oh well, actually, normally I don't comment on who is and is not frozen. But in 
 Okay, thank you.
 
 [02:26:38] Art Bell:  
-All right, thank you very much. That is interesting. What are the options like with what we know presently, Doctor? In other words, in terms of how long you might want to tell them you wish to remain frozen. In other words, fifty years, a hundred years, or a thousand years? Certainly, at a thousand years, your odds of being successfully brought back, well.
+All right, thank you very much. That is interesting. What are the options like with what we know presently, Doctor? In other words, in terms of how long you might want to tell them you wish to remain frozen. In other words, fifty years, a hundred years, or a thousand years? Certainly, at 1,000 years, your odds of being successfully brought back, well.
 
 [02:27:06] Ralph Merkle:  
 Well, there are two issues. Obviously, you want to stay frozen the entire time, and the other is you want the technology. I think generally most people who are frozen want to get it over with as quickly as possible. They want to be thawed rapidly. I haven't heard a lot of interest in recreational cryonics, just for the heck of it. So it's that's maybe a concept for the future. But right now, I think people are just saying, "Well, this looks like it could save my life." And when you have the technology and it works and it's in place and it's been checked out, restore me to good health.

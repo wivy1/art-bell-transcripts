@@ -248,7 +248,7 @@ Of the Ripley's books have been sold, so people have been fascinated with the un
 Yes.
 
 [00:24:35] Phil Cousineau:  
-And I still remember, as a boy, my father reading this one unbelievable, in the real sense of the word, story that I end up using in my book Soul Moments, my collection of synchronicity stories, that your readers might be interested in, and it's a great way to help begin to distinguish between sheer coincidence and synchronicity. Ripley tells the story that on December 5th in 1664, there was a terrible shipwreck off the coast of Wales, and 81 passengers on board died, and there was only one survivor, a man named Hugh Williams. Well, a little more than a hundred years later, the same day, December 5th, another ship sank off the coast of Britain with 60 passengers on board, and there was only one survivor, a guy named Hugh Williams.
+And I still remember, as a boy, my father reading this one unbelievable, in the real sense of the word, story that I end up using in my book Soul Moments, my collection of synchronicity stories, that your readers might be interested in, and it's a great way to help begin to distinguish between sheer coincidence and synchronicity. Ripley tells the story that on December 5th in 1664, there was a terrible shipwreck off the coast of Wales, and 81 passengers on board died, and there was only one survivor, a man named Hugh Williams. Well, a little more than 100 years later, the same day, December 5th, another ship sank off the coast of Britain with 60 passengers on board, and there was only one survivor, a guy named Hugh Williams.
 
 [00:25:23] Art Bell:  
 Oh no!

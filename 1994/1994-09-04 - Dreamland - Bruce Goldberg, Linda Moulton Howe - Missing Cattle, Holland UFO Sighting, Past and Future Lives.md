@@ -1308,7 +1308,7 @@ No, I just attended that one seminar.
 Okay. Because the progression tape will actually guide you into the future of this life, or, it's your choice, the future life, and you can then actually lay out the future of this life, not just having to be patient and wait for a hundred or two hundred years from now to perceive the future.
 
 [01:54:00] Caller 13 (Joyce):  
-Actually, it was about twelve hundred years in the future.
+Actually, it was about 1,200 years in the future.
 
 [01:54:02] Bruce Goldberg:  
 Really? Well, you're getting close to sequester if you know what I mean. You know, the woman who was in the thirty-sixth century.

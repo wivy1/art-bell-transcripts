@@ -1823,13 +1823,13 @@ Ten.
 And they had very interesting thoughts that, which was kind of strange.
 
 [02:32:28] Art Bell:  
-Pretty profound questions to ask of a ten-year-old.
+Pretty profound questions to ask of a 10-year-old.
 
 [02:32:31] Caller 18 (Kerry):  
 Well, see, their thought was is that once you start to get old, you get close-minded, you start to bottle up, and
 
 [02:32:37] Art Bell:  
-You do. But on the other hand, how would a ten-year-old answer a question like that?
+You do. But on the other hand, how would a 10-year-old answer a question like that?
 
 [02:32:41] Caller 18 (Kerry):  
 You know, I really don't know. But it became so overly apparent because at the time I looked outside and saw our sagging airplanes, a dripping motor oil. I thought, well, that question's obvious. If it's before, I wouldn't be able to answer a question. But after with them there, then we would obviously know more.

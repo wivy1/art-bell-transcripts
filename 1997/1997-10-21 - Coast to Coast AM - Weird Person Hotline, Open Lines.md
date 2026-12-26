@@ -1414,7 +1414,7 @@ Well, I'm sure it's old. I mean, the Egyptian civilization is certainly very old
 Well, I heard it goes back like to seven thousand years, but it's consecutive years. I mean, it's nothing like time wasted or anything like that. I heard a lot about the Egyptian calendar. Now, the Sphinx and the pyramids that you saw, that was built 5,000 years ago.
 
 [01:26:24] Art Bell:  
-Well, probably a lot of people estimate four or five thousand years. There are others who think the Sphinx is as old as twelve thousand years. It's very unclear. Very unclear.
+Well, probably a lot of people estimate four or five thousand years. There are others who think the Sphinx is as old as 12,000 years. It's very unclear. Very unclear.
 
 [01:26:37] Caller 14:  
 Okay. Now, that was built by the Egyptian slaves.

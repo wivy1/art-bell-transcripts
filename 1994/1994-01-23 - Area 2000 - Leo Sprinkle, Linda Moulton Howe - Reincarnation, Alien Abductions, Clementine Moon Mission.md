@@ -335,7 +335,7 @@ Right. Same way with healing. I think people naturally have the ability to heal,
 How much of disease, human disease, and discomfort do you suppose is controllable psychologically?
 
 [00:34:41] Leo Sprinkle:  
-It's a marvelous question. I think we have so much more potential. There's an article in the current issue of the Regression Therapy Journal of the American or the Association of Past Life Research and Therapies, in which a ten-year study was conducted with hundreds of people, showing that regardless of whether people had cancer or dandruff or whatever the condition might be, that through individual therapy, through individual focus, that about eight out of ten people reported some improvement. Some people reported dramatic improvement.
+It's a marvelous question. I think we have so much more potential. There's an article in the current issue of the Regression Therapy Journal of the American or the Association of Past Life Research and Therapies, in which a 10-year study was conducted with hundreds of people, showing that regardless of whether people had cancer or dandruff or whatever the condition might be, that through individual therapy, through individual focus, that about eight out of ten people reported some improvement. Some people reported dramatic improvement.
 
 Even if a person didn't change his or her condition, there seemed to be an ability to tolerate the symptoms and to live a better life as a result of that.
 

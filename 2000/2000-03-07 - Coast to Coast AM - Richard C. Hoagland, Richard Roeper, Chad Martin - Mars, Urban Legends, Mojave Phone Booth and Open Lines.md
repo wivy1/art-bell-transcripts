@@ -1959,7 +1959,7 @@ Well, yeah, some of the girls from France have my cell phone number now, and the
 You've got to be kidding! So you never know. You could meet your mate.
 
 [02:04:07] Chad Martin:  
-Oh, definitely. You can meet some really unique people out there. I mean, this one guy from Germany called, and I like to ask them what their name is, where they're calling from, and just you know questions about their life. And this guy told me he couldn't tell me his real name. He called himself Cinderella. Said he was wanted by the FBI. He was the Antichrist. He was into satanic things. I mean, they get some wild calls, and I'll hang up the phone, and the next call will be like a ten-year-old innocent little girl from Germany who I can't even understand her name.
+Oh, definitely. You can meet some really unique people out there. I mean, this one guy from Germany called, and I like to ask them what their name is, where they're calling from, and just you know questions about their life. And this guy told me he couldn't tell me his real name. He called himself Cinderella. Said he was wanted by the FBI. He was the Antichrist. He was into satanic things. I mean, they get some wild calls, and I'll hang up the phone, and the next call will be like a 10-year-old innocent little girl from Germany who I can't even understand her name.
 
 [02:04:35] Art Bell:  
 It's amazing. How does this phone number of this phone booth get passed around the world? I suppose the internet, huh?

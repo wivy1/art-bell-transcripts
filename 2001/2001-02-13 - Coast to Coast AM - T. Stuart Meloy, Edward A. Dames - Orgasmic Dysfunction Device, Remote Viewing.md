@@ -320,7 +320,7 @@ No, no, she had a permanently installed device.
 All right, hold on, Doctor. When we get back, we'll continue and we'll give you an amazing fact that you may or may not know about women. A lot of women know about it, but a lot of guys have no idea. My guest is Doctor Meloy, inventor of the orgasm machine. Well, actually, it may not be named that. We'll find out. I'm Art Bell.
 
 [00:21:06] Chuck Sivertsen:  
-Newsroom: A twenty-year-old freshman is arrested for three murders, actually the murders of two fellow students over the past five months at Gallaudet University in Washington.
+Newsroom: A 20-year-old freshman is arrested for three murders, actually the murders of two fellow students over the past five months at Gallaudet University in Washington.
 
 [00:21:14] Charles Ramsey (recording):  
 According to our investigation, the motive in both cases was robbery.

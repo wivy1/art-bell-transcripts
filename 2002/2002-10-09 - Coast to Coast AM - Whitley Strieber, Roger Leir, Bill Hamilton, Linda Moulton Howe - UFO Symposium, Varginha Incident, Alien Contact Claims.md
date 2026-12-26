@@ -308,7 +308,7 @@ That's right.
 Corporate home of Premiere Radio Networks.
 
 [00:44:53] Whitley Strieber:  
-In fact, the corporate home of Premiere Radio Networks is about a ten-minute walk from here.
+In fact, the corporate home of Premiere Radio Networks is about a 10-minute walk from here.
 
 [00:44:59] Art Bell:  
 Walk?

@@ -1520,7 +1520,7 @@ Yes.
 No.
 
 [02:25:27] Candice DeLong:  
-And it's a fact, and it's sad, but you can't get away from the truth. The truth is, 100% of those pilots that were involved in that were Middle Easterners, and so if you are a Middle Eastern male, you very well may be scrutinized more so than a ten-year-old redhead girl. And
+And it's a fact, and it's sad, but you can't get away from the truth. The truth is, 100% of those pilots that were involved in that were Middle Easterners, and so if you are a Middle Eastern male, you very well may be scrutinized more so than a 10-year-old redhead girl. And
 
 [02:25:49] Art Bell:  
 Well, dogma is a really strong thing, and I don't think it's going to be at all restricted to men. You know, in Vietnam there were sappers, and there were lots of females. Believe me. So if you have a strong belief in something and you're willing to sacrifice your own life, then I think eventually you'll end up with an equal number of women, don't you?

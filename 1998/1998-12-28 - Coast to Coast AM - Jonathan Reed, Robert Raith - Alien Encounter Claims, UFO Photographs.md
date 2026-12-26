@@ -823,7 +823,7 @@ And at those sources, I lost a huge amount of evidence.
 I can understand that. Now, to wrap this story up, gentlemen, the body. People would ask, "Where is the body now? Where is the rest of the evidence now? And what about your friend who participated with you in all of this?" Those things, I think, we have to cover.
 
 [00:48:18] Jonathan Reed:  
-Well, there were several people that helped me during this ten-day event, from start to finish. Gary, one of them. Dolly was another dear, close friend. Dolly is dead. I actually found Dolly dead in her house the day when I had called her to go up and pick up package she was holding for me, with more of this information. That package was never found.
+Well, there were several people that helped me during this 10-day event, from start to finish. Gary, one of them. Dolly was another dear, close friend. Dolly is dead. I actually found Dolly dead in her house the day when I had called her to go up and pick up package she was holding for me, with more of this information. That package was never found.
 
 [00:48:53] Art Bell:  
 Dead of what cause? Do you know?
@@ -853,7 +853,7 @@ Gary is not around. Gary is either in hiding or has met a unnatural fate. Also, 
 And for that very same reason, you are on the move nearly all the time yourself.
 
 [00:49:30] Jonathan Reed:  
-At the end of this ten-day event, I went underground, and I literally pulled in my landing gear and found a new way to survive. I knew that there was something very serious about all this, considering what all had led up to that tenth day, and I had to find a way to survive and to eventually get my life back, and that's why I'm here.
+At the end of this 10-day event, I went underground, and I literally pulled in my landing gear and found a new way to survive. I knew that there was something very serious about all this, considering what all had led up to that tenth day, and I had to find a way to survive and to eventually get my life back, and that's why I'm here.
 
 [00:49:59] Art Bell:  
 Okay, Doctor, the body, the alien body.

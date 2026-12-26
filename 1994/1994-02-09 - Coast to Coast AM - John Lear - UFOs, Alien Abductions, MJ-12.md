@@ -1464,7 +1464,7 @@ Yeah, their handiwork being the breeding of the human race over 200,000 years, i
 
 Each of these separate corrections, they have to you know when they bring in the new model, they have to recall the old model, and they do that with you know mass plagues, floods, gyroscopic precessions of the Earth.
 
-Which I might mention, all this EPA and BLM and stuff about you know carefully burying our trash. You know, every 23,000 years, this Earth rotates on its axis and takes up a different rotation and essentially cleans everything out. So why are we so worried? We're about you know a thousand years overdue for this rotation. So why are we worried about all this this tragedy?
+Which I might mention, all this EPA and BLM and stuff about you know carefully burying our trash. You know, every 23,000 years, this Earth rotates on its axis and takes up a different rotation and essentially cleans everything out. So why are we so worried? We're about you know 1,000 years overdue for this rotation. So why are we worried about all this this tragedy?
 
 [01:45:58] Art Bell:  
 You're talking about a polar reverse.

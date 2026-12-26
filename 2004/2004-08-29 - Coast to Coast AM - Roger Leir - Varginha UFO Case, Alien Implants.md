@@ -644,7 +644,7 @@ And we went on to the other side, right? And took out a little cantaloupe seed s
 All right. Well, if I remember high school biology correctly, if a foreign object gets in your body, the white cells think of it as the enemy, right? And it goes through some sort of rejection procedure, and the body attacks it in some way. Is that right?
 
 [00:56:32] Roger Leir:  
-You got it right. It's very very simple. It's either an acute or a chronic inflammatory reaction, and the white cells are definitely involved. They migrate to the area and they try and remove it. And if it's the wrong kind of stuff, they don't remove it, but they'll wall it off in what we call an inclusion cyst or a foreign body inclusion cyst, which is fibrous tissue, you know, like shrapnel that's been in a wound for a hundred years.
+You got it right. It's very very simple. It's either an acute or a chronic inflammatory reaction, and the white cells are definitely involved. They migrate to the area and they try and remove it. And if it's the wrong kind of stuff, they don't remove it, but they'll wall it off in what we call an inclusion cyst or a foreign body inclusion cyst, which is fibrous tissue, you know, like shrapnel that's been in a wound for 100 years.
 
 [00:57:01] Art Bell:  
 Okay, and but you're convinced that what you encountered that we're talking about could not possibly have been that.
@@ -1814,7 +1814,7 @@ Well, I was a little had a little bit of trepidation because I thought, yeah, go
 And you're now suggesting the Brazilian military is so thuggish that the people are actually in rebellion against being treated that way, and so I guess I would conclude from that that they think it's just words, and that the threats are not real, or else they wouldn't be acting that way.
 
 [02:23:56] Roger Leir:  
-At least some of them, you know, the doctor certainly was one that took their threats quite seriously. The other one was the wife of the deceased military police officer. Now she had never been interviewed either, and I did about a twenty-minute interview with her, and it was very enlightening because she told me nothing. Every single question I asked her, she had no answer for, and I asked a very specific question: Did you look at the medical records of your husband? What were her symptoms?
+At least some of them, you know, the doctor certainly was one that took their threats quite seriously. The other one was the wife of the deceased military police officer. Now she had never been interviewed either, and I did about a 20-minute interview with her, and it was very enlightening because she told me nothing. Every single question I asked her, she had no answer for, and I asked a very specific question: Did you look at the medical records of your husband? What were her symptoms?
 
 [02:24:33] Art Bell:  
 Right.

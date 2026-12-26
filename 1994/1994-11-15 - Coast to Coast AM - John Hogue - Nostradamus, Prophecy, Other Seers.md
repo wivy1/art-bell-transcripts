@@ -1366,7 +1366,7 @@ All right, thank you. From Kansas City. Good news.
 [02:06:16] John Hogue:  
 Well, yes, there is. If we get through this next difficult period, something of a messianic nature will take place starting in the year 2002 and usher in a millennium of peace.
 
-In a thousand years from that time, mankind will kind of go to sleep again, get unconscious again, and then there's a very catastrophic change for Earth in the year 3797. Basically, it's destroyed by fire. However, in his distant prophecies, he talks about man. The races of man will long go left Earth and will be living in Cancer and for a longer time in Aquarius. Now, the way I look at the old French is that you can't live in a constellation unless you are living in the world of a constellation.
+In 1,000 years from that time, mankind will kind of go to sleep again, get unconscious again, and then there's a very catastrophic change for Earth in the year 3797. Basically, it's destroyed by fire. However, in his distant prophecies, he talks about man. The races of man will long go left Earth and will be living in Cancer and for a longer time in Aquarius. Now, the way I look at the old French is that you can't live in a constellation unless you are living in the world of a constellation.
 
 [02:07:05] Art Bell:  
 All right, John. We've got to hold it there. We're at the top of the hour. We'll hold the question with regard to life under the Antichrist until after we come back. All right.

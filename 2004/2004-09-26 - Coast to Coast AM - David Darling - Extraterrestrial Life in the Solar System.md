@@ -1264,7 +1264,7 @@ I think this. I think I personally, you know, would rank it higher than probably
 That's pretty high.
 
 [01:18:12] David Darling:  
-It's pretty high because for the very reason that within the past few years we have realised that we have the capability to identify life on extrasolar worlds and even advanced life eventually and other you know beings that are say a million years ahead of us, which isn't that much in terms galaxy terms.
+It's pretty high because for the very reason that within the past few years we have realised that we have the capability to identify life on extrasolar worlds and even advanced life eventually and other you know beings that are say 1 million years ahead of us, which isn't that much in terms galaxy terms.
 
 [01:18:32] Art Bell:  
 Huh.
@@ -1617,7 +1617,7 @@ Yeah.
 What do you think about that?
 
 [01:51:34] David Darling:  
-Well, we've only got ourselves to go off, really. But if you look at us, you know, we're the products of four billion years of live and let die evolution, right?
+Well, we've only got ourselves to go off, really. But if you look at us, you know, we're the products of 4 billion years of live and let die evolution, right?
 
 [01:51:43] Art Bell:  
 Oh, yes.

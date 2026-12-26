@@ -628,7 +628,7 @@ All right, Peter. Since you deal with what is occurring now, maybe you can tell 
 [00:46:02] Peter Davenport:  
 Since about mid-December, I would say that we're having an inordinately great number of sighting reports. And John Timmerman, who's the national treasurer for UFO- Center for UFO Studies, a very nice gentleman with whom I've had frequent conversations, he called me in late December to say, "Peter, what in heaven's name is going on? What's going on?" He is being swamped with calls out in Lima, Ohio, which is where he resides. He and I were comparing notes and were just awestruck by not just the volume of calls. The volume of calls per se is not important, but the quality of calls is breathtaking. We're getting calls from people who are every bit as sane and sober and intelligent and eloquent as can be in this country, and these people are describing things that should not be there.
 
-We've had call on the 16th of November. I took my first call from Mecosta County, Michigan. They had well over several hundred people stopped on the federal highway out there. I think it's Route 31 that runs north and south. In the afternoon sky, they had people standing on the side of the federal highway, an interstate, looking at a gigantic triangle with its nose pointed up in the sky, and in the sky nearby, there was a little cloud of red things boiling like a whirling dervish. They were just spinning around in the cloud. It was a twenty-minute sighting, and when I asked people to estimate the size of the object, all of them said it was at least the size of a 747 airliner and perhaps larger than that.
+We've had call on the 16th of November. I took my first call from Mecosta County, Michigan. They had well over several hundred people stopped on the federal highway out there. I think it's Route 31 that runs north and south. In the afternoon sky, they had people standing on the side of the federal highway, an interstate, looking at a gigantic triangle with its nose pointed up in the sky, and in the sky nearby, there was a little cloud of red things boiling like a whirling dervish. They were just spinning around in the cloud. It was a 20-minute sighting, and when I asked people to estimate the size of the object, all of them said it was at least the size of a 747 airliner and perhaps larger than that.
 
 [00:47:44] Art Bell:  
 All right, back to the phones. East of the Rockies. You're on the air with Peter Davenport. Hi.
@@ -1301,7 +1301,7 @@ Yes.
 What do you make out of it?
 
 [01:25:37] Peter Davenport:  
-I took a very interesting call. I was on radio down in Los Angeles for about a twenty-minute interview. It was Tuesday, the 18th of October. I was on the phone for 10 hours that day with people calling me to tell me about their experiences. They had had abduction experiences.
+I took a very interesting call. I was on radio down in Los Angeles for about a 20-minute interview. It was Tuesday, the 18th of October. I was on the phone for 10 hours that day with people calling me to tell me about their experiences. They had had abduction experiences.
 
 One gentleman had been hitchhiking from the northwest down to Las Vegas in the summer of 1980. He and a buddy, they'd gotten out of a van that was being driven carelessly. They decided to hitchhike or walk, and they ran into a couple of saucers in the Nevada desert. And they did. The one gentleman who called me had not remembered a single glimmer of it until he heard my voice on the radio that morning. I think it's taking place.
 
@@ -1419,7 +1419,7 @@ Well, let me make a suggestion, Peter. Do you yet have an internet address?
 [01:34:25] Peter Davenport:  
 No, it's one of the things that I plan to do in the very near future as we expand. To put it simply, Art, what I want to do, what I am dedicated to, is receiving these reports in over the telephone and through the mail, processing them and making them available in semi-raw form.
 
-We strip out names, addresses, and phone numbers, of course, to guarantee anonymity. That has been a twenty-year policy of the center, and we've adhered to it very successfully, and plan to continue the same. But we soon, within a month or two, I hope to have this information on an internet.
+We strip out names, addresses, and phone numbers, of course, to guarantee anonymity. That has been a 20-year policy of the center, and we've adhered to it very successfully, and plan to continue the same. But we soon, within a month or two, I hope to have this information on an internet.
 
 [01:35:03] Art Bell:  
 It'd be a good way to get written reports worldwide.
@@ -1459,7 +1459,7 @@ All right. Well, we've heard that from a number of other people. There are massi
 [01:36:46] Peter Davenport:  
 I've always liked the Flying Saucer Review. I don't know if it's still published. I am a member of the Mutual UFO Network, so I get the UFO Journal, UFO Magazine. I am grateful to them. They just carried a short article about us.
 
-There are a lot of good publications, but what I prefer to read is the older books out of the '30s, '40s, and '50s, and some of the old newspaper articles. I've got about a half a dozen very interesting newspaper articles that go back a hundred years, and those are the things that I find to be tremendously interesting. The UFO phenomenon has not changed in the 20th century from what it was or has been in the past, in my opinion.
+There are a lot of good publications, but what I prefer to read is the older books out of the '30s, '40s, and '50s, and some of the old newspaper articles. I've got about a half a dozen very interesting newspaper articles that go back 100 years, and those are the things that I find to be tremendously interesting. The UFO phenomenon has not changed in the 20th century from what it was or has been in the past, in my opinion.
 
 But there are a great many good publications. CUFOS. I forgot to mention them. An excellent organization. I just got a call from Mark Rodeghier, who's the head of it. He and I are going to be in touch here soon. They have an excellent publication, very factual. Their organization is excellent. MUFON has some good ones too. I recommend people look into becoming members of MUFON, which is based in Texas. There are a lot of good sources.
 

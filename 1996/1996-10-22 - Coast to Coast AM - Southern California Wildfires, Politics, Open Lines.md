@@ -4299,7 +4299,7 @@ Well, I'll tell you one of my problems. I was, I taped Major Dames the other nig
 Right.
 
 [03:06:12] Caller 60 (recording):  
-And I had a ninety-minute tape in the thing.
+And I had a 90-minute tape in the thing.
 
 [03:06:14] Art Bell (recording):  
 Right.

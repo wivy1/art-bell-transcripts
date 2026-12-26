@@ -1153,7 +1153,7 @@ And that accelerates the reaction, and you're making hydrogen on the spot.
 It's just of course dissipating into the air. Is there any way to make something at home that will capture?
 
 [01:15:29] Harry Braun:  
-Oh yes, electrolyzers have been in commercial use for a hundred years.
+Oh yes, electrolyzers have been in commercial use for 100 years.
 
 [01:15:33] Art Bell:  
 Yes.

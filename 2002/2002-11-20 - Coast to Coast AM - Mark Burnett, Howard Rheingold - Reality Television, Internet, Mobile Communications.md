@@ -888,7 +888,7 @@ It's their monster.
 There's no question about it.
 
 [01:22:06] Howard Rheingold:  
-Neither of them really made the PC as we know it. Nineteen-year-old dropout from Harvard, Bill Gates. You know, a nineteen-year-old dropout from Reed College, Steve Jobs. Those guys, they made the PC. It was the users who changed the technology, who created new ways to use the technology. It really wasn't the traditional vendors. With the internet, we saw the same thing. It was, yes, created by the Defense Department. Yes, it rode on the originally on the network created by AT&T. But you could not create the World Wide Web by going out and telling a major corporation or eight major corporations to do it. You need millions of people creating websites and linking them together. Collective action.
+Neither of them really made the PC as we know it. 19-year-old dropout from Harvard, Bill Gates. You know, a 19-year-old dropout from Reed College, Steve Jobs. Those guys, they made the PC. It was the users who changed the technology, who created new ways to use the technology. It really wasn't the traditional vendors. With the internet, we saw the same thing. It was, yes, created by the Defense Department. Yes, it rode on the originally on the network created by AT&T. But you could not create the World Wide Web by going out and telling a major corporation or eight major corporations to do it. You need millions of people creating websites and linking them together. Collective action.
 
 [01:22:54] Art Bell:  
 Yes, but is it not possibly the monster that they created that will end up eating them alive?

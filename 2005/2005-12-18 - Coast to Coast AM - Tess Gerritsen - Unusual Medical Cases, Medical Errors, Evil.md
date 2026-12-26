@@ -841,7 +841,7 @@ You know what? I would be waking up in a world where my loved ones were not with
 I don't know. Maybe if you had enough, you were holding enough early Google stock, you know.
 
 [01:12:01] Tess Gerritsen:  
-Oh, that you would be able to keep them going. If I could wake up a hundred years from now and everybody I loved would still be here, that would be different. But I think that to wake up in a future when your children are gone, your spouse is gone, everybody you care about is gone, I'm not sure that's worth coming back to.
+Oh, that you would be able to keep them going. If I could wake up 100 years from now and everybody I loved would still be here, that would be different. But I think that to wake up in a future when your children are gone, your spouse is gone, everybody you care about is gone, I'm not sure that's worth coming back to.
 
 [01:12:18] Art Bell:  
 Well, I imagine that a lot of attempts to revive the dead through centuries and centuries, Doctor, have been made. I just bet they've been done, and of course they're not publicized, right?

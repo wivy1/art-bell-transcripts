@@ -2129,7 +2129,7 @@ Well, if you followed the politics lately, they've pretty much done away with th
 Oh yeah.
 
 [02:41:41] James McCanney:  
-But then the question is, do those people have the ability to live up there for two hundred years till Earth becomes habitable again? You know, I don't know if that's an immediate conclusion.
+But then the question is, do those people have the ability to live up there for 200 years till Earth becomes habitable again? You know, I don't know if that's an immediate conclusion.
 
 [02:41:54] Art Bell:  
 Well, you said they would be learning to live in space, right?

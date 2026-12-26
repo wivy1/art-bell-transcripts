@@ -644,7 +644,7 @@ Anything is possible.
 I, I just I'm not sure what to make out of it. I don't know why. If they saw that we were cascading toward extinction, they they they-you wouldn't think they'd be needing to do this abduction business and all this toying around with reproductive stuff.
 
 [01:16:38] David Jacobs:  
-Well, that's a good point, actually, and we might in fact be heading towards extinction, extinction, but it might be a million years from now, and so it doesn't really matter for their agenda. But the fact is, though, that you know what we're dealing, what we're all doing together right now is dealing with the nature of alien intentions.
+Well, that's a good point, actually, and we might in fact be heading towards extinction, extinction, but it might be 1 million years from now, and so it doesn't really matter for their agenda. But the fact is, though, that you know what we're dealing, what we're all doing together right now is dealing with the nature of alien intentions.
 
 [01:16:59] Art Bell:  
 Yes,
@@ -1057,7 +1057,7 @@ There has been a lot of water under the bridge.
 Yeah. A lot of water under the bridge.
 
 [01:53:35] David Jacobs:  
-And even though it's only been over a little over a hundred years.
+And even though it's only been over a little over 100 years.
 
 [01:53:38] Art Bell:  
 A lot of broken waters under the bridge.

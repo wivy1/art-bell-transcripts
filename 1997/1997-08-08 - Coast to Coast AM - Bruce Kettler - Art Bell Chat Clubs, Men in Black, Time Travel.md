@@ -1667,7 +1667,7 @@ Getting old and rickety.
 Yeah, and also the second one.
 
 [01:28:47] Art Bell:  
-Only a twenty-four-year-old would say that.
+Only a 24-year-old would say that.
 
 [01:28:49] Caller 10:  
 Well,

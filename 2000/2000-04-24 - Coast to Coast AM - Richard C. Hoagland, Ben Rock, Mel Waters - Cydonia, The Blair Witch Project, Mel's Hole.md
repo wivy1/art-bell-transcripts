@@ -260,7 +260,7 @@ Yes, no, the ocean is a good. Well, the Puget Sound's a good 90 miles away.
 90 miles. So how could there be a whale bone growing out of a tree?
 
 [00:10:35] Mel Waters:  
-There you go. There you go. But the whale bone's been there like for a hundred years. You know, and people tell me they, you know, the ones I've talked to. Well, your hole's been there as long. I mean, Ellensburg doesn't go back much further than I'd say 150 years.
+There you go. There you go. But the whale bone's been there like for 100 years. You know, and people tell me they, you know, the ones I've talked to. Well, your hole's been there as long. I mean, Ellensburg doesn't go back much further than I'd say 150 years.
 
 [00:10:51] Art Bell:  
 150 years.
@@ -1388,7 +1388,7 @@ Well, you know, I, you know, maybe I should run this back to my time in Australi
 Okay. All right.
 
 [00:55:12] Mel Waters:  
-And you know, I did bring some of the various plants that we'd grown in on the property by the hole there, and it was just various plants. If anyone wants, they could probably do a little research and find out exactly which plants they are because the plants themselves have been written about for the last hundred years, and they had remarkable properties.
+And you know, I did bring some of the various plants that we'd grown in on the property by the hole there, and it was just various plants. If anyone wants, they could probably do a little research and find out exactly which plants they are because the plants themselves have been written about for the last 100 years, and they had remarkable properties.
 
 [00:55:37] Art Bell:  
 Like what?

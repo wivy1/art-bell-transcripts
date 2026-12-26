@@ -623,7 +623,7 @@ No, I went there.
 That's good. That was just a stroke of luck, actually, dumb luck. Time travel, professor, is I guess my favorite subject in all the world, actually, and I have been thinking so hard about it for years and years and years. Is time travel going to be eventually possible, in your opinion?
 
 [00:43:59] J. Richard Gott III:  
-Well, time travel to the future is possible. Einstein showed that in 1905, moving clocks tick slowly, and so if you wanted to visit the world in the year 3000. All you'd have to do is get on a spaceship and go at 99.995% the speed of light. Go out to a star 500 light-years away. Turn around, come back. When you got back, the Earth would be a thousand years older, but you would have only aged 10 years. So this is how you can visit the future.
+Well, time travel to the future is possible. Einstein showed that in 1905, moving clocks tick slowly, and so if you wanted to visit the world in the year 3000. All you'd have to do is get on a spaceship and go at 99.995% the speed of light. Go out to a star 500 light-years away. Turn around, come back. When you got back, the Earth would be 1,000 years older, but you would have only aged 10 years. So this is how you can visit the future.
 
 [00:44:41] Art Bell:  
 Well, that would be one way. That would be one way, but of course we can't go that fast just yet, can we?
@@ -704,16 +704,16 @@ How?
 Well, you just build a closed life support system to slow the rocket down. I should mention probably the best thing to do would be use matter-antimatter fuel. We have antimatter. We make it an atom at a time today. You would have to make it and store it in large quantities, but that's an efficient way to slow down. So you turn off the laser and you and then you fire the rocket in about the back, and that slows you down for six years. When you get to the other end, you use that antimatter rocket to continue to accelerate back toward the Earth. And then, as you're coming in on the final leg, when you're slowing down coming into Earth, then we could use a laser to again, you pull out another mirror, and laser would slow you down efficiently as you came back to Earth.
 
 [00:49:09] Art Bell:  
-A thousand years in the future?
+1,000 years in the future?
 
 [00:49:11] J. Richard Gott III:  
 Yeah,
 
 [00:49:12] Art Bell:  
-That's unimaginable. I mean, just in the in you know, in the time that I've been alive, I remember when my dad carried in the first little seven-inch television we had, and look where we are today. So, a thousand years, you'd be coming to an alien planet, wouldn't you?
+That's unimaginable. I mean, just in the in you know, in the time that I've been alive, I remember when my dad carried in the first little seven-inch television we had, and look where we are today. So, 1,000 years, you'd be coming to an alien planet, wouldn't you?
 
 [00:49:28] J. Richard Gott III:  
-Well, yes, it'd be quite different. As different as the world was a thousand years ago. I think. I mean, you can compare what it was like.
+Well, yes, it'd be quite different. As different as the world was 1,000 years ago. I think. I mean, you can compare what it was like.
 
 [00:49:38] Art Bell:  
 Yeah, be an alien planet.
@@ -740,7 +740,7 @@ So even Einstein says time travel is possible to the future at least.
 That's true. That was in Einstein's theory of special relativity, which he brought out in 1905. Time travel to the future was possible, and his theory of curved space-time, though his general theory of relativity, which is his theory that explains gravity as being a curvature of space and time, that theory opens the door, opens the possibility for time travel to the past, even.
 
 [00:51:59] Art Bell:  
-We will get to that. I'm still thinking about time travel to the future. Okay. If you went a thousand years into the future, aside from coming back to an alien planet, with time travel to the future, is there any sort of paradox problem contemplated at all, or no problem? It's just you're a heathen in a thousand years in the future.
+We will get to that. I'm still thinking about time travel to the future. Okay. If you went 1,000 years into the future, aside from coming back to an alien planet, with time travel to the future, is there any sort of paradox problem contemplated at all, or no problem? It's just you're a heathen in 1,000 years in the future.
 
 [00:52:19] J. Richard Gott III:  
 That's true. Right.
@@ -752,10 +752,10 @@ So you couldn't really take advantage of anything. If anything, they'd take adva
 That's right. So no, there's are no there are no interesting paradoxes like that.
 
 [00:52:32] Art Bell:  
-And as far as let's say that you had an opportunity to do it, this is a kind of a different sort of question, Professor. But if you could go a thousand years into the future, would you do it, or would you? How much fear would you have that you would come back to a scalded, burned hulk of a planet that once held human life and now doesn't anymore? Thousand years from now.
+And as far as let's say that you had an opportunity to do it, this is a kind of a different sort of question, Professor. But if you could go 1,000 years into the future, would you do it, or would you? How much fear would you have that you would come back to a scalded, burned hulk of a planet that once held human life and now doesn't anymore? Thousand years from now.
 
 [00:52:55] J. Richard Gott III:  
-I think if I came back a thousand years in the future, I would find people here. I think that I mean if you ask me where I'd like to go in the future, I think I would be even more venturesome. I would go I would like to go about 200,000 years in the future. That's as long as human beings, our species, Homo sapiens, has been around on the Earth. And so, I'd like to go 200,000 years in the future and see what had become of the human race. See whether we were still surviving, and if so, what we were up to.
+I think if I came back 1,000 years in the future, I would find people here. I think that I mean if you ask me where I'd like to go in the future, I think I would be even more venturesome. I would go I would like to go about 200,000 years in the future. That's as long as human beings, our species, Homo sapiens, has been around on the Earth. And so, I'd like to go 200,000 years in the future and see what had become of the human race. See whether we were still surviving, and if so, what we were up to.
 
 [00:53:31] Art Bell:  
 You believe in evolution, right?
@@ -895,7 +895,7 @@ So again, if you were sitting in Jodie Foster's seat in front of that panel,
 Yeah,
 
 [01:06:28] Art Bell:  
-And they laid it on you, look, Professor. Yes, we are prepared to spend the money to send you a thousand years into the future. Yes, but really, your family, everything you know, everything you're familiar with, it's all going to be gone, Professor. It's a one-way ticket to the future. As you really, really, really thought about that, you would jump at it, huh?
+And they laid it on you, look, Professor. Yes, we are prepared to spend the money to send you 1,000 years into the future. Yes, but really, your family, everything you know, everything you're familiar with, it's all going to be gone, Professor. It's a one-way ticket to the future. As you really, really, really thought about that, you would jump at it, huh?
 
 [01:06:53] J. Richard Gott III:  
 Yes, I would go. Let me tell you, I met- one of my friends is Story Musgrave, who's an astronaut that helped to fix the Hubble Space Telescope.
@@ -925,16 +925,16 @@ Oh, in fact, the current trends in industrialized countries are that it is going
 Right.
 
 [01:08:53] Art Bell:  
-So I would agree with that, but again, I would think the chances, even a thousand years in the future, look if based on current trends, I mean, look around the world right now. Nuclear proliferation all over the place. India and Pakistan are making noises at each other tonight. We're in the middle of God knows what, and it could become God knows what. There are so many dangers: biological, chemical. Surely somebody out there has a bug that you know a Twelve Monkeys bug out there somewhere.
+So I would agree with that, but again, I would think the chances, even 1,000 years in the future, look if based on current trends, I mean, look around the world right now. Nuclear proliferation all over the place. India and Pakistan are making noises at each other tonight. We're in the middle of God knows what, and it could become God knows what. There are so many dangers: biological, chemical. Surely somebody out there has a bug that you know a Twelve Monkeys bug out there somewhere.
 
 [01:09:22] J. Richard Gott III:  
 Sure.
 
 [01:09:22] Art Bell:  
-And so the odds of us still being around in a thousand years, with Dr. Kaku's theory or anybody else's, it seems to me, are pretty slim. Possible, but slim.
+And so the odds of us still being around in 1,000 years, with Dr. Kaku's theory or anybody else's, it seems to me, are pretty slim. Possible, but slim.
 
 [01:09:35] J. Richard Gott III:  
-Well, well, I think the sobering thought is that we're sitting here. You and I are born, and we're sitting here, and the human race is 200,000 years old, and the typical mammal species lasts two million years. That's the typical longevity, the average longevity of mammal species. So we're not remarkably old relative to other mammal species. In fact, if you look across species, we're just all species to mammal species. Mammals don't live any longer than your average, you know, insect species and so forth. And so there's no big positive correlation that we would like to hear between intelligence and how long you last as a species. So I think all of these things make us keenly aware, particularly the fact that you and I are having this conversation on the Earth, on the home planet. If people colonize off and colonize the whole galaxy. Then you and I are very lucky to be living on the home planet. When most all human beings or intelligent beings that evolve from us will be living elsewhere in the galaxy. So that's our
+Well, well, I think the sobering thought is that we're sitting here. You and I are born, and we're sitting here, and the human race is 200,000 years old, and the typical mammal species lasts 2 million years. That's the typical longevity, the average longevity of mammal species. So we're not remarkably old relative to other mammal species. In fact, if you look across species, we're just all species to mammal species. Mammals don't live any longer than your average, you know, insect species and so forth. And so there's no big positive correlation that we would like to hear between intelligence and how long you last as a species. So I think all of these things make us keenly aware, particularly the fact that you and I are having this conversation on the Earth, on the home planet. If people colonize off and colonize the whole galaxy. Then you and I are very lucky to be living on the home planet. When most all human beings or intelligent beings that evolve from us will be living elsewhere in the galaxy. So that's our
 
 [01:10:46] Art Bell:  
 That's our safety margin, right?
@@ -967,7 +967,7 @@ It should be possible, though, shouldn't it?
 Well, we think that it may be possible under the laws of physics, and so some super civilization, if it's possible under the laws of physics, then some super civilization, maybe not us, but maybe some intelligent civilization in the universe will be lucky enough to survive and become powerful enough. I mean, just to give you an idea, the sort of wormhole solution that Kip Thorne and his associates talked about involves a mass of 200 million solar masses, so 200 million times the mass of the sun. So we're talking about really vast engineering projects here.
 
 [01:12:27] Art Bell:  
-I know, but look how far we've come. So let's assume, for the sake of the discussion, that we have arrived there. It's a million years in the future, and we now have time traveled to the past.
+I know, but look how far we've come. So let's assume, for the sake of the discussion, that we have arrived there. It's 1 million years in the future, and we now have time traveled to the past.
 
 [01:12:38] J. Richard Gott III:  
 Right.

@@ -1624,7 +1624,7 @@ And had to be created from a high intensity gamma proton ray beam directed from 
 Okay, for a pole flip, I'm sure he's about to be killed for what he just said. But go ahead.
 
 [02:31:57] Stanton Friedman:  
-I worry about things like that, like CMEs and so forth, and also the fact that we've had a planet here for over four billion years, and our recorded history is really very short. And I don't see that we're any smarter than the Greeks were. We know some things they didn't know, but no more intelligent. Greek literature is not children's literature, for example. So I think we are living in a world in which we are quite ignorant about the past, and I think there may very well have been advanced civilizations here. Now we may be somebody's colony too. It's a penal colony. They dumped all the bad boys and girls here, and that's why we're so nasty to each other.
+I worry about things like that, like CMEs and so forth, and also the fact that we've had a planet here for over 4 billion years, and our recorded history is really very short. And I don't see that we're any smarter than the Greeks were. We know some things they didn't know, but no more intelligent. Greek literature is not children's literature, for example. So I think we are living in a world in which we are quite ignorant about the past, and I think there may very well have been advanced civilizations here. Now we may be somebody's colony too. It's a penal colony. They dumped all the bad boys and girls here, and that's why we're so nasty to each other.
 
 [02:32:38] Art Bell:  
 Could be.

@@ -2347,7 +2347,7 @@ Thank you.
 That's a really sad thing to consider.
 
 [03:00:16] Ed Dames:  
-It wasn't only sad to consider, Art. Think of me as a seventeen-year-old. I was in the army from the time I was seventeen to forty-one, with a you know four-year break to go to a university, and having served my country, I refused to believe that that anything like this could happen. I didn't want to believe it, but as a remote viewer, there it was, and there was no way. There was unequivocally that there was something that was fired from within the vehicle, and that means that it had to be put there.
+It wasn't only sad to consider, Art. Think of me as a 17-year-old. I was in the army from the time I was seventeen to forty-one, with a you know four-year break to go to a university, and having served my country, I refused to believe that that anything like this could happen. I didn't want to believe it, but as a remote viewer, there it was, and there was no way. There was unequivocally that there was something that was fired from within the vehicle, and that means that it had to be put there.
 
 [03:00:46] Art Bell:  
 A lot of my innocence is gone too. There really was a day, Ed, when I believed everything the FBI. If the FBI would come to a podium, make an announcement, boy, I'll tell you, it was good as gold for me. And I don't know exactly when that day stopped, but it was sometime after the assassination. That changed America. That was a real turning point in America for a lot of people. Whether you believe in a conspiracy or not, JFK's murder, assassination, was a turning point, wasn't it?
@@ -2476,7 +2476,7 @@ And there's a lot of there are a lot of robotic or android types out there too. 
 All right, Ed. With respect to what you said earlier about the plant pathogen, ah, gosh, particularly with this late news. If all of this would come to pass, Ed, 85% to pass on, 15% to linger
 
 [03:10:06] Ed Dames:  
-Within about a ten-year period.
+Within about a 10-year period.
 
 [03:10:08] Art Bell:  
 Yeah, wouldn't it be true, Ed, that there would be a lot of people out there that, frankly, would be better off not knowing?

@@ -124,7 +124,7 @@ Anyway, so back to business. Earth changes, and to me, you know, what it comes d
 Huh.
 
 [00:24:33] Caller 1 (Brian):  
-Magnetic repulsion of negative human energy that was planted really by an enemy. You know, six thousand years.
+Magnetic repulsion of negative human energy that was planted really by an enemy. You know, 6,000 years.
 
 [00:24:40] Art Bell:  
 You're saying we are doing it?
@@ -3015,7 +3015,7 @@ Forty.
 Then before this, I lived as a fox. I loved it that time. Before that, I was in my craft, and I must return to it before I left it, not like it should be. Sometimes I think that I should go back to my craft, and I should leave this earth for it scares me much. Mankind scares me more than any other being upon this land. But then, other time, I say to myself, I do more harm than good. Should I go and run and hide?
 
 [02:50:04] Art Bell:  
-Well, you are at least an alien with a conscience. Thank you. So there is a female alien, and now that's rather unusual. We haven't had a lot of female aliens, who, in order to continue, must take over a body, a consciousness, a soul, as you wish, and feels guilt about it. That would be quite a moral dilemma, wouldn't it? Although, in most cases, most beings would opt for life. In fact, there is a very, very good question for the rest of you. If, as you grew older, you had the opportunity to co-opt another living being, in effect, take over its mind and its body and its everything that it is, except that it would be your consciousness that would inhabit this body. Do you think you would, or would your moral principles preclude you from doing it? In other words, if you could continue life as you grew older by scoping some nineteen-year-old somewhere and virtually taking over that person's body, soul, and mind, would you do it, or would your moral code prevent you from such a thing? That's a very interesting question. In effect, yes, killing. East of the Rockies, you're on the air. Hello.
+Well, you are at least an alien with a conscience. Thank you. So there is a female alien, and now that's rather unusual. We haven't had a lot of female aliens, who, in order to continue, must take over a body, a consciousness, a soul, as you wish, and feels guilt about it. That would be quite a moral dilemma, wouldn't it? Although, in most cases, most beings would opt for life. In fact, there is a very, very good question for the rest of you. If, as you grew older, you had the opportunity to co-opt another living being, in effect, take over its mind and its body and its everything that it is, except that it would be your consciousness that would inhabit this body. Do you think you would, or would your moral principles preclude you from doing it? In other words, if you could continue life as you grew older by scoping some 19-year-old somewhere and virtually taking over that person's body, soul, and mind, would you do it, or would your moral code prevent you from such a thing? That's a very interesting question. In effect, yes, killing. East of the Rockies, you're on the air. Hello.
 
 [02:51:43] Caller 46:  
 Oh, I'm so thankful that I got through.

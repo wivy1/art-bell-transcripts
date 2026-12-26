@@ -917,7 +917,7 @@ But it goes into that the El Ninos would be that that they would come in, and th
 They're also talking about the jet stream actually coming down on deck.
 
 [01:41:58] Robert Ghost Wolf:  
-Well, the jet stream has been ripped apart by the El Nino. Yep. I mean, that's like a major. Everything that we calculate our weather on for the last hundred years with the Weather Bureau, they can't calculate it on now because everything's moving in different patterns.
+Well, the jet stream has been ripped apart by the El Nino. Yep. I mean, that's like a major. Everything that we calculate our weather on for the last 100 years with the Weather Bureau, they can't calculate it on now because everything's moving in different patterns.
 
 [01:42:13] Art Bell:  
 People, however, will argue that El Nino is a repeating weather pattern that has been with us many, many, many times before.
@@ -1241,7 +1241,7 @@ Hi, it's Gordon from Vegas.
 Yes, Gordon.
 
 [02:19:28] Caller 5 (Gordon):  
-Like to say good evening to both of you. And a point for Robert or a question, I imagine, is I used to study a lot of the Indian traditions and memory beliefs, that sort of thing. And I came across a couple interesting facts that when the first Europeans came to North America, there were tales of very large animals that, in the last hundred years or so, they attributed to possibly being dinosaurs. And I was wondering if he thought that they were racial memories or like a sweat lodge memory that was passed on to him, or whether the people were actually here at that time.
+Like to say good evening to both of you. And a point for Robert or a question, I imagine, is I used to study a lot of the Indian traditions and memory beliefs, that sort of thing. And I came across a couple interesting facts that when the first Europeans came to North America, there were tales of very large animals that, in the last 100 years or so, they attributed to possibly being dinosaurs. And I was wondering if he thought that they were racial memories or like a sweat lodge memory that was passed on to him, or whether the people were actually here at that time.
 
 [02:20:11] Robert Ghost Wolf:  
 The people or the beasts?

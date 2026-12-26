@@ -4814,7 +4814,7 @@ Oh yeah.
 Oh okay. I'll tell you
 
 [03:08:24] Caller 68 (David):  
-About a hundred million years old or so. Okay.
+About 100 million years old or so. Okay.
 
 [03:08:26] Art Bell:  
 Well.

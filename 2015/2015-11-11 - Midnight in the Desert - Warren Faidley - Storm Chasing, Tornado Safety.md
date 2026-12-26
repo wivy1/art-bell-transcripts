@@ -1342,7 +1342,7 @@ Well, I'm in IT with an oil and natural gas company here, and
 I'm sure you think there's no problem with fracking.
 
 [02:14:34] Caller 15:  
-Well, fracking itself has been going on for nearly a hundred years.
+Well, fracking itself has been going on for nearly 100 years.
 
 [02:14:40] Art Bell:  
 Yeah.

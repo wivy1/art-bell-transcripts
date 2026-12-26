@@ -1479,10 +1479,10 @@ Circle, huh?
 Yeah, absolutely. That you, if you go far enough in a straight line from the Earth, you'll eventually come back to the Earth.
 
 [02:03:43] Art Bell:  
-Well, if you look at what conventional science says about the Big Bang, it it seems to look out about fifteen billion years and say the objects that we can see as far as we can see are it's about fifteen billion years, and that the Big Bang all began from one central point and through began throwing objects in an outward direction, and the most distant we can see is about fifteen billion years out. Well, a really good question is what's beyond that.
+Well, if you look at what conventional science says about the Big Bang, it it seems to look out about 15 billion years and say the objects that we can see as far as we can see are it's about 15 billion years, and that the Big Bang all began from one central point and through began throwing objects in an outward direction, and the most distant we can see is about 15 billion years out. Well, a really good question is what's beyond that.
 
 [02:04:13] Kevin Randle:  
-And I think if we could see, then there would be objects behind that because every time we've limited ourselves on how far we can see out from the Earth, new technology pushes that limit back. Because I seem to remember 25 years ago reading something that we could see about six billion years out, and now it's fifteen billion years. And the Hubble is pushing that back even further. So, yeah,
+And I think if we could see, then there would be objects behind that because every time we've limited ourselves on how far we can see out from the Earth, new technology pushes that limit back. Because I seem to remember 25 years ago reading something that we could see about six billion years out, and now it's 15 billion years. And the Hubble is pushing that back even further. So, yeah,
 
 [02:04:40] Art Bell:  
 Who knows? All right. Well, then, what is that going to do to the whole Big Bang theory? Does it mean there was more than one Big Bang? That there are other that there's there is something beyond? I mean, you have to imagine there is something beyond that 15 billion light year mark.

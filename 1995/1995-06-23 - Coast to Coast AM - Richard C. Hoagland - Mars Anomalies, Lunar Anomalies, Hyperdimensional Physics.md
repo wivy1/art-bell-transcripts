@@ -278,7 +278,7 @@ The founder of hyperdimensional physics is not me.
 Yes.
 
 [00:17:45] Richard C. Hoagland:  
-It is a gentleman named James Clerk Maxwell, who was an English physicist, writing and working and studying and trying to figure this stuff out over a hundred years ago in London, and he was basically the founder of modern electromagnetic theory, and it was he who coined coined the term hyperdimensional, not me.
+It is a gentleman named James Clerk Maxwell, who was an English physicist, writing and working and studying and trying to figure this stuff out over 100 years ago in London, and he was basically the founder of modern electromagnetic theory, and it was he who coined coined the term hyperdimensional, not me.
 
 [00:18:04] Art Bell:  
 All right. In a nutshell, what does it mean?

@@ -410,10 +410,10 @@ Ha ha ha ha ha! That's a way to put it, all right. And that, that of course, int
 Okay.
 
 [00:31:14] Art Bell:  
-And it's a question for you: Will nanotechnology be able to constantly repair our bodies? If so, how soon can I expect to have the body of a 20-year-old again? Oh no! Wait, there's more. Overpopulation and space travel are my concerns. If this technology can indefinitely extend human life, we'll have to get off the rock, this rock, or stop having children till we can extend life. That would change everything. I just hope I live to see it. If I do, we might run into each other a thousand years from now on some other planet and talk about old times. That's from Gary in Kodiak.
+And it's a question for you: Will nanotechnology be able to constantly repair our bodies? If so, how soon can I expect to have the body of a 20-year-old again? Oh no! Wait, there's more. Overpopulation and space travel are my concerns. If this technology can indefinitely extend human life, we'll have to get off the rock, this rock, or stop having children till we can extend life. That would change everything. I just hope I live to see it. If I do, we might run into each other 1,000 years from now on some other planet and talk about old times. That's from Gary in Kodiak.
 
 [00:31:49] Elton Elliott:  
-Well, Gary, you might very well be correct. We might indeed do that a thousand years from now. It would be certainly a fond wish of mine. The way that, and you're also correct that that when you have longevity, you also change from a culture, and this is this is crucial. You change from a culture of death, which is what our culture is today. All all, I mean, the pension funds, insurance companies-they're all based on death.
+Well, Gary, you might very well be correct. We might indeed do that 1,000 years from now. It would be certainly a fond wish of mine. The way that, and you're also correct that that when you have longevity, you also change from a culture, and this is this is crucial. You change from a culture of death, which is what our culture is today. All all, I mean, the pension funds, insurance companies-they're all based on death.
 
 [00:32:19] Art Bell:  
 True.

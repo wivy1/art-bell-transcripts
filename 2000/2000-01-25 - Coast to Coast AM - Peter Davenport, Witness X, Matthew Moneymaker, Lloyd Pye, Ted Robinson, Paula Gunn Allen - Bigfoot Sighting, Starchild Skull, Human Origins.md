@@ -953,10 +953,10 @@ And.
 Nine hundred years.
 
 [01:10:19] Art Bell:  
-Nine hundred years old.
+900 years old.
 
 [01:10:21] Lloyd Pye:  
-Nine hundred. Height of the Aztec Empire, or you know, the cave. Well, excuse me, the tunnel. When we first got this art, We assumed, we just assumed that it would have been within the last three hundred years. the The skulls looked pretty good, and when people would look at them, we'd ask them for just an eyeball estimate, experts and specialists, and they'd say hundred, two hundred years, maybe. So we put it in the time of the Spaniards forcing the natives to dig gold and silver mines. It made sense. We get back the report though, finally, and it's nine hundred years. So if in fact the city was
+Nine hundred. Height of the Aztec Empire, or you know, the cave. Well, excuse me, the tunnel. When we first got this art, We assumed, we just assumed that it would have been within the last 300 years. the The skulls looked pretty good, and when people would look at them, we'd ask them for just an eyeball estimate, experts and specialists, and they'd say hundred, two hundred years, maybe. So we put it in the time of the Spaniards forcing the natives to dig gold and silver mines. It made sense. We get back the report though, finally, and it's 900 years. So if in fact the city was
 
 [01:10:59] Art Bell:  
 Wrecked, hold it, Lloyd. That report dated it by what means?
@@ -971,10 +971,10 @@ Carbon, all right, thanks.
 Carbon fourteen.
 
 [01:11:07] Art Bell:  
-That's what I wanted to know. Carbon fourteen. Carbon fourteen. Nine hundred years.
+That's what I wanted to know. Carbon fourteen. Carbon fourteen. 900 years.
 
 [01:11:11] Lloyd Pye:  
-Nine hundred years. Yeah. So we nine nine hundred plus or minus forty. So what we're looking at is something a mine tunnel that would have been dug in the period of the Aztecs when they were mining gold and silver for their gods. So we were off by quite a bit in our estimate there, but nonetheless, nine hundred years is the result.
+900 years. Yeah. So we nine nine hundred plus or minus forty. So what we're looking at is something a mine tunnel that would have been dug in the period of the Aztecs when they were mining gold and silver for their gods. So we were off by quite a bit in our estimate there, but nonetheless, 900 years is the result.
 
 [01:11:36] Art Bell:  
 Everybody's gods wants got gold and silver,
@@ -1214,7 +1214,7 @@ Indirectly through a friend of ours, common friend, showed me the photographs an
 What delineate you've never seen anything like it? Would that include the possibility or even probability of a simple human deformity?
 
 [01:33:30] Ted Robinson:  
-Well, of course, in the course of human evolution, we've gone through a lot of changes over the last four million years, and one of the striking things, if you, as an example, I don't know if anyone who's listening has a copy of the August twenty third, nineteen ninety nine copy of Time magazine, is quite a good article on how man evolved. And if you take Australopithecus afarensis, a creature that existed three point six million to two point nine million years ago in Laetoli, Tanzania, the striking thing is the very small braincase and the very large face. And with evolution over the last four million years, what has occurred has been a gradual expansion of the braincase as the brain became larger, and the face has become smaller. And Lloyd has measured. I'm taking Lloyd's word for this because it's a tricky thing to do. But he has measured the brain volume of this particular skull and states that it's 400 cc larger than a human adult. Now, in terms of our evolution, 200 cc increase is that a constitutes a different species of
+Well, of course, in the course of human evolution, we've gone through a lot of changes over the last four million years, and one of the striking things, if you, as an example, I don't know if anyone who's listening has a copy of the August twenty third, nineteen ninety nine copy of Time magazine, is quite a good article on how man evolved. And if you take Australopithecus afarensis, a creature that existed three point six million to two point nine million years ago in Laetoli, Tanzania, the striking thing is the very small braincase and the very large face. And with evolution over the last 4 million years, what has occurred has been a gradual expansion of the braincase as the brain became larger, and the face has become smaller. And Lloyd has measured. I'm taking Lloyd's word for this because it's a tricky thing to do. But he has measured the brain volume of this particular skull and states that it's 400 cc larger than a human adult. Now, in terms of our evolution, 200 cc increase is that a constitutes a different species of
 
 [01:34:56] Art Bell:  
 A different species.

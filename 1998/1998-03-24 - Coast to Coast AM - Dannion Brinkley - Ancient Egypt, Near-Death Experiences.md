@@ -86,7 +86,7 @@ It's in the south. It's in the southwest part of the desert, about 450 miles sou
 Right.
 
 [00:05:05] Dannion Brinkley:  
-So they're digging there to lay out a set of pipes, and they discover this monument that, without question, because of the layers of the mud and what they're looking at and how they're looking at it. This thing was over ten thousand years old.
+So they're digging there to lay out a set of pipes, and they discover this monument that, without question, because of the layers of the mud and what they're looking at and how they're looking at it. This thing was over 10,000 years old.
 
 [00:05:22] Art Bell:  
 Uh-oh.
@@ -110,7 +110,7 @@ Well, you know, Abydos is like the oldest place that they knew to think about wh
 Right.
 
 [00:06:09] Dannion Brinkley:  
-And they just updated it. I mean, the updates now from the German scientists who are working there and excavating this place now make it. It was like four thousand BC, and they've added at least a hundred and fifty years to it, conservative, and it could be a thousand years. But what they're discovering is that this temple is built on top of another one.
+And they just updated it. I mean, the updates now from the German scientists who are working there and excavating this place now make it. It was like four thousand BC, and they've added at least a hundred and fifty years to it, conservative, and it could be 1,000 years. But what they're discovering is that this temple is built on top of another one.
 
 [00:06:34] Art Bell:  
 Oh.
@@ -245,7 +245,7 @@ Well, yes, right there. So, what I'm trying to get across is this: there is so m
 Right.
 
 [00:19:13] Dannion Brinkley:  
-That every day something amazing is happening. When you just discover irrigation, that discover and digging irrigations and flooding the lower Nile, you discover ten thousand year old places. Then it's going to really modernize how we look at it. Well, this stuff is all happening now, Art. What we have to do, and what the cruise is in this big conference about next year, is to put definitive people in place so that those who are looking at these issues can continue to look at them, watch them unfold, and be able to put out honest, pure, good information for all the rest of us to hear. Because just me wandering for three weeks there, and knowing that as these discoveries come about and seeing these things, we also have to be careful of the fact that what's going on in the terrorist side of it, and what wants us to stop what wants to stop us from knowing about this information, and not to place it all on just Egypt and Egyptologists and Zahi, but on whole other systems that are in place. That once we know where we came from, say if this chamber is discovered, or that Robert and Graham and John Anthony are right about that this thing is ten to fifteen to twenty thousand years old, who are we then?
+That every day something amazing is happening. When you just discover irrigation, that discover and digging irrigations and flooding the lower Nile, you discover 10,000 year old places. Then it's going to really modernize how we look at it. Well, this stuff is all happening now, Art. What we have to do, and what the cruise is in this big conference about next year, is to put definitive people in place so that those who are looking at these issues can continue to look at them, watch them unfold, and be able to put out honest, pure, good information for all the rest of us to hear. Because just me wandering for three weeks there, and knowing that as these discoveries come about and seeing these things, we also have to be careful of the fact that what's going on in the terrorist side of it, and what wants us to stop what wants to stop us from knowing about this information, and not to place it all on just Egypt and Egyptologists and Zahi, but on whole other systems that are in place. That once we know where we came from, say if this chamber is discovered, or that Robert and Graham and John Anthony are right about that this thing is ten to fifteen to twenty thousand years old, who are we then?
 
 [00:20:36] Art Bell:  
 Well, that shatters everything. Let me tell you, I had Dr. Tom Van Flandern on the show the other night, about a week ago, I think it was, Dannion, and he's an astronomer and a very prestigious astronomer, and it is his view. He's beginning to warn people. As you know, we're about to take high res photos of Mars, of the Cydonia region, if we get lucky, and he's starting to warn people that it is his firm belief that the objects on Mars, the face, and all the other things, are not natural. And when we discover they are not natural, it's going to be a really, really big shock to the system. Yeah. In other words, things may not be as we thought they were.
@@ -275,13 +275,13 @@ No, no.
 It was a report done for the government that suggested if alien contact was made, or if we were to discern something about our background, like you and I are talking about right now, it could not be released. The social disruption, the paradigms of science that would fall, would be so great that the information would have to be withheld. That was a report done for the government by the Brookings Institute.
 
 [00:23:29] Dannion Brinkley:  
-Well, I can accept that someone thinks that, okay, but I don't buy it. 48 years old, Art, like a lot of people in this age group, and we can take anything. We just want to know the truth. And I believe that the opportunity of where what's happened in Egypt in the Middle East, we will either seize the day. I don't have to go to Mars to discover if these chambers are there. And the belief that how they built the pyramids is one thing, but what the pyramids, a lot of them are built on these cult temples, as they call them, are so old that they are ten to twenty thousand years older than we've ever thought that they could be, or at least seven thousand years older. And even Egyptologists are admitting to a hundred and fifty to two hundred to three hundred years older than their estimates because of the writings that they're discovering, and that there are writings now on monuments that are being discovered that no one's been there for 10,000 years digging holes to wear irrigation. Then we're in a place where we have the chance to watch it, to be observant of it, to be a part of this unfoldment. I want to know because at first I know that you don't die.
+Well, I can accept that someone thinks that, okay, but I don't buy it. 48 years old, Art, like a lot of people in this age group, and we can take anything. We just want to know the truth. And I believe that the opportunity of where what's happened in Egypt in the Middle East, we will either seize the day. I don't have to go to Mars to discover if these chambers are there. And the belief that how they built the pyramids is one thing, but what the pyramids, a lot of them are built on these cult temples, as they call them, are so old that they are ten to twenty thousand years older than we've ever thought that they could be, or at least 7,000 years older. And even Egyptologists are admitting to a hundred and fifty to two hundred to three hundred years older than their estimates because of the writings that they're discovering, and that there are writings now on monuments that are being discovered that no one's been there for 10,000 years digging holes to wear irrigation. Then we're in a place where we have the chance to watch it, to be observant of it, to be a part of this unfoldment. I want to know because at first I know that you don't die.
 
 [00:24:43] Art Bell:  
-What about the Bible, then? The Bible suggests to those who read it verbatim that the Earth is six thousand years old. There was the Garden of Eden. We were tossed out of the Garden of Eden for sin, and the apple and the whole thing. And you know, there is a very specific paradigm there that is not a trivial one, and that group would not accept this kind of news well.
+What about the Bible, then? The Bible suggests to those who read it verbatim that the Earth is 6,000 years old. There was the Garden of Eden. We were tossed out of the Garden of Eden for sin, and the apple and the whole thing. And you know, there is a very specific paradigm there that is not a trivial one, and that group would not accept this kind of news well.
 
 [00:25:12] Dannion Brinkley:  
-Well, I can understand that too, and I agree. I mean, I agree with it. But any, the Earth is older than six thousand years old,
+Well, I can understand that too, and I agree. I mean, I agree with it. But any, the Earth is older than 6,000 years old,
 
 [00:25:21] Art Bell:  
 And it would appear so.
@@ -967,7 +967,7 @@ Too early.
 Yep. Okay, I was really curious about that.
 
 [01:17:33] Dannion Brinkley:  
-Well, what they did-they just discovered it. This is a month less than a month old, and no one has been in that desert in like 5,000 years. And they were digging, and they looked at the monument, and they looked at the hieroglyphics or the inscriptions, and they knew it was nothing that they've seen before. And they looked at the dates of those that were prior to that, and they know it's over ten thousand years old. This is a temple, and it's buried under enormous amounts of silt and desert sand. You know, they would have not discovered it if they weren't digging holes twenty, thirty feet deep in the middle of the desert to irrigate it. I wonder what else is lying out there. All right, did we tell people that they can learn more about all that tour business and the stuff by calling 1-800-888-5509.
+Well, what they did-they just discovered it. This is a month less than a month old, and no one has been in that desert in like 5,000 years. And they were digging, and they looked at the monument, and they looked at the hieroglyphics or the inscriptions, and they knew it was nothing that they've seen before. And they looked at the dates of those that were prior to that, and they know it's over 10,000 years old. This is a temple, and it's buried under enormous amounts of silt and desert sand. You know, they would have not discovered it if they weren't digging holes twenty, thirty feet deep in the middle of the desert to irrigate it. I wonder what else is lying out there. All right, did we tell people that they can learn more about all that tour business and the stuff by calling 1-800-888-5509.
 
 [01:18:21] Art Bell:  
 What is that number?
@@ -1174,13 +1174,13 @@ Yeah, yeah, that's like digging your own grave later on.
 I had four healthy children.
 
 [01:31:50] Art Bell:  
-Eleven-year-olds never ever thought about that kind of thing.
+11-year-olds never ever thought about that kind of thing.
 
 [01:31:55] Caller 13 (Joanne):  
 No.
 
 [01:31:55] Art Bell:  
-Eleven-year-olds never did that kind of thing. I don't care what people say. We didn't get stories like this when you and I were eleven. Period.
+11-year-olds never did that kind of thing. I don't care what people say. We didn't get stories like this when you and I were eleven. Period.
 
 [01:32:06] Caller 13 (Joanne):  
 Yes, and we had good mothers and dads.

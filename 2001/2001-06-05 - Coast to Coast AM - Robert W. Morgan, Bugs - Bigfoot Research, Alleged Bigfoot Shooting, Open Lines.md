@@ -2104,7 +2104,7 @@ Yeah.
 What are you guys talking about? Getting old? This nonsense.
 
 [02:18:19] Art Bell:  
-Well, I mean, one never knows. Forty-year-olds drop dead all the time. That's true, Robert. Not everybody is Robert W. Morgan. Some people realize mortality sooner than later, and it does happen. So, you know, day to day, we don't know. None of us know. All right. Well, look, I already this is or yeah, I know you would. And if I could let you believe me, Robert, I would. We'll see what Bugs decides to do. If he wants you to have the information, then Bugs, let me know. Otherwise, I don't know what the hell I'm going to do. Let's leave it there for a second. Now, a little more on Bigfoot. You said part of our, you know, a step in our evolution is what you believe.
+Well, I mean, one never knows. 40-year-olds drop dead all the time. That's true, Robert. Not everybody is Robert W. Morgan. Some people realize mortality sooner than later, and it does happen. So, you know, day to day, we don't know. None of us know. All right. Well, look, I already this is or yeah, I know you would. And if I could let you believe me, Robert, I would. We'll see what Bugs decides to do. If he wants you to have the information, then Bugs, let me know. Otherwise, I don't know what the hell I'm going to do. Let's leave it there for a second. Now, a little more on Bigfoot. You said part of our, you know, a step in our evolution is what you believe.
 
 [02:19:00] Robert W. Morgan:  
 Yes.

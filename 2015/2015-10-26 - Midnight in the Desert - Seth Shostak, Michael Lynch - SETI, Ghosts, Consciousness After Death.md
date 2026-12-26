@@ -204,7 +204,7 @@ Well, you could do that. The old spark transmitters, which I think you're referr
 Yes.
 
 [00:19:32] Seth Shostak:  
-More than a hundred years ago, the very earliest radio transmitters in the 1890s and so forth, they did make radio waves, and they made radio waves that made noise all over the band, just the way a bolt of lightning does. But as soon as you learn a little bit about you know radio engineering, you stop doing that because you're paying for all those kilowatt hours to make signals that are all over the dial. Whereas, in fact, you want them at a specific point on the dial because you get more information that way. So, you know, I don't think that they're using spark transmitters, but of course, you know, they didn't send me any email about what they're using, if they're using anything at all.
+More than 100 years ago, the very earliest radio transmitters in the 1890s and so forth, they did make radio waves, and they made radio waves that made noise all over the band, just the way a bolt of lightning does. But as soon as you learn a little bit about you know radio engineering, you stop doing that because you're paying for all those kilowatt hours to make signals that are all over the dial. Whereas, in fact, you want them at a specific point on the dial because you get more information that way. So, you know, I don't think that they're using spark transmitters, but of course, you know, they didn't send me any email about what they're using, if they're using anything at all.
 
 [00:20:08] Art Bell:  
 Right. So what I'm getting at here is, even if we don't get a specific signal, as it were, and we may or may not, who knows? But an increased noise floor might indicate an active civilization doing God knows what.
@@ -1043,7 +1043,7 @@ Well, there is an entity in the Bird Cage, in Tombstone, that can try to somehow
 And you know this how, the name?
 
 [01:27:33] Michael Lynch:  
-The lady who led the tour is psychic, and she claims that she has seen several full blown bodied entities early in the morning at that location, walking around like they own the place, dressed in clothing from a period a hundred years ago.
+The lady who led the tour is psychic, and she claims that she has seen several full blown bodied entities early in the morning at that location, walking around like they own the place, dressed in clothing from a period 100 years ago.
 
 [01:27:56] Art Bell:  
 Wow.
@@ -1178,7 +1178,7 @@ Yeah-into our genetic makeup, and so we are born with the consciousness for thos
 All right. Well, here's another one for you, doctor. It has to do with reincarnation. The Buddhists firmly believe in reincarnation. Thank you. I also believe that when a person dies, it seems as though their presence or whatever they are, their soul, seems to remain in the area for a certain amount of time, typically three or four days, and then they do move on. Have you heard anything like that?
 
 [01:45:56] Michael Lynch:  
-Yes, I've heard variations of stories. I've heard that sometimes it's every hundred years a person gets reincarnated, and I've heard it being within a few years. And in India, there was a little girl not too long ago who came out and said she was one of the astronauts who died in the space shuttle incident. She actually knew her father's name. She knew the village where she lived, and she was, you know, less than five or six years old.
+Yes, I've heard variations of stories. I've heard that sometimes it's every 100 years a person gets reincarnated, and I've heard it being within a few years. And in India, there was a little girl not too long ago who came out and said she was one of the astronauts who died in the space shuttle incident. She actually knew her father's name. She knew the village where she lived, and she was, you know, less than five or six years old.
 
 [01:46:24] Art Bell:  
 Yes, that matches up so well with a recent movie called I Origins. Did you see that?

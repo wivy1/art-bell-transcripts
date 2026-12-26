@@ -1880,7 +1880,7 @@ What can we do? We can't change these people. We can't free those people. They h
 What we can do over there is kill terrorists, and that's what we're doing.
 
 [02:20:55] Caller 9 (Joe):  
-Yeah, well, we'll be doing that for the next hundred years.
+Yeah, well, we'll be doing that for the next 100 years.
 
 [02:20:58] Art Bell:  
 Well, would you rather kill them here or rather kill them after they did something in L.A.?

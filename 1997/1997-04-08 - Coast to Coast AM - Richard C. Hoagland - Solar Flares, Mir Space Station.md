@@ -80,7 +80,7 @@ That's the standard model, is the fusion reactor. In fact, our data suggests tha
 On.
 
 [00:02:45] Richard C. Hoagland:  
-Right. One year being one orbit. All right. Okay. It will last for at least another five billion years. Okay. So this is a very natural, normal thing in the immense, enormous history of this star that we are tethered to, called the sun, on which all our life is totally, and I mean totally dependent. In the last 50 years, astronomers, of which I count myself one, because that's my background. This is really kind of, you know, old home for me because I, you know, eat this stuff up, and that's how I got into this field.
+Right. One year being one orbit. All right. Okay. It will last for at least another 5 billion years. Okay. So this is a very natural, normal thing in the immense, enormous history of this star that we are tethered to, called the sun, on which all our life is totally, and I mean totally dependent. In the last 50 years, astronomers, of which I count myself one, because that's my background. This is really kind of, you know, old home for me because I, you know, eat this stuff up, and that's how I got into this field.
 
 [00:03:20] Art Bell:  
 Sure.
@@ -122,7 +122,7 @@ So that's now what's called the total sunspot cycle. Half cycle is 11 years. The
 And we are either at the low point or just coming out of the low point.
 
 [00:06:53] Richard C. Hoagland:  
-We're just coming out of the low point in this eleven-year wax and wane spottedness cycle.
+We're just coming out of the low point in this 11-year wax and wane spottedness cycle.
 
 [00:06:59] Art Bell:  
 Right

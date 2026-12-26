@@ -1451,7 +1451,7 @@ Yeah, in just France alone, 15,000 people died, and I think it was 19,000 people
 You know, they literally don't believe that. A lot of people don't believe that. That's a staggering statistic. That many thousands dead just from the heat.
 
 [02:00:28] Jim Motavalli:  
-Well, this was the warmest summer in five hundred years in Europe. This was just reported in the journal Science, and this is part of a pattern for the last twenty or thirty years of increasingly warm summers in Europe. And again, you can have natural fluctuations. You have freak heat waves and warm summers throughout recorded history. That in itself is not new. But when you have a pattern that is so consistent, and that is what we're beginning to see, we keep having year after year the second warmest year on record, or or the third warmest.
+Well, this was the warmest summer in 500 years in Europe. This was just reported in the journal Science, and this is part of a pattern for the last twenty or thirty years of increasingly warm summers in Europe. And again, you can have natural fluctuations. You have freak heat waves and warm summers throughout recorded history. That in itself is not new. But when you have a pattern that is so consistent, and that is what we're beginning to see, we keep having year after year the second warmest year on record, or or the third warmest.
 
 [02:01:08] Art Bell:  
 I know. I think everybody's seen those headlines on CNN. They're there all the time,
@@ -1711,7 +1711,7 @@ Hello. Hi. Hi.
 This is David from Connecticut. I'm just a layman, and I can even understand that the fossil fuels are dying out. We must have the knowledge and technology to build something better, and the question that I do have is that there's been ice ages over the millennium, surging back and forth, hot and cold, and then mini ice ages like in Britain. Do you know? Do you know if we are in a recession from an ice age?
 
 [02:22:53] Jim Motavalli:  
-Well, yes, we are in one. For the last ten thousand years, we've been in a recession from an ice age, and we could trigger another one. We were talking about that earlier. That some of the effects we're talking about could actually affect the climate in Western Europe, where it would plunge 10 degrees. It doesn't take a very large temperature change to affect an ice age.
+Well, yes, we are in one. For the last 10,000 years, we've been in a recession from an ice age, and we could trigger another one. We were talking about that earlier. That some of the effects we're talking about could actually affect the climate in Western Europe, where it would plunge 10 degrees. It doesn't take a very large temperature change to affect an ice age.
 
 [02:23:17] Art Bell:  
 Most people have no understanding of how it's getting warmer will ultimately make it colder or bring on an ice age. They just can't grasp that.

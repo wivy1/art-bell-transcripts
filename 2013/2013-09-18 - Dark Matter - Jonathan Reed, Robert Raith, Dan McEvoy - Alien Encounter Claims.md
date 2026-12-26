@@ -586,7 +586,7 @@ Well, I've never felt it was a craft. Many people have said it was a craft. I ha
 Okay. From its size, you wouldn't think it would be the craft, but as you point out, it could be still a means of travel from wherever to here.
 
 [00:57:14] Jonathan Reed:  
-Yes, yes. And since then, I've talked to lots of people all over the world who have also seen the same shape, the same dimension, the same object, many, many, many different places, and over the last hundred years.
+Yes, yes. And since then, I've talked to lots of people all over the world who have also seen the same shape, the same dimension, the same object, many, many, many different places, and over the last 100 years.
 
 [00:57:34] Art Bell:  
 Now that's really interesting. In other words, after you originally told this story on my program, you did a lot of what touring?

@@ -1029,7 +1029,7 @@ Of all these 39 little guys all over the world feeding their data back through t
 Holy mackerel, Richard! All right, you can get to this by going to `artbell.com`. Go to program tonight's guest info. You'll see the name Richard C. Hoagland. Just click on Who's the Enemy? The End of Days Begun? Question mark. And then, as you go down the screen, you will finally get to this graph that'll blow your mind. That's all of you, folks. That's all of us on that day. That's astounding, Richard.
 
 [01:49:32] Richard C. Hoagland:  
-Well, it's astounding because if you look at the rest of the long article, and it's very long with lots of links, lots of documentation, it goes back a thousand years. It charts this problem we're having in the Middle East with these maniacs going back to a group called the Order of the Assassins, literally a thousand years ago. Actually, on the very day of the event,
+Well, it's astounding because if you look at the rest of the long article, and it's very long with lots of links, lots of documentation, it goes back 1,000 years. It charts this problem we're having in the Middle East with these maniacs going back to a group called the Order of the Assassins, literally a thousand years ago. Actually, on the very day of the event,
 
 [01:49:56] Art Bell:  
 Yes.
@@ -1125,7 +1125,7 @@ So I am of the belief, and I'm not alone. People like my friend Graham Hancock, 
 Richard. That this power would be known to ancient organizations, and even protected as some sort of important secret. That doesn't surprise me for one second. I'm sure that mankind has always had this power, and I mean always since mankind has been around, and that its use might be a secret piece of knowledge protected by an organization. Does that surprise me? Absolutely not.
 
 [01:55:32] Richard C. Hoagland:  
-Well, a lot of people will think a thousand years is a long time. It's not. Yesterday. What we're projecting, based on the work of Graham and others, is that the Templars found documents or information buried under that hill, sacred information that had been carefully preserved by the Jewish priesthood, that had come from much, much earlier. I mean, we're talking basically Atlantis-type stuff, which brings me to another thing I have to tell you tonight, and I can tell you on the air.
+Well, a lot of people will think 1,000 years is a long time. It's not. Yesterday. What we're projecting, based on the work of Graham and others, is that the Templars found documents or information buried under that hill, sacred information that had been carefully preserved by the Jewish priesthood, that had come from much, much earlier. I mean, we're talking basically Atlantis-type stuff, which brings me to another thing I have to tell you tonight, and I can tell you on the air.
 
 [01:56:03] Art Bell:  
 I'll bet you there's records of it below the church in Rome.

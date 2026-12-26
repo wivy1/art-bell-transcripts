@@ -578,7 +578,7 @@ No. No. You know the original use of the term poltergeist, which some of the his
 How about a playful spirit?
 
 [00:51:35] Loyd Auerbach:  
-Well, again, there's no indication that there's a spirit there at all. There is movement of objects, but what we have learned, and especially over the last hundred years, and especially in the last 75 years, thanks to the late Bill Roll, is that it's a living agent, a living person's unconscious that is causing these things.
+Well, again, there's no indication that there's a spirit there at all. There is movement of objects, but what we have learned, and especially over the last 100 years, and especially in the last 75 years, thanks to the late Bill Roll, is that it's a living agent, a living person's unconscious that is causing these things.
 
 [00:51:55] Art Bell:  
 Oh, their unconscious.

@@ -89,7 +89,7 @@ Right.
 So they would take me to juvenile hall, and then give me so many days in some juvenile road camp for not going to school and I broke out of there and stole a car, and got caught stealing the car, and wound up going to a bigger place and doing the same thing again, and running from the law, trying to be just trying to be a man. I was too young to be a man; they wouldn't accept me that way, and I didn't understand it at the time. And I never hurt anybody. I just kind of hurt myself, stole cars, wound up in the big house when I was 19 years old, and they called me an incorrigible prisoner. You know, someone that would always be in jail. Well, I did two years, nine months there.
 
 [00:12:42] Art Bell:  
-And that's a long time for a nineteen-year-old in San Quentin. That's a bad place. I mean, you've got to be you've got to be one of the worst, don't you, to be going to San Quentin?
+And that's a long time for a 19-year-old in San Quentin. That's a bad place. I mean, you've got to be you've got to be one of the worst, don't you, to be going to San Quentin?
 
 [00:12:53] Merle Haggard:  
 Well, that's what I thought. And the reason they sent me there was because I'd ran away so many times from the other places, and they didn't feel like they could hold me. I guess because it wasn't that my type of crime was my worst crime was a burglary. I tried. I went to jail for seven years to learn how to be a good criminal. And you know, I rubbed elbows and put me in jail for truancy. I rubbed elbows with people who were going to rob people, and I learned things, bad things, from them. They taught you how to do.

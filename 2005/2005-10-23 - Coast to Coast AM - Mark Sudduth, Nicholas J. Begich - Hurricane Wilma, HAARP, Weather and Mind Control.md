@@ -971,7 +971,7 @@ Yeah, yeah.
 This obviously is underway. This is a very serious change underway.
 
 [01:44:47] Nicholas J. Begich:  
-Yeah, absolutely. And when you start looking at all of that, it's not really a time for you know closed to the public experimentation with the very systems that are driving what is happening. And you know, here's the thing: these things don't reverse like overnight. You know, this cycle is a cycle that even if you assume that man was fully responsible when you shut everything down today, you've got a hundred years to wait to catch up.
+Yeah, absolutely. And when you start looking at all of that, it's not really a time for you know closed to the public experimentation with the very systems that are driving what is happening. And you know, here's the thing: these things don't reverse like overnight. You know, this cycle is a cycle that even if you assume that man was fully responsible when you shut everything down today, you've got 100 years to wait to catch up.
 
 [01:45:12] Art Bell:  
 But doctor, you can't talk about it if you so much as officially discuss the possibility of weather control manipulation, then people immediately begin to think that you, well, are eliminating. And we've had such a bad time of it. The liability would be so astronomical. The potential liability, yeah. People sue things for any other people for anything these days. So the liability would be so astounding, you could never ever say a word about it.

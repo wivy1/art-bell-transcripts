@@ -1340,7 +1340,7 @@ There was an article written by Gene Meyers, and it was for an insurance publica
 Yes,
 
 [01:37:03] Charles Shults III:  
-And look at the fact that we're at the beginning of a thirty-year cycle of hurricanes, from all indications, the insurance industry has a pool of something like $400 billion.
+And look at the fact that we're at the beginning of a 30-year cycle of hurricanes, from all indications, the insurance industry has a pool of something like $400 billion.
 
 [01:37:14] Art Bell:  
 Right,

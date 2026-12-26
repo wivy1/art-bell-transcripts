@@ -437,7 +437,7 @@ Yeah, something to that effect.
 Yes, uh-huh.
 
 [00:55:53] Douglas Mulhall:  
-Yeah. I guess the general answer to that is that over the past four billion years, both in terms of physics and in terms of biology, our systems have evolved to become extremely stable and extremely robust. And so the you know the idea that I think it's a bit, perhaps, shall I say, arrogant, for us to think that we might be able to invent something that is actually going to disrupt that. We might accidentally have a large accident. There's no question about that. We've seen that in the past. The possibility-
+Yeah. I guess the general answer to that is that over the past 4 billion years, both in terms of physics and in terms of biology, our systems have evolved to become extremely stable and extremely robust. And so the you know the idea that I think it's a bit, perhaps, shall I say, arrogant, for us to think that we might be able to invent something that is actually going to disrupt that. We might accidentally have a large accident. There's no question about that. We've seen that in the past. The possibility-
 
 [00:56:32] Art Bell:  
 Okay, describe what you would think of as a large accident as it relates to the Large Hadron Collider.
@@ -889,7 +889,7 @@ That's happening all over the place. You know what happened in Fukushima is a cl
 Oh.
 
 [01:34:18] Douglas Mulhall:  
-Who ever dreamed that you would have a tidal wave that would come in and close down all their systems? Well, actually, if anyone had looked at the geological history, they would have seen that actually it did happen a hundred years ago in Japan. They knew it was going to happen again, but the technologists simply didn't account for it, and the result was what everybody knows about. So these accidents are going on all around the world, but the chance of them totally annihilating humanity as a species, I would say, are minimal. I would say the chances are better that we're simply seeing a slow degradation of the human health ecosystem, so that you're going to see possibly a significant die-off of the population. In other words, maybe it's not going to be the end of humanity.
+Who ever dreamed that you would have a tidal wave that would come in and close down all their systems? Well, actually, if anyone had looked at the geological history, they would have seen that actually it did happen 100 years ago in Japan. They knew it was going to happen again, but the technologists simply didn't account for it, and the result was what everybody knows about. So these accidents are going on all around the world, but the chance of them totally annihilating humanity as a species, I would say, are minimal. I would say the chances are better that we're simply seeing a slow degradation of the human health ecosystem, so that you're going to see possibly a significant die-off of the population. In other words, maybe it's not going to be the end of humanity.
 
 [01:35:12] Art Bell:  
 Maybe we'll only annihilate, I don't know, a hemisphere. That'd be a positive way to look at it.

@@ -1774,7 +1774,7 @@ Exactly.
 Yes. Yes.
 
 [02:14:16] Caller 31 (Paul):  
-The magnetic axis revolves about the true axis in a wide circle, and it has a period of twenty-six thousand years.
+The magnetic axis revolves about the true axis in a wide circle, and it has a period of 26,000 years.
 
 [02:14:29] Art Bell:  
 Okay.
@@ -1786,7 +1786,7 @@ Okay. Also, the boy mentioned that the we experience a polarity reversal.
 Yeah.
 
 [02:14:42] Caller 31 (Paul):  
-Okay, and that too evidently is on a period of about twenty-six thousand years or so. I'm led to understand.
+Okay, and that too evidently is on a period of about 26,000 years or so. I'm led to understand.
 
 [02:14:49] Art Bell:  
 Okay.

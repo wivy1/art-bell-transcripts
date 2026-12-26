@@ -734,7 +734,7 @@ Six. Yeah, as in the Bible, six
 Earth days,
 
 [01:07:44] Carl Edward Baugh:  
-Six literal days. They had to be Earth days because of the interrelationship of all these living systems. For instance, according to evolutionary theory, we have plants appearing about two hundred forty million years ago.
+Six literal days. They had to be Earth days because of the interrelationship of all these living systems. For instance, according to evolutionary theory, we have plants appearing about 240 million years ago.
 
 [01:07:59] Art Bell:  
 That's right.
@@ -854,7 +854,7 @@ Well, yes. Take the number given to these fruit flies, and that's the equivalent
 Right?
 
 [01:15:59] Carl Edward Baugh:  
-Even with their damaged DNA, their adult lifespan was tripled in the second generation. That's the equivalent of our living to be two hundred years of age under these conditions, even with our damaged DNA. I'm not sure I want to live two hundred years, but I'd like the potential to live a little longer and with better health than than some of us have experienced. So, in this large biosphere, we are not running experiments with human beings. We're not licensed to do so, even though we have a number of medical scholars.
+Even with their damaged DNA, their adult lifespan was tripled in the second generation. That's the equivalent of our living to be 200 years of age under these conditions, even with our damaged DNA. I'm not sure I want to live two hundred years, but I'd like the potential to live a little longer and with better health than than some of us have experienced. So, in this large biosphere, we are not running experiments with human beings. We're not licensed to do so, even though we have a number of medical scholars.
 
 [01:16:33] Art Bell:  
 What it is, nevertheless, your belief that if you could, that would be the result,
@@ -976,7 +976,7 @@ Mammals, including man, have a secondary genetic ossification process. When we r
 Not me.
 
 [01:23:07] Carl Edward Baugh:  
-He's going to live to be two hundred years of age.
+He's going to live to be 200 years of age.
 
 [01:23:10] Art Bell:  
 Right.
@@ -1136,7 +1136,7 @@ Time is stretching.
 That's an easy way to put it so people can understand.
 
 [01:35:10] Carl Edward Baugh:  
-Yeah. So there probably are at the outer edges of galactic areas of the universe, fifteen billion years of time elapsed because the space fabric
+Yeah. So there probably are at the outer edges of galactic areas of the universe, 15 billion years of time elapsed because the space fabric
 
 [01:35:25] Art Bell:  
 Stretched,
@@ -1172,7 +1172,7 @@ However,
 Yes,
 
 [01:36:18] Carl Edward Baugh:  
-If you will visit the Kachina Bridge at Natural Bridges National Monument, just out of Blanding, Utah, I was there three and a half weeks ago for the eighth time, taking a group of scholars to see. There is a panel placed there by the Anasazi Indians. The Anasazi appeared three hundred B.C. on the North American continent, disappeared twelve ninety nine A.D. in a terrible drought, we know the exact year they disappeared. So they were only on the North American continent some sixteen hundred years. On this panel, with desert varnish covering all the panel, desert varnish accumulates over centuries. It requires long centuries to accumulate pollen, charged dust accumulates over there. You can't do it in a matter of decades. On this panel, etched into the rock by the Anasazi, is a warrior, and the warrior has to his lower left a Tanatosaurus dinosaur being observed. It has the bulk body, the long bulk tail, the long neck, the face, the mouth, and the eye. We can even identify the dinosaur. Most of the people in the audience would say that's a brontosaurus. Well, brontosaurus is a misnomer, but that's the type dinosaur, brontosaurus. But due to the bulk of his tail, we know he was a tyrannosaurus dinosaur. In order to represent him so faithfully, those Anasazi had to see such a creature. 
+If you will visit the Kachina Bridge at Natural Bridges National Monument, just out of Blanding, Utah, I was there three and a half weeks ago for the eighth time, taking a group of scholars to see. There is a panel placed there by the Anasazi Indians. The Anasazi appeared three hundred B.C. on the North American continent, disappeared twelve ninety nine A.D. in a terrible drought, we know the exact year they disappeared. So they were only on the North American continent some 1,600 years. On this panel, with desert varnish covering all the panel, desert varnish accumulates over centuries. It requires long centuries to accumulate pollen, charged dust accumulates over there. You can't do it in a matter of decades. On this panel, etched into the rock by the Anasazi, is a warrior, and the warrior has to his lower left a Tanatosaurus dinosaur being observed. It has the bulk body, the long bulk tail, the long neck, the face, the mouth, and the eye. We can even identify the dinosaur. Most of the people in the audience would say that's a brontosaurus. Well, brontosaurus is a misnomer, but that's the type dinosaur, brontosaurus. But due to the bulk of his tail, we know he was a tyrannosaurus dinosaur. In order to represent him so faithfully, those Anasazi had to see such a creature. 
 
 And we have at the museum in safety deposit. We're building our permanent facility, so we have to keep much of our treasures in safety deposit for security purposes. We have some of the original stones retrieved from the graves of the Peruvian Plains, the Nasca, Ica, and Tiwanaku practiced memorializing their nobles by etching onto rock their exploits and their deeds. We have three of these stones that have dinosaurs that are so specific. The critics said when these were first uncovered, well, we don't know how they represented a Triceratops dinosaur. Don't know how they represented pterodactyls and an Allosaurus or T. rex and an Ankylosaurus and a Stegosaurus.
 
@@ -1407,7 +1407,7 @@ Hello?
 Hello.
 
 [02:00:33] Caller 9:  
-Yes. The question I had was that if all the objects that we're looking at out in space are, I guess, millions of light years away, and if the Earth is only six thousand years old, then those objects that blew up, and you know that, because that never really happened, and doesn't that make God a liar? Then, if those things never blew up,
+Yes. The question I had was that if all the objects that we're looking at out in space are, I guess, millions of light years away, and if the Earth is only 6,000 years old, then those objects that blew up, and you know that, because that never really happened, and doesn't that make God a liar? Then, if those things never blew up,
 
 [02:01:03] Carl Edward Baugh:  
 Well, not at all. First of all, light travels, of course, very rapidly one hundred eighty-six thousand two hundred eighty-two point zero two four four eight six six miles per second. That's pretty fast, and in that travel, it of course gives us information. The information that we're finding is disarray. That galactic bodies are exploding. That there are tremendous spiral nebulae that have disturbance and warps within them. All of this is consistent with the second law of thermodynamics and consistent with the biblical model. Doesn't make God a liar at all. That at the time of the flood, according to Second Samuel twenty-two and Psalm eighteen, God expanded the space fabric again out of mercy because the disruptions on planet Earth had compromised near space. So you do have explosions that are accounted for in the creation model, the biblical record. In fact, we would predict that the star bodies that were originally designed with oscillating vibrations affecting us positively would be in disarray. Galactic balance would be in disarray, and that's what we're finding now. It's possible that the slowing of the spacecraft has to do with our placement in the universe and some of that disruption, or it could have to do with a slowing down of the acceleration of matter and space fabric.
@@ -1440,7 +1440,7 @@ Can malfunction.
 Can malfunction and begins to have these experiences, which explain away the majority of this sort of thing.
 
 [02:04:16] Carl Edward Baugh:  
-Possibly that's true. The human brain is an incredible machine. In fact, it is the most complicated structure. Technical research admits it's the most complicated structure in the entire universe. 100 billion brain cells, each having an average of 50,000 neuron connections to other brain cells. In fact, evolutionary theory really runs amuck here because if we learn something new every second and assimilated that with what we already know, it would take over three million years to use up our brain capacity. Now, according to evolutionary theory, we evolve what we need. Well, if we're only going to live to be a hundred five or ten, why would we evolve a brain that could go on for a minimum of three million years? Well,
+Possibly that's true. The human brain is an incredible machine. In fact, it is the most complicated structure. Technical research admits it's the most complicated structure in the entire universe. 100 billion brain cells, each having an average of 50,000 neuron connections to other brain cells. In fact, evolutionary theory really runs amuck here because if we learn something new every second and assimilated that with what we already know, it would take over 3 million years to use up our brain capacity. Now, according to evolutionary theory, we evolve what we need. Well, if we're only going to live to be a hundred five or ten, why would we evolve a brain that could go on for a minimum of 3 million years? Well,
 
 [02:05:07] Art Bell:  
 They say we only use what 10%.
@@ -1527,7 +1527,7 @@ Well, the races came later, and the races are all essentially identical. Dr. Gar
 Well, there's evidence of a flood. I don't know. You know, I know it's in the Bible. All I can say is there is evidence of a flood. I mean, I live here in the desert, not far from Death Valley, and and you know, you can sift around and find, you know, fossils from the sea.
 
 [02:14:07] Carl Edward Baugh:  
-Yes. Well, there's evidence of a global flood, not just a flood or thousands of smaller floods, and the basic evidence supporting a global flood is polystrate fossil evidence. Now, let me explain that for the audience in general, trying not to be technical here. Polystrate means covering many different layers. In Cookeville County, Tennessee, and this is not a rare exception. This is just one illustration that National Geographic happened to use. They found a fossil, a tree, a coalified tree, standing upright, and it was waterborne. That's the reason it was upright because the roots are heavier. And at the base of that, the roots were coalified, and there was an entire coal seam. Above that, there was sandstone, and the fossil was sandstone, and the entire seam was sandstone. Above that, more coal, an entire seam of coal, and the tree changed from sandstone to coal to limestone back to coal to sandstone to coal again, and then to limestone. Finally, it covered what is normally interpreted to be about twenty million years of evolutionary time. Now, tell me how that tree could remain in place twenty million years? It's impossible. So, what it demonstrates is a context of sedimentation of a major flood. How big? Well, in our excavations here at Glen Rose along the Paluxy, NOVA was filming over my shoulder as we excavated a Lepidodendron on its site. Those layers, it extended from one layer to another to another, three separate layers. Those layers began in central Texas near Austin, extend 1,600 miles to the eastern seaboard of the United States, pick up again at the White Cliffs of Dover, pick up again in northern Ethiopia. Three continents were involved in those sedimentary deposits. We're talking about a global flood.
+Yes. Well, there's evidence of a global flood, not just a flood or thousands of smaller floods, and the basic evidence supporting a global flood is polystrate fossil evidence. Now, let me explain that for the audience in general, trying not to be technical here. Polystrate means covering many different layers. In Cookeville County, Tennessee, and this is not a rare exception. This is just one illustration that National Geographic happened to use. They found a fossil, a tree, a coalified tree, standing upright, and it was waterborne. That's the reason it was upright because the roots are heavier. And at the base of that, the roots were coalified, and there was an entire coal seam. Above that, there was sandstone, and the fossil was sandstone, and the entire seam was sandstone. Above that, more coal, an entire seam of coal, and the tree changed from sandstone to coal to limestone back to coal to sandstone to coal again, and then to limestone. Finally, it covered what is normally interpreted to be about 20 million years of evolutionary time. Now, tell me how that tree could remain in place 20 million years? It's impossible. So, what it demonstrates is a context of sedimentation of a major flood. How big? Well, in our excavations here at Glen Rose along the Paluxy, NOVA was filming over my shoulder as we excavated a Lepidodendron on its site. Those layers, it extended from one layer to another to another, three separate layers. Those layers began in central Texas near Austin, extend 1,600 miles to the eastern seaboard of the United States, pick up again at the White Cliffs of Dover, pick up again in northern Ethiopia. Three continents were involved in those sedimentary deposits. We're talking about a global flood.
 
 [02:16:15] Art Bell:  
 Okay, I promised to do this. I must do it. Wildcard line, you're on the air with Dr. Baugh. Hello.

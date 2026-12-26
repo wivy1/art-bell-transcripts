@@ -607,7 +607,7 @@ Well, but there are a lot of other. You've got aluminum in your body. You've got
 But silicon is not down at that trace level. It turns out it's a very important element, and it was not apparently appreciated.
 
 [00:34:06] Seth Shostak:  
-So it's a correction. It's a correction to our biochemistry. But that's right. But I suspect that the intention there was to show that they know that silicon is the only other candidate in the world of chemistry that can hook up to make complex molecules that are necessary for life. Carbon does that a heck of a lot better. If you look around, there's more silicon in the crust of the Earth than there is carbon. But after four billion years, all it's made is some quartz and sand. Carbon has done a lot better.
+So it's a correction. It's a correction to our biochemistry. But that's right. But I suspect that the intention there was to show that they know that silicon is the only other candidate in the world of chemistry that can hook up to make complex molecules that are necessary for life. Carbon does that a heck of a lot better. If you look around, there's more silicon in the crust of the Earth than there is carbon. But after 4 billion years, all it's made is some quartz and sand. Carbon has done a lot better.
 
 [00:34:32] Art Bell:  
 But surely, gentlemen, you can both agree this was not done by a couple of beer-drinking, good old boys with boards and chains in Great Britain, because they just wouldn't think this up, would they?

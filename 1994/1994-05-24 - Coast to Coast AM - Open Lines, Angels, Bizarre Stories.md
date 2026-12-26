@@ -1571,7 +1571,7 @@ Yes.
 You know there is procedures in place. You know, without for the for the police to be able to go in and get a search warrant, and you know they don't have to go in there and intimidate people, if if that's in fact what's going on. So it seems like that what they're doing is maybe it sounds reasonable, but is in fact unreasonable because you know, like I say, there is.
 
 [01:40:56] Art Bell:  
-Well, why is it not reasonable? In other words, if your son, your thirteen-year-old, say, is caught with a gun marching down the street, why isn't it reasonable they would check the house to see if there are more guns?
+Well, why is it not reasonable? In other words, if your son, your 13-year-old, say, is caught with a gun marching down the street, why isn't it reasonable they would check the house to see if there are more guns?
 
 [01:41:07] Caller 20 (Craig):  
 Well, because you know, why why should it make a difference if it's a child or an adult? They'd still seem to me need to get a go to the judge and get a search warrant. Because you know, I believe the law is that if if your phone with a weapon or something like that, they can only do a reasonable search of the general area that you're in. They want to go to your house, they need to get a search warrant. So why should we deviate from that?
@@ -3228,7 +3228,7 @@ Yeah, she said that Paula Jones is lying, that Bill Clinton would never pull his
 Do you think Gennifer Flowers was lying when she told about the affair with Bill Clinton?
 
 [02:54:44] Caller 36 (Doctor New Democrat):  
-No, I think she had an eleven-year affair with Bill Clinton, and I'm kind of proud of him.
+No, I think she had an 11-year affair with Bill Clinton, and I'm kind of proud of him.
 
 [02:54:48] Art Bell:  
 You are?

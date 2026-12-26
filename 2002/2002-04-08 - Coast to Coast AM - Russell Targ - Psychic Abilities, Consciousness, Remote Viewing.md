@@ -1361,7 +1361,7 @@ I'm sure that'll be an awesome event.
 Maybe a different Google entirely. Listen, there are some physicists, theoretical physicists, who say the end of all physics is in sight. And I wonder what you say about that. That we're about to run into a wall.
 
 [02:16:11] Russell Targ:  
-Well, physicists have been saying that for at least a hundred years. Lord Kelvin said that at the end of the 19th century. He said that physics is about all solved except for two little clouds. And those two little clouds, one turned out to be relativity theory, and the other turned out to be quantum mechanics. Those clouds turned out to be pretty big. In recent years, Michio Kaku has been saying that we will soon have a complete understanding of all physics. It will be described in an equation less than an inch long.
+Well, physicists have been saying that for at least 100 years. Lord Kelvin said that at the end of the 19th century. He said that physics is about all solved except for two little clouds. And those two little clouds, one turned out to be relativity theory, and the other turned out to be quantum mechanics. Those clouds turned out to be pretty big. In recent years, Michio Kaku has been saying that we will soon have a complete understanding of all physics. It will be described in an equation less than an inch long.
 
 [02:16:49] Art Bell:  
 That's indeed what he says. Yes.

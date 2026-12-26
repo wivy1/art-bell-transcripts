@@ -2371,7 +2371,7 @@ Sure. And the problem is, the microprocessors are so universal that it's going t
 And you know the really weird part: when all of this comes down, most people are going to be about half tanked, partying their tail ends off, greeting the new millennium, and they're going to run right into this in the middle of their party.
 
 [02:47:04] Gary North:  
-Yeah, I'm afraid that's the case. And if that is the case, then they're certainly going to remember this New Year's in 2000. It will be a memorable. That is, it'll be memorable in the sense of, in a thousand years, it'll probably have at least one page in a world history textbook. It'll be memorable.
+Yeah, I'm afraid that's the case. And if that is the case, then they're certainly going to remember this New Year's in 2000. It will be a memorable. That is, it'll be memorable in the sense of, in 1,000 years, it'll probably have at least one page in a world history textbook. It'll be memorable.
 
 [02:47:22] Art Bell:  
 What about airlines?

@@ -890,7 +890,7 @@ Yep.
 It'll get you hooked, and then all of a sudden your whole life just spins around in circles. And I don't know. I the people that I know that were involved with the Ouija board are either dead or sick or not around. You gotta be very. You don't have to be careful. Just get rid of it.
 
 [01:02:40] Art Bell:  
-Well, I'll tell you what. I'll go on with it. I used to work for a radio station in Las Vegas. This goes back probably 15 years, Joseph. And one day I went out to the outside hall. It was in a casino. That's what I worked in Las Vegas. And this very ancient, and I mean Ancient Ouija board had been left for me by an anonymous person. I mean, this thing looked like it was a hundred years old. And I took it home, and I will not relate the experience that I had with it. I won't even talk about it. It's one of the very few things that I won't talk about on the air that I've done. But it scared the hell out of me. It scared the hell out of me.
+Well, I'll tell you what. I'll go on with it. I used to work for a radio station in Las Vegas. This goes back probably 15 years, Joseph. And one day I went out to the outside hall. It was in a casino. That's what I worked in Las Vegas. And this very ancient, and I mean Ancient Ouija board had been left for me by an anonymous person. I mean, this thing looked like it was 100 years old. And I took it home, and I will not relate the experience that I had with it. I won't even talk about it. It's one of the very few things that I won't talk about on the air that I've done. But it scared the hell out of me. It scared the hell out of me.
 
 [01:03:31] Joseph DeLouise:  
 Yeah.

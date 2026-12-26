@@ -1128,7 +1128,7 @@ That's rather tautological when you think about it, because how would we know? R
 Gordon Michael Scallion is a good friend of mine. He's been on the show many times. He does prophecy based on what he describes as seeing three TV screens or three visions. He likens it to three TV screens, with two of them being very pale pictures and one of them being bright and very colorful. Can you imagine that? With what you do as sort of a the more likely future, the more likely scenario?
 
 [01:53:52] Edward A. Dames:  
-No, we're it's linear in our terms. It's time and trajectories, state space trajectories of entities, in this case Earth and and humans, we see as linear. We don't. We are what we perceive as remote viewers. Visa vie the future of the Earth in terms of the next hundred years is grim as hell. There is nothing bright about it.
+No, we're it's linear in our terms. It's time and trajectories, state space trajectories of entities, in this case Earth and and humans, we see as linear. We don't. We are what we perceive as remote viewers. Visa vie the future of the Earth in terms of the next 100 years is grim as hell. There is nothing bright about it.
 
 [01:54:17] Art Bell:  
 What do you

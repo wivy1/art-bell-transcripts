@@ -322,7 +322,7 @@ In some way.
 In some way, and all of this, there has to be a reason. I mean, it would not be easy for them to deploy these what machines, whatever they are, even if they're robots. None of this task would be simple to be here. So they have a very solid reason for being here, Whitley. Whatever it is,
 
 [00:31:14] Whitley Strieber:  
-Whatever it is, yeah. I mean, Budd Hopkins has theorized that they need some an infusion of new genetic material, but I I just don't have I don't think we have enough information to say that We have any idea of what they may be doing. If they are substantially in advance of us, it really could be completely unimaginable to us what they're doing. Personally, I suspect them of being maybe about a hundred years ahead of us. I think they're about as far ahead of us as the Spaniards were ahead of the Aztecs. They look to us like they're just beyond belief, light years ahead of us. But if you showed up in World War One in an F-15, they would have thought you were from Mars. Speaking of Mars,
+Whatever it is, yeah. I mean, Budd Hopkins has theorized that they need some an infusion of new genetic material, but I I just don't have I don't think we have enough information to say that We have any idea of what they may be doing. If they are substantially in advance of us, it really could be completely unimaginable to us what they're doing. Personally, I suspect them of being maybe about 100 years ahead of us. I think they're about as far ahead of us as the Spaniards were ahead of the Aztecs. They look to us like they're just beyond belief, light years ahead of us. But if you showed up in World War One in an F-15, they would have thought you were from Mars. Speaking of Mars,
 
 [00:32:07] Art Bell:  
 With a cell phone.

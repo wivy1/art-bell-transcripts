@@ -50,7 +50,7 @@ That's the end application.
 We'll get to that. But what the hell is it?
 
 [00:01:19] Richard C. Hoagland:  
-Well, hyperdimensional physics is actually a hundred years old in terms of the current terrestrial civilization. The founder of modern physics, James Clerk Maxwell, who was a physicist working in England about 150 years ago, a little over 100 years ago, who was a brilliant and wide spectrum kind of person.
+Well, hyperdimensional physics is actually 100 years old in terms of the current terrestrial civilization. The founder of modern physics, James Clerk Maxwell, who was a physicist working in England about 150 years ago, a little over 100 years ago, who was a brilliant and wide spectrum kind of person.
 
 I'll tell you how wide a spectrum guy he was. He was primarily interested in electromagnetism, electricity, things like this. But in his spare time, he also observed Saturn through a telescope, and was the one to correctly propose that the spectral effects seen in the telescope were caused by a ring of separate particles, not a solid ring, but trillions and trillions of separate little bits of junk orbiting Saturn in a plane of particles.
 

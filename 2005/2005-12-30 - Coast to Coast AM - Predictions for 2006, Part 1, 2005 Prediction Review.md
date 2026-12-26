@@ -2758,13 +2758,13 @@ Uh huh. So no doubt.
 I think this will start in 2006.
 
 [02:00:32] Art Bell:  
-So this will bring some constitutional change, allowing thirteen-year-olds to become president.
+So this will bring some constitutional change, allowing 13-year-olds to become president.
 
 [02:00:39] Caller 51 (DJ):  
 Well, maybe not quite that far, but I think we'll start to see this become the next major movement in terms of anti-discrimination.
 
 [02:00:50] Art Bell:  
-All right, got it, sir. Thank you very much. I just had to exaggerate a little bit for effect. Imagine a thirteen-year-old as president. What it would bring? West of the Rockies, you're on the air. Hello.
+All right, got it, sir. Thank you very much. I just had to exaggerate a little bit for effect. Imagine a 13-year-old as president. What it would bring? West of the Rockies, you're on the air. Hello.
 
 [02:01:03] Caller 52 (Mac):  
 Hi, Art. It's my - it's an extreme pleasure to talk with you. This is Mac from Tacoma in Washington.

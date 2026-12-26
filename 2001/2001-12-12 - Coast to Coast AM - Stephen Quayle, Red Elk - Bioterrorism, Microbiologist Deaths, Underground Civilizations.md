@@ -473,7 +473,7 @@ All right. And it is passed down, I suppose, generationally. Correct?
 Yes, it is. It actually, I have to revamp what I just said. Over two thousand years.
 
 [00:44:32] Art Bell:  
-Over two thousand. Over two thousand years.
+Over two thousand. Over 2,000 years.
 
 [00:44:33] Red Elk:  
 Yes. That in my training as an inner Heyoka, this is my main society. It takes many, many more years to be an inner Heyoka than to be a standard, if you want to call that, medicine person. And most medicine people will train all seven, sometimes even fourteen years, and Cherokee, seventeen years. Wow! And that's a long time to be trained before you go out to do your work.

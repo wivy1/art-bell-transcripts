@@ -804,7 +804,7 @@ No, I think it'd probably be automatic.
 But in order to review it, to be subjective about it, You would have to be able to consider it, feel it, experience it.
 
 [01:15:12] Peter Novak:  
-Okay, but these are all subjective processes that I think would occur automatically. The unconscious. One interesting, very interesting thing to me about the unconscious mind that science has been saying for the last hundred years is that the unconscious mind contains within itself. It's hardwired into the system that it has a moral awareness, a moral quality to it.
+Okay, but these are all subjective processes that I think would occur automatically. The unconscious. One interesting, very interesting thing to me about the unconscious mind that science has been saying for the last 100 years is that the unconscious mind contains within itself. It's hardwired into the system that it has a moral awareness, a moral quality to it.
 
 [01:15:41] Art Bell:  
 Ah.

@@ -1402,7 +1402,7 @@ That's right.
 And
 
 [01:54:33] Caller 20:  
-I know people. You know, you talk about the thirty-year ebb in the flow of you know drugs and it's teaking and.
+I know people. You know, you talk about the 30-year ebb in the flow of you know drugs and it's teaking and.
 
 [01:54:39] Art Bell:  
 Right.

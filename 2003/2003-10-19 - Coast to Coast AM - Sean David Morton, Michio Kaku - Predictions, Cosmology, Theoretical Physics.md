@@ -422,7 +422,7 @@ That's right, plus or minus 2%. Now all the myths all the dead end alleys that w
 Well, I remember hearing 15 billion years bandied about, right?
 
 [00:48:59] Michio Kaku:  
-Yeah, but that's wrong. We now know the exact number to within 2%, 13.7. All the text, every textbook is now going to be revised this year because of the WMAP satellite, which is orbiting the Earth right now. That is the age of the universe, which is consistent now with all the discoveries that we know about stars. It used to be kind of embarrassing because we used to think that stars were about maybe twelve, thirteen billion years old, the oldest stars, but that the universe was only maybe ten billion years old, and so how can a mother be younger than their daughter? Right, so this is a problem.
+Yeah, but that's wrong. We now know the exact number to within 2%, 13.7. All the text, every textbook is now going to be revised this year because of the WMAP satellite, which is orbiting the Earth right now. That is the age of the universe, which is consistent now with all the discoveries that we know about stars. It used to be kind of embarrassing because we used to think that stars were about maybe twelve, thirteen billion years old, the oldest stars, but that the universe was only maybe 10 billion years old, and so how can a mother be younger than their daughter? Right, so this is a problem.
 
 [00:49:33] Art Bell:  
 So then, Professor, if we were out, if we could magically get out to that 13.7-billion-year mark, and then magically pass it, where would we be?
@@ -758,7 +758,7 @@ Bad news.
 Bad news. Bad news. Would- what if we were on Earth, just sitting here talking as you and I are right now? One occurred and hit the Earth at relatively close range. What?
 
 [01:18:25] Michio Kaku:  
-Well, we used to think that an ordinary supernova, a garden variety supernova that took place within about 100 light years of the Earth, would be enough to wipe out life on the planet. We used to think that the dinosaurs were wiped out by a supernova. Now, of course, we believe that a comet or meteor hit the Yucatan of Mexico, 65 million years ago, but before that, we used to believe that perhaps a supernova would take place, and that would obliterate life on Earth. And if you look at what's near the Earth, Betelgeuse is a red giant star. Fortunately, it's outside that range, but it will explode. It could explode any minute. It's a gigantic star in the constellation of Orion. In fact, it makes the shoulder of Orion, and it could explode tomorrow, a thousand years from now.
+Well, we used to think that an ordinary supernova, a garden variety supernova that took place within about 100 light years of the Earth, would be enough to wipe out life on the planet. We used to think that the dinosaurs were wiped out by a supernova. Now, of course, we believe that a comet or meteor hit the Yucatan of Mexico, 65 million years ago, but before that, we used to believe that perhaps a supernova would take place, and that would obliterate life on Earth. And if you look at what's near the Earth, Betelgeuse is a red giant star. Fortunately, it's outside that range, but it will explode. It could explode any minute. It's a gigantic star in the constellation of Orion. In fact, it makes the shoulder of Orion, and it could explode tomorrow, 1,000 years from now.
 
 [01:19:13] Art Bell:  
 And should it explode?

@@ -521,7 +521,7 @@ Yeah.
 Now, what you are saying is so serious and is such a large revelation that is it not possible that you are, in a sense, doing what you're doing right now, violating the prime directive?
 
 [01:01:47] Terence McKenna:  
-Well, you know, it's only been about a hundred years since the news began to arrive in the lap of Western civilization that there were these psychoactive plants scattered around the world. The first one was the peyote cactus, and in 1888, mescaline was extracted from that. I think it's not without implication that right at our moment of greatest cultural crisis, when we're destroying the environment and uprooting the rainforests and so forth and so on, that out of those same rainforests comes a phenomenon which, if we will face it squarely, offers a severe challenge to our notion of how reality works and how the world is put together.
+Well, you know, it's only been about 100 years since the news began to arrive in the lap of Western civilization that there were these psychoactive plants scattered around the world. The first one was the peyote cactus, and in 1888, mescaline was extracted from that. I think it's not without implication that right at our moment of greatest cultural crisis, when we're destroying the environment and uprooting the rainforests and so forth and so on, that out of those same rainforests comes a phenomenon which, if we will face it squarely, offers a severe challenge to our notion of how reality works and how the world is put together.
 
 [01:02:41] Art Bell:  
 And what if we miss it? What if we burn down finally enough of the rainforest that that one plant that we could have used is destroyed?
@@ -1186,7 +1186,7 @@ Yep.
 Yep. Western civilization is a loaded gun pointed at the head of this planet.
 
 [01:58:18] Terence McKenna:  
-And what I think I was referring to there was resource extraction, propaganda, pollution of the atmosphere, and this sort of thing. If we continue to practice our cultural values as we have practiced them over the next thousand years, we're going to make the Earth unfit for our children, which is a sin and a tragedy of such magnitude we don't even have a name for it.
+And what I think I was referring to there was resource extraction, propaganda, pollution of the atmosphere, and this sort of thing. If we continue to practice our cultural values as we have practiced them over the next 1,000 years, we're going to make the Earth unfit for our children, which is a sin and a tragedy of such magnitude we don't even have a name for it.
 
 [01:58:46] Art Bell:  
 Boy, I sure agree with that. And then this quote: "LSD is a drug that occasionally causes psychotic behavior in persons that have not taken it." Terence McKenna quoting Tim Leary in Los Angeles in 1991. Accurate?
