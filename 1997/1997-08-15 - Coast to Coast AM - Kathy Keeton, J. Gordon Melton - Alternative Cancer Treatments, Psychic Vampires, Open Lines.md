@@ -974,13 +974,13 @@ Okay, I have severe allergies. Three and a half years ago, I've had it for almos
 Yes,
 
 [00:40:49] Caller 9 (Mark):  
-It was a nineteen-page report. It kills hydrogen peroxide, 35% food grade is pure. It kills viruses two thousand times faster than paracetamol.
+It was a 19-page report. It kills- Hydrogen peroxide, 35% food grade, is pure. It kills viruses 2,000 times faster than perox- and then-
 
 [00:41:05] Art Bell:  
-All right, thank you, Kathy. We're at the end of the hour. You're well.
+All right. All right, thank you. Kathy, we're at the end of the hour. You're wel-
 
 [00:41:11] Kathy Keeton:  
-It's been great being on the show, and I really appreciate you having me.
+Well, it's been- it's been great being on the show, and I really appreciate you having me.
 
 [00:41:14] Art Bell:  
 All right, we've got the web link up right now. People can go see for themselves.

@@ -1046,13 +1046,25 @@ He also found higher than normal deposits of magnetic material in the soil sampl
 What you know. I heard that report from a number of people who were over there who took magnetometer readings, Linda, and they said they were anomalous all over the place. The magnetometer was jumping like crazy.
 
 [01:50:33] Linda Moulton Howe:  
-Well, down in the soil, and he's been finding this from Israel and Canada and Europe that they, at a microscopic level, up to seven hundred times the normal soil in the world, that he's finding this magnetite. This is iron that will jump to a magnet, and it, for some reason, becomes concentrated in some of the soils in formations, which he continues to study, and in the Milk Hill formation, compared to the soil outside the formation, there was again an unusual concentration of magnetic iron in the soil.
+Well, down in the soil, and he's been finding this from Israel and Canada and Europe that they, at a microscopic level, up to 700 times the normal soil in the world, that he's finding this magnetite. This is iron that will jump to a magnet, and it, for some reason, becomes concentrated in some of the soils in formations, which he continues to study, and in the Milk Hill formation, compared to the soil outside the formation, there was again an unusual concentration of magnetic iron in the soil.
 
 [01:51:14] Art Bell:  
-Did you say seven hundred times?
+Did you say 700 times normal?
 
 [01:51:16] Linda Moulton Howe:  
-Yes, he has measured in some soils in formations up to seven hundred times the an amount of magnetic iron compared to normal soil, and he hypothesizes that these magnetic particles are consistent with, and I'm quoting again from his report, the physics of forces that would include microwave energies on magnetic particles suspended within a rotating vortex system of ions.
+Yes, he has measured in some soils in formations up to 700 times the- an amount-
+
+[01:51:26] Art Bell:  
+Uh-huh.
+
+[01:51:26] Linda Moulton Howe:  
+Of magnetic iron-
+
+[01:51:27] Art Bell:  
+Uh-huh.
+
+[01:51:28] Linda Moulton Howe:  
+Compared to normal soil. And he hypothesizes that these magnetic particles are consistent with, and I'm quoting again from his report, the physics of forces that would include microwave energies on magnetic particles suspended within a rotating vortex system of ions.
 
 [01:51:51] Art Bell:  
 Wow.

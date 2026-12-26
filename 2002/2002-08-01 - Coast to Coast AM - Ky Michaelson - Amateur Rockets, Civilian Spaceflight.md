@@ -796,22 +796,25 @@ How how young is your wife?
 My wife's 31.
 
 [01:03:32] Art Bell:  
-31\. Yeah. So you're just into taking all kinds of chances, aren't you? Yeah. What can
+31!
+
+[01:03:33] Ky Michaelson:  
+Yeah.
+
+[01:03:34] Art Bell:  
+Hmm. So you're just into taking all kinds of chances, aren't you?
 
 [01:03:41] Ky Michaelson:  
-I say?
-
-[01:03:42] Ky Michaelson:  
-Well, we've been married for some time now, so it seems be going pretty well. I'm pretty blessed to have the wife that I do.
+Yeah. What can I say? Well, we've been married for some time now, so it seems to be going pretty well. I'm pretty blessed to have the wife that I do have.
 
 [01:03:48] Art Bell:  
 And by the way, when you finally saw *October Sky*, were you as moved by that movie as most everybody else was?
 
 [01:03:54] Ky Michaelson:  
-Very much so. I've seen at least ten times. Very much. Ten times. Yeah, I've seen it going on probably ten times.
+Very much so. I've seen at least 10 times. Very much so.
 
-[01:04:00] Art Bell:  
-All right, Ky Michaelson, hold it right there. He built most of the rockets in October Sky. What a movie that was! And he's planning to launch a rocket into space. And I've got to go look at the big Kahuna. For years, I have wanted to put a really big rocket right out on my front lawn. And I didn't know if I'd need a license for that. But I guess if, like a gun, it's not loaded, there's nobody around here to know that. So cool out there. So that's what I'm going to be doing, I guess, building a rocket. I'm Art Bell, and this is Coast to Coast AM, through the night like a freight train.
+[01:03:57] Art Bell:  
+10 times. Yeah, I've seen it going on probably 10 times. All right, Ky Michaelson, hold it right there. He built most of the rockets in October Sky. What a movie that was! And he's planning to launch a rocket into space. And I've got to go look at the big Kahuna. For years, I have wanted to put a really big rocket right out on my front lawn. And I didn't know if I'd need a license for that. But I guess if, like a gun, it's not loaded, there's nobody around here to know that. So cool out there. So that's what I'm going to be doing, I guess, building a rocket. I'm Art Bell, and this is Coast to Coast AM, through the night like a freight train.
 
 [01:06:45] Art Bell:  
 Oh, I've got to ask real quick. Hey, Ky, the front of your website there,

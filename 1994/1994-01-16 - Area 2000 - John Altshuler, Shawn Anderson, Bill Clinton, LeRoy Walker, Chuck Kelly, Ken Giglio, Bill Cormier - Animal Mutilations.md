@@ -965,10 +965,22 @@ It is so odd that predators have not approached the carcass. Have you tried anyt
 [01:26:36] John Altshuler:  
 Well, I haven't personally tried it, but I will tell you that the following tale. I don't know of anybody that has taken the animals after they've been found dead and moved them to a another area that is known to be loaded with predators to see if they'd come near the animal. I don't know anybody that's ever done that, and that really is not a bad idea. I think that's certainly a thing that should be done.
 
-However, I know of one of the more recent mutilations that took place in Colorado in the Alamosa area with cattle. It was in a ranch where this particular rancher has now lost seven seven cows, which has been an expensive and devastating event for him. And the last one, there were coyotes that came within I don't know what the range I can't give the exact feet, but very close to the carcass. Maybe twenty or thirty people would not go to the carcass itself, and they had seen the coyotes, and you see him come up and then stop, and not when he closes. Why? I don't know. But that's been an observation by folks who told me about it, and I think he's really honest. I think he knows. Don't the man's been doing quite
+However, I know of one of the more recent mutilations that took place in Colorado in the Alamosa area with cattle. It was in a ranch where this particular rancher has now lost seven- seven cows.
+
+[01:27:21] Art Bell:  
+Mm-hmm.
+
+[01:27:22] John Altshuler:  
+Which has been an expensive and devastating event for him. And the last one, there were coyotes that came within- I don't know what the range- I can't give you the exact feet, but very close to the carcass. Maybe twenty or thirty people would not go to the carcass itself.
+
+[01:27:43] Art Bell:  
+Oh, that's-
+
+[01:27:44] John Altshuler:  
+And they had seen the coyotes, and you see him come up and then stop, and not when he closes. Why? I don't know. But that's been an observation by folks who told me about it, and I think he's really honest. I think he knows. Don't the man's been doing quite well.
 
 [01:28:01] Art Bell:  
-Well? Well, that's really bizarre and deserves more investigation. No question about that. Good evening on the first-time caller line. You're on the air with Dr. Altshuler.
+Well, that's really bizarre and deserves more investigation. No question about that. Good evening on the first-time caller line. You're on the air with Dr. Altshuler.
 
 [01:28:10] Caller 10:  
 Yes. Hi. Oh. I'll tell you. I think that the government is doing it, and the reason I say that is because I know that they have UFOs because I was stationed at Dugway Proving Ground, and there's a mountain there called B Mountain, and I used to see the UFOs go down behind B Mountain.

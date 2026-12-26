@@ -3389,7 +3389,7 @@ When it's irradiated with what?
 Atomic radiation.
 
 [03:25:59] Art Bell:  
-Atomic radiation. Well, I know. I know that what they did was at Carnegie, they tested a number of things, and there was about 60 times the normal radiation coming from this bismuth magnesium combination that these materials are made up of, 60 times radiation. What should have been there? So
+Atomic radiation. Well, I know. I know that what they did was at Carnegie, they tested a number of things, and there was about 60 times the normal radiation coming from this bismuth magnesium combination that these materials are made up of, 60 times radiation, what- what should have been there. So-
 
 [03:26:25] Caller 35 (Jeff):  
 Also bismuth is paramagnetic. Another point on phasing. If you're interested in classical and have access to an old ABC probe record, it was called classical heads, and they phased some pop classics music.
