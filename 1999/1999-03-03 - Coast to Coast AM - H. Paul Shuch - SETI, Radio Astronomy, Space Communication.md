@@ -1579,16 +1579,22 @@ Thanks, Art. I have to comment on your streaming video here for a second.
 Okay.
 
 [02:15:40] H. Paul Shuch:  
-Of course, I did my first vacation to the Far East in 1967, all expenses paid by the United States government, and that one was also covered by live streaming video.
+Of course, I did my first vacation to the Far East in 1967, all expenses paid by the United States government, and that one was also covered by live screaming video.
 
 [02:15:51] Art Bell:  
-Streaming video
+Screaming video.
 
 [02:15:52] H. Paul Shuch:  
-certainly changed our perception of the world.
+Certainly changed our perception of the world.
 
 [02:15:54] Art Bell:  
-I made the same trip. Thank you very much. Oh yeah. I was very tempted. I flew right over the Mekong as I went to Bangkok, and I looked down, and I was debating mentally, you know, whether I wanted to make a quick side trip and go back and see what they now call Ho Chi Minh City. And I didn't then, but I may yet do it. How about you?
+I made the same trip. Thank you very much.
+
+[02:15:56] H. Paul Shuch:  
+Oh yeah.
+
+[02:15:56] Art Bell:  
+I was very tempted. I flew right over the Mekong as I went to Bangkok, and I looked down, and I was debating mentally, you know, whether I wanted to make a quick side trip and go back and see what they now call Ho Chi Minh City. And I didn't then, but I may yet do it. How about you?
 
 [02:16:15] H. Paul Shuch:  
 Well, I've been back to Korea, and that's about as close as I've been to that part of the world. Been back several times to Korea and Japan. I have mixed feelings about going further south, aren't I? I'll be honest with you. Yeah,
@@ -1657,13 +1663,19 @@ Right, and of course, when I moved into my new house up in northern Pennsylvania
 What I've done too.
 
 [02:18:41] H. Paul Shuch:  
-Right, and I also put in a C band dish. But guess what? I'm not watching television. I'm using my C band dish for SETI.
+Right, and I also put in a C band dish. But guess what? I'm not watching television.
+
+[02:18:46] Art Bell:  
+I understand.
+
+[02:18:46] H. Paul Shuch:  
+I'm using my C band dish for SETI.
 
 [02:18:48] Art Bell:  
-Good for you, and that's what
+Good for you, and that's-
 
 [02:18:50] H. Paul Shuch:  
-they're best for.
+I think that's what they're best for.
 
 [02:18:50] Art Bell:  
 That's what I'm going to be doing with mine too. I can't wait.
@@ -1672,7 +1684,7 @@ That's what I'm going to be doing with mine too. I can't wait.
 Outstanding.
 
 [02:18:54] Art Bell:  
-That's great.
+God, that's great.
 
 [02:18:55] H. Paul Shuch:  
 Well, we look forward to bringing you online. We have this problem of what do you do once you hear something?

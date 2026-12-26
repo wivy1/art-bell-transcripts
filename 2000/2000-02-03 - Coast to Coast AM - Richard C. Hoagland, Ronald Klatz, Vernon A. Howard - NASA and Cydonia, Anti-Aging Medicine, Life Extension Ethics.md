@@ -1657,10 +1657,10 @@ Well, that's probably true.
 And that's that's where.
 
 [02:15:14] Ronald Klatz:  
-Well, then we're going to have to leave the planet, and hopefully, you know, your your Mr. Hoagland and others of his bent are going to have to
+Well, then we're going to have to leave the planet, and hopefully, you know, your your Mr. Hoagland and others of his bent are going to have to come across-
 
 [02:15:24] Art Bell:  
-get us out of here.
+Get us out of here, huh?
 
 [02:15:26] Ronald Klatz:  
 Yeah, they're going to have to come across with ways to you know find new worlds to colonize because you know Earth's carrying capacity is probably ten billion or less, and we're getting pretty close to that right now.

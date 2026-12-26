@@ -2062,16 +2062,22 @@ There is an idea.
 Yeah.
 
 [02:17:03] Art Bell:  
-All right, I would go for that or some other sign. I don't know what he could do. Yeah. It may well be that wherever he is, he can even hear us right now. He just somehow can't
+All right, I would go for that or some other sign. I don't know what he could do.
+
+[02:17:07] Caller 27:  
+Yeah, some-
+
+[02:17:07] Art Bell:  
+It may well be that wherever he is, he can even hear us right now. He just somehow can't-
 
 [02:17:13] Caller 27:  
-hear us right now.
+Yeah, and if he can hear us right now,
 
 [02:17:14] Art Bell:  
-Somehow can't get to us. But
+Somehow can't get to us.
 
 [02:17:16] Caller 27:  
-Please come and talk to us. I'd love to hear from you.
+would you please come and talk to us? I'd love to hear from you.
 
 [02:17:19] Art Bell:  
 I would too.

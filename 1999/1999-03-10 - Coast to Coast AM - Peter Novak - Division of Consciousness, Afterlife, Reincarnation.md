@@ -1752,13 +1752,31 @@ Well, if they have that, then do you suppose? I-I heard you say once that this-w
 STS-80, Bill.
 
 [02:16:02] Caller 16 (Bill):  
-STS-80. Yeah. Okay, and you're talking about a hundred times g forces that a
+STS-80. Yeah.
+
+[02:16:04] Art Bell:  
+Yes. Mm-hmm.
+
+[02:16:05] Caller 16 (Bill):  
+Okay, and you're talking about a hundred times g forces that a
 
 [02:16:10] Art Bell:  
-human, yeah, turn a human to jelly. Yes, Bill.
+human- yeah, it'd turn a human
+
+[02:16:11] Caller 16 (Bill):  
+Okay.
+
+[02:16:11] Art Bell:  
+to jelly. Yes, Bill.
 
 [02:16:12] Caller 16 (Bill):  
-Okay. Now that's the thing that drives me up the walls. Why? Because if the whole craft is using electromagnetic system,
+Okay. Now that's the thing that drives me up the walls.
+
+[02:16:17] Art Bell:  
+Why?
+
+[02:16:17] Caller 16 (Bill):  
+Because if the whole craft is using electromagnetic system,
 
 [02:16:28] Art Bell:  
 Yes, anti-gravitic.

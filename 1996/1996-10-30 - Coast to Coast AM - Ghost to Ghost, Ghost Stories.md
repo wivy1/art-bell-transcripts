@@ -857,7 +857,13 @@ And that just scared me so bad, and I was struggling really really hard to wake 
 dark.
 
 [00:50:40] Caller 11:  
-Yeah, and where it was light, it was really bright.
+Yeah, and where-
+
+[00:50:42] Art Bell:  
+Where it should be dark-
+
+[00:50:42] Caller 11:  
+where it was light, it was really bright.
 
 [00:50:44] Art Bell:  
 I've got you.
@@ -3737,10 +3743,16 @@ It was almost dark.
 [03:07:33] Caller 44 (Jeff):  
 I turned around and it was going there, and my heart just leaped into my throat. I thought, what the heck?
 
-I must have been imagining things. I turned around, started to walk again, and very definitely, I was listening this time. I heard it again, right behind me.
+I must have been imagining things. I turned around, started to walk again, and very definitely, I was listening this time. I heard it again,
 
 [03:07:45] Art Bell:  
-Crunching. Walking.
+Crunching.
+
+[03:07:45] Caller 44 (Jeff):  
+right behind me.
+
+[03:07:46] Art Bell:  
+Crunching. Walking?
 
 [03:07:48] Caller 44 (Jeff):  
 Right, like a footstep on the gravel.
@@ -3776,7 +3788,19 @@ Battlefields. Earlier, we talked about the island of Okinawa.
 Right.
 
 [03:08:22] Art Bell:  
-It's a haunted island, sir. I can tell you, places where many, many people have died violently, unexpectedly. Yeah. They're haunted. That's all there is to it.
+It's a haunted island, sir.
+
+[03:08:24] Caller 44 (Jeff):  
+Yeah.
+
+[03:08:24] Art Bell:  
+I can tell you, places where many, many people have died violently, unexpectedly.
+
+[03:08:30] Caller 44 (Jeff):  
+Yeah.
+
+[03:08:30] Art Bell:  
+They're haunted. That's all there is to it.
 
 [03:08:33] Caller 44 (Jeff):  
 It was astounding.

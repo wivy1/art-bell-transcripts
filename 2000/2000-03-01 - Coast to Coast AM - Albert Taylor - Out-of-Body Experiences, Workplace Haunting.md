@@ -1171,10 +1171,40 @@ Well,
 But that that you don't get joyrides in the SR.
 
 [01:11:58] Art Bell:  
-Let me. Oh, yeah, I hear you. All right. Well, I'll tell you something. I did get to go in the Concorde to France. Okay. We flew at sixty thousand plus, and it was really cool. I mean, you could look down and you could already see clearly the curvature of the Earth below you. And so you know, normal airliners at about thirty two thousand, right? Exactly. Exactly. You get up about double that, and it really begins to get interesting. Exactly. And so I can only imagine what it looks like from say one hundred and twenty thousand. twenty
+Let me. Oh, yeah, I hear you. All right. Well, I'll tell you something. I did get to go in the Concorde to France.
+
+[01:12:03] Albert Taylor:  
+Okay.
+
+[01:12:04] Art Bell:  
+And we flew at sixty thousand plus,
+
+[01:12:07] Albert Taylor:  
+Mm-hmm.
+
+[01:12:07] Art Bell:  
+and it was really cool. I mean, you could look down and you could already see clearly the curvature of the Earth below you.
+
+[01:12:14] Albert Taylor:  
+Mm-hmm.
+
+[01:12:15] Art Bell:  
+And so you know, normal airliners at about thirty two thousand,
+
+[01:12:19] Albert Taylor:  
+Right. Exactly. Exactly.
+
+[01:12:20] Art Bell:  
+something like that. You get up about double that, and it really begins to get interesting.
+
+[01:12:25] Albert Taylor:  
+Exactly.
+
+[01:12:25] Art Bell:  
+And so I can only imagine what it looks like from say one hundred and twenty thousand.
 
 [01:12:30] Albert Taylor:  
-thousand. I, you know, I would look like look almost looking down at a marble. I would say you can definitely see the curvature of the earth. And and you know at the speed that the SR-71 travels, you think about this. It made it to, I, I, and quote me if I'm wrong on the speed record. I think from the west coast to the east coast in something like an hour and forty five minutes.
+I, you know, I would look like look almost looking down at a marble. I would say you can definitely see the curvature of the earth. And and you know at the speed that the SR-71 travels, you think about this. It made it to, I, I, and quote me if I'm wrong on the speed record. I think from the west coast to the east coast in something like an hour and forty five minutes.
 
 [01:12:50] Art Bell:  
 I think, yeah, I think I heard that.

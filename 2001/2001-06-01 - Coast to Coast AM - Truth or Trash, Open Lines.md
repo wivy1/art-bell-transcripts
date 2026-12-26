@@ -4003,13 +4003,13 @@ Chihuahua across a busy highway.
 For a chalupa.
 
 [02:37:45] Caller 83:  
-For a chalupa. He didn't say because he couldn't speak English. He wasn't a dog. A big dog like
+For a chalupa. He didn't say because he couldn't speak English. He wasn't a talking dog like-
 
 [02:37:50] Art Bell:  
-that.
+Oh my God, I'm so glad.
 
 [02:37:50] Caller 83:  
-Like the one on the TV. But
+like the one on the TV. But
 
 [02:37:52] Art Bell:  
 All right, all right, all right, all right, all right. That's it. I'm sorry. I'm not buying into that. Not at all. Wildcard line, you're on the air. Hello.
@@ -4048,10 +4048,10 @@ We don't screen calls, so you just boom, come on the air like that.
 Amazing.
 
 [02:38:21] Art Bell:  
-Okay.
+Uh-huh.
 
 [02:38:23] Caller 84:  
-Anyway, I have this interesting story. I had actually two girlfriends, but the last girlfriend, they're telling me, you know how you have a girlfriend, and they say that they look like somebody, right? Well, the girlfriend, she goes, "People say that I look like Gillian Anderson." No, you don't. That's ridiculous, right?
+Okay. Anyway, I have this interesting story. I had actually two girlfriends, but the last girlfriend, they're telling me, you know how you have a girlfriend, and they say that they look like somebody, right? Well, the girlfriend, she goes, "People say that I look like Gillian Anderson." No, you don't. That's ridiculous, right?
 
 [02:38:40] Art Bell:  
 Like who?

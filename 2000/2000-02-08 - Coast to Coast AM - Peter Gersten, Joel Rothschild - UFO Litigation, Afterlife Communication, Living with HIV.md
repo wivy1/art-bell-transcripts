@@ -2681,7 +2681,13 @@ Well, it sounds like he is.
 Yeah, no doubt. That is so good to get through. I've been trying for months.
 
 [03:14:25] Art Bell:  
-For months, huh? Yeah. Have you got a good air horn on that thing?
+For months, huh?
+
+[03:14:26] Caller 26:  
+Yeah.
+
+[03:14:27] Art Bell:  
+Have you got a good air horn on that thing?
 
 [03:14:28] Caller 26:  
 Yeah, pretty good.
@@ -2696,10 +2702,10 @@ We're in middle of Central Oregon right now on our way to Portland.
 All right, my friend. Thank you.
 
 [03:14:40] Caller 26:  
-Ah,
+Uh-huh, thank you.
 
 [03:14:40] Art Bell:  
-thank you. Take care. So there's somebody else. Well, so a lot of people saw it. That's what makes the work that Peter Gersten is doing so important. If so many people have seen these things, and our own government knows nothing, meaning they don't have reports, they don't have files they keep on these reports, they haven't put up chase planes, they in fact are not flying these things themselves. If they truly know nothing, then we need some new alphabet type agencies in our government because somebody's really got a blind eye. First time caller line. You're on the air. Hello.
+Take care. So there's somebody else. Well, so a lot of people saw it. That's what makes the work that Peter Gersten is doing so important. If so many people have seen these things, and our own government knows nothing, meaning they don't have reports, they don't have files they keep on these reports, they haven't put up chase planes, they in fact are not flying these things themselves. If they truly know nothing, then we need some new alphabet type agencies in our government because somebody's really got a blind eye. First time caller line. You're on the air. Hello.
 
 [03:15:21] Caller 27:  
 Hello.

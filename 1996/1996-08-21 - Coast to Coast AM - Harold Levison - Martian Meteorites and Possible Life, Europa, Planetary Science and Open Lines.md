@@ -2476,10 +2476,10 @@ Right.
 A while back, he mentioned that Margaret Thatcher had he had a recording that she had said that there might be extraterrestrial life would be the next great discovery.
 
 [03:20:27] Art Bell:  
-That's right. Next
+That's right.
 
 [03:20:28] Caller 24 (Frank):  
-century.
+Next century.
 
 [03:20:28] Art Bell:  
 That's right.
@@ -2959,10 +2959,10 @@ a different with that that remark because I know very few people that have fried
 Well, that's what I just said. You misheard me. I said we need to tell the truth about marijuana and separate it from the other drugs because now you know a kid will smoke a little bit of pot. He'll say, "Gee, that didn't hurt me," and then it makes it so easy for him to go on and say, "Well, then they're lying about crack too," and and try crack. You see what I'm saying?
 
 [03:34:20] Caller 30:  
-Yeah, I
+Yeah, I understand.
 
 [03:34:21] Art Bell:  
-understand. So if we tell the truth, we'll have a lot fewer people climbing the ladder. I appreciate the call. Thank you, and we're almost out of time. Wildcard line, hello, you're on the air.
+So if we tell the truth, we'll have a lot fewer people climbing the ladder. I appreciate the call. Thank you, and we're almost out of time. Wildcard line, hello, you're on the air.
 
 [03:34:30] Caller 31:  
 Hi, good morning.

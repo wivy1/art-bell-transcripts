@@ -2027,7 +2027,7 @@ Very well written. Tornadoes in dreams are symbols of mental torment. Something 
 Yes.
 
 [02:06:54] Katia Romanoff:  
-And no one's listening. So he feels like someone in his life, part of this relationship, or someone involved in the same situation, is not listening to him.
+And no one's listening. So he feels like someone in his life, part of this relationship, or someone involved in the same situation, is not listening to him. There's someone-
 
 [02:07:04] Art Bell:  
 Yeah, that's what I would expect to hear in standard dream interpretation.
@@ -2087,13 +2087,19 @@ a rocky time of transition for the planet. What exactly is happening?
 Exactly. All right.
 
 [02:09:05] Lauri Quinn Loewenberg:  
-All the cosmic influences are influencing our website, and I need to mention that because we are getting a ton of emails right now from your listeners, and yes, our website is having some glitches, but they are being worked on as we speak this very moment.
+All the cosmic influences are influencing our website.
+
+[02:09:11] Art Bell:  
+Oh?
+
+[02:09:12] Lauri Quinn Loewenberg:  
+And I need to mention that because we are getting a ton of emails right now from your listeners, and yes, our website is having some glitches, but they are being worked on as we speak this very moment.
 
 [02:09:25] Art Bell:  
-Well, if you give out your website address, it's linked, of course, from our website, and that's why you're getting the traffic. But if you give it out, good luck. Go right ahead. Be my guest. But
+Well, if you give out your website address, it's linked, of course, from our website, and that's why you're getting the traffic. But if you give it out, good luck. Go right ahead. Be my guest. But-
 
 [02:09:38] Lauri Quinn Loewenberg:  
-thedreamzone.com, and we are not getting a lot of the information that you people are sending in through the submit your dream page and the gift zone page. We are not getting that information. So please bookmark the site and keep checking back. We're very proud of it. We're just having a few minor
+It is thedreamzone.com, and we are not getting a lot of the information that you people are sending in through the submit your dream page and the gift zone page. We are not getting that information. So please bookmark the site and keep checking back. We're very proud of it. We're just having a few minor
 
 [02:10:01] Art Bell:  
 glitches.
@@ -2105,7 +2111,16 @@ Yes.
 Not Y2K related, though.
 
 [02:10:05] Lauri Quinn Loewenberg:  
-No. No. Probably sunspot related. Sunspot related, you know, it's one of those X flares.
+No.
+
+[02:10:05] Katia Romanoff:  
+No. Probably sunspot related. Sunspot related, you know, it's
+
+[02:10:10] Art Bell:  
+Yeah.
+
+[02:10:10] Katia Romanoff:  
+one of those X flares.
 
 [02:10:12] Art Bell:  
 Yeah, yeah, I know. We're having X flares. I'll take a look here in a minute. All right, I promised the audience some time with you, so here we go. First-time caller line, you are on the air with Doctor Katia and Lauri. Hi.
@@ -2258,13 +2273,13 @@ No question about it.
 But you were dreaming the literal reality and the literal timeline that was going on in the classroom at the time. That's pretty weird.
 
 [02:16:49] Caller 2:  
-Yeah, it
+Yeah, it is.
 
 [02:16:49] Art Bell:  
-is. You're
+Uh-
 
 [02:16:50] Lauri Quinn Loewenberg:  
-probably hearing everything going on, and it's registering in your brain, and your dreaming mind is filling in.
+You're probably hearing everything going on, and it's registering in your brain, and your dreaming mind is filling in.
 
 [02:16:59] Katia Romanoff:  
 Exactly.

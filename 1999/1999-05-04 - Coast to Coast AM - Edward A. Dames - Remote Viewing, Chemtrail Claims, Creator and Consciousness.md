@@ -309,7 +309,7 @@ I know it was gone this afternoon when I went back.
 Yeah, well, and I understand why, and I'm sure you do too.
 
 [00:31:01] Caller 5:  
-Well, yeah, I can understand completely. Yeah, it was so so incredible. I just never thought that anything like that would have been going on.
+Well, yeah, I can understand completely. Yeah, it was so so incredible. I just never thought that anything like that would have been going on, and it's like-
 
 [00:31:10] Art Bell:  
 Uh huh. Well,
@@ -333,10 +333,16 @@ Oh, I will. The PSCP.
 Yes.
 
 [00:31:21] Caller 5:  
-That was
+That was on last night?
 
 [00:31:22] Art Bell:  
-my last name. I know. The PSCP sent me a message saying, "Was that really you?" huh. And I sent one back saying, "Yes, it really was me."
+I know that. I know. The PSCP sent me a message saying, "Was that really you?"
+
+[00:31:26] Caller 5:  
+Uh-huh.
+
+[00:31:26] Art Bell:  
+And I sent one back saying, "Yes, it really was me."
 
 [00:31:28] Caller 5:  
 Well, she has it saved.
@@ -402,16 +408,13 @@ Well, I don't know. That lady said she was on the Grassy Knoll.
 Yeah,
 
 [00:34:43] Caller 6 (Carol):  
-I say Jack Ruby
+I say Jack Ruby did it.
 
-[00:34:44] Art Bell:  
-did it. Silly opinion, of course. Sure,
-
-[00:34:50] Caller 6 (Carol):  
-he did it, and
+[00:34:48] Caller 6 (Carol):  
+Silly opinion, of course. Sure, he did it, and then he-
 
 [00:34:51] Art Bell:  
-then he. Well, I thought it was a pretty unique name for a chat room of any kind, the Grassy Knoll.
+Well, I thought it was a pretty unique name for a chat room of any kind, the Grassy Knoll.
 
 [00:34:55] Caller 6 (Carol):  
 Yeah, neat.

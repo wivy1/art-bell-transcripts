@@ -224,28 +224,34 @@ Yes.
 Ate a program here in Canada. I had a chance to talk with him. Talk about synchronicity. When he was talking about the aliens, I phoned in and talked about the beings of light, or what Goldberg, I just listened to Dreamland, had to say about time travelers, and that I've had the same run-ins. No word of a lie. I've had the same run-ins, and they basically said the same thing to me about how to be wary and cautious, and that if I'm going to travel ethereally, like for real, I have to be careful.
 
 [00:21:59] Art Bell:  
-Sir, let me say this to you. I was talking about this with someone else a little earlier. Whether it's beings of light, or it's aliens, or it's ghosts, or it's ETs, there's
+Sir, let me say this to you. I was talking about this with someone else a little earlier. Whether it's beings of light, or it's aliens, or it's ghosts,
+
+[00:22:11] Caller 4:  
+Mm-hmm.
+
+[00:22:11] Art Bell:  
+or it's ETs,
 
 [00:22:12] Caller 4:  
-a whole repertoire of things they come at.
+There's a whole repertoire of things they come as.
 
 [00:22:14] Art Bell:  
 And maybe they're all from a single source.
 
 [00:22:18] Caller 4:  
-Well, that's what we have to understand is what by the trickery. I mean, I think that's the art of deception. No pun intended, Mr. Bellocq. The art of deception.
+Well, that's what we have to understand is what by the trickery. I mean, I think that's the art of deception. No pun intended, Mr. Bell, Art Bell. The art of deception.
 
 [00:22:27] Art Bell:  
 The art of deception.
 
 [00:22:28] Caller 4:  
-Is is is it?
+Is- it's a subtle thing.
 
 [00:22:28] Art Bell:  
 Maybe a new book title.
 
 [00:22:30] Caller 4:  
-That's a nuance inside of us I think understands it, you know. There's no mastery of it right now, but we're all seeing like chickens with their heads cut off, and we're all freaked out about it. Yet it's a birthright; it truly is. I mean, it happens to us all the time. Maybe, maybe not all people, but it happens to enough to say can't be ignored, and there has to. We have to give credence to that. I think Whitley Strieber though has allowed himself to be suggested to quite a bit, and the power of suggestion is insurmountable. It is. But in pursuit of one's happiness or enlightenment, and Whitley Strieber seems to think this is his path or his avenue to understanding.
+There's a nuance inside of us I think understands it, you know. There's no mastery of it right now, but we're all seeing like chickens with their heads cut off, and we're all freaked out about it. Yet it's a birthright; it truly is. I mean, it happens to us all the time. Maybe, maybe not all people, but it happens to enough to say can't be ignored, and there has to. We have to give credence to that. I think Whitley Strieber though has allowed himself to be suggested to quite a bit, and the power of suggestion is insurmountable. It is. But in pursuit of one's happiness or enlightenment, and Whitley Strieber seems to think this is his path or his avenue to understanding.
 
 [00:23:05] Art Bell:  
 I will bring. I'll tell you what I'll do. I'll bring that up. Whitley's coming on. All right, he's coming on in about 18 minutes, so we'll talk to him about that.

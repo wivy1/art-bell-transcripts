@@ -1325,10 +1325,16 @@ Not involved with public policy. You're a public figure, and you can defend your
 If somebody writes an opinion about me, then I've got to live with it. I'm a public person, and I do live with it. If they write something that is libelous, then I go after them. You're absolutely right.
 
 [02:34:00] Stephen Bassett:  
-Well, we're not talking about libel here per se. The libel occurred on the part of Korff, but the point is is that is that there's a political election involved, and I'm not letting this pass. All right. I'm just saying it's
+Well, we're not talking about libel here per se. The libel occurred on the part of Korff, but the point is is that is that there's a political election involved, and I'm not letting this pass. All right? I'm just saying it's bad, and I can tell you it's bad.
 
 [02:34:11] Art Bell:  
-bad. Okay. Well, you certainly have expressed your opinion about it.
+Okay. Well, you certainly
+
+[02:34:13] Stephen Bassett:  
+Let me go further.
+
+[02:34:13] Art Bell:  
+have expressed your opinion about it.
 
 [02:34:14] Stephen Bassett:  
 Let me go further.
@@ -1433,19 +1439,19 @@ And he was interviewed by Mr. Ortega, and Mr. Ortega relied on his books. Mm-hmm
 I agree with that too.
 
 [02:37:55] Stephen Bassett:  
-We've got hundreds of other researchers in the field. He isn't going to talk to them because they might tell him something that he doesn't agree with, and so he starts from there. Now, Mr. Korff, then, having gotten this article, which he had some contributions to out there in the public media with the informer of the Phoenix New Times, then goes on a internet binge and starts posting anything and everything about Dilettoso that he can. He libels him up, down, eight ways to Sunday. He accuses him of fraud. He accuses him of stealing money from his people. He accuses him of just about everything, short of assassinating John Kennedy. And he gets away with it, of course, because we're easy. We're easy targets. And when one of us gets vulnerable and makes a mistake, then we're all going to be
+We've got hundreds of other researchers in the field. He isn't going to talk to them because they might tell him something that he doesn't agree with, and so he starts from there. Now, Mr. Korff, then, having gotten this article, which he had some contributions to out there in the public media with the informer of the Phoenix New Times, then goes on a internet binge and starts posting anything and everything about Dilettoso that he can. He libels him up, down, eight ways to Sunday. He accuses him of fraud. He accuses him of stealing money from his people. He accuses him of just about everything, short of assassinating John Kennedy. And he gets away with it, of course, because we're easy. We're easy targets. And when one of us gets vulnerable and makes a mistake, then we're all going to be targeted.
 
 [02:38:36] Art Bell:  
-okay. Fine. That's where I stepped in.
+Okay. Fine. That's where I stepped in.
 
 [02:38:38] Stephen Bassett:  
-Okay.
+Okay. So-
 
 [02:38:38] Art Bell:  
-That's where I stepped in, and
+That's where I stepped in, and that's-
 
 [02:38:39] Stephen Bassett:  
-that's that ugliness. That ugliness was lying behind that article, and then it emerged. And then Jim Dilettoso and Korff got together, had the debate. Now let me. Now, now I will address the Dilettoso issue.
+That ugliness. That ugliness was lying behind that article, and then it emerged. And then Jim Dilettoso and Korff got together, had the debate. Now let me. Now, now I will address the Dilettoso issue.
 
 [02:38:49] Art Bell:  
 Okay. And so far, all you've said is “Jim had a bad day.” Damn it! It was more than that.

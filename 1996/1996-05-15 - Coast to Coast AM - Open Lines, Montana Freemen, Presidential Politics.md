@@ -2011,10 +2011,10 @@ I would ask them to remember what happened. I think it was a couple of years ago
 Yes, I agree with you.
 
 [02:04:59] Caller 35 (Gary):  
-Second of all, I know you like to cut people off when there's an argument you can't seem to. I don't know. Do
+Second of all, I know you like to cut people off when there's an argument you can't seem to. I don't know, do whatever with, but-
 
 [02:05:09] Art Bell:  
-whatever. no, no. That's not true. If an argument gets so ridiculous, like the guy, for example, who called up most recent example and tried to suggest the Second Amendment means you can use guns illegally. I mean, it's so ludicrous it's not worth spending airtime on.
+No, no, no, no. That's not true. If an argument gets so ridiculous, like the guy, for example, who called up most recent example and tried to suggest the Second Amendment means you can use guns illegally. I mean, it's so ludicrous it's not worth spending airtime on.
 
 [02:05:23] Caller 35 (Gary):  
 No, because using guns unlawfully-I'll say not illegally, but unlawfully-whatever is well, there is a difference. Is also against common law.

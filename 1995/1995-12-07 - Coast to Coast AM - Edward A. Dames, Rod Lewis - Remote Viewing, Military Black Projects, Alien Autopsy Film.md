@@ -2839,13 +2839,19 @@ Yes,
 That was incredible story. That
 
 [03:16:48] Art Bell:  
-there have been a number recently. For example, the child in Michigan. Oh, the miracle baby. Ah, nothing, sir. As far as I know, is dead for three and a quarter hours, and then suddenly begins to take breath.
+there have been a number recently. For example, the child in Michigan.
+
+[03:16:54] Caller 32 (Gray):  
+Oh, the miracle baby.
+
+[03:16:55] Art Bell:  
+Ah, nothing, sir. As far as I know, is dead for three and a quarter hours, and then suddenly begins to take breath.
 
 [03:17:03] Caller 32 (Gray):  
-I'm with you there, Art. That's that's miracle. The only. It really
+I'm with you there, Art. That's that's miracle. The only-
 
 [03:17:07] Art Bell:  
-is, and maybe it's another sign of the times.
+It really is, and maybe it's another sign of the times.
 
 [03:17:11] Caller 32 (Gray):  
 Yeah, I'm looking forward to the show tomorrow night too. This this was just incredible. I'm glad you're not on Saturday nights, or I would not have a social life whatsoever.
