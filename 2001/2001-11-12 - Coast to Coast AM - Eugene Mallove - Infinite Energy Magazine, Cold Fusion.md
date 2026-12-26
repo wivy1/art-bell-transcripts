@@ -1900,7 +1900,7 @@ The hummingbird, right?
 Yeah, I don't know if that's the generator.
 
 [03:07:17] Eugene Mallove:  
-They were going to put a hundred of them around the world, and they were going to have one point six million witnesses. So you got it. All kinds of crazy things.
+They were going to put a hundred of them around the world, and they were going to have 1.6 million witnesses. So you got it. All kinds of crazy things.
 
 [03:07:25] George Noory:  
 Another venture failed. Huh.

@@ -971,7 +971,7 @@ Which are from I think the original Atlantis. These stones are. Give me an examp
 Where are they located?
 
 [01:53:23] Caller 7:  
-It's somewhere near Texas. That's all I can say now. 750 cc's and they weigh five pounds and six point five ounces, and they're man made stones.
+It's somewhere near Texas. That's all I can say now. 750 cc's and they weigh 5 pounds and 6.5 ounces, and they're man made stones.
 
 [01:53:37] Art Bell:  
 Okay.

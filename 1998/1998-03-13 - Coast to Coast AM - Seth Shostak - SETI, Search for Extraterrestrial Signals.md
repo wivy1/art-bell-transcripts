@@ -1478,10 +1478,10 @@ You did. Okay. Did we implant put some kind of data there where to have the ETs 
 Oh, that's an interesting question. In that data, was there any suggested contact frequency? If there wasn't, why not?
 
 [01:43:21] Seth Shostak:  
-Yeah. Well, in fact, those are you know as I say, kind of greeting cards, and do keep in mind there in Tennessee that those things are about 6 billion miles from Tennessee right now, they're about one and a half times as far as Pluto, but the time they will take to get to the nearest star is about 70,000 years. And by the way, they're not aimed at the nearest star, so you know don't expect them to actually establish contact. But at least on the Pioneer plaques, now you're talking about the Voyager records, but the Pioneer plaques did have a reference to the hydrogen atom, and that implies a natural radio frequency, which turns out to be at one point four gigahertz, just the frequency that Art named earlier in the program.
+Yeah. Well, in fact, those are you know as I say, kind of greeting cards, and do keep in mind there in Tennessee that those things are about 6 billion miles from Tennessee right now, they're about one and a half times as far as Pluto, but the time they will take to get to the nearest star is about 70,000 years. And by the way, they're not aimed at the nearest star, so you know don't expect them to actually establish contact. But at least on the Pioneer plaques, now you're talking about the Voyager records, but the Pioneer plaques did have a reference to the hydrogen atom, and that implies a natural radio frequency, which turns out to be at 1.4 gigahertz, just the frequency that Art named earlier in the program.
 
 [01:44:00] Art Bell:  
-One point four.
+1.4.
 
 [01:44:01] Seth Shostak:  
 Yeah, well, that's where it is.

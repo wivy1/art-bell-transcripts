@@ -95,7 +95,7 @@ Right. If it was, it has to be one of three things. As near as I can figure, it 
 If it was some kind of black government project, Frances, it's hard to imagine any motivation for putting a craft seemingly putting a craft over one of America's biggest cities. I mean, Phoenix is what the area I think is two point something million.
 
 [00:15:10] Frances Emma Barwood:  
-Two point two.
+2.2.
 
 [00:15:10] Art Bell:  
 There you go, 2.2 million people. It just it I can't imagine the motivation on the part of the government for doing something like that.

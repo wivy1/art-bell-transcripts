@@ -1652,7 +1652,7 @@ And I'll send that to you. And that's the reason I sent it for you to begin with
 Send it to me, sir.
 
 [01:39:48] Caller 24 (David):  
-Because they set off these preliminary earthquakes, and then they set off a four point four. Now, what's interesting, if you look at the Geological Survey, there are no known faults in that area, and it was very unusual that you'd have that kind of seismic activity.
+Because they set off these preliminary earthquakes, and then they set off a 4.4. Now, what's interesting, if you look at the Geological Survey, there are no known faults in that area, and it was very unusual that you'd have that kind of seismic activity.
 
 [01:40:03] Art Bell:  
 I don't think that's right. I think they are. There are newly discovered.
@@ -1663,7 +1663,7 @@ Well, they almost have to be.
 Well, yeah, they have to be at this point.
 
 [01:40:10] Art Bell:  
-So now we know there's been a four point four earthquake at Yucca Mountain. It was literally zero time right there at Yucca Mountain, from what what I can see. Now, isn't that like a message from God or something? You know, look here. You said solid geography, right? there at Yucca Mountains, very solid, so we can store stuff for tens of thousands of years. And boom, earthquake. Now it's like a message saying, rethink this.
+So now we know there's been a 4.4 earthquake at Yucca Mountain. It was literally zero time right there at Yucca Mountain, from what what I can see. Now, isn't that like a message from God or something? You know, look here. You said solid geography, right? there at Yucca Mountains, very solid, so we can store stuff for tens of thousands of years. And boom, earthquake. Now it's like a message saying, rethink this.
 
 [01:40:41] Caller 24 (David):  
 Well, there might be another message here.

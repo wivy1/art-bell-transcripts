@@ -90,7 +90,7 @@ Ah, because it was in the same general vicinity.
 But an aftershock?
 
 [00:12:25] Jim Berkland:  
-Well, not that strong. This late, it was clearly another main shock, and I right from the beginning. You know, I don't know what's going into them. They're so gun shy now about any anyone considering they might be predicting a quake. So they're so everything's an aftershock because already something inevitable. We didn't have anything to do with it when we had the Bolinas quake here, five point oh back on the 17th of August.
+Well, not that strong. This late, it was clearly another main shock, and I right from the beginning. You know, I don't know what's going into them. They're so gun shy now about any anyone considering they might be predicting a quake. So they're so everything's an aftershock because already something inevitable. We didn't have anything to do with it when we had the Bolinas quake here, 5.0 back on the 17th of August.
 
 [00:12:51] Art Bell:  
 Right.

@@ -803,7 +803,7 @@ Well, first of all, the dinosaurs in that world were absolutely necessary. When 
 That's right.
 
 [01:13:59] Carl Edward Baugh:  
-So that field was much more powerful. It is today zero point five gauss, one half gauss. It was approximately 10 times that, or five gauss. That's what we're working with in the hyperbaric biosphere.
+So that field was much more powerful. It is today 0.5 gauss, one half gauss. It was approximately 10 times that, or five gauss. That's what we're working with in the hyperbaric biosphere.
 
 [01:14:14] Art Bell:  
 Wow.

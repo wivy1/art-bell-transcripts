@@ -361,7 +361,7 @@ No, well, not according to them. There will come a time when the offer stops. Bu
 Yeah. Okay. Good. And now I heard. I'm sure. I'm Darn. I'm sure I heard earlier on USA Radio News that you had this for sale. They talked about your ad, and then they said... I'm sure they said. I thought they said something about you're already being offered seven million and change.
 
 [00:23:24] James Hughes:  
-Yes, seven point five million.
+Yes, 7.5 million.
 
 [00:23:26] Art Bell:  
 Oh, that's a true story, then?

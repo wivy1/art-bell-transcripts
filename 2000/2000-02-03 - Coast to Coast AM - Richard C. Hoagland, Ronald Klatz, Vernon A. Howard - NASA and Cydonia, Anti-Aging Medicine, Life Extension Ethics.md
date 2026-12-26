@@ -241,7 +241,7 @@ You know, I think this is another part of the the year that we're in, which is q
 Yeah,
 
 [00:23:35] Richard C. Hoagland:  
-We've done some calculations. I got some good data from Jim Dilettoso and his folks over at Village Labs when we were in Phoenix several years ago. And one of the most remarkable things to me, and again, people are going to say, "Oh, there he goes again," is that it appeared over Phoenix at about 8 o'clock, if my memory serves, but with Mars at exactly nineteen point five degrees above the western horizon.
+We've done some calculations. I got some good data from Jim Dilettoso and his folks over at Village Labs when we were in Phoenix several years ago. And one of the most remarkable things to me, and again, people are going to say, "Oh, there he goes again," is that it appeared over Phoenix at about 8 o'clock, if my memory serves, but with Mars at exactly 19.5 degrees above the western horizon.
 
 [00:24:01] Art Bell:  
 There he goes again.
@@ -848,7 +848,7 @@ Well, let's just hope that it is up to me who gets the pills, Art.
 Well, that's a whole separate. That's another argument altogether. Yeah.
 
 [01:15:06] Ronald Klatz:  
-But what has happened in the first world countries that you know the population growth is not a problem in the first world countries. The U.S., Germany, Italy, Britain, Scandinavia, the first world nations have zero population growth. Actually, have negative population growth. I believe the reproductive rate in Italy right now is like one point four per couple. In the U.S. is something like one point eight per couple.
+But what has happened in the first world countries that you know the population growth is not a problem in the first world countries. The U.S., Germany, Italy, Britain, Scandinavia, the first world nations have zero population growth. Actually, have negative population growth. I believe the reproductive rate in Italy right now is like 1.4 per couple. In the U.S. is something like 1.8 per couple.
 
 [01:15:32] Art Bell:  
 Yeah, that's for natives.

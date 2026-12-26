@@ -125,7 +125,7 @@ Yes, and it's really a little troublesome because he says a seven or an eight wh
 Can you explain a seven or eight is a catastrophic earthquake? Yeah, an eight is catastrophic.
 
 [00:11:34] Jim Berkland:  
-Seven point one was the World Series quake. That's called a major quake.
+7.1 was the World Series quake. That's called a major quake.
 
 [00:11:39] Art Bell:  
 Right.

@@ -1127,7 +1127,7 @@ Her assessment is that based on you know thirty five forty years of NASA launche
 Right.
 
 [01:41:43] Richard C. Hoagland:  
-If you had been standing at the landing site watching this thing come down out of the sky, you would have looked to the southwest and you would have seen Orion at 33 degrees and the Earth at nineteen point five degrees. Oh, and by the way, the landing site was seventy six degrees south and one nine five west, one nine five nineteen point five.
+If you had been standing at the landing site watching this thing come down out of the sky, you would have looked to the southwest and you would have seen Orion at 33 degrees and the Earth at 19.5 degrees. Oh, and by the way, the landing site was seventy six degrees south and one nine five west, one nine five nineteen point five.
 
 [01:42:07] Art Bell:  
 Right.

@@ -2713,7 +2713,7 @@ Yes.
 All right. Let's very very quickly then go back to Rodger and we were with your second level of proposed operation.
 
 [02:14:22] Rodger Skinner:  
-Yeah, the LPFM-2 as I call it, one watt to fifty watts with a hundred fifty feet maximum height above average terrain antenna. This would give you a one millivolt contour out to three point six miles, and that's taken from the FCC rules.
+Yeah, the LPFM-2 as I call it, one watt to fifty watts with a hundred fifty feet maximum height above average terrain antenna. This would give you a one millivolt contour out to 3.6 miles, and that's taken from the FCC rules.
 
 [02:14:37] Art Bell:  
 Okay,
