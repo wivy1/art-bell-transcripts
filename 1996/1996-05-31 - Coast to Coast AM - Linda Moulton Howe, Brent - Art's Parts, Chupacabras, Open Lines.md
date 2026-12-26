@@ -1913,7 +1913,7 @@ Well, we also bought a magnetic necklace for our daughter who has asthma, and it
 I just thought I would call and.
 
 [02:46:05] Art Bell:  
-It's true that magnetics do very, very interesting things, and there may be application in the health arena. So you know, you may be on the right track, and I and I'd be very interested to know how it turns out.
+It's true that magnetics do very, very interesting things, and there may be application in the health arena. So you know, you may be on the right track, and I'd be very interested to know how it turns out.
 
 [02:46:20] Caller 28 (Sherry):  
 Well, she's been wearing it about two weeks, and the other night she went to bed without it on, and sure enough, she woke up with an asthma attack. So I just thought you might be interested to know, and maybe you know you can always try it.

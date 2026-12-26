@@ -3668,7 +3668,7 @@ Yeah, and we know what they do with them now. So, I'm wondering if there is just
 Right.
 
 [02:57:50] Caller 34:  
-And this this is because you and I can make this connection right here and now.
+And this is because you and I can make this connection right here and now.
 
 [02:57:54] Art Bell:  
 Yes, McKenna.

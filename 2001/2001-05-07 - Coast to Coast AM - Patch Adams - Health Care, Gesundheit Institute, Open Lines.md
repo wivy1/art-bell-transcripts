@@ -653,7 +653,7 @@ Well, I was medicated first of all, and not talked with. It was pretty infantile
 Okay.
 
 [00:50:44] Patch Adams:  
-Right here, what I what I'd like the listener to do is to remember the name and know that every day that they are free, that this man is held, and he is not insane. I know, and would stake my all of my knowledge of humanity that this man is not insane that there's a vindictiveness here and an unjust commitment in using psychiatry for that unjust treatment.
+Right here, what I'd like the listener to do is to remember the name and know that every day that they are free, that this man is held, and he is not insane. I know, and would stake my all of my knowledge of humanity that this man is not insane that there's a vindictiveness here and an unjust commitment in using psychiatry for that unjust treatment.
 
 [00:51:19] Art Bell:  
 Do you have a link to him on your page also?
@@ -725,7 +725,7 @@ Then maybe there wouldn't be so so such a narrow, tight ass version of what norm
 Maybe there wouldn't.
 
 [00:55:55] Patch Adams:  
-My friend Bowen White, a great physician from Kansas, wrote a book that people should really look at, called "Why Normal Isn't Healthy." And Virginia, I mean Emily Dickinson, who easily would be diagnosed by any psychiatrist in the modern day realm, said this: "Much madness is divinest sense to a discerning eye. Much sense, the starkest madness. 'Tis the majority in this, as all prevail. Assent, and you are sane. Demur, you're straightway dangerous and handled with a chain." And there's Rodney Yoder right there. He demurred. And what I, what I'm very confident is, is that if compassion and generosity, if empathy were the way, we would have no idea what mental illness in that society would be. I actually am not convinced there would be any. There would be, there could be a celebration of eccentricities.
+My friend Bowen White, a great physician from Kansas, wrote a book that people should really look at, called "Why Normal Isn't Healthy." And Virginia, I mean Emily Dickinson, who easily would be diagnosed by any psychiatrist in the modern day realm, said this: "Much madness is divinest sense to a discerning eye. Much sense, the starkest madness. 'Tis the majority in this, as all prevail. Assent, and you are sane. Demur, you're straightway dangerous and handled with a chain." And there's Rodney Yoder right there. He demurred. And what I'm very confident is, is that if compassion and generosity, if empathy were the way, we would have no idea what mental illness in that society would be. I actually am not convinced there would be any. There would be, there could be a celebration of eccentricities.
 
 [00:57:05] Art Bell:  
 So we would just well, let's look at it. Just broaden the definition of eccentricity, and you're there, right?

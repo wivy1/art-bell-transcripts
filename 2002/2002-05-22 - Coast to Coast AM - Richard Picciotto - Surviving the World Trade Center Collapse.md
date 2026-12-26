@@ -38,7 +38,7 @@ Nor have I until just now.
 You know, the night before, he talked to a congressman from Colorado, and he was outraged that this has not hit the press. I mean, you know, he's
 
 [00:16:48] Art Bell:  
-Well, I wonder if it if it's true.
+Well, I wonder if it's true.
 
 [00:16:51] Caller 1:  
 Well, the congressman was pretty adamant. I think he had the information necessary. And this man this evening from the border patrol.

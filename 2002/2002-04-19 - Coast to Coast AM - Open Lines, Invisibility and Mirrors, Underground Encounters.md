@@ -3009,7 +3009,7 @@ And what we came upon the site, and as I said, it was a triangular shape. But th
 And and how would you describe those markings?
 
 [03:03:27] Caller 31 (Mark):  
-You know, and I've heard this before. People try to say hieroglyphics and and all of this. It it was not a it was not any any language or marking which we would typically see Russian Arabic nothing we were trained or had seen previously,
+You know, and I've heard this before. People try to say hieroglyphics and and all of this. It it was not a it was not any language or marking which we would typically see Russian Arabic nothing we were trained or had seen previously,
 
 [03:03:44] Art Bell:  
 But well,

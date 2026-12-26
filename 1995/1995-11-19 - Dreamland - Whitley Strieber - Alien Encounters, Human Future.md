@@ -552,7 +552,7 @@ I don't know what they are.
 Really?
 
 [00:47:35] Whitley Strieber:  
-But yeah. But another thing, though, and don't forget this: there are people with incredible resources involved in this thing, doing things and trying to do things with it that are absolutely beyond belief. I mean, in terms of using it as a means of controlling human society and controlling the way our thoughts, there may even be human beings from the future intervening in this thing at this point, and from the distant past when there was apparently a very extraordinary civilization on this planet some some thousands of years ago.
+But yeah. But another thing, though, and don't forget this: there are people with incredible resources involved in this thing, doing things and trying to do things with it that are absolutely beyond belief. I mean, in terms of using it as a means of controlling human society and controlling the way our thoughts, there may even be human beings from the future intervening in this thing at this point, and from the distant past when there was apparently a very extraordinary civilization on this planet some thousands of years ago.
 
 [00:48:15] Art Bell:  
 How likely is it that we are confusing altogether beings from another place with beings from another time?

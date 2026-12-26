@@ -1292,7 +1292,7 @@ Well, I'd like to get away from the ground as far as possible at the beginning a
 Oh, sure.
 
 [02:08:24] Paul Moller:  
-Unless you're going forward, of course. Actually, you don't have to be going that fast. Even 25 miles an hour, and the parachutes will open very quickly. But hovering is risky when you when you're just starting out, because there's just even though this is a simple machine in many ways, there's still a lot of computer software inboard, and we all know about computer software.
+Unless you're going forward, of course. Actually, you don't have to be going that fast. Even 25 miles an hour, and the parachutes will open very quickly. But hovering is risky when you're just starting out, because there's just even though this is a simple machine in many ways, there's still a lot of computer software inboard, and we all know about computer software.
 
 [02:08:46] Art Bell:  
 Oh yes, we do. Oh yes, we do. So but still, the question hangs. If you had to do it, are you fairly confident that the Skycar would fly?

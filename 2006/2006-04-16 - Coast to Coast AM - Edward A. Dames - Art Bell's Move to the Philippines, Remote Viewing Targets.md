@@ -863,7 +863,7 @@ Right.
 But every science evolves. It takes a long time for sciences to evolve, and for technologies to spin out from them.
 
 [01:05:51] Art Bell:  
-Yeah, I agree. I really always have and do firmly believe there's some some real aspects to what you're doing. It's real, but it's not perfected. It's not a perfected science. It's far from over, and we know less about our own minds and what we're capable of than any other part of our body.
+Yeah, I agree. I really always have and do firmly believe there's some real aspects to what you're doing. It's real, but it's not perfected. It's not a perfected science. It's far from over, and we know less about our own minds and what we're capable of than any other part of our body.
 
 [01:06:09] Edward A. Dames:  
 Granted, granted. Yeah, but at least this breakthrough is a real start because it will put remote viewing on the map worldwide. And well, that's why I picked these really sexy big targets like the like you see the pictures on your web website of L'Oiseau blanc, which the white bird. Yes, which is our flagship project. Those kinds of things really serve will serve to put remote viewing on the map once and for all. It took a while, but like I say, we hung in there, we worked hard, and now we're gonna we're gonna reap the glory.

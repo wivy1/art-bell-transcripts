@@ -494,7 +494,7 @@ You have to say it is because it's been going on for some time. Fact is that bio
 Well, of course that's right. Yes, but
 
 [00:48:27] Michael Fumento:  
-And now it's as you as you've already pointed out, it's clearly a lot more advanced than putting somebody than putting a little thing inside somebody's chest to make sure that their heart keeps beating normally.
+And now it's as you've already pointed out, it's clearly a lot more advanced than putting somebody than putting a little thing inside somebody's chest to make sure that their heart keeps beating normally.
 
 [00:48:40] Art Bell:  
 Yeah, well that's one thing. But implanting something into the neural pathways, I interviewed a scientist, Michael, not that long ago, who was implanting something into the neural pathways of his arm that had some sort of direct connection to the brain. He was actually doing this. I mean, it was his own. He's a scientist, and so he's using himself as a guinea pig. And now, this story, chips actually in the brain and able to send impulses to a computer. I mean, we're approaching this interesting juncture, Michael, where it seems like the eventual integration of humans and computers, I guess, is inevitable.

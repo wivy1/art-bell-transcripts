@@ -1823,7 +1823,7 @@ At the minimum. What I usually do at home is I actually run an open wireless net
 You know who it is.
 
 [02:09:06] Kevin Mitnick:  
-If it if it's not any of the MAC address, what I do is the MAC addresses of the computers that are authorized. I don't monitor those. I just I ignore those packets. But any other packets that are kind of foreign to the network, I log everything so I can see. So I'm sure that someone's not breaking into Bank of America dot com through my wireless access point or something.
+If it's not any of the MAC address, what I do is the MAC addresses of the computers that are authorized. I don't monitor those. I just I ignore those packets. But any other packets that are kind of foreign to the network, I log everything so I can see. So I'm sure that someone's not breaking into Bank of America dot com through my wireless access point or something.
 
 [02:09:28] Art Bell:  
 Wouldn't want that to happen.

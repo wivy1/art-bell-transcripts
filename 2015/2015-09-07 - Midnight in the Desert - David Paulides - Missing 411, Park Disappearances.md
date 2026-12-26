@@ -595,7 +595,7 @@ So somebody sent me to a link to where this was originally posted, and I heard b
 You would think. You certainly would think so. I agree with you. Hold on, we're at another break. Here I am again. David, let me ask you a couple of things. They're asking me. Josh says, ask him about the case of Dennis Martin in the Smoky Mountains and what he was told by Dennis's father about the FBI agent on the case. That resonate?
 
 [01:03:44] David Paulides:  
-Oh yeah, this this is a lengthy story.
+Oh yeah, this is a lengthy story.
 
 [01:03:47] Art Bell:  
 We have time.

@@ -1214,7 +1214,7 @@ Stephen. Is it one of those things that once you have begun? I mean, I have yet 
 This is Joe. It's I. I always tell people that if you wanted me to sell my experience in this for $10 million, I probably wouldn't do it. However, if you offered me ten million at the beginning to do it, and then I knew what I knew now, I probably wouldn't participate.
 
 [02:10:13] Art Bell:  
-I guess. Yeah, that's a good answer. That's really a good answer. All right. Well, we're about out of time. Anybody want to issue any final words here? I, of course would love to have you all back at some future point. But any any final words for the American audience that is intensely interested in this whole thing you've been doing?
+I guess. Yeah, that's a good answer. That's really a good answer. All right. Well, we're about out of time. Anybody want to issue any final words here? I, of course would love to have you all back at some future point. But any final words for the American audience that is intensely interested in this whole thing you've been doing?
 
 [02:10:33] Paul H. Smith:  
 Well, this is Paul. It sounds like somebody else wants to say something too, but I think this is a very exciting process. I think it's a very exciting time to be involved in this, and I'm glad that people are interested. That kind of vindicates what we were doing in secret for so many years. So I encourage people to develop an interest in it and explore it and find out about it.
@@ -1271,7 +1271,7 @@ Oh.
 Okay. And that is www.artbell.com. If you look under Morning Show Topics, there is a subdirectory called Remote Viewing, and I have a page on there where I've been answering questions about remote viewing for about a month now.
 
 [02:13:38] Art Bell:  
-Ah, so you so you've been on my website, have you?
+Ah, so you've been on my website, have you?
 
 [02:13:41] Lyn Buchanan:  
 Oh yes. Uh huh.

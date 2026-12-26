@@ -1015,7 +1015,7 @@ All right, we were talking about polls a minute ago. Yeah. For a long time, the 
 Yeah, I think so. I think so. I don't think that all these pictures necessarily would be available to us. Obviously, when they dumped 65,000 pictures out, they knew that it would be pored over by people like you and me and so many other scientists, astronomers, and whatnot. And so they allowed them out. I think that that says quite a lot right there. There is also a very much a I would say a political effect.
 
 [01:08:22] Art Bell:  
-Well, I know, but that's a little like you know if you if you're an attorney, you're in the middle of a lawsuit. You request a document, and they bring in a warehouse. You know, and they bring in a warehouse of documents, and you've got to go through that warehouse to maybe find the document you're looking for. They can drown you in information.
+Well, I know, but that's a little like you know if you're an attorney, you're in the middle of a lawsuit. You request a document, and they bring in a warehouse. You know, and they bring in a warehouse of documents, and you've got to go through that warehouse to maybe find the document you're looking for. They can drown you in information.
 
 [01:08:41] Michael C. Luckman:  
 Yeah, well, they know it would take you know a certain amount of time, but that people would be persistent, and that eventually it would come out. I also think that the Bush administration probably because for fairly obvious reasons, the fact that people that you know that people are so worried now about the terrorist problem, that this is a way of you know taking attention away from that and you know putting attention off onto some great adventure to go to Mars.

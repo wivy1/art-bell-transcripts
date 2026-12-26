@@ -867,7 +867,7 @@ There was a lot of very peculiar things about the Northridge quake. I live in He
 Yes.
 
 [01:33:22] Sean David Morton:  
-So this this is primarily how it works. I mean, a lot of what I'm seeing in the most recent newsletter now has a lot to do with the freak winds. A year ago, I wrote a specific. This was in this was in January of February of ninety ninety.
+So this is primarily how it works. I mean, a lot of what I'm seeing in the most recent newsletter now has a lot to do with the freak winds. A year ago, I wrote a specific. This was in this was in January of February of ninety ninety.
 
 [01:33:39] Art Bell:  
 Tell you a hundred mile an hour winds in Hawaii, the Big Island. A hundred mile an hour winds off the coast of California and Oregon this year, winds that nobody's ever seen or rarely have ever been seen in Ohio through Pennsylvania and New York, Massachusetts with hundred mile an hour winds. What the hell is going on?

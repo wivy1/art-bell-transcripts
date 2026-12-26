@@ -3465,7 +3465,7 @@ Really? Like religion?
 Well, when I leave for
 
 [02:43:53] Caller 49:  
-Work every day and I and I scratch my cat on the head, do you think he has any any concept of where I go and what I do?
+Work every day and I and I scratch my cat on the head, do you think he has any concept of where I go and what I do?
 
 [02:44:01] Art Bell:  
 Well, there's recent research to indicate that the answer to that is yes. Not only that, but your cat is smarter than you are, and your cat and or your dog know when you're coming home.

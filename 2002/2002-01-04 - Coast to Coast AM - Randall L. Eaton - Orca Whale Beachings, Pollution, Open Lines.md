@@ -1690,7 +1690,7 @@ If I were the devil,
 Yes.
 
 [02:00:28] Caller 25:  
-In addition to the more obvious things, I would put a big effort into going after the people who have not yet decided what they what they're going to believe.
+In addition to the more obvious things, I would put a big effort into going after the people who have not yet decided what they're going to believe.
 
 [02:00:38] Art Bell:  
 In other words, people on the fence.

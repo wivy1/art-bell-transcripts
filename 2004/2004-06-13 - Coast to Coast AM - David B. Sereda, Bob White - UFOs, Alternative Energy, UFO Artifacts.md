@@ -1718,7 +1718,7 @@ Right.
 Now, when I asked at the end of the long conversation with Earl Van Landingham at NASA about fusion, I popped the big question on him and I said, "Have you guys made contact with extraterrestrials?" He said, "No." When you consider Einstein's law, the amount of energy it would take to get a spacecraft to be doing 99% the speed of light, he said the energy signal radiating from that craft would be so massive, it would be one trillion electron volts. It would be so massive that every amateur radio astronomer in the world would see the signal moving towards Earth well in advance of the arrival of the spacecraft. And he said we have never seen anything like that yet. Now he's right because you could never cover this up. Every amateur astronomer would be like the movie Contact. You would see a whopping, you know, a tera terabyte signal, a trillion bytes beyond the Jansky signal, the gigawatt signal that we're seeing in the movie. I mean, a trillion is so far beyond that.
 
 [01:42:44] Art Bell:  
-Yeah, if it if it's fully a physical real manifestation, then yes.
+Yeah, if it's fully a physical real manifestation, then yes.
 
 [01:42:50] David B. Sereda:  
 Yes, that's the point. Now, in my theory, I say it's impossible for too many reasons. One, those no physical materials can produce energy levels that high. And even if you could get a spacecraft to even do one tenth the speed of light, imagine the g forces on even a subtle turn. They're going to crush the craft and the pilot. Even like say you have to steer out of the way from an asteroid or an incoming moonlet, you're finished. The g forces on a quick turn like that are going to destroy you going that fast.

@@ -1231,7 +1231,7 @@ I frankly, I broke up a bit.
 All right.
 
 [02:23:41] John B. Alexander:  
-Well, I did hear. Let me answer at least as I understood it, because I heard him talk about the Lyda device, which was brought out back in the bad old days of the Cold War, and looked at it and did look like it had some capabilities. That was used in the Soviet Union as a, I believe, part of a medical therapy. Actually, people were sitting in front of it and they saw low-level effects. I frankly, I think that's Ross Adey who is the one who did the work on that, and I have not heard any any more on it in almost a decade.
+Well, I did hear. Let me answer at least as I understood it, because I heard him talk about the Lyda device, which was brought out back in the bad old days of the Cold War, and looked at it and did look like it had some capabilities. That was used in the Soviet Union as a, I believe, part of a medical therapy. Actually, people were sitting in front of it and they saw low-level effects. I frankly, I think that's Ross Adey who is the one who did the work on that, and I have not heard any more on it in almost a decade.
 
 [02:24:29] Art Bell:  
 All right, and then he suggested that you were stonewalling about HAARP, and that had you had told me the real stuff during the break.

@@ -2099,7 +2099,7 @@ This is such a war, right?
 You know, drug dealers, you know, and you know, maybe even terrorist operatives, if you want to go that far. But you know, they want disposable, untraceable phones that they use stolen credit cards to you know to launder their calls, so to speak.
 
 [02:23:01] Art Bell:  
-Boy, if you if you're going to be a good thief these days, you've got to be very technological.
+Boy, if you're going to be a good thief these days, you've got to be very technological.
 
 [02:23:08] Kevin Mitnick:  
 Well, technology makes it easier to steal. I mean, it's just it's so technology has really, I mean, that's kind of stealing a line from Frank Abagnale, the guy you know, Catch Me If You Can.

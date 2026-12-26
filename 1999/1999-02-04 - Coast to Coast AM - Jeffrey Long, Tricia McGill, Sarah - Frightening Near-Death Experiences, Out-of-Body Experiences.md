@@ -1582,7 +1582,7 @@ Maybe we should define what a near-death experience is.
 Maybe we should. Yeah.
 
 [01:42:34] Jeffrey Long:  
-Okay. The definition, I think, one of the best definition comes from the organization that I that I'm serving with, IANDS, the International Association of Near Death Studies. First of all, let me just, as an interlude, indicate that if anybody has had a frightening, or less than positive near-death study, you really want to call IANDS at 860-644-5216.
+Okay. The definition, I think, one of the best definition comes from the organization that I'm serving with, IANDS, the International Association of Near Death Studies. First of all, let me just, as an interlude, indicate that if anybody has had a frightening, or less than positive near-death study, you really want to call IANDS at 860-644-5216.
 
 [01:42:59] Art Bell:  
 Okay, you don't mean study. You mean experience, right?

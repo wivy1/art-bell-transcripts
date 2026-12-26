@@ -674,7 +674,7 @@ Roosevelt said that.
 Yes.
 
 [00:49:48] Art Bell:  
-But now they're making refrigerators, right? While we while we're putting up a new weapon system, anti missile system, supposedly.
+But now they're making refrigerators, right? While we're putting up a new weapon system, anti missile system, supposedly.
 
 [00:49:58] Philip Hoag:  
 Well, we're talking about it, but you know it goes a little deeper than that. When we take, for instance, the situation with the Chinese, and we'll talk about it in detail, but they basically built a weapons infrastructure based on the profits they've made from the most favored trading partner status.

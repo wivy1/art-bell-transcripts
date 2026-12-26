@@ -901,7 +901,7 @@ I honestly don't know, Art. I know that the most important thing in an individua
 It's not a clear picture for you then.
 
 [02:03:24] Ed Dames:  
-No, I just know that knowledge. It's time where knowledge has served me well personally. I can't speak for others, and the idea of gaining any more knowledge drops out of the picture. It's more of it's other things now. Things that I that I'm learning in another way. So I don't know where I'm going. I like to teach, and there's a new career here. You know, I like the idea of saving lives. You know, always harbor the idea personally of being a doctor, and was a premed student at one one point, but it was too boring for me, so I left it at Berkeley.
+No, I just know that knowledge. It's time where knowledge has served me well personally. I can't speak for others, and the idea of gaining any more knowledge drops out of the picture. It's more of it's other things now. Things that I'm learning in another way. So I don't know where I'm going. I like to teach, and there's a new career here. You know, I like the idea of saving lives. You know, always harbor the idea personally of being a doctor, and was a premed student at one one point, but it was too boring for me, so I left it at Berkeley.
 
 [02:04:10] Art Bell:  
 Well, it's a nice thing to be, and I admire doctors. I have great respect for doctors. Well, that that tells me a little bit about why you're moving in the direction you're moving now, perhaps, and maybe you can be of great assistance in medicine with your talent. And

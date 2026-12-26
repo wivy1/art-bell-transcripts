@@ -2796,7 +2796,7 @@ Huh. Okay.
 That is being looked at. How's that? And there are many, many others. Let's say I the bluing on every rifle has this material in it. I will know where every rifle in the world is at all times, down to a bullet.
 
 [02:28:56] Art Bell:  
-I'm trying to imagine the world that your technology, if it if it's real, would bring to us. The kind of world it would bring to us, Jan. I don't know.
+I'm trying to imagine the world that your technology, if it's real, would bring to us. The kind of world it would bring to us, Jan. I don't know.
 
 [02:29:09] Jan Newcombe Hodges:  
 Well, there's immediate needs for it. Let's say you go into the airport and you check in your bag as always, but they also put a tag on your hand baggage. That tag always has a barcode, and it's always printed up with information. They put it on there.

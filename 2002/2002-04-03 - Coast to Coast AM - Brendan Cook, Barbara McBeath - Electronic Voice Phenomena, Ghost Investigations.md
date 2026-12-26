@@ -1367,7 +1367,7 @@ No, because usually that's your happiest times.
 You know that's kind of hard to figure out. I mean, they certainly were the most carefree times. I'll say that. I'm not sure they were the happiest.
 
 [01:45:31] Barbara McBeath:  
-Well, at the time, you don't know any different, and so your innocence, for most people, protects you, and you and you're happy then.
+Well, at the time, you don't know any different, and so your innocence, for most people, protects you, and you're happy then.
 
 [01:45:41] Art Bell:  
 Yeah, I don't think I would choose my childhood, but I, you know, I can clearly see how many many people would. I've had such an incredible adult life, just amazing that I probably would choose that. But I can see that a large part of the population would choose perhaps to be innocent and free again. That that would have a lot of attraction, I think. In fact, so much that here one last time, I want to hear.

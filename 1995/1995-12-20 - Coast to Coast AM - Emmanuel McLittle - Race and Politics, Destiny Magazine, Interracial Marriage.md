@@ -197,7 +197,7 @@ The message of Destiny is that it actually provided a little relief for me in th
 I mean, Emanuel, is this your way of trying to tell other people how to do what you did?
 
 [00:25:41] Emmanuel McLittle:  
-How to do what I did, and that choices-the choices that we make as individuals-are not a whole lot different than the choices that we make as a whole group, a whole race of people. That when you choose wrong, the results will be wrong, and that we have, for too long, chosen out of a sense of anger about slavery, and have therefore gone into a direction that has created an environment in our neighborhoods, in our household, that is all wrong, and this this wrong is reflected in everything, nearly everything that we read, nearly everything that we listen to, nearly everything that we are attracted to in terms of music, in terms of the culture that surrounds the minds of our children.
+How to do what I did, and that choices-the choices that we make as individuals-are not a whole lot different than the choices that we make as a whole group, a whole race of people. That when you choose wrong, the results will be wrong, and that we have, for too long, chosen out of a sense of anger about slavery, and have therefore gone into a direction that has created an environment in our neighborhoods, in our household, that is all wrong, and this wrong is reflected in everything, nearly everything that we read, nearly everything that we listen to, nearly everything that we are attracted to in terms of music, in terms of the culture that surrounds the minds of our children.
 
 [00:26:30] Art Bell:  
 A lot of talk about reparations, Emanuel. Should there be reparations for black people?

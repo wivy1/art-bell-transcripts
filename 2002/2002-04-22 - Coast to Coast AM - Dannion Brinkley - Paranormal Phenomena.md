@@ -2427,7 +2427,7 @@ Everybody. Everybody. I'm going to have James on next week.
 As good as gold. But as to John Edward, what do you want to know about it?
 
 [02:44:10] Caller 14 (Sean):  
-Well, actually, he is the only one that I would... Or actually, I do. I do pay attention to. I mean, you get these these 900 psychic lines.
+Well, actually, he is the only one that I would... Or actually, I do. I do pay attention to. I mean, you get these 900 psychic lines.
 
 [02:44:22] Dannion Brinkley:  
 Oh, don't even pay attention.

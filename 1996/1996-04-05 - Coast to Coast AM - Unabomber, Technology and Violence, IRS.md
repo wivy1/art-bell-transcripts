@@ -370,7 +370,7 @@ Dan in the U District.
 You can do it, Dan. How you doing?
 
 [00:36:59] Caller 7 (Dan):  
-Good. I never get tired of these updates on the cats. I'm a huge animal lover, and I and I'm really glad that Comet is starting to come around. And I was wondering if have you tried holding food out to him to see if he'll come to or eat out of your hand or anything yet?
+Good. I never get tired of these updates on the cats. I'm a huge animal lover, and I'm really glad that Comet is starting to come around. And I was wondering if have you tried holding food out to him to see if he'll come to or eat out of your hand or anything yet?
 
 [00:37:16] Art Bell:  
 Did you say fruit?

@@ -1134,7 +1134,7 @@ I'm listening to you, of course, on 77 WABC. You may be interested to know that 
 Oh, no surprise there.
 
 [02:21:22] Caller 3 (John):  
-Once for five minutes during your your 10 to 10:30 Eastern Time segment, and then once again about an hour later for about five minutes, but he didn't last.
+Once for five minutes during your 10 to 10:30 Eastern Time segment, and then once again about an hour later for about five minutes, but he didn't last.
 
 [02:21:32] Art Bell:  
 Well, he needs to get a life.

@@ -4093,7 +4093,7 @@ You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rocki
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:50:10] Art Bell:  
-That's exactly what it is. Good morning, everybody. I'm Art Bell. All right, somebody has sent me this this Bixman business, and it is Fruitcake City, man. Absolute Fruitcake City. I'll tell you more about it. This is unbelievable. Absolutely unbelievable. Serious Fruitcake City. West of the Rockies, you're on the air. Hello.
+That's exactly what it is. Good morning, everybody. I'm Art Bell. All right, somebody has sent me this Bixman business, and it is Fruitcake City, man. Absolute Fruitcake City. I'll tell you more about it. This is unbelievable. Absolutely unbelievable. Serious Fruitcake City. West of the Rockies, you're on the air. Hello.
 
 [02:50:39] Caller 60 (Catherine):  
 Good morning, Art. How are you?

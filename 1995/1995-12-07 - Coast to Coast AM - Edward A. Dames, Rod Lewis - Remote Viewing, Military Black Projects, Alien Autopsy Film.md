@@ -1141,7 +1141,7 @@ That's part of it. Tetrahedral physics is one aspect. Chaos theory, nonlinear dy
 All right, I've got a fax here, unsigned. Not surprising. Dear Mr. Bell and Guest, I worked on the remote sensing project at UCSD, where they were working, looking at the neural networks to operate jet fighting equipment. Does that sound like a project you've heard about?
 
 [01:51:25] Dr. Rod Lewis:  
-Well, this this is something that we've worked on in our spare time. We have a neural network artificial intelligence program. These are basically software programs that can teach themselves. They can learn through example, learn by training, and yes, this is something that's part of this new physics.
+Well, this is something that we've worked on in our spare time. We have a neural network artificial intelligence program. These are basically software programs that can teach themselves. They can learn through example, learn by training, and yes, this is something that's part of this new physics.
 
 [01:51:43] Art Bell:  
 Would you be willing to take a few phone calls from listeners?
@@ -1360,7 +1360,7 @@ It turned out, Art, and let me, if you wouldn't mind if I kind of dropped a bomb
 Love bombshells.
 
 [02:08:08] Dr. Rod Lewis:  
-Okay, well this this is going to be a first that anybody's heard. We were going to publish it in our next issue of the CE Chronicles, but I'll go ahead and throw out a teaser. All these things we're hearing about aliens, especially the alien autopsy film, we have the inside information on what that's all about. But there is a concerted effort going on right now to convince the general public that extraterrestrials exist; that they're real; that they're here. The Alien Autopsy film was a production. Unfortunately, the body is not human. That's correct, but it is not extraterrestrial and has nothing to do with Roswell. But it was designed by Ray Santilli and his Merlin Group specifically to introduce to the people, the general public, the idea that aliens do exist.
+Okay, well this is going to be a first that anybody's heard. We were going to publish it in our next issue of the CE Chronicles, but I'll go ahead and throw out a teaser. All these things we're hearing about aliens, especially the alien autopsy film, we have the inside information on what that's all about. But there is a concerted effort going on right now to convince the general public that extraterrestrials exist; that they're real; that they're here. The Alien Autopsy film was a production. Unfortunately, the body is not human. That's correct, but it is not extraterrestrial and has nothing to do with Roswell. But it was designed by Ray Santilli and his Merlin Group specifically to introduce to the people, the general public, the idea that aliens do exist.
 
 [02:09:04] Art Bell:  
 Ray Santilli is not a filmmaker.

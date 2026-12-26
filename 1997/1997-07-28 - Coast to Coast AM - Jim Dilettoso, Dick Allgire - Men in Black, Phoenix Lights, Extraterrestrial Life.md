@@ -2562,7 +2562,7 @@ Kind of shy, definitely.
 All right. Well,
 
 [02:43:21] Caller 32 (Elvis Presley):  
-I usually do it when I when I'm on stage.
+I usually do it when I'm on stage.
 
 [02:43:23] Art Bell:  
 I see.

@@ -1542,7 +1542,7 @@ Well, you know what? If he doesn't, if this person doesn't- isn't self-destructi
 Yes.
 
 [01:21:52] Caller 18 (Richard):  
-Well, then you know it's hard to say, but I think maybe that things might go in. People have a different attitude. Seems like people are like hopeless. There's like no consequences. People just do whatever they want and they don't think they get in a road rage. They don't care. They don't care if the guy's got a gun or you know breaking into people's houses when they when they're home.
+Well, then you know it's hard to say, but I think maybe that things might go in. People have a different attitude. Seems like people are like hopeless. There's like no consequences. People just do whatever they want and they don't think they get in a road rage. They don't care. They don't care if the guy's got a gun or you know breaking into people's houses when they're home.
 
 [01:22:19] Art Bell:  
 Yes, do you feel mad as hell and ready not to take it anymore?

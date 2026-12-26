@@ -2090,7 +2090,7 @@ Oh, absolutely!
 I think that the company may start to consider hiring other people, and then it will really get nasty.
 
 [02:28:38] Caller 23 (Mike):  
-Well, what they like to do, and what they have been doing, is they lay people off. But this is a purge. Is what this is a coup? And then they rehire them at less what they were paying and with less benefits. And this is the trend of the country. And you know, these union representatives, they go do their own little thing, and they call themselves representatives, and they and they're not representing anyone but themselves and their own particular little cliques.
+Well, what they like to do, and what they have been doing, is they lay people off. But this is a purge. Is what this is a coup? And then they rehire them at less what they were paying and with less benefits. And this is the trend of the country. And you know, these union representatives, they go do their own little thing, and they call themselves representatives, and they're not representing anyone but themselves and their own particular little cliques.
 
 [02:29:03] Art Bell:  
 Well, I'm not sure that's fair either. I mean, these representatives have been elected. The last caller pointed out, and it really is correct. They've been duly elected, and they are representatives. It's not a complete democracy, just like the U.S. is not.
@@ -2108,7 +2108,7 @@ Yeah, Art. I prefer not to say where I'm calling from right now. And what I have
 Well, I understand what you're saying. People are free to say, take this job and shove it.
 
 [02:31:10] Caller 24:  
-That's true, but when you, I mean, you're talking about people. We're trying to, you know, they're trying to feed their families, and they, you know, the companies are cutting back on benefits. They cut back on benefits. You know, and if you if you're not working in a union shop, I mean, it's just like you're on your own. I mean, and that's kind of the attitude. Well, you could go and work somewhere else. Well, you know it's kind of hard, you know. And I think a lot of people are just getting really downright sick and tired of the, you know, the CEOs and whatnot making, you know, bonuses on top of bonuses on top of bonuses. And you got the guy now that really does the hard work, you know, seeing their benefits and their hourly wages just getting eroded. And
+That's true, but when you, I mean, you're talking about people. We're trying to, you know, they're trying to feed their families, and they, you know, the companies are cutting back on benefits. They cut back on benefits. You know, and if you're not working in a union shop, I mean, it's just like you're on your own. I mean, and that's kind of the attitude. Well, you could go and work somewhere else. Well, you know it's kind of hard, you know. And I think a lot of people are just getting really downright sick and tired of the, you know, the CEOs and whatnot making, you know, bonuses on top of bonuses on top of bonuses. And you got the guy now that really does the hard work, you know, seeing their benefits and their hourly wages just getting eroded. And
 
 [02:31:54] Art Bell:  
 Well, that is one side of it. The other is that these CEOs that you're talking about are responsible. They're certainly responsible for making decisions that keep these companies a million or billion dollar decisions.

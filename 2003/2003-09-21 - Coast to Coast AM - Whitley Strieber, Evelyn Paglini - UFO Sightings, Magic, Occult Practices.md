@@ -758,7 +758,7 @@ Yeah, well, sure. Yeah, sure. But they would they would see.
 Oh yes, manifestation of a thought form. Yes.
 
 [01:02:24] Art Bell:  
-You know that's interesting because I've had so many emails of strange, unexplainable occurrences from people that are on the highway. Obviously, we have a lot of listeners who are in trucks at this time of night. You know, headed out into the night across the interstates of this country, and you and you've helped out a number of them, huh?
+You know that's interesting because I've had so many emails of strange, unexplainable occurrences from people that are on the highway. Obviously, we have a lot of listeners who are in trucks at this time of night. You know, headed out into the night across the interstates of this country, and you've helped out a number of them, huh?
 
 [01:02:44] Evelyn Paglini:  
 Yes, I have, and I've got so many wonderful testimonials.

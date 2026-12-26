@@ -1232,7 +1232,7 @@ Correct.
 Effectively resulting in time travel.
 
 [00:45:58] David Anderson:  
-Eventually, yes. I mean, right now, what we what we're doing is we're just we can create a small, self contained what we call a time warp field, and within that field, we can accelerate the rate at which time passes or slow down the rate at which time passes relative to the time rate outside of the field.
+Eventually, yes. I mean, right now, what we're doing is we're just we can create a small, self contained what we call a time warp field, and within that field, we can accelerate the rate at which time passes or slow down the rate at which time passes relative to the time rate outside of the field.
 
 [00:46:15] Art Bell:  
 How do you know you're doing that?
@@ -2549,7 +2549,7 @@ I see.
 We have measured. We have run signals back and forth in and out of the field, both optical and through conductors in and out of the field, and the results we see are very, very predictable.
 
 [02:21:47] Caller 11:  
-I see. I wondered because the caller earlier had asked about traveling kind of through time, through time, and this this goes towards a warp like a warp drive, if you will. If you have something that that can actually encompass that that field where you get some particle off of it, it actually could go through time kind of as a warp drive almost. That's why I was wondering that.
+I see. I wondered because the caller earlier had asked about traveling kind of through time, through time, and this goes towards a warp like a warp drive, if you will. If you have something that that can actually encompass that that field where you get some particle off of it, it actually could go through time kind of as a warp drive almost. That's why I was wondering that.
 
 [02:22:13] David Anderson:  
 Yeah, we call it a time warp field because we slightly twist time. I mean, maybe we probably shouldn't have used the word warp in hindsight, but that was 13 years ago that we put the label on it, and now it stuck. So
@@ -2639,7 +2639,7 @@ Well, actually, actually, you know, it's a good question. But remember, we're ta
 Right.
 
 [02:28:16] David Anderson:  
-That individual and his biochemical structure, and his perception of time, and his life, and his body, and his living organism, have not experienced anything different. His his his atoms have not been altered. His his electron, his subatomic structure is still the same. His his his evolution of himself as a living organism has not changed any differently than if he was on the Earth for 10 years, assuming that all the you know the gravitational issues and all that that are the same. So the answer is no. I I don't. I we don't expect, nor do we see or expect any any changes in structure, cellular structure, atomic structure. In the boundary layers, it's a totally different story. All bets are off there.
+That individual and his biochemical structure, and his perception of time, and his life, and his body, and his living organism, have not experienced anything different. His his his atoms have not been altered. His his electron, his subatomic structure is still the same. His his his evolution of himself as a living organism has not changed any differently than if he was on the Earth for 10 years, assuming that all the you know the gravitational issues and all that that are the same. So the answer is no. I I don't. I we don't expect, nor do we see or expect any changes in structure, cellular structure, atomic structure. In the boundary layers, it's a totally different story. All bets are off there.
 
 [02:29:00] Caller 13:  
 The art.

@@ -787,7 +787,7 @@ Based on his own data, which which we really don't know what his data is.
 And I take it they talk with you privately, even more openly?
 
 [01:11:38] Gordon-Michael Scallion:  
-There are in 1991, no one would talk to me after we made some forecasts that did occur a few, and now there are there are many, literally, literally hundreds of them who I who I've spoken with. A lot of them are retired, who you know, who no longer are dependent upon their jobs or their grants, and they can speak more freely.
+There are in 1991, no one would talk to me after we made some forecasts that did occur a few, and now there are there are many, literally, literally hundreds of them who I've spoken with. A lot of them are retired, who you know, who no longer are dependent upon their jobs or their grants, and they can speak more freely.
 
 [01:12:01] Art Bell:  
 I've been trying to. I've talked to the USGS, and I've noticed the same thing. You can find retired geologists who will talk. The ones still involved in some way are very closed-mouth, and that I guess is understandable.
@@ -894,7 +894,7 @@ Have you seen more? Have you seen you've seen the results? You've seen the glass
 [01:23:11] Gordon-Michael Scallion:  
 That's what the visions indicate. The first waves create tent cities along the California-Nevada border, and literally that they house literally millions of people. And it's a military operation. And then, as changes increase between '95 and '98, they then move further into Nevada, and so the movement obviously is going to be eastward and north. Those are the two two areas of movement that I see.
 
-One of the visions I had showed, and it was a nighttime scene where I saw cars that were somehow who had made it east of San Bernardino. They made it that far, and also further up, you know, towards east of Fresno, that area. Somehow they were cars that were bumper to bumper, just just winding over the mountain into Nevada and into into Phoenix, heading towards Phoenix. Thousands upon thousands of cars. It looked like a an amusement kind of a ride. Was just as far as I could see. I could just see the headlights and taillights of cars. Everybody trying to get out that could get out. Most were unable to, and literally found themselves, you know, ended up in these in these what I call tent cities. And in '91, I we talked about this this occurring by '97, and of course with Hurricane Andrew, we actually got a chance to see tent cities, the- what they really are like.
+One of the visions I had showed, and it was a nighttime scene where I saw cars that were somehow who had made it east of San Bernardino. They made it that far, and also further up, you know, towards east of Fresno, that area. Somehow they were cars that were bumper to bumper, just just winding over the mountain into Nevada and into into Phoenix, heading towards Phoenix. Thousands upon thousands of cars. It looked like a an amusement kind of a ride. Was just as far as I could see. I could just see the headlights and taillights of cars. Everybody trying to get out that could get out. Most were unable to, and literally found themselves, you know, ended up in these in these what I call tent cities. And in '91, I we talked about this occurring by '97, and of course with Hurricane Andrew, we actually got a chance to see tent cities, the- what they really are like.
 
 [01:24:54] Art Bell:  
 Do you see numbers of dead? Do you know numbers of dead? Do you know what kind of human price is going to be paid if and when this occurs?
@@ -1305,7 +1305,7 @@ And I have his Future Map of the United States, and it doesn't show anything aro
 Well, now there's a very good question. You've given us a map of our country, Gordon. What about the world?
 
 [02:03:25] Gordon-Michael Scallion:  
-Yeah, that's probably the one of the top three questions that's asked to me. What I have been doing is producing tapes on each continent as I get enough information. I'm assuming that because I live in the United States and in traveling here that that I get the deepest clarity. I have- I wait until I see a vision occur so many times that I that I'm sure that it's a stable vision. I'm very cautious before I release any information. And in many places in the world, I have not seen that kind of specific vision.
+Yeah, that's probably the one of the top three questions that's asked to me. What I have been doing is producing tapes on each continent as I get enough information. I'm assuming that because I live in the United States and in traveling here that that I get the deepest clarity. I have- I wait until I see a vision occur so many times that I'm sure that it's a stable vision. I'm very cautious before I release any information. And in many places in the world, I have not seen that kind of specific vision.
 
 I have, I have done audio tapes on the world. They're available. And to do the map, the first map took took so many years. And I find that my schedule is such now that I'm working 18 hours a day, seven days a week. It's hard to put that together. I have no plans at this stage to do it. My first emphasis right now is to focus on what I can do for this country, and I'm trusting that other futurists and other countries will be somehow guided to do what they have to do.
 

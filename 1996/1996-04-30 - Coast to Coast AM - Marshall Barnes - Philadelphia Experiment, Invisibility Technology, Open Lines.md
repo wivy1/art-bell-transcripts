@@ -310,7 +310,7 @@ Well, okay, here, just to give you some insight on that. Basically, what we have
 Rainbow. Again.
 
 [00:30:27] Marshall Barnes:  
-Exactly. In other words, and see, in the William Moore book, they already had a top secret code name index where Rainbow was listed, and it was the index was from dated around 1941. So you're talking about the CIA going back and reusing a name that had already been used for another top secret project, and oddly enough, this this includes you know another radar kind of thing.
+Exactly. In other words, and see, in the William Moore book, they already had a top secret code name index where Rainbow was listed, and it was the index was from dated around 1941. So you're talking about the CIA going back and reusing a name that had already been used for another top secret project, and oddly enough, this includes you know another radar kind of thing.
 
 [00:30:51] Art Bell:  
 Well, again, Marshall, if anybody doubts the military's interest in cloaking, what do you think the F-117 is all about?

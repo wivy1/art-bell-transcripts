@@ -127,7 +127,7 @@ That is correct. Now there might be other individuals, but here's the bottom lin
 Yes. Well, but professor, if what you have suggested in the last hour and a half is true, then I would expect that as the reaction from the government we vote for. There couldn't even be a hint that we would be on to them, or that in fact anybody's on to them.
 
 [00:14:11] David Jacobs:  
-Well, that may be true, and once again, I hope it's true. I hope that they that they've got a super secret study. I hope that they're spending money by the billions.
+Well, that may be true, and once again, I hope it's true. I hope that they've got a super secret study. I hope that they're spending money by the billions.
 
 [00:14:20] Art Bell:  
 And you don't sound convinced, but we do have big black budget programs. That's for sure.

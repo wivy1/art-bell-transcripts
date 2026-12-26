@@ -746,7 +746,7 @@ The next thing you do, I tell people go out and get that year's supply of food. 
 But would even that last? In other words, would paper money continue to be of value if it really got bad?
 
 [01:14:40] Gary North:  
-I think it would because the Bureau of Engraving and Printing is stretched out 24 hours a day just to do replacement of paper money. In a crisis, they couldn't continue to operate. They'll shut the Bureau of Engraving and Printing down, or at least they can't increase it any more than they than they're operating right now.
+I think it would because the Bureau of Engraving and Printing is stretched out 24 hours a day just to do replacement of paper money. In a crisis, they couldn't continue to operate. They'll shut the Bureau of Engraving and Printing down, or at least they can't increase it any more than they're operating right now.
 
 [01:15:00] Art Bell:  
 Good Lord.

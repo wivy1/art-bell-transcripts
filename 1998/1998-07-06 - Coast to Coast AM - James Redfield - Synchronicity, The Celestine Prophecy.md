@@ -1067,7 +1067,7 @@ Well, and I think that again, that as long, you know, a great part of what you'r
 You bet. Change it.
 
 [01:49:19] James Redfield:  
-And it and it's not forcing it. We have to wait for the, you know, for the synchronistic opportunities to come by. But no matter where we are, I'm so convinced of this.
+And it's not forcing it. We have to wait for the, you know, for the synchronistic opportunities to come by. But no matter where we are, I'm so convinced of this.
 
 [01:49:31] Art Bell:  
 All right. All of what you have said would seem to suggest something about the nature of time. Have you done much thinking about the nature of time itself? In other words, it must be, if what you believe is true, malleable. It must be malleable. The very nature of time, the past, the future, particularly, must be malleable. It must mean that we can change it, which means the nature of time is malleable.

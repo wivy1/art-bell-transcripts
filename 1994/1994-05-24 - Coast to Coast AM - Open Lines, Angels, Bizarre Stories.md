@@ -1798,7 +1798,7 @@ Situation: the people would be less free under either one of those governments. 
 So, if that means a virtual police state, case raw.
 
 [01:50:04] Caller 22 (Charlie Liberal):  
-I believe that it should be national, to tell you the truth. But again, we probably disagree on that. Lastly, let me say on this. Yeah, as you know, Jennifer. You might not know this, but Gennifer Flowers came out with some some tapes that she's selling for 20 bucks, and
+I believe that it should be national, to tell you the truth. But again, we probably disagree on that. Lastly, let me say on this. Yeah, as you know, Jennifer. You might not know this, but Gennifer Flowers came out with some tapes that she's selling for 20 bucks, and
 
 [01:50:19] Art Bell:  
 You mean conversations with the guy who sounds just like Bill Clinton?
@@ -2328,7 +2328,7 @@ That right away Linda would not. I mean, she'd freeze up. You know, she would ac
 They've had a feud going for a while now.
 
 [02:14:10] Caller 27:  
-I was wondering if you had ever carried. I very rarely get an opportunity to listen to you at length, and I was wondering if you ever had anybody along those lines that would have honest, legitimate criticism, maybe about technical aspects of her work, not necessarily antagonistic towards her her perspective. But
+I was wondering if you had ever carried. I very rarely get an opportunity to listen to you at length, and I was wondering if you ever had anybody along those lines that would have honest, legitimate criticism, maybe about technical aspects of her work, not necessarily antagonistic towards her perspective. But
 
 [02:14:30] Art Bell:  
 Well, yes, I've had a number of people on in that category. Quite a number, actually.

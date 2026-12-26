@@ -772,7 +772,7 @@ Oh, yeah.
 With some sort of electromagnetic apparatus, which did produce, I believe, what they called an NDE or something of that order.
 
 [01:11:11] Matthew Alper:  
-Well, it's possible. It's possible. The last I heard of Persinger and his helmet was in pointing at the temporal lobe. Perhaps he redirected it to some other specific part of the temporal lobe and found that it triggered something close to a near-death experience. What I what I'm knowledgeable of are his experiments where he pointed it to the temporal lobe and found that not consistently, but more consistently than pointing it to any other part of the brain, people felt that they reported feeling the presence of God, and it was also determined by religion. So you know, Christians said they maybe felt the presence of Jesus in the room, whereas Muslims said they felt the presence of Allah.
+Well, it's possible. It's possible. The last I heard of Persinger and his helmet was in pointing at the temporal lobe. Perhaps he redirected it to some other specific part of the temporal lobe and found that it triggered something close to a near-death experience. What I'm knowledgeable of are his experiments where he pointed it to the temporal lobe and found that not consistently, but more consistently than pointing it to any other part of the brain, people felt that they reported feeling the presence of God, and it was also determined by religion. So you know, Christians said they maybe felt the presence of Jesus in the room, whereas Muslims said they felt the presence of Allah.
 
 [01:11:53] Art Bell:  
 Yes.

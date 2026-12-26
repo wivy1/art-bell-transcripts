@@ -1224,7 +1224,7 @@ We will do that.
 And perhaps we can arrange this meeting that you're speaking of. It might take time because those things happen in Indian time.
 
 [03:17:43] Caller 8 (Kevin):  
-Right. Well, the thing that the thing that's really big about it right now, that's critical at this point, is that we've reached a point of no return now, and all these things with the Middle East and all the turmoils and all the earth changes we're heading into is actually the purification of everything that we see going wrong.
+Right. Well, the thing that's really big about it right now, that's critical at this point, is that we've reached a point of no return now, and all these things with the Middle East and all the turmoils and all the earth changes we're heading into is actually the purification of everything that we see going wrong.
 
 [03:18:03] Robert Ghost Wolf:  
 Yes, but don't ever lose sight that how that happens depends upon how we walk.

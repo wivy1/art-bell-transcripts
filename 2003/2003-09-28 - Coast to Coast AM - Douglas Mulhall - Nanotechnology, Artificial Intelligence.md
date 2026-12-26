@@ -710,7 +710,7 @@ And also, when you start to so-called contaminate contaminate these nanofibers w
 Moving along,
 
 [01:11:47] Douglas Mulhall:  
-Except at a much smaller scale, then you can actually move things up and down this elevator. So this guy foresees that you're going to be able to move these treads up this this 25,000-mile-long ribbon, and actually take weights of about 13 tons into space over a period of a week.
+Except at a much smaller scale, then you can actually move things up and down this elevator. So this guy foresees that you're going to be able to move these treads up this 25,000-mile-long ribbon, and actually take weights of about 13 tons into space over a period of a week.
 
 [01:12:11] Art Bell:  
 Holy mackerel! So in other words, right now to get into space, we've got to get in a giant rocket and get ourselves going. What about 18,000 miles an hour, something like that, to get away from the pull of gravity, and then coming back to Earth, we've got to risk these terrible heats with the reentry speed hitting the atmosphere, boom, like a rock. And you're telling me that we could just do it nice and slow and easy and go up until we got there.

@@ -1374,7 +1374,7 @@ I agree with you, Art. I think there's a lot. I mean, we can only guess that.
 I mean, it's not like we had it all down pat before we went to war with Iraq.
 
 [01:40:26] Charles Ostman:  
-I agree with you, Art. I we're on the same page, and that and that's a good metaphor to suggest how far off our intelligence really can be, and there we were going for something kind of simple, you know, big chemistry, big nuclear, that kind of stuff. This new generation of stuff could literally be hidden away anywhere, and so this is going to be a very difficult thing to keep track of. I agree.
+I agree with you, Art. I we're on the same page, and that's a good metaphor to suggest how far off our intelligence really can be, and there we were going for something kind of simple, you know, big chemistry, big nuclear, that kind of stuff. This new generation of stuff could literally be hidden away anywhere, and so this is going to be a very difficult thing to keep track of. I agree.
 
 [01:40:46] Art Bell:  
 Yes, nanotechnology is something that can be done in a little lab way underground.
@@ -2641,7 +2641,7 @@ Have an effect on what
 On one of these little nanites because I understand that it's going to take millions to basically do what everyone is going to do, and they're always going to be grouped. So even if one has a flaw, what's going to happen with the rest of them?
 
 [02:47:23] Charles Ostman:  
-Well, let me see if I can try to clear it up. Nanotechnology is not about little machines. Little machines are like one very small, sorry for the choice of words, very narrow aspect of a much wider technical domain of what falls into the category of sort of nanosciences. So I think a lot of people read the book *Prey* and kind of think it's a bunch of nanites running around causing harm. Well, it's not that at all. Yes, there will be, I think, a segment of the nano research community who will be looking into controllable nano devices to manufacture certain kinds of materials and that sort of thing. But this is actually a very small minority of the entire genre of applied nanotechnology. In fact, I'm glad the caller called because I think this this is a concern a lot of people have. The vast majority of nanotechnology related companies and projects have nothing to do at all with nanites or anything like this at all. It's just a very small segment of the larger population.
+Well, let me see if I can try to clear it up. Nanotechnology is not about little machines. Little machines are like one very small, sorry for the choice of words, very narrow aspect of a much wider technical domain of what falls into the category of sort of nanosciences. So I think a lot of people read the book *Prey* and kind of think it's a bunch of nanites running around causing harm. Well, it's not that at all. Yes, there will be, I think, a segment of the nano research community who will be looking into controllable nano devices to manufacture certain kinds of materials and that sort of thing. But this is actually a very small minority of the entire genre of applied nanotechnology. In fact, I'm glad the caller called because I think this is a concern a lot of people have. The vast majority of nanotechnology related companies and projects have nothing to do at all with nanites or anything like this at all. It's just a very small segment of the larger population.
 
 [02:48:16] Art Bell:  
 When how much chance is there, Charles, that even unintentionally something's going to get out of control? And

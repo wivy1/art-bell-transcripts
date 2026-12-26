@@ -707,7 +707,7 @@ Really?
 Lab reports have come back to someone and exist, I haven't been able to find anyone who knows the data. And what it boils down to is a veterinarian, a very conscientious man, who has seen enough animals and says there is something highly unusual, and he does not know how to match up any natural explanation with what he has been seeing.
 
 [01:27:25] Art Bell:  
-Well, let me ask this, Linda. I know that in the past you've been involved with foundations that give grants for study in these kinds of areas domestically in this country and look at some some cattle mutilations that sort of thing.
+Well, let me ask this, Linda. I know that in the past you've been involved with foundations that give grants for study in these kinds of areas domestically in this country and look at some cattle mutilations that sort of thing.
 
 [01:27:39] Linda Moulton Howe:  
 Yeah, about one year in '94, John Alchuler and I had a grant.

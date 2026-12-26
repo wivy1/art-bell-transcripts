@@ -919,7 +919,7 @@ Quarter moon? It's going to be a full moon, a harvest moon.
 Oh, really?
 
 [01:08:24] Caller 19 (Guy):  
-So this this will be a total lunar eclipse, and it will not occur again until the year 2000. So I just thought I'd pass that along.
+So this will be a total lunar eclipse, and it will not occur again until the year 2000. So I just thought I'd pass that along.
 
 [01:08:32] Art Bell:  
 Well, I'm glad you did, and I'll be out there checking it out. Sounds a little early in the West, 6:15 or so in the West. That's a little early still in September, and though maybe not, maybe maybe there'll be big old harvest moon up there. I'd like to see the swath, in other words, where totality will be visible. That's something to look forward to. East of the Rockies, you're on the air. Hi.

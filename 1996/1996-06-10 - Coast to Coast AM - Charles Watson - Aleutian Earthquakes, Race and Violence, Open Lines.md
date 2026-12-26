@@ -117,7 +117,7 @@ Well, there's been thousands so far.
 Thousands.
 
 [00:09:00] Charles Watson:  
-Yeah, thousands, and these these range from little magnitudes to magnitudes. The largest aftershock was seven oh seven point two. I don't have a moment magnitude for that one yet, but it occurred about 12 hours after the initial jolt, and yeah, that's. There hasn't been any six point oh's yet, so it's been about a dozen, maybe a little little more than a dozen fives, about four or five dozen fours. It's when when earthquakes aftershock sequences happen this fast, it's tough to get reliable information.
+Yeah, thousands, and these range from little magnitudes to magnitudes. The largest aftershock was seven oh seven point two. I don't have a moment magnitude for that one yet, but it occurred about 12 hours after the initial jolt, and yeah, that's. There hasn't been any six point oh's yet, so it's been about a dozen, maybe a little little more than a dozen fives, about four or five dozen fours. It's when when earthquakes aftershock sequences happen this fast, it's tough to get reliable information.
 
 [00:09:38] Art Bell:  
 Are there any research centers out there? You know, sort of isolated military outposts or anything at all there?
@@ -1200,7 +1200,7 @@ Okay, now something to talk about.
 Yes.
 
 [01:16:09] Caller 10:  
-About the quake, I missed something, I guess. Well, this this is news to me until I tuned you in this evening. What happened?
+About the quake, I missed something, I guess. Well, this is news to me until I tuned you in this evening. What happened?
 
 [01:16:17] Art Bell:  
 Well, the Aleutian chain has had they had a 7.9 quake, and it's been followed up in the last 48 hours by I don't know 30 or 40 earthquakes. I mean, it's really just

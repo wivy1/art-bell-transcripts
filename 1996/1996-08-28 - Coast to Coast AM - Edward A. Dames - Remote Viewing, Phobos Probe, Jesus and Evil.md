@@ -581,7 +581,7 @@ We have not studied Europa, but for many years, Titan, the largest moon of Satur
 Yes.
 
 [00:50:08] Edward A. Dames:  
-The only, in fact, the only other body in its solar system that has an atmosphere similar to Earth, has been a constant training target in the early stages for our trainees, and we've done a lot of advanced work. In fact, our our KGB counterpart, the psychic unit that the KGB had after the Cold War was over, PSI TECH, and that that group of officers were going to do a joint project to look through this cloud enshrouded moon to see if there was any life below. And so the company has studied that particular moon for a number of years, and it does appear to be some type of a saprophytic or fungi in a liquid environment. But we found no other life form on Titan, Europa, we haven't looked at it yet.
+The only, in fact, the only other body in its solar system that has an atmosphere similar to Earth, has been a constant training target in the early stages for our trainees, and we've done a lot of advanced work. In fact, our KGB counterpart, the psychic unit that the KGB had after the Cold War was over, PSI TECH, and that that group of officers were going to do a joint project to look through this cloud enshrouded moon to see if there was any life below. And so the company has studied that particular moon for a number of years, and it does appear to be some type of a saprophytic or fungi in a liquid environment. But we found no other life form on Titan, Europa, we haven't looked at it yet.
 
 [00:51:02] Art Bell:  
 All right, Major. The Russians really are enamored of the sort of thing that you do. They have their own project. What do you know of the ongoing project in Russia? Are they still doing it, or has it also privatized in Russia? What's going on there?
@@ -725,7 +725,7 @@ When we use our techniques to investigate an event, we go into the problem absol
 They're dangerous. They detract from what you do and how you do it, of course. So I can imagine you wouldn't want any preconceptions.
 
 [01:04:33] Edward A. Dames:  
-Oh, that's particularly the case if you're dealing with something that's totally outside your reins of experience, or one of the Tsars. I'll borrow my my Russian counterpart's term, because there, your mind wants to try to fill in the blanks, and their one's personal analysis and imagination will fill in the blanks for you if you're not careful. Our professionals are taught not to do that.
+Oh, that's particularly the case if you're dealing with something that's totally outside your reins of experience, or one of the Tsars. I'll borrow my Russian counterpart's term, because there, your mind wants to try to fill in the blanks, and their one's personal analysis and imagination will fill in the blanks for you if you're not careful. Our professionals are taught not to do that.
 
 [01:04:56] Art Bell:  
 All right, here's a good one for you. You were part of the government. Now you're private sector, and I wonder, in your various targets, do you ever major run into competition? Do

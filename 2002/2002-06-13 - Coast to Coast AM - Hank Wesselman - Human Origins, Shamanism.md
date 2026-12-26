@@ -1136,7 +1136,7 @@ Yeah. When you're praying to God in heaven, you're also praying to Obatalá, the
 Yes.
 
 [01:10:25] Hank Wesselman:  
-Well, he's syncretized with Omolu, Omolu, the god of smallpox and contagious diseases. Yeah, and so this this was a very interesting place to find myself. Now, at that time, I didn't know anything about this.
+Well, he's syncretized with Omolu, Omolu, the god of smallpox and contagious diseases. Yeah, and so this was a very interesting place to find myself. Now, at that time, I didn't know anything about this.
 
 [01:10:42] Art Bell:  
 How how how did this happen? I mean, is it that you know, rice Christians came in and inculcated at some past time, or did the best they could to inculcate what they could into these Nigerians? And but it didn't quite take, and somehow they made the conversions, which turned into the religion. Is that what happened?

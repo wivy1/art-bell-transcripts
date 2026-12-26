@@ -1130,7 +1130,7 @@ I'm in Minneapolis, and this is Jerry.
 All right.
 
 [01:10:32] Caller 8 (Jerry):  
-And I am sympathetic to your guest in many respects, but as two callers ago, I am skeptical about imminent economic and social collapse. If you look at what happened in 1993, the gold stock and bond markets all soared simultaneously, and in '94 we had the worst bond market since World-since post-World War II, that those those movements in the markets can be traced directly to Fed maneuvers. I would say
+And I am sympathetic to your guest in many respects, but as two callers ago, I am skeptical about imminent economic and social collapse. If you look at what happened in 1993, the gold stock and bond markets all soared simultaneously, and in '94 we had the worst bond market since World-since post-World War II, that those movements in the markets can be traced directly to Fed maneuvers. I would say
 
 [01:10:58] Andrew Gause:  
 Yes.

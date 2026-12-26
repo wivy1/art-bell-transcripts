@@ -817,7 +817,7 @@ It is now fifteen three fifty six in the afternoon on Friday. We have sampled yo
 Stan, I cannot thank you enough. It has been fascinating. I don't. I don't know what to believe. I don't. But but I'm a good listener, and you certainly are a good teller of stories, and
 
 [01:22:33] Stan Deyo:  
-So I'm going to send you some some photographic data for you to use on your web page. It's the only way I know that we can share it with the folks, and I'll certainly do that.
+So I'm going to send you some photographic data for you to use on your web page. It's the only way I know that we can share it with the folks, and I'll certainly do that.
 
 [01:22:42] Art Bell:  
 And I certainly will share it, Stan. Thank you. Thank you from Perth, Australia. That was Stan Deyo. Wow. That's going to cause you to swallow hard a couple of times. When we come back, we'll switch gears. I've got a big announcement coming up. Don't go away.

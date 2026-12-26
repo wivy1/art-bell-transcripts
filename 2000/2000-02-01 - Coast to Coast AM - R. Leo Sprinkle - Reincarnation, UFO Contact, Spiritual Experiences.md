@@ -1485,7 +1485,7 @@ I don't know what that means, but...
 You don't know what it means?
 
 [02:12:35] Caller 12:  
-Well, I mean, I know what it means, but I mean, I think that's pretty amazing how that how that's like that.
+Well, I mean, I know what it means, but I mean, I think that's pretty amazing how that's like that.
 
 [02:12:38] Art Bell:  
 Does it seem like a random number to you, an amazing random number?

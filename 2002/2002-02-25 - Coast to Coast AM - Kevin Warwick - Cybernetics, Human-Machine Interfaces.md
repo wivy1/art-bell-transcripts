@@ -538,7 +538,7 @@ Well, I guess we're working as a team here, and you've got the two sides to it. 
 So you found rather immediate enthusiasm from the surgeons.
 
 [00:42:14] Kevin Warwick:  
-Yes, yes, oh yes, I think because this can do it. The fact of taking an able-bodied person and getting results where we can actually look at what it means. I think it opens up an awful lot. If you if you're taking a person with a particular disability, often they are unique. They are the only person with that particular problem, and therefore results don't necessarily map across to anybody else. Whereas for me, the results that the surgeons get that. The research team get will hopefully map across to the vast majority of other people. So it's big difference.
+Yes, yes, oh yes, I think because this can do it. The fact of taking an able-bodied person and getting results where we can actually look at what it means. I think it opens up an awful lot. If you're taking a person with a particular disability, often they are unique. They are the only person with that particular problem, and therefore results don't necessarily map across to anybody else. Whereas for me, the results that the surgeons get that. The research team get will hopefully map across to the vast majority of other people. So it's big difference.
 
 [00:42:52] Art Bell:  
 Well, if we imagine a human computer interface, a sophisticated human computer interface, and then we imagine the internet and streaming,

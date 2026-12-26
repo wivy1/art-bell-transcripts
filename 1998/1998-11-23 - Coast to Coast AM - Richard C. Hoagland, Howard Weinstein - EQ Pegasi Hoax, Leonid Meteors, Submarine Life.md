@@ -2390,7 +2390,7 @@ I would hope not, Art. But I will tell you that 99.9% of the time, submarines ob
 Gotcha.
 
 [02:07:39] Howard Weinstein:  
-Going active. I mean, if I if I've got a target, and I'm in a war scenario, in many cases the captain will ask for one ping before he'll launch a weapon to get a good range, and then you know because an active ping gives you a better range than passive sonar.
+Going active. I mean, if I've got a target, and I'm in a war scenario, in many cases the captain will ask for one ping before he'll launch a weapon to get a good range, and then you know because an active ping gives you a better range than passive sonar.
 
 [02:07:56] Art Bell:  
 Sure.

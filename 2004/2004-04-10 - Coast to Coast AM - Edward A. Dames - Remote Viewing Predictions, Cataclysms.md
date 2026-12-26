@@ -1349,7 +1349,7 @@ Do you want an order line?
 Yeah, go right ahead, Ed.
 
 [02:02:59] Edward A. Dames:  
-Okay, for to sign up for a workshop, I teach these personally, and or to order any of the educational products that I that I've created is the order line is 1-866-607-8439. That's a toll-free number.
+Okay, for to sign up for a workshop, I teach these personally, and or to order any of the educational products that I've created is the order line is 1-866-607-8439. That's a toll-free number.
 
 [02:03:19] Art Bell:  
 Okay, I think I got it. That's 866-607-8439.

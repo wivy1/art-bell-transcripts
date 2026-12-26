@@ -1129,7 +1129,7 @@ Art,
 Yes.
 
 [01:12:54] Bill Miller:  
-Let me ask you a question, and because this this reminds me of something that I'm looking into now, and that is, does the body lose weight at the time of death if a soul escapes the body?
+Let me ask you a question, and because this reminds me of something that I'm looking into now, and that is, does the body lose weight at the time of death if a soul escapes the body?
 
 [01:13:05] Art Bell:  
 Well, I for many years, Captain, I looked and I looked and I looked and I searched, and there was a rumor of a medical report indicating that yes, at the instant of death, there was a three-quarter ounce loss of weight to the physical body, and this story remained myth until a physician. somehow, out of an obscure medical journal, found a medical study indicating this was exactly so, and proved it in a medical study, and I posted that up on my website. Now I'm sure it's still there somewhere, and I suppose if you go to the website and enter a keyword, "soul" or something like that, you might be able to find it. But the answer is in one big medical study. Yes, three quarters of an ounce at the instant of death, and they go into all kinds of gory details about gases and things escaping the body, and they were very careful to scientifically be sure that none of that, which is what everybody always tries to say, had anything to do with it? So, you tell me.

@@ -124,7 +124,7 @@ Not happy at all. And, but the question is, what do you do about it? So
 A lot of us, by the way, that, that write to some of you, and this is certainly not a slam at you at all, Congressman, get very similar responses. I might add.
 
 [00:11:44] Steven Schiff:  
-Well, I hope we all of both parties try to serve our constituents as part of the obligation of the office. I think this this was all in about late 1993.
+Well, I hope we all of both parties try to serve our constituents as part of the obligation of the office. I think this was all in about late 1993.
 
 [00:11:56] Art Bell:  
 One would imagine that a congressman, though, would get a sort of a decent response of some kind.
@@ -182,7 +182,7 @@ And it doesn't matter what the subject is. In other words, nobody in government 
 It should not be.
 
 [00:14:45] Steven Schiff:  
-Exactly. And the GAO agreed with that, and so the GAO went went off to see what they could find. Although I have to tell you, because this was now late, still late 1993, the reason for the delay - we're now a year and a half later - is that this this is a 50-year-old incident, and that by itself means you've got to look in some nooks and crannies.
+Exactly. And the GAO agreed with that, and so the GAO went went off to see what they could find. Although I have to tell you, because this was now late, still late 1993, the reason for the delay - we're now a year and a half later - is that this is a 50-year-old incident, and that by itself means you've got to look in some nooks and crannies.
 
 And I told them I cannot ask you to drop what you're doing to look for records in Roswell. You might have more current requests pending for information from other members of Congress. So what I ask you to do is look for it as you have time. And so to a great extent, that explains the time frame here. I didn't press them to just drop everything
 
@@ -504,7 +504,7 @@ Will be available. Well, available, maybe available now on videocassette. That's
 That's right.
 
 [00:38:57] Steven Schiff:  
-But it - but it's intended for use in a British documentary about Roswell,
+But it's intended for use in a British documentary about Roswell,
 
 [00:39:04] Art Bell:  
 Channel Four. I
@@ -626,7 +626,7 @@ Sure.
 [00:45:35] Steven Schiff:  
 So that the American public can make up its own mind. Yes, and we may have individual conclusions. I'm sure we will as members of Congress, but really, the testimony is there, and I hope people have had the maximum opportunity to watch it live or rebroadcast. It's there, really, for the public to make up its own mind.
 
-With respect to Bill Zeliff's conclusion, I've listened. I've listened to Bill, and I and I've heard about this White House response.
+With respect to Bill Zeliff's conclusion, I've listened. I've listened to Bill, and I've heard about this White House response.
 
 [00:46:03] Art Bell:  
 Very.

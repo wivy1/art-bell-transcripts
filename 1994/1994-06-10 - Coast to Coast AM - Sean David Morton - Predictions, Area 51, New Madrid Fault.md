@@ -411,7 +411,7 @@ Mm-hmm. They're six seven hundred dollars.
 Yeah, that's right.
 
 [00:41:22] Sean David Morton:  
-But there is some saucer stuff going on out there, and that would make total sense if it if it's a surveillance and reconnaissance project. When we were out there in ninety ninety one, whoever was flying those things didn't look like they knew how. I mean, they were zipping back and forth, and the one that I saw that was real low was sort of bumping into Joshua trees and what have you.
+But there is some saucer stuff going on out there, and that would make total sense if it's a surveillance and reconnaissance project. When we were out there in ninety ninety one, whoever was flying those things didn't look like they knew how. I mean, they were zipping back and forth, and the one that I saw that was real low was sort of bumping into Joshua trees and what have you.
 
 [00:41:38] Art Bell:  
 Really? You think it was on the job training with new technology?
@@ -948,7 +948,7 @@ It's very much doing this kind of work when I get a vision or I where I see a pi
 Can you in some way describe to us who do not see what you see how you see it? Do you see it in kind of a physical sense?
 
 [01:31:15] Sean David Morton:  
-Well, the first thing I see is that I like for example I've got a big map right here in front of me and I and I'll close my eyes do a meditation technique and I can then run my hands over a map and I can actually feel energy coming up out of the earth as to where energy is coming to a point. I'll then place my hand over an area that I feel is hot on the map, and I'll actually take it day by day, where I'll say, okay, June 11th, June 12th, June 13th, and either go day by day or month by month, and then I will see windows as to when these things will actually occur, just by holding my hands over a map and then projecting myself forward first month by month, and then when I get a hit, I'll go day by day, and then I will actually begin to get images and actually heat coming from the map.
+Well, the first thing I see is that I like for example I've got a big map right here in front of me and I'll close my eyes do a meditation technique and I can then run my hands over a map and I can actually feel energy coming up out of the earth as to where energy is coming to a point. I'll then place my hand over an area that I feel is hot on the map, and I'll actually take it day by day, where I'll say, okay, June 11th, June 12th, June 13th, and either go day by day or month by month, and then I will see windows as to when these things will actually occur, just by holding my hands over a map and then projecting myself forward first month by month, and then when I get a hit, I'll go day by day, and then I will actually begin to get images and actually heat coming from the map.
 
 [01:32:02] Art Bell:  
 All right, well that that coincides with another fax I've got. I heard Sean say that Klamath Falls and Grants Pass are hot areas. What does he mean by hot areas?
@@ -1182,7 +1182,7 @@ Well, there's atmosphere on the moon. It is not as NASA is telling us that there
 Wait a minute. What I need to understand this. Why could they not have left footprints? There is, I think, on the moon about one eighth the gravity of Earth, and as long as you come down with some oomph, you leave a mark.
 
 [01:49:26] Sean David Morton:  
-Well, the data that I've seen from the dissident scientists is that the moon doesn't have one sixth the gravity of the earth. It's got almost 50% of the gravity of the earth. That the there's atmosphere on the backside of the moon. There have been photographs of clouds floating across the face of the moon, and these are NASA photos that I that I've seen. And you can pick up in these books once again, "Secrets of Our Starship Moon" and "Secrets of Our Spaceship Moon."
+Well, the data that I've seen from the dissident scientists is that the moon doesn't have one sixth the gravity of the earth. It's got almost 50% of the gravity of the earth. That the there's atmosphere on the backside of the moon. There have been photographs of clouds floating across the face of the moon, and these are NASA photos that I've seen. And you can pick up in these books once again, "Secrets of Our Starship Moon" and "Secrets of Our Spaceship Moon."
 
 [01:49:54] Art Bell:  
 That I've got to see.

@@ -685,7 +685,7 @@ It's `earthchanges.com`.
 That's clear. Enough. `earthchanges.com`, and how do you get to the area where the map is?
 
 [01:46:42] Gordon-Michael Scallion:  
-On the homepage, there's a little navigation button that says "Future Maps." You click on "Future Maps," and it'll take you there. There's another button you can click on for any updates, anything I think it's important that people need to know about. They can click on that. It's called bulletins. There's also daily Earth Changes events. What we do is we have researchers around the world who feed us data. We then verify every piece of data through USGS or any other government agency or private agencies. Once we confirm an event, we post that, and then I comment on it when I think it's appropriate. So that I'm kind of like the weather person, kind of like what you, what you've done in the past in emergencies, things you just talked about.
+On the homepage, there's a little navigation button that says "Future Maps." You click on "Future Maps," and it'll take you there. There's another button you can click on for any updates, anything I think it's important that people need to know about. They can click on that. It's called bulletins. There's also daily Earth Changes events. What we do is we have researchers around the world who feed us data. We then verify every piece of data through USGS or any other government agency or private agencies. Once we confirm an event, we post that, and then I comment on it when I think it's appropriate. So that I'm kind of like the weather person, kind of like what you've done in the past in emergencies, things you just talked about.
 
 [01:47:29] Art Bell:  
 Sure.

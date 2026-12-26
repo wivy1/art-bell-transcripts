@@ -1502,7 +1502,7 @@ Oh yes.
 The spacecraft that was landed on Hitler's birthday.
 
 [01:45:24] Art Bell:  
-Well, this this has echoes of an old show.
+Well, this has echoes of an old show.
 
 [01:45:27] Richard C. Hoagland:  
 It does. At that site, if you had been standing there in your spacesuit in the frigid pre-dawn darkness at 250 below on the moon, with a beautiful full Earth overhead, looking toward the east,

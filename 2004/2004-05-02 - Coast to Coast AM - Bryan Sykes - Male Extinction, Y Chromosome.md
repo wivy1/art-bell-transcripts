@@ -1204,7 +1204,7 @@ Well, if you, supposing just you know to paint a completely fanciful scenario. S
 Yes, you would. Yes, yes, exactly, and that process is perhaps in its beginnings from an evolutionary point of view. But gee, I wonder how many generations of mixture you'd have to look at before you finally got to a pretty much of a constant, or what appeared to be a constant anyway. It would ultimately occur, would it not?
 
 [02:13:52] Bryan Sykes:  
-The thing is, though, Art, that if you look back at the history of the world, and you can sort of glimpse this through genetic spectacles or telescope, if you like, you soon realize that actually this kind of mixing that you that you're talking about happening in America has actually been always been happening. It's been happening ever since we started to evolve. There's never been any such thing as a pure race or a pure ethnic group.
+The thing is, though, Art, that if you look back at the history of the world, and you can sort of glimpse this through genetic spectacles or telescope, if you like, you soon realize that actually this kind of mixing that you're talking about happening in America has actually been always been happening. It's been happening ever since we started to evolve. There's never been any such thing as a pure race or a pure ethnic group.
 
 [02:14:23] Art Bell:  
 No, it's not always.

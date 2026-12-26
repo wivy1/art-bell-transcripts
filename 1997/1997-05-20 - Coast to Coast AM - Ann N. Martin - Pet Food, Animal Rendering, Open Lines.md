@@ -3223,7 +3223,7 @@ Well, no.
 Now, so that's my the general way I operate. If you're interesting, you're here. If you're not, you're gone.
 
 [03:13:59] Caller 37 (Paul):  
-Well, no, I want to try to some of the things that I've been saying, you know. And if I if I'm given a chance to do that, I might, you know, be considered interesting. You know, it's hard to prove some some of the things that are happening.
+Well, no, I want to try to some of the things that I've been saying, you know. And if I if I'm given a chance to do that, I might, you know, be considered interesting. You know, it's hard to prove some of the things that are happening.
 
 [03:14:12] Art Bell:  
 Well, look, what is it you want to talk about?

@@ -565,7 +565,7 @@ Okay, well, but having said that, Candice, you know what you know what Echelon i
 Mm-hmm.
 
 [01:00:51] Art Bell:  
-Echelon listens to telephone conversations, has computers listening to conversations, looking for keywords, kicking out interesting conversations for people to listen to. Now, I know they're not supposed to listen domestically, but if Great Britain uses Echelon and acts on a request of the U.S. to listen to a U.S. citizen, same effect, Candice. You know, U.S. citizens' telephone calls are being monitored. If they if they'll monitor our calls, why not our library books?
+Echelon listens to telephone conversations, has computers listening to conversations, looking for keywords, kicking out interesting conversations for people to listen to. Now, I know they're not supposed to listen domestically, but if Great Britain uses Echelon and acts on a request of the U.S. to listen to a U.S. citizen, same effect, Candice. You know, U.S. citizens' telephone calls are being monitored. If they'll monitor our calls, why not our library books?
 
 [01:01:21] Candice DeLong:  
 Well,
@@ -1017,7 +1017,7 @@ There was really a lot of misinformation about that when it first happened. You 
 So all of that really changed. But boy, they sure did put out this. It was a crude nothing kind of story in the beginning.
 
 [01:42:40] Candice DeLong:  
-One of the things that that happened there was the bureau, of course, not being comprised of a lot of PhDs, although we do have do have some PhDs in our lab, and we do have some some agents down in the field that have PhDs.
+One of the things that that happened there was the bureau, of course, not being comprised of a lot of PhDs, although we do have do have some PhDs in our lab, and we do have some agents down in the field that have PhDs.
 
 [01:42:53] Art Bell:  
 Oh, you've got one of the best labs in the world. The reputation says.

@@ -20,7 +20,7 @@ That is not entirely correct. Okay. Because I know that the contracts for doing 
 Ah.
 
 [00:06:33] Nicholas J. Begich:  
-But it but it's only a fraction of its designed full power capacity. And this summer we understand that the next phase of construction is to begin, but the negotiations for that actually were taking place in the fall between the contractor and the government.
+But it's only a fraction of its designed full power capacity. And this summer we understand that the next phase of construction is to begin, but the negotiations for that actually were taking place in the fall between the contractor and the government.
 
 [00:06:50] Art Bell:  
 It would be a good guess on your part that because of the war in Afghanistan, what may follow in Iraq or God knows where, that they are going to sort of put the pedal to the metal in the development of HAARP and taking it to full power, right?

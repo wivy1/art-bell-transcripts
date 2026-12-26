@@ -1689,7 +1689,7 @@ Gotcha. Thank you.
 Walk through the deserts, and there is something I think to that that keeps one young, and I'm now 48. So I mean, I've been doing this. Look, war is a game; it's the ultimate game. And
 
 [01:45:57] Art Bell:  
-I absolutely agree with you. If you if you're that active and you're that involved, it'll keep you younger. I think you know that's doctors said that, right, doctor?
+I absolutely agree with you. If you're that active and you're that involved, it'll keep you younger. I think you know that's doctors said that, right, doctor?
 
 [01:46:07] Caller 5 (James):  
 Yes, he did.

@@ -1258,7 +1258,7 @@ Yes.
 All right. So does this project that you're talking about have some way of lessening the impact or stopping what otherwise will happen, is it a project of that magnitude?
 
 [01:42:49] Ed Dames:  
-It's no, not. It's a project of great magnitude, but not along those lines. It's a project not along those lines. It deals with reconstruction, and it deals with the future rather than the now and the past. But it, but it's very, very important. This is where I wanted to bring up the subject of John.
+It's no, not. It's a project of great magnitude, but not along those lines. It's a project not along those lines. It deals with reconstruction, and it deals with the future rather than the now and the past. But it's very, very important. This is where I wanted to bring up the subject of John.
 
 [01:43:09] Art Bell:  
 So you're going to do these things in December, so you can establish enough public credibility, to then motivate, I suppose, millions of people with this project that you're apparently not going to tell us all about.

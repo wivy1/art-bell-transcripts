@@ -1180,7 +1180,7 @@ Well, you just hit the nail on the head, Art, about as well as anything I've hea
 And on that note, hold on, we'll be right back.
 
 [02:04:44] Art Bell:  
-Good to be here. That's good bumper music for what we're doing, isn't it? Some of you will recognize that from Medicine Man, which was an absolutely incredible movie. Get a chance to go out and rent Medicine Man this this weekend. Look for it on the shelves of a video store. Medicine Man. It's about the rainforest and disease and cure, and it's fascinating.
+Good to be here. That's good bumper music for what we're doing, isn't it? Some of you will recognize that from Medicine Man, which was an absolutely incredible movie. Get a chance to go out and rent Medicine Man this weekend. Look for it on the shelves of a video store. Medicine Man. It's about the rainforest and disease and cure, and it's fascinating.
 
 And we're talking about disease and trying to talk about cure. The subject is the Ebola virus. It's much easier to talk about the disease than it is the cure, because there isn't one. Well, at least there isn't one for nine out of ten. Maybe the occasional strong immune system, maybe the occasional who knows what factor, would save somebody exposed. In a moment, some criticism for my guest, and we'll see how he handles it. Lindsey Williams, are you there?
 

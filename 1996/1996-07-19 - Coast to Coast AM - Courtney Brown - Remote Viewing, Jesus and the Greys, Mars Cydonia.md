@@ -936,7 +936,7 @@ No, we haven't. And one thing we do know about remote viewers is you can perceiv
 You going to do that?
 
 [01:45:31] Courtney Brown:  
-Oh, sure. When they least expect it, when they when they're absolutely convinced the next target will be the Eiffel Tower, that's when we'll snap it to them.
+Oh, sure. When they least expect it, when they're absolutely convinced the next target will be the Eiffel Tower, that's when we'll snap it to them.
 
 [01:45:42] Art Bell:  
 Just a quick answer, if you would. Sure. If you have a group targeting, say, flight 800,

@@ -440,7 +440,7 @@ Really good at-
 Yeah.
 
 [00:46:44] Neil deGrasse Tyson:  
-And when you when you're at war, Cold War, of course that was. Money is flowing like rivers.
+And when you're at war, Cold War, of course that was. Money is flowing like rivers.
 
 [00:46:48] Art Bell:  
 Dr. Tyson, we're at a break.

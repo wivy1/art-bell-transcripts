@@ -1080,7 +1080,7 @@ Yes, sir.
 Yeah. You were over the past couple days. You've been asking about Clinton's insurance bill and health bill.
 
 [00:59:53] Art Bell:  
-Well, this this Kennedy-Kassebaum bill that would mandate that insurance companies would accept you when you get sick, even with some sort of prior condition. Yeah,
+Well, this Kennedy-Kassebaum bill that would mandate that insurance companies would accept you when you get sick, even with some sort of prior condition. Yeah,
 
 [01:00:06] Caller 10 (Forrest):  
 Yeah. If you'll take a look at Kentucky's H. Bill seventy-one,

@@ -2895,7 +2895,7 @@ Okay.
 May I?
 
 [02:56:33] Art Bell:  
-Well, if it if it's to make a point.
+Well, if it's to make a point.
 
 [02:56:35] Caller 49:  
 Yeah, it's going to make a point.

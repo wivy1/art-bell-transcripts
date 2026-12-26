@@ -2439,7 +2439,7 @@ I will say this much, and I do mean this quite sincerely. You're the only person
 I see. All right. Well, it's a hell of an attitude. It is, however, even though it's agreeable ideologically, it's certainly kind of fascist.
 
 [02:37:46] Caller 33 (Monarchist):  
-Well, I suppose it is fascist. But let me put this this to you: the lie of democracy is that ten thousand men are wiser than one man. Now, you could also argue that the lie of fascism is that one man is wiser than ten thousand. However, what we do lack is we lack one man, one strong man that could essentially make decisions for people that have lost the ability to make them.
+Well, I suppose it is fascist. But let me put this to you: the lie of democracy is that ten thousand men are wiser than one man. Now, you could also argue that the lie of fascism is that one man is wiser than ten thousand. However, what we do lack is we lack one man, one strong man that could essentially make decisions for people that have lost the ability to make them.
 
 [02:38:06] Art Bell:  
 Well, be careful what you wish for, because Bill Clinton may figure he's that one man.

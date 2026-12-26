@@ -613,7 +613,7 @@ Really surprised I got on. I just wanted to ask. You were talking about Doctor G
 Did you hear what he said?
 
 [00:55:41] Caller 6 (Stephen):  
-Yes, I did. I'm actually the reason I listen to your show is actually because I because I'm actually a big fan of Doctor Greer.
+Yes, I did. I'm actually the reason I listen to your show is actually because I'm actually a big fan of Doctor Greer.
 
 [00:55:47] Art Bell:  
 Yes, sir.

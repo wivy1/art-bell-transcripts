@@ -283,7 +283,7 @@ Yes, of course.
 Or the police officers that I just had on from Illinois. From Illinois and several police departments, which all saw it. So you know the government damn well does have information on it, and if they don't, then we better wonder what's wrong with our government.
 
 [00:25:46] Richard C. Hoagland:  
-Well, we've been wondering that for a long time. I mean, NASA being a very major case in point. But this this is a real feather in Peter's cap, and it will be fascinating to see how things progress on Monday, and whether you know Peter and CAUS are allowed to make a substantive case, you know, file discovery motions, get access to documents. I'm encouraged because the judge, if he was inclined to think it was all nonsense, could have easily sided with the government Monday, and the fact that he did not means you know federal judges are not given to dog and pony shows. They've got very busy calendars.
+Well, we've been wondering that for a long time. I mean, NASA being a very major case in point. But this is a real feather in Peter's cap, and it will be fascinating to see how things progress on Monday, and whether you know Peter and CAUS are allowed to make a substantive case, you know, file discovery motions, get access to documents. I'm encouraged because the judge, if he was inclined to think it was all nonsense, could have easily sided with the government Monday, and the fact that he did not means you know federal judges are not given to dog and pony shows. They've got very busy calendars.
 
 [00:26:26] Art Bell:  
 Oh, I know.

@@ -3004,7 +3004,7 @@ X. XMODEM?
 I think.
 
 [02:50:42] Art Bell:  
-Uh huh. Well, what it means is that it did not complete, and if it does not complete, then your your GIF file reader can't read it. So somehow it didn't complete.
+Uh huh. Well, what it means is that it did not complete, and if it does not complete, then your GIF file reader can't read it. So somehow it didn't complete.
 
 [02:50:56] Caller 39 (Sue):  
 And that could be static on the line or anything like that, right?

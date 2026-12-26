@@ -3226,7 +3226,7 @@ No, he's not out of a job. He's just hoping that he will have a job.
 Yeah.
 
 [02:53:24] Richard C. Hoagland:  
-And I think this is kind of preventive medicine. And you know, I can't blame him. But this this reveals something that people need to think about out there. A lot of people, when they get into this, they think of it as either something cute, or what I call the intellectual cocktail party, or whatever.
+And I think this is kind of preventive medicine. And you know, I can't blame him. But this reveals something that people need to think about out there. A lot of people, when they get into this, they think of it as either something cute, or what I call the intellectual cocktail party, or whatever.
 
 [02:53:41] Art Bell:  
 Sure.

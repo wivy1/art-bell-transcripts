@@ -2201,7 +2201,7 @@ Yeah, you know, one more, one other quick comment on a slightly different subjec
 Well, actually, if what you say is true, then maybe people should be buying like crazy right now because they'll make a lot of money.
 
 [02:24:34] Caller 15:  
-Well, yeah, some of that some of that's already passed. But you know, if things keep going the way they are, I certainly don't have a crystal ball on stock prices. It just seems to me that you know any technology or many technologies that are developed in universities or the military eventually get passed off into commercial hands. And at that point, you know, you could look at a lot of examples of that. And at that point, you know, there's really not a need for us to use our tax dollars to fund the research. Your guest said that we pretty much have solar panels figured out. It's just a matter of implementing them.
+Well, yeah, some of that's already passed. But you know, if things keep going the way they are, I certainly don't have a crystal ball on stock prices. It just seems to me that you know any technology or many technologies that are developed in universities or the military eventually get passed off into commercial hands. And at that point, you know, you could look at a lot of examples of that. And at that point, you know, there's really not a need for us to use our tax dollars to fund the research. Your guest said that we pretty much have solar panels figured out. It's just a matter of implementing them.
 
 [02:25:02] Art Bell:  
 How do you think people are going to react when gas gets to about three bucks a gallon, which it probably will by summer?
@@ -2354,7 +2354,7 @@ I just close off the vent that comes down in my bedroom because I'm not in there
 Well, I'm going to look into it.
 
 [02:32:12] Caller 16 (Nancy):  
-It's really well worth it. It's come a far distance from the old systems that you that you're probably familiar with, and the straw and the stuff the paper that you put in there. Yes, it's this stuff is very very hard, and it's like I said, it's about 8 inches thick, and there's only one panel. There's not.
+It's really well worth it. It's come a far distance from the old systems that you're probably familiar with, and the straw and the stuff the paper that you put in there. Yes, it's this stuff is very very hard, and it's like I said, it's about 8 inches thick, and there's only one panel. There's not.
 
 [02:32:28] Art Bell:  
 All right, listen, I've got to run. Okay, I'll check into it. Thank you very much, and I will check into it. I've been dying to try it.

@@ -1034,7 +1034,7 @@ So what it did was, when the recorders, voice-activated recorders, were set up, 
 My God, that must be frustrating for investigators.
 
 [01:49:57] Barry Taff:  
-Right, but at the end, it made up. This particular case, the phenomena compensated for that in other more blatant and aggressive ways. So it was, but those voices that we that we've run into them, we've heard them, we've in vain attempted to record them, and we've been they've been reported to us by hundreds of people over the years.
+Right, but at the end, it made up. This particular case, the phenomena compensated for that in other more blatant and aggressive ways. So it was, but those voices that we've run into them, we've heard them, we've in vain attempted to record them, and we've been they've been reported to us by hundreds of people over the years.
 
 [01:50:15] Art Bell:  
 Yeah.

@@ -633,7 +633,7 @@ Yeah, that was the first experiment. In the second experiment, we got it going. 
 Nothing.
 
 [00:35:50] Fred Bell:  
-And I could only do this for a short period of time because I was using batteries, and I didn't have the next time I would do something like this. I'm going to use a turbine like we use in a helicopter, to create more power. You know, I needed about four or five hundred horsepower to really do what I wanted, and I had to be you know disconnected from the electricity of the power lines and that because it wouldn't work that way. So this this was the experiment that we were able to do based on all my research.
+And I could only do this for a short period of time because I was using batteries, and I didn't have the next time I would do something like this. I'm going to use a turbine like we use in a helicopter, to create more power. You know, I needed about four or five hundred horsepower to really do what I wanted, and I had to be you know disconnected from the electricity of the power lines and that because it wouldn't work that way. So this was the experiment that we were able to do based on all my research.
 
 [00:36:17] Art Bell:  
 All right. So what happened with the city of Laguna Beach?

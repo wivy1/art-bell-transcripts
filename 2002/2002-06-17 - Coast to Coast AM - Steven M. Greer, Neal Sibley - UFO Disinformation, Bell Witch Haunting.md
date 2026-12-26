@@ -349,7 +349,7 @@ This goes on. This is just getting started. This this goes on for four years.
 Four years.
 
 [00:53:15] Neal Sibley:  
-Yes, four years, and very shortly after the first year, it began. Well, at that point, John Bell began to come down with some some type of physical disorder. He had difficulty swallowing, and he had difficulty chewing. It was a nervous disorder. Of course, you can imagine one's nerves would start to.
+Yes, four years, and very shortly after the first year, it began. Well, at that point, John Bell began to come down with some type of physical disorder. He had difficulty swallowing, and he had difficulty chewing. It was a nervous disorder. Of course, you can imagine one's nerves would start to.
 
 [00:53:35] Art Bell:  
 Yeah, you'd be an absolute wreck if this was escalating, and and when it began to attack your children.

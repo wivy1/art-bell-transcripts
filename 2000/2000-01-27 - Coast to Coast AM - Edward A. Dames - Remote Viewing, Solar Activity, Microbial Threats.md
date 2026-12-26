@@ -1353,7 +1353,7 @@ More like a gatekeeper. Some agency, and I even turned them an outside it, an ou
 Okay, with regard to the Ark of the Covenant, what do you know?
 
 [01:49:15] Edward A. Dames:  
-Well, this is a real bugbear in terms of a search term because you need a unique pattern to lock on to what most people would conjecture would be this this Ark that is probably not apocryphal, but something that Moses really did put together.
+Well, this is a real bugbear in terms of a search term because you need a unique pattern to lock on to what most people would conjecture would be this Ark that is probably not apocryphal, but something that Moses really did put together.
 
 [01:49:33] Art Bell:  
 Yes.

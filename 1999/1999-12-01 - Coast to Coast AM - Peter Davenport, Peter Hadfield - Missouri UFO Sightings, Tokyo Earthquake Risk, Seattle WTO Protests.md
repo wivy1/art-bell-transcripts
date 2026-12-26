@@ -779,7 +779,7 @@ Have you heard the method they're using in mainland China?
 No, but nothing would surprise me. Tell me about.
 
 [01:24:14] Art Bell:  
-Well, this this may interest you, Peter. In mainland China, the government has mandated, and you know they don't ask, they don't request, they simply mandate that all airline executives will be in the air on an airplane December thirty first at midnight.
+Well, this may interest you, Peter. In mainland China, the government has mandated, and you know they don't ask, they don't request, they simply mandate that all airline executives will be in the air on an airplane December thirty first at midnight.
 
 [01:24:32] Peter Hadfield:  
 Yes, sorry, I believe I've heard about this. Yes, interesting. Maybe that should be a requirement for every company that is operating computers.
@@ -1606,7 +1606,7 @@ Hi. Oh, Art, how are you doing?
 Okay.
 
 [02:44:10] Caller 12:  
-Oh yeah, this this has been a pretty crazy couple days up there in Seattle, huh?
+Oh yeah, this has been a pretty crazy couple days up there in Seattle, huh?
 
 [02:44:13] Art Bell:  
 You bet.

@@ -3268,7 +3268,7 @@ Yeah, that that makes sense to me. The money does, but I'm looking at maybe some
 Huh.
 
 [02:26:52] Caller 16:  
-I'm trying to look at what maybe the big picture would be. I know they're you know gearing up the nation for all the little things that they're pulling, kind of like you did with your your Rockwell materials. I know the other night you mentioned that someone asked you if you were going to definitely tell us the results from this lab. And
+I'm trying to look at what maybe the big picture would be. I know they're you know gearing up the nation for all the little things that they're pulling, kind of like you did with your Rockwell materials. I know the other night you mentioned that someone asked you if you were going to definitely tell us the results from this lab. And
 
 [02:27:10] Art Bell:  
 Yes, I am definitely going to tell the results. What's happened, Wayne? You wouldn't know about this. Somebody anonymously from Charleston, South Carolina, sent me materials supposedly gathered by their grandfather at Roswell. So I have alleged Roswell materials. I've got them off, getting them tested in a lab right now, and we'll see what happens. I have no idea whether I've got junk or treasure. We'll find out. But that that is what the lady was referring to, west of the Rockies, you're on the air with Wayne Green. Hello.
@@ -4384,7 +4384,7 @@ Ken from California.
 Yes, sir.
 
 [03:15:26] Caller 37 (Ken):  
-With all this talk about UFOs and stuff, I wonder if people know that, you know, the Bible talks about like it's going to be like in the days of Noah, and if you go back and look in the days of Noah, you'll see that the sons of God were taking the daughters of men in marriage, and when it when it's ever used the sons of God, it's always talking about angels.
+With all this talk about UFOs and stuff, I wonder if people know that, you know, the Bible talks about like it's going to be like in the days of Noah, and if you go back and look in the days of Noah, you'll see that the sons of God were taking the daughters of men in marriage, and when it's ever used the sons of God, it's always talking about angels.
 
 [03:15:59] Art Bell:  
 Right,

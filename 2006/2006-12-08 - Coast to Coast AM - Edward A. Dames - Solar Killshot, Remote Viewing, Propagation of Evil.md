@@ -274,7 +274,7 @@ Yes, they do. Yes.
 Oh well, please.
 
 [00:36:09] Edward A. Dames:  
-I I only have some some tangential information about it, and it it won't be. I'll construe it the wrong way if I talk about it. It's something about. I hope this is right. I should check with Brent Miller, my colleague, but and I think it has something to do with the galactic plane, but but I don't know, Art. I'm not sure.
+I I only have some tangential information about it, and it it won't be. I'll construe it the wrong way if I talk about it. It's something about. I hope this is right. I should check with Brent Miller, my colleague, but and I think it has something to do with the galactic plane, but but I don't know, Art. I'm not sure.
 
 [00:36:33] Art Bell:  
 Galactic plane. All right, isn't this something, Ed, that you should make an immediate remote viewing project to try and narrow down or see what they're seeing?

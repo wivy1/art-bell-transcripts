@@ -443,7 +443,7 @@ You see what I'm talking about, though. Maybe they are the things that respond t
 Yes.
 
 [00:36:33] Art Bell:  
-But I guess then why do they only sometimes respond to it if that if that's what they do?
+But I guess then why do they only sometimes respond to it if that's what they do?
 
 [00:36:38] Caller 3:  
 It's receptivity of the individual. Some people are open to things, and some people are not, and when they're mentally closed, they actually close down the body. They actually close down their receptivity.

@@ -4936,7 +4936,7 @@ Oh, gee, that's incredible. So, off his line, and that must have been very, very
 More half hour to go.
 
 [02:57:21] Art Bell:  
-That's right, and then you're done. And this this will be a classic all time show. Again, anybody out there in Hollywood wanting to do a movie on this man's life, and there's a lot more than I bet there's a lot more you've done than you've told us about this morning, isn't it?
+That's right, and then you're done. And this will be a classic all time show. Again, anybody out there in Hollywood wanting to do a movie on this man's life, and there's a lot more than I bet there's a lot more you've done than you've told us about this morning, isn't it?
 
 [02:57:35] John Draper:  
 Ah, yeah.

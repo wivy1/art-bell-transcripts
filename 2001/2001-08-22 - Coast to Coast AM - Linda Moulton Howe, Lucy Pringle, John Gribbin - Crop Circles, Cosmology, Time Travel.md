@@ -241,7 +241,7 @@ That's how I go along too. I believe there is this consciousness in everything. 
 Some sort of disincarnate intelligence, right?
 
 [00:33:32] Lucy Pringle:  
-If I would say it would be a disincarnate intelligence, it certainly isn't little green men that people like to put around. We've grown long beyond that. Just like to start with, the maths were primary school maths. Now they're university school maths. We've grown beyond that too, in our understanding. I think of this phenomenon and understanding of the energy that we that we're talking about energy or intelligence frequency consciousness whatever you like to call it.
+If I would say it would be a disincarnate intelligence, it certainly isn't little green men that people like to put around. We've grown long beyond that. Just like to start with, the maths were primary school maths. Now they're university school maths. We've grown beyond that too, in our understanding. I think of this phenomenon and understanding of the energy that we're talking about energy or intelligence frequency consciousness whatever you like to call it.
 
 [00:34:04] Art Bell:  
 All right.

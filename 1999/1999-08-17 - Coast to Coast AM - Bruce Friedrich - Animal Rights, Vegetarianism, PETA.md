@@ -3628,7 +3628,7 @@ Well, you know, that and poultry. But I don't know if you catch Doctor Wallach o
 You know, I'll buy that, and I'll even go further. What about with respect to vegetables and grains, all the pesticides that are sprayed on them, and all the rest of that?
 
 [03:25:42] Caller 21:  
-Well, some some of them, no doubt, have an effect. But at the same time, you know, here's the FDA. You know, they outlawed cyclamates when they found out they were toxic in the same levels that salt would be toxic. You know, and then they approved NutraSweet, and I think the other shoe is going to have to drop on that because. Well,
+Well, some of them, no doubt, have an effect. But at the same time, you know, here's the FDA. You know, they outlawed cyclamates when they found out they were toxic in the same levels that salt would be toxic. You know, and then they approved NutraSweet, and I think the other shoe is going to have to drop on that because. Well,
 
 [03:26:03] Art Bell:  
 we'll see.

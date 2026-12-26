@@ -1547,7 +1547,7 @@ Oh, I surely know what you mean.
 Yeah, yeah, they're out there now, and I think over time they're going to become mainstream in a lot of ways. I think because it's too easy not it's too easy to do it. I think in that sense, you know, the battery.
 
 [01:37:30] Art Bell:  
-Do you happen to know what the projected cost for these when they when they're available, or I guess they're available now to the consumer?
+Do you happen to know what the projected cost for these when they're available, or I guess they're available now to the consumer?
 
 [01:37:38] Mark McLaughlin:  
 Yeah, I've been looking. They're like low twenties.

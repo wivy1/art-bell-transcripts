@@ -467,7 +467,7 @@ Unfortunately, there's based on all the scientific facts as well as the circumst
 You know what you're saying is so close to outbreak that it's not even funny. None of it's funny, but I mean, it really is very close to the investigative side of outbreak, isn't it?
 
 [00:35:45] Leonard G. Horowitz:  
-Well, Robin Cook is a physician. He did exactly what I did. He went into to the research literature and he started to dig. And what I found in the government documents and the scientific reports would make anyone's hair stand on end. I mean, if you if you're basically normal human being with basic loving motives and ethics and morals, you can't conceive of what these people have done. You just cannot.
+Well, Robin Cook is a physician. He did exactly what I did. He went into to the research literature and he started to dig. And what I found in the government documents and the scientific reports would make anyone's hair stand on end. I mean, if you're basically normal human being with basic loving motives and ethics and morals, you can't conceive of what these people have done. You just cannot.
 
 [00:36:11] Art Bell:  
 If Ebola were to become airborne and get loose in this country, what would happen?

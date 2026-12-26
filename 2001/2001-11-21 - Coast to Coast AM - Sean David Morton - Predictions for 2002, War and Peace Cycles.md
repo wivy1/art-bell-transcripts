@@ -923,7 +923,7 @@ Well, that's why they're passing the military tribunal laws now. I mean, this li
 Well, I don't know if I'd call what they've done in the airports martial law exactly. Now, I suppose to some degree the Fourth Amendment is circumvented, you know, in some of the searches, but nobody's bitching about it. I mean,
 
 [00:53:02] Sean David Morton:  
-Well, let me finish the point. The point was that that the martial law that I that I'm seeing, if they pass the military tribunal acts that that the Bush administration is requesting, I can't see a lot of the stuff is specifically in what's in the Patriot Act and specifically what is his call for military tribunals because remember what they want to do is they want to try supposedly foreign spies and terrorists within the United States without the declaration of war without it being against a specific nationality. I mean, FDR tried nine Nazi spies in the 1940s in the FBI building underneath under a military tribunal in a time of war, but they were German citizens in a country that the Congress had legally and constitutionally declared war against. What the Bush administration is talking about is that they've now rounded up well over about 1,400 individuals for either questioning or people they felt were connected to the bombings, and talking about military tribunals in this country.
+Well, let me finish the point. The point was that that the martial law that I'm seeing, if they pass the military tribunal acts that that the Bush administration is requesting, I can't see a lot of the stuff is specifically in what's in the Patriot Act and specifically what is his call for military tribunals because remember what they want to do is they want to try supposedly foreign spies and terrorists within the United States without the declaration of war without it being against a specific nationality. I mean, FDR tried nine Nazi spies in the 1940s in the FBI building underneath under a military tribunal in a time of war, but they were German citizens in a country that the Congress had legally and constitutionally declared war against. What the Bush administration is talking about is that they've now rounded up well over about 1,400 individuals for either questioning or people they felt were connected to the bombings, and talking about military tribunals in this country.
 
 [00:54:02] Art Bell:  
 The majority of whom have been released, by the way.
@@ -1615,7 +1615,7 @@ You know. So there are different things that you can come up with. There was a w
 Do you have any idea the source of this anthrax attack?
 
 [02:05:33] Sean David Morton:  
-It's got it's governmental. I mean, if it's inhaled anthrax, it's got to be something that comes from a government. And I and I'm convinced that they're going to eventually track it down to Saddam, because you know he's got enough of this stuff actually going around that is weapons grade anthrax.
+It's got it's governmental. I mean, if it's inhaled anthrax, it's got to be something that comes from a government. And I'm convinced that they're going to eventually track it down to Saddam, because you know he's got enough of this stuff actually going around that is weapons grade anthrax.
 
 [02:05:50] Art Bell:  
 Yeah, I think we know now. It's certainly weapons grade that has been said. I mean, fierce stuff, bad stuff.

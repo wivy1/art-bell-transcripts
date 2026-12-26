@@ -132,7 +132,7 @@ Well,
 Very interesting, actually intellectually interesting individual to me. I would also like to interview him, but I'm sure familiar with the way he feels about the black race in America and the white race in America. In many ways, you are strange intellectual bedfellows, are you not?
 
 [00:17:05] William Pierce:  
-Well, that's true to a certain extent. You know, it's an interesting thing when I had this this Mike Wallace interview coming up for 60 Minutes. I'd never seen Mike Wallace interview people before. I'd heard that he was a tough interviewer.
+Well, that's true to a certain extent. You know, it's an interesting thing when I had this Mike Wallace interview coming up for 60 Minutes. I'd never seen Mike Wallace interview people before. I'd heard that he was a tough interviewer.
 
 [00:17:19] Art Bell:  
 Doctor, he is a tough interviewer. We're at the bottom of the hour, and this is-we'll pick up at exactly this point when we come back. Stand by. My guest is the author of the Turner Diaries, Doctor William Pierce. This is the American CBC Radio Network.

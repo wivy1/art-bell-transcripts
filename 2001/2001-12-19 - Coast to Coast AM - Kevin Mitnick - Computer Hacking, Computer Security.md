@@ -1292,7 +1292,7 @@ But what ended up happening at the end of the day, which was interesting, is the
 Do you have a copy of the movie?
 
 [02:02:00] Kevin Mitnick:  
-I have the one of the initial copies, not the final release, because that was under the terms of the agreement that I that I'd be able to view it, and I saw it, and I was very upset with it because again, it was based on hyperbole, sensationalism.
+I have the one of the initial copies, not the final release, because that was under the terms of the agreement that I'd be able to view it, and I saw it, and I was very upset with it because again, it was based on hyperbole, sensationalism.
 
 [02:02:16] Art Bell:  
 Oh sure,

@@ -269,7 +269,7 @@ Yeah.
 What is your source?
 
 [00:27:00] Caller 3:  
-My source is the current knowledge about genetics. What what I'm not you you would have to go into more detail about the study that you're referring to. When you when you're looking at like individual strands of DNA, that might be true. But when you look at DNA in living cells, that's definitely not true. DNA is a self-correcting mechanism. In fact, there in many different ways. It is, for instance,
+My source is the current knowledge about genetics. What what I'm not you you would have to go into more detail about the study that you're referring to. When you're looking at like individual strands of DNA, that might be true. But when you look at DNA in living cells, that's definitely not true. DNA is a self-correcting mechanism. In fact, there in many different ways. It is, for instance,
 
 [00:27:33] Art Bell:  
 Give me one example.

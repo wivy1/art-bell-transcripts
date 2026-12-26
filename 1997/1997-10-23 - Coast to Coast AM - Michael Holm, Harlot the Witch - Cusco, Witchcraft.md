@@ -1157,7 +1157,7 @@ Was still witchcraft.
 Witchcraft is not evil.
 
 [01:56:38] Harlot the Witch:  
-Oh, okay. All righty then. You see, I run into this all the time, you know, sir. And I and I'm going to use some intelligence here. I'm not going to call you no name, but sir, please do me one favor. Get some backbone. Accept the reality of what you're doing is not godly. Okay? Please do.
+Oh, okay. All righty then. You see, I run into this all the time, you know, sir. And I'm going to use some intelligence here. I'm not going to call you no name, but sir, please do me one favor. Get some backbone. Accept the reality of what you're doing is not godly. Okay? Please do.
 
 [01:56:57] Caller 11:  
 I'm not talking about God here,

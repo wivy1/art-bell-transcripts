@@ -1717,7 +1717,7 @@ So it was robotic in nature.
 Well, apparently, because if you bounce energy like that, if something there is intelligent, you feel that, or you should. And there was nothing like that. And there were several there who were trained highly enough that it should have registered as some kind of a bounce.
 
 [01:35:01] Art Bell:  
-You mentioned God earlier, addressing the latter part of his question. One of the greatest mysteries, of course, in all of time and for all of man, is this this Big Bang thing. Not so much the big bang, but what came just before it. And would that be a tempting target?
+You mentioned God earlier, addressing the latter part of his question. One of the greatest mysteries, of course, in all of time and for all of man, is this Big Bang thing. Not so much the big bang, but what came just before it. And would that be a tempting target?
 
 [01:35:26] Beverly Jaegers:  
 To be brutally frank, we've never given it a consideration as a target. I'm not sure any remote viewer has ever taken that as a target.

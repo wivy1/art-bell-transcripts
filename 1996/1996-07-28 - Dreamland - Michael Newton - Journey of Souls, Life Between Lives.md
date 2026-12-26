@@ -83,7 +83,7 @@ Yes, it is. It's done with members of our council and our spirit guides, and in 
 All right. Here's perhaps a silly and obvious question. I'm not sure, but I'll ask it. We, I think, generally assume that the bad guys, the Charlie Mansons, so forth and so on, would be on the lower strata, would be very early on, would not have learned much in life, and that the very good people, the Mother Teresas and so forth, are very nearly through with the physical and ready for something else. Is that a good generalization?
 
 [00:09:05] Michael Newton:  
-That's a good generalization. You know, Art, you're getting into the area of evil, and when we when we're talking about the differences between good and evil, we have to delineate between the Charlie Mansons of this world and the 27-year-old young man from Kentucky a number of years ago who was driving his pickup truck drunk one night and smashed into a school bus and killed 27 children.
+That's a good generalization. You know, Art, you're getting into the area of evil, and when we're talking about the differences between good and evil, we have to delineate between the Charlie Mansons of this world and the 27-year-old young man from Kentucky a number of years ago who was driving his pickup truck drunk one night and smashed into a school bus and killed 27 children.
 
 [00:09:31] Art Bell:  
 Absolutely.

@@ -230,7 +230,7 @@ I wanted to bring up an interesting point that you were talking about: how the n
 Well, if it continues its present pace, it will in fact be in Siberia within 50 years. Yes.
 
 [00:35:12] Caller 5:  
-Okay, sir. How about the whole Mayan calendar. I mean, if it if it's going to be there in 50 years, that means that it's moving at a quite quickly pace. So, wouldn't you think that the Mayans had some intelligence of that and produced that into their calendar because all the catastrophic events that are going on with weather nowadays?
+Okay, sir. How about the whole Mayan calendar. I mean, if it's going to be there in 50 years, that means that it's moving at a quite quickly pace. So, wouldn't you think that the Mayans had some intelligence of that and produced that into their calendar because all the catastrophic events that are going on with weather nowadays?
 
 [00:35:32] Art Bell:  
 Of course, it's entirely possible that the Mayans understood the cycles better than we do today. You know, I believe that I see a cycle or you know a change of a cycle right now going on right now. But the Mayans may have known and may have seen and may have had access to history that goes far back beyond what we really understand, other than soil samples and ice cores and that sort of thing, and understood cycles that we don't yet understand, and that's why a lot of people do pay attention to the Mayan calendar and believe it does portend something.

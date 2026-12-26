@@ -1078,7 +1078,7 @@ Yes, a missile defense can't protect against everything. It can't make a baloney
 Right, I agree.
 
 [02:27:45] Harry Browne:  
-But you do need other things, of course. You you do need to try to stop that. But this is the, this is really no different from law enforcement in any any situation. It doesn't matter whether a terrorist has come in on a plane and landed at Kennedy and walked into New York City, or somebody has come in from New Jersey who's a mobster and walked into New York City. The situation is exactly the same. And I don't see where federal law enforcement agencies are any more efficient than local law enforcement are. But we do have a problem when we create federal law enforcement agencies, and that we wind up with less accountability, and it leads to things like Waco and Ruby Ridge.
+But you do need other things, of course. You you do need to try to stop that. But this is the, this is really no different from law enforcement in any situation. It doesn't matter whether a terrorist has come in on a plane and landed at Kennedy and walked into New York City, or somebody has come in from New Jersey who's a mobster and walked into New York City. The situation is exactly the same. And I don't see where federal law enforcement agencies are any more efficient than local law enforcement are. But we do have a problem when we create federal law enforcement agencies, and that we wind up with less accountability, and it leads to things like Waco and Ruby Ridge.
 
 [02:28:23] Art Bell:  
 And your contention internationally is that because we have our fingers in so many pots, people are beginning to bang us over the head with them.

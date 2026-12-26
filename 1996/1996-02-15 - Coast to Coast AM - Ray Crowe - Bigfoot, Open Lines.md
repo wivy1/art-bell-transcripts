@@ -1670,7 +1670,7 @@ I didn't think it would have you know jeopardized the people who are behind this
 Well, it's people for whatever reason, whether it's some vengeance against merging banks or railroad companies or some sort of political, more likely motivation behind it all. It's going to tear us to Tear us to pieces.
 
 [02:27:04] Caller 19 (Dave):  
-Yeah, it's. I don't know. I love your show. I listen to you every night, and it's maybe maybe with people like you out there, maybe we can have some some effect. Maybe you can make a make an influence or make a difference.
+Yeah, it's. I don't know. I love your show. I listen to you every night, and it's maybe maybe with people like you out there, maybe we can have some effect. Maybe you can make a make an influence or make a difference.
 
 [02:27:25] Art Bell:  
 Maybe if it's, I appreciate the call, and if there is an area I can make a difference, this is the area I would like to make a difference. Americans have got to realize that their heritage, their nation, their roots, their forefathers, that document we live by is more than just a document, and that change in America can be accomplished in the body and the spirit of that document. And God help us if we become so radicalized that the only way we can any longer think we can change things is with booms and bangs and guns and bullets. In America, it seems like it's become the first thing that people grab for-not ballots, not grassroots movements, but bullets and bangs. See that's the end. West of the Rockies? No, make that the wild card line. You're on the air.

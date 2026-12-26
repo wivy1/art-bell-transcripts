@@ -1526,7 +1526,7 @@ All right. Well, my name's Rick, and I'm from Lexington, Kentucky.
 Hi, Rick.
 
 [01:33:39] Caller 26 (Rick):  
-And I got a question or some information to the to all your listeners. there's some. The agriculture department is currently trying to do some some pilot projects on the growth of non-TCH hemp for industry purposes, and here in Lexington,
+And I got a question or some information to the to all your listeners. there's some. The agriculture department is currently trying to do some pilot projects on the growth of non-TCH hemp for industry purposes, and here in Lexington,
 
 [01:34:03] Art Bell:  
 It's THC. It's THC.

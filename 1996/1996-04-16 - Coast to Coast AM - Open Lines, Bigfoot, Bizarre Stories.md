@@ -1516,7 +1516,7 @@ Okay.
 And you're going to have to sit for a while. Just relax. Let me do a little work here, and we'll get to those stories.
 
 [01:25:14] Art Bell:  
-All right, monsters. Now this this came from a tabloid of some kind.
+All right, monsters. Now this came from a tabloid of some kind.
 
 [01:25:20] Caller 21 (Sky):  
 No, not a tabloid.
@@ -2430,7 +2430,7 @@ Yeah,
 He should have known better. Not only is he a blight to hunters, but he's also a blight to Vietnam veterans. He casts the image: the Vietnam veterans are killers, and that's what he did. Oh, for heaven's
 
 [02:18:16] Art Bell:  
-Sakes! All right, enough. Thank you. I was in Vietnam. That's a bunch of crap. He did not. He did not cast some sort of shadow of all Vietnam vets as killers. That's ridiculous. Look, I'm not a hunter. I don't kill things. But that statement is just asinine, and that kind of makes me angry. If you want to know the truth, look. Whatever else you may think of the story, I can easily understand that somebody may have regrets over this. Can't you understand that? Don't you think that you might, if you did such a thing, have regrets about what you did? And the approach that you just came on with that kind of made me angry. I didn't get that out of it at all. And now I think that your objection to the story is more of one based on some sort of moral judgment that you've made, or perhaps some some guilt that you feel yourself that that tweaked in you. First-time caller line, you're on the air. Hello.
+Sakes! All right, enough. Thank you. I was in Vietnam. That's a bunch of crap. He did not. He did not cast some sort of shadow of all Vietnam vets as killers. That's ridiculous. Look, I'm not a hunter. I don't kill things. But that statement is just asinine, and that kind of makes me angry. If you want to know the truth, look. Whatever else you may think of the story, I can easily understand that somebody may have regrets over this. Can't you understand that? Don't you think that you might, if you did such a thing, have regrets about what you did? And the approach that you just came on with that kind of made me angry. I didn't get that out of it at all. And now I think that your objection to the story is more of one based on some sort of moral judgment that you've made, or perhaps some guilt that you feel yourself that that tweaked in you. First-time caller line, you're on the air. Hello.
 
 [02:19:32] Caller 37:  
 Hi, Art.

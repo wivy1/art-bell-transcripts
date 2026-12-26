@@ -177,7 +177,7 @@ We're going to move quickly into earth changes. Do you still retain the ability 
 [00:18:05] Gordon-Michael Scallion:  
 It was it was diagnostics. I was kind of like a giant X-ray machine. I could diagnose what was going on and give corrective remedies for it.
 
-So some part of my super consciousness had this knowledge from some place. And but as far as the actual healing, that's not something that I that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had shook their hand or something. But that is not something that that I consciously am aware of.
+So some part of my super consciousness had this knowledge from some place. And but as far as the actual healing, that's not something that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had shook their hand or something. But that is not something that that I consciously am aware of.
 
 [00:18:41] Art Bell:  
 Yes. So you don't claim it?

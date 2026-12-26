@@ -179,7 +179,7 @@ Yes. Did you ever look it up on the internet?
 Oh, I'm very well aware of the of these gods. I have been for a long time. I don't need to look anything on up on the internet. I'm aware of them. I don't personally worship them, but. Well,
 
 [00:27:25] Caller 3:  
-I think this this is a bigger religion than what you realize.
+I think this is a bigger religion than what you realize.
 
 [00:27:29] Art Bell:  
 Oh, I agree with you. There are many out there who still worship the various gods.

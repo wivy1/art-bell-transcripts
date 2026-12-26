@@ -1286,7 +1286,7 @@ This thing is. This thing is that every now and then it'll happen that I'm flyin
 Oh, I think this dream is bringing you down to earth. You may be flying high in some area of your life or some attitude, and also in a powerful, possibly even aggressive way, being that you are a carnivore, and you have that realization. Wait, I'm merely human. I can't fly. The dream must be bringing you back down to earth. What do you think, Katia?
 
 [01:46:01] Katia Romanoff:  
-Well, whenever we, whenever we're flying and then we start to plunge to lose altitude, it can mean a fear of exploring higher dimensions, breaking out of limits. That there are some limitations in your life, and you want to break out, but you're afraid something's holding you back.
+Well, whenever we're flying and then we start to plunge to lose altitude, it can mean a fear of exploring higher dimensions, breaking out of limits. That there are some limitations in your life, and you want to break out, but you're afraid something's holding you back.
 
 [01:46:23] Art Bell:  
 Yeah, but this guy's a predator.

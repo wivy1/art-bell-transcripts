@@ -2437,7 +2437,7 @@ There's another line that I really had not read until this moment carefully.
 And it says, "
 
 [02:22:12] Richard C. Hoagland:  
-Well, remember my my spin on this is that Brookings is a political document designed to keep the in crowd in line. It's designed to keep honest scientists and bureaucrats and civil servants
+Well, remember my spin on this is that Brookings is a political document designed to keep the in crowd in line. It's designed to keep honest scientists and bureaucrats and civil servants
 
 [02:22:24] Art Bell:  
 Yes

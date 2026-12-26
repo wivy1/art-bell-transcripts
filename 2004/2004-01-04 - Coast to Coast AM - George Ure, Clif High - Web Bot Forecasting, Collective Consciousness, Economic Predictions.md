@@ -1574,7 +1574,7 @@ Let's see. That I think that was when we were right after we did Attack on House
 That would have been November ish of 2001, perhaps.
 
 [01:35:03] George Ure:  
-Yeah, yeah, right around the time of the anthrax attack, which we unfortunately, because I'm on a different computer than I was on the boat, and yada yada, we had numerous other hits along the way when we ran the bots, we picked up some aspects of attack on house or assembly. We got some some aspects of the American 587 crash, and interestingly, in February of 2003, we were picking up all kinds of things having to do with maritime disaster, great maritime disaster,
+Yeah, yeah, right around the time of the anthrax attack, which we unfortunately, because I'm on a different computer than I was on the boat, and yada yada, we had numerous other hits along the way when we ran the bots, we picked up some aspects of attack on house or assembly. We got some aspects of the American 587 crash, and interestingly, in February of 2003, we were picking up all kinds of things having to do with maritime disaster, great maritime disaster,
 
 [01:35:42] Art Bell:  
 Really,

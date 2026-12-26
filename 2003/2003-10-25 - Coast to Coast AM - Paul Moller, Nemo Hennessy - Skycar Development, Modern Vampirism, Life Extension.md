@@ -464,7 +464,7 @@ Oh, absolutely. You could play computer games on the screen because, of course, 
 Well, that's right. You really, doctor, believe the future of transportation at the personal level, in America, in our lifetimes, could be air rather than ground.
 
 [00:50:21] Paul Moller:  
-I'm sure of it. I'm not saying I'm sure of it because we're going to do it necessarily. We're going to be a contributor to that, and maybe we'll give other companies a jump start in the research we've done. After all, we spent in today's dollars over a couple hundred million dollars. It's not an inexpensive technology, but it but it's coming inevitably because every system in America has always been replaced by another system. First we had canals, which then got replaced by railways. Railways got replaced by automobiles, and today, we in the last 10 years, highways have only increased by 2%, and the miles traveled has increased by 30%.
+I'm sure of it. I'm not saying I'm sure of it because we're going to do it necessarily. We're going to be a contributor to that, and maybe we'll give other companies a jump start in the research we've done. After all, we spent in today's dollars over a couple hundred million dollars. It's not an inexpensive technology, but it's coming inevitably because every system in America has always been replaced by another system. First we had canals, which then got replaced by railways. Railways got replaced by automobiles, and today, we in the last 10 years, highways have only increased by 2%, and the miles traveled has increased by 30%.
 
 [00:50:59] Art Bell:  
 Yes.
@@ -524,7 +524,7 @@ Oh, I see it coming back. Money has not been my major motivating factor in here,
 Sure. You imagine yourself to be thought of in the sense of the Wright brothers when it comes to the issue of personal flying vehicles? I mean, you probably are there, really, aren't you?
 
 [00:54:11] Paul Moller:  
-Well, I wouldn't put myself there yet. I would think that if we're successful in the next year, and I and I'm very optimistic, we will. We certainly will introduce a new introduce, and that's what I'm you know we won't provide at this point, but we will introduce a new type of technology that when people realize can be done, that we may have another you know bubble technological bubble, and at least this time it'll have some real you know real material behind it,
+Well, I wouldn't put myself there yet. I would think that if we're successful in the next year, and I'm very optimistic, we will. We certainly will introduce a new introduce, and that's what I'm you know we won't provide at this point, but we will introduce a new type of technology that when people realize can be done, that we may have another you know bubble technological bubble, and at least this time it'll have some real you know real material behind it,
 
 [00:54:37] Art Bell:  
 Some substance, huh? Well, so you really think that by spring, I'll be watching Dan Rather or CNN or whatever newscast, and I'm going to see a Skycar hovering above a lake?

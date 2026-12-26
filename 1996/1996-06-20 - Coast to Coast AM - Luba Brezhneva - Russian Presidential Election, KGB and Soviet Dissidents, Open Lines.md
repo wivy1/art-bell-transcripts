@@ -1535,7 +1535,7 @@ But this was a recording where they put this in the music. I know. That was real
 No, it's typical.
 
 [02:15:34] Caller 23:  
-Real strange. Anyway, this book, Gathering Storm, it'll answer a lot of questions. It really goes into your your Christian identity and questions with the militia and William Pierce or whatever his name is,
+Real strange. Anyway, this book, Gathering Storm, it'll answer a lot of questions. It really goes into your Christian identity and questions with the militia and William Pierce or whatever his name is,
 
 [02:15:48] Art Bell:  
 Doctor Pierce. Yeah, I'll look forward to it.

@@ -3080,7 +3080,7 @@ With the mashed potatoes and the gravy.
 Oh yes,
 
 [03:26:17] Caller 25 (Christopher):  
-Yes, that's it. You know, so the simple little pleasures. You know, while we're alive, exactly. Okay, now last night's show. The one thing that surprised me. I mean, I really loved the show. It was like a hero show, a saint show, as a contrast to all of the you know the doom and gloom shows. It was really uplifting. The one thing, the one downer was, I'm thinking, geez, Jerry Lewis can get on TV and raise tens of millions of dollars for muscular dystrophy, you know, and people are just plunking down thousands and thousands, and Patch is trying to get some some money to build a hospital, just one stinking hospital.
+Yes, that's it. You know, so the simple little pleasures. You know, while we're alive, exactly. Okay, now last night's show. The one thing that surprised me. I mean, I really loved the show. It was like a hero show, a saint show, as a contrast to all of the you know the doom and gloom shows. It was really uplifting. The one thing, the one downer was, I'm thinking, geez, Jerry Lewis can get on TV and raise tens of millions of dollars for muscular dystrophy, you know, and people are just plunking down thousands and thousands, and Patch is trying to get some money to build a hospital, just one stinking hospital.
 
 [03:26:56] Art Bell:  
 Yep.

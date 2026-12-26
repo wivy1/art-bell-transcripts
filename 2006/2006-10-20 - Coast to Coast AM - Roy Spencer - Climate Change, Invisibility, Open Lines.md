@@ -137,7 +137,7 @@ Really, really, yeah.
 That's very true. Most people don't realize we don't have a source of hydrogen. It takes energy to generate it. I think the way it might work well is if we used a lot of nuclear power, which is supposedly a lot safer these days. But let's not get into that. If we use nuclear power and then relied on the electricity to generate hydrogen, then we've alleviated that much more dependence on fossil fuels because we're now using electricity to power our cars.
 
 [00:32:36] Art Bell:  
-Well, that's certainly true. But you know, the politics of nuclear energy development are just really pathetic, and I and I'm sure you don't think we're going to have very many new plants begin construction anytime soon.
+Well, that's certainly true. But you know, the politics of nuclear energy development are just really pathetic, and I'm sure you don't think we're going to have very many new plants begin construction anytime soon.
 
 [00:32:52] Roy Spencer:  
 Well, no, but we do have existing plants that can be brought back online. And where I live, part of our power is nuclear. Of course, you know if we look to the French, you know, the 70 to 80% of their electricity is nuclear. I think nuclear has gotten a really undeserved black eye. You know, coal kills a lot of people. You know, black lung disease, mining disasters. There were no nuclear power plant deaths until Chernobyl.

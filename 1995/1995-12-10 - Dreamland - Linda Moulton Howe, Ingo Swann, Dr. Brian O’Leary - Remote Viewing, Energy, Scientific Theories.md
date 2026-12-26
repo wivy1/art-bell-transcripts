@@ -336,7 +336,7 @@ Right. And it's fascinating that people who call themselves scientists are among
 How much heat? How much heat have you taken over it? This
 
 [00:32:33] Dr. Brian O'Leary:  
-Last tour, I took a lot of heat, and we'll get to it later in the show, of course. But free energy is a concept that's coming along a lot more rapidly than many people will acknowledge, and this this is really, in a sense, independent but somewhat overlapping with the UFO phenomenon. The people are producing energy devices now that produce virtually unlimited electricity, and this is popping up all over the world. Well, the UFO credibility rating, according to Gallup polls, as we know, is in about the 60% range publicly in America. The free energy credibility rating is much lower, even. And so, what we're doing here is actually we're creating a new paradigm. We're really in a, I think, in the middle of a scientific revolution.
+Last tour, I took a lot of heat, and we'll get to it later in the show, of course. But free energy is a concept that's coming along a lot more rapidly than many people will acknowledge, and this is really, in a sense, independent but somewhat overlapping with the UFO phenomenon. The people are producing energy devices now that produce virtually unlimited electricity, and this is popping up all over the world. Well, the UFO credibility rating, according to Gallup polls, as we know, is in about the 60% range publicly in America. The free energy credibility rating is much lower, even. And so, what we're doing here is actually we're creating a new paradigm. We're really in a, I think, in the middle of a scientific revolution.
 
 [00:33:15] Art Bell:  
 All right, doctor, I'm going to have to ask you to hold it right there. We've got news coming at the top of the hour. I want to ask you about zero point energy. I also want to ask you when we come back, since you're have a since you've got a PhD in astronomy, about Hale Bopp, and we'll do that when we come back in a moment.
@@ -363,7 +363,7 @@ And there's also, of course, the McDaniel report. So what I want to do is kind o
 Yes.
 
 [00:36:22] Dr. Brian O'Leary:  
-And so Dr. Mark Carlotto and I and others, using state-of-the-art image processing equipment, published in the peer-reviewed literature, places like Applied Optics and Journal of the British Interplanetary Society, some very provocative papers that suggest that these features, especially the face, could be artificial. And there are a number of reasons for that. One is that the three-dimensional structure of the face is very face-like, and so this this caused a very interesting controversy. Some of us banded together and wanted to influence NASA's decision-making in the Mars Observer mission, which was launched 3 years ago, which would have provided much higher-resolution pictures of the face to have them target the face as a high priority.
+And so Dr. Mark Carlotto and I and others, using state-of-the-art image processing equipment, published in the peer-reviewed literature, places like Applied Optics and Journal of the British Interplanetary Society, some very provocative papers that suggest that these features, especially the face, could be artificial. And there are a number of reasons for that. One is that the three-dimensional structure of the face is very face-like, and so this caused a very interesting controversy. Some of us banded together and wanted to influence NASA's decision-making in the Mars Observer mission, which was launched 3 years ago, which would have provided much higher-resolution pictures of the face to have them target the face as a high priority.
 
 [00:37:09] Art Bell:  
 Right,
@@ -699,7 +699,7 @@ Absolutely. There are a number of other people, Pons and Fleischmann, who develo
 Well, that's absolutely depressing. I mean, as an American, I find that depressing.
 
 [01:13:49] Dr. Brian O'Leary:  
-Yes, and that's why I think a show like this is a great way to start to get the word out and say, hey, we've been asleep, and yes, there there have been media blackouts on this, and I know that, and many of the rest of us do too. But we have to network and get this this into the system.
+Yes, and that's why I think a show like this is a great way to start to get the word out and say, hey, we've been asleep, and yes, there there have been media blackouts on this, and I know that, and many of the rest of us do too. But we have to network and get this into the system.
 
 [01:14:04] Art Bell:  
 All right, west of the Rockies, you're on the air with Doctor O'Leary. Hello.

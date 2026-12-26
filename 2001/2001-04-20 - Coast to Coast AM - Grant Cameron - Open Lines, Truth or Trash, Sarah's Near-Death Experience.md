@@ -2627,7 +2627,7 @@ Yeah. Oh, it's absolutely like that. Yes. All right. Well, are you prepared to b
 Of course.
 
 [02:22:19] Art Bell:  
-And do you promise to not hang up when I come back, even if you even if you've been trashed?
+And do you promise to not hang up when I come back, even if you've been trashed?
 
 [02:22:23] Caller 21 (Gabriel):  
 Most definitely, my dear sir.

@@ -1022,7 +1022,7 @@ And thank you for just such an insightful program. I am a Christian by definitio
 That's what I said. Yes, because we have evil and suffering existing in this creation.
 
 [01:57:08] Caller 5 (Sherry):  
-Well, the reason I ask, and I and I'm not trying to nitpick with doctrine. This is just so interesting to me. I've never heard any other Christians explain it that way. I've heard the evil coming as a result of the fall from the Garden of Eden, as opposed to creation in the beginning.
+Well, the reason I ask, and I'm not trying to nitpick with doctrine. This is just so interesting to me. I've never heard any other Christians explain it that way. I've heard the evil coming as a result of the fall from the Garden of Eden, as opposed to creation in the beginning.
 
 [01:57:27] Caller 5 (Sherry):  
 Do you follow what I'm saying there?

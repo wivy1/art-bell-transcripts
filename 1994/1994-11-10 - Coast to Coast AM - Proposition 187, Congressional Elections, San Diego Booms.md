@@ -738,7 +738,7 @@ Yeah, I know the press is really going to demagogue this like crazy.
 Of course they are.
 
 [00:57:59] Caller 12 (Dale):  
-You know, but these these are semi-automatic rifles that have been legal for over 100 years. I mean, Teddy Roosevelt hunted with one in 1910.
+You know, but these are semi-automatic rifles that have been legal for over 100 years. I mean, Teddy Roosevelt hunted with one in 1910.
 
 [00:58:06] Art Bell:  
 Did you hear the survey I read in the first hour? It it said it asked the American people who should be making policy right now, high level policy in this country, Congress or the president. 55% of the people responded Congress. Only 30% of the people said the president.

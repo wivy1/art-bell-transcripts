@@ -1743,7 +1743,7 @@ Well, again, we trust our our our work, our expertise, and we did identify it as
 All right, sooner than you think. There is. This has been a night full of specifics, despite what the disgruntled, uncivilized have spewed forth. And by the way, while I'm on that subject, Ed, there have been a couple of very rude people. Inevitably, there always are. We are becoming not more, but very much less civilized. Ed, and I consider that to be part of what I call my little word, the phrase, the quickening.
 
 [02:38:18] Edward A. Dames:  
-We're barbarians, and we've turned our our Earth into a cesspool.
+We're barbarians, and we've turned our Earth into a cesspool.
 
 [02:38:24] Art Bell:  
 I might not have quite said it that way, but that is basically what's going on right now. And is that process going to continue to quicken and worsen?

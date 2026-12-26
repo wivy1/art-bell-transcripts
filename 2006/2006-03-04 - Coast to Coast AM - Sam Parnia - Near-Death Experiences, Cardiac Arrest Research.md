@@ -449,7 +449,7 @@ It was just like hovering there, and we couldn't really see what it was coming f
 And that was it, like that?
 
 [00:36:41] Caller 7 (Eric):  
-And this this is a really tight valley going up.
+And this is a really tight valley going up.
 
 [00:36:44] Art Bell:  
 You had no experience, like missing time or anything of that sort, right?

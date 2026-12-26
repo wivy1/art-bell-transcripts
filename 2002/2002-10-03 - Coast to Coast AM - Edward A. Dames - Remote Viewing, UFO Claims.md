@@ -1348,7 +1348,7 @@ Is this okay? Well, let me get up there on the edge with you for a second. Is th
 It's not fully deployed.
 
 [01:48:25] Art Bell:  
-Can you speak to the effects or the intended effects of the weapon system when it when it's working just perfectly?
+Can you speak to the effects or the intended effects of the weapon system when it's working just perfectly?
 
 [01:48:40] Edward A. Dames:  
 I have to be careful here, but I guess I could say this: it is a weapon system, not necessarily a defensive weapon system. It is designed. I'm not going to tell you how it functions because I cannot. But it's designed to stop ICBMs in the boost phase. That is before they go ballistic.

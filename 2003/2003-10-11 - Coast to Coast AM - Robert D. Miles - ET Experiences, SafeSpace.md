@@ -1662,7 +1662,7 @@ It would be a floating community of people who were taking an example and demons
 Okay. Okay. So if I'm getting this correctly, then I just want to be sure I'm tracking here. This would be a large ship that would be a virtual floating community that would be an example of this new way that things could be on Earth.
 
 [01:56:39] Robert D. Miles:  
-Exactly. And you know, and the good news is that this this doesn't have to be heavy. I mean, there's there there's hope out there for people to do things that are positive. There's you know there's everything from, well, health clinics and organic farms.
+Exactly. And you know, and the good news is that this doesn't have to be heavy. I mean, there's there there's hope out there for people to do things that are positive. There's you know there's everything from, well, health clinics and organic farms.
 
 [01:57:00] Art Bell:  
 Yeah, I'm getting the picture. This safe space community floating on the ocean. You've got to understand the just the mere implication of the name, suggestion of the name, safe space, and being out on the ocean implies, I guess, to many minds, certainly to mine, that it there's going to be brutal hell going on in the world, and so this is a safe location from it. That's what the name would imply.

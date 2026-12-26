@@ -440,7 +440,7 @@ I don't think that I would use the term critical. I think that that if that if t
 Can you confirm though that evacuation has been considered and at a couple of points has been close?
 
 [01:00:04] Don Savage:  
-I don't know that. I really again don't work in that area. But what I what I've heard was they did have a couple of situations of, I think a leak in a coolant system that caused some anxiety and some problems for them. But they were able to get those resolved. I don't know if they ever were close to abandoning the station. I really am not certain about that. No, I don't think that. I don't think that it ever got that critical, though.
+I don't know that. I really again don't work in that area. But what I've heard was they did have a couple of situations of, I think a leak in a coolant system that caused some anxiety and some problems for them. But they were able to get those resolved. I don't know if they ever were close to abandoning the station. I really am not certain about that. No, I don't think that. I don't think that it ever got that critical, though.
 
 [01:00:39] Art Bell:  
 All right, let's talk a little bit about Mars. Mars is a very interesting subject. There course, the infamous face on Mars. Is there an official present NASA position on the relative scientific interest interest regarding the face on Mars?

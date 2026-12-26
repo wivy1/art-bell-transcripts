@@ -1214,7 +1214,7 @@ Okay. Now, if we think about consciousness in the brain as a sort of a pathway, 
 Telling us probably something like my mouth feels like a bird cage. I've got to go brush my teeth, or I'm hungry, or I need some coffee, or whatever.
 
 [01:31:36] Neil Slade:  
-Right. When we when we're asleep, our senses are turned off.
+Right. When we're asleep, our senses are turned off.
 
 [01:31:40] Art Bell:  
 Yes.

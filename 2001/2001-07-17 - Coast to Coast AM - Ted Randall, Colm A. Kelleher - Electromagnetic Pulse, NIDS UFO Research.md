@@ -1022,7 +1022,7 @@ Not so far, but we think it's getting better all the time. You know, there's alw
 Well, that figures though. I mean, who's got less to lose than somebody who's already retired?
 
 [01:22:50] Colm A. Kelleher:  
-That's exactly right. I think people, you know, could be very easily tracked if they if they're currently employed and they report stuff to us. The other thing that we're really interested in is to extend the field research that we've been doing, and that's something we've really focused on, on, to coin a term, the ranch in Utah.
+That's exactly right. I think people, you know, could be very easily tracked if they're currently employed and they report stuff to us. The other thing that we're really interested in is to extend the field research that we've been doing, and that's something we've really focused on, on, to coin a term, the ranch in Utah.
 
 [01:23:20] Art Bell:  
 Yes.

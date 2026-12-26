@@ -2626,7 +2626,7 @@ To my understanding, and I'm not a technical guy, but that's roughly my understa
 Yeah, so now on the other hand, if you particularly went after them to annoy them, and continually said things like you were going to bomb some building or you were going to, whatever you were going to do, you know something awful. You had a you had just purchased a brand new shiny backpack nuke, you know from the Russians or something. Now that's going to get you a visit probably, but you know this this this thing of clicks on the telephone that's silly. You're never going to hear a click because you're being monitored. Would you agree, John?
 
 [02:14:51] John A. Nolan:  
-Well, the your your caller is talking about the early part of the '80s, and there were still some some mechanisms that were not as discreet as they are today, still in use at that time. But mostly those were local law enforcement and people like that who were using relatively unsophisticated.
+Well, the your your caller is talking about the early part of the '80s, and there were still some mechanisms that were not as discreet as they are today, still in use at that time. But mostly those were local law enforcement and people like that who were using relatively unsophisticated.
 
 [02:15:22] Art Bell:  
 Let me put it to you this way,

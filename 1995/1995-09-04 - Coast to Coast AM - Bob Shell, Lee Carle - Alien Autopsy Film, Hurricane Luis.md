@@ -2029,7 +2029,7 @@ He just should hang up on him.
 No, it was a frightened person, sir. I don't want to- you know, there's- I don't want to be mean to anybody. Here's one for you, Bob. "Can you ask your guest if he knows if any blood or tissue samples were saved so possible DNA test could be done today?"
 
 [02:01:05] Bob Shell:  
-Well, there's no way in the world I could know that. I assume that that was done. I mean, there's no point in going through this elaborate dissection if you're not going to save the stuff that you- that you're detecting, and so I would assume that, that large portions of the four bodies- there were four creatures total.
+Well, there's no way in the world I could know that. I assume that that was done. I mean, there's no point in going through this elaborate dissection if you're not going to save the stuff that you're detecting, and so I would assume that, that large portions of the four bodies- there were four creatures total.
 
 [02:01:26] Art Bell:  
 Total of four.

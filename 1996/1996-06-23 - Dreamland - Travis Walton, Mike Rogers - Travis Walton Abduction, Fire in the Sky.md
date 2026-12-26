@@ -962,7 +962,7 @@ Yeah,
 Sure.
 
 [01:07:30] Travis Walton:  
-And I was able to recall, you know, for them basically everything, you know, relate to them in detail everything that I had been able to recall. But they came to a point in trying to dig deeper, trying to find out if there was more memory here. See, this this is just a short period of time. What happened in all this other time?
+And I was able to recall, you know, for them basically everything, you know, relate to them in detail everything that I had been able to recall. But they came to a point in trying to dig deeper, trying to find out if there was more memory here. See, this is just a short period of time. What happened in all this other time?
 
 [01:07:49] Art Bell:  
 You bet.
@@ -1175,7 +1175,7 @@ So these were...
 They played things down rather than exaggerate.
 
 [01:17:57] Art Bell:  
-Yeah, these these were outright falsehoods.
+Yeah, these were outright falsehoods.
 
 [01:18:00] Mike Rogers:  
 Yeah.

@@ -682,7 +682,7 @@ And that's by whom?
 I'm not sure of the author, but it's just come out. You won't have any trouble finding it.
 
 [01:09:23] Caller 3 (Linda):  
-Well, I'm I really appreciate getting through and getting your response on that because I found it so credible that this man seemed to have such knowledge, and I and I'm just so glad to hear your views on it. And I thank you.
+Well, I'm I really appreciate getting through and getting your response on that because I found it so credible that this man seemed to have such knowledge, and I'm just so glad to hear your views on it. And I thank you.
 
 [01:09:37] Art Bell:  
 All right,

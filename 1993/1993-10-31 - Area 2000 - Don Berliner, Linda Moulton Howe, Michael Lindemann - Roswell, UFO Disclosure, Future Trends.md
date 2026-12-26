@@ -1415,7 +1415,7 @@ Harold. How you doing?
 Fine.
 
 [01:43:34] Caller 17:  
-It's been a question that I've been saving for you, and now I'm gonna let it loose. We live very close to Groom Lake, and it's where you know it's close to the campsite. And if you look out tonight, when you when you're off your show, look out, and there's a ring around the moon, and those clouds are up pretty high, and there's a beam of light from the Luxor, and also you must also think that the best way to hide something is in plain sight. I have very been mulling this over that the light from that Luxor, that whatever candle power it is, I know it's enormous.
+It's been a question that I've been saving for you, and now I'm gonna let it loose. We live very close to Groom Lake, and it's where you know it's close to the campsite. And if you look out tonight, when you're off your show, look out, and there's a ring around the moon, and those clouds are up pretty high, and there's a beam of light from the Luxor, and also you must also think that the best way to hide something is in plain sight. I have very been mulling this over that the light from that Luxor, that whatever candle power it is, I know it's enormous.
 
 [01:44:14] Art Bell:  
 A signal, sir?

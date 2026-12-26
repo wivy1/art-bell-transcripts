@@ -566,7 +566,7 @@ Yes.
 Reveal away.
 
 [00:43:49] Aaron C. Donahue:  
-Well, this this concerns a time machine. Now, I do all of my work blind. What I do is I have other people who randomly select subjects, write them down, and seal them in envelopes. I do my best to make sure I have no contact with those people. These envelopes are given to me. I have hundreds of them, and I've gone through at least two thousand of these envelopes already. So all of my work is done totally blind as a remote viewer. In the old days, today I use a new technique. Remote viewing is dead because I've replaced something far more efficient, and I use something called PAN, the practical application of non-historical data, which employs historical information systems as well. And now, when I do this, I extrapolate information outside of normal awareness, of course, and it's so accurate that I can actually consistently win lottery using this technology.
+Well, this concerns a time machine. Now, I do all of my work blind. What I do is I have other people who randomly select subjects, write them down, and seal them in envelopes. I do my best to make sure I have no contact with those people. These envelopes are given to me. I have hundreds of them, and I've gone through at least two thousand of these envelopes already. So all of my work is done totally blind as a remote viewer. In the old days, today I use a new technique. Remote viewing is dead because I've replaced something far more efficient, and I use something called PAN, the practical application of non-historical data, which employs historical information systems as well. And now, when I do this, I extrapolate information outside of normal awareness, of course, and it's so accurate that I can actually consistently win lottery using this technology.
 
 [00:44:45] Art Bell:  
 All right, backing up a little bit, the envelope, the whole envelope thing is traditional.
@@ -1277,7 +1277,7 @@ Two confirmed priests are ready to leave.
 Really?
 
 [01:35:47] Aaron C. Donahue:  
-Yes, because they're that distraught over the child molestation issue, and it's the church's prior position, not the position today. I think the Catholic Church can be remedied. I think that this place has there's some hope. It's a vast power source, and a lot of people look to the Pope. I know I made fun of the Pope Ratzinger as looking like this this character from *Revenge of the Sith*. But I can tell you that he really does know a few secrets, and the secret of Fatima is one that you're not going to hear completely.
+Yes, because they're that distraught over the child molestation issue, and it's the church's prior position, not the position today. I think the Catholic Church can be remedied. I think that this place has there's some hope. It's a vast power source, and a lot of people look to the Pope. I know I made fun of the Pope Ratzinger as looking like this character from *Revenge of the Sith*. But I can tell you that he really does know a few secrets, and the secret of Fatima is one that you're not going to hear completely.
 
 [01:36:22] Art Bell:  
 Well, one does wonder why the Church has kept it so close.

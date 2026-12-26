@@ -540,7 +540,7 @@ Boy, I'd sure love to know the how far it's been developed and what's been done.
 [00:50:45] Marc Davenport:  
 Well, Carroll Alley, Oleg Jakubowicz, and William Wickes verified the existence of backward through time travel at the University of Maryland in 1985. They performed some photon experiments. You may have heard of this, where they had an experimental setup where they had two slots, and they passed a photon through one or the other slot, and they didn't determine which one it was until after until the very last nanosecond.
 
-And what they were trying to prove is that the photon was either a particle or a wave, so that it either went through one slot or the other. And what they found out is that it is both, and this this presented a paradox to them because in order to be both, then it had to travel backwards in time, so that it could go through both slots at the same time.
+And what they were trying to prove is that the photon was either a particle or a wave, so that it either went through one slot or the other. And what they found out is that it is both, and this presented a paradox to them because in order to be both, then it had to travel backwards in time, so that it could go through both slots at the same time.
 
 [00:51:38] Art Bell:  
 Yes.

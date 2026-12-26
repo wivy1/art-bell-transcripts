@@ -442,7 +442,7 @@ No, I think that Tom Van Flandern is correct. I think these things that they thi
 All right.
 
 [00:42:02] Richard C. Hoagland:  
-Let's assume, for the sake of argument, that the stuff we see on the electron microscope photos, which, by the way, were leaked to me weeks before, and I didn't understand what the leak was because the leakers were so incredibly obtuse and arcane. That whole story is on the Enterprise website, including how we were kind of asleep at the switch because we didn't have any inkling this was coming. Ah, the president got involved. Remember his his Rose Garden speech about invigorating, you know, NASA and you know, putting real pedal to the metal in terms of search for life.
+Let's assume, for the sake of argument, that the stuff we see on the electron microscope photos, which, by the way, were leaked to me weeks before, and I didn't understand what the leak was because the leakers were so incredibly obtuse and arcane. That whole story is on the Enterprise website, including how we were kind of asleep at the switch because we didn't have any inkling this was coming. Ah, the president got involved. Remember his Rose Garden speech about invigorating, you know, NASA and you know, putting real pedal to the metal in terms of search for life.
 
 [00:42:35] Art Bell:  
 Oh yes.

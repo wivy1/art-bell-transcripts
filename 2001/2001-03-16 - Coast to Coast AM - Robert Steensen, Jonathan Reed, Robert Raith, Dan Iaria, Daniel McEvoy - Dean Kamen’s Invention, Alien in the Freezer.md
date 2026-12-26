@@ -197,7 +197,7 @@ All right, I'm unable to get in my own website right now for some reason. It's p
 Absolutely, yeah. There's many principles applications that you could use this for. The military could use it, and you know about remote vehicles on Mars. This would be pretty good for that as well.
 
 [00:42:01] Art Bell:  
-Oh, it sure would. Let's see what else. I would think that yeah, you're right. It would have application in the space program if it if it's not already been used. But you would think yes, for a rover or something like that on Mars, it would be ideal. Do you know anything else about its capabilities? For example, what powers it? It's been said that it is not exactly the big story. That what powers it is the big story. That's been said all over the net, and people think it's well. What do you think powers it?
+Oh, it sure would. Let's see what else. I would think that yeah, you're right. It would have application in the space program if it's not already been used. But you would think yes, for a rover or something like that on Mars, it would be ideal. Do you know anything else about its capabilities? For example, what powers it? It's been said that it is not exactly the big story. That what powers it is the big story. That's been said all over the net, and people think it's well. What do you think powers it?
 
 [00:42:34] Robert Steensen:  
 Well, what they're talking about is a power system that's very large. It's behind him in the seat. You can't really see it in the picture, but what it what is inside of the power system is actually the servos they're talking about, and the way these servos are arranged are unique, and there's many patents on it.

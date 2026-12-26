@@ -891,7 +891,7 @@ Well, that's true. It's not only in the U.S., but as Linda mentioned earlier, it
 That would imply, though, not just a national effort, but a full international effort.
 
 [01:11:50] George Knapp:  
-True, and it- and it's not necessarily as I just stated. It's not necessarily that the U.S. is monitoring it. I mean, it could be in some of these cases that it's- it is an advanced weapon system that we just haven't heard about yet that that they're flying along with.
+True, and it's not necessarily as I just stated. It's not necessarily that the U.S. is monitoring it. I mean, it could be in some of these cases that it's- it is an advanced weapon system that we just haven't heard about yet that that they're flying along with.
 
 [01:12:07] Art Bell:  
 If you had to assign probabilities, do you think we're being visited? Is it more likely we're being visited, George, or just observing our own nation's best efforts?

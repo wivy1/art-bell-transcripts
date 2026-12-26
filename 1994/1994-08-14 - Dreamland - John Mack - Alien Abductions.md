@@ -496,7 +496,7 @@ Well, the unknown is always threatening, always a little frightening.
 But but what makes this more unknown than anything else? I mean, we've never really understood life itself, or why we're here, or what death is like, or what happens beyond the Earth. I mean, it seems to me that if we're connected with other intelligences in the universe, that isn't any more frightening than being totally isolated on a in a dead universe, which is what you know, with nothing but energy and matter, you know. I mean that it seems to me that there would be it would be a subject of fascination. You know, I just wonder why there is such a, you know, a terrific-
 
 [00:51:11] Art Bell:  
-Well, what kind of answers do you come up with? Is it religious-based? Is it some some other part of our social structure? Where?
+Well, what kind of answers do you come up with? Is it religious-based? Is it some other part of our social structure? Where?
 
 [00:51:21] John Mack:  
 I think it has to do with what you were talking about earlier-the need to feel that we're somehow in control. I sometimes call it the Astrodome mentality. You know, that we can somehow wall ourselves off from nature and control nature, and that we're the top of the intelligence pecking order in the cosmos, and not only does this show that we're not at the top, that there's other intelligences probably far greater than our own in certain capacities, anyway. But they can also do with us what they will, take us against our will, and show us that we're not in control. I mean,

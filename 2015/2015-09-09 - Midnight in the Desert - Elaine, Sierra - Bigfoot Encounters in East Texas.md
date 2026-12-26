@@ -1079,7 +1079,7 @@ No, you know, it's just like comparing any animal to a human. There's a distinct
 That must sound great.
 
 [01:27:34] Caller 6:  
-Yeah, I tell you, Art, this this sounds a lot like the dog man that I spoke to Linda about.
+Yeah, I tell you, Art, this sounds a lot like the dog man that I spoke to Linda about.
 
 [01:27:42] Art Bell:  
 Could be. I don't know what we're hearing about, but yeah, I don't know what we're hearing about, but again, I'll say this caller. I don't know if you agree or not, but if you're going to make something up, you're going to hoax something like this. You're going to use some photograph grabbed from somewhere. You're not going to talk about it wearing a human shirt at one point. You're just not going to make up these kind of facts. I I it rings true.

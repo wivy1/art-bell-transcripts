@@ -2219,7 +2219,7 @@ Right. Right. I understand that. I mean, I firmly support a U.S. action. And the
 No, I don't think anybody really believes that. I think that we all believe there was official involvement, and that's why the president has been saying the kinds of things that he's been saying. Obviously, because they do believe that. You know, a war with these religious extremists has been almost a given for me for years. I've been knowing it was inevitable, only a matter of when.
 
 [02:25:59] Caller 37 (Ryan):  
-Yeah, I guess that's true. But I just I think that they have something up their sleeve that a lot of people don't think they have, and they and they're going to show that card.
+Yeah, I guess that's true. But I just I think that they have something up their sleeve that a lot of people don't think they have, and they're going to show that card.
 
 [02:26:11] Art Bell:  
 Oh, that's part of rolling those war dice, sir.

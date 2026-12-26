@@ -2127,7 +2127,7 @@ Well, what happened was, is the wiretaps that I had discovered were actually ill
 Your butt.
 
 [02:35:16] Roger Tolces:  
-It blasted me, and that would take care of it. But then once they realized that I had the evidence of, you know, we call them wildcats when there when there's a tap that's been put on by agents that didn't have a warrant. And so when the wildcats became apparent, all of a sudden they decided, well, he's an okay guy. We're sorry.
+It blasted me, and that would take care of it. But then once they realized that I had the evidence of, you know, we call them wildcats when there's a tap that's been put on by agents that didn't have a warrant. And so when the wildcats became apparent, all of a sudden they decided, well, he's an okay guy. We're sorry.
 
 [02:35:37] Art Bell:  
 Yeah.

@@ -2973,7 +2973,7 @@ Well, Australia has a different moral standard than America. The bigger and loud
 The more beer you can drink, the more votes you can get. All right.
 
 [02:27:09] David John Oates:  
-But he actually ran for election this time on the basis that he that he'd given up drinking. So he just won, and someone, a reporter, sarcastically asked him, "Well, how do you plan to celebrate?" And this was his answer.
+But he actually ran for election this time on the basis that he'd given up drinking. So he just won, and someone, a reporter, sarcastically asked him, "Well, how do you plan to celebrate?" And this was his answer.
 
 [02:27:22] Unknown Speaker 14 (recording):  
 Thank you, then. What is your celebration plan now?

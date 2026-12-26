@@ -412,7 +412,7 @@ It's just an idea, and one last little quick thing. Have you ever heard? There's
 Yes.
 
 [00:25:33] Caller 5 (Rob):  
-And he used his children to, you know, do the backward stuff with the kids, and to see what it sounded like. The band, what they do is the lady. She, it's great moody music for your show, first of all. But the lady sings in kind of a gibberish, and she uses her her babies as an influence sometimes.
+And he used his children to, you know, do the backward stuff with the kids, and to see what it sounded like. The band, what they do is the lady. She, it's great moody music for your show, first of all. But the lady sings in kind of a gibberish, and she uses her babies as an influence sometimes.
 
 [00:25:55] Art Bell:  
 Really?

@@ -912,7 +912,7 @@ Yes.
 Is that your real name?
 
 [01:05:53] Caller 14 (Turpentine):  
-No, that's my my CB handle.
+No, that's my CB handle.
 
 [01:05:55] Art Bell:  
 Oh, I see.

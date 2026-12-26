@@ -1002,7 +1002,7 @@ Hi, Art. It's PJ from Canyon Country.
 Yes, sir. Turn your radio off, please.
 
 [01:45:32] Caller 12 (PJ):  
-Sorry, I pushed the button by mistake. One thing I like to bring up- it's- I've been noticing about the quickening. It seems like every generation, I think 10 years or so, every generation of youth or people tend to be soft. I mean, they can't take things as much. They, you know, even in aspects of like the NFL or any any aspect of life, you know, you can't tackle the quarterback as hard. You can't, you can't, you know, different rules for different people. It's just not, just not the same. I wonder if every generation going back until like biblical times has gotten softer from the previous generation.
+Sorry, I pushed the button by mistake. One thing I like to bring up- it's- I've been noticing about the quickening. It seems like every generation, I think 10 years or so, every generation of youth or people tend to be soft. I mean, they can't take things as much. They, you know, even in aspects of like the NFL or any aspect of life, you know, you can't tackle the quarterback as hard. You can't, you can't, you know, different rules for different people. It's just not, just not the same. I wonder if every generation going back until like biblical times has gotten softer from the previous generation.
 
 [01:46:17] Art Bell:  
 We have become progressively softer, sir, since World War II. We are now to the point where if we had a full national need to defend our country, more people than not would turn away. We're at the point where, if there was a depression at the level of the Great Depression, the suicides now would make the suicides then look like nothing. We are soft. There's no question.

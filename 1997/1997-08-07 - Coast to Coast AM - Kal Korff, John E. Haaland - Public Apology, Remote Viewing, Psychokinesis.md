@@ -1343,7 +1343,7 @@ Yes, and that that is as you know anybody who drives a car knows that, or anybod
 Right.
 
 [01:59:43] John E. Haaland:  
-And that same process is most likely occurring at every step of our learning, and it and what we're looking at is if it if it's done at a cellular level, it turns out it should be conserved throughout all living things. All right. So we're looking at a set of experiments with cells.
+And that same process is most likely occurring at every step of our learning, and it and what we're looking at is if it's done at a cellular level, it turns out it should be conserved throughout all living things. All right. So we're looking at a set of experiments with cells.
 
 [02:00:00] Art Bell:  
 Did Princeton move in this direct direction of a research, or have you begun to move in this direction of research? And if so, what are the results?

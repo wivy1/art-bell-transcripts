@@ -2945,7 +2945,7 @@ Yeah, and you kind of came down.
 Well, there's a times three rule with talk radio too. By the time you've called three times, we've got you.
 
 [02:41:02] Caller 31 (Margie):  
-Well, this this one was the first time today.
+Well, this one was the first time today.
 
 [02:41:05] Art Bell:  
 Yeah, but I mean,

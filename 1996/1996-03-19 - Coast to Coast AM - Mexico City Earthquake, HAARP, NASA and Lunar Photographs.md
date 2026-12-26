@@ -2015,7 +2015,7 @@ Oh yeah, yeah. Someone said that. I thought it was really neat. I missed the cal
 Well, that was not a call. I had my mom here. She was actually here in the studio, here visiting. First time I'd seen her in many years, and it was a blast having her on the air. She was a natural.
 
 [02:03:39] Caller 33 (Richard):  
-You ought to put your your kids on.
+You ought to put your kids on.
 
 [02:03:41] Art Bell:  
 My my what?

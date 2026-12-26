@@ -2827,7 +2827,7 @@ You understand that. Well, now it also suggests something else. It suggests that
 A creator of the creator.
 
 [02:40:51] Caller 34 (Michael):  
-Yeah, yeah. Now this this matches up with a prediction in the book of Daniel, which says that some figure would come along, exalt himself above all gods, and pronounce extreme blasphemies or insults against the God of gods. So, here's the thing. Here's how this relates to the Middle East. Now, this is also very offensive to the Islamic world. This this title.
+Yeah, yeah. Now this matches up with a prediction in the book of Daniel, which says that some figure would come along, exalt himself above all gods, and pronounce extreme blasphemies or insults against the God of gods. So, here's the thing. Here's how this relates to the Middle East. Now, this is also very offensive to the Islamic world. This this title.
 
 [02:41:22] Art Bell:  
 I can imagine.

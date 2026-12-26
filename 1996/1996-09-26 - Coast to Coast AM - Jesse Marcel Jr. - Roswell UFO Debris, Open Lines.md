@@ -2955,7 +2955,7 @@ Mm-hmm.
 Some sort of vampire dinosaur. I mean, the descriptions are so weird from a few of the things I've read. It just, I don't know. And you know, how is it suddenly, you know, how does it radiate so fast? It's seen in Mexico and then suddenly it's in, you know, New England or something. I don't know.
 
 [02:28:28] Art Bell:  
-Well, those those are questions I don't have answers for. Yeah. Okay.
+Well, those are questions I don't have answers for. Yeah. Okay.
 
 [02:28:32] Caller 28:  
 Well,

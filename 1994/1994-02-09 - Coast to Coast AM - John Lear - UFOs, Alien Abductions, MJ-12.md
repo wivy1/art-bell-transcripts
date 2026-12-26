@@ -1758,7 +1758,7 @@ Well, it has to do with the space-time continuum. And listen to Thorne. Of cours
 And at first, it's inconceivable. If you look at the spacetime continuum, it is a viable concept.
 
 [01:55:35] John Lear:  
-Yeah, I think that what he what he's trying to do is figure out how they can get from place to place without violating the speed of light. And they and because they don't have access to the real information of how it works, they invent stuff like wormholes.
+Yeah, I think that what he's trying to do is figure out how they can get from place to place without violating the speed of light. And they and because they don't have access to the real information of how it works, they invent stuff like wormholes.
 
 But the way it works is called the instantaneous propagation of gravity.
 

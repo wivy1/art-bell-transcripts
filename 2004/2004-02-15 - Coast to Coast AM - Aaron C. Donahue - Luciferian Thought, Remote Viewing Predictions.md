@@ -371,7 +371,7 @@ Sounds a lot like channeling.
 Yeah, I'm not sure what it is. I'm just trying to get some.
 
 [00:33:01] Art Bell:  
-Well, that's pretty much what it what it's called. I mean, when you're in contact with an entity and you are relaying information vocally or on paper, it's a kind of a channeled thing, I think.
+Well, that's pretty much what it's called. I mean, when you're in contact with an entity and you are relaying information vocally or on paper, it's a kind of a channeled thing, I think.
 
 [00:33:10] Caller 6:  
 Yeah, and like I, I kind of like I've been working on it for a while, and like I've been calling it fourth dimension ink art translations. And like I've got like about 20 of them done. I've been trying to get some people to figure it out, and I don't understand all of it. I just do them like I'm the medium, right? And I was hoping maybe you guys would have a way of understanding it more than I do, and like I've got a website, if you know, if that.

@@ -1234,7 +1234,7 @@ Well, if you think of it, interrupt.
 Now, I...
 
 [01:30:12] Caller 16 (Michael):  
-I'm curious about something. Why were what's the the waves that they were talking about in Tahiti? I mean, we're also getting waves here, not as big as they're talking about in Tahiti, but we've been we've had some some real nice six eight foot waves going the last few days.
+I'm curious about something. Why were what's the the waves that they were talking about in Tahiti? I mean, we're also getting waves here, not as big as they're talking about in Tahiti, but we've been we've had some real nice six eight foot waves going the last few days.
 
 [01:30:24] Art Bell:  
 Really?

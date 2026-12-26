@@ -4316,7 +4316,7 @@ Wow, that's pretty intense. That yeah, you got cut off there. I was thinking tha
 Frankly, I don't know which is weirder: the call we had or the story that GE Americom is trying to tell us about what happened.
 
 [03:11:00] Caller 38 (Paul):  
-Yes. Well, well, if it is real, then we should all pray that the that you know that if he's been cleaned or whatever, that he is in the bosom of a friendly God. And if it and if it's fake, I think we're all relatively intimidated, so I shall choose not to be intimidated. But well, if it's fake,
+Yes. Well, well, if it is real, then we should all pray that the that you know that if he's been cleaned or whatever, that he is in the bosom of a friendly God. And if it's fake, I think we're all relatively intimidated, so I shall choose not to be intimidated. But well, if it's fake,
 
 [03:11:19] Art Bell:  
 If it's fake, the timing was unbelievable.

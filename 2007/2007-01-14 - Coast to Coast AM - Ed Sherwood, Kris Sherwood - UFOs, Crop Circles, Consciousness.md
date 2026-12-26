@@ -1081,7 +1081,7 @@ Yes, I walked out of my house and the thing jumped on my neck.
 Proving once again that felines have great taste.
 
 [02:06:18] Caller 13 (J.C.):  
-Well, this this is the cat I've been chasing for weeks and weeks and weeks, and they just attacked me and scratched the heck out of my back of my neck. It's all bleeding, and this is the cat I've been after for months. And I tell you what, I went down to my basement. I got my Tommy gun, and I'm spraying the bushes for it every time I hear a noise.
+Well, this is the cat I've been chasing for weeks and weeks and weeks, and they just attacked me and scratched the heck out of my back of my neck. It's all bleeding, and this is the cat I've been after for months. And I tell you what, I went down to my basement. I got my Tommy gun, and I'm spraying the bushes for it every time I hear a noise.
 
 [02:06:32] Art Bell:  
 You're cutting up the bushes with a with an automatic weapon for a cat?

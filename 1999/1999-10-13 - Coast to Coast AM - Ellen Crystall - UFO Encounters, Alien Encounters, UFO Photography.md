@@ -1538,7 +1538,7 @@ No.
 No.
 
 [02:02:24] Ellen Crystall:  
-Well, if I if I'm totally awake and I have some control, if I have no control, they can keep it. I mean, that's ridiculous to just abduct people when you know they have no control.
+Well, if I'm totally awake and I have some control, if I have no control, they can keep it. I mean, that's ridiculous to just abduct people when you know they have no control.
 
 [02:02:35] Art Bell:  
 Absolutely, is my feeling too. Probes, needles.

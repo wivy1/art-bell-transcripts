@@ -2709,7 +2709,7 @@ Okay, this is Lisa in Colorado.
 Right. Go ahead.
 
 [03:20:51] Caller 29 (Lisa):  
-Yes. Well, this may sound strange, however, I find this kind of a relief to hear what Major Dames has been talking about tonight. I'm 44 now. Since I was 10, I've had a picture of the end of the millennium that people would be going bonkers, that people would be killed for food, and just widespread insanity. And to actually have some kind of confirmation of that gives me something to work on. And along with this picture, I had, I felt this need for people to remain solid, to you know be kind of a rock, you know maintain sanity, and so this this strengthens my resolve.
+Yes. Well, this may sound strange, however, I find this kind of a relief to hear what Major Dames has been talking about tonight. I'm 44 now. Since I was 10, I've had a picture of the end of the millennium that people would be going bonkers, that people would be killed for food, and just widespread insanity. And to actually have some kind of confirmation of that gives me something to work on. And along with this picture, I had, I felt this need for people to remain solid, to you know be kind of a rock, you know maintain sanity, and so this strengthens my resolve.
 
 [03:21:53] Ed Dames:  
 Now you need to do something, and that's to find like-minded people, people like yourself.

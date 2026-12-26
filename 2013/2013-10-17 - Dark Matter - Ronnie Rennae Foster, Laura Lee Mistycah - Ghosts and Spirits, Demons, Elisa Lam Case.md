@@ -226,7 +226,7 @@ Right. She never did.
 Oh God.
 
 [00:28:30] Laura Lee Mistycah:  
-So I thought, okay, we got to help her. Well, then I was checking to see is she in a spirit trap, and I was getting no. But there's something else at play here, and it's like there, it's like there's a puppet master that is controlling a whole lot of people to do a whole lot of really dark, dark stuff. Now the thing is, in order to unravel the mystery, they have a whole bunch of checks and balance systems and booby traps, and you have to know where the trip wires are. You have to be really savvy in order to go in. It's like I told Ronnie, I've got to get really clear before I try to go in and help her because some really crazy stuff is going on with this.
+So I thought, okay, we got to help her. Well, then I was checking to see is she in a spirit trap, and I was getting no. But there's something else at play here, and it's like there's a puppet master that is controlling a whole lot of people to do a whole lot of really dark, dark stuff. Now the thing is, in order to unravel the mystery, they have a whole bunch of checks and balance systems and booby traps, and you have to know where the trip wires are. You have to be really savvy in order to go in. It's like I told Ronnie, I've got to get really clear before I try to go in and help her because some really crazy stuff is going on with this.
 
 [00:29:22] Art Bell:  
 Laura, I'm sure. I'm sure that this kind of thing probably happens all the time. It just doesn't get caught on camera all the time. And
@@ -1820,7 +1820,7 @@ Hi. How are you all tonight?
 Very well, thank you.
 
 [02:23:46] Caller 7 (Vicky):  
-I have a question. I have a six-year-old granddaughter who lately has been talking to an imaginary friend. Now, I don't know if this is something she's made up. If it's something that, if it is a real imaginary friend that she that she's talking to, how can I help her develop this and keep her from being afraid? Because she's been woken up in the middle of the night before by so-called imaginary friends.
+I have a question. I have a six-year-old granddaughter who lately has been talking to an imaginary friend. Now, I don't know if this is something she's made up. If it's something that, if it is a real imaginary friend that she's talking to, how can I help her develop this and keep her from being afraid? Because she's been woken up in the middle of the night before by so-called imaginary friends.
 
 [02:24:18] Art Bell:  
 Well, you know, a lot of parents say it's nothing. There's nobody there, and they train their child out of being able to see such things. And I'm not sure what the right thing to do is, ladies.

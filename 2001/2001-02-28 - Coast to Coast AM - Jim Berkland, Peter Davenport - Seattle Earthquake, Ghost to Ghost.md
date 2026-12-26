@@ -1653,7 +1653,7 @@ Yeah, glad to be here. Hope you and your wife feel better. Thank you. My job tak
 Sure.
 
 [01:55:07] Caller 9:  
-About four hours later, I'm awakened by someone in my hotel room. The room is completely black. I know there's a female figure in the room next to my bed. It's walking or by my bed. I know the presence is there. As I, as I'm trying to figure out why that person is in there, I was thinking maybe it was the maid or something. You know, maybe I had been dreaming or waking up early, and the maid was in the room.
+About four hours later, I'm awakened by someone in my hotel room. The room is completely black. I know there's a female figure in the room next to my bed. It's walking or by my bed. I know the presence is there. As I'm trying to figure out why that person is in there, I was thinking maybe it was the maid or something. You know, maybe I had been dreaming or waking up early, and the maid was in the room.
 
 [01:55:31] Art Bell:  
 It wasn't Al Gore saying Florida's mine, Florida's mine, right?

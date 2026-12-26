@@ -1952,7 +1952,7 @@ Yeah, but I mistrust anyone who says I'll go for the revenge, that I'll go for t
 Well, I will. I will.
 
 [02:21:53] Caller 11 (Sally):  
-Yeah, I know. I've I hear that very strongly. But I've shifted from out of that position, and I and I'm trying to trace what made the difference for me. What change? What shifted me over? And I think it was experiencing a learning to experience pain. I didn't know pain. I did not know pain until I was well into my thirties, and reluctantly then. And you know, and I've taken 20, 30 years to actually experience pain from somebody else's point of view and come to a place where I can't hurt another person, and I can't act out of.
+Yeah, I know. I've I hear that very strongly. But I've shifted from out of that position, and I'm trying to trace what made the difference for me. What change? What shifted me over? And I think it was experiencing a learning to experience pain. I didn't know pain. I did not know pain until I was well into my thirties, and reluctantly then. And you know, and I've taken 20, 30 years to actually experience pain from somebody else's point of view and come to a place where I can't hurt another person, and I can't act out of.
 
 [02:22:54] Art Bell:  
 No, in other words, no matter what would be done to you wouldn't be reactive.
@@ -2042,7 +2042,7 @@ Oh, no problem. Yeah, what bothered me about the guest was his sweeping generali
 Well, I couldn't agree more. I simply agree. I mean, we there are many different types of people walking the earth, and we were different type of people. That's all there is to it.
 
 [02:28:39] Caller 12:  
-Yeah, and I and I'm enjoying watching the IRS hearings. I think a lot of people are angry, and you know we could all stand up and say no. This needs to be corrected, and if we don't move on our anger, it won't happen.
+Yeah, and I'm enjoying watching the IRS hearings. I think a lot of people are angry, and you know we could all stand up and say no. This needs to be corrected, and if we don't move on our anger, it won't happen.
 
 [02:28:57] Art Bell:  
 Well, what I would like to see constructively, and I've been angry. Believe me, every time I look at my paycheck, I get very angry at the IRS. What I would like to see occur is a nice, simple, or only slightly modified flat tax system that would straighten out an awful lot of things. But they won't do that, and the reason they won't do that is because it removes the power to socially manipulate us. The tax code is used to socially manipulate us.

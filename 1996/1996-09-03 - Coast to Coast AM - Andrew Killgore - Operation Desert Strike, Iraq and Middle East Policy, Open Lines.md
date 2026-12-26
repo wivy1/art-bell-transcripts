@@ -233,7 +233,7 @@ Yes, they kind of. Iraq kind of makes helps to make a balance, a balance of powe
 Our job then was to keep Saddam weak, but not too weak.
 
 [00:30:00] Andrew Killgore:  
-Well, that's right. You see, you could contemplate, and I think some people have the notion of dividing Iraq like ancient Gaul into three parts. The south would be the Shi'ite Muslims. That's the ones where the majority in Iran. The central part of the country, Baghdad, north of there and south of there, until it runs into the Shi'ite. You've got the Sunni Muslims, the Sunni Arabs. Then in the north, you've got the Kurds, who are Sunni Muslims, but of course they're not Arabs. So those those could possibly be broken into. But what would be the result? What would happen to that southern part, the Shi'ite part, which we now have been hitting, where we've been sending out missiles. If it broke away, it would be a big invitation for the Iranians to come in and try to take it. That would not be permitted by the Arabs. They would have to go in and fight the Iranians again. So it's a house of cards that could be blown away. And I think that's why more, much more. Although I must say, I felt sorry, horror, at continuing to pound, in effect, our helpless situation in '91. But it was not primarily humanitarian feelings on our part that stopped the war. After all, we could say We have done what the UN resolution called for. We've got the Iraqis out of Kuwait,
+Well, that's right. You see, you could contemplate, and I think some people have the notion of dividing Iraq like ancient Gaul into three parts. The south would be the Shi'ite Muslims. That's the ones where the majority in Iran. The central part of the country, Baghdad, north of there and south of there, until it runs into the Shi'ite. You've got the Sunni Muslims, the Sunni Arabs. Then in the north, you've got the Kurds, who are Sunni Muslims, but of course they're not Arabs. So those could possibly be broken into. But what would be the result? What would happen to that southern part, the Shi'ite part, which we now have been hitting, where we've been sending out missiles. If it broke away, it would be a big invitation for the Iranians to come in and try to take it. That would not be permitted by the Arabs. They would have to go in and fight the Iranians again. So it's a house of cards that could be blown away. And I think that's why more, much more. Although I must say, I felt sorry, horror, at continuing to pound, in effect, our helpless situation in '91. But it was not primarily humanitarian feelings on our part that stopped the war. After all, we could say We have done what the UN resolution called for. We've got the Iraqis out of Kuwait,
 
 [00:31:33] Art Bell:  
 Right?
@@ -2807,7 +2807,7 @@ Hi, Art. How you doing?
 Okay.
 
 [03:14:39] Caller 36:  
-I'm calling from from Salt Lake, where your your Chupacabra affiliate just was. And now,
+I'm calling from from Salt Lake, where your Chupacabra affiliate just was. And now,
 
 [03:14:45] Art Bell:  
 Is that a talented group of people up there, or what?

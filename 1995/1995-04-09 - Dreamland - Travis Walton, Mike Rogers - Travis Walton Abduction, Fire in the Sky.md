@@ -698,7 +698,7 @@ I think he was the only one of the three police officers that we met with that t
 Here's a guy who probably knew you. It's pretty small town there, and he knew your characters. So,
 
 [00:34:37] Mike Rogers:  
-Well, in reality, he had actually had a sighting himself not too long before that, a few months or years before that. And I guess from what I've heard, this this was what made him at least open open-minded to the possibility. He never just totally believed it, but it left him open enough to where he could take what we were saying serious to an extent.
+Well, in reality, he had actually had a sighting himself not too long before that, a few months or years before that. And I guess from what I've heard, this was what made him at least open open-minded to the possibility. He never just totally believed it, but it left him open enough to where he could take what we were saying serious to an extent.
 
 [00:35:01] Art Bell:  
 Sure.

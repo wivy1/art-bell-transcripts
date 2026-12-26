@@ -686,7 +686,7 @@ You know, the proof is a tough one. Proof is ultimately getting a film in some w
 Yes.
 
 [01:33:13] David Jacobs:  
-And filming them with various different from various different angles with different people who have no knowledge of this abductee but who are wearing wires near them, and because when they when they're in public they talk out loud. Otherwise they would draw attention to themselves. So and the worst, I mean, the best way is to just bug people's homes with videos and have their permission and see what happens in the middle of the night or when people aren't around. When you know if they're living in, if they don't work, what happens during the day and all that.
+And filming them with various different from various different angles with different people who have no knowledge of this abductee but who are wearing wires near them, and because when they're in public they talk out loud. Otherwise they would draw attention to themselves. So and the worst, I mean, the best way is to just bug people's homes with videos and have their permission and see what happens in the middle of the night or when people aren't around. When you know if they're living in, if they don't work, what happens during the day and all that.
 
 [01:33:48] Art Bell:  
 Sure.

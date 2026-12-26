@@ -1383,7 +1383,7 @@ Well, here's here's what here's what I found out later is is they can take and t
 Frozen frozen flesh
 
 [01:17:02] Caller 2 (Chuck):  
-Frozen meat, and it was real really a fascinating experience. I hadn't been out there in years and years, and these these Siberian Yupik Eskimos have lived there for over 2,000 years. Well, when they hunt the walrus in the spring, they bury the meat. They take a big piece of the hide off and they wrap the meat up in it, and they bury it in these holes that are sometimes 15 feet deep. It's like a refrigerator.
+Frozen meat, and it was real really a fascinating experience. I hadn't been out there in years and years, and these Siberian Yupik Eskimos have lived there for over 2,000 years. Well, when they hunt the walrus in the spring, they bury the meat. They take a big piece of the hide off and they wrap the meat up in it, and they bury it in these holes that are sometimes 15 feet deep. It's like a refrigerator.
 
 [01:17:27] Art Bell:  
 So, in other words, they from time to time might come on a stash, a very ancient stash.
@@ -1527,7 +1527,7 @@ It does. To be honest with you, Art.
 To be going out and digging. I mean, bones are one thing, but digging up essentially fresh meat from 20,000 years ago and sending it to a scientist in Massachusetts.
 
 [01:24:26] Caller 2 (Chuck):  
-I don't know. Yeah, I do. I do have some mixed feelings, but I think it's fascinating. And I believe in the creator, and I think that it's not going to go any is further than than he'll he'll put a stop to it. I think if it, I don't know, but yeah, we could talk all night. I had a real interesting experience. I'll tell you about here. Two weeks ago, well maybe a little longer now. We have a daughter who we adopted. Who she's seven, and this this really shook me up. But we came home from church. It was at night, and I ran across the road to check the mail. My wife was sitting in the van, and she started running. A car came flying by, and I screamed. And something that we couldn't see grabbed her by the neck and jerked her back.
+I don't know. Yeah, I do. I do have some mixed feelings, but I think it's fascinating. And I believe in the creator, and I think that it's not going to go any is further than than he'll he'll put a stop to it. I think if it, I don't know, but yeah, we could talk all night. I had a real interesting experience. I'll tell you about here. Two weeks ago, well maybe a little longer now. We have a daughter who we adopted. Who she's seven, and this really shook me up. But we came home from church. It was at night, and I ran across the road to check the mail. My wife was sitting in the van, and she started running. A car came flying by, and I screamed. And something that we couldn't see grabbed her by the neck and jerked her back.
 
 [01:25:10] Art Bell:  
 You saw that, you saw that happen, sir?

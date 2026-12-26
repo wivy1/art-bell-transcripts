@@ -2033,7 +2033,7 @@ Well, at any time means at any time in geological history, and these reversals t
 How quickly is it weakening?
 
 [02:43:39] Ramon E. Lopez:  
-Oh, with some some small percentage or fraction of a percent per year. It's even if you extrapolate from the last 50 or 100 years of data and then draw a line, still a long ways away. It's not something that's going to happen in our lifetime or our grandchildren's lifetime. These the reversals are estimated to occur over the course of a few thousand years.
+Oh, with some small percentage or fraction of a percent per year. It's even if you extrapolate from the last 50 or 100 years of data and then draw a line, still a long ways away. It's not something that's going to happen in our lifetime or our grandchildren's lifetime. These the reversals are estimated to occur over the course of a few thousand years.
 
 [02:44:06] Art Bell:  
 The geologic records somehow confirm. How do we know that?

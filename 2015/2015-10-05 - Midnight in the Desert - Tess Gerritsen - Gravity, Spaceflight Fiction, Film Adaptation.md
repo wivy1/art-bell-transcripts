@@ -572,7 +572,7 @@ So, getting back to my case, here's what the chilling part was. Okay, so mine wa
 Because?
 
 [00:43:58] Tess Gerritsen:  
-Because I can't. Well, New Line owns my copyright. They're never going to sue Warner Brothers for copyright infringement because they're owned by Warner Brothers. So they're the only ones who can sue for copyright infringement, and I and I've just been shot down from being able to sue for breach of contract. I have no legal ability to do anything about this, and this is what every law every writer would be faced with because of these corporate takeovers.
+Because I can't. Well, New Line owns my copyright. They're never going to sue Warner Brothers for copyright infringement because they're owned by Warner Brothers. So they're the only ones who can sue for copyright infringement, and I've just been shot down from being able to sue for breach of contract. I have no legal ability to do anything about this, and this is what every law every writer would be faced with because of these corporate takeovers.
 
 [00:44:26] Art Bell:  
 So, Tess, how does a writer protect his or herself?
