@@ -1346,7 +1346,7 @@ Now that's interesting. I, for example, own a metal detector, and I still have n
 Well, I'll tell you the piece of metal detection equipment we use. There's only four of them in the entire world. It's a very large and sophisticated piece of equipment that goes down very deep into the earth. And so you're asking me a piece of technology that I'm sorry it's beyond my scope.
 
 [01:29:38] Art Bell:  
-It's beyond mine too. I don't have a clue how it's done, but I have actually buried things myself, just to you know to test it. I buried a gold ring, and by God, it read a gold ring twelve or thirteen inches below the earth. So it does work. I'm it works.
+It's beyond mine too. I don't have a clue how it's done, but I have actually buried things myself, just to you know to test it. I buried a gold ring, and by God, it read a gold ring 12 or 13 inches below the earth. So it does work. I'm it works.
 
 [01:29:56] Glenn Kimball:  
 Well, well, let me tell you also, Art, is it in each of these caverns? We're not talking about over a hundred feet. We're talking about less than a hundred feet below the surface.
@@ -1961,7 +1961,7 @@ That means that the passageway is wider there. That's part of the reason why we 
 Can you tell me how wide at that point?
 
 [01:54:59] Glenn Kimball:  
-We're talking probably ten, twelve feet wide.
+We're talking probably 10, 12 feet wide.
 
 [01:55:03] Art Bell:  
 Pretty wide.

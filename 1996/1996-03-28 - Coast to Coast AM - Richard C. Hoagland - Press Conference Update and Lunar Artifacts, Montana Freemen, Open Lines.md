@@ -2408,7 +2408,7 @@ Are they any good?
 A receiver or a?
 
 [02:40:28] Caller 22:  
-I just bought a receiver. It's a great big radio. It's got an antenna tuner on it. It's it goes from way down below. I think all the way up to forty megahertz.
+I just bought a receiver. It's a great big radio. It's got an antenna tuner on it. It's it goes from way down below. I think all the way up to 40 megahertz.
 
 [02:40:40] Art Bell:  
 All right. Do you? But

@@ -719,7 +719,7 @@ The establishment said, "Ah, no way! It's a hoax. He's anonymous. He can't be re
 Right.
 
 [00:46:44] Richard C. Hoagland:  
-Who reported it as pretty much where Dore had reported it, and then on Sunday, a Japanese amateur astronomer connected with a major communications firm in Japan, on his equipment, which was apparently better grade, who had a spectrum analyzer, picked up the signal. But the most remarkable thing about his confirmation is it was almost two million cycles, two megahertz down in frequency from Dore's original intercept.
+Who reported it as pretty much where Dore had reported it, and then on Sunday, a Japanese amateur astronomer connected with a major communications firm in Japan, on his equipment, which was apparently better grade, who had a spectrum analyzer, picked up the signal. But the most remarkable thing about his confirmation is it was almost 2 million cycles, two megahertz down in frequency from Dore's original intercept.
 
 [00:47:12] Art Bell:  
 Moving down, as in-

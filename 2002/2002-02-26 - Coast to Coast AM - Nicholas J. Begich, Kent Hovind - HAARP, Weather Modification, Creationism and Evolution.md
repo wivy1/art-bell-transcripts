@@ -1181,7 +1181,7 @@ Yes, sir. Josephus mentioned that I believe he's the one that mentioned what the
 How?
 
 [01:20:42] Kent Hovind:  
-Well, the Bible says if you read Genesis chapter 1, verses 6 and 7, that when God created the world, there was water above the firmament, and then later in verse 20 it tells us the firmament is where the birds fly. So obviously that's the atmosphere, a canopy of water or ice or vapor of some kind. I don't know. It's all gone now. That fell down at the time of the flood, but that used to be above the atmosphere. If I had to pick a number, I'd put it ten or twenty miles up.
+Well, the Bible says if you read Genesis chapter 1, verses 6 and 7, that when God created the world, there was water above the firmament, and then later in verse 20 it tells us the firmament is where the birds fly. So obviously that's the atmosphere, a canopy of water or ice or vapor of some kind. I don't know. It's all gone now. That fell down at the time of the flood, but that used to be above the atmosphere. If I had to pick a number, I'd put it 10 or 20 miles up.
 
 [01:21:07] Art Bell:  
 Yes.

@@ -587,13 +587,13 @@ From both from with microphones pointed at Linda's body and also, believe it or 
 Oh my God! Can you tell me about what sort of frequency range you were recording in?
 
 [01:10:28] Gary E. Schwartz:  
-We were actually looking up to one hundred thousand cycles per second.
+We were actually looking up to 100,000 cycles per second.
 
 [01:10:32] Art Bell:  
-One hundred thousand cycles per second.
+100,000 cycles per second.
 
 [01:10:35] Gary E. Schwartz:  
-Right, and the ear can hear twenty thousand cycles.
+Right, and the ear can hear 20,000 cycles.
 
 [01:10:37] Art Bell:  
 Yeah, right.
@@ -605,10 +605,10 @@ So we were, you know, way up there.
 Typically, I think about what is the low end of human.
 
 [01:10:45] Gary E. Schwartz:  
-The low end is about maybe twenty to thirty hertz.
+The low end is about maybe 20 to 30 hertz.
 
 [01:10:49] Art Bell:  
-Yeah, twenty or thirty hertz. That's what I thought.
+Yeah, 20 or 30 hertz. That's what I thought.
 
 [01:10:51] Gary E. Schwartz:  
 Right.
@@ -617,7 +617,7 @@ Right.
 So a hundred thousand.
 
 [01:10:54] Gary E. Schwartz:  
-A hundred thousand cycles per second, which is very very high. I'm way above what the human ear can hear, and what we were looking for was not only whether or not we could establish some sort of feedback process between the two. This meant we had to have high speed computers and high speed microphones and so on, but also the question was to what extent could we get evidence that this process was different when Linda was, for example, attempting to receive communication with her father, than if she was looking at a picture, for example, of a control subject or a person that she didn't know,
+100,000 cycles per second, which is very very high. I'm way above what the human ear can hear, and what we were looking for was not only whether or not we could establish some sort of feedback process between the two. This meant we had to have high speed computers and high speed microphones and so on, but also the question was to what extent could we get evidence that this process was different when Linda was, for example, attempting to receive communication with her father, than if she was looking at a picture, for example, of a control subject or a person that she didn't know,
 
 [01:11:30] Art Bell:  
 Or thinking about a pizza she had last week or anything else in the world. Right?

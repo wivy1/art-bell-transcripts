@@ -155,10 +155,10 @@ And so they were looking for optimum times for these communications because thin
 And what frequencies were they monitoring, again?
 
 [00:13:30] Jim Berkland:  
-Less than ten hertz.
+Less than 10 hertz.
 
 [00:13:33] Art Bell:  
-Ten hertz. That's down near the ULF
+10 hertz. That's down near the ULF
 
 [00:13:35] Jim Berkland:  
 And ELF category.

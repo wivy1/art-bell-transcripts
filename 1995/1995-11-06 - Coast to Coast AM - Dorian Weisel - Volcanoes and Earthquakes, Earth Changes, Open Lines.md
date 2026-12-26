@@ -430,7 +430,7 @@ Well, let me tell you. Let me finish the story.
 Okay.
 
 [00:23:16] Caller 4 (Jeff):  
-I was confused. You know, feel like I was, like I'd just been awakened rather than I was in a dream, and it was the dream seemed too real to me. I guess is why it confused me so much. And it was like I had no control of the subject matter or anything, because I tried to wake up at that point because I had a bad feeling and I couldn't wake up. He repeated his offer, and all the time moved closer. And about this time, he was maybe ten or fifteen feet away, and I just got a real bad feeling about it. And since I couldn't wake up, I just started saying no, never, absolutely not. And when I did, he started to change and started to grow much taller, and horns did appear.
+I was confused. You know, feel like I was, like I'd just been awakened rather than I was in a dream, and it was the dream seemed too real to me. I guess is why it confused me so much. And it was like I had no control of the subject matter or anything, because I tried to wake up at that point because I had a bad feeling and I couldn't wake up. He repeated his offer, and all the time moved closer. And about this time, he was maybe 10 or 15 feet away, and I just got a real bad feeling about it. And since I couldn't wake up, I just started saying no, never, absolutely not. And when I did, he started to change and started to grow much taller, and horns did appear.
 
 [00:24:00] Art Bell:  
 Ah,
@@ -1464,7 +1464,7 @@ Aloha. Hey, I'd like to know if what I would call a maximum major magma shift wo
 Or or Nevada?
 
 [01:53:37] Dorian Weisel:  
-Yeah, it depends which way those waves come from. But we are in a very very volatile environment relative to the ocean just leaping up and flapping us around. Even in our own cells here, we have the islands fall apart catastrophically when they do give up and have like we have evidence of tidal waves that have washed up onto Molokai, up to twelve hundred, fifteen hundred feet in elevation from catastrophic collapses of the Big Island in the last hundred thousand years. But as far as the idea of California falling into the water, I think you might consider that the water is going to come up a considerable amount, as well as these changes relative to the geologic structure, the breaking off of. But at the same time, we have this other phenomenon that's occurring right now, and it is very very dramatic, and that is that the ice shelves in the Antarctic are breaking off. The Larsen ice shelf is breaking up.
+Yeah, it depends which way those waves come from. But we are in a very very volatile environment relative to the ocean just leaping up and flapping us around. Even in our own cells here, we have the islands fall apart catastrophically when they do give up and have like we have evidence of tidal waves that have washed up onto Molokai, up to 1,200, 1,500 feet in elevation from catastrophic collapses of the Big Island in the last hundred thousand years. But as far as the idea of California falling into the water, I think you might consider that the water is going to come up a considerable amount, as well as these changes relative to the geologic structure, the breaking off of. But at the same time, we have this other phenomenon that's occurring right now, and it is very very dramatic, and that is that the ice shelves in the Antarctic are breaking off. The Larsen ice shelf is breaking up.
 
 [01:54:39] Art Bell:  
 True, it's true. I tell you, it's true. I saw an Associated Press article that backs up exactly what you just said.

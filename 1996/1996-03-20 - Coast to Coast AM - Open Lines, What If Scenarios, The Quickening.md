@@ -804,7 +804,7 @@ KTRH actually.
 KTRH. That's it.
 
 [01:27:57] Art Bell:  
-Oh yeah, fifty thousand watts.
+Oh yeah, 50,000 watts.
 
 [01:27:59] Caller 12 (Jim):  
 Well, we're not saying hello to you. Goodbye.

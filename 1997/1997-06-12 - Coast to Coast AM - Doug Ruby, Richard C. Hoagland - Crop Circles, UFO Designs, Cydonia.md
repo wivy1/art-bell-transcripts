@@ -1275,7 +1275,7 @@ Yeah.
 And I stood on the top of this hill, and I turned. What is that? 360 degrees, and I said, “You can see 360 degrees. You can see it's like looking at the world from here.” Is there a pattern of these crop circles around Stonehenge in any way is there a pattern in which they've fallen on the earth there? Do you understand my question?
 
 [02:18:29] Doug Ruby:  
-Exactly, and you're absolutely correct. There are ley lines, or lines of energy, extending out from Stonehenge to other ancient megalithic sites all around that area for eighty, ninety miles. They many of these formations form right on these ley lines, and the one we had talked about earlier, the Julia set, is smack on two of those ley lines, and Stonehenge is right in the middle of those ley lines, and that's going to magnetic north.
+Exactly, and you're absolutely correct. There are ley lines, or lines of energy, extending out from Stonehenge to other ancient megalithic sites all around that area for 80, 90 miles. They many of these formations form right on these ley lines, and the one we had talked about earlier, the Julia set, is smack on two of those ley lines, and Stonehenge is right in the middle of those ley lines, and that's going to magnetic north.
 
 [02:18:55] Caller 5 (Lou):  
 Okay. I have another thing. If you've completed that question, that answer.

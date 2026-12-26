@@ -1365,7 +1365,7 @@ Sounds good. Well,
 I believe in your digital stuff, and this one, you know, I've always heard you say that my brother's got a cellular.
 
 [01:34:40] Art Bell:  
-Well, the problems inherent with what you've got, are go beyond just the sound, but that one sounds damn good. Good. And I will say this: you could still have a neighbor listening to you. You see. Uh huh. Because those forty-nine megahertz phones transmit the same place the baby monitors transmit, the same place other cordless phones transmit, and they can be heard. People with scanners, people with baby monitors.
+Well, the problems inherent with what you've got, are go beyond just the sound, but that one sounds damn good. Good. And I will say this: you could still have a neighbor listening to you. You see. Uh huh. Because those 49 megahertz phones transmit the same place the baby monitors transmit, the same place other cordless phones transmit, and they can be heard. People with scanners, people with baby monitors.
 
 [01:35:11] Caller 19 (Randy):  
 I've got one last question for you, real quick.

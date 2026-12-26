@@ -86,7 +86,7 @@ Right.
 And they occurred even when he wasn't making any sound.
 
 [00:26:11] Art Bell:  
-To give the audience an idea, when we come and go from commercial breaks, we play a 25 hertz, what's called subaudible tone, which causes the radio station's equipment to run the commercials and so forth and so on, and then we play another one when we come back. These are subaudible tones at about twenty five hertz. What we're talking here about, which the human ear really can't hear unless you amplify it greatly, we're talking about even much lower frequencies. The frequency thought to be the frequency of the very earth itself, which was around eight hertz. I don't know whether it still is or not.
+To give the audience an idea, when we come and go from commercial breaks, we play a 25 hertz, what's called subaudible tone, which causes the radio station's equipment to run the commercials and so forth and so on, and then we play another one when we come back. These are subaudible tones at about 25 hertz. What we're talking here about, which the human ear really can't hear unless you amplify it greatly, we're talking about even much lower frequencies. The frequency thought to be the frequency of the very earth itself, which was around eight hertz. I don't know whether it still is or not.
 
 [00:26:46] Boris Said:  
 Danley's notes were below nine hertz. The lowest five notes he picked up were from half a hertz to nine hertz.

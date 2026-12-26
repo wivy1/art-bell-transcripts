@@ -1172,7 +1172,7 @@ Yes, and that is where you want to walk up if you are stupid.
 And if you're stupid, I take it that you're not going to really make it to the hole opening, probably. In other words, they.
 
 [01:27:21] Red Elk:  
-Well, you can't make it to one that's covered. Now we have managed to bring it down greatly, but not totally, not to ground surface. One of the gentlemen with us had some strange machine that I don't know, kind of like a radon tester or something, but it wasn't that, but something like that. And when he'd stand on top of this pile, this reading would be one thing, and then he, I told him to go off about fifty, sixty yards and go in a circle as much as he could. There's bushes, so he could only do, you know, three, four circle, and the reading was quite a bit different down. It was only on top of this woodpile.
+Well, you can't make it to one that's covered. Now we have managed to bring it down greatly, but not totally, not to ground surface. One of the gentlemen with us had some strange machine that I don't know, kind of like a radon tester or something, but it wasn't that, but something like that. And when he'd stand on top of this pile, this reading would be one thing, and then he, I told him to go off about 50, 60 yards and go in a circle as much as he could. There's bushes, so he could only do, you know, three, four circle, and the reading was quite a bit different down. It was only on top of this woodpile.
 
 [01:28:03] Art Bell:  
 All right. Well, what is Mel's Hole?

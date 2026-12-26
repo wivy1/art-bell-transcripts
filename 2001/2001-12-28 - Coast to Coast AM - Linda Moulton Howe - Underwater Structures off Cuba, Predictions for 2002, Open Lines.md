@@ -1699,7 +1699,7 @@ Well, I know.
 I mean, do you dig out? Do you open the door and start digging out?
 
 [01:47:58] Caller 17 (Carol):  
-Well, it's cumulative, so we've been able to keep on top of it that way, so that it would snow for like a foot, 2 feet, three feet, and use snow plow and you know shovel and everything, and so that you keep on top of it that way, so that when you open the door, it's not the 7 feet; it might be two or three feet, but then the next day some more falls and you clear that out, so that the snow piles are maybe ten, twelve feet high sometimes because of having to pile it up and up and up. That type of thing, yeah.
+Well, it's cumulative, so we've been able to keep on top of it that way, so that it would snow for like a foot, 2 feet, three feet, and use snow plow and you know shovel and everything, and so that you keep on top of it that way, so that when you open the door, it's not the 7 feet; it might be two or three feet, but then the next day some more falls and you clear that out, so that the snow piles are maybe 10, 12 feet high sometimes because of having to pile it up and up and up. That type of thing, yeah.
 
 [01:48:23] Art Bell:  
 You don't, you know, they don't have snow like this up where the Eskimos come from.

@@ -560,7 +560,7 @@ Yes.
 If a glove, professor hit your space pillar to the sky, that would be enough to fracture it.
 
 [00:57:25] William R. Forstchen:  
-Potentially, particularly in the opening stage of construction, but it's another reason. While working on the book and some of the new research coming out, I myself was moving from the concept of a thread to something that looks like thirty-five millimeter film, that if need be you can turn sideways or you stitch fifty, twenty, a hundred of these films together. You have a structure that's ten, twenty, thirty meters wide. Yes, a glove could damage it, but the rest of the structure will survive.
+Potentially, particularly in the opening stage of construction, but it's another reason. While working on the book and some of the new research coming out, I myself was moving from the concept of a thread to something that looks like thirty-five millimeter film, that if need be you can turn sideways or you stitch fifty, twenty, a hundred of these films together. You have a structure that's 10, 20, 30 meters wide. Yes, a glove could damage it, but the rest of the structure will survive.
 
 [00:58:01] Art Bell:  
 What about one of Ronald Reagan's satellites sitting up there, protecting it with lasers?

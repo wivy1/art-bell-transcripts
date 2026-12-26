@@ -155,7 +155,7 @@ Yes, a number of pilots called us and they reported that altitude is always diff
 Right.
 
 [00:24:40] Peter Davenport:  
-But they estimated that from the quality of the appearance of the object, they were looking at something that was maybe a thousand or two thousand feet in the air directly above their head. There was a group of five adults in Dewey, Arizona, that saw this thing directly above them. They stopped. They saw it coming at them from the north northwest. They pulled off the road. They were on their way into Prescott Valley to go bowling, pulled off the road and they stopped in a shopping center parking lot and watched this thing for two, three, maybe even four minutes directly above them. Nobody heard any sound whatsoever. The object at one point was seen to shoot a bolt of red light down at the ground.
+But they estimated that from the quality of the appearance of the object, they were looking at something that was maybe 1,000 or 2,000 feet in the air directly above their head. There was a group of five adults in Dewey, Arizona, that saw this thing directly above them. They stopped. They saw it coming at them from the north northwest. They pulled off the road. They were on their way into Prescott Valley to go bowling, pulled off the road and they stopped in a shopping center parking lot and watched this thing for two, three, maybe even four minutes directly above them. Nobody heard any sound whatsoever. The object at one point was seen to shoot a bolt of red light down at the ground.
 
 [00:25:23] Art Bell:  
 Really,

@@ -398,7 +398,7 @@ As far as I know, not either. It raises some interesting questions of what we're
 Moreover, Peter, here's another thing. If you're standing on the Florida shore, and even though there, yes, I agree with you, there is a parallax problem. But as an object disappears toward the horizon. You're eventually going to have to turn around and face the direction that it's leaving as it gets to be a dot and smaller and smaller and smaller. And I don't see why there would be a parallax problem. In other words, if they were staring out to sea, they would see it disappearing out to sea, not coming over them and headed west.
 
 [00:37:52] Peter Davenport:  
-Yes. Now, if the object is just rising vertically and at some distance from them, let's say fifty to a hundred miles out to sea, right? I guess it is conceivable that the human visual system would register that the light is coming at them. That is possible.
+Yes. Now, if the object is just rising vertically and at some distance from them, let's say 50 to 100 miles out to sea, right? I guess it is conceivable that the human visual system would register that the light is coming at them. That is possible.
 
 [00:38:08] Art Bell:  
 Maybe so.

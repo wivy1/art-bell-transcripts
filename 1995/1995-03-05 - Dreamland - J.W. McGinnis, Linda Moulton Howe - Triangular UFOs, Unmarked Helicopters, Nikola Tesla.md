@@ -1117,7 +1117,7 @@ Well, says who? I, I, look, I've dealt with reporters, Mr. McGinnis, for a long 
 [01:24:08] J.W. McGinnis:  
 Well, yeah, that's true. But the way the story was done and the witnesses and so forth that were carried out in the story didn't seem like any flimflam, and I don't think most people that get an opportunity to read that would arrive at that conclusion.
 
-But again, Art, it's a piece of technology that we the people should enjoy. It's a piece of the technology that Tesla never really put to paper where somebody could discover how he was doing it. But at the given rate of these oscillations in this package, it was supposed to exceed the speed of light, and in that case, now we're talking of something that is oscillating somewhere in the area of a trillion cycles per second.
+But again, Art, it's a piece of technology that we the people should enjoy. It's a piece of the technology that Tesla never really put to paper where somebody could discover how he was doing it. But at the given rate of these oscillations in this package, it was supposed to exceed the speed of light, and in that case, now we're talking of something that is oscillating somewhere in the area of 1 trillion cycles per second.
 
 [01:24:51] Art Bell:  
 Let me give you a theory, just based on everything you've told me about Tesla. So much of his invention seems to be technology that either we cannot reproduce today, or has been snatched away from the government, or is otherwise, otherwise cannot be demonstrated today. It's almost as though Mr. Tesla was communicating with somebody or something from somewhere else. And, and, and what about that?

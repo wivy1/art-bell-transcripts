@@ -1027,7 +1027,7 @@ Yes, we use hydrogen. We look at hydrogen all the time. In fact, one of our memb
 And we've got a link on our website, folks.
 
 [01:42:36] H. Paul Shuch:  
-Yep, and you'll find about fifteen hundred documents, about fifty megabytes of information. So happy browsing, folks. If you don't have web access and you want further information? Drop us an email if you have those capabilities: `radio@setileague.org`, and send us your postal address. We'll drop a brochure in the mail to you.
+Yep, and you'll find about fifteen hundred documents, about 50 megabytes of information. So happy browsing, folks. If you don't have web access and you want further information? Drop us an email if you have those capabilities: `radio@setileague.org`, and send us your postal address. We'll drop a brochure in the mail to you.
 
 [01:42:55] Art Bell:  
 All right, all right, all right. But let's keep going. Now I can get a 35-degree Kelvin, low noise amplifier. Cheap, cheap.

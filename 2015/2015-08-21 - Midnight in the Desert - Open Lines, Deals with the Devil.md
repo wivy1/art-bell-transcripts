@@ -142,7 +142,7 @@ The mailbox.
 But you, I mean, what did you see when you looked out past that?
 
 [00:12:43] Art Bell:  
-Well, when you're in Nevada, you see a lot. I mean, your line of sight is probably forty miles to fifty miles to the mountains. You know, so no saucers, nothing like that. Saw the mailbox. Thought about going further, and didn't. You know that sign is really effective when it says they will use deadly force; they will. And so, you know, you do it, and let me know how it goes.
+Well, when you're in Nevada, you see a lot. I mean, your line of sight is probably 40 miles to 50 miles to the mountains. You know, so no saucers, nothing like that. Saw the mailbox. Thought about going further, and didn't. You know that sign is really effective when it says they will use deadly force; they will. And so, you know, you do it, and let me know how it goes.
 
 [00:13:09] Caller 2 (Shane):  
 I'm not going to do that.

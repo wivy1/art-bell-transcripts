@@ -899,7 +899,7 @@ Well, you know the old bumper sticker about Maui. And real fast for all of those
 All right, thank you, and we will be back.
 
 [01:28:31] Art Bell:  
-The cooperation of the audience is requested. We are going to open a line for an hour to people listening to WWNZ in Orlando, Florida. That that requires your cooperation. So, if you're east of the Rockies and you're not listening to WWNZ, hang up. If you are listening to WWNZ, the phone number to call is 1-800-825-5033. That's 1-800-825-5033. A brand new affiliate, one of the two brand new tonight. This one in Orlando, Florida. Let's hear from you. Oh, I tell you, I like the Pointer Sisters. I probably don't have to tell you that, huh? Okay, here we go. Remember now, east of the Rockies is our new affiliate? We are reserving it for Orlando for the balance of this hour. WWNZ, brand new 740 in Orlando, fifty thousand watts. They're priced and they're saying, "What have these people done? Have they lost their minds? What kind of program is this, anyway?" Hi there, you're on the air.
+The cooperation of the audience is requested. We are going to open a line for an hour to people listening to WWNZ in Orlando, Florida. That that requires your cooperation. So, if you're east of the Rockies and you're not listening to WWNZ, hang up. If you are listening to WWNZ, the phone number to call is 1-800-825-5033. That's 1-800-825-5033. A brand new affiliate, one of the two brand new tonight. This one in Orlando, Florida. Let's hear from you. Oh, I tell you, I like the Pointer Sisters. I probably don't have to tell you that, huh? Okay, here we go. Remember now, east of the Rockies is our new affiliate? We are reserving it for Orlando for the balance of this hour. WWNZ, brand new 740 in Orlando, 50,000 watts. They're priced and they're saying, "What have these people done? Have they lost their minds? What kind of program is this, anyway?" Hi there, you're on the air.
 
 [01:29:54] Caller 8 (Michelle):  
 Hi, Art. This is Michelle. I've called you before, and I'm.
@@ -941,7 +941,7 @@ Pretty much all over.
 Yeah.
 
 [01:31:00] Art Bell:  
-Okay, that's cool. Well, then that's a good station to be on. Big one, fifty thousand watts.
+Okay, that's cool. Well, then that's a good station to be on. Big one, 50,000 watts.
 
 [01:31:04] Caller 8 (Michelle):  
 Oh yeah, it's great. It's coming in nice and clear, and I'm really happy that you know because I knew that you were saying that you were gonna possibly be on that station, and I was just waiting for that moment because every other channel fades out when you're listening to—

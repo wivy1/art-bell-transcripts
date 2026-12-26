@@ -1142,7 +1142,7 @@ Yes,
 And I just felt this real hard nudge on my shoulder, and I thought it was my wife, and I just looked up like she was right there, and there wasn't nothing there.
 
 [01:53:36] Art Bell:  
-I understand. Well, all right. You see, all of this seems to go. He happened to be on the website, which means he was on a computer, and more now we're associating the paranormal with a different vibrational state. We've talked about this a few times on the program. When you're sitting at a computer, you're receiving a certain frequency. You know, sixty hertz, seventy hertz, eighty hertz, whatever you've got your computer refresh rate set at, and that's slowly beginning to affect your brain and allowing you to function at a slightly different vibrational rate. So I think in the computer age, the modern age, we're going to begin to see more and more of that which we could not previously see for exactly that reason. Wildcard line, you're on the air. Hello.
+I understand. Well, all right. You see, all of this seems to go. He happened to be on the website, which means he was on a computer, and more now we're associating the paranormal with a different vibrational state. We've talked about this a few times on the program. When you're sitting at a computer, you're receiving a certain frequency. You know, 60 hertz, 70 hertz, 80 hertz, whatever you've got your computer refresh rate set at, and that's slowly beginning to affect your brain and allowing you to function at a slightly different vibrational rate. So I think in the computer age, the modern age, we're going to begin to see more and more of that which we could not previously see for exactly that reason. Wildcard line, you're on the air. Hello.
 
 [01:54:25] Caller 14:  
 Hi.

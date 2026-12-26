@@ -291,13 +291,13 @@ Yeah,
 And we have an interesting power transmission system. I think as a ham radio operator, you probably think it was kind of interesting. The power lines are so long that if they used AC power, you would as for transmission from all the way up north in the hydroelectric stations all the way to the south. So long that if used AC, it would generate a standing wave, so you couldn't effectively transmit power using AC.
 
 [00:23:54] Art Bell:  
-So you're saying they're resonant at sixty cycles?
+So you're saying they're resonant at 60 cycles?
 
 [00:23:58] Caller 2 (Eric):  
 Yeah. So they had to switch high voltage DC, and then when the power comes south, they use all these switching circuits to switch it back to AC.
 
 [00:24:06] Art Bell:  
-That is really interesting. Thank you. Long line electric companies are interesting in a lot of ways, and you'd have to be sort of a technical type to understand. But to be resonant at sixty cycles, you begin losing most of your power to the air. It would be radiated as a horrid noise that would interfere with everything it encountered. And then we have the long lines here in the U.S. That when we have a solar flare, they are so much of an antenna that they collect so much voltage that they can literally blow power stations. It's really incredible, and that's from the sun. You know, sun, you know. When we get a magnet geomagnetic storm, that can so overload them. Can you imagine that? Wildcard line, you're on the air. Hi.
+That is really interesting. Thank you. Long line electric companies are interesting in a lot of ways, and you'd have to be sort of a technical type to understand. But to be resonant at 60 cycles, you begin losing most of your power to the air. It would be radiated as a horrid noise that would interfere with everything it encountered. And then we have the long lines here in the U.S. That when we have a solar flare, they are so much of an antenna that they collect so much voltage that they can literally blow power stations. It's really incredible, and that's from the sun. You know, sun, you know. When we get a magnet geomagnetic storm, that can so overload them. Can you imagine that? Wildcard line, you're on the air. Hi.
 
 [00:24:54] Caller 3 (Charles):  
 Yes.

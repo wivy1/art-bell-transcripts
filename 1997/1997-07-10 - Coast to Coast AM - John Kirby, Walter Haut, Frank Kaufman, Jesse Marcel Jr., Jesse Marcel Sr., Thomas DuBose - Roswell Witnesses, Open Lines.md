@@ -2690,7 +2690,7 @@ Okay, all right. My last point is somebody can check me on this if I'm wrong. I 
 Really?
 
 [02:58:40] Caller 25 (Scott):  
-I don't think there's anything there, and maybe on the bottom of the ocean there is, but I believe it's somebody can check me on that. But I think it's due south of Tahiti by 800 or a thousand miles or so in the South Pacific.
+I don't think there's anything there, and maybe on the bottom of the ocean there is, but I believe it's somebody can check me on that. But I think it's due south of Tahiti by 800 or 1,000 miles or so in the South Pacific.
 
 [02:58:50] Art Bell:  
 Fascinating.

@@ -89,7 +89,7 @@ Well, the size of the object that you're trying to levitate is pretty much gover
 Really?
 
 [00:09:25] Tom Danley:  
-Yeah. The size of the samples that we were dealing with at Intersonics, they were well, it's about the size of a pea, let's say. That's around the quarter wavelength size for a twenty kilohertz signal.
+Yeah. The size of the samples that we were dealing with at Intersonics, they were well, it's about the size of a pea, let's say. That's around the quarter wavelength size for a 20 kilohertz signal.
 
 [00:09:39] Art Bell:  
 So in other words, it's got to be roughly resonant with the object's size.
@@ -302,7 +302,7 @@ We decided it was better to set up in the hallway, rather than.
 What were you? What frequency range were you in when you hit this horrendous fight or flight thing?
 
 [00:32:43] Tom Danley:  
-The strongest resonance would be somewhere around the lowest note on a pipe organ, which is below twenty hertz. But we also found resonances that went down much lower than that. And the part of it that I think was most interesting or curious to me, anyway, was that we had made a DAT recording, which is a digital tape recording, of everything we did. And after we got back home, had a chance to analyze the recordings in the computer. One of the things that showed up was the presence of several of these low frequency resonances, even when we weren't producing any sound. Oh. Those frequencies were present in the King's Chamber, all by themselves.
+The strongest resonance would be somewhere around the lowest note on a pipe organ, which is below 20 hertz. But we also found resonances that went down much lower than that. And the part of it that I think was most interesting or curious to me, anyway, was that we had made a DAT recording, which is a digital tape recording, of everything we did. And after we got back home, had a chance to analyze the recordings in the computer. One of the things that showed up was the presence of several of these low frequency resonances, even when we weren't producing any sound. Oh. Those frequencies were present in the King's Chamber, all by themselves.
 
 [00:33:41] Art Bell:  
 Now, how is that possible?

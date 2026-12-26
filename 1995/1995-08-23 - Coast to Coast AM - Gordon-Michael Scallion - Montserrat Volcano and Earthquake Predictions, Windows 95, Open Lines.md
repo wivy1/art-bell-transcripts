@@ -1944,7 +1944,7 @@ And I've had Windows 95 for about three months now.
 Oh, you have. And so then, what can you tell us all? Is it God's gift to IBM?
 
 [02:40:09] Caller 33 (Glenn):  
-Well, it's a big system hog, memory-wise. I'm running thirty-two megs of memory.
+Well, it's a big system hog, memory-wise. I'm running 32 megs of memory.
 
 [02:40:15] Art Bell:  
 Oh, you are.

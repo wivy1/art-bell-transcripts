@@ -660,7 +660,7 @@ Hi. I'm glad I got through. I'm kind of a new listener, but my friends have been
 Okay, stop for a second. Let me get all of this straight. You were, you said you were driving.
 
 [01:13:19] Caller 11 (Steve):  
-Yes, and I, you know, I parked. I went to a gas station, got some snacks, and I was sitting on a bench there. And all of a sudden, I was just, I wasn't on the bench where I was in this other place, but they - the people - couldn't see me. But I was aware of them all standing, maybe twenty, thirty feet apart. It was like I couldn't believe it. It was, it and the one thing I can remember about it, it was kind of a pale. It wasn't as vivid colors as we have here, but it was more of a pastel blue or gray kind of an experience.
+Yes, and I, you know, I parked. I went to a gas station, got some snacks, and I was sitting on a bench there. And all of a sudden, I was just, I wasn't on the bench where I was in this other place, but they - the people - couldn't see me. But I was aware of them all standing, maybe 20, 30 feet apart. It was like I couldn't believe it. It was, it and the one thing I can remember about it, it was kind of a pale. It wasn't as vivid colors as we have here, but it was more of a pastel blue or gray kind of an experience.
 
 [01:13:54] Art Bell:  
 And you're very much aware that they could not see you.

@@ -931,7 +931,7 @@ Now yours died after one season. That's rather normal, but the fact that you had
 Actually, actually, Doctor, it was nine hundred. It was probably more like thousands of tomatoes. I could bring my wife in right now to verify as true. It's true.
 
 [01:21:30] Carl Edward Baugh:  
-I believe you because you have really hit a secret, Art, and I'm very serious. The genetic potential is there. If we can tap the genetic potential, we can reproduce what we find in the fossil record, everything was larger in the fossil record. Reptiles continue to grow as long as they live. Mammals do not. Man was large, but he was not fourteen, sixteen feet tall.
+I believe you because you have really hit a secret, Art, and I'm very serious. The genetic potential is there. If we can tap the genetic potential, we can reproduce what we find in the fossil record, everything was larger in the fossil record. Reptiles continue to grow as long as they live. Mammals do not. Man was large, but he was not 14, 16 feet tall.
 
 [01:21:58] Art Bell:  
 How large?

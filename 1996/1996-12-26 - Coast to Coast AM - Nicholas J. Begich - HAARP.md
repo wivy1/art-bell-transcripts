@@ -167,7 +167,7 @@ Yeah, in this case, there are no international treaties that I know of dealing w
 Great, Doctor. Hold on, we're at the bottom of the hour. We'll be right back and talk about what the military might do with something like HAARP.
 
 [00:21:32] Art Bell:  
-It is. Good morning, everybody. My guest is Dr. Nick Begich. His book, Angels Don't Play This HAARP. Military angels, colonels and generals. Somehow I don't. Anyway, you get the picture. We'll talk about what the military might do with HAARP here in a moment. Back now to the cold country, Alaska, where there's a gigantic antenna array somewhere between Anchorage and Fairbanks, getting ready to radiate maybe as much as a hundred billion watts at our ionosphere, and we're discussing why they might want to do that and why the military is involved. And, Doctor, what military applications might there be for HAARP?
+It is. Good morning, everybody. My guest is Dr. Nick Begich. His book, Angels Don't Play This HAARP. Military angels, colonels and generals. Somehow I don't. Anyway, you get the picture. We'll talk about what the military might do with HAARP here in a moment. Back now to the cold country, Alaska, where there's a gigantic antenna array somewhere between Anchorage and Fairbanks, getting ready to radiate maybe as much as 100 billion watts at our ionosphere, and we're discussing why they might want to do that and why the military is involved. And, Doctor, what military applications might there be for HAARP?
 
 [00:22:29] Nicholas J. Begich:  
 Well, there were several that we found. Just kind of kind of tick through them, then we can sort of explore the ones that you want to go to.

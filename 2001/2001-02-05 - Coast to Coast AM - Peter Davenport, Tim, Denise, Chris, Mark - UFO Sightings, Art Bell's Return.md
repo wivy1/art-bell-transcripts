@@ -1072,7 +1072,7 @@ It wasn't flying. It was yeah, just like something moving in water, basically.
 Well, maybe for it, our atmosphere is like water. Mark, is that where, in other words, you came out? He grabbed you. What did you see at that point?
 
 [01:56:20] Mark:  
-Well, yeah. Actually, there was another person. Rob was out there when Chris saw this thing, but Rob didn't know it was there. So I'm sitting inside the camp trailer, that's just you know, ten, twenty feet away from where Chris is at, with another person inside. We have no clue what's going on. I didn't hear anything. We were actually reviewing a little bit of the video we'd taken that day. So I'm inside. Rob, this other person that was with us, was just stepping back into the trailer, and he hasn't seen any of this stuff. And Chris says, "Hey, guys, you got to get out here." And you know, when he said that, the tone in his voice-it wasn't like, "Hey, you saw."
+Well, yeah. Actually, there was another person. Rob was out there when Chris saw this thing, but Rob didn't know it was there. So I'm sitting inside the camp trailer, that's just you know, 10, 20 feet away from where Chris is at, with another person inside. We have no clue what's going on. I didn't hear anything. We were actually reviewing a little bit of the video we'd taken that day. So I'm inside. Rob, this other person that was with us, was just stepping back into the trailer, and he hasn't seen any of this stuff. And Chris says, "Hey, guys, you got to get out here." And you know, when he said that, the tone in his voice-it wasn't like, "Hey, you saw."
 
 [01:56:59] Art Bell:  
 Did you hear him say saying "holy blank, holy blank"?

@@ -1681,7 +1681,7 @@ It was.
 It's probably Lia like mine. I've got a well out back. It's down about 160 feet, I think.
 
 [01:27:46] Lia Marie Danks:  
-Yeah, I would talk to somebody who's an expert on wells, and you should be easily able to find one if you live in a rural area, and see what they say. But I, you possibly could do that. You can also pump water into a large holding tank, you know, five hundred to a thousand gallons. We've done that, and it works fine.
+Yeah, I would talk to somebody who's an expert on wells, and you should be easily able to find one if you live in a rural area, and see what they say. But I, you possibly could do that. You can also pump water into a large holding tank, you know, 500 to 1,000 gallons. We've done that, and it works fine.
 
 [01:28:04] Art Bell:  
 My plan was, I've got an eleven and a half kilowatt generator. I'm fortunate that runs on propane, and so my thought was, well, supply 220 volts to the pump, let it pump into the pressure tank,
@@ -2496,7 +2496,7 @@ That's right.
 Yeah.
 
 [02:08:36] Art Bell:  
-That's exactly right. And so once a failure occurs, you've got to go to an immediate saving mode, and that means that you've got forty or fifty gallons, whatever you've got in a water heater, and that's quite a bit of water.
+That's exactly right. And so once a failure occurs, you've got to go to an immediate saving mode, and that means that you've got 40 or 50 gallons, whatever you've got in a water heater, and that's quite a bit of water.
 
 [02:08:50] Lia Marie Danks:  
 Oh yeah, you can last quite a while on that. That's 2 gallons a day per person.

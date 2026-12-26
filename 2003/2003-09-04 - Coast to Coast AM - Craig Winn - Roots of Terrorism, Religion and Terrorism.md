@@ -78,7 +78,7 @@ Right, and Dr. Sky headed up on his website for five days prior to the blackout 
 Maybe we ought to talk to Doctor Sky. All right. Well, now, how do you tie this into Phoenix?
 
 [00:27:06] Caller 1 (Steve):  
-In Phoenix, we had a pipeline running from Tucson into Phoenix that provided 30% of our fuel, 100,000 barrels of fuel a day, are used in the Phoenix area. It only provided 30% of that fuel. When the pipeline broke, they immediately got the truck lines moving and bringing in the fuel through alternate sources. And according to the local news reports, they were bringing in one hundred and eighty thousand barrels of fuel a day. But yet, the price of gas jumped to $4 a gallon.
+In Phoenix, we had a pipeline running from Tucson into Phoenix that provided 30% of our fuel, 100,000 barrels of fuel a day, are used in the Phoenix area. It only provided 30% of that fuel. When the pipeline broke, they immediately got the truck lines moving and bringing in the fuel through alternate sources. And according to the local news reports, they were bringing in 180,000 barrels of fuel a day. But yet, the price of gas jumped to $4 a gallon.
 
 [00:27:36] Art Bell:  
 Oh, sure. Well, they raise it. You know, if the sun comes up at an odd angle, they raise the price on gasoline. So, I mean, but what does that have to do with the East Coast?

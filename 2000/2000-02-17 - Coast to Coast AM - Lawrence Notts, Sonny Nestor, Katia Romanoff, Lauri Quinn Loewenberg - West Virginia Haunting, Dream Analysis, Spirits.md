@@ -560,7 +560,7 @@ Oh, all the doors started opening, slamming in the house, and doors started movi
 Holy smokes, Lawrence. And you were using the you tried to use the light.
 
 [00:27:53] Lawrence Notts:  
-I used the flashlight. I just back off. I hooked up a seven hundred fifty thousand candlepower spotlight for open air, open country spotting, and I cause he hooked that up to bed, and I used it. It had a lot of power, and I tipped it over back and forth in the room, and and they would back off, but they, but soon as I dropped the light off, it and it started again. So
+I used the flashlight. I just back off. I hooked up a 750,000 candlepower spotlight for open air, open country spotting, and I cause he hooked that up to bed, and I used it. It had a lot of power, and I tipped it over back and forth in the room, and and they would back off, but they, but soon as I dropped the light off, it and it started again. So
 
 [00:28:21] Art Bell:  
 Then, how how Lawrence, do you sleep at night?

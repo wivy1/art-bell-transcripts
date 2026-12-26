@@ -1064,13 +1064,13 @@ Or that's a tetrahedral expression,
 Yes.
 
 [01:16:12] Richard C. Hoagland:  
-Well, would it surprise the audience out there in Radioland, invisible Radioland tonight, to hear that every time you turn on a light, you are working with an active display of hyperdimensional physics bequeathed to you by Nikola Tesla, because in your electric light bulbs, or in the circuits powering your radio or your television or your computer, if they're on the grid, on the electrical power grid that knits this nation together tonight, they are functioning according to a sixty cycle wave.
+Well, would it surprise the audience out there in Radioland, invisible Radioland tonight, to hear that every time you turn on a light, you are working with an active display of hyperdimensional physics bequeathed to you by Nikola Tesla, because in your electric light bulbs, or in the circuits powering your radio or your television or your computer, if they're on the grid, on the electrical power grid that knits this nation together tonight, they are functioning according to a 60 cycle wave.
 
 [01:16:45] Art Bell:  
 That's right.
 
 [01:16:46] Richard C. Hoagland:  
-That sixty cycle wave, or that sixty hertz frequency, was bequeathed to us by Nikola Tesla as a vital clue that, in fact, his alternating current and the physics and the technology he produced was, in fact, ultimately hyperdimensional. Why? Because the key number sixty is the code key to hyperdimensional physics.
+That 60 cycle wave, or that 60 hertz frequency, was bequeathed to us by Nikola Tesla as a vital clue that, in fact, his alternating current and the physics and the technology he produced was, in fact, ultimately hyperdimensional. Why? Because the key number sixty is the code key to hyperdimensional physics.
 
 [01:17:10] Art Bell:  
 All right, that's where we'll pick up when the news ends and we begin once again. number sixty, as in sixty cycles, as in here comes a break and we'll be right back. This is

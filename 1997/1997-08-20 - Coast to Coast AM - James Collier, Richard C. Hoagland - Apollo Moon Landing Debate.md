@@ -2550,7 +2550,7 @@ It is a valid question. Do you have any engineer that would back up what you're 
 No, I don't. Simon Newcomb, before the Wright brothers, who was a very prestigious representative of the U.S. government, wrote a definitive treatise why heavier-than-aircraft never could get off the ground.
 
 [02:58:30] James Collier:  
-Don't you be flattered at all! I know. I am saying, look. As far as I'm investigating, I am putting forth this challenge to anyone listening, and I am willing to agree with you, Richard. If anyone out there, NASA, Grumman, or anyone else, can tell me what moved that ship horizontal ten, twelve, fifteen miles along the surface of the moon, telling me it's impossible. Someone who gives you the answer,
+Don't you be flattered at all! I know. I am saying, look. As far as I'm investigating, I am putting forth this challenge to anyone listening, and I am willing to agree with you, Richard. If anyone out there, NASA, Grumman, or anyone else, can tell me what moved that ship horizontal 10, 12, 15 miles along the surface of the moon, telling me it's impossible. Someone who gives you the answer,
 
 [02:58:56] Richard C. Hoagland:  
 You know, James. I have come to the conclusion. We're now what? Aren't we? What three and a half, four hours into this?

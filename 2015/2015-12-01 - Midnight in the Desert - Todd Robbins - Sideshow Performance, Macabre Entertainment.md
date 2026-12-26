@@ -385,7 +385,7 @@ Yeah, that's right.
 There you go.
 
 [00:44:10] Art Bell:  
-In this, they with without any question whatsoever, they show Todd eating, I believe, a sixty-watt standard light bulb after it's been plugged in.
+In this, they with without any question whatsoever, they show Todd eating, I believe, a 60-watt standard light bulb after it's been plugged in.
 
 [00:44:21] Todd Robbins:  
 I used to eat hundred-watt bulbs, but I'm on a diet now.

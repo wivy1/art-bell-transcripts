@@ -1314,7 +1314,7 @@ Well, I'm not sure. I've talked to the people at Crane, and they said that they 
 Yes, they do.
 
 [01:49:49] Art Bell:  
-They've got receivers that go down to a hundred hertz.
+They've got receivers that go down to 100 hertz.
 
 [01:49:55] Caller 19 (Dennis):  
 Well, the man that I talked to said that they didn't have anything.

@@ -1982,7 +1982,7 @@ Yeah, because 60 miles an hour is 88 feet per second. So thirty-two goes into ei
 Wow. This is so incredible. Aren't you dying? Perhaps poor choice of words to try this. I mean, at least at the tether level. I mean, if you're tied off with a rope or something, aren't you dying to try that?
 
 [01:43:36] James Cox:  
-Absolutely, yeah. Just as Moller, we've seen pictures of Moller in his early days in the flying saucer, way up there in the air, maybe thirty, forty feet on a tether.
+Absolutely, yeah. Just as Moller, we've seen pictures of Moller in his early days in the flying saucer, way up there in the air, maybe 30, 40 feet on a tether.
 
 [01:43:46] Art Bell:  
 That's right.

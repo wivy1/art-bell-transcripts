@@ -705,7 +705,7 @@ Oh, they're both pretty good. I don't know which one. I'll give you. It was prob
 Right.
 
 [00:56:54] Caller 6 (Tony):  
-And we had this in the kitchen, and we were playing Beatles records, Beatles albums on the thing. thing, sure. And there was no else, nobody else home in the house, and the living room was like fifteen, twenty feet away, and Beatles albums playing, and we're sitting there listening, and there's a voice in the living room singing along with the record, as clear as a bell.
+And we had this in the kitchen, and we were playing Beatles records, Beatles albums on the thing. thing, sure. And there was no else, nobody else home in the house, and the living room was like 15, 20 feet away, and Beatles albums playing, and we're sitting there listening, and there's a voice in the living room singing along with the record, as clear as a bell.
 
 [00:57:20] Art Bell:  
 Another voice.

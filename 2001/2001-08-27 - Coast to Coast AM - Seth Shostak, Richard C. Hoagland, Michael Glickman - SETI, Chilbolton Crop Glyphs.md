@@ -56,7 +56,7 @@ Well, next March, Art, we'll be there.
 Next March, okay. I'm marking that one down. Okay. All right. How much power did this transmission run?
 
 [00:03:22] Seth Shostak:  
-Well, the transmitter itself is on the order of a million watts. I think in '74, probably wasn't quite a million watts, but wow! And that's yeah, that's fairly hefty. If you plugged a million watt transmitter into your
+Well, the transmitter itself is on the order of 1 million watts. I think in '74, probably wasn't quite 1 million watts, but wow! And that's yeah, that's fairly hefty. If you plugged a million watt transmitter into your
 
 [00:03:35] Art Bell:  
 Oh no, that's a big transmitter.

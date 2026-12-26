@@ -717,7 +717,7 @@ And looking out of those houses this morning, normally you can see the city, and
 Oh my.
 
 [01:30:49] Caller 8:  
-And the sun shines through this smoky sky, just like an orange ball. It's real weird. Feels like you're about oh ten feet away from a campfire.
+And the sun shines through this smoky sky, just like an orange ball. It's real weird. Feels like you're about oh 10 feet away from a campfire.
 
 [01:30:59] Art Bell:  
 Well, from what I can hear of the conditions, it's dry. You haven't had enough moisture. Didn't have enough snow. Didn't have enough rain, and this is just the beginning of the fire season. And this one's totally out of control.

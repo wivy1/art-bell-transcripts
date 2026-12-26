@@ -767,7 +767,7 @@ But then the next month's magazine.
 The first one was one megahertz.
 
 [00:52:49] Art Bell:  
-And that's right. And you get another magazine, and now you can get one hundred and thirty-three megahertz. Right. Then the next magazine comes out, and oh my God, two hundred megahertz. And now there's two hundred and thirty-three megahertz. And it's like-
+And that's right. And you get another magazine, and now you can get 133 megahertz. Right. Then the next magazine comes out, and oh my God, 200 megahertz. And now there's 233 megahertz. And it's like-
 
 [00:53:02] Wayne Green:  
 That means you don't have to wait so long after you push the key.
@@ -809,7 +809,7 @@ I've actually done some of that.
 Okay.
 
 [00:54:03] Art Bell:  
-But it is just a personal dilemma, and frankly, I wonder where it's going. I mean, we're I think the top might be about two hundred and sixty-six megahertz now for something IBM variety, and where is it going?
+But it is just a personal dilemma, and frankly, I wonder where it's going. I mean, we're I think the top might be about 266 megahertz now for something IBM variety, and where is it going?
 
 [00:54:19] Wayne Green:  
 Well, of course, they're developing some chips that are a lot faster than that, and again, as with your quickening, our computers are quickening, and they're going to keep on doing it-

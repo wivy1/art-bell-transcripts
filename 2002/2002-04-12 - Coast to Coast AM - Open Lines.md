@@ -2915,7 +2915,7 @@ Out here near a lake that's around here.
 Yes, sir.
 
 [02:22:33] Caller 27 (Bob):  
-And we seen this great big, huge, glowing ball. It was probably sixty, seventy feet in diameter.
+And we seen this great big, huge, glowing ball. It was probably 60, 70 feet in diameter.
 
 [02:22:41] Art Bell:  
 That is big.

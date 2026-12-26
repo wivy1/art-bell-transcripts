@@ -944,7 +944,7 @@ Well, the last time that I actually was interesting, the I like I said earlier i
 Right.
 
 [01:37:11] Kevin Mitnick:  
-So we were going back and forth for years because the government didn't want to print out the information, and this information resided on you know was apparently like eleven gigabytes of data, which is huge. It could fill up a library.
+So we were going back and forth for years because the government didn't want to print out the information, and this information resided on you know was apparently like 11 gigabytes of data, which is huge. It could fill up a library.
 
 [01:37:24] Art Bell:  
 Sure.

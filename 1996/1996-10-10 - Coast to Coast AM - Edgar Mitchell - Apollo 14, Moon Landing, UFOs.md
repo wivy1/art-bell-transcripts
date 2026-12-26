@@ -1046,7 +1046,7 @@ Okay. Okay. Hold it. Hold it. Hold it. Caller. Hold it. Hold it. You asked. How 
 Well, we were subjected to it, but we were also protected by the spacecraft a certain amount. But we also had tried to avoid solar flares. We went during a period where there was a low, low solar flare activity.
 
 [01:27:01] Caller 1:  
-No, actually, the record is there was high, but it didn't. It didn't matter. Even if there were low, you were exposed to at least seventy thousand rem. You would have been capacitated in a day.
+No, actually, the record is there was high, but it didn't. It didn't matter. Even if there were low, you were exposed to at least 70,000 rem. You would have been capacitated in a day.
 
 [01:27:10] Edgar Mitchell:  
 Well, that's just not true. All right, we're here.

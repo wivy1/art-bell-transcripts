@@ -1641,7 +1641,7 @@ Well, obviously, if you're listening, you got to transmit the data down to Earth
 Yes, sir. But you can do that from a geosynchronous point. You don't need to go billions of miles out.
 
 [01:36:43] Richard C. Hoagland:  
-Oh, right. No, no, no. Well, I mean, the inference is that we're looking at geosynchronous satellites, and that they just happen to be in the beam of the telescope. The problem with that is that if they're in geosynchronous orbit, there is no relative motion basically between the ground station, the antenna, and the satellite. So there's no Doppler shift, and you certainly wouldn't get a frequency change of one million hertz between one day and the next.
+Oh, right. No, no, no. Well, I mean, the inference is that we're looking at geosynchronous satellites, and that they just happen to be in the beam of the telescope. The problem with that is that if they're in geosynchronous orbit, there is no relative motion basically between the ground station, the antenna, and the satellite. So there's no Doppler shift, and you certainly wouldn't get a frequency change of 1 million hertz between one day and the next.
 
 [01:37:05] Art Bell:  
 No, that's absolutely correct, and it wouldn't just be a slamming carrier up there either.

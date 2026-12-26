@@ -387,7 +387,7 @@ So we talked for a few minutes, and you know, and I've about you know I was goin
 Oh my god! Oh my god!
 
 [00:36:33] Caller 6 (Craig):  
-And so and I and it's like I took off out the door and around the corner, and just as I rounded the door around the corner, I kind of saw this flash, and it was you know it's like 6:45. It's early in the morning, and you know, and it could have been like the sun glinting off a windshield or something. But as when I came around the corner, there was no one there, and there weren't any cars. And it's like two hundred and fifty feet to the next doorway, and there was nobody there. And you know, I'm a scientist, and I don't know how to, you know, I mean, yeah, this flash could have been, like I said, the reflection, and this guy could have it could have just been a coincidence, and maybe he was messing with me, but
+And so and I and it's like I took off out the door and around the corner, and just as I rounded the door around the corner, I kind of saw this flash, and it was you know it's like 6:45. It's early in the morning, and you know, and it could have been like the sun glinting off a windshield or something. But as when I came around the corner, there was no one there, and there weren't any cars. And it's like 250 feet to the next doorway, and there was nobody there. And you know, I'm a scientist, and I don't know how to, you know, I mean, yeah, this flash could have been, like I said, the reflection, and this guy could have it could have just been a coincidence, and maybe he was messing with me, but
 
 [00:37:15] Art Bell:  
 Doesn't sound like it to me.

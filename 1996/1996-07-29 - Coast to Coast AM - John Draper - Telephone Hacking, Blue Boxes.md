@@ -2095,7 +2095,7 @@ Handle that. No problem.
 The well, yes, I'm sure it can.
 
 [01:33:42] John Draper:  
-They've got a T three link with a twenty megabit pipe directly into it, so I'm pretty sure it'll handle the throughput.
+They've got a T three link with a 20 megabit pipe directly into it, so I'm pretty sure it'll handle the throughput.
 
 [01:33:49] Art Bell:  
 Well, it's going to be busy. East of the Rockies, you're on the air with Captain Crunch. Where are you calling from, please?

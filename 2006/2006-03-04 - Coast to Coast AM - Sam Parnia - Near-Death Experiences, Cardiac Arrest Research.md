@@ -437,7 +437,7 @@ We stopped right in the middle of the highway there and got out of the truck, an
 How far?
 
 [00:36:22] Caller 7 (Eric):  
-I'd say what it appeared to be was maybe about two hundred to three hundred feet above us, and it was really bright.
+I'd say what it appeared to be was maybe about 200 to 300 feet above us, and it was really bright.
 
 [00:36:29] Art Bell:  
 And

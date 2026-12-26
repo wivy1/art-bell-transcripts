@@ -233,7 +233,7 @@ Yeah. What the passive means is that the radar I'm discussing does not generate 
 Okay.
 
 [00:34:01] Peter Davenport:  
-What it does is you lay out a pattern, an X Y pattern, of four antennas separated by a hundred meters or so.
+What it does is you lay out a pattern, an X Y pattern, of four antennas separated by 100 meters or so.
 
 [00:34:11] Art Bell:  
 Okay.

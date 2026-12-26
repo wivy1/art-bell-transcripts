@@ -245,7 +245,7 @@ Yeah, I mean basically it's like, well, I need more kVA. It's like, oh, a pole, 
 They certainly are.
 
 [00:20:28] Michael Marcum:  
-So anyhow, there's a King City at the time I was living in Stanberry, Missouri, and King with the King City about maybe ten or twelve miles south of there. There was like half a dozen of them just standing outside the fence in the substation that powers all of King City. It was just outside the substation, so it's like
+So anyhow, there's a King City at the time I was living in Stanberry, Missouri, and King with the King City about maybe 10 or 12 miles south of there. There was like half a dozen of them just standing outside the fence in the substation that powers all of King City. It was just outside the substation, so it's like
 
 [00:20:46] Art Bell:  
 Obviously not in use at the time.
@@ -332,7 +332,7 @@ Sure, that's fine. I'm now interested in the time between when you got them to y
 Yeah, I mean, kind of, sort of. Basically, one of them I couldn't use with the rest of them because eventually I was going to basically wire them all together. Well, I couldn't use. I ended up. There was like half a dozen of them, so it's like I was only going to take a couple, and I figured, same basically. This is if I get busted, this is going to be about the same amount of time no matter what, anyway. So, might as well get to take the rest. Basically, I got greedy. So.
 
 [00:24:05] Art Bell:  
-Well, now tell people a transformer of this sort that goes on a pole typically converts. It's about fourteen thousand, fifteen thousand volts. You know, it depends on what kind of pole it is.
+Well, now tell people a transformer of this sort that goes on a pole typically converts. It's about 14,000, 15,000 volts. You know, it depends on what kind of pole it is.
 
 [00:24:19] Michael Marcum:  
 Yeah, well, that's why. Yeah, I mean, that's the reason I couldn't use one of them, so I ended up converting it into a piggy bank. So. Because it was an old one. I mean, it was only rated at twenty four hundred volts, and I had twenty four hundred volt lines in forever.
@@ -839,7 +839,7 @@ So yeah, and that was the long commutes. I most of the time I just hung out. I j
 Right. Got it. Three million volts at an amp. So you've got these rotating magnetic fields, and then you've got you set a cylinder inside a cylinder.
 
 [00:50:14] Michael Marcum:  
-Yeah. Instead of just two metal rods, spark in between. Basically, well, at any one time, there's actually twenty three sparks because there it's actually each one of those three million volts.
+Yeah. Instead of just two metal rods, spark in between. Basically, well, at any one time, there's actually twenty three sparks because there it's actually each one of those 3 million volts.
 
 [00:50:24] Art Bell:  
 Right.

@@ -1127,7 +1127,7 @@ Yeah. Anyway, he was charged with it, and he said he was going to paddle his kay
 To his court appointment?
 
 [01:37:59] Caller 16 (Bob):  
-Yes, on the mainland. I guess it's about a hundred kilometers, 60 miles paddling, which is pretty skookum paddling in a kayak.
+Yes, on the mainland. I guess it's about 100 kilometers, 60 miles paddling, which is pretty skookum paddling in a kayak.
 
 [01:38:08] Art Bell:  
 So what happened to him?

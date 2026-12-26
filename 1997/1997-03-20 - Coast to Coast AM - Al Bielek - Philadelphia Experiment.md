@@ -271,7 +271,7 @@ All right, and the gravity field was rotating at two.
 The gravity field actually was not rotating per se; it was being interacted with and interlocked by the two rotating fields of the electric and magnetic field. The mathematics which says why this will happen has long since escaped me. It was very complex, and it was John von Neumann's mathematics, basically.
 
 [00:19:18] Art Bell:  
-Okay, let me come back to the RF for a second. In that year, in 1940, a hundred and sixty megahertz was pretty exotic stuff, wasn't it? That far back?
+Okay, let me come back to the RF for a second. In that year, in 1940, 160 megahertz was pretty exotic stuff, wasn't it? That far back?
 
 [00:19:28] Al Bielek:  
 Not really. It exotic, but it's but not beyond the range of let us say practical reality, because the Navy was already working with radar systems running at 200 megahertz.

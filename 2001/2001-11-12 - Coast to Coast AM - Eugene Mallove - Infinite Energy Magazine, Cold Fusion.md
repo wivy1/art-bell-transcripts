@@ -1313,7 +1313,7 @@ Right. That's one way. That's a possible way. Okay. I don't think that's going t
 Now our laboratory is an example. I'll toot our horn a little bit. We've worked with a scientist on the West Coast, Silicon Valley area. His name is Roger Stringham, and he developed a acoustic reactor that is something that has heavy water in it, but it's the excess energy is triggered by high frequency sound beaming against a metal target. There are many ways, as I've said, to generate cold fusion.
 
 [02:30:23] George Noory:  
-Now, how high is the frequency? I mean, forty thousand cycles. Can a human being hear that?
+Now, how high is the frequency? I mean, 40,000 cycles. Can a human being hear that?
 
 [02:30:27] Eugene Mallove:  
 No.

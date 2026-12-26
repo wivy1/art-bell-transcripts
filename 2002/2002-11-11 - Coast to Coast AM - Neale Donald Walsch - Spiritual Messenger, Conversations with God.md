@@ -298,7 +298,7 @@ It was probably about two stories tall.
 My gosh.
 
 [00:40:53] Caller 4 (Rick):  
-Yeah, I want to say about seventeen to twenty feet tall.
+Yeah, I want to say about 17 to 20 feet tall.
 
 [00:40:58] George Noory:  
 You might have been right in the middle of a tornado.

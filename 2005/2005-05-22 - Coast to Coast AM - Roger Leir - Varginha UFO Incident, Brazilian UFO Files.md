@@ -1741,7 +1741,7 @@ That's- told the wives.
 Yeah, that's - oh, isn't that fascinating? And then all the bodies you said were delivered to one place?
 
 [02:27:30] Roger Leir:  
-Yes, everything was eventually wound up at the University of Campinas, which is a large university about forty, fifty miles, I think, from Varginha, and it was at this university that the American military presence was seen.
+Yes, everything was eventually wound up at the University of Campinas, which is a large university about 40, 50 miles, I think, from Varginha, and it was at this university that the American military presence was seen.
 
 [02:27:53] Art Bell:  
 Huh. And I suppose that's where everything terminates, more or less, once the U.S. gets involved.

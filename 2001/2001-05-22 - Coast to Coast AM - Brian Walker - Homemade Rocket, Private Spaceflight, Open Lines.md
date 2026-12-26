@@ -3104,7 +3104,7 @@ Well, I'll tell you, there is something about going to the altitude you're going
 Right, right. No, I will be able to look out. It'll. It just won't be. It's not configured in the way I have to sit in it with my back, you know, to the ground and everything else. It's not conducive to taking the real long view. Now, this is a glimpse of what I might be able to see someday when I'm orbiting for a couple days.
 
 [03:01:11] Art Bell:  
-From that altitude, what will your view be? In other words, what will you be able to see from say thirty or thirty-five miles?
+From that altitude, what will your view be? In other words, what will you be able to see from say 30 or 35 miles?
 
 [03:01:16] Brian Walker:  
 Well, someone told me that that from the MiG-25 at 8,000 feet, you could see 500 miles in all directions.

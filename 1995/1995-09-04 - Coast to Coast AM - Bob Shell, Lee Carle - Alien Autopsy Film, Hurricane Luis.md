@@ -2808,7 +2808,7 @@ by the way, that's the thing I really enjoyed about it. I was tuning at about 9 
 Yes, sir.
 
 [02:49:53] Caller 22:  
-And just about every ten kilocycles, almost everyone there was at least one station on it, or you could hear a second one.
+And just about every 10 kilocycles, almost everyone there was at least one station on it, or you could hear a second one.
 
 [02:49:59] Art Bell:  
 Yep.
@@ -2844,7 +2844,7 @@ Yeah.
 In Spokane, as a matter of fact, yes.
 
 [02:50:21] Caller 22:  
-Yeah, I don't remember. The other one was down on the lower end there, and I just, I really have not seen a radio that literally every ten kilocycles has something on it.
+Yeah, I don't remember. The other one was down on the lower end there, and I just, I really have not seen a radio that literally every 10 kilocycles has something on it.
 
 [02:50:32] Art Bell:  
 That's the sensitivity. Listen, I've got to run, but thanks for the endorsement. All right.

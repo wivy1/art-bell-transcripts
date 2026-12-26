@@ -879,7 +879,7 @@ Though I saw other visions that showed that same site, though the water levels w
 Right.
 
 [01:30:35] Gordon-Michael Scallion:  
-Yet what I was clearly seeing was not that at all. I was seeing the things that I saw when I went to Mexico to Teotihuacan. I would have to say that the people that I saw there were Mayan, because they had that same kind of look, the same kind of a headdress, pigmentation of the skin, the colors. It's all I could think about is that this was a Maya center. Maybe I don't know if it's an outpost or what, but there was a lot of trading going on because there were. They're gonna. There's gonna be another discovery that will occur not too far from there, but it's in the water, probably a hundred or two hundred yards from that site in the shallow water. They're gonna find other things, and I think it'll confirm a lot of the things that some people are suspecting that this indeed was a major site.
+Yet what I was clearly seeing was not that at all. I was seeing the things that I saw when I went to Mexico to Teotihuacan. I would have to say that the people that I saw there were Mayan, because they had that same kind of look, the same kind of a headdress, pigmentation of the skin, the colors. It's all I could think about is that this was a Maya center. Maybe I don't know if it's an outpost or what, but there was a lot of trading going on because there were. They're gonna. There's gonna be another discovery that will occur not too far from there, but it's in the water, probably 100 or 200 yards from that site in the shallow water. They're gonna find other things, and I think it'll confirm a lot of the things that some people are suspecting that this indeed was a major site.
 
 [01:31:32] Art Bell:  
 What you are-

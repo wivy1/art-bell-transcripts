@@ -1061,7 +1061,7 @@ I heard a couple of years ago that a fellow named Bob Beck had come up with a so
 That's remarkable.
 
 [01:10:32] Wayne Green:  
-So Beck promoted this, and I said, "Gee, this sounds like a good idea." So I made copies of his material available, along with a very simple electric circuit to provide the twenty-five volts and to flip it back and forth a few times a second, so that you don't build up any resistance to it.
+So Beck promoted this, and I said, "Gee, this sounds like a good idea." So I made copies of his material available, along with a very simple electric circuit to provide the 25 volts and to flip it back and forth a few times a second, so that you don't build up any resistance to it.
 
 [01:10:49] Art Bell:  
 So it's changing polarities. He's

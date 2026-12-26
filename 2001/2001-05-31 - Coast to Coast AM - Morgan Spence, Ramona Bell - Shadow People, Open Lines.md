@@ -1982,7 +1982,7 @@ No, it's not a purgatory. It's a.
 No, I said a religious person might refer to it in that manner.
 
 [02:49:55] Caller 12 (Don):  
-Well, they might, but it wasn't looked on that way. And a proof of that is if you have access to security tapes from the major malls around the world, right? You will literally see people disappear, and then a hundred, two hundred feet down the mall, they'll reappear. And there's nothing wrong with the tape. Nothing wrong with the equipment.
+Well, they might, but it wasn't looked on that way. And a proof of that is if you have access to security tapes from the major malls around the world, right? You will literally see people disappear, and then 100, 200 feet down the mall, they'll reappear. And there's nothing wrong with the tape. Nothing wrong with the equipment.
 
 [02:50:22] Art Bell:  
 Well, you're blowing me away again. How do you know this to be true?

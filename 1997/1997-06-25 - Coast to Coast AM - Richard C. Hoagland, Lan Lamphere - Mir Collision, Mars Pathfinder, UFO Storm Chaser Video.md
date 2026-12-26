@@ -1970,7 +1970,7 @@ I just did, sir.
 Thank you.
 
 [02:45:08] Caller 20:  
-Okay. Last Friday evening, about 11 o'clock in Vegas time, a neighbor and I saw a bright light up in the sky, and we it just sat in one spot. It didn't move. Didn't go any place. And we watched it until 2 o'clock in the morning, and it stayed in the same level for over an hour, and then it moved up maybe fifty to a hundred feet.
+Okay. Last Friday evening, about 11 o'clock in Vegas time, a neighbor and I saw a bright light up in the sky, and we it just sat in one spot. It didn't move. Didn't go any place. And we watched it until 2 o'clock in the morning, and it stayed in the same level for over an hour, and then it moved up maybe 50 to 100 feet.
 
 [02:45:38] Art Bell:  
 Mm-hmm.

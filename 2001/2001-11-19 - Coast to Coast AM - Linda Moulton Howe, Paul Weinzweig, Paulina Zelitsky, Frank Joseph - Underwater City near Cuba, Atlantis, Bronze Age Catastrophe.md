@@ -1394,7 +1394,7 @@ It's reprinted now by the Stelle Group in the Midwest somewhere. S-T-E-L-L-E. An
 And are you thinking that that kind of phenomena could carve channels that would be confused with megalithic structures?
 
 [02:21:48] Caller 15 (Brad):  
-No, no, no. I'm saying that everybody's thinking that this area off of Cuba sank. What I'm saying is that there's a lot of things down about two thousand, three thousand feet that were on that were that was the surface of the ocean. Many, you know, nobody goes back far enough. I don't think. Well, in other words, there's cycles for.
+No, no, no. I'm saying that everybody's thinking that this area off of Cuba sank. What I'm saying is that there's a lot of things down about 2,000, 3,000 feet that were on that were that was the surface of the ocean. Many, you know, nobody goes back far enough. I don't think. Well, in other words, there's cycles for.
 
 [02:22:08] Art Bell:  
 Well, but there are some things we know about. I mean, the ice age, for example, we know that the change there, right, Linda?

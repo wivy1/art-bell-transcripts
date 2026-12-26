@@ -1048,7 +1048,7 @@ Yes.
 Okay. You simply depolarize it, and just you just basically turn it inside out.
 
 [01:17:57] Art Bell:  
-Well, sixty-cycle current is not polarized.
+Well, 60-cycle current is not polarized.
 
 [01:18:00] Caller 13:  
 Well, this is not the field that they're using, though.

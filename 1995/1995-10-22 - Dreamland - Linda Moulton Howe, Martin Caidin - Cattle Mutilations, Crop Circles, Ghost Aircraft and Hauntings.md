@@ -1078,7 +1078,7 @@ Well, we could stop that airplane at about 1,600 feet without brakes.
 Oh, without brakes.
 
 [01:39:48] Martin Caidin:  
-With brakes, it was a 26,000 pound airplane. We could stop in about six hundred, seven hundred feet.
+With brakes, it was a 26,000 pound airplane. We could stop in about 600, 700 feet.
 
 [01:39:55] Art Bell:  
 Have you not consulted with the FAA in your career?

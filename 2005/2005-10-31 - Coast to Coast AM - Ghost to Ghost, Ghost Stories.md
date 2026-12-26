@@ -64,7 +64,7 @@ They got all we got was that they thought maybe there were deer hunters in there
 Yeah, well, still, if you know there's a gun at the call. Your heads up. All right.
 
 [00:04:25] Caller 1 (Dave):  
-Well, absolutely. Yeah, we didn't. We weren't going to venture actually into the woods until we figured out what we had. So we got there and we were standing along the edge of the wood line, trying to listen to see if we heard voices or, you know, movement or anything in the woods. And after a few minutes, I heard as clear as day, no question about it, the sound of a small child laughing. And I immediately turned my flashlight on and I started looking. It sounded like it came in from just a few feet inside the wood line, and I could see probably fifteen, twenty feet into the wood line. Right. And I'm looking, and I don't see anything, and I don't hear any movement, no leaves rustling, no nothing. And when I had turned my light on, Joe had turned his on at the same time. And I asked him, I said, "Did you hear what I just heard?" And he looked at me and he said, "I think so. It sounded like a little kid laughing."
+Well, absolutely. Yeah, we didn't. We weren't going to venture actually into the woods until we figured out what we had. So we got there and we were standing along the edge of the wood line, trying to listen to see if we heard voices or, you know, movement or anything in the woods. And after a few minutes, I heard as clear as day, no question about it, the sound of a small child laughing. And I immediately turned my flashlight on and I started looking. It sounded like it came in from just a few feet inside the wood line, and I could see probably 15, 20 feet into the wood line. Right. And I'm looking, and I don't see anything, and I don't hear any movement, no leaves rustling, no nothing. And when I had turned my light on, Joe had turned his on at the same time. And I asked him, I said, "Did you hear what I just heard?" And he looked at me and he said, "I think so. It sounded like a little kid laughing."
 
 [00:05:24] Art Bell:  
 Last thing you'd expect to find in the woods late at night.
@@ -202,7 +202,7 @@ Until after this experience.
 Huh.
 
 [00:14:29] Caller 3 (Glenn):  
-And out in the marsh, I'm sitting down, and out in the marsh, I hear some dog tags. You know, and they clanking together. And I didn't think much of it. I thought of dogs out there just goofing off. And as I sat there, the chains just started coming closer. The tags, you know, they were clinking and clanking, and started coming closer. So I'm thinking a dog's on its way, and no big deal, no need for alarm. And as my ears, I couldn't really see. To my left was a creek that came out of a pipe that came under the property and it wrapped around in front of me. About a ten, twelve yard drop to the creek. The creek's 10 yards, then the sandbank on the other side, and then a bunch of marshy type small trees. And then you could see maybe ten, twenty yards past the creek. Here come those clanking sounds coming closer and closer, and my ears were telling me that that should be visible soon. It should be coming into my range.
+And out in the marsh, I'm sitting down, and out in the marsh, I hear some dog tags. You know, and they clanking together. And I didn't think much of it. I thought of dogs out there just goofing off. And as I sat there, the chains just started coming closer. The tags, you know, they were clinking and clanking, and started coming closer. So I'm thinking a dog's on its way, and no big deal, no need for alarm. And as my ears, I couldn't really see. To my left was a creek that came out of a pipe that came under the property and it wrapped around in front of me. About a ten, twelve yard drop to the creek. The creek's 10 yards, then the sandbank on the other side, and then a bunch of marshy type small trees. And then you could see maybe 10, 20 yards past the creek. Here come those clanking sounds coming closer and closer, and my ears were telling me that that should be visible soon. It should be coming into my range.
 
 [00:15:24] Art Bell:  
 I ought to be seeing whatever this is. Yes.
@@ -1081,7 +1081,7 @@ No, we got the heck out. We ran like crazy.
 Yeah, that's right. That's what I did too.
 
 [01:01:48] Caller 11 (Keith):  
-The car was maybe about fifty, sixty yards from the building, and we got there. And I'm fumbling through my keys. It's like a horror movie, like you know. And I'm like, stop, stop! You know, got to get in the car. Got to calm down. And we sat there by the car, and we could still hear all the doors in the building opening and slamming by themselves.
+The car was maybe about 50, 60 yards from the building, and we got there. And I'm fumbling through my keys. It's like a horror movie, like you know. And I'm like, stop, stop! You know, got to get in the car. Got to calm down. And we sat there by the car, and we could still hear all the doors in the building opening and slamming by themselves.
 
 [01:02:06] Art Bell:  
 That'd do it for me.

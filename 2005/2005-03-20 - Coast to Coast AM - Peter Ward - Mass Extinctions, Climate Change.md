@@ -107,7 +107,7 @@ Yeah. We have a real problem down here on the border. It just depends if you.
 How far south of the border are you?
 
 [00:26:48] Caller 3 (Charlie):  
-Oh, ten miles.
+Oh, 10 miles.
 
 [00:26:50] Art Bell:  
 10 miles. Well, then that's definitely. I mean, you're right. KFI is probably near Class A coverage.

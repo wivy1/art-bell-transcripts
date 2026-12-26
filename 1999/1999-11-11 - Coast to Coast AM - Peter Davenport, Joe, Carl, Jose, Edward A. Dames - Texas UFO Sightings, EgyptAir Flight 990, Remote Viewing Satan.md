@@ -445,7 +445,7 @@ What this gentleman was describing, he you can almost tell he is reading from ha
 All right, but all of this was at about 38,000 feet.
 
 [00:32:13] Peter Davenport:  
-Yeah, one aircraft was at 39,000 feet. That was a Learjet, right? And I believe he was headed to the Texas area. The other aircraft, a Beech B-40 and an executive jet, I believe, was headed for Raleigh-Durham. And he was at 37,000 feet, 2,000 feet lower. They both saw the object, as far as I know, at the same time. Once we get the tape from the FAA, we'll know more about this. But the object went between their altitudes, a thousand feet or less below the Learjet.
+Yeah, one aircraft was at 39,000 feet. That was a Learjet, right? And I believe he was headed to the Texas area. The other aircraft, a Beech B-40 and an executive jet, I believe, was headed for Raleigh-Durham. And he was at 37,000 feet, 2,000 feet lower. They both saw the object, as far as I know, at the same time. Once we get the tape from the FAA, we'll know more about this. But the object went between their altitudes, 1,000 feet or less below the Learjet.
 
 [00:32:51] Art Bell:  
 Oh my!

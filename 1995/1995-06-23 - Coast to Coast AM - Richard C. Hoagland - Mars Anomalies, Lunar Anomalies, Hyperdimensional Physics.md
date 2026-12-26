@@ -1526,7 +1526,7 @@ It could detect the flickering of a star 1 million light years away, flickering 
 A hundred thousand.
 
 [01:32:22] Richard C. Hoagland:  
-A hundred thousand bits per second.
+100,000 bits per second.
 
 [01:32:24] Art Bell:  
 Yes.
@@ -1538,7 +1538,7 @@ You can very quickly send a lot of images.
 Oh yes.
 
 [01:32:27] Richard C. Hoagland:  
-At a hundred thousand bits per second. Would you like to know the one instrument the astronauts physically removed from Hubble and physically returned to Earth when they came back from the repair?
+At 100,000 bits per second. Would you like to know the one instrument the astronauts physically removed from Hubble and physically returned to Earth when they came back from the repair?
 
 [01:32:38] Art Bell:  
 Yes, I would.

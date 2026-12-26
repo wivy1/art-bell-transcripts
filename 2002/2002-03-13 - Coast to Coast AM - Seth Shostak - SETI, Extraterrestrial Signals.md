@@ -1311,7 +1311,7 @@ Oh, nine. Well, and then don't no wonder you sound so good.
 And not to forget, we're on FM as well.
 
 [01:47:02] Seth Shostak:  
-So well, that's even better. Okay, well there you go, nine thousand hertz wide. Our channels are one hertz wide.
+So well, that's even better. Okay, well there you go, 9,000 hertz wide. Our channels are one hertz wide.
 
 [01:47:10] Art Bell:  
 Well, that is very narrow.

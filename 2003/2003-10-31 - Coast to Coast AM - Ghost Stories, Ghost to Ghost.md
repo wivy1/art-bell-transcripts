@@ -1690,7 +1690,7 @@ Pack them in. So I started just kind of wandering aimlessly around, hoping that 
 Yes.
 
 [01:40:41] Caller 16 (Peter):  
-And flies down about 20 or 30 yards and back into the trees. And I do not know why, but I followed that bird and walked down in the direction where that bird had flown. And when I got down to about where the bird had flown back into the trees, it came out again and flew another twenty, thirty yards around. And so I just kept following, and I followed it pretty much all the way around to the opposite side from where I was.
+And flies down about 20 or 30 yards and back into the trees. And I do not know why, but I followed that bird and walked down in the direction where that bird had flown. And when I got down to about where the bird had flown back into the trees, it came out again and flew another 20, 30 yards around. And so I just kept following, and I followed it pretty much all the way around to the opposite side from where I was.
 
 [01:41:11] Art Bell:  
 Yes.
@@ -3454,7 +3454,7 @@ You know. And about two hours later, then it come about dawn. We're still sittin
 The cellar or the attic, which?
 
 [03:17:19] Caller 33 (Michael):  
-I mean, not the attic. The cellar. My bad. And it down. It's a little, teeny. I don't know, ten foot by ten foot area down in there.
+I mean, not the attic. The cellar. My bad. And it down. It's a little, teeny. I don't know, 10 foot by 10 foot area down in there.
 
 [03:17:26] Art Bell:  
 How old were you when you did this?

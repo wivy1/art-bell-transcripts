@@ -727,7 +727,7 @@ True.
 It could be done, but it takes massive, massive amounts of power that is very wasteful.
 
 [00:38:20] Preston Nichols:  
-Which they didn't have in those days. They were transmitting some other form of electromagnetics. You consider the coherer they used at the other end need millivolt signals, and if you transmit a kilowatt across the Atlantic Ocean, you get maybe ten microvolts tops. How the hell does that coherer trigger? You tell me.
+Which they didn't have in those days. They were transmitting some other form of electromagnetics. You consider the coherer they used at the other end need millivolt signals, and if you transmit a kilowatt across the Atlantic Ocean, you get maybe 10 microvolts tops. How the hell does that coherer trigger? You tell me.
 
 [00:38:36] Art Bell:  
 Well, my point was you could send a spark signal across the Atlantic. It was done, but it required a very great deal of power. You can do it today.

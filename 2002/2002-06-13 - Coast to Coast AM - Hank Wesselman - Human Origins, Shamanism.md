@@ -2235,13 +2235,13 @@ He went to India looking for a guru who could achieve the direct conscious conne
 Right.
 
 [02:26:54] Hank Wesselman:  
-Because it's been known for a long time that Zen masters and meditators and shamans, visionaries, go into these theta wave brainwave states. Well, in fact, when he measured the guru's brainwaves, the guru went in the other direction. He went way out beyond beta. Now, beta states are roughly thirteen to twenty cycles per second. That's called hertz.
+Because it's been known for a long time that Zen masters and meditators and shamans, visionaries, go into these theta wave brainwave states. Well, in fact, when he measured the guru's brainwaves, the guru went in the other direction. He went way out beyond beta. Now, beta states are roughly 13 to 20 cycles per second. That's called hertz.
 
 [02:27:15] Art Bell:  
 Right.
 
 [02:27:16] Hank Wesselman:  
-This guru was going out to forty hertz, and he was generating between 40 and 50 microvolts of amplitude.
+This guru was going out to 40 hertz, and he was generating between 40 and 50 microvolts of amplitude.
 
 [02:27:23] Art Bell:  
 Holy mackerel!
@@ -2259,7 +2259,7 @@ And Gastaut published this back in the '50s in a French publication, a peer-revi
 Well, why not? I mean, science is repetition. Why not try to repeat it at least?
 
 [02:27:54] Hank Wesselman:  
-They couldn't find anybody who could do it. Now, this guy Norman Don had been working in Brazil for the past eight years on an NIH grant. He had topographic brainwaves on over 100 subjects in altered states of consciousness, psychics, trans mediums, shamans, and so forth and so on. And in this group, he found 13 individuals who could achieve these forty hertz brainwave states. And guess what?
+They couldn't find anybody who could do it. Now, this guy Norman Don had been working in Brazil for the past eight years on an NIH grant. He had topographic brainwaves on over 100 subjects in altered states of consciousness, psychics, trans mediums, shamans, and so forth and so on. And in this group, he found 13 individuals who could achieve these 40 hertz brainwave states. And guess what?
 
 [02:28:22] Art Bell:  
 What?
@@ -2292,7 +2292,7 @@ And he's watching the screen, and the first words out of his mouth were, "Wow! Y
 Couldn't, and and so what was he registering?
 
 [02:30:57] Hank Wesselman:  
-He said, "Can you do it again?" The guru could only do it twice. So over the next hour, I voluntarily induced this altered state of consciousness in which I vision, and in all dozen trials, my brainwaves were going out to forty hertz.
+He said, "Can you do it again?" The guru could only do it twice. So over the next hour, I voluntarily induced this altered state of consciousness in which I vision, and in all dozen trials, my brainwaves were going out to 40 hertz.
 
 [02:31:12] Art Bell:  
 Wow!

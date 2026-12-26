@@ -1145,7 +1145,7 @@ Yes, it's tremendously interesting, and the fact that we dream at the frequency 
 That would be logical, certainly.
 
 [01:30:43] David B. Sereda:  
-It would make sense. In other words, we're all products of. We don't dream in delta. We dream in theta. The frequency of Earth and there's a huge bandwidth there. It's not one frequency like a lot of people think. 7.83. There's bandwidth. You know, Jupiter and Saturn are deep delta planets. Mars is alpha. Alpha beta. Mercury is like just under twenty hertz, where we allegedly start hearing. Although I can hear much lower frequencies than that.
+It would make sense. In other words, we're all products of. We don't dream in delta. We dream in theta. The frequency of Earth and there's a huge bandwidth there. It's not one frequency like a lot of people think. 7.83. There's bandwidth. You know, Jupiter and Saturn are deep delta planets. Mars is alpha. Alpha beta. Mercury is like just under 20 hertz, where we allegedly start hearing. Although I can hear much lower frequencies than that.
 
 And when I take NASA's radius, so here's how you do the frequency at the equator. You just take NASA's radius, which is exact on the nine planets, and you go times two to get the diameter of the planet. Times pi to get the distance around the planet. Now you take the speed of light divided by that, and that's the resonant frequency of the standing wave at the equator, but because it scales, the you know the distance around the Earth gets smaller as you get near the poles. You get this huge range of blending, pulsing frequencies. So that's what I did for Pleiades. I did it for Sirius A and B. Yeah,
 

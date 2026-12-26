@@ -743,7 +743,7 @@ Wow,
 10 million.
 
 [00:54:26] Art Bell:  
-Wow. People need to understand that every time when you're talking about dBs, we're talking about measurement of gain. Every time you have a 3 dB additional gain, you essentially double the power, either in transmitting or in receiving, so three every three dB you double the power, and you said seventy dB.
+Wow. People need to understand that every time when you're talking about dBs, we're talking about measurement of gain. Every time you have a 3 dB additional gain, you essentially double the power, either in transmitting or in receiving, so three every three dB you double the power, and you said 70 dB.
 
 [00:54:49] Seth Shostak:  
 That's right.

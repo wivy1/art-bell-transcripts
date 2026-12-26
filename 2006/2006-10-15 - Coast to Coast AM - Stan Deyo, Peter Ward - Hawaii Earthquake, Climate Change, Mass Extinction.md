@@ -273,7 +273,7 @@ Yeah, about two days before, maybe three.
 Not enough people watch your website because I wasn't even aware you had done that. Now you're talking about the possibility of an earthquake for the San Francisco area. Is that correct?
 
 [00:27:50] Stan Deyo:  
-Right. Yeah. It'll be just probably the line looks like it's about fifty, sixty miles north of there on the coast.
+Right. Yeah. It'll be just probably the line looks like it's about 50, 60 miles north of there on the coast.
 
 [00:27:57] Art Bell:  
 All right. I'm getting a lot of Fast Blasts, a lot of emails. Stan, people are blaming the earthquake on everything from HAARP to the North Korean nuclear test, alleged test. Any comments?
@@ -1091,7 +1091,7 @@ Mm-hmm.
 So, if how tall would that? How tall is the atmosphere? In other words, I guess.
 
 [02:04:56] Peter Ward:  
-Oh, the atmosphere itself is really strange stuff. Great question. Most of it's really low down. I mean, that's why if you go to the highest point in Hawaii, get up there to 14,000 feet, you are at an atmospheric pressure that is significantly less. The atmosphere itself, the gas molecules extend all the way up to fifty, sixty, seventy miles, but most of it is in the bottom 20,000 feet or so. So we really airplanes, for instance, fly way up in areas that humans would readily die. So most of it squashed way down low, and that's something that we get a sense that the atmosphere goes up hundreds of miles. It doesn't.
+Oh, the atmosphere itself is really strange stuff. Great question. Most of it's really low down. I mean, that's why if you go to the highest point in Hawaii, get up there to 14,000 feet, you are at an atmospheric pressure that is significantly less. The atmosphere itself, the gas molecules extend all the way up to 50, 60, 70 miles, but most of it is in the bottom 20,000 feet or so. So we really airplanes, for instance, fly way up in areas that humans would readily die. So most of it squashed way down low, and that's something that we get a sense that the atmosphere goes up hundreds of miles. It doesn't.
 
 [02:05:39] Caller 11 (Ken):  
 Yeah, I was always wondering how tall. Because when I took my scuba class, they always said that at sea level it's 14.7. I was wondering how tall that little square inch would have to be of air.

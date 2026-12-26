@@ -532,7 +532,7 @@ Yes.
 4 pounds, and and how much power is packed into that something that size,
 
 [00:40:31] Brian Hammerstein:  
-Well, Compaq just came out with one called the Aero that looks pretty nice. Has an eighty-megabyte hard drive,
+Well, Compaq just came out with one called the Aero that looks pretty nice. Has an 80-megabyte hard drive,
 
 [00:40:37] Art Bell:  
 Holy mackerel,

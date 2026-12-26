@@ -106,7 +106,7 @@ I have it.
 What does it look like?
 
 [00:18:11] Caller 2 (Ed):  
-To me, it just looks like a flattened piece of aluminum that's charred in one end, about eleven, twelve inches long.
+To me, it just looks like a flattened piece of aluminum that's charred in one end, about 11, 12 inches long.
 
 [00:18:20] Art Bell:  
 And have you done any testing?

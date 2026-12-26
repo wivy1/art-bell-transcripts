@@ -1988,7 +1988,7 @@ Where, yes, change directions was seen to come down vertically, possibly vertica
 Is there any way, by the way, of estimating the geography covered in the time? Estimating speeds with the stops in mind, has anybody done that?
 
 [02:10:17] Peter Davenport:  
-Yeah, elapsed time and distances are known. It covered probably two hundred to two hundred and fifty miles in, I'm guessing now, a minute or less. And that that includes its slowing apparently allegedly slowing down to a virtual standstill over the bank. What's known as SWFPAC, the special weapons storage facility for the Pacific Fleet, which is located at the Bangor submarine facility.
+Yeah, elapsed time and distances are known. It covered probably 200 to 250 miles in, I'm guessing now, a minute or less. And that that includes its slowing apparently allegedly slowing down to a virtual standstill over the bank. What's known as SWFPAC, the special weapons storage facility for the Pacific Fleet, which is located at the Bangor submarine facility.
 
 [02:10:49] Art Bell:  
 Holy smokes!

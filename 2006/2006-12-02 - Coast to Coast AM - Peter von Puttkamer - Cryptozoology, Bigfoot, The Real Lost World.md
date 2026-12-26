@@ -593,7 +593,7 @@ Yeah. But you know, we were in the midst of many strange poisonous creatures the
 Yeah, of course. We have rainforest here, and there, there are just you know, there are giant areas where there's just nobody. And if you go in there, you are truly taking your life in your hands. You know, an amateur, of course, would be just it'd be suicidal.
 
 [01:28:47] Peter von Puttkamer:  
-Absolutely, and even handling, you know, Rick West, our arachnologist. I mean, he was finding new species of tarantulas there, some of which were, you know, again ten, twelve inches across. And if you don't know what you're doing with those, you know, you're going to get bitten too. And they these are actually bird-eating tarantulas, bird, and also a giant foot long centipede that we caught. It's of course dinosaur era descendants were 8 feet long. We had a mere foot long centipede that eats mice and frogs, but it's extremely you know painful bite and can make you very ill. So you.
+Absolutely, and even handling, you know, Rick West, our arachnologist. I mean, he was finding new species of tarantulas there, some of which were, you know, again 10, 12 inches across. And if you don't know what you're doing with those, you know, you're going to get bitten too. And they these are actually bird-eating tarantulas, bird, and also a giant foot long centipede that we caught. It's of course dinosaur era descendants were 8 feet long. We had a mere foot long centipede that eats mice and frogs, but it's extremely you know painful bite and can make you very ill. So you.
 
 [01:29:38] Art Bell:  
 All right, look. You just said something. We have to follow up right away. Yes, you said you found something that might indicate extraterrestrial. What?

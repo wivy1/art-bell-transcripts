@@ -145,7 +145,7 @@ I'm trying to remember. I think it was a Japanese camera. It was either a little
 Thirty-five millimeter.
 
 [00:12:08] Randolph Winters:  
-Yeah, he'd snap these pictures. Actually, they examined the camera and found that it was jammed on f/14. Who apparently, whenever it was discarded and Billy found it, the camera had been tossed around, was cracked, and you couldn't change the lens. So all of his photos are shot at f/14, which means if you're into photography, you know that controls the depth of field. So anything for about the first ten, fifteen feet is going to be in blur, and it's just short of infinity. So if something's too far off, it's not going to be real sharp.
+Yeah, he'd snap these pictures. Actually, they examined the camera and found that it was jammed on f/14. Who apparently, whenever it was discarded and Billy found it, the camera had been tossed around, was cracked, and you couldn't change the lens. So all of his photos are shot at f/14, which means if you're into photography, you know that controls the depth of field. So anything for about the first 10, 15 feet is going to be in blur, and it's just short of infinity. So if something's too far off, it's not going to be real sharp.
 
 So we have a man in Switzerland who, for a 3-year period, takes hundreds and hundreds of beautiful daytime clear photos, and these are. This is the first time we've ever seen anything like this. So of course it gets our attention and lends credibility to the idea that he's actually having contacts and conversations with somebody, somebody whoever they are from another place. And of course the premise is that if they have the technology to fly here, they obviously must be from another world.
 
