@@ -345,19 +345,37 @@ Oh, I'm doing pretty good. Talking from KARN radio station in Little Rock. Appre
 Yes, sir.
 
 [00:47:56] Caller 1 (Truett):  
-I Ed Dames was talking about the kill shot, I was curious. In the past, you've talked about how you really don't want to use the collective mind power of your audience to influence weather conditions and things. And of course, with something like the kill shot, it would happen before we would know it, so we would have to do it way beforehand. But I was wondering if you'd ever recant that decision in order to perhaps stop imminent death on Earth of all life that there is. I guess, but
+I- Ed Dames was talking about the kill shot. I was curious. In the past, you've talked about how you really don't want to use the collective mind power of your audience to influence weather conditions and things. And of course, with something like the kill shot, it would happen before we would know it, so we would have to do it way beforehand. But I was wondering if you'd ever recant that decision in order to perhaps stop imminent death on Earth of all life that there is, I guess, but-
 
 [00:48:29] Art Bell:  
-Yeah, well, one I've always said, sir, is that I will stop toying with it. I will stop experimenting with it. But I've always had a caveat that if something was coming our way that would virtually wipe out mankind. Then, at that point, I guess we wouldn't have much to lose, would we? So, if I see signs that that go even beyond what we see tonight, then yes, yes, yes. So that's your answer, yes. But you know, if we have no warning, if it's like you know a solar bullet that comes with all of eight minutes to get ready for it, then there's not much we can do.
+Yeah, well, what I've always said, sir, is that I will stop toying with it. I will stop experimenting with it. But I've always had a caveat that if something was coming our way that would virtually wipe out mankind, then, at that point, I guess we wouldn't have much to lose, would we? So-
+
+[00:48:50] Caller 1 (Truett):  
+Right. Right.
+
+[00:48:51] Art Bell:  
+If I see signs that go even beyond what we see tonight, then yes, yes.
+
+[00:48:59] Caller 1 (Truett):  
+Yes. Yes, that's definitely-
+
+[00:49:00] Art Bell:  
+So that's your answer, yes.
+
+[00:49:02] Caller 1 (Truett):  
+That's the only logical answer.
+
+[00:49:02] Art Bell:  
+But, you know, if we have no warning, if it's like you know a solar bullet that comes with all of eight minutes to get ready for it, then there's not much we can do.
 
 [00:49:12] Caller 1 (Truett):  
-Right. Well, I guess there's probably going to be no warning at all. Really, for something like a kill shot from the sun, we wouldn't know anyway. So we would have to do some kind of for for plan for it. I'm not sure what the word is, but on the other thing you were talking about, what is these what's happening to humankind now that we're wanting to kill innocent civilians? I'm coming to the conclusion that it's all about capitalism. I mean, when you look at these people over in other countries who are committing themselves, you know, committing suicide with themselves, and because they had no other alternative or option, I'm sure a lot of it has to do with lack of resources, lack of money, lack of anything to- lack of-
+Right. Well, I guess there's probably going to be no warning at all. Really, for something like a kill shot from the sun, we wouldn't know anyway. So we would have to do some kind of foreplan for it. I'm not sure what the word is. But on the other thing you were talking about, what is- these- what's happening to humankind now that we're wanting to kill innocent civilians? I'm coming to the conclusion that it's all about capitalism. I mean, when you look at these people over in other countries who are committing themselves, you know, committing suicide with themselves, and because they had no other alternative or option, I'm sure a lot of it has to do with lack of resources, lack of money, lack of anything to- lack of-
 
 [00:49:53] Art Bell:  
 I don't believe it. Listen, let me stop you. I don't believe it, and here's why I don't believe it. You can look on Google. I just printed it out the other day. The United States is not one of the happiest countries. It's not one of the saddest countries, but they did a rating of happy. You know, they they went. In fact, I'll see if I can go find a list. I hope it wasn't tossed. I put it out in the living room earlier, and the Philippine people, for example, they are just most of them are terribly poor. They are so poor. Oh God, it's so sad. They're so poor. But sir, they are one of the happiest people on the face of the globe, and they, as a general rule, other than terrorism in the south, little spots of it, other than that, they don't blow themselves up. They don't do that kind of thing. And here we are, America, a big rich nation, and we have people who sequester themselves in buildings with high-powered rifles, taking out as many as they can before they're taken out. Now, what the hell's that all about?
 
 [00:51:00] Caller 1 (Truett):  
-Well. When you look at it and you talk about how these kids do their high schools and things, I can see that that's definitely not to do with capitalism. There is something crazy going on there, but
+Well, when you look at it and you talk about how these kids do their high schools and things, I can see that. That's definitely not to do with capitalism. There is something crazy going on there, but I just-
 
 [00:51:09] Art Bell:  
 There really is, and it's not capitalism because, as I point out here, it's just as poor as poor can be. America, by contrast, with the Philippine Islands or many other nations, is insanely rich, and yet we have these things going on. I just don't I don't get it.
@@ -728,7 +746,7 @@ I would say that would be purgatory.
 Purgatory.
 
 [01:27:41] Caller 9 (Donna):  
-Your soul- Correct. I mean, whether you're going to go to heaven or hell, and and what's what's what's what it taught me about seeing all this and trying to actually convince people to come look and is that my I've never been more sound in my spirituality and I believe that what everybody chooses for their spirituality is it's not shown there you know there's no right, there's no wrong religion. There's you know it's absolutely just beautiful it's peaceful you know I mean it may be scary to other people but I believe that's what the world is missing is that if they could see that there is good and there is bad and it's right there in front of their eyes I mean it it happens every other day you can see it.
+Your soul- Correct. I mean, whether you're going to go to heaven or hell. And what it taught me about seeing all this and trying to actually convince people to come look is that I've never been more sound in my spirituality. And I believe that what everybody chooses for their spirituality, it's not shown there. You know, there's no right, there's no wrong religion. There's- You know, it's absolutely just beautiful. It's peaceful. You know, I mean, it may be scary to other people, but I believe that's what the world is missing, is that if they could see that there is good and there is bad and it's right there in front of their eyes. I mean, it happens every other day. You can see it.
 
 [01:28:25] Art Bell:  
 All right.
@@ -746,13 +764,19 @@ you know?
 All right, Donna, I would like you to please, make an effort to go ahead and email me whatever you've got. Anything that would prove to people that there is a good and there is an evil, and that these are real entities, would perhaps go a long way in changing the world. Science is closing in, I believe, on what many of us consider to be the paranormal. All of the things that we talk about on this program, science really, truly is beginning to close in on proving some of these things. And if not in our lifetimes, then the lifetimes of our children. I think that science and paranormal are going to merge in so many areas. There may be some areas of the paranormal that science will actually be able to prove are simply myth or people's imaginations or what have you, but all of it clearly is not. And in several areas, science is starting to close in. And I kind of wonder what will happen when science makes a definitive statement about some aspect or aspects of the paranormal and verifies them. It'll cause people to think, and perhaps that will be a very good thing. East of the Rockies, way down in Houston, Texas, John, you're on the air.
 
 [01:29:48] Caller 10 (John):  
-Hello, I wanted to tell you that I passed a couple of psychological exams and and psychological
+Hello. And I wanted to tell you that I passed a couple of psychological exams and psychological-
 
 [01:29:57] Art Bell:  
 Congratulations, I guess.
 
 [01:29:58] Caller 10 (John):  
-Psychological oral boards for police exams and so forth, and I'm in law enforcement now. In reference, it's just to talk about credibility. In reference to Ed Dames' predictions and all his remote viewing, it's something that that's in the Bible that says all things work together for the good of them who are the called of Christ Jesus. And then I'm also there's nothing under the sun that is new, and all that has been will be. That's something Solomon said. And then I'm also I don't concern myself with things that are too profound for me. Now I want you to know that I was advised today by a fellow employee that biometric jails will soon be coming online.
+Psychological oral boards for police exams and so forth, and I'm in law enforcement now.
+
+[01:30:04] Art Bell:  
+Okay.
+
+[01:30:04] Caller 10 (John):  
+In reference- It's just to talk about credibility. In reference to Ed Dames' predictions and all his remote viewing, it's something that that's in the Bible that says all things work together for the good of them who are the called of Christ Jesus. And then I'm also there's nothing under the sun that is new, and all that has been will be. That's something Solomon said. And then I'm also I don't concern myself with things that are too profound for me. Now I want you to know that I was advised today by a fellow employee that biometric jails will soon be coming online.
 
 [01:30:40] Art Bell:  
 What is a biometric jail?

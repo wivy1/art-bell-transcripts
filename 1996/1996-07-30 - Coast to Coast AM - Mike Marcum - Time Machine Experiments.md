@@ -2515,22 +2515,22 @@ Hi, Dave.
 Yeah, I got a question for you, Madman. Why do you associate the disappearance of the object directly with time?
 
 [01:31:31] Mike Marcum:  
-Heck, I got I asked that question last time too. It just well, not heck over the past. I didn't really at first. I didn't really know what to think. I the heck, I thought he maybe like teleported or something like that. But but
+Heck, I got asked that question last time too. It just- Well, not- Heck, over the past- At first, I didn't really know what to think. Heck, I thought it maybe, like, teleported or something like that. But- But-
 
 [01:31:50] Caller 13 (Dave):  
-You
+Do you-
 
 [01:31:50] Mike Marcum:  
-Well, basically it fits like basically all the current quantum physics theories and stuff like that. But
+Well, basically it fits like basically all the current quantum physics theories and stuff like that. But-
 
 [01:32:00] Caller 13 (Dave):  
 Have you explored any other possibilities? So maybe the bending of light waves or something to describe like
 
 [01:32:07] Mike Marcum:  
-Well, yeah, that's the last thing I can too. I mean, like similar to what the double slit experiment people set out to do, but they turned it turned up they ended up messing up time. That's why I was concerned that possibility too. Like I like like I said last time I was on the show, maybe I made it really intense, made it feel intense enough
+Well, yeah, that's what I was thinking too. I mean, like, similar to what the Philadelphia Experiment people set out to do, but they ended up messing up time. That's why I was considering that possibility too. Like I said last time I was on the show, maybe I made a really intense magnetic field intense enough to bend light.
 
 [01:32:24] Art Bell:  
-To be alive. Now I know. Let me ask this, Madman. Are you not at all concerned that, like in the Philadelphia experiment? Yeah, sure. You'll go through something, all right. But what is the garage floor made out of?
+Now, I know- Let me ask this, Madman. Are you not at all concerned that, like in the Philadelphia experiment? Yeah, sure. You'll go through something, all right. But what is the garage floor made out of?
 
 [01:32:39] Mike Marcum:  
 Concrete.

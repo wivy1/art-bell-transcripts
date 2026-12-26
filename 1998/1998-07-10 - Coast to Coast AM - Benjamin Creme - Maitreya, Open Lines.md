@@ -1850,19 +1850,25 @@ Yeah, he did.
 Why do you hope Gary North is listening?
 
 [02:13:02] Caller 19 (Scott):  
-Well, because he said that he's talking about Japan and how the Asian market went down, and
+Well, because he said that he's talking about Japan and how the Asian market went down, and-
 
 [02:13:08] Art Bell:  
-Yes,
+Yes.
 
 [02:13:08] Caller 19 (Scott):  
-It affected us. We said the next time the Asian market goes down is when this supposed
+It affected us. Well, he said the next time the Asian market goes down is when this supposed-
 
 [02:13:15] Art Bell:  
-Yeah
+Yeah.
 
 [02:13:16] Caller 19 (Scott):  
-Is supposed to come up. Well, as Gary North said, April 1, 1999, is when they hit fiscal year 2000, and of course, what's going to happen to the financial markets?
+Is supposed to come up.
+
+[02:13:18] Art Bell:  
+Yeah.
+
+[02:13:18] Caller 19 (Scott):  
+Well, as Gary North said, April 1, 1999, is when they hit fiscal year 2000, and of course, what's going to happen to the financial markets?
 
 [02:13:29] Art Bell:  
 I don't know.
@@ -2357,13 +2363,19 @@ I have another theory.
 Okay.
 
 [02:37:51] Art Bell:  
-It's because of the proliferation of mobile homes. You know, I think some sort of magnetic thing that happens when you get a bunch of mobile homes together, it creates some sort of
+It's because of the proliferation of mobile homes.
 
-[02:38:02] Caller 24 (Hans):  
-That's right
+[02:37:55] Caller 24 (Hans):  
+You know, I think there's some sort of magnetic thing that happens when you get a bunch of mobile homes together. It creates some sort of-
+
+[02:38:02] Art Bell:  
+That's right.
+
+[02:38:03] Caller 24 (Hans):  
+Field and vortex.
 
 [02:38:03] Art Bell:  
-Field and vortex. That's right. So why is it not equally reasonable to say it's the proliferation of mobile homes? More mobile homes, more tornadoes.
+That's right. That's right. So why is it not equally reasonable to say it's the proliferation of mobile homes? More mobile homes, more tornadoes.
 
 [02:38:11] Caller 24 (Hans):  
 No, that's a good enough reason for me.
@@ -2711,13 +2723,19 @@ $9.50.
 $9.50. Do you want to make more?
 
 [02:52:06] Caller 28:  
-Yeah. Well, that's not the point. I guess that's not the problem. I guess the
+Yeah. Well, that's not the point. I guess that's not the problem. I guess the need for money-
 
 [02:52:10] Art Bell:  
 Do you lust? Do you lust for $13 an hour or $16 an hour?
 
 [02:52:16] Caller 28:  
-I guess there's a fine line, maybe. You know, I think though that there are some people in the world that money has become their god, and that's where it becomes a sin. One thing that's interesting about communism and or socialism is that you know a lot of people have the idea that it they share the wealth program but every country in the world that's ever you know foisted communism onto its people has been a consolidate control the wealth program and you know which brings up an interesting thing that I've been studying that oftentimes communist movements have been started by rich guys there are several books that you can get from I forget the author's name but he writes about communism and the rise I think his argument was like Wall Street and the rise of Bolshevism and Wall Street the rise of Hitler he has like four books
+I guess there's a fine line, maybe.
+
+[02:52:18] Art Bell:  
+Yes.
+
+[02:52:18] Caller 28:  
+You know, I think, though, that there are some people in the world that money has become their god, and that's where it becomes a sin. One thing that's interesting about communism and/or socialism is that, you know, a lot of people have the idea that it's a "share the wealth" program, but every country in the world that's ever, you know, foisted communism onto its people has been a "consolidate and control the wealth" program. And, you know, which brings up an interesting thing that I've been studying, that oftentimes communist movements have been started by rich guys. There are several books that you can get from- I forget the author's name, but he writes about communism and- or the rise, or- I think his argument was like Wall Street and the rise of Bolshevism and Wall Street, the rise of Hitler. He has like four books.
 
 [02:53:09] Art Bell:  
 You know pure communism sounds good and when I say pure I mean pure. I have seen no example of it on this planet yet, because it always becomes perverted, and those with the power take the money.
