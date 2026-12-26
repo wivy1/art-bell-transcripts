@@ -2436,7 +2436,7 @@ Well, I do, and if I had to guess, it would be an emergency operation. First, wi
 
 Could that occur concurrent with the hearings? Yes, it could, if they pushed it. It seems a lot to get going, but certainly it could. Is it likely to occur? Yes. Is it a diversion? Well, yeah, you could view it that way. Is it time to be a diversion if it occurs this week? Then possibly. I don't know. These accusations and allegations about diversion are made all the time, and who am I to say that some of them are not so?
 
-Wildcard line, you're on the air. Hi.
+East of the Rockies, you're on the air. Hello.
 
 [02:17:30] Caller 33:  
 Turn down the turn down the radio. Hi, Art. We have a you're gonna have we have a good question for your guest.
@@ -2445,7 +2445,13 @@ Turn down the turn down the radio. Hi, Art. We have a you're gonna have we have 
 Yes.
 
 [02:17:36] Caller 33:  
-Have you heard the theory that at least one explanation for those photographs that there is a disease. What is it called? What's the name of the disease? Patau syndrome. Have you heard that? P A T A U.
+Have you heard the theory that at least one explanation for those photographs that there is a disease. What is it called? What's the name of the disease?
+
+[02:17:45] Unknown Speaker 1:  
+Patau.
+
+[02:17:46] Caller 33:  
+Patau syndrome. Have you heard that? P A T A U.
 
 [02:17:50] Art Bell:  
 Vaguely, which does what?

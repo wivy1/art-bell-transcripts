@@ -1371,16 +1371,16 @@ No. I've given you enough facts already. Look, here's one for you. Does Charles 
 Right. And actually, we were having a lot of earthquakes when they were doing that. Well, what we do is those do generate earthquakes. Okay. And excuse me, they do. Yeah, yeah. It's a blast. It's a high high energy blast, and so it will be recorded as a quake. And so we list the magnitude that that detonation generated. And so I think the largest one they generated was a five six, relatively a firecracker compared to what the Chinese do on a routine basis.
 
 [02:10:37] Art Bell:  
-Except, what about this question? Now that five six is a little firecracker, but can one event trigger another event? If
+Except, what about this question? Now that five six is a little firecracker, but can one event trigger another event?
 
 [02:10:48] Charles Watson:  
-Blasts are really high energy and they don't carry a lot of a lot of umpt worth, there's just no there's nothing to
+If blasts are really high energy and they don't carry a lot of a lot of oomph with it, there's just no- there's nothing to, to do that.
 
-[02:11:00] Art Bell:  
-To do that, unless you put it in exactly the wrong place. Yeah,
+[02:11:01] Art Bell:  
+Unless you put it in exactly the wrong place.
 
-[02:11:03] Charles Watson:  
-For example, back in the the '60s, the '50s and 50s when they were doing nuclear detonations down in the test site in southern Nevada. Nevada. They were exploding underground, and there are there were some faults within the test site that did rupture and cause significant displacement.
+[02:11:06] Charles Watson:  
+Yeah, for example, back in the the '60s, the '50s and 50s when they were doing nuclear detonations down in the test site in southern Nevada. Nevada. They were exploding underground, and there are there were some faults within the test site that did rupture and cause significant displacement.
 
 [02:11:27] Art Bell:  
 Really?

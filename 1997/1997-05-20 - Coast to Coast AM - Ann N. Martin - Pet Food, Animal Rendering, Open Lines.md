@@ -2338,13 +2338,19 @@ I used to.
 And I can't tell you this second what I would do under those circumstances. I would talk to my wife, and I would ask her how she wanted to proceed. I think I'm telling you what I would do.
 
 [02:28:34] Caller 25 (Matthew):  
-I used to. I used to work in delivery room, and in cases like what you're stating, you know, where the baby looks like it's going to take the mother's life, if they can ask the mother, they do. If they can't ask the mother, the doctors that I worked with lots of times would just automatically take the baby's wife. They wouldn't even ask the husband.
+I used to. I used to work in delivery room, and in cases like what you're stating, you know, where the baby looks like it's going to take the mother's life,
+
+[02:28:42] Art Bell:  
+Mm-hmm.
+
+[02:28:43] Caller 25 (Matthew):  
+if they can ask the mother, they do. If they can't ask the mother, the doctors that I worked with lots of times would just automatically take the baby's life. They wouldn't even ask the husband.
 
 [02:28:52] Art Bell:  
 Well,
 
 [02:28:52] Caller 25 (Matthew):  
-They would just try to save.
+They would just try to save the mother.
 
 [02:28:53] Art Bell:  
 That's screwed. I think that's screwed. Was that clear enough for you?

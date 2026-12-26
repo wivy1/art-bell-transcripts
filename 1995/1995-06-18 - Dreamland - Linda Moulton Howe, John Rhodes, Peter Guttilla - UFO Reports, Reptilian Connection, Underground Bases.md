@@ -1198,10 +1198,10 @@ Well, I do know that the according to RAND Corporation documents and the documen
 It sure is.
 
 [01:46:40] John Rhodes:  
-It appears from what I've been able to see that, as far as tectonic plate shift and earthquakes, most earthquakes happen on a fairly shallow level, and there is a theory out that the deeper you go, the actual it is safer for you to be, and that if anything did shift over you, with the current technology, with like the nuclear boring tunnel boring machines that they have, that you could just drill your way out. As far as as far as the as far as the screams and everything, had
+It appears from what I've been able to see that, as far as tectonic plate shift and earthquakes, most earthquakes happen on a fairly shallow level, and there is a theory out that the deeper you go, the actual it is safer for you to be, and that if anything did shift over you, with the current technology, with like the nuclear boring tunnel boring machines that they have, that you could just drill your way out. As far as as far as the as far as the screams and everything,
 
 [01:47:15] Art Bell:  
-You ever heard that report?
+Had you ever heard that report?
 
 [01:47:16] John Rhodes:  
 Yeah, I'd heard the report. I mean, did they drill through the ceiling of hell?

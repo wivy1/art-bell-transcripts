@@ -62,7 +62,7 @@ Oh my! Now that would tend to validate, particularly the timespan you're talking
 Yes.
 
 [00:07:53] Art Bell:  
-They're on milk cartons and all the rest of it, and generally it's assumed that one parent took them, or they were kidnapped and killed, or you know, who knows? Annabun milk cartons. It is your view, isn't it, that some of them end up as meals?
+They're on milk cartons and all the rest of it, and generally it's assumed that one parent took them, or they were kidnapped and killed, or you know, who knows? They end up on milk cartons. It is your view, isn't it, that some of them end up as meals?
 
 [00:08:09] Don Zaidle:  
 Yes. Let me give you one example. There was a little three-year-old boy playing in the front yard of his family's cabin in the San Bernardino Mountains, California, disappeared. A search party followed his tennis shoe tracks on the dirt path that led away from the cabin and up to the top of this little ridge, about 100 yards distant. At the top of that ridge, his tracks converged with the tracks of a mountain lion. Only the mountain lion's tracks led away. Now you tell me what happened to him. In 1994,

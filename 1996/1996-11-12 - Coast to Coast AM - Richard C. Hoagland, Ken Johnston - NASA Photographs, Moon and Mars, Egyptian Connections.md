@@ -1143,10 +1143,10 @@ And Mr. Hoagland, it's a pleasure to talk to you. I bought your tape, Monuments 
 Yes.
 
 [01:52:29] Caller 5:  
-I'm wondering. You say we went to the Moon to gain knowledge. Are you, by any chance, unwittingly referring to some sort of cache of records? And if I can ask you, also, do you know offhand if Arthur C. Clarke is a Freemason? Some of the things you said remind me eerily of 2001 and the astronauts going to Mars to find that monolith and so on and so on. Oh, that is such a good
+I'm wondering. You say we went to the Moon to gain knowledge. Are you, by any chance, unwittingly referring to some sort of cache of records? And if I can ask you, also, do you know offhand if Arthur C. Clarke is a Freemason? Some of the things you said remind me eerily of 2001 and the astronauts going to Mars to find that monolith and so on and so on.
 
-[01:52:58] Art Bell:  
-Question, and I'm not going to let Richard answer it until we get back from break. It is really, really a good question. I wonder if Arthur C. Clarke is a Mason. We'll find out. All right, everybody. In some markets, we'll break away now. Other markets will continue. You've been listening to Richard C. Hoagland and earlier Ken Johnston as guests, and this is pretty dramatic stuff.
+[01:52:56] Art Bell:  
+Oh, that is such a good question, and I'm not going to let Richard answer it until we get back from break. It is really, really a good question. I wonder if Arthur C. Clarke is a Mason. We'll find out. All right, everybody. In some markets, we'll break away now. Other markets will continue. You've been listening to Richard C. Hoagland and earlier Ken Johnston as guests, and this is pretty dramatic stuff.
 
 [01:53:23] Caller 5:  
 I didn't hear that, man. Oh, it's been in the car for about an hour.

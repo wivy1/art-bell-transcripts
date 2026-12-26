@@ -1419,7 +1419,19 @@ Well, finally, somebody's speaking in absolutes. I'm sure that if you go back an
 Or because he's a really interesting guy.
 
 [02:51:55] John Hogue:  
-Well, and he made predictions. What made him interesting? Right. It wasn't his. It wasn't his rosewater recipes or how he loved to cook black cherries, which he also wrote about.
+Well, and he made predictions. What made him interesting?
+
+[02:51:58] Art Bell:  
+Right.
+
+[02:51:58] John Hogue:  
+It wasn't his. It wasn't his rosewater recipes or how he
+
+[02:52:03] Art Bell:  
+Mm-hmm.
+
+[02:52:03] John Hogue:  
+loved to cook black cherries, which he also wrote about.
 
 [02:52:06] Art Bell:  
 Right. Okay. All right. Thank you very much. And let's see if we can go here. Oh, good. Thank God, you're on the air with John Hogue. Hello.

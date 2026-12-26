@@ -777,22 +777,40 @@ Yes, but I had something that Art Bell has spoken about many times, and that is 
 1972\. And they examined you.
 
 [01:24:28] Caller 1:  
-Yes, and he said I was sensitive, and I said, Well, how do I get rid of this? And he said, He said it's a gift, and I said I call it a curse. And he said, No, you should learn how to get more of it, but also learn to direct your energy someplace
+Yes, and he said I was sensitive, and I said, Well, how do I get rid of this? And he said, He said it's a gift, and I said I call it a curse. And he said, No, you should learn how to get more of it, but also learn to direct your energy someplace else.
 
 [01:24:52] Art Bell:  
-Else. Is it? Yeah, that's actually kind of an interesting question. A lot of people regard any sensitive ability they have more as a curse than as a blessing. What would you say to them, Doctor?
+Is it?
+
+[01:24:52] Caller 1:  
+That's it.
+
+[01:24:53] Art Bell:  
+Yeah, that's actually kind of an interesting question. A lot of people regard any sensitive ability they have more as a curse than as a blessing. What would you say to them, Doctor?
 
 [01:25:06] R. Leo Sprinkle:  
-Oh, you're talking to me? Sure. I would say treat it as a curse as long as that's the way you feel about it. The way you feel about it. But as soon as you're ready to relieve yourself of the curse, then see it as a blessing and work with it. And that's the same way whether it's a UFO experience, whether it's an out-of-body experience, whether it's premonitions or whatever. For example, I worked with a nurse who would get impressions about when a patient was going to die, and she didn't know whether to hold it back or blurt it out, and so she was accused of being a witch and blah blah blah. Well, I suggested to her that she could talk with relatives and say, you know, I had a dream. If you called it a dream instead of a vision, it's easier for people to accept. And she said, I had a dream that your uncle was not doing well. Maybe you want to stop by and see him. And they'd stop by that weekend and see him, and then he'd die. And they said, Oh, thank you so much. And so she learned how to present the information in a way that was meaningful to the relatives rather than was threatening or
+Oh, you're talking to me?
+
+[01:25:07] Art Bell:  
+Sure, sure.
+
+[01:25:08] R. Leo Sprinkle:  
+I would say treat it as a curse as long as that's-
+
+[01:25:13] Art Bell:  
+The way you feel about it?
+
+[01:25:14] R. Leo Sprinkle:  
+The way you feel about it. But as soon as you're ready to relieve yourself of the curse, then see it as a blessing and work with it. And that's the same way whether it's a UFO experience, whether it's an out-of-body experience, whether it's premonitions or whatever. For example, I worked with a nurse who would get impressions about when a patient was going to die, and she didn't know whether to hold it back or blurt it out, and so she was accused of being a witch and blah blah blah. Well, I suggested to her that she could talk with relatives and say, you know, I had a dream. If you called it a dream instead of a vision, it's easier for people to accept. And she said, I had a dream that your uncle was not doing well. Maybe you want to stop by and see him. And they'd stop by that weekend and see him, and then he'd die. And they said, Oh, thank you so much. And so she learned how to present the information in a way that was meaningful to the relatives rather than was threatening or
 
 [01:26:05] Art Bell:  
 Sure.
 
 [01:26:06] Art Bell:  
-Oh no, sure, no, that makes all the sense in the world, and I suppose that would be called a wise use. Then
+Oh no, sure, no, that makes all the sense in the world, and I suppose that would be called a wise use.
 
 [01:26:14] R. Leo Sprinkle:  
-She felt better about herself that she was able to help people rather than be feared by them.
+Then she felt better about herself that she was able to help people rather than be feared by them.
 
 [01:26:19] Art Bell:  
 I've talked to people, doctor, some of the famous cases of near-death experiences, for example, who, following the near-death experience, they had a sudden floodgate opening of psychic ability, which faded then over years as they continued to live on. But was extremely strong, so strong after the near-death experience that it was like cacophony of voices flooding into their brain.

@@ -1244,10 +1244,28 @@ So when we were in this house, I mean, I can count on two fingers how many times
 That's Latin
 
 [01:32:30] Brendan Cook:  
-For "I will not serve," which that absolutely you know I the
+For "I will not serve,"
+
+[01:32:33] Art Bell:  
+Okay.
+
+[01:32:34] Brendan Cook:  
+which that absolutely you know I the
 
 [01:32:38] Jimmy Chunga:  
-You talk about hearing EVP in different languages. We've become really terrified when you start hearing EVP in Latin, which is you know a dead language. People don't know it, especially in the United States, and you know unless you're a devout Catholic, you don't really know much of it at all, and you know when we've got this skeptic in our group that comes running to me and says, "Hey, we got to get the hell out of here," because you know. And Brendan, the term for people who don't know, "I will not serve," was said by was said by what? I will not serve in Latin was said. Who our angel? I'm. Well, it was said. It was said by Satan.
+You talk about hearing EVP in different languages. We've become really terrified when you start hearing EVP in Latin, which is you know a dead language. People don't know it, especially in the United States, and you know unless you're a devout Catholic, you don't really know much of it at all, and you know when we've got this skeptic in our group that comes running to me and says, "Hey, we got to get the hell out of here," because you know. And Brendan, the term for people who don't know, "I will not serve," was said by was said by-
+
+[01:33:15] Brendan Cook:  
+What?
+
+[01:33:16] Jimmy Chunga:  
+I will not serve in Latin was said-
+
+[01:33:20] Brendan Cook:  
+To our angel? I'm-
+
+[01:33:22] Jimmy Chunga:  
+Well, it was said. It was said by Satan.
 
 [01:33:25] Brendan Cook:  
 Well, yeah. Oh, yeah. I'm sorry.
