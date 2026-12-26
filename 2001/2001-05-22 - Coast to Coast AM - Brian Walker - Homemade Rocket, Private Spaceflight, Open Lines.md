@@ -1625,7 +1625,7 @@ Well, remember, I'm building in Bend. I'm up launching it.
 Right. No, I understand. Okay. But what I'm asking about is how the people of Bend, Oregon, take all this.
 
 [01:53:35] Brian Walker:  
-There's been a few stories that have run locally, and you know, most people are pretty excited about it. In general, I've had my website's been hit about six million times since June, and I've had thousands and thousands of emails, and 99% of them are all extremely positive and uplifting, and just wonderful to read. People, some people write very poetic things. That you know, the challenge that I put forth before me, and the way that I'm trying to approach a childhood dream, is enough to cause them to look at their own dreams and things.
+There's been a few stories that have run locally, and you know, most people are pretty excited about it. In general, I've had my website's been hit about 6 million times since June, and I've had thousands and thousands of emails, and 99% of them are all extremely positive and uplifting, and just wonderful to read. People, some people write very poetic things. That you know, the challenge that I put forth before me, and the way that I'm trying to approach a childhood dream, is enough to cause them to look at their own dreams and things.
 
 [01:54:13] Art Bell:  
 Sure, I mean, remember, folks, the shuttle you watch in this long, laborious launch. In the case of Brian, it says he'll be gone, out of sight, in 15 seconds. Is that really true?

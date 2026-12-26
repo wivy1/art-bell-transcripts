@@ -526,7 +526,7 @@ Yes, I would say that. I think that it would pay instead of you know looking at 
 You must admit, though, Seth, that in terms of an answer, this is not or doesn't seem to be an amateur attempt. In other words, the differences are subtle and interesting and meaningful. So whoever did this was quite clever, if it was a hoax.
 
 [00:28:58] Seth Shostak:  
-Exactly, but I do believe, and I hope I'm not wrong in this, that there are clever people in Britain, and indeed this is not the first crop circle that has appeared next to this observatory. As a matter of fact, in fact, I kind of wonder why they put it next to this observatory at all. Why didn't they put it in Arecibo, where the message came from? They know the size of the Arecibo dish, and it surely must occur to them that the one they put it next to is twelve times smaller in diameter.
+Exactly, but I do believe, and I hope I'm not wrong in this, that there are clever people in Britain, and indeed this is not the first crop circle that has appeared next to this observatory. As a matter of fact, in fact, I kind of wonder why they put it next to this observatory at all. Why didn't they put it in Arecibo, where the message came from? They know the size of the Arecibo dish, and it surely must occur to them that the one they put it next to is 12 times smaller in diameter.
 
 [00:29:23] Art Bell:  
 Well, if they did it in Arecibo, they'd have to do it in trees and jungle.

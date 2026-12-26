@@ -716,7 +716,7 @@ That's right. A budding Type One system could be ripped apart by a wandering bla
 At Type Two.
 
 [00:53:44] Michio Kaku:  
-At Type Two, because Type Two, by definition, is a civilization that has stellar energies. They play with stars. By definition, their energy output is about a hundred billion times the output of the Earth, and they play with stars. It's a federation of Planets, Star Trek, is an emerging Type II civilization that can just begin to play with stars. So, if there was a wandering black hole and you had a Type II civilization, they'd be able to deflect it. 
+At Type Two, because Type Two, by definition, is a civilization that has stellar energies. They play with stars. By definition, their energy output is about 100 billion times the output of the Earth, and they play with stars. It's a federation of Planets, Star Trek, is an emerging Type II civilization that can just begin to play with stars. So, if there was a wandering black hole and you had a Type II civilization, they'd be able to deflect it. 
 
 And if you were Type III, then of course you exist on many star systems, and then of course you are literally invulnerable. You simply move to another star system, or simply bounce that black hole back where it came from. But that's if you're Type III, and that of course requires about, you see, a billion billion times the energy output of the Earth.
 
@@ -864,7 +864,7 @@ And he said, well, yeah. He calculated would be equivalent to about maybe a few 
 Well, there are, but there are people in your line of work who are contemplating this sort of thing.
 
 [01:08:39] Michio Kaku:  
-Yes, but again, the energy output is that of a Type II civilization. You would have to be at least Type II before you can even conceive of playing with the energy output of a star. Okay, and a hundred trillion trillion degrees, of course, is a trillion times the temperature of a supernova.
+Yes, but again, the energy output is that of a Type II civilization. You would have to be at least Type II before you can even conceive of playing with the energy output of a star. Okay, and a hundred trillion trillion degrees, of course, is 1 trillion times the temperature of a supernova.
 
 [01:08:59] Art Bell:  
 Right,

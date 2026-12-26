@@ -763,13 +763,13 @@ Well, we're talking about machines made out of atoms, and of course that's what 
 How small is an atom?
 
 [00:45:19] Ralph Merkle:  
-It's really small. Well, your arm is about a meter long, right? And if you take a thousand times smaller than your arm, you're down to one millimeter, right? Which is small, but you can still see it.
+It's really small. Well, your arm is about a meter long, right? And if you take 1,000 times smaller than your arm, you're down to one millimeter, right? Which is small, but you can still see it.
 
 [00:45:35] Art Bell:  
 Not good as an arm, though.
 
 [00:45:37] Ralph Merkle:  
-It's pretty small at that point. Yeah. If you go down a thousand times again, you hit a micrometer. Now, a micrometer is so small you can't see it, but if you use the best optical microscope, you'd barely be able to see it.
+It's pretty small at that point. Yeah. If you go down 1,000 times again, you hit a micrometer. Now, a micrometer is so small you can't see it, but if you use the best optical microscope, you'd barely be able to see it.
 
 [00:45:54] Art Bell:  
 Okay.

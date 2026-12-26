@@ -323,7 +323,7 @@ In fact, this actually didn't happen just four or five times.
 No, it happened about 34 times altogether.
 
 [00:25:38] Art Bell:  
-Thirty-four times over the next several months.
+34 times over the next several months.
 
 [00:25:41] Stan Romanek:  
 Exactly.

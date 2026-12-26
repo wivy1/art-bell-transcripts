@@ -1322,7 +1322,7 @@ Well, it's the the Tesla coil is a transformer,
 Right?
 
 [02:02:30] James McCanney:  
-Hooked to an amplifier, and basically the way it works is you have a trigger on a DC power supply, and that trigger snaps, let's say, thirty times a second.
+Hooked to an amplifier, and basically the way it works is you have a trigger on a DC power supply, and that trigger snaps, let's say, 30 times a second.
 
 [02:02:42] Art Bell:  
 Uh-huh.

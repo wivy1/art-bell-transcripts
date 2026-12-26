@@ -742,7 +742,7 @@ Eighty. Yeah, they claimed it was a hundred, but it's been recently recalibrated
 That sure is a big bomb.
 
 [01:17:42] Michio Kaku:  
-As a huge bomb, it created tremendous amounts of fallout. It was logged on all the seismographs around the country. It really scared the hell out of a lot of people when that big bomb was detonated. Our bombs tend to be smaller, less than 20 megatons. Twenty megatons is the largest of the bombs, and again, that in turn is a thousand times bigger than the Hiroshima bomb, which was only 20 kilotons worth of TNT.
+As a huge bomb, it created tremendous amounts of fallout. It was logged on all the seismographs around the country. It really scared the hell out of a lot of people when that big bomb was detonated. Our bombs tend to be smaller, less than 20 megatons. Twenty megatons is the largest of the bombs, and again, that in turn is 1,000 times bigger than the Hiroshima bomb, which was only 20 kilotons worth of TNT.
 
 [01:18:06] Art Bell:  
 Yeah.

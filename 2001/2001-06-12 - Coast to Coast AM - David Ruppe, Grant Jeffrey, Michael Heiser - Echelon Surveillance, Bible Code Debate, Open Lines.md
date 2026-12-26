@@ -2746,7 +2746,7 @@ How you doing?
 Fine.
 
 [04:39:49] Caller 23 (Dave):  
-First of all, I got a question for you. Why does my phone only ring your number say twenty times, and then I get this operator coming on saying your party does not answer?
+First of all, I got a question for you. Why does my phone only ring your number say 20 times, and then I get this operator coming on saying your party does not answer?
 
 [04:39:58] Art Bell:  
 Part of the new world order.

@@ -1742,7 +1742,7 @@ Mr. McCarthy, you got me confused in a couple of points. If you're making these 
 Well, why hold it? Hold it one at a time. Wil.
 
 [02:33:27] Wil McCarthy:  
-Well, first of all, the quantum dots themselves, the quantum dot device, is not smaller than an atom. It's considerably larger than an atom. You would need thousands of atoms to construct the device. Maybe tens of thousands or more. The electron bundle itself, the artificial atom is slightly larger than a natural atom. In general, for devices that operate at room temperature, you'd find that the artificial atoms were maybe fifty times the size of a natural atom.
+Well, first of all, the quantum dots themselves, the quantum dot device, is not smaller than an atom. It's considerably larger than an atom. You would need thousands of atoms to construct the device. Maybe tens of thousands or more. The electron bundle itself, the artificial atom is slightly larger than a natural atom. In general, for devices that operate at room temperature, you'd find that the artificial atoms were maybe 50 times the size of a natural atom.
 
 [02:34:01] Art Bell:  
 Interesting. All right.

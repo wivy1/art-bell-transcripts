@@ -587,7 +587,7 @@ All you're basically doing, although I don't want to oversimplify it, is shrinki
 That's right,
 
 [01:25:42] Douglas Mulhall:  
-And that's a real problem because you have to put them on these panels and mount them on roofs, and there's costs of infrastructure and everything else. We're talking about solar cells that are a thousand times thinner than the cells that exist today, and therefore can be just put on to, for example, the road surface.
+And that's a real problem because you have to put them on these panels and mount them on roofs, and there's costs of infrastructure and everything else. We're talking about solar cells that are 1,000 times thinner than the cells that exist today, and therefore can be just put on to, for example, the road surface.
 
 [01:26:03] Art Bell:  
 I get that picture: a roads, houses, whatever you would paint, it wouldn't matter. What I don't understand is where are the two wires that emerge from some point in that in the totality of that structure, that carry the current that does the job you want it to do.

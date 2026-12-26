@@ -3078,7 +3078,7 @@ Well, I'll look at that Saturday. I'm looking forward to see what it looks like.
 All right, thank you very much. It's all at `artbell.com`. What's up there now? A video, an MPEG of a ghost. It is said by some crossing the street. You make up your own mind. A picture of the new Wiltshire crop circle, 409 circles, and now, as of about three hours ago, three hours ago, a picture of a crop circle also in Wiltshire that absolutely, obviously has a face, and the resemblance to the face on Mars. It's unreal. Wildcard line, you're on the air.
 
 [03:32:49] Caller 34:  
-Hi, Art. Two quick things. Did you get a chance to read about that event that NASA reported on August 16th, where they read the radiation levels around the Earth at a thousand times normal?
+Hi, Art. Two quick things. Did you get a chance to read about that event that NASA reported on August 16th, where they read the radiation levels around the Earth at 1,000 times normal?
 
 [03:32:59] Art Bell:  
 Yes,

@@ -119,7 +119,7 @@ Yes.
 Yes. What happened? I don't like it.
 
 [00:32:10] Art Bell:  
-Okay, listen to me. What has happened is the astronomers were watching it one day recently, and by golly, it split right in two, right down the middle, right down the middle. Poof! And then when it did, it got one hundred times brighter. And you can only imagine what the astronomers who were watching at the time said when that happened.
+Okay, listen to me. What has happened is the astronomers were watching it one day recently, and by golly, it split right in two, right down the middle, right down the middle. Poof! And then when it did, it got 100 times brighter. And you can only imagine what the astronomers who were watching at the time said when that happened.
 
 [00:32:34] Caller 2 (Teresa):  
 Yeah,

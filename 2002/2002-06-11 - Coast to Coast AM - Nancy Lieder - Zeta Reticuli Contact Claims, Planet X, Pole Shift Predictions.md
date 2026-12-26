@@ -815,7 +815,7 @@ Oh yes.
 Okay. Well, I do too, and I've interviewed him many, many times, and I understand exactly what he's saying about Nibiru and what our role was. Do you buy into that that we were at one time gold mining slaves and we were created to mine gold? That's what Zecharia.
 
 [01:11:52] Nancy Lieder:  
-Partially true, gold mining slaves, yes, but the Zetas have said that the Nibiruans who were actually at least 50% larger and stronger than us, because their planet is twenty-three times the mass, and therefore they the surface gravity pressure is about 1.6 or something like that.
+Partially true, gold mining slaves, yes, but the Zetas have said that the Nibiruans who were actually at least 50% larger and stronger than us, because their planet is 23 times the mass, and therefore they the surface gravity pressure is about 1.6 or something like that.
 
 [01:12:11] Art Bell:  
 So they'd have to be big

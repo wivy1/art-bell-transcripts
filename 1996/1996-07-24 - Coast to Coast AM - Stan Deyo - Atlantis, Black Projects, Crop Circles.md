@@ -1144,7 +1144,7 @@ All right, Jan, thank you for opening your big mouth this morning for us. And yo
 Thank you, Art.
 
 [01:27:55] Art Bell:  
-All right, bye-bye. And Stan, we'll be right back to you. And I want to open two other lines, if I can. My West of the Rockies line for Hawaii. Would everybody else please hold off because there has been a series of quakes occurring in Hawaii. And then the other group I would like to open is my first time. So West of the Rockies for Hawaii at 1-800-618-8255 Hawaii only 1-800-618-8255. Everybody else hold off. Hawaii only, right now. And my first-time caller line. Let us open that for the Caribbean, the Caribbean islands only, at area code seven o two seven two seven one two two two. That's seven o two seven two seven one two two two. And everybody else, please hold off. See you there, Stan.
+All right, bye-bye. And Stan, we'll be right back to you. And I want to open two other lines, if I can. My West of the Rockies line for Hawaii. Would everybody else please hold off because there has been a series of quakes occurring in Hawaii. And then the other group I would like to open is my first time. So West of the Rockies for Hawaii at 1-800-618-8255 Hawaii only 1-800-618-8255. Everybody else hold off. Hawaii only, right now. And my first-time caller line. Let us open that for the Caribbean, the Caribbean islands only, at area code 702-727-1222. That's 702-727-1222. And everybody else, please hold off. See you there, Stan.
 
 [01:28:55] Stan Deyo:  
 I am indeed.
@@ -1446,7 +1446,7 @@ To get out of the country, so so there you are. All right. What I would like to 
 Well, okay.
 
 [01:38:23] Art Bell:  
-Well, okay. All right. It's consider it twisted. Once again, the other area I want to hear from yet is the Caribbean. So, if you're in the Caribbean, please call us at area code seven o two seven two seven one two two two. And if everybody else would please cooperate to allow them to get through from the Caribbean, seven o two seven two seven one two two two. We'll be right back.
+Well, okay. All right. It's consider it twisted. Once again, the other area I want to hear from yet is the Caribbean. So, if you're in the Caribbean, please call us at area code 702-727-1222. And if everybody else would please cooperate to allow them to get through from the Caribbean, 702-727-1222. We'll be right back.
 
 [01:39:58] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

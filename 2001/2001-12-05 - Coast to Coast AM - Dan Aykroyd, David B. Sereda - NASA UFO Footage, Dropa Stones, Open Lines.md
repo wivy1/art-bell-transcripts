@@ -1236,7 +1236,7 @@ Exactly,
 It melted. So you know, you might speculate-at least I might-I can do that-that that these beings were, they were aware that we were on the precipice of discovering a new energy source that might change this planet forever. That's what I think personally.
 
 [01:41:50] David B. Sereda:  
-Well, that's what NASA discovered, and it really gets quite advanced. The tether is that space has a lot more energy. In fact, in the tether, the measurements were ten times more than physicists had predicted.
+Well, that's what NASA discovered, and it really gets quite advanced. The tether is that space has a lot more energy. In fact, in the tether, the measurements were 10 times more than physicists had predicted.
 
 [01:42:02] Art Bell:  
 Thank you.

@@ -827,13 +827,13 @@ You could do that. What you then see on the right, under that overwhelming glare
 Well, we have a lot of atmosphere, and so pre-dawn on Earth is not like pre-dawn on Mars. They it would be far darker until the sun actually
 
 [00:58:22] Richard C. Hoagland:  
-Much darker and roughly a hundred times darker.
+Much darker and roughly 100 times darker.
 
 [00:58:24] Art Bell:  
 A hundred times, okay.
 
 [00:58:26] Richard C. Hoagland:  
-Well, because the atmosphere is a hundred times less dense.
+Well, because the atmosphere is 100 times less dense.
 
 [00:58:29] Art Bell:  
 Right?
@@ -1229,7 +1229,7 @@ Now the way you ascertain whether something is artificial from orbit is you look
 Yes.
 
 [01:12:40] Richard C. Hoagland:  
-This is on a planet where the sky is a hundred times dimmer at any given moment than it is on Earth because the air is a hundred times thinner. Put a little dust in it, but it's still nowhere near like the Earth.
+This is on a planet where the sky is 100 times dimmer at any given moment than it is on Earth because the air is 100 times thinner. Put a little dust in it, but it's still nowhere near like the Earth.
 
 [01:12:52] Art Bell:  
 Well, Richard, there's got to be some way that you can fire off an email to somebody at NASA imaging somewhere and say, "All right, so what does this mean?"

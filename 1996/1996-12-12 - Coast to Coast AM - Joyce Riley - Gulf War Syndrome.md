@@ -884,13 +884,13 @@ What does he have?
 Well, he has Guillain-Barré, a neuromuscular disease, which many of the Gulf War veterans have, and this is very tragic because it can get much much worse. And what he is saying, though, is he was with the Third AD, a MASH unit with the Third AD. The Third Armor Division is one of the sickest units, other than the 101st and the 82nd Airborne. The Third AD is one of the sickest, the hardest hit. He was with the MASH unit, taking care of those guys. Those guys, the Third and the First AD, saw many chemical casualties. There are so many people out there that know about this. We have full knowledge chemicals were used from day one by both sides in this war. Now, by denying the fact that they have had chemical exposure, they're getting worse, and they're dying. And by denying the fact they had biological exposure, they're giving the disease to other people. Now I have a an individual who has reported to me that he watched nine individuals die with chemical exposure, and he said it took an hour and thirty-seven minutes for them to die. He said it is the most godawful experience you will ever ever see, and he said my only regret is I did not put a bullet through their head and get them out of their misery. Now these people are out there, and the Pentagon is lying as fast as they can to tell everybody that that what is really the truth is not the truth. And America, you've got to come to our aid. I cannot do it alone. Art Bell cannot do it alone.
 
 [01:42:03] Art Bell:  
-All right, caller, would you contact Joyce Riley at two eight one five eight seven five four three seven.
+All right, caller, would you contact Joyce Riley at 281-587-5437.
 
 [01:42:13] Caller 9 (Ed):  
 Okay, just a second, there.
 
 [01:42:17] Art Bell:  
-Okay, I think he's going to take it off the radio again. That's two eight one five eight seven five four three seven. West of the Rockies, you're on the air with Joyce Riley.
+Okay, I think he's going to take it off the radio again. That's 281-587-5437. West of the Rockies, you're on the air with Joyce Riley.
 
 [01:42:27] Caller 10 (Jeff):  
 Hi. How you doing? My name is Jeff, and I was in the Marine Corps during Desert Storm, and I was over there for approximately about eight months. We were an amphibious unit. We were one of the first amphibious units out there, and I've talked with some of my friends who have gotten out. I am out now, and every once in a while, you know, we talk about it, but we haven't really had anyone come down with any illnesses or anything like that. I was wondering if you had heard anything about any of us veterans that were out, basically in the Gulf itself, coming down with any of the symptoms.
@@ -1232,13 +1232,13 @@ Well, you may be one of the safe units, so go ahead and get the video anyway. At
 All right. So back to the phones. Not a lot of time.
 
 [02:06:19] Art Bell:  
-The numbers here. There are two numbers. One is if you are a Gulf War vet, and that number is, and you will receive a copy of this video for free if you're a Gulf War vet. The number is two eight one five eight seven five four three seven two eight one five eight seven five four three seven. The other is for everybody or anybody else who would like to receive the video. There is a charge. What is that charge, by the way?
+The numbers here. There are two numbers. One is if you are a Gulf War vet, and that number is, and you will receive a copy of this video for free if you're a Gulf War vet. The number is 281-587-5437 281-587-5437. The other is for everybody or anybody else who would like to receive the video. There is a charge. What is that charge, by the way?
 
 [02:06:48] Joyce Riley:  
 It's $20 plus shipping and handling, and then $10 for the document package. The documents I've been telling you about. Not all of them are in there, but the majority of them are.
 
 [02:06:57] Art Bell:  
-All right, and that number is one eight hundred two zero one seven eight nine two extension forty again one eight hundred two zero one seven eight nine two extension forty.
+All right, and that number is 1-800-201-7892 extension forty again 1-800-201-7892 extension forty.
 
 [02:07:14] Art Bell:  
 West of the Rockies. You're on the air with Joyce Riley.
@@ -1445,7 +1445,7 @@ Yes.
 And I've this has been remarked in a couple members of my family that you know my anger has-I mean, it's like, as they put it, my Bravo Sierra tolerance has gone way down. And did she? I mean, I-I don't show any other symptoms as far as I know,
 
 [02:26:01] Art Bell:  
-But no, nothing about length of exposure. But it sounds to me as though you, just based on what you told me, you probably ought to call that number. I'll give it out again for Gulf War vets. It's two eight one five eight seven five four three seven. She'll give you a copy of that tape if you're a Gulf War vet, free of charge. Two eight one five eight seven five four three seven. First time caller line, you're on the air. Hello, East of the Rockies, you're on the air. Good morning.
+But no, nothing about length of exposure. But it sounds to me as though you, just based on what you told me, you probably ought to call that number. I'll give it out again for Gulf War vets. It's 281-587-5437. She'll give you a copy of that tape if you're a Gulf War vet, free of charge. 281-587-5437. First time caller line, you're on the air. Hello, East of the Rockies, you're on the air. Good morning.
 
 [02:26:35] Caller 24:  
 Hello.

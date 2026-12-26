@@ -214,7 +214,7 @@ Well, first I'll start with the address for people who are would like to just ta
 Very good.
 
 [00:17:18] Linda Moulton Howe:  
-And for those of you out there with faxes, I'm at area code two one five four nine one nine eight four two. And I look forward to the reports. And I thank Art that we are have a growing network with our Dreamland audience. When a guy will call me from his cell phone standing right next to a mutilated bull in New Mexico.
+And for those of you out there with faxes, I'm at area code 215-491-9842. And I look forward to the reports. And I thank Art that we are have a growing network with our Dreamland audience. When a guy will call me from his cell phone standing right next to a mutilated bull in New Mexico.
 
 [00:17:46] Art Bell:  
 No question about it. But I'd rather have you getting the calls than me. Okay. Linda, thank you very much, and we'll talk to you next week.
@@ -619,7 +619,7 @@ Well, I can imagine why.
 Well, we've just touched the tip of the iceberg, and what is really fascinating in all these different fields. And Art, I'd be glad to come back with you.
 
 [01:05:48] Art Bell:  
-All right. Well, there are a lot of stories. What I do want to do is get the telephone lines open here shortly and allow people to ask questions. You up for that? All right. All right. Good. What I'm going to do then is give out my fax number. Stay put, Martin. Martin Caidin is my guest, and if you have any related questions from a man who has been all his adult life a pilot and relates a lot of stories like this, now is the time. By the way, if you want to fax in a question, our fax number is area code seven zero two seven two seven eight four nine nine seven zero two seven two seven eighty four ninety nine. Martin Caidin. I think he thought the show was over. Wrong. We're only half done. So we'll go back to Martin Caidin in just a moment. Martin Caidin is author of Ghosts of the Air, and we're talking about incidents that have occurred in the air, that, for lack of any better word, really are ghostly. And we'll get back to it in just a moment. I don't know if ghost would be the right word. Perhaps paranormal occurrences in the air. I don't know. What I do know is GMX is not paranormal.
+All right. Well, there are a lot of stories. What I do want to do is get the telephone lines open here shortly and allow people to ask questions. You up for that? All right. All right. Good. What I'm going to do then is give out my fax number. Stay put, Martin. Martin Caidin is my guest, and if you have any related questions from a man who has been all his adult life a pilot and relates a lot of stories like this, now is the time. By the way, if you want to fax in a question, our fax number is area code 702-727-8499 702-727-8499. Martin Caidin. I think he thought the show was over. Wrong. We're only half done. So we'll go back to Martin Caidin in just a moment. Martin Caidin is author of Ghosts of the Air, and we're talking about incidents that have occurred in the air, that, for lack of any better word, really are ghostly. And we'll get back to it in just a moment. I don't know if ghost would be the right word. Perhaps paranormal occurrences in the air. I don't know. What I do know is GMX is not paranormal.
 
 [01:07:07] Martin Caidin:  
 I'm here.

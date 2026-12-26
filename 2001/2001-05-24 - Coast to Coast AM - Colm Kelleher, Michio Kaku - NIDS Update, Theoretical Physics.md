@@ -137,7 +137,7 @@ Right. Yeah, it's true. The United States helped Israel to devise a laser beam t
 Indeed.
 
 [00:09:54] Michio Kaku:  
-In which case, you would only have a few minutes warning during the boost phase of a missile. It's quite vulnerable during the boost phase, but it's only in the boost phase for three to five minutes, and then it hits 18,000 miles per hour and is basically invisible at that point because it's not shooting any exhaust anymore. So lasers on the Earth that could hit tanks and hit airplanes and stuff like that, yeah, that's doable. But in outer space, that's a whole other ball game. Whole other ball game. You're talking about things moving a hundred times faster than things on the battlefield. With minutes warning, you can see a tank. You know, in a warfare, you have, like, you know, many minutes, many hours, in fact, to look at the enemy positions and tanks and what have you.
+In which case, you would only have a few minutes warning during the boost phase of a missile. It's quite vulnerable during the boost phase, but it's only in the boost phase for three to five minutes, and then it hits 18,000 miles per hour and is basically invisible at that point because it's not shooting any exhaust anymore. So lasers on the Earth that could hit tanks and hit airplanes and stuff like that, yeah, that's doable. But in outer space, that's a whole other ball game. Whole other ball game. You're talking about things moving 100 times faster than things on the battlefield. With minutes warning, you can see a tank. You know, in a warfare, you have, like, you know, many minutes, many hours, in fact, to look at the enemy positions and tanks and what have you.
 
 [00:10:40] Art Bell:  
 But his supposition-

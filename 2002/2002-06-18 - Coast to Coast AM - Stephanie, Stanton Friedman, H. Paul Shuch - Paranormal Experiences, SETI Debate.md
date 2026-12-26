@@ -985,7 +985,7 @@ I just got some new data on our my favorite pair of sunlike stars, Zeta One and 
 Yeah, I wonder why those are your favorites, Stan.
 
 [00:57:18] Stanton Friedman:  
-Well, for an obvious reason, and I think that if the SETI people were looking, and I've just I've been trying to find if they've done any looking. It's not published yet. Any if they have, these two stars are not only just down the street, 39 light years away according to the latest data, but they're both sunlike stars, and they're an eighth of a light year apart. So they're thirty five times closer to each other than our star, the sun, is to the nearest other star, Alpha Centauri.
+Well, for an obvious reason, and I think that if the SETI people were looking, and I've just I've been trying to find if they've done any looking. It's not published yet. Any if they have, these two stars are not only just down the street, 39 light years away according to the latest data, but they're both sunlike stars, and they're an eighth of a light year apart. So they're 35 times closer to each other than our star, the sun, is to the nearest other star, Alpha Centauri.
 
 [00:57:50] Art Bell:  
 And I'm told we can't really see them with telescopes from the northern hemisphere as well.

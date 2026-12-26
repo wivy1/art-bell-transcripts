@@ -182,7 +182,7 @@ Yeah, and you know that seven seconds time for the formation is consistent with 
 All right. No matter what the source, it's a big story, Linda. We need to get your address and information on the air.
 
 [00:17:46] Linda Moulton Howe:  
-Okay, for people who are interested in my books and the documentaries, I have an eight hundred toll free number. That's 800-707-9993. That's 800-707-9993, and you can also leave a short message there for people who can fax. It's two one five four nine one nine eight four two two one five four nine one nine eight four two, and the address is Post Office Box three hundred, Jamison, Pennsylvania, J A M I S O N P A, and the zip code is one eight nine two nine. And this will be very interesting, calling or to see how this keeps unfolding with this videotape.
+Okay, for people who are interested in my books and the documentaries, I have an eight hundred toll free number. That's 800-707-9993. That's 800-707-9993, and you can also leave a short message there for people who can fax. It's 215-491-9842 215-491-9842, and the address is Post Office Box three hundred, Jamison, Pennsylvania, J A M I S O N P A, and the zip code is one eight nine two nine. And this will be very interesting, calling or to see how this keeps unfolding with this videotape.
 
 [00:18:42] Art Bell:  
 All right. As soon as we get any photographs, of course. Webpage, webpage, webpage. All right, Linda. Thank you very, very much, and we'll talk to you next week.

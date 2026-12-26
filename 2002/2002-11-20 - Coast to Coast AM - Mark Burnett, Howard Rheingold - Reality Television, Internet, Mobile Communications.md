@@ -577,7 +577,7 @@ And what that is going to result in is going to be something that's going to be 
 Yes,
 
 [00:53:49] Howard Rheingold:  
-But not very powerful. You can buy a handheld device now. It's a thousand times more powerful than the PC you could buy in 1980. It's a fifth the price. It's in color instead of light green on dark green.
+But not very powerful. You can buy a handheld device now. It's 1,000 times more powerful than the PC you could buy in 1980. It's a fifth the price. It's in color instead of light green on dark green.
 
 [00:54:05] Art Bell:  
 You can listen. You can run your whole life from a little damn thing you can hold in your hand. That's hooked up to the internet. That's where it's going. And I just you know I sort of wonder what that means. I know you're not a sociologist or anything, but you know there are some people actually say that when they look at this revolution that we're right in the middle of right now, that it actually may prevent mankind from taking the next step, or maybe it is in itself the next step. But actually there are those who argue that because of this we won't evolve. I mean there will be ten major ideas in the world, and they'll be shared worldwide. All information will be shared, and there'll be so little isolation that we just won't move forward. We won't take the next evolutionary leap that we're supposed to otherwise take. I've heard that mentioned as a possibility. What do you think?

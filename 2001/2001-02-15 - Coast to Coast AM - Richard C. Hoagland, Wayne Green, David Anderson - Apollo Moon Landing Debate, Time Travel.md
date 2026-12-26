@@ -1535,7 +1535,7 @@ Yes. Oh, get macro. You know, actually, accelerating time rates in our tech- not
 No. Do you think, since you're constantly working on ways to refine this and therefore use less energy, do you think that ahead there's going to be a way to use less energy, achieving greater effect or more time dilation?
 
 [01:42:06] David Anderson:  
-Absolutely, as a matter of fact, in our first time warp field generator, a short story had a field size of only 3 to 4 centimeters. When we moved the field size from 3 to 4 centimeters up to 30 to 40 centimeters, we cut the amount of power needed for that that ten times larger field by a factor of ten. So we increased the field size ten times, but we cut the power by ten times because we learned more.
+Absolutely, as a matter of fact, in our first time warp field generator, a short story had a field size of only 3 to 4 centimeters. When we moved the field size from 3 to 4 centimeters up to 30 to 40 centimeters, we cut the amount of power needed for that that 10 times larger field by a factor of ten. So we increased the field size 10 times, but we cut the power by 10 times because we learned more.
 
 [01:42:31] Art Bell:  
 Holy smokes!

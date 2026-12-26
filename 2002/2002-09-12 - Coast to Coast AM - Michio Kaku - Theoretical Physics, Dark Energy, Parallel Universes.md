@@ -629,7 +629,7 @@ But no one got anywhere with it because we couldn't measure anything. You know, 
 Yeah.
 
 [01:07:21] Michio Kaku:  
-That's where this new development in astronomy comes in. What is driving the runaway universe? What's pushing the galaxies apart? What's creating this anti-gravity? It is precisely dark energy. So we now know that dark energy is perhaps ten times more plentiful than dark matter, which in turn is ten times more plentiful than you and me and ordinary matter. So most of the universe is invisible. Most of the universe is in the form of dark matter, matter that has gravity, but you can't see it. It's invisible, and dark energy, the energy of nothing, the energy that Tesla and Einstein talked about.
+That's where this new development in astronomy comes in. What is driving the runaway universe? What's pushing the galaxies apart? What's creating this anti-gravity? It is precisely dark energy. So we now know that dark energy is perhaps 10 times more plentiful than dark matter, which in turn is 10 times more plentiful than you and me and ordinary matter. So most of the universe is invisible. Most of the universe is in the form of dark matter, matter that has gravity, but you can't see it. It's invisible, and dark energy, the energy of nothing, the energy that Tesla and Einstein talked about.
 
 [01:08:02] Art Bell:  
 Okay.
@@ -1016,7 +1016,7 @@ So you could probably call them and see whether they picked up this weird effect
 Perhaps I will do exactly that.
 
 [01:32:36] Michio Kaku:  
-Yeah, because you know the VLA is our premier way of looking at the night sky, and many, many radio telescopes lashed together, like in the movie. And speaking about these radio telescopes, by the way, you know these radio telescopes are so good now that we've detected 100 planets orbiting other star systems, ten times the number of planets in our own solar system, we now can you know pick them out orbiting other star systems, which is really great. You know, we have almost like an encyclopedia now, of extrasolar systems, that is really revolutionizing the way we view exobiology and exophysics. I mean, physics and biology off the planet Earth.
+Yeah, because you know the VLA is our premier way of looking at the night sky, and many, many radio telescopes lashed together, like in the movie. And speaking about these radio telescopes, by the way, you know these radio telescopes are so good now that we've detected 100 planets orbiting other star systems, 10 times the number of planets in our own solar system, we now can you know pick them out orbiting other star systems, which is really great. You know, we have almost like an encyclopedia now, of extrasolar systems, that is really revolutionizing the way we view exobiology and exophysics. I mean, physics and biology off the planet Earth.
 
 [01:33:21] Art Bell:  
 You mentioned Baghdad, so let me lead you into controversial territory for a moment. Our president just virtually said that if we have to, we're going to go and do the job in Baghdad ourselves.
@@ -1790,7 +1790,7 @@ That could wipe out humanity.
 Well, he's asking about the odds in 20 years.
 
 [02:38:30] Michio Kaku:  
-Right. However, in 20 years' time, I don't see any mad scientist creating airborne AIDS or airborne Ebola. Okay. Now, AIDS is a very simple virus. It's only nine genes. It's actually quite simple. Nine genes. Our body consists of about 30,000 genes. But those nine genes mutate roughly a million times faster than we do. So therefore, AIDS is a moving target. It's very hard to narrow down. As soon as you think you got it and cured it mutates to another form. Okay. So to inject the gene for it being airborne, no one can do that yet. Okay, thank God. But the weaponization of common germs like you know smallpox and making smallpox airborne, for example, that in principle could be done. Okay, and that I don't think is in a ten, twenty-year time frame. But yeah, it's a possibility that some devious soul may want to, you know, in his or her black heart, have designs to create airborne smallpox or airborne AIDS.
+Right. However, in 20 years' time, I don't see any mad scientist creating airborne AIDS or airborne Ebola. Okay. Now, AIDS is a very simple virus. It's only nine genes. It's actually quite simple. Nine genes. Our body consists of about 30,000 genes. But those nine genes mutate roughly 1 million times faster than we do. So therefore, AIDS is a moving target. It's very hard to narrow down. As soon as you think you got it and cured it mutates to another form. Okay. So to inject the gene for it being airborne, no one can do that yet. Okay, thank God. But the weaponization of common germs like you know smallpox and making smallpox airborne, for example, that in principle could be done. Okay, and that I don't think is in a ten, twenty-year time frame. But yeah, it's a possibility that some devious soul may want to, you know, in his or her black heart, have designs to create airborne smallpox or airborne AIDS.
 
 [02:39:33] Art Bell:  
 Well, funny you should mention airborne smallpox because when I see news headlines saying that they are creating smallpox vaccine for all the politicians and government workers and maybe the military, you know. Gee, I ask myself. Well, I wonder why they're doing that. What do they know?

@@ -509,7 +509,7 @@ Great. The information is so important, and you know, I think we'd like to get t
 Yes, yes, of course.
 
 [00:37:18] Leonard G. Horowitz:  
-There is a toll free number that people can call to get the book. It's one eight hundred three three six nine two six six. That's one eight hundred three three six nine two six six. The book is twenty nine ninety five, and for people who can't afford that, they can go to their local libraries and ask the libraries to bring it in. Also, the bookstores have it on their library on their bookstore computers right now, so it could be ordered. There's going to be a little backorder. The book has been really selling hot, like hot cake.
+There is a toll free number that people can call to get the book. It's 1-800-336-9266. That's 1-800-336-9266. The book is twenty nine ninety five, and for people who can't afford that, they can go to their local libraries and ask the libraries to bring it in. Also, the bookstores have it on their library on their bookstore computers right now, so it could be ordered. There's going to be a little backorder. The book has been really selling hot, like hot cake.
 
 [00:37:54] Art Bell:  
 I know it has. It's a big book too, five hundred and sixty three pages hardback.
@@ -930,7 +930,7 @@ Right,
 My guest again, Doctor Leonard Horowitz, and we will in a moment. In fact, let us do that now. Before I read this fax, I've got a fax for the good doctor. But first, Doctor, your new book, Emerging Viruses, AIDS, and Ebola, it is a big book. How do they get it?
 
 [01:15:27] Leonard G. Horowitz:  
-Well, people can get it through a toll free number by calling one eight hundred three three six nine two six six. That's one eight hundred three three six nine two six six. Or they can go to the library if they can't afford the twenty nine ninety five plus shipping, and ask the library to get one. The librarians will get it for you. Or you can go to any bookstore in the United States, and you have to order it. You know, because the book is not a very politically correct book. You know, the buyers have not been buying it for the chains.
+Well, people can get it through a toll free number by calling 1-800-336-9266. That's 1-800-336-9266. Or they can go to the library if they can't afford the twenty nine ninety five plus shipping, and ask the library to get one. The librarians will get it for you. Or you can go to any bookstore in the United States, and you have to order it. You know, because the book is not a very politically correct book. You know, the buyers have not been buying it for the chains.
 
 [01:16:03] Art Bell:  
 Yes,
@@ -1406,7 +1406,7 @@ All right,
 Because they've got to. The physicians should read the book. The self scientists should read the book, and the informed consumer should read this book, just so that they know who they're dealing with and how they have been disinformed, and what the current and coming risks are with regards to these vaccines.
 
 [01:46:45] Art Bell:  
-All right. Well, we are running out of time for this session. We'll have you back on the air again. The number to order your book is one eight hundred three three six nine two six six. Correct.
+All right. Well, we are running out of time for this session. We'll have you back on the air again. The number to order your book is 1-800-336-9266. Correct.
 
 [01:46:56] Leonard G. Horowitz:  
 That's correct.

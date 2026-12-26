@@ -494,7 +494,7 @@ So if you only flashed it once a second, it would only take, on average, a you k
 Okay, that thing would travel at the speed of light away from the planet, and practically, Seth, how far would it go?
 
 [00:32:14] Seth Shostak:  
-Well, you could imagine taking that big laser and aiming it at a any nearby star. Forget about aiming it at the you know the experiment they got over there. Just point it at the sky, aim it at a nearby star. If you were looking back from that star, yes, when this flash of light arrived, it would be momentarily a thousand times brighter than our own sun would look.
+Well, you could imagine taking that big laser and aiming it at a any nearby star. Forget about aiming it at the you know the experiment they got over there. Just point it at the sky, aim it at a nearby star. If you were looking back from that star, yes, when this flash of light arrived, it would be momentarily 1,000 times brighter than our own sun would look.
 
 [00:32:39] Art Bell:  
 Oh, you're kidding!

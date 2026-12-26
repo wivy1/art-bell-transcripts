@@ -2510,7 +2510,7 @@ And they wind up inputting energy into Io, and it's got all that volcanic activi
 Yes.
 
 [01:52:49] Richard C. Hoagland:  
-Similar situation could have gone on with one other moon in the planet five system. All it would take is one other moon, and there'd be enough tidal disturbance of the rotation revolution that you'd get. Basically, it's like bending a wire back and forth, where the wire gets hot. The energy gets dumped into the interior. It's belched up as in volcanoes. The volcanoes add to the gaseous atmosphere, so you get a very dense, much denser than the one now, a hundred times denser.
+Similar situation could have gone on with one other moon in the planet five system. All it would take is one other moon, and there'd be enough tidal disturbance of the rotation revolution that you'd get. Basically, it's like bending a wire back and forth, where the wire gets hot. The energy gets dumped into the interior. It's belched up as in volcanoes. The volcanoes add to the gaseous atmosphere, so you get a very dense, much denser than the one now, 100 times denser.
 
 [01:53:16] Art Bell:  
 But Richard, I'm sorry, I still do not understand. If there is interior water in Mars, what is causing the tidal effect that brings it to the surface at 180 degrees?

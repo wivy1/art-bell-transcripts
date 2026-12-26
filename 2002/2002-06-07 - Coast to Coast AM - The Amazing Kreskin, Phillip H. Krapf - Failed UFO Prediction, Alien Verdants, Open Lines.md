@@ -862,7 +862,7 @@ Well,
 They'd get here pretty quick.
 
 [01:09:31] Caller 1:  
-Well, yeah, if they can exceed if they can go faster than the speed of light, like say maybe ten times faster, because I don't see how anybody could be in space traveling.
+Well, yeah, if they can exceed if they can go faster than the speed of light, like say maybe 10 times faster, because I don't see how anybody could be in space traveling.
 
 [01:09:40] Art Bell:  
 The other thing is I don't know if you're a Star Trek devotee or not. Do you ever watch Star Trek?
@@ -2030,7 +2030,7 @@ And what they're going to do is take out all the ambient air in the top layer of
 Create a vacuum. Create a vacuum.
 
 [02:07:46] Caller 18 (Gary):  
-Create a vacuum vortex that one air chamber releases into the next air chamber fifty-one times until it hits, because air pressure at that altitude is thinner than here on planet Earth. And it's ran through a series of static testing over, on the computer net overseas.
+Create a vacuum vortex that one air chamber releases into the next air chamber 51 times until it hits, because air pressure at that altitude is thinner than here on planet Earth. And it's ran through a series of static testing over, on the computer net overseas.
 
 [02:08:04] Art Bell:  
 So you're claiming the energy is the pressure difference.

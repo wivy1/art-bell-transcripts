@@ -850,7 +850,7 @@ So we are likely. This is the good news. We are likely our civilization right no
 Very rare, very rare.
 
 [01:03:11] J. Richard Gott III:  
-Yeah, because otherwise you'd be likely to be living on one right now. So the ones that colonize their whole galaxy say again, if you colonize the whole galaxy, you could have a population a billion times larger than we have on our one planet.
+Yeah, because otherwise you'd be likely to be living on one right now. So the ones that colonize their whole galaxy say again, if you colonize the whole galaxy, you could have a population 1 billion times larger than we have on our one planet.
 
 [01:03:28] Art Bell:  
 Because there's a lot of aliens. That's a lot of aliens.

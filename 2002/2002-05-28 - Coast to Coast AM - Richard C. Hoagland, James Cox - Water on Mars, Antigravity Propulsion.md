@@ -2114,7 +2114,7 @@ Bootstrapcox.
 Surely you have run this idea by some men of some level of science, yes?
 
 [01:47:43] James Cox:  
-I've had anti-gravity conferences up here in Reno at the public library for the last two three years, and I haven't had one since the year 2000. And we've had some physics professors from UNR, right? Visited me and one of them. I won't mention his name, but he has certainly. He was very excited. I got him up to my apartment and showed him the laboratory setup where I have a transducer mounted inside my system measuring the action and reaction forces, and I can put it on the oscilloscope, and you can compare the two forces, and you find that the thrust force is ten times larger than the recoil force. Wow! And he was very excited and enthusiastic about it, and so we worked together for quite a while.
+I've had anti-gravity conferences up here in Reno at the public library for the last two three years, and I haven't had one since the year 2000. And we've had some physics professors from UNR, right? Visited me and one of them. I won't mention his name, but he has certainly. He was very excited. I got him up to my apartment and showed him the laboratory setup where I have a transducer mounted inside my system measuring the action and reaction forces, and I can put it on the oscilloscope, and you can compare the two forces, and you find that the thrust force is 10 times larger than the recoil force. Wow! And he was very excited and enthusiastic about it, and so we worked together for quite a while.
 
 [01:48:33] Art Bell:  
 So you're doing all this, James, out of an apartment?

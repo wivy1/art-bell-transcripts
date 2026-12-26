@@ -1709,7 +1709,7 @@ Mind you, it's not such a concern to me that signals that we're looking for here
 Hundred thousand years to get there at the speed. Yeah,
 
 [01:57:05] Seth Shostak:  
-It took 100,000 years to get here, so this is kind of old news. But for us, it's still new news. It'd be like reading Julius Caesar, and that's old news, but it's still interesting. But this is 100,000 years old, but that's okay because the galaxy, right, is a hundred times that old. So you know, there's been plenty of time for that for those guys to have developed and sent that signal. I mean, you don't have to worry about that.
+It took 100,000 years to get here, so this is kind of old news. But for us, it's still new news. It'd be like reading Julius Caesar, and that's old news, but it's still interesting. But this is 100,000 years old, but that's okay because the galaxy, right, is 100 times that old. So you know, there's been plenty of time for that for those guys to have developed and sent that signal. I mean, you don't have to worry about that.
 
 [01:57:29] Art Bell:  
 Right.

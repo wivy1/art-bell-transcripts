@@ -1451,7 +1451,7 @@ Ever since 1997, he's always called, and you even had a sound clip on him. He wa
 I think I remember the arsenic into the sun business.
 
 [01:35:55] Caller 8 (Damien):  
-He has called you about like ten times. Anyway, my question is really simple. Have you ever thought about having Phil Hendrie on your show?
+He has called you about like 10 times. Anyway, my question is really simple. Have you ever thought about having Phil Hendrie on your show?
 
 [01:36:06] Art Bell:  
 No, no, I haven't. I mean, I may have given it a second thought or so.

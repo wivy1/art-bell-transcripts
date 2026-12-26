@@ -794,7 +794,7 @@ With a one-dimensional transportation system, right? That is, but that's doomed 
 That may be optimistic in a lot.
 
 [01:24:40] Paul Moller:  
-That's right. And so all of a sudden, you've got the capability going ten times faster. So in theory, you'd need one tenth as many, but independent of that, if all the cars that are on the ground today were in the air at the same time, they would still be miles apart. Except, of course, when you get near the city, where they would they'd have to be integrated again.
+That's right. And so all of a sudden, you've got the capability going 10 times faster. So in theory, you'd need one tenth as many, but independent of that, if all the cars that are on the ground today were in the air at the same time, they would still be miles apart. Except, of course, when you get near the city, where they would they'd have to be integrated again.
 
 [01:24:55] Art Bell:  
 So we have that much airspace.
