@@ -1985,7 +1985,7 @@ Yes.
 Well, now that would indicate to me that in our lifetimes the Antichrist will mature, and will begin his reign.
 
 [02:46:37] Malachi Martin:  
-Well, I'll tell you. Don't ask me. Don't ask me to tell you why I say this, why I speak like this. But not necessarily. There, there has to be a sudden preparation for his debut, for his appearance. It must come to the point that we are humanly without a solution of some grave problem that has arisen, which threatens to wipe us all out, which threatens to liquidate human society as we have known it for 2,000 years, and liquidate all of our culture. We have very little of it left, but we still have a good substantial part of our civilization still standing.
+Well, I'll tell you. Don't ask me. Don't ask me to tell you why I say this, why I speak like this. But not necessarily. There has to be a sudden preparation for his debut, for his appearance. It must come to the point that we are humanly without a solution of some grave problem that has arisen, which threatens to wipe us all out, which threatens to liquidate human society as we have known it for 2,000 years, and liquidate all of our culture. We have very little of it left, but we still have a good substantial part of our civilization still standing.
 
 [02:47:15] Art Bell:  
 Crisis that would make us welcome him.
@@ -2342,7 +2342,7 @@ They're not even saying it.
 Tell me what he says. He's not an astronomer, Johnny. If you ask Alan Hale, he would say almost certainly we're not the only planet in the cosmos with intelligent life.
 
 [03:02:03] Art Bell:  
-Well, there there are many astronomers who would say based on the numbers and the fact that we've discovered microbial life on Mars and blah blah that there's a good chance that there is life elsewhere. Yes. Yeah, in other words, that life is more common than not. They might say that, Father.
+Well, there are many astronomers who would say based on the numbers and the fact that we've discovered microbial life on Mars and blah blah that there's a good chance that there is life elsewhere. Yes. Yeah, in other words, that life is more common than not. They might say that, Father.
 
 [03:02:20] Malachi Martin:  
 They might say that, yes. But that they say it actually is teeming with intelligent life, is a violent exaggeration.

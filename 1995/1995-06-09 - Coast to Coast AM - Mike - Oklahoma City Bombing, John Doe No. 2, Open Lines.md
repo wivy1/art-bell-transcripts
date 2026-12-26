@@ -1211,7 +1211,7 @@ So, as of today, up until this point, our guy has worn nothing but long-sleeve s
 Let's say, let's say, just for the sake of it, that this guy's out there listening right now or watching Channel Four's reports, which I imagine he would be. I mean, he's got to know. He's got to know that he's the one, and that the investigation's beginning to get awfully close and awfully warm. If not from the FBI, then from the media, and isn't that going to spook him?
 
 [01:26:10] Mike:  
-We're the only media, or their Channel Four is the only media in town that knows who he is. That's it. I mean, there's there's no doubt about it.
+We're the only media, or their Channel Four is the only media in town that knows who he is. That's it. I mean, there's no doubt about it.
 
 [01:26:18] Art Bell:  
 I know, I know, but Channel Four is saying so, and you're here this morning saying so.

@@ -2545,7 +2545,7 @@ One of my favorite places.
 Oh, also, I was going to ask you something a little bit more closer to home. My question is, have we satisfactorily checked out the moon as far its density, because if it doesn't spin, I always wondered about that. And you're the person to answer, you know, something like that.
 
 [03:06:09] Art Bell:  
-Actually, there there is a very interesting answer that involves seismology, doesn't it, Richard?
+Actually, there is a very interesting answer that involves seismology, doesn't it, Richard?
 
 [03:06:15] Richard C. Hoagland:  
 Yeah, and the short answer is no, we have not. There are lots of interesting anomalies in the long term and the NASA record dealing with density and something called the moment of inertia of the moon. The moon is orbiting the Earth in a funny fashion. I wish we had Tom back here because he could affirm that the actual orbit plots of the moon are not following standard Newtonian calculations. And this has been a problem literally for the last 100 years, and not even NASA understands completely why the moon isn't following what it should, which is Newtonian laws of physics. That is a whole discussion in and of itself.

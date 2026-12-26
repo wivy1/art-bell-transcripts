@@ -1113,7 +1113,7 @@ I just think I just think one uniform law that says no, you can't have this, is 
 That's true. I agree. Well, that's all I had to say.
 
 [01:48:04] Art Bell:  
-All right. Well, thank thank you for saying it, and good morning. That's just me, and I'm not sure of the efficacy of one person going to court and preventing an entire community or a whole group of people from having what they want. In other words, if you have 99.999% people who want prayer in school in their area, and you have one person, one person who says no and goes to court, and then a court rules against virtually all of those people, I'm not not in favor of that. I'm also not in favor of forcing anybody's Religion down your throat. So somewhere in the middle, I've always thought there there should be some common ground. What do you think? Common ground, freedom, liberty in America. Is that a workable concept for you? We'll be right back.
+All right. Well, thank thank you for saying it, and good morning. That's just me, and I'm not sure of the efficacy of one person going to court and preventing an entire community or a whole group of people from having what they want. In other words, if you have 99.999% people who want prayer in school in their area, and you have one person, one person who says no and goes to court, and then a court rules against virtually all of those people, I'm not not in favor of that. I'm also not in favor of forcing anybody's Religion down your throat. So somewhere in the middle, I've always thought there should be some common ground. What do you think? Common ground, freedom, liberty in America. Is that a workable concept for you? We'll be right back.
 
 [01:49:35] Unknown Speaker 5:  
 We.

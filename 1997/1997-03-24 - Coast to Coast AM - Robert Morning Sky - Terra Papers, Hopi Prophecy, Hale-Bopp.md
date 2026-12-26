@@ -170,7 +170,7 @@ Okay.
 Or the chronology? I'm not sure how to put it.
 
 [00:30:42] Robert Morning Sky:  
-Timeline is good. The chronology. The prophecies are relatively clear. In the procession is what I am using. They are saying they are describing the arrival of the twins. Then the long-tailed blue comet appears in the sky, and then the white-tailed comet. Again, there there is nothing in the prophecy that tells us exactly when the white star appears.
+Timeline is good. The chronology. The prophecies are relatively clear. In the procession is what I am using. They are saying they are describing the arrival of the twins. Then the long-tailed blue comet appears in the sky, and then the white-tailed comet. Again, there is nothing in the prophecy that tells us exactly when the white star appears.
 
 [00:31:10] Art Bell:  
 If though these are one and the same,

@@ -200,7 +200,7 @@ So Harry Browne would eliminate the CIA too.
 I don't see any need for the CIA if you are working with defense. If you are working with offense, then of course you need intelligence.
 
 [00:33:35] Art Bell:  
-Interesting point. Ah, suppose Harry Browne became president. Suppose this was the year because people don't see a dime's worth of difference between the major candidates, and all of a sudden the American people decided, all right, let's try a whole new way. Let's try Harry Browne's way, and you got elected president. Arguably, you would still have mainly a Congress made up of hopefully a, from my point of view, conservative majority and a Democrat minority. In other words, there there wouldn't be a bunch of Harry Browns there. How would you deal with Congress?
+Interesting point. Ah, suppose Harry Browne became president. Suppose this was the year because people don't see a dime's worth of difference between the major candidates, and all of a sudden the American people decided, all right, let's try a whole new way. Let's try Harry Browne's way, and you got elected president. Arguably, you would still have mainly a Congress made up of hopefully a, from my point of view, conservative majority and a Democrat minority. In other words, there wouldn't be a bunch of Harry Browns there. How would you deal with Congress?
 
 [00:34:08] Harry Browne:  
 Okay, I believe I do have a chance to be elected. I wouldn't be running if I didn't think so.

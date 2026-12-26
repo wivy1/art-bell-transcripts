@@ -1674,7 +1674,7 @@ Yeah, yeah, it's a good question because it's very complicated. The politics was
 Right.
 
 [01:58:36] Charles Ostman:  
-You know, so, I mean, it's complicated. There, there is no clear answer for that. It's not good, I can say that much.
+You know, so, I mean, it's complicated. There is no clear answer for that. It's not good, I can say that much.
 
 [01:58:42] Art Bell:  
 It's-

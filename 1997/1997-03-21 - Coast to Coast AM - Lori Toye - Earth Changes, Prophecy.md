@@ -335,7 +335,7 @@ So it's all about perspective, really. But I mean, you look at this time that we
 Mm-hmm.
 
 [00:33:36] Lori Toye:  
-But the prophecies, they are they are frightening. There's there's no two ways about it. And yet on the other hand, they hold at the end of them a promise of renewal, renewal for humanity.
+But the prophecies, they are they are frightening. There's no two ways about it. And yet on the other hand, they hold at the end of them a promise of renewal, renewal for humanity.
 
 [00:33:52] Art Bell:  
 But, you know, the realistic, pragmatic person says renewal, and the phoenix from the ashes, and all the rest of that. But the reality of what's going to occur is going to mean that before that change happens, millions and millions of people are going to die, and a lot of people have a really, or maybe even billions, and a lot of people have a hard time getting past that reality.

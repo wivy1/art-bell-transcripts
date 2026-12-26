@@ -1004,7 +1004,7 @@ That's right.
 Robot doesn't have that problem.
 
 [01:44:43] Art Bell:  
-That's right. There are those who say that, and you might want to comment on this: that as we move toward unmanned aircraft, unmanned battle vehicles, and unmanned weapons, period, we're doing something immoral. There there are people who say that look, we're going to have machines doing battle with human beings. Their flesh will die. Our machines, at worst, will get broken, and it's immoral. How do you react to that?
+That's right. There are those who say that, and you might want to comment on this: that as we move toward unmanned aircraft, unmanned battle vehicles, and unmanned weapons, period, we're doing something immoral. There are people who say that look, we're going to have machines doing battle with human beings. Their flesh will die. Our machines, at worst, will get broken, and it's immoral. How do you react to that?
 
 [01:45:15] Charles R. Smith:  
 I guess maybe the same comment was made when we picked up a club or threw a rock. The technology in the battlefield is essentially designed to kill the other guy and save your people.

@@ -38,7 +38,7 @@ In Egypt, and there I was, four years old, still. But I was in a different life,
 Elizabeth, can you recall when you were in Egypt? Can you recall a physical form? Can you recall, in other words, was it with the clarity of a conscious experience in the here and now, or was there something different about it?
 
 [00:05:30] Elizabeth Clare Prophet:  
-It was very concrete. It was as simple as sand flowing between your fingers. I was just as real and concrete and physical in my own sense of it, at least. And there there was just nothing to it. It was as easy as it was soul travel when I knew nothing about soul travel and the word hadn't even been coined.
+It was very concrete. It was as simple as sand flowing between your fingers. I was just as real and concrete and physical in my own sense of it, at least. And there was just nothing to it. It was as easy as it was soul travel when I knew nothing about soul travel and the word hadn't even been coined.
 
 [00:05:53] Art Bell:  
 Yes, a lot of talk about it now, soul travel. So that began an obvious change for you?

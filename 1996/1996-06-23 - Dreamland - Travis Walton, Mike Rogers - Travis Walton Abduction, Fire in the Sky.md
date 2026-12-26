@@ -365,7 +365,7 @@ Yeah,
 And it didn't take long for accusations of murder to come up. In fact, the very first day of the day search, after we'd concluded that night search and we'd gone into town and notified the rest of the family, Travis's mom and them, and they had people out there the very next day, a lot of people, and Forest Service and private search and rescue teams there in the area, a lot of the you know the police and everybody, and right there before the end of that first day of searching, accusations of murder began to emerge.
 
 [00:26:28] Art Bell:  
-Well, I can imagine. Now, there there might have been some reason for it. In other words, there had been some acrimony, you know, differences earlier in the day, during the workday, previous to all this. Had there not?
+Well, I can imagine. Now, there might have been some reason for it. In other words, there had been some acrimony, you know, differences earlier in the day, during the workday, previous to all this. Had there not?
 
 [00:26:46] Travis Walton:  
 Well, well, there had been a number of incidents over the previous months. You know, we weren't all close buddies. We were just coworkers.

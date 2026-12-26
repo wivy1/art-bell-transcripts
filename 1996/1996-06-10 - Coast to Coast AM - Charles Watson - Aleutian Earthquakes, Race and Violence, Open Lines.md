@@ -2751,7 +2751,7 @@ A race war?
 Yes.
 
 [02:33:06] Caller 31:  
-Well, if they say so, and they're and churches are being burned, and the blacks, you know, know who wants the church burned, no matter what race you are, you know, there there could be a connection. Ah, they seem to think there's going to be one.
+Well, if they say so, and they're and churches are being burned, and the blacks, you know, know who wants the church burned, no matter what race you are, you know, there could be a connection. Ah, they seem to think there's going to be one.
 
 [02:33:20] Art Bell:  
 Yep.

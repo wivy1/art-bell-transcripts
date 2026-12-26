@@ -891,7 +891,7 @@ And then he stopped breathing, and the guy was foaming at the mouth. And that...
 What would you say? Would you think he was possessed, or was he being beaten by some outside force?
 
 [01:09:21] Caller 8 (Jeff):  
-Well, all I can say is there, there were voices coming out of his body when his eyes were rolled back and he was foaming at the mouth. Mouth. He was writhing on the floor, and sometimes it sounded like one person talking. Sometimes it sounded like five, four, you know, whatever talking. And so I gave him the CPR. They took him off, and then that was about 11 o'clock at night. And then about 4 in the morning, they let him out of ER, and he came back to my apartment. And I said, "Get out of here! I don't want to talk to you. Get leave, go now."
+Well, all I can say is there were voices coming out of his body when his eyes were rolled back and he was foaming at the mouth. Mouth. He was writhing on the floor, and sometimes it sounded like one person talking. Sometimes it sounded like five, four, you know, whatever talking. And so I gave him the CPR. They took him off, and then that was about 11 o'clock at night. And then about 4 in the morning, they let him out of ER, and he came back to my apartment. And I said, "Get out of here! I don't want to talk to you. Get leave, go now."
 
 And then about five months after that, I met him in a parking lot of a shopping center, and I said, "You know, do you realize what's going on? Do you do you understand?" And he said, "Yeah. Do you can you imagine what those cops did to my apartment?" I said, "The, the cops didn't do anything. You did that."
 

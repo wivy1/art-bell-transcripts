@@ -4625,7 +4625,7 @@ Hung up. I thought Nazis were braver than that. West of the Rockies, you're on t
 Hi, I just want to make a comment. Billy Graham is one of the greatest Christians on earth, and he never offends anyone. That's because he respects everyone's opinion. And. I just these people that come up with this horrible Jesus as Lord that what they're doing is is they're just they've got an attitude and they forget that people would die for their faith and it says Jesus like the humble and contrite heart and that's all I have to say.
 
 [03:01:24] Art Bell:  
-All right, well there's there's nothing wrong. I I you know what's the matter with saying Jesus is Lord? We've got a sign here in our town. When you come in town, says Jesus is Lord over Pahrump. So what? Why is why would that be offensive to anybody? Wildcard line, you're on the air. Hello.
+All right, well there's nothing wrong. I I you know what's the matter with saying Jesus is Lord? We've got a sign here in our town. When you come in town, says Jesus is Lord over Pahrump. So what? Why is why would that be offensive to anybody? Wildcard line, you're on the air. Hello.
 
 [03:01:43] Caller 190:  
 Hello?

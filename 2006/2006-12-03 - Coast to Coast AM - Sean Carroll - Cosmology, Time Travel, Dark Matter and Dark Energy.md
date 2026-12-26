@@ -833,7 +833,7 @@ Well, closing in is a little bit of an optimistic way of putting it because we d
 Well, other than the collision of two black holes, what do you imagine?
 
 [01:46:07] Sean Carroll:  
-Well, I imagine that there are quantum fluctuations. You know, quantum mechanics says that you can't pin things down to perfectly predictable states, and that includes space and time itself. So even in our universe right now, even as we are expanding and our universe is emptying out, there there is dark energy, right? We believe that there is dark energy, which means even empty space has energy, and the universe will always keep expanding. It will never completely stop.
+Well, I imagine that there are quantum fluctuations. You know, quantum mechanics says that you can't pin things down to perfectly predictable states, and that includes space and time itself. So even in our universe right now, even as we are expanding and our universe is emptying out, there is dark energy, right? We believe that there is dark energy, which means even empty space has energy, and the universe will always keep expanding. It will never completely stop.
 
 [01:46:34] Art Bell:  
 Right,

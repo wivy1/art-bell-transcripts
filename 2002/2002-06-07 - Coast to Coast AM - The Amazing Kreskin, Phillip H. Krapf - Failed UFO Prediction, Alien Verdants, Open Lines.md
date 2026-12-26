@@ -1958,7 +1958,7 @@ All right.
 It's about dreams. People have been saying, you know, all this chaos that we're going through. I know that people are dreaming more. I found that I'm actually dreaming a lot less. I used to have dreams that would come true, mainly just about events, you know, going out to eat with friends or whatnot. I've noticed lately that I just don't dream at all. Just wondering if.
 
 [02:05:06] Art Bell:  
-Well, there there there are several possibilities here. One, you say you used to dream dreams that come true, right?
+Well, there are several possibilities here. One, you say you used to dream dreams that come true, right?
 
 [02:05:13] Caller 17:  
 All the time,

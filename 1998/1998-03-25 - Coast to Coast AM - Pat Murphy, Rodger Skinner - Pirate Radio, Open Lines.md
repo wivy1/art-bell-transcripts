@@ -1836,7 +1836,7 @@ Oh God, I had a blast. I really had a blast. Unfortunately, I can't talk about i
 [01:27:42] Pat Murphy:  
 I think what the pirates have found the commercial broadcasters have lost is that they're having a lot of fun doing this, and I think it not only spreads over to the listeners. I enjoy listening to it.
 
-Now, there's other aspects. We're talking about the micro power FM broadcasters, but there are literally hundreds of short wave broadcasters who do probably some of the best production I have ever heard on radio, and they're on for 30, 40, 50 minutes. They're off the air. They're gone. So there's there's not only the FM, but there's also the short wave group that are very very big. As you point out, there's some TV pirates, but they're very small and localized because TV signals don't get out as well as certainly shortwave or even at that.
+Now, there's other aspects. We're talking about the micro power FM broadcasters, but there are literally hundreds of short wave broadcasters who do probably some of the best production I have ever heard on radio, and they're on for 30, 40, 50 minutes. They're off the air. They're gone. So there's not only the FM, but there's also the short wave group that are very very big. As you point out, there's some TV pirates, but they're very small and localized because TV signals don't get out as well as certainly shortwave or even at that.
 
 [01:28:32] Art Bell:  
 That's well. There's some things I can't talk about. It can be done. Believe me, it can be done using channel single channel modulators and line amplifiers. And

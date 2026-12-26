@@ -1450,7 +1450,7 @@ Is it for sale anywhere, or do I have to? If you know what radio pays, you know 
 Well, of course you can do that. I could see what I could do for you with my publisher. That's all I could suggest.
 
 [01:41:46] Caller 17 (Chet):  
-There, there is a coterie of us at the station who are spreading the word, the Art Bell word, spreading the gospel to all our daytime hosts, saying, "Listen to this guy.
+There is a coterie of us at the station who are spreading the word, the Art Bell word, spreading the gospel to all our daytime hosts, saying, "Listen to this guy.
 
 [01:41:57] Art Bell:  
 Yeah,

@@ -1904,7 +1904,7 @@ Doctor, if you mind, can I refer you back to my first question? Is it possible t
 Fascinating.
 
 [02:40:02] John E. Haaland:  
-I don't know. You know, again, this goes beyond science, but certainly into what you think about and feel. And as I often wonder, what caused the demise of the Soviet Union? There, there was a whole set of people thinking certain ways, and there was a coherent group of people, both in Russia, the United States, and everywhere, looking for concepts that would cause like world peace, and I think consciousness does affect reality, and outcomes can occur.
+I don't know. You know, again, this goes beyond science, but certainly into what you think about and feel. And as I often wonder, what caused the demise of the Soviet Union? There was a whole set of people thinking certain ways, and there was a coherent group of people, both in Russia, the United States, and everywhere, looking for concepts that would cause like world peace, and I think consciousness does affect reality, and outcomes can occur.
 
 [02:40:34] Art Bell:  
 So we may have thought that wall down, huh? That we may have felt it down. Well, doctor, we're at the top of the hour, and there's no way I'm going to let you get away. Okay. So stay right there. So we'll be right back to you. Doctor John E. Haaland is my guest. If you have questions, we'll be here. If you want the software, it will be there. But the net is very congested, trying to get to it right now. So patience, my friend. From the high desert, this is CBC.

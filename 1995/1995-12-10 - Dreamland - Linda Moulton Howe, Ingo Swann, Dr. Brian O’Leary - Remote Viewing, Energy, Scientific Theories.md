@@ -318,7 +318,7 @@ Right, and I would think that first of all, the scientific method is, of course,
 Why do you think he does that? Do you think he has a specific agenda?
 
 [00:30:42] Dr. Brian O'Leary:  
-I don't know, to be honest with you. I taught with him at Cornell. We were both professors of astronomy at Cornell way back in 1968, and I worked very closely with him. But that's before my own worldview shifted. It was before I myself considered it okay to look at UFO phenomena and related phenomena. But I can say one thing is that folks like Carl, there there is a very strong ethic within what's called the scientific community to stay inside the box. To in a peer pressure and funding, those are the two big variables that guide the research choices of scientists like Sagan. I know because I was there. I did it myself for many years. I was in the mainstream, so I know how that works.
+I don't know, to be honest with you. I taught with him at Cornell. We were both professors of astronomy at Cornell way back in 1968, and I worked very closely with him. But that's before my own worldview shifted. It was before I myself considered it okay to look at UFO phenomena and related phenomena. But I can say one thing is that folks like Carl, there is a very strong ethic within what's called the scientific community to stay inside the box. To in a peer pressure and funding, those are the two big variables that guide the research choices of scientists like Sagan. I know because I was there. I did it myself for many years. I was in the mainstream, so I know how that works.
 
 [00:31:25] Art Bell:  
 So in other words, for fear for fear of losing some funding, you might not utter a sentence or a word you might otherwise utter. Oh,

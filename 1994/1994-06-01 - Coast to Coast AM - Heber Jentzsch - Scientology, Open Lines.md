@@ -1235,7 +1235,7 @@ Hi. I'd like to talk about this business about the Tripartite Commission that's 
 What about it?
 
 [01:55:33] Caller 18 (Nathan):  
-Oh, I just like to say, regardless of whether or not there's a, it's a overt out conspiracy. There, there was something interesting written for it by a professor named Samuel Huntington.
+Oh, I just like to say, regardless of whether or not there's a, it's a overt out conspiracy. There was something interesting written for it by a professor named Samuel Huntington.
 
 [01:55:45] Art Bell:  
 Not a conspiracy. If you want to know what the Trilateral Commission is doing, write to them and they will tell you.

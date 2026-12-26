@@ -851,7 +851,7 @@ Hi. Yes. Hi, Art and George. I was wondering, have you ever made a connection be
 Yeah, I'm really glad you asked. George, I know everybody always talks about it, does nothing about it, but the weather this year is arguably stranger than it ever has been. Giant reports of hail everywhere, high winds. We've had them here in the desert. We get high winds, but I mean, it's been a crazy year.
 
 [01:09:26] George Knapp:  
-That's true. I don't know that we can tie it into the UFO phenomenon, though. I mean, some people have tried. I just haven't seen any convincing evidence. There there are individual cases of where UFOs have been sighted in areas where earthquakes have occurred and strange weather occurrences have been reported, but direct connection I haven't seen.
+That's true. I don't know that we can tie it into the UFO phenomenon, though. I mean, some people have tried. I just haven't seen any convincing evidence. There are individual cases of where UFOs have been sighted in areas where earthquakes have occurred and strange weather occurrences have been reported, but direct connection I haven't seen.
 
 I know that it sure does seem weird, since I haven't been following weather patterns and don't really have data on the frequency of earthquakes and volcanoes dating back over a number of years. I don't know if it's any worse than normal or not.
 

@@ -1192,13 +1192,13 @@ Oh, great to be back.
 All right. That question: Why are these beings so interested in us as in Earth, and why are they not equally interested, or are they, in all the planets that have life on them? And as a final zipper, why? Well, are there is there other life? How rare is intelligent life?
 
 [02:24:40] James Gilliland:  
-Well, intelligent life is a little rare on this planet, but throughout the universe, it seems to be doing a lot better than we are. You know, concerning how we deal with each other and the planet here, but they're very interested in us because a lot of them are our ancestors. And you know, the Earth was colonized several times, and there was a primitive being that was actually developing here naturally, like a knuckle dragger that was genetically upgraded, you might say. And Sitchin has talked quite a bit about that. There's a lot of information about that. And but basically, we're just an incredible genetic soup down here, both humanity as well as nature, and you know the plant and animal kingdom. There, there are some other major civilizations that all contributed to this incredible genetic soup that we have here, and it's the biodiversity is like none other, no other planet, and it's something that definitely needs to be preserved and taken care of.
+Well, intelligent life is a little rare on this planet, but throughout the universe, it seems to be doing a lot better than we are. You know, concerning how we deal with each other and the planet here, but they're very interested in us because a lot of them are our ancestors. And you know, the Earth was colonized several times, and there was a primitive being that was actually developing here naturally, like a knuckle dragger that was genetically upgraded, you might say. And Sitchin has talked quite a bit about that. There's a lot of information about that. And but basically, we're just an incredible genetic soup down here, both humanity as well as nature, and you know the plant and animal kingdom. There are some other major civilizations that all contributed to this incredible genetic soup that we have here, and it's the biodiversity is like none other, no other planet, and it's something that definitely needs to be preserved and taken care of.
 
 [02:25:52] Art Bell:  
 So, what we have is rare in one sense, but life itself is not so rare.
 
 [02:25:59] James Gilliland:  
-No, there there are many many different civilizations out there. As I said before, if you look at all the life on just this third dimension, and think about all the other dimensions out there, and then just the vastness of this dimension alone, and with the 200 billion suns and the planets around them, and the 500 billion galaxies out there, if you do the math, it's astronomical to think that.
+No, there are many many different civilizations out there. As I said before, if you look at all the life on just this third dimension, and think about all the other dimensions out there, and then just the vastness of this dimension alone, and with the 200 billion suns and the planets around them, and the 500 billion galaxies out there, if you do the math, it's astronomical to think that.
 
 [02:26:24] Art Bell:  
 Otherwise, as was said in a great movie, it'd be a giant waste of space. Otherwise, first-time caller line, you're on the air with James Gilliland. Hi.
@@ -1242,7 +1242,7 @@ Well, we got to get number two in here because it's...
 All right. Well, hold on to number two. Okay. Okay. Nick, what about number one? There, are they working us against each other, nation against nation, and see who wins?
 
 [02:28:31] James Gilliland:  
-Well, basically, we've been working ourselves pretty well. I don't really think we need too much outer influence to do that. There, there are certain influences and different levels of influences going on, but as I said before, a lot of that is being taken care of right now by the higher forces, you might say, or the benevolent ones. And that has been going on in the past, and you know, hopefully, those type of energies, just due to the vibrational, you know, lifting, the awakening, healing of humanity, the Earth are not going to be allowed to function here much longer.
+Well, basically, we've been working ourselves pretty well. I don't really think we need too much outer influence to do that. There are certain influences and different levels of influences going on, but as I said before, a lot of that is being taken care of right now by the higher forces, you might say, or the benevolent ones. And that has been going on in the past, and you know, hopefully, those type of energies, just due to the vibrational, you know, lifting, the awakening, healing of humanity, the Earth are not going to be allowed to function here much longer.
 
 [02:29:07] Art Bell:  
 All right, that's a hopeful no caller number two.

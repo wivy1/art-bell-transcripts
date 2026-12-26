@@ -147,7 +147,7 @@ If in fact this is a hoax, it's a hoax that was done a few years ago.
 I, I- why not ask you? You have seen, I guess we the audience should now know, you have seen at least 20 minutes of the film that none of the rest of us have yet seen, including apparent scenes of the wreckage. Is that correct?
 
 [00:07:48] Bob Shell:  
-Well, it's scenes of debris. There's, there's no scenes that I have seen of the field where the thing crashed.
+Well, it's scenes of debris. There's no scenes that I have seen of the field where the thing crashed.
 
 [00:07:57] Art Bell:  
 Right. I understand.

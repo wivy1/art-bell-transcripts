@@ -815,7 +815,7 @@ Oh, I'm sorry.
 Do you disagree with the chronology of the way he described that accident or whatever it was occurred?
 
 [01:16:17] Caller 6 (Lenny):  
-Well, it was an accident. There there was no plot. That's been proven over and over. And I disagree. What happened actually is they got a false reading. They had an overpressure.
+Well, it was an accident. There was no plot. That's been proven over and over. And I disagree. What happened actually is they got a false reading. They had an overpressure.
 
 [01:16:33] Caller 6 (Lenny):  
 The safety valve released. It did not close back. It's supposed to close back. And so the operator and I've met him and talked to him. I met him at Wolf Creek Nuclear Power Plant in Kansas, where I was interviewing to be an instructor. What he said is they couldn't make up their mind to believe which instrument. So what was happening? They didn't. They believed that the safety valve, the release valve, not the safety valve, was closed. So they didn't realize that they were giving all this, venting all this moisture out. This is basically reactor coolant.

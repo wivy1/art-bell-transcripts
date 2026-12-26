@@ -1346,7 +1346,7 @@ One of the things we were interested in is stopping engines. Exactly. And certai
 Flame out and down she goes.
 
 [02:34:21] John B. Alexander:  
-Yeah, basically. Now the problem is doing it in the air. You can look at that's extremely difficult. Getting the concentrations necessary on the ground are more feasible. Having said that, one of the problems is with most of the systems. All they have to do is you know wait for the gas to dissipate and you can turn it back on again. There there are things that can go in and just burn up the engine, which is more effective if you're not worried about what happens to the engine. Some people worry about doing this in the air, and the problem there is a density issue. Getting the concentrations necessary at the right place at the right time is exceedingly difficult.
+Yeah, basically. Now the problem is doing it in the air. You can look at that's extremely difficult. Getting the concentrations necessary on the ground are more feasible. Having said that, one of the problems is with most of the systems. All they have to do is you know wait for the gas to dissipate and you can turn it back on again. There are things that can go in and just burn up the engine, which is more effective if you're not worried about what happens to the engine. Some people worry about doing this in the air, and the problem there is a density issue. Getting the concentrations necessary at the right place at the right time is exceedingly difficult.
 
 [02:35:05] Art Bell:  
 Missiles still do a better job.

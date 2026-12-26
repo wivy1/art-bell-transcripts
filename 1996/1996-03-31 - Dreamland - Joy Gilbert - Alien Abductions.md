@@ -369,7 +369,7 @@ Of an independent marionette.
 [00:24:47] Joy Gilbert:  
 Yeah, you got. So like, no, would I have in my little mind as Joy wanted to have an experience like that, or thought that that was happening to my life? No, but as the person I am now, it was a part. It was an integral part of what made me who I am at this moment, and who I am at this moment is absolutely magnificent, just like you are.
 
-Everything that's happened to you in your life makes you the person that you are, you know. And everything leads to the next step. It's all planned. I you know I mean I I'm you know a lot of people are going oh be different. I you know I think it's an unfoldment. Creation is just an unfoldment. Each of us participate in it, you know, exactly the way we're supposed to, and we play our little role out. You know, there's there's not as much choice as people would like to believe. You know, there just isn't.
+Everything that's happened to you in your life makes you the person that you are, you know. And everything leads to the next step. It's all planned. I you know I mean I I'm you know a lot of people are going oh be different. I you know I think it's an unfoldment. Creation is just an unfoldment. Each of us participate in it, you know, exactly the way we're supposed to, and we play our little role out. You know, there's not as much choice as people would like to believe. You know, there just isn't.
 
 You know, I mean, even if you look at the workings of the body, just for a moment, my God, it's fabulous. You know, the bones within our bodies. Every two years, you have completely new skeletal system.
 

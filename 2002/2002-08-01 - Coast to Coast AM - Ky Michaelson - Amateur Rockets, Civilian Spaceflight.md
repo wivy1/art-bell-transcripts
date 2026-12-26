@@ -767,7 +767,7 @@ Well, it's like that spinning saw blade that you know you're told don't touch or
 Yeah,
 
 [01:02:25] Ky Michaelson:  
-It's kind of the same deal. Well, I dare you, and there there is a little bit of that. But I'll tell you, the stunt work, the stunts out there right now in this day and age are very well thought out and very well engineered.
+It's kind of the same deal. Well, I dare you, and there is a little bit of that. But I'll tell you, the stunt work, the stunts out there right now in this day and age are very well thought out and very well engineered.
 
 [01:02:38] Art Bell:  
 Yeah, but even all that said, I still want to know. Really, is it is it that? I mean, I just cannot contemplate. Well, I have done things like that, but I was much younger, dumber. I was much dumber then, and I did some things like that. And and how old are you now?

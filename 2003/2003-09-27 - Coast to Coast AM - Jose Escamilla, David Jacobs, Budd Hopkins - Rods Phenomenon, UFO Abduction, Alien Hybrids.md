@@ -143,7 +143,7 @@ And there was a tank shooting shells. This tank shoots off a round. The guy sits
 And I mean, we have stuff. You know, we have rods coming in and out of the ocean. We've got stuff, NASA footage, of rods entering Earth.
 
 [00:16:35] Art Bell:  
-Well, you know, there's there's been nobody that's been more of a booster of yours than me.
+Well, you know, there's been nobody that's been more of a booster of yours than me.
 
 [00:16:39] Jose Escamilla:  
 I know.

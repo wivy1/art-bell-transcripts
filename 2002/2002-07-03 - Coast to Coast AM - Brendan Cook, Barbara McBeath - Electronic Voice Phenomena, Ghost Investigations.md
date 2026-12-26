@@ -1124,7 +1124,7 @@ And I don't know. I don't know if that's my idea of the way it ought to be. Of c
 I don't know.
 
 [01:13:43] Barbara McBeath:  
-I don't know. It's all theory. There's there's no known things about this phenomena.
+I don't know. It's all theory. There's no known things about this phenomena.
 
 [01:13:49] Art Bell:  
 You would rather not hear children, right, Barbara?

@@ -499,7 +499,7 @@ Well, no. I mean, I think what the near-death experience is, and here again, I'm
 Okay. Well, from the stories we get, there seems to be consciousness during this whole process.
 
 [00:31:32] James R. Lewis:  
-Oh yeah, oh yeah, oh yeah. You know, and I would say that, you know, there there are even memories from that time that you spend in that state. How you would access those memories, I'm not sure.
+Oh yeah, oh yeah, oh yeah. You know, and I would say that, you know, there are even memories from that time that you spend in that state. How you would access those memories, I'm not sure.
 
 [00:31:50] Art Bell:  
 Huh. So then, do you? I know it's like asking how high is the sky, but I'll probe anyway until you stop me. Okay. So so then, our consciousness, as we know it now, yeah, our reality continues to be that reality through a near-death experience and presumably into it or and or until we are reincarnated or or not.

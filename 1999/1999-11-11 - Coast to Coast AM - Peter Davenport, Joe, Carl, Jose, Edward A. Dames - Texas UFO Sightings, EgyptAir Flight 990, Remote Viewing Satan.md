@@ -924,7 +924,7 @@ Apparently, if you ask Captain Carl, he'll say his lights all reported the same 
 My copilot said that. Now he said that there was an interconnect of some description, and I did not see that. And I attributed both Jose's comment and my copilot's comment to perhaps glare on the windshield or just you know something in the glass.
 
 [01:05:44] Jose:  
-Well, myself personally, we had all the lights off, so I cannot contribute that to any glare whatsoever. Okay. I would say there there could be a possibility of seeing a faint contrail at that altitude, but to see it in two different axes, should I say? Right. You see it from one light to another, and one light to the other. I can't say that.
+Well, myself personally, we had all the lights off, so I cannot contribute that to any glare whatsoever. Okay. I would say there could be a possibility of seeing a faint contrail at that altitude, but to see it in two different axes, should I say? Right. You see it from one light to another, and one light to the other. I can't say that.
 
 [01:06:11] Captain Carl:  
 Right.

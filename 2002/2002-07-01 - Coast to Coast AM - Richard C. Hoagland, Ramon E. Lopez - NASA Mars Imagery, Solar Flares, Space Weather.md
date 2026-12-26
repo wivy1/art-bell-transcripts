@@ -1472,7 +1472,7 @@ Well, you won't do a speed of light because you'll get up to a million miles an 
 Yeah, I said darn near.
 
 [02:01:37] Ramon E. Lopez:  
-But yeah, you can, in principle, go quite fast, and it's not just science fiction; it's science fact. You can do the calculations, and people are actually working on this. There, there is an effort within NASA to explore, shall we say, alternative propulsion technologies, and solar sails are definitely, definitely one of those. No satellite has used solar sail in any significant way yet, but there have been plenty of these things on the drawing boards. It was a Soviet back in the days of the Soviet Union, right, right at the time of the collapse, a Russian space mission called Regatta, which was going to use solar sails for station keeping. I saw a mock-up of the satellite in their clean room in the Space Research Institute in Moscow. The only reason it didn't fly is because the Soviet Union collapsed and so did the economy.
+But yeah, you can, in principle, go quite fast, and it's not just science fiction; it's science fact. You can do the calculations, and people are actually working on this. There is an effort within NASA to explore, shall we say, alternative propulsion technologies, and solar sails are definitely, definitely one of those. No satellite has used solar sail in any significant way yet, but there have been plenty of these things on the drawing boards. It was a Soviet back in the days of the Soviet Union, right, right at the time of the collapse, a Russian space mission called Regatta, which was going to use solar sails for station keeping. I saw a mock-up of the satellite in their clean room in the Space Research Institute in Moscow. The only reason it didn't fly is because the Soviet Union collapsed and so did the economy.
 
 [02:02:33] Art Bell:  
 So that would mean that satellites, instead of having a finite amount of fuel in which to do their station keeping, could, like a boat sails on the ocean, simply tack. Put the sail out. Essentially,
@@ -2078,7 +2078,7 @@ Yes, sir.
 You have a red star on that west of the line, but we missed a round. Doctor, when I was young, I remember reading about Velikovsky's, what was it, *Worlds in Collision*, where he postulated that Venus was captured as an outside body by our sun. Yes, and I've never heard the final vote on that. I know he even predicted the temperature that would be found on the surface, and I've never heard the scientific word on yea or nay and how close he was on the temperature prediction and so forth.
 
 [02:45:36] Ramon E. Lopez:  
-Well, I don't know about his temperature prediction, but the view of the scientific community of that whole idea is that it's wonderful science fiction. There's there's absolutely no support.
+Well, I don't know about his temperature prediction, but the view of the scientific community of that whole idea is that it's wonderful science fiction. There's absolutely no support.
 
 [02:45:50] Art Bell:  
 How do we know what the temperature is at the core of the sun? Just out of curiosity.

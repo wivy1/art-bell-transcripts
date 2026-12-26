@@ -927,7 +927,7 @@ Yes, exactly. I called into a talk show about a week ago, and when I mentioned t
 
 As much as I don't want to sound like a preacher or what have you, I think the more you get into the Word of God, the more He reveals to you the spiritual things, those spiritual mysteries that you can begin to see spiritually the things that are happening, the things that are Antichrist.
 
-You mention evil evil demons and devils. Well, there is only one devil, and he has a host of demons that he dispatches to do all of his demonic activities. Also, the angels are there to combat those. That's also a warfare going on as we speak, as we talk. There, there may be angels sitting right by you listening, and just big airway that you have or belt. It's great because he wants his word. God wants his word to get out to as many people as possible.
+You mention evil evil demons and devils. Well, there is only one devil, and he has a host of demons that he dispatches to do all of his demonic activities. Also, the angels are there to combat those. That's also a warfare going on as we speak, as we talk. There may be angels sitting right by you listening, and just big airway that you have or belt. It's great because he wants his word. God wants his word to get out to as many people as possible.
 
 [01:25:58] Art Bell:  
 Okay, I hope that's what we're doing. It. She touched on the Antichrist, and I meant to ask you about that, Michael. The Antichrist. Who is he? Is he around now? Is he due to be around soon? What's the deal?

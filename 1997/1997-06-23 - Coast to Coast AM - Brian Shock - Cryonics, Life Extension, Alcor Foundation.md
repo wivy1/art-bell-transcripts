@@ -1703,7 +1703,7 @@ Yeah, I was just wondering if the reanimation process is included in the price o
 Ah, very good question. Who knows how much it will cost to bring somebody back, Brian, or how much expense would be involved? Has that been thought about?
 
 [02:25:17] Brian Shock:  
-We've thought about that quite a bit. Obviously, we can't tell you exactly how much it's going to cost. And people, some people speculate, well, it'll be very inexpensive. Other people say it could be incredibly expensive, and we just don't know. But if the money exists to bring people out, if there there are funds remaining to do this, then we will do it. If there aren't, then we will wait until we can secure such funds or something can be done,
+We've thought about that quite a bit. Obviously, we can't tell you exactly how much it's going to cost. And people, some people speculate, well, it'll be very inexpensive. Other people say it could be incredibly expensive, and we just don't know. But if the money exists to bring people out, if there are funds remaining to do this, then we will do it. If there aren't, then we will wait until we can secure such funds or something can be done,
 
 [02:25:45] Art Bell:  
 or until it becomes financially feasible. Right, right. So, in other words, you could be held for an extra thousand years or something if you do.

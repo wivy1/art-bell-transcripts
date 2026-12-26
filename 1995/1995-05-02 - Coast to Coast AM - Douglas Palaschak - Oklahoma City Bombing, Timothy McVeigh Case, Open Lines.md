@@ -2464,7 +2464,7 @@ Right. Okay. Let's don't forget our Constitution, and a lot of people need to st
 Yeah, but see about these people that are ready to take to arms, you're damn right they better read it and they better understand what they're risking.
 
 [02:26:30] Caller 43:  
-No, I'm not talking. I'm not talking about just the people who are ready to go up to arms. I'm talking about everybody, because there there are amendments that the that our government they are in violation of. They are in violation of the Constitution. You need to read that. You need to take- There's so much that is going on. Okay, I'm a veteran. Okay,
+No, I'm not talking. I'm not talking about just the people who are ready to go up to arms. I'm talking about everybody, because there are amendments that the that our government they are in violation of. They are in violation of the Constitution. You need to read that. You need to take- There's so much that is going on. Okay, I'm a veteran. Okay,
 
 [02:26:51] Art Bell:  
 You said that already.

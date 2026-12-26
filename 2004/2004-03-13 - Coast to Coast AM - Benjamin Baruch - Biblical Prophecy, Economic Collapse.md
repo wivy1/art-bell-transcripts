@@ -2038,7 +2038,7 @@ Yes, but could the market, Benjamin, take another nine eleven or worse?
 Probably not.
 
 [02:06:05] Art Bell:  
-Probably not. You know, you're not the only one saying that. There's a lot of people saying that. That if there was something of that magnitude again, we did go into a gigantic tailspin because of it, and they're still out there, and obviously they're still active, and so one more big hit, and that could be it. There, there are a number of things, I guess, then that could bring about this crashing end, appropriate term, crashing end, or the beginning of the end, right?
+Probably not. You know, you're not the only one saying that. There's a lot of people saying that. That if there was something of that magnitude again, we did go into a gigantic tailspin because of it, and they're still out there, and obviously they're still active, and so one more big hit, and that could be it. There are a number of things, I guess, then that could bring about this crashing end, appropriate term, crashing end, or the beginning of the end, right?
 
 [02:06:34] Benjamin Baruch:  
 I wouldn't, I wouldn't say it's going to be the end, but the collapse of the U.S. stock market is definitely in our future. You know, it's a house of cards. You cannot build an empire on credit. It requires true wealth and true savings. And one of the paradoxes of this period of economic prosperity, with its so-called productivity miracles, is that there's no savings anymore. If America is so wealthy, and if we're now so productive, as the spinmasters on Wall Street would tell us, why are there no savings?

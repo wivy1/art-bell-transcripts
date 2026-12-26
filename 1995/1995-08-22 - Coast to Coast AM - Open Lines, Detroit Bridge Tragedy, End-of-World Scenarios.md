@@ -738,7 +738,7 @@ All right.
 Right.
 
 [01:01:56] Art Bell:  
-Thank you. Maybe there there would simply be a comment of protest with regard to the O.J. Simpson trial, maybe by now they would be sick to death of our television. Maybe they were intrigued with us as a race back when we were running "I Love Lucy." But think about it: years from now, broadcast by zillions of megawatts, blasting out into space, they'll be getting the O.J. Simpson trial. Then they'll vaporize us for sure. First-time caller line, you're on the air.
+Thank you. Maybe there would simply be a comment of protest with regard to the O.J. Simpson trial, maybe by now they would be sick to death of our television. Maybe they were intrigued with us as a race back when we were running "I Love Lucy." But think about it: years from now, broadcast by zillions of megawatts, blasting out into space, they'll be getting the O.J. Simpson trial. Then they'll vaporize us for sure. First-time caller line, you're on the air.
 
 [01:02:34] Caller 10:  
 Oh, hi, Art.
@@ -1064,7 +1064,7 @@ Hate speech. Oh, that's exactly correct. I think it is correct. Yes.
 So, if somebody could be charged for calling somebody else a name, I would certainly think that people who are urging three thugs to attack a woman and then to urge her to jump off a bridge, knowing what state of mind the woman must have been in, could certainly face some sort of.
 
 [01:25:13] Art Bell:  
-Well, a faxer, I think, had it a little bit earlier. Maybe they ought to be charged with conduct unbecoming a human. But I think there's, there's really no legal, legal charge they can lay on somebody. You know, look, the story stands. NBC finally had it right. It stands as a comment on the state of humanity. It stands as an indictment of modern society. We'll be right back.
+Well, a faxer, I think, had it a little bit earlier. Maybe they ought to be charged with conduct unbecoming a human. But I think there's really no legal, legal charge they can lay on somebody. You know, look, the story stands. NBC finally had it right. It stands as a comment on the state of humanity. It stands as an indictment of modern society. We'll be right back.
 
 [01:26:52] Art Bell:  
 Here again, I am catching up a little here. West of the Rockies. You're on the air. Hello.

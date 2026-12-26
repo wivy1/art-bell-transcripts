@@ -2042,13 +2042,13 @@ Well, let me put it this way: there was one event, to the best of my knowledge, 
 Uh huh.
 
 [02:43:44] Dale Graff:  
-But I assume, for the moment, that the initial event did in fact represent something like that interaction psychokinesis. One would have to say that there, there really was a demonstration that mental interaction could affect this very sensitive device. And there are other experiments in the community that continue to support that sort of contention.
+But I assume, for the moment, that the initial event did in fact represent something like that interaction psychokinesis. One would have to say that there really was a demonstration that mental interaction could affect this very sensitive device. And there are other experiments in the community that continue to support that sort of contention.
 
 [02:44:07] Art Bell:  
 The Russians did many of that of those sorts of experiments. Videotaped many of them.
 
 [02:44:14] Dale Graff:  
-Yeah, and I've seen some of those. I believe some of them can be attributable to static electricity that's generated in the nearby vicinity, particularly when people get very excited. The controls are not very good in some of the video demonstrations that I've seen come out of Russia. On the other hand, I've also been aware of reports where the controls did seem to be reasonably good, where they were able to achieve results and suggested a mental interaction with a device like some kind of photographic emulsion or some object. So there there is that possibility that they were able to do that sort of thing.
+Yeah, and I've seen some of those. I believe some of them can be attributable to static electricity that's generated in the nearby vicinity, particularly when people get very excited. The controls are not very good in some of the video demonstrations that I've seen come out of Russia. On the other hand, I've also been aware of reports where the controls did seem to be reasonably good, where they were able to achieve results and suggested a mental interaction with a device like some kind of photographic emulsion or some object. So there is that possibility that they were able to do that sort of thing.
 
 [02:44:48] Art Bell:  
 My God, we live in a remarkable world. We really do. First-time caller line, you're on the air with Dale Graff. Hi.

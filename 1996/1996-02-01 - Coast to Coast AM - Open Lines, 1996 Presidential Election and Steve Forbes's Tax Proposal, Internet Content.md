@@ -3799,7 +3799,7 @@ Well, it's the same reason why we wouldn't want them getting passed on either ei
 Right.
 
 [02:58:20] Caller 37 (Mark):  
-Are are actually interfacing through areas and finding out that it is a minor and then getting it loaded onto their email, and that that's really disturbing as well. But that I mean the thing with the software is one way that it can be done. I agree that you know there there can be regulation so that that that is against the law as it is with sending it through the mail or any other way.
+Are are actually interfacing through areas and finding out that it is a minor and then getting it loaded onto their email, and that that's really disturbing as well. But that I mean the thing with the software is one way that it can be done. I agree that you know there can be regulation so that that that is against the law as it is with sending it through the mail or any other way.
 
 [02:58:46] Art Bell:  
 Sure.
