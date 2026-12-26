@@ -92,7 +92,7 @@ Yeah. Yeah. Now that's the one thing because the conventional crafts do need lif
 
 So I, you know, since I wasn't there and I don't know, you know, I didn't see it. I'm not sure what it was, but it sure sounds like these A-12 Avengers.
 
-You know, one of the things they do, and I say they is is we the public don't get to know all those secrets. So one of the things they do is they play little tricks on us. They find out what what we're doing, what the important people are doing, what Art Bell is doing on Sunday night, and fly out and intercept him and fly over him and get him to say that he saw an extraterrestrial craft. And
+You know, one of the things they do, and I say they is is we the public don't get to know all those secrets. So one of the things they do is they play little tricks on us. They find out what we're doing, what the important people are doing, what Art Bell is doing on Sunday night, and fly out and intercept him and fly over him and get him to say that he saw an extraterrestrial craft. And
 
 [00:12:19] Art Bell:  
 Oh no, but Art Bell's not said that.

@@ -1253,7 +1253,7 @@ Right.
 Well, I'll be over, and maybe in China next month, I'll get a feel for what's happening. I'll call you back.
 
 [01:21:20] Art Bell:  
-Where Where are you just arriving from?
+Where are you just arriving from?
 
 [01:21:23] Caller 14:  
 From Japan.

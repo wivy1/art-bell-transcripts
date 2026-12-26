@@ -2721,7 +2721,7 @@ Yes.
 Glad I finally got through. It took forever.
 
 [02:42:16] Art Bell:  
-I know. Where Where are you, sir?
+I know. Where are you, sir?
 
 [02:42:18] Caller 31 (Tillman):  
 I'm Clarksville, Tennessee.

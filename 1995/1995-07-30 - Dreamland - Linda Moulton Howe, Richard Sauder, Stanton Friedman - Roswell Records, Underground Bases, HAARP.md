@@ -1077,7 +1077,7 @@ And we used to take our little tour of duty for annual training out at a little 
 No, I didn't know that. I am familiar with the Goldstone facility. Never visited, but I've read about it.
 
 [01:43:13] Art Bell:  
-What, what can you tell us about what's there? Does this relate some way in some way to an underground facility?
+What can you tell us about what's there? Does this relate some way in some way to an underground facility?
 
 [01:43:21] Caller 6 (Ariel):  
 Well, I was not privy to the facilities in particular as far as any subterranean. But I was kind of wondering if he had come up on any kind of information in reference to that. If you will look at the map, I see the perimeter just right across the way from Fort Irwin, but you also see that Fort Irwin is surrounded by various military installations and is up on a higher elevation level than the Los Angeles Basin.

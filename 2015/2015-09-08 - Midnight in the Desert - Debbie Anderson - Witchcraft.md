@@ -326,7 +326,7 @@ You did.
 Yes.
 
 [00:22:54] Art Bell:  
-I was about to say that my callers are so much more intelligent, but you're proving that right now, Sharon. What What did you want to ask?
+I was about to say that my callers are so much more intelligent, but you're proving that right now, Sharon. What did you want to ask?
 
 [00:23:01] Caller 1 (Sharon):  
 Well, what leapt out at me right away was Debbie. When you say that you asked for protection the night before the trial or the jury, I'm just wondering who is it that you're asking protection from. I'm a little bit skeptical here. I get a little bit wary of people who claim to have powers that I'm not aware that I have.

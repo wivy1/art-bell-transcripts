@@ -1237,7 +1237,7 @@ Right. It's like well, I don't know if it's occupation quite yet. I mean, they'r
 Not not not now.
 
 [02:11:35] David Jacobs:  
-Not yet. Not yet. That's right. But you know, I don't really know how this thing's going to be played out, and maybe it won't be like that, and maybe it'll maybe it will be quite good, and all that. But it does make me very, very uneasy, and I am filled with anxiety over it, and I never used to be. I used to I used to think this was the most wonderful thing that had ever happened. I used to I used to just be thrilled at the idea of dealing with UFOs, and you know I wrote my doctoral dissertation on the subject when when I was in graduate school.
+Not yet. Not yet. That's right. But you know, I don't really know how this thing's going to be played out, and maybe it won't be like that, and maybe it'll maybe it will be quite good, and all that. But it does make me very, very uneasy, and I am filled with anxiety over it, and I never used to be. I used to I used to think this was the most wonderful thing that had ever happened. I used to I used to just be thrilled at the idea of dealing with UFOs, and you know I wrote my doctoral dissertation on the subject when I was in graduate school.
 
 [02:12:09] Art Bell:  
 Oh yeah, how did that go over?

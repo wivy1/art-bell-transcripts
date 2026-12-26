@@ -307,7 +307,7 @@ I would think so.
 And as far as
 
 [00:37:00] Art Bell:  
-You know, there's something about when Pat Buchanan says it, somehow you know he means it. When when Bob Dole says it, all you see are the little white houses getting a little brighter.
+You know, there's something about when Pat Buchanan says it, somehow you know he means it. When Bob Dole says it, all you see are the little white houses getting a little brighter.
 
 [00:37:12] Caller 6 (Joe):  
 Oh yes, and George Bush got fired because of no about the taxes thing, not because of pandering to the religious right.

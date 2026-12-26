@@ -169,7 +169,7 @@ Took human beings away
 A lot before this particular event happened, just prior to it happening too, and I think that's where this idea in the minds of some Christians of the rapture, I think that's where it comes from that idea too. But these are real physical-I don't want to say spaceships-but they're physical things, and they vacuum up a whole bunch of people. Now I don't know if that's going to happen next time, but it did happen before.
 
 [00:28:01] Art Bell:  
-When you say before, you refer to how how long ago?
+When you say before, you refer to how long ago?
 
 [00:28:06] Edward A. Dames:  
 The last civilization. Well, in remote viewing, we have a difficult time at judging time, so I'm going to have to surmise that it was just prior to that last 11,500 years cycle, which I thought was the big solar cycle. Well, it is, but it's a cosmic cycle that's driving the sun to outdo itself and to drive protons down to the earth and drive the land to become fallow for a while.
@@ -882,7 +882,7 @@ Hello, Art. It's good to finally talk to you.
 Good to have you.
 
 [01:48:23] Caller 15 (Carl):  
-I want to thank you for you know for your great programs and what I wanted to discuss is I don't dispute the parts about some of the callers before they mentioned having the connection to the earth, but above the earth we have social engineering going on. We have, you know, people removal of you know Ten Commandments from buildings, which which are kind of rules which are not bad, and I don't see what harm they do. But obviously bothers some people. But I
+I want to thank you for you know for your great programs and what I wanted to discuss is I don't dispute the parts about some of the callers before they mentioned having the connection to the earth, but above the earth we have social engineering going on. We have, you know, people removal of you know Ten Commandments from buildings, which are kind of rules which are not bad, and I don't see what harm they do. But obviously bothers some people. But I
 
 [01:49:03] Art Bell:  
 It obviously does bother a lot of people. And there's a war. There's a literal war underway in the United States to separate completely and without any reservation, religion and government to have them so totally separate. And we've just gone too damn far with it. That's all there is to it. We've gone too far with it. And removing this much religion is beginning to have telling effects, and if it isn't that, then it's some other, it's something else that I've missed. It's the only thing you can really point to that's a possible answer for what's happening. I I don't, I'm at a loss here, buddy. How about you?

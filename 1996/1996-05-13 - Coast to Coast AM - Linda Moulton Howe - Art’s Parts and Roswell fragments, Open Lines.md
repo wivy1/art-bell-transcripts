@@ -1430,7 +1430,7 @@ Well, just give it your best shot, sir. Go ahead and say what you want to say.
 Okay, as far as the UFOs and the Roswell incident and stuff, I've watched stuff on the radio or on the TV and I believe that there are UFOs that that have come to visit us and that I don't want them to land.
 
 [01:49:16] Art Bell:  
-Why Why do you believe that?
+Why do you believe that?
 
 [01:49:20] Caller 31 (Loren):  
 Well, that's a good question. Because of the of the like you said the Roswell incident or The other sightings, the Betty Hill incidents, where she's been taken up numerous times.

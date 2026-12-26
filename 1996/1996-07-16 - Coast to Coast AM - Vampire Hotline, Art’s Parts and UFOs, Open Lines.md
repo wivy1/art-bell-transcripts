@@ -1582,7 +1582,7 @@ Worthy.
 Yeah. Some some aren't.
 
 [01:44:07] Art Bell:  
-What What would make a person worthy of receiving this gift from your perspective?
+What would make a person worthy of receiving this gift from your perspective?
 
 [01:44:14] Caller 18 (Peter):  
 I'll give you an example. We had one that we brought across, and eventually his conscience got to him. Okay.

@@ -32,7 +32,7 @@ I just got a fast blast from David in Berkeley, California, who just went and ch
 But the whole joy of just listening to Zecharia-the analogy-the analogy that you made of the Palestinians and the Israelis was absolutely brilliant, politically, also. Oh, this is good. To compliment you on that, Art, and now, but we left out when that final 3,600 year period is coming into play. This planet that they're searching for, and if it's the same as he was talking, like the Mayan calendar, then it fits into a lot of the stuff that were in the boxes of knowledge.
 
 [00:07:04] Art Bell:  
-The box. Well, we'll get to the boxes of knowledge. That's kind of rushing the story a little, but yeah, you're right. Of course. Where Where are you now? Are you at home?
+The box. Well, we'll get to the boxes of knowledge. That's kind of rushing the story a little, but yeah, you're right. Of course. Where are you now? Are you at home?
 
 [00:07:13] Dannion Brinkley:  
 I'm sitting in Aiken, South Carolina, at the you know at the desk in my rocket ship, the chair that I always sit in when I think through and when we're interviewing.

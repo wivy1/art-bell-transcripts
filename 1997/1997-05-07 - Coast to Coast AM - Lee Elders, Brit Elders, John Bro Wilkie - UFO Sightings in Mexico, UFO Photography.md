@@ -1328,7 +1328,7 @@ Sure.
 And that gave you credibility to me, because I've read a lot of his material, and you know, this is this has been happening to me now for some time.
 
 [01:40:47] Art Bell:  
-Well, I wish that Whitley was here to hear what you're saying right now. What what I would say is this, Lee and Brit, it brings up the whole topic of abductions. That was a fairly serious tale, and a lot of people tell similar tales with regard to abduction or beings visiting them, that sort of thing. Is this a productive area of investigation? Do you think?
+Well, I wish that Whitley was here to hear what you're saying right now. What I would say is this, Lee and Brit, it brings up the whole topic of abductions. That was a fairly serious tale, and a lot of people tell similar tales with regard to abduction or beings visiting them, that sort of thing. Is this a productive area of investigation? Do you think?
 
 [01:41:12] Brit Elders:  
 I think it's something that definitely has to be looked into from a variety of aspects because so many of the stories correlate and coordinate to each other. These people don't know each other, and small details, intricate details, can be relayed by many different people from around the world. What he was saying in his story, I've heard from many different people, different ones telling similar stories. Let me put it that way. But it's something that Lee and I don't investigate too much. We sort of focus our energy and efforts into things that have physical evidence, because we believe that everybody has a story, and that's their truth, and that's their reality. And we're not qualified to help them through that, but some people like John Mack, Whitley, they can do wonders for these people.

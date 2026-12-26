@@ -673,7 +673,7 @@ Well, that's fine. I mean, we play with words here. You're a werewolf. What does
 Well, it's not much different than anybody else. It's just a cultural kind of thing. There's there is a little bit a physical difference between us and most humans, but.
 
 [00:57:23] Art Bell:  
-Well, what what is a werewolf? What's a typical day for a werewolf?
+Well, what is a werewolf? What's a typical day for a werewolf?
 
 [00:57:29] Caller 10 (Maja):  
 Just pretty much anything like a human. We lead pretty human lives. Only the only difference is

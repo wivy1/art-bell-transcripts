@@ -75,7 +75,7 @@ So a 25-mile earth crack.
 12 feet. 12 feet. Up to 15 feet at one place. I have I've seen both numbers. Wow. Went right through Lava Lake, and apparently, as you fly over it, it's very impressive because it's not just one clean break; it's just an anastomosing series of cracks, and it's similar to the Landers quake, except this was on the next fault over, from all of the about four quakes, Emerson Lake, and, yeah, about the four of them. Well, yeah,
 
 [00:12:03] Art Bell:  
-this is the other thing I want to know. When when the quake occurred, shortly thereafter, they were saying, "Oh, this is an aftershock to." I forgot. I think they said the Landers quake or something,
+this is the other thing I want to know. When the quake occurred, shortly thereafter, they were saying, "Oh, this is an aftershock to." I forgot. I think they said the Landers quake or something,
 
 [00:12:13] Jim Berkland:  
 Yeah.

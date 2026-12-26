@@ -2386,7 +2386,7 @@ Some people are seeing some changes in visions, like saying that here in Decembe
 Well, let's stick with the science. He said the water is getting hotter in that area. Hot springs are getting hotter.
 
 [02:49:30] Dorian Weisel:  
-Well, that makes sense. I told you that it is understood that there is an increase in volcanism underneath Yellowstone. So, I mean, what what I basically have been trying to say is look at all these pieces as as symptoms of one thing, as as something. So, if you're reporting the same type of behavior somewhere in between point A and point B, but are both behaving the same, just consider that you know somehow it fits in there. I don't know about your area specifically.
+Well, that makes sense. I told you that it is understood that there is an increase in volcanism underneath Yellowstone. So, I mean, what I basically have been trying to say is look at all these pieces as as symptoms of one thing, as as something. So, if you're reporting the same type of behavior somewhere in between point A and point B, but are both behaving the same, just consider that you know somehow it fits in there. I don't know about your area specifically.
 
 [02:50:01] Art Bell:  
 All right, interesting. First-time caller line, you're on the air with Dorian Weisel. Hi.

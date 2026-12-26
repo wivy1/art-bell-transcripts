@@ -418,7 +418,7 @@ A bluish haze?
 A very deep, deep, deep. You know, looking at it on a bright light, just holding the print at the right angle, and I started to think, wait a minute. Why is this sky not black? Why does it have any haze at all? Because the photos were not overexposed. They were very well exposed. They were perfectly exposed. They were. I mean, these things have been sitting in archives for 30 years, and they were better in terms of quality than the photos we were seeing right out of the lab at NSSDC just a few months before.
 
 [00:38:43] Art Bell:  
-What What about the possibility of dust that had been kicked up by the astronauts?
+What about the possibility of dust that had been kicked up by the astronauts?
 
 [00:38:46] Richard C. Hoagland:  
 Well, but dust would not remain suspended, and there was no sources of dust. I mean, you're in a vacuum. You're under one sixth gravity. The stuff falls down. I mean, gravity is gravity.

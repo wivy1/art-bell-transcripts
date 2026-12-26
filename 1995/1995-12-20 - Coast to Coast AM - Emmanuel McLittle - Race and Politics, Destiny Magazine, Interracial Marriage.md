@@ -2452,7 +2452,7 @@ Do you think it's the double standard?
 Yes, and it is a double standard that has so angered whites. I'll tell you, when I was a psychologist, hostility was my specialty. And you know what happens to a hostility that you forbid a whole race of people from expressing? Do you know how angry whites are, and particularly white men? Liberals have got that right, but part of the reason is that they're never allowed to vent it. They're never allowed to say that they're angry about what has gone on in the black community, and they're angry that such a 12% of the people has tilted the country on one side to the point where we're taking in water in our bowels, so to speak. The whites are angry, and they have a right to be angry.
 
 [02:46:37] Caller 19 (Roxanne):  
-Well, I'm not white, you know. What What would you think if Indians, you know, had a million man march? You know, I mean, you know.
+Well, I'm not white, you know. What would you think if Indians, you know, had a million man march? You know, I mean, you know.
 
 [02:46:44] Emmanuel McLittle:  
 I don't think either one ought to have existed.

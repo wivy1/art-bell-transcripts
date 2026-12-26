@@ -179,7 +179,7 @@ Really?
 And it reminds me so much of like something out of a Stephen King movie. I just don't want to be the victim, you know, and then and I put in my notice today. And things.
 
 [00:27:10] Art Bell:  
-So in other words, you're out of there. You're quitting. I don't blame you for a minute. What What have you seen, you know, on a computer screen that that shouldn't be there?
+So in other words, you're out of there. You're quitting. I don't blame you for a minute. What have you seen, you know, on a computer screen that that shouldn't be there?
 
 [00:27:20] Caller 1:  
 It's a because it's a black screen with green writing on it. It reflects everything that's behind me.

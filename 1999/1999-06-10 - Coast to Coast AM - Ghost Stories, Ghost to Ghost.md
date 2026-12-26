@@ -223,7 +223,7 @@ Well, it's they shove they usually use two, I guess, and they shove the spears i
 Right.
 
 [00:16:24] Caller 1:  
-In bales. Anyway, he told his son, you know, put down the weapon. You don't understand what you're doing. He didn't understand, I guess. Anyway, his son attacked him, and the deputy was forced to shoot him. Well, what what came about was a huge cover-up that involved doctors, that involved the police themselves, and the whole town was kind of left in the dark.
+In bales. Anyway, he told his son, you know, put down the weapon. You don't understand what you're doing. He didn't understand, I guess. Anyway, his son attacked him, and the deputy was forced to shoot him. Well, what came about was a huge cover-up that involved doctors, that involved the police themselves, and the whole town was kind of left in the dark.
 
 [00:16:52] Art Bell:  
 And that's what your grandfather was talking about. When he said, "All the children are dead."

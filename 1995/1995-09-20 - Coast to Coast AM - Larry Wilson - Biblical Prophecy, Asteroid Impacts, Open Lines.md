@@ -311,7 +311,7 @@ That is near.
 It was. It was. It gives new meaning to near Earth objects.
 
 [00:28:43] Art Bell:  
-How How big was it?
+How big was it?
 
 [00:28:45] Larry Wilson:  
 Well, there was some debate on its actual size, but some concluded that it could have been, you know, 300 meters across, 1,000 feet in diameter.

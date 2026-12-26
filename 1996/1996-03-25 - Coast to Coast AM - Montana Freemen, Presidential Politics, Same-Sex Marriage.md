@@ -213,7 +213,7 @@ And California is a pretty important state. You generally don't go to the White 
 Yeah. Well, I appreciate your opinion on that.
 
 [00:36:46] Art Bell:  
-Thank you very much. It is going to be interesting to see how all of this unfolds. And as I said, with all of these wild cards, they are the ones that probably will determine what what occurs. Pat Buchanan has got a big choice to make, a big choice. And if I were advising him, which I am not, I would advise him soon to make a conciliatory speech at the convention, to remain in the mainstream of the Republican Party, and to set his sights on 2000, as this caller just suggested. We'll see. We'll see. It would be interesting to hear from the Buchanan diehard supporters. Are you still prepared to do exactly what he says? In other words, if he leaves the party, and it could happen, if he perceives Bob Dole as moving to the left in terms of the vice presidential candidate he chooses, the positions he takes. If it turns out to be a big fight in San Diego over abortion and other things, it's going to hurt Bob Dole. Would you follow Pat? East of the Rockies, you're on the air. Hi.
+Thank you very much. It is going to be interesting to see how all of this unfolds. And as I said, with all of these wild cards, they are the ones that probably will determine what occurs. Pat Buchanan has got a big choice to make, a big choice. And if I were advising him, which I am not, I would advise him soon to make a conciliatory speech at the convention, to remain in the mainstream of the Republican Party, and to set his sights on 2000, as this caller just suggested. We'll see. We'll see. It would be interesting to hear from the Buchanan diehard supporters. Are you still prepared to do exactly what he says? In other words, if he leaves the party, and it could happen, if he perceives Bob Dole as moving to the left in terms of the vice presidential candidate he chooses, the positions he takes. If it turns out to be a big fight in San Diego over abortion and other things, it's going to hurt Bob Dole. Would you follow Pat? East of the Rockies, you're on the air. Hi.
 
 [00:38:13] Caller 5 (Jerry):  
 Good morning. This is Jerry from Minneapolis.
@@ -1092,7 +1092,7 @@ All right, look, I've got another one. This is a night for debates. Can you hold
 Sure.
 
 [01:30:30] Art Bell:  
-All right. What What is your first name, by the way?
+All right. What is your first name, by the way?
 
 [01:30:32] Caller 17 (Anson):  
 Anson.

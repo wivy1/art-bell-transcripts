@@ -74,7 +74,7 @@ That's right, and Origen of Alexandria, and many very sharp people were not able
 Elizabeth, what do you consider to be the best evidence for reincarnation? Regressive hypnosis, that sort of thing. What is the best evidence?
 
 [00:09:32] Elizabeth Clare Prophet:  
-I think the best evidence comes to us when when God sends an angel to us because we are ready to receive an understanding that we've had our recent past life, and that angel opens that past life to us and says, "Oh, okay. These are the good things you did in that life, and you've made a lot of progress in your field, etc., etc. But these are the other things, the negatives that are not so good." So the angel comes to warn you: get on the track of love because love is the fulfilling of the whole law, and move on with your life.
+I think the best evidence comes to us when God sends an angel to us because we are ready to receive an understanding that we've had our recent past life, and that angel opens that past life to us and says, "Oh, okay. These are the good things you did in that life, and you've made a lot of progress in your field, etc., etc. But these are the other things, the negatives that are not so good." So the angel comes to warn you: get on the track of love because love is the fulfilling of the whole law, and move on with your life.
 
 [00:10:10] Art Bell:  
 Well, I believe that.
@@ -401,7 +401,7 @@ All right, take a good rest. We're at the top of the hour, and we'll be back sho
 My guest is somebody you may never have heard. You probably heard of her, but in all likelihood you've not heard her. This is your chance to do so. She is Elizabeth Clare Prophet. Coming up again in a moment. All right, back now to Elizabeth Clare Prophet. Welcome back. Hi. Hi there, Elizabeth. May I ask you a little bit about the press? Now, for a long time, you did not do interviews. Now you're going to go back on the circuit again, and I'm wondering how you feel in your life. You have been treated by the press, local in Montana, national. When you have said things, when you have been in the news, how would you rate your treatment by the press?
 
 [00:43:30] Elizabeth Clare Prophet:  
-Oh, I would say it's capricious. You know, now and then you get a good article, but you don't always. And depending on popular opinion and how much opinion is going for you or against you, the press will follow the popular opinion. I've had very good articles in the Wall Street Journal, other international papers, and when when when people are on to you and they feel that you're weak, that you're weak, then they move against you. When they feel that you're strong, then they don't move against you. It's kind of you know, it's kind of an up and down thing. It's like the stock market, as you were saying.
+Oh, I would say it's capricious. You know, now and then you get a good article, but you don't always. And depending on popular opinion and how much opinion is going for you or against you, the press will follow the popular opinion. I've had very good articles in the Wall Street Journal, other international papers, and when people are on to you and they feel that you're weak, that you're weak, then they move against you. When they feel that you're strong, then they don't move against you. It's kind of you know, it's kind of an up and down thing. It's like the stock market, as you were saying.
 
 [00:44:10] Art Bell:  
 Well, that's right. You had an interview not too long ago with 2020, and I thought they did something of a hatchet job on you. How did you feel about that?

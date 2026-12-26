@@ -1598,7 +1598,7 @@ Okay. How the original photographs were sent back to Earth during the unmanned l
 Slow scan.
 
 [02:31:25] Don Ecker:  
-That's correct. They were in orbit. They would take a scan of a section of the Moon, go around again, take another scan, and they would send all this telemetry back to Earth, where it was picked up, then printed out with identifying numbers. Then these photographs were patched together. However, some of the scans, as they were developing on board the spacecraft, they had fluid, they had developing fluid on there, and unfortunately, some of these photographs, the fluid spotted them. Now, when when Fred Steckling got those pictures and he looked at it, he said, "My God, that looks like a lake," and he identified them as such. And we know that there is no free-standing water on the Moon. There's no vegetation on the Moon, and he was just very mistaken. Which actually, in the kind of lunar research that I'm involved in, stuff like that over the years has given this type of esoteric research kind of a bad name. And you know, I admire Fred for going out on a limb, but his research should have been a little better.
+That's correct. They were in orbit. They would take a scan of a section of the Moon, go around again, take another scan, and they would send all this telemetry back to Earth, where it was picked up, then printed out with identifying numbers. Then these photographs were patched together. However, some of the scans, as they were developing on board the spacecraft, they had fluid, they had developing fluid on there, and unfortunately, some of these photographs, the fluid spotted them. Now, when Fred Steckling got those pictures and he looked at it, he said, "My God, that looks like a lake," and he identified them as such. And we know that there is no free-standing water on the Moon. There's no vegetation on the Moon, and he was just very mistaken. Which actually, in the kind of lunar research that I'm involved in, stuff like that over the years has given this type of esoteric research kind of a bad name. And you know, I admire Fred for going out on a limb, but his research should have been a little better.
 
 [02:32:36] Art Bell:  
 All right, well, Don, I have yet to see. I mean, your photographs are very, very interesting. I admit, others that I've seen are very interesting, but I have never seen what I would regard as a smoking gun-a photograph so clear with something so obviously anomalous and something so obviously not natural.
@@ -1814,7 +1814,7 @@ Okay. And one of the things that he did was to suggest to them that they were on
 Huh. Okay,
 
 [02:44:05] Caller 6 (Scott):  
-And so I'm wondering what that means, or what what you make of that, and so listen to your comments.
+And so I'm wondering what that means, or what you make of that, and so listen to your comments.
 
 [02:44:19] Don Ecker:  
 Okay, sure.

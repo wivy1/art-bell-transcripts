@@ -469,7 +469,7 @@ Don't look there.
 Well, you know, there are some understanding women out there. God bless
 
 [00:34:20] Art Bell:  
-Them. Yeah, indeed, God bless them. Listen, country music in general. What's happening is is country music becoming more popular? Is it waning? What What do you sense is happening? Not just with you, I mean the whole industry.
+Them. Yeah, indeed, God bless them. Listen, country music in general. What's happening is is country music becoming more popular? Is it waning? What do you sense is happening? Not just with you, I mean the whole industry.
 
 [00:34:36] Willie Nelson:  
 Oh, it's growing. It's there. I have never yet met anybody who became a country music fan and then left it. So anybody who was one 50 years ago is still one today. He may not be able to turn on the radio and hear his kind of country music, but he's still a fan. And then there's the new fans who have picked up their heroes along the way. You know, from Alan Jackson, Garth Brooks, all these guys. There's millions and millions of new fans out there. So I see the country music is healthy as ever been, or healthier.

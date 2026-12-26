@@ -774,7 +774,7 @@ The polite equivalent of "We're passing this on to the archive department."
 [00:57:59] Steven Schiff:  
 I don't think I don't think the memo got there necessarily. Here is the point: Secretary Bentsen is entirely correct when he says that the Treasury Department was out of responsibility, and and the Justice Department had taken it over.
 
-But this is all one government, and at the very least, what Secretary Bentsen should have done was pick up the telephone to the Attorney General and say, "My number two person has some concerns here. Perhaps he should come over and talk with you, or talk with somebody in your staff." If the attorney general had decided to proceed anyway, which which he had the authority to do, then Secretary Bentsen certainly could do nothing about that. But to get a warning like that and to just sit on it, I think that's inexplicable.
+But this is all one government, and at the very least, what Secretary Bentsen should have done was pick up the telephone to the Attorney General and say, "My number two person has some concerns here. Perhaps he should come over and talk with you, or talk with somebody in your staff." If the attorney general had decided to proceed anyway, which he had the authority to do, then Secretary Bentsen certainly could do nothing about that. But to get a warning like that and to just sit on it, I think that's inexplicable.
 
 [00:58:47] Art Bell:  
 Janet Reno, shortly after the Waco incident tragedy, offered to resign. In retrospect, knowing what we now know, and maybe it's a little ahead of time since she'll be on the stand tomorrow, in effect, in front of you, should should the president have accept- you know, with regrets or whatever, accepted that resignation?

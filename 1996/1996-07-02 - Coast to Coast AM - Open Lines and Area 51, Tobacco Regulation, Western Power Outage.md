@@ -349,7 +349,7 @@ The only question is where it's going and what's coming next.
 Yeah.
 
 [00:35:34] Art Bell:  
-And I'm not sure. What What do you think?
+And I'm not sure. What do you think?
 
 [00:35:37] Caller 5 (Pat):  
 Oh, I don't know. I think there's a some people are just raising their children the wrong way, and it's like you know it's kill or be killed, you know.

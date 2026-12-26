@@ -1543,7 +1543,7 @@ I know, but they're threatening the goose that lays the golden egg and the $160 
 Well, but maybe there that's not their only source of funding, and maybe NASA is been a false front town from their perspective. Maybe they want NASA to die, as we said, you know, on our last appearance. There's a lot of ifs here that we cannot begin to speculate about because we have no data. What we do have data as of this evening is that after two efforts that were detected apparently on December 18th and January 4th, the same guy Ivan Linscott persevered and his team through apparently heard a successful signal on UHF this afternoon.
 
 [02:18:50] Art Bell:  
-Let me ask you a follow-up question, and that is: Let's assume for a second that we do make contact with the Mars lander. Obviously, they're going to try then, in some way, to command it, to orient the X band dish toward Earth properly. Is that in fact what would occur, or what what would be next if we hear a weak signal and fall down and can't get up, or whatever?
+Let me ask you a follow-up question, and that is: Let's assume for a second that we do make contact with the Mars lander. Obviously, they're going to try then, in some way, to command it, to orient the X band dish toward Earth properly. Is that in fact what would occur, or what would be next if we hear a weak signal and fall down and can't get up, or whatever?
 
 [02:19:16] Richard C. Hoagland:  
 On well, here is the official party line: They say that even if this is Cook now, even if a signal does arrive from the lander, there is little hope that any science data could be gleaned from the spacecraft because Of the weakness of the UHF signal, they're assuming that the primary signal, the primary transmitter is kaput.

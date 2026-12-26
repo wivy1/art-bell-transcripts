@@ -83,7 +83,7 @@ Yeah, we know about some of the discoveries. There was a Fox had a show on this 
 Right?
 
 [00:17:59] Gordon-Michael Scallion:  
-They showed a few scenes of it, a few clips of it. That's only the beginning of it. In my book, I describe that somewhere around '95, they would find some hidden chambers beneath the Sphinx, right, and then that would lead to further discoveries, and eventually those discoveries would come to light, probably in the year 2000 or 2001. And so we're now in that window, that cycle where these discoveries are going to come out, and it's going to change the world. I guess the only way I can describe it would be like, you know, when when they released the stealth fighter, the one seventeen, and they rolled it out and let the film crews take pictures of it. Everybody was amazed. They said, you know, "Is this wonderful?"
+They showed a few scenes of it, a few clips of it. That's only the beginning of it. In my book, I describe that somewhere around '95, they would find some hidden chambers beneath the Sphinx, right, and then that would lead to further discoveries, and eventually those discoveries would come to light, probably in the year 2000 or 2001. And so we're now in that window, that cycle where these discoveries are going to come out, and it's going to change the world. I guess the only way I can describe it would be like, you know, when they released the stealth fighter, the one seventeen, and they rolled it out and let the film crews take pictures of it. Everybody was amazed. They said, you know, "Is this wonderful?"
 
 [00:19:09] Art Bell:  
 I remember.

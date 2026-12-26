@@ -3164,7 +3164,7 @@ Yes.
 Have you played any of their new albums as bumper music?
 
 [03:18:46] Art Bell:  
-Oh yes. How How new are you talking about?
+Oh yes. How new are you talking about?
 
 [03:18:49] Caller 40:  
 I've got Apurimac One and Two, and the second cut on Apurimac Two is just wonderful.

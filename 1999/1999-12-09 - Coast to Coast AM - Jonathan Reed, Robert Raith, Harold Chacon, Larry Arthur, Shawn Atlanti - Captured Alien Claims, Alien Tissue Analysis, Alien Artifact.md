@@ -2885,7 +2885,7 @@ That's true. That's true.
 My position is that I don't care about whether it's true or not. I just want to know what he thinks he understands as a result of this. That makes it meaningful to risk his life and the lives of others to go public.
 
 [03:13:27] Art Bell:  
-All right. That's a decent enough question. And really, doctor, that's right. You could have shut up about all of this and gone on with life. What What was so compelling about it that made you decide to go public?
+All right. That's a decent enough question. And really, doctor, that's right. You could have shut up about all of this and gone on with life. What was so compelling about it that made you decide to go public?
 
 [03:13:41] Jonathan Reed:  
 Two of my friends that were involved with me during these nine days, I thought were both dead. One of them is. I found this wonderful woman that was like a second mother to me, and I found her dead after three hours earlier speaking to her. She was holding material, some of my evidence for me, and I found her dead in her kitchen, and no sign of any of the material she was holding for me. My friend Gary, I thought was dead the last time we were on the show.

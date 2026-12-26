@@ -1189,7 +1189,7 @@ You remember a few years back on short wave there was a series of numbers.
 They're called numbers stations. Yes.
 
 [01:41:19] Caller 11 (Steve):  
-What What were those? Did they ever find out?
+What were those? Did they ever find out?
 
 [01:41:21] Art Bell:  
 Oh no. They are ways to communicate with agents in the field. You know, like CIA agents and other nations' agents; those numbered stations are there, and it all you hear is a girl going thirty-seven, sixty-four.
@@ -1315,7 +1315,7 @@ G'day, Art. Can you hear me well?
 Good day. I do indeed.
 
 [01:46:02] Caller 13 (Peter):  
-Oh, great! I've got a story about, possibly alternate timelines that happened to me about seven years ago. I was in the car with my children and I was going to the heated pool, and I asked my children to put their valuables in the glove compartment, and which they did. And then we went to the pool. We were travelling home, and we got home, and I decided I would go inside, and I didn't. I forgot to remind my children to get their stuff out of the glove compartment. A day went by. I still hadn't reminded my son to get his watch from the glove compartment, and then the next day go by, I'd forget again. For about three days, I forgot. And then on the third day, third or fourth day, we were going to go to the pool again. And we got into the car, and I said to my son, "Oh, Kyle, I forgot to tell you to get your watch from the glove compartment." And there was dead silence from the back of the car, and I couldn't work out what was going on, why why there was such silence, because he normally would respond straight away. And I turned around, and he was white in the face, and he said to me, "That's funny, Dad, because I've been wearing my watch all day, and it's and I've been showing my friend at school." And at that point, I reached over to the glove box and I took the watch out of the glove compartment and I gave it to him. And we can't really work out what happened.
+Oh, great! I've got a story about, possibly alternate timelines that happened to me about seven years ago. I was in the car with my children and I was going to the heated pool, and I asked my children to put their valuables in the glove compartment, and which they did. And then we went to the pool. We were travelling home, and we got home, and I decided I would go inside, and I didn't. I forgot to remind my children to get their stuff out of the glove compartment. A day went by. I still hadn't reminded my son to get his watch from the glove compartment, and then the next day go by, I'd forget again. For about three days, I forgot. And then on the third day, third or fourth day, we were going to go to the pool again. And we got into the car, and I said to my son, "Oh, Kyle, I forgot to tell you to get your watch from the glove compartment." And there was dead silence from the back of the car, and I couldn't work out what was going on, why there was such silence, because he normally would respond straight away. And I turned around, and he was white in the face, and he said to me, "That's funny, Dad, because I've been wearing my watch all day, and it's and I've been showing my friend at school." And at that point, I reached over to the glove box and I took the watch out of the glove compartment and I gave it to him. And we can't really work out what happened.
 
 [01:47:40] Art Bell:  
 Are you telling me that was an identical watch?

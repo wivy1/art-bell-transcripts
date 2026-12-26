@@ -191,7 +191,7 @@ All right. Explain to us there is a. I don't understand something myself, and I 
 Mm-hmm.
 
 [00:10:29] Art Bell:  
-What What is the difference?
+What is the difference?
 
 [00:10:30] Richard C. Hoagland:  
 Scale. Size. In other words, the sun is hiccuping, but on a scale bigger, much bigger than it normally does.

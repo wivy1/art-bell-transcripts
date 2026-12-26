@@ -200,7 +200,7 @@ Also, you should know that I've got a forensic pathology report or a report on t
 Hi. How are you?
 
 [00:12:49] Art Bell:  
-Where Where are you, Kevin?
+Where are you, Kevin?
 
 [00:12:50] Kevin Randle:  
 I'm in Cedar Rapids, Iowa.

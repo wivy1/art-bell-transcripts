@@ -2608,7 +2608,7 @@ Right.
 Worth of interest.
 
 [02:47:08] Art Bell:  
-Right. No, that's not a good sign. And how how abnormal is it? How much more than normal are you getting?
+Right. No, that's not a good sign. And how abnormal is it? How much more than normal are you getting?
 
 [02:47:18] Caller 38:  
 Well, see, I've been working there not quite a year.

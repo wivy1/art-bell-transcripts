@@ -864,7 +864,7 @@ Question. If you were to compile and look at your database, how what percentage 
 [01:34:00] Greg Long:  
 Well, you know, Art, the problem with that is not being able to do the seismic correlations yet. There is a, I guess, a fairly significant number of these objects that are reported that suggest to me something natural in respect that they are very short lived. They tend to move up from the ground. For example, they look like they're coming up from behind the tree or a promontory or ridge or something. They hover for a period of time and they go out. They aren't doing anything that you would associate with intelligent maneuver or surveillance or moving toward people or that kind of thing.
 
-The ones that follow automobiles for a period of time, the ones that are dividing and merging together and entering other objects. I have some cases where where balls of light are ejected from other objects,
+The ones that follow automobiles for a period of time, the ones that are dividing and merging together and entering other objects. I have some cases where balls of light are ejected from other objects,
 
 [01:34:47] Art Bell:  
 Exactly,

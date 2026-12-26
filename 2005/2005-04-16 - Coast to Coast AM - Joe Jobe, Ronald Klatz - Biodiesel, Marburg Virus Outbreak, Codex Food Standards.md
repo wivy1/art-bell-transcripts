@@ -1852,7 +1852,7 @@ Your newsletter is free, Doctor.
 Yes, it is.
 
 [02:36:21] Art Bell:  
-How How do you do that?
+How do you do that?
 
 [02:36:23] Ronald Klatz:  
 Well, we're a nonprofit organization, the American Academy of Anti-Aging Medicine, where there we're 14,500 physicians from 78 countries around the world, and our mission is really to improve the quality and the quantity of the human lifespan, and so it's our mission, and so we provide all this for free.

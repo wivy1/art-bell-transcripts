@@ -749,7 +749,7 @@ Oh, that is the title of your book, the working title "Masquerade of Angels."
 It is the title. It is, yes.
 
 [00:56:45] Art Bell:  
-Oh, what an intriguing title! What, what made you pick that?
+Oh, what an intriguing title! What made you pick that?
 
 [00:56:49] Karla Turner:  
 Well, I hope you'll get a chance to read the story and you'll probably see for yourself. It deals with one man's experiences, a psychic, practicing psychic for twenty years, more than twenty years, a man named Ted Rice, who began his work in Atlanta and is now in Louisiana, has lived a number of places, and grew up in, intellectually and spiritually grew up into the spiritualist metaphysical, what would be the precursor of the New Age movement very early on, very intensely, very actively, dealt with what he thought were spirit guides for a number of years, until he had a massive, very intense abduction experience by obviously not spirit creatures aboard a spacecraft along with a number of the neighbors down the street where he lived.

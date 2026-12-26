@@ -729,7 +729,7 @@ I can yeah, but I can tell you that the state of California told me today that t
 
 I was told that it was introduced in Texas last week. I'm still trying to confirm that. I'm getting calls from Massachusetts and New York and Minnesota and New Jersey and other states around the union that are intending to take serious efforts trying to get it passed in their states.
 
-I think when when other states join with us, then I don't think the feds have a choice. They must deal with it.
+I think when other states join with us, then I don't think the feds have a choice. They must deal with it.
 
 [01:11:06] Art Bell:  
 All right, let's go to the telephones and see what people have to say to you. On our first-time caller line, good morning. You're on the air with Representative Duke of Colorado.

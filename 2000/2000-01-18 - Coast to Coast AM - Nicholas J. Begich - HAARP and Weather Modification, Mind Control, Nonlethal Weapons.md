@@ -690,7 +690,7 @@ Yeah, I mean exactly. But the fact of the matter is, when you consider all of th
 Right
 
 [01:08:29] Nicholas J. Begich:  
-Now, that's from April '97, and he was commenting on weapons of mass destruction and terrorist organizations possessing this kind of technology. And what we have said, and what what we've very carefully documented, is the fact that this technology exists today, and that you can stimulate it not with so much the amount of energy, although that is relevant. It's the frequency, it's the resonance effect that you can create by any number of sources. And like with HAARP, it's the pulsing of the energy that that pumps the ionosphere up, that delivers high concentrations, tremendous concentrations of energy that cause this triggering effect and this release then of natural energy is even more powerful, and these are the things that they're playing with on just this one facility. There's a set of facilities called SuperDARN, which are now being constructed across Canada. Two are being constructed in Alaska. In Alaska, you know, there's a number of new systems coming online, and it's to stretch what the military is calling the revolution in military affairs, which is really about electromagnetic warfare. And to a great extent, that's what we document in Earth Rising, our newest book.
+Now, that's from April '97, and he was commenting on weapons of mass destruction and terrorist organizations possessing this kind of technology. And what we have said, and what we've very carefully documented, is the fact that this technology exists today, and that you can stimulate it not with so much the amount of energy, although that is relevant. It's the frequency, it's the resonance effect that you can create by any number of sources. And like with HAARP, it's the pulsing of the energy that that pumps the ionosphere up, that delivers high concentrations, tremendous concentrations of energy that cause this triggering effect and this release then of natural energy is even more powerful, and these are the things that they're playing with on just this one facility. There's a set of facilities called SuperDARN, which are now being constructed across Canada. Two are being constructed in Alaska. In Alaska, you know, there's a number of new systems coming online, and it's to stretch what the military is calling the revolution in military affairs, which is really about electromagnetic warfare. And to a great extent, that's what we document in Earth Rising, our newest book.
 
 [01:09:44] Art Bell:  
 Electromagnetic warfare,
@@ -839,7 +839,7 @@ I think they got plenty of money. Believe me. I mean, when we look at the contin
 Boy, that's a broad area right now, and how you get a debate going on that I don't know. I have a friend who is very high up in non-lethal weapons technology, and when he's on, he talks about the lighter side of it. You know how you can disable a soldier that you would otherwise have to kill. That this will be used efficiently and properly by law enforcement and by the U.S. military and so forth and so on. That it is a kinder, gentler technology.
 
 [01:33:45] Nicholas J. Begich:  
-You know that's what they say, but if you look at just what what the Europeans call pepper gas, which is the gas used in most riot situations.
+You know that's what they say, but if you look at just what the Europeans call pepper gas, which is the gas used in most riot situations.
 
 [01:33:53] Art Bell:  
 Yes.

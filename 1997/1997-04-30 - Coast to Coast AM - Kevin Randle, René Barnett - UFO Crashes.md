@@ -784,7 +784,7 @@ His promise to tell us all if he became elected?
 Yes. Yes. I'm wondering what ever happened to that. Why did he not open the files like he told people?
 
 [01:15:04] Art Bell:  
-All right, Kevin. What What do you know about that, if anything?
+All right, Kevin. What do you know about that, if anything?
 
 [01:15:07] Kevin Randle:  
 Not Not only that, we've had a number of people who have attempted to ask Carter about that subsequently after he left the presidency, and he refuses to answer the question.
@@ -796,7 +796,7 @@ I know it.
 You know, I had a fellow who said he went to a book signing by Jimmy Carter, and he actually managed to make eye contact with Jimmy Carter and asked him that question, and tears formed in Carter's eyes.
 
 [01:15:32] Kevin Randle:  
-What What we understand is they revealed the truth to Carter, and it was of a nature that he just felt he couldn't pass it along to the rest of us.
+What we understand is they revealed the truth to Carter, and it was of a nature that he just felt he couldn't pass it along to the rest of us.
 
 [01:15:46] Art Bell:  
 Can you imagine in your mind what they could have told him that would have been so incredible, that Jimmy Carter, who whatever else he was, was an honest guy, put that kind of silence across him. What could they have told him that would have been so serious, Kevin?

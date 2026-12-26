@@ -1158,7 +1158,7 @@ No.
 You don't want to. Okay, I respect that. Hey, I want to say thank you for all the years of great radio, and I appreciate it.
 
 [00:53:03] Art Bell:  
-Oh, you're very welcome. Good night. Thank you for calling, and take care. No. What What happened with the Ouija board was not good. You know, I'll go that far. I'll I'll just say not good. Okay. And I'm going to leave it at that now, and probably forever. Hello on Skype, Art. It just says disconnected seventy six.
+Oh, you're very welcome. Good night. Thank you for calling, and take care. No. What happened with the Ouija board was not good. You know, I'll go that far. I'll I'll just say not good. Okay. And I'm going to leave it at that now, and probably forever. Hello on Skype, Art. It just says disconnected seventy six.
 
 [00:53:30] Caller 14 (Disconnected Seventy Six):  
 Right,
@@ -1648,7 +1648,7 @@ I just mean it. What What has he studied, or what has he What has he delved into
 You don't have to study anything to not believe in God.
 
 [01:20:17] Caller 20:  
-I understand. I just if you're going to have some sort of a debate, you have. I just want to know kind of where he's coming from and what what he studied or what he knows. That's all.
+I understand. I just if you're going to have some sort of a debate, you have. I just want to know kind of where he's coming from and what he studied or what he knows. That's all.
 
 [01:20:25] Art Bell:  
 I see.

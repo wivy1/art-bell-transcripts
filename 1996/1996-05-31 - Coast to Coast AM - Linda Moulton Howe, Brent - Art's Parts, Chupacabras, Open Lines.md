@@ -1456,7 +1456,7 @@ One was you-you were talking about the election in Israel, and I think it's real
 They may have forgotten it, but Israel has not. I assure you,
 
 [02:14:36] Caller 18:  
-That's true. And the other thought I had when you were talking about your aluminum last night was in one of the Star Trek movies, they're blasted into the past, back into the '60s, and Scotty the engineer, they're trying to construct something, and he's talking to an engineer from the '60s, and he says, "What do you mean you've never heard of transparent aluminum before?" And I think that Technology is all relevant, and I'm really curious to see what what this turns out to be, as I'm sure all the listeners are.
+That's true. And the other thought I had when you were talking about your aluminum last night was in one of the Star Trek movies, they're blasted into the past, back into the '60s, and Scotty the engineer, they're trying to construct something, and he's talking to an engineer from the '60s, and he says, "What do you mean you've never heard of transparent aluminum before?" And I think that Technology is all relevant, and I'm really curious to see what this turns out to be, as I'm sure all the listeners are.
 
 [02:15:08] Art Bell:  
 I am now going to be besieged. It is sufficiently now anomalous, truly scientifically, which we've just documented very carefully,

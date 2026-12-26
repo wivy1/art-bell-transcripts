@@ -1876,7 +1876,7 @@ For two reasons. First of all, we're not ready. The country is not ready. I beli
 I believe that's right.
 
 [02:29:54] Caller 26:  
-The second thing is, I don't care what what they're saying or what we are saying about rights. I was involved in a relationship for 10 years. It did cost a little money, but for all intents purposes, we were married. Everything was in both of our names. When I was injured in a car accident, my mother, my father, my lover were there at the hospital. And trust me, there wasn't a hospital person that was going to deny him entry with my mother and father by his side.
+The second thing is, I don't care what they're saying or what we are saying about rights. I was involved in a relationship for 10 years. It did cost a little money, but for all intents purposes, we were married. Everything was in both of our names. When I was injured in a car accident, my mother, my father, my lover were there at the hospital. And trust me, there wasn't a hospital person that was going to deny him entry with my mother and father by his side.
 
 [02:30:27] Art Bell:  
 Suppose your mother and father hadn't been there.
@@ -2293,7 +2293,7 @@ Yes.
 Well, I just wanted to kind of point out a point of view for you.
 
 [02:53:02] Art Bell:  
-Okay. Where Where are you, dear?
+Okay. Where are you, dear?
 
 [02:53:03] Caller 33:  
 Oh, I'm in St. Paul, Minnesota.

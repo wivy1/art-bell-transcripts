@@ -803,7 +803,7 @@ So I'm relying on Kodak for that piece of information. If Kodak's wrong, then th
 All right. Now the possibility that a bunch of this was stored in the Arctic or the equivalent somewhere and held for all those years.
 
 [00:46:17] Bob Shell:  
-Well, actually, somebody else had asked me a while back if it had been stored in an abandoned salt mine in cryogenic condition, and under those circumstances, maybe it would still be pretty good film today. The person who, who made this comment is right. Old film can be used, but the faster the speed of the film, the less likely that is to work because film is all gradually fogged as it sits around by cosmic radiation, and the higher-speed films are much more sensitive to cosmic radiation than the slower films.
+Well, actually, somebody else had asked me a while back if it had been stored in an abandoned salt mine in cryogenic condition, and under those circumstances, maybe it would still be pretty good film today. The person who made this comment is right. Old film can be used, but the faster the speed of the film, the less likely that is to work because film is all gradually fogged as it sits around by cosmic radiation, and the higher-speed films are much more sensitive to cosmic radiation than the slower films.
 
 [00:46:59] Art Bell:  
 That, that radiation we're all bombarded with all the time.
@@ -1671,7 +1671,7 @@ This is more straight across at that point. So if the hand is closed, the finger
 Do you- this is so incredible. Do you feel as though all of this information, as the rest of it comes out, is going to finally blow this thing sky high, or is it going to be absorbed into a culture that has so much information in it now that it's just going to be lost somehow- the noise level?
 
 [01:39:32] Bob Shell:  
-Well, I hope that doesn't happen. I hope it does lead to more revelations and lead to bringing out some of these witnesses who have been afraid to come out and talk about what they saw and what they handled and what they worked with, especially the scientists who've been involved for all these years in the reverse engineering project to try to figure out what this stuff was, what, what could be done with it.
+Well, I hope that doesn't happen. I hope it does lead to more revelations and lead to bringing out some of these witnesses who have been afraid to come out and talk about what they saw and what they handled and what they worked with, especially the scientists who've been involved for all these years in the reverse engineering project to try to figure out what this stuff was, what could be done with it.
 
 [01:39:56] Art Bell:  
 Do you think there's- this, again, is way out of your field, but do you think there's any evidence as you look at say the last 20 years of the development of our technological culture, where you would see a leap point that might suggest something was successfully back engineered and of a sudden we had microchips, or the transistor, or is there any point at- as you look at the development of our technology that would suggest a leap that might have come from somewhere else?
@@ -2620,7 +2620,7 @@ I think that back in the '40s and the '50s, there could have been a credible arg
 However, the one reason that I could see where military intelligence people and folks of that ilk would still want to covet this information, if such is true, is because think of this: if they have even a small bit of remnants of some kind of craft, you know, bits of burned metal, or for that matter, even just a chunk of a spacecraft with its propulsion system intact, et cetera, imagine the military potential. In other words, this is technology that would be coveted.
 
 [02:40:07] Art Bell:  
-Well, and try- and they would attempt to back engineer, and may already have done so. What, what I would say is this, sir: I thought Bob Shell was right on the money when he said, "Look, the government is not going to talk about something that it cannot control." Absolutely correct. We like to think that we are in control of our skies, the space above the United States, certainly our land, and our immediate atmosphere and to not be in control is something the military just could never admit.
+Well, and try- and they would attempt to back engineer, and may already have done so. What I would say is this, sir: I thought Bob Shell was right on the money when he said, "Look, the government is not going to talk about something that it cannot control." Absolutely correct. We like to think that we are in control of our skies, the space above the United States, certainly our land, and our immediate atmosphere and to not be in control is something the military just could never admit.
 
 [02:40:37] Caller 20 (Charles):  
 Or think of one other possibility. Sort of, I agree with you. But in parallel to that, also consider that this is like a trump card they want to keep up their sleeve. In other words, if there are ever another major military confrontation that would require technological prowess beyond what we currently have already shown publicly, this would be like the ultimate trump card. We had some sort of anti-gravitational propulsion system or whatever. This is the kind of thing that they wouldn't want to admit to until they really had to expose it for some sort of crucial need.

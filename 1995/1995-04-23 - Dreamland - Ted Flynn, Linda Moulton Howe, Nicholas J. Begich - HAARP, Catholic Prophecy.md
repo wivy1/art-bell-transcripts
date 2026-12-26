@@ -747,7 +747,7 @@ I love your show, and I'd like to hear more about your weekly show. So plug it.
 Well, it's on Tuesday night through Saturday morning, from eleven at night to four in the morning Pacific time.
 
 [01:07:50] Caller 5:  
-That's what I like to sleep. Anyway, this is my question because I've been listening in and out as I was cleaning the van and everything. And my question is, what what do we do? What's the good, positive side of all this?
+That's what I like to sleep. Anyway, this is my question because I've been listening in and out as I was cleaning the van and everything. And my question is, what do we do? What's the good, positive side of all this?
 
 [01:08:06] Ted Flynn:  
 That's a good question. I was hoping we'd get to that before we close.

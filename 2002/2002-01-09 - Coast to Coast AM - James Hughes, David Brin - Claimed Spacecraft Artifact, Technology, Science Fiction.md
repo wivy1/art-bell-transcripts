@@ -2393,7 +2393,7 @@ Well, easily. 1%.
 Easily, 2, 3%.
 
 [02:31:17] Art Bell:  
-What What makes you think that if Californians were, in fact, the unintended ambassadors of the entire human race, that we simply would not be sterilized as a planet immediately?
+What makes you think that if Californians were, in fact, the unintended ambassadors of the entire human race, that we simply would not be sterilized as a planet immediately?
 
 [02:31:27] David Brin:  
 It would depend on which Californians and how tolerant they were. The point is, I use Californians as a metaphor for Americans, which is a metaphor for Western civilization.

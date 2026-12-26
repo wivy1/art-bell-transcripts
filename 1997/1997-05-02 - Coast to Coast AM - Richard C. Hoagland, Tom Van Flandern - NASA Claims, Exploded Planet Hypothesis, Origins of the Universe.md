@@ -43,7 +43,7 @@ It's the metaphysical and otherwise spiritual bookstore for probably 100 miles i
 Yeah, no, I like really like that name. All right, so again, it's going to be at that bookstore.
 
 [00:02:53] Caller 1 (Floyd):  
-Right, we're going to start at twelve noon tomorrow. We'll be there till three, and what it will be, well, it will show of what him has sent me and is sending me from the Denver Club to show him what we can do and what what can come of a club. And we'll just set down a come up with a schedule for what we're going to do in the future. It's just kind of the first official meeting, and I hope we can draw as many people as possible.
+Right, we're going to start at twelve noon tomorrow. We'll be there till three, and what it will be, well, it will show of what him has sent me and is sending me from the Denver Club to show him what we can do and what can come of a club. And we'll just set down a come up with a schedule for what we're going to do in the future. It's just kind of the first official meeting, and I hope we can draw as many people as possible.
 
 [00:03:17] Art Bell:  
 You can draw a lot of people. All right. Well, that's tomorrow in San Antonio. Then one more time, tell them where it is.

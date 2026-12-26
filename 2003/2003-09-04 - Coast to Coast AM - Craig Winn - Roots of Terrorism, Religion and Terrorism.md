@@ -461,7 +461,7 @@ At gunpoint.
 Unfortunately, I was not the one holding the gun.
 
 [00:55:54] Art Bell:  
-I very much would like to hear how how this occurred. How did you arrange this meeting, and how did it come to pass?
+I very much would like to hear how this occurred. How did you arrange this meeting, and how did it come to pass?
 
 [00:56:01] Craig Winn:  
 I the morning of nine eleven, the first thing I tried to do is arrange a meeting with George Bush, and I know George Bush, and I was unable to pull it off before he had his speech where he stated his position that he was going to go to war against an enemy he didn't understand. So I did the next best thing I could do. I went to Ground Zero for suicide bombers worldwide. That's all 9/11 was was a giant suicide bomb that happens to be Israel. And there I arranged meetings with the Palestinian Authority ministers, with Knesset ministers, with the Mossad, which is the Israeli CIA.
@@ -1556,7 +1556,7 @@ That's utter nonsense. I mean, the fact of the matter is that if there was such 
 Yes,
 
 [02:16:05] Craig Winn:  
-Which when you do that, you always lose the high moral ground, and you manufacture your next enemy. And so, yes, we have done some terrible things as it relates to the Mujahideen that became Al Qaeda in Afghanistan when when we thought they were fighting the Russians, and we didn't like the Russians at that time. But to suggest that the United States is somehow involved in fundamentalist Islamic terror, so that we train people to scream "Allahu akbar" and fly planes into our buildings is utter nonsense.
+Which when you do that, you always lose the high moral ground, and you manufacture your next enemy. And so, yes, we have done some terrible things as it relates to the Mujahideen that became Al Qaeda in Afghanistan when we thought they were fighting the Russians, and we didn't like the Russians at that time. But to suggest that the United States is somehow involved in fundamentalist Islamic terror, so that we train people to scream "Allahu akbar" and fly planes into our buildings is utter nonsense.
 
 [02:16:36] Art Bell:  
 Well, I mean, there are not their motivation, but there are many people who believe that the government manufactures this in order to take away our precious freedoms, and you believe that basically is utter nonsense.

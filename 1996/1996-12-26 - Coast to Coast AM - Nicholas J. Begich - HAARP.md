@@ -209,7 +209,7 @@ Well, that's clearly SDI type stuff.
 Exactly. In fact, there was an article that came out after the book was published that was actually written in a Moscow newspaper proposing a phased array antenna system as a ground based SDI weapons technology. And that article, which was translated into English in a magazine called Twenty First Century, actually discussed in the same terms as Harp documents discussed the use of phased array. But in the Russian case or the former Soviet Union's case, they were at least honest about saying it is SDI, and our government is saying it's just an experiment.
 
 [00:26:56] Art Bell:  
-Just an experiment. What What about this topography business? You mean it could actually look underground?
+Just an experiment. What about this topography business? You mean it could actually look underground?
 
 [00:27:07] Nicholas J. Begich:  
 Right. That's what's funded this year. It's the idea that it's under non-proliferation and counter-proliferation of the defense budget. And what they've specifically called out is to be able to look for underground tunnels, nuclear facilities, and shelters. And what can happen with ELF penetrating the ground with detection equipment, either traversing the ground at low altitude or on the ground, you can then detect differences in ground strata, including voids or areas where such shelters or facilities could exist. The thing is, is this is operating again in the ELF range, which correlates to predominant brainwaves in human beings, which then can trigger a number of chemical effects, which in fact many government documents that we can talk about as we go on this evening point to having a tremendous effect on the behavior within human beings and primates.

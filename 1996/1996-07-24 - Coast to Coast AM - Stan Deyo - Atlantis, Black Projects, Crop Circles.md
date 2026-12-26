@@ -1371,7 +1371,7 @@ No.
 Mark Hamilton.
 
 [01:34:37] Art Bell:  
-What What is the network, sir?
+What is the network, sir?
 
 [01:34:39] Caller 20:  
 It's something. They're saying this is something that's been supposedly banned in other countries, and there and it's and according to this, they're trying to get rid of it in the United States, and it's there's a lot of stuff in here. There's a guy. These names mean anything? Jeff-
@@ -1539,7 +1539,7 @@ Well, as long as we've got you on the line in the Caribbean, are there natives i
 I'm part Carib Indian and Arawak as well, and no, no, I've never heard of anything like this at all. I mean, I went to represent my group of people at a Sundance in Big Mountain in Arizona 3 years ago, and this is where I got all this information. And I've never heard of any such thing.
 
 [01:43:58] Stan Deyo:  
-Could I just ask you a question? I hate to sound dumb, but I've heard two explanations for what a Sundance is and accomplishes. Can you tell me what what your Sundance was for?
+Could I just ask you a question? I hate to sound dumb, but I've heard two explanations for what a Sundance is and accomplishes. Can you tell me what your Sundance was for?
 
 [01:44:11] Caller 21:  
 This was for world peace.

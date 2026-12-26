@@ -2141,7 +2141,7 @@ Yeah, he said two deadly things: heat and light. I'm sure he's right.
 Heat and light, and they're food grade.
 
 [02:20:35] Art Bell:  
-What What intrigued me was I always thought fresh water in a container like that went bad, but he said no. You get it underground.
+What intrigued me was I always thought fresh water in a container like that went bad, but he said no. You get it underground.
 
 [02:20:41] Caller 20:  
 Right.

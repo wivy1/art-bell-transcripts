@@ -1871,7 +1871,7 @@ I don't think so. Now, to be fair about this, I have not viewed beyond that simp
 Have you ever found out what the whole? This is the important last question: What the important reason for the cosmos becoming conscious of itself and spreading out and fertilizing the whole universe and galaxies and planets? Is there any kind of like final thing of once we get to a certain point, we can all just get along and be happy and have a wonderful existence? I mean, what is the final thing?
 
 [02:46:52] Lyn Buchanan:  
-I would certainly hope so. I know that when when done properly, when done sanely, the remote viewing does change people in very positive ways. And excuse me, I believe very much in the collective consciousness. Oh, as a result, I believe that that part of us which does the remote viewing tends not to want to hurt itself.
+I would certainly hope so. I know that when done properly, when done sanely, the remote viewing does change people in very positive ways. And excuse me, I believe very much in the collective consciousness. Oh, as a result, I believe that that part of us which does the remote viewing tends not to want to hurt itself.
 
 [02:47:26] Caller 8 (Pat):  
 Does that that brings me to a question? Has anybody remote viewed the Big Bang?
@@ -2242,7 +2242,7 @@ Yes, uh-huh.
 I have a number of questions. Is it possible that in the future that we will all be able to talk to each other and absorb all of the information at the same time, like a Pentium II computer?
 
 [03:18:22] Lyn Buchanan:  
-Excuse me. Here's another place where I would say I hope so. I hope that we can get to the point where we understand each other better, where where good intentions are realized as good intentions, and so forth. I think it's possible, and I know that there are many influences that hold people back, and I just hope that those influences aren't as strong as man's desire to go forward. One of the most frustrating things is that we hear all the information coming at us, and that we can't interchange it as quickly as we wish to.
+Excuse me. Here's another place where I would say I hope so. I hope that we can get to the point where we understand each other better, where good intentions are realized as good intentions, and so forth. I think it's possible, and I know that there are many influences that hold people back, and I just hope that those influences aren't as strong as man's desire to go forward. One of the most frustrating things is that we hear all the information coming at us, and that we can't interchange it as quickly as we wish to.
 
 [03:19:05] Caller 14 (John):  
 Do you know anything about Jane Roberts?

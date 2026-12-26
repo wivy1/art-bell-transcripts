@@ -2121,7 +2121,7 @@ What's this?
 We have added tremendously to the amount of radiation in the atmosphere, starting with Hiroshima and Nagasaki, going through the nuclear tests of the '50s and early '60s, and now with commercial atomic power and the accidents there.
 
 [02:07:56] Caller 1 (Brian):  
-All right, you tell me then. You tell me, of the 300 millirem that we get on average anywhere on the planet. What what portion of that 300 millirems comes from old weapons testing material?
+All right, you tell me then. You tell me, of the 300 millirem that we get on average anywhere on the planet. What portion of that 300 millirems comes from old weapons testing material?
 
 [02:08:06] Harvey Wasserman:  
 No one knows, and no one will know.

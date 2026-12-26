@@ -323,7 +323,7 @@ Are you saying then that some of your research that we're going to discuss tonig
 Oh, if it argued, it would argue for it as opposed to against it.
 
 [00:34:02] Art Bell:  
-Okay, all right. It seems as logical as any other. With regard to what we're supposed to do while we're here, beats the hell out of me. I think that we're probably supposed to do the best we can and cope. I, you know, life doesn't give you much else. What What do you think?
+Okay, all right. It seems as logical as any other. With regard to what we're supposed to do while we're here, beats the hell out of me. I think that we're probably supposed to do the best we can and cope. I, you know, life doesn't give you much else. What do you think?
 
 [00:34:23] Bruce Moen:  
 Well, I guess I would say that after I answered my first great question, knowing or believing that reincarnation was true, I began to focus on that second one. What am I supposed to do while I'm here? And as a, I would submit that there's no twenty-something-year-old person that that has a prayer of answering that. But since that time, primarily as a result of exploring this afterlife and beyond there, I would say that there are primarily two purposes, and the first one I would say is that, well, I'll cut it down to one, that we as human beings exist for the purpose of learning to experience and express unconditional love to an ever greater degree. That, in my opinion, that's the purpose of humankind.
@@ -575,7 +575,7 @@ What I actually heard was pumpkin, but it was close enough. Say the word punky t
 Yes.
 
 [00:52:26] Bruce Moen:  
-And I assumed that when he said it to me, my immediate reaction was, oh, he's giving me a pet name for her. This is what he called her when when she was a little girl.
+And I assumed that when he said it to me, my immediate reaction was, oh, he's giving me a pet name for her. This is what he called her when she was a little girl.
 
 [00:52:35] Art Bell:  
 Yes.

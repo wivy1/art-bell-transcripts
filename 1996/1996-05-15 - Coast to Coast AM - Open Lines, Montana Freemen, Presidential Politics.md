@@ -2200,7 +2200,7 @@ No! Bill Clinton is not a nice guy?
 Let me tell you something. In politics, nice guys finish last.
 
 [02:13:57] Art Bell:  
-All right. Well, that says it all. Thank you. “Bill Clinton is not a nice guy.” “In politics, nice guys finish last.” Well, there may be something to that, but if you listen to the tone, when when you get used to listening to Charlie, you can tell when he's really pleased at an event, and when he is freaked out over an event. And what Bob Dole did yesterday was nothing short of brilliant, brilliant. Now whether it's he's going to follow it up with a coherent campaign or not, we have yet to see. But it's a damn good start. And when you listen to Charlie's little nervous laugh, you know that something of significance has occurred. I'll cross my fingers, knock on knock on press wood. But there's a lot of time between now and election day, and Mister Dole has not been reelected again and again and again because he runs lousy campaign. You're on the air, Coast to Coast AM with Art Bell. Hi.
+All right. Well, that says it all. Thank you. “Bill Clinton is not a nice guy.” “In politics, nice guys finish last.” Well, there may be something to that, but if you listen to the tone, when you get used to listening to Charlie, you can tell when he's really pleased at an event, and when he is freaked out over an event. And what Bob Dole did yesterday was nothing short of brilliant, brilliant. Now whether it's he's going to follow it up with a coherent campaign or not, we have yet to see. But it's a damn good start. And when you listen to Charlie's little nervous laugh, you know that something of significance has occurred. I'll cross my fingers, knock on knock on press wood. But there's a lot of time between now and election day, and Mister Dole has not been reelected again and again and again because he runs lousy campaign. You're on the air, Coast to Coast AM with Art Bell. Hi.
 
 [02:15:06] Caller 37 (Carolyn):  
 Hi, Art.
@@ -2836,7 +2836,7 @@ Yes. I had a comment for that Charlie guy that called from California a while ag
 Yes.
 
 [02:44:00] Caller 45 (Carla):  
-And he was talking about how cowardly Dole was. Well, let's just remind him who the veteran is and who who the draft dodger is. Number one. And you were talking art.
+And he was talking about how cowardly Dole was. Well, let's just remind him who the veteran is and who the draft dodger is. Number one. And you were talking art.
 
 [02:44:13] Art Bell:  
 My favorite line of the night was he called and said Clinton fell on a sword. I said, Well, if he did, then he didn't impale.

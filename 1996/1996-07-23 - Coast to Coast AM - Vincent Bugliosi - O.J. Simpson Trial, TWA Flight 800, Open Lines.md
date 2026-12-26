@@ -2172,7 +2172,7 @@ Satellites have to be focused. In other words, they can yeah, they can read lice
 Field it or have a heat scanner.
 
 [02:37:35] Art Bell:  
-No, they are not all seeing. Satellites have to be told to look in a certain place. What what I'm beginning to have a problem with here is the way the information is being disseminated about this? It's beginning to smell bad.
+No, they are not all seeing. Satellites have to be told to look in a certain place. What I'm beginning to have a problem with here is the way the information is being disseminated about this? It's beginning to smell bad.
 
 [02:37:50] Caller 26:  
 Oh yeah, well they said they found a fuselage, and now they're like, no, it wasn't there. On ABC News, I believe the report was the lady saying that they told her they located her relative's body, and then they told her that was a mistake, and she wound up calling somebody to tell them about it. Yeah. But and then on the other side, I have another comment for your upcoming Russia trip. Sure. Heard this either on ABC News or else the other news station I listen to in town in L.A. Here.

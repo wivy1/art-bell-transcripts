@@ -2335,7 +2335,7 @@ Yeah, he's a congressman now.
 Yes,
 
 [03:14:16] Caller 28 (Mitch):  
-the only one that has any continuously exposed common sense, as far as I'm concerned. Anyway, I was going to ask you concerning something that you said earlier about the end days. You asked a caller a few callers back. I think definition of terms is in order here. What what do you mean when you use that term?
+the only one that has any continuously exposed common sense, as far as I'm concerned. Anyway, I was going to ask you concerning something that you said earlier about the end days. You asked a caller a few callers back. I think definition of terms is in order here. What do you mean when you use that term?
 
 [03:14:39] Art Bell:  
 Biblically, the end days, the final days.

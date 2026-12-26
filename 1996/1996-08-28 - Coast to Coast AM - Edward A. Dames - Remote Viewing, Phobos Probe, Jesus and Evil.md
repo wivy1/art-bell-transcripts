@@ -740,7 +740,7 @@ That's right.
 Not lately. The only time that this has occurred was with regard to a UFO event, and in that case, we did we did perceive an intelligence that was connected with observing this event. And when we tracked that intelligence back to its source, it turned out to be our Russian counterparts. That was the only time I've run into something like that.
 
 [01:05:55] Art Bell:  
-What What effect would that have on a remote viewer to be sitting there working on a target? and to run into another remote viewer-would it be a shock, a surprise, a non-event, just something they would note, or how would it affect somebody in the middle of a remote viewing session?
+What effect would that have on a remote viewer to be sitting there working on a target? and to run into another remote viewer-would it be a shock, a surprise, a non-event, just something they would note, or how would it affect somebody in the middle of a remote viewing session?
 
 [01:06:14] Edward A. Dames:  
 It is merely something they would note. That's all. Would have no other effect.

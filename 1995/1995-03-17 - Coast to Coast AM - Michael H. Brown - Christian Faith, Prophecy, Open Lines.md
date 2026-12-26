@@ -373,7 +373,7 @@ And we can discuss that later if you want. But-
 Yes, indeed. A lot of the prophets I talk to, again, and I talk to many of them, seem to suggest that prophecy is not a done deal. Scallion said it. Others have said it. That there are many possible courses or roads that we could, or realities or dimensions, or however you want to phrase it, that we can move down, and that we don't have to move down the one toward the big disaster.
 
 [00:35:33] Michael H. Brown:  
-That's true. We believe that from the Catholic perspective, also. We see we're told that now. I know that there are a lot of non-Catholics who who have all kinds of misgivings about apparitions that we claim come from the Virgin Mary, and I understand some of their complaints and considerations and so forth.
+That's true. We believe that from the Catholic perspective, also. We see we're told that now. I know that there are a lot of non-Catholics who have all kinds of misgivings about apparitions that we claim come from the Virgin Mary, and I understand some of their complaints and considerations and so forth.
 
 But I've been to a lot of these places from, like you said, the former Soviet Union to Medjugorje to South America, and I at some of these places, the Virgin Mary gives secrets that seem to pertain to future events, and sometimes she is she directly prophesies, and this is what she says: this is exactly what she says that these are events that will come if we continue what we're doing now.
 

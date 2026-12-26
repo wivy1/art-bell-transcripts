@@ -1366,7 +1366,7 @@ Ed, oh please don't screw with my clock. I depend on this clock. It's very impor
 Okay. Well, how do you have anything else with a motor in it? That's that something that would not be critical to your operations. Air conditioner fan. We don't want to. There won't be any permanent damage.
 
 [01:51:31] Art Bell:  
-What What is it you intend to do to it?
+What is it you intend to do to it?
 
 [01:51:34] Edward A. Dames:  
 I'll tell you when when you tell me.

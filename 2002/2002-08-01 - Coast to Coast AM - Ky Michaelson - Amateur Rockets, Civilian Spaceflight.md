@@ -43,7 +43,7 @@ Hi. Oh my God! I can't believe I'm talking to you. I'm so happy. I've been tryin
 Well, here you are.
 
 [00:25:03] Caller 1 (Teresa):  
-I just started listening to you the last eight months. I'll make this as quick and as fast as I can because I know how how fast things are and so forth. A customer came in. I work strictly nights at a gas station, and you get me through my night shifts. I thank God for you. Thank you for your station. And I was mentioning to him about an episode I had here in the station. He said to me, "Call Art Bell." I said, "To be honest with you, I said, 'Who the hell's Art Bell?'"
+I just started listening to you the last eight months. I'll make this as quick and as fast as I can because I know how fast things are and so forth. A customer came in. I work strictly nights at a gas station, and you get me through my night shifts. I thank God for you. Thank you for your station. And I was mentioning to him about an episode I had here in the station. He said to me, "Call Art Bell." I said, "To be honest with you, I said, 'Who the hell's Art Bell?'"
 
 [00:25:26] Art Bell:  
 I know.

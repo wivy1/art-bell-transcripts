@@ -904,7 +904,7 @@ As regards a quake of the magnitude Scallion is talking about, there is no real 
 Well, that's why we have people in groups like the 2020 Group. If you were to project, just project based on a tragedy of that magnitude, what would you think? Let's concentrate on this country now. The Japanese, interestingly, because of their culture, I suppose, reacted in a very different way. Flashlights that cost $12 before the earthquake cost $12 after the earthquake, because people would be ashamed to do anything else. There was no looting. There was no problem. Here, you just can't imagine that, can you?
 
 [01:31:26] Michael Lindemann:  
-You know, I I'm I think I can imagine it, Art, and I think there will be a little of, or there will be some of both kinds of behavior. There will be people who find themselves in a situation where where it's easy pickings, and there will be lots of other people who look around, as they did in the Northridge quake, as they did in the aftermath of the Hurricane Andrew thing. They looked around and they said, "Hey, my neighbors have lost everything.
+You know, I I'm I think I can imagine it, Art, and I think there will be a little of, or there will be some of both kinds of behavior. There will be people who find themselves in a situation where it's easy pickings, and there will be lots of other people who look around, as they did in the Northridge quake, as they did in the aftermath of the Hurricane Andrew thing. They looked around and they said, "Hey, my neighbors have lost everything.
 
 [01:31:52] Art Bell:  
 Yes.

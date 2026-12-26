@@ -1014,7 +1014,7 @@ For instance, 5 years ago when I wrote my book, "You Can Live," I could not find
 [01:30:07] Art Bell:  
 I'm glad you mentioned mercury fillings, Lindsey. I'm getting some dental work done right now, and last time or the time before, I think it was, I was at the dentist. I've got a good relationship with my dentist, and we talk about all kinds of things, political and otherwise. And so I'm sure I was getting what my dentist believed.
 
-And I asked her about mercury fillings, and she said that's a bunch of nonsense. That, yes, indeed, you could absorb some mercury, but over a very long period of time, the amount you would absorb scientifically would not would would not harm you. How how do you counter that?
+And I asked her about mercury fillings, and she said that's a bunch of nonsense. That, yes, indeed, you could absorb some mercury, but over a very long period of time, the amount you would absorb scientifically would not would would not harm you. How do you counter that?
 
 [01:30:46] Lindsey Williams:  
 Oh, I would counter it by some books that have actually been written within the past year's time by dentist. In fact, I was with one in Seattle, Washington, just a matter of weeks ago. He will not put mercury in anyone's mouth. In fact, he says that there is a an association of doctors now across America that have refused to use mercury anymore. There are numerous books that have been written on this subject, telling how deadly this stuff really is by people in the medical profession themselves, by the doctors.
@@ -1025,7 +1025,7 @@ And I would urge before you listen to your dentist, but at the same time, explor
 Well, I don't think most dentists are using mercury now, are they? It's mostly an amalgam of some sort.
 
 [01:31:41] Lindsey Williams:  
-Quite to the contrary, they are. Doctors still use mercury. In fact, the doctor who who is a Mexican doctor who wrote the chapter in my book on mercury fillings was asked to speak to the dental association in San Diego, California.
+Quite to the contrary, they are. Doctors still use mercury. In fact, the doctor who is a Mexican doctor who wrote the chapter in my book on mercury fillings was asked to speak to the dental association in San Diego, California.
 
 So he came across the border from Tijuana, and after he finished, he said, "Why don't you American doctors?" Now, this is his word privately to me. He said, "Why don't you American doctors tell the American people the truth? Why do you have to ask a person from Tijuana to come over and speak to your dental association?" And the response was, "If the American people-" Now this is his personal words to me, almost verbatim, if I can remember it correctly. He said, "If the American people knew the truth about how deadly mercury is, the American Dental Association would have so many suits on their hands that they could never handle them."
 

@@ -881,7 +881,7 @@ Huh. Yeah.
 That- is that about right?
 
 [00:43:53] Mike Rogers:  
-Well, no, we weren't worried. You know, we knew we were telling the truth. I had no idea how how polygraph machines worked. You know, we just were basing our feelings entirely on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he was being too skeptical. He was acting extremely skeptical, and he popped me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he said, "You're not lying, are you?" And popped me on the shoulder, you know,
+Well, no, we weren't worried. You know, we knew we were telling the truth. I had no idea how polygraph machines worked. You know, we just were basing our feelings entirely on his attitude. He was a very stern guy, and very experienced, obviously. And it was just the way we felt because of the way he was acting. It made us feel very intimidated, and we felt like he was being too skeptical. He was acting extremely skeptical, and he popped me on the back of the arm with his with the back of his fingers. You know, on my arm with the back of his fingers, and he said, "You're not lying, are you?" And popped me on the shoulder, you know,
 
 [00:44:34] Art Bell:  
 Boy, boy, you know, I'd be thinking he's trying to get the graph to spike.

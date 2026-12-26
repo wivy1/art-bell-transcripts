@@ -1749,7 +1749,7 @@ Well, you got a lot closer than I would have gone, and so I had to ask questions
 Yes.
 
 [02:16:23] Art Bell:  
-Well, I had to ask. All right, Ed. Hold on. When we come back, we're going to tell you before going back into what what lies ahead for us all, and we are going to do that. Believe me, we're going to tell you how you can get involved in TRV yourself if you want to.
+Well, I had to ask. All right, Ed. Hold on. When we come back, we're going to tell you before going back into what lies ahead for us all, and we are going to do that. Believe me, we're going to tell you how you can get involved in TRV yourself if you want to.
 
 [02:18:30] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.

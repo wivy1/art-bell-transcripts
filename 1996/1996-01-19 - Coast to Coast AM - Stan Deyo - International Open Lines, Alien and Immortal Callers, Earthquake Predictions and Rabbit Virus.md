@@ -2516,7 +2516,7 @@ Wow.
 She had an escort that was about 25 years old.
 
 [02:25:39] Art Bell:  
-How How old are you now?
+How old are you now?
 
 [02:25:41] Caller 20:  
 I am sixty-five now.

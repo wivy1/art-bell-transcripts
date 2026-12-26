@@ -377,7 +377,7 @@ I know. Oh, I know. Star Children. All
 Star Children. The Indigo Children.
 
 [00:32:30] Art Bell:  
-Right. And okay, then let's try this angle. What What do you think is the difference between these children and my generation? What's the difference?
+Right. And okay, then let's try this angle. What do you think is the difference between these children and my generation? What's the difference?
 
 [00:32:40] Roger Leir:  
 Well, I can tell you exactly. Ask me if there's scientific proof. There's statistical scientific proof because I've done a study on 17 functional growth characteristics. This has nothing to do with the child's mood or their IQ or anything else or what they're wearing or what they ate. It's just you know what age did they stand? What age did they raise their head? Which age did they talk and so on?

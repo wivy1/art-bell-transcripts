@@ -802,7 +802,7 @@ Our phone number 602-474-1341
 Right. So if they want, if they'd like to get an I Am America map or get a free catalog,
 
 [00:57:38] Art Bell:  
-Describe the map if you would please to everybody just briefly. What is the map of, and what what does it show?
+Describe the map if you would please to everybody just briefly. What is the map of, and what does it show?
 
 [00:57:46] Lori Toye:  
 It's a prophecy of Earth changes, and basically, as I stated before early in the program, most of the west coast of the United States is drastically altered.
@@ -2175,7 +2175,7 @@ Ah, because there's too much light. It doesn't happen as often as it used to whe
 There's too much light. I don't understand that. What do you mean?
 
 [02:08:10] Lenard Toye:  
-Well, for example, it is referred to in many of the scriptural texts, including our Christian Bible, which which I have read and which I don't discount in any way, shape, or form. Completely accept that angels exist, that great beings of light exist, that there are great teachers. Jesus speaks of seeing Moses and many many other teachers in his visions.
+Well, for example, it is referred to in many of the scriptural texts, including our Christian Bible, which I have read and which I don't discount in any way, shape, or form. Completely accept that angels exist, that great beings of light exist, that there are great teachers. Jesus speaks of seeing Moses and many many other teachers in his visions.
 
 Well, it's my experience that these types of experiences do in fact happen. They're not necessarily the everyday kind of experience, but they do happen.
 

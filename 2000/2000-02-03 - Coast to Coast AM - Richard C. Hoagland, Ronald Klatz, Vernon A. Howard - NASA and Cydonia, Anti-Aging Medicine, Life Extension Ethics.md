@@ -1717,7 +1717,7 @@ All right, here we go once again. East of the Rockies, you're on the air with Do
 Hello.
 
 [02:23:47] Art Bell:  
-Yes, hi. Where Where are you, sir?
+Yes, hi. Where are you, sir?
 
 [02:23:48] Caller 3:  
 I'm in Arkansas,

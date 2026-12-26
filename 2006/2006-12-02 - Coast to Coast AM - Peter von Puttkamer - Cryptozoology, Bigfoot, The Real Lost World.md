@@ -398,7 +398,7 @@ Yes,
 But would that be a creature like that? Would it normally be that far north in the world, or would most of these type of creatures tend to be in southern latitudes?
 
 [01:04:00] Peter von Puttkamer:  
-Well, you would think so. It really, you know, you can't imagine other than you know some huge winged eagle like creature what would actually be up there. But for that matter, I don't really understand what the sightings of big big bird would be in Wisconsin or Texas either, right? I mean, it's pretty pretty difficult as well. What what was less or more easy to believe in was the idea of mythical, you know, creatures, massive creatures in the Amazon, and that's what brought me down to Venezuela. I would say on my grandest film expedition yet, a film we produced for Animal Planet called "The Real Lost World," and it's coming up on TV on December 10th on Animal Planet.
+Well, you would think so. It really, you know, you can't imagine other than you know some huge winged eagle like creature what would actually be up there. But for that matter, I don't really understand what the sightings of big big bird would be in Wisconsin or Texas either, right? I mean, it's pretty pretty difficult as well. What was less or more easy to believe in was the idea of mythical, you know, creatures, massive creatures in the Amazon, and that's what brought me down to Venezuela. I would say on my grandest film expedition yet, a film we produced for Animal Planet called "The Real Lost World," and it's coming up on TV on December 10th on Animal Planet.
 
 [01:04:53] Art Bell:  
 Oh, no kidding! No kidding!

@@ -3435,7 +3435,7 @@ First-time caller line, you're on the air with Captain Crunch. Hello.
 Hi, all right. I'd like to ask the captain. I was back in the '70s. I was doing it too.
 
 [02:10:52] Art Bell:  
-Sure. Where Where are you, sir?
+Sure. Where are you, sir?
 
 [02:10:54] Caller 18:  
 Oh, I'm calling from San Francisco.
