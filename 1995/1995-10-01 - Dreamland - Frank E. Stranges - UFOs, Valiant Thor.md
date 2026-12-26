@@ -824,7 +824,7 @@ Well, to be kind to the good doctor, we are making calculations with our human t
 That's a good point. Alright. This is an incredible story, the doctor tells, but can anyone else corroborate Dr. Stranges claims? Did the stranger leave any tangible evidence behind with which Dr. Stranges can verify these events to others?
 
 [01:03:33] Frank E. Stranges:  
-Yes he did. He was questioned personally and the gentleman who did the questioning was none other than Harley Byrd who is the nephew of the late Admiral Byrd. And he at that time was in charge with the Navy department of one phase of Blue Book whose sole purpose it was to examine the testimony of the police officers who saw the craft come down in Alexandria and transport him to the Pentagon.
+Yes, he did. He was questioned personally and the gentleman who did the questioning was none other than Harley Byrd who is the nephew of the late Admiral Byrd. And he at that time was in charge with the Navy department of one phase of Blue Book whose sole purpose it was to examine the testimony of the police officers who saw the craft come down in Alexandria and transport him to the Pentagon.
 
 [01:04:12] Art Bell:  
 And you're telling me that all of this is contained in Blue Book?
@@ -911,7 +911,7 @@ Yes.
 Dr. Stranges, are you still in contact with this being from Venus?
 
 [01:08:20] Frank E. Stranges:  
-Yes I am.
+Yes, I am.
 
 [01:08:22] Caller 3 (Rick):  
 You had mentioned earlier in the program that you had an opportunity to take a ride with him over a 10-year period of time and you declined. Is that correct?
@@ -2480,7 +2480,7 @@ Yeah. I, uh, was, uh, not figuring that I would get through. Uh, what I wanted t
 Good question.
 
 [02:28:07] Frank E. Stranges:  
-Yes I have.
+Yes, I have.
 
 [02:28:09] Art Bell:  
 And what is your, uh, take on it?

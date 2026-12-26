@@ -1072,7 +1072,7 @@ Doo doo, yeah. Thanks for covering me.
 Yeah, okay.
 
 [00:55:33] Caller 10 (Brian):  
-Yeah we don't have a choice in this instance, and I don't see it going anywhere positive. I think it's going to escalate, and I don't see how we can get away from eventual bacterial warfare, what have you. It's a downward spiral from here. But we didn't pick this fight, but we really have no choice. We do have to respond to it. We cannot just look the other way. As individuals, we can turn the cheek.
+Yeah, we don't have a choice in this instance, and I don't see it going anywhere positive. I think it's going to escalate, and I don't see how we can get away from eventual bacterial warfare, what have you. It's a downward spiral from here. But we didn't pick this fight, but we really have no choice. We do have to respond to it. We cannot just look the other way. As individuals, we can turn the cheek.
 
 [00:55:59] Art Bell:  
 Well, what do you make out of all of this sudden wussiism?

@@ -470,7 +470,7 @@ Sure.
 That they will try to convince whatever board is overseeing them, whatever board is deciding whether they can move on to the next level, they are remarkably effective and adept at fooling people and convincing them that-
 
 [00:59:27] Art Bell:  
-Yeah they're the ones that will go through your system like a hot knife through butter.
+Yeah, they're the ones that will go through your system like a hot knife through butter.
 
 [00:59:30] Drew Ross:  
 Well, that's the danger. I think that you can design a system to make it more possible to catch that, more possible to be sure that that's not the case. But you're always worried. Something I talk about in the book. You're always worried about is in the kind of work that I did, is this the truth? Instead of, "Is it the truth? Is it Memorex?" Is this the truth? Is this a very effective psychopath that's fooling me?

@@ -1016,7 +1016,7 @@ The oil industry is gigantic. If this technology is what we think that it is, ob
 They can't hold back high school kids all over the country!
 
 [02:16:27] Art Bell:  
-No they can't, but they would use it for military applications certainly.
+No, they can't, but they would use it for military applications certainly.
 
 [02:16:32] Richard C. Hoagland:  
 But they are already doing that guys. I mean just for the fact that we don't verify it in public doesn't mean that there is not billions of dollars going, you know that there is $50 billion a year in the slush fund? That is totally unaccountable? And that is not a number that I picked out of a hat, that is a number that was written carefully about by a guy named Wyner for the Philadelphia Inquirer, which is one of the country's best newspapers, still doing really good investigative journalism, and he wrote a book called "Blank Check". $50 billion a year off the books doing God knows what. Did you know they found the other day that NASA has got about $3 billion or $4 billion that it is not accounting for? Just something that Dole had forgotten to tell us about, that he has got in the Slush Fund, that has now surfaced through some accounting procedures in either the GAO or some other place.

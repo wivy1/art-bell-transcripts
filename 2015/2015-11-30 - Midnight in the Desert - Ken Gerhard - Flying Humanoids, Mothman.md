@@ -579,7 +579,7 @@ Well, I wanted to ask you and Ken. Actually, I want to give you just a tiny bit 
 Well, so again, he had a .22 with him. Is that what you said?
 
 [01:31:39] Caller 3 (Paul):  
-Yes he was going squirrel hunting.
+Yes, he was going squirrel hunting.
 
 [01:31:41] Art Bell:  
 Got it.

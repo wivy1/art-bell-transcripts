@@ -812,7 +812,7 @@ I know. Then there's another one that says, "Don't mess Eden." Don't mess Eden. 
 There. Oh God, that's clear.
 
 [01:11:53] David John Oates:  
-Yes it is. I want to know what's going on on Venus. Quite frankly, I didn't think we had anything going on there? It's yeah. I don't pretend to have the answers on some of these, and you know, well, we'll talk more as time goes on. And here he is, and they're talking about the talking about. You ask him. A Hubble's pictures deliberately degraded.
+Yes, it is. I want to know what's going on on Venus. Quite frankly, I didn't think we had anything going on there? It's yeah. I don't pretend to have the answers on some of these, and you know, well, we'll talk more as time goes on. And here he is, and they're talking about the talking about. You ask him. A Hubble's pictures deliberately degraded.
 
 [01:12:15] Ray Villard (recording):  
 I can't imagine any reason why one would want to go out of the way to do that. These pictures are worked on very hard by Dr. Weaver.

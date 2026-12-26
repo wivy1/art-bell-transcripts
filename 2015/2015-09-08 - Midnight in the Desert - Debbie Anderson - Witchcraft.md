@@ -164,7 +164,7 @@ I certainly believe so.
 Oh my. Okay, all right. That is a very, very, very serious power then, isn't it?
 
 [00:14:37] Debbie Anderson:  
-Yes it is and fortunately it's one that has to be developed over a long time it's not something that someone can just get buy a book read it and be able to do and it's a power that if you are good enough to actually do it you are smart enough to very rarely if ever, use it.
+Yes, it is and fortunately it's one that has to be developed over a long time it's not something that someone can just get buy a book read it and be able to do and it's a power that if you are good enough to actually do it you are smart enough to very rarely if ever, use it.
 
 [00:15:01] Art Bell:  
 And to add to this, and send chills back down, right down the spine of everybody out there, you're also a Freemason, yes?

@@ -263,7 +263,7 @@ Right. Right.
 Now presumably the creature we're talking about right now would have even would have DNA that would exhibit even closer characteristics to maybe I'm sticking my neck out here maybe that's all wrong maybe there could be a intelligence without that additional DNA what do you say?
 
 [00:24:19] Loren Coleman:  
-Yeah I think that that's one of the problems that when you have a piece of DNA and you take it in the lab and you have a lab come back and saying well this isn't human but it's almost human so we and yet we don't have a creature to base the sample on so we don't know what it is that doesn't tell us anything and I mean Grover Krantz there's this big debate out west which you may have heard through your show over the years is you know do we kill it or do we just go photograph it?
+Yeah, I think that that's one of the problems that when you have a piece of DNA and you take it in the lab and you have a lab come back and saying well this isn't human but it's almost human so we and yet we don't have a creature to base the sample on so we don't know what it is that doesn't tell us anything and I mean Grover Krantz there's this big debate out west which you may have heard through your show over the years is you know do we kill it or do we just go photograph it?
 
 [00:24:45] Art Bell:  
 Well, I think he wanted what he said was, I believe, that the first Bigfoot should be killed, and then there should be the death penalty for anybody who would kill one after that.

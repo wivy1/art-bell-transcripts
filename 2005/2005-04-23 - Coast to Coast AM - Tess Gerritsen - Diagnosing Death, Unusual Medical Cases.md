@@ -1202,7 +1202,7 @@ Yes, they were not dead. They their brains were on some level functioning, and t
 Well, then shouldn't workers in that area say nicer things like, not, you know, like, "Oh my God, he's goner for sure," or-
 
 [01:24:13] Tess Gerritsen:  
-Yeah we should be careful. That is one thing you've always learned in medical school is never assume that the unconscious patient cannot hear you.
+Yeah, we should be careful. That is one thing you've always learned in medical school is never assume that the unconscious patient cannot hear you.
 
 [01:24:22] Art Bell:  
 Oh.

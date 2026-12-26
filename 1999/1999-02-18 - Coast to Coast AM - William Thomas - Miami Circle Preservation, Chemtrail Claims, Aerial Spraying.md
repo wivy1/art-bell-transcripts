@@ -1766,7 +1766,7 @@ Yes.
 What that was about? It was about a virus that would travel and travel through the air and first start in Africa and then cross-
 
 [02:32:50] Art Bell:  
-Yes I recall. Yes.
+Yes, I recall. Yes.
 
 [02:32:52] Caller 13:  
 My question in mind draws to the fact that you also spoke about this bacteria that they are creating to kill hemp, and I was wondering for William, William, are you seeing any of these effects also in other countries? Is it only just America where you're seeing it? And I was wondering, since some of the test samples have shown human cells or human DNA, shouldn't those also be testable in water and soil samples? And have any of those been done?

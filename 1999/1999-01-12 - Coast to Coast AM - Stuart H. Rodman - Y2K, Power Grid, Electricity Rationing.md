@@ -2984,7 +2984,7 @@ The new is going to be something different. G2
 Yes,
 
 [02:47:15] Art Bell:  
-Yeah that's the one that you need.
+Yeah, that's the one that you need.
 
 [02:47:20] Caller 22:  
 I think I'm the only webmaster up here that does streaming audio and video. And we've linked I've linked out of several of my sites.

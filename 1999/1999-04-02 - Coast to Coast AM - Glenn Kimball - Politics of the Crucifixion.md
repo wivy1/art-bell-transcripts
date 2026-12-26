@@ -20,7 +20,7 @@ Why do people say, "How are you" so readily, huh? I really mean it, how are you?
 Well thank you. I've taken to answering that one on the air by saying, 'Well a little pain in my left elbow. Some arthritis down my right knee', that stops them for awhile. You were raised in Yonkers, huh?
 
 [00:00:27] Jon Voight:  
-Yes I was, do you know anything about Yonkers?
+Yes, I was, do you know anything about Yonkers?
 
 [00:00:30] Art Bell:  
 I saw a movie.
@@ -137,7 +137,7 @@ The babies knew they were loved.
 I hear that you're a fan of Dr. Michio Kaku.
 
 [00:12:17] Jon Voight:  
-Yes I am. I have a friend who's a big, big fan of yours.
+Yes, I am. I have a friend who's a big, big fan of yours.
 
 [00:12:23] Art Bell:  
 Oh.?
@@ -203,7 +203,7 @@ Oh I would assume its for everybody in the world.
 I mean G? PG?
 
 [00:18:50] Jon Voight:  
-Yes I think it's for general audiences.
+Yes, I think it's for general audiences.
 
 [00:18:53] Art Bell:  
 That's excellent. You know there just aren't that many movies made for general audiences anymore. In fact, many of them that otherwise would have been, throw in a scene to make sure they get bumped up.
@@ -248,7 +248,7 @@ Were your parents strict?
 I know that yours were.
 
 [00:24:14] Art Bell:  
-Yes they were.
+Yes, they were.
 
 [00:24:15] Jon Voight:  
 My mother was a general, but a very benign general and when we were young we used to tease her unmercifully. We had a lot of fun with her. For instance, my Mother was not a great cook. She's not one of those people who lived to eat, she was one of those people that ate to live. I remember she had these cube steaks, she'd thaw them out at a certain point of the day, and then she'd get the Birdseye peas out and potatoes.

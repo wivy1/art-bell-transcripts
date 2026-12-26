@@ -2205,7 +2205,7 @@ And at one point he said, "Hey, how about you come on out to the lighthouse for 
 Oh yes.
 
 [03:11:10] Caller 33 (Scott):  
-Okay they're scattered all over the floor of this room at the lighthouse that they used as an exercise room.
+Okay, they're scattered all over the floor of this room at the lighthouse that they used as an exercise room.
 
 [03:11:18] Art Bell:  
 So that had been the noise.

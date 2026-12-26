@@ -461,7 +461,7 @@ Well, she's been toiling with a lab coat on, real hard every day, all day, late 
 She'll have a lot to report.
 
 [00:35:15] Art Bell:  
-Yes she will. Thank you very much. Wildcard line, you're on the air.
+Yes, she will. Thank you very much. Wildcard line, you're on the air.
 
 [00:35:19] Caller 5 (Jason):  
 Hi, I'm Jason, Pahrump.

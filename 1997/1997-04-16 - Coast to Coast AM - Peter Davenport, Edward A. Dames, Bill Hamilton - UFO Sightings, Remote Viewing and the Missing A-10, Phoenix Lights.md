@@ -539,7 +539,7 @@ No domestic terrorism threat whatsoever would prompt a rise to DEFCON four.
 Would you think that's a BS thing then?
 
 [00:53:35] Caller 5:  
-Yes I do. Especially since a year ago at the 1-year anniversary, there was no no change in the status whatsoever.
+Yes, I do. Especially since a year ago at the 1-year anniversary, there was no no change in the status whatsoever.
 
 [00:53:43] Art Bell:  
 I I appreciate that's a very good point by the way, and I appreciate your call. I've got to agree with him, Peter. That you know what's going on just does not make any sense that I can fathom.

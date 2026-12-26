@@ -1202,7 +1202,7 @@ But not when you consider the economic crisis right now.
 Yeah. Well.
 
 [01:22:26] Caller 22 (David):  
-Yeah that's what makes it pretty tough and one of the reasons why September 15 rings in my head over and over again is, actually, pre-election, Obama was in Pueblo on September 15 of this year. I had this dream prior to that, and I thought that date might coincide with something. So I waited, and lo and behold, September 15, Barack Obama is in town. So I thought that might have something to do with it, but that came and passed. Unfortunately, I didn't have a specific date when I received this dream.
+Yeah, that's what makes it pretty tough and one of the reasons why September 15 rings in my head over and over again is, actually, pre-election, Obama was in Pueblo on September 15 of this year. I had this dream prior to that, and I thought that date might coincide with something. So I waited, and lo and behold, September 15, Barack Obama is in town. So I thought that might have something to do with it, but that came and passed. Unfortunately, I didn't have a specific date when I received this dream.
 
 [01:23:05] Art Bell:  
 Okay.

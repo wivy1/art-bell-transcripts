@@ -1163,13 +1163,13 @@ Yes, I do.
 In God and the devil,
 
 [01:19:22] Evelyn Paglini:  
-Yes I do.
+Yes, I do.
 
 [01:19:23] Art Bell:  
 You do,
 
 [01:19:24] Evelyn Paglini:  
-Yes I do.
+Yes, I do.
 
 [01:19:26] Art Bell:  
 Are you convinced that all of the power that you derive with the actions that you take comes from God and not the devil, or does it not matter? Is it just power, not God's power, not the devil's power, but power?

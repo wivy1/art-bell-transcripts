@@ -890,7 +890,7 @@ No, not two, two zero two three. That’s 2023. We’re talking the year 2023, t
 Oh, that’s not very long at all, is it?
 
 [01:28:02] Robert Ghost Wolf:  
-No it's not. And by the year 2009, you can expect most of your Earth predictions, the major cataclysmic happenings, to begin to accelerate.
+No, it's not. And by the year 2009, you can expect most of your Earth predictions, the major cataclysmic happenings, to begin to accelerate.
 
 [01:28:14] Art Bell:  
 The white buffalo, the birth of the white buffalo. What can you tell us about that? What does that mean?

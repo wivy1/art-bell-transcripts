@@ -47,7 +47,7 @@ Okay. Right. All right. Let me interrupt you just a little bit. I agree with you
 Well, I agree with you. I think that's complicated. But attacking over there, that isn't going to make the people here easier to detect and prevent. I, so I don't
 
 [00:23:41] Art Bell:  
-Yeah I don't have an argument for that. It's true. I mean what you're saying is true, but we can't sit on our butts either.
+Yeah, I don't have an argument for that. It's true. I mean what you're saying is true, but we can't sit on our butts either.
 
 [00:23:52] Caller 1 (Stephen):  
 Well, I don't. You know, I get the feeling we work really hard. I have a funny feeling that they that you know the security services are working, you know, triple overtime trying to detect and

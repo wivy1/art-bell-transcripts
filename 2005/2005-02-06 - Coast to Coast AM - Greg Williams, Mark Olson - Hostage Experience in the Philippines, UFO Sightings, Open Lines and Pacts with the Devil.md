@@ -279,7 +279,7 @@ Well, yeah, I knew it. And even though I bought a couple days just by throwing o
 All right, we don't have a lot of time, and your escape was made by befriending, I guess - you said that some of the guards were high as a kite or passed out sort of on something or another, and you started talking to the translator.
 
 [00:32:51] Greg Williams:  
-Yeah they were partying as usual, and they were bringing girls into the tunnel. They passed out, and the translator didn't drink, and so I knew he was a little different. But anyway, we had a really good conversation-the first civilized conversation I'd had since I've been there-and we talked a lot about our children and our families.
+Yeah, they were partying as usual, and they were bringing girls into the tunnel. They passed out, and the translator didn't drink, and so I knew he was a little different. But anyway, we had a really good conversation-the first civilized conversation I'd had since I've been there-and we talked a lot about our children and our families.
 
 [00:33:10] Art Bell:  
 Yeah, it's the night of your execute, night before your execution.

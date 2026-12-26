@@ -1265,7 +1265,7 @@ Yes, is this Art?
 It is, yes.
 
 [02:18:00] Caller 19 (Chris):  
-Hi this is Chris and Susan
+Hi, this is Chris and Susan
 
 [02:18:01] Art Bell:  
 Hi, Chris.

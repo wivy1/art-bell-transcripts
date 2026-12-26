@@ -1232,7 +1232,7 @@ It is fixed there again, just as it was before the surgery.
 All right. So now everybody's up to date on your implant. Yes. And all right. In a moment, we're going to bring on Doctor Roger Leir, who is probably the pioneer implant this country, and we're going to talk to him about implants. But again, quite an offer from Whitley. I would say quite an offer. I call his tape pure dynamite. He calls it pure balance. It teaches you actually how to get into contact with if you really want that. And again, I warn people: be careful what you wish for. These beings, or to get out of it, apparently to go either way. $24.90. That includes shipping and handling. And he'll autograph it. Whitley Strieber will autograph it for you. You can order it now only through this program and only now at 1-800-350-4639. 1-800-350-4639. Autograph stuff is fun to have, at any rate. In a moment, Doctor Leir. Where- all right, once again, Whitley Strieber, and here comes Doctor Roger Leir. Doctor, are you there?
 
 [02:04:09] Dr. Roger Leir:  
-Yes I am, Art.
+Yes, I am, Art.
 
 [02:04:11] Art Bell:  
 Welcome to the program, Doctor. What kind of doctor? You're a surgeon, I take it?

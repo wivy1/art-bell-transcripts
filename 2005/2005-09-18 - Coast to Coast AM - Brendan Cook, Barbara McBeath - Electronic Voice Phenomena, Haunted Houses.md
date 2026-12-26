@@ -2069,7 +2069,7 @@ Great show, Art. My question to your guests is: Do you ever ask these earthbound
 Oh yes.
 
 [02:17:33] Brendan Cook:  
-Yes we have.
+Yes, we have.
 
 [02:17:35] Caller 8 (Ann):  
 Do you ever get an answer?
