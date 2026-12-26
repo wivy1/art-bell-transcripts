@@ -2479,7 +2479,7 @@ The difference with David Blaine is that he's strictly a street magician. He nev
 Well, that's a pretty serious difference.
 
 [02:32:50] Caller 37 (Jim):  
-It is. And when he does his levitation- and I'm a fan of magic, and I video every magic show that comes on. And on stage you can see the sleight of hand sometimes. And the reason you can't see it with David Blaine is that he edits. They edit, and he does his levitation before maybe eight or ten people, and he chooses the location so the lights and the distance and everything is good for his levitation. And then he performs it, and it wows them, and it looks great. But he was exposed.
+It is. And when he does his levitation- and I'm a fan of magic, and I video every magic show that comes on. And on stage you can see the sleight of hand sometimes. And the reason you can't see it with David Blaine is that he edits. They edit, and he does his levitation before maybe 8 or 10 people, and he chooses the location so the lights and the distance and everything is good for his levitation. And then he performs it, and it wows them, and it looks great. But he was exposed.
 
 [02:33:30] Art Bell:  
 Well, how do you fool the camera?

@@ -859,7 +859,7 @@ This is a guest you want to listen to, Candice DeLong, with the FBI 20 years now
 Once again, here's Candice DeLong. Candice, we were talking about the sort of management, middle management type people, and you were saying that somebody three years out of the academy could apply to be in, in fact, perhaps even get into middle management. And there were three things you said.
 
 [01:29:50] Candice DeLong:  
-There are three things that I think are are very much contribute to the problem of FBI supervisors, managers being incompetent, ineffective. All right. The first one is yes, they're allowed to put their hat in the ring. An agent can put their hat in the ring after three years. What this means is, a supervisor might only have three or four years experience, and he he or she is supervising a squad of anywhere from eight to forty people who know much more about what they're doing than the supervisor does. Second problem, specialization is not required, and it's not always honored. What do I mean by that?
+There are three things that I think are are very much contribute to the problem of FBI supervisors, managers being incompetent, ineffective. All right. The first one is yes, they're allowed to put their hat in the ring. An agent can put their hat in the ring after three years. What this means is, a supervisor might only have three or four years experience, and he he or she is supervising a squad of anywhere from 8 to 40 people who know much more about what they're doing than the supervisor does. Second problem, specialization is not required, and it's not always honored. What do I mean by that?
 
 [01:30:39] Art Bell:  
 Yes,

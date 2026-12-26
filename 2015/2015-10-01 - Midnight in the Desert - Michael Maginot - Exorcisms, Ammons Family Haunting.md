@@ -974,7 +974,7 @@ No, this was- this was- I was sweating bullets, and I know I can't stop it becau
 Yes,
 
 [01:58:02] Michael Maginot:  
-And so and then we come to there's this bike tunnel under a very busy street, and it's kind of a narrow bike tunnel, and there's a it was the last day of school, and so there was there either a set of kindergarten kids, they're small kids, or there was there's also a nursery kind of school, kitty-corner on the other side. But as I was going down into the bike tunnel, and it was a bright sunny day, and so as my eyes are adjusting, I hear, "Get to the wall!" And all of a sudden, I see about fifteen kids. Luckily, they all go to the one wall, and I could, you know, get into the other lane and go past them all. And then I know, also hoping that another bike's not zooming down the on the other side. And then I, and luckily there wasn't. So
+And so and then we come to there's this bike tunnel under a very busy street, and it's kind of a narrow bike tunnel, and there's a it was the last day of school, and so there was there either a set of kindergarten kids, they're small kids, or there was there's also a nursery kind of school, kitty-corner on the other side. But as I was going down into the bike tunnel, and it was a bright sunny day, and so as my eyes are adjusting, I hear, "Get to the wall!" And all of a sudden, I see about 15 kids. Luckily, they all go to the one wall, and I could, you know, get into the other lane and go past them all. And then I know, also hoping that another bike's not zooming down the on the other side. And then I, and luckily there wasn't. So
 
 [01:59:07] Art Bell:  
 You were headed straight for those kids.

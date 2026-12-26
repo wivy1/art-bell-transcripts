@@ -1194,7 +1194,7 @@ It's published just the way it's sent to them, and so yeah, I actually sit down.
 Once you decided to publish, did you get publishers jumping up and down the first time, or did it take a long time to find that publisher to take a chance with this book?
 
 [03:12:46] Neale Donald Walsch:  
-I did not send the book off to fifteen or twenty or thirty publishers, as many first-time would-be, want-to-be authors would do, and I've heard stories of that. Nor did I even, for that matter, include a covering letter. I simply sent, as kind of a dare. Again, going back to what I said in the first hour, I was told in the dialogue, "This will one day become a book." I didn't believe that, so I thought, "Well, we'll see." So I thought, if it's true, I won't have to send it to thirty or forty or even ten publishers.
+I did not send the book off to 15 or 20 or 30 publishers, as many first-time would-be, want-to-be authors would do, and I've heard stories of that. Nor did I even, for that matter, include a covering letter. I simply sent, as kind of a dare. Again, going back to what I said in the first hour, I was told in the dialogue, "This will one day become a book." I didn't believe that, so I thought, "Well, we'll see." So I thought, if it's true, I won't have to send it to thirty or forty or even ten publishers.
 
 I'll send it to a handful, three or four.
 

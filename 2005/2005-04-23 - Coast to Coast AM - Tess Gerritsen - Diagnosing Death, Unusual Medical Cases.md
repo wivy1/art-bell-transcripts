@@ -474,7 +474,7 @@ Okay. Well, I don't have those off the top of my head.
 So you don't want to test it.
 
 [00:40:32] Caller 9 (David):  
-Well, I would love to test it. The question I have is, you know, I the thing is still this thing was built at the very front of one of our most affluent communities in the late '50s, and it could hold up to eleven families.
+Well, I would love to test it. The question I have is, you know, I the thing is still this thing was built at the very front of one of our most affluent communities in the late '50s, and it could hold up to 11 families.
 
 [00:40:54] Art Bell:  
 Yes, and your question is what?

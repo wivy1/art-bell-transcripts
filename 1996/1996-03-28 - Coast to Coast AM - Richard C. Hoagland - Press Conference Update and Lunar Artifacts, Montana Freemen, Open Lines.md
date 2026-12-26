@@ -1729,7 +1729,7 @@ That's fine. Okay.
 And that in the end, I believe it's going to be up to the people in that whatever you want to call it, farmhouse compound, double wide, whatever.
 
 [01:55:23] Caller 12:  
-Unfortunately, Art, what I think has happened, what I find amazing is how many people just they want so bad for this to be another Waco, Texas. They want-they're looking for an excuse to have a shootout, so they can point fingers and say, "See, we told you so." And I don't really-who knows? They-they say there's between five and twenty people in the compound. Apparently, there are women and children there, but I'm not sure on the numbers or anything like that. The two people that were arrested were apparent leaders of this Freemen group, I guess. But you know, some of the rumors that they have spread. For instance, one guy mentioned that you know, Sheriff Maxwell here in Billings hogtied these guys and threw them down on the on you know cold cell floors.
+Unfortunately, Art, what I think has happened, what I find amazing is how many people just they want so bad for this to be another Waco, Texas. They want-they're looking for an excuse to have a shootout, so they can point fingers and say, "See, we told you so." And I don't really-who knows? They-they say there's between 5 and 20 people in the compound. Apparently, there are women and children there, but I'm not sure on the numbers or anything like that. The two people that were arrested were apparent leaders of this Freemen group, I guess. But you know, some of the rumors that they have spread. For instance, one guy mentioned that you know, Sheriff Maxwell here in Billings hogtied these guys and threw them down on the on you know cold cell floors.
 
 [01:56:07] Art Bell:  
 Yep.

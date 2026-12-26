@@ -704,7 +704,7 @@ So the necessity to take a business park or a space hotel first generation and s
 Right.
 
 [01:07:08] David Livingston:  
-So you could put this thing together with Tinkertoy-like construction, and you could modify the fuselage. And in fact, Professor Lusignan, who was one of my dissertation advisors, has his engineering class on space engineering working on using wide body fuselages right now and building a space station that would probably hotel that would probably have a capacity of sixty pass of sixty tourists and crew of maybe ten to twenty people and they're doing projects like that not just at Stanford but at other places.
+So you could put this thing together with Tinkertoy-like construction, and you could modify the fuselage. And in fact, Professor Lusignan, who was one of my dissertation advisors, has his engineering class on space engineering working on using wide body fuselages right now and building a space station that would probably hotel that would probably have a capacity of sixty pass of sixty tourists and crew of maybe 10 to 20 people and they're doing projects like that not just at Stanford but at other places.
 
 [01:07:42] Art Bell:  
 Are you familiar with Robert Bigelow?

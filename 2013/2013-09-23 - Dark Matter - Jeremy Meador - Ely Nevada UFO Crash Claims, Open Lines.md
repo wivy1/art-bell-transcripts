@@ -173,7 +173,7 @@ Well, this is the this is one of the most amazing parts of the story. I don't kn
 My God, these are people that actually reported to you that they saw these creatures.
 
 [00:30:57] Jeremy Meador:  
-Yes, I actually didn't have any reports of the alien bodies, and then until the Ely Daily Times newspaper had broke, they put me in the paper, and I told basically a little bit of my story. And I got probably about between five and ten different callers who didn't know each other who actually told me that they had seen either the dead bodies or the living bodies that are not bodies but living aliens.
+Yes, I actually didn't have any reports of the alien bodies, and then until the Ely Daily Times newspaper had broke, they put me in the paper, and I told basically a little bit of my story. And I got probably about between 5 and 10 different callers who didn't know each other who actually told me that they had seen either the dead bodies or the living bodies that are not bodies but living aliens.
 
 [00:31:20] Art Bell:  
 Did they describe them?

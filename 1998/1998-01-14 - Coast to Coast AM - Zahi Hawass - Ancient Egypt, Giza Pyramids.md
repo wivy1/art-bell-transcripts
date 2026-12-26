@@ -188,7 +188,7 @@ Yes, I mean this is the first time really I say that.
 Why? Why are you doing that?
 
 [00:13:51] Zahi Hawass:  
-You know, Art, pyramids needs to have relax. They need restoration. You cannot leave the pyramid. The four thousand people a day will enter inside without doing restoration and doing ventilation and doing things like that. And this is why the Great Pyramid was open for the last six years, and we needed to do some work inside for six months. Then I'm telling the people: we are not hiding anything. We are going to announce, and in the same time, we are going to allow the people who will enter to have meditation. We are not going to stop that. We'll continue that. We'll just stop the visitors.
+You know, Art, pyramids needs to have relax. They need restoration. You cannot leave the pyramid. The 4,000 people a day will enter inside without doing restoration and doing ventilation and doing things like that. And this is why the Great Pyramid was open for the last six years, and we needed to do some work inside for six months. Then I'm telling the people: we are not hiding anything. We are going to announce, and in the same time, we are going to allow the people who will enter to have meditation. We are not going to stop that. We'll continue that. We'll just stop the visitors.
 
 [00:14:34] Art Bell:  
 The big mass of visitors, four thousand.

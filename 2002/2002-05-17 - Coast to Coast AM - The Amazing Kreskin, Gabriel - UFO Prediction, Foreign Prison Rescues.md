@@ -830,7 +830,7 @@ It's quite expensive, yes.
 How expensive? Let's say just an average. Throw a number at me. You've got somebody in jail in Peru, and you're going to have to go down there and break their asses out of jail. I mean, break them out one way or the other.
 
 [01:01:05] Gabriel:  
-Okay, you're going to be dealing with a certain amount of men and equipment and armament. The men range from six men to thirteen men, being two six-man a teams with one team leader. Those men have to get paid. Now, these sorts of people don't work for nothing.
+Okay, you're going to be dealing with a certain amount of men and equipment and armament. The men range from 6 men to 13 men, being two six-man a teams with one team leader. Those men have to get paid. Now, these sorts of people don't work for nothing.
 
 [01:01:21] Art Bell:  
 What do they work for?

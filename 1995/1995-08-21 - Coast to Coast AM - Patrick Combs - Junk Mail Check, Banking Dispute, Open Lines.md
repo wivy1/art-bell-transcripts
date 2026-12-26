@@ -390,7 +390,7 @@ Yes.
 Well, then, then where is the fraud?
 
 [00:51:31] Patrick Combs:  
-Yeah. Well, that's exactly it. I would, you know, here's the, here's how confident I am that I didn't commit an act of fraud. I would not be talking, you know, on television across the country to sixty million people telling them what I did, if I wasn't absolutely confident that I had not committed an act of fraud, I know what fraud is now because when he said that to me for the first time, he put fear into me, and my fear said, "Did I accidentally commit fraud? Is my whole life going to go down the tubes on an accident?"
+Yeah. Well, that's exactly it. I would, you know, here's the, here's how confident I am that I didn't commit an act of fraud. I would not be talking, you know, on television across the country to 60 million people telling them what I did, if I wasn't absolutely confident that I had not committed an act of fraud, I know what fraud is now because when he said that to me for the first time, he put fear into me, and my fear said, "Did I accidentally commit fraud? Is my whole life going to go down the tubes on an accident?"
 
 [00:51:59] Art Bell:  
 Sure, sure.

@@ -2006,7 +2006,7 @@ I think they do have specific contracts that say they will pick up at a specific
 Well, you never know. Maybe, you're right.
 
 [02:22:43] Caller 21:  
-And the other thing that's here, you know, is I think with this Taft-Hartley Act, I think that that may not be the way to go. I do agree with you that it's an intractable issue, and something should be done about it. But I believe we need to find another way. You know, what do you suggest? Well, why don't we hire another hundred thousand or two hundred thousand workers part time in the post office? You know, and let's upgrade that service.
+And the other thing that's here, you know, is I think with this Taft-Hartley Act, I think that that may not be the way to go. I do agree with you that it's an intractable issue, and something should be done about it. But I believe we need to find another way. You know, what do you suggest? Well, why don't we hire another 100,000 or 200,000 workers part time in the post office? You know, and let's upgrade that service.
 
 [02:23:07] Art Bell:  
 Well, I suppose if it goes, if you know, if the strike goes on and on, that kind of thing will begin to occur. But in the meantime, so much small business is going to go under before you know they could gear up.

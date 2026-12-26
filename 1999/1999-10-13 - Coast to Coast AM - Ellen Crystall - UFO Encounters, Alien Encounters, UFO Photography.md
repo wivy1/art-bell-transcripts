@@ -2095,7 +2095,7 @@ Did it not ever occur to you that what you were doing was potentially really dan
 Absolutely, and a lot of times I would tell people.
 
 [02:39:40] Art Bell:  
-Well, what about the liability of the crowds that were with you? These twenty or thirty people at a time. I mean, what if one of them got? Well, you know, whatever. I mean, you'd be.
+Well, what about the liability of the crowds that were with you? These 20 or 30 people at a time. I mean, what if one of them got? Well, you know, whatever. I mean, you'd be.
 
 [02:39:51] Ellen Crystall:  
 With whatever abducted. Well, abducted is not my responsibility.

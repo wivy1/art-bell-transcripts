@@ -2771,7 +2771,7 @@ I think somehow it is a time shift in some way, and of course, since the movies 
 So I think that somehow you know maybe we have perception of time.
 
 [02:37:13] Art Bell:  
-Well, you see, I had one of these things happen to me, and I once in my life I really appreciate your call. Thank you, mass déjà vu. That is really intriguing, isn't it? I too have had one extremely serious encounter with déjà vu, and then one with precognition. So I've been down that lane, and so you know, hearing about a mass occurrence, a mass déjà vu, suggests that the phenomena would not be attached to an individual or only an individual. It's so easy to dismiss when it's that because you think, well, you know, a little misfire in a neuron, right? But if it happens to ten or twelve people out of a group, then it's got to be something else entirely, doesn't it?
+Well, you see, I had one of these things happen to me, and I once in my life I really appreciate your call. Thank you, mass déjà vu. That is really intriguing, isn't it? I too have had one extremely serious encounter with déjà vu, and then one with precognition. So I've been down that lane, and so you know, hearing about a mass occurrence, a mass déjà vu, suggests that the phenomena would not be attached to an individual or only an individual. It's so easy to dismiss when it's that because you think, well, you know, a little misfire in a neuron, right? But if it happens to 10 or 12 people out of a group, then it's got to be something else entirely, doesn't it?
 
 [02:38:08] Art Bell:  
 East of the Rockies, you're on the air. Hello.

@@ -1150,7 +1150,7 @@ Okay, well here's you know here's what's going to happen. Bottom line is that Ir
 Mm-hmm.
 
 [01:24:05] Sean David Morton:  
-And what has occurred now is that with the U.S. invasion of Iraq, which most people thought would not happen, which is occurring now, you now have Bush has now pulled seventy thousand troops out of Europe, primarily is now pulling them out of Germany,
+And what has occurred now is that with the U.S. invasion of Iraq, which most people thought would not happen, which is occurring now, you now have Bush has now pulled 70,000 troops out of Europe, primarily is now pulling them out of Germany,
 
 [01:24:21] Art Bell:  
 Right?

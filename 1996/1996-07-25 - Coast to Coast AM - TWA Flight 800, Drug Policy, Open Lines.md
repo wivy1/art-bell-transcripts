@@ -171,7 +171,7 @@ What's her address?
 No, no, no, no, we don't need addresses. Remember, targets are provided by mere random numbers. I would just say here, Ramona, take this number and hurt this person, will you?
 
 [00:30:01] Caller 2:  
-And another thing, we got for an idea for a test Is maybe come up with ten or fifteen subjects and and label them with numbers,
+And another thing, we got for an idea for a test Is maybe come up with 10 or 15 subjects and and label them with numbers,
 
 [00:30:13] Art Bell:  
 And

@@ -2262,7 +2262,7 @@ Sure, absolutely.
 And you would supply them with food and some sort of housing or something.
 
 [02:09:49] Caller 29 (Charlie):  
-Well, I don't have any; it's nothing but desert land right now. But I can put about five or ten people in the truck. I have.
+Well, I don't have any; it's nothing but desert land right now. But I can put about 5 or 10 people in the truck. I have.
 
 [02:10:01] Art Bell:  
 Well, first dibs on the truck, huh? Oh,

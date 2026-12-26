@@ -155,13 +155,13 @@ Yeah, that is good. But that was two months ago. So when we search, our best wor
 Well, I know you've got modules out actually teaching the general public to do remote viewing, and we have discussed the advisability of having a nation full of remote viewers now, while you might not be able to devote your full-time attention to looking for backpack nukes, enough remote viewers out there in the general public, and who knows, we might get sort of an early warning from all kinds of people.
 
 [00:25:02] Ed Dames:  
-It would take with the training tapes that that are out on the streets with four months of committed work, about an hour a day every other day. That's what it takes to master those techniques. I would say if ten to twenty people compare their results on a search using the proper cueing, and that's taught in the way to search the collective unconscious for a specific pattern, a nuclear weapon in the North American continent, present time.
+It would take with the training tapes that that are out on the streets with four months of committed work, about an hour a day every other day. That's what it takes to master those techniques. I would say if 10 to 20 people compare their results on a search using the proper cueing, and that's taught in the way to search the collective unconscious for a specific pattern, a nuclear weapon in the North American continent, present time.
 
 [00:25:34] Art Bell:  
 Right.
 
 [00:25:34] Ed Dames:  
-Those kinds of qualifications. Ten to twenty people in four months compare notes and describe if it existed in North America on the North American continent, the location or locations of special atomic demolition munitions, very accurately.
+Those kinds of qualifications. 10 to 20 people in four months compare notes and describe if it existed in North America on the North American continent, the location or locations of special atomic demolition munitions, very accurately.
 
 [00:25:53] Art Bell:  
 All right. You made some predictions, long ago, Ed, about the weather. The weather on the West Coast. The weather actually nationwide, if not worldwide. I hear from Alaskans it's warm. I hear from Canadians it's warm. The West Coast is being buried. We see pictures every day now of cars and homes underwater. Storms are relentless. El Nino, they said, was not building. Now El Nino, it continues to grow stronger. They're telling us, and my God, we've been getting ravaged. Ed, was that something that you saw for 1998? And if so, what lies ahead?

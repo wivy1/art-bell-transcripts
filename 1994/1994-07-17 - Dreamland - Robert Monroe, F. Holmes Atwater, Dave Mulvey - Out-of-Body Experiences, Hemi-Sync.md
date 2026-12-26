@@ -244,7 +244,7 @@ The closest thing was the biological and electrical science, and we got into tho
 No, sir. Were you able to actually document any biological changes that occurred during this state?
 
 [00:24:19] Robert Monroe:  
-We began to match them up, and we found that generally speaking, we also developed methods and techniques. But we had an average of about eight to ten subjects that we were using constantly in the '60s and '70s down in Virginia, in Richmond, and then in Charlottesville. Incidentally, what brought us into Charlottesville is that we got into the cable business.
+We began to match them up, and we found that generally speaking, we also developed methods and techniques. But we had an average of about 8 to 10 subjects that we were using constantly in the '60s and '70s down in Virginia, in Richmond, and then in Charlottesville. Incidentally, what brought us into Charlottesville is that we got into the cable business.
 
 [00:24:46] Art Bell:  
 Oh yes, yes, I'm very familiar with it. I guess we've been down similar roads. My background is in cable television and broadcasting.

@@ -1643,7 +1643,7 @@ I know, and it
 What a double standard. It's
 
 [03:32:18] Caller 7:  
-just it's they it it won't work. What they're trying to cure, they're trying to you know they're trying to cure something that they're going at about it at the wrong way, the wrong end. You know, it's how do you change two hundred fifty million people's hearts? You know, and that's really the problem. It truly is. It's an inner spiritual problem. It's a sickness. Now, people in the on the alternative spiritual,
+just it's they it it won't work. What they're trying to cure, they're trying to you know they're trying to cure something that they're going at about it at the wrong way, the wrong end. You know, it's how do you change 250 million people's hearts? You know, and that's really the problem. It truly is. It's an inner spiritual problem. It's a sickness. Now, people in the on the alternative spiritual,
 
 [03:32:44] Art Bell:  
 I have an answer for you. Just asked.

@@ -1388,7 +1388,7 @@ In the Allagash.
 Yes.
 
 [01:44:14] Caller 19:  
-And it was really weird. We saw a saucer that was about the size of a football field. We were about eight to ten people, and I've never met these people afterwards. And my twin brother and I never spoke about it for about two three years.
+And it was really weird. We saw a saucer that was about the size of a football field. We were about 8 to 10 people, and I've never met these people afterwards. And my twin brother and I never spoke about it for about two three years.
 
 [01:44:30] Art Bell:  
 Well, it's as I said. I mean, once you've seen something like this, you're never going to be the same.

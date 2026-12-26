@@ -1855,7 +1855,7 @@ Yes, it is.
 How How do you do that?
 
 [02:36:23] Ronald Klatz:  
-Well, we're a nonprofit organization, the American Academy of Anti-Aging Medicine, where there we're fourteen thousand five hundred physicians from 78 countries around the world, and our mission is really to improve the quality and the quantity of the human lifespan, and so it's our mission, and so we provide all this for free.
+Well, we're a nonprofit organization, the American Academy of Anti-Aging Medicine, where there we're 14,500 physicians from 78 countries around the world, and our mission is really to improve the quality and the quantity of the human lifespan, and so it's our mission, and so we provide all this for free.
 
 [02:36:43] Art Bell:  
 Okay, if I may ask, Doctor, you certainly, in the prior appearances on this program, have been an extremely optimistic man, and I know that at heart you still are. How many? Although I must say, recently you seem very concerned, and I wonder how many of your colleagues, privately, share your concerns. Oh,

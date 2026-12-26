@@ -23,7 +23,7 @@ Project. He's one of the founders.
 He's one of the founders.
 
 [00:07:22] Richard C. Hoagland:  
-He's at Mitchell's Noetic Sciences Institute in California, but there are between twenty and thirty other scientists scattered at institutions all over the world, and they're the institutions that host these EGGs or these, you know, random number generators on various continents that feed their data back to Princeton to carry out these various measurements.
+He's at Mitchell's Noetic Sciences Institute in California, but there are between 20 and 30 other scientists scattered at institutions all over the world, and they're the institutions that host these EGGs or these, you know, random number generators on various continents that feed their data back to Princeton to carry out these various measurements.
 
 [00:07:41] Art Bell:  
 All right. So, as I understand this, you knew he was Dean was involved, so you contacted Dean.

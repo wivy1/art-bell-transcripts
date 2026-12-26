@@ -479,7 +479,7 @@ We did. Now, if you add to that that that the native people, the im Thurn, Edwar
 Some kind of dinosaurs.
 
 [01:15:57] Peter von Puttkamer:  
-Yeah. And so, what I wanted to do on this trip, and I would say my grandest adventure yet, is take a team that ended up being twenty cast and crew, fifty porters to get us to the top, three cameras, helicopters at some point to shoot some of this, and a big crane. And we made, you know, we filmed this entire trip on high definition video. It's going to be on Discovery HD on the fourteenth.
+Yeah. And so, what I wanted to do on this trip, and I would say my grandest adventure yet, is take a team that ended up being 20 cast and crew, 50 porters to get us to the top, three cameras, helicopters at some point to shoot some of this, and a big crane. And we made, you know, we filmed this entire trip on high definition video. It's going to be on Discovery HD on the fourteenth.
 
 [01:16:26] Art Bell:  
 Good for you! I love high definition. It's one thing I'm missing terribly over here. High definition is an absolute new world into whatever is being shot. It's just wonderful.

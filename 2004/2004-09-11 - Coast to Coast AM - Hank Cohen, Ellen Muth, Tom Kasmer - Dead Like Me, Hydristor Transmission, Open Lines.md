@@ -1447,7 +1447,7 @@ Yes. Hi. This is Mike from Philadelphia, WPHT.
 Hello, Mike.
 
 [01:29:28] Caller 6 (Mike):  
-Yes. Okay. One of the world's top volcano experts, Professor McGuire from London, is saying that the Yellowstone supervolcano probably will be going off soon, and it will kill everything within five or six hundred miles of it. So I think it's extremely important we try to find out when. So I just wonder if you could ask Major Ed Dames and maybe eight or ten other remote viewers and psychics their best estimate as to when, so we could possibly try to save millions of lives.
+Yes. Okay. One of the world's top volcano experts, Professor McGuire from London, is saying that the Yellowstone supervolcano probably will be going off soon, and it will kill everything within five or six hundred miles of it. So I think it's extremely important we try to find out when. So I just wonder if you could ask Major Ed Dames and maybe 8 or 10 other remote viewers and psychics their best estimate as to when, so we could possibly try to save millions of lives.
 
 [01:29:54] Art Bell:  
 Yeah, I've heard that if it did go off, if Yellowstone were to erupt the way it once did, that, you know the number of people dead would be, as you suggest, you know, hundreds of miles and millions of people, and that's a chilly little subject. But yeah, sure, it's a perfect subject for a remote viewer.

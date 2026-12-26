@@ -717,7 +717,7 @@ Yes, colloidal silver. Silver. It's easy to make. My gosh, I've got a little gla
 Right. It's claimed that in the body, it it it kills
 
 [00:48:15] Wayne Green:  
-It kills what? Well, it kills virtually any microbes and so forth. And this is viruses. Yeah, viruses. Viruses. Yeah. Even the AIDS virus. Well, yes, I believe so. No, I have not seen any documentation on that. There is a book that's on my list, going to be added to my list, called "Plague Makers" by Dr. Jeffrey Fisher, and I found this at $4 at Barnes and Noble, marked down from twenty-three. Plague Makers, The Plague Makers, and by Simon and Schuster, and it's explaining how we are creating catastrophic new epidemics. Doctors have been overusing antibiotics, with the result that more and more germs and viruses have developed resistance strains. Take tuberculosis, for instance. It was almost eliminated. Now it's back and killing over three million people a year.
+It kills what? Well, it kills virtually any microbes and so forth. And this is viruses. Yeah, viruses. Viruses. Yeah. Even the AIDS virus. Well, yes, I believe so. No, I have not seen any documentation on that. There is a book that's on my list, going to be added to my list, called "Plague Makers" by Dr. Jeffrey Fisher, and I found this at $4 at Barnes and Noble, marked down from twenty-three. Plague Makers, The Plague Makers, and by Simon and Schuster, and it's explaining how we are creating catastrophic new epidemics. Doctors have been overusing antibiotics, with the result that more and more germs and viruses have developed resistance strains. Take tuberculosis, for instance. It was almost eliminated. Now it's back and killing over 3 million people a year.
 
 [00:49:16] Art Bell:  
 It's true.

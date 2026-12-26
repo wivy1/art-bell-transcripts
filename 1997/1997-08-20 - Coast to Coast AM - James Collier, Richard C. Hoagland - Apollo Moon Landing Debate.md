@@ -706,7 +706,7 @@ No, we're not going to move on because that is a key part of the model.
 Okay.
 
 [01:02:26] Richard C. Hoagland:  
-You are basically asking the American people to believe, if I understand you correctly, that there is this vast conspiracy, the twenty billion dollars and four hundred thousand employees conspired to basically sucker the American people into believing we didn't go to the moon, but we spent the money.
+You are basically asking the American people to believe, if I understand you correctly, that there is this vast conspiracy, the twenty billion dollars and 400,000 employees conspired to basically sucker the American people into believing we didn't go to the moon, but we spent the money.
 
 [01:02:43] James Collier:  
 I'm not asking the American people to believe anything. I want to move on a little bit.
@@ -2988,7 +2988,7 @@ All right, I'll find your event. Then we'll talk because we've got to find a con
 Let me. Well, I don't even want to say NASA is the enemy. NASA is not the enemy. There are a handful of people who have been directing this vast agency using American taxpayer money who have not been forthcoming with the American people. There's a lot of other people in NASA who went to bed and got up every morning and went to work without overtime, without overtime pay, because they had a dream, and those people, if they have been snookered in either way, deserve to know the truth as well as the people who paid for it, which is all the rest of us.
 
 [03:23:28] James Collier:  
-Correct. Now, when people say, "Oh, thousands would know," no, only basically a handful of people had to know they orbited. All the rest of the NASA people just stood there and applauded what they saw. Nobody had to know any more than the twenty-one guys and Chris Kraft. And but I know there's someone out there saying, "Look, I was a ham radio operator and I got signals from the moon." And the answer to that is they had satellites out there, and that would have been the first thing they did is bounce those signals back off the satellite.
+Correct. Now, when people say, "Oh, thousands would know," no, only basically a handful of people had to know they orbited. All the rest of the NASA people just stood there and applauded what they saw. Nobody had to know any more than the 21 guys and Chris Kraft. And but I know there's someone out there saying, "Look, I was a ham radio operator and I got signals from the moon." And the answer to that is they had satellites out there, and that would have been the first thing they did is bounce those signals back off the satellite.
 
 [03:23:58] Richard C. Hoagland:  
 Well, in terms of specifics, when I was with Walter, one of the things I did was convince our executive producer to put me on an airplane with him and to go out here to New Mexico, as a matter of fact, down south to a little place called Las Cruces, right, where there was an observatory called the Cloudcroft Observatory,

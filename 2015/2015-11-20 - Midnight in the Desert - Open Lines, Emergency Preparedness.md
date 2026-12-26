@@ -2077,7 +2077,7 @@ Yep, I know.
 And you weren't. You're having dinner with everyone.
 
 [02:14:35] Art Bell:  
-I know, sir, I know, and I'm guilty of it myself. If I, for example, I can go up the street to a casino we have, where they serve great dinner, and you know, if they're filled up, you've got to wait by a little fireplace, and so there's you know, I don't know, eight or ten people sitting around the fireplace, all waiting for their name to be called, all staring right into their phones and not looking at each other. So you're dead right, and by the way, sir, I'm one of those people.
+I know, sir, I know, and I'm guilty of it myself. If I, for example, I can go up the street to a casino we have, where they serve great dinner, and you know, if they're filled up, you've got to wait by a little fireplace, and so there's you know, I don't know, 8 or 10 people sitting around the fireplace, all waiting for their name to be called, all staring right into their phones and not looking at each other. So you're dead right, and by the way, sir, I'm one of those people.
 
 [02:15:10] Caller 26 (David):  
 Oh, Art, I hope you overcome it.

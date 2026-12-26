@@ -881,7 +881,7 @@ Yes, it has.
 So they're saying if it remains calm, they've got about that much work to do before they get it under control.
 
 [01:11:43] Caller 10 (Jeff):  
-Yeah, they have approximately eleven hundred to fourteen hundred firefighters on it now,
+Yeah, they have approximately 1,100 to 1,400 firefighters on it now,
 
 [01:11:50] Art Bell:  
 Right?

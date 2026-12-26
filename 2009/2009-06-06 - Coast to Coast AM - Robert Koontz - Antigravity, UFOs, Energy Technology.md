@@ -1207,7 +1207,7 @@ Okay. Well, anyhow, on my website there's my email address as `doctorkoontz.com`
 Okay.
 
 [02:35:31] Robert Koontz:  
-And if anybody does help me, I tell you, I don't have it. I'm one of those monk type physicists. I don't look for you know. I just live as long as I have enough to live on. I'm not looking to get you know. I'm just. I want to see. I want to see America prosper again. I want to go back to the 1950s economically. I don't want to see seven million people out of work. We need to have to be able to drive our cars with no gasoline. We need to be able to power our homes without any.
+And if anybody does help me, I tell you, I don't have it. I'm one of those monk type physicists. I don't look for you know. I just live as long as I have enough to live on. I'm not looking to get you know. I'm just. I want to see. I want to see America prosper again. I want to go back to the 1950s economically. I don't want to see 7 million people out of work. We need to have to be able to drive our cars with no gasoline. We need to be able to power our homes without any.
 
 [02:36:00] Art Bell:  
 Surely would change the world, Doctor. Edward in Vancouver, B.C. You're on with Doctor Koontz.

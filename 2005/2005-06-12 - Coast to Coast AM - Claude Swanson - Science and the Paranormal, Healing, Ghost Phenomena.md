@@ -2032,7 +2032,7 @@ Good evening, Dr. Swanson. This is Larry from Fort Lauderdale.
 Hi, Larry.
 
 [02:12:51] Caller 20 (Larry):  
-I wanted to ask you: Do you think that there is some paranormal or spiritual rule that would prevent you from completely removing all doubt? Let's say from the most skeptical people, by, for instance, taking maybe ten or twenty terminally ill patients from the Mayo Clinic that have been totally checked out-is there? They have a disease that cannot be cured. Down to Brazil, with cameras, not like you'd see-you know-the press storming this man, but in a very proper way, videotaping and keeping accurate records of every step of the way, and then seen them come back into this country, going back through CAT scans, MRIs, and blood tests, and absolutely proven that it could never happen unless there really is something that is occurring that just defies all what all the skeptics.
+I wanted to ask you: Do you think that there is some paranormal or spiritual rule that would prevent you from completely removing all doubt? Let's say from the most skeptical people, by, for instance, taking maybe 10 or 20 terminally ill patients from the Mayo Clinic that have been totally checked out-is there? They have a disease that cannot be cured. Down to Brazil, with cameras, not like you'd see-you know-the press storming this man, but in a very proper way, videotaping and keeping accurate records of every step of the way, and then seen them come back into this country, going back through CAT scans, MRIs, and blood tests, and absolutely proven that it could never happen unless there really is something that is occurring that just defies all what all the skeptics.
 
 [02:13:43] Art Bell:  
 I'm all for that. How about you, Doctor?

@@ -1715,7 +1715,7 @@ I had not intended to do that until what happened. I came on this show back in F
 Right?
 
 [02:17:39] Matt Savinar:  
-Because my goal was just to find five or ten other people who are as terrified as I was about the situation, and then I told a couple people online, and next thing I knew was getting 10,000 visits a day, and so the book. What I did is I took all the information because I'd been researching it for months on my own. I took all the information I gathered and wrote a book in a question and answer format, which is you know basically what an attorney does at trial. You have questions, and you have to use that to create an argument to the jury.
+Because my goal was just to find 5 or 10 other people who are as terrified as I was about the situation, and then I told a couple people online, and next thing I knew was getting 10,000 visits a day, and so the book. What I did is I took all the information because I'd been researching it for months on my own. I took all the information I gathered and wrote a book in a question and answer format, which is you know basically what an attorney does at trial. You have questions, and you have to use that to create an argument to the jury.
 
 [02:18:07] Art Bell:  
 How do you make money? You don't you can't make a lot of money predicting the oil crash. So are you still a practicing attorney, or what do you do?
