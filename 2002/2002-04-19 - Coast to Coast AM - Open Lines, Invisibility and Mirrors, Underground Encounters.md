@@ -1851,13 +1851,13 @@ Peres and Powell are trying to put together a summit between Israel and Arab nat
 We are alerting law enforcement, financial institutions, and the American people to be vigilant and to be aware of anything that appears suspicious.
 
 [01:56:39] Pete Combs:  
-Attorney General John Ashcroft on Friday warning banks and financial institutions from Maine to Virginia be on the lookout for terrorists. We
+Attorney General John Ashcroft on Friday warning banks and financial institutions from Maine to Virginia: Be on the lookout for terrorists.
 
 [01:56:49] John Ashcroft:  
-Ask that Americans report any suspicious activity to the FBI or to local law enforcement.
+We ask that Americans report any suspicious activity to the FBI or to local law enforcement.
 
 [01:56:56] Pete Combs:  
-This after the highest ranking Al Qaeda leader in America, an American custody that is apparently told intelligence agents about that threat. Abu Zubaydah was wounded and captured in Pakistan earlier this month. He's being held now at an undisclosed location. A worker at the Army's bioweapons lab in Frederick, Maryland, has tested positive for anthrax contamination. A second worker now is being tested. Both have been immunized. About 100 workers have been moved. The spores were found in a hallway at the lab. USA Radio News.
+This after the highest-ranking Al Qaeda leader in America - in American custody, that is - apparently told intelligence agents about that threat. Abu Zubaydah was wounded and captured in Pakistan earlier this month. He's being held now at an undisclosed location. A worker at the Army's bioweapons lab in Frederick, Maryland, has tested positive for anthrax contamination. A second worker now is being tested. Both have been immunized. About 100 workers have been moved. The spores were found in a hallway at the lab. USA Radio News.
 
 [01:58:00] Pete Combs:  
 The United States wants Brian Regan to die. He's accused of trying to spy for Libya, Iraq, and China. More on this story from USA Radio correspondent Connie Lawn.
