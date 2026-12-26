@@ -414,7 +414,7 @@ I'm not sure. I think maybe the publishing of Father Brune's book, which in some
 He was quite sure all of this was very real.
 
 [00:54:54] John Chambers:  
-Well, he doesn't know. I mean, here Brune is again. When you're talking about Father Brune, you're talking about a very, very smart man, a very learned man, and a priest who is who is loyal to the church. And he just makes he makes a gentle suggestion, but he does certainly feel strongly that the Catholic Church is hushing up something.
+Well, he doesn't know. I mean, here Brune is again. When you're talking about Father Brune, you're talking about a very, very smart man, a very learned man, and a priest who is loyal to the church. And he just makes he makes a gentle suggestion, but he does certainly feel strongly that the Catholic Church is hushing up something.
 
 [00:55:16] Art Bell:  
 Gotcha, John.

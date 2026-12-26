@@ -1069,7 +1069,7 @@ So, if you want to see that photograph, it's up there. And perhaps most importan
 Unusually, I was contacted by the RNC earlier today, and they asked if I'd be willing to have Jim Nicholson, the RNC chairman, on the air tomorrow night. I thought about it for a while. I said, sure. Since he's coming on my program, it is an irresistible opportunity to ask him a specific question, which he should expect if he's coming on my program, which he may not be after hearing this. And I thought I would give Stephen Bassett, the person ideally suited to proffer such a question, an opportunity to concoct one. And so let's ask again, given the opportunity, Stephen, to ask the RNC chairman a question relating to something that would interest you. What would that be? Let's try it again.
 
 [02:03:10] Stephen Bassett:  
-Well, I'll dodge the obvious one. Ask him a simple question. You think UFOs are real craft? No. Let me let me go to something else.
+Well, I'll dodge the obvious one. Ask him a simple question. You think UFOs are real craft? No. Let me go to something else.
 
 [02:03:18] Art Bell:  
 Okay.

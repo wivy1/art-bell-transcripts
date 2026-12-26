@@ -2080,7 +2080,7 @@ Thank you. In other words, you would begin you began at that age, and so you saw
 Right?
 
 [02:06:12] Art Bell:  
-Who would who would probably not appear to age, or would?
+Who would probably not appear to age, or would?
 
 [02:06:16] Kathleen A. Keating:  
 He doesn't seem to.

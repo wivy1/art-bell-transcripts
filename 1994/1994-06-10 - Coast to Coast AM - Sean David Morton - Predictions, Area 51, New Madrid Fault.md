@@ -359,7 +359,7 @@ Well, absolutely, and it's one of the reasons why, back in 1992, I wrote my book
 Sounds interesting. Let's hear a little bit of it. In other words, what's coming?
 
 [00:37:07] Sean David Morton:  
-Okay, well let me let me do this. Let me just finish off with the information that I've got at 51 because I figured you guys would be real interested in this.
+Okay, well let me do this. Let me just finish off with the information that I've got at 51 because I figured you guys would be real interested in this.
 
 [00:37:13] Art Bell:  
 Well, you're right.
@@ -2703,7 +2703,7 @@ Correct.
 Okay, well that's the New Testament. Well, how about the Old Testament? Where how do we know what we can decipher between what story, myth, or what's a line of history and fact?
 
 [03:16:22] Sean David Morton:  
-Well, primarily, let me let me put it to this way: the very word religion means to regulate belief. It means to regulate a belief system, and it's much different from what you would call a personal path of spirituality. The books of the Old Testament. I mean, whether you want to believe them or you don't want to believe them, the first five books of the Old Testament, otherwise known as the Mosaic Code, were responsible for setting up probably some of the most powerful and most long-lived and long-lasting civilizations on Earth. And the entire story of the Old Testament is basically Yahweh or Jehovah plants a race of people on this planet, Adam and Eve. They were not created in the first seven days. They were created well after the first part of the creation. They were a specific race of people.
+Well, primarily, let me put it to this way: the very word religion means to regulate belief. It means to regulate a belief system, and it's much different from what you would call a personal path of spirituality. The books of the Old Testament. I mean, whether you want to believe them or you don't want to believe them, the first five books of the Old Testament, otherwise known as the Mosaic Code, were responsible for setting up probably some of the most powerful and most long-lived and long-lasting civilizations on Earth. And the entire story of the Old Testament is basically Yahweh or Jehovah plants a race of people on this planet, Adam and Eve. They were not created in the first seven days. They were created well after the first part of the creation. They were a specific race of people.
 
 Yahweh comes down and basically says, Look, here's the operating manual for planet Earth. If you obey these laws and these codes and these dictums, you will prosper, possess the gates of your enemies, and be and live a long time. You disobey them, and the Earth itself will strike back at you. You will have fires, floods, famines, wars, all the things that are happening to the United States right now.
 

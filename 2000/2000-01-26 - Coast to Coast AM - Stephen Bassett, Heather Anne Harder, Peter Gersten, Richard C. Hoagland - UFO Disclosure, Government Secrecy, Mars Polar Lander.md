@@ -638,7 +638,7 @@ At least half the people I see are dead. You mean that's not normal?
 All right. Anyway, I think that the gentlemen on the line right now are going to be happy to hear this because I'm getting a lot of these. This is typical. This is from John listening to WLS in Chicago, and he simply says, "Art, hey, I just downloaded the questions, and when they have a town hall meeting in the state of Illinois here, I plan on going and asking. I'll get back to you with a follow up. So I'm getting a whole lot of that. That's really good news. When we when we left though at the top of the hour, Peter Gersten was expressing some agitation at the fact that we perhaps were not as well prepared going into this as we might have been.
 
 [01:14:20] Richard C. Hoagland:  
-Art, let me let me address Peter's pessimism.
+Art, let me address Peter's pessimism.
 
 [01:14:22] Art Bell:  
 All right,

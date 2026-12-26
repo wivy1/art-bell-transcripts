@@ -995,7 +995,7 @@ It's pushing the envelope to talk about that one.
 All right, let's then make it more generic. And I always thought of technical remote viewing at as things that you could see but not affect. You know, not affect in a material. a material way. In other words, if somebody had a cancer or somebody had AIDS or something like that, you might see a course of treatment that would be appropriate in a particular case, but that you could not really affect a cure. Or is that not totally true?
 
 [01:24:21] Edward A. Dames:  
-Well, I'll tell you what I know to be true based upon my experiences. I use two examples. One is a cancer similar to the one you were just talking about, where if you remote view a spontaneous cure, you find through and this is a very difficult remote viewing project, but we find that the cancer is. Let me let me just, as an aside, let you know that angels can move forward and backward in time. Okay.
+Well, I'll tell you what I know to be true based upon my experiences. I use two examples. One is a cancer similar to the one you were just talking about, where if you remote view a spontaneous cure, you find through and this is a very difficult remote viewing project, but we find that the cancer is. Let me just, as an aside, let you know that angels can move forward and backward in time. Okay.
 
 [01:24:55] Art Bell:  
 Yes.

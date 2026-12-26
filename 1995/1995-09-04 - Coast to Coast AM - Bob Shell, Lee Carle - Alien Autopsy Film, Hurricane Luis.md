@@ -2532,7 +2532,7 @@ Well, the governor assured us that he has satellite communication telephones. Yo
 I, I do absolutely. Go right ahead.
 
 [02:35:12] Lee Carle:  
-Okay, let me, let me do this.
+Okay, let me do this.
 
 [02:35:14] Art Bell:  
 I would love to. This will be the governor of the U.S. Virgin Islands.

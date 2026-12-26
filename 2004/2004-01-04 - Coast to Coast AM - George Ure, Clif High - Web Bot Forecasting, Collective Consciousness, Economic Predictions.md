@@ -92,7 +92,7 @@ I think so.
 You don't think that's what did it to you, do you?
 
 [00:10:54] Caller 1 (Joseph):  
-No, I doubt that. I, I think it's My brother, I think he turned me all bad because my brother he's younger than me. But one time he just made me so mad and so angry that I literally shouted out and screamed so loud to where the whole neighbor could hear could hear me.
+No, I doubt that. I, I think it's My brother, I think he turned me all bad because my brother he's younger than me. But one time he just made me so mad and so angry that I literally shouted out and screamed so loud to where the whole neighbor could hear me.
 
 [00:11:16] Art Bell:  
 Well, I have no idea. Well, I guess you should see an exorcist, Joseph. If you really think you may be possessed, that's not a good thing. You'd want to.

@@ -812,7 +812,7 @@ Yeah.
 Oh, my. My family showed me where the my uncle did it. I heard off of where the grave Indian graveyard was, and his back in his recollection, they was the people that owned the land. He bought it off of some other people that owned the land a couple generations down. But them guys, there was some boys in that family, and they went and dug them Indian graves up, and there was about four out of six of them died in a mental institution.
 
 [00:47:09] Art Bell:  
-Four of the six who dug who dug these graves up on that land.
+Four of the six who dug these graves up on that land.
 
 [00:47:12] Lawrence Notts:  
 Yeah.

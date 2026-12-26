@@ -1245,7 +1245,7 @@ Houston, yes.
 Yeah, just I was wondering. I was wondering what the comments mean about
 
 [01:50:45] Art Bell:  
-Him ending his career. Well, if you've been listening for the past several hours, the ending of what was his career should be should be obvious. We shouldn't need to explain that to you. First-time caller line, you're on the air with Robert Morning Sky. Hello. Hello. Hi. Hi.
+Him ending his career. Well, if you've been listening for the past several hours, the ending of what was his career should be obvious. We shouldn't need to explain that to you. First-time caller line, you're on the air with Robert Morning Sky. Hello. Hello. Hi. Hi.
 
 [01:51:08] Caller 20 (Kurt):  
 Yes,

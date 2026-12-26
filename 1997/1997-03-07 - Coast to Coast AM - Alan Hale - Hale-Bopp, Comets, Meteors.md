@@ -3327,7 +3327,7 @@ You know what? I don't remember it, JJ, and I should have remembered it. It, yea
 Really? Okay. Well, I might refax it to you.
 
 [03:01:24] Art Bell:  
-Get a get a thin, you know, like magic marker type thing.
+Get a thin, you know, like magic marker type thing.
 
 [03:01:29] Caller 29 (JJ):  
 Uh huh.

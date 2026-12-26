@@ -906,7 +906,7 @@ Okay.
 We'll have something to talk about after you see that.
 
 [01:33:25] Richard Kieninger:  
-Okay. Well, let me, let me continue just a little bit here.
+Okay. Well, let me continue just a little bit here.
 
 [01:33:29] Art Bell:  
 Sure.

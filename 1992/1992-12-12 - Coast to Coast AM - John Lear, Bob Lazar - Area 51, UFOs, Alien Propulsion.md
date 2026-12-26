@@ -1957,7 +1957,7 @@ I'd like to answer that question. He was so such a firm believer that he nearly 
 Did he see anything that we didn't see?
 
 [02:49:22] Bob Lazar:  
-Ah, may have may have had access to some information, but now George wasn't that ardent of a believer in the beginning, as I wasn't either before I got involved with the project. But George did go to great lengths, traveling with me to Los Alamos and, I mean, going all over the place, tracing down leads and things added up quickly to someone put that put in that much effort, and he essentially put everything together, and you know.
+Ah, may have had access to some information, but now George wasn't that ardent of a believer in the beginning, as I wasn't either before I got involved with the project. But George did go to great lengths, traveling with me to Los Alamos and, I mean, going all over the place, tracing down leads and things added up quickly to someone put that put in that much effort, and he essentially put everything together, and you know.
 
 [02:49:49] Art Bell:  
 Yes, I have that show on tape. It was really something, really something. All right, just one more very quick interruption, gentlemen. I'll be right back to you. Stay right there. My guests are John Lear and Bob Lazar. And if you've been with us and you well understand the nature of the discussion, if not, then stay tuned.

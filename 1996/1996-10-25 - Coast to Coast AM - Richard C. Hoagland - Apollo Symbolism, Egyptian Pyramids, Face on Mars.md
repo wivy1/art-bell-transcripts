@@ -272,7 +272,7 @@ Let me go back to the beginning. This all starts with the absolute central corne
 All right, prove they lied.
 
 [00:21:01] Richard C. Hoagland:  
-Well, let me let me see how we start. All right.
+Well, let me see how we start. All right.
 
 [00:21:04] Art Bell:  
 All right.

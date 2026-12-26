@@ -1377,7 +1377,7 @@ And we kept talking. I didn't pay too much attention to what the picture was tur
 Yes,
 
 [01:36:19] Caller 19:  
-And everyone was going, "Oh my God! I can't believe this! I can't believe this!" And they kept saying my name, so I turned around and I said, "What's going on?" And Sorolta, who was who was a friend of mine, who was the hostess of the party, and I was standing talking to her brother, said, "You're not in the picture. You disappeared." I said, "Come on!" And I thought they were joking.
+And everyone was going, "Oh my God! I can't believe this! I can't believe this!" And they kept saying my name, so I turned around and I said, "What's going on?" And Sorolta, who was a friend of mine, who was the hostess of the party, and I was standing talking to her brother, said, "You're not in the picture. You disappeared." I said, "Come on!" And I thought they were joking.
 
 [01:36:43] Art Bell:  
 Yes.

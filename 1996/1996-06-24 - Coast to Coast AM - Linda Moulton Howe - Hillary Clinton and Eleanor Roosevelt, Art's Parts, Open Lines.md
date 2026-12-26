@@ -1728,7 +1728,7 @@ I wanted to admonish you about. Well, first of all, I saw that segment on Russia
 Yes.
 
 [01:38:43] Caller 31 (Jenny):  
-If that wasn't the most pathetic thing, I can't imagine you're wanting to go. But let me let me admonish you: be sure you lock your luggage when you leave your room.
+If that wasn't the most pathetic thing, I can't imagine you're wanting to go. But let me admonish you: be sure you lock your luggage when you leave your room.
 
 [01:38:52] Art Bell:  
 No, I shall.

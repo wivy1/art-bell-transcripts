@@ -4255,7 +4255,7 @@ Ha ha. Yeah.
 Okay. Hey, I'd like to ask, Captain, you always advertise this digital phone. Oh yeah. 900 megahertz. That's right. How does how foolproof is that? How is being tapped
 
 [02:36:20] Art Bell:  
-Into? It's a good. It's a good question, Captain. Well, we have a digital. Let me let me preface this. We do have a fully digital phone. I mean, at 900 megahertz, this thing is totally digital. If you listen to it on a scanner, it's nothing but white noise.
+Into? It's a good. It's a good question, Captain. Well, we have a digital. Let me preface this. We do have a fully digital phone. I mean, at 900 megahertz, this thing is totally digital. If you listen to it on a scanner, it's nothing but white noise.
 
 [02:36:35] John Draper:  
 Spread spectrum.

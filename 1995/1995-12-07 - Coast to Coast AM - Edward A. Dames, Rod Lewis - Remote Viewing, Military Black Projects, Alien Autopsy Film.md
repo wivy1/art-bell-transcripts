@@ -868,7 +868,7 @@ Well, for obvious reasons, he said that it could adversely affect his company, a
 That's true.
 
 [01:30:50] Dr. Rod Lewis:  
-But let me let me just read something that we had quoted here in our article called "The Aviary, The Aquarium, and Eschatology." And for those who don't know what eschatology is, that's just a politically correct term for the end of the world, which apparently the national security establishment, for obvious reasons, is very interested in. But anyway, we we quote here. He claims that SciTech has performed these projects to date. Now these are some of the projects that that SciTech was engaged in. He calls these things Enigma penetration, the Tunguska event, Enigma penetration, Soviet Phobos 2 spacecraft imaged anomaly that has to do with the Phobos 2 probe that went dead outside of Mars' orbit. Okay. Projected technologies, advanced deep space propulsion systems, clandestine Iraqi biological weapons facilities, a relook at the KAL flight 007 shootdown, atmospheric ozone depletion, projected consequences and remedial technologies, and the Saint Exupery crash site. And we go on to say here that Mr. Dames also made statements regarding UFOs during a phone conversation with Dan Smith. It says remote viewing of many UFO events are blocked by an external agency.
+But let me just read something that we had quoted here in our article called "The Aviary, The Aquarium, and Eschatology." And for those who don't know what eschatology is, that's just a politically correct term for the end of the world, which apparently the national security establishment, for obvious reasons, is very interested in. But anyway, we we quote here. He claims that SciTech has performed these projects to date. Now these are some of the projects that that SciTech was engaged in. He calls these things Enigma penetration, the Tunguska event, Enigma penetration, Soviet Phobos 2 spacecraft imaged anomaly that has to do with the Phobos 2 probe that went dead outside of Mars' orbit. Okay. Projected technologies, advanced deep space propulsion systems, clandestine Iraqi biological weapons facilities, a relook at the KAL flight 007 shootdown, atmospheric ozone depletion, projected consequences and remedial technologies, and the Saint Exupery crash site. And we go on to say here that Mr. Dames also made statements regarding UFOs during a phone conversation with Dan Smith. It says remote viewing of many UFO events are blocked by an external agency.
 
 [01:32:17] Art Bell:  
 Says
@@ -1087,7 +1087,7 @@ Well, uh, a rose by any other name, I guess you could say.
 Huh.
 
 [01:47:22] Dr. Rod Lewis:  
-Let me let me read something here. Now, this it gets very complicated because a lot of this ties in to the psychotronics research that's going on at Los Alamos National Laboratories.
+Let me read something here. Now, this it gets very complicated because a lot of this ties in to the psychotronics research that's going on at Los Alamos National Laboratories.
 
 [01:47:36] Art Bell:  
 Okay, but before you do, it's a non-trivial distinction. In other words, black magic, the occult, the dark forces. To the people in the audience right now listening who are religious, and there are many.

@@ -554,7 +554,7 @@ Yes.
 However, I have right here on the computer a copy of the New York Times from May March of 1994 talking about frog mutations and another one from the Associated Press on 95 talking about it. Well, you know, I can remote view things that have already happened. Anybody can do that. That's easy. I can, you know, it's easy to predict things that have already happened.
 
 [01:03:34] Art Bell:  
-All right, let me let me pull away from this. You guys are going to have too much already having too much fun with this. Let's talk about the past for a second. One obvious target in the past of immense interest to people worldwide is whether there was really a man who walked the earth, who was the son of God called Christ. It must have been for you at some time an inevitably tempting target.
+All right, let me pull away from this. You guys are going to have too much already having too much fun with this. Let's talk about the past for a second. One obvious target in the past of immense interest to people worldwide is whether there was really a man who walked the earth, who was the son of God called Christ. It must have been for you at some time an inevitably tempting target.
 
 [01:04:05] Lyn Buchanan:  
 This is Lyn. I had done a series of sessions on Colombian drug lords, Hussein, Qaddafi, and so forth, and was really-

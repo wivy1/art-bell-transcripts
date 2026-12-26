@@ -170,7 +170,7 @@ Good morning, everybody, and welcome back. I'm Art Bell, and this is the largest
 All right, Larry Wilson, back on the air again. Larry, I know you've done a lot of scientific research, so that you know what you're saying is true. So go ahead and tell us. Set up the scenario that you believe is so close.
 
 [00:22:32] Larry Wilson:  
-Okay, Art. Let me let me do this to tell your listeners that if they'll get a pencil handy, I'll be glad to give a copy of the little book that describes all of this as a complimentary gift.
+Okay, Art. Let me do this to tell your listeners that if they'll get a pencil handy, I'll be glad to give a copy of the little book that describes all of this as a complimentary gift.
 
 [00:22:51] Art Bell:  
 Free?

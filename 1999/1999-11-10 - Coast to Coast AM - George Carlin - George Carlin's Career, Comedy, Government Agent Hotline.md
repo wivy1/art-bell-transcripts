@@ -1795,7 +1795,7 @@ Yeah.
 Well, I mean Los Angeles generally.
 
 [02:11:06] George Carlin:  
-Well, okay, fine. Now that I agree to, I agree with. Let me let me point something out, and this might take me a minute or two.
+Well, okay, fine. Now that I agree to, I agree with. Let me point something out, and this might take me a minute or two.
 
 [02:11:12] Art Bell:  
 All right.

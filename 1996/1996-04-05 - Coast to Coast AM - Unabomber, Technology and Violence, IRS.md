@@ -882,7 +882,7 @@ Right. Yeah, something something like that. I mean, for that you just pay the 87
 Well, the IRS, to a large degree, operates on tactics of intimidation, and fear, frankly, fear. I mean, and they do a lot of things just based on bluff. And sure, all all of that is absolutely true. I mean, it's the only way they can operate. There are too many people in this country for them to do anything else.
 
 [01:07:49] Caller 14 (Dan the Man):  
-Okay, well, let me let me give you proof right here.
+Okay, well, let me give you proof right here.
 
 [01:07:52] Art Bell:  
 You don't have to give me proof. I know it's true.

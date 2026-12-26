@@ -80,7 +80,7 @@ Yeah,
 And that suggests to me possibly a possible interpretation of that is that it suddenly accelerated so fast that it just appeared to the human visual system to disappear from sight when in fact it was streaking to the north. And one of the things I started probing with the second call was just how accurate these people's times were. Were their clocks accurate? Is it an electronic watch they have or what? And we've been able, I think, to get the times, even on a preliminary basis, the times down to within a minute or so, and that is what makes me feel very comfortable in saying that the object covered not less than 200 miles in not more than five minutes. That's 40 miles a second. Excuse me, 40 miles a minute, and it may have been five times faster than that.
 
 [00:12:19] Art Bell:  
-All right. Let me let me sample my East of the Rockies line and see what we've got here. East of the Rockies, you're on the air with Art Bell and Peter Davenport. Where are you calling from, please? Hello.
+All right. Let me sample my East of the Rockies line and see what we've got here. East of the Rockies, you're on the air with Art Bell and Peter Davenport. Where are you calling from, please? Hello.
 
 [00:12:30] Caller 1:  
 Hello. Yes, I'm calling from about 30 miles north of Houston.

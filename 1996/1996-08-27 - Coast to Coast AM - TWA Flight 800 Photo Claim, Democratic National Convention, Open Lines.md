@@ -2135,7 +2135,7 @@ Thanks for your show.
 Take care. Yeah, I'm compelling. I mean, it's compelling. How can it not be compelling under the circumstances? On the first-time caller line, you're on the air. Hello. Hello, hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [02:34:26] Caller 39 (Charlie):  
-Ah, Charlie, liberal in California. Let me let me say one thing to the conservatives out there. I think what they've proven when you listen to their comments about the Democratic convention is that what we've been saying is true. Why are you guys so incredibly selfish that you can't see that what the Democrats are doing is helping the family? We're the we are the party of the family, not the Republican.
+Ah, Charlie, liberal in California. Let me say one thing to the conservatives out there. I think what they've proven when you listen to their comments about the Democratic convention is that what we've been saying is true. Why are you guys so incredibly selfish that you can't see that what the Democrats are doing is helping the family? We're the we are the party of the family, not the Republican.
 
 [02:34:56] Art Bell:  
 We are family, right?
