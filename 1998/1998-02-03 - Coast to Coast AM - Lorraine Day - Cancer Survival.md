@@ -77,7 +77,7 @@ That's right.
 That's right. Well, I had had the tumor. When the tumor first appeared, the tumor was only about, oh, less than an inch long, and I had had that removed. But they found when they removed it, they could not get all of the cancer. The cancer had actually spread into the pectoralis muscle of my chest wall, and they wanted to do a mastectomy and take out all the muscle on my chest, and I said no, I'm not going to allow you to do that. And they said, well, if you don't have radiation, then you will die, and I refuse to have radiation. I had started on a major change in my diet, but I had not gotten the stress out of my life. I was still working, and I was still working hard.
 
 [00:05:41] Art Bell:  
-You really ought to give people a little background on yourself. I'm sorry, I didn't at the beginning. I don't have a current bio on you. Tell people a little bit about your background.
+Now, you really ought to give people a little background on yourself. I'm sorry, I didn't at the beginning. I don't have a current bio on you. Tell people a little bit about your background.
 
 [00:05:50] Lorraine Day:  
 Okay, I was an associate professor and vice chairman of the Department of Orthopedic Surgery at the University of California, San Francisco Medical School, for about 20 years, 15 to 20 years, and I was chief of orthopedic surgery at San Francisco General Hospital. I have been trained in orthodox medicine. I was a graduate of the University of California, San Francisco Medical School. I'm board certified in orthopedic surgery, and I have been in mainstream medicine for all of my career. I found out when I started speaking out about the AIDS epidemic, and I started seeing that there was a lot of things that we were not being told about the AIDS virus. And I was on, you know, your radio show and many, many others, and people, the good folk out there listening, wrote to me and they said, "If you think there's a cover up in the AIDS virus story, you should see the big cover up in cancer cures."
@@ -424,7 +424,7 @@ How you doing? Longtime listener, first-time caller. I wanted to ask Dr. Day if 
 Yes, I have.
 
 [00:40:45] Caller 1 (Troy):  
-I've been studying and poring over his material, and I am just absolutely impressed with.
+I've been studying and poring over his material, and I am just absolutely impressed with him.
 
 [00:40:50] Art Bell:  
 Well, I have no idea what he does.

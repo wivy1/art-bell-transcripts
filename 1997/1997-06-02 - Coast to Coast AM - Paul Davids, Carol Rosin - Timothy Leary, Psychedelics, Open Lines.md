@@ -698,10 +698,16 @@ And you can either you can there are several ways you can take that. For example
 Oh, I'm a believer in that. I'm a believer in that. I have been, I've had deep discussions about suicide, and my wife has convinced me that it is wrong, not the thing to do, and that you are meant to live out the experience. However, I'm totally a libertarian, and as far as Paul Davids' life is concerned, or anybody else's, that's your own business. It certainly isn't the government's. It's none of their damn business. So
 
 [01:14:11] Paul Davids:  
-Well, and there comes a point where there's a great deal of pain, you know, and death can be a relief, a release from pain and suffering, that doesn't seem to be accomplishing
+Well, and there comes a point where there's a great deal of pain, you know, and death can be a relief, a release from pain and suffering, that doesn't seem to be accomplishing anything.
 
 [01:14:24] Art Bell:  
-Well. Yeah, but there's two arguments, Paul. One is that you're dealt a hand and you're supposed to play it out, even if it involves pain. That's one argument that I find personally compelling. But you know, this is a matter of here's that much-debated phrase: choice. I think everybody, you know, whose life is it anyway? It's Tim's or it's Paul's or it's Art's. We all have our own choice, and it is our choice. It's not anybody else's. Not the government's, to be sure.
+Well, yeah, but there's two arguments, Paul. One is that you're dealt a hand and you're supposed to play it out-
+
+[01:14:29] Paul Davids:  
+Mm-hmm.
+
+[01:14:30] Art Bell:  
+Even if it involves pain. That's one argument that I find personally compelling. But you know, this is a matter of here's that much-debated phrase: choice. I think everybody, you know, whose life is it anyway? It's Tim's or it's Paul's or it's Art's. We all have our own choice, and it is our choice. It's not anybody else's. Not the government's, to be sure.
 
 [01:14:52] Paul Davids:  
 All right, let's talk about something very unusual about that question of it being a choice that happened during the months before Tim died.

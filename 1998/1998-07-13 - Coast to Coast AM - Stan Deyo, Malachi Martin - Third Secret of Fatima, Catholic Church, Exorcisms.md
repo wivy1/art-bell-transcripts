@@ -972,10 +972,16 @@ But it is feasible.
 Oh yes, quite feasible.
 
 [01:49:35] Art Bell:  
-All right,
+All right. West-
 
 [01:49:36] Malachi Martin:  
-The principle is this: that your flesh and blood, above all, your own bone, flesh and blood, have a spiritual bond with you that nobody else has. And in the grace of God, and if they're with God, they can communicate.
+Because the principle is this: that your flesh and blood, above all, your own bone, flesh and blood-
+
+[01:49:43] Art Bell:  
+Mm-hmm.
+
+[01:49:44] Malachi Martin:  
+Have a spiritual bond with you that nobody else has. And in the grace of God, and if they're with God, they can communicate.
 
 [01:49:53] Art Bell:  
 All right, West of the Rockies, You're on the air with Father Malachi Martin. Good morning.

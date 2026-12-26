@@ -341,7 +341,7 @@ The only thing that can explain this data is an external detonation.
 Right. And you can even see it in the engine. I mean, there's two or three other main systems that all say the same thing. I mean, things happen to that airplane on that last data line that can only happen when they encounter a near experience of a high explosive.
 
 [00:37:30] Art Bell:  
-How can you know for certain or even nearly certain that that last line belongs to Flight 800?
+Bill, how can you know for certain or even nearly certain that that last line belongs to Flight 800?
 
 [00:37:37] William S. Donaldson:  
 Because it's sequentially and it's the time is there.

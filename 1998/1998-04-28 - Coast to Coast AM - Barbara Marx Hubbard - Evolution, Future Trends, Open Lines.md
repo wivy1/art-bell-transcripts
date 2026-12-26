@@ -602,7 +602,7 @@ Yet.
 And no, we haven't. That's right.
 
 [00:59:12] Art Bell:  
-But there are many people who believe that the balance that was achieved during the Cold War years, the mutual assured destruction scenario that was operative then, had us in a lot safer condition than we are presently, with Russia on the verge of economic and social collapse, and all those nuclear.
+But there are many people who believe that the balance that was achieved during the Cold War years, the mutual assured destruction scenario that was operative then, had us in a lot safer condition than we are presently, with Russia on the verge of economic and social collapse, and all those nuclear weapons.
 
 [00:59:35] Barbara Marx Hubbard:  
 I know, you're right. It's extremely dangerous. You know, in my book, I put forward the idea. This is kind of a general idea that we don't have a new story that excites us. We don't have a view of our future that turns us away from fighting towards achieving something together.

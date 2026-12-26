@@ -180,22 +180,25 @@ That's what everybody says, and here's one guy saying I should risk my job and l
 Well, I wouldn't risk your job. We value your airtime too much.
 
 [00:29:06] Art Bell:  
-Uh huh. Then you probably have some woman psychologist on here telling you about what's wrong with you. Either that,
+Uh huh. Then you probably have some woman psychologist on here telling you about what's wrong with you.
 
 [00:29:12] Caller 2 (Mark):  
-Or a chupacabra,
+Either that or a chupacabra.
 
 [00:29:13] Art Bell:  
-Or a chupacabra.
+Or a chupacabra, yeah.
 
 [00:29:14] Caller 2 (Mark):  
 Okay, thank you very much.
 
 [00:29:16] Art Bell:  
-Thank you. Here, first-time caller line. You're on the air. Hi.
+Thank you. Take care. First-time caller line. You're on the air. Hi.
 
 [00:29:20] Caller 3:  
-Hi. How are you?
+Hi.
+
+[00:29:21] Art Bell:  
+How are you?
 
 [00:29:22] Caller 3:  
 I'm fine. How are you?
@@ -2585,7 +2588,7 @@ I'm from Ukraine.
 Ukraine.
 
 [02:01:20] Caller 34 (Lydia):  
-Yes. But I've been in the United States for the last 37 years. I'm American citizen, and I lived in South America also for about years.
+Yes. But I've been in the United States for the last 37 years. I'm American citizen, and I lived in South America also for about 10 years.
 
 [02:01:31] Art Bell:  
 No, I'm going to visit Russia next month.

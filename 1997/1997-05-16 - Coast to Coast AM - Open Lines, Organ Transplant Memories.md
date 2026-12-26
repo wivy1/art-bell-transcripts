@@ -1323,7 +1323,7 @@ Oh yeah.
 Imagine the genetic experiments they're doing. That they're. I mean, they have all these public ethical committees that look into what should and shouldn't be done. It's all baloney. In the private sector, or the private government slash sector, you know damn well they're doing these things.
 
 [01:20:58] Caller 17 (Trudy):  
-And you know, and yes, absolutely. And also, I wanted to ask a question about the Hanford story about an explosion or something that happened at the Hanford nuclear.
+And you know, and yes, absolutely. And also, I wanted to ask a question about the Hanford story about an explosion or something that happened at the Hanford nuclear plant.
 
 [01:21:07] Art Bell:  
 There were eight. Indeed, there was an explosion heard 30 miles away, that did not. They're still saying involved the release of any nuclear materials, but did flood, and eight were taken to the hospital, apparently, unhurt. Keyword apparently. So that's all we know right now.
@@ -3562,10 +3562,16 @@ All right, I'm. I'll listen.
 Okay, thank you, Art.
 
 [03:04:49] Art Bell:  
-Right. Take care. I'll certainly listen. We were touching on that last night, the flight eight hundred business with Richard Hoagland, and Richard did point out something kind of interesting. On television, they have never shown the other side of the plane. They always, they always say there is no apparent impact or exit point, as you know. In other words, if a missile hit an airplane, presumably there would be an impact showing an inward flexing of the metal of the fuselage as they put it back together again. And he did point out something that is, I think, right, and that is, whenever they show the plane, they only show one side of it. You never get a camera look around of the entire plane. That doesn't mean that there is something they're hiding, but he did make a pretty good point. First-time caller line, you're on the air. Hello.
+Right. Take care. I'll certainly listen. We were touching on that last night, the flight eight hundred business with Richard Hoagland, and Richard did point out something kind of interesting. On television, they have never shown the other side of the plane. They always, they always say there is no apparent impact or exit point, as you know. In other words, if a missile hit an airplane, presumably there would be an impact showing an inward flexing of the metal of the fuselage as they put it back together again. And he did point out something that is, I think, right, and that is, whenever they show the plane, they only show one side of it. You never get a camera look around of the entire plane. That doesn't mean that there is something they're hiding, but he did make a pretty good point. First-time caller line, you're on the air.
+
+[03:05:48] Caller 39:  
+Hi, Art.
+
+[03:05:49] Art Bell:  
+Hello.
 
 [03:05:49] Caller 39:  
-Hi. I was just.
+Hi. I was just calling-
 
 [03:05:50] Art Bell:  
 I can barely hear you, ma'am.
@@ -3580,7 +3586,13 @@ Do you have a real phone there?
 No, just one of these portable ones.
 
 [03:05:57] Art Bell:  
-All right, that's better. That's better. Just get right into it.
+All right, that's better. That's better.
+
+[03:05:59] Caller 39:  
+Okay.
+
+[03:05:59] Art Bell:  
+Just get right into it.
 
 [03:06:00] Caller 39:  
 Okay, yeah. The woman was calling a while back, talking about brain death.
@@ -3595,10 +3607,10 @@ And I'm a critical care nurse and worked in critical care for nine years and inv
 Talk into that phone, ma'am.
 
 [03:06:10] Caller 39:  
-I said I've been involved in several organ donation
+I said I've been involved in several organ donations-
 
 [03:06:13] Art Bell:  
-Right
+Right.
 
 [03:06:14] Caller 39:  
 Cases, and and we've got two criteria. I don't know if it's different in other states, but in Washington, they have to have no spontaneous respirations and no no brain function other than brainstem, and they're not technically brain dead. But

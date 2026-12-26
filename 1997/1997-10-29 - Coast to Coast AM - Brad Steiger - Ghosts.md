@@ -683,7 +683,37 @@ Okay, is that a 24-hour number or during the day?
 I think it's primarily during the day.
 
 [01:37:29] Art Bell:  
-Right, so let me roll over all this and see if I've got it right. If they want to get your questionnaire and be part of this, I'm really glad you're doing this. Brad Steiger, Box 434, Forest City, Iowa, 50436, and the book ordering number 1-800-862-2923. Right. Remember the fax we got earlier from what I discerned to be a fundamentalist that talked about your nervous laugh. You remember that? I've got another fax here. I've got to say, Art, this is from Daryl. I've got to say, Art, that Brad Steiger, from what I've seen of him on tape, heard from him on radio, and gleaned through his writings is a bright, distinguished, centered gentleman, in the real sense of the word. That, that his laugh is the laugh of a man who is relaxed and knows himself. He definitely is someone to pay attention to. I think it was the faxer who was nervous. Interesting. Yeah. I think so. I think that may be exactly the case. As you talk of this sort of thing, and you talk to a fundamentalist or a fundamentalist listens, it produces a kind of nervous reaction that, if allowed to continue, can turn into outright anger. You notice that?
+All right, so let me roll over all this and see if I've got it right. If they want to get your questionnaire and be part of this, I'm really glad you're doing this. Brad Steiger, Box 434, Forest City, Iowa, 50436.
+
+[01:37:46] Brad Steiger:  
+Mm-hmm.
+
+[01:37:47] Art Bell:  
+And the book ordering number 1-800-862-2923.
+
+[01:37:54] Brad Steiger:  
+Right.
+
+[01:37:55] Art Bell:  
+Remember the fax we got earlier from what I discerned to be a fundamentalist that talked about your nervous laugh. You remember that?
+
+[01:38:03] Brad Steiger:  
+Right.
+
+[01:38:04] Art Bell:  
+I've got another fax here. I've got to say, Art, this is from Daryl.
+
+[01:38:10] Brad Steiger:  
+Mm-hmm.
+
+[01:38:10] Art Bell:  
+I've got to say, Art, that Brad Steiger, from what I've seen of him on tape, heard from him on radio, and gleaned through his writings is a bright, distinguished, centered gentleman, in the real sense of the word. That, that his laugh is the laugh of a man who is relaxed and knows himself. He definitely is someone to pay attention to. I think it was the faxer who was nervous. Interesting.
+
+[01:38:33] Brad Steiger:  
+Yeah.
+
+[01:38:34] Art Bell:  
+I think so. I think that may be exactly the case. As you talk of this sort of thing, and you talk to a fundamentalist or a fundamentalist listens, it produces a kind of nervous reaction that, if allowed to continue, can turn into outright anger. You notice that?
 
 [01:38:54] Brad Steiger:  
 Well, I certainly thank the recent faxer for the kind words. One thing I never do, Art, is argue religion or politics, and I had practical experience with that. You see, in our family, we are split right down the middle: half are Protestant, half are Roman Catholic, half are Democrats, and half are Republicans. Now we've never had an argument at a family gathering because it's understood those are two topics that are never discussed.

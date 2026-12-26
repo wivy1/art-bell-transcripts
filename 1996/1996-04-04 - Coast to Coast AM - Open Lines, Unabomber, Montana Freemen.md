@@ -707,13 +707,10 @@ Who has been diagnosed as a schizophrenic.
 Yes,
 
 [01:08:13] Caller 11 (Craig):  
-He took a strange, a bizarre liking to this particular girlfriend, and I never really thought about it at the time. He acted really strange around her, and there was one incident
-
-[01:08:30] Caller 11 (Craig):  
-In particular that I remember him physically putting his hands on her and shoving her out the door. Told her, "Don't come back." He was there was something about his behavior that just was really odd, along with him being mentally unstable, and you know, life went on. I didn't, you know, I only saw her over that summer when I was in between eighth and ninth grade.
+He took a strange, a bizarre liking to this particular girlfriend, and I never really thought about it at the time. He acted really strange around her, and there was one incident in particular that I remember him physically putting his hands on her and shoving her out the door. Told her, "Don't come back." He was there was something about his behavior that just was really odd, along with him being mentally unstable, and you know, life went on. I didn't, you know, I only saw her over that summer when I was in between eighth and ninth grade.
 
 [01:08:59] Art Bell:  
-Was the manner of the murder?
+What was the manner of the murder?
 
 [01:09:03] Caller 11 (Craig):  
 Somebody broke into her apartment and potentially tried to rape her. As far as I remember, she was strangled to death.
@@ -893,13 +890,19 @@ Yeah, you know who knew you know I mean he's quite a got tremendous track record
 He he does and and I thank you for the call and not only does he have a tremendous track record, but he is sincere and I think that's probably what affected me more than any other thing about Gordon-Michael Scallion is, in private conversations with him. He was just as intense, concerned, and real as he was in public. And that led me and still does to say if there is such a thing as somebody who can see the future, who has visions, he is definitely the real thing. I mean, to me, he is. That doesn't mean that I'm certain it can be done. I'm just saying if there is a real McCoy, he's the real McCoy. One of these days we'll get him back on the air again. It's been a while. He is a fascinating individual. We have a lot in common. He's a ham, and we stay in touch as events dictate. We will bring him back on the air. Fascinating. Is there somebody sitting here on video and watching me right now? That's our video telephone. And they say, what are you looking at when you're looking up? Well, the answer is when I'm looking up, I'm generally looking at the clock. I have a clock above me, and if you work on network radio, you live and die by that clock, and believe me, if you don't live by it, you die by it. You either come and go as you are supposed to, or you get chopped off like a bad dream by an alert board operator somewhere. So I watch the clock, of course, very carefully. East of the Rockies, you're on the air. Hello.
 
 [01:21:20] Caller 14 (Brett):  
-Hi, Art. Hi. This is Brett calling from Chicago.
+Hi, Art.
+
+[01:21:20] Art Bell:  
+Hi.
+
+[01:21:21] Caller 14 (Brett):  
+This is Brett calling from Chicago.
 
 [01:21:22] Art Bell:  
 Hi, Brett.
 
 [01:21:23] Caller 14 (Brett):  
-Listen to you on WTMJ out of Milwaukee.
+Listen to you on WTMJ out of Milwaukee, actually.
 
 [01:21:25] Art Bell:  
 Yes, sir. Yes, sir.
@@ -1144,7 +1147,7 @@ Have no idea. In fact, the thing that I think excited me more than the fact that
 Dear lady, that is fascinating, and you just called my program, and now you've set my mind racing.
 
 [01:41:59] Caller 18:  
-I think it's
+I think it's exciting.
 
 [01:42:00] Art Bell:  
 Thank you very much. Now, look, I'm not an astronomer, I'm not a physicist, but I know there are some out there. Help. I realize that we may pass and have passed through the tails of comets before. In other words, comet doesn't necessarily hit the Earth; it passes the Earth's orbit in a place where the Earth would be in several days, for example. And then the Earth passes through that point, and at that point, we pass through the residual left that is the tail or the debris of the comet. But I have never heard. I have never heard of a comet emitting X-rays, which indicates a great release of energy. At any rate, I can't imagine why energy at that particular bandwidth, the X bandwidth, would be emitted, and surely from that distance. And we have not yet passed through its tail, to the best of my knowledge. So the emissions must be coming from the moving comet. That's remarkable, and I would like your help out there, either by fax or phone, in figuring out what it means. I've not heard the reports, but I don't doubt that lady at all. The comet is emitting X rays. First-time caller line, you're on the air. Hello.

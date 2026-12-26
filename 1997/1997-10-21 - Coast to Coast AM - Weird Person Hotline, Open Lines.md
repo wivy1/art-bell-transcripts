@@ -586,13 +586,13 @@ Little mortified.
 Well, pretty much so.
 
 [00:49:14] Art Bell:  
-Well, that's
+Well-
 
 [00:49:15] Caller 5:  
-That's you know everybody has their own family.
+That's, that's, you know, everybody has their own family.
 
 [00:49:17] Art Bell:  
-You're definitely in a unique business, no question about it. Do you see a big future for your product?
+Yeah, you're definitely in a unique business, no question about it. Do you see a big future for your product?
 
 [00:49:24] Caller 5:  
 Absolutely. One of the first press releases I did, we got somehow the Bloomberg Financial Wire picked it up, and I would say we got at least 400 calls from stockbrokers, commodity brokers, bankers, insurance men, and I predict that we will take the company public on the internet.

@@ -416,7 +416,7 @@ Of course.
 So he wants to take some time and make sure he has everything lined up before he comes forward.
 
 [00:51:49] Art Bell:  
-And he's talking to his family, I guess.
+And he's talking to his family, I guess, too.
 
 [00:51:50] Prudence Calabrese:  
 He is talking over the holidays to his family, and our indication is that he may come forward this next week with this information.
