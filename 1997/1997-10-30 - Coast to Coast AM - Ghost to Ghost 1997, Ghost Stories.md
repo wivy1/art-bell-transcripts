@@ -1997,7 +1997,7 @@ All right, hold on. Stay right where you are. We're right in the middle of a two
 USA Radio Network News. I'm Jason Walker. A verdict last night in the murder trial of British nanny Louise Woodward in suburban Boston.
 
 [03:56:01] Unknown Speaker 2 (recording):  
-Is the defendant guilty or not guilty? Guilty. Guilty of what? Guilty of murder in second degree. Members of the jury, how could the verdict be recorded by the court? The chair has done their work. We say the defendant is guilty of second degree murder. So, say you
+Is the defendant guilty or not guilty? Guilty. Guilty of what? Guilty of murder in second degree. Members of the jury, hearken to your verdict as recorded by the court. The jurors on their oath do say the defendant is guilty of second degree murder. So, say you
 
 [03:56:15] Jason Walker:  
 In the death of a baby. She could get life in prison. A jury has been seated in the Oklahoma City bombing trial of Terry Nichols. Marsha Kight lost a daughter in that bombing.
