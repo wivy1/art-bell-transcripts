@@ -117,7 +117,7 @@ Well, in back in 2003, I recorded 20 seconds of Representative Jim McDermott fro
 Yeah, and that's what you're going to hear all week long, conspiracy, and it's just going to set them off, and maybe with some cause. I mean, doesn't it send a little bit of a chill down your spine to hear him even talking about that?
 
 [00:27:45] Caller 2 (Blair):  
-It's sort of like setting things up. It's getting people prepared for something, and you know, I don't want to go in like Pavlov's dogs that, but it's still at the same time. I don't like the way Americans are continually being conditioned in a fear mode. It's too much.
+Yeah, it's sort of like setting things up. It's getting people prepared for something, and you know, I don't want to go in like Pavlov's dogs that, but it's still at the same time. I don't like the way Americans are continually being conditioned in a fear mode. It's too much.
 
 [00:28:03] Art Bell:  
 Do you remember when a certain general a long time ago stepped in front of national television and said, "Well, I'm in charge here at the White House now"?
@@ -1329,7 +1329,13 @@ So therefore, they need it to sustain themselves. That's why I said they feed up
 So there are cases even of departed husbands or wives coming back to still have sex with their life mates.
 
 [01:41:35] Evelyn Paglini:  
-On occasion, but it's more if a departed mate comes to them, it is for comfort. It can turn subtly sexual, but normally no. And something else, the dearly departed need sometimes to comfort and to touch, to sustain them because they have decided to stay earthbound. But there also is a game that is played out there, and the audience should be made aware, especially those in grief, because there are charlatans and there is chicanery out there, Art.
+On occasion, but it's more if a departed mate comes to them, it is for comfort. It can turn subtly sexual, but normally no. And something else, the dearly departed need sometimes to comfort and to touch, to sustain them because they have decided to stay earthbound. But there also is a game that is played out there, and the audience should be made aware, especially those in grief,
+
+[01:42:18] Art Bell:  
+Yes.
+
+[01:42:19] Evelyn Paglini:  
+Because there are charlatans and there is chicanery out there, Art.
 
 [01:42:22] Art Bell:  
 Well, I'm sure there is. Yes. So, you're saying there are a lot of people who play on the emotions of recently widowed, for example, that sort of thing.
@@ -1347,13 +1353,25 @@ Will pretend that the spirit of that dearly departed loved one has entered them.
 There's a scam for you.
 
 [01:42:48] Evelyn Paglini:  
-And they will service the individual.
+And they will service
+
+[01:42:50] Art Bell:  
+Yeah.
+
+[01:42:50] Evelyn Paglini:  
+The individual.
 
 [01:42:51] Art Bell:  
-Yeah, I get. Or the, I get. Oh, I get.
+Yeah, I get the picture.
+
+[01:42:52] Evelyn Paglini:  
+For a fee.
+
+[01:42:53] Art Bell:  
+I get- Oh, I get the picture.
 
 [01:42:54] Evelyn Paglini:  
-And I don't think it's not taking place because it is. In fact, long ago, in Chicago, I busted an organization out there that had that part going on.
+And Art, don't think it's not taking place because it is. In fact, long ago, in Chicago, I busted an organization out there that had that part going on.
 
 [01:43:08] Art Bell:  
 You busted them.
@@ -2541,7 +2559,7 @@ Something to do with the soul.
 Yeah, but well, sure, but still, if it's in the next life, trust me, a lot of people are going to say charge it.
 
 [02:48:01] Evelyn Paglini:  
-And that is the choice they make, and that's why it's so difficult to remain in balance when you gain knowledge.
+Yeah, and that is the choice they make, and that's why it's so difficult to remain in balance when you gain knowledge.
 
 [02:48:07] Art Bell:  
 It's something that's always concerned me about the whole karma thing. Is that it's just so easy to run up the karmic credit card, you know, because it's going to be the next life or the one after that.
@@ -2556,7 +2574,13 @@ Caller-
 Because you have chosen to continue to walk the dark side.
 
 [02:48:32] Caller 19:  
-The problem I see with it is that you're right. You know, we don't have the concept of karma in the society, and people will just say, "Well, I don't believe that," or you know, "I'll do it anyway and pay later." And I think it's somewhat dangerous just to be, you know, letting this information be accessible to people who might not use it for this,
+The problem I see with it is that you're right. You know, we don't have the concept of karma in the society, and people will just say, "Well, I don't believe that," or you know, "I'll do it anyway"
+
+[02:48:39] Art Bell:  
+Yep.
+
+[02:48:40] Caller 19:  
+"And pay later." And I think it's somewhat dangerous just to be, you know, letting this information be accessible to people who might not use it for this,
 
 [02:48:49] Art Bell:  
 But I do. Can you please wait a minute? Hold on, hold on. I do understand what she's saying. Most people don't know this from Shinola, hon. So, you know, we're giving people a way to have a defense who otherwise wouldn't even know what's happening to them.

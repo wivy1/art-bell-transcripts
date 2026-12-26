@@ -764,7 +764,7 @@ The third question you want to ask yourself is what are the consequences of that
 Yeah, nothing that you can trust, right? You know, I read this commercial from North American Trading, it's one of my sponsors, and they refer here to the speech by Senator Robert Bennett. You talked about that earlier. And the commercial begins. Can you imagine getting up in the morning, find that your electricity, water, phone, television, and radios don't work? You may your car may not start. Public transportation not running. Banks, post offices, most public and private offices closed. Credit cards and checks not accepted. Is all of that, as Bennett said in this speech, is all of that possible?
 
 [01:25:33] Edward Yourdon:  
-I think the odds of all of those things simultaneously failing is probably fairly low. But the odds of having at least some disruptions in some subset of those infrastructure services, I think, I mean, it's high enough that as a prudent adult, I figure I want to have some insurance.
+Yeah, I think the odds of all of those things simultaneously failing is probably fairly low. But the odds of having at least some disruptions in some subset of those infrastructure services, I think, I mean, it's high enough that as a prudent adult, I figure I want to have some insurance.
 
 [01:25:53] Art Bell:  
 I hear that. All right. Well, let's say your Jeep starts up just fine.

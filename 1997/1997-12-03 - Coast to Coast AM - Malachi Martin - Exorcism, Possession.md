@@ -2335,7 +2335,7 @@ No, of itself, no, it isn't, but it should be under the supervision of some good
 I see. And then the last kind of related question is, how is a self hypnosis different, or maybe it's the same as an affirmative prayer?
 
 [02:06:00] Malachi Martin:  
-The self hypnosis is really relying upon your own inner powers of concentration and self control, whereas prayer, genuine prayer, depends on a special gift from God.
+Because the self hypnosis is really relying upon your own inner powers of concentration and self control, whereas prayer, genuine prayer, depends on a special gift from God.
 
 [02:06:26] Caller 10 (Paul):  
 I see.

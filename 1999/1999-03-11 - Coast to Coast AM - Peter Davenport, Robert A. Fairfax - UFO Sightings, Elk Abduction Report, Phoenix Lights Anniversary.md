@@ -298,12 +298,12 @@ Okay. Thanks, Art.
 Thank you. Take care. Great. Would have cost him 4¢. Wildcard line, you're on the air. Hello.
 
 [00:33:57] Caller 4 (Dan):  
-Yeah, Art. This is Dan in Virginia.
+Yeah, Art. This is Dan in Virginia. How are you?
 
 [00:33:59] Art Bell:  
-Hello, Dan.
+Hello, Dan. I'm
 
-[00:34:00] Ross Mitchell:  
+[00:34:00] Ross Mitchell (recording):  
 Call us toll free at 1-800-618-8255.
 
 [00:34:06] Caller 4 (Dan):  
@@ -2620,14 +2620,32 @@ I'm on the air.
 [02:51:23] Art Bell:  
 Well, it would.
 
-[02:51:24] Ross Mitchell:  
+[02:51:24] Ross Mitchell (recording):  
 First time callers, area 702-727-1222.
 
 [02:51:30] Caller 21 (Mark):  
-From KOMO, Seattle.
+From KOMO 1000.
 
 [02:51:31] Art Bell:  
-Now, I'm going to have to bleep that out. You made me bleep it out. Arg. Arg. You know why? Because you gave me your last name. So let's start. Let's start afresh. Your name is
+Now, see, I'm going to have to bleep that out. You made me bleep it out.
+
+[02:51:34] Caller 21 (Mark):  
+Arg.
+
+[02:51:35] Art Bell:  
+Arg. You know why? Because you gave me your last name. So let's start.
+
+[02:51:38] Caller 21 (Mark):  
+Oh.
+
+[02:51:38] Art Bell:  
+Let's start afresh.
+
+[02:51:39] Caller 21 (Mark):  
+Oh.
+
+[02:51:39] Art Bell:  
+Your name is
 
 [02:51:40] Caller 21 (Mark):  
 Mark in Seattle.

@@ -452,7 +452,7 @@ All right, look, I want to force you into making a plug here. Your tapes, before
 By an Oscar nominee.
 
 [00:43:51] Art Bell:  
-By wait, I can easily imagine. I mean, it was that good, and I can tell my audience that watching module number one will tell you whether you want to proceed with the rest of the course and whether you really want to go on and do what is depicted, what you'll see. Clearly, you can do in module number one. Module number one is how much?
+By wait, I can easily imagine. I mean, it was that good, and I can tell my audience that watching module number one will tell you whether you want to proceed with the rest of the course and whether you really want to go on and do what is depicted, what you'll see. Clearly, you can do in module number one. Module number one is how much, Ed?
 
 [00:44:15] Edward A. Dames:  
 $49.95.

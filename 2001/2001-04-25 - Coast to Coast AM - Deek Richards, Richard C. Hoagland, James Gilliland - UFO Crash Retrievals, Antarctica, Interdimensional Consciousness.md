@@ -1211,10 +1211,16 @@ The date is hard to put down. It happened in late September during REFORGER.
 Late September.
 
 [00:51:43] Deek Richards:  
-Because we have been up there in the field for about two weeks, right after this had happened.
+Because we have been up there in the field for about two weeks, right after this had happened. So I would say-
 
-[00:51:47] Art Bell:  
-So I would say- so that was in late September of 1982 during REFORGER. That'll pin it down pretty well.
+[00:51:49] Art Bell:  
+So that was in late September of 1982 during REFORGER.
+
+[00:51:53] Deek Richards:  
+Yes.
+
+[00:51:54] Art Bell:  
+That'll pin it down pretty well.
 
 [00:51:55] Deek Richards:  
 Right.

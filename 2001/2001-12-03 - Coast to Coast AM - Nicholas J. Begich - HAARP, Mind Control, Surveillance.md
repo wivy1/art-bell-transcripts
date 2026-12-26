@@ -1223,7 +1223,7 @@ How do you know that?
 Because there were others that commented, like, "Hey, he's a mind reader," and I don't know. It's like now I'm afraid to do anything wrong at all because, like, I know that other people.
 
 [01:53:29] Art Bell:  
-You're saying an individual,
+You're saying an individual, right?
 
 [01:53:32] Caller 13:  
 Yeah, an individual that I was actually friends with for a while, who I believe is maybe in a mafia or something like that. Well, maybe CIA agent or something like this.

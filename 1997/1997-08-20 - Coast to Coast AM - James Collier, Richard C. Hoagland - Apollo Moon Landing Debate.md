@@ -271,10 +271,10 @@ Right.
 And he had a he actually came to the publishing company, and he had a manuscript called "A Funny Thing Happened on the Way to the Moon." And they gave it to me to vet. Actually, they say, "What do you think of this?" And I had never thought of this in my life up to that point, and so I was really not doing anything, and I started looking into it. And the more I looked into it, the absolutely more floored I was by what Ralph Rene was putting forth. And basically, it was damn good physics, just physics, you know. So it took about three months, and as I got into what he was into, I got questions more than the stuff that he never even considered. So it was taking too long, and Ralph pulled the book and self published it, and I understand he's doing pretty well with it himself. And so I proposed, was it only a paper moon to the publisher, and they said, "All right, you go ahead and do it," because there I was left hanging with this incredible story, but nothing to do about it. So they let me do it, and as I started to write the book, I realized that everything I was dealing with was visual, and I was trying to describe pictures and things, and it was terribly difficult. So I went into a realm that I'd never gone into, which was video journalism. And I went to a studio here, and I got all the NASA film footage of all seven shots. And I went to the Space Museum in Washington, and I went down to Houston, but we'll get into more of that later. And in the end, I had an incredible amount of footage of stuff, and so I started putting it together in the studio, and then I added a monologue to it and split it up. And basically, what you have is my monologue split up with all the facts and documentation, so that if anyone thinks that I'm just out here with an agenda that we didn't go to the moon, no, I just am an investigative reporter who found some incredible stuff and put it all down, and then put it out to the public and to NASA and to as many places as I could send it out, including the talk shows and Art and all these people to get feedback because this investigation is by no means over; it is merely just beginning.
 
 [00:32:37] Art Bell:  
-All right. Are you convinced we didn't go to the moon,
+All right. Are you convinced we didn't go to the moon, James?
 
-[00:32:38] James Collier:  
-James? I am convinced we didn't go to the moon, but I want to make this clear that I am willing to be unconvinced, and that's one. That's why I called Richard because I wanted Richard to convince me we went to the moon because I wanted to blow Rene's book out of the water. But Richard and I never got together, so we couldn't do it. So tonight is going to be a terrific-
+[00:32:39] James Collier:  
+I am convinced we didn't go to the moon, but I want to make this clear that I am willing to be unconvinced, and that's one. That's why I called Richard because I wanted Richard to convince me we went to the moon because I wanted to blow Rene's book out of the water. But Richard and I never got together, so we couldn't do it. So tonight is going to be a terrific night.
 
 [00:33:00] Art Bell:  
 Well, then he may convince you tonight. Richard's very good at that.
@@ -1898,7 +1898,7 @@ All right. Now, Van Allen wrote that his first report in Scientific American mag
 Well, it depends on the kind of radiation. Radiation in the belts is in the form of two kinds of particles, primarily protons, hydrogen nuclei and electrons. Electrons can be stopped easily by aluminum and or even you know several sheets of paper, depending upon their velocity and the energy. Okay. Protons are harder to stop, but sometimes low velocity particles are more damaging than high velocity particles because low velocity particles will get trapped and will produce secondaries, which then puncture or penetrate you know vital biological areas of the human body. Whereas high velocity high energy particles go right through almost like a pane of glass, and very few of the particles interact with the organism and therefore leave radiation damage.
 
 [02:09:45] James Collier:  
-And so, also they found out that when those particles hit metal, they turned into X rays.
+Right. And so, also they found out that when those particles hit metal, they turned into X rays.
 
 [02:09:52] Richard C. Hoagland:  
 That's depending upon the energy and the strains and all that. Look, there are numbers and papers covering all this. What's the bottom line?

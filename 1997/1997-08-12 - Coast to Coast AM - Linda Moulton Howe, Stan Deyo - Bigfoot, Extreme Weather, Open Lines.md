@@ -1127,7 +1127,7 @@ Yeah.
 Chancellor Broadcasting is Chancellor Evergreen.
 
 [01:25:42] Caller 12 (Mr. Fidget):  
-Oh,
+Oh, okay.
 
 [01:25:43] Art Bell:  
 They are not the same. They're a publicly traded company. We are not them. They are not us.
@@ -1145,10 +1145,10 @@ Mistaken.
 We are a different Chancellor Broadcasting.
 
 [01:25:53] Caller 12 (Mr. Fidget):  
-All right. Well, I love your show, Art, and I love your matter of fact manner of dealing with people, and I appreciate the fact that you've given me this time again, and I just want to find a forum that works for people to discuss and deal with these objects, and I come from a severely traumatic background. No need to go into that. But the reality is, at this point, it's more than any one person can do, and until people step up to the plate and recognize that I've discovered something, I'm not an inventor, Art Bell. I am a discoverer. I have discovered something that people overlook. I understand.
+All right. Well, I love your show, Art, and I love your matter of fact manner of dealing with people, and I appreciate the fact that you've given me this time again, and I just want to find a forum that works for people to discuss and deal with these objects, and I come from a severely traumatic background. No need to go into that. But the reality is, at this point, it's more than any one person can do, and until people step up to the plate and recognize that I've discovered something, I'm not an inventor, Art Bell. I am a discoverer. I have discovered something that people overlook.
 
-[01:26:21] Art Bell:  
-I need to know something.
+[01:26:20] Art Bell:  
+I understand. I need to know something.
 
 [01:26:23] Caller 12 (Mr. Fidget):  
 Yes, sir.
@@ -3590,19 +3590,19 @@ No, it was an apartment building where we lived, and they used these gigantic ba
 Oh God.
 
 [03:25:14] Art Bell:  
-Well,
+Yeah.
 
 [03:25:15] Caller 31 (Nathaniel):  
-Buddha loves you.
+Well, Buddha loves you.
 
 [03:25:17] Art Bell:  
 Buddha loves her.
 
 [03:25:19] Caller 31 (Nathaniel):  
-She didn't get caught.
+Hmm.
 
-[03:25:20] Art Bell:  
-All right, thanks.
+[03:25:19] Art Bell:  
+She didn't get caught. All right, thanks.
 
 [03:25:21] Caller 31 (Nathaniel):  
 You're welcome. Have a good day.

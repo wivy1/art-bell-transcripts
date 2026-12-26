@@ -1302,7 +1302,7 @@ I guess my approach on these things always been, why don't you go ask? I find th
 All right, then that it's a good moment then to ask you about what is purported to be the biggest and best UFO story ever, involving a cover up that has gone on for years and years and years, and according to you, would be impossible to cover up, and that would be Roswell. Do you think something real happened at Roswell, real in terms of a UFO, or do you think that it is just sort of some sort of modern legend that has grown?
 
 [02:31:44] John B. Alexander:  
-To me is a real outlier. I have got to believe from a number of first-hand witnesses that certainly something happened. It strikes me as that the Mogul balloon story does not answer the questions, and that the Air Force certainly did not serve itself well in the way it responded to Congressman Schiff. Beyond, you know, but then the transition say what was it? I don't know.
+Roswell, to me, is a real outlier. I have got to believe from a number of first-hand witnesses that certainly something happened. It strikes me as that the Mogul balloon story does not answer the questions, and that the Air Force certainly did not serve itself well in the way it responded to Congressman Schiff. Beyond, you know, but then the transition say what was it? I don't know.
 
 [02:32:20] Art Bell:  
 However, to suggest that something really did happen, or that an event really did occur, and I agree with you with regard to the response to Schiff. I mean, a lot of records they simply admitted were destroyed, missing, destroyed, and

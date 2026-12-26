@@ -871,7 +871,7 @@ Yes. It's 310-
 Yes.
 
 [01:32:41] Art Bell:  
-I'm sorry. I was reading somebody else's number here. Sorry about that. 310-229-9300. If you have any information that bears on either one of these cases, 310-229-9300. That would be during normal business hours during the week?
+I'm sorry. I was reading somebody else's number here. Sorry about that. 310-229-9300. If you have any information that bears on either one of these cases, 310-229-9300. That would be during normal business hours during the week, right?
 
 [01:33:00] Gerard Fox:  
 Well, actually, they can ask. We have a voicemail messaging system, and they can dial for extension 111, which is Mister Pattiz's extension. Again, Mister Pattiz is heading up the rest of our investigation, and he would appreciate hearing from anyone who's again who has substantive information that would be useful.

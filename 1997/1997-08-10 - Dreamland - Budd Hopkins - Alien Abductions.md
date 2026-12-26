@@ -655,7 +655,7 @@ But I think that if a mother, so called, in some kind of cosmic family from wher
 [01:23:19] Art Bell:  
 So you really haven't made your own judgment. When we come back, I want to ask you whether you believe it's benign or malevolent or both. It's the top of the hour. Relax. We'll be back shortly. I'm Art Bell from the High Desert near Dreamland, Area 51. This is Dreamland.
 
-[01:23:42] Ross Mitchell (recording):  
+[01:23:45] Ross Mitchell (recording):  
 727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:23:55] Art Bell:  

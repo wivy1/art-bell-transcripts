@@ -951,10 +951,22 @@ It's an honor speaking with both of you.
 Thank you.
 
 [01:02:49] Caller 6:  
-I read Chariots of the Gods when I was just learning how to read, and I'm very honored to be speaking with you, Mr. von Däniken. I do know- I do have a theory that I heard regarding the Nazca Lines, and that the old Indian shamans would take herbs and whatnot, and that would cause them to have out-of-body experiences. And this would- these lines and pathways created were not for alien beings, but for their astral beings to be able to find their way back to their bodies.
+I read Chariots of the Gods when I was just learning how to read, and I'm very honored to be speaking with you, Mr. von Däniken. I do know- I do have a theory that I heard regarding the Nazca Lines,
+
+[01:03:06] Erich von Däniken:  
+Yes.
+
+[01:03:06] Caller 6:  
+And that the old Indian shamans would take herbs and whatnot, and that would cause them to have out-of-body experiences. And this would- these lines and pathways created were not for alien beings, but for their astral beings to be able to find their way back to their bodies.
 
 [01:03:31] Erich von Däniken:  
-I know the story. It was even produced in a TV, which was made by BBC in England. But it's one of the scientific theories, just one of the 15, and I personally don't believe in it because Nazca is so real that the airstrips look really like airstrips. Then we have big geometrical figures on Nazca, and these geometrical figures they definitely have to do with the airstrips because they are linked together. And I don't believe the story of the shamans concerning Nazca. Although I know it's possible that people have out-of-body experiences.
+I know the story. It was
+
+[01:03:33] Caller 6:  
+Yeah.
+
+[01:03:33] Erich von Däniken:  
+Even produced in a TV, which was made by BBC in England. But it's one of the scientific theories, just one of the 15, and I personally don't believe in it because Nazca is so real that the airstrips look really like airstrips. Then we have big geometrical figures on Nazca, and these geometrical figures they definitely have to do with the airstrips because they are linked together. And I don't believe the story of the shamans concerning Nazca. Although I know it's possible that people have out-of-body experiences.
 
 [01:04:10] Caller 6:  
 Right, because I've had them, and sometimes you know you end up feeling like you're almost getting lost, but somehow you find your way back. But-

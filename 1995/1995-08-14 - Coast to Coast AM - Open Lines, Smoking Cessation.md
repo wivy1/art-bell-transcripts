@@ -659,7 +659,19 @@ Yes. Okay. Anyway, on the UN Convention on the Rights of the Child, the child wo
 I never thought about that.
 
 [00:53:15] Caller 10 (Todd):  
-I didn't either. I mean, the old guy had it on the ball. About drugs. Yeah, we all- we all know that coffee, coffee is going to be next because it's been proven that they have been manipulating caffeine levels.
+Yeah, I didn't either. I mean, the old guy had it on the ball.
+
+[00:53:18] Art Bell:  
+Mm.
+
+[00:53:18] Caller 10 (Todd):  
+And about drugs.
+
+[00:53:20] Art Bell:  
+Yeah.
+
+[00:53:20] Caller 10 (Todd):  
+We all- we all know that coffee, coffee is going to be next because it's been proven that they have been manipulating caffeine levels.
 
 [00:53:26] Art Bell:  
 Right.
@@ -1822,13 +1834,25 @@ I agree. I think that men should have some. I mean, there is a time and a place 
 I agree. Thank you, sir. I mean, there are some things that are just guy things, and I really don't care if you want to call that sexist or whatever you want to call it. It's like the gal who called a little while ago and said, yes, she'd like to play with dynamite. I didn't believe her. She just said that because of what she was about to say about Faulkner. Most women would not want to play with dynamite. When I say play, that means go out into the desert somewhere where you're not going to hurt anybody and may blow a big hole in something, or blow something way up into the air, or otherwise note and enjoy the large explosion. That's a guy thing. 99.9% of the women would not want to do that, right? But I bet you, I'll bet you, 70% of the guys out there would like that. On the first time caller line, you're on the air. Good morning.
 
 [01:44:06] Caller 27 (Mike):  
-Hey, good morning, Art Bell. Hi, truck driver Mike, Federal Way, Washington, listening on KVI at the moment.
+Hey, good morning, Art Bell.
+
+[01:44:07] Art Bell:  
+Hi.
+
+[01:44:08] Caller 27 (Mike):  
+Truck driver Mike, Federal Way, Washington, listening on KVI at the moment.
 
 [01:44:12] Art Bell:  
-And- and you're calling for the first time.
+And- and you're calling for the first time?
 
 [01:44:14] Caller 27 (Mike):  
-Right. Well, actually, Art, you mentioned a long time ago, cell calls can call the first-time caller line.
+Right.
+
+[01:44:15] Art Bell:  
+Okay.
+
+[01:44:15] Caller 27 (Mike):  
+Well, actually, Art, you mentioned a long time ago, cell calls can call the first-time caller line.
 
 [01:44:19] Art Bell:  
 That's true.

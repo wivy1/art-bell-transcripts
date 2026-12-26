@@ -4366,7 +4366,7 @@ So you send faxes.
 I send faxes to him.
 
 [03:19:28] Art Bell:  
-By the way, if you want to send my mom a fax before she leaves, she'll be here through the weekend, through probably until Tuesday, or God knows, maybe she'll not be able to get home at all. But if you want to send a fax, my fax number is area code 702-727-8499, 702-727-8499. She's collecting them all like a squirrel would collect nuts. So if you send her a fax, you'll take them home with you.
+By the way, if you want to send my mom a fax before she leaves, she'll be here through the weekend, through probably until Tuesday, or God knows, maybe she'll not be able to get home at all. But if you want to send a fax, my fax number is area code 702-727-8499, 702-727-8499. She's collecting them all like a squirrel would collect nuts. So if you send her a fax, you'll take them home with you, right?
 
 [03:19:55] Jane Bell:  
 I certainly am taking them home. And the first one I got said, "Welcome, Ma Bell." That one I'm going to frame and put up in the den in Long Island.

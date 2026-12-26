@@ -404,10 +404,22 @@ Well, pretty good. You know, out here I've seen the wind blow for three days str
 You talking about these last three days?
 
 [00:23:56] Caller 5 (Dave):  
-No, this is I think two years ago. Two years ago. Is this time of year
+No, this is I think two years ago.
+
+[00:23:58] Art Bell:  
+Two years ago.
+
+[00:23:59] Caller 5 (Dave):  
+It's this time of year, though.
 
 [00:24:00] Art Bell:  
-Oh man, it's a north wind and it is wicked. And I it's coming from the north. Yeah, that's right. I've got a feeling that it may have blown over some sort of microwave connection, or you know, I'm just guessing. But we have no. Have you tried to call anybody out long distance, even in Las Vegas?
+Oh man, it's a north wind and it is wicked. And I-
+
+[00:24:04] Caller 5 (Dave):  
+Yeah, that's where it's coming from, the north.
+
+[00:24:06] Art Bell:  
+Yeah, that's right. I've got a feeling that it may have blown over some sort of microwave connection, or you know, I'm just guessing. But we have no. Have you tried to call anybody out long distance, even in Las Vegas?
 
 [00:24:19] Caller 5 (Dave):  
 Yeah, I get my cell phone. My cell phone works.
@@ -425,7 +437,13 @@ Have you?
 Yeah, you know, I sure miss you guys. You supply Joe's pizza with that oil. Do you remember that olive oil?
 
 [00:24:38] Art Bell:  
-That was good. No, this is a story that the rest of the country has not heard of. My wife and I went to France. And when we were in Paris, we went to this little tiny Italian restaurant, and they brought out a cheese pizza, and I thought, man, how bland a cheese pizza! And then the guy brings out this bottle full of all zillions of different things, and he puts it on the table. And I tried some of it. I put it on the pizza, and I went, "Wow, this is really good!" And so while we were sitting there in the restaurant in Paris, we, my wife, sort of started writing down she could recognize each ingredient floating in the bottle that made this incredible topping for a pizza. And when we got home, she managed to duplicate the recipe, and that's what we took down to Joe's Pizza, which of course is now closed.
+That was good. No, this is a story that the rest of the country has not heard of. My wife and I went to France.
+
+[00:24:45] Caller 5 (Dave):  
+Right.
+
+[00:24:45] Art Bell:  
+And when we were in Paris, we went to this little tiny Italian restaurant, and they brought out a cheese pizza, and I thought, man, how bland a cheese pizza! And then the guy brings out this bottle full of all zillions of different things, and he puts it on the table. And I tried some of it. I put it on the pizza, and I went, "Wow, this is really good!" And so while we were sitting there in the restaurant in Paris, we, my wife, sort of started writing down she could recognize each ingredient floating in the bottle that made this incredible topping for a pizza. And when we got home, she managed to duplicate the recipe, and that's what we took down to Joe's Pizza, which of course is now closed.
 
 [00:25:33] Caller 5 (Dave):  
 Yeah,

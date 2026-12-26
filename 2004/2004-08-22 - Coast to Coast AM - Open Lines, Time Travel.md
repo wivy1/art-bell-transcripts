@@ -2194,10 +2194,22 @@ You know, it's funny now that you mention it. Especially toward the end part of 
 It almost sounds like these, you know, like movies you've seen of, you know, of Satan or a demon or whatever. It has that tone to it, even, you know. But I didn't know if there's any kind of technology the way that could be isolated.
 
 [02:42:26] Art Bell:  
-Yes, you can take recordings like that, and I am told dissect them and remove, you know, frequency by frequency. You can remove layers until you get down. Yeah, well, that's fascinating.
+Yes, you can take recordings like that, and I am told dissect them and remove, you know, frequency by frequency.
+
+[02:42:34] Caller 26 (Linda):  
+Uh-huh.
+
+[02:42:34] Art Bell:  
+You can remove layers until you get down. Yeah, whoa, that's fascinating.
 
 [02:42:37] Caller 26 (Linda):  
-Well, yeah, and I'll call you at some other point. It's about these EVPs. I've got a theory on that too. But I know you have probably other calls, so maybe I'll get in some other time.
+Well, yeah, and I'll call you at some other point. It's about these EVPs. I've got a theory on that too.
+
+[02:42:44] Art Bell:  
+Okay.
+
+[02:42:45] Caller 26 (Linda):  
+But I know you have probably other calls, so maybe I'll get in some other time.
 
 [02:42:48] Art Bell:  
 All right, thanks for that one. I appreciate it. I've never heard that, but she's absolutely right. Toward the end of the tape, it became more apparent. It may have been there the whole time, but toward the end of the recording, you could hear a male voice, and I'm not exactly, certainly not exactly sure what it was saying, but it did sound like a voice sort of over everything. That was weird. West of the Rockies, you're on the air. Hello.

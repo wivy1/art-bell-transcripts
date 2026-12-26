@@ -868,13 +868,19 @@ All right, listen, we're coming up on the top of the hour. You may want to turn 
 Yeah,
 
 [01:34:49] Art Bell:  
-On that and ready to call. That's right. Just let them go to town. So Charles, hold on. We'll be right back to you after the news. Charles Watson, who produces Seismo-Watch, a consulting geologist, back after the news.
+On that, and
 
-[01:34:58] Ross Mitchell:  
-1-800-618-8255. East of the Rockies at one eight hundred eight two 255033. This is the CBC Radio Network.
+[01:34:50] Charles Watson:  
+They're starting to call already.
+
+[01:34:51] Art Bell:  
+That's right. Just let them go to town. So Charles, hold on. We'll be right back to you after the news. Charles Watson, who produces Seismo-Watch, a consulting geologist, back after the news.
+
+[01:35:02] Ross Mitchell (recording):  
+Five. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:35:17] Art Bell:  
-It absolutely is. Good morning everybody. Friday night, Saturday morning. A vacation can policy. Can you handle it? Charles Watson is my present guest. How long has it been going on? How long have you been talking with Gordon?
+It absolutely is. Good morning everybody. Friday night, Saturday morning. A vacation from politics. Can you handle it? Charles Watson is my present guest. How long has it been going on? How long have you been talking with Gordon?
 
 [01:35:34] Charles Watson:  
 Gordon contacted me in January of 1995, just before I think the earthquake.
@@ -1652,8 +1658,8 @@ I can't be.
 [02:25:31] Unknown Speaker 7 (recording):  
 It's like having the Internet on the radio. Peoria's Talk Radio, News Talk 102.3 WTAZ.
 
-[02:31:20] Ross Mitchell:  
-First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+[02:31:07] Ross Mitchell (recording):  
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:31:31] Art Bell:  
 Here I am. Morning, everybody. My guest is Charles Watson. He is a consulting geologist in Reno, Nevada. We're talking earthquakes, and we've got another half hour to go. If you've got a question, get it in. Get on the phone. Glad to get you on with Charles. It has been a fascinating morning, and again, I want to pass this along to you. If you want a copy of this program, and I can imagine this is one you want to archive, I'm going to give you the number for that. The first two hours, or the last three hours, or all five hours, Budd Hopkins, and now Charles Watson from Aliens to Earthquakes. The number to get a copy of the program is 1-800-917-4278. That's 1-800-917-4278. Now that's good 24 hours a day, including right now. Absolutely fresh flowers also has a 24 hour number, which is good including right now, and I'll give that to you in a moment. Birthdays, anniversaries, special events of any sort, special days. There is no better way to, I guess, memorialize them, mark them, impress somebody than send her absolutely fresh flowers. It is a gigantic shipment of miniature carnations. Comes in a gigantic triangular box. It's the world's best deal on flowers, folks. Name of that tune? It's the world's best deal on flowers. Period. You get a little card inside with your message, your name written in the bottom. They'll fill up the house for weeks if you treat them right. They last a long time because they come with a lot of buds. It's just a gigantic shipment. It's the best deal in town. If you want to think of the nation state as a town. The number to call, toll free, 24 hours a day, is 1-800-562-6438. That's 1-800-562-6438. Absolutely fresh flowers. Hard water. It's a big problem here in Vermont. It's a big problem everywhere. I don't care where you are. If you've got hard water, you've got problems. You're paying more than you have to just to heat the water, putting up with decreased water pressure, poor sudsing, and you've got that ugly white stuff everywhere about your faucets, plugging your showerhead, and that unending toilet bowl ring. Well, my wife and I don't have that problem anymore. About a year and a half ago, we had GMX water conditioning installed in our home. No salt, no filters, no electricity, no maintenance, no hidden ongoing costs. Our water no longer feels hard, and yet all the healthy minerals are still in it. Scientists call it magnetohydrodynamics-a big word for a simple process. GMX even dissolves the scaling you already have and all for just $600. Comes with a 90-day no hassle money-back guarantee, lifetime warranty. So how can you go wrong? Get ready for water that doesn't feel hard. Just call 1-800-4060-GMX and order today. You won't be sorry. That number is 1-800-4060-GMX. All right, a vacation from politics tonight, folks. Besides a lot of what we're talking about this night, this morning, transcends the near-term political fracas going on in the country. We'll get back to that in due time. “Mr. Bell, I recently downloaded your video program and it works great. By the way, I recently visited the Reno area, and on the news they were talking about Mono Lake and a possible volcanic eruption. Could you please ask Charles what he thinks?” So I'm asking Charles.

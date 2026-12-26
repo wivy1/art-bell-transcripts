@@ -238,26 +238,32 @@ And also, well, if you're in bear country too, you want to really watch where th
 [00:18:26] Art Bell:  
 I'm sure that's true. All right, Teresa, stand by. We'll get back to you in a moment. Her book is The Wolf, the Woman, and the Wilderness. And she actually took a wolf back to the wilderness and taught it how to be a wolf again. Can you imagine? I'm Art Bell. This is CBC.
 
-[00:19:26] Ross Mitchell (recording):  
-First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+[00:19:20] Ross Mitchell (recording):  
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:19:44] Art Bell:  
-Once again, here I am. Good morning, everybody. Good to be here at midnight Pacific time. Richard C. Hoagland and Larry Hunter are going to be my guests, and we're going to blow the top off what's going on in Egypt. Good luck to us. This is the program you've been waiting for. In addition, right now we've got Teresa Martino. Teresa took a wolf back to the wild, and only if you have ever worked with a wild animal? Can you understand what it's like? It requires more patience, more love, more understanding than I think any chore that I've ever undertaken in my whole life, and that's from my cat. I can barely imagine a full-sized wolf. That's what she did. Back to the wild with it. We'll get back to her in a moment.  Back to Teresa Martino. Teresa, hi. Hi. All right. So you began this trek of taking this wolf back into the wilderness. Give us some idea. Oh, I hear wolves.
+Once again, here I am. Good morning, everybody. Good to be here at midnight Pacific time. Richard C. Hoagland and Larry Hunter are going to be my guests, and we're going to blow the top off what's going on in Egypt. Good luck to us. This is the program you've been waiting for. In addition, right now we've got Teresa Martino. Teresa took a wolf back to the wild, and only if you have ever worked with a wild animal? Can you understand what it's like? It requires more patience, more love, more understanding than I think any chore that I've ever undertaken in my whole life, and that's from my cat. I can barely imagine a full-sized wolf. That's what she did. Back to the wild with it. We'll get back to her in a moment.  Back to Teresa Martino. Teresa, hi.
+
+[00:20:47] Teresa Martino:  
+Hi.
+
+[00:20:48] Art Bell:  
+All right. So you began this trek of taking this wolf back into the wilderness. Give us some idea. Oh, I hear wolves.
 
 [00:20:59] Teresa Martino:  
 Yeah, that's their wolf tape. I was, I thought I'd try and get it behind for you.
 
 [00:21:05] Art Bell:  
-Anyway, my goodness, they have a different sound. Than coyotes,
+Anyway, my goodness, they have a different sound.
 
 [00:21:11] Teresa Martino:  
-Yeah.
+Than coyotes, yeah.
 
 [00:21:12] Art Bell:  
-I, of course, I'm in the desert. We have coyotes here. Can you tell me what the difference is between a coyote
+Than coyotes. I, of course, I'm in the desert. We have coyotes here. Can you tell me what the difference is between a coyote and a wolf?
 
 [00:21:20] Teresa Martino:  
-And a wolf? Well, coyotes, number one, are smaller and more solitary. Though there has been some animals that have packed up actually in Yellowstone. Wolves are much more social, much more group orientated, and much shyer. And that is why I think the coyotes did okay when the wolves really didn't. You know, when the wolves got exterminated, well, coyotes were able to survive.
+Well, coyotes, number one, are smaller and more solitary. Though there has been some animals that have packed up actually in Yellowstone. Wolves are much more social, much more group orientated, and much shyer. And that is why I think the coyotes did okay when the wolves really didn't. You know, when the wolves got exterminated, well, coyotes were able to survive.
 
 [00:21:48] Art Bell:  
 The coyotes don't seem to want to have anything to do with humans at all. Out here, yeah, they take off. You know, every now and then I'll see one traipsing across the yard or nearby, but they take off. Now it is very bizarre. At night here, I will hear coyotes outside, very close. They get very close. Yip, yip, yip, yip kind of sound. Yeah, and it's very eerie at times. When they're making that sound, is that have something to do with mating calls, or are they just talking to each other, or what are they doing?
@@ -520,8 +526,8 @@ And that's a very beautiful thing.
 [00:37:46] Art Bell:  
 Well, not many people are willing or able to be fair to them. I mean, yeah, if you live in the middle of a city now, for example, there just simply is not the time. Yeah. There's not the atmosphere. You're just not able to do it. So you're in a very unique position, Teresa. There you are in the middle of nowhere on an island. And we'll talk a little more about that in a moment. Teresa, stand by. We're at the top of the hour, and we'll be right back. All right? Yeah. All right, stay right there. This, of course, is CBC. Listen to what she's saying carefully. It is if you just slow down and check it out a little bit. We'll be right back.
 
-[00:39:17] Ross Mitchell (recording):  
-Toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+[00:39:16] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:39:37] Art Bell:  
 Certainly, as my guest is T. Martino, Teresa Martino. Her book is The Wolf, the Woman, the Wilderness. And it is the story of the return to wilderness of a wolf, and I guess a woman too, because Teresa is doing roughly the opposite of what I've been doing. I've been trying to tame a wild animal, and she took a wild animal that wasn't quite wild and reintroduced it to the wild. It's a small, time-consuming, incremental, incredibly delicate thing to do. It's quite a story. We'll get back to hers in a moment.  There are many, many, many wonderful pictures in Teresa's book. But there is one toward the very beginning of McKenzie that is absolutely a classic. Teresa, welcome back.

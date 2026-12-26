@@ -1687,8 +1687,8 @@ You know I got a couple of other interesting things. These things are kind of lo
 [01:23:50] Art Bell:  
 All right, you're going to have to hold on because we're at the top of the hour, and then we're going to shortly get to the next hole. Mel has a new apparently endless hole. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:25:40] Ross Mitchell:  
-First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+[01:25:37] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:26:16] Art Bell:  
 Well, folks, for a short time it would appear as though we brought the entire TerraServer down. However, enough of you went and looked, and we believe we found the frame in question. Keith has it posted right now. It covers an area. It says five kilometers southwest of Ellensburg, Washington. And I'll be damned if there isn't a big white block missing from the center of this part of the TerraServer in the Manatash. I can never say that. The Manatash. Manat. Anyway, the area that he was talking about. We've got the link up there on my site right now. Go to `artbell.com`. Go to Program Tonight's Guest Info, and you will see related link TerraServer image of Ellensburg, Washington, and there is a big missing area. Now whether this is it or not, I don't know. We'll ask Mel in a moment. But it's on my website right now. Thank you. Sorry about that, TerraServer. Right, we've got one TerraServer image, which is says it's covering an area about five miles southwest of Ellensburg, Washington. Does that sound right?
@@ -2716,8 +2716,8 @@ I'm telling you that we well first.
 [02:05:13] Art Bell:  
 All right, all right. I tell you what. Don't say a word. Good place to hang everybody up. Be sure they're here next hour. Did he really lower a sheep 1,500 feet into the endless hole?
 
-[02:06:33] Ross Mitchell:  
-East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[02:06:27] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:07:03] Art Bell:  
 It is Mondays can be pretty strange. Tuesdays obviously as well, and Wednesday mornings early definitely. My guest is Mel Waters of Mel's Hole fame, and now we've got a new hole, and this one's really something. And something about a sheep coming up in a moment. All right, just about to get back to Mel Waters, and he had brought up the subject of a sheep, which apparently they were considering lowering 1,500 feet into the hole. Now, we were having fun last week with Mel's hole, talking about it a little bit. We knew he was going to be on, and somebody said, "Well, why not toss a cat down Mel's hole and see what happens?" Now, of course, you know I'm a cat lover, and so this is not cruelty because nobody is seriously suggesting tossing a cat down Mel's hole. But some very creative person with a Sound Blaster and some talent and a little manipulation created what it would sound like if a cat were to be tossed in the Mel's hole. It's meant obviously as pure comedy. This is not actually a cat being tossed in the Mel's hole, but here is the way he represented it would sound. It's the second one that gets me, not the first one. The first one is pretty good, as you hear the sort of the echo of the captors peering down the hole. It's the second little one. There he goes. That was what somebody thought it would sound like, Mel.
@@ -3178,7 +3178,7 @@ Hold no fear.
 [02:24:25] Art Bell:  
 Hold it, hold it right there, Mel. Here's this thing on the ground now. Not moving around much, but carefully studying each and every one of them, who by now retreated to a safe distance. That's where we'll pick up when we get back. I'm Art Bell.
 
-[02:24:59] Ross Mitchell:  
+[02:25:24] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. On the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:25:59] Art Bell:  

@@ -497,7 +497,7 @@ Yes,
 29 years with the fire department.
 
 [00:47:40] Richard Picciotto:  
-29 years.
+29 years, right.
 
 [00:47:41] Art Bell:  
 Wow. Well, you know what? Sounds to me like you've got a really good retirement ahead of you. Maybe an operation and a little bit of baloney, but then you've got a real- you've got a lot of years ahead of you.

@@ -814,9 +814,15 @@ All right. Now back to the subject of the Bermuda Triangle. You say there is a c
 Right there definitely is. And the phenomenon that has been taking place in the Bermuda Triangle is definite. It's real. It's too long for me to go into at this point, but most of the things the audience has heard about it are legitimate phenomena. I have known people that have lived there, that have worked there. It's real. What is causing it? Two deep sea holes were found there and written about in one of the best books on Atlantis. It's called The Secret of Atlantis by Otto Muck. And Otto Muck was a German rocket scientist, one of the leading physicists. As a matter of fact, the 1940s and 50s. Well, anyway, he wrote a book called The Secret of Atlantis, and he identified these two deep sea holes, which are pretty much in the general vicinity of the middle of the Bermuda Triangle, that were caused by an asteroid that split in two as it streaked over North America and buried itself nine miles deep in the ocean floor. Now those asteroids contain some of the largest concentration of pure nickel iron in the world, and that is what is probably causing the magnetic and other anomalies that are taking place there as it interfaces with other geologic forces like seismic activity, telluric activity, working on nickel iron. Like when an earthquake is about to take place, all the pressure develops in the epicenter, and that is where these large deposits of nickel iron are.
 
 [01:20:57] Art Bell:  
-All right, all right, Frank, we've got to hold it there. You've heard of Comet Hale-Bopp? Oh, you haven't heard about Hale-Bopp, huh? We just got a report. We'll talk about it when we come back. That a large piece or chunk of Hale-Bopp has broken off. Fascinating. This is Dreamland. We'll be right back.
+All right, all right, Frank, we've got to hold it there. You've heard of Comet Hale-Bopp? Oh, you haven't heard about Hale-Bopp, huh? We just got a report. We'll talk about it when we come back. That a large piece or chunk of Hale-Bopp has broken off. Fascinating.
 
-[01:21:22] Ross Mitchell (recording):  
+[01:21:11] Frank Joseph:  
+Uh-huh.
+
+[01:21:12] Art Bell:  
+This is Dreamland. We'll be right back.
+
+[01:21:31] Ross Mitchell (recording):  
 1-800-618-TALK. First time callers, area code 702-727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:21:42] Art Bell:  

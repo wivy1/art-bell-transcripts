@@ -212,10 +212,16 @@ Uh huh. And that I want to be straight on this, and that human women, first of a
 Genetic compatibility tests.
 
 [00:19:07] Art Bell:  
-Compatibility tests. All right, we'll hold it right there and take a break here at the bottom of the hour. My guest is Dan Sherman. The book he wrote is Above Black, and this should be a very, very interesting story. Intuitive communicator.
+Compatibility tests. All right, we'll hold it right there and take a break here at the bottom of the hour. My guest is Dan Sherman. The book he wrote is Above Black, and this should be a very, very interesting story. Intuitive communicator. Uh-huh. We'll be right back. This is Coast to Coast AM.
 
-[00:19:30] Ross Mitchell:  
-We'll be right back. This is Coast to Coast AM. To fax Art at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. It is. Here's Art.
+[00:20:17] Ross Mitchell (recording):  
+Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+
+[00:20:33] Art Bell:  
+It is.
+
+[00:20:34] Ross Mitchell (recording):  
+Now again, here's Art.
 
 [00:20:35] Art Bell:  
 Well, thank you once again. Here I am. My guest is Dan Sherman, and he's authored a book called Above Black. And we're going to find out in a moment how he got into that program. Dan, we do.
@@ -466,8 +472,8 @@ I could sense every day. I can sense this flower unfolding, and I it was really 
 [00:37:42] Art Bell:  
 Okay, okay, I think I'm with you. Stand by, Dan. You've got a good long break. Yeah, I think I'm with him. All right. So far, so good. I can understand, can't you, how they would train a mind, and that's exactly what they were doing. Obviously, was training a mind to learn to communicate intuitively in a way that he had never done before. All right, that makes sense. Would our government want a way continue to communicate, even if electromagnetic communications had failed because of some sort of pulse? The answer to that is a firm yes. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:39:59] Ross Mitchell (recording):  
-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[00:39:56] Ross Mitchell (recording):  
+Two, 727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:07] Art Bell:  
 It is, and what have we got here? I'll tell you what we've got here. We've got Cusco, and it is the new Apurimac III: Nature, Spirit, and Pride. By popular demand, the people at Higher Octave are extending the specials for all of you out there through November 15th. It's Cusco's new Apurimac III album, and here's the deal: just $15.98 for a CD, or $9.98 for a cassette. Call 1-800-562-8283. And by the way, if you're one of the first ten callers to place an order tonight, your album will be autographed by Cusco's own Michael Holm. Now there is a second part of the deal: you can get Apurimac I, II and III for just $39.95. And when you order, you get an autographed poster of the Buffalo Spirit Warrior featured on the cover of Apurimac III. This beautiful box set poster is not available in stores, and the autographed poster is about to run out. And by the way, when you order option one, that that autograph is only available to the first ten people callers who place an order tonight. So there it is. Both offers. Call now. This will expire on the 15th, November 15th. Call 1-800-562-8283. Let me give you that number again. 1-800-562-8283. It's Higher Octave and Cusco. We're having a substantial amount of rain in the desert tonight, and we are experiencing the first of a continuing line of storms coming in from California, and so there are certain things that are a little strange this evening with the rain. We don't get it frequently in the desert, and when we do, strange things occur. Back down to my guest, Dan Sherman. Dan, welcome back. Hello, Dan.
@@ -1126,8 +1132,8 @@ Now, see the thing is, well, first off, Project Preserve Destiny is a relatively
 [01:38:50] Art Bell:  
 Well, that makes sense with regard to your age and when you went into the military. On, Dan. We'll pick up on this when we come back. Dan Sherman is my guest. And there's a couple ways of looking at this story. One is that it's absolutely true, and he's just telling it the way it was, and that's why we don't have all the details. And the other is that he's weaving a great tale. If he is, it's a good one. This is Coast to Coast AM.
 
-[01:41:51] Ross Mitchell (recording):  
-From east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[01:41:46] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:42:25] Art Bell:  
 Once again, here I am. Very interesting. My guest is Dan Sherman, and I find as I listen to the interview progress that I have that I go back and forth. At one point, I'm thinking, you know, I'm not buying this. But then there's other points where I am buying it. There's one thing we know for sure, that is that there have been abductions because I have talked with some of the world's experts in these areas, and there have been documented cases of abduction that are simply beyond question with regard to proof. Budd Hopkins, of course, has documented very well one that occurred in New York City that was documented by endless numbers of witnesses, and there have been implants removed, and so it would appear that there is substantial evidence for the fact that there were and are abductions going on. Now, if our government was aware of this. Communication with beings regarding these, then what Dan did in the military might certainly make sense. But there are other aspects of the story, and frankly, I think it's because he cannot or will not tell us. He says cannot tell us some aspects of cooperating evidence, for example, where he was stationed. Though all of this is available on his DD 214. So I find myself wavering back and forth, and I suspect I'm a lot like the rest of the audience. More questions for Dan in a moment. Are you? Dan's book is called Above Black, and I want to give him a chance to plug the book here, or a way for you to get the book. I take it, Dan, that all of this is laid out very carefully in your book, right?

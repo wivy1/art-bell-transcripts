@@ -338,10 +338,10 @@ Now the official.
 I'm not the ultimate power level expected from HAARP.
 
 [00:32:37] William Thomas:  
-Well, yeah, but the U.S. Navy say no, no, no, no, no. We're going to do 3.6 million when this thing's up and really, really trucking. That's not quite true, because I happen to have a classified document in my hands called Technical Memorandum 195, issued October This is something that the HAARP. No, wait, let me
+Well, yeah, but the U.S. Navy say no, no, no, no, no. We're going to do 3.6 million when this thing's up and really, really trucking. That's not quite true, because I happen to have a classified document in my hands called Technical Memorandum 195, issued October 1991. This is something that the HAARP-
 
-[00:33:04] Art Bell:  
-Stop you. Is this now a declassified document, or is it still classified?
+[00:33:03] Art Bell:  
+No, wait, let me stop you. Is this now a declassified document, or is it still classified?
 
 [00:33:10] William Thomas:  
 It's actually a lost document. The Air Force. Oh my goodness, this document exists. So I guess it's not classified, or not, or unclassified. It simply doesn't exist, except it happens to be in my hand. And on page 185, this document outlining projected HAARP tests. We're back in 1991 here.
@@ -368,7 +368,7 @@ Independent journalist, and he is on to a gigantic story. Depending on what you 
 Absolutely, and I guess better that I set the world on fire than HAARP. But you know, if we're overdue, Art, for some accountability in our governments, in both countries, Canada and United States, our military leaders, after the fiasco in the Gulf and the tragedy there that continues to this day, and now this madness with HAARP and this spray over America and elsewhere, we need an accounting, and we need it now. We need a urgently need a congressional investigation similar to the six investigations that uncovered the truth about Gulf War illness and were never publicized in the American media.
 
 [00:38:52] Art Bell:  
-Right, there is something that I would like to add to what you're saying. This is a very much, in some ways, milder thing, but it's along the same lines, and I wonder if it might relate. There is a plan, William, to release a fungus that will kill all the hemp plants. Are you aware of that?
+All right, there is something that I would like to add to what you're saying. This is a very much, in some ways, milder thing, but it's along the same lines, and I wonder if it might relate. There is a plan, William, to release a fungus that will kill all the hemp plants. Are you aware of that?
 
 [00:39:15] William Thomas:  
 Yes, I heard it earlier tonight.
@@ -801,43 +801,49 @@ We're certainly losing our souls, if not our minds. Here's Bernard Eastlund agai
 [01:17:27] Art Bell:  
 This is just making me sad, William. First-time caller line, you're on the air with William Thomas. Hello.
 
-[01:17:35] Caller 7 (Lewis):  
-Hello. Hello. Art.
+[01:17:35] Caller 7 (Lou):  
+Hello.
+
+[01:17:36] Art Bell:  
+Hello.
+
+[01:17:37] Caller 7 (Lou):  
+Art?
 
 [01:17:38] Art Bell:  
 Yes.
 
-[01:17:38] Caller 7 (Lewis):  
-Yeah, this is Lewis in Clinton, Maryland.
+[01:17:38] Caller 7 (Lou):  
+Yeah, this is Lou from Clinton, Maryland.
 
 [01:17:41] Art Bell:  
-Maryland?
+Maryland? Yes, hi.
 
-[01:17:41] Caller 7 (Lewis):  
-Yes, hi. Yeah, Clinton. I live right next to Andrews Air Force Base.
+[01:17:42] Caller 7 (Lou):  
+Yeah, Clinton. I live right next to Andrews Air Force Base.
 
 [01:17:45] Art Bell:  
 Yes, sir.
 
-[01:17:46] Caller 7 (Lewis):  
-Very, very close, just one or two miles away. Well, I just wanted to say for the last two years, I was. Well, first of all, I do watch the skies. I've been watching the skies for years, but I've seen these lines. I mean, in other words, I'll look up. There's nothing there, and then all of a sudden, within maybe two or three minutes later, there's sometimes there's one line, and then sometimes there's four or five lines right beside each other. And these lines, it's well, they look like sort of like what we used to call skywriters when we was kids. I'm the same age you are, or I'm 53.
+[01:17:46] Caller 7 (Lou):  
+Right, very, very close, just one or two miles away. Well, I just wanted to say for the last two years, I was. Well, first of all, I do watch the skies. I've been watching the skies for years, but I've seen these lines. I mean, in other words, I'll look up. There's nothing there, and then all of a sudden, within maybe two or three minutes later, there's sometimes there's one line, and then sometimes there's four or five lines right beside each other. And these lines, it's well, they look like sort of like what we used to call skywriters when we was kids. I'm the same age you are, or I'm 53.
 
 [01:18:20] Art Bell:  
 Yes, sir.
 
-[01:18:21] Caller 7 (Lewis):  
+[01:18:21] Caller 7 (Lou):  
 And a lot of things you say right there, it's just I mean, it's just like it's coming right out of my mind. I mean, you're reading my mind, I'm reading yours. I don't know just the way things are nowadays, but this is these things don't dissipate like the old skywriters did. I mean, this would be there, and then we get it dissipates and it's a real thin line, but then it just kind of spreads out like a net, and it doesn't waver too much. I mean, it doesn't go where it disappears. It stays up there sometimes for an hour or two, a three hours sometimes. And like I said, it's-and then I walked around here like one night. I walked past my two vehicles, and then when I by the time I came back just minutes later, I went in the back of my van to get something, and I walked back and I went through this thing. It felt like a spider web all over me. And I was telling there's so many times around here, and I now I've been off work for four years, and I've got something. Well, I'll tell you, there's a disease that they just named it in 1991. It's called fibromyalgia.
 
 [01:19:23] Art Bell:  
 Oh my God, boy!
 
-[01:19:25] Caller 7 (Lewis):  
+[01:19:25] Caller 7 (Lou):  
 And this. These are people that used to call me a hypochondriac. Go to doctors or bellingers.
 
 [01:19:32] Art Bell:  
 Right.
 
-[01:19:33] Caller 7 (Lewis):  
+[01:19:33] Caller 7 (Lou):  
 I hurt all over all the time. I go two, three, four days without sleep and talk like a zombie most of the time. Can't lay down. The pain is so bad. But these lines, and they always run just about the same way all the time. I've never seen them crisscross like a tic-tac-toe. But they're always right beside each other. And but they stay up in the air for a long time, and then they just get wider and wider. Now the color of it, of course, it sends out the color, the clarity of it. But it is, and there's so many other things I want to talk to you about because.
 
 [01:20:06] Art Bell:  
@@ -1422,7 +1428,7 @@ Absolutely. Since the late '70s, Scorched Earth lays that out.
 Scorched Earth. That's your book, right?
 
 [02:10:07] William Thomas:  
-Yes, that's my first book on the military's impacts, assault on the environment. I document all of my published work with footnotes.
+Sorry, yes, that's my first book on the military's impacts, assault on the environment. I document all of my published work with footnotes.
 
 [02:10:16] Art Bell:  
 William, hold on. We will be right back. I think I never know for sure. Don't touch that dial.
