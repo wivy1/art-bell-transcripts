@@ -530,7 +530,7 @@ And of course, I can answer many things from the future, but you have to remembe
 How did you do in history?
 
 [00:29:02] Single Seven:  
-History, I did fairly well. Fairly well, not I'm not a history major. I'm basically a farmer.
+History, I did fairly well. Fairly well. I'm not a history major. I'm basically a farmer.
 
 [00:29:10] Art Bell:  
 I understand. A lot of people say, my friend, that why are there not language differences?

@@ -222,10 +222,22 @@ The process is being laws are being created across the nation to do this, but ar
 Well, they'll rip my car out of my cold dead hand.
 
 [00:30:26] Caller 3 (Charlie):  
-Well, and that's a possibility. What we're
+Well, and that's a possibility. What we're seeing as-
 
 [00:30:29] Art Bell:  
-Seeing as kill us for our cars. Big pardon. They're going to kill us for our cars. No, not no, no. That is not what I'm saying. Well, I said now. Let me review what I said. I said they'll rip it out of my cold dead hand. You said that's a possibility.
+Kill us for our cars?
+
+[00:30:32] Caller 3 (Charlie):  
+Beg your pardon?
+
+[00:30:32] Art Bell:  
+They're going to kill us for our cars?
+
+[00:30:34] Caller 3 (Charlie):  
+No, not- no, no. That is not what I'm saying.
+
+[00:30:36] Art Bell:  
+Well, I said- now. Let me review what I said. I said they'll rip it out of my cold dead hand. You said that's a possibility.
 
 [00:30:42] Caller 3 (Charlie):  
 Okay, that was a misstatement.

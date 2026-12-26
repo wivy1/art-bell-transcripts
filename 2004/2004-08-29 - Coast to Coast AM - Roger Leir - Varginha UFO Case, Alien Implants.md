@@ -1091,7 +1091,13 @@ Well, if there's anybody out there listening, or we know anybody, just contact m
 Well, what about NIDS?
 
 [01:29:27] Roger Leir:  
-Well, I approached NIDS several times on DNA studies and talked to Bob himself, and couldn't get him off the dime. Never.
+Well, I approached NIDS several times on DNA studies and talked to Bob himself, and
+
+[01:29:34] Art Bell:  
+Uh-huh.
+
+[01:29:34] Roger Leir:  
+Couldn't get him off the dime. He never-
 
 [01:29:38] Art Bell:  
 That's quite remarkable. I would imagine Bob to have intense interest in. I mean, that answers part of the question, right?
@@ -1976,13 +1982,19 @@ The question that I need answered, please, is the radio faded out some, and we d
 All right. There are people, doctor, who Whitley's one of them, is fearful. You know that thing in his ear. He's actually fearful of having it removed. I remember a lot of trepidation about that. Should there be any? Is there any basis for that? In other words,
 
 [02:40:35] Roger Leir:  
-Well, he asked me once. He said, "Can you guarantee? You know, I'm not going to croak after this is removed." And I said, "Yeah, sure. No way." But I mean, all I can tell you is from past experience. I've removed a lot of foreign bodies. I've been in practice now over 41 years, and we haven't had anybody croak have bad results. But the 12 cases that we did, if that's any use, is a record.
+Well, he asked me once. He said, "Can you guarantee? You know, I'm not going to croak after this is removed." And I said, "Yeah, sure. No way." But I mean, all I can tell you is from past experience. I've removed a lot of foreign bodies. I've been in practice now over 41 years, and we haven't had anybody
+
+[02:40:56] Art Bell:  
+Croak.
+
+[02:40:57] Roger Leir:  
+Have bad results. But the 12 cases that we did, if that's any use, is a record.
 
 [02:41:03] Art Bell:  
 None of them croaked.
 
 [02:41:04] Roger Leir:  
-Not none of them croaked, and everybody is happy.
+None of them croaked, and everybody is happy.
 
 [02:41:06] Art Bell:  
 But I mean, it is a reasonable fear. I mean, you just finished telling us about a man who croaked after having one of these things on his lap.
@@ -1991,10 +2003,10 @@ But I mean, it is a reasonable fear. I mean, you just finished telling us about 
 Yeah, but I think there's a difference between having something on your lap than having something in your body.
 
 [02:41:20] Art Bell:  
-But certainly,
+I don't know.
 
 [02:41:21] Roger Leir:  
-I'm not going to give Whitley any guarantee.
+But certainly I'm not going to give Whitley any guarantee.
 
 [02:41:24] Art Bell:  
 Well, that would have slowed me down too.

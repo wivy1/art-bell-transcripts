@@ -88,7 +88,7 @@ Mama didn't raise no fool. I know that I've looked ahead at this too, and I know
 Well, I'll sure give you this, Ed. Everything you said over the years, much as it may be disliked by many, has been consistent, and now is beginning to. Unfortunately, you know the wrong term is bear fruit. It's definitely the wrong term, but that's it's beginning to come true.
 
 [00:18:36] Edward A. Dames:  
-It's coming home to roost. But and I would like to encourage you know what I do for a living and my skill, and I'm a professional at it. And I would like to encourage more people to become professionals, so you have more over-the-horizon radars to say the same thing. So I don't have to do this any more by myself. You can retire to my little.
+It's coming home to roost. But and I would like to encourage you know what I do for a living and my skill, and I'm a professional at it. And I would like to encourage more people to become professionals, so you have more over-the-horizon radars to say the same thing. So I don't have to do this any more by myself. And I can retire to my little-
 
 [00:18:57] Art Bell:  
 More people can see themselves headed toward a brick wall at 100 miles an hour,
@@ -100,7 +100,7 @@ But they can also see the way out. If they still have to act on the information,
 That's assuming that people want to live in the manner you describe.
 
 [00:19:15] Edward A. Dames:  
-Oh, some people will not. Obviously, I mean, there's always going to be folks that want to check out, but most people are survival oriented. They want to take care of their loved ones, and not ignorance is not bliss. I mean, knowledge is power, and I'm in the information collection business, and that translates into knowledge. And so I'm going to start composting earthworms really quick.
+Oh, some people will not. Obviously, I mean, there's always going to be folks that want to check out, but most people are survival oriented. They want to take care of their loved ones, and not- ignorance is not bliss. I mean, knowledge is power, and I'm in the information collection business, and that translates into knowledge. And so I'm going to start composting earthworms really quick.
 
 [00:19:42] Art Bell:  
 Let me ask you this, Ed: Do you think that other remote viewers in the program, even though they don't publicly admit it, have looked down the road and seen the same ominous things that you've seen, and simply have not have chosen not to talk about it publicly?

@@ -1610,7 +1610,7 @@ I think that's entirely possible. That's entirely possible, and I'm, you know, I
 Yeah.
 
 [02:26:56] Art Bell:  
-I don't no doubt that at all. East of the Rockies. Good morning. You're on the air with Merle. Where are you, please?
+I don't doubt that at all. East of the Rockies. Good morning. You're on the air with Merle. Where are you, please?
 
 [02:27:01] Caller 5:  
 I'm Rochester, New York.

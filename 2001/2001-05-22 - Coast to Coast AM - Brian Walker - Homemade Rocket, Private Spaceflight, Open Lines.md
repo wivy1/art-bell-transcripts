@@ -1379,7 +1379,13 @@ Yeah. Well, any problem at all-that
 Is a big one.
 
 [01:35:50] Brian Walker:  
-Is a big one. Is shut down engine and separate the capsule immediately. And the way the capsule separates is there's basically it's no not much different than an automotive airbag in a little cylinder area between the fuel tank and the capsule. And when that fires, it instantaneously pops the capsule off of the fuel tank. And at the same time, the six little rocket motors on the bottom of the capsule fire to separate me. And that would those would burn for about five seconds.
+Is a big one.
+
+[01:35:51] Art Bell:  
+Yeah.
+
+[01:35:51] Brian Walker:  
+Is shut down engine and separate the capsule immediately. And the way the capsule separates is there's basically it's not much different than an automotive airbag in a little cylinder area between the fuel tank and the capsule. And when that fires, it instantaneously pops the capsule off of the fuel tank. And at the same time, the six little rocket motors on the bottom of the capsule fire to separate me. And that would those would burn for about five seconds.
 
 [01:36:19] Art Bell:  
 What is your minimum altitude for a safe ejection? Do you think?

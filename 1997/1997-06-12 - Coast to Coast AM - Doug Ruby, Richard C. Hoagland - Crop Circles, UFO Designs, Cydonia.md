@@ -709,7 +709,7 @@ I think they have tour buses that go through there every day, don't they? You ca
 No, no, no, not tour buses. Now, if you go to the VFW up the street here in Fremont, Nevada, at about 4:30 or 5 in the morning, you will see buses. The government doesn't even admit Area 51 exists, but they do. They've got buses up there, and on the side of the bus, Doug, it says Area 51, and that's where they pick up the employees and take them up to this place that does not exist.
 
 [01:24:27] Doug Ruby:  
-Okay, what I'm getting at here is, is, and we're going to walk right by these folks. We don't need it. But the extraterrestrials they're working with. You got to be an idiot if you don't can't understand that they are working with some extraterrestrials. They're the regressive nature, negative nature, but in contrast to the secrecy going on there. Here we have formations being created in fields of magnificent structure, of extreme detail, and nothing is hurt. Not one grain of one stalk of grain is harmed. It's just gently bent.
+Okay, what I'm getting at here is, is, and we're going to walk right by these folks. We don't need it. But the extraterrestrials they're working with. You got to be an idiot if you don't- can't understand that they are working with some extraterrestrials. They're the regressive nature, negative nature, but in contrast to the secrecy going on there. Here we have formations being created in fields of magnificent structure, of extreme detail, and nothing is hurt. Not one grain of one stalk of grain is harmed. It's just gently bent.
 
 [01:25:05] Art Bell:  
 That's true.

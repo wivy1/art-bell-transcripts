@@ -1823,10 +1823,16 @@ Okay.
 It's pseudorandomly fluctuating day to day. Let's say we discovered that if the sun is in this configuration and you have a geomagnetic storm and it happens to be three o'clock in the morning and your physiological temperature is such and such, you probably should not do a remote viewing because the likelihood is it's not going to be very good.
 
 [02:15:55] Art Bell:  
-Is that in fact evidence or advice that you would give?
+Is that in fact evid- or advice that you would give?
 
 [02:15:59] Dean Radin:  
-Well, no, not I just made that up. What I'm trying to illustrate is that it is possible to develop models. It's called regression models where you take a lot of variables and turn the statistical crank, and you can predict based on different models whether or not a performance will be good or not. I've done a fair amount of work in this area using lots and lots of different environmental factors to see if you could predict performance based on environmental factors, and the answer is you can.
+Well, no, not- I just made that up.
+
+[02:16:01] Art Bell:  
+Oh.
+
+[02:16:02] Dean Radin:  
+What I'm trying to illustrate is that it is possible to develop models. It's called regression models where you take a lot of variables and turn the statistical crank, and you can predict based on different models whether or not a performance will be good or not. I've done a fair amount of work in this area using lots and lots of different environmental factors to see if you could predict performance based on environmental factors, and the answer is you can.
 
 [02:16:27] Art Bell:  
 Okay, let me ask this. You said hot 30% of the time, maybe. All right. If somebody's hot and able accurately to describe or draw a target 30% of the time, how far above chance is that?

@@ -935,7 +935,13 @@ I'd be gone. Just gone.
 Yeah, yeah. Now sometimes there ain't no time delay effect. Sometimes you'll just be seen flickering out, and then you'll come right back. Whereas so in other words, that person to the observer, that person will look like you know you only gone for maybe a split second, but the person who went through time may have been gone for like a day or two.
 
 [01:01:42] Art Bell:  
-Oh, I understand, just like in Contact, the movie. Yeah. They didn't think she'd been gone at all. In fact, they had video of her vehicle falling through that machine, directly with no not even a pause in the middle, and yet she was gone for I think it was 18 hours.
+Oh, I understand, just like in Contact, the movie.
+
+[01:01:45] Steven Gibbs:  
+Yeah.
+
+[01:01:45] Art Bell:  
+They didn't think she'd been gone at all. In fact, they had video of her vehicle falling through that machine, directly with no not even a pause in the middle, and yet she was gone for I think it was 18 hours.
 
 [01:01:57] Steven Gibbs:  
 Yeah, I saw that movie.
