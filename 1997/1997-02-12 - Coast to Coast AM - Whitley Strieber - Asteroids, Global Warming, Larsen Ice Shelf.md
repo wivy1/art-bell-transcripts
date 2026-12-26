@@ -2452,10 +2452,10 @@ Oh, the devil's mouthpiece caller.
 Yeah, could you play that little segment?
 
 [03:19:07] Art Bell:  
-One of these days I'll replay that. If you have a computer, it is one of the audio artifacts. His various calls are, up on the website, and so you can go listen to them again and again until you're sick. East of the Rockies, you're on the air. Hi. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning. Hey,
+One of these days I'll replay that. If you have a computer, it is one of the audio artifacts. His various calls are, up on the website, and so you can go listen to them again and again until you're sick. East of the Rockies, you're on the air. Hi. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Good morning.
 
 [03:19:31] Caller 31 (Italian Stallion):  
-our beloved Italian Stallion from Portland, Oregon, where the water is crystal clear.
+Hey, Art Bell, it's the Italian Stallion from Portland, Oregon, where the water is crystal clear.
 
 [03:19:36] Art Bell:  
 Yes, sir.

@@ -3637,13 +3637,22 @@ No, no, no.
 Are you serious?
 
 [02:30:55] Caller 40:  
-No, enlighten me. Of course not. That's one thing I have learned though. I thought
+No, enlighten me. Of course not. That's one thing I have learned though. I thought, well, I can't be the anti-
 
 [02:30:59] Art Bell:  
-well, this school system in this country is going to.
+God, the school system in this country is going to-
+
+[02:31:00] Caller 40:  
+No, well, that's one of the-
 
 [02:31:02] Caller 40:  
-Well, that's one of the clues. That's one of that. You bring up a point though.
+Well, that's one of the clues.
+
+[02:31:03] Art Bell:  
+You know where it's going.
+
+[02:31:04] Caller 40:  
+That's one of that. You bring up a point though.
 
 [02:31:05] Art Bell:  
 I do. I really do.

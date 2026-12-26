@@ -1545,10 +1545,16 @@ Really?
 There's a good book. It's called the Einstein Myth. I don't know if it's still in print, but they analyze a lot of the paradoxes, paradox and various things. Like for example, if you were, let's see, if there were a hundred different people moving at different velocities relative to a spaceship, according to relativity, they'd be in different frames.
 
 [02:42:16] Caller 7 (Dennis):  
-Yeah,
+Yeah, sure.
 
 [02:42:16] Paul LaViolette:  
-Sure. And if you're on a spaceship, you know which, and you're being observed, you know
+So the-
+
+[02:42:17] Caller 7 (Dennis):  
+And-
+
+[02:42:17] Paul LaViolette:  
+If you're on a spaceship, you know which, and you're being observed, you know
 
 [02:42:21] Caller 7 (Dennis):  
 which one's right.

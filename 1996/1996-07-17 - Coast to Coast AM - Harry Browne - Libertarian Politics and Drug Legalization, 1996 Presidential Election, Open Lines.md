@@ -1650,16 +1650,16 @@ It was a 25-year-old plane, you know, and that is true. But I'm you are a libert
 No. Well, what I no actually
 
 [03:17:24] Caller 20:  
-registered libertarian.
+Registered libertarian.
 
 [03:17:26] Art Bell:  
-I'm a registered Republican.
+I'm a registered Republican, actually... for years.
 
 [03:17:26] Caller 20:  
-Oh, I'm sorry, I got that wrong.
+Oh, I'm sorry, I got that wrong. I think-
 
 [03:17:28] Art Bell:  
-I think but I'll tell you the way it's been going lately with the Republican Party and with Bob Dole, I'm more of a libertarian than I probably am a Republican.
+But I'll tell you the way it's been going lately with the Republican Party and with Bob Dole, I'm more of a libertarian than I probably am a Republican.
 
 [03:17:38] Caller 20:  
 Well, I think that- I think that most of America is leaning towards that way, leaning away from the established cliques, I like to call them, that we have in Washington now. But I'd like to ask you a couple of questions.
