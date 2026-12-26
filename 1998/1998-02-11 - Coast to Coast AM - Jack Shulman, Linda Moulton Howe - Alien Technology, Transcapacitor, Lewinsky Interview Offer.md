@@ -1661,4 +1661,13 @@ I can barely even imagine.
 You can't. And worst part is that her mother and her aunt were close as well. Others calls from people like couldn't imagine.
 
 [02:45:16] Art Bell:  
-Jack, thank you. Linda, thank you. Thank you, both of you. Good night to both of you. That's it from coast to coast and well beyond. That's all there is tonight. David John Oates tomorrow night from the High Desert. Good night.
+Jack, thank you. Linda, thank you.
+
+[02:45:19] Jack Shulman:  
+You're very welcome.
+
+[02:45:19] Linda Moulton Howe:  
+Thank you, both of you.
+
+[02:45:20] Art Bell:  
+Good night to both of you. That's it from coast to coast and well beyond. That's all there is tonight. David John Oates tomorrow night from the High Desert. Good night.

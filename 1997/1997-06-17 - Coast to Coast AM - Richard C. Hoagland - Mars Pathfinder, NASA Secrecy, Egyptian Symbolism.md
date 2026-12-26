@@ -1936,20 +1936,35 @@ No, appropriate.
 [02:34:03] Caller 7 (Susan):  
 Yeah, got it.
 
+[02:34:06] Art Bell:  
+So-
+
 [02:34:06] Richard C. Hoagland:  
-So we will be in touch.
+We will be in touch.
 
 [02:34:07] Art Bell:  
-All right. All right. Thank you. Thank you, Susan. Take care. Wildcard line, you're on the air with Richard C. Hoagland. Hello.
+All right.
+
+[02:34:08] Caller 7 (Susan):  
+All right.
+
+[02:34:08] Art Bell:  
+All right. Thank you. Thank you, Susan. Take care. Wildcard line, you're on the air with Richard Hoagland. Hello.
 
 [02:34:14] Caller 8 (Jerry):  
-Yes. All right.
+Yes, Art.
 
 [02:34:16] Art Bell:  
-Yes,
+Yes.
 
 [02:34:16] Caller 8 (Jerry):  
-Richard. Yes, sir. I don't know if we can take another week like we did last week. I'm a wreck. Ah. This is Jerry in Northern Michigan. A couple quick questions, and let me get off the air so somebody else can talk. Didn't Robert Morning Sky and or Ghost Wolf talk about some meeting in the South Desert there sometime this summer?
+Richard?
+
+[02:34:18] Richard C. Hoagland:  
+Yes, sir.
+
+[02:34:18] Caller 8 (Jerry):  
+I don't know if we can take another week like we did last week. I'm a wreck. Ah. This is Jerry in Northern Michigan. A couple quick questions, and let me get off the air so somebody else can talk. Didn't Robert Morning Sky and or Ghost Wolf talk about some meeting in the South Desert there sometime this summer?
 
 [02:34:47] Art Bell:  
 That must be a question for me, not Richard.

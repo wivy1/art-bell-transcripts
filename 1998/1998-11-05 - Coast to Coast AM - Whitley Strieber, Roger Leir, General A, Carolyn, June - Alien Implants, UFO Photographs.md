@@ -109,7 +109,13 @@ I promise soon. I mean, it's just like I've got to get in the mood for it, and t
 Okay, great. Well, it's great to have you back.
 
 [00:27:14] Art Bell:  
-Well, great to be here. Thank you. Thanks. Take care. And going to the international line. You are on the air. Hello.
+Well, great to be here. Thank you.
+
+[00:27:15] Caller 2:  
+Thanks.
+
+[00:27:16] Art Bell:  
+Take care. And going to the international line. You are on the air. Hello.
 
 [00:27:20] Caller 3:  
 Hi. Good morning, Art.

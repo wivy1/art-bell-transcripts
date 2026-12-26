@@ -1110,7 +1110,13 @@ Okay.
 I had a memo come across my desk today from one of my gentlemen that does intel work for me, and he had written across it in bold letters, "What we keep secret tomorrow- or tonight, Art talks about tomorrow." So you may consider that a little bit of humor or a compliment, depending on how you want to look at it.
 
 [01:25:40] Art Bell:  
-I'll take it both ways. Thank you. Thank you. Take care. First-time caller line, you're on the air with Jeff Nyquist. Hi.
+I'll take it both ways. Thank you.
+
+[01:25:41] Caller 7:  
+Thank you.
+
+[01:25:42] Art Bell:  
+Take care. First-time caller line, you're on the air with Jeff Nyquist. Hi.
 
 [01:25:46] Caller 8 (Roy):  
 Hello.

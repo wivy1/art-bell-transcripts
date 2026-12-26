@@ -787,13 +787,28 @@ Yeah, I got two questions for you. One for your guest is why isn't there a possi
 Well, look, the photo is soon going to be available to everybody, marine biologists, you, everybody else. So until we until you see it, it's kind of a hard call, isn't it?
 
 [01:02:48] Caller 6 (Steve):  
-Well, you described, and what you described, I just thought that a seashell store up here.
+Well, you described, and what you described, I just saw at a seashell store up here.
 
 [01:02:53] Art Bell:  
-Okay. Very good. Well, then when we get the photo out, you can so declare it, sir. Okay. All right. All right. Thank you.
+Okay.
+
+[01:02:54] Caller 6 (Steve):  
+Nailed to the wall.
+
+[01:02:54] Art Bell:  
+Very good. Well, then when we get the photo out, you can so declare it, sir.
+
+[01:02:58] Caller 6 (Steve):  
+Okay.
 
 [01:02:59] Art Bell:  
-All right, thank you. All right, thank you. Kevin, any comments?
+All right?
+
+[01:02:59] Caller 6 (Steve):  
+All right, thank you.
+
+[01:03:00] Art Bell:  
+All right, thank you. Kevin, any comments?
 
 [01:03:08] Kevin Randle:  
 Again, we just don't-
@@ -1632,22 +1647,25 @@ Wow.
 What he did was he was not involved in guarding the site, but he remembered his friends who were, and they'd come back in the barracks talking about this flying saucer that they had guarded, and he thought it was just a bunch of BS until he read about it in the newspaper. What Leo Spear has done is show the military involvement prior to July 8 through through his testimony. So that that is a find that we find significant as well.
 
 [01:56:35] Art Bell:  
-How's that caller?
+How's that, caller?
 
 [01:56:36] Caller 24 (Dennis):  
-Very good. Keep up the great work, Kevin.
+Very good.
+
+[01:56:37] Art Bell:  
+All right.
+
+[01:56:37] Caller 24 (Dennis):  
+Keep up the great work, Kevin.
+
+[01:56:38] Kevin Randle:  
+Thank you.
 
 [01:56:39] Art Bell:  
-Thank you. Thank you. Thank you very much for the call. And on the toll-free line, you're on the air with Kevin Randle.
+Thank you. Thank you very much for the call. And on the toll-free line, you're on the air with Kevin Randle. Hi.
 
-[01:56:43] Caller 25 (Kim):  
-Hi.
-
-[01:56:44] Art Bell:  
-Hi. All right.
-
-[01:56:45] Caller 25 (Kim):  
-This is Kim from Olympia,
+[01:56:44] Caller 25 (Kim):  
+Hi, Art. This is Kim from Olympia.
 
 [01:56:46] Art Bell:  
 Olympia, Washington. Yes.
@@ -1659,16 +1677,28 @@ And I have a piece of information for you and a question.
 All right.
 
 [01:56:53] Caller 25 (Kim):  
-The information is on Dateline NBC on Tuesday. The Clementine people were on. Yes. And they've seen ice formations in a crater on the Moon.
+The information is on Dateline NBC on Tuesday. The Clementine people were on.
+
+[01:57:01] Art Bell:  
+Yes.
+
+[01:57:01] Caller 25 (Kim):  
+And they've seen ice formations in a crater on the Moon.
 
 [01:57:07] Art Bell:  
-They have seen what? Ice
+They have seen what?
 
-[01:57:10] Caller 25 (Kim):  
-Formations.
+[01:57:09] Caller 25 (Kim):  
+Ice formations.
 
 [01:57:11] Art Bell:  
-What they're calling ice. Yes, sir. A crystalline substance.
+What they're calling ice?
+
+[01:57:12] Caller 25 (Kim):  
+Yes, sir.
+
+[01:57:13] Art Bell:  
+A crystalline substance?
 
 [01:57:15] Caller 25 (Kim):  
 Yes, sir.
@@ -1686,19 +1716,31 @@ That is remarkable.
 Yeah, it is. Yeah, I've been trying to.
 
 [01:57:21] Art Bell:  
-That that is absolutely remarkable, and for all the people who huffed and puffed about Richard C. Hoagland, you might want to note this report. That'll be coming on this Tuesday.
+That that is absolutely remarkable, and for all the people who huffed and puffed about Richard C. Hoagland, you might want to note this report. That'll be coming on this Tuesday?
 
 [01:57:30] Caller 25 (Kim):  
-It was on last
+It was on last Tuesday.
 
 [01:57:31] Art Bell:  
-Tuesday. Last Tuesday, they found.
+Last Tuesday, they found ice.
 
-[01:57:32] Caller 25 (Kim):  
-And I confirm that that was on because I saw it as well. Yeah. It was fascinating.
+[01:57:32] Kevin Randle:  
+And I confirm that that was on because I saw it as well.
+
+[01:57:35] Caller 25 (Kim):  
+Yeah.
+
+[01:57:35] Kevin Randle:  
+It was fascinating.
 
 [01:57:36] Art Bell:  
-Well, well, well. All right, and you had a question.
+Well-
+
+[01:57:37] Caller 25 (Kim):  
+Yeah.
+
+[01:57:37] Art Bell:  
+Well, well. All right, and you had a question.
 
 [01:57:39] Caller 25 (Kim):  
 Yes. How long did the alien live for? The one that lived.

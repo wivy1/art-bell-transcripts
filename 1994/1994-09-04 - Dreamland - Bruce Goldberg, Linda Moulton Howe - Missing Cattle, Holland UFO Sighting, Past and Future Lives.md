@@ -1355,10 +1355,13 @@ Well, but but in a way it does, though. I mean the DNA is the messenger, but the
 [01:56:00] Bruce Goldberg:  
 What the message is really what surviving though is the energy. See that's where the soul comes in. The soul is like the DNA, only the soul isn't DNA. The soul is electromagnetic radiation. Again, unless you're hung up on the term DNA, it's not it's not DNA. It's the soul's energy that survives, that carries the messages message as does the DNA in the physical body when you go through fertilization and recreation of a species.
 
-But to understand almost all of the regressions that I've ever done, I mean 99.5% have been of people of different family lines, which would destroy completely the concept of any genetics. I see. Okay.
+But to understand almost all of the regressions that I've ever done, I mean 99.5% have been of people of different family lines, which would destroy completely the concept of any genetics.
+
+[01:56:35] Caller 14 (Jody):  
+I see. Okay, thank you.
 
 [01:56:36] Art Bell:  
-Thank you. Thank you. Thank you very much for the call on the toll-free line. You're on the air with Dr. Goldberg. Hi.
+Thank you. Thank you very much for the call. On the toll-free line, you're on the air with Dr. Goldberg. Hi.
 
 [01:56:41] Caller 15:  
 Yes, Dr. Goldberg.

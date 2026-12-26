@@ -475,7 +475,13 @@ I do agree. Certainly, the man has a right to a fair trial.
 Yes, and by what and by what our people in high government come off with, and the crap that they're pulling, it is triggering people out here. People are fed up and they're tired. And Janet Reno can share the blood of those children. We can all share the blood of those children because we don't stand up and fight for the right of our own country.
 
 [00:30:21] Art Bell:  
-All right, ma'am, I appreciate your call. Thank you. And let's just keep moving while we can. Wildcard line, you're on the air with Douglas. Good evening.
+All right, ma'am, I appreciate your call.
+
+[00:30:23] Caller 5:  
+Mm-hmm.
+
+[00:30:24] Art Bell:  
+Thank you. And let's just keep moving while we can. Wildcard line, you're on the air with Douglas. Good evening.
 
 [00:30:30] Caller 6 (Kathy):  
 Good evening. I guess I kind of feel like the previous caller that said he was sick hearing this. I'm Kathy.
@@ -1152,8 +1158,14 @@ Well, somebody is going to determine whether or not Mr. McVeigh dies.
 [01:07:24] Caller 17:  
 Well, let's hope he doesn't have a grudge against attorneys because you'll be in a lot of trouble.
 
-[01:07:29] Art Bell:  
-I don't think so. All right, all right, ma'am. I appreciate your call. Thank you. West of the Rockies, you're on the air with Douglas. Good morning.
+[01:07:29] Douglas Palaschak:  
+I don't think so.
+
+[01:07:30] Caller 17:  
+I-
+
+[01:07:30] Art Bell:  
+All right, all right, ma'am. I appreciate your call. Thank you. West of the Rockies, you're on the air with Douglas. Good morning.
 
 [01:07:39] Caller 18:  
 Hi.
@@ -1661,24 +1673,39 @@ Two comments. One for you, Mr. Bell. And don't get offended, please. But I'm won
 Well, because I find it interesting that there could even be a defense, and if you're listening carefully, there's reason to be listening, sir. Because what he's saying is that this man McVeigh is a prisoner of war, a prisoner of war. He's saying there's a war ongoing in this country, and I'm very interested in how Mr. McVeigh could be defended, and I find that a novel idea. And we do talk shows that are controversial. Certainly, this fits in that category. Now you've got my answer. What's your question?
 
 [01:32:10] Caller 25 (Greg):  
-The other one for the attorney. He said something about not having evidence. He's not guilty until someone brings in evidence. They did bring evidence, a fingerprint on this receipt. Right. I mean, the guy's not a farmer. He's not using it for his cow pasture.
+The other one for the attorney. He said something about not having evidence. He's not guilty until someone brings in evidence. They did bring evidence, a fingerprint on this receipt.
+
+[01:32:25] Art Bell:  
+Right.
+
+[01:32:25] Caller 25 (Greg):  
+I mean, the guy's not a farmer. He's not using it for his cow pasture.
 
 [01:32:29] Douglas Palaschak:  
 Oh, I think you mistook my answer. What I'm saying is, we haven't had a trial yet. We start a trial with legal presumption of evidence. I told Art earlier, based on what Art told me of the summary of the facts, it certainly appears that we would be more focusing on other aspects because it looks like, actually, there might be some problems here. But I don't know.
 
-[01:32:49] Art Bell:  
-Okay. Thank you both. All right. Thank you. Thank you. Wildcard line, you're on the air with Douglas.
+[01:32:49] Caller 25 (Greg):  
+Okay. Thank you both.
+
+[01:32:51] Art Bell:  
+All right.
+
+[01:32:51] Douglas Palaschak:  
+Thank you.
+
+[01:32:51] Art Bell:  
+Thank you. Wildcard line, you're on the air with Douglas.
 
 [01:32:55] Caller 26 (Sam):  
 Good morning, Art. This is Sam in Bakersfield, and I'm listening to 780 because KNZR is not on the air tonight.
 
 [01:33:01] Art Bell:  
-Oh, I see. Well, they may be doing maintenance, right?
+Oh, I see. Well, they may be doing maintenance.
 
-[01:33:04] Caller 26 (Sam):  
-Douglas.
+[01:33:03] Caller 26 (Sam):  
+Right. Douglas?
 
-[01:33:05] Art Bell:  
+[01:33:05] Douglas Palaschak:  
 Yes.
 
 [01:33:06] Caller 26 (Sam):  
@@ -1852,7 +1879,13 @@ Lynn, do you have a real telephone instead of that cordless?
 Yes, hang on.
 
 [01:42:32] Art Bell:  
-Thank you. Thank you. Please don't call me, folks, on cordless phones unless they are digital.
+Thank you.
+
+[01:42:32] Caller 31 (Lynn):  
+Thank you.
+
+[01:42:33] Art Bell:  
+Please don't call me, folks, on cordless phones unless they are digital.
 
 [01:42:36] Caller 31 (Lynn):  
 Just a second.

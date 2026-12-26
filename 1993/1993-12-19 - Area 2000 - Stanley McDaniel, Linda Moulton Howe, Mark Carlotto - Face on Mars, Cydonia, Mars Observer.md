@@ -1074,7 +1074,13 @@ Uh huh.
 They say, gee, we sent it up there, it doesn't work. Sorry.
 
 [01:44:22] Art Bell:  
-All right. Thank you. Thank you, caller. Anything is, of course, possible. I suppose when you don't know. So, Professor, you're. I guess if to sum up here, where do you go from here? Where do you want to go from here?
+All right. Thank you. Thank you, caller.
+
+[01:44:23] Caller 6:  
+Okay.
+
+[01:44:24] Art Bell:  
+Anything is, of course, possible. I suppose when you don't know. So, Professor, you're. I guess if to sum up here, where do you go from here? Where do you want to go from here?
 
 [01:44:37] Stanley McDaniel:  
 Well, I finished my project, and I would, to some degree, rather leave this one behind now and go to other things. I've got lots of other things I'd like to be doing.
@@ -1094,7 +1100,13 @@ All right. Well, I'm certainly glad you decided to come on the program this morn
 Thank you very much, Art.
 
 [01:45:34] Art Bell:  
-Professor. Thank you. Bye-bye. Take care. That's Professor Stanley McDaniel, author of the McDaniel Report, and I hope you enjoyed all of that.
+Professor, thank you.
+
+[01:45:35] Stanley McDaniel:  
+Bye-bye.
+
+[01:45:36] Art Bell:  
+Take care. That's Professor Stanley McDaniel, author of the McDaniel Report, and I hope you enjoyed all of that.
 
 I want to remind you, the Bigelow Foundation. Angela Thompson is your contact. That's Angela Thompson at area code 702-456-1606. That's area code 702-456-1606.
 

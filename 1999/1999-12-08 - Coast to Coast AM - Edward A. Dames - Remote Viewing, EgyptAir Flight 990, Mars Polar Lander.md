@@ -998,13 +998,28 @@ It's supported by the universe.
 All right. Wildcard line. You're on the air with Major Ed Dames. Hi.
 
 [01:22:16] Caller 2:  
-Hi. Good morning, Ed. Excuse me. Earlier in the program, you mentioned about you remote viewed your death, and you looked back and you saw what could have been. Now, I want to. That hit me like a swift kick in the don't know if I'm tracking it correctly because what came to mind immediately to me was something out of scripture, and I'll paraphrase that said when Christ said, "The kingdom of heaven is spread upon the earth, but you can't see it." And is that? I have another question also, but is that sort of the thing we just, for some reason, can't see it? Am I totally off track here? And tangentially, yes, but but really no. Okay. And another thing too about the Russian Chinese, that you touched upon it, but I was wondering that to me since December '98, China and Russia have formed a the first time in history, at least as I know, a strategic alliance, and they're fully mobilized now under the pretext of Chechnya and Taiwan. And Yeltsin is that sick? He's going to China December the eighth. You think they're up to something? Whether or not they're up to
+Hi. Good morning, Ed. Excuse me. Earlier in the program, you mentioned about you remote viewed your death, and you looked back and you saw what could have been. Now, I want to- That hit me like a swift kick in the gut. I want to know if I'm tracking you correctly because what came to mind immediately to me was something out of scripture, and I'll paraphrase that said when Christ said, "The kingdom of heaven is spread upon the earth, but you can't see it." And is that? I have another question also, but is that sort of the thing we just, for some reason, can't see it? Am I totally off track here?
+
+[01:22:54] Edward A. Dames:  
+And tangentially, yes, but but really no.
+
+[01:22:58] Caller 2:  
+Okay. And another thing too about the Russian Chinese, I know that you touched upon it, but I was wondering that to me since December '98, China and Russia have formed a the first time in history, at least as I know, a strategic alliance, and they're fully mobilized now under the pretext of Chechnya and Taiwan. And Yeltsin's not sick. He's going to China December the eighth. You think they're up to something?
 
 [01:23:30] Edward A. Dames:  
-Something, that's just just as you might guess. Russia and China and prophecy. There's there's no need to say anything else.
+Whether or not they're up to something, that's just just as you might guess. Russia and China and prophecy.
 
-[01:23:40] Art Bell:  
-All right, sir. Thank you very much. Thank you, and take care. East of the Rockies, you're on the air with Major Ed Dames and Art Bell. Good morning.
+[01:23:38] Caller 2:  
+Mm-hmm.
+
+[01:23:38] Edward A. Dames:  
+There's there's no need to say anything else.
+
+[01:23:40] Caller 2:  
+All right, sir. Thank you very much.
+
+[01:23:42] Art Bell:  
+Thank you, and take care. East of the Rockies, you're on the air with Major Ed Dames and Art Bell. Good morning.
 
 [01:23:48] Caller 3:  
 Yeah, hey, Art.

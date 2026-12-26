@@ -151,69 +151,81 @@ Well, all right. Listen to me. Here's what we're going to do tonight. Richard is
 Oh, great!
 
 [00:24:57] Art Bell:  
-All righty, thank you. Thank you, and take care. East of the Rockies, you are on the air. Good morning. Hello. Hello. Yes, sir. Turn your radio off, please. That's number one. Good. Where are you? Hello. Going once, going twice. Gone. West of the Rockies, you are on the air. Hi.
+All right?
 
-[00:25:18] Caller 5:  
+[00:24:57] Caller 4 (Wayne):  
+Okay. Thank you.
+
+[00:24:58] Art Bell:  
+Thank you, and take care. East of the Rockies, you are on the air. Good morning. Hello.
+
+[00:25:04] Caller 5:  
+Hello.
+
+[00:25:05] Art Bell:  
+Yes, sir. Turn your radio off, please. That's number one. Good. Where are you? Hello. Going once, going twice. Gone. West of the Rockies, you are on the air. Hi.
+
+[00:25:18] Caller 6:  
 Yeah, Mister Bell. On your blonde jokes, I've had one. This is not a joke. It really happened. It was about three weeks ago.
 
 [00:25:26] Art Bell:  
 No, you can't do it. Okay, it will start the war again.
 
-[00:25:30] Caller 5:  
+[00:25:30] Caller 6:  
 Okay, well this one was a true story.
 
 [00:25:32] Art Bell:  
 I mean, nevertheless, the moment you said blonde jokes, you made me the all the alarm bells went off. Even if it's a true, and for all I know, a lot of blonde jokes are true stories, right? But you will start the war, and I can't let you do that.
 
-[00:25:47] Caller 5:  
+[00:25:47] Caller 6:  
 Oh well, I kind of like the war going. I kind of enjoy the jokes.
 
 [00:25:51] Art Bell:  
 Well, I'm glad you enjoyed it, but you have no idea what it did to my life.
 
-[00:25:57] Caller 5:  
+[00:25:57] Caller 6:  
 Well, all I can say is better you than me, though.
 
 [00:25:59] Art Bell:  
 Yes, fine. So you can call up anonymously, lay down your little blonde jokes, start an entire war all over again, and leave.
 
-[00:26:07] Caller 5:  
+[00:26:07] Caller 6:  
 No, no, I enjoy listening to it. I don't miss it.
 
 [00:26:12] Art Bell:  
 No, sir, don't do it. You have a good evening. You too. Take care. No, the war is over, for now, unless I receive any more serious blows from the other side. East of the Rockies, you're on the air. Hello.
 
-[00:26:28] Caller 6 (Audrey):  
+[00:26:28] Caller 7 (Audrey):  
 Hi, it's Audrey in Tulsa.
 
 [00:26:29] Art Bell:  
 Hello, Audrey.
 
-[00:26:30] Caller 6 (Audrey):  
+[00:26:30] Caller 7 (Audrey):  
 Couple of things. First of all, we've announced on the news tonight. Got our first case of flesh eating bacteria.
 
 [00:26:37] Art Bell:  
 Oh boy, you're going to have to speak up. You're so weak. Talk right into the phone, hon.
 
-[00:26:42] Caller 6 (Audrey):  
+[00:26:42] Caller 7 (Audrey):  
 Okay. Flesh eating
 
 [00:26:43] Art Bell:  
 Disease.
 
-[00:26:44] Caller 6 (Audrey):  
+[00:26:44] Caller 7 (Audrey):  
 Bacteria.
 
 [00:26:45] Art Bell:  
 Yeah.
 
-[00:26:45] Caller 6 (Audrey):  
+[00:26:45] Caller 7 (Audrey):  
 Here in Tulsa, they say it's the same strain that hit Texas. It was a little boy with chickenpox. He got it from an open wound from one of his sores that he'd scratched open.
 
 [00:26:56] Art Bell:  
 Ah, nevertheless, if you talk to the CDC people, Linda interviewed them. They said, "Well, yes, you know, it does seem an unusual number of cases, but this is nothing more than the normal." I don't believe that.
 
-[00:27:07] Caller 6 (Audrey):  
+[00:27:07] Caller 7 (Audrey):  
 I don't either. And the only thing they told us to do that it was that there's a chicken pox vaccine available. Right.
 
 [00:27:14] Art Bell:  
@@ -1275,31 +1287,31 @@ If they listen.
 [02:12:03] Art Bell:  
 If they listen. That's exactly right. So let's give it a try. First time caller line, you're on the air with Robert Ghost Wolf. Hi.
 
-[02:12:10] Caller 7 (Rick):  
+[02:12:10] Caller 8 (Rick):  
 Hey, how's it going?
 
 [02:12:11] Art Bell:  
 It's going all right. Where are you?
 
-[02:12:12] Caller 7 (Rick):  
+[02:12:12] Caller 8 (Rick):  
 I'm in Cookeville, Tennessee. My name is Rick.
 
 [02:12:15] Art Bell:  
 Hi, Rick. You've seen the photos?
 
-[02:12:17] Caller 7 (Rick):  
+[02:12:17] Caller 8 (Rick):  
 Yes, I have. I'm amazed that you have so many photographs up on the website. I'm really impressed.
 
 [02:12:22] Art Bell:  
 Oh, what did you? All right, do you have any questions?
 
-[02:12:27] Caller 7 (Rick):  
+[02:12:27] Caller 8 (Rick):  
 Ah, yes. What kind of equipment did you take up there to the site? In addition to, of course, cameras, did you take any video during that?
 
 [02:12:36] Robert Ghost Wolf:  
 We did take videos, but we couldn't shoot the videos given the conditions of the weather and the climbs.
 
-[02:12:43] Caller 7 (Rick):  
+[02:12:43] Caller 8 (Rick):  
 Okay, and also, can you elaborate a little bit more on the expedition going in there? As far as you know, you said you took security in there and armed men and things like that.
 
 [02:12:54] Art Bell:  
@@ -1311,19 +1323,19 @@ The people who let us in, which were two, came armed because of strange things t
 [02:14:09] Art Bell:  
 Understood. All right, east of the Rockies, you're on the air with Robert Ghost Wolf. I take it you have seen the photos.
 
-[02:14:14] Caller 8 (Dan):  
+[02:14:14] Caller 9 (Dan):  
 Yes, I'm looking at them right now.
 
 [02:14:16] Art Bell:  
 You're gonna have to talk good and loud in your phone. Where are you?
 
-[02:14:19] Caller 8 (Dan):  
+[02:14:19] Caller 9 (Dan):  
 This is Dan calling from Minneapolis.
 
 [02:14:22] Art Bell:  
 Okay, Dan. Impressions?
 
-[02:14:23] Caller 8 (Dan):  
+[02:14:23] Caller 9 (Dan):  
 I'm looking at the archangel Gabriel. Yes. And I'm just amazed. And I was wondering if, like, well, I know you talked about how big they were, but compared to the other pictures, the archangel Gabriel looks to me like it's a lot bigger than the rest of them. I was wondering if that was kind of true or not.
 
 [02:14:47] Robert Ghost Wolf:  
@@ -1332,19 +1344,19 @@ It's pretty big, but it's pretty high up, and I couldn't get to it. Okay. So I c
 [02:15:16] Art Bell:  
 And our caller, the Sphinx, is there any question about that?
 
-[02:15:22] Caller 8 (Dan):  
+[02:15:22] Caller 9 (Dan):  
 No. I mean, it's definite. Also, no, it's the Sphinx.
 
 [02:15:28] Art Bell:  
 Yeah. All right. Thank you very much. There you are, West of the Rockies. You're on the air with Robert Ghost Wolf. Hello, where are you?
 
-[02:15:34] Caller 9:  
+[02:15:34] Caller 10:  
 I'm from Phoenix.
 
 [02:15:37] Art Bell:  
 Phoenix. All right. Well, you're on the air.
 
-[02:15:38] Caller 9:  
+[02:15:38] Caller 10:  
 Great. Mister Ghost Wolf said something about having a vision that he may have seen something underneath the Sphinx. Mm-hmm. Can you elaborate on that?
 
 [02:15:52] Robert Ghost Wolf:  
@@ -1353,25 +1365,25 @@ What I saw and the way I work these things is I do what's called a double blind 
 [02:18:09] Art Bell:  
 All right, Robert, hold on a moment. We have to take a midway break here, and we'll get back to the phones. Once again, Robert Ghost Wolf, and first-time caller line. You're on the air. Where are you, please?
 
-[02:18:24] Caller 10 (Pat):  
+[02:18:24] Caller 11 (Pat):  
 Hi, Art. This is Pat calling from Garden Grove, California.
 
 [02:18:26] Art Bell:  
 Yes, sir.
 
-[02:18:27] Caller 10 (Pat):  
+[02:18:27] Caller 11 (Pat):  
 Three things for Robert. Number one. Wow. That's all I have to say.
 
 [02:18:32] Art Bell:  
 I take it that is a reaction to the photographs.
 
-[02:18:34] Caller 10 (Pat):  
+[02:18:34] Caller 11 (Pat):  
 Yes, it definitely is. It's just funny how we have a conglomerate of different things that are all at one site.
 
 [02:18:45] Robert Ghost Wolf:  
 And apparently at another site.
 
-[02:18:47] Caller 10 (Pat):  
+[02:18:47] Caller 11 (Pat):  
 And, well, yeah, you're going to find more than one, I'm sure of it. The second thing is keep up the good work there, Robert. I really really believe that it's going to do some good. Third thing, I have some supposition. You wonder why it would have kangaroos and the such at the in the petroglyphs, and I kind of almost connect this. You said that you've broken Bible code to a certain extent. I'm wondering back in early Old Testament, they discussed the Tower of Babel and how God or thundered all the races and split them apart, basically making sure that all knowledge was kind of those twelve tribes. Yes, was kind of forgot. And it almost makes you wonder whether that could be something that would be tied into this. And I just was wondering your thoughts of how you might want.
 
 [02:19:55] Robert Ghost Wolf:  
@@ -1380,19 +1392,19 @@ I believe it's entirely possible. The situation here, though, is that kangaroos 
 [02:20:51] Art Bell:  
 All right, Wildcard Line, you're on the air with Robert Ghost Wolf. Hello.
 
-[02:20:54] Caller 11:  
+[02:20:54] Caller 12:  
 Good evening, Art and Robert.
 
 [02:20:56] Art Bell:  
 Hi, where are you?
 
-[02:20:57] Caller 11:  
+[02:20:57] Caller 12:  
 East of the Rockies. Robert, I'd like to talk to you about Zecharia Sitchin. Yes. I think did you mention him a little bit earlier?
 
 [02:21:06] Art Bell:  
 Yes, he did.
 
-[02:21:07] Caller 11:  
+[02:21:07] Caller 12:  
 You know, I think this seems to all come back to Zecharia's Anunnaki paradigm. Yes. We're talking about 200,000 or 400,000 or older monuments like this. Do you agree that that Sitchin's paradigm, you know, is the best fit for this, especially in light of what's going on on Mars?
 
 [02:21:29] Robert Ghost Wolf:  
@@ -1407,19 +1419,19 @@ Absolutely. Just another affirmation.
 [02:21:47] Art Bell:  
 All right. East of the Rockies, you're on the air with Robert Ghost Wolf. Where are you, please?
 
-[02:21:51] Caller 12:  
+[02:21:51] Caller 13:  
 Oh, I'm in Dallas, Texas.
 
 [02:21:53] Art Bell:  
 Yes, sir.
 
-[02:21:54] Caller 12:  
+[02:21:54] Caller 13:  
 Yes, I was. I saw the pictures, and I don't quite understand the connection between the Phoenix, the Griffin, and the Archangel Michael. I mean, aren't those from three different you know groups of mythology? The Archangel Michael coming from the Christian mythology, and the Sphinx coming from the Egyptian mythology. I don't understand a connection between.
 
 [02:22:18] Art Bell:  
 Well, if you believe it's Egyptian, that is.
 
-[02:22:19] Caller 12:  
+[02:22:19] Caller 13:  
 Well, well, that's generally where I've seen them.
 
 [02:22:21] Art Bell:  
@@ -1437,7 +1449,7 @@ Yes. And if you haven't read my books, you should at least read his book and the
 [02:23:50] Art Bell:  
 Caller.
 
-[02:23:50] Caller 12:  
+[02:23:50] Caller 13:  
 Yeah, I understand that you say that on things you've looked at that you see this general thing, but I don't see those things in other religions, you know, such as the Vikings and you know Egyptian mythology. I've never, I don't seem to, you know.
 
 [02:24:06] Robert Ghost Wolf:  
@@ -1446,43 +1458,43 @@ Here, Native Americans talk about, and I mean both North and South America, talk
 [02:25:03] Art Bell:  
 All right, you're exactly right. West of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
-[02:25:10] Caller 13:  
+[02:25:10] Caller 14:  
 Hello, Art.
 
 [02:25:10] Art Bell:  
 Hi, where are you?
 
-[02:25:11] Caller 13:  
+[02:25:11] Caller 14:  
 In Denver.
 
 [02:25:11] Art Bell:  
 Denver. All right, you're going to have to yell at us a little bit here.
 
-[02:25:15] Caller 13:  
+[02:25:15] Caller 14:  
 Okay, no problem. Can hear now. Yeah. Okay, I'm very astounded by that Sphinx, and it's very clear, yeah, the face. I have a question though. You these pictures were taken? Two questions actually. What time of the day were these pictures and was it recently?
 
 [02:25:32] Robert Ghost Wolf:  
 In the right. They were within the last month, and they were taken at various times. I can't remember the times you took a lot of pictures. The things. But they were basically between 10 o'clock in the morning and 3:30 in the afternoon.
 
-[02:25:44] Caller 13:  
+[02:25:44] Caller 14:  
 Okay, that that kind of bothers me because I'm an avid hunter here in the Colorado area, and I've hunted up and down the Rocky Mountain area there, and southern faced mountainsides are illuminated in 180 degrees between nine o'clock and three o'clock. They're fully exposed. Are you sure that that wasn't taken earlier in the morning? Because the shadows seem to be on the left side of the face, and that would have to be before 9 o'clock in the morning.
 
 [02:26:13] Robert Ghost Wolf:  
 I wasn't up there with the camera that early, and the other thing is that we were dealing, especially with the picture of the Sphinx, an extremely overcast sky. We just had snows the day before, and that day things were slowly breaking up.
 
-[02:26:26] Caller 13:  
+[02:26:26] Caller 14:  
 Yeah, I was. That one other thing that kind you had a someone, Art, you had mentioned someone had sent in a fax. Yep. Both Sierra pine as well as piñon pine are of the genus species evergreen coniferous, and they do not grow past 12,500 feet. I think if you found trees higher than that, pine trees higher than that, you found a biological, historical thing that never has existed before. And I was wondering, is there something special about that area?
 
 [02:26:58] Art Bell:  
 Well, he did say earlier, if you heard, that it seemed warmer in that immediate area.
 
-[02:27:04] Caller 13:  
+[02:27:04] Caller 14:  
 Well, the pine trees, though that evergreen coniferous needs certain level of oxygen.
 
 [02:27:10] Art Bell:  
 Oxygen, I understand.
 
-[02:27:11] Caller 13:  
+[02:27:11] Caller 14:  
 I understand. Above 12,500 feet, that level of oxygen does not exist, and the only thing that can live up there is moss.
 
 [02:27:18] Art Bell:  
@@ -1524,43 +1536,43 @@ Yes, I was. I was. I was like, okay. It just goes to show that you never keep le
 [02:33:45] Art Bell:  
 All right, back to the lines. First-time caller line. You're on the air with Robert Ghost Wolf. Hi, hi. Where are you, sir?
 
-[02:33:52] Caller 14:  
+[02:33:52] Caller 15:  
 I'm in Houston.
 
 [02:33:54] Art Bell:  
 Houston. All right. Have you had an opportunity to view these photographs?
 
-[02:33:57] Caller 14:  
+[02:33:57] Caller 15:  
 I certainly have. And on the website, I think they're about time. It's about time something like this is going to be revealed. I'm not surprised.
 
 [02:34:08] Art Bell:  
 With regard,
 
-[02:34:09] Caller 14:  
+[02:34:09] Caller 15:  
 I know they're there.
 
 [02:34:10] Art Bell:  
 With regard to the Sphinx, is there any doubt in your mind what you're seeing?
 
-[02:34:15] Caller 14:  
+[02:34:15] Caller 15:  
 No, no, there isn't. And I'm sure that there is a lot more of these everywhere. In fact, I think I heard some something about an underwater site. I don't know if somebody published something on it. Maybe somebody could respond.
 
 [02:34:27] Art Bell:  
 I can tell you, off Okinawa.
 
-[02:34:27] Caller 14:  
+[02:34:27] Caller 15:  
 Off Okinawa. That's right. And I think there's going to probably you know there's I know that they're around. I've spent a lot of time traveling out in the west and seen some mysteries myself. I'm sure that that this will stick. That's the key is will it stick? And I think that that with the internet and you having radio at the same time, people won't be able to push things away as they used to.
 
 [02:34:54] Art Bell:  
 Well, with only yeah, with only radio, you know, if we were to come on the air and do a radio program and we were to describe this to people without having the backup of these photographs, it would be very easy to dismiss.
 
-[02:35:08] Caller 14:  
+[02:35:08] Caller 15:  
 Right, and it's easy to for things to vanish quickly and things to change quickly when you don't have instant worldwide... Now people have downloaded the pictures everywhere, and you know there's a way to for things like this to come out nowadays. And having teams of people working on it and working through, actually, you have a focal point. Or what I see is one of the most focal points in possibly history, if everybody worked together in the right way. You see what I'm saying?
 
 [02:35:42] Art Bell:  
 I agree. I agree. And I thank you for the call. Do you have any questions you want to?
 
-[02:35:46] Caller 14:  
+[02:35:46] Caller 15:  
 I have one other thing to throw in because it's just it's kind of strange, but I know it goes along the whole thing. And it's another part of this that that people haven't been talking about much is that giant bird sightings are recently. There was even a program on some cable show about a giant bird sighting, and I saw myself in the middle of the city of Houston with other witnesses, a giant bird about 18 feet tall with about 22-foot wings. And then a couple weeks later, somebody told me about another thing about a giant bird that had actually attacked a dog or something up there in the Colorado somewhere or something. And I wonder if there's any response on that. That I looked all over the internet for different kinds of things. I found a lot of different things about in Missouri a giant bird with people.
 
 [02:36:38] Art Bell:  
@@ -1572,31 +1584,31 @@ In this area, the return of the Thunderbirds. This is one of the signs of the se
 [02:36:52] Art Bell:  
 The seventh thunder. Oh, we! I really meant to cover these seven thunders tonight, but this information, these photographs, are so astounding that it's hard to get off on anything else. We will, though. Wildcard line, you're on the air with Robert Ghost Wolf. Hello.
 
-[02:37:05] Caller 15 (Ian):  
+[02:37:05] Caller 16 (Ian):  
 Hi, this is Ian in San Luis Obispo, home of the Chumash Indians.
 
 [02:37:08] Art Bell:  
 Yes, sir.
 
-[02:37:08] Caller 15 (Ian):  
+[02:37:08] Caller 16 (Ian):  
 Hi. Hi, great show, Art, and good to talk to you, Robert.
 
 [02:37:14] Robert Ghost Wolf:  
 Good to talk to you.
 
-[02:37:15] Caller 15 (Ian):  
+[02:37:15] Caller 16 (Ian):  
 Yeah, I'm really impressed with the angel Gabriel, also the hair and the wings, and it was well worth the wait, Robert. And we were waiting for a couple weeks for this.
 
 [02:37:25] Robert Ghost Wolf:  
 Thanks.
 
-[02:37:26] Caller 15 (Ian):  
+[02:37:26] Caller 16 (Ian):  
 And is I have a couple of questions for you. One is this in the San Luis Valley area of the.
 
 [02:37:34] Robert Ghost Wolf:  
 I'm not going to say.
 
-[02:37:34] Caller 15 (Ian):  
+[02:37:34] Caller 16 (Ian):  
 Okay, okay.
 
 [02:37:37] Robert Ghost Wolf:  
@@ -1605,25 +1617,25 @@ Please understand.
 [02:37:38] Art Bell:  
 And you've got to know, caller, if he were to say even roughly where it was, you're right. The world would descend. You and I both know it, right?
 
-[02:37:46] Caller 15 (Ian):  
+[02:37:46] Caller 16 (Ian):  
 And this kind of sounds like the movie The Lost Tribe of the Dog Man. Are you guys familiar with that?
 
 [02:37:52] Robert Ghost Wolf:  
 Yeah, I am. Yeah, that was places like that exist.
 
-[02:37:56] Caller 15 (Ian):  
+[02:37:56] Caller 16 (Ian):  
 Right, right. Also, Robert, are do you find a similarity between Hopi last names and Polynesian last names? I kind of see that similarity.
 
 [02:38:05] Robert Ghost Wolf:  
 I'm not familiar with Polynesian last names. I there's a lot of similarities between Hopi writings and Mayan writings and Korean writings. One of the people who went to the sites in Arizona with me, the petroglyphs and the caves that I took them to, where I took these pictures in the caves down there, was the Grand Dowmaster Master Lee from Korea. Oh yeah, and he was fascinated with the similarities.
 
-[02:38:35] Caller 15 (Ian):  
+[02:38:35] Caller 16 (Ian):  
 And the last thing, Robert, are you familiar with the sighting in May of 1996 near the Dinnebito, Rocky Ridge area of the Navajo Hopi Reservation?
 
 [02:38:46] Robert Ghost Wolf:  
 What sighting? I'm not familiar with.
 
-[02:38:47] Caller 15 (Ian):  
+[02:38:47] Caller 16 (Ian):  
 It actually made a couple of major newspapers. Supposedly, two Navajo women on disputed land were visited by two beings. The
 
 [02:39:00] Robert Ghost Wolf:  
@@ -1638,31 +1650,31 @@ There are some strange bureaucratic folk that would like to find out how I know 
 [02:40:09] Art Bell:  
 No. All right, east of the Rockies, you're on the air with Robert Ghost Wolf and Art Bell. Good morning.
 
-[02:40:15] Caller 16 (Cynthia):  
+[02:40:15] Caller 17 (Cynthia):  
 Good morning. I'm Cynthia from Connecticut.
 
 [02:40:18] Art Bell:  
 Hi, Cynthia.
 
-[02:40:19] Caller 16 (Cynthia):  
+[02:40:19] Caller 17 (Cynthia):  
 I enjoy your show, and I'm looking at the photographs, and I was curious to know the photograph that you label as graffiti. Do you have any sense of what that writing means, Robert?
 
 [02:40:31] Robert Ghost Wolf:  
 It's someone's name.
 
-[02:40:33] Caller 16 (Cynthia):  
+[02:40:33] Caller 17 (Cynthia):  
 It's someone's name.
 
 [02:40:34] Robert Ghost Wolf:  
 Yeah, in a lot of these sites, you know, they when they find out where they are,
 
-[02:40:40] Caller 16 (Cynthia):  
+[02:40:40] Caller 17 (Cynthia):  
 Yeah.
 
 [02:40:40] Robert Ghost Wolf:  
 They come in with their Krylon spray cans and they write their names and the kind of graffiti you see on the sides of trains and things.
 
-[02:40:49] Caller 16 (Cynthia):  
+[02:40:49] Caller 17 (Cynthia):  
 Water. I mean, are you saying this is modern graffiti or ancient graffiti?
 
 [02:40:54] Robert Ghost Wolf:  
@@ -1674,37 +1686,37 @@ Modern then.
 [02:41:00] Robert Ghost Wolf:  
 So it's modern, but there's other places where, at that particular site, where things are a lot more recent, and this is another reason why we just can't let these things be known until there's some measure or some program where the people get together and say, "Hey, we have to protect this stuff because our records are here." You know, the West is an incredible treasure house of information. With the amount of sites, I mean, I've seen ancient cities that people don't even know about, where they inhabited three hundred, five hundred people, and the sides of cliffs where they had chambers and pictures of the goddess and lunar wheels and sacred geometry that were done thousands and thousands of years ago. And I personally concur precisely with Zecharia and with Richard C. Hoagland on the fact that these places are well over 2,000 years old. But most people aren't ready to swallow that.
 
-[02:41:59] Caller 16 (Cynthia):  
+[02:41:59] Caller 17 (Cynthia):  
 I can understand that. Now, the archangel Gabriel is was that something that that appeared almost sculpted, or would you consider that more of a natural formation, or how are you interpreting that?
 
 [02:42:15] Robert Ghost Wolf:  
 Well, there are formations in the native understanding that are created by spirit, and there are creations, formations that have been created by beings from other places. I've seen evidence in a lot of other places where there was obvious laser use in the sculpting of the stone. There's a certain texture to the way the laser moves through stone. I've worked with it a couple of times with contemporary things. I didn't see evidence of that here, but all I can say about what I saw was it wasn't an accident.
 
-[02:42:55] Caller 16 (Cynthia):  
+[02:42:55] Caller 17 (Cynthia):  
 And then, what makes you interpret that as the archangel Gabriel?
 
 [02:42:59] Art Bell:  
 It's just a name. It looked like that, and so he just gave it a name. And people are getting to carry it. Maybe it's Fred. Maybe it's Fred. Yeah, I mean, when you look at these photographs, what, ma'am? Forget the names. What do you conclude you're looking at?
 
-[02:43:14] Caller 16 (Cynthia):  
+[02:43:14] Caller 17 (Cynthia):  
 I do see something that appears very angelic-looking, and to be in stone is even more incredible.
 
 [02:43:23] Art Bell:  
 So I guess that's why he gave it the name he gave it because it looks like what you think it looks like.
 
-[02:43:28] Caller 16 (Cynthia):  
+[02:43:28] Caller 17 (Cynthia):  
 Yeah, I thought there was some more mythological background to that
 
 [02:43:33] Art Bell:  
 No,
 
-[02:43:34] Caller 16 (Cynthia):  
+[02:43:34] Caller 17 (Cynthia):  
 Yes because it's very intriguing.
 
 [02:43:36] Art Bell:  
 Oh yes, all right. Thank you very much, and take care. Wildcard line, you're on the air with Robert Ghost Wolf.
 
-[02:43:42] Caller 17 (Francisco):  
+[02:43:42] Caller 18 (Francisco):  
 Yeah, this is Francisco in Reno, Art. Robert, this is an amazing photograph I'm looking at. I'm looking at him on Art's page right now, and I was wondering if I could play devil's advocate for a moment. Is it possible that there's another photograph like these anywhere else that could be compared to them?
 
 [02:44:00] Art Bell:  
@@ -1713,13 +1725,13 @@ You're asking whether anybody else has taken a photograph of the same.
 [02:44:03] Robert Ghost Wolf:  
 It's entirely possible. There's a lot of people in the world.
 
-[02:44:07] Caller 17 (Francisco):  
+[02:44:07] Caller 18 (Francisco):  
 You know, I mean...
 
 [02:44:07] Art Bell:  
 But do we know of any? No.
 
-[02:44:09] Caller 17 (Francisco):  
+[02:44:09] Caller 18 (Francisco):  
 Right.
 
 [02:44:09] Robert Ghost Wolf:  
@@ -1734,43 +1746,43 @@ No.
 [02:44:11] Art Bell:  
 No. All right.
 
-[02:44:13] Caller 17 (Francisco):  
+[02:44:13] Caller 18 (Francisco):  
 Okay. Because I'm looking at the art, you know, the angel Gabriel, and you can see the wings, and you can see, I guess, those are hands in front. And looks like it.
 
 [02:44:21] Robert Ghost Wolf:  
 It's holding something. It could be a book. It could be a harp. It's because of the horizontal lines. I'm assuming it's some sort of a book or some sort of a tablet.
 
-[02:44:32] Caller 17 (Francisco):  
+[02:44:32] Caller 18 (Francisco):  
 Oh, okay. Because you know, it is. It is a little blurred, but you know, it is still very clear. So you know, there's no real detail.
 
 [02:44:40] Art Bell:  
 What about the Sphinx? Do you see anything other than the Sphinx there?
 
-[02:44:44] Caller 17 (Francisco):  
+[02:44:44] Caller 18 (Francisco):  
 Well, you know, it looks like paws or that that black dark in the front foreground.
 
 [02:44:50] Art Bell:  
 Yes, but I'm talking about the main feature, the face of the Sphinx.
 
-[02:44:55] Caller 17 (Francisco):  
+[02:44:55] Caller 18 (Francisco):  
 Uh huh.
 
 [02:44:56] Art Bell:  
 Do you see the symmetrical?
 
-[02:44:58] Caller 17 (Francisco):  
+[02:44:58] Caller 18 (Francisco):  
 Oh yeah, you can see the face exactly.
 
 [02:45:00] Art Bell:  
 Yeah, okay.
 
-[02:45:00] Caller 17 (Francisco):  
+[02:45:00] Caller 18 (Francisco):  
 It looks like the face on Mars.
 
 [02:45:02] Art Bell:  
 Yeah, thank you very much. That's exactly what it looks like. Thank you. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
-[02:45:10] Caller 18:  
+[02:45:10] Caller 19:  
 Yeah, hi, Robert. Art. I live in Southwest Colorado, and I just wanted to ask a couple of questions. Obviously, there is something here. I don't know that you know everybody will get to every picture, but Robert, could you give us the exact dates that you were up there?
 
 [02:45:27] Art Bell:  
@@ -1779,19 +1791,19 @@ That I'm sure he can do.
 [02:45:31] Robert Ghost Wolf:  
 It was in the beginning of March.
 
-[02:45:32] Caller 18:  
+[02:45:32] Caller 19:  
 The beginning of March, so the first weekend of March.
 
 [02:45:35] Robert Ghost Wolf:  
 Like the first week, ten days. Yeah.
 
-[02:45:36] Caller 18:  
+[02:45:36] Caller 19:  
 Well, there's a couple of things that I'm sure that this is there, and I'm sure this is not a doctored photo of any kind. I just have a real question since I live here about the elevation, which I think is much lower than what you may have thought. And during the weekend that you'd mentioned, there was a real pretty good blizzard and snowstorm.
 
 [02:46:00] Robert Ghost Wolf:  
 I'm aware of that.
 
-[02:46:02] Caller 18:  
+[02:46:02] Caller 19:  
 And I just he was in that storm. The rocks and everything just don't look like they're covered with enough snow, especially at the altitude that you're thinking it might be at. Well, there should be a lot more.
 
 [02:46:15] Robert Ghost Wolf:  
@@ -1800,19 +1812,19 @@ There was a lot of snow on. I
 [02:46:18] Art Bell:  
 Caller, caller, caller. Pause. Take a deep breath and pause, and let him answer.
 
-[02:46:22] Caller 18:  
+[02:46:22] Caller 19:  
 Okay.
 
 [02:46:23] Robert Ghost Wolf:  
 There was a lot of snow on certain sides of the mountain, and there was a lot of snow on the way to where I was going. And it took us some major delays to get to where we were going. It drove through some areas that had some pretty deep snow. And the strange anomaly about where we went is it was fairly warm. And one morning there was like a 14-inch snowfall, and two days later it was gone.
 
-[02:46:49] Caller 18:  
+[02:46:49] Caller 19:  
 Well, I mean, it certainly looks like there's some good snow melt where these were taken. It sort of looks to me like all three of the photos were taken from the same direction, but maybe I'm just fooled by the shadows. But it seems to me like it would be much below 14,000. And the other thing about the 14,000 peaks, they're pretty heavily traveled, especially in the summertime, when there you know would not be any snow on the ground because there's a circuit that a lot of people in Colorado like to climb and claim that they've climbed all of the 14,000-foot peaks you know in the state.
 
 [02:47:29] Art Bell:  
 He's saying, I believe he said it could be as low as ten.
 
-[02:47:31] Caller 18:  
+[02:47:31] Caller 19:  
 Yeah, I just feel like it's probably a lot lower. And the other thing on the direction, if you're saying like some of the pictures face the southwest, I don't know of any peaks that would face south in Colorado that would face anywhere but New Mexico if it was facing south.
 
 [02:47:58] Art Bell:  
@@ -1821,13 +1833,13 @@ Robert,
 [02:47:58] Robert Ghost Wolf:  
 Well, there's no way that I could tell, except by looking at compass reading.
 
-[02:48:03] Caller 18:  
+[02:48:03] Caller 19:  
 Right, and you're talking about something, you know,
 
 [02:48:07] Art Bell:  
 Caller. Caller, you're going to have to hold on if you want to. We're at the bottom of the hour. You want to hang tight?
 
-[02:48:11] Caller 18:  
+[02:48:11] Caller 19:  
 Sure.
 
 [02:48:11] Art Bell:  
@@ -1857,31 +1869,31 @@ Well, what I am going to say is that I was there. These photographs were taken. 
 [02:52:47] Art Bell:  
 All right, all right. Let me bring this caller back. Caller, you're back on the air again. Do you want to continue with what you were your line of question?
 
-[02:52:54] Caller 18:  
+[02:52:54] Caller 19:  
 Well, sure. And I'm really not calling to try and debunk anything. I think that the comments that Robert just made go a long way to answering the questions that I had. To me, obviously, because I live here in Colorado, it doesn't seem to be the right altitude, and it doesn't seem to be, you know, have the kind of snow coverage that if you said you took this yesterday, it would be still hard for me to believe because the kind of snow coverage at 14,000 or whatever, you could come back in two months and it would still be more than what's in these photos. You might remember back to the jet crash, you know, up around Eagle that they had such you know a tough time getting the pilot's body out.
 
 [02:53:36] Art Bell:  
 They sure did.
 
-[02:53:37] Caller 18:  
+[02:53:37] Caller 19:  
 That's the kind of conditions that you're going to face at the altitude that he was originally talking about. So I, you know, if it's exactly what you say it is, you know, certainly it maybe has powers to keep the snow melted.
 
 [02:53:50] Art Bell:  
 Based on the photographs as you see them, sir.
 
-[02:53:55] Caller 18:  
+[02:53:55] Caller 19:  
 Uh huh.
 
 [02:53:56] Art Bell:  
 Can you imagine what would happen if we were to give the actual altitude and location? Can you imagine what would happen?
 
-[02:54:02] Caller 18:  
+[02:54:02] Caller 19:  
 Well, I think that just because of the questions that I've raised, that's why it's imperative that there needs to be some sort of scientific proof or verification. Because, but
 
 [02:54:13] Art Bell:  
 I mean, yes. What I'm saying is, though, just based on what you see, can you imagine what would occur if he were to disclose where this is?
 
-[02:54:20] Caller 18:  
+[02:54:20] Caller 19:  
 Oh, well, I tend to give people a bit more credit. I don't know that there would be as much damage and looting as maybe you guys have referred to. I think it could be a great, important find for the world.
 
 [02:54:31] Art Bell:  
@@ -1893,13 +1905,13 @@ I travel a lot of strange planes, and I see a lot of strange things, and talk ab
 [02:55:07] Art Bell:  
 Robert. I've seen it again and again and again. And regarding snow, I understand that the other day it snowed in Israel. It did. As a matter of fact, it did. It not only snowed a little; it snowed a lot. It was remarkable. Sign of things to come. First time caller line, you're on the air with Robert Ghost Wolf. Hi.
 
-[02:55:27] Caller 19 (Dave):  
+[02:55:27] Caller 20 (Dave):  
 Hello. This is Dave in Cleveland.
 
 [02:55:29] Art Bell:  
 Hi, Dave.
 
-[02:55:29] Caller 19 (Dave):  
+[02:55:29] Caller 20 (Dave):  
 How you doing? My first thought is I'm very glad this is going out over your program, Art. And my question to Mister Ghost Wolf is: Is there any way to get a scientific person or team to this location to verify the exact date of these of this location, so that there would be a less likely occurrence of individuals trying to defame you or the sites here in this area?
 
 [02:56:00] Robert Ghost Wolf:  
@@ -1908,43 +1920,43 @@ I think that eventually the hope of myself and some of the people involved is th
 [02:56:25] Art Bell:  
 Yes. So this is just the breaking news, as it were.
 
-[02:56:29] Caller 19 (Dave):  
+[02:56:29] Caller 20 (Dave):  
 Yes.
 
 [02:56:29] Art Bell:  
 All right.
 
-[02:56:30] Caller 19 (Dave):  
+[02:56:30] Caller 20 (Dave):  
 I'm very relieved that it's coming out of your program, Art, because otherwise I don't think we'd hear a word.
 
 [02:56:35] Art Bell:  
 Well, you can be pretty sure of that. All right, thank you. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.
 
-[02:56:41] Caller 20 (Mike):  
+[02:56:41] Caller 21 (Mike):  
 Hi, Mike in Berkeley, listening to you on KGO.
 
 [02:56:45] Art Bell:  
 Yes, Mike.
 
-[02:56:45] Caller 20 (Mike):  
+[02:56:45] Caller 21 (Mike):  
 I believe one of your past or one of the previous callers was mentioning the San Luis Valley in southern Colorado, and I'd just like to vouch for the strange things that do happen in Colorado. There's a book out by a gentleman Christopher O'Brien called the Mysterious Valley, and he documents the cattle mutilations. Supposedly, a crystal skull was found there. There's glowing balls of light. Very, very frequently, the Taos hum can be heard there. And so, I would just like to say Taos hum all the way in Colorado. Yes, sir. The San Luis Valley extends from northern New Mexico in Tetrahedron Land all the way up into Colorado.
 
 [02:57:31] Art Bell:  
 All right. Appreciate the call. Okay. Thank you, and take care. East of the Rockies, you're on the air with Robert Ghost Wolf.
 
-[02:57:38] Caller 21:  
+[02:57:38] Caller 22:  
 Hello. Hello. Is this me?
 
 [02:57:39] Art Bell:  
 Yep. Only you know that for sure, but it sounds like you.
 
-[02:57:41] Caller 21:  
+[02:57:41] Caller 22:  
 Okay. Yeah, I'm just listening to real audio feed on the internet, catching your show that way,
 
 [02:57:45] Art Bell:  
 I see. Are you also able to see the photographs?
 
-[02:57:49] Caller 21:  
+[02:57:49] Caller 22:  
 Yes, I am. I was wondering. People were saying that you know could be very easy to find a site like this in the mountains because of the obviousness of the formations in the rock. Well, I've been in Colorado quite a few times myself, and hiking around in the mountains, it's like you can look at a face of rock from one angle and not really see anything except a face of rock. But once you catch it at the right angle, I mean, it's right there as clear as day. And I'm sure that millions of people have hiked through this location and probably thought nothing of it because their angle was just another rock face. My primary question was with the petroglyphic carving.
 
 [02:58:30] Art Bell:  
@@ -1953,31 +1965,31 @@ Wait a minute before you go on to the petroglyphs, Robert, you were there, we we
 [02:59:00] Robert Ghost Wolf:  
 Yes, they do. It's not like going to a place like Sedona where you see things that from one angle look like something and then from the other angle don't look like anything. Also, you know when you do go by these kinds of places, even when you go by where the petroglyphs are, a lot of it has to do with where your mindset is. It's like if you're all agitated and you're all full of anxieties, you can walk right by fifty petroglyphs and not see them.
 
-[02:59:23] Caller 21:  
+[02:59:23] Caller 22:  
 Definitely.
 
 [02:59:24] Robert Ghost Wolf:  
 And all of a sudden you get into a certain space and like you turn around and you go, wow, this is the same rock I was just looking at, and they sort of come out. Well, I would assume. Or one of the terms I like to use is it lights up. You know, it's like you lit it up and you can see it now.
 
-[02:59:37] Caller 21:  
+[02:59:37] Caller 22:  
 There's a certain vibe that it emanates in order to bring it to your attention as well.
 
 [02:59:41] Art Bell:  
 Yeah, I would assume. You wanted to ask about the petroglyphs?
 
-[02:59:43] Caller 21:  
+[02:59:43] Caller 22:  
 Yeah, so I was wondering what some of the petroglyphic carvings that are in the lower images. Did you notice what the depths were in the stone carving? Were there any significant depths, or were most of them shallow scratches, or what was the texture of those?
 
 [03:00:00] Robert Ghost Wolf:  
 Most of them were shallow scratches. There were some forms of Ogham writing that were carved much deeper, but they didn't. For whatever reason, probably because of the camera I was using, I didn't have a zoom lens here or things. We had a zoom lens when we were in the Rockies, but we dropped it and it broke. But it's I couldn't make those come out, and those were really deep. They were like a half an inch deep. These were typical petroglyphs that weren't carved or etched that deeply. Well, a lot of them were paint.
 
-[03:00:33] Caller 21:  
+[03:00:33] Caller 22:  
 Ah, very similar to some of the cave and rock paintings in Wisconsin.
 
 [03:00:37] Robert Ghost Wolf:  
 Yes, and their colors. That they're one of the things that was remarkable to me about the petroglyphs was some of the colors that you could still see the flakes on the paint. I mean, there were some brilliant tones there. There were some turquoises and pinks and greens and violets, that blues that I haven't seen before.
 
-[03:00:57] Caller 21:  
+[03:00:57] Caller 22:  
 I can see some of the patterns are very reminiscent of the effigy mound structures along the Mississippi River. Don't want to research on those. There's a lot of turtles and looks like some lizard type things.
 
 [03:01:11] Robert Ghost Wolf:  
@@ -1986,43 +1998,43 @@ Well, they're really quite remarkable petroglyphs because they verify a lot of p
 [03:01:30] Art Bell:  
 There will be a great deal of interpretation, I'm sure, done over the next few days and weeks by the audience. The stories of the flood are incredible. There, sure. West of the Rockies, you're on the air with Robert Ghost Wolf. Hello.
 
-[03:01:43] Caller 22:  
+[03:01:43] Caller 23:  
 Good evening, Art. Good evening, Robert.
 
 [03:01:46] Robert Ghost Wolf:  
 Good evening.
 
-[03:01:47] Caller 22:  
+[03:01:47] Caller 23:  
 A few things, real quick, because I know we're getting toward the end of things.
 
 [03:01:51] Art Bell:  
 All right, where are we from?
 
-[03:01:54] Caller 22:  
+[03:01:54] Caller 23:  
 Earlier, you had said,
 
 [03:01:54] Art Bell:  
 Sir, where? Hold it, hold it, hold it. Where are you?
 
-[03:01:55] Caller 22:  
+[03:01:55] Caller 23:  
 I'm in Sacramento.
 
 [03:01:56] Art Bell:  
 And have you seen these photographs?
 
-[03:01:58] Caller 22:  
+[03:01:58] Caller 23:  
 Absolutely. And they're incredible. They're apt. I mean, I think people are getting hung up on the terms that Robert gave them because he just anointed them with terms that he was compelled with, and so people are going there and they're looking for a sphinx. And in regard to the people that couldn't make it out or said they couldn't see it, you might want to, or let's advise them to look to the side of the rock where the face is on the side and not directly straight on. Look, trying to make something out of the shadows directly straight on. Right. If you look to the side of the rock, it's absolutely perfectly crystal clear. And the other thing that I really quick wanted to say was earlier. Art, you had said `wolflodge.com`, and it's `wolflodge.org`.
 
 [03:02:45] Art Bell:  
 Thank you.
 
-[03:02:47] Caller 22:  
+[03:02:47] Caller 23:  
 And very rare to correct Art Bell. And the other, but the question I had for Robert, and I'm really curious. Do you, feel that because the elders had this knowledge and because you found other aspects to these discoveries about the Stargate, as you talk about on your site, do you think that there was any kind of derailment for mankind because of the genocide of the Native Americans?
 
 [03:03:30] Robert Ghost Wolf:  
 Yes, I do. Could you? I think that we lost a lot of very valuable information during a time of incredible zealous ignorance. But it's not the first time we've gone through that. So this is not about casting blame. It's about realizing what might have gone wrong.
 
-[03:03:48] Caller 22:  
+[03:03:48] Caller 23:  
 I understand that. I don't mean to suggest blame. I mean it was a tragedy, of course. But I guess what the heart of my question is is, did it affect the time factor in us reaching a particular destiny or greater knowledge? Did it slow us down, or did it derail us, or did it take us onto a different path?
 
 [03:04:14] Robert Ghost Wolf:  
@@ -2043,61 +2055,61 @@ But now we are moving into a place where we are starting to see the oneness of s
 [03:05:42] Art Bell:  
 You know, we're woefully short on time. We might be able to fit a couple more in. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
-[03:05:50] Caller 23 (Lucy):  
+[03:05:50] Caller 24 (Lucy):  
 Hi, Art.
 
 [03:05:50] Art Bell:  
 Yes, where are you?
 
-[03:05:51] Caller 23 (Lucy):  
+[03:05:51] Caller 24 (Lucy):  
 This is Lucy in San Antonio.
 
 [03:05:53] Art Bell:  
 Hi, Lucy.
 
-[03:05:54] Caller 23 (Lucy):  
+[03:05:54] Caller 24 (Lucy):  
 Hi, I am so excited.
 
 [03:05:55] Art Bell:  
 You've seen the photographs, I take it.
 
-[03:05:57] Caller 23 (Lucy):  
+[03:05:57] Caller 24 (Lucy):  
 Oh yeah, and they're very clear to see.
 
 [03:05:58] Art Bell:  
 Yes, they are.
 
-[03:06:00] Caller 23 (Lucy):  
+[03:06:00] Caller 24 (Lucy):  
 But I believe you know if you want to see it, if you're open to see it, you know you'll see it. But the angel, the archangel,
 
 [03:06:09] Art Bell:  
 Yes,
 
-[03:06:09] Caller 23 (Lucy):  
+[03:06:09] Caller 24 (Lucy):  
 I believe that the way he named it was just quite appropriate because I see Gabriel more as a messenger than a gatekeeper.
 
 [03:06:21] Art Bell:  
 Well, there sure is a message here.
 
-[03:06:23] Caller 23 (Lucy):  
+[03:06:23] Caller 24 (Lucy):  
 Yeah, I believe so. I think the whole thing is a sign and a message, especially since there's a correlation between the Sphinx and Orion. Okay. Do you understand?
 
 [03:06:35] Art Bell:  
 Oh yes, clearly.
 
-[03:06:36] Caller 23 (Lucy):  
+[03:06:36] Caller 24 (Lucy):  
 Do you understand what the Orion and the constellation and how the Bible talks about the Mazzaroth?
 
 [03:06:41] Art Bell:  
 You're talking to somebody who's been interviewing Richard C. Hoagland for years.
 
-[03:06:45] Caller 23 (Lucy):  
+[03:06:45] Caller 24 (Lucy):  
 Okay, yeah. Well, you know, there's a whole connection. The Bible says that the heavens declare his glory, and that's what the constellations are. Orion speaks of the coming one, the one of light. So I think what you're seeing here is a message. And when he talked about the seven thunders, Revelation talks about the seven thunders, and each one is a message.
 
 [03:07:08] Art Bell:  
 I believe they would be the seven seals.
 
-[03:07:12] Caller 23 (Lucy):  
+[03:07:12] Caller 24 (Lucy):  
 No, these thunders are going to be messages given by angels. I that's how I interpret it.
 
 [03:07:18] Art Bell:  

@@ -1371,13 +1371,28 @@ I've researched quite a long time this subject, and I think he's absolutely 100%
 Yeah.
 
 [01:59:07] Caller 23 (Morning Star):  
-So I'll listen up to hear. Thank you. Good night.
+So I'll listen off the air. Thank you. Good night.
 
-[01:59:10] Robert Morning Sky:  
-Good night. Thank you again. It's always for me, and is my prejudice. It's always so, heartening to find someone else who is of a primitive society who supports what we're doing. So thank her very very much. I am not sufficiently knowledgeable of this individual that she spoke of to be able to make a comment, and so with great apologies, I I simply can't answer. All right,
+[01:59:10] Art Bell:  
+Good night.
+
+[01:59:11] Robert Morning Sky:  
+Thank you again. It's always for me, and this is my prejudice. It's always so, heartening to find someone else who is of a primitive society who supports what we're doing. So thank her very very much. I am not sufficiently knowledgeable of this individual that she spoke of to be able to make a comment, and so with great apologies, I I simply can't answer.
 
 [01:59:34] Art Bell:  
-All right. East of the Rockies, you're on the air with Robert Morning Sky. Hello. Hi. Oh, I can barely hear you, ma'am.
+All right.
+
+[01:59:34] Robert Morning Sky:  
+I don't know.
+
+[01:59:35] Art Bell:  
+All right. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
+
+[01:59:39] Caller 24:  
+Hi.
+
+[01:59:40] Art Bell:  
+Oh, I can barely hear you, ma'am.
 
 [01:59:41] Caller 24:  
 It's very in Minneapolis.
@@ -1386,10 +1401,10 @@ It's very in Minneapolis.
 Okay, you're going to have to yell at us, I guess.
 
 [01:59:46] Caller 24:  
-Oh. Well, I have so many questions, Robert. First of all, I want to say, I haven't studied or done research on the things that you're talking about, but I've developed a worldview that I feel is you know similar to what you're talking about, and you know to me it has led to political activism and has led to you know trying to do things to you know to protect the people that I care about, which are the people who are in the position that I'm in. So I kind of want to ask you about that. You know, what do we do given that all of this is true? You know, given
+Uh-oh. Well, I have so many questions, Robert. First of all, I want to say, I haven't studied or done research on the things that you're talking about, but I've developed a worldview that I feel is you know similar to what you're talking about, and you know to me it has led to political activism and has led to you know trying to do things to you know to protect the people that I care about, which are the people who are in the position that I'm in. So I kind of want to ask you about that. You know, what do we do given that all of this is true? You know, given the-
 
 [02:00:25] Art Bell:  
-The. All right, that that is a good question. What do we do, given that all of this is true? What what what is the path that you advise?
+All right, that that is a good question. What do we do, given that all of this is true? What what what is the path that you advise?
 
 [02:00:34] Robert Morning Sky:  
 My immediate reaction is, you know, that it is such a a oh why this is a really good question. There is so much that is involved. So many different groups, organizations, societies, the myriad-it's a dummy corporation inside a dummy corporation, et cetera, et cetera. But basically, I think if we look at the overall view, and again, again, I'm really oversimplifying here. But the power that controls the planet, whether one deems it terrestrial or extraterrestrial, the power that controls this planet are in the hands of a very precious few. And the way in which they succeed is that we, the general public, are taught to accept and never question and never challenge. We are not taught, in fact, to use our minds-the very gift which, if everyone believes in a god, we are given a mind which we are then not permitted to use. The problem is we're taught to accept, and so my immediate reaction is accept nothing, challenge everything. I agree with Mr. Hancock. I I will. Yeah, I meant... As a matter of fact, I meant to come back to that. But I I will go a step further, and as I used to say in all my workshops, accept nothing, challenge everything. Up is down, black is white, and everything you've ever been taught is a lie. One of the things that we had put in the Second Coming conspiracy papers is a linguistic study that shows, in fact, that the very earliest terms applied to male and female have been reversed. And so, without getting into it in depth, the those human beings who we today refer to as male, in the very ancient societies, that individual was a female. In other words, the sex roles, the names, the appellations have been reversed.
@@ -2004,23 +2019,35 @@ Okay. All right. Thank you. Thank you, and have a good morning, West of the Rock
 [02:37:56] Caller 40 (Sparkster):  
 Hello, Robert. This is the Sparkster.
 
-[02:37:59] Art Bell:  
+[02:37:59] Robert Morning Sky:  
 Hey, Sparkster. How you doing, guy?
 
 [02:38:02] Caller 40 (Sparkster):  
 Hey, pretty good. Hey, what you doing? Talking about this, and then all of a sudden leaving. You're kind of dropping a bomb on us all.
 
 [02:38:13] Robert Morning Sky:  
-Sparksters are very good friends. Someone who was actually very instrumental in my beginning this lecture tour about a year and a half ago. I got-I got to tell you, Sparky-that that is a-that's a question that is tormenting me, and I look forward to sitting down with you and talking about it. I'll tell you what I'm most concerned about. I don't want my daughter to lose her father. Absolutely. And if if if you, if your listeners, if anybody out there has a way, and and certainly aren't the possibility of a truly demented publisher who would be willing to take these works and to put them in print so that I could pack away. You know, if anyone is is from someone, please, and I really could use the help. But at this point, this argument with this automobile is awfully persuasive that I need to at least as I am doing now get out of the public eye. I'm going to continue to write so long as public support is there. But
+Sparkster's a very good friend, someone who was actually very instrumental in my beginning this lecture tour about a year and a half ago. I got-I got to tell you, Sparky-that that is a-that's a question that is tormenting me, and I look forward to sitting down with you and talking about it. I'll tell you what I'm most concerned about. I don't want my daughter to lose her father.
+
+[02:38:33] Caller 40 (Sparkster):  
+Absolutely.
+
+[02:38:33] Robert Morning Sky:  
+And if if if you, if your listeners, if anybody out there has a way, and and certainly aren't the possibility of a truly demented publisher who would be willing to take these works and to put them in print so that I could pack away. You know, if anyone is is from someone, please, and I really could use the help. But at this point, this argument with this automobile is awfully persuasive that I need to at least as I am doing now get out of the public eye. I'm going to continue to write so long as public support is there. But you know, it's-
 
 [02:39:11] Art Bell:  
-You know, it's well. Let me tell you this. There, I interviewed a man who wrote a book called The Turner Diaries. Oh yes, yes, I'm familiar. He found a publisher. You can find one.
+Well, let me tell you this. There, I interviewed a man who wrote a book called The Turner Diaries.
+
+[02:39:19] Robert Morning Sky:  
+Oh yes, yes, I'm familiar with-
+
+[02:39:20] Art Bell:  
+He found a publisher. You can find one.
 
 [02:39:24] Caller 40 (Sparkster):  
 Yeah. All right. One more thing.
 
 [02:39:25] Art Bell:  
-Yes.
+Yes, sir.
 
 [02:39:25] Caller 40 (Sparkster):  
 Just for the listeners out there, there's an old saying: when the student is ready, the teacher will appear. And and I think that goes with belief systems throughout. Until we're breaking paradigms as we go day to day by day by day. And Robert is really true, is speaking truth, and this is up to the individual to do their research on this to find their individual truth because there is no smoking gun in any of this. And I thank you for having the show, and Robert, thanks a lot for coming on.

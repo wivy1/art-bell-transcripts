@@ -340,10 +340,16 @@ Yeah. So, do I believe it? An interesting question. Absolute belief? No, because
 Right on. Yeah, I believe it as well.
 
 [00:28:40] Art Bell:  
-All right. Thank you very much. Thank you, and take care. Wildcard line, you're on the air. Good morning.
+All right.
+
+[00:28:40] Caller 5:  
+Thank you very much.
+
+[00:28:41] Art Bell:  
+Thank you, and take care. Wildcard line, you're on the air. Good morning.
 
 [00:28:45] Caller 6:  
-How are you?
+Hey, Art. How are you?
 
 [00:28:47] Art Bell:  
 I'm all right.

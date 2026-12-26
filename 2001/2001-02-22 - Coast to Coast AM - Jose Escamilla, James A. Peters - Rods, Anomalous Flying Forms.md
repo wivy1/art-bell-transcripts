@@ -1646,7 +1646,10 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 You know, I play this for certain people who should be very careful of the games they play. There's something on the website down below the moving images of the rods and the still photographs of the rods that you've got to see. 1,000-year-old rock drawings of rod shapes from Argentina. After you've seen the rods and you look at these photographs, you're going to go, "My God, look at that! They were drawing photographs of rods way back then." There can be no mistaking it. It's on the same page. Just go down a little lower. It'll blow your mind. Jose Escamilla and his discovery of rods, in my opinion, should receive some sort of very serious scientific prize. And before it's over, he will receive that prize. Also with us, James A. Peters, gentlemen, welcome back.
 
 [01:47:29] James A. Peters:  
-Thank you very much. Thank you.
+Thank you very much.
+
+[01:47:30] Jose Escamilla:  
+Thank you.
 
 [01:47:31] Art Bell:  
 First of all, and I'm going to jump around a little bit because I just can't help it. I've got to get all this early, while we're still early into the show, so I'm sure everybody gets it. But these photographs from Argentina, these rock, the petroglyphs from Argentina, 1,000 years old. You know them to be about 1,000 years old.
@@ -3683,7 +3686,13 @@ No, that's all right. As an eyewitness, if that's what you saw, once you've chec
 Oh, okay, sure thing.
 
 [03:24:59] Art Bell:  
-All right, sir. Thank you. Thank you. That's skyfish at `pacbell.net`. Wildcard line, you're on the air with the Rod Guys. Hi.
+All right, sir. Thank you.
+
+[03:25:00] Caller 18 (Mike):  
+Night. Thank you.
+
+[03:25:01] Art Bell:  
+That's skyfish at `pacbell.net`. Wildcard line, you're on the air with the Rod Guys. Hi.
 
 [03:25:07] Caller 19 (Hollywood Bob):  
 Hello. This is Hollywood Bob here.

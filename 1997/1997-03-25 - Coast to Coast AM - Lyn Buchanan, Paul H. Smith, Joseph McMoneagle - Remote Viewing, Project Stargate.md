@@ -1709,13 +1709,28 @@ All right.
 I guess I included my three. Thank you very much.
 
 [02:38:35] Art Bell:  
-All right. Thank you. Thank you, ma'am. Wildcard line, you're on the air with Lyn Buchanan. Hello.
+All right.
+
+[02:38:36] Lyn Buchanan:  
+All right, thank you.
+
+[02:38:36] Art Bell:  
+Thank you, ma'am. Wildcard line, you're on the air with Lyn Buchanan. Hello.
 
 [02:38:40] Caller 6 (Kate):  
 Oh, hello, Mr. Buchanan.
 
-[02:38:42] Art Bell:  
-How are you? Where Where are you, ma'am?
+[02:38:42] Lyn Buchanan:  
+How are you?
+
+[02:38:43] Art Bell:  
+Where-
+
+[02:38:43] Caller 6 (Kate):  
+Oh-
+
+[02:38:43] Art Bell:  
+Where are you, ma'am?
 
 [02:38:44] Caller 6 (Kate):  
 Oh, yeah. I'm Kate, and I'm in suburban Chicago.
@@ -2476,7 +2491,19 @@ Yes, looking up. Wonder it is.
 Huh. All right, my friend. Well, I suspect you're going to have a lot of email to answer, and this will keep you busy for a while. It has been a distinct pleasure, Lyn, and we will do it again one day if you're up for it.
 
 [03:34:05] Lyn Buchanan:  
-I have really enjoyed it. I don't get the Art Bell show because I live in a very steep little valley, and our local radio station has the wattage of light bulb, and I've really enjoyed this.
+I have really enjoyed it. I don't get the Art Bell show because I live in a very steep little valley, and our local radio station has the wattage of a light bulb.
+
+[03:34:15] Art Bell:  
+Light bulb.
+
+[03:34:15] Lyn Buchanan:  
+And I've really enjoyed this.
 
 [03:34:17] Art Bell:  
-Thank you, Lyn. Thank you. Take care. That's Lyn Buchanan, everybody, and I'm sorry, but the clock dictates we must go. So, go we shall. Good night.
+Thank you, Lyn.
+
+[03:34:19] Lyn Buchanan:  
+Thank you.
+
+[03:34:19] Art Bell:  
+Take care. That's Lyn Buchanan, everybody, and I'm sorry, but the clock dictates we must go. So, go we shall. Good night.
