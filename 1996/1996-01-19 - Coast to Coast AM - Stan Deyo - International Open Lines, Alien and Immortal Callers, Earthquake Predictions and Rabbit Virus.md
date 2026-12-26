@@ -139,7 +139,13 @@ Interesting.
 Ooh, yeah. Oh, yes, very interesting.
 
 [00:32:55] Caller 2:  
-I always thought that it had something to do with centrifugal force and like the mass of different particles. Like if you figure that that Venus, if you took some of the carbon dioxide from Venus and put it on Mars, and some of the water from Mars and put it on Venus, and here we are smack dab in the middle with the perfect amount for life.
+I always thought that it had something to do with centrifugal force and like the mass of different particles. Like if you figure that that Venus, if you took some of the carbon dioxide from Venus and put it on Mars, and some of the water from Mars and put it on Venus, and here we are smack dab in the middle
+
+[00:33:15] Art Bell:  
+Yep.
+
+[00:33:15] Caller 2:  
+With the perfect amount for life.
 
 [00:33:15] Art Bell:  
 Well, for our life.
@@ -148,7 +154,7 @@ Well, for our life.
 For our life.
 
 [00:33:18] Art Bell:  
-It is very egotistical to imagine that life can only be based as we are based. There may be carbon based life.
+It is very egotistical to imagine that life can only be based as we are based. There may be carbon-based life.
 
 [00:33:25] Caller 2:  
 And also, the satellite that saw those planets that are possibly capable of sustaining life.

@@ -1186,7 +1186,7 @@ Oh yes, please.
 [00:44:26] Caller 10 (Mark):  
 Okay, it was about seven months ago. It was at a horse stud farm that out a little ways from Brisbane on the northeast coast of Queensland. There were about nine horses that came down with this unknown virus.
 
-[00:44:42] Art Bell:  
+[00:44:42] Ken Goddard:  
 Was it a lung infection?
 
 [00:44:43] Caller 10 (Mark):  
@@ -1196,25 +1196,85 @@ Yeah, it was a lung infection.
 Did I have it about right when I said it? Because I think I read it in a news release. It dissolved the lungs.
 
 [00:44:51] Caller 10 (Mark):  
-Yeah, yeah. And the guy that that died from it, his name was Vic Rail. He's a famous horse trainer there, but his assistant, his lady friend, she hasn't come down with it yet, and she was as close to those animals as he was. And one other thing about the rabbits, too. Yes, sir. I'm from Australia. Yes, sir. The island was only about 50 kilometers off of the coast of South Australia, right? Where the CSIRO, which is a government laboratory department, were working on this rabbit virus. Yes. And so it got unleashed into onto the mainland. And mind you, they had been using myxomatosis for a long time, but the rabbits had become immune to it. Right. And they were actually not hundreds of thousands. I'm talking millions and millions of rabbits. Oh yes. In proportion that we're doing severe damage. Oh,
+Yeah, yeah. And the guy that that died from it, his name was Vic Rail. He's a famous horse trainer there, but his assistant, his lady friend, she hasn't come down with it yet, and she was as close to those animals as he was. And one other thing about the rabbits, too.
+
+[00:45:11] Art Bell:  
+Yes, sir.
+
+[00:45:11] Caller 10 (Mark):  
+Because I'm from Australia.
+
+[00:45:13] Art Bell:  
+Yes, sir.
+
+[00:45:13] Caller 10 (Mark):  
+The island was only about 50 kilometers off of the coast of South Australia.
+
+[00:45:19] Art Bell:  
+Right.
+
+[00:45:20] Caller 10 (Mark):  
+Where the C-I-R-S-O, which is a government laboratory department, were working on this rabbit virus.
+
+[00:45:30] Art Bell:  
+Yes.
+
+[00:45:30] Caller 10 (Mark):  
+And so it got unleashed into, onto the mainland. And mind you, they had been using myxomatosis for a long time, but the rabbits had become immune to it.
+
+[00:45:42] Art Bell:  
+Right.
+
+[00:45:43] Caller 10 (Mark):  
+And they were actually not hundreds of thousands. I'm talking millions and millions of rabbits. Oh yes. In proportion that we're doing severe damage. Oh,
 
 [00:45:52] Art Bell:  
-There's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, "Who cares?" Well, it
+There's no question about it. But if it can make it to 50 miles, then I speculated a mosquito can get on an airplane and make it here. Now, if all the rabbits here in the U.S. were to die, somebody might say, "Who cares?"
 
-[00:46:07] Caller 10 (Mark):  
-Sounds like there may be a 1, 3, 5% of the population that can develop an immunity. Also, I haven't heard that part yet. Yeah, well, I don't know, but there were people up there, and the health authorities and everything in Queensland, I know for sure because it was a big news item for several weeks. really did some heavy duty stuff. They were going around in biological suits and all kinds of stuff, trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it. Absolutely, that's scary. Yeah, it is scary.
+[00:46:07] Ken Goddard:  
+Oh, well, it sounds like there may be a 1, 3, 5% of the population that can develop an immunity also. I haven't heard that part yet.
+
+[00:46:17] Caller 10 (Mark):  
+Yeah, well, I don't know, but there were people up there, and the health authorities and everything in Queensland, I know for sure because it was a big news item for several weeks, really did some heavy-duty stuff. They were going around in biological suits and all kinds of stuff,
+
+[00:46:36] Ken Goddard:  
+Sure.
+
+[00:46:37] Caller 10 (Mark):  
+Trying to figure out exactly what that was and how come it did jump species from the first infected mass of horses into the human trainers that died from it.
+
+[00:46:49] Art Bell:  
+Yeah, you're darn right.
+
+[00:46:50] Ken Goddard:  
+Absolutely, that's scary.
+
+[00:46:51] Caller 10 (Mark):  
+Yeah, it is scary.
 
 [00:46:52] Art Bell:  
-All right, thank you very much for the call. It is, it is, it is frightening, and it's like Mother Nature is bad enough by herself. What I'm worried about is these guys working in these labs. Not like you, Ken.
+All right, thank you very much for the call.
+
+[00:46:53] Caller 10 (Mark):  
+All right, thank you.
+
+[00:46:55] Art Bell:  
+It is, it is, it is frightening, and it's like Mother Nature is bad enough by herself. What I'm worried about is these guys working in these labs. Not like you, Ken, 'course.
 
 [00:47:07] Ken Goddard:  
-Well, we got
+Well, we got a lab.
 
 [00:47:10] Art Bell:  
-A lab. I know, but putting together, and I just know what's going on, Ken? I mean, you look at what we were doing 40 years ago-the kind of experiments. If you simply come forward to today and imagine the kind of experiments going on
+I know, but putting together, and I just know what's going on, Ken. I mean,
 
-[00:47:25] Ken Goddard:  
-Genetically, well, keep in mind that we allow people to patent these genetic designs, which is more of an incentive to experiment.
+[00:47:16] Ken Goddard:  
+Mm-hmm.
+
+[00:47:17] Art Bell:  
+You look at what we were doing 40 years ago-the kind of experiments. If you simply come forward to today and imagine the kind of experiments going on genetically.
+
+[00:47:26] Ken Goddard:  
+Well, keep in mind that we allow people to patent these genetic designs, which is more of an incentive to experiment.
 
 [00:47:33] Art Bell:  
 All right, good. Hold it right there. We'll be right back.

@@ -1894,13 +1894,31 @@ We used to have a piano on the porch when I was young, and it was a screened-in 
 Yeah,
 
 [01:51:00] Caller 15 (Marty):  
-And I did. She was at a distance, so I really didn't pay any attention. But within a few minutes, she was at our door, and we lived in a. It had a fence around the property. She had come through the fence and was standing at the screen door, looking at me. And then I noticed her, and I stopped. Of course, suddenly stopped playing the piano, and she said, "May I come in?" And I said, "Yes." And she came in. She came over to the piano and sat down beside me.
+And I did. She was at a distance, so I really didn't pay any attention. But within a few minutes, she was at our door, and we lived in a. It had a fence around the property. She had come through the fence and was standing at the screen door, looking at me.
+
+[01:51:17] Art Bell:  
+Mm.
+
+[01:51:17] Caller 15 (Marty):  
+And then I noticed her, and I stopped. Of course, suddenly stopped playing the piano, and she said, "May I come in?" And I said, "Yes." And she came in. She came over to the piano and sat down beside me.
 
 [01:51:28] Art Bell:  
-And she knocked out some jazz like a five fingered person could never do, right? Yeah, well, I guess a six fingered come in handy for that. I'm ruining your story, Dave. I mean, did she really knock out quite a tune there?
+And she knocked out some jazz like a five-fingered person could never do, right? Yeah, well, I guess a sixth finger'd come in handy for that. I'm ruining your story. I mean, did she really knock out quite a tune there?
 
 [01:51:40] Caller 15 (Marty):  
-Well, you know, she sat down and she started talking to me, and I could not take my eyes off her. She was so beautiful. I mean, she was just. I mean, her skin was so perfect. She was just so beautiful, and then she asked me, you know, if how long I'd had lessons or what. Of course, I said I'm just playing, you know, pretending, and she said, "Well, would you like for me teach you something?" And I said, "Sure, I would love that," you know. And she played something that was so, you know, I mean, it sounded like, you know, Bach or something.
+Well, you know, she sat down and she started talking to me, and I could not take my eyes off her. She was so beautiful.
+
+[01:51:48] Art Bell:  
+Ah.
+
+[01:51:48] Caller 15 (Marty):  
+I mean, she was just... I mean, her skin was so perfect. She was just so beautiful, and then she asked me, you know, if how long I'd had lessons or what. Of course, I said I'm just playing, you know, pretending.
+
+[01:52:02] Art Bell:  
+Mm.
+
+[01:52:02] Caller 15 (Marty):  
+And she said, "Well, would you like for me teach you something?" And I said, "Sure, I would love that," you know. And she played something that was so, you know, I mean, it sounded like, you know, Bach or something.
 
 [01:52:15] Art Bell:  
 Yes.
