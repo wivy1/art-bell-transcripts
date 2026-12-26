@@ -986,10 +986,16 @@ Very good. As long as you did not tell them in advance, that's a very important 
 Okay, but now that's- it was incredible when I found out later, and another friend that I had told that I did this was on the phone with us. The three of us were on the phone, and it came, it sort of unfolded. But what I wanted to ask you, and Art had Richard Hoagland on, and I asked him when he was on about the Viking lander on Mars and how specific questions about the arm that was supposedly jammed.
 
 [01:19:56] Robert Monroe:  
-Yeah,
+Yes.
 
 [01:19:56] Caller 6:  
-And I actually had the experience that I went in 1978 to Mars and found that the arm was jammed and that I unjammed it.
+And I actually had the experience that I went in 1978 to Mars-
+
+[01:20:01] Art Bell:  
+Mm-hmm.
+
+[01:20:01] Caller 6:  
+And found that the jam- the arm was jammed and that I unjammed it.
 
 [01:20:06] Robert Monroe:  
 Hey, that's very good.

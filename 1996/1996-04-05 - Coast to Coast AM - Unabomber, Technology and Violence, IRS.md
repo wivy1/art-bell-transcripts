@@ -663,7 +663,13 @@ Yes, it would.
 Well, there you are. Your what if is a pretty good one. Could it be used to manipulate people? Sure, of course. After all, let's face it: religion, for the good or the bad, and I'm not saying which right now. Probably both at times, manipulates people in their actions, in their thinking. So would that be powerful? Yes, potentially it would. In this modern technological age, though, if it was a projection, it would be you know very quickly proven to be exactly that. Now, if an image appeared that they could not prove was being projected, now you've got something. How would people react to that? I don't know. I have no idea. First-time caller line, you're on the air. Hi.
 
 [00:56:19] Caller 12 (Brian):  
-Hello, Art. Hello. Hi, this is Brian.
+Hello, Art.
+
+[00:56:20] Art Bell:  
+Hello.
+
+[00:56:21] Caller 12 (Brian):  
+Hi, this is Brian.
 
 [00:56:21] Art Bell:  
 Hi, Brian.
@@ -696,10 +702,16 @@ No, what I was asking was any of the good international ones. You see, domestica
 Okay, that's great idea. But could I talk about one other subject real quick?
 
 [00:57:23] Art Bell:  
-Okay,
+Mm-hmm.
 
 [00:57:23] Caller 12 (Brian):  
-I'd like to talk about that beating in California of that illegal alien.
+Okay, I'd like to talk about that beating in California
+
+[00:57:27] Art Bell:  
+Yes.
+
+[00:57:27] Caller 12 (Brian):  
+Of that illegal alien.
 
 [00:57:28] Art Bell:  
 Yes.

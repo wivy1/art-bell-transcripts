@@ -619,7 +619,13 @@ All right, you'll link to it. All right, Terry, thank you so much for coming on 
 Yes, well, thank you. It was nice talking to you.
 
 [00:37:10] Art Bell:  
-Good night, Terry. That's Terry Major, folks, who was there on the spot at the time, and you just heard the eyewitness testimony. With a little bit of luck, we'll get the photographs up. You've already got one up, Richard.
+Good night.
+
+[00:37:10] Richard C. Hoagland:  
+Thanks, Terry.
+
+[00:37:11] Art Bell:  
+That's Terry Major, folks, who was there on the spot at the time, and you just heard the eyewitness testimony. With a little bit of luck, we'll get the photographs up. You've already got one up, Richard.
 
 [00:37:25] Richard C. Hoagland:  
 Yeah, from one of the guys that was in the truck with him, which is a view overlooking Turret Peak. I think it's Turret Peak. It's very close, and shows the clearness and shows the clouds wispy in the distance, but it's blue sky up above.

@@ -1226,10 +1226,10 @@ Yes.
 Welcome to the program. Morning, Ron. In the middle of breaking news, apparently. Yes, I heard that, Richard.
 
 [01:48:10] Richard C. Hoagland:  
-Well, you're a geologist. You have now about 24 hours to take a look at these things. Am I whistling Dixie,
+Well, you're a geologist. You have now about 24 hours to take a look at these things. Am I whistling Dixie, or-
 
 [01:48:16] Ron Nicks:  
-Or let me briefly just explain something to the listeners, very quickly how I came across these things. Richard asked, told me, he said, I've got some photos. You need to look at these photos on the Ames site on the computer. When I got an opportunity to look, I couldn't find them. We've already heard about that. I said, Richard, what's going on? There's nothing up there to look at. There's no Twin Peaks. He says, look, he said, you're right. He said, so he produced the stuff. So the photos that I'm looking at are exactly the same photos that are on his website. That's all I've had access to.
+Let me, let me briefly just explain something to the listeners, very quickly how I came across these things. Richard asked, told me, he said, I've got some photos. You need to look at these photos on the Ames site on the computer. When I got an opportunity to look, I couldn't find them. We've already heard about that. I said, Richard, what's going on? There's nothing up there to look at. There's no Twin Peaks. He says, look, he said, you're right. He said, so he produced the stuff. So the photos that I'm looking at are exactly the same photos that are on his website. That's all I've had access to.
 
 [01:48:43] Art Bell:  
 All right, these photographs were, according to Richard, on the Mars Pathfinder site. Yes. And for what period of time were they there, Richard?
@@ -1999,14 +1999,17 @@ That's right.
 [02:40:34] Ron Nicks:  
 You got to look at the edges, like they did. You got to look at the coloration changes, trace edges down, and then looks at look at changes in slope, follow the angles, and it all of a sudden it becomes like. Well, now how do you get natural stuff like that?
 
+[02:40:49] Art Bell:  
+Yeah.
+
 [02:40:49] Richard C. Hoagland:  
 Now wait, wait.
 
 [02:40:50] Ron Nicks:  
 That's where I am.
 
-[02:40:51] Richard C. Hoagland:  
-Let's be clear that semantically we're all on the same page.
+[02:40:50] Richard C. Hoagland:  
+Let's be- let's be clear that semantically we're all on the same page.
 
 [02:40:54] Ron Nicks:  
 Yes.
