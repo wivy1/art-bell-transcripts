@@ -1598,7 +1598,7 @@ Oh, you mean the in-house courses.
 Yes, sir.
 
 [04:47:08] Edward A. Dames:  
-Oh. We taught doctors and professionals that course. That was $4500.00 for nine days and that did not include lodging. This covers more than that and it's a permanent record. You can go back, replay the tape, and that's something that my students, in class, couldn't do. They had to take notes fast and furious and then do the work.
+Oh. We taught doctors and professionals that course. That was $4,500.00 for nine days and that did not include lodging. This covers more than that and it's a permanent record. You can go back, replay the tape, and that's something that my students, in class, couldn't do. They had to take notes fast and furious and then do the work.
 
 [04:47:48] Art Bell:  
 Okay, caller? Take care. First-time caller line you're on the air with Major Ed Dames and Art Bell. Hi.

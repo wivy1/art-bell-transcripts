@@ -1199,7 +1199,7 @@ Uh, after my sighting - a lot of other people in my little community of Pahrump 
 Zecharia Sitchin talks about, um, another planet that is part of our solar system. Only it's on an elliptical path.
 
 [01:36:34] Caller 11:  
-The name of the planet is Marduk. And they are the Nordics. That's how I am kind of piecing it together. Uhm, their, the planet comes in and near the planet Earth every 3600 years, and it's due back about the year 2011 to 2013.
+The name of the planet is Marduk. And they are the Nordics. That's how I am kind of piecing it together. Uhm, their, the planet comes in and near the planet Earth every 3,600 years, and it's due back about the year 2011 to 2013.
 
 [01:36:53] Randolph Winters:  
 Hum Hum. That's interesting. That might be the folks I'm goin' to be waiting at Tiwanaku for.
