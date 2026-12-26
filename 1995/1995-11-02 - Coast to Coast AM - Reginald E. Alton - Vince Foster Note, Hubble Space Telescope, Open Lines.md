@@ -2948,13 +2948,13 @@ No.
 Same as Hoppy Heidelberg, 55 years old. Yeah. He was one of the grand jurors, and he was thrown off because he said that there's a lot of evidence that's being covered up by the government of a grand conspiracy of many more people than the two that they've arrested.
 
 [03:07:51] Art Bell:  
-Well, I would say that grand juror might have been out of line. Without... I
+Well, I would say that grand juror might have been out of line. Without...
 
 [03:07:59] Caller 32:  
-don't... he says in the article, I'm reading it here, it says, I don't... he says...
+He says, I don't... He says in the article, I'm reading it here, it says, I don't... He says, I just want the truth out.
 
 [03:08:03] Art Bell:  
-I didn't want to prove it. Yeah, but it is not for an individual grand juror to get up proclaiming conspiracies and blah, blah, blah. It is for the grand juror to sit there and receive evidence and decide whether indictments are justified based on that evidence.
+It is not... Yeah, but it is not for an individual grand juror to get up proclaiming conspiracies and blah, blah, blah. It is for the grand juror to sit there and receive evidence and decide whether indictments are justified based on that evidence.
 
 [03:08:19] Caller 32:  
 They refuse to show the evidence. He says there's considerable, considerable evidence that there were more than two people involved, and that should have been presented. And the the families of the

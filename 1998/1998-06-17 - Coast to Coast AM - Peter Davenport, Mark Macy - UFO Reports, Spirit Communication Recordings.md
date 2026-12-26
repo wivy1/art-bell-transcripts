@@ -1961,7 +1961,13 @@ Uh huh. First of all, I love your show and happy belated birthday.
 Thank you. Thank you. I'm glad it's over. Okay. Where are you?
 
 [02:59:35] Caller 12 (Nasser):  
-I'm in San Antonio, Texas. Okay. And my name is Nasser, and I'm a foreign student here from Pakistan.
+I'm in San Antonio, Texas.
+
+[02:59:37] Art Bell:  
+Okay.
+
+[02:59:37] Caller 12 (Nasser):  
+And my name is Nasser, and I'm a foreign student here from Pakistan.
 
 [02:59:41] Art Bell:  
 Yes, sir.
@@ -1970,10 +1976,10 @@ Yes, sir.
 And I'm doing electrical engineering, and you would be amazed how many people I talk to engineers, and none of them, most of them, they don't understand the concept of time. I mean, theoretically, I understand it too. Like you know, Einstein said it. But do you think? And your guest, that future exists, like you know, past exists?
 
 [03:00:07] Art Bell:  
-Well, let me throw that one around a little bit with Mark. Mark, what do you think about the nature of
+Well, let me throw that one around a little bit with Mark. Mark, what do you think about the nature of time?
 
 [03:00:17] Mark Macy:  
-Time? The way I, the way I've concluded it to be, from their perspective on the other side, is that they don't look at life on Earth as a sequential series of events the way we do. They see things unfolding in a way that's difficult to understand. And one of our spirit colleagues told us that the most difficult thing she had to contend with as a scientist after she died was to view time as a bodily substance, now that's a that that really I had to think about that for several days. When they perceive our lives on Earth, they don't see it as a sequential event of growing up, getting older. They look at as a bodily substance, which I still don't understand exactly. But I'm trying to grasp that myself and understand the meaning of. I think for us to try to understand the timeless reality they live in is almost impossible, based on the time based because of the time based understanding we have of life here on Earth. It's so ingrained in us that it's really difficult to at this point to expand into a broader view of the way reality truly is.
+The way I, the way I've concluded it to be, from their perspective on the other side, is that they don't look at life on Earth as a sequential series of events the way we do. They see things unfolding in a way that's difficult to understand. And one of our spirit colleagues told us that the most difficult thing she had to contend with as a scientist after she died was to view time as a bodily substance, now that's a that that really I had to think about that for several days. When they perceive our lives on Earth, they don't see it as a sequential event of growing up, getting older. They look at as a bodily substance, which I still don't understand exactly. But I'm trying to grasp that myself and understand the meaning of. I think for us to try to understand the timeless reality they live in is almost impossible, based on the time based because of the time based understanding we have of life here on Earth. It's so ingrained in us that it's really difficult to at this point to expand into a broader view of the way reality truly is.
 
 [03:01:27] Art Bell:  
 All right, wildcard line. You're on the air with Mark Macy. Hi.

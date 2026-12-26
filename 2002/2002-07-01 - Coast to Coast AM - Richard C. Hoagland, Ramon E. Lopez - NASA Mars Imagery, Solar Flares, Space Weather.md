@@ -284,19 +284,19 @@ Well, we wanted more stereo of Cydonia. We wanted the tunnels. Remember the glas
 Is more stereo of Cydonia justified? In other words, are we still arguing about whether it's artificial or whether it's, you know, a constructed artifact?
 
 [00:24:42] Richard C. Hoagland:  
-Well, a number of people are. I mean, we aren't because we've got an enormous amount of coverage of Cydonia, but there are some lighting angles and some geometry angles that would really help nail down some questions. The cliff, for instance, the tetrahedral pyramid over on the rim of that crater, the one that so that that's still
+Well, a number of people are. I mean, we aren't because we've got an enormous amount of coverage of Cydonia, but there are some lighting angles and some geometry angles that would really help nail down some questions. The cliff, for instance, the tetrahedral pyramid over on the rim of that crater, the one that
 
-[00:25:00] Art Bell:  
-The
+[00:24:59] Art Bell:  
+So that, that's still the top...
 
-[00:25:01] Richard C. Hoagland:  
-All excited about
+[00:25:00] Richard C. Hoagland:  
+Ed Dames is all excited about?
 
 [00:25:01] Art Bell:  
-Right. It's still the top of your list.
+Right. It's still the top of your list. Cydonia is...
 
 [00:25:04] Richard C. Hoagland:  
-Cydonia is still the top of our list.
+The top of our list, yeah.
 
 [00:25:04] Art Bell:  
 Okay, right.

@@ -153,13 +153,17 @@ Uh huh.
 [00:07:11] Art Bell:  
 And I'm just wondering what what you discern.
 
-What value is it? Yes, what do you discern from it?
+[00:07:13] Joy Gilbert:  
+What value is it?
+
+[00:07:14] Art Bell:  
+Yes, what do you discern from it?
 
 [00:07:16] Joy Gilbert:  
-Yeah, I use it to fulfill my purpose. My experience is that when the beings came to me and told me it's time to remember, I remembered that I'd taken form in this dimension in order serve creation with a specific task, which is what they told me specifically, that my job was to activate those whose time it is to remember. So, when I'm with people, I don't really, even though I'm carrying on a conversation with them, my experience is that my relationship with them is cellular. It's energy. It has nothing to do with what I'm sharing with on the level of the word, if you will. However, we live in a culture and a society that that is very intellectual and is trying to assess and determine what's happening with these beings and why they're here and why are they so prevalent and how how so many people are being abducted and what does that mean to me and how does that affect my life? And you know, and and what
+Yeah, I use it to fulfill my purpose. My experience is that when the beings came to me and told me it's time to remember, I remembered that I'd taken form in this dimension in order serve creation with a specific task, which is what they told me specifically, that my job was to activate those whose time it is to remember. So, when I'm with people, I don't really, even though I'm carrying on a conversation with them, my experience is that my relationship with them is cellular. It's energy. It has nothing to do with what I'm sharing with on the level of the word, if you will. However, we live in a culture and a society that that is very intellectual and is trying to assess and determine what's happening with these beings and why they're here and why are they so prevalent and how how so many people are being abducted and what does that mean to me and how does that affect my life? And you know, and and what happens?
 
 [00:08:18] Art Bell:  
-Happened? Those are supposed to be all my questions.
+Those, those are supposed to be all my questions.
 
 [00:08:20] Joy Gilbert:  
 I'm sorry. How does it happen? I don't know. You see how it happens.

@@ -393,25 +393,31 @@ Very, very mixed. We get reports of all these things, and it's hard to nail them
 Do you think Bigfoot would regard modern man as a predator?
 
 [00:40:14] Ray Crowe:  
-I'm sure every animal does if he was capable of regarding man as a predator. I'm sure many instances where people have taken pot shots at him. As a matter of fact, we've often wondered, well, gee, what would be the attitude of a Bigfoot with a . shell in his shoulder towards white people then poor I
+I'm sure every animal does if he was capable of regarding man as a predator. I'm sure many instances where people have taken pot shots at him. As a matter of fact, we've often wondered, well, gee, what would be the attitude of a Bigfoot with a .22 shell in his shoulder towards white people then?
 
 [00:40:33] Art Bell:  
-Mean very very poor very
+Poor.
+
+[00:40:33] Ray Crowe:  
+Or, I mean, hunters.
+
+[00:40:33] Art Bell:  
+Very, very poor. Very...
 
 [00:40:34] Ray Crowe:  
-Right uh huh and every now and then I do get unsubstantiated reports where these things are actually hurting people but those reports are just really tough to substantiate. Well what advice would
+Right uh huh and every now and then I do get unsubstantiated reports where these things are actually hurting people but those reports are just really tough to substantiate.
 
-[00:40:46] Art Bell:  
-You? Well that was
+[00:40:45] Art Bell:  
+Well, what advice would you give...
 
 [00:40:46] Ray Crowe:  
-A bear that
+Well, that was a bear that hurt him.
 
 [00:40:47] Art Bell:  
-Hurt him. Okay what advice would you give somebody if you actually in the woods or wherever else even out in the open encountered one of these creatures? Treat it like
+Okay, what advice would you give somebody if you actually in the woods or wherever else even out in the open encountered one of these creatures?
 
 [00:40:55] Ray Crowe:  
-Any other wild animal especially a bear but don't run away study it like even if you run from a bear or any wild animal there's a good chance they'll chase you whereas if you just stand still and ignore them or look the other way don't stare them in the eyes but take in all the detail you can This is. It'll be a unique experience if you run across one of these creatures.
+Treat them like any other wild animal especially a bear but don't run away study it like even if you run from a bear or any wild animal there's a good chance they'll chase you whereas if you just stand still and ignore them or look the other way don't stare them in the eyes but take in all the detail you can This is. It'll be a unique experience if you run across one of these creatures.
 
 [00:41:19] Art Bell:  
 And try to remember what you can as a good witness.

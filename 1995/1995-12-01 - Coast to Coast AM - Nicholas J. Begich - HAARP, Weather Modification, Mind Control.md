@@ -59,10 +59,10 @@ Wait, wait a minute. Slow up. You're even starting to lose me. I understand the 
 Right.
 
 [00:15:31] Art Bell:  
-The
+The process of modulation.
 
 [00:15:31] Nicholas J. Begich:  
-Process. What they're using is a radio frequency transmitter in Alaska. It's a very high frequency transmitter, radio frequency transmitter, but it generates a very large amount of energy. What it, what in a sense does. What they in fact call them, the military calls them ionospheric heaters, because they generate so much power. But what they do is on the Earth they convert electricity to radio frequency and then through an antenna array.
+What, what they're using is a radio frequency transmitter in Alaska. It's a very high frequency transmitter, radio frequency transmitter, but it generates a very large amount of energy. What it, what in a sense does. What they in fact call them, the military calls them ionospheric heaters, because they generate so much power. But what they do is on the Earth they convert electricity to radio frequency and then through an antenna array.
 
 [00:16:00] Art Bell:  
 I've seen photographs of it. By the way, it is how what kind of space? All these dipoles they have set up on the ground. I've seen the photographs; they're incredible. How many of them are there? How much space does this encompass?
@@ -1056,10 +1056,10 @@ Oh, that I was just going to tell them, if you get a chance, watch a science fic
 Same idea. All right, thank you, thank you very much for the call. East of the Rockies, you're on the air with Doctor Nick Begich. Hello.
 
 [02:05:49] Caller 9:  
-Yeah, I wanted to say if you direct the beam towards Moscow, accidentally on wrong frequencies, can the mood swings make it so bad that they fire nuclear weapons
+Yeah, I wanted to say if you direct the beam towards Moscow, accidentally on wrong frequencies, can the mood swings make it so bad that they fire nuclear weapons at us?
 
 [02:05:59] Art Bell:  
-At us? Well, I suppose you wouldn't want to irritate the Russians any more than you had to. Would be the answer to that. Whether you cause them to fire nuclear weapons, I think is a very different kind of question, impossible to answer. West of the Rockies, you're on the air with Doctor. Would have been Wildcard Line. You're on the air with Doctor. Nick Begich. Hi.
+Well, I suppose you wouldn't want to irritate the Russians any more than you had to. Would be the answer to that. Whether you cause them to fire nuclear weapons, I think is a very different kind of question, impossible to answer. West of the Rockies, you're on the air with Doctor. Would have been Wildcard Line. You're on the air with Doctor. Nick Begich. Hi.
 
 [02:06:21] Caller 10 (Downtown Dave):  
 Hello. How's it going tonight? This is Downtown Dave in Anchorage, Alaska.

@@ -592,10 +592,10 @@ They know.
 They know. They know. They know full well, and that's the darkest secret of their life.
 
 [01:16:58] Art Bell:  
-The
+The dark, indeed.
 
 [01:16:58] Malachi Martin:  
-Dark, indeed. That sets them apart from wife, or husband, or lover, or mistress, or brother, or sister.
+And that, that sets them apart from wife, or husband, or lover, or mistress, or brother, or sister.
 
 [01:17:06] Art Bell:  
 And you say you have seen these people. You know these people when you see them.

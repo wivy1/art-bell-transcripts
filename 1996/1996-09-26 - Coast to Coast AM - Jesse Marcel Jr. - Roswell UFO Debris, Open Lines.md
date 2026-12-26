@@ -239,16 +239,16 @@ And I did try to confirm that we saw the same things. We remember the same thing
 Whatever it was, it was not English.
 
 [00:14:29] Jesse Marcel Jr.:  
-No, no. You know, when I first saw it, I thought, you know, I was a little kid. You know, I thought, wow, this is a look like hieroglyphics. And then, but when you look at it, no, it wasn't hieroglyphics either. It was, well, like geometric symbols of some kind. And I know the Air Force is trying to say, well, this was a flower pattern on some Scotch tape on some boltswood that was used to fix tinfoil to the boltswood. Well, no, it wasn't Scotch tape with flowers on it. I would know that, and I knew what Balsa wood was. I built stick models all the time, and
+No, no. You know, when I first saw it, I thought, you know, I was a little kid. You know, I thought, wow, this is a look like hieroglyphics. And then, but when you look at it, no, it wasn't hieroglyphics either. It was, well, like geometric symbols of some kind. And I know the Air Force is trying to say, well, this was a flower pattern on some Scotch tape on some balsa wood that was used to fix tinfoil to the balsa wood. Well, no, it wasn't Scotch tape with flowers on it. I would know that, and I knew what balsa wood was, 'cause I built stick models all the time, and...
 
 [00:15:03] Art Bell:  
-This
+This was metal?
 
 [00:15:03] Jesse Marcel Jr.:  
-Was metal, not Balsa wood.
+Not balsa wood.
 
 [00:15:04] Art Bell:  
-This was metal.
+This was metal?
 
 [00:15:05] Jesse Marcel Jr.:  
 This was metal. Yes.
@@ -3036,10 +3036,10 @@ I know, and and probably President Clinton is going to get a Nobel Peace Prize f
 Yeah, exactly. And same, let's look at Haiti and Northern Ireland. I mean, this is all. It's this Clinton is just an amazing thing. It's just imagery, you know. It's all. It seems like that's all this guy's interested in is delaying the inevitable
 
 [02:36:30] Art Bell:  
-With a
+Well...
 
 [02:36:30] Caller 30 (Russell):  
-Bunch of smoke and mirrors. There's no substance to any of his policies.
+with a bunch of smoke and mirrors. There's no substance to any of his policies.
 
 [02:36:35] Art Bell:  
 Yes, there is. I don't look. I don't fault him for trying in Bosnia. I would fault him for not trying. And any president would have had to have tried. I mean, you know, we have some responsibility. I know that to go in there and try to prevent a Holocaust, try to prevent genocide.

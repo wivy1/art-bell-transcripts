@@ -1177,25 +1177,22 @@ There have been in the last 24 hours about eight major ones, anywhere at least t
 So those are running on the Big Island and south.
 
 [01:29:56] Stan Deyo:  
-It's south of the island in the sea. That you know the island that or the submerged volcano about three thousand. What's the name of that one? Oh, I could have told you two seconds ago.
+It's south of the island in the sea. That you know the island that or the submerged
 
-[01:30:11] Caller 16 (Michael):  
-Well,
+[01:30:02] Caller 16 (Michael):  
+Right, new island coming up.
+
+[01:30:02] Stan Deyo:  
+volcano about three thousand. What's the name of that one?
+
+[01:30:05] Caller 16 (Michael):  
+Oh, I could have told you two seconds ago.
 
 [01:30:11] Stan Deyo:  
-If
+Well, if you think of it, interrupt.
 
-[01:30:11] Caller 16 (Michael):  
-You
-
-[01:30:11] Stan Deyo:  
-Think of
-
-[01:30:12] Caller 16 (Michael):  
-It,
-
-[01:30:12] Stan Deyo:  
-Interrupt.
+[01:30:12] Art Bell:  
+Now, I...
 
 [01:30:12] Caller 16 (Michael):  
 I'm curious about something. Why were what's the the waves that they were talking about in Tahiti? I mean, we're also getting waves here, not as big as they're talking about in Tahiti, but we've been we've had some some real nice six eight foot waves going the last few days.
@@ -3048,10 +3045,10 @@ Right.
 So if it was pinging, how could it suddenly stop?
 
 [02:47:23] Caller 45 (Bob):  
-There's too many. There's a lot of inconsistencies, and I really, I really feel for those families that are having to go through this. That it's just totally. Of
+There's too many. There's a lot of inconsistencies, and I really, I really feel for those families that are having to go through this. That it's just totally...
 
 [02:47:33] Art Bell:  
-Course, now they've got the black boxes, so I, I would hope for everybody's sake that if there is information, and there should be important information to glean from them, that we get it quickly.
+Of course, now they've got the black boxes, so I, I would hope for everybody's sake that if there is information, and there should be important information to glean from them, that we get it quickly.
 
 [02:47:47] Caller 45 (Bob):  
 Okay. Well, it's just the caveat that they threw on the news that they're hoping they can get some stuff out is what it amounts to. So they even leaving themselves an out in the event that they're damaged or to such a point where they can't even.
@@ -3720,19 +3717,37 @@ Ah,
 Go out there and become a union organizer then.
 
 [03:10:33] Caller 55:  
-But I think that you know, you you guys are the right wing is being and and the Republicans are much too successful. Yeah. Because it's like a snowball, and it's when I see that the wealth is so unequally distributed, there's a you know. No, no, no, no,
+But I think that you know, you you guys are the right wing is being and and the Republicans are much too successful.
+
+[03:10:42] Art Bell:  
+Yeah.
+
+[03:10:42] Caller 55:  
+Because it's like a snowball, and it's when I see that the wealth is so unequally distributed, there's a... you know,
+
+[03:10:50] Art Bell:  
+No, no, no, no,
+
+[03:10:51] Caller 55:  
+it's terrible.
 
 [03:10:51] Art Bell:  
 Wait, wait, whoa, whoa, whoa. There's no distribution of wealth. We don't have. So you keep using these communist terms. We don't have, dear. We don't have a distribution. We don't have a distribution of wealth in America. We have people who earn money.
 
 [03:11:07] Caller 55:  
-Oh, we do have a distrib. It's a mass of wealth in the power of the few. Like the top 10% control 90% of the wealth. Now, what does that mean? It
+Oh, we do have a distrib... It's...
+
+[03:11:10] Art Bell:  
+No, we don't.
+
+[03:11:10] Caller 55:  
+the mass of wealth in the power of the few. Like the top 10% control 90% of the wealth. Now, what does that mean?
 
 [03:11:17] Art Bell:  
-Means they're very successful.
+It means they're very successful.
 
-[03:11:19] Caller 55:  
-Huh? Excuse me.
+[03:11:18] Caller 55:  
+You mean that... Huh? Excuse me, I'm sorry.
 
 [03:11:21] Art Bell:  
 It means they're. I mean, was it distributed to them or did they earn it?

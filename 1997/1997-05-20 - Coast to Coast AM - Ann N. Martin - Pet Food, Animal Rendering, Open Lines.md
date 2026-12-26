@@ -811,10 +811,10 @@ All right, I'm going to intersperse this now with faxes. Hey, Art, I too am an a
 Right.
 
 [00:55:13] Art Bell:  
-Have you heard stories like
+Have you heard stories like that?
 
 [00:55:15] Ann N. Martin:  
-That? Oh, definitely, definitely. In fact, a week and a half ago, I guess it was just outside of London, a dead stock removal company went to pick up a, oh, a sheep or pig or whatever, and there were dead dogs in the back.
+Oh, definitely, definitely. In fact, a week and a half ago, I guess it was just outside of London, a dead stock removal company went to pick up a, oh, a sheep or pig or whatever, and there were dead dogs in the back.
 
 [00:55:31] Art Bell:  
 Here's another one. Thanks again for another courageous exposure. Oh my God, I needed to hear this. We have five dogs and five cats. Thank heaven we live in the country. You know what, Art? My Christian neighbor told me the other day that it says somewhere in the Bible that in the last days companion animals and livestock would all go crazy and attack their owners. Maybe we are hearing here why.

@@ -2373,22 +2373,28 @@ Good to talk with you too, sir.
 Calling from Tacoma, I want to tell you that age is only the number of times the Earth has spun around since you've been dancing on it.
 
 [02:18:39] Art Bell:  
-Yeah, isn't
+Yeah.
 
 [02:18:39] Caller 32:  
-That a good saying? Made that one up myself.
+Isn't that a good saying? Made that one up myself.
 
 [02:18:43] Art Bell:  
 Very good, sir.
 
 [02:18:44] Caller 32:  
-I got another one for you. Okay. Okay. Let me think for a second. Okay.
+I got another one for you.
+
+[02:18:46] Art Bell:  
+Okay.
+
+[02:18:47] Caller 32:  
+Okay. Let me think for a second. Okay.
 
 [02:18:51] Art Bell:  
-See, you're getting older too. Ha ha
+See, you're getting older too. Ha ha ha.
 
 [02:18:53] Caller 32:  
-Ha. Yes, I am.
+Yes, I am.
 
 [02:18:54] Art Bell:  
 It's slipping away from you, sir. One little brain cell at a time.

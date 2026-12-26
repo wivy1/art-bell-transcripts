@@ -1341,17 +1341,29 @@ Do you feel plagued, Pookie? Yeah, me too. There could be a happier topic for di
 
 "Art, could you please ask your guest how long it takes for symptoms to appear after initially contracting the virus. In other words, how long is the incubation period?"
 
-Lindsey, what do you know about that? I
+Lindsey, what do you know about that?
 
 [02:23:26] Lindsey Williams:  
-Understand it's only a matter of hours, Art, and a person would have symptoms that are cold, flu-like, and then, of course, they developed into more and more drastic symptoms.
+I understand it's only a matter of hours, Art, and a person would have symptoms that are cold, flu-like, and then, of course, they developed into more and more drastic symptoms.
 
-The subject tonight has come up a number of times about airborne. I'd like to quote from Redbook. You wouldn't expect this in a periodical such as this, but it was a July 1994 edition. Since we get into the general scope of all of these different mutations, he's talking about AIDS, and the title of it was "A New AIDS Mystery." Let me just read one or two statements here. One wants to discuss them. But 688 people in the United States, some of them children, claim to have contracted AIDS without knowing how. No sex, no needles, no blood transfusions. Yes. Could there really be another means?
+The subject tonight has come up a number of times about airborne. I'd like to quote from Redbook. You wouldn't expect this in a periodical such as this, but it was a July 1994 edition. Since we get into the general scope of all of these different mutations, he's talking about AIDS, and the title of it was "A New AIDS Mystery." Let me just read one or two statements here. One wants to discuss them. But 688 people in the United States, some of them children, claim to have contracted AIDS without knowing how. No sex, no needles,
 
-Now, this same thing, I think we can take over to the Ebola scenario that we've got tonight. Where really did they get it from? And they say airborne, not airborne. Well, it sure appears to be communicable in some ways. Besides just the way that we're being told, they are. It
+[02:24:09] Art Bell:  
+So...
+
+[02:24:09] Lindsey Williams:  
+no blood transfusions.
+
+[02:24:10] Art Bell:  
+Yes.
+
+[02:24:11] Lindsey Williams:  
+Could there really be another means?
+
+Now, this same thing, I think we can take over to the Ebola scenario that we've got tonight. Where really did they get it from? And they say airborne, not airborne. Well, it sure appears to be communicable in some ways. Besides just the way that we're being told, they are.
 
 [02:24:31] Art Bell:  
-Does seem that way. All right, listen to this.
+It does seem that way. All right, listen to this.
 
 "Frankly, Art, this whole thing scares the hell out of me. I'm a research technician here at the University of Texas Medical Branch, and I work with viruses every day. Not anything like Ebola, mind you, but a common cold virus. And if this thing is truly airborne, we're in for a hell of a ride. I do tip my hat to one of Lindsey's main points. If anything's going to save us from dying from this thing, it is the immune system. If not, we'd better start finding God again real fast. Just one more thing: virus is considered to be the lowest form of life-just a piece of DNA or RNA wrapped in a capsule of protein. Isn't it ironic that a virus could be so deadly to the highest form of life?" Todd in Galveston.
 

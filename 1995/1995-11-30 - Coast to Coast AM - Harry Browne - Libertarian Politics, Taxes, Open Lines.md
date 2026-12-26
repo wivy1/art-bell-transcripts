@@ -371,13 +371,7 @@ How do you do?
 Got a couple questions for you. Number one, you asked. You said that you want to legalize drugs.
 
 [00:53:27] Harry Browne:  
-Yes, I want to end
-
-[00:53:28] Caller 1 (Brett):  
-The
-
-[00:53:28] Harry Browne:  
-Federal government's war on drugs.
+Yes, I want to end the federal government's war on drugs.
 
 [00:53:30] Caller 1 (Brett):  
 Okay. Now I have a question for you. Say, my children get addicted on drugs. Now, are is the United States government ready to pay for the rehabilitation? Is it
@@ -1166,10 +1160,10 @@ How do you feel about Mr. Dole going along with the president on what we're abou
 Well, he's compromising. He's he's a lot of the Republicans you see are very liberal. They pretend to be conservative, but they hit out always at the Democrat conservatives. But way back, like even in the '60s, you had very powerful liberal Republicans like Mr. Rockefeller and Jacob Javits, and look at Earl Warren
 
 [02:12:54] Art Bell:  
-As a
+Yeah, that's true.
 
 [02:12:54] Caller 11:  
-Supreme Court.
+as a Supreme Court...
 
 [02:12:55] Art Bell:  
 Well, you know, I've got to say this. Maybe Bob Dole, you know, really believes that this should be done, and so I guess I will just say he has missed an incredible political opportunity. If he wanted to beat President Clinton, he could have taken this and run with it, and so maybe this is what he believes, and it is very revealing of what he believes, and it really does make Mr. Browne's argument. There's damn little difference.
@@ -1645,16 +1639,19 @@ Oh yes.
 And that's exactly what I. One of the reasons why I was wanting to call you too. But anyways, I just want to first say that I agree with you on pretty much 99.9 percent of all your views, and the same thing with this libertarian business. I pretty much-I would consider myself between a conservative
 
 [02:43:52] Art Bell:  
-And a
+And a libertarian.
 
 [02:43:52] Caller 18 (Steve):  
-Libertarian.
+and a libertarian.
 
 [02:43:54] Art Bell:  
 So would I.
 
+[02:43:55] Caller 18 (Steve):  
+And anyways...
+
 [02:43:55] Art Bell:  
-And anyways, about where I am, and then I've got an odd, eclectic mix of political views. And some of them tend toward libertarianism. But as described by Mr. Browne, it's I don't, you know, it sounds so good, but I don't think that it is practical.
+It's about where I am, and then I've got an odd, eclectic mix of political views. And some of them tend toward libertarianism. But as described by Mr. Browne, it's I don't, you know, it sounds so good, but I don't think that it is practical.
 
 [02:44:18] Caller 18 (Steve):  
 Yeah, I agree with you too. We do need things like the FDA, the FDC. I do believe we need a CIA and a good national defense.

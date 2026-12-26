@@ -1299,16 +1299,16 @@ And
 This is exactly where they're going. They see this now. China, for a lot of different, we can spend hours talking about China, but I mean, they clearly are the most aggressive industrialization ramp up in history that we know of, and clearly they see nanotechnology as their pathway to getting into, let's say, alternative energy, different kinds of manufacturing domains, you know, et cetera. I mean, they see it as a commercial venture, obviously, but I have no doubt there's a military side to this.
 
 [01:38:26] Art Bell:  
-Well, there's a military side to it, and there's also a private sector side that's not going to be nearly as careful as we are, and I'm not convinced we're that careful. So I well,
+Well, there's a military side to it, and there's also a private sector side that's not going to be nearly as careful as we are, and I'm not convinced we're that careful. So I...
 
 [01:38:37] Charles Ostman:  
-The one check I might offer, forgive me for interrupting, but at least here we have the potential for litigation. That is, if something gets ridiculously out of hand,
+Well, the one check I might offer, forgive me for interrupting, but at least here we have the potential for litigation. That is, if something gets ridiculously out of hand,
 
 [01:38:45] Art Bell:  
-The
+Yeah.
 
 [01:38:46] Charles Ostman:  
-Companies are afraid of getting sued out of existence.
+the companies are afraid of getting sued out of existence.
 
 [01:38:48] Art Bell:  
 Yeah, well,
@@ -2096,13 +2096,19 @@ Oh, it would be worth a lot of money. First-time caller line, you're on the air 
 Thank you very much for taking my call, Art, and thank you for having this wonderful program. My question relates to: Has there been any thought given to utilizing one's own human energy, whether it be electrical or vibrational
 
 [02:27:46] Art Bell:  
-To
+Hmm.
 
 [02:27:47] Caller 20:  
-Assist with, for example, body temperature regulation in environments, in place of consuming fossil fuels.
+to assist with, for example, body temperature regulation in environments, in place of consuming fossil fuels.
 
 [02:27:58] Charles Ostman:  
-Well, I'm not sure I can address that question, but I would like to address a sort of a parallel area of interest that I'm personally fascinated by, and that is the use of consciousness as a instrument of influence.
+Well, I'm not sure I can address that question, but I would like to address a sort of a parallel area of interest
+
+[02:28:03] Art Bell:  
+All right.
+
+[02:28:03] Charles Ostman:  
+that I'm personally fascinated by, and that is the use of consciousness as a instrument of influence.
 
 [02:28:09] Art Bell:  
 Hmm.
