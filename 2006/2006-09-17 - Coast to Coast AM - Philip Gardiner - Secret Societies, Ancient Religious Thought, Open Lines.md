@@ -517,7 +517,7 @@ Oh yeah.
 My God! All right, so you kiss this backside of a woman, and then what?
 
 [00:57:00] Philip Gardiner:  
-Well, then it's all - it's all kind of over. You've passed the initiation. You're in, and then you just go along. You know, once every, well, it's thirteen times a year you go along. Everything seems to run around thirteens, so it's thirteen times a year you go along and just meet these guys and go through the next level of teaching. There were three levels, three main levels of teaching that you'd go through. And -
+Well, then it's all - it's all kind of over. You've passed the initiation. You're in, and then you just go along. You know, once every, well, it's thirteen times a year you go along. Everything seems to run around thirteens, so it's 13 times a year you go along and just meet these guys and go through the next level of teaching. There were three levels, three main levels of teaching that you'd go through. And -
 
 [00:57:23] Art Bell:  
 All right, if you could describe those to some degree at least, I really I mean, this is Templar Knights, or is it Knights of the Temple? Or is there a difference here, or is it the same group?
@@ -688,7 +688,7 @@ Yeah. Okay, Philip, hold tight for a moment. That music means we're about to tak
 All right, back now to Philip Gardiner. Philip, Heidi in Daytona Beach, Florida, referring to the Knights of the Temple, says, "Isn't it possible that they staged an artificial front to fool Philip, since they full well knew, you know, what his intent was from the beginning?"
 
 [01:21:37] Philip Gardiner:  
-Oh, anything's possible. They have to do it thirteen times a year, though.
+Oh, anything's possible. They have to do it 13 times a year, though.
 
 [01:21:42] Art Bell:  
 Yeah, that's a good point. So, again, you think it's nothing more than as you described, a bunch of millionaires sort of helping each other out.

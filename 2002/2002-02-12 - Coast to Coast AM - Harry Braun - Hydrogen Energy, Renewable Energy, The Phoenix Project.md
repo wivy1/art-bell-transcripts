@@ -564,7 +564,7 @@ What do you think is going now? 5 to 10 years is a pretty interesting span of ti
 Well, I think we'll usher in the designer gene era, which simply means we will be able to select with atomic precision the genetic structure that makes us up, in the same way that you change a document in a computer and then resave the document with the improved corrections that you've made. You can do the same thing with your genes.
 
 [00:45:50] Art Bell:  
-So, in other words, by the time we get to be say sixty or seventy years old, we could just more or less do a reboot.
+So, in other words, by the time we get to be say 60 or 70 years old, we could just more or less do a reboot.
 
 [00:45:58] Harry Braun:  
 Well, exactly. You could regenerate all of the tissue in your body and be biologically eighteen.

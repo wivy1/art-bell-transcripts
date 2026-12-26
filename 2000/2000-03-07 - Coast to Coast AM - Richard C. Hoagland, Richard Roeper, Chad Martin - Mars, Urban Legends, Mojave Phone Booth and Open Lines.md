@@ -3578,7 +3578,7 @@ Well, that's because it's baloney.
 Yeah,
 
 [03:09:02] Art Bell:  
-Even I, you know, that's something you got told when you were about twelve or thirteen years old. The Spanish fly story-that's a bunch of bull. For one thing, for one thing, as far as I know, now I'll probably get email on this, but there is no such thing as Spanish fly.
+Even I, you know, that's something you got told when you were about 12 or 13 years old. The Spanish fly story-that's a bunch of bull. For one thing, for one thing, as far as I know, now I'll probably get email on this, but there is no such thing as Spanish fly.
 
 [03:09:18] Caller 19 (James):  
 Oh yeah,

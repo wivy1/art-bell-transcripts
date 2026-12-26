@@ -2397,7 +2397,7 @@ Hi. This is Christina from Albuquerque, New Mexico.
 Hello, Christina.
 
 [02:40:57] Caller 17 (Christina):  
-Hi. I'm scared, and I was married before, and I've been divorced from this person since 1989. However, he vowed to always interfere with my financial, romantic, emotional, all parts of my life, and I have to say a little bit more. I was a twin, but my mother didn't want children, and she successfully aborted my twin, but not me. And I've been able to do out of body since I was twelve or fifteen months old because she was kind of cruel to me, and I just would stare off into space, and then I'd be above her, and me, and it all looked ridiculous. However, this person that I was married to vowed to fight me for the rest, and I don't participate in the fight, but sometimes he's in my dreams, and I can't say that it's necessarily sexual. It's about power, about owning.
+Hi. I'm scared, and I was married before, and I've been divorced from this person since 1989. However, he vowed to always interfere with my financial, romantic, emotional, all parts of my life, and I have to say a little bit more. I was a twin, but my mother didn't want children, and she successfully aborted my twin, but not me. And I've been able to do out of body since I was 12 or 15 months old because she was kind of cruel to me, and I just would stare off into space, and then I'd be above her, and me, and it all looked ridiculous. However, this person that I was married to vowed to fight me for the rest, and I don't participate in the fight, but sometimes he's in my dreams, and I can't say that it's necessarily sexual. It's about power, about owning.
 
 [02:42:10] Art Bell:  
 Yeah, no, I think I've got the picture. Can she fight this, Evelyn?

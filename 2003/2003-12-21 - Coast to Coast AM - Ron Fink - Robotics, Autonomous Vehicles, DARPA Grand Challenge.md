@@ -2457,7 +2457,7 @@ You may be familiar with airplanes that fly over an area and they do altitude li
 Sure.
 
 [01:53:15] Ron Fink:  
-We can do that with a thousand times the resolution.
+We can do that with 1,000 times the resolution.
 
 [01:53:20] Art Bell:  
 Oh,

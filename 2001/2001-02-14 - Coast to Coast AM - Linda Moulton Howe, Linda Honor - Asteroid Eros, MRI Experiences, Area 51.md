@@ -1520,7 +1520,7 @@ Yes, sir. I try to break away from work as soon as I can. Just if I could just g
 All right. Well, here you are. What's up?
 
 [02:34:58] Caller 10:  
-Had an interesting. I guess you would call it a lost time. Oh. I was about eleven or twelve years old, as far as I can recollect. The memory was me and a friend of mine, David Schultz. We used to go fishing at the Des Plaines River quite often. Yeah. And we were coming in one night, and we didn't see anything, didn't really hear anything, but we were just overwhelmed by fear and anxiety. And I remember myself, I was just a
+Had an interesting. I guess you would call it a lost time. Oh. I was about 11 or 12 years old, as far as I can recollect. The memory was me and a friend of mine, David Schultz. We used to go fishing at the Des Plaines River quite often. Yeah. And we were coming in one night, and we didn't see anything, didn't really hear anything, but we were just overwhelmed by fear and anxiety. And I remember myself, I was just a
 
 [02:35:34] Art Bell:  
 Raw fear and a anxiety, or something like you know, you're being watched, or there's something stalking you.

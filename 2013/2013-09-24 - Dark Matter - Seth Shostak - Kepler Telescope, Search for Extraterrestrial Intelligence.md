@@ -1176,7 +1176,7 @@ Goofy. Yeah, it's nonsense.
 Goofy.
 
 [02:15:25] Seth Shostak:  
-Goofy. Yep. Yep. It's nonsense because, to begin with, any planet that size, you would see it. You can just see it, right? You can see it with our telescopes, and when it got a little closer, you could see it with your eyes. Secondly, if it was on this orbit that every several thousand years, I think it's 3,800, but I'm not sure. Let's say every 2,000 to 5,000 years orbits the inner solar system. It's been doing that for 4 billion years. It's the age of the solar system, 4.5 billion years, which means that it's done that a million times. And so, if it's done that a million times, you can be sure that it has shaken up all the orbits of the planets in the inner solar system. We would see all sorts of consequences from that, and we don't. We just don't.
+Goofy. Yep. Yep. It's nonsense because, to begin with, any planet that size, you would see it. You can just see it, right? You can see it with our telescopes, and when it got a little closer, you could see it with your eyes. Secondly, if it was on this orbit that every several thousand years, I think it's 3,800, but I'm not sure. Let's say every 2,000 to 5,000 years orbits the inner solar system. It's been doing that for 4 billion years. It's the age of the solar system, 4.5 billion years, which means that it's done that 1 million times. And so, if it's done that 1 million times, you can be sure that it has shaken up all the orbits of the planets in the inner solar system. We would see all sorts of consequences from that, and we don't. We just don't.
 
 [02:16:08] Art Bell:  
 So you would tell everybody, don't worry. There's no Planet X.

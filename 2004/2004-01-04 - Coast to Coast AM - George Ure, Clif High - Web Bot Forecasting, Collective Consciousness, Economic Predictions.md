@@ -20,7 +20,7 @@ This is Joseph. I'm 12 years old, and
 Wow,
 
 [00:08:58] Caller 1 (Joseph):  
-My friend, he had told me that I actually got possessed one night, and well, it seemed that I got up and said, "Where's my lifesaver?" And he's like, "Do you mean your inhaler?" And then all of a sudden, I just scream, and then I fall down. And this happened ten times in a row.
+My friend, he had told me that I actually got possessed one night, and well, it seemed that I got up and said, "Where's my lifesaver?" And he's like, "Do you mean your inhaler?" And then all of a sudden, I just scream, and then I fall down. And this happened 10 times in a row.
 
 [00:09:23] Art Bell:  
 And what do you think you were possessed by, Joseph?

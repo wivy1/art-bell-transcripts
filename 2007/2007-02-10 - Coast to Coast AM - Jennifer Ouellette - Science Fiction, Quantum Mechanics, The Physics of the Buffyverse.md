@@ -997,7 +997,7 @@ Yeah.
 So eventually.
 
 [01:22:23] Jennifer Ouellette:  
-Yeah. But to give you that's actually a very very good analogy. Yeah, they might have won $18 million, but in order for, say, something that could consume the world, be produced at one of these hadron colliders, they would have to have that happen roughly twenty times in a row.
+Yeah. But to give you that's actually a very very good analogy. Yeah, they might have won $18 million, but in order for, say, something that could consume the world, be produced at one of these hadron colliders, they would have to have that happen roughly 20 times in a row.
 
 [01:22:39] Art Bell:  
 Okay. All right. Well,

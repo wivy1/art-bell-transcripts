@@ -313,7 +313,7 @@ I don't think they'd be that interested. They would probably, you know, laugh at
 I'd love to hear that.
 
 [00:34:55] Jim Elvidge:  
-Well, one example is the murder rate. If you ever read the book Freakonomics, I think they talked about how the murder rate in Europe in the 1600s was maybe a hundred times what it is today.
+Well, one example is the murder rate. If you ever read the book Freakonomics, I think they talked about how the murder rate in Europe in the 1600s was maybe 100 times what it is today.
 
 [00:35:07] Art Bell:  
 That's a good point. Did they look at Chicago?

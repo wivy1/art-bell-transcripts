@@ -650,7 +650,7 @@ So it's a bit of a chessboard here, and yes, there are radar reports confirmed f
 Good, glad to hear you've got that. Now, you said that it landed, and there were impressions in the ground. You haven't told me much other than what apparently was a sort of a mind wipe, except for what they downloaded to him. So, there's how much witness testimony is there on the ground of "Oh my God, I saw it"?
 
 [00:59:05] Peter Robbins:  
-Well, number one, you've got John and Jim. You've got Ed Cabansag, who is watching it from a distance. The lights were seen in the sky. Again, this one, we have the impressions in the soil. We have elevated beta and gamma radiation counts, even though it's still minuscule. Right, it's like ten times the amount in the surrounding area.
+Well, number one, you've got John and Jim. You've got Ed Cabansag, who is watching it from a distance. The lights were seen in the sky. Again, this one, we have the impressions in the soil. We have elevated beta and gamma radiation counts, even though it's still minuscule. Right, it's like 10 times the amount in the surrounding area.
 
 [00:59:32] Art Bell:  
 Right,
@@ -1071,7 +1071,7 @@ And he had been invited back to speak about his experiences, and tickets were so
 It distressed you, why?
 
 [01:35:22] Peter Robbins:  
-Well, the first-I guess it was two hours or so. All the first part was what I would have hoped it would have been. You've got an officer, a commanding officer, who was not only involved in a command position, deputy base commander of a major air base at the time of an extraordinarily important UFO incursion, but got caught up as a witness as well-an actual eyewitness has actually made statements. Once he had stepped out of the service, that whatever he and his men saw that night was not made by any government on Earth. How can you not applaud somebody like that? He has become part of what we'll call our UFO research community. He speaks at conferences. He's been on documentaries, television, and radio show. Very good. You should be aware that his name comes up, I think, about fifty times in Left at East Gate, and never is anything ever said disrespectful, or condescending, or mean spirited, or certainly, as far as I'm concerned, inaccurate.
+Well, the first-I guess it was two hours or so. All the first part was what I would have hoped it would have been. You've got an officer, a commanding officer, who was not only involved in a command position, deputy base commander of a major air base at the time of an extraordinarily important UFO incursion, but got caught up as a witness as well-an actual eyewitness has actually made statements. Once he had stepped out of the service, that whatever he and his men saw that night was not made by any government on Earth. How can you not applaud somebody like that? He has become part of what we'll call our UFO research community. He speaks at conferences. He's been on documentaries, television, and radio show. Very good. You should be aware that his name comes up, I think, about 50 times in Left at East Gate, and never is anything ever said disrespectful, or condescending, or mean spirited, or certainly, as far as I'm concerned, inaccurate.
 
 [01:36:28] Art Bell:  
 Okay. So, what did Charles say that is so bad?

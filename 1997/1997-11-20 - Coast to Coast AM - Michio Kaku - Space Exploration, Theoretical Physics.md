@@ -512,7 +512,7 @@ So even on our moon, we may in fact have a von Neumann self-replicating robot wa
 Sure.
 
 [00:55:40] Michio Kaku:  
-And that signaled the fact that we humans have come of age, that we have made it, we have attained Type One status, we have a operating moon base, a lunar base on the moon. Now that of course is still fifty to one hundred years away. We have we're nowhere close to having a moon base. Arthur C. Clarke was off by quite a bit, okay. So, but we do believe that's the most efficient way in which to explore for intelligent life in outer space.
+And that signaled the fact that we humans have come of age, that we have made it, we have attained Type One status, we have a operating moon base, a lunar base on the moon. Now that of course is still 50 to 100 years away. We have we're nowhere close to having a moon base. Arthur C. Clarke was off by quite a bit, okay. So, but we do believe that's the most efficient way in which to explore for intelligent life in outer space.
 
 [00:56:06] Art Bell:  
 I would think Arthur C. Clarke would have said, or would say if I could reach him, well, we could have done it. We simply have not made the decision, nor do we have the political will.

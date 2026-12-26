@@ -486,7 +486,7 @@ That's what it will take.
 Then, then will you? Is do you believe it will be possible one day to have? And I don't. Is this the right way to ask it? A self-aware computer.
 
 [00:37:48] Michio Kaku:  
-I think that eventually we will have silicon consciousness, and this is of course on a timescale now, maybe seventy to one hundred years.
+I think that eventually we will have silicon consciousness, and this is of course on a timescale now, maybe 70 to 100 years.
 
 [00:37:55] Michio Kaku:  
 Huh. But we won't have human consciousness. We will have some kind of silicon molecular consciousness that will be different from ours, but it will be very close. They probably will be self-aware, and I think we should be very careful to have one of our hands on their plug when this happens, so that we can unplug them if they get too arrogant.

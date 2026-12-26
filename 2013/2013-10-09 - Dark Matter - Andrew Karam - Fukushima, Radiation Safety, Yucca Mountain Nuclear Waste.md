@@ -842,7 +842,7 @@ Very.
 Yeah. So that takes us to about 1,000 years or so. 10,000 years, we're getting to the point where a lifetime of exposure to the thing and you know like household level proximity to a single spent fuel rod is probably not going to give you that much risk, but you wouldn't want to have an entire spent fuel bundle underneath your house. When you get to a hundred thousand years, that's to the point at which basically the radioactivity decays away to the point where you probably could spend the better part of a lifetime in reasonably close proximity to a bunch of it, and the risk from that would probably be no greater than the risk of driving.
 
 [01:23:33] Art Bell:  
-Alrighty, then let's use the hundred thousand year figure. It's what ten times less than what the EPA said. What the heck? Let's use 100,000 years. Kind of dangerous for 100,000 years. Agreed?
+Alrighty, then let's use the hundred thousand year figure. It's what 10 times less than what the EPA said. What the heck? Let's use 100,000 years. Kind of dangerous for 100,000 years. Agreed?
 
 [01:23:47] Andrew Karam:  
 Yeah.
@@ -2089,13 +2089,13 @@ The reason that that might not be applicable in the U.S. is that a lot of it dep
 Andy, wouldn't it depend also? I mean, the Hiroshima and Nagasaki bombs were pretty small compared to what we've sort of come up with since. You know, we moved to the hydrogen bomb and megatonnage. You know, just seem to get bigger.
 
 [02:47:18] Andrew Karam:  
-Yeah, and so on the small end of things, if you were out of the plume, so if you were upwind or laterally, then probably as long as you were more than a couple miles away, you would be safe from that, and that you would not be exposed to a dose of radiation. You wouldn't be, or at least not to a really high dose. You wouldn't be fried alive or anything. Downwind, it could be dangerous up to several miles away if you're stuck in the plume. With the bigger weapons, it obviously the area grows. You know, so if you've got a weapon that's ten times as powerful as the Hiroshima weapon, the thermal effects and the radiation effects would be dangerous up to ten times as far away, and the effects from the shock wave, let's see, that would be about maybe up to five, four or five times as far away. Those would be lethal.
+Yeah, and so on the small end of things, if you were out of the plume, so if you were upwind or laterally, then probably as long as you were more than a couple miles away, you would be safe from that, and that you would not be exposed to a dose of radiation. You wouldn't be, or at least not to a really high dose. You wouldn't be fried alive or anything. Downwind, it could be dangerous up to several miles away if you're stuck in the plume. With the bigger weapons, it obviously the area grows. You know, so if you've got a weapon that's 10 times as powerful as the Hiroshima weapon, the thermal effects and the radiation effects would be dangerous up to 10 times as far away, and the effects from the shock wave, let's see, that would be about maybe up to five, four or five times as far away. Those would be lethal.
 
 [02:48:09] Art Bell:  
 Well, when we get really get up into the megatonnage, it's a factor of a lot, right?
 
 [02:48:16] Andrew Karam:  
-Yeah, when you get up into say a ten megaton weapon, which is a thousand times as powerful as the Hiroshima device, or roughly speaking, then the shock wave would be fatal up to about ten times as far away as in Hiroshima, and the thermal effects would be fatal and radiation up to about thirty times as far away.
+Yeah, when you get up into say a ten megaton weapon, which is 1,000 times as powerful as the Hiroshima device, or roughly speaking, then the shock wave would be fatal up to about ten times as far away as in Hiroshima, and the thermal effects would be fatal and radiation up to about thirty times as far away.
 
 [02:48:35] Art Bell:  
 And then the fallout, of course.

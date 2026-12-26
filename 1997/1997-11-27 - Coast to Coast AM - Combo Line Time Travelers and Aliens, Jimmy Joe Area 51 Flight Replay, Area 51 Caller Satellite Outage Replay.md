@@ -1594,7 +1594,7 @@ Lifespan of most males is roughly 95 years old. The few females that we have.
 Oh no.
 
 [01:26:39] Caller 15 (John):  
-They live to approximately thirty-seven to forty years of age.
+They live to approximately 37 to 40 years of age.
 
 [01:26:44] Art Bell:  
 And then.

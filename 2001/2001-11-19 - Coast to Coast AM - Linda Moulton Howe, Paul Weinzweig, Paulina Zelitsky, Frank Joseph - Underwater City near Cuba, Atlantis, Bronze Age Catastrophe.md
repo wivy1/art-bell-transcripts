@@ -278,7 +278,7 @@ Well, I've seen shadow people all my life.
 But the attacks.
 
 [00:33:06] Caller 4 (Jennifer):  
-The attacks happened. They started probably when I was about fifteen or sixteen years old.
+The attacks happened. They started probably when I was about 15 or 16 years old.
 
 [00:33:10] Art Bell:  
 And you are now.

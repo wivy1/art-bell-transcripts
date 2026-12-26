@@ -2177,7 +2177,7 @@ Because you are wrong on two grounds. One, it was in guinea pigs. In guinea pigs
 I knew what an LD50 is, and I disagree with you totally.
 
 [02:48:32] Michael Fumento:  
-Do you think a human is a guinea pig? If so, what if I told you that it took ten times as much to kill half of the hamsters as it did the guinea pigs? What if I told you that bullfrogs are impervious to dioxin?
+Do you think a human is a guinea pig? If so, what if I told you that it took 10 times as much to kill half of the hamsters as it did the guinea pigs? What if I told you that bullfrogs are impervious to dioxin?
 
 [02:48:48] Caller 9 (Chris):  
 I am willing to believe that.

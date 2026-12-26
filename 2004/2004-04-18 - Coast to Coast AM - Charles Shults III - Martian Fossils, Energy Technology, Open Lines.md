@@ -1334,7 +1334,7 @@ Well, my background is cryptography and optical neural nets, and the neural nets
 Well, for me, the bigger question would be, how in the hell are they communicating? I mean, I understand this two places at once kind of theory, but how are they communicating? That's the big one.
 
 [01:56:02] Caller 2 (Daniel):  
-Well, in our studies and what we've been doing for the military for DARPA, we've actually run into this to the idea. First of all, with Sir Charles's size of the human brain, the human brain has no limitation on the amount of intelligence it can put in there, because it can actually build its own synapses, own interconnections. Einstein had like ten times the number of interconnects that most human beings do.
+Well, in our studies and what we've been doing for the military for DARPA, we've actually run into this to the idea. First of all, with Sir Charles's size of the human brain, the human brain has no limitation on the amount of intelligence it can put in there, because it can actually build its own synapses, own interconnections. Einstein had like 10 times the number of interconnects that most human beings do.
 
 [01:56:32] Art Bell:  
 He seemed to see it in a more limited way.

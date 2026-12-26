@@ -986,7 +986,7 @@ And lava starts pouring out. They have rift volcanoes in Iceland where you can a
 I remember that.
 
 [01:36:40] Robert Felix:  
-It was a coaxial called coaxial volcano. It was about 4 miles long, and the thing about these underwater volcanoes is they pump lava into the sea that is 2,100 degrees hot. That's ten times the boiling point, and the water boils. There's.
+It was a coaxial called coaxial volcano. It was about 4 miles long, and the thing about these underwater volcanoes is they pump lava into the sea that is 2,100 degrees hot. That's 10 times the boiling point, and the water boils. There's.
 
 [01:36:58] Art Bell:  
 How do you know? Could you tell me how that then converts, in the way it modifies the ocean water it's connected with? In other words, a certain mass of a lava will heat how much water to what degree?

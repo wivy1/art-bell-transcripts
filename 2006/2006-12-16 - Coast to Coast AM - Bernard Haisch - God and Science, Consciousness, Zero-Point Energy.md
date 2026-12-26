@@ -987,7 +987,7 @@ Yes. He passed away quite a few years ago, but he was a Tibetan priest.
 Yes.
 
 [02:37:04] Caller 16 (Margaret):  
-And he was dying. In his books, he was dying. There was a man in England was going to commit suicide, and he took over his body. He ended up living in Calgary, oh, for a good number of years. But according to his books, we come back twelve times.
+And he was dying. In his books, he was dying. There was a man in England was going to commit suicide, and he took over his body. He ended up living in Calgary, oh, for a good number of years. But according to his books, we come back 12 times.
 
 [02:37:34] Art Bell:  
 Okay, that's interesting. Is there anything in your thinking, Doctor, that sets a numerical number of times that one might incarnate?

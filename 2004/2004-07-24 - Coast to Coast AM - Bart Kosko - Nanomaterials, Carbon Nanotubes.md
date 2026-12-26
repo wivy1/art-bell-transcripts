@@ -554,7 +554,7 @@ And by the way, Art, I found and answered your question about tensile strength o
 Oh, really? Okay.
 
 [01:07:57] Bart Kosko:  
-Of a carbon nanotube, because of the carbon bonds. So this is not for the newer inorganic tubes. On the order of 45 billion pascals. That's about a million times atmospheric pressure. So it's pretty tough to break one of these.
+Of a carbon nanotube, because of the carbon bonds. So this is not for the newer inorganic tubes. On the order of 45 billion pascals. That's about 1 million times atmospheric pressure. So it's pretty tough to break one of these.
 
 [01:08:09] Art Bell:  
 So that compares in how to I don't know steel or some strong thing. What is the magnitude of that-that's incredible.
@@ -578,7 +578,7 @@ Reported Nano Letters. Has this paper appeared in Nano Letters two months ago?
 Yes.
 
 [01:09:15] Bart Kosko:  
-But a nanosecond's a billionth of a second, and in that time, it can turn it on and off ten times. That's pretty fast.
+But a nanosecond's a billionth of a second, and in that time, it can turn it on and off 10 times. That's pretty fast.
 
 [01:09:20] Art Bell:  
 Wow! How does that compare of the decision making capability of silicon?
@@ -1328,7 +1328,7 @@ And again, I think there's no doubt that some modifications to electronic survei
 Oh, I'm sure you're right.
 
 [02:22:37] Bart Kosko:  
-And so it's okay, I think, to respond in a reasonable way to a reasonable threat. And we have made reasonable responses, but I think we've gone way beyond that. The other thing that's part of this is the linking of databases, which is really problematic. And that's where the real loss of privacy. Once you're in there, you don't get out. And there have been estimates that your name runs through government databases and commercial databases at least a hundred times per day. That will only increase. This kind of expansion of power doesn't go the other way. And we know there will be other attacks, perhaps not from Al Qaeda, but from someone. And after two, three of those, what we end up with, Art, is really the terrorists rewriting big parts of the U.S. Constitution.
+And so it's okay, I think, to respond in a reasonable way to a reasonable threat. And we have made reasonable responses, but I think we've gone way beyond that. The other thing that's part of this is the linking of databases, which is really problematic. And that's where the real loss of privacy. Once you're in there, you don't get out. And there have been estimates that your name runs through government databases and commercial databases at least 100 times per day. That will only increase. This kind of expansion of power doesn't go the other way. And we know there will be other attacks, perhaps not from Al Qaeda, but from someone. And after two, three of those, what we end up with, Art, is really the terrorists rewriting big parts of the U.S. Constitution.
 
 [02:23:17] Art Bell:  
 That's what's happening. You're absolutely correct. It's underway.

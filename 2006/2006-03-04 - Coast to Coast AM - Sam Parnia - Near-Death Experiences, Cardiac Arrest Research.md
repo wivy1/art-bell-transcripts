@@ -674,7 +674,7 @@ All natural, of course, is our body's way of trying to keep us alive. It's reall
 That's fascinating. I didn't know the body had that capability.
 
 [00:55:38] Sam Parnia:  
-Absolutely, absolutely. At that time, we released the highest levels ever recorded, over a thousand times normal levels of these hormones.
+Absolutely, absolutely. At that time, we released the highest levels ever recorded, over 1,000 times normal levels of these hormones.
 
 [00:55:46] Art Bell:  
 Isn't that something? A thousand times normal.

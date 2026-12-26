@@ -1259,7 +1259,7 @@ Probably not.
 And so we have got to develop technologies that can defend us against these types of natural onslaughts.
 
 [02:03:49] Art Bell:  
-Give me an example of an application you could foresee. If a giant, let's say, here it comes, oh my God, six miles wide, and it's coming right at Earth. So we've got, let's say, we've got a year or two or so to do whatever we can do to deflect this thing, or stop it, or turn it, or whatever, blow it to smithereens. What What do you even envision? Assuming we had luxury of another fifty or a hundred years, we could do to stop it with nanotechnology.
+Give me an example of an application you could foresee. If a giant, let's say, here it comes, oh my God, six miles wide, and it's coming right at Earth. So we've got, let's say, we've got a year or two or so to do whatever we can do to deflect this thing, or stop it, or turn it, or whatever, blow it to smithereens. What What do you even envision? Assuming we had luxury of another 50 or 100 years, we could do to stop it with nanotechnology.
 
 [02:04:20] Douglas Mulhall:  
 Well, first of all, I don't think it's going to be fifty to a hundred years. I think it's going to be sooner than that. That we'll have the capability to do it in the order of thirty to fifty years, perhaps. And you've already given the solution, and that is gray goo. Because what we can do is we can launch self-replicating nanobots onto these asteroids. It's already happened, by the way, in terms of being able to land on them, because we've landed the Eros satellite on an asteroid in the asteroid belt.

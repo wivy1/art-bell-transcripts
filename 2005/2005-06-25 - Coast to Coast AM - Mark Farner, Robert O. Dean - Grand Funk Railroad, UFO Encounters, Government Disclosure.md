@@ -464,7 +464,7 @@ Stayed in the shape of a smoke ring. It was like a haze ring, but it was a billo
 That also makes sense, though. I can see it just blasted up through it, so it would have left like a smoke ring.
 
 [00:32:44] Mark Farner:  
-Yeah, and in the morning when I got up, which was you know real early because I was still excited about seeing this thing, I look out the window and I'm looking. I know I'm not going to see it, but I'm looking for any kind of trace. And man, that smoke ring was still there-about maybe ten times larger than it was when it started, but still rolling.
+Yeah, and in the morning when I got up, which was you know real early because I was still excited about seeing this thing, I look out the window and I'm looking. I know I'm not going to see it, but I'm looking for any kind of trace. And man, that smoke ring was still there-about maybe 10 times larger than it was when it started, but still rolling.
 
 [00:33:08] Art Bell:  
 Well, you're lucky. You're lucky that you have other people that saw it. A lot of people, you know, they have these sightings alone, and I guess for the rest of their life they have to wonder if this was something, you know, a product of their own brain somehow or another. You don't have to wonder that.

@@ -1023,7 +1023,7 @@ It's an observation about evolution. Evolution accelerates. The first step, the 
 Uh huh.
 
 [01:36:40] Ray Kurzweil:  
-So then it used DNA, the Cambrian explosion, you know, went a hundred times faster, and biological evolution kept speeding up. Then our species, Homo sapiens, evolved in only a few hundred thousand years. Then the next step, which was the first steps of technology, went a little bit faster. Took only tens of thousands of years for fire, the wheel, stone tools, and then we always use the latest generation of technology to create the next stage of technology. So today we use the most advanced computers to design
+So then it used DNA, the Cambrian explosion, you know, went 100 times faster, and biological evolution kept speeding up. Then our species, Homo sapiens, evolved in only a few hundred thousand years. Then the next step, which was the first steps of technology, went a little bit faster. Took only tens of thousands of years for fire, the wheel, stone tools, and then we always use the latest generation of technology to create the next stage of technology. So today we use the most advanced computers to design
 
 [01:37:10] Art Bell:  
 New ones.
@@ -1356,7 +1356,7 @@ Well, you know, when we fully reverse engineer biology, which I believe we will 
 Sending our IQ through the roof.
 
 [02:08:43] Ray Kurzweil:  
-Well, sure, we'll be able to expand human intelligence. I mean, right now we do all our thinking on intraneuronal connections that process at electrochemical speeds, chemical switching speeds of a few hundred feet per second. That's a million times slower than electronic speeds.
+Well, sure, we'll be able to expand human intelligence. I mean, right now we do all our thinking on intraneuronal connections that process at electrochemical speeds, chemical switching speeds of a few hundred feet per second. That's 1 million times slower than electronic speeds.
 
 [02:09:03] Art Bell:  
 All right, Ray, hold it right there. We're at the top of the hour. I once heard when you could turn brown eyes blue, then you'd be able to cure AIDS, and that was all wrapped up in the genetic world, I believe.

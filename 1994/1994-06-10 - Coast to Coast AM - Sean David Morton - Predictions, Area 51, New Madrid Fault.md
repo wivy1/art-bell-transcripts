@@ -1227,7 +1227,7 @@ Of course,
 I live close to Mount Rainier, just northeast of Tacoma. Mm-hmm. And so I'm wondering, you have any dates in mind that I should know about?
 
 [01:50:45] Sean David Morton:  
-Well, I gave I gave a trigger once again, which was the best trigger that I could find, which was Vance's trigger, Vance Davis's trigger of a 5.4 quake in the Seattle area. That if there is a substantial quake in Seattle, that the countdown will begin for Rainier of about sixty to ninety days.
+Well, I gave I gave a trigger once again, which was the best trigger that I could find, which was Vance's trigger, Vance Davis's trigger of a 5.4 quake in the Seattle area. That if there is a substantial quake in Seattle, that the countdown will begin for Rainier of about 60 to 90 days.
 
 I am surprised that Rainier has not blown already. I know that there have been a lot of steam that's been coming out of Rainier. There've been a number of minor earthquakes, one one and a half to about two and a half, almost as high as threes in the at the foot of Mount Rainier, and the fact that we are looking at more volcanic activity and more earthquake activity in the Klamath Falls area on the border of Oregon and California. I think within the next couple of weeks.
 

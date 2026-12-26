@@ -1039,7 +1039,7 @@ Well, I have visions every now and then, and it's not even on a regular basis. B
 Now, has this been going on for a lot of your life?
 
 [01:14:39] Caller 15 (Ed):  
-Well, it's been going on since I was about, I guess, ten or eleven years old.
+Well, it's been going on since I was about, I guess, 10 or 11 years old.
 
 [01:14:44] Art Bell:  
 Do you tell people about them?

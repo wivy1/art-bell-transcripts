@@ -878,7 +878,7 @@ This is Randy. Hey, I had a couple things here. One, you know, on the heat and t
 Yes.
 
 [01:07:17] Caller 14 (Randy):  
-When temperatures do, but our bodies don't adapt as they did maybe fifty or a hundred years ago.
+When temperatures do, but our bodies don't adapt as they did maybe 50 or 100 years ago.
 
 [01:07:23] Art Bell:  
 Your point is well made.
@@ -2212,7 +2212,7 @@ Yeah, and one other thing. I agree very much. We should arm the Bosnians.
 All right, sir. Look, on that note, and so do I. We're in agreement. I've got to go. I have no choice. The clock is the clock is the clock. We'll be right back.
 
 [02:03:37] Art Bell:  
-Good morning, everybody. Here in the middle of the night, we're going to do something a little odd in about twenty-five or thirty minutes. We're going to call England, London, and talk to Ray Santilli, who is the possessor of the Roswell footage, of which now there is much mythology, much confusion, and alarm, and all kinds of emotions surround this film and the stills that have come from it.
+Good morning, everybody. Here in the middle of the night, we're going to do something a little odd in about 25 or 30 minutes. We're going to call England, London, and talk to Ray Santilli, who is the possessor of the Roswell footage, of which now there is much mythology, much confusion, and alarm, and all kinds of emotions surround this film and the stills that have come from it.
 
 And so we're trying. We're going to try to get to the bottom of some of it by talking to the man himself. I love doing that. It's kind of spontaneous. I knew that I would be doing it, but I had no idea this morning. And I talked to Santilli about 35 minutes ago in London, and he said, "Sure, let's do it in about an hour." So we'll try.
 

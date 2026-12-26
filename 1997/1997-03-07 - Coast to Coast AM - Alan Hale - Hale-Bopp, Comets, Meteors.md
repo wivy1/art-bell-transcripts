@@ -1360,7 +1360,7 @@ It's given me a chance to actually make a career out of science. I guess if I co
 If this turns out to be your legacy, and we'll all end up with some sort of legacy, whatever we're remembered for, it wouldn't be that bad, would it?
 
 [01:36:43] Alan Hale:  
-No, it would not. Certainly, getting my name on something like this. Of course, I'm still approaching this with the idea that I've got the-I'd like to think another thirty or forty years of my life left.
+No, it would not. Certainly, getting my name on something like this. Of course, I'm still approaching this with the idea that I've got the-I'd like to think another 30 or 40 years of my life left.
 
 [01:36:53] Art Bell:  
 And there's other comets out there.
@@ -1636,7 +1636,7 @@ Pretty fast. I've been using four hundred or a thousand.
 For a hundred or a thousand, and what? How long an exposure?
 
 [01:52:00] Alan Hale:  
-Thirty or forty seconds. You start getting much longer than that. You start to get trailing, and you don't want to do that.
+30 or 40 seconds. You start getting much longer than that. You start to get trailing, and you don't want to do that.
 
 [01:52:06] Art Bell:  
 All right. Well, oh, that's a really good tip. All right. First,

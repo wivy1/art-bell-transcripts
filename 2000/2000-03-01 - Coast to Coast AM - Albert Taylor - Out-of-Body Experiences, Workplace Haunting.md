@@ -880,7 +880,7 @@ That was you know what 15 years ago.
 That's right.
 
 [01:00:10] Albert Taylor:  
-You know, believe me, our technology when we when what's really interesting about technology is you can refine a certain configuration as much as you possibly can, like a transistor kind of thing, and then all of a sudden there's a breakthrough, and that breakthrough kicks you into a whole new ball game where everything you worked on previous to then becomes obsolete, which you well know. Well, in the last 15 years, I would imagine we've had a lot of breakthroughs, a lot of them, and a lot of them we probably won't hear about for the next forty to fifty years, at least.
+You know, believe me, our technology when we when what's really interesting about technology is you can refine a certain configuration as much as you possibly can, like a transistor kind of thing, and then all of a sudden there's a breakthrough, and that breakthrough kicks you into a whole new ball game where everything you worked on previous to then becomes obsolete, which you well know. Well, in the last 15 years, I would imagine we've had a lot of breakthroughs, a lot of them, and a lot of them we probably won't hear about for the next 40 to 50 years, at least.
 
 [01:00:47] Art Bell:  
 Can you are you constricted from talking about any more detail?

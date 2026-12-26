@@ -1249,7 +1249,7 @@ Hello, Art. How are you doing tonight?
 Just great, thank you.
 
 [01:44:51] Caller 12:  
-I've been listening to you since I was about thirteen or fourteen years old.
+I've been listening to you since I was about 13 or 14 years old.
 
 [01:44:55] Art Bell:  
 Thank you for that.

@@ -233,7 +233,7 @@ Yeah, you're making a terribly good point, and here's a good example. Maybe you 
 Right.
 
 [00:18:46] Art Bell:  
-Sony's big monster. I mean, it'll record HD DVD. Even though that's also a format, HD DVD. This Blu-ray thing is going to what store about ten times as much as the current DVDs. It's going to store high definition, and nobody can quite agree on that format or another. Where are we?
+Sony's big monster. I mean, it'll record HD DVD. Even though that's also a format, HD DVD. This Blu-ray thing is going to what store about 10 times as much as the current DVDs. It's going to store high definition, and nobody can quite agree on that format or another. Where are we?
 
 [00:19:08] Lauren Weinstein:  
 Where that's turning into another VHS versus Beta war?

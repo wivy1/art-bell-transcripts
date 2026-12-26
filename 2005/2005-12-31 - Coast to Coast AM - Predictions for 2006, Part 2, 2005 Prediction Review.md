@@ -35,7 +35,7 @@ Well, yes, they sure have, Art. Sedna is a planet, but that's beyond the orbit o
 All right, so you're saying these are going to be two additional objects, right?
 
 [00:06:59] Caller 1 (Donald):  
-Okay. One of them is fifty times bigger than Earth, and the other Maldek is 88 times the size of Earth.
+Okay. One of them is 50 times bigger than Earth, and the other Maldek is 88 times the size of Earth.
 
 [00:07:09] Art Bell:  
 Well, how would they have missed that until now?
@@ -3340,7 +3340,7 @@ I think that is significant, and I'm.
 It's very great. It goes along, and I recognize the area, but I can't tell you where it is.
 
 [02:20:28] Art Bell:  
-You know, it goes along with what we've been hearing tonight. I, that's chilling. I think that's chilling. A repetitive dream, twenty times or more. A man with a chainsaw cutting down trees to prevent the public from getting to him. Perhaps blocking a town or an area in Canada because of something as serious as the bird flu. That's a definite trend tonight. First-time caller line, you're on the air.
+You know, it goes along with what we've been hearing tonight. I, that's chilling. I think that's chilling. A repetitive dream, 20 times or more. A man with a chainsaw cutting down trees to prevent the public from getting to him. Perhaps blocking a town or an area in Canada because of something as serious as the bird flu. That's a definite trend tonight. First-time caller line, you're on the air.
 
 [02:20:57] Caller 64 (Rich):  
 Hi.

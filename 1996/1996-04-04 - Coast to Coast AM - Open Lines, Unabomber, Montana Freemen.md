@@ -260,7 +260,7 @@ Actually, not.
 No.
 
 [00:36:01] Caller 5 (Mike):  
-Agnostic, more than not that I think he doesn't exist. It's that I don't know if he does. I like that fact you got from somebody about ten minutes ago or fifteen minutes ago, where he was doing his own search. He said in college, wanted to come up with his own internal beliefs.
+Agnostic, more than not that I think he doesn't exist. It's that I don't know if he does. I like that fact you got from somebody about 10 minutes ago or 15 minutes ago, where he was doing his own search. He said in college, wanted to come up with his own internal beliefs.
 
 [00:36:16] Art Bell:  
 Yeah, I've been doing that for many years.

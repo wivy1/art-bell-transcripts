@@ -777,7 +777,7 @@ What do you figure he's up to?
 Yeah, I haven't. Well, I mean, I know he's very involved with environmental issues. I know he's terribly interested in education issues, and I know when he was a in Tennessee or when he was a senator from Tennessee, that he was also very involved in those issues and a lot of what what some people would term wild and wacky projects going on, unusual concepts about the way the environment, you know, certain environmental issues should be.
 
 [01:00:37] Art Bell:  
-Well, I'll tell you, sir. Listen on the air. No, here's the way it runs. During the campaign, you hear a lot from the vice president, okay? But traditionally, and this is really steeped in great tradition, after a administration is ensconced and after the first ninety or one hundred days, the vice president, by tradition, is supposed to step back and not be heard from. And Al Gore, in that great tradition, has stepped back, and we don't hear a thing from him, and I don't think we will until it's campaign time once again. East of the Rockies, you're on the air.
+Well, I'll tell you, sir. Listen on the air. No, here's the way it runs. During the campaign, you hear a lot from the vice president, okay? But traditionally, and this is really steeped in great tradition, after a administration is ensconced and after the first 90 or 100 days, the vice president, by tradition, is supposed to step back and not be heard from. And Al Gore, in that great tradition, has stepped back, and we don't hear a thing from him, and I don't think we will until it's campaign time once again. East of the Rockies, you're on the air.
 
 [01:01:18] Caller 13:  
 Oh, hi, Art.

@@ -271,7 +271,7 @@ And this animal looked like a dog, but evidently it was not a dog. Well, he fire
 Uh huh. So. Okay. How old was Mr. Bell at that point?
 
 [00:49:40] Neal Sibley:  
-He was roughly sixty-five to seventy years old.
+He was roughly 65 to 70 years old.
 
 [00:49:43] Art Bell:  
 So he was an older fellow.

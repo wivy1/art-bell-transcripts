@@ -534,7 +534,7 @@ Yes. Aura is the type of energies that bodies and living things generate, healin
 Yes.
 
 [00:48:54] Simeon Hein:  
-These energies are very subtle. Some people estimate that they're ten times weaker than the Earth's magnetic field. So, you know, we've been talking about solar flares. I think how they're very subtle and very weak. In fact, sometimes they're referred to as ultra weak forces or non-Maxwellian forces. They're very weak, but if you set up the proper equipment, like with random number generators and things like that,
+These energies are very subtle. Some people estimate that they're 10 times weaker than the Earth's magnetic field. So, you know, we've been talking about solar flares. I think how they're very subtle and very weak. In fact, sometimes they're referred to as ultra weak forces or non-Maxwellian forces. They're very weak, but if you set up the proper equipment, like with random number generators and things like that,
 
 [00:49:15] Art Bell:  
 Yes,

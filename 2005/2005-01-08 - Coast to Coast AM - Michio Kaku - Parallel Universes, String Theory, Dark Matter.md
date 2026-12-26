@@ -600,7 +600,7 @@ It could be matter in the other parallel universe.
 Altogether in the other universe.
 
 [00:58:27] Michio Kaku:  
-That's right. We realize now that surrounding our own galaxy, there is a sphere that weighs ten times more than our own galaxy, which holds our galaxy together. By the way, it's very well established now that our galaxy should have flown apart; it should have been blown apart billions of years ago because it spins too fast. But what holds our own Milky Way galaxy together is a sphere of dark matter which surrounds it. But every time we try to photograph it, we come up with nothing. The Hubble Space Telescope has given maps of where dark matter should be, but there's nothing there.
+That's right. We realize now that surrounding our own galaxy, there is a sphere that weighs 10 times more than our own galaxy, which holds our galaxy together. By the way, it's very well established now that our galaxy should have flown apart; it should have been blown apart billions of years ago because it spins too fast. But what holds our own Milky Way galaxy together is a sphere of dark matter which surrounds it. But every time we try to photograph it, we come up with nothing. The Hubble Space Telescope has given maps of where dark matter should be, but there's nothing there.
 
 [00:59:01] Art Bell:  
 Nothing there.

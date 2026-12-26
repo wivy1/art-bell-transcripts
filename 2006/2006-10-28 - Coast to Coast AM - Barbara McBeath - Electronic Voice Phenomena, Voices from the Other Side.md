@@ -1626,7 +1626,7 @@ Boy, that's there. There really hasn't been any that have scared me. There's bee
 Oh, I do, I do. Oh, yes, yes, yes.
 
 [02:12:39] Barbara McBeath:  
-Hear the pipes, and we had recorded right before the pipes had started making the rattling sounds. We had recorded a voice that said, "Make the pipes do it now." And then, shortly after that, voice was when we were able to hear the pipes start. And we had recorded in that building over a hundred times, and we had never heard that before or since.
+Hear the pipes, and we had recorded right before the pipes had started making the rattling sounds. We had recorded a voice that said, "Make the pipes do it now." And then, shortly after that, voice was when we were able to hear the pipes start. And we had recorded in that building over 100 times, and we had never heard that before or since.
 
 [02:13:03] Art Bell:  
 Okay, and if you want to listen to these yourself, folks, `ghostpix.com` is a place. West of the Rockies, you're on the air with Barbara McBeath.

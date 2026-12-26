@@ -116,7 +116,7 @@ Correct.
 Are you implying that you're either eternally alive or you have reincarnated? Which be it?
 
 [00:13:10] Caller 2 (Kalum):  
-Reincarnated over seven thousand times on this planet alone.
+Reincarnated over 7,000 times on this planet alone.
 
 [00:13:14] Art Bell:  
 Now, see, how do you remember that? Everybody I talk to about reincarnation is clear on one thing, and that is conscious memories don't move from life to life.

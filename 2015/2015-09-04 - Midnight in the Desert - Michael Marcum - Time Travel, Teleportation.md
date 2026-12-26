@@ -389,7 +389,7 @@ No, I ended up getting busted before that.
 Okay, but you did do. I guess you got to do one exper or some experiments with one transformer wired up.
 
 [00:25:36] Michael Marcum:  
-Yep. And well, basically these days I know to use some sort of ballast or whatever because if you short it out without a ballast, it’ll draw about twenty times what it’s rated for.
+Yep. And well, basically these days I know to use some sort of ballast or whatever because if you short it out without a ballast, it’ll draw about 20 times what it’s rated for.
 
 [00:25:47] Art Bell:  
 Wow.
@@ -1289,7 +1289,7 @@ Ah, so weird. All right, hold tight, Mike. Short break. Mike Madman Marcum is my
 Wanna take a ride? From the high desert and the Great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:20:35] Art Bell:  
-Respectively, eighteen to twenty years later, this is Mike Madman Marcum. All right, Mike. This is such an incredible story, and I really do. Again, I want to add myself that I searched so hard for you, and you were just gone.
+Respectively, 18 to 20 years later, this is Mike Madman Marcum. All right, Mike. This is such an incredible story, and I really do. Again, I want to add myself that I searched so hard for you, and you were just gone.
 
 [01:20:57] Michael Marcum:  
 Yeah, that was that was well. That's basically that's another weird thing too. Sometimes you know I'm sure everybody's googled their own name before, but yeah, I guess there's probably there was hundreds of other people looking for me too. So
@@ -2133,7 +2133,7 @@ There are a few things that we do know for sure we know you did the experiment w
 No call screening, no waiting on hold, no requirement to kiss Art's ring. Just good talk. Join Art by calling 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:20:34] Art Bell:  
-Actually, this is a remarkable interview taking place eighteen to twenty years respectively after the first interviews with Mike Madman Marcum, and it is an incredible, incredible story. No question about it. I think it definitely deserves to be in a book with lots and lots of details. And is there anything left, Mike? Are there photographs, any pictures at all of the big equipment that you had set up? Anything?
+Actually, this is a remarkable interview taking place 18 to 20 years respectively after the first interviews with Mike Madman Marcum, and it is an incredible, incredible story. No question about it. I think it definitely deserves to be in a book with lots and lots of details. And is there anything left, Mike? Are there photographs, any pictures at all of the big equipment that you had set up? Anything?
 
 [02:21:06] Michael Marcum:  
 No, unfortunately. I mean, drawings, but basically those are redrawn from memory.
@@ -2145,7 +2145,7 @@ Right.
 Right. Oh, that is so sad. So sad, and it seems to be something that happens in time travel stories that we get even from others. It's God, sad. Jack on Skype. You're on the air with Madman.
 
 [02:21:31] Caller 10 (Jack):  
-Good evening, Art. Evening, Mr. Marcum. I have a suggestion for you, sir. If you set yourself up a Patreon account and then link that with a YouTube account and start making a weekly video. I can pretty much guarantee that everyone listening tonight and that's been listening to this kind of broadcast for the last twenty or thirty years will subscribe to your YouTube channel. YouTube will start paying you, and then Patreon will start paying you, and that will fund your research. The only thing you got to promise us, though, guy, is that you're going to keep us updated on your progress.
+Good evening, Art. Evening, Mr. Marcum. I have a suggestion for you, sir. If you set yourself up a Patreon account and then link that with a YouTube account and start making a weekly video. I can pretty much guarantee that everyone listening tonight and that's been listening to this kind of broadcast for the last 20 or 30 years will subscribe to your YouTube channel. YouTube will start paying you, and then Patreon will start paying you, and that will fund your research. The only thing you got to promise us, though, guy, is that you're going to keep us updated on your progress.
 
 [02:22:14] Art Bell:  
 Do you want to do that kind of thing? It's a good suggestion. Do you want to get on social media? The trouble with it is, Mike, that it does make you, you know, like a celebrity. And

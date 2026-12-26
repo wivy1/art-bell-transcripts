@@ -321,7 +321,7 @@ Well, it's related, but it's not the same thing. And so, in fact, if we made a b
 Are we sure that black holes really do exist? Are we positive about that now?
 
 [00:50:12] Sean Carroll:  
-We're pretty close to positive. We never get to be 100% positive in science at all, and certainly not in astronomy. Our theories predict that they exist; they make certain very firm predictions for how we should be able to perceive them in terms of X-rays coming out in the vicinity of black holes and so forth. And those predictions come true. We see things that look exactly like we think black holes should look. In fact, at the center of our galaxy, the center of the Milky Way galaxy, you can see movies that have been made by people taking pictures of the stars at the center of our galaxy over a course of years, and you see that these stars are not moving in straight lines; they're moving in orbits around something that is big and dark and not shining, and you can figure out from the distance to the center of the galaxy and so forth how much mass there must be in that big dark thing, and it's a million times the mass of the sun. The only thing we know that that can be is a black hole.
+We're pretty close to positive. We never get to be 100% positive in science at all, and certainly not in astronomy. Our theories predict that they exist; they make certain very firm predictions for how we should be able to perceive them in terms of X-rays coming out in the vicinity of black holes and so forth. And those predictions come true. We see things that look exactly like we think black holes should look. In fact, at the center of our galaxy, the center of the Milky Way galaxy, you can see movies that have been made by people taking pictures of the stars at the center of our galaxy over a course of years, and you see that these stars are not moving in straight lines; they're moving in orbits around something that is big and dark and not shining, and you can figure out from the distance to the center of the galaxy and so forth how much mass there must be in that big dark thing, and it's 1 million times the mass of the sun. The only thing we know that that can be is a black hole.
 
 [00:51:15] Art Bell:  
 So it must be there.
@@ -357,7 +357,7 @@ That's right.
 And a black hole, of course, is so many million times stronger than the gravity produced by Earth. And a black hole is a collapsed star, correct?
 
 [00:53:15] Sean Carroll:  
-Well, a collapsing star is the simplest way to make a black hole. The black hole, the center of our galaxy, which is a million times the mass of the sun, is started out as a collapsed star or some similarly catastrophic event, but then accreted a lot of the matter in its neighborhood and just grew and grew over the last few billion years into the size we see it today.
+Well, a collapsing star is the simplest way to make a black hole. The black hole, the center of our galaxy, which is 1 million times the mass of the sun, is started out as a collapsed star or some similarly catastrophic event, but then accreted a lot of the matter in its neighborhood and just grew and grew over the last few billion years into the size we see it today.
 
 [00:53:36] Art Bell:  
 Is it going to be possible, in your opinion, to create, at CERN, for example, a black hole, even a small black hole, even a very sort of temporary, very quick black hole? Is it going to be possible?

@@ -373,7 +373,7 @@ Yeah, fear. I mean, to have an abduction experience is not even the equivalent o
 What do you tell them about the probability? They must ask. In other words, they would ask you, look, in all the cases you've investigated, how many of them have turned out to be multiple abductions of a single individual? What are the chances? In other words, that I'll be abducted again? What are the chances?
 
 [00:47:56] Raymond Fowler:  
-I think the chances are very good. I think it usually starts at least around five or six years old, and it continues. I think Bullard's study indicated that it continues, maybe the thirties or forties, and sometimes even after that. But I would say that that probably is the baseline, five or six years old. Probably earlier, but how can you tell? Except in a few cases where the parents might be witnesses of it until they're thirty or forty years old, and then.
+I think the chances are very good. I think it usually starts at least around five or six years old, and it continues. I think Bullard's study indicated that it continues, maybe the thirties or forties, and sometimes even after that. But I would say that that probably is the baseline, five or six years old. Probably earlier, but how can you tell? Except in a few cases where the parents might be witnesses of it until they're 30 or 40 years old, and then.
 
 [00:48:23] Art Bell:  
 Well, that's not much comfort for an individual, is it?

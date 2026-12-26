@@ -62,7 +62,7 @@ Yeah, hard to believe, but clouds actually affect the average temperature of the
 Oh, it's not hard to believe at all. And now, how much effect does the ocean have on our weather? My answer, as a you know, pedestrian, would be quite a bit.
 
 [00:18:09] Roy Spencer:  
-Oh, it's a huge effect because the oceans can store at least a thousand times more heat than the atmosphere can. So what they do is they tend to moderate climate influences. You know, if there's a warming tendency for the Earth, the oceans will absorb a lot of that heat and lead to very little warming. But the flip side of it is they can store so much heat that a small change in ocean circulation, just due to the chaotic behavior of the ocean, can lead to climate change. And that's something we have very little understanding of.
+Oh, it's a huge effect because the oceans can store at least 1,000 times more heat than the atmosphere can. So what they do is they tend to moderate climate influences. You know, if there's a warming tendency for the Earth, the oceans will absorb a lot of that heat and lead to very little warming. But the flip side of it is they can store so much heat that a small change in ocean circulation, just due to the chaotic behavior of the ocean, can lead to climate change. And that's something we have very little understanding of.
 
 [00:18:48] Art Bell:  
 Another thing that's disturbed me, and this could well be out of your field of expertise, but I guess it would relate to it. There's an article saying that they're now counting about 200 what they call dead zones in the ocean. That is to say, where no animals, no fish, no you know, nothing above microbial size lives. It's just all dead. Dead zones in the ocean. Now, on the face of it, that seems possibly worrisome.

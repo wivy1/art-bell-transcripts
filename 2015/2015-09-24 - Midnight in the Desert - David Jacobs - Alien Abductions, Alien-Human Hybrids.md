@@ -108,7 +108,7 @@ Most of the messages that the charlatans came forward with were nuclear stuff an
 That's right.
 
 [00:19:14] David Jacobs:  
-If it's ten times a year, which is ridiculously small number of abductions from what people tell me, it goes on over and over and over again. That's 400.
+If it's 10 times a year, which is ridiculously small number of abductions from what people tell me, it goes on over and over and over again. That's 400.
 
 [00:19:27] Art Bell:  
 Yeah.

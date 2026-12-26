@@ -386,7 +386,7 @@ Well, I have taken some herbs, Lindsey, and there are many herbs for many purpos
 [00:36:35] Lindsey Williams:  
 Well, without mentioning names, which I don't feel would be proper on this program, I will put it this way: along with the videotape, we will send a condensed pamphlet that you could know where to look for books that tell you how to use the right substances to help build that immune system. Along now, these are written by medical doctors, and if you want to get their books, you can. Which apart from anything that I do, but you could at least know where to go for the information without me mentioning some particular supplement over the air.
 
-Now there is one that I've been very impressed with recently that a company has that supposedly is going to work wonders for the immune system, and it causes the DHEA of the body, which usually ceases to exist after about twenty to thirty years of age.
+Now there is one that I've been very impressed with recently that a company has that supposedly is going to work wonders for the immune system, and it causes the DHEA of the body, which usually ceases to exist after about 20 to 30 years of age.
 
 [00:37:21] Art Bell:  
 What's DHEA? What is that?

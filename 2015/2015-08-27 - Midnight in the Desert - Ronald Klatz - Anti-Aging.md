@@ -941,7 +941,7 @@ Well, unfortunately, those are that's our telomeres, and they just get short wit
 Yes.
 
 [00:58:28] Ronald Klatz:  
-Okay, and depending on the cell, if it's your skin, you know it happens very quickly. If it's your blood vessel, if it's a red blood cell, it's I think it's like ninety days or one hundred twenty days. If it's you know, if it's a brain tissue or something else or bone tissue, it may be a couple of years before it reproduces. But all the cells in our body are reproducing themselves, and so what happens is as these cells turn over, the telomeres you know get shorter and shorter and shorter. They're like a little you know little clicker switch, if you will, on your copy machine that tells you how many copies you made.
+Okay, and depending on the cell, if it's your skin, you know it happens very quickly. If it's your blood vessel, if it's a red blood cell, it's I think it's like 90 days or 120 days. If it's you know, if it's a brain tissue or something else or bone tissue, it may be a couple of years before it reproduces. But all the cells in our body are reproducing themselves, and so what happens is as these cells turn over, the telomeres you know get shorter and shorter and shorter. They're like a little you know little clicker switch, if you will, on your copy machine that tells you how many copies you made.
 
 [00:59:11] Art Bell:  
 Right,

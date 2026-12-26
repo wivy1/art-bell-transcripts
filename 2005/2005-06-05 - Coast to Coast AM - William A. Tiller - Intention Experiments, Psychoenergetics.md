@@ -1034,7 +1034,7 @@ You're probably dead. If you go half a unit the other way, you're probably dead,
 So that's a lot.
 
 [00:55:35] William A. Tiller:  
-It's a lot. That's the point, and it's an equilibrium with air, and so that means that the pH of the water becomes largely determined by this the carbon dioxide concentration of the air. That was target experiment one. Target experiment two was to take the same water, and the imprint intention was to lower the pH by one full pH unit. Our measurement accuracy was 0.01 of a pH unit, so we were asking for a signal that was a hundred times the noise.
+It's a lot. That's the point, and it's an equilibrium with air, and so that means that the pH of the water becomes largely determined by this the carbon dioxide concentration of the air. That was target experiment one. Target experiment two was to take the same water, and the imprint intention was to lower the pH by one full pH unit. Our measurement accuracy was 0.01 of a pH unit, so we were asking for a signal that was 100 times the noise.
 
 [00:56:08] Art Bell:  
 Ah, that's a lot to ask for.

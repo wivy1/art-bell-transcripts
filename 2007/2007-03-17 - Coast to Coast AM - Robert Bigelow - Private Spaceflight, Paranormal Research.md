@@ -787,7 +787,7 @@ We do a combination of things. We are general contractors, and so we execute a l
 Okay, what are the odds, Bob? You're about to launch. You're going to launch next month. There must be somebody who tells you what the odds are that you're going to have a successful launch versus you know some trouble.
 
 [01:29:03] Robert Bigelow:  
-Well, yeah, you can you know the never as far as the launch of the rocket, the you know the transportation device, those have flown oh gosh a huge number of times, and they have not had that many failures. They you can count them on one hand, but they've flown well over a hundred times, I believe. And so the odds are in your favor in that respect that you're going to have a successful launch. Now, as far as our spacecraft is concerned, we-
+Well, yeah, you can you know the never as far as the launch of the rocket, the you know the transportation device, those have flown oh gosh a huge number of times, and they have not had that many failures. They you can count them on one hand, but they've flown well over 100 times, I believe. And so the odds are in your favor in that respect that you're going to have a successful launch. Now, as far as our spacecraft is concerned, we-
 
 [01:29:36] Art Bell:  
 Before you go on, I'm very happy for you, but I'm not so happy to hear the SS18 is that reliable.

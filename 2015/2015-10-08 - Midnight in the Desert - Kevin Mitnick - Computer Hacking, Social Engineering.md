@@ -170,7 +170,7 @@ Hey, you know, Art, I built my first two meter handheld, two meter radio handhel
 There you go.
 
 [00:17:37] Kevin Mitnick:  
-That I bought from this place called Henry Radio. If you remember them in L.A., they were like you know one of the old school places. And I remember again, I was twelve or thirteen years old. So back to the story. So
+That I bought from this place called Henry Radio. If you remember them in L.A., they were like you know one of the old school places. And I remember again, I was 12 or 13 years old. So back to the story. So
 
 [00:17:48] Art Bell:  
 Well, wait, wait, wait, wait.

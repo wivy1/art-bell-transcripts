@@ -476,7 +476,7 @@ Yes, I remember that. I think it was a Twilight Zone. All right, hold it right t
 Wanna take a ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:12:05] Art Bell:  
-I've got to remind you not to call. Don't call now. Please don't call now. It'll ring for about twenty times, and then you'll be disconnected, and we're not yet ready to take calls. So just relax, sit by your radio, and know those lines are available when you want them and need them. Now you can send a message if you have a question, a good one for Dr. Kaku or myself. You can go to the wormhole. I love that name, the wormhole. It's at artbell dot com. Just go to artbell dot com and go to the section called the wormhole, and then you can enter a message into the wormhole, and it will come out on my computer screen, my dumb computer screen, right here. So that's the deal. Don't call now. Messages at the wormhole. Dr. Kaku, welcome back.
+I've got to remind you not to call. Don't call now. Please don't call now. It'll ring for about 20 times, and then you'll be disconnected, and we're not yet ready to take calls. So just relax, sit by your radio, and know those lines are available when you want them and need them. Now you can send a message if you have a question, a good one for Dr. Kaku or myself. You can go to the wormhole. I love that name, the wormhole. It's at artbell dot com. Just go to artbell dot com and go to the section called the wormhole, and then you can enter a message into the wormhole, and it will come out on my computer screen, my dumb computer screen, right here. So that's the deal. Don't call now. Messages at the wormhole. Dr. Kaku, welcome back.
 
 [01:13:01] Michio Kaku:  
 Well, glad to be on. An honor.

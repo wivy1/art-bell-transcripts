@@ -1643,7 +1643,7 @@ Yeah, it's actually a question about the soul. Actually.
 Fire away. Go ahead.
 
 [01:49:10] Caller 15 (Michael):  
-Yeah, he did. He did that that experiment with monkeys for about 20 or 30 years. I think he did it probably a total of ten times. And his goal, and he still is working on, even though he's retired from surgery. But his goal is to have that done with humans, because sometimes you have somebody who is brain dead, like Terri Schiavo, you know, the girl in Florida,
+Yeah, he did. He did that that experiment with monkeys for about 20 or 30 years. I think he did it probably a total of 10 times. And his goal, and he still is working on, even though he's retired from surgery. But his goal is to have that done with humans, because sometimes you have somebody who is brain dead, like Terri Schiavo, you know, the girl in Florida,
 
 [01:49:30] Caller 15 (Michael):  
 And

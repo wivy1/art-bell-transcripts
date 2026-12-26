@@ -452,7 +452,7 @@ That's what I pointed out to my audience that she was then forced to ask them to
 That's incredible. Absolutely. And this is what Carl Sagan would do, play the game. He would ask people, "Where is your evidence? Where is your physical evidence?" And that that movie, Close Encounters, with Dreyfus playing the character, he said, "We are the evidence. Our lives are the evidence." And to me, that is so powerful that when a person recognizes that he or she can't tell anybody with a flying saucer in hand, but can only say, "I am a person of honesty. I'm a person of strength," I'm telling you, I had the experience, and it's changed my life. And that, to me, is so much more compelling than a photograph, or a soil sample, or an artifact, or an implant. Although all of the evidence taken together is powerful. Mm-hmm.
 
 [00:52:05] Art Bell:  
-I interviewed probably for more hours than anybody else in the media, Colonel Corso. You know, I sat down on the air for maybe a total of twelve to fifteen hours on the air with him.
+I interviewed probably for more hours than anybody else in the media, Colonel Corso. You know, I sat down on the air for maybe a total of 12 to 15 hours on the air with him.
 
 [00:52:18] R. Leo Sprinkle:  
 Interesting.

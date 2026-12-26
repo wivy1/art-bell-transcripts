@@ -3449,7 +3449,7 @@ Okay, I seen something on there that I've never seen in my life.
 What?
 
 [03:14:54] Caller 57:  
-They had a young girl on there. I think she was about ten or eleven years old.
+They had a young girl on there. I think she was about 10 or 11 years old.
 
 [03:14:57] Art Bell:  
 Right.

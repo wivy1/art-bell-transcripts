@@ -1730,7 +1730,7 @@ How to use maybe. Maybe it's a nicer way to put it than witchcraft, I guess. But
 Yes, a five-hour crash course in the craft, beside the introduction to ritual, which is a must, and also love rituals on tape. So they want to know how to bind a person to them, how to attract a mate, how to bring more peace and harmony within their own family or in their marriage, it's all there. Step by step instructions.
 
 [02:04:24] Art Bell:  
-Well, Evelyn, if I go back to when I was say nineteen or twenty years old, I remember being, what's the word, obsessed with some certain women to the point where I guarantee you, I'd have twirled around twenty times and done homage to the sun if I could have drawn a certain woman to me. I mean, this absolutely no question about it. I know that I would have done it. It would not have mattered, Evelyn. I'd have gone for it. Period. If I knew how to do it, and I was not much different than a lot of people are today.
+Well, Evelyn, if I go back to when I was say 19 or 20 years old, I remember being, what's the word, obsessed with some certain women to the point where I guarantee you, I'd have twirled around twenty times and done homage to the sun if I could have drawn a certain woman to me. I mean, this absolutely no question about it. I know that I would have done it. It would not have mattered, Evelyn. I'd have gone for it. Period. If I knew how to do it, and I was not much different than a lot of people are today.
 
 [02:05:04] Evelyn Paglini:  
 Yes. I know that one person who loved you very much, Ramona. Okay, did a spell on you?

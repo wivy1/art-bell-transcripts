@@ -1000,7 +1000,7 @@ How you felt, and you'd never get anything done, especially with the people wher
 If it's been a school and is a school for souls, and if those who are very spiritual are nonviolent, then one would think and hope that as time passed, the world would therefore become slowly but surely less violent. Now, I don't know. As I look around the world right now, I'm not sure that we have a graduating class on our hands here.
 
 [01:35:52] Brian L. Weiss:  
-I know. I know it looks that way, but I think we're over. We are becoming less violent. This is my own opinion, except that the technology is so much better today, so that now with news instantly giving us information about what's happening in Afghanistan or Iraq or anywhere, we know about it within seconds. Whereas a hundred years ago or two hundred years ago, we'd never know about it.
+I know. I know it looks that way, but I think we're over. We are becoming less violent. This is my own opinion, except that the technology is so much better today, so that now with news instantly giving us information about what's happening in Afghanistan or Iraq or anywhere, we know about it within seconds. Whereas 100 years ago or 200 years ago, we'd never know about it.
 
 [01:36:17] Art Bell:  
 Well, that's true.

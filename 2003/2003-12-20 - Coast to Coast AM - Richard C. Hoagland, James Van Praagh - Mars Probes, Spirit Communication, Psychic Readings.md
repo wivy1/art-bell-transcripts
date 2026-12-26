@@ -560,7 +560,7 @@ He has a color stereo camera that he spent the last ten fifteen years developing
 Do you want two meter resolution? I mean, that's well. I guess you do.
 
 [00:27:49] Richard C. Hoagland:  
-Two meter is ten times better than the twenty meter of Odyssey.
+Two meter is 10 times better than the twenty meter of Odyssey.
 
 [00:27:52] Art Bell:  
 Yeah, true enough. So we could determine a number of the artifacts we've seen in the past. Yep. Are really in the gray box because you just can't find. We don't have enough resolution.

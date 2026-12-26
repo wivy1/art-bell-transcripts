@@ -2806,7 +2806,7 @@ You were referred to in that movie.
 Was I?
 
 [02:23:01] Caller 19 (Cat):  
-Yes, and it was about an investigative team and the executive assistant being so excited about it. You're really excited about this. He said, "Yes, this is really great stuff." That get me Art Bell on the phone kind of stuff. I must have reran that thing at least ten times the first night. But no, my question is, I have an answering machine, old time answering machine, in the kitchen.
+Yes, and it was about an investigative team and the executive assistant being so excited about it. You're really excited about this. He said, "Yes, this is really great stuff." That get me Art Bell on the phone kind of stuff. I must have reran that thing at least 10 times the first night. But no, my question is, I have an answering machine, old time answering machine, in the kitchen.
 
 [02:23:25] Art Bell:  
 Oh yes.

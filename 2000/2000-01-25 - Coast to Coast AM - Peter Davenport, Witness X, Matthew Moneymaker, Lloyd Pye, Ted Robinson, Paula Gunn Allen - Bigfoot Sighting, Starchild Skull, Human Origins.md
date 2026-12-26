@@ -776,7 +776,7 @@ Right?
 You know there'd be a lot of people who would want to ask you questions, at least in this country.
 
 [00:57:51] Lloyd Pye:  
-Well, we're a hundred miles southwest of Chihuahua, Mexico, sixty to seventy years ago, in a small rural village where there's nobody seeing her, nobody knows what she's doing, and she brought
+Well, we're a hundred miles southwest of Chihuahua, Mexico, 60 to 70 years ago, in a small rural village where there's nobody seeing her, nobody knows what she's doing, and she brought
 
 [00:58:01] Art Bell:  
 These bones back through customs.

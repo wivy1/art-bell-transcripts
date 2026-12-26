@@ -848,7 +848,7 @@ All right, Harry, hold it right there. You are listening to the Libertarian Way,
 One more time, here I am, along with Harry Browne, who would be Libertarian candidate for president, may well be. So, if you've been curious about libertarianism, its beliefs, Harry's beliefs, and that's an interesting question: whether there's any delta between his core beliefs and that of the Libertarian Party itself. And we'll ask that question in just a moment. I'm Art Bell, and this, of course, is Coast to Coast AM. All right, let's try a couple of quick questions, Harry. If you do differ anywhere at all with the general Libertarian Party platform, are there any areas you could tell us there's a delta between?
 
 [01:44:15] Harry Browne:  
-I don't believe so. I've been a libertarian for, I guess, thirty-five or forty years, and probably an individualist all my life. And when I first decided to run as a libertarian in 1994, made the decision. Then I read the Libertarian Party platform, and I was very, very pleased to see how much I agreed in all respects. And the other two gentlemen who are running are very fine libertarians. Also, they're named Rick Tompkins and Irwin Schiff.
+I don't believe so. I've been a libertarian for, I guess, 35 or 40 years, and probably an individualist all my life. And when I first decided to run as a libertarian in 1994, made the decision. Then I read the Libertarian Party platform, and I was very, very pleased to see how much I agreed in all respects. And the other two gentlemen who are running are very fine libertarians. Also, they're named Rick Tompkins and Irwin Schiff.
 
 [01:44:43] Art Bell:  
 Yes,

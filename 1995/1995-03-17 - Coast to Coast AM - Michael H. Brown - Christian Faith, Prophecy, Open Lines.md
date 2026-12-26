@@ -615,7 +615,7 @@ And we have to remember that this type of hitchhiker phenomenon has been reporte
 When you interview people, how do you judge or try to judge their credibility? I mean, as they tell you a story, did these people seem credible to you? Did they seem kind of off the edge a little bit, religious fanatics, or maybe, you know?
 
 [00:57:42] Michael H. Brown:  
-I'm sure you have listeners who consider me a religious fanatic, and in fact, ten years ago or twelve years ago, I would have considered myself, looking at myself now, a religious fanatic. So, I can understand certainly where they're coming from. And there are, there certainly are people in any walk of life who go off the edge or who believe everything and anything, and it gets to be sometimes. Well -
+I'm sure you have listeners who consider me a religious fanatic, and in fact, 10 years ago or 12 years ago, I would have considered myself, looking at myself now, a religious fanatic. So, I can understand certainly where they're coming from. And there are, there certainly are people in any walk of life who go off the edge or who believe everything and anything, and it gets to be sometimes. Well -
 
 [00:58:05] Art Bell:  
 That's right. I'm asking you whether those people were in that category, in your opinion.

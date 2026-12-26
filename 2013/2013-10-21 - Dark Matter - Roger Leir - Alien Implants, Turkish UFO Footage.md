@@ -407,7 +407,7 @@ That's kind of a strange situation because in Turkey there's so many UFOs that u
 Well, you did mention Jaime Maussan, and you know what? Down in Mexico, it also got so common. In fact, they actually had a couple of, I believe, collisions between UFOs and commercial aircraft. But it got so common in Mexico that otherwise it was like almost like part of daily life or something.
 
 [01:03:59] Roger Leir:  
-Oh yes, you know that occurred after the eclipse. It was you know like every day, and the same way in Brazil. Brazil, I've been there, I don't know, at least twelve times, and the it's so common in Brazil. It's the only country I know of in the world where you can pick up a tour guide and they tell you where to go see UFOs.
+Oh yes, you know that occurred after the eclipse. It was you know like every day, and the same way in Brazil. Brazil, I've been there, I don't know, at least 12 times, and the it's so common in Brazil. It's the only country I know of in the world where you can pick up a tour guide and they tell you where to go see UFOs.
 
 [01:04:24] Art Bell:  
 Do you have any thoughts, doctor, on why these other countries are so frequently visited, we had our Phoenix Lights, but I mean, other than that, in recent years, there hasn't been much here compared to, say, Turkey or, well, gee, Mexico and South America. And any thoughts on why?

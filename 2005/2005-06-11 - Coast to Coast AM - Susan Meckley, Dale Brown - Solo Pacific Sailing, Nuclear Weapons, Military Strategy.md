@@ -832,7 +832,7 @@ For the FB-111, the basic weapon was the B sixty three, which could be carried e
 300 kilotons.
 
 [00:54:53] Dale Brown:  
-Which is it's about twenty times larger than the weapon that destroyed Hiroshima.
+Which is it's about 20 times larger than the weapon that destroyed Hiroshima.
 
 [00:55:01] Art Bell:  
 And how many weapons were carried by a that's a big aircraft?
