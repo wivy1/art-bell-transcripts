@@ -2507,10 +2507,10 @@ Okay. All right. Let's take a few phone calls. I've hogged you a lot here. First
 Hi, I'm Dustin from Clinton.
 
 [02:14:52] Art Bell:  
-Hi, Dustin,
+Hi, Dustin. Clinton-
 
-[02:14:52] Caller 9 (Dustin):  
-Clinton, Utah.
+[02:14:53] Caller 9 (Dustin):  
+Utah.
 
 [02:14:54] Art Bell:  
 Utah. All right.

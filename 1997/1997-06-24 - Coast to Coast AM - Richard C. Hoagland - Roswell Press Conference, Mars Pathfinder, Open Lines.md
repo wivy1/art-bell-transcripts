@@ -2224,19 +2224,25 @@ Well, give me some idea.
 Some idea.
 
 [02:31:26] Art Bell:  
-What happened? Yeah.
+Of what happened, yeah.
 
 [02:31:28] Caller 31 (Camo):  
-Well, there was some guys that went to their trailer, and they tried to use gas cans and stuff like that in middle of the night, and they tried to run them off of their property that they own. This is not
+Well, there was some guys that went to their trailer, and they tried to use gas cans and stuff like that in middle of the night, and they tried to run them off of their property that they own. And-
 
 [02:31:44] Art Bell:  
-Making any sense. They tried to use gas cans for what?
+You're not making any sense. They tried to use gas cans for what?
 
 [02:31:46] Caller 31 (Camo):  
-Well, they wanted to burn them out, but one of them had a .22 pistol. One of the women had a .22 pistol and scattered them.
+Well, they wanted to burn them out, but one of them had a .22 pistol.
 
-[02:31:55] Art Bell:  
-Okay, that would do it.
+[02:31:51] Art Bell:  
+Yeah.
+
+[02:31:51] Caller 31 (Camo):  
+One of the women had a .22 pistol and scattered them. Okay.
+
+[02:31:56] Art Bell:  
+That would do it.
 
 [02:31:57] Caller 31 (Camo):  
 And then one of them came in when she ran out of bullets. One of them came in and just beat the heck out of her. Okay.

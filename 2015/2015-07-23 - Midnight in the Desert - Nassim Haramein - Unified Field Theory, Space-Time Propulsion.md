@@ -210,13 +210,25 @@ Okay, we've got there was a brief little interruption there. Let me ask this: Yo
 Right.
 
 [00:38:22] Art Bell:  
-Okay. Were you given a few accolades from others, other physicists? You would classify yourself as a theoretical physicist, I presume? Yes.
+Okay. Were you given a few accolades from others, other physicists? You would classify yourself as a theoretical physicist, I presume, yes?
 
 [00:38:34] Nassim Haramein:  
-Yes. I received some accolades from some, and a lot of tomatoes throwing from others.
+Yes.
+
+[00:38:35] Art Bell:  
+Uh-huh.
+
+[00:38:36] Nassim Haramein:  
+I received some accolades from some, and a lot of tomatoes throwing from others.
 
 [00:38:44] Art Bell:  
-Really? The ones throwing the tomatoes. What were they saying?
+Really?
+
+[00:38:46] Nassim Haramein:  
+Yes.
+
+[00:38:46] Art Bell:  
+The ones throwing the tomatoes, what were they saying?
 
 [00:38:50] Nassim Haramein:  
 They tried to dismiss the mathematics and the equation, and you know,

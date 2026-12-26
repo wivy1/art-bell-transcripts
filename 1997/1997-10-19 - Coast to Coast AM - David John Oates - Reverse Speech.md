@@ -245,7 +245,7 @@ Right, and then he says straight after that, "Maybe I'll find the way."
 It's up and away. It's up and away. It's up and away.
 
 [00:08:39] David John Oates:  
-Can you hear that one? Okay.
+Can you hear that one okay?
 
 [00:08:40] Art Bell:  
 Yes.
@@ -857,7 +857,7 @@ And then he says, "See the fake, look it up."
 See the fake, look it up. See the fake, look it up. See the fake, look it up.
 
 [00:29:30] David John Oates:  
-You hearing that one? Okay.
+You hearing that one okay?
 
 [00:29:30] Art Bell:  
 Oh yes.

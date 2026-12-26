@@ -284,19 +284,37 @@ And it had a wound in its head.
 That's right.
 
 [00:23:29] Jonathan Reed:  
-But I had been handling this thing for three days, so you can imagine my feelings. Why not? Yes.
+But I had been handling this thing for three days.
+
+[00:23:34] Art Bell:  
+Uh-huh.
+
+[00:23:35] Jonathan Reed:  
+So you can imagine my feelings. One-
+
+[00:23:39] Robert Raith:  
+Art?
+
+[00:23:39] Art Bell:  
+Yes.
 
 [00:23:40] Robert Raith:  
 Did you have an opportunity to see the video we sent you?
 
 [00:23:43] Art Bell:  
-Yes, the new one.
+Yes.
 
 [00:23:44] Robert Raith:  
-Yes, which clearly shows the alien blinking.
+The new one.
 
-[00:23:49] Art Bell:  
-And yeah, this is something that people don't know about. It actually shows early evidence that this creature was alive, though it's evidence that even Doctor Reed himself didn't notice until later.
+[00:23:45] Art Bell:  
+Yes.
+
+[00:23:45] Robert Raith:  
+Which clearly shows the alien blinking. And-
+
+[00:23:51] Art Bell:  
+Yeah, this is something that people don't know about. It actually shows early evidence that this creature was alive, though it's evidence that even Doctor Reed himself didn't notice until later.
 
 [00:24:06] Jonathan Reed:  
 Right. The original video that I shot in my house of unwrapping the creature and basically documenting it, I felt was a dead piece of meat at that time. Somebody brought it to our attention a few days before the Laughlin International UFO conference and brought me a tape showing me that in fact the creature not only blinked but his head moves, his whole facial muscles move and change shape.

@@ -1570,10 +1570,22 @@ You would imagine.
 I should add for those of your listeners who are a bit queasy that yes, indeed, Alcor does also offer whole bodies, so you can take your choice on that. It's not really a major issue.
 
 [01:43:42] Art Bell:  
-No, that's right. It's just a money issue. I think the whole body thing is more expensive, isn't it? Yes.
+No, that's right. It's just a money issue. I think the-
+
+[01:43:45] Ralph Merkle:  
+Hmm? It's cheaper.
+
+[01:43:46] Art Bell:  
+The whole body thing is more expensive, isn't it?
+
+[01:43:48] Ralph Merkle:  
+Yes.
+
+[01:43:49] Art Bell:  
+Yes.
 
 [01:43:49] Ralph Merkle:  
-Yes. It's $120K for whole body. It's $50K for neuro, and typically you pay for it with life insurance.
+It's $120K for whole body. It's $50K for neuro, and typically you pay for it with life insurance.
 
 [01:43:55] Art Bell:  
 Right, and I suppose if you have planned properly, you could be financially way ahead of the game when you come back.

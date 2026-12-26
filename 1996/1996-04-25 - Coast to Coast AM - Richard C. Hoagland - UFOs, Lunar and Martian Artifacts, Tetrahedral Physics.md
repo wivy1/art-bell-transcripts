@@ -1663,19 +1663,25 @@ Now, now there was water being boiled off from the heat exchanger radiators in t
 Right.
 
 [01:49:17] Richard C. Hoagland:  
-All right. The electronics were cooled by basically boiling water into space. But that too, if you're rotating the spacecraft system in a circular motion, that jetting motion will average. all right,
+All right. The electronics were cooled by basically boiling water into space. But that too, if you're rotating the spacecraft system in a circular motion, that jetting motion will average. All right?
 
 [01:49:31] Art Bell:  
-Or should average? Yes.
+Or should average, yes.
 
 [01:49:32] Richard C. Hoagland:  
 Well, it has to.
 
 [01:49:33] Art Bell:  
-Assuming the venting were occurring, which I would think it would have to if it were even still occurring at an even rate. Yeah.
+Assuming the venting were occurring, which I would think it would have to if it were even still occurring at an even rate. A relatively even rate.
 
-[01:49:39] Richard C. Hoagland:  
-Well, even if it's as the whole thing is, we're talking about days, and and even after they corrected it close to the Earth, they found it was still shallowing. Well, here is the quintessence of the predictive model of hyperdimensional physics, because what no one has ever thought about, because they had no reason to think about this until they go back and look at Maxwell 100 years ago, or look at De Palma, the experiments I talked about at the UN,
+[01:49:40] Richard C. Hoagland:  
+Yeah, well, even if it's- I mean, the whole thing is, we're talking about days, and and even after they corrected it close to the Earth, they found it was still shallowing.
+
+[01:49:50] Art Bell:  
+Hmm.
+
+[01:49:50] Richard C. Hoagland:  
+Well, here is the quintessence of the predictive model of hyperdimensional physics, because what no one has ever thought about, because they had no reason to think about this until they go back and look at Maxwell 100 years ago, or look at De Palma, the experiments I talked about at the UN,
 
 [01:50:06] Art Bell:  
 Right?

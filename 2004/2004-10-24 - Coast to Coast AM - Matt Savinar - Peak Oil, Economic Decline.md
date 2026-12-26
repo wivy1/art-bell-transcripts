@@ -1160,13 +1160,25 @@ Well, Bush did say that in May 2001. It's in the White House website. There is a
 And I'm not dissing Bush. I want everybody to know he's right. We have to have the oil. What did he say?
 
 [01:32:48] Matt Savinar:  
-He said what Americans have to understand is that we're running out of energy in America, and we can do a better job of conserving, but we can darn well he used you know said damn well can do a better job of getting more supply. That's essentially what he went out and tried to do. There was a report released by the Cheney Commission, and it was released in April 2001. And one of your callers in the first hour, I think he was essentially-he probably read that report because it sounded like he was quoting from it-said Americans were a prisoner of our own energy dilemma. The Americans are completely unwilling to do without cheap energy, and thus we-it requires military intervention to secure oil supply. Our leaders are telling us that we're engaged in a war-the war on terror-which many people believe is really a cover for a war on oil, because all the places that we find terrorists or that terrorists seem to occupy also seem to occupy oil.
+He said what Americans have to understand is that we're running out of energy in America, and we can do a better job of conserving, but we can darn well he used you know said damn well can do a better job of getting more supply. That's essentially what he went out and tried to do. There was a report released by the Cheney Commission, and it was released in April 2001. And one of your callers in the first hour, I think he was essentially-he probably read that report because it sounded like he was quoting from it-said Americans were a prisoner of our own energy dilemma. The Americans are completely unwilling to do without cheap energy, and thus we-it requires military intervention to secure oil supply.
+
+[01:33:22] Art Bell:  
+Yeah.
+
+[01:33:23] Matt Savinar:  
+Our leaders are telling us that we're engaged in a war-the war on terror-which many people believe is really a cover for a war on oil, because all the places that we find terrorists or that terrorists seem to occupy also seem to occupy oil.
 
 [01:33:35] Art Bell:  
-Now, isn't that a curious coincidence? Yeah.
+Now, isn't that a curious coincidence?
 
 [01:33:37] Matt Savinar:  
-Well, they say the war on the oil-the war, excuse me, the war on quote-unquote war on terror-will last the rest of our lives. And I say to people, do you think they're joking around? They're not. The reason the war on terror will last 40 years is because if you look at any of the oil production curves, even the optimistic ones, 40 to 50 years from now, the only places that they're going to have oil are is Canada with their oil sands. So, and there'll be some down in Venezuela. So then, at that point, the war on terror will come to an end because it only Canada that's got it.
+Yeah, well, they say the war on the oil-the war, excuse me, the war on quote-unquote war on terror-will last the rest of our lives. And I say to people, do you think they're joking around? They're not. The reason the war on terror will last 40 years is because if you look at any of the oil production curves, even the optimistic ones, 40 to 50 years from now, the only places that they're going to have oil are is Canada with their oil sands.
+
+[01:33:59] Art Bell:  
+Hmm.
+
+[01:34:00] Matt Savinar:  
+So, and there'll be some down in Venezuela. So then, at that point, the war on terror will come to an end because it'll only be Canada that's got it.
 
 [01:34:11] Art Bell:  
 And Venezuela.

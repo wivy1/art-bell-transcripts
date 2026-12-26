@@ -2450,7 +2450,13 @@ It's going swimmingly, thank you.
 Swimmingly, that's good. I was curious to know if do you personally believe in angels and demons?
 
 [02:16:47] Art Bell:  
-Interesting question. I'm not ready with an answer. I don't know. I think angels. I haven't seen an angel, nor have I seen a demon. And I'm a kind of a hands-on guy. I've got to see to believe.
+Interesting question. I'm not ready with an answer. I don't know. I think angels. I haven't seen an angel, nor have I
+
+[02:17:04] Caller 34:  
+Yeah.
+
+[02:17:04] Art Bell:  
+seen a demon. And I'm a kind of a hands-on guy. I've got to see to believe.
 
 [02:17:11] Caller 34:  
 Yeah. So you only believe in the physical, then, than what you can see with your own two eyes.

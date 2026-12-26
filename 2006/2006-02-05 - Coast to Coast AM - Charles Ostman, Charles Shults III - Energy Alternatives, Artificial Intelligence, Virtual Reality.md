@@ -116,13 +116,19 @@ The point being, though, that well, a couple of things quickly. If you drill dow
 Yeah, I don't know, but I do know this: we are going to run out of cheap oil, and I - that's all relative stuff. But we are obviously, if you look at prices, we are running out of cheap oil. It's going to go nowhere but up, and when it gets high enough, it really won't matter whether there's a whole lot of it 10 miles down. We're going to be in big economic trouble.
 
 [00:06:36] Charles Ostman:  
-Oh, I thoroughly agree. I am not in any way suggesting that we should ignore the reality of that. Even if the oil is there in some huge number we can't even fathom, if it costs so much to get to it, or it takes such complicated geopolitical enterprises to get to where the oil could be, et cetera. Clearly, we have to have a variety of options to work with, and that's kind of why I find this whole realm so peculiar. Because if you start reading the fine print about who publishes what numbers, about how much oil there is, could be, should be, or was claimed to be at some past point, you find that very little of this has to do with the actual amount of oil found, or even what the geologists think it really is, and it has an awful lot more to do with, especially in a number of nation states, Middle East and so on. Their vision of oil reserves and so forth is much more tied to the projected value or power of their economy, their credit worthiness, and a kind of a global economic interface, and for many other countries, it's the sort of epitome of their sort of political presence in the world marketplace, et cetera.
+Oh, I thoroughly agree. I am not in any way suggesting that we should ignore the reality of that. Even if the oil is there in some huge number we can't even fathom, if it costs so much to get to it, or it takes such complicated geopolitical enterprises to get to where the oil could be, et cetera. Clearly, we have to have a variety of options to work with, and that's kind of why I find this whole realm so peculiar. Because if you start reading the fine print about who publishes what numbers, about how much oil there is, could be, should be, or was claimed to be at some past point, you find that very little of this has to do with the actual amount of oil found, or even what the geologists think it really is, and it has an awful lot more to do with, especially in a number of nation states, Middle East and so on. Their vision of oil reserves and so forth is much more tied to the projected value or power of their economy, their credit worthiness, and a kind of a global economic interface, and for many other countries, it's the sort of epitome of their sort of political presence in the world
+
+[00:07:44] Art Bell:  
+Mm-hmm.
+
+[00:07:44] Charles Ostman:  
+marketplace, et cetera.
 
 [00:07:45] Art Bell:  
-Yes. Well, if we're running out of cheap oil, is something going to come along and save us in the realm of nanotechnology? Yes.
+Yes. Well, if we're running out of cheap oil, is something going to come along and save us in the realm of nanotechnology, or-
 
-[00:07:55] Charles Ostman:  
-Thank you for the question.
+[00:07:54] Charles Ostman:  
+Yes. I- Thank you for the question.
 
 [00:07:56] Art Bell:  
 All right, then please the answer.

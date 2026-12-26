@@ -2102,13 +2102,19 @@ Yes, it's a myth. Can't be done. The only things that we've run into, and I hope
 Why do you say angels or angelic presences? Why, what leads you to use that name?
 
 [02:55:17] Ed Dames:  
-The things that we have seen, although we cannot perceive their form, we know that there are intelligences that are present as entities in this space where we're at when we remote view, and having studied those over the years, they fit the definition that the church fathers have given to angels, and so we call them angels. They appear to fit the description in every way, the classical description.
+The things that we have seen, although we cannot perceive their form, we know that there are intelligences that are present as entities in this space where we're at when we remote view, and having studied those over the years, they fit the definition that the church fathers have given to angels, and so we call them angels. They appear to fit the description in every way.
+
+[02:55:48] Art Bell:  
+So then-
+
+[02:55:48] Ed Dames:  
+The classical description.
 
 [02:55:50] Art Bell:  
-So then, why not angels? Right.
+So then, why not angels?
 
 [02:55:52] Ed Dames:  
-Yeah.
+Right. Yeah.
 
 [02:55:54] Art Bell:  
 First-time caller line, you're on the air with Major Ed Dames. Hi.

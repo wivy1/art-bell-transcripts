@@ -1258,7 +1258,7 @@ No, really.
 Well, I would disagree. I mean, the Russians had the Tesla towers back in the '80s, and the Tesla towers are just a baby version of the HAARP. Now, the Tesla towers in the late '80s, early '80s, were producing something called the Woodpecker signal over the ham radio band. Am I -
 
 [01:33:47] Art Bell:  
-The Russians were doing that actually? Yes.
+The Russians were doing that, actually, yes.
 
 [01:33:48] Guy Cramer:  
 Yes.

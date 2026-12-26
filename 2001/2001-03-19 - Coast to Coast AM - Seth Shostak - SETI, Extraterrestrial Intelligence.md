@@ -197,10 +197,28 @@ We get those out of the way. We have, as I say, big database.
 So the only one really that could fool you would be one of the orbiters, and that's apparently what you got, huh?
 
 [00:15:22] Seth Shostak:  
-Yeah, and there are a lot of those. There are a lot of them. Oh, tons of them. GPS guys go by. Oh yeah. And there's all sorts of stuff, and you know, people say, well, I mean, you know, what about the secret military satellites? Well, they're going by too.
+Yeah, and there are a lot of those. There are a lot of them.
+
+[00:15:24] Art Bell:  
+Oh, tons of them.
+
+[00:15:24] Seth Shostak:  
+I mean, you know, even GPS guys
+
+[00:15:26] Art Bell:  
+Yep.
+
+[00:15:27] Seth Shostak:  
+go by.
+
+[00:15:28] Art Bell:  
+Oh yeah.
+
+[00:15:28] Seth Shostak:  
+And there's all sorts of stuff, and you know, people say, well, I mean, you know, what about the secret military satellites? Well, they're going by too.
 
 [00:15:36] Art Bell:  
-Those too? Yes.
+Those- Those too, yes.
 
 [00:15:37] Seth Shostak:  
 Yeah, they go by too, but you know, we don't care much about what they're saying. We don't even know what they're saying. It's all smeared out, but we do know.

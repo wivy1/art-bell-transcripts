@@ -1176,10 +1176,19 @@ So I would presume he can probably go input that name to Google and be on his wa
 Yes, there is. In fact, there's an article published in `physorg.com`, and if he puts it in Google, he'll find the article. I'm sure.
 
 [02:16:33] Art Bell:  
-Good enough. West of the Rockies, you're on the air with Sir Charles Shults.
+Good enough. West of the Rockies, you're on the air with Sir Charles Shults. Hi.
 
 [02:16:38] Caller 11 (Jeff):  
-Hi. Hello, Art. This is Jeff from Portland, Oregon. Hello, Sir Charles. Yeah, we've got two real quick questions. One is, what's the relationship between quantum physics and nanotechnology? And you'd indicated that once these little factories get running, that it would be almost impossible to distinguish the originals from copies. And I remember listening to Art and when he was interviewing Michio, uh, or -
+Hello, Art. This is Jeff from Portland, Oregon. Hello, Sir Charles.
+
+[02:16:42] Art Bell:  
+Hi, Jeff.
+
+[02:16:43] Charles Shults III:  
+Hello.
+
+[02:16:43] Caller 11 (Jeff):  
+Yeah, we've got two real quick questions. One is, what's the relationship between quantum physics and nanotechnology? And you'd indicated that once these little factories get running, that it would be almost impossible to distinguish the originals from copies. And I remember listening to Art and when he was interviewing Michio, uh, or- Kaku-
 
 [02:17:14] Art Bell:  
 Dr. Kaku? Yes.

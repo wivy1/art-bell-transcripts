@@ -2127,19 +2127,55 @@ Well, if you listen very carefully, Richard Hoagland, the last time he was on, s
 First time caller line, you're on the air. Hi.
 
 [02:34:12] Caller 35 (BJ):  
-Hi, Art. This is BJ in West Covina, California.
+Hi, Art. This is BJ in West Covina, California. Good evening.
 
 [02:34:14] Art Bell:  
 Good evening.
 
-[02:34:14] Caller 35 (BJ):  
-Good evening. I was listening earlier tonight, and I was going to mention that I had read something about the drummer of Iron Butterfly disappearing. The bass. Exactly when it was. Actually, the bass player. Uh huh. Yes. it a little bit before that that a local broadcaster near area, Billy Goodman, who was UFO reporter, also disappeared? And I was wondering if you know about that. No, he didn't disappear. He's in New England. Oh, he didn't. He's in New England. Oh, is
+[02:34:15] Caller 35 (BJ):  
+I was listening earlier tonight, and I was going to mention that I had read something about the drummer of Iron Butterfly disappearing.
+
+[02:34:25] Art Bell:  
+The bass, actually-
+
+[02:34:25] Caller 35 (BJ):  
+I don't remember exactly when it was.
+
+[02:34:27] Art Bell:  
+Actually, the bass player.
+
+[02:34:28] Caller 35 (BJ):  
+Uh huh.
+
+[02:34:29] Art Bell:  
+Yes.
+
+[02:34:30] Caller 35 (BJ):  
+Wasn't it a little bit before that that a local broadcaster in your area, Billy Goodman, who was UFO reporter, also disappeared? And I was wondering if you knew about that.
+
+[02:34:39] Art Bell:  
+No, he didn't disappear. He's in New England.
+
+[02:34:42] Caller 35 (BJ):  
+Oh, he didn't?
+
+[02:34:43] Art Bell:  
+He's in New England.
+
+[02:34:44] Caller 35 (BJ):  
+Oh, is he?
 
 [02:34:44] Art Bell:  
-He? Yes.
+Yes.
 
 [02:34:45] Caller 35 (BJ):  
-Oh, okay. Has been there now for years. Oh well, great. Great. I had whatever I had read then was obviously misinformation.
+Oh, okay.
+
+[02:34:47] Art Bell:  
+Has been there now for years.
+
+[02:34:49] Caller 35 (BJ):  
+Oh well, great. Great. I had- whatever I had read then was obviously misinformation.
 
 [02:34:53] Art Bell:  
 Right.
@@ -2148,10 +2184,22 @@ Right.
 Your interviewee tonight, he mentioned something about potassium iodide.
 
 [02:35:00] Art Bell:  
-Yes. Yes, as a something you would take if you were exposed to radiation. Yes. Oh, as a barrier to say iodine entering the glandular system. I I don't know the medical side of it, but I've heard that that is correct. Uh huh.
+Yes.
+
+[02:35:00] Caller 35 (BJ):  
+Can you-
+
+[02:35:02] Art Bell:  
+Yes, as a something you would take if you were exposed to radiation. Yes.
+
+[02:35:07] Caller 35 (BJ):  
+Oh, as a barrier to, say, iodine entering the glandular system.
+
+[02:35:10] Art Bell:  
+I I don't know the medical side of it, but I've heard that that is correct.
 
 [02:35:17] Caller 35 (BJ):  
-Well, thank you, Art. Have a good night.
+Uh huh. Well, thank you, Art. Have a good night.
 
 [02:35:19] Art Bell:  
 You too. And we will explore the disappearance tomorrow night. East of the Rockies, you're on the air.

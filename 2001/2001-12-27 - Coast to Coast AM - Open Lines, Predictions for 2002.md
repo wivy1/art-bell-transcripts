@@ -2506,12 +2506,21 @@ Oh yeah, well, you know, if you clone yourself,
 Having sex with your own clone, that's pretty disgusting.
 
 [02:35:02] Caller 36:  
-Would that make you homosexual? Would you be masturbating?
+Would that make you homosexual?
+
+[02:35:04] Art Bell:  
+It would make you-
+
+[02:35:04] Caller 36:  
+Would you be masturbating?
 
 [02:35:07] Art Bell:  
 Oh goodbye!
 
 [02:35:08] Caller 36:  
+All right.
+
+[02:35:09] Art Bell:  
 All right.
 
 [02:35:11] Art Bell:  

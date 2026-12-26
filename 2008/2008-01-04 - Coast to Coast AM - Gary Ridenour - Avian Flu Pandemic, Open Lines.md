@@ -1301,7 +1301,7 @@ Really,
 And left my mother as an orphan. And they had they never talked much about it afterwards. And so I did some researching, and I went, "Wow, this is really hitting me now because I no- never got to meet my grandparents."
 
 [01:51:48] Art Bell:  
-Doctor, was the 1918 flu the same in this in the storm that would hit the lungs? Is that- is- same way-
+Doctor, was the 1918 flu the same in this in the storm that would hit the lungs? Is that- is- same way peop-
 
 [01:51:56] Gary C. Ridenour:  
 Yes.

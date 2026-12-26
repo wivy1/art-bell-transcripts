@@ -944,16 +944,22 @@ Right.
 So you can have an influence that the mirror can affect, or let's say I want to use it for astral projection, and I want to go and visit my Aunt Edna, and I want to verify what she's doing, and when I come back, I give her a call. All of these things can be done without crossing into the occult aspect. Once you cross into the occult aspect, now you're going to get a little bit more involved.
 
 [01:19:55] Art Bell:  
-All right, but suppose you do, and that's what you want to do, is cross into the occult aspect. Where can you become learned in the specific things you've got to do, so you don't screw up?
+All right, but suppose you do, and that's what you want to do, is cross into the occult aspect. Where can you become learned in the specific things you've got to do, so you don't screw up and-
 
 [01:20:07] Evelyn Paglini:  
-And okay, that's why I thought this was such a fantastic topic that you chose, Art, because there is so little known out there,
+Okay, there's- that's why I thought this was such a fantastic topic that you chose, Art, because there is so little known out there,
 
 [01:20:16] Art Bell:  
-Right? Exactly.
+Right, exactly.
 
 [01:20:17] Evelyn Paglini:  
-And what the person should do first, and that is, let's say they're going to be doing a scrying mirror, and that's the black mirror, one for past, present, and future. They're going to go out and they're going to look for a mirror, and that can be, oh, anywhere from let's say 8 inches to maybe 13 inches. Yes. And it should be circular. Sometimes you are able to purchase a scrying mirror. Other people will go shopping and find that mirror. Let's say that talks to them.
+And what the person should do first, and that is, let's say they're going to be doing a scrying mirror, and that's the black mirror, one for past, present, and future. They're going to go out and they're going to look for a mirror, and that can be, oh, anywhere from let's say 8 inches to maybe 13 inches.
+
+[01:20:35] Art Bell:  
+Yes.
+
+[01:20:36] Evelyn Paglini:  
+And it should be circular. Sometimes you are able to purchase a scrying mirror. Other people will go shopping and find that mirror. Let's say that talks to them.
 
 [01:20:50] Art Bell:  
 What is the difference between a regular mirror and a scrying mirror? You say dark. What do you mean dark? Is in other words, what do you have to do to make a mirror that is not yet a scrying mirror a scrying mirror?

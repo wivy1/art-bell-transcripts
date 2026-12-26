@@ -2000,19 +2000,19 @@ From all I suppose it would. He's talking about just a platonic relationship.
 Oh, thank God!
 
 [03:16:21] Caller 10 (Rick):  
-Yeah, but I thought that was odd because of the monkey and man thing. That kind of made me think of that. Only, I mean,
+Yeah, but I thought that was odd because of the monkey and man thing. That kind of made me think of that. Only this-
 
 [03:16:28] Art Bell:  
-Is he doing this just so that the cat can have medical benefits? I don't.
+I mean, is he doing this just so that the cat can have medical benefits, and-
 
-[03:16:35] Caller 10 (Rick):  
-I don't really.
+[03:16:34] Caller 10 (Rick):  
+I don't- I don't really-
 
 [03:16:35] Art Bell:  
-Maybe wants tax.
+Maybe wants tax- I don't-
 
-[03:16:36] Caller 10 (Rick):  
-I don't. Yeah, I'm gonna find out though.
+[03:16:37] Caller 10 (Rick):  
+Yeah, I'm gonna find out though.
 
 [03:16:39] Art Bell:  
 Yeah, I'm telling you, God's gonna look down on us pretty soon. He's gonna see this guy marrying the cat, and he's gonna squash us all like a bunch of flies.

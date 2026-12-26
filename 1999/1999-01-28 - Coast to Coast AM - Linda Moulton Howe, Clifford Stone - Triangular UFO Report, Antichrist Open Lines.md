@@ -3136,7 +3136,13 @@ You mean there? Are you saying there is no soul?
 No, there is a soul.
 
 [02:25:45] Art Bell:  
-There is a soul, right? Okay.
+There is a soul.
+
+[02:25:46] Caller 26:  
+Absolutely.
+
+[02:25:46] Art Bell:  
+Right. Okay.
 
 [02:25:47] Caller 26:  
 There is a soul, but I'm not the one out riding bicycles, knocking on doors, telling people to send me money.

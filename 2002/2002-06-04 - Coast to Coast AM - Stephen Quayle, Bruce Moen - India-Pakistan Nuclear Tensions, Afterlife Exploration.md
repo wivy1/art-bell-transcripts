@@ -1682,10 +1682,16 @@ Hello, hi, Bruce. I know you touched on this previously, but I'd like to take a 
 Yeah.
 
 [02:13:20] Caller 2:  
-And they're obviously just as deeply in love with this other person. Now, when all three of these people, or who knows, sometimes there might be multiple marriages, and with people as deeply in love with each other, how does this
+And they're obviously just as deeply in love with this other person. Now, when all three of these people, or who knows, sometimes there might be multiple marriages, and with people as deeply in love with each other, how does this-
 
 [02:13:36] Art Bell:  
-How does this play out in heaven? How does it play out in heaven? Yeah.
+Play- How does it-
+
+[02:13:36] Caller 2:  
+How is this resolved in heaven?
+
+[02:13:38] Art Bell:  
+How does it play out in heaven? Yeah.
 
 [02:13:40] Bruce Moen:  
 Well, in a little bit of experience I have with such things, I would say that that they will be reunited in that in the afterlife. The original couple will certainly be able to meet with each other, communicate with each other, and perhaps this idea that we can only love one person is a physical world thing that we've taken on as a belief. And if these are truly loving people, I would have to surmise that that the three of them will be able to exist in a way that that's beneficial for all. And then I don't mean necessarily married again or anything like that.

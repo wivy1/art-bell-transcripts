@@ -716,16 +716,25 @@ Right.
 Those clouds attach to the electrons in the westward moving electron belt, which is up in the ionosphere, and so there are electrons up there, and they're trying to get down to Earth. They're the primary movers in any electrical current.
 
 [01:14:50] Art Bell:  
-Actually, the clouds that turn into the hurricanes move off the African coast to the to the west.
+Actually, the clouds that turn into the hurricanes move off the African coast to the-
+
+[01:14:55] James McCanney:  
+To the west.
 
 [01:14:56] Art Bell:  
-You're right to the west. To the west. They're
+You're right, to the west.
+
+[01:14:57] James McCanney:  
+To the west.
+
+[01:14:57] Art Bell:  
+That's right, to the west.
 
 [01:14:58] James McCanney:  
-Moving along with that westerly moving ion belt,
+They're moving along with that westerly moving ion belt.
 
 [01:15:02] Art Bell:  
-Correct? Yes.
+You're correct, yes.
 
 [01:15:03] James McCanney:  
 And then, as they get out over the ocean now, the current no longer has the ground to attach to. So what happens is the ionized air that's around the ocean becomes-it starts to move in, and it's sucked up the central column, much like a vacuum cleaner. And I always contend that you have a low pressure cell, of course, at the center eye region of a hurricane.
