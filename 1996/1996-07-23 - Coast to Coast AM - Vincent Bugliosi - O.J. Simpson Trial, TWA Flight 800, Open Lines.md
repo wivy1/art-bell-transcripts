@@ -1569,22 +1569,22 @@ And I was wanting to know when you received that that information or those sampl
 Well, not that I'm aware of, except maybe the. It depends on what you believe about them. This man's grandfather gathered them allegedly at a crash site. So,
 
 [02:12:26] Caller 19:  
-Oh, okay, I know I know what you're referencing now. I'm familiar with the one you're referencing, but you know the song you played before went to break. I remember that song fairly well, and I believe is it not like Willie Nelson and Waylon Jennings and Johnny Cash.
+Oh, okay, I know I know what you're referencing now. I'm familiar with the one you're referencing, but you know the song you played before went to break. I remember that song fairly well, and I believe, is it not like Willie Nelson and Waylon Jennings and Johnny Cash?
 
 [02:12:47] Art Bell:  
-And
+And?
 
 [02:12:48] Caller 19:  
-and I was just asking if
+And I was just asking if- if that-
 
 [02:12:51] Art Bell:  
-one more,
+One more.
 
 [02:12:54] Caller 19:  
-maybe Cross
+Maybe Cross?
 
 [02:12:55] Art Bell:  
-Close Kris Kristofferson.
+Close. Kris Kristofferson.
 
 [02:12:58] Caller 19:  
 Okay,
@@ -1731,43 +1731,58 @@ We had nothing else to do.
 I'm re— nothing else to— well, I'll take my listeners any way I can get 'em, I guess. Thank you, dear.
 
 [02:16:01] Caller 20 (Alicia):  
-Okay, then.
+Okay, then. Bye.
 
 [02:16:01] Art Bell:  
-See you later. That's that. That was nice. From the U.S. Virgin Islands. That reminds me of those hearing her voice. Reminds me of those commercials that they do for the Virgin Islands, and they show this beautiful native girl, and they say if you come to I think it's the Virgin I'm sure it is Virgin Islands just to or maybe it's some other islands anyway it fits her voice fits if you come just to enjoy our white beaches you're going to miss one of the best parts of coming to the islands yes indeed west of the Rockies you're on the air hello
+See you later. That's that. That was nice. From the U.S. Virgin Islands. That reminds me of those- hearing her voice reminds me of those commercials that they do for the Virgin Islands, and they show this beautiful native girl, and they say, "If you come to-" I think it's the Virgin- I'm sure it is. "Virgin Islands just to-" Or maybe it's some other islands. Anyway, it fits. Her voice fits. "If you come just to enjoy our white beaches, you're going to miss one of the best parts of coming to the islands." Yes, indeed. West of the Rockies, you're on the air. Hello.
 
 [02:16:40] Caller 21 (Lynn):  
-Hi
+Hi.
 
 [02:16:41] Art Bell:  
-Hello
+Hello.
 
 [02:16:42] Caller 21 (Lynn):  
-Hi this is Lynn from Kailua Hawaii
+Hi, this is Lynn from Kailua, Hawaii.
 
 [02:16:45] Art Bell:  
-Hi, Lynn, how are you so we jump all the way from the Virgin Islands to the Hawaiian Islands
+Hi, Lynn, how are you?
+
+[02:16:47] Caller 21 (Lynn):  
+Wonderful.
+
+[02:16:47] Art Bell:  
+So we jump all the way from the Virgin Islands to the Hawaiian Islands.
 
 [02:16:51] Caller 21 (Lynn):  
-I know isn't this wonderful
+I know. Isn't this wonderful?
 
 [02:16:53] Art Bell:  
-Yes it is
+Yes, it is.
 
 [02:16:53] Caller 21 (Lynn):  
-An island thing tonight
+This is an island thing tonight.
 
 [02:16:54] Art Bell:  
-Island thing yes
+Island thing, yes.
 
 [02:16:55] Caller 21 (Lynn):  
-Yeah well listen I've got some notes here because I've been listening to you now for about six months
+Yeah. Well, listen, I've got some notes here because I've been listening to you now for about six months.
 
 [02:17:01] Art Bell:  
-Oh I bet you've got notes
+Oh, I bet you've got notes.
+
+[02:17:02] Caller 21 (Lynn):  
+And I just-
 
 [02:17:03] Caller 21 (Lynn):  
-I just adore your show, but I just-they're all real quick.
+I just adore your show, but I just-
+
+[02:17:05] Art Bell:  
+Thank you.
+
+[02:17:05] Caller 21 (Lynn):  
+They're all real quick.
 
 [02:17:06] Art Bell:  
 All right.

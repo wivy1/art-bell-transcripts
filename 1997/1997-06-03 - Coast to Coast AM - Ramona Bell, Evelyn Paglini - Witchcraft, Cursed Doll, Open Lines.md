@@ -182,13 +182,19 @@ Yeah.
 And a hell of a big one at that.
 
 [00:30:35] Caller 1 (Jim):  
-Yeah, yeah. We have been briefed on that effect. Of course, years ago that was classified EMP type of thing. Nobody knew if everybody knew about it, so it was classified. Then, but it not only knocked out communications, it knocked out everything electronic. All the radar ceased to work. Compasses were going round around, and just about everything that was electronic wouldn't operate. They couldn't even launch any planes. The planes wouldn't start. So we were actually helpless in the water. We were able to maneuver, we can move, but that was it. Nothing else worked. I only saw this object for a few seconds because battle stations were sounding general quarters, and I had to go back to my station, which was in communications. But later that evening, we were up all night talking about it, and
+Yeah, yeah. We have been briefed on that effect. Of course, years ago that was classified EMP type of thing. Nobody knew if everybody knew about it, so it was classified then. But it not only knocked out communications, it knocked out everything electronic. All the radar ceased to work. Compasses were going round around, and just about everything that was electronic wouldn't operate. They couldn't even launch any planes. The planes wouldn't start.
+
+[00:31:08] Art Bell:  
+Holy moly.
+
+[00:31:08] Caller 1 (Jim):  
+So we were actually helpless in the water. We were able to maneuver, we can move, but that was it. Nothing else worked. I only saw this object for a few seconds because battle stations were sounding general quarters, and I had to go back to my station, which was in communications. But later that evening, we were up all night talking about it, and I had been on-
 
 [00:31:30] Art Bell:  
-I sure you were.
+I'm sure you were.
 
 [00:31:32] Caller 1 (Jim):  
-Yeah, I had been on the ship. I knew a lot of the people, and I had been on there for a couple of years, and having had discussions with radar operators and people that were on the bridge. And
+Yeah, I had been on the ship. I knew a lot of the people, and I had been on there for a couple of years, and having had discussions with radar operators and people that were on the bridge, and-
 
 [00:31:43] Art Bell:  
 Jim, how many men would be on the John F. Kennedy, or I'd probably in these days, in those days, was it just men, or would there, you have women?
@@ -2191,37 +2197,55 @@ I don't know.
 I mean, it's like I'm sure I couldn't call them up and ask them, could I?
 
 [02:16:18] Caller 20 (Samantha):  
-It was a news item, and the point of the news item was painted in the fact of letting people calm down, and the fact that they did have some they did have a specimen that supposedly came actually from the states that it was an illegal that caught it and they had it literally on the truck shipped back with them and they took it over to the University of Mexico and it was sort of like calm down we have one we're studying it now and that was it
+It was a news item, and the point of the news item was painted in the fact of letting people calm down, and the fact that they did have some- they did have a specimen that supposedly came actually from the States, that it was an illegal
+
+[02:16:32] Art Bell:  
+Really?
+
+[02:16:32] Caller 20 (Samantha):  
+That caught it. And they had it literally on the truck shipped back with them.
+
+[02:16:37] Art Bell:  
+Oh!
+
+[02:16:37] Caller 20 (Samantha):  
+And they took it over to the University of Mexico, and it was sort of like, "Calm down. We have one. We're studying it now." And that was it.
 
 [02:16:46] Art Bell:  
-Calm down
+Calm down?
 
 [02:16:47] Caller 20 (Samantha):  
 Yeah, that was-
 
 [02:16:47] Art Bell:  
-I mean now, if they that's not going to calm down people at all
+I mean, now, if they- that's not going to calm down people at all.
 
 [02:16:52] Caller 20 (Samantha):  
-I know it made us upset
+I know. It made us upset.
 
 [02:16:53] Art Bell:  
-So they have it and they're not showing us the information. Well that verifies its existence
+Not to-
+
+[02:16:53] Caller 20 (Samantha):  
+So they have it and they're not showing us the information.
+
+[02:16:55] Art Bell:  
+Well, that verifies its existence.
 
 [02:16:57] Caller 20 (Samantha):  
-Exactly
+Exactly.
 
 [02:16:58] Art Bell:  
 So how do you feel when you're walking down a dark street at night?
 
 [02:17:01] Caller 20 (Samantha):  
-Exactly
+Exactly.
 
 [02:17:02] Art Bell:  
 Not as good as you did before that story.
 
 [02:17:04] Caller 20 (Samantha):  
-Yeah that's true and we're like about eighty ninety miles from the border and even over here, everybody talks, you know, about. We've actually had a sighting.
+Yeah, that's true. And we're like about eighty, ninety miles from the border, and even over here, everybody talks, you know, about- we've actually had a sighting.
 
 [02:17:14] Art Bell:  
 Really?
