@@ -621,7 +621,7 @@ Just say you're a ham operator. Don't give your call. And the reason you don't w
 I'm sorry about that.
 
 [00:53:14] Art Bell:  
-That's all right. The The article in question is by Susanne M. Schafer, who is an AP Associated Press military writer.
+That's all right. The article in question is by Susanne M. Schafer, who is an AP Associated Press military writer.
 
 [00:53:23] Caller 8:  
 Yes, sir.

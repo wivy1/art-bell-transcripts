@@ -965,7 +965,7 @@ And.
 900 years old.
 
 [01:10:21] Lloyd Pye:  
-Nine hundred. Height of the Aztec Empire, or you know, the cave. Well, excuse me, the tunnel. When we first got this art, We assumed, we just assumed that it would have been within the last 300 years. the The skulls looked pretty good, and when people would look at them, we'd ask them for just an eyeball estimate, experts and specialists, and they'd say hundred, two hundred years, maybe. So we put it in the time of the Spaniards forcing the natives to dig gold and silver mines. It made sense. We get back the report though, finally, and it's 900 years. So if in fact the city was
+Nine hundred. Height of the Aztec Empire, or you know, the cave. Well, excuse me, the tunnel. When we first got this art, We assumed, we just assumed that it would have been within the last 300 years. The skulls looked pretty good, and when people would look at them, we'd ask them for just an eyeball estimate, experts and specialists, and they'd say hundred, two hundred years, maybe. So we put it in the time of the Spaniards forcing the natives to dig gold and silver mines. It made sense. We get back the report though, finally, and it's 900 years. So if in fact the city was
 
 [01:10:59] Art Bell:  
 Wrecked, hold it, Lloyd. That report dated it by what means?

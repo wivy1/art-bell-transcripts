@@ -819,7 +819,7 @@ Yes,
 And well, it's you know, it just happened to come along. The other thing that was thinking about, as far as death goes, now if they can clone someone, you know, if they can take a single cell, now where does death come from? You know, if you can take a cell, does that person still keep on living?
 
 [01:38:46] Art Bell:  
-Well, yes. the The answer is an obvious yes. Correct, doctor. In other words, the removal of one cell or even a number of cells for the purpose of cloning is going to be a rather insignificant event for the person making the donation.
+Well, yes. The answer is an obvious yes. Correct, doctor. In other words, the removal of one cell or even a number of cells for the purpose of cloning is going to be a rather insignificant event for the person making the donation.
 
 [01:39:03] Kevin FitzGerald:  
 Correct. Right. Is your question more along line? Are you thinking that the next person then is a continuation of the first person?

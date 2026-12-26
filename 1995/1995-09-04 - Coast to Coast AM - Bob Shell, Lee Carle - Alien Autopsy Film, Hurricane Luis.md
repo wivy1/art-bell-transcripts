@@ -165,7 +165,7 @@ Well, you know, it's interesting that I think the reason Fox did not show the fi
 Okay.
 
 [00:08:31] Bob Shell:  
-The, the I-beams, as you saw in the program, that Jesse Marcel was describing-
+The I-beams, as you saw in the program, that Jesse Marcel was describing-
 
 [00:08:36] Art Bell:  
 Yes.

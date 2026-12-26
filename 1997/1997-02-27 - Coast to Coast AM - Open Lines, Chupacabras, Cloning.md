@@ -1104,7 +1104,7 @@ Know, and I think it was used. That's just my opinion, and I went through this e
 Well, this is a guy who basically got the power because he was nothing more than what we'd consider a mafia hitman,
 
 [01:26:30] Art Bell:  
-A murderer. Yeah, that's absolutely right. And so at a national level, he was getting his butt kicked, and backed into the corner. He knew he was losing. If he had biologicals, would he use them? the The answer is, if you look at his personality, hell, yes, he'd use them. Oh, did he? Probably did. Sure, he did.
+A murderer. Yeah, that's absolutely right. And so at a national level, he was getting his butt kicked, and backed into the corner. He knew he was losing. If he had biologicals, would he use them? The answer is, if you look at his personality, hell, yes, he'd use them. Oh, did he? Probably did. Sure, he did.
 
 [01:26:49] Caller 14 (Craig):  
 Yeah. The other thing I wanted to comment is you talked about the sheep earlier.

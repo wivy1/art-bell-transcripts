@@ -77,7 +77,7 @@ Could you see any tracks on that moist ground?
 [00:05:15] Bill Hill (recording):  
 Absolutely none. It was a fresh snow, and the other horses hadn't been down in that lower pasture, and there were no tracks down there, and there was no tracks when I walked up to it.
 
-So we went back to the phone, called the sheriff's department, and a deputy come out. And when he came out, we got our flashlights and we walked a little closer. And at that time, I also observed there was a large patch of skin off the belly towards the the rear end, and it was probably a foot to a foot and a half in diameter, and it went around behind the base of the penis, and there wasn't any skin on his penis either.
+So we went back to the phone, called the sheriff's department, and a deputy come out. And when he came out, we got our flashlights and we walked a little closer. And at that time, I also observed there was a large patch of skin off the belly towards the rear end, and it was probably a foot to a foot and a half in diameter, and it went around behind the base of the penis, and there wasn't any skin on his penis either.
 
 [00:05:57] Linda Moulton Howe (recording):  
 So it was as if the hide had been removed, hide-deep, down to the surface of the muscle, and that the surface hide of the penis was removed also.
@@ -85,7 +85,7 @@ So it was as if the hide had been removed, hide-deep, down to the surface of the
 [00:06:05] Bill Hill (recording):  
 Right. It was just- the, the stomach hadn't been penetrated, hadn't gone into the stomach cavity or anything. It just took the the outside layer of skin off there.
 
-So, my first impression when I saw the the hole was that somebody shot it from the highway. And he's a buckskin horse and an elk colored. And during hunting season, we have a lot of accidents where cattle and horses are are shot, or sometimes it's just vandalism. So, when I saw the damage done to the horse, I thought it was strange that whoever, if somebody had shot it from a distance, that they would come up this close to our house and do what they did to the horse.
+So, my first impression when I saw the hole was that somebody shot it from the highway. And he's a buckskin horse and an elk colored. And during hunting season, we have a lot of accidents where cattle and horses are are shot, or sometimes it's just vandalism. So, when I saw the damage done to the horse, I thought it was strange that whoever, if somebody had shot it from a distance, that they would come up this close to our house and do what they did to the horse.
 
 This is only about 300 feet from my house. It's out in plain sight, out in the pasture, and it's right across my neighbor, right across the road from me. It's approximately the same distance. We live on a dead-end road, and the road ends about 300 feet up before where the horse was.
 

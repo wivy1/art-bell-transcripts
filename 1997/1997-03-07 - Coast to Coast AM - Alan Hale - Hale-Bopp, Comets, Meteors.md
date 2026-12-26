@@ -355,7 +355,7 @@ Yes, I'm seeing two tails myself.
 Oh, you are.
 
 [00:27:49] Alan Hale:  
-Yes, the tails are made of different substances. the The one tail is made of ionized gas. As the comet gets closer to the sun, the solar wind starts to ionize some of the molecules that are being blown off the nucleus. The solar wind blows that back, so you're seeing ions. It's kind of, in a way, it's almost like a neon sign that you're seeing, except different chemicals, different molecules. And that is the tail. It's the dimmer of the tail, at least to the eye. It's the one that's kind of hangs straight. It's the one that's to the north, or if you're in the northern hemisphere, it's the one that's on the left side and hanging straight.
+Yes, the tails are made of different substances. The one tail is made of ionized gas. As the comet gets closer to the sun, the solar wind starts to ionize some of the molecules that are being blown off the nucleus. The solar wind blows that back, so you're seeing ions. It's kind of, in a way, it's almost like a neon sign that you're seeing, except different chemicals, different molecules. And that is the tail. It's the dimmer of the tail, at least to the eye. It's the one that's kind of hangs straight. It's the one that's to the north, or if you're in the northern hemisphere, it's the one that's on the left side and hanging straight.
 
 [00:28:24] Art Bell:  
 Mm-hmm.

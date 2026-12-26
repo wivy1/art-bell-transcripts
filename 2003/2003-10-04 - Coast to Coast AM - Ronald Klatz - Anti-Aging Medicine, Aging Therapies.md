@@ -365,7 +365,7 @@ But generally speaking, we're anabolic. We're making more of ourselves until abo
 Incidentally, do you have any position on the Bible's references to the 900 plus years that humans achieved on a regular basis, way back when?
 
 [00:49:31] Ronald Klatz:  
-Well, that was prior to the flood. the The patriarchs were living into their seven hundreds, eight hundreds, pretty routinely.
+Well, that was prior to the flood. The patriarchs were living into their seven hundreds, eight hundreds, pretty routinely.
 
 [00:49:40] Art Bell:  
 Is there any actual scientific evidence to back that up?

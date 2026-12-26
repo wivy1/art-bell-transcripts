@@ -1379,7 +1379,7 @@ That's right.
 Now, I thought the whole point of controlled remote viewing, or technical remote viewing, or the original military protocol remote viewing, was to eliminate, to a great degree, your own imagination or your own wishes or wants or imagination from what you were receiving.
 
 [02:18:48] Lyn Buchanan:  
-That's absolutely true, and the protocols are designed to help you do that. You still remain a human being, and you still have these tendencies, even in your best sessions. You still have the tendency to jump to conclusions. the The term "strike hat" stands for the subliminal transfer of remembering, you know, recollections, anxieties, and yearnings to consciously accessible thought. That is when you get a perception in the session. By the time it gets to your conscious mind, memories have become attached, anxieties, yearnings, you know, what you want it to be, what you're afraid it is, and so forth.
+That's absolutely true, and the protocols are designed to help you do that. You still remain a human being, and you still have these tendencies, even in your best sessions. You still have the tendency to jump to conclusions. The term "strike hat" stands for the subliminal transfer of remembering, you know, recollections, anxieties, and yearnings to consciously accessible thought. That is when you get a perception in the session. By the time it gets to your conscious mind, memories have become attached, anxieties, yearnings, you know, what you want it to be, what you're afraid it is, and so forth.
 
 [02:19:36] Art Bell:  
 Sure.

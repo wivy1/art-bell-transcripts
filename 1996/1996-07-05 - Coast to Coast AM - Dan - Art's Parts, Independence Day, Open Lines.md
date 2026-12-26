@@ -1042,7 +1042,7 @@ I know.
 I think we'd see some change right now.
 
 [01:18:52] Art Bell:  
-Well, I would say that is correct. And this, I heard Harry earlier saying, look, the big two parties could not have done us a bigger favor this year. We've got two inside career politicians. It's our best chance yet. I saw that interview on CNN, and he is correct. the The only thing I would say is, darn it all, if the libertarians would only modify a little bit of their ideology, a lot of Americans, a lot of particularly conservatives, would embrace it that otherwise are hesitant to.
+Well, I would say that is correct. And this, I heard Harry earlier saying, look, the big two parties could not have done us a bigger favor this year. We've got two inside career politicians. It's our best chance yet. I saw that interview on CNN, and he is correct. The only thing I would say is, darn it all, if the libertarians would only modify a little bit of their ideology, a lot of Americans, a lot of particularly conservatives, would embrace it that otherwise are hesitant to.
 
 [01:19:27] Caller 8 (Tim):  
 Yeah, you know, I've heard that, and I'm not real knowledgeable on their on all their platforms, but I didn't see anything during that televised convention that that sounded so out there, you know, and none no none of it. It sounded exactly like what everybody that calls their show and says they wish would happen. That's what they're saying.

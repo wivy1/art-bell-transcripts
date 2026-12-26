@@ -460,7 +460,7 @@ It is turning out to be an unknown to date, which then raises even bigger questi
 You're saying, as of this date, the bismuth magnesium layered piece is an unknown.
 
 [00:44:19] Linda Moulton Howe:  
-Yeah. the The past two weeks, I have talked to over two dozen people in universities, space research, metals manufacturing, superconductor research, and other exotic metal applications. And tonight, I'm going to share a sampling of some of those conversations, beginning with a metallurgist who works with metallic microstructures at Sandia National Laboratories in Albuquerque.
+Yeah. The past two weeks, I have talked to over two dozen people in universities, space research, metals manufacturing, superconductor research, and other exotic metal applications. And tonight, I'm going to share a sampling of some of those conversations, beginning with a metallurgist who works with metallic microstructures at Sandia National Laboratories in Albuquerque.
 
 [00:44:44] Art Bell:  
 All right.

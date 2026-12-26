@@ -1526,7 +1526,7 @@ I am in Santa Rosa.
 All right.
 
 [02:44:00] Caller 15:  
-The The comment I have is you talked earlier about it was a non nuclear blast, but the biggest blast short of something nuclear.
+The comment I have is you talked earlier about it was a non nuclear blast, but the biggest blast short of something nuclear.
 
 [02:44:10] Art Bell:  
 Yes.
