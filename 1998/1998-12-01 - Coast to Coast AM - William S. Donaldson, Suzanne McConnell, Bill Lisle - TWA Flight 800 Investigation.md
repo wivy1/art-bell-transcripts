@@ -5,10 +5,10 @@
 **Topic:** TWA Flight 800 Investigation  
 
 [00:00:00] Art Bell:  
-Where are you, Suzanne
+Where are you, Suzanne?
 
 [00:00:02] Suzanne McConnell:  
-I'm in East Moriches
+I'm in East Moriches.
 
 [00:00:03] Art Bell:  
 You're right there then
@@ -20,10 +20,10 @@ Yes, I am.
 Commander, would you like to lead her through this?
 
 [00:00:10] William S. Donaldson:  
-Well sure. Suzanne and I just really got together for the first time a few days back. We have an 800 number now for eyewitnesses and anyone else who has a material contribution to the investigation and we just did make contact. Suzanne, why don't you tell everybody where you were, what you were doing and what you saw.
+Well, sure. Suzanne and I just really got together for the first time a few days back. We have an 800 number now for eyewitnesses and anyone else who has a material contribution to the investigation and we just did make contact. Suzanne, why don't you tell everybody where you were, what you were doing and what you saw.
 
 [00:00:33] Suzanne McConnell:  
-Well I live right on East Moriches Bay and my family and I were sitting on the deck eating dinner and I just happened to be looking out directly at the spot where I saw the, what I thought was a flare go up from about ground level
+Well I live right on East Moriches Bay and my family and I were sitting on the deck eating dinner and I just happened to be looking out directly at the spot where I saw the, what I thought was a flare go up from about ground level.
 
 [00:00:52] Art Bell:  
 From ground level?
@@ -41,10 +41,10 @@ Right.
 And you saw something come without question from the ground up.
 
 [00:01:17] Suzanne McConnell:  
-Well it was, it had to have come at least from the ground because, I'm not sure how far off ground level I saw it start but it definitely came from down below
+Well it was, it had to have come at least from the ground because, I'm not sure how far off ground level I saw it start but it definitely came from down below.
 
 [00:01:30] William S. Donaldson:  
-And Suzanne the amount of time, how fast did it take to go from ground level up to obviously where the aircraft was?
+And, Suzanne, the amount of time, how fast did it take to go from ground level up to obviously where the aircraft was?
 
 [00:01:39] Suzanne McConnell:  
 Oh, it probably took about three or four seconds.
@@ -68,10 +68,10 @@ OK and it was going near vertically. It wasn't going horizontally or something l
 Oh, no. It was going vertically.
 
 [00:02:09] Art Bell:  
-Bill where are you located?
+Bill, where are you located?
 
 [00:02:11] Bill Lisle:  
-I'm located in Lindenhurst, Long Island
+I'm located in Lindenhurst, Long Island.
 
 [00:02:14] Art Bell:  
 Lindenhurst, Long Island. All right. You apparently were a mate on a commercial fishing boat of some kind?
@@ -89,7 +89,7 @@ Right.
 So you had the advantage of being off shore - let's see, 6 miles more or less west of the missile launch point and it says here you watched it go from the surface into the cloud and then observed two explosions? Is that correct?
 
 [00:02:49] Bill Lisle:  
-Well, everything is correct. What I saw was after it got up into the cloud cover I saw a large flash up in the clouds and then after that like another large flash and then you know I saw stuff coming down
+Well, everything is correct. What I saw was after it got up into the cloud cover I saw a large flash up in the clouds and then after that like another large flash and then you know I saw stuff coming down.
 
 [00:03:06] Art Bell:  
 Right, let's back up. What were you able to see at ground level? What did you see from ground level, from the ocean where you were?
@@ -101,10 +101,10 @@ Well we were heading west and I was standing right on the stern of the boat beca
 Could you, is there any way, I know it's difficult to estimate distance but how far would you say this launch was from your?
 
 [00:03:52] Bill Lisle:  
-It had to be maybe 6 miles
+It had to be maybe 6 miles.
 
 [00:03:55] Art Bell:  
-6 miles
+6 miles?
 
 [00:03:56] Bill Lisle:  
 Maybe a little farther - it's kinda tough to estimate how far but I'd say something in that area.
@@ -116,7 +116,7 @@ Was there any question in your mind what you saw?
 None, not at all. From day one, nobody will ever convince me any different about what I saw.
 
 [00:04:15] Art Bell:  
-So you saw a missile leave the sea and streak up into the clouds. You saw one explosion, then you saw a secondary explosion
+So you saw a missile leave the sea and streak up into the clouds. You saw one explosion, then you saw a secondary explosion.
 
 [00:04:24] Bill Lisle:  
 Right, I saw like an explosion up in the cloud cover. I saw a flash - looked like sometimes you see lighting up in the clouds and then I saw another one and that was it.
@@ -125,7 +125,7 @@ Right, I saw like an explosion up in the cloud cover. I saw a flash - looked lik
 You heard Suzanne before you and I'm going to have to ask you some of the same questions. Number 1 - did you talk to the FBI?
 
 [00:04:49] Bill Lisle:  
-Yes I did. The second day after the accident they came down to the dock and interviewed me down at the dock
+Yes, I did. The second day after the accident they came down to the dock and interviewed me down at the dock.
 
 [00:04:58] Art Bell:  
 At the dock?
@@ -134,16 +134,16 @@ At the dock?
 Right. I was a mate on a charter boat out of- and when we were coming in from a trip they were on the dock and they wanted to talk to me then after we got tied up.
 
 [00:05:15] Art Bell:  
-So you told them roughly what you just told me
+So you told them roughly what you just told me?
 
 [00:05:19] Bill Lisle:  
-Yes
+Yes.
 
 [00:05:20] Art Bell:  
 And their reaction?
 
 [00:05:21] Bill Lisle:  
-Their reaction to me was: "You actually want us to believe that you saw a missile go up there and shoot that plane down?" And I said: "Yes"
+Their reaction to me was: "You actually want us to believe that you saw a missile go up there and shoot that plane down?" And I said: "Yes."
 
 [00:05:32] Art Bell:  
 That was their reaction? My God! So it's as though they were incredulous, "You want us to believe that?" That kind of reaction?
@@ -152,7 +152,7 @@ That was their reaction? My God! So it's as though they were incredulous, "You w
 That's the impression I got - yes.
 
 [00:05:44] William S. Donaldson:  
-We are going to get into some sensational stuff that was leaked to me, to our investigation, by military experts that were consulted by the FBI. And they are not happy, these military experts are not happy about what's happened here. One of the things that happened immediately before the shootdown was that four days before the event, right on Long Island a fellow was up on his roof taking video shots. He had a brand new video camera and he captured a missile shot. It was done just after dawn and was out over the ocean. Now the FBI got that video and eventually took it to a military, I can't say which unit, but they viewed the video and to a man I'm told, including one that saw it, that it was a missile shot that was captured. They didn't see the bright plume going up because the guy had his back to the event and as he turned around he went "oh my God!" and takes a picture of the smoke trail that was left of this missile going up, going out on the ocean near Long Island. Now that's one indicator
+We are going to get into some sensational stuff that was leaked to me, to our investigation, by military experts that were consulted by the FBI. And they are not happy, these military experts are not happy about what's happened here. One of the things that happened immediately before the shootdown was that four days before the event, right on Long Island a fellow was up on his roof taking video shots. He had a brand new video camera and he captured a missile shot. It was done just after dawn and was out over the ocean. Now the FBI got that video and eventually took it to a military, I can't say which unit, but they viewed the video and to a man I'm told, including one that saw it, that it was a missile shot that was captured. They didn't see the bright plume going up because the guy had his back to the event and as he turned around he went "oh my God!" and takes a picture of the smoke trail that was left of this missile going up, going out on the ocean near Long Island. Now that's one indicator.
 
 [00:07:02] Art Bell:  
 What are you suggesting? That it was an attempt at a shootdown or a test?

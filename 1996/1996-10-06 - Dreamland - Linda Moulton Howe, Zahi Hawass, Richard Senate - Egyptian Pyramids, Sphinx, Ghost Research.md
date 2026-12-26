@@ -11,7 +11,7 @@ No, I am not going to open it now. We have other things really to do.
 How are you going to, because it's so interesting. It sounds like it should be very interesting to see what's in there?
 
 [00:00:15] Zahi Hawass (recording):  
-I know but that door was opened in 1922 before. We are going to re-open it again.
+I know, but that door was opened in 1922 before. We are going to re-open it again.
 
 [00:00:22] Linda Moulton Howe (recording):  
 What did they see in 1922?
@@ -38,19 +38,19 @@ When will the restoration be completed?
 Um, we don't know. You know in archaeology, ma'am, we are very slow because the monuments are very precious. You do not - we are not "Raiders of the Lost Ark," we are caring about the monument.
 
 [00:01:29] Linda Moulton Howe (recording):  
-Right
+Right.
 
 [00:01:30] Zahi Hawass (recording):  
 You know what I am talking about?
 
 [00:01:33] Linda Moulton Howe (recording):  
-Right. In the news conference in August, you said you thought the restoration would be done in 97. Is that still possible?
+Right. In the news conference in August, you said you thought the restoration would be done in '97. Is that still possible?
 
 [00:01:42] Zahi Hawass (recording):  
 Maybe, maybe.
 
 [00:01:43] Linda Moulton Howe (recording):  
-And then at that point, somewhere in 97, the opening of the north side door in the Sphinx.
+And then at that point, somewhere in '97, the opening of the north side door in the Sphinx.
 
 [00:01:50] Zahi Hawass (recording):  
 But you have to know that there is nothing in that door, really.
@@ -86,13 +86,13 @@ Right, well, I was referring to, I thought, perhaps, scientific investigation. T
 That Mr. Schor worked last October with Florida State University. They applied to work around the Sphinx. It still, there is the permanent committee, which is the only committee that they permit scientists to work. They did not look at that proposal yet.
 
 [00:04:49] Linda Moulton Howe (recording):  
-Oh, I see. So there has not been any authorization for the ex.
+Oh, I see. So there has not been any authorization for the ex-
 
 [00:04:55] Zahi Hawass (recording):  
 Nothing, nothing.
 
 [00:04:56] Linda Moulton Howe (recording):  
-And yet, I understood that, anyway, Mr. Schor was preparing to go to Egypt in the end of October? Is that.
+And yet, I understood that, anyway, Mr. Schor was preparing to go to Egypt in the end of October? Is that-
 
 [00:05:04] Zahi Hawass (recording):  
 I'm telling you that I am not the one who permits things like that - there is a permanent committee who meets maybe about 20 days from now, we don't know really when, and that committee are the only ones that decide if anyone gets to work or not.

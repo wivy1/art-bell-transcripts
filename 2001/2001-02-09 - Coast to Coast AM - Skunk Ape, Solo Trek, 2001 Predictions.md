@@ -10,7 +10,7 @@ West of the Rockies, you're on the air. Hello.
 Hi, Art. I wanted to follow up that previous caller talking about spirit/human communication because I believe it's already happening. And, of course, Electronic Voice Phenomena is what it's called.
 
 [00:00:16] Art Bell:  
-I know all about that but is this part of a prediction because this is a prediction show.
+I know all about that, but is this part of a prediction? Because this is a prediction show.
 
 [00:00:23] Caller 1 (Mark Russell Bell):  
 Yes, it is. I'm predicting that people will become aware about Electronic Voice Phenomena this year. Broadcasting technology allows this phenomena as does tape recording, which is a magnetic medium. In fact, on your show on Monday night, I taped the UFO witnesses, Chris and Mark and Denise, and—especially with Chris and Mark—I heard many, many cases of the message "NO" being repeatedly heard.
