@@ -704,7 +704,7 @@ Well, the other weird thing is there's a lot of U.S. guys at JPL and various uni
 Well, if you if what you believe is true, then maybe our chariot has, like in the old days, you know, Spartacus. Maybe our chariot has one of those spike things on the wheels, and we'll go over and we'll zap the European thing and shred it.
 
 [00:34:41] Richard C. Hoagland:  
-Well, the fortunate thing is we're all landing in different places, and the Mars Express will be in its very unique orbit. It can't be gotten to by our guys. So I'm look. The bottom line, Art, is that we have desperately needed in the space program for the last twenty, thirty years, competition. Competition is the hallmark of this society, right?
+Well, the fortunate thing is we're all landing in different places, and the Mars Express will be in its very unique orbit. It can't be gotten to by our guys. So I'm look. The bottom line, Art, is that we have desperately needed in the space program for the last 20, 30 years, competition. Competition is the hallmark of this society, right?
 
 [00:35:00] Art Bell:  
 That's true.

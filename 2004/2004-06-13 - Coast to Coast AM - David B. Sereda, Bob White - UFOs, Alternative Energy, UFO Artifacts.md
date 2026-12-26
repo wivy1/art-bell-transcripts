@@ -2663,7 +2663,7 @@ Oh, absolutely. I mean, I even got a call from an individual who works in Space 
 I think that was yes, caller. And I'm afraid we're out of time, David. I want to give you a chance to plug your book, The Case for NASA UFOs. And I know that you have tapes, I believe, as well, right?
 
 [02:50:07] David B. Sereda:  
-Well, people can you know tomorrow morning you can either order through `ufonasa.com` or go UFO-NASA, toll free from within the United States. But the other thing is, evidence too is coming out September, October, which is a packed film. It's got a bonus DVD with an hour and twenty minutes unplugged with Dan Aykroyd, which is an incredible, mind blowing interview. And also the Venice UFO film I'm going to put out in the next couple of months with Patrick Uskert and all of the California sightings up in Sonora will be in a full documentary as well. So I've got two new films coming out this year.
+Well, people can you know tomorrow morning you can either order through `ufonasa.com` or go UFO-NASA, toll free from within the United States. But the other thing is, evidence too is coming out September, October, which is a packed film. It's got a bonus DVD with an hour and 20 minutes unplugged with Dan Aykroyd, which is an incredible, mind blowing interview. And also the Venice UFO film I'm going to put out in the next couple of months with Patrick Uskert and all of the California sightings up in Sonora will be in a full documentary as well. So I've got two new films coming out this year.
 
 [02:50:46] Art Bell:  
 And when can people begin ordering those?

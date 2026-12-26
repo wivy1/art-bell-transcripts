@@ -1206,7 +1206,7 @@ Who said that the Russian technology is a piece of junk? I mean, it's just garba
 I realize I've heard the exact same thing. It's junk.
 
 [02:40:24] Sean David Morton:  
-Yeah, I mean it's junk. Twenty, thirty years behind anything the United States has. You know, all I can say is that I was under the impression that we have another shuttle mission that was supposed to be going up in another couple of weeks, but I I don't really have.
+Yeah, I mean it's junk. 20, 30 years behind anything the United States has. You know, all I can say is that I was under the impression that we have another shuttle mission that was supposed to be going up in another couple of weeks, but I I don't really have.
 
 [02:40:39] Art Bell:  
 I was just wondering whether you had any sense that there's a lot going on, or that it is so much more serious than we are being told.

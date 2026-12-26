@@ -770,7 +770,7 @@ That's correct.
 That has discretionary radar all across the country for looking at storm cells.
 
 [00:56:59] Art Bell:  
-That's right, and they sat there saying, "We see it. It's - wait a minute now. It's splitting into two, no, three objects," and we got a running - oh, it's about a twenty-minute tape, and it's absolutely remarkable.
+That's right, and they sat there saying, "We see it. It's - wait a minute now. It's splitting into two, no, three objects," and we got a running - oh, it's about a 20-minute tape, and it's absolutely remarkable.
 
 Here's yet one more fax. "Dear Mr. Bell and guest: I must say that you have a interesting show. I listen to Dreamland weekly on WPHB Radio in Philipsburg, Pennsylvania. A couple of questions. I'm currently reading a book by Raymond E. Fowler entitled 'Casebook of a UFO Investigator.' In the book, Mr. Fowler tells of a spiderweb-type material found as discharge from some UFOs. Have you heard anything about this?"
 
@@ -847,7 +847,7 @@ Ah, and Peter, now the appearing and disappearing on UFOs has come up so many ti
 More and more lately. Yes.
 
 [01:00:50] Caller 8 (Fritz):  
-This is just my experience for many years now. Ten, twenty, thirty years. Ordinary people now went out with their cameras and took pictures of the scenery, and when the film was developed, the film picked up the UFO, but yet the photographer could never see the UFO.
+This is just my experience for many years now. 10, 20, 30 years. Ordinary people now went out with their cameras and took pictures of the scenery, and when the film was developed, the film picked up the UFO, but yet the photographer could never see the UFO.
 
 [01:01:08] Art Bell:  
 That's right. Well, that, that would lead- give some credence to what Linda Moulton Howe's been saying about it affecting the human eye.

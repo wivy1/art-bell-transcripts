@@ -290,7 +290,7 @@ And then that's. Then we started looking. Well, maybe it's Big Bear High School,
 How long did this remain stationary? Would you guess?
 
 [00:35:02] Caller 3 (Mike):  
-At least fifteen minutes to half hour, at least.
+At least 15 minutes to half hour, at least.
 
 [00:35:04] Art Bell:  
 Holy moly! And then when it finally went away, in what manner did it go away? Did it just blink out, or did it take off, or what?
@@ -335,7 +335,7 @@ All right. Bless your heart. Thank you.
 Thank you, sir.
 
 [00:36:30] Art Bell:  
-Take care. Looks like we've really got something on our hands here. Obviously, not a meteorite. Meteorite does not remain in a single place for fifteen, twenty, or thirty minutes at all. Mmm. What have we got going here? Ooh, an interesting one. West of the Rockies, you're on the air, huh?
+Take care. Looks like we've really got something on our hands here. Obviously, not a meteorite. Meteorite does not remain in a single place for 15, 20, or 30 minutes at all. Mmm. What have we got going here? Ooh, an interesting one. West of the Rockies, you're on the air, huh?
 
 [00:36:54] Caller 4 (Curtis):  
 Yes, morning, Mister Bell. This is Curtis in Lakewood, Colorado. Listening to you on 630 KHOW.
@@ -3302,7 +3302,7 @@ Hey, Ripper mate. Well, I was just up in your wonderful land about three or four
 How much do they charge per hour, or month, or week, or how? How do they charge you in Australia?
 
 [04:27:47] Caller 33 (Mark):  
-Well, most of them charge. They have different kinds of plans. The one I'm on is $40, forty hours a month. And anything over forty hours, then it's $2 an hour.
+Well, most of them charge. They have different kinds of plans. The one I'm on is $40, 40 hours a month. And anything over 40 hours, then it's $2 an hour.
 
 [04:27:59] Art Bell:  
 Wow.

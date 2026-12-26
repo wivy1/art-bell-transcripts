@@ -242,7 +242,7 @@ Yeah, but you know they do say that the biggest reserve of oil in the world is i
 Even if that's, let's say that's true, and we've got another hundred or even two hundred years, which I don't believe, but let's say we do. That's still in the time frame that means that we've got to begin moving towards something else because the supply is finite, right?
 
 [00:42:16] Caller 3 (John):  
-Yeah, the advancement of technology and growth and learning will make eventually in the next thirty, forty, fifty years, I believe, you know, oil consumption obsolete to the great degree, whether we use it up first or not. I mean, you know, so we're eventually they cannot keep the advanced technology, you know, for greater long periods of time from the human race.
+Yeah, the advancement of technology and growth and learning will make eventually in the next 30, 40, 50 years, I believe, you know, oil consumption obsolete to the great degree, whether we use it up first or not. I mean, you know, so we're eventually they cannot keep the advanced technology, you know, for greater long periods of time from the human race.
 
 [00:42:43] Art Bell:  
 Oh, look! If oil were to go, say, to $10 a gallon, okay, before, long before it got to $10 a gallon, we would have my guest's wish. We would have anarchy. So, you know, it'll get worked out, and I'm sure the oil companies know what they're doing. And when I say that, I mean that they will have the solution at the right time.

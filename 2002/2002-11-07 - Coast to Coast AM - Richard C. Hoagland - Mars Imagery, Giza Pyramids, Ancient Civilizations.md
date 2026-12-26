@@ -1747,7 +1747,7 @@ What it does is it beautifully skews the curve, produces exactly what he got.
 Yes, yes.
 
 [01:41:27] Richard C. Hoagland:  
-Lehner has been running at warp nine from this paper for the last ten, fifteen years. He will not even admit that he ever did the study.
+Lehner has been running at warp nine from this paper for the last 10, 15 years. He will not even admit that he ever did the study.
 
 [01:41:35] Art Bell:  
 I'll be damned. So-

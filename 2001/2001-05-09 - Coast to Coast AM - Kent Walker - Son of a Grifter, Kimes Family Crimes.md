@@ -863,7 +863,7 @@ There was some stuff that she did long before I was born. She made a couple atte
 How long in your childhood did you go along with this without coming to your breakaway point? At what age did you begin to really break away?
 
 [01:13:33] Kent Walker:  
-Twelve, thirteen years old when I got caught for stealing a surfboard. Number one, that scared the tar out of me.
+12, 13 years old when I got caught for stealing a surfboard. Number one, that scared the tar out of me.
 
 [01:13:38] Art Bell:  
 How much stealing had you helped her do before that?

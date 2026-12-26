@@ -298,7 +298,7 @@ Oh my God!
 Which is pretty funny.
 
 [00:20:05] Art Bell:  
-Yeah, that - that's a - that is - that has some humor in it. And usually in twelve or twenty four or forty eight hours, you start to be able to begin begin to see the humor, George. UFOs: The Best Evidence. If you were to try to describe that very thorough report, somebody who had never seen it, and you were to hit the high points, what would you say to them?
+Yeah, that - that's a - that is - that has some humor in it. And usually in 12 or 24 or 48 hours, you start to be able to begin begin to see the humor, George. UFOs: The Best Evidence. If you were to try to describe that very thorough report, somebody who had never seen it, and you were to hit the high points, what would you say to them?
 
 [00:20:31] George Knapp:  
 Well, this was back in 1989, which, according to my media colleagues, that was the year that I went insane. We produced a ten-part series and then a two-hour documentary for Channel Eight. It really traced the development of ufology. It looked at the major issues in ufology, but the central focus of it and the part that drew the most attention was the look at Area 51, the allegations by former workers out there that we had had alien technology being tested in the desert, and the reaction to it was incredible. I mean, not a day goes by even now, five five years later, six years later, when I don't get someone who's just seen a bootlegged copy of the tape call me up to get an update on it.

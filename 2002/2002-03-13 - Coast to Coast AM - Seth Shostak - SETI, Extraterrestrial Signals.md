@@ -2014,7 +2014,7 @@ That's right. But keep in mind that if even if they, as soon as they found it, t
 Yeah, that reply hasn't gotten here yet.
 
 [02:42:11] Art Bell:  
-It would still be a good thirty, forty years out.
+It would still be a good 30, 40 years out.
 
 [02:42:16] Seth Shostak:  
 Yep.

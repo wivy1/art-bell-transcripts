@@ -770,7 +770,7 @@ To have that kind of very simple programmable matter, I think certainly a protot
 My goodness! No wonder it's lighting up the way it is. Are nanotechnological companies beginning to draw support from investors? That sort of thing,
 
 [01:23:13] Bart Kosko:  
-In a very big way. I was involved in the mentioned earlier the neural network field, as I still am in the fuzzy field. These fields were exploding ten, fifteen years ago. VCs came in, companies were started. You have a lot of products now with both of those technologies. It looks just like that now, only bigger for nanotechnology. And the other thing, Art, is after the dot-com bust, venture capitalists were skittish. So there's a huge backlog or pool of available venture capital. And one of the ways it's being spent is not so much on dot-com software kinds of things, but on things like nano ventures.
+In a very big way. I was involved in the mentioned earlier the neural network field, as I still am in the fuzzy field. These fields were exploding 10, 15 years ago. VCs came in, companies were started. You have a lot of products now with both of those technologies. It looks just like that now, only bigger for nanotechnology. And the other thing, Art, is after the dot-com bust, venture capitalists were skittish. So there's a huge backlog or pool of available venture capital. And one of the ways it's being spent is not so much on dot-com software kinds of things, but on things like nano ventures.
 
 [01:23:46] Art Bell:  
 Well, there's the fool me once thing too, though, and so that's held a lot of people back, I suppose, right?

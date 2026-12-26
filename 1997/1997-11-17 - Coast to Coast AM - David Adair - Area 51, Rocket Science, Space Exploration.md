@@ -344,7 +344,7 @@ No sound. There was sound as soon as he got to the switch and hit the door, and 
 So I've always wondered about that. So he could have actually that could have been done.
 
 [00:27:06] David Adair:  
-That could have been done, and he was a little bit better off because he was blowing inward to a enclosed space of the ship, which he had just opened that door. So there would be some ambient heat from the hull of the ship itself. So he could have probably come out of there looking pretty good as fast he did it and quickly as he got in. I think that part was technically correct, but if he was exposed for more than I think that whole scene last for him maybe three or four seconds. But if you were exposed maybe you know thirty seconds or more, you're going to be in some serious trouble.
+That could have been done, and he was a little bit better off because he was blowing inward to a enclosed space of the ship, which he had just opened that door. So there would be some ambient heat from the hull of the ship itself. So he could have probably come out of there looking pretty good as fast he did it and quickly as he got in. I think that part was technically correct, but if he was exposed for more than I think that whole scene last for him maybe three or four seconds. But if you were exposed maybe you know 30 seconds or more, you're going to be in some serious trouble.
 
 [00:27:41] Art Bell:  
 Okay, if we are ever to go to another star system, I think Alpha Centauri would probably be the closest, wouldn't it?

@@ -1038,7 +1038,7 @@ And if you recall, that was the title that Eric Drexler used in his book called 
 Yes. Does that still hold up as being that dramatically true today? Is that what we're looking at? Engines of creation. I mean, that's pretty dramatic.
 
 [01:34:26] Bart Kosko:  
-I think so. I think most people would agree, Art, that the great advance has come in the last twenty, thirty, forty years from the microprocessor, and we're coming, as you know, on the ends of that. Intel's getting right up on the molecular limit, as everybody else, and that means we've got to get over into the nano world as best we can.
+I think so. I think most people would agree, Art, that the great advance has come in the last 20, 30, 40 years from the microprocessor, and we're coming, as you know, on the ends of that. Intel's getting right up on the molecular limit, as everybody else, and that means we've got to get over into the nano world as best we can.
 
 [01:34:42] Art Bell:  
 How close are-

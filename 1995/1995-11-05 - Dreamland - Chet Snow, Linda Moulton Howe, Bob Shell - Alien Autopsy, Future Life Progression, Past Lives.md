@@ -798,7 +798,7 @@ Well, I think it's sort of the question of a self-fulfilling prophecy or not.
 Yes.
 
 [01:09:03] Chet Snow:  
-And I've heard this many times. My take on this is that when we started this research, which was ten, fifteen years ago now, Dr. Wambach started it. No one in the public was talking about these things, and in fact, these were the incidents of literally hundreds of people quite independently
+And I've heard this many times. My take on this is that when we started this research, which was 10, 15 years ago now, Dr. Wambach started it. No one in the public was talking about these things, and in fact, these were the incidents of literally hundreds of people quite independently
 
 [01:09:21] Art Bell:  
 Yes.
@@ -1020,7 +1020,7 @@ I don't say that I look forward to them and welcome them any more than I would l
 You put such - you and many others put it in such a way that it's palatable. But to me, the message is, and people really should understand what you're saying when you're talking about these changes. It will mean millions of people dying. It will mean land masses literally disappearing, perhaps new ones forming. Earth changes of a magnitude. I mean, you know, you attach nice words to it, but I guess I look at it in a very human, pragmatic, non-spiritual way, and I see mass death.
 
 [01:25:35] Chet Snow:  
-Well, I think that from a purely materialist point of view, that there's something to what you say, and I won't argue against it. You know, I am a very much a pragmatist and a researcher and an information seeker. I guess I was looking into these things, as I say, ten, twelve years ago when this started to go on in my own life. And my feeling about that, though, is that these are things that are coming, but they don't have to come in the worst case scenario. So if I can help people to adjust, even to the saving of one life, I will feel mine wasn't in vain.
+Well, I think that from a purely materialist point of view, that there's something to what you say, and I won't argue against it. You know, I am a very much a pragmatist and a researcher and an information seeker. I guess I was looking into these things, as I say, 10, 12 years ago when this started to go on in my own life. And my feeling about that, though, is that these are things that are coming, but they don't have to come in the worst case scenario. So if I can help people to adjust, even to the saving of one life, I will feel mine wasn't in vain.
 
 [01:26:14] Art Bell:  
 Do you recall your use of the word harvesting?

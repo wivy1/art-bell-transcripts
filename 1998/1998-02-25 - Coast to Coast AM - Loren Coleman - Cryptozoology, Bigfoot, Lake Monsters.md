@@ -1346,7 +1346,7 @@ If you were to take all the collective evidence, Loren, and do you think you cou
 Well, it's been done. Ray Crowe in the Western Bigfoot Society has, for a few times in this last decade, done mock trials in which he's taken Bigfoot evidence into court, and the jury of people that weren't Bigfooters have come up with the verdict that this was a real animal.
 
 [01:29:11] Art Bell:  
-All right, hold it, hold it right there. We'll be right back with you. We're at the bottom of the hour. If you have a question for Loren Coleman, we've got another thirty minutes ahead of us. I'm Art Bell, and this is Coast to Coast AM.
+All right, hold it, hold it right there. We'll be right back with you. We're at the bottom of the hour. If you have a question for Loren Coleman, we've got another 30 minutes ahead of us. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:29:50] Art Bell:  
 Loren, any idea what that might be?

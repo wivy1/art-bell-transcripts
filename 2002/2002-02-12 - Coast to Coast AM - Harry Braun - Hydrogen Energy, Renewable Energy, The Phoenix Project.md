@@ -639,7 +639,7 @@ Well, Art, let me give you a quick analogy. The progress in medicine and biology
 Right.
 
 [00:48:54] Harry Braun:  
-But if you exponentially increase a penny every day, which means on day one it's one cent, on day two it's two cents, day three it's four cents, and then it's eight cents. At the end of thirty-one days, you don't have thirty-one cents. You have over $10,700,000.
+But if you exponentially increase a penny every day, which means on day one it's one cent, on day two it's two cents, day three it's four cents, and then it's eight cents. At the end of 31 days, you don't have thirty-one cents. You have over $10,700,000.
 
 [00:49:12] Art Bell:  
 Well, I'm not. I'm not good for very many days. And.
@@ -1087,7 +1087,7 @@ Yeah, it's very hard to get hydrogen to blow up per se as an explosion. It's one
 Absolutely.
 
 [01:13:03] Harry Braun:  
-Uses tons of hydrogen. They've had accidents over the last thirty-five, forty years of all kinds.
+Uses tons of hydrogen. They've had accidents over the last 35, 40 years of all kinds.
 
 [01:13:09] Art Bell:  
 Well, as a matter of fact, they have had a seemingly disproportionate failure of hydrogen fuel cells. You hear them talking about it all the time, and you would have to imagine these hydrogen fuel cells would really, really, really be state of the art, the very best that could be made. You would put on us the shuttle, right?

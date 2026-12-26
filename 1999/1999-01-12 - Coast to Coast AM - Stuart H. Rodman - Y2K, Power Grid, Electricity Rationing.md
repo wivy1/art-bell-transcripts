@@ -1751,7 +1751,7 @@ Nothing left.
 I got you.
 
 [01:41:35] Stuart H. Rodman:  
-So on Christmas Eve, we were told on maybe fifteen minutes' notice that our power was going to be turned off, and it would be turned off deliberately for everybody, and it would be turned off for about two hours.
+So on Christmas Eve, we were told on maybe 15 minutes' notice that our power was going to be turned off, and it would be turned off deliberately for everybody, and it would be turned off for about two hours.
 
 [01:41:50] Art Bell:  
 Wow!

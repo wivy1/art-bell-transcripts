@@ -698,7 +698,7 @@ They're very efficient in fuel. We are better than almost any vehicle out there 
 Okay, so that's fuel. If you were to get into your Skycar, let's say let's take me. Okay, I'm in Pahrump, Nevada, a pretty rural community. Hell, I could land that thing in the lot I have next door, right in the middle of my antenna that I just put up. And going to Las Vegas, which is a typical trip for me, 65 miles, and it's over a little mountain here, about 5,500 feet. And of course, as a crow flies, and then as you have to drive, there are two very different things. If I could just hop over that mountain, man, I'd be in Las Vegas in just a few minutes,
 
 [01:17:55] Paul Moller:  
-Fifteen minutes to be precise.
+15 minutes to be precise.
 
 [01:17:57] Art Bell:  
 Fifteen, huh? Right. Oh God!

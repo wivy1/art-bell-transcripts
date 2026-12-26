@@ -1346,7 +1346,7 @@ Yeah. Well, as far as the let me just cover this piece by piece. That usually, a
 Well, Sean, if the Ross Ice Shelf should melt, and that's the one on land in the Antarctic, then you would get the kind of sea level rise without question that these scientists are talking about. The Larsens of the world are not going to contribute to it because you know there are the mass is already in the water, so it doesn't rise.
 
 [01:59:19] Sean David Morton:  
-Right, right. Well, that's and that's what I'm saying is that's probably going to. I mean, if we're talking about a maybe a three to five foot rise in water levels over I guess the next maybe ten, fifteen, twenty years.
+Right, right. Well, that's and that's what I'm saying is that's probably going to. I mean, if we're talking about a maybe a three to five foot rise in water levels over I guess the next maybe 10, 15, 20 years.
 
 [01:59:31] Art Bell:  
 Right.

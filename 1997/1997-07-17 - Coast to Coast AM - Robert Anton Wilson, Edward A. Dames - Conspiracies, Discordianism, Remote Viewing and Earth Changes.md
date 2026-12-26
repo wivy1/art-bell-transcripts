@@ -272,13 +272,13 @@ Well, I think it's heading towards nanotechnology, which is molecular-sized comp
 That's right.
 
 [00:29:17] Robert Anton Wilson:  
-Which is going to change the whole picture of health, and sometime in the near future, ten, fifteen, twenty years, maybe even sooner. And no matter what's wrong with you, they just give you a needle and shoot you with these little mini computers that run all through your body, examining every cell and fixing anything that's wrong with it. That's the direction that I think we're moving in, and that's only part of it. The health aspect, also with nanotechnology, everything is going to become literally very cheap.
+Which is going to change the whole picture of health, and sometime in the near future, 10, 15, 20 years, maybe even sooner. And no matter what's wrong with you, they just give you a needle and shoot you with these little mini computers that run all through your body, examining every cell and fixing anything that's wrong with it. That's the direction that I think we're moving in, and that's only part of it. The health aspect, also with nanotechnology, everything is going to become literally very cheap.
 
 [00:29:49] Art Bell:  
 Yeah, we could certainly begin replicating things in essence.
 
 [00:29:53] Robert Anton Wilson:  
-Yeah, you could build the whole rainforest back up in about forty eight hours. Everything that's been destroyed can be put back in about 48 hours with nanotechnology.
+Yeah, you could build the whole rainforest back up in about 48 hours. Everything that's been destroyed can be put back in about 48 hours with nanotechnology.
 
 [00:30:04] Art Bell:  
 Optimistic.

@@ -116,7 +116,7 @@ And you can do that by the proper containerization, and you do a lot of testing 
 Okay. And what do you do with this power? I mean, why are we?
 
 [00:11:25] Richard C. Hoagland:  
-There are all kinds of things we could do. We had in NASA, twenty, thirty, forty years ago, a nuclear power program, and it was basically brought to a halt. And you kind of look back and you say, why? Because to Mickey Mouse around the solar system with chemical rockets, we haven't really done anything new in space in the last 40 years, really. I mean, there are all kinds of neat jazzy plans sitting on the shelves, and there were a lot of programs that were begun, a lot of R and D, a lot of money spent during-
+There are all kinds of things we could do. We had in NASA, 20, 30, 40 years ago, a nuclear power program, and it was basically brought to a halt. And you kind of look back and you say, why? Because to Mickey Mouse around the solar system with chemical rockets, we haven't really done anything new in space in the last 40 years, really. I mean, there are all kinds of neat jazzy plans sitting on the shelves, and there were a lot of programs that were begun, a lot of R and D, a lot of money spent during-
 
 [00:11:56] Art Bell:  
 Right. I say again, Richard, what can we do with a nuclear power plant in space, what does that allow us to do?

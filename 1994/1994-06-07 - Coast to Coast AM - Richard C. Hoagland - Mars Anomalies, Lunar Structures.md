@@ -787,7 +787,7 @@ It appears to be a dark equilateral triangle.
 Can you tell whether it is an indentation or a protrusion?
 
 [00:49:00] Richard C. Hoagland:  
-Well, you can't tell from the Earth-based photographs. We've now acquired photographs taken by the Lick Observatory about fifty, sixty years ago, and these were available from NASA. They were picked up by a colleague of mine at an archive in Hawaii, of all places. We tried to get some full moon photographs from Lick directly, and for some curious reason, we couldn't get any. I don't know whether it was because the people we were dealing with were kind of dumb, or they are not available, or I don't understand why, but we finally had to track down full moon pictures through a NASA archive out in Hawaii.
+Well, you can't tell from the Earth-based photographs. We've now acquired photographs taken by the Lick Observatory about 50, 60 years ago, and these were available from NASA. They were picked up by a colleague of mine at an archive in Hawaii, of all places. We tried to get some full moon photographs from Lick directly, and for some curious reason, we couldn't get any. I don't know whether it was because the people we were dealing with were kind of dumb, or they are not available, or I don't understand why, but we finally had to track down full moon pictures through a NASA archive out in Hawaii.
 
 And when you scan them and put them up on the computer and enlarge them, lo and behold, this crater called Ukert has this stunningly perfect equilateral triangle inscribed within it. It's the only crater on the moon that we've examined. We've now looked at thousands of them that has this.
 

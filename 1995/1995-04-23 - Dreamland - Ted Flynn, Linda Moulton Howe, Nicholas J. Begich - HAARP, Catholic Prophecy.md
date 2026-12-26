@@ -210,7 +210,7 @@ Where we're about a whopping five minutes from that.
 I see. Well, it would have taken about a whopping five minutes, I suppose, for that awful thing to have reached you, had it been something that infected humans. Boy, that was an awful story.
 
 [00:22:22] Ted Flynn:  
-No, it's amazing. You know, I've been in the nation's capital area now for about seventeen, eighteen years, and you know, we'd be the last to know from everything that I've seen.
+No, it's amazing. You know, I've been in the nation's capital area now for about 17, 18 years, and you know, we'd be the last to know from everything that I've seen.
 
 [00:22:33] Art Bell:  
 You know, I hate to agree with that, but I do. They wouldn't tell us.

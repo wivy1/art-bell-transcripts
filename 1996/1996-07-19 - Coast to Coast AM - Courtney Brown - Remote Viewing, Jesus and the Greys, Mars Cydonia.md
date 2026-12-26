@@ -1068,7 +1068,7 @@ There definitely are climatic differences changes that are coming. We are, and I
 Like what?
 
 [02:04:14] Courtney Brown:  
-Well, if you go out thirty, forty years, you start seeing population problems really being very severe, and as in as in
+Well, if you go out 30, 40 years, you start seeing population problems really being very severe, and as in as in
 
 [02:04:27] Art Bell:  
 Diminishing.

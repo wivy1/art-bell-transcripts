@@ -675,7 +675,7 @@ And it contacted someone.
 Okay, and I presume stuff began to happen to him.
 
 [00:43:15] Deborah Moffitt:  
-We don't know. He never said a word. But one strange thing that happened: his son, he was like twenty, twenty-one years old, moved in with him. We saw his son. This was a strange thing. We saw his son. My mother-in-law walked by the house. She was walking her dog, and his son was in the backyard, and he was digging holes and planting trees, but he wasn't planting trees like planting trees. He was planting them upside down.
+We don't know. He never said a word. But one strange thing that happened: his son, he was like 20, 21 years old, moved in with him. We saw his son. This was a strange thing. We saw his son. My mother-in-law walked by the house. She was walking her dog, and his son was in the backyard, and he was digging holes and planting trees, but he wasn't planting trees like planting trees. He was planting them upside down.
 
 [00:43:42] Art Bell:  
 Ah, okay.

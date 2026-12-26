@@ -1338,7 +1338,7 @@ Right?
 You really have been irradiated with a serious amount of radiation.
 
 [01:22:48] Caller 8:  
-Well, the the FAA, or actually the Nuclear Regulatory Commission, changed the terms that are used. It used to be millirems is what they used as a standard for radiation measurements. I think they changed it to millisieverts, but as the unit of measuring. But what happened is it confused everybody as to what the levels of radiation that they were getting. And it used to be when you received above 500 millirems a year, then you were categorized as an occupational radiation hazard worker. Interestingly enough, the FAA has admitted that the average airline pilot and passenger gets about six tenths of a millirem an hour. So if you fly a thousand hours, the math is pretty simple-you're getting 600 millirems a year.
+Well, the the FAA, or actually the Nuclear Regulatory Commission, changed the terms that are used. It used to be millirems is what they used as a standard for radiation measurements. I think they changed it to millisieverts, but as the unit of measuring. But what happened is it confused everybody as to what the levels of radiation that they were getting. And it used to be when you received above 500 millirems a year, then you were categorized as an occupational radiation hazard worker. Interestingly enough, the FAA has admitted that the average airline pilot and passenger gets about six tenths of a millirem an hour. So if you fly 1,000 hours, the math is pretty simple-you're getting 600 millirems a year.
 
 [01:23:39] Art Bell:  
 Is anybody doing any studying on statistics of various cancers for people who professionally fly?

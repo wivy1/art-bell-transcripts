@@ -875,7 +875,7 @@ Okay, but we don't have to rely on the government. Let's take responsibility. In
 You don't think we can demand open hearings from Congress and get the first base on that?
 
 [02:28:47] Peter Gersten:  
-So, hey, listen, open hearings have been going on for the last twenty, thirty years, right? All of a sudden, open hearings go. You're talking about
+So, hey, listen, open hearings have been going on for the last 20, 30 years, right? All of a sudden, open hearings go. You're talking about
 
 [02:28:54] Robert O. Dean:  
 We've never had an open hearing.

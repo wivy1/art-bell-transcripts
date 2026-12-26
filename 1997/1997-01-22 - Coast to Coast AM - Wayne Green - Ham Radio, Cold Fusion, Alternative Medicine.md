@@ -3179,7 +3179,7 @@ I'm not sure about downwinders, but on my list of books that you're absolutely t
 Really.
 
 [02:58:15] Wayne Green:  
-And it's well, and it's very simple. All you do is measure your pulse and find out what your resting pulse is, and then either sniff or taste, you know, some food that you might be allergic to, and see what happens to your pulse in fifteen minutes and thirty minutes later. If it's up, then you're allergic to it.
+And it's well, and it's very simple. All you do is measure your pulse and find out what your resting pulse is, and then either sniff or taste, you know, some food that you might be allergic to, and see what happens to your pulse in 15 minutes and 30 minutes later. If it's up, then you're allergic to it.
 
 [02:58:35] Art Bell:  
 What?

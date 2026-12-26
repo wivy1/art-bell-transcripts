@@ -398,7 +398,7 @@ Okay. Actually, I told you that this would be a piece of cake, and indeed it was
 I'm not sure. I'd call that a piece of cake. 12 hours of work by a bunch of people-that's quite a bit of work.
 
 [00:50:08] Edward A. Dames:  
-Well, it's a lot easier than attempting to find a murderer or hostage or a terrorist. Now we're talking about forty hours or more, at least.
+Well, it's a lot easier than attempting to find a murderer or hostage or a terrorist. Now we're talking about 40 hours or more, at least.
 
 [00:50:16] Art Bell:  
 Well, it's certainly more of a lighthearted project.

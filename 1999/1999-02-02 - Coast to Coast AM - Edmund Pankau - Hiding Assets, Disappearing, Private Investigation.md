@@ -368,7 +368,7 @@ Hi. Hi, this is Andrew calling you from Whidbey Island.
 Ah, yes, Andrew. How are you?
 
 [00:31:40] Caller 6 (Andrew):  
-Okay, we've been out of power for the last ten hours or so, but
+Okay, we've been out of power for the last 10 hours or so, but
 
 [00:31:44] Art Bell:  
 10 hours out of power.

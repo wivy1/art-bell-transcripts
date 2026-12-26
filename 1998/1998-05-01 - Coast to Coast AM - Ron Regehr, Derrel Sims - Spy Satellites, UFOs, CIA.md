@@ -445,7 +445,7 @@ And I have a quick little story for you.
 Okay.
 
 [00:28:31] Caller 6 (Bruno):  
-A friend of mine here in Central Illinois went back home to South. Ran into an old buddy. They used to go hunting all the time in this one certain little area where this car had been there for like twenty, thirty years, rusted out, trees growing through the windows.
+A friend of mine here in Central Illinois went back home to South. Ran into an old buddy. They used to go hunting all the time in this one certain little area where this car had been there for like 20, 30 years, rusted out, trees growing through the windows.
 
 [00:28:50] Art Bell:  
 I get the picture.

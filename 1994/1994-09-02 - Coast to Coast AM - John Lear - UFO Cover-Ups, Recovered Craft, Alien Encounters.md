@@ -846,7 +846,7 @@ Right?
 And this whole thing got you fired, didn't it?
 
 [01:16:44] John Lear:  
-Yeah, I was the senior captain with a very large charter company called American Trans Air. I was a senior captain on the Lockheed L-1011. I had been there for six years. I was a check airman, and July 7, they called me to Indianapolis, and I really didn't know what it was about, and I walked into this room, and there was the vice president of operations, the chief pilot, an attorney, and a guy from human resources, and they held up an article that had been written about me, and they said, "John, is it true that you believe in flying saucers?" And I said, "Yes." And they said, "Why?" And I gave them, you know, about a ten-minute summary, and they said, "John, there's just no possible way that anybody who believes in flying saucers could be a captain for American Trans Air. You're fired."
+Yeah, I was the senior captain with a very large charter company called American Trans Air. I was a senior captain on the Lockheed L-1011. I had been there for six years. I was a check airman, and July 7, they called me to Indianapolis, and I really didn't know what it was about, and I walked into this room, and there was the vice president of operations, the chief pilot, an attorney, and a guy from human resources, and they held up an article that had been written about me, and they said, "John, is it true that you believe in flying saucers?" And I said, "Yes." And they said, "Why?" And I gave them, you know, about a 10-minute summary, and they said, "John, there's just no possible way that anybody who believes in flying saucers could be a captain for American Trans Air. You're fired."
 
 [01:17:35] Art Bell:  
 You're fired, just like that.
@@ -1729,14 +1729,14 @@ All right, relax for a few minutes. You're listening to Coast to Coast AM on the
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:04:19] Art Bell:  
-It, it certainly is, and for the next 30 minutes, 30 minutes more, we're still going to restrict the toll free line to east of the Rockies. We're going to give it another thirty minutes because of the length of the pre-interview before we got to the phone call. So 30 more minutes east of the Rockies on the 800 line.
+It, it certainly is, and for the next 30 minutes, 30 minutes more, we're still going to restrict the toll free line to east of the Rockies. We're going to give it another 30 minutes because of the length of the pre-interview before we got to the phone call. So 30 more minutes east of the Rockies on the 800 line.
 
 All right, John Lear is my guest, pilot, experienced pilot, many thousands and thousands of hours in the air, and believer in IFOs, identified flying objects. John's coming back right now. John, there is a way people can get the videotape that the caller mentioned about Bob Lazar's experiences and his explanation of what these crafts are and how they work. It is very educational. How do they get it?
 
 [02:05:16] John Lear:  
 They write to TriDot Corporation. Now write the address down because there is no telephone number. If you call Las Vegas and ask for information, there is no telephone number. It's TriDot. T-R-I-D-O-T. TriDot Corporation. 1324, Southeastern, and that's in Las Vegas, Nevada. 89104, and it's $29.95. That's $29.95 plus $3 shipping and handling.
 
-And what you get is a forty-minute tape. It's called the Lazar Tape and excerpts of the Government Bible, which is a chronological account of government UFO activity details and Bob's experience working with recovered flying saucers for the Department of Naval Intelligence. It explains the propulsion, construction, and details of where the aliens are from, including what Doctor Keller has to say about Bob Lazar.
+And what you get is a 40-minute tape. It's called the Lazar Tape and excerpts of the Government Bible, which is a chronological account of government UFO activity details and Bob's experience working with recovered flying saucers for the Department of Naval Intelligence. It explains the propulsion, construction, and details of where the aliens are from, including what Doctor Keller has to say about Bob Lazar.
 
 [02:06:14] Art Bell:  
 All right, good. That's how to get it, everybody. And we'll repeat that address down line here somewhere on our toll free line. You're on the air with John Lear. Where are you calling from, please?

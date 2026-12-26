@@ -272,7 +272,7 @@ In Florida at the moment on I-10.
 Okay.
 
 [00:36:23] Caller 7:  
-Oh, I just had a little cat story. It was quite a few years ago, probably like fifteen, twenty years ago. I was with some friends at a flea market, and we found this little kitten all curled up under a park bench. And this was a pretty sad shape, like dehydrated and malnourished and real tiny, you could put in the palm of your hand. And I brought it home and to my mom, and she basically nursed it back to health. I'd heard another caller calling many months ago already about having a kitten that she had nursed back, and for quite a while it just walked in circles. And this kitten did the same for months.
+Oh, I just had a little cat story. It was quite a few years ago, probably like 15, 20 years ago. I was with some friends at a flea market, and we found this little kitten all curled up under a park bench. And this was a pretty sad shape, like dehydrated and malnourished and real tiny, you could put in the palm of your hand. And I brought it home and to my mom, and she basically nursed it back to health. I'd heard another caller calling many months ago already about having a kitten that she had nursed back, and for quite a while it just walked in circles. And this kitten did the same for months.
 
 [00:37:17] Art Bell:  
 It was probably traumatized.

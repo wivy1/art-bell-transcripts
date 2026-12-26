@@ -641,7 +641,7 @@ Well, you have to read the book. No. Anyway, she. What happened is I never knew 
 Sure.
 
 [00:45:29] Teresa Martino:  
-And then there's also, you know, animals are stillborn and there's more chance for her to be successful, and more food around. And we were out for a week to ten days with her up north. Me and my friend Mike. Hi, Mike. I know you're listening. And he came to kind of keep if we encountered any people to kind of you know keep people away from us. We were way out, but you still run into people out there now. And she actually was successful hunting that trip with a deer. And there was something about her that kind of changed after that happened. And we went back down to our base camp, and she wouldn't come back with us. She had kind of made her decision.
+And then there's also, you know, animals are stillborn and there's more chance for her to be successful, and more food around. And we were out for a week to 10 days with her up north. Me and my friend Mike. Hi, Mike. I know you're listening. And he came to kind of keep if we encountered any people to kind of you know keep people away from us. We were way out, but you still run into people out there now. And she actually was successful hunting that trip with a deer. And there was something about her that kind of changed after that happened. And we went back down to our base camp, and she wouldn't come back with us. She had kind of made her decision.
 
 [00:46:17] Art Bell:  
 So you knew then.
@@ -2045,7 +2045,7 @@ Well, the names are. I'm a little tired here right now.
 They're probably plus about eight or nine hours, so that could actually be occurring nearly as we speak, or have already
 
 [02:38:27] Larry Hunter:  
-Occurred because when I left there, it was at about 10 o'clock that I talked to the general. Went directly to the airport and got on a plane for ten hours to New York and then New York to L.A. And then in that time frame, they would have woken up and gone and done their investigation into what we were reporting to them. But on the afternoon of the 25th, we sent three people up there again, and the rocks had been removed, but not before, like I say, we had evidences of those rocks out of those bags and in our hands, and we had them photographed copies up to the police and to the press, and then discovering that they had indeed been removed on the 25th.
+Occurred because when I left there, it was at about 10 o'clock that I talked to the general. Went directly to the airport and got on a plane for 10 hours to New York and then New York to L.A. And then in that time frame, they would have woken up and gone and done their investigation into what we were reporting to them. But on the afternoon of the 25th, we sent three people up there again, and the rocks had been removed, but not before, like I say, we had evidences of those rocks out of those bags and in our hands, and we had them photographed copies up to the police and to the press, and then discovering that they had indeed been removed on the 25th.
 
 [02:39:06] Art Bell:  
 Well, one thing's for damn sure, they cannot remove the tunnel if it has been dug.

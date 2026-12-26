@@ -329,7 +329,7 @@ Fiddlesticks. Yeah, and I'm being polite.
 All right. Thank you.
 
 [00:16:35] Wayne Green:  
-When you go to any one of the ham flea markets, you see wonderful equipment for very inexpensive. As a matter of fact, you can get your first ham rig for you know under $200. That is. And have a little handie-talkie and start getting on the repeaters and talking. And a used, an old used transceiver and one that was built twenty, thirty years ago is just as good as those today, as far as the signals are concerned and the way they operate. So, they don't cost much at all for a used transmitter or receiver.
+When you go to any one of the ham flea markets, you see wonderful equipment for very inexpensive. As a matter of fact, you can get your first ham rig for you know under $200. That is. And have a little handie-talkie and start getting on the repeaters and talking. And a used, an old used transceiver and one that was built 20, 30 years ago is just as good as those today, as far as the signals are concerned and the way they operate. So, they don't cost much at all for a used transmitter or receiver.
 
 [00:17:10] Art Bell:  
 All right. Another question people will say is, all right, no-code license. All right. So how much study, how much work do I have to put into getting a license to get on the air so I can talk?

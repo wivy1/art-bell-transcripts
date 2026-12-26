@@ -2030,7 +2030,7 @@ None. What guar… What guarantees do you have that if you die of that brain tum
 But what I'm saying is, and that that would fate as fate would have it. Then if I end up with a brain tumor, then then I don't know. To me, it's just it's kind of freakish, Frankensteinish. It's to me, it's it's fooling around with nature. I mean, to me, all things that are composed must decompose. And if these people are brought back, then they're probably just going to be a shell anyway, because once you die, whatever you have, spiritually and all,
 
 [02:43:39] Art Bell:  
-Dear lady, dear lady, again, I reference that sixty minutes piece. The lady who died for forty-five minutes had all her blood taken out. Right. She came back. She's still the same person she was. Right. She's not Ms. Frankenstein.
+Dear lady, dear lady, again, I reference that sixty minutes piece. The lady who died for 45 minutes had all her blood taken out. Right. She came back. She's still the same person she was. Right. She's not Ms. Frankenstein.
 
 [02:43:54] Caller 20 (Chris):  
 But that was some kind of intervention, spirit divine. That science didn't bring her back.

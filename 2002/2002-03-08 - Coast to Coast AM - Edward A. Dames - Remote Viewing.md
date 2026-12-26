@@ -588,7 +588,7 @@ Yes. It was. I mentioned here before that the that it appears from our work that
 Had something to do with lasers, didn't it?
 
 [00:52:03] Edward A. Dames:  
-We thought it had to do with lasers. We thought it had to do with a couple of other things, and we were prepared to build it. Except one thing happened. We found out that all of our work that described this mechanism, and we have tons of work-probably actually two yards, linear yards of remote viewing sessions, forty-five minutes to two hours each. It is not describing something that we built. It's describing something that's already on the planet, and this was a great surprise to
+We thought it had to do with lasers. We thought it had to do with a couple of other things, and we were prepared to build it. Except one thing happened. We found out that all of our work that described this mechanism, and we have tons of work-probably actually two yards, linear yards of remote viewing sessions, 45 minutes to two hours each. It is not describing something that we built. It's describing something that's already on the planet, and this was a great surprise to
 
 [00:52:29] Art Bell:  
 Oh, really?

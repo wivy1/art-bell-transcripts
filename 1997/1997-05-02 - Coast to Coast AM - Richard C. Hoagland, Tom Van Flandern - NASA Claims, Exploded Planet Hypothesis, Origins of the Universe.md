@@ -2560,7 +2560,7 @@ Well, I obviously applaud them. You know, the more diversification, the more dem
 Yeah,
 
 [03:08:40] Richard C. Hoagland:  
-It's like there's a glass ceiling. It's like something is not permitting us to do the natural thing, which is to evolve off this planet, develop all different technologies for getting out there. Heinlein said when you're in orbit, you're halfway to anywhere. The fact is that the same people discussing the same neat ideas of private space exploration and development are sitting around the same coffee tables now as they used to do twenty, thirty years ago, and nothing has really happened. Why not?
+It's like there's a glass ceiling. It's like something is not permitting us to do the natural thing, which is to evolve off this planet, develop all different technologies for getting out there. Heinlein said when you're in orbit, you're halfway to anywhere. The fact is that the same people discussing the same neat ideas of private space exploration and development are sitting around the same coffee tables now as they used to do 20, 30 years ago, and nothing has really happened. Why not?
 
 [03:09:10] Art Bell:  
 We'll let that one hang. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.

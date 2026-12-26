@@ -841,7 +841,7 @@ Yeah, Mount Shasta. The descendants of a race of people called Hyperboreans live
 Randolph, what do you say to people who might be tuning in? Just tuned in the last half hour, so listen to what you've had to say, and they say, "Now this guy is a total fruitcake." What do you say to those people?
 
 [01:08:37] Randolph Winters:  
-Well, I don't blame them for saying that. You know, because the thing is that the path that I've gone down and the things I've been exposed to has been over a several-year period. I would have thought pretty much the same thing ten, fifteen years ago.
+Well, I don't blame them for saying that. You know, because the thing is that the path that I've gone down and the things I've been exposed to has been over a several-year period. I would have thought pretty much the same thing 10, 15 years ago.
 
 And we are on the verge of discovering a whole new kind of reality on this planet. And people just have to go out and, if they're interested, go out, get involved, listen to shows like yours, and read some books, and they'll find out that there really are a lot of things going on. But we all have to find truth for ourselves. So it's a good time to open our minds up, be a little patient, and you know, don't accept things blindly. But on the other hand, go out and be inquisitive, and you will find that there's a lot of activity going on around the world.
 

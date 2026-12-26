@@ -650,7 +650,7 @@ I drive up to McAllen, Texas, about once a month or so. You know, to have some f
 Ah, that's funny. A lot of Americans go to Mexico to have fun.
 
 [00:59:56] Caller 7 (Jim):  
-Ah, not so many nowadays. Not as I used to, you know, twenty, thirty years ago.
+Ah, not so many nowadays. Not as I used to, you know, 20, 30 years ago.
 
 [01:00:02] Art Bell:  
 Tell me something. I visited Mazatlan, as you may have heard if you listen. Yeah, I was there about six months ago. And the people I talked to in Mazatlan felt that a revolution would come in Mexico. That it was probably inevitable. What are your feelings about that?

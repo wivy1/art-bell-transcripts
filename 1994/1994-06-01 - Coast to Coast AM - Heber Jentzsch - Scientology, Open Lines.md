@@ -410,7 +410,7 @@ Interesting, interesting. You should mention Clockwork Orange. We almost have a 
 [00:50:00] Heber Jentzsch:  
 Well, I think unless we do something about the drug problems and about the moral problems in this country, which is really going to have to be borne by the churches, because government is paying billions of dollars just to keep people on drugs or give them new drugs to replace the old drugs, unless we address that problem and start getting people off of it. We are going to have some problems,
 
-and but you know we've been down there in Compton since the riots, for example. We've taken a thousand people through study technology program implemented by or created by Mr. Hubbard to deal with educational problems. We've gotten kids out of gangs. We've gotten people off the streets who were homeless who are now working. We've been able to change people's grade levels, two and three levels, with twenty five hours of address.
+and but you know we've been down there in Compton since the riots, for example. We've taken a thousand people through study technology program implemented by or created by Mr. Hubbard to deal with educational problems. We've gotten kids out of gangs. We've gotten people off the streets who were homeless who are now working. We've been able to change people's grade levels, two and three levels, with 25 hours of address.
 
 I say that those types of things, those types of capabilities, have to be spelled out in other cities.
 

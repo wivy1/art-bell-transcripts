@@ -647,7 +647,7 @@ Almost stuff like you, disease, anything. It's just
 Well, I know, but if you can live to be 800 or 900 years old, there must be a number of things that no longer kill you.
 
 [01:02:05] Caller 3 (Chuck):  
-Oh, I'm sure. I don't know. I was eighteen, nineteen years old at the time. It's all this like right now. It's starting with the genetic engineering stuff.
+Oh, I'm sure. I don't know. I was 18, 19 years old at the time. It's all this like right now. It's starting with the genetic engineering stuff.
 
 [01:02:15] Art Bell:  
 Oh, it is, yes.

@@ -14,7 +14,7 @@ Thank you very much for having me back again, Art.
 I know that people should understand how much work you have to do to prepare for a night like tonight, when you're going to do Kathleen Willey, Dr. Malin, Major Ed Dames. How many hours go would go into?
 
 [00:03:59] David John Oates:  
-Well, well, this particular one was monumental because Ed Dames was the four hours of solid talk, probably, or at least a hundred hours working. I did this one gradually over a period of three weeks, and I was very intense in the last week as the show time came up. But at least a hundred hours. It's I mean, it sounds fairly simple just run a tape backwards and hear these phrases, but it's nowhere near that simple. They're very quick and sharp. It takes a lot of fine tuning of your ears and patience to find them. Then I'm very strict about which ones I document. I would say probably only about 30 or 40% of the reversals I actually document ever make it to air or to my website. I go through them one by one, checking off the syllable count and the consonant and the vowel sounds. Sometimes when I do a broadcast, people will email me and say, "Well, David, you missed this, this, this reversal or that reversal." But the fact is, I did find it. I just didn't think it was good enough to.
+Well, well, this particular one was monumental because Ed Dames was the four hours of solid talk, probably, or at least 100 hours working. I did this one gradually over a period of three weeks, and I was very intense in the last week as the show time came up. But at least 100 hours. It's I mean, it sounds fairly simple just run a tape backwards and hear these phrases, but it's nowhere near that simple. They're very quick and sharp. It takes a lot of fine tuning of your ears and patience to find them. Then I'm very strict about which ones I document. I would say probably only about 30 or 40% of the reversals I actually document ever make it to air or to my website. I go through them one by one, checking off the syllable count and the consonant and the vowel sounds. Sometimes when I do a broadcast, people will email me and say, "Well, David, you missed this, this, this reversal or that reversal." But the fact is, I did find it. I just didn't think it was good enough to.
 
 [00:05:03] Art Bell:  
 All right, let. I'll tell you what. You know the fellow who wanted to challenge you, David?
@@ -155,7 +155,7 @@ I still maintain I will serve you with life. Clear, David. Not.
 Okay. Well, that's fine. But I guess the point I'm saying is I'm illustrating that here we have reverse speech itself saying that it can help us with our life, and I really do believe that. What reverse speech at its deepest levels taps into what is commonly known as the collective unconscious, the storehouse of knowledge that we all have buried deep inside of us. And just imagine the opportunity to touch that deeper spiritual, even sacred part of it.
 
 [00:14:02] Art Bell:  
-All right, David. Here's the only thing that I worry about. Yep. That either consciously or unconsciously, I mean, for example, you just told us you did a hundred hours of work to come up with the reversals we're going to hear tonight. Yep. Okay, a hundred hours. That's a long time.
+All right, David. Here's the only thing that I worry about. Yep. That either consciously or unconsciously, I mean, for example, you just told us you did 100 hours of work to come up with the reversals we're going to hear tonight. Yep. Okay, 100 hours. That's a long time.
 
 [00:14:18] David John Oates:  
 Yes, it is.

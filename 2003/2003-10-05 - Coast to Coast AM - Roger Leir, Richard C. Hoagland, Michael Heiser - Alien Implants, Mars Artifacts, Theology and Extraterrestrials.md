@@ -362,7 +362,7 @@ So you look at the metallurgy, and I mean that information comes back to me from
 Doctor, is there anything in any and/or all of the cases that would lead you toward a clue about function?
 
 [00:31:20] Roger Leir:  
-Function is entirely theoretical, as far as I'm concerned. I mean, there's a number of popular theories. One that could be transponders for location or modifiers of behavior, or they could be detection devices such as we use with astronauts. But I have another theory, and I think that they are perhaps at least some group of them are genetically genetic detection devices to detect modification in our genetics. You know, I believe again that going around the world, I think that the kids that have been born within the last forty, fifty years are not the same human beings.
+Function is entirely theoretical, as far as I'm concerned. I mean, there's a number of popular theories. One that could be transponders for location or modifiers of behavior, or they could be detection devices such as we use with astronauts. But I have another theory, and I think that they are perhaps at least some group of them are genetically genetic detection devices to detect modification in our genetics. You know, I believe again that going around the world, I think that the kids that have been born within the last 40, 50 years are not the same human beings.
 
 [00:32:01] Art Bell:  
 Boy, you know, you're not the first person to say that. Can you back that up with any science at all?

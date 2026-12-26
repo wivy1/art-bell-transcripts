@@ -511,7 +511,7 @@ We sure do.
 But one thing's for sure: something's going on tonight.
 
 [00:45:21] Peter Davenport:  
-Yeah, that certainly appears to be the case from our vantage point, and it is. It's not just tonight. From my perspective, Art, it appears to be a continuation of what's been going on for the last ten days or two weeks, approximately. Daytime sightings. Of course, I played the tape from Vancouver today, two o'clock today. The sighting over Westborough, Massachusetts. We've been getting sightings all day reported to us all day long. Of course, we have yet to receive the written reports on these. The written report can change a lot of things, but it is clear that there are a lot of strange events that are being seen allegedly by people and reported to us.
+Yeah, that certainly appears to be the case from our vantage point, and it is. It's not just tonight. From my perspective, Art, it appears to be a continuation of what's been going on for the last 10 days or two weeks, approximately. Daytime sightings. Of course, I played the tape from Vancouver today, two o'clock today. The sighting over Westborough, Massachusetts. We've been getting sightings all day reported to us all day long. Of course, we have yet to receive the written reports on these. The written report can change a lot of things, but it is clear that there are a lot of strange events that are being seen allegedly by people and reported to us.
 
 [00:46:04] Art Bell:  
 All right. Well, one more time with your reporting number, please, and then-

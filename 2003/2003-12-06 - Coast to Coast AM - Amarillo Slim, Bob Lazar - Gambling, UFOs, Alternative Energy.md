@@ -572,7 +572,7 @@ Well, yeah. I guess the only lawyer I've got out. No, no. I was friends with a l
 But what do you think is the hardest bet you've ever won?
 
 [00:38:54] Amarillo Slim:  
-Oh, the only one. The only time I ever risked anything other than money was when I bet all that money I could go down the River of No Return. What the hell? I didn't know you couldn't do it till after I'd already bet. Then I went and had Jacques Cousteau make me a wetsuit that would keep me alive in that water for up to fifteen minutes. By then I'd already chartered a couple of helicopters to hover on the serious part of that river.
+Oh, the only one. The only time I ever risked anything other than money was when I bet all that money I could go down the River of No Return. What the hell? I didn't know you couldn't do it till after I'd already bet. Then I went and had Jacques Cousteau make me a wetsuit that would keep me alive in that water for up to 15 minutes. By then I'd already chartered a couple of helicopters to hover on the serious part of that river.
 
 [00:39:17] Art Bell:  
 You're a cross between a gambler and Evel Knievel.

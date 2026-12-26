@@ -1034,7 +1034,7 @@ Yes, it is, and it will be. And they will use all in their command, and so will 
 How are we fixed? How are we spiritually? If this is going to be that kind of warfare, what kind of condition are we in?
 
 [01:06:58] Evelyn Paglini:  
-Fortunately, the last ten, fifteen years, the entire world has been making a shift and raising its intuition and its consciousness. That's why the other side has, let's say, put into second gear their agenda. They want to take advantage of the, let's say, windows and doors opens and opportunities that are coming naturally, and use that cycle in order to gain their ground and, of course, defeat us. But we have been gaining ground the last ten, fifteen years. Our intuition, our awareness, our psyche, okay, has been heightened to such degrees. Look how many people had premonitions and dreams and prophecy that has come before September the 11th. Look at the child in Texas, a grade school boy, who said on the 10th, the next day will be World War III, and it will start in the United States. How many people called me and said, Evelyn, I had so many dreams where I couldn't breathe. Other people were telling me that they were coming out of their skin, or they were so depressed they wanted to hide and sleep.
+Fortunately, the last 10, 15 years, the entire world has been making a shift and raising its intuition and its consciousness. That's why the other side has, let's say, put into second gear their agenda. They want to take advantage of the, let's say, windows and doors opens and opportunities that are coming naturally, and use that cycle in order to gain their ground and, of course, defeat us. But we have been gaining ground the last 10, 15 years. Our intuition, our awareness, our psyche, okay, has been heightened to such degrees. Look how many people had premonitions and dreams and prophecy that has come before September the 11th. Look at the child in Texas, a grade school boy, who said on the 10th, the next day will be World War III, and it will start in the United States. How many people called me and said, Evelyn, I had so many dreams where I couldn't breathe. Other people were telling me that they were coming out of their skin, or they were so depressed they wanted to hide and sleep.
 
 [01:08:13] Art Bell:  
 Yes.
@@ -2126,7 +2126,7 @@ Okay.
 I understand.
 
 [02:03:03] Evelyn Paglini:  
-It is a meditation ritual. It's going to take you probably about five or six days to do. Doing it about a half an hour to forty-five minutes a day.
+It is a meditation ritual. It's going to take you probably about five or six days to do. Doing it about a half an hour to 45 minutes a day.
 
 [02:03:11] Art Bell:  
 It's worth a try. Try it and let me know, will you?

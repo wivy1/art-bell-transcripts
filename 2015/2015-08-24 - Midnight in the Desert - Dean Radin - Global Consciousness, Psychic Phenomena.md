@@ -664,7 +664,7 @@ All right,
 So that's how we know these effects are real. But at the extreme levels, the Olympic levels, those people are very difficult to find.
 
 [00:54:40] Art Bell:  
-Okay. Well, here's an off-the-wall question for you. It is thought generally that teenage girls, their formative years, you know, at thirteen, fourteen years old, with the hormones just raging away, have powers that are abnormally higher than others. Is that just like something that belongs in MythBusters or is there possibly something to it?
+Okay. Well, here's an off-the-wall question for you. It is thought generally that teenage girls, their formative years, you know, at 13, 14 years old, with the hormones just raging away, have powers that are abnormally higher than others. Is that just like something that belongs in MythBusters or is there possibly something to it?
 
 [00:55:09] Dean Radin:  
 Are you talking about psychic powers or psychic abilities?

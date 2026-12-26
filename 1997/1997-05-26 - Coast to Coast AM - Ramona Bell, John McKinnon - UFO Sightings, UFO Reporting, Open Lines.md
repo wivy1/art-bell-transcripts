@@ -311,7 +311,7 @@ Yes, and I didn't have any glasses or anything to be able to see any better, and
 Yeah.
 
 [00:27:23] Caller 3 (Fran):  
-It was really up there, and it was backtracking, and pretty soon, at a great rate of speed, took off toward the northeast along these double contrails. And after just a little while, this started in, or I noticed it anyway, at about five minutes after eleven. I stood there and watched and watched from about five after eleven till a quarter to twelve, and after oh probably ten minutes or so, this one object was joined by four others.
+It was really up there, and it was backtracking, and pretty soon, at a great rate of speed, took off toward the northeast along these double contrails. And after just a little while, this started in, or I noticed it anyway, at about five minutes after eleven. I stood there and watched and watched from about five after eleven till a quarter to twelve, and after oh probably 10 minutes or so, this one object was joined by four others.
 
 [00:27:54] Art Bell:  
 Oh.

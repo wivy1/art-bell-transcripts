@@ -156,7 +156,7 @@ And so have been like very familiar with the web and so on and so forth and an a
 You have a Hummer, right?
 
 [00:11:56] Daryl Smith:  
-Yes. And that's why I told Kevin that I was going to go with him because he was going to actually try going to Turret Peak in his car, and I thought that wouldn't exactly be the safest thing to do. So I told him to come over, and we packed up my Humvee, made sure we had everything that we needed, and we headed out. This was approximately at about - it was around 11 o'clock, or 11, or basically 11 p.m. that evening. It took us approximately forty-five minutes to an hour to going up I-17 towards the exit.
+Yes. And that's why I told Kevin that I was going to go with him because he was going to actually try going to Turret Peak in his car, and I thought that wouldn't exactly be the safest thing to do. So I told him to come over, and we packed up my Humvee, made sure we had everything that we needed, and we headed out. This was approximately at about - it was around 11 o'clock, or 11, or basically 11 p.m. that evening. It took us approximately 45 minutes to an hour to going up I-17 towards the exit.
 
 [00:12:29] Art Bell:  
 Weren't you right in the middle of a snowstorm?

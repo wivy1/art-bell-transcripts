@@ -1214,7 +1214,7 @@ Did you do it to hurt her or to scare her?
 Again, a child's voice and a child's voice saying she did hurt me. Wow. By now, are you beginning to get some kind of impression with regard to what went on in this house? Do you think it went on in that house?
 
 [01:32:26] Brendan Cook:  
-You know, I'm not sure what it was that went on in the house because the house really was not that old. I would say twenty, thirty years, maybe at the most. But I mean, this goes back to what we were saying with the them being Wiccan. I think the things that they have dealt with and things that they have done and maybe opened up. And like Barbara said, I don't even really believe that this is a ghost, as you know, like what we normally deal with. That this is somebody that's lived, died, had a body, everything. I it just these voices strike me as different than things that we've recorded in the past.
+You know, I'm not sure what it was that went on in the house because the house really was not that old. I would say 20, 30 years, maybe at the most. But I mean, this goes back to what we were saying with the them being Wiccan. I think the things that they have dealt with and things that they have done and maybe opened up. And like Barbara said, I don't even really believe that this is a ghost, as you know, like what we normally deal with. That this is somebody that's lived, died, had a body, everything. I it just these voices strike me as different than things that we've recorded in the past.
 
 [01:33:03] Art Bell:  
 Different in what further sense?

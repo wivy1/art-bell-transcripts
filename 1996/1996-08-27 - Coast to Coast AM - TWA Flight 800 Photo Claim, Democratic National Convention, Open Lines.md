@@ -424,7 +424,7 @@ Well, what's on your mind?
 Well, I wanted to call about the. I didn't understand if you were asking about the Republican convention or the news broadcast.
 
 [01:00:01] Art Bell:  
-Well, I was in Europe in Russia while the Republicans had their convention, so I don't know what the media coverage was like. I just know that last night when I watched NBC, Mr. Brokaw spent the entire thirty-minute newscast covering what there was to cover of the Democrats' convention, and I was wondering if the Republicans got equal treatment.
+Well, I was in Europe in Russia while the Republicans had their convention, so I don't know what the media coverage was like. I just know that last night when I watched NBC, Mr. Brokaw spent the entire 30-minute newscast covering what there was to cover of the Democrats' convention, and I was wondering if the Republicans got equal treatment.
 
 [01:00:23] Caller 13 (Marion):  
 No, indeed. We only get ABC, but there was very little about the Republican convention on the news.

@@ -128,7 +128,7 @@ Well, there was one stretch there for about a three or four hours that I just fe
 You just felt strange, yeah. in all the time, how long ago did that occur now?
 
 [00:04:52] Robert Bodell:  
-This has been probably oh, I'd say about ten, twelve years ago.
+This has been probably oh, I'd say about 10, 12 years ago.
 
 [00:04:57] Art Bell:  
 10 or 12 years ago, and in all the time since then, nothing has occurred to you further to explain how you lost three days.

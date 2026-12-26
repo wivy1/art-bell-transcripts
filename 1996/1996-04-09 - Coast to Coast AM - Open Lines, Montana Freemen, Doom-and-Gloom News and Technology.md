@@ -1996,7 +1996,7 @@ Okay, I have one other thing. This astronaut, this lady astronaut, who's up ther
 Shannon.
 
 [02:06:53] Caller 32 (George):  
-Yeah, one hundred and forty days.
+Yeah, 140 days.
 
 [02:06:54] Art Bell:  
 Yes.
@@ -2008,7 +2008,7 @@ Are you? Do you know how they do their clothes? Do they take? Do they have a big
 Oh, I imagine. Or. I imagine her stockings are probably hanging from some of the more important equipment up there, and I see slamming the Russian astronauts and the cosmonauts, excuse me, in the face.
 
 [02:07:20] Caller 32 (George):  
-You know, one hundred and forty days-that's a long time to try and.
+You know, 140 days-that's a long time to try and.
 
 [02:07:24] Art Bell:  
 Why? Yes, it is.

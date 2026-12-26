@@ -2373,7 +2373,7 @@ You know,
 Has the has the chupacabra made its debut in Albuquerque yet?
 
 [02:46:51] Caller 37:  
-No, I haven't heard anything about it here. I saw a report on CNN. Oh, I guess about a week or ten days ago, and that's about it. But you know, maybe these things are smart.
+No, I haven't heard anything about it here. I saw a report on CNN. Oh, I guess about a week or 10 days ago, and that's about it. But you know, maybe these things are smart.
 
 [02:47:13] Art Bell:  
 Well, they must be to evade.

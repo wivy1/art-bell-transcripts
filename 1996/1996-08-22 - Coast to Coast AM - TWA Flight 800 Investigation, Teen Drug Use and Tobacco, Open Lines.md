@@ -1567,7 +1567,7 @@ Good morning, Art Bell. This is Dave in Honolulu, Hawaii.
 Yes, sir.
 
 [02:04:57] Caller 23 (Dave):  
-Well, here lately we've had even the police have reported we've had a lot of Mexicans come moving in. Drug use has gone up rampantly, and we now have gangs all over, really, really bad. And the freeway signs look like they did in look like they do in Los Angeles. We never had that before. In the last eighteen months or the twenty four months, it's unbelievable the graffiti that's showing up all over the beautiful island.
+Well, here lately we've had even the police have reported we've had a lot of Mexicans come moving in. Drug use has gone up rampantly, and we now have gangs all over, really, really bad. And the freeway signs look like they did in look like they do in Los Angeles. We never had that before. In the last 18 months or the 24 months, it's unbelievable the graffiti that's showing up all over the beautiful island.
 
 [02:05:22] Art Bell:  
 Well, I guess Hawaii is not by itself. It's perhaps lagging a little bit, but here in the continental U.S., it's even worse.

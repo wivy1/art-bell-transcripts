@@ -1127,7 +1127,7 @@ Yeah. Well, they just they just went. You know, they were like eight, ten, and u
 Okay, not all of us understand what what is average, and so how far above average that represents.
 
 [01:16:43] Travis Walton:  
-Well, all all I know, you know, and I'm not familiar with this stuff either, is that they consider this to be whopping variations that dissipated to normal within a week or ten days.
+Well, all all I know, you know, and I'm not familiar with this stuff either, is that they consider this to be whopping variations that dissipated to normal within a week or 10 days.
 
 [01:16:55] Art Bell:  
 So they did at least get up there and do that kind of testing.

@@ -707,7 +707,7 @@ I had. I...
 So, as they...
 
 [01:15:19] Craig Winn:  
-Now have probably, I think, last count, about ten thousand hours into the study of it.
+Now have probably, I think, last count, about 10,000 hours into the study of it.
 
 [01:15:23] Art Bell:  
 That's...
@@ -1562,7 +1562,7 @@ Which when you do that, you always lose the high moral ground, and you manufactu
 Well, I mean, there are not their motivation, but there are many people who believe that the government manufactures this in order to take away our precious freedoms, and you believe that basically is utter nonsense.
 
 [02:16:49] Craig Winn:  
-No, I've asked the terrorists themselves why they kill us, and I've spent ten thousand hours researching the scriptures that motivate them to kill, and no place do they say we follow the orders of the American CIA.
+No, I've asked the terrorists themselves why they kill us, and I've spent 10,000 hours researching the scriptures that motivate them to kill, and no place do they say we follow the orders of the American CIA.
 
 [02:17:01] Art Bell:  
 Appreciate that. East of the Rockies, you're on the air with Craig Winn. Good morning.

@@ -2294,7 +2294,7 @@ When?
 When was that?
 
 [02:50:13] Nemo Hennessy:  
-Oh, I would say that was about twenty, twenty-five years ago.
+Oh, I would say that was about 20, 25 years ago.
 
 [02:50:16] Art Bell:  
 Really? You don't sound that. How old are you?

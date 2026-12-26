@@ -960,7 +960,7 @@ So how do you reconcile that? In other words, if we were moving toward the final
 Signs not work that way.
 
 [01:50:11] Hugh Ross:  
-Well, I'm not claiming that conditions have become as bad as they are in the days before the flood, I'm just saying that there's a trend in that direction. If you look at the murder rate, in terms of discounting abortions and saying, "Gee, murder's actually gone down." Yes. Well, the baby boomers have gotten older. I mean, the truth is most murders are committed by young men, and we don't have the same proportion of young men in the population that we had ten, twenty years ago.
+Well, I'm not claiming that conditions have become as bad as they are in the days before the flood, I'm just saying that there's a trend in that direction. If you look at the murder rate, in terms of discounting abortions and saying, "Gee, murder's actually gone down." Yes. Well, the baby boomers have gotten older. I mean, the truth is most murders are committed by young men, and we don't have the same proportion of young men in the population that we had 10, 20 years ago.
 
 [01:50:40] Art Bell:  
 One category of murder, though, that is not down, is children killing children. A phenomena that is just plain inexplicable. The tragedy in Colorado and so many other places. It's impossible to comprehend why children would slaughter slaughter other children and then take their lives as though their own life meant absolutely.

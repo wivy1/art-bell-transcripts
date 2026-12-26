@@ -2140,7 +2140,7 @@ The winds here, you know, is quite breezy. We understand the storm is pounding A
 A lot of people don't know about the geography in the Caribbean, you say now it's beginning to hit Antigua. How far is Antigua from you?
 
 [02:10:20] Caller 17 (Roy):  
-Antigua is from us probably a hundred miles or more. When I check the coordinate, when they started receiving rains early- yes, I mean late yesterday afternoon, which would I say give the storm I think about twelve to sixteen hours away from Saint Thomas Virgin Islands itself. So they are in the more east southeastern Caribbean from us. We are about 70 miles from Puerto Rico, and if you remember Saint Croix, who was hit so hard last time with the storm, they are 40 miles to the south from us. I understand they are receiving a little more stronger winds than we are at this present time. However, like I said, is
+Antigua is from us probably a hundred miles or more. When I check the coordinate, when they started receiving rains early- yes, I mean late yesterday afternoon, which would I say give the storm I think about 12 to 16 hours away from Saint Thomas Virgin Islands itself. So they are in the more east southeastern Caribbean from us. We are about 70 miles from Puerto Rico, and if you remember Saint Croix, who was hit so hard last time with the storm, they are 40 miles to the south from us. I understand they are receiving a little more stronger winds than we are at this present time. However, like I said, is
 
 [02:11:09] Art Bell:  
 If the hurricane continues on its present track, how far will it pass from Saint Thomas?

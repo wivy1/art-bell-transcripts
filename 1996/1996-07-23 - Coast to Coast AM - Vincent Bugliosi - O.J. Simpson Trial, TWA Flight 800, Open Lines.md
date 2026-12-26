@@ -364,7 +364,7 @@ All right. Good. Vincent Bugliosi is my guest. He will be back in a moment. His 
 That have autism.
 
 [00:44:38] Art Bell:  
-My guest is Vincent T. Bugliosi. His book is Outrage: The Five Reasons Why O.J. Simpson Got Away with Murder. It is for the second week number one on the New York Times bestseller list, and we'll get back to him in a moment. He's got an interview to do early in the morning, about 6 o'clock in the morning. So we're squeezing for another thirty minutes here in a moment.
+My guest is Vincent T. Bugliosi. His book is Outrage: The Five Reasons Why O.J. Simpson Got Away with Murder. It is for the second week number one on the New York Times bestseller list, and we'll get back to him in a moment. He's got an interview to do early in the morning, about 6 o'clock in the morning. So we're squeezing for another 30 minutes here in a moment.
 
 [00:46:00] Art Bell:  
 All right, back now to Vincent Bugliosi. Vincent, thank you for staying. I know you've got an early interview, non-stop interviews, I guess, huh? This again relates to the Simpson trial. It's an important question. Was there anything in Clark's or Darden's track record or background that should have set off warning bells to Gil Garcetti before selecting them to do the prosecution?

@@ -2413,7 +2413,7 @@ In California.
 Yes.
 
 [02:28:13] Caller 35 (Bob):  
-And I guess my feelings are is that our society's changed so much in the past, you know, twenty, thirty years from when I was raised as a kid or when you were raised as a kid, that it's not any one cause or effect. It's a multitude.
+And I guess my feelings are is that our society's changed so much in the past, you know, 20, 30 years from when I was raised as a kid or when you were raised as a kid, that it's not any one cause or effect. It's a multitude.
 
 [02:28:30] Art Bell:  
 Yeah. Well, I agree with that. It's no single. It is no single thing, but something is drastically, drastically changed, and it may be a you know many, many things.

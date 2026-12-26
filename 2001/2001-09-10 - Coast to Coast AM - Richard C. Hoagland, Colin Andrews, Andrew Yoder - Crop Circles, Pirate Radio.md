@@ -1585,7 +1585,7 @@ Yeah, so they know where it's coming from. They might know what city it's coming
 Yeah, for example, 20 miles of St. Louis, Missouri would include a lot of people.
 
 [01:59:20] Andrew Yoder:  
-Yeah, and if the station's only on for half an hour or forty-five minutes, it's going to take some time.
+Yeah, and if the station's only on for half an hour or 45 minutes, it's going to take some time.
 
 [01:59:26] Art Bell:  
 How do you feel about it? Do you defend what they do, or do you condone it? Do you officially not condone it? How do you?

@@ -266,7 +266,7 @@ Could I stick in something at this moment, Art? Could I make a remark?
 You may indeed.
 
 [00:34:54] Malachi Martin:  
-There is in Scripture and in tradition, and by the way, I'm a Roman Catholic, so I'm not sort of dependent on the Bible as Protestants are, and that's their choice. But there is a thing called the mystery of iniquity, and it's a-it's a very constant teaching of the Bible and of religious men and women, and it's this that evil is allowed from time to time to so dull the senses of men and women, and to so disturb the equilibrium of their minds that they do crazy, real crazy, mad, bad things. And here is the point that gives me a chill. I'm seventy-six, and I notice that in the last twenty, twenty-five years of my life, the incidents of such disequilibrium, the incidents of that, seem to be much more frequent than when I was younger.
+There is in Scripture and in tradition, and by the way, I'm a Roman Catholic, so I'm not sort of dependent on the Bible as Protestants are, and that's their choice. But there is a thing called the mystery of iniquity, and it's a-it's a very constant teaching of the Bible and of religious men and women, and it's this that evil is allowed from time to time to so dull the senses of men and women, and to so disturb the equilibrium of their minds that they do crazy, real crazy, mad, bad things. And here is the point that gives me a chill. I'm seventy-six, and I notice that in the last 20, 25 years of my life, the incidents of such disequilibrium, the incidents of that, seem to be much more frequent than when I was younger.
 
 [00:35:57] Art Bell:  
 Yes,

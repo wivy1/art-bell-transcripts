@@ -50,7 +50,7 @@ Yeah. This is Art from Detroit, going in on CKLW 800.
 Yes, sir.
 
 [00:15:23] Caller 1 (Art):  
-And I think I sent you a few emails back in the summer when you were mentioning about you know solar activity, watching the aurora activity and stuff. I've been involved with some astronomy groups for oh, for about the past twenty, thirty years.
+And I think I sent you a few emails back in the summer when you were mentioning about you know solar activity, watching the aurora activity and stuff. I've been involved with some astronomy groups for oh, for about the past 20, 30 years.
 
 [00:15:40] Art Bell:  
 Yes.

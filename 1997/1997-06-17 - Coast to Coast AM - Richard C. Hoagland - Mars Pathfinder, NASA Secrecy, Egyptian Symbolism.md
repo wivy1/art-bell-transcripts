@@ -1661,7 +1661,7 @@ So I was not surprised. What was striking to me was the fear level that we're de
 Sure,
 
 [02:12:56] Richard C. Hoagland:  
-Who come off as calm and smooth, and we know what we're doing. And when you remove the lid, you find that they're really very fearful and apprehensive of things that are taking place. Well, now go to the guys behind them that really know. What is their fear level? What agenda have they structured for the last ten, twenty, thirty, forty years, based on fear of the unknown as opposed to an embracing of an extraordinary future connected to an extraordinary past?
+Who come off as calm and smooth, and we know what we're doing. And when you remove the lid, you find that they're really very fearful and apprehensive of things that are taking place. Well, now go to the guys behind them that really know. What is their fear level? What agenda have they structured for the last 10, 20, 30, 40 years, based on fear of the unknown as opposed to an embracing of an extraordinary future connected to an extraordinary past?
 
 [02:13:27] Art Bell:  
 All right. What happens when Mars Pathfinder lands at Cydonia. Is that the moment chosen to? Is that the aha moment, the Brookings moment, when suddenly it is going to be revealed to us that indeed these structures at Cydonia are not natural?

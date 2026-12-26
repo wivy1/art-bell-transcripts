@@ -713,7 +713,7 @@ The child would happen to look a lot like dad,
 Or even exactly like dad. I guess.
 
 [00:48:41] Brian Alexander:  
-Well, you know, yeah, but you know, it would be you know twenty, thirty years younger than dad.
+Well, you know, yeah, but you know, it would be you know 20, 30 years younger than dad.
 
 [00:48:46] Art Bell:  
 But in fact, it would be an exact replica.

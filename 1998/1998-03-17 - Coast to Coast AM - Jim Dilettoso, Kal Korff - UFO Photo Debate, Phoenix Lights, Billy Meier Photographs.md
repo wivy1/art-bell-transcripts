@@ -1829,7 +1829,7 @@ Email. All right.
 Sorry, you said court records.
 
 [02:13:48] Art Bell:  
-All right, gentlemen. On that note, we'll have to hold it. It's the bottom of the hour, and we will continue for another thirty minutes, and then we'll have open lines. So the debate continues between Kal Korff and Jim Dilettoso. I'm Art Bell, and this is Coast to Coast AM.
+All right, gentlemen. On that note, we'll have to hold it. It's the bottom of the hour, and we will continue for another 30 minutes, and then we'll have open lines. So the debate continues between Kal Korff and Jim Dilettoso. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:14:47] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.

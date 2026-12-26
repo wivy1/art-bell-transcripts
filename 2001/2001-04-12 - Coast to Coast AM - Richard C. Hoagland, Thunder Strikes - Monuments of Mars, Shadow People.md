@@ -2354,7 +2354,7 @@ And thank you both for a fabulous show and good morning.
 Ah, good morning.
 
 [02:18:50] Caller 9 (Christine):  
-I haven't seen one of these things, but I've felt entities around me, good entities, probably for the last eleven, twelve years.
+I haven't seen one of these things, but I've felt entities around me, good entities, probably for the last 11, 12 years.
 
 [02:18:59] Thunder Strikes:  
 How old are you now, ma'am?

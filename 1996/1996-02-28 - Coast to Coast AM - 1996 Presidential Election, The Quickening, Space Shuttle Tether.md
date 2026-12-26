@@ -2144,7 +2144,7 @@ I wonder if you happened to catch that little piece of the news tonight about th
 No, I missed it.
 
 [02:11:41] Caller 29 (Stan):  
-All right, was just a little shoot thirty-second spot.
+All right, was just a little shoot 30-second spot.
 
 [02:11:44] Art Bell:  
 Ah, to what end? Because I thought they stopped the program of medicinal issuance.

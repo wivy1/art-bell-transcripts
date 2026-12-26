@@ -751,7 +751,7 @@ Well, I really didn't give it to. I my hesitation actually was up there because 
 I know.
 
 [00:59:18] Phillip H. Krapf:  
-I got. I just received some. I received letters from some very, very high-powered, important people. I mean, you know, not not world leaders or anything like that. I'm talking about people in the community. You know, this medical doctor. You know, and his. You know, he is interested in this sort of thing, and he told me that his wife says, "Don't tell anybody you're interested in this or reading books about it. Don't let them know about it." You know, I've heard from several physicians. I've heard from professors at major universities. So more and more, actually, more and more credible people are coming out these days than would have come out ten, fifteen, twenty years ago, in which they would have put you in a rubber room. You know, you talk about this sort of thing. You're a certified wacko.
+I got. I just received some. I received letters from some very, very high-powered, important people. I mean, you know, not not world leaders or anything like that. I'm talking about people in the community. You know, this medical doctor. You know, and his. You know, he is interested in this sort of thing, and he told me that his wife says, "Don't tell anybody you're interested in this or reading books about it. Don't let them know about it." You know, I've heard from several physicians. I've heard from professors at major universities. So more and more, actually, more and more credible people are coming out these days than would have come out 10, 15, 20 years ago, in which they would have put you in a rubber room. You know, you talk about this sort of thing. You're a certified wacko.
 
 [01:00:04] Art Bell:  
 That's right.

@@ -895,7 +895,7 @@ Good morning, Art. Or the guy you just had on claimed to be a vampire.
 Yes.
 
 [01:18:25] Caller 14:  
-I think he's full of malarkey because that was. I saw a movie about ten, eleven years ago that was exact same thing he said called *Lifeforce*.
+I think he's full of malarkey because that was. I saw a movie about 10, 11 years ago that was exact same thing he said called *Lifeforce*.
 
 [01:18:33] Art Bell:  
 Yeah.

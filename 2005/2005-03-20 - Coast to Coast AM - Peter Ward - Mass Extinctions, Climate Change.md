@@ -1058,7 +1058,7 @@ Exactly.
 Right. Exactly. That's going to be a war, and you know, if you get the wrong parties involved in a war, then you've got a nuclear exchange, and then who knows, Peter?
 
 [01:15:45] Peter Ward:  
-Well, that's the horrifying point of view, and again, it was always the Cold War and just ideology that put us at risk between we and the Russians, which you and I suffered through all those forty, fifty years of Cold War. And it's funny now that it might be climate that puts us in the same sort of danger.
+Well, that's the horrifying point of view, and again, it was always the Cold War and just ideology that put us at risk between we and the Russians, which you and I suffered through all those 40, 50 years of Cold War. And it's funny now that it might be climate that puts us in the same sort of danger.
 
 [01:16:02] Art Bell:  
 Yeah. Well, I mean, your scenario assumed, then the rest of it seems quite probable, doesn't it?
@@ -2051,7 +2051,7 @@ This is Elena, and I'm just northeast of the city of Winnipeg in Manitoba, Canad
 Okay.
 
 [02:18:42] Caller 13 (Elena):  
-And I have a question. There is this beautiful big sand and gravel quarry pit across the road from my farm yard here, where I went away for 16 years and came back. And the sand and gravel quarry pit, which was absolutely pristine, they had had artesian spring wells, lots of birds and wildflowers and berries, and they filled this entire quarry pit with garbage, tons and tons of garbage over the years. It's like approximately three city block lengths long and about a block length wide. They exhumed about a third of it and piled it up on the surface of the other garbage. And it's I'm wanting to know from your guest if it's a concern about this methane that, like this garbage they dug up is the garbage that was buried fifty, sixty years ago.
+And I have a question. There is this beautiful big sand and gravel quarry pit across the road from my farm yard here, where I went away for 16 years and came back. And the sand and gravel quarry pit, which was absolutely pristine, they had had artesian spring wells, lots of birds and wildflowers and berries, and they filled this entire quarry pit with garbage, tons and tons of garbage over the years. It's like approximately three city block lengths long and about a block length wide. They exhumed about a third of it and piled it up on the surface of the other garbage. And it's I'm wanting to know from your guest if it's a concern about this methane that, like this garbage they dug up is the garbage that was buried 50, 60 years ago.
 
 [02:19:32] Art Bell:  
 Now this is actually a pretty interesting question, Peter. Landfills all over the world filled with this garbage that no doubt is generating methane, isn't it?

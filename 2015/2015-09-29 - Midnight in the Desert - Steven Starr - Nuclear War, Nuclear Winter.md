@@ -848,7 +848,7 @@ That was. I remember that. Is that War Games movie? Right. That's right.
 That's correct. Yes. Let's very quickly Omaha, Nebraska. By the way, you'd be one of the first to go there in Omaha.
 
 [01:47:32] Caller 1:  
-Thank you very much. I think you're probably right. That kind of leads into my comment that you're both referring to. About fifteen, twenty years ago, we had a governor Frank Morrison, who was our governor at the time of the missile crisis, and I had the opportunity to visit with him basically on his deathbed, and we talked and visited about a lot of things. I asked him what some of the most noteworthy or some scary things that happened that you recall as a governor and he related that he was he came within one day of completely quarantining the state during a missile crisis. Really, and anyway, there's a it's documented. I mean, I've seen.
+Thank you very much. I think you're probably right. That kind of leads into my comment that you're both referring to. About 15, 20 years ago, we had a governor Frank Morrison, who was our governor at the time of the missile crisis, and I had the opportunity to visit with him basically on his deathbed, and we talked and visited about a lot of things. I asked him what some of the most noteworthy or some scary things that happened that you recall as a governor and he related that he was he came within one day of completely quarantining the state during a missile crisis. Really, and anyway, there's a it's documented. I mean, I've seen.
 
 [01:48:15] Art Bell:  
 What would the purpose of quarantine have been in that

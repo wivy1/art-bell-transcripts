@@ -1531,7 +1531,7 @@ Okay. Representative Sherwood Boehlert has just introduced something called the 
 Sounds interesting.
 
 [01:38:50] Caller 15:  
-It's to quell all these problems that people have been having, you know, with well, particularly one platform for the past ten, fifteen years, right?
+It's to quell all these problems that people have been having, you know, with well, particularly one platform for the past 10, 15 years, right?
 
 [01:38:58] Art Bell:  
 Yeah.

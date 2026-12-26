@@ -1689,7 +1689,7 @@ Well, yeah, of course, but he stuck out his lower lip, and he said, "I thought I
 Well, okay. How far into it have you looked?
 
 [01:42:10] David Brin:  
-All right. Let me talk about the fundamental sense of this. Three generations of our very best people. Now, what happens when they turn sixty-five, seventy years old? They move to Arizona. They got a rifle on the back above the window behind their heads in their pickup truck. They are Americans. Do you know any scientists, any engineers? They are among the most libertarian people around.
+All right. Let me talk about the fundamental sense of this. Three generations of our very best people. Now, what happens when they turn 65, 70 years old? They move to Arizona. They got a rifle on the back above the window behind their heads in their pickup truck. They are Americans. Do you know any scientists, any engineers? They are among the most libertarian people around.
 
 [01:42:38] Art Bell:  
 I do know some people that, at the end of their life, decided to tell the truth, like Colonel Corso. I interviewed him some number of times, David.

@@ -29,7 +29,7 @@ And so there thereby goes some of the construction debris into the hole. So.
 All right. When did you discover this hole?
 
 [00:02:52] Mel Waters:  
-Well, the hole has always been there. We've been out there for a couple of years now, and you know the hole has been there since we've been there. It's been there since the previous owner was there, and previous owner there was quite elderly, and I'd say he was there for good thirty, forty years before we moved in.
+Well, the hole has always been there. We've been out there for a couple of years now, and you know the hole has been there since we've been there. It's been there since the previous owner was there, and previous owner there was quite elderly, and I'd say he was there for good 30, 40 years before we moved in.
 
 [00:03:10] Art Bell:  
 Wow!

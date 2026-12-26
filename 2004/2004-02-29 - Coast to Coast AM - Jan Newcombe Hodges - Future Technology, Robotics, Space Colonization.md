@@ -1554,7 +1554,7 @@ Maybe even by a satellite if you have some type of inductance link to help it al
 Okay.
 
 [01:25:36] Jan Newcombe Hodges:  
-Now these little active tags can contain a ton of information. It can contain the entire manifest within a truck, within a ship. The United States military has been using this for about twelve, fourteen years on every container.
+Now these little active tags can contain a ton of information. It can contain the entire manifest within a truck, within a ship. The United States military has been using this for about 12, 14 years on every container.
 
 [01:25:51] Art Bell:  
 Yeah, I wonder how many people really know this stuff is going on. It is, Jan. Hold on, we're at a break point here. Everything will eventually have a number. Everything will eventually be tagged, probably with little active tags, and everything, including you, me, all of us, will all be kept track of. That day is coming. Right now, we're talking about that day with Jan Newcombe Hodges. I'm Art Bell. Don't touch that dial.

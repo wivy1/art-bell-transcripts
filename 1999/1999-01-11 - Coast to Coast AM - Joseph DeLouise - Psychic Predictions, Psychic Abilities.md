@@ -77,7 +77,7 @@ Yeah. The real reason I called.
 Yes.
 
 [00:19:49] Caller 1:  
-Oh, geez, I'd say about fifteen, sixteen years ago, I was contemplating numerology and the number six, six, six, where it might come from.
+Oh, geez, I'd say about 15, 16 years ago, I was contemplating numerology and the number six, six, six, where it might come from.
 
 [00:20:00] Art Bell:  
 Yes.
@@ -911,7 +911,7 @@ When they were getting messages.
 Why would nuns use Ouija boards?
 
 [01:03:47] Joseph DeLouise:  
-Don't ask me why would nuns. I don't know. This was about, I'd say about twenty, twenty-five years ago. And they says, Joseph, the Ouija board said this, the Ouija board said that. And I would listen and say, Gee, that's interesting. So they got the priests involved with it.
+Don't ask me why would nuns. I don't know. This was about, I'd say about 20, 25 years ago. And they says, Joseph, the Ouija board said this, the Ouija board said that. And I would listen and say, Gee, that's interesting. So they got the priests involved with it.
 
 [01:04:04] Art Bell:  
 Yeah.

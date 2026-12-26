@@ -634,7 +634,7 @@ They are part of the VLBI network. That's right. They study quasars, but they it
 My point was, it's a very important facility. It's a government facility, and you can't go anywhere in England these days without running into a security camera. That's one of the main complaints for the civil libertarians over there. But even in a country grocery store, you're put on video. So it would be nice to find out, and we haven't been able to find out because they don't answer the phone. If they had security cameras, if they were running tape, and if anybody saw anything. In other words, why don't we proceed on this scientifically instead of making assumption after assumption after assumption?
 
 [00:36:05] Art Bell:  
-Okay, well maybe they saw this glyph and they all ran and it's unmanned now. Gentlemen, hold on. We're at the top of the hour and we'll be right back. We'll do another thirty minutes. Too important to leave this quickly.
+Okay, well maybe they saw this glyph and they all ran and it's unmanned now. Gentlemen, hold on. We're at the top of the hour and we'll be right back. We'll do another 30 minutes. Too important to leave this quickly.
 
 Seth Shostak from SETI and Richard C. Hoagland, one-time NASA advisor, are my guests. We're discussing the answer to the transmission question mark. I'm Art Bell.
 

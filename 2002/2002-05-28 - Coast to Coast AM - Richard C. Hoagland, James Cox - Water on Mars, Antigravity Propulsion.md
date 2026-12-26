@@ -1190,7 +1190,7 @@ Yeah, I wonder if he actually got it off the ground because I visit his website,
 Yeah, well, I think that's exactly the stage he's at right now. They're doing tests, and we've been in touch with Moller. We're going to have him back on, but I know that he's in the actual test mode right now. How far? How far from the actual test mode with your backpack? Do you think you might be?
 
 [01:01:50] James Cox:  
-What I would be doing in my static ground tests would be to really get some hours on the system, maybe a thousand hours without any failure.
+What I would be doing in my static ground tests would be to really get some hours on the system, maybe 1,000 hours without any failure.
 
 [01:02:02] Art Bell:  
 Right.

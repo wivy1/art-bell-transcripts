@@ -2376,7 +2376,7 @@ Maybe it's because
 I video take Kluger's words, Richard. It says a little oversight at Grumman. He called it.
 
 [02:44:30] Richard C. Hoagland:  
-Well, I happen to know a gentleman who has three thousand hours as a test lunar module pilot at Grumman. His name is Ken Johnston.
+Well, I happen to know a gentleman who has 3,000 hours as a test lunar module pilot at Grumman. His name is Ken Johnston.
 
 [02:44:36] James Collier:  
 He never flew it on Earth. The LM never flew on Earth.
@@ -2733,7 +2733,7 @@ Well, it's not case closed just because you say so.
 I know,
 
 [03:13:15] Richard C. Hoagland:  
-But let's have a source. That's what I'm saying is let the facts stand. Jim, we happen to have a very good source at Boeing, who flew three thousand hours in the LM. Or his name is Ken Johnston.
+But let's have a source. That's what I'm saying is let the facts stand. Jim, we happen to have a very good source at Boeing, who flew 3,000 hours in the LM. Or his name is Ken Johnston.
 
 [03:13:25] James Collier:  
 What do you mean in the simulator?

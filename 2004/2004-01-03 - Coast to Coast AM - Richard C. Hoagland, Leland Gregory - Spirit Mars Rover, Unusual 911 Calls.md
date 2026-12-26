@@ -980,7 +980,7 @@ Sure, and the global communication system that we have now. I mean, you can read
 Yes.
 
 [00:49:33] Leland Gregory:  
-And which you know, twenty, thirty years ago, you never would have known or heard about. It wouldn't have been, you know, publicized. But now, it is. And you know, I had one guy in Caracas, Venezuela, who made a bet with his next door neighbor that he could hypnotize a jaguar.
+And which you know, 20, 30 years ago, you never would have known or heard about. It wouldn't have been, you know, publicized. But now, it is. And you know, I had one guy in Caracas, Venezuela, who made a bet with his next door neighbor that he could hypnotize a jaguar.
 
 [00:49:51] Art Bell:  
 Oh.

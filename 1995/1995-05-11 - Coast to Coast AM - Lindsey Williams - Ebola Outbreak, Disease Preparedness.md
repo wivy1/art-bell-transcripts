@@ -946,7 +946,7 @@ I recall.
 It's a matter of definition.
 
 [01:41:30] Art Bell:  
-All right, and well, definitions are important. I, you know, the word airborne is a very frightening word when it comes to a disease like Ebola. Now, rather than engage Lindsey again, I'm going to go ahead and break here at the bottom of the hour. This- some of this very difficult to digest, very indigestible, and I'm sorry that on my last night for about ten days or so, we've got to be hip deep in, but then again, every time I've ever gone on vacation, we always are. So I don't know why I'm surprised. More on the Ebola outbreak and Zaire in a moment. Lindsey Williams is my guest.
+All right, and well, definitions are important. I, you know, the word airborne is a very frightening word when it comes to a disease like Ebola. Now, rather than engage Lindsey again, I'm going to go ahead and break here at the bottom of the hour. This- some of this very difficult to digest, very indigestible, and I'm sorry that on my last night for about 10 days or so, we've got to be hip deep in, but then again, every time I've ever gone on vacation, we always are. So I don't know why I'm surprised. More on the Ebola outbreak and Zaire in a moment. Lindsey Williams is my guest.
 
 [01:43:42] Art Bell:  
 The network is already getting flooded and so am I with- yes, you can get a copy of the program you're listening to right now, or have been listening to since 11 o'clock Pacific time.

@@ -842,7 +842,7 @@ I don't remember that. You know, it's hard to see the sky light up from the from
 Right.
 
 [01:30:37] Merle Haggard:  
-Unless you have reason to be looking up, you might miss something like that. And I was working about twelve hours a day in nightclubs and hosting a show on the rock and roll station at 11 o'clock every night.
+Unless you have reason to be looking up, you might miss something like that. And I was working about 12 hours a day in nightclubs and hosting a show on the rock and roll station at 11 o'clock every night.
 
 [01:30:51] Art Bell:  
 Were you?

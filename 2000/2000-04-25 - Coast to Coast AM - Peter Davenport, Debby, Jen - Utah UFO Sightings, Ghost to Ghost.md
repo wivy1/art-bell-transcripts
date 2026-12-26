@@ -593,7 +593,7 @@ What he found out was, across the street from me was this old abandoned house. A
 Right.
 
 [00:28:27] Caller 1 (Marshall):  
-Okay. And the guy that lived there at that time walked across the street and got hit by a semitruck and killed instantly. And his buddy lived here. This is probably thirty, forty years before I lived here.
+Okay. And the guy that lived there at that time walked across the street and got hit by a semitruck and killed instantly. And his buddy lived here. This is probably 30, 40 years before I lived here.
 
 [00:28:44] Art Bell:  
 So you believe that house?

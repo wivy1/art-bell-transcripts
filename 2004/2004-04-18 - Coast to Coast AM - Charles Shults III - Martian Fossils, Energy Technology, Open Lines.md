@@ -410,7 +410,7 @@ No, as you said, though you work with you know some pretty important people who 
 And well, yes, I would hate to think that they were more interested in keeping their job than doing their job. That would be a very sad thing.
 
 [00:39:20] Art Bell:  
-Yes, that would be sad. But you know, I have a very good friend who lives in Las Vegas, John Lear, son of the fellow who invented the Learjet, you know, Bill Lear, and he was a commercial aircraft pilot. And think what you will of what he would talk about. He came on my show ten, twelve years ago, and talked about UFOs.
+Yes, that would be sad. But you know, I have a very good friend who lives in Las Vegas, John Lear, son of the fellow who invented the Learjet, you know, Bill Lear, and he was a commercial aircraft pilot. And think what you will of what he would talk about. He came on my show 10, 12 years ago, and talked about UFOs.
 
 [00:39:42] Charles Shults III:  
 Right.

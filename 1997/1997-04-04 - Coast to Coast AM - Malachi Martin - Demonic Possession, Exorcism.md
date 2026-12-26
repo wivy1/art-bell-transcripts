@@ -1586,7 +1586,7 @@ Well, no, it shouldn't, Matt. I sympathize. I know. I empathize with you. But th
 Well, I think, yeah, it's the quickening, and I think that it's not the end of the world, Father. But I think there's going to be a change. There's going to be a big event. I don't know when. I don't know what. And I, I don't know from where. I wish I could say I did. I just know it's coming.
 
 [02:26:06] Malachi Martin:  
-Yeah, it is coming. I think that you shortly will get some great light on that, Art, especially if you notice events taking place in Rome about a week or ten days from now.
+Yeah, it is coming. I think that you shortly will get some great light on that, Art, especially if you notice events taking place in Rome about a week or 10 days from now.
 
 [02:26:26] Art Bell:  
 I'll watch carefully.

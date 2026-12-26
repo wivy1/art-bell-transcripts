@@ -3098,7 +3098,7 @@ I want to tell you that what happened to you in the last 48 hours. I hope it's s
 Yes, sir. And what part?
 
 [02:49:02] Caller 8:  
-That's north and south. Right at this moment. Right now, I do contract work, but I'm retired from government agency. But I also worked in Brazil fifteen, sixteen years ago, training the police.
+That's north and south. Right at this moment. Right now, I do contract work, but I'm retired from government agency. But I also worked in Brazil 15, 16 years ago, training the police.
 
 [02:49:16] Gabriel:  
 Oh, really? I know a good portion of the police force outside of the Sao Paulo area.

@@ -2150,7 +2150,7 @@ Huh. And I thought it was a trick. I thought it was a magic trick, and I laughed
 Right. And probably what I think too.
 
 [02:12:39] Caller 22:  
-Well, about ten minutes later, he said, "No, watch it. It'll return." And with almost the same energy, not quite as much, it did return. There was a flash, and the birds were back.
+Well, about 10 minutes later, he said, "No, watch it. It'll return." And with almost the same energy, not quite as much, it did return. There was a flash, and the birds were back.
 
 [02:12:55] Caller 22:  
 The birds were back, and I thought it was absolutely ridiculous.
@@ -2195,7 +2195,7 @@ And he energized it, and he did it again for a second time.
 Dog goeth and cometh.
 
 [02:13:50] Caller 22:  
-Now the dog has gone. Approximately ten minutes later, he makes the dog return. Now he asks, "Do I have any volunteers?" Now again, I think this is a magic trick.
+Now the dog has gone. Approximately 10 minutes later, he makes the dog return. Now he asks, "Do I have any volunteers?" Now again, I think this is a magic trick.
 
 [02:14:04] Art Bell:  
 Uh huh. And so

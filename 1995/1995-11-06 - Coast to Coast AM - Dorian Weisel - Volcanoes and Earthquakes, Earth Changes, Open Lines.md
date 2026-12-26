@@ -1533,7 +1533,7 @@ Yes, hi. This is so exciting! I can hardly contain myself. I wanted to say three
 Oh, gee!
 
 [01:58:37] Caller 13 (Dorothy):  
-And then I saw in the paper about ten, twelve years ago a diagonal line that they had discovered by satellite from Missouri to Spokane. And then the final thing is, does he have any history on Popocatépetl?
+And then I saw in the paper about 10, 12 years ago a diagonal line that they had discovered by satellite from Missouri to Spokane. And then the final thing is, does he have any history on Popocatépetl?
 
 [01:58:53] Art Bell:  
 Oh, you can pronounce it. Cool.

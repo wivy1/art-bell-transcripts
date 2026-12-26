@@ -2150,7 +2150,7 @@ Okay. I just have a quick comment. I'm really enjoying your show. I've been list
 Yes, correct.
 
 [02:24:02] Caller 32 (Marcus):  
-I think one of the things that could help the African American community to make us a stronger community and make some of these numbers go down would be if some African Americans would invest in their neighborhoods and try to bring a sense of community back that maybe was there twenty, thirty years ago that isn't there now.
+I think one of the things that could help the African American community to make us a stronger community and make some of these numbers go down would be if some African Americans would invest in their neighborhoods and try to bring a sense of community back that maybe was there 20, 30 years ago that isn't there now.
 
 [02:24:24] Art Bell:  
 What is Sacramento like, Marcus? What's the community like there?

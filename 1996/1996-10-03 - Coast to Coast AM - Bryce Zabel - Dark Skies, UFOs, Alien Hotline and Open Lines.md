@@ -1424,7 +1424,7 @@ To make this thing,
 Bryce Stonehenge was 191 circles covering 10 acres, done in 10 to 15 minutes during the day.
 
 [01:36:00] Bryce Zabel:  
-Now the ten to fifteen-minute notice-where'd that come from?
+Now the 10 to 15-minute notice-where'd that come from?
 
 [01:36:04] Art Bell:  
 That came from a pilot who flew over that precise area, and then flew over it again 15 minutes later and signed an affidavit.

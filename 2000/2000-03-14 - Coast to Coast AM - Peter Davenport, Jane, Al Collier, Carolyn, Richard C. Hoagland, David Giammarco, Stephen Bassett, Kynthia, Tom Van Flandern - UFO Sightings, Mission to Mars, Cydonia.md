@@ -1094,7 +1094,7 @@ You're very welcome.
 All right. Take care, my friend. That's Stephen Bassett in Washington D.C. All right, Richard. In a moment, we're going to bring on a young lady named Kynthia. Who is Kynthia? Very, very quickly.
 
 [01:29:18] Richard C. Hoagland:  
-Kynthia and I have known each other fifteen, sixteen years now since the beginning of the inquiry into Cydonia on my part.
+Kynthia and I have known each other 15, 16 years now since the beginning of the inquiry into Cydonia on my part.
 
 [01:29:25] Art Bell:  
 Yes.

@@ -2064,7 +2064,7 @@ And well, in some cases, in other cases, particularly in smaller stations, it's 
 And you can usually tell.
 
 [01:39:12] Art Bell:  
-And you can usually tell that's right because a switch will fail to go, and there'll be a fifteen or twenty minutes of dead air until they get another tone.
+And you can usually tell that's right because a switch will fail to go, and there'll be a 15 or 20 minutes of dead air until they get another tone.
 
 [01:39:19] Pat Murphy:  
 How we love computers!

@@ -4164,7 +4164,7 @@ Well, I know that.
 I really I hate it. I don't even know why I have this key. You know, I wonder if I could even still use it. I'm pretty good. I used to be pretty good at CW. It just came so naturally to me, you know. Let me see here. Let's see. See, I can't even get it right. Hold on, let me turn up the volume here. Where's the speaker? Oh, here we go. Here we go. There's my code, my call, CW. See?
 
 [02:34:50] Caller 53:  
-Well, I just remember, you know, about forty-five, fifty years ago, when my dad was doing key all the time, and had he was one of the early hams in the Los Angeles area, and it was a lot of fun to listen to him.
+Well, I just remember, you know, about 45, 50 years ago, when my dad was doing key all the time, and had he was one of the early hams in the Los Angeles area, and it was a lot of fun to listen to him.
 
 [02:35:03] Art Bell:  
 No, it is not. It's horrible to listen to. I appreciate your call, but it's horrible. It's something that I've always. It's come very easily to me, but I just don't like it. It is a slow, outmoded form of communication. That's going to rankle a lot of people, I know. But that's the way I feel about it. I'm a talker. West of the Rockies, you're on the air. Hi.

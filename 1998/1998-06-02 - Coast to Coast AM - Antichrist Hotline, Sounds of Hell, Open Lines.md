@@ -631,7 +631,7 @@ They measure everything every time we have an explosion. You watch for UFOs beca
 You know we haven't been exploding nuclear devices underground, and maybe they had just about concluded that we had a handle on it. And if they did, then what do you suppose they concluded the other day?
 
 [00:38:09] Caller 9 (Fritz):  
-Well, I mean they're constantly observing us, and of course with India and Pakistan, this is totally out of control. I mean you've got two undernourished nations having a game here, who's got the biggest weapon? I mean it's insane. But remember, we were there with the Russians back ten, fifteen years ago.
+Well, I mean they're constantly observing us, and of course with India and Pakistan, this is totally out of control. I mean you've got two undernourished nations having a game here, who's got the biggest weapon? I mean it's insane. But remember, we were there with the Russians back 10, 15 years ago.
 
 [00:38:28] Art Bell:  
 I know, but we aren't into martyrdom, and actually the Russians are not either. Now, when you get into nations like Pakistan, that changes.

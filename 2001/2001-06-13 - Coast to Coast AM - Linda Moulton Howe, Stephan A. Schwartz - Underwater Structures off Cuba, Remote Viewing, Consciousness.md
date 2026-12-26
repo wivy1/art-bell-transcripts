@@ -1918,7 +1918,7 @@ And I was as I was standing out there waiting. I was in the fall, late fall. The
 Yes.
 
 [02:40:56] Caller 11 (Colleen):  
-My brother was asleep in the house, and he woke up, and nothing ever woke him up out of a dead sleep. And he came, you might say, out of the house running for bear. I mean, he was loaded with every you know kind of hunting rifle he had, and he goes, "Get in the house, get in the house!" And and by this time, the neighbor lady, she was a older gal. She was in her eighties. She came out of the house too because she heard it, and she had lived in that valley for a good sixty, seventy years, and her entire lifetime had never heard that noise before. And there were other people that had heard it, and of course, nothing was ever spotted. But I am willing to bet my life that it was Bigfoot.
+My brother was asleep in the house, and he woke up, and nothing ever woke him up out of a dead sleep. And he came, you might say, out of the house running for bear. I mean, he was loaded with every you know kind of hunting rifle he had, and he goes, "Get in the house, get in the house!" And and by this time, the neighbor lady, she was a older gal. She was in her eighties. She came out of the house too because she heard it, and she had lived in that valley for a good 60, 70 years, and her entire lifetime had never heard that noise before. And there were other people that had heard it, and of course, nothing was ever spotted. But I am willing to bet my life that it was Bigfoot.
 
 [02:41:39] Art Bell:  
 Well, how well do you remember what you heard?

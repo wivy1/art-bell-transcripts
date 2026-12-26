@@ -624,7 +624,7 @@ I believe. Okay. I believe you're a cat lover, so this is kind of a different st
 Okay.
 
 [00:27:33] Caller 15 (Pete):  
-All right. So back about probably about twelve, thirteen years ago, my girlfriend and I we got a cat, and she knew I didn't like cats. She snuck in a little cat, a kitten, and the kitten would bark like a dog.
+All right. So back about probably about 12, 13 years ago, my girlfriend and I we got a cat, and she knew I didn't like cats. She snuck in a little cat, a kitten, and the kitten would bark like a dog.
 
 [00:27:48] Art Bell:  
 What?

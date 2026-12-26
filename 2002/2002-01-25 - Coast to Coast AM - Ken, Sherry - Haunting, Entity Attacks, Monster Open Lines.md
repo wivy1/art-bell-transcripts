@@ -213,7 +213,7 @@ Ken tells me Sherry, his girlfriend, is there and prepared to verify everything 
 Right, back now to Ken. Ken, you know, if I had encountered a radio blaring out "Time to Kill" my child room, hey, that would be when I'd pack up and haul butt, and that's what some people on Fast Blast are saying here. It would be time to go.
 
 [00:23:39] Ken:  
-Uh huh. Which is that's one of the things that we have been discussing between ourselves and what was going on because something would happen like that or something else, and it seemed like within fifteen to twenty minutes' time that it was like you never even knew it happened. Like there was some type of control, manipulation, whatever it was, the power that this thing had.
+Uh huh. Which is that's one of the things that we have been discussing between ourselves and what was going on because something would happen like that or something else, and it seemed like within 15 to 20 minutes' time that it was like you never even knew it happened. Like there was some type of control, manipulation, whatever it was, the power that this thing had.
 
 [00:24:07] Art Bell:  
 Now, by that, do you mean you didn't remember the event, or do you do you mean the event just didn't seem?

@@ -1232,7 +1232,7 @@ I believe that God's an equal opportunity employer. He doesn't give us one chanc
 Sylvia. So we come back again and again.
 
 [01:43:56] Sylvia Browne:  
-Yeah, but I think that we're coming to a time when people. I have never, except in the last maybe ten, twelve years, seen so many people. That was another thing that started.
+Yeah, but I think that we're coming to a time when people. I have never, except in the last maybe 10, 12 years, seen so many people. That was another thing that started.
 
 [01:44:05] Art Bell:  
 Hold tight, Sylvia. Hold tight. We'll be right back.

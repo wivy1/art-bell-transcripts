@@ -303,7 +303,7 @@ It could be both of those factors, combination of those factors, as well as ther
 Yes, correct.
 
 [00:44:04] Nicholas J. Begich:  
-And it's increasing. I mean, when you look historically back the last twenty, thirty years, you can see a real clear curve on that graph. No matter what you're charting.
+And it's increasing. I mean, when you look historically back the last 20, 30 years, you can see a real clear curve on that graph. No matter what you're charting.
 
 [00:44:13] Art Bell:  
 You're right.

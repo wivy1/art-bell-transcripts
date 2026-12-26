@@ -983,7 +983,7 @@ Unfortunately, I have to say that currently we are stuck with very little resear
 All right, here's a very, very interesting question, Doctor, and I guess it'll require a guess from you. But you know, I talk about all kinds of fringe topics, including UFOs. UFOs is a very good example of things we talk about on this program, and I can tell you from experience, Doctor, that a very large number of people see UFOs, and a very small number of people actually report one of those things. So my question to you is: With regard to NDEs, how many do you think, because the person is probably afraid of being called a nutcase or laughed at, or they're embarrassed about it, or whatever the reason, what percentage do you think are not reported?
 
 [01:26:38] Sam Parnia:  
-Well, I think a lot of people's experiences are not reported. Certainly, the people that I have interviewed, a lot of them had told me that this was the first time they were actually talking about their experiences, but they may have had it thirty, forty years before that.
+Well, I think a lot of people's experiences are not reported. Certainly, the people that I have interviewed, a lot of them had told me that this was the first time they were actually talking about their experiences, but they may have had it 30, 40 years before that.
 
 [01:26:51] Art Bell:  
 Same here. I get calls all the time.
