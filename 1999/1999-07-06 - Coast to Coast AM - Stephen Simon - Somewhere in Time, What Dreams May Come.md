@@ -1897,7 +1897,7 @@ All right, very good, sir. Thank you. You know, I'm a member of SAG now. I was- 
 Oh, good for you!
 
 [02:29:44] Art Bell:  
-And I just got a big check the other day for some sort of residual. I've never had a 59-cent check before. That's the truth. East of the Rockies, you're on the air with Stephen Simon.
+And I just got a big check the other day for some sort of residual. I've never had a 59¢ check before. That's the truth. East of the Rockies, you're on the air with Stephen Simon.
 
 [02:29:59] Stephen Simon:  
 Don't spend it in one place.

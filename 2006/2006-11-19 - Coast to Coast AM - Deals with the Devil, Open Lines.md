@@ -1550,7 +1550,7 @@ You made a car payment with your soul. One car payment, man! You sold cheap. You
 I started the bid at $1 and a buyout for $5.
 
 [02:05:09] Art Bell:  
-Yeah, that's really very wise. Beginning the bidding at $1 is really the way to go, or even 1 cent. It seems to cause a kind of frantic. I don't know. It's kind of like sharks feeding in the water.
+Yeah, that's really very wise. Beginning the bidding at $1 is really the way to go, or even 1¢. It seems to cause a kind of frantic. I don't know. It's kind of like sharks feeding in the water.
 
 [02:05:24] Caller 20 (Eric):  
 Yeah, it's an ego war.

@@ -2617,7 +2617,7 @@ But lately, we've been getting tons of them in that are only worth like $5 or $1
 No, I know.
 
 [02:48:03] Caller 38:  
-And then you get $5 if you cash it in on the interest. And I mean, today I did like one batch that I had was like over a hundred savings bonds, and the interest was only like two dollars and twenty six cents.
+And then you get $5 if you cash it in on the interest. And I mean, today I did like one batch that I had was like over a hundred savings bonds, and the interest was only like $2.26.
 
 [02:48:25] Art Bell:  
 All right. Well, listen, I really appreciate your call. I think that is very worrisome, and what it indicates is that people are getting scared, and they don't trust the government. Now that'll manifest itself in the way you have described at the bank, people cashing in bonds, and it will manifest itself in offerings by the government. In other words, one of these days our government is going to offer bonds to further extend the debt, and nobody's going to come to the party. When you see that happen, head for the hills, folks, because that's the end of the line. When the good faith and trust of the U.S. government expires, the ball game is over. That's when you're going to wish you had some gold. First time caller line, you're on the air.

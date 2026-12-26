@@ -3055,7 +3055,7 @@ So, in other words, you're not asking for any money. Just send a self-addressed 
 Right. And make sure they put the new stamp on.
 
 [02:54:30] Art Bell:  
-Oh, the new thirty-three cent stamp.
+Oh, the new 33¢ stamp.
 
 [02:54:31] Joseph DeLouise:  
 Right, and I'll be glad to insert it and put a couple of things.

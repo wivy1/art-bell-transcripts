@@ -524,7 +524,7 @@ Yeah, that's the honest truth. Basically, doctors Pons and Fleischmann. Pons was
 It's not the kind I'm drinking out of a bottle or anything like that.
 
 [00:55:09] Eugene Mallove:  
-No, it was a special kind of cell that they were using, like a thermos cell, actually transparent, and this heavy water in it with a little salt, so to speak. And they had two pieces of metal, one palladium and the other platinum, and they ran a current through it. They measured very carefully the current because that's what electrochemists do. It splits the water, and certain interesting reactions were happening in the palladium. But the bottom line-that is, one of the electrodes in the system-they said they had studied this system very carefully over a number of years. They self-funded their research, paid about a hundred thousand dollars to do that of their own money, and they said, you know, we're getting more energy out than we're putting in by the electricity.
+No, it was a special kind of cell that they were using, like a thermos cell, actually transparent, and this heavy water in it with a little salt, so to speak. And they had two pieces of metal, one palladium and the other platinum, and they ran a current through it. They measured very carefully the current because that's what electrochemists do. It splits the water, and certain interesting reactions were happening in the palladium. But the bottom line-that is, one of the electrodes in the system-they said they had studied this system very carefully over a number of years. They self-funded their research, paid about $100,000 to do that of their own money, and they said, you know, we're getting more energy out than we're putting in by the electricity.
 
 The heat energy that we're-not radiation-the heat energy we're getting out of the cell adds up when we measure it carefully to more energy than going in by electricity.
 
@@ -709,7 +709,7 @@ Talk Radio 710 KCMO.
 Now Coast to Coast AM with George Noory continues on Premiere Radio Networks.
 
 [01:12:38] George Noory:  
-And welcome back to Coast to Coast AM. George Noory sitting in for the master Art Bell, who is still nursing that sore back. Can you imagine if you had a cold fusion type place, a house, and you got your bill for electricity, the monthly bill, and it said two cents? I could live with that. Let's find out in just a moment just how real that is on Coast to Coast AM.
+And welcome back to Coast to Coast AM. George Noory sitting in for the master Art Bell, who is still nursing that sore back. Can you imagine if you had a cold fusion type place, a house, and you got your bill for electricity, the monthly bill, and it said 2¢? I could live with that. Let's find out in just a moment just how real that is on Coast to Coast AM.
 
 [01:13:08] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
@@ -762,7 +762,7 @@ The amount of heavy water that you use is so small that for all practical purpos
 Okay. I mean, when you talk about free electricity, I mean
 
 [01:18:59] Eugene Mallove:  
-Literally free, other than the commercial cost of the reactor and generator itself and any maintenance. Obviously, everything has to have maintenance, so there would be a cost for maintenance. But the fuel cost, the recurrent fuel cost, would be zero. Not even the two cents that you quoted earlier. There would be no power lines. That's another thing. Power lines and the grid system would be obsolete.
+Literally free, other than the commercial cost of the reactor and generator itself and any maintenance. Obviously, everything has to have maintenance, so there would be a cost for maintenance. But the fuel cost, the recurrent fuel cost, would be zero. Not even the 2¢ that you quoted earlier. There would be no power lines. That's another thing. Power lines and the grid system would be obsolete.
 
 [01:19:26] George Noory:  
 Gone, totally gone.

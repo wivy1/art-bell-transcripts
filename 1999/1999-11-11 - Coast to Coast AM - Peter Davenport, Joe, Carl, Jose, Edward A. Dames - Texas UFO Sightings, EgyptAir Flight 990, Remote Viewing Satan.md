@@ -1764,7 +1764,7 @@ Back now to Ed Dames, PsiTech's Ed Dames, and the first thing I want to do befor
 Correct.
 
 [02:20:40] Art Bell:  
-For not a lot of money. What is it? Forty nine dollars and ninety five cents, or something.
+For not a lot of money. What is it? $49.95, or something.
 
 [02:20:44] Edward A. Dames:  
 That's correct.

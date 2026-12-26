@@ -783,7 +783,7 @@ I'm not sure that anybody's doing it. Nobody's taking the risks that I took. I h
 Oh yeah.
 
 [01:23:10] Jack Anderson:  
-I have never lost a lawsuit, but the last time I went to court, it cost me one million two hundred thousand dollars to win.
+I have never lost a lawsuit, but the last time I went to court, it cost me $1,200,000 to win.
 
 [01:23:23] Art Bell:  
 Yup.

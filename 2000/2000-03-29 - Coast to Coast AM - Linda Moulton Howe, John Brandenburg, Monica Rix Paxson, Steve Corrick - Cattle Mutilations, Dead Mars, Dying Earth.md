@@ -1316,7 +1316,7 @@ Well, and then they went up again here recently, and everybody.
 Well, we got to revive that Fusion Energy Act. If we did, I guarantee you OPEC would have an emergency meeting and slash oil prices the next day.
 
 [01:41:32] Art Bell:  
-Well, they just did say they're going to produce a million so and so per day more. So they're saying maybe by 28 cents the price of gas will fall again.
+Well, they just did say they're going to produce a million so and so per day more. So they're saying maybe by 28¢ the price of gas will fall again.
 
 [01:41:43] John Brandenburg:  
 Oh, that's nonsense. That that's gonna not gonna affect the price well at all.

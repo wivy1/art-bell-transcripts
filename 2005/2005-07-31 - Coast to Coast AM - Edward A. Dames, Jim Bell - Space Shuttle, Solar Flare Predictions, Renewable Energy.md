@@ -1178,7 +1178,7 @@ Well, I mean, it's horrible. I mean, people, even regular residential people tha
 All right, but my question to you is today, right now, if I lived in California where they do have some kind of program, although they might be ending it, I heard rumors, by the way, they were ending the subsidies. Is that true?
 
 [01:13:38] Jim Bell:  
-It very well may be true because they've been cutting them down. I think 40 cents every three months or something like that.
+It very well may be true because they've been cutting them down. I think 40¢ every three months or something like that.
 
 [01:13:45] Art Bell:  
 No kidding.
@@ -1376,7 +1376,7 @@ For every 10-cent rise in the price of gasoline, $7 million was exported out of 
 Wow!
 
 [01:23:22] Jim Bell:  
-So when you look at rises of 50 cents and stuff like that, it's starting to talk about big dollars here.
+So when you look at rises of 50¢ and stuff like that, it's starting to talk about big dollars here.
 
 [01:23:29] Art Bell:  
 Yeah, there's never been any question about that. And then there's this oil thing, Jim. Let's talk a little bit about the you know the oil thing. Right now we have an economy that runs on oil. If we were to attach a number to it, I'll bet you, I don't know. Well,

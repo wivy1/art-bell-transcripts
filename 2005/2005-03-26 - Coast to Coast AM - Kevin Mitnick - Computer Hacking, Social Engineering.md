@@ -1511,7 +1511,7 @@ Said, this yeah, this was 15 years ago.
 Deposit a dime.
 
 [01:56:09] Kevin Mitnick:  
-Yeah, that was fifty cents. Prices went up.
+Yeah, that was 50¢. Prices went up.
 
 [01:56:12] Art Bell:  
 Oh, jeez.

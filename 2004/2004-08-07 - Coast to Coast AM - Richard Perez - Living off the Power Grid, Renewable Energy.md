@@ -1221,7 +1221,7 @@ Four times.
 Yes, and you know, this see the grid and America's energy infrastructure has lulled us into thinking, well, you know, a kilowatt hour of energy. National average is about 7.5 or so cents per kilowatt hour. So, you know, to run that refrigerator, our new energy efficient model is about a dime a day on grid. Okay, and say to run Aunt Millie's old Kelvinator, well, you know, it's 40¢ a day.
 
 [01:19:51] Art Bell:  
-A dime a day to forty cents a day, and then multiply this by all these light bulbs and all these dryers and washers and refrigerators and all the rest of it. Yeah, and then you're also talking about heat, the amount of heat. So this Energy Star thing is no joke. It's a real McCoy, huh?
+A dime a day to 40¢ a day, and then multiply this by all these light bulbs and all these dryers and washers and refrigerators and all the rest of it. Yeah, and then you're also talking about heat, the amount of heat. So this Energy Star thing is no joke. It's a real McCoy, huh?
 
 [01:20:08] Richard Perez:  
 Yes, it is definitely. I wouldn't go looking for any electric appliance without consulting the little sticker that's right there in the showroom on the wall, and it'll tell you how much this thing is going to consume. And our research here at Home Power, you know, we not only buy these things, but we also install them, and then we put instruments on them and run them and see if it actually does what they say it's going to do. And we found them to be incredibly accurate.

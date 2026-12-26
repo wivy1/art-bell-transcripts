@@ -98,19 +98,19 @@ I've listened to Gary before, and I've put in motion plans to get properties wit
 Well that's very interesting. You're talking about cash, and we talked about that on the last program. Gary you actually feel that cash will continue to have value don't you?
 
 [02:55:27] Gary North:  
-People will be desperate for liquidity or something they recognize as money. In the 30's you had this. In any community. I did not realize Art, I had no idea when I last spoke to you how thin it is, but there was a posting put up on my site about a week ago, a week and a half. The man was the head of the Y2K repair for the Federal Reserve. He gave the statistic of 18 billion dollars in circulation for the whole country. That with 100 million families or households in the country averages about $180 in cash.
+People will be desperate for liquidity or something they recognize as money. In the 30's you had this. In any community. I did not realize Art, I had no idea when I last spoke to you how thin it is, but there was a posting put up on my site about a week ago, a week and a half. The man was the head of the Y2K repair for the Federal Reserve. He gave the statistic of $18 billion in circulation for the whole country. That with 100 million families or households in the country averages about $180 in cash.
 
 [02:56:27] Art Bell:  
-Wait a minute. I thought there was well over 400 billion dollars.
+Wait a minute. I thought there was well over $400 billion.
 
 [02:56:34] Gary North:  
-Yes, isn't that interesting. It has flown the coop. It is outside the United States. We know now, and he was very specific, I've got it in front of me, I'm looking at the document, I've posted it on July 18, it says Federal Reserve's Y2K Honcho Announces Victory and Quits. He says, no questions asked, he said in this that we have 17.9 billion dollars of cash in this country, and the Federal Government has to get it from the Bureau of Engraving and Printing, and that's only cranking out about 7 to 9 billion a year. It's in replacement mode. So you've got a situation in which a 7 trillion-dollar economy is functioning ultimately on less than 20 billion dollars of cash.
+Yes, isn't that interesting. It has flown the coop. It is outside the United States. We know now, and he was very specific, I've got it in front of me, I'm looking at the document, I've posted it on July 18, it says Federal Reserve's Y2K Honcho Announces Victory and Quits. He says, no questions asked, he said in this that we have 17.9 billion dollars of cash in this country, and the Federal Government has to get it from the Bureau of Engraving and Printing, and that's only cranking out about 7 to 9 billion a year. It's in replacement mode. So you've got a situation in which a 7 trillion-dollar economy is functioning ultimately on less than $20 billion of cash.
 
 [02:57:48] Art Bell:  
 Which means we are operating on faith.
 
 [02:57:52] Gary North:  
-Absolutely. And the problem is we're really operating on faith in computers that we know are not compliant, and that's the problem. Because when people finally say, I don't trust the computers around me, they are ultimately going to say, how can I prove that I have this much wealth. That's electronic promises to pay. And so when you get to that, you really have the makings of the crisis, because the system cannot possibly operate at a 7 trillion level. All electronic money, based on 18 billion dollars in cash in circulation, cannot possibly do it at these prices.
+Absolutely. And the problem is we're really operating on faith in computers that we know are not compliant, and that's the problem. Because when people finally say, I don't trust the computers around me, they are ultimately going to say, how can I prove that I have this much wealth. That's electronic promises to pay. And so when you get to that, you really have the makings of the crisis, because the system cannot possibly operate at a 7 trillion level. All electronic money, based on $18 billion in cash in circulation, cannot possibly do it at these prices.
 
 [02:58:51] Art Bell:  
 So cash will continue to have exchange value, whatever there is of it.

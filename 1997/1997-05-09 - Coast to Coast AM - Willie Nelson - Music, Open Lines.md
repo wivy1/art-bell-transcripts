@@ -284,7 +284,7 @@ I I for years, I've said I thought pot ought to be decriminalized, legalized,
 Right.
 
 [00:21:50] Art Bell:  
-And this fits right in with a small farmer because there's a lot of farmers right now down through, well, actually all over America, but in the mountains in the east especially, that are growing pot. I think it's number one cash crop in California. You know, I think it was, I think it was the Wall Street Journal a couple years ago ran an article and said that if we were to legalize pot in all its forms, hemp for use commercially and and pot, that the government would derive about five hundred billion dollars a year Just from allowing that to occur, how do you feel about that?
+And this fits right in with a small farmer because there's a lot of farmers right now down through, well, actually all over America, but in the mountains in the east especially, that are growing pot. I think it's number one cash crop in California. You know, I think it was, I think it was the Wall Street Journal a couple years ago ran an article and said that if we were to legalize pot in all its forms, hemp for use commercially and and pot, that the government would derive about $500 billion a year Just from allowing that to occur, how do you feel about that?
 
 [00:22:33] Willie Nelson:  
 We could balance the budget in 20 minutes if we, if you, if you just pass the law where everyone could grow, and every business that was hemp-related could go ahead. At one time, the American government encouraged our farmers to grow hemp, even after they made it illegal back in 1937 by throwing it in with a lot of hard drugs like heroin and cocaine.

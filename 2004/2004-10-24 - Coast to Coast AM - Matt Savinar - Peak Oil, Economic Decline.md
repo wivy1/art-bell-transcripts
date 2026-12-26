@@ -959,7 +959,7 @@ All right, what of those? What looks viable to you, or you know, more likely, a 
 Well, probably wind is probably the most scalable of all of the alternatives.
 
 [01:14:09] Art Bell:  
-What is it presently? Seven cents kilowatt hour? Less than that?
+What is it presently? 7¢ kilowatt hour? Less than that?
 
 [01:14:12] Matt Savinar:  
 Yeah, I think it's right around. The thing with wind is it's actually becoming competitive with fossil fuel derived energy.

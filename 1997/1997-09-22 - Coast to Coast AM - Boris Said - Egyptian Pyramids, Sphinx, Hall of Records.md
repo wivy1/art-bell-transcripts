@@ -1895,7 +1895,7 @@ If we go network, the price escalates because of the value of the host. A guy li
 All right, how much money do you need to put together this simpler video that you've been discussing tonight?
 
 [02:36:07] Boris Said:  
-I'm going to put this simple video together myself with funds I have and hope to God people send me at least 20 bucks apiece so that we can make a little money and stay alive here. I've got the footage. The footage has been donated to me, and I can get the editing time in New York at the studio where we made The Mystery of the Sphinx. So the cost of actually creating this tape, I estimate at about, if I sell a thousand, if I figure on making at least a thousand tapes, the tapes are going to cost me about nine dollars in your hands.
+I'm going to put this simple video together myself with funds I have and hope to God people send me at least 20 bucks apiece so that we can make a little money and stay alive here. I've got the footage. The footage has been donated to me, and I can get the editing time in New York at the studio where we made The Mystery of the Sphinx. So the cost of actually creating this tape, I estimate at about, if I sell a thousand, if I figure on making at least a thousand tapes, the tapes are going to cost me about $9 in your hands.
 
 [02:36:44] Art Bell:  
 Mm-hmm.

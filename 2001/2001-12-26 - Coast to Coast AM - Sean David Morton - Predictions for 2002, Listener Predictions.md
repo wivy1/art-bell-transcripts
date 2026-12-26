@@ -164,7 +164,7 @@ No, I can't. I can't. I couldn't do it. I was
 All right.
 
 [00:22:24] Caller 2 (Twit):  
-All right. Greater China Corp, symbol GCHC. It's now at 30 cents.
+All right. Greater China Corp, symbol GCHC. It's now at 30¢.
 
 [00:22:31] Art Bell:  
 What greater?

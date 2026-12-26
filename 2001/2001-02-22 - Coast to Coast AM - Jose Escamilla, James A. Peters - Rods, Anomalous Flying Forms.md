@@ -3236,7 +3236,7 @@ Right.
 Well, according to the guy that I hadn't thought about that.
 
 [03:04:07] Jose Escamilla:  
-Yeah. According to the individual that was throwing the boomerangs in, it was in Phoenix, Arizona. By the way, it was one of these 99-cent boomerangs that these go by, and he threw this thing, and the way he said they flew around the boomerang at the highest arc, and in other words, when it dug into the air and started to make the arc, they swam around it, and he said they swam around it like, and they almost look like the atom. You know, when you draw an atom with these things zipping around, he said they look like that. And then when it come start to come back to them, they just go back into the ground.
+Yeah. According to the individual that was throwing the boomerangs in, it was in Phoenix, Arizona. By the way, it was one of these 99¢ boomerangs that these go by, and he threw this thing, and the way he said they flew around the boomerang at the highest arc, and in other words, when it dug into the air and started to make the arc, they swam around it, and he said they swam around it like, and they almost look like the atom. You know, when you draw an atom with these things zipping around, he said they look like that. And then when it come start to come back to them, they just go back into the ground.
 
 [03:04:44] James A. Peters:  
 And again, the skyfish analogy works in because fish are sensitive to pressure waves, so it might not necessarily be just.

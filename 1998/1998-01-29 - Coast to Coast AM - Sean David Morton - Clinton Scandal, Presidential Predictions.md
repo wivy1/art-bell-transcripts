@@ -781,7 +781,7 @@ Now it's all there were four. According to Magda, there were actually four doubl
 Send me the photograph.
 
 [01:39:36] Sean David Morton:  
-The ears are the same. The eyes are the same. The only thing that's different was is that he chose a very large Semitic-looking nose, which is what they altered his face with, and when Father Crespi died in, he was a I think he was like 102. He died in 1993. He was sitting on probably a billion dollars worth of artwork, four thousand priceless pieces of art that had been looted, you know, that literally had the Louvre and you know various designations embedded directly on the backs of the piece of art, and they were loaded in a couple of Vatican 707s and shipped back to the Vatican when he died in 1933. Enough said.
+The ears are the same. The eyes are the same. The only thing that's different was is that he chose a very large Semitic-looking nose, which is what they altered his face with, and when Father Crespi died in, he was a I think he was like 102. He died in 1993. He was sitting on probably $1 billion worth of artwork, four thousand priceless pieces of art that had been looted, you know, that literally had the Louvre and you know various designations embedded directly on the backs of the piece of art, and they were loaded in a couple of Vatican 707s and shipped back to the Vatican when he died in 1933. Enough said.
 
 [01:40:15] Art Bell:  
 Get me that photograph. I'll get it up on the website. And by the way, while we're on the subject, isn't it about time that you got a website?

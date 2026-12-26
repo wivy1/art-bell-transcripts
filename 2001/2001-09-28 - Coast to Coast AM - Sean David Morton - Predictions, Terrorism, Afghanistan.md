@@ -1329,7 +1329,7 @@ We're in the media business, so we have to have that kind of stuff. But you know
 Yeah, good luck to us.
 
 [02:12:38] Sean David Morton:  
-So the technology sector is going to start to pick up in 2002 with a whole new series of introductions. I've been saying this for a while. Once again, the broadband speeds are going to increase exponentially. Technology they don't quite have their handle on yet. I mentioned a couple of companies on the show last year that did well when I originally talked about them at like 6 cents a share, and then they went up to about 52, and now they're back down to about 18 or so.
+So the technology sector is going to start to pick up in 2002 with a whole new series of introductions. I've been saying this for a while. Once again, the broadband speeds are going to increase exponentially. Technology they don't quite have their handle on yet. I mentioned a couple of companies on the show last year that did well when I originally talked about them at like 6¢ a share, and then they went up to about 52, and now they're back down to about 18 or so.
 
 [02:13:03] Art Bell:  
 Right.

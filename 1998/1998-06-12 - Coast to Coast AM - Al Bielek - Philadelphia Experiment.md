@@ -1862,7 +1862,7 @@ Flings slingshot around the moon came back.
 Yes, correct. Well, so so it is said. Others say we never went.
 
 [02:01:25] Caller 22 (Jim):  
-A lack of a 79-cent electrical thing, as it's called.
+A lack of a 79¢ electrical thing, as it's called.
 
 [02:01:32] Art Bell:  
 That's right. I mean, that's all it takes. You're dealing with a very, very high tech machine, and one little part not working can bring the whole machine down.

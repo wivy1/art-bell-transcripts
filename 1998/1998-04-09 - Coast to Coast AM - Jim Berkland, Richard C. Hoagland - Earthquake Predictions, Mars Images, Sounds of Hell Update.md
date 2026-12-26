@@ -1262,7 +1262,7 @@ Yep, and it should be a business-sized envelope.
 Like number ten, I think they do.
 
 [01:31:50] Jim Berkland:  
-Yeah, and thirty-two cent stamp on it, and that'll just make it. Send it to PO Box nineteen twenty. See, I won't forget my own P.O. Box 1926. I just moved here to Glen Ellen, San Jose. P.O. Box 1926, California 95442. Berkland. Jim Berkland. B-E-R-K-L-A-N-D, and all that information is on the website. If they get to that.
+Yeah, and 32¢ stamp on it, and that'll just make it. Send it to PO Box nineteen twenty. See, I won't forget my own P.O. Box 1926. I just moved here to Glen Ellen, San Jose. P.O. Box 1926, California 95442. Berkland. Jim Berkland. B-E-R-K-L-A-N-D, and all that information is on the website. If they get to that.
 
 [01:32:22] Art Bell:  
 All right, but a lot of people correspond. P.O. Box 1926, Glen Ellen. That's where the wine.

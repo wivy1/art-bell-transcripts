@@ -2522,7 +2522,7 @@ But unfortunately, you know, the airplanes fly through the skies safely, and no 
 Well, sooner or later is the key phrase. The key phrase.
 
 [01:50:12] Caller 18:  
-But I mean, you know, overall, for 32 cents, we're not doing too bad to mail a letter.
+But I mean, you know, overall, for 32¢, we're not doing too bad to mail a letter.
 
 [01:50:16] Art Bell:  
 You know, something I want to ask you about, actually, a couple things.

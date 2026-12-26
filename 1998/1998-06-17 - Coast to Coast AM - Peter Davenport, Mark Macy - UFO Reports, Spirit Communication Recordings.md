@@ -3308,13 +3308,13 @@ Well, most of them charge. They have different kinds of plans. The one I'm on is
 Wow.
 
 [04:27:59] Caller 33 (Mark):  
-And that costs me about four hundred and fifty dollars a year if I pay in a one-year basis. But the real kicker is, is that every time I dial in to hook up with my ISP, the national telco here gets twenty-five cents. Whereas in the states, you just you know you pay a monthly rental for your local calls.
+And that costs me about four hundred and fifty dollars a year if I pay in a one-year basis. But the real kicker is, is that every time I dial in to hook up with my ISP, the national telco here gets 25¢. Whereas in the states, you just you know you pay a monthly rental for your local calls.
 
 [04:28:19] Art Bell:  
 Yeah.
 
 [04:28:20] Caller 33 (Mark):  
-Fourteen, fifteen bucks. Here we pay twenty-five cents every time, and they're actually trying to get the government to let them put not only the twenty-five cents, but also put the local calls on time, like they do with the long distance calls. Miserable bastards! Yeah, it doesn't make it easy to be able to, you know, actually use the net and stuff like that. But you know, somebody that really wants it, they find other ways to get around those things best they can, and just have to wear the price. Otherwise, well, you know what's going to happen eventually.
+Fourteen, fifteen bucks. Here we pay 25¢ every time, and they're actually trying to get the government to let them put not only the 25¢, but also put the local calls on time, like they do with the long distance calls. Miserable bastards! Yeah, it doesn't make it easy to be able to, you know, actually use the net and stuff like that. But you know, somebody that really wants it, they find other ways to get around those things best they can, and just have to wear the price. Otherwise, well, you know what's going to happen eventually.
 
 [04:28:51] Art Bell:  
 There's going to be enough satellites up there that we're all going to be able to directly access a satellite. There'll be plenty of bandwidth, and the phone companies can go jump, you know, late.

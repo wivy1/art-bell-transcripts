@@ -1801,7 +1801,7 @@ Took the solar panels right off the roof of the White House.
 Well, what it did was we had developed these incredible wind turbines, absolutely incredible wind turbines. The Scandinavians took them over and began to manufacture them, and now they're a high, high revenue export business for the Scandinavians. When Enron went down the tubes, there was one profitable division of Enron, and it was their wind power division, because their wind, in other words, their wind farms.
 
 [01:56:45] Art Bell:  
-Actually, wind, Howard, is the lowest per kilowatt there is right now that I'm aware of. I believe around seven cents.
+Actually, wind, Howard, is the lowest per kilowatt there is right now that I'm aware of. I believe around 7¢.
 
 [01:56:55] Howard Bloom:  
 Well, and it's going to get cheaper as more and more of these wind turbines get out there, and they are getting out there. I mean, you know that if you've driven through California or

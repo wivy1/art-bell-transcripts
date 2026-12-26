@@ -524,10 +524,10 @@ I believe one of the biggest conspiracies, besides what's been going on in the p
 Well, I wonder if that'll really play a part in this. I'll ask Harry about that.
 
 [00:30:01] Caller 12 (David):  
-It would add over, according to Rand, it would today it would add over a trillion dollars to our economy if we grew it. We could be off a Middle Eastern oil in six months if we start growing it properly.
+It would add over, according to Rand, it would today it would add over $1 trillion to our economy if we grew it. We could be off a Middle Eastern oil in six months if we start growing it properly.
 
 [00:30:10] Art Bell:  
-My goodness, been a lot of inflation. I heard a half trillion, but it's up to a trillion dollars now, huh?
+My goodness, been a lot of inflation. I heard a half trillion, but it's up to $1 trillion now, huh?
 
 [00:30:15] Caller 12 (David):  
 More than that. And back in 1938, cover story of Popular Science, February, it called hemp the world's first billion-dollar crop because of the machine that had just been coming on market to harvest it, turning it from a hand harvest to mechanical harvest.

@@ -173,7 +173,7 @@ I would answer that by saying that the earth is an ecosystem that is sensitive, 
 Yes, I've heard of this slant drilling that they're doing, and you're saying they're doing it in order to avoid the possibility of a blowback?
 
 [00:17:25] Lloyd Stewart Carpenter:  
-Absolutely, they all agree that it's a very dangerous. But the thing is, you see, it's so tempting. It's so cheap. I mean, gas could be 30 cents a gallon because there is 800,000 times more, and that's not a made up big number. This is a proven number: 800,000 times more in quantity available methane on this planet on the ocean's floor than there is petroleum, but it's just as dirty as petroleum. It's not a clean gas at all.
+Absolutely, they all agree that it's a very dangerous. But the thing is, you see, it's so tempting. It's so cheap. I mean, gas could be 30¢ a gallon because there is 800,000 times more, and that's not a made up big number. This is a proven number: 800,000 times more in quantity available methane on this planet on the ocean's floor than there is petroleum, but it's just as dirty as petroleum. It's not a clean gas at all.
 
 [00:17:54] Art Bell:  
 Got it. All right.

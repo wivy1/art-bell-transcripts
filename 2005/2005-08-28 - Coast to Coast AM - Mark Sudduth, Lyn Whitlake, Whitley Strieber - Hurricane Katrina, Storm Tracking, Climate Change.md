@@ -878,10 +878,10 @@ I'm in Lake Charles, also, and I was wanting to get some information about the L
 Oh yes, I would imagine it's everything's closed, isn't it? In other words, everything would be shut down. The oil rigs out there have shut down. I just had a story that oil went rocketing over $70 a barrel.
 
 [01:20:31] Caller 2:  
-Gas prices are up 20 cents in Chicago.
+Gas prices are up 20¢ in Chicago.
 
 [01:20:34] Art Bell:  
-Twenty? Did you say 20 cents?
+Twenty? Did you say 20¢?
 
 [01:20:37] Caller 2:  
 On the market.
@@ -893,7 +893,7 @@ Since when?
 Since this evening, it was on the hourly news.
 
 [01:20:42] Art Bell:  
-Good God! Up 20 cents.
+Good God! Up 20¢.
 
 [01:20:46] Caller 2:  
 Per gallon, yes.

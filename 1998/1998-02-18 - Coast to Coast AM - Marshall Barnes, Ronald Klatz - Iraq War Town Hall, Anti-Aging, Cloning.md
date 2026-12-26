@@ -1667,7 +1667,7 @@ I think socialism has proven itself to be a flawed philosophy for many of the ec
 Then there's really no getting away from the fact, though, that anti-aging and cloning technology are going to be available to those of means.
 
 [02:32:57] Ronald Klatz:  
-Well, certainly, but then so were cellular telephones only available to those of means initially, and the prices come down. I mean, anti-aging therapy and an anti-aging medicine program. 20 years ago, would have cost the same thing we do today for say four thousand dollars. You couldn't have gotten it 20 years ago, but if you even tried, you would have spent fifty to one hundred thousand dollars.
+Well, certainly, but then so were cellular telephones only available to those of means initially, and the prices come down. I mean, anti-aging therapy and an anti-aging medicine program. 20 years ago, would have cost the same thing we do today for say $4,000. You couldn't have gotten it 20 years ago, but if you even tried, you would have spent fifty to one hundred thousand dollars.
 
 [02:33:22] Art Bell:  
 Okay. Wildcard line, you're on the air with Dr. Ronald Klatz.

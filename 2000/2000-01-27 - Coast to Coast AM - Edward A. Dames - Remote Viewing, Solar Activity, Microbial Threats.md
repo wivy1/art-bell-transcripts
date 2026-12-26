@@ -1964,7 +1964,7 @@ Yeah. Well, no, that's absolutely true. true. It's too bad, but it's absolutely 
 Oh yeah.
 
 [02:35:22] Art Bell:  
-Okay. I want to [unclear: tell. Throw the] hook. I want. I want to do this again. The full set of technical remote viewing tapes is available now at $70 off. You can get the first one if you just want to know what's going on for like forty nine dollars and ninety five cents or something or another. The rest of them, the six full tapes that contain 10 hours of instruction in technical remote viewing, are how much, Ed?
+Okay. I want to [unclear: tell. Throw the] hook. I want. I want to do this again. The full set of technical remote viewing tapes is available now at $70 off. You can get the first one if you just want to know what's going on for like $49.95 or something or another. The rest of them, the six full tapes that contain 10 hours of instruction in technical remote viewing, are how much, Ed?
 
 [02:35:51] Edward A. Dames:  
 $249.95.

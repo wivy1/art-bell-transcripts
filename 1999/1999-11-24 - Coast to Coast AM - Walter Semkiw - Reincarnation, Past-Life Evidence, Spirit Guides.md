@@ -551,7 +551,7 @@ Well, I don't mean that in a nasty way.
 No, no, no, no. I did. I just plain never said that.
 
 [00:40:42] Caller 6 (Joe):  
-Okay, but I'd like to help you, and maybe you could help me. Do you have a very high phone bill, even with the seven cents a minute? Oh,
+Okay, but I'd like to help you, and maybe you could help me. Do you have a very high phone bill, even with the 7¢ a minute? Oh,
 
 [00:40:51] Art Bell:  
 I don't know. I don't pay it. You know, I. It's like I'm going to be calling a guy next week in Japan, and I'm going to do a five-hour show with him in Japan, all the way from Japan. So. Because I'm. So I have. I don't have high phone bills. I have monstrous.

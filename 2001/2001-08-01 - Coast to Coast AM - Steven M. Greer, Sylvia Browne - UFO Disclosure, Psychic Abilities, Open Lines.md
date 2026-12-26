@@ -569,7 +569,7 @@ Here you've gone from darkness into light. You know, you have a weeping spirit o
 Huh. So you just you turn them down. I did too. I had them approach me, and I said the same thing. There's no way. I don't have enough time. And then they give me the script business. So I guess they hit everybody the same way.
 
 [00:58:08] Sylvia Browne:  
-Absolutely. And the money is astronomical, and it starts out huge weekly, and then it accelerates to three cents every call. And I mean, after you start adding up, it is just huge. And I said, you know, not to be altruistic and humble. I said, you know, I it's I love Cyrano de Bergerac, one of his last phrases that he said before he died: "I want to go to God with my white plume intact." I mean, I don't want to go and stand before God and say that I took this. You know, I mean, you have to have money because you support so many people. But I mean, to just do this because you're reading off of a cold paper.
+Absolutely. And the money is astronomical, and it starts out huge weekly, and then it accelerates to 3¢ every call. And I mean, after you start adding up, it is just huge. And I said, you know, not to be altruistic and humble. I said, you know, I it's I love Cyrano de Bergerac, one of his last phrases that he said before he died: "I want to go to God with my white plume intact." I mean, I don't want to go and stand before God and say that I took this. You know, I mean, you have to have money because you support so many people. But I mean, to just do this because you're reading off of a cold paper.
 
 [00:58:49] Art Bell:  
 What about the biblical activists who would say to you, "Anybody who says she can know the future is a false prophet"?

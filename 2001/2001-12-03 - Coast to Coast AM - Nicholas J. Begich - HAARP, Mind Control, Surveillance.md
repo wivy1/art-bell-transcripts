@@ -230,7 +230,7 @@ Yes. In reference to IT and the Ginger called it that the post office will be us
 Yes.
 
 [00:23:38] Caller 6 (Eric):  
-I envision 50-cent stamps after they get them.
+I envision 50¢ stamps after they get them.
 
 [00:23:43] Art Bell:  
 You think it'll drive up the cost of stamps?

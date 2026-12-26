@@ -1897,7 +1897,7 @@ We covered passive and active technology.
 Yes.
 
 [01:47:12] Jan Newcombe Hodges:  
-Now, when we get down to, say we want to put a chip on an orange and a pack of gum. Well, that's totally ludicrous because not only is the chip probably costs more than the gum, maybe you can get it down to 5 cents, but you're going to need an antenna. People don't think about that. At least probably two or three inches.
+Now, when we get down to, say we want to put a chip on an orange and a pack of gum. Well, that's totally ludicrous because not only is the chip probably costs more than the gum, maybe you can get it down to 5¢, but you're going to need an antenna. People don't think about that. At least probably two or three inches.
 
 [01:47:32] Art Bell:  
 No, that's right. You're going to need. Listen, I want to hear all about the patent. That I do want to hear. So we'll get that when we get back from the break. Gee, I wonder if he's patented the chip that they're going to be sliding into you pretty soon, huh? The one that you'll be able to put in your palm of your hand there and just slide it over something and buy anything you want, do anything you want, long as you take the number.

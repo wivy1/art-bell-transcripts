@@ -2024,7 +2024,7 @@ I don't know what a certified psychic is. I wish that there was some. I mean, I'
 Oh, I bet.
 
 [03:07:26] Sylvia Browne:  
-With an upward scale of you know three cents on every call. I said I cannot do that. Not because I'm just such a marvelous person, but I said someday I've got to go to God. And what am I going to say? I mean, unless I can answer every phone, and how could that be possible?
+With an upward scale of you know 3¢ on every call. I said I cannot do that. Not because I'm just such a marvelous person, but I said someday I've got to go to God. And what am I going to say? I mean, unless I can answer every phone, and how could that be possible?
 
 [03:07:42] Art Bell:  
 Well, he'd probably get up there and he'd say, "Sorry, no admittance. You're on the wrong call." A 900 number. What the hell are you doing? You know. All right, here they come again. First-time caller line. You're on the air with Sylvia Browne. Hello.
@@ -2246,7 +2246,7 @@ Yes, I am, and I believe that I am a light in a dark place. I believe that peopl
 How much per minute is your light?
 
 [03:18:52] Caller 15 (Dee):  
-I get about 10% what my company gets. They charge $3.99 a minute, and I make about 40 cents a minute.
+I get about 10% what my company gets. They charge $3.99 a minute, and I make about 40¢ a minute.
 
 [03:19:02] Art Bell:  
 Oh, well, son of a gun! It's like getting to talk to an operator sort of casually. This is great.

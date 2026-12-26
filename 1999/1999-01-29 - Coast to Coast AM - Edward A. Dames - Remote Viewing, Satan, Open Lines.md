@@ -788,7 +788,7 @@ That is $49.95, but it's we provided free when people buy the whole package now 
 All right, and if they go on to the full package, then it's a it's so that everybody gets this in perspective. It was once true that you could only attend remote viewing classes with Ed or any of the other major remote viewers who do them over a period of time. You had to physically go there, and very
 
 [01:38:03] Edward A. Dames:  
-Charged about five thousand dollars,
+Charged about $5,000,
 
 [01:38:05] Art Bell:  
 About five thousand bucks. Yeah, I know, and there was such a long waiting list you couldn't get in anyway, and so Ed about a year ago dropped the bomb by releasing these tapes, which will teach you to remote view

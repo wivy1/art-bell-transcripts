@@ -233,7 +233,7 @@ Well, the basic thing we're talking about here are, is that comets are, an elect
 Dragging it in. Not in other words, not ice. As we believe, the regular paradigm says: well, comets get close to the sun; they're made of ice. The sun begins to warm them up. They then begin to throw off this tail made up of, I guess, vaporized cometary material.
 
 [00:15:20] James McCanney:  
-Right, right, right. And the bottom line is, they have spent a trillion dollars in a 20- to 25-year span pursuing incorrect science that they were told at the beginning of that that they were barking up the wrong tree.
+Right, right, right. And the bottom line is, they have spent $1 trillion in a 20- to 25-year span pursuing incorrect science that they were told at the beginning of that that they were barking up the wrong tree.
 
 [00:15:35] Art Bell:  
 Well, we just launched a rocket to get in a comet's tail and pick up the material to figure out what it is, didn't we?

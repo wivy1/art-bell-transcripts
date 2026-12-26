@@ -803,7 +803,7 @@ I don't even want to think about it.
 Some would say that we're in a war now because of oil. I don't know if I would say that. I perhaps suspect it. Certainly has something to do with oil. I don't know, but gee, five years from now or 10 years from now, the whole world could be aflame because of oil, couldn't it?
 
 [01:10:09] Joseph Meyer:  
-I think that's a very good possibility, and I think if things even stay stable to somewhat of a point, we're going to see significantly higher energy prices in the U.S. I read in the paper this morning the truckers out in California protesting $2.50 a gallon fuel costs had a rise of 36 cents a gallon just in two weeks.
+I think that's a very good possibility, and I think if things even stay stable to somewhat of a point, we're going to see significantly higher energy prices in the U.S. I read in the paper this morning the truckers out in California protesting $2.50 a gallon fuel costs had a rise of 36¢ a gallon just in two weeks.
 
 [01:10:33] Art Bell:  
 Yes,
@@ -1202,7 +1202,7 @@ And finally, I think the biggest problem is we still have in this country, even 
 Okay. Let's take savings for a second, since we discussed the amount of debt. Sure. What's going on with Americans that we don't save? I mean, that's just the truth. We don't save. Is it because people don't have the money to save? Do you think, Joseph? In other words, they don't have the disposable income to put away, or do you think it's just a matter of they don't want to save?
 
 [01:37:33] Joseph Meyer:  
-Well, Art, the personal savings rate, which would be calculated as disposable income certainly minus spending, has continued to fall. It's currently now less than 3 cents on a dollar earned. That's what's being saved: 3 cents on a dollar.
+Well, Art, the personal savings rate, which would be calculated as disposable income certainly minus spending, has continued to fall. It's currently now less than 3¢ on a dollar earned. That's what's being saved: 3¢ on a dollar.
 
 [01:37:52] Art Bell:  
 So the answer is we don't have the money to save.

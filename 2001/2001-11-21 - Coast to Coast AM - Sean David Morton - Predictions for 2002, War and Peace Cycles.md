@@ -1918,7 +1918,7 @@ Yeah. So they're some different company now.
 It is because I picked up some Invest in America and on trying to follow the trail.
 
 [02:31:21] Sean David Morton:  
-Well, INVT went from, I think when I first started recommending it, it went from six cents a share all the way up to about 52 cents a share, and now it's back to about 18 cents share.
+Well, INVT went from, I think when I first started recommending it, it went from 6¢ a share all the way up to about 52¢ a share, and now it's back to about 18¢ share.
 
 [02:31:30] Art Bell:  
 Do you have a question, sir?
