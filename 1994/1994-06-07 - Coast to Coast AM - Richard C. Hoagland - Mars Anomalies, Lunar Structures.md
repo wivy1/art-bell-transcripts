@@ -122,7 +122,7 @@ And you have in your studio cameras, top of the line, and you have in your space
 Right.
 
 [00:10:17] Richard C. Hoagland:  
-Look, ma, no moving parts, no vacuum tubes. Right. All done with chips. The chip camera is probably a thousand to ten thousand times more sensitive. It is a hundred thousand times more linear, meaning the lightest and darkest things it can photograph and not overexpose or underexpose.
+Look, ma, no moving parts, no vacuum tubes. Right. All done with chips. The chip camera is probably a thousand to ten thousand times more sensitive. It is 100,000 times more linear, meaning the lightest and darkest things it can photograph and not overexpose or underexpose.
 
 [00:10:39] Art Bell:  
 Right

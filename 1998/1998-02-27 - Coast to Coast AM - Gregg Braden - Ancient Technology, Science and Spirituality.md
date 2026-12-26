@@ -943,7 +943,7 @@ Okay.
 Right.
 
 [01:04:55] Gregg Braden:  
-What they discovered surprised the researchers. It was published in lay journals. Actually, the study was carried out by the Aaron Diamond AIDS Research Center in New York City. Okay. It was published in the Science journal, Science News, Science, Nature, things like that. What they discovered was that at least 1%. Now that's not a large percentage, and it means that it happened. At least 1% of our global population that was tested had DNA that had mutated to the point where it was highly resistant to the HIV virus. They wouldn't use the word immune, although the resistance was measured up to three thousand times the resistance of the average human against the HIV virus.
+What they discovered surprised the researchers. It was published in lay journals. Actually, the study was carried out by the Aaron Diamond AIDS Research Center in New York City. Okay. It was published in the Science journal, Science News, Science, Nature, things like that. What they discovered was that at least 1%. Now that's not a large percentage, and it means that it happened. At least 1% of our global population that was tested had DNA that had mutated to the point where it was highly resistant to the HIV virus. They wouldn't use the word immune, although the resistance was measured up to 3,000 times the resistance of the average human against the HIV virus.
 
 [01:05:48] Art Bell:  
 All right. Now, may I stop you and sure. I am very well aware that there are, for example, in Africa, there are prostitutes that are virtually immune to the AIDS virus. They have proven this,
@@ -1180,7 +1180,7 @@ Where, I mean, what part of the world?
 In the genetic, no, in the genetic code itself. In other words, usually scientists will talk about chromosome numbers and they'll talk about specific genes and so on and so on.
 
 [01:30:37] Gregg Braden:  
-Well, what I can say to some degree certainly, what I can say is in people who in the global blood study, for example, the ones individuals that showed this three thousand times resistance to the HIV virus, what they know the common link between all of them is they had genes that were called B27, B57, B18, B51, A32, and A25 turned on.
+Well, what I can say to some degree certainly, what I can say is in people who in the global blood study, for example, the ones individuals that showed this 3,000 times resistance to the HIV virus, what they know the common link between all of them is they had genes that were called B27, B57, B18, B51, A32, and A25 turned on.
 
 [01:31:02] Art Bell:  
 Yes, sir.

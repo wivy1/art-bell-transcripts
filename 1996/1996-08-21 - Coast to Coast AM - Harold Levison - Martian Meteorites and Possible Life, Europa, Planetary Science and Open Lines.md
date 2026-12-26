@@ -541,7 +541,7 @@ Are you asking me scientifically what we should do?
 Lines of investigation. Yes.
 
 [00:41:28] Harold Levison:  
-It seems to me that the real one of the real missing pieces of evidence in this whole exercise, if you read the paper, is the inability for them to actually chemically analyze one of these tiny fossils. We have yet, as far as I understand, we do not have the technology to analyze, chemically analyze something that small. And it seems to me that what the next, I think, from the point of view of the people that actually wrote the proposal and the people, I mean, wrote the paper, and the people that are doing this particular line of research is not only to collect more meteorites, but to develop the technology necessary to analyze those very small samples. Because it seems to me, from what again, from what I understand, I'm not an expert, that they can do that with the fossils of bacteria that we find on the earth. Okay, these guys are a hundred times smaller, and therefore they can't do it with these guys. And I think they may be able to make a much more convincing case if they can do that.
+It seems to me that the real one of the real missing pieces of evidence in this whole exercise, if you read the paper, is the inability for them to actually chemically analyze one of these tiny fossils. We have yet, as far as I understand, we do not have the technology to analyze, chemically analyze something that small. And it seems to me that what the next, I think, from the point of view of the people that actually wrote the proposal and the people, I mean, wrote the paper, and the people that are doing this particular line of research is not only to collect more meteorites, but to develop the technology necessary to analyze those very small samples. Because it seems to me, from what again, from what I understand, I'm not an expert, that they can do that with the fossils of bacteria that we find on the earth. Okay, these guys are 100 times smaller, and therefore they can't do it with these guys. And I think they may be able to make a much more convincing case if they can do that.
 
 [00:42:34] Art Bell:  
 All right, doctor, relax. We've got a top of the hour break. We'll come back, talk of a couple of more things, ask about your work a little bit, and then open the lines and let the people ask some questions.
@@ -1975,7 +1975,7 @@ Yes, I wanted to mention to the doctor that I found a really interesting website
 Where are you calling from, sir?
 
 [02:39:16] Caller 16 (Tony):  
-I'm Tony. I'm calling from Seattle. Seattle. The question I have is why do they think these small creatures that are a hundred times smaller than microbes on Earth? Why do they think they're first of all? Why do they think this comet or this asteroid is from Mars? And I've heard they
+I'm Tony. I'm calling from Seattle. Seattle. The question I have is why do they think these small creatures that are 100 times smaller than microbes on Earth? Why do they think they're first of all? Why do they think this comet or this asteroid is from Mars? And I've heard they
 
 [02:39:41] Art Bell:  
 Meteorite
@@ -2059,7 +2059,7 @@ And I understand that our artificial human intelligence, you know, computerized 
 All right. He first argued for manned spaceflight, and you seem to argue the other way.
 
 [02:43:16] Harold Levison:  
-It's just a matter of expense. I agree. You know, I use the Hubble Space Telescope, and the we've done a remarkable job fixing it. It works. It is an amazing instrument. We detected things with that telescope that are about as bright as a hundred-watt light bulb, seen twenty times further away than the moon.
+It's just a matter of expense. I agree. You know, I use the Hubble Space Telescope, and the we've done a remarkable job fixing it. It works. It is an amazing instrument. We detected things with that telescope that are about as bright as a hundred-watt light bulb, seen 20 times further away than the moon.
 
 [02:43:38] Art Bell:  
 Wow!

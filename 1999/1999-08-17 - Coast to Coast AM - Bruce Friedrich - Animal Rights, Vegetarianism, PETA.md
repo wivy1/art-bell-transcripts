@@ -1651,7 +1651,7 @@ You've already given me that gratuitous cruelty is not a good idea.
 No, it isn't, and that marks the difference between, you know, intellect that we have and that animals don't.
 
 [01:43:00] Bruce Friedrich:  
-See, but that goes back to my contention that every time we sit down to eat, we're making a choice: misery or mercy, life or death. Now, physiologically, human beings aren't intended to be eating animals. Every single carnivore shares about a dozen traits we don't share, including ten times the level of hydrochloric acid in their stomach, so they can break down decomposing corpses.
+See, but that goes back to my contention that every time we sit down to eat, we're making a choice: misery or mercy, life or death. Now, physiologically, human beings aren't intended to be eating animals. Every single carnivore shares about a dozen traits we don't share, including 10 times the level of hydrochloric acid in their stomach, so they can break down decomposing corpses.
 
 [01:43:24] Art Bell:  
 Oh my God! You were talking about sex earlier, and that the people who eat greens, nothing but greens and vegetables, have a better sex life.

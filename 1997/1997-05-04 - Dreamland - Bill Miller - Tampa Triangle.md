@@ -276,7 +276,7 @@ Yep. The freighter was inbound. All of a sudden, and all this activity happens r
 What were the weather conditions like at the time?
 
 [00:15:35] Bill Miller:  
-A freak storm blew up just before the ship reached the bridge. It was less than a mile away from the bridge when a horrific rainstorm blew up. High winds, gale force winds, and fierce rain. It was sudden. It was quick. The pilot didn't have a chance to stop the ship. He continued on course. He'd done it over eight hundred times. He'd made over eight hundred passages through the bridge. He felt confident he could make it. He saw the bridge on his radar. Everything looked good, and yet somehow he got 800 feet off course and knocked the bridge down. 35 people died as a result. There was many cars that went over the broken bridge, and even a Greyhound bus. The course recorder on the ship. The ship had a course recorder, very similar to a black box on an airplane.
+A freak storm blew up just before the ship reached the bridge. It was less than a mile away from the bridge when a horrific rainstorm blew up. High winds, gale force winds, and fierce rain. It was sudden. It was quick. The pilot didn't have a chance to stop the ship. He continued on course. He'd done it over 800 times. He'd made over eight hundred passages through the bridge. He felt confident he could make it. He saw the bridge on his radar. Everything looked good, and yet somehow he got 800 feet off course and knocked the bridge down. 35 people died as a result. There was many cars that went over the broken bridge, and even a Greyhound bus. The course recorder on the ship. The ship had a course recorder, very similar to a black box on an airplane.
 
 [00:16:18] Art Bell:  
 Sure.

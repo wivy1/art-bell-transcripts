@@ -719,7 +719,7 @@ But then I see there's a dark side. Let's not be children anymore. This is not a
 Gee, that would end things in about a decade.
 
 [01:16:34] Michio Kaku:  
-That's right, and you know the HIV mutates about a million times faster than humans do, and therefore they are a million times cleverer than we are in terms of devising protease inhibitors and what have you. And that's why the danger would be that if Ebola or HIV becomes airborne,
+That's right, and you know the HIV mutates about 1 million times faster than humans do, and therefore they are a million times cleverer than we are in terms of devising protease inhibitors and what have you. And that's why the danger would be that if Ebola or HIV becomes airborne,
 
 [01:16:53] Art Bell:  
 Sure.
@@ -1058,7 +1058,7 @@ Yeah. In fact, that's a very important question. I have a whole chapter in my bo
 Indeed.
 
 [01:59:45] Michio Kaku:  
-We're not going to have keyboards. Well, we will have keyboards in the future, but computers are going to be user-friendly. They'll understand a little bit of common sense, and we'll simply talk to them. And even illiterates with no background in computers will be able to access them. However, as you correctly pointed out, what's on the other side of the screen is going to be infinitely more sophisticated than what we have today, because computer power doubles every 18 months. Okay, the fastest computer in the world, by the way, operates at a trillion floating point operations per second, one teraflop, and that is built at Livermore National Laboratories. President Clinton allocated $3 million to build that machine, and our brain, by the way, our brain operates at about a thousand teraflops, which is about a thousand times more powerful than the fastest computer in the world. But then you can calculate using Moore's law, mathematically, when we will have computers that will rival the speed of the human brain. It's a very simple calculation, and it comes out to about 30 to 50 years. Between 30 to 50 years from now, our computers will be so powerful they will begin to rival the speed and memory capability of the human brain.
+We're not going to have keyboards. Well, we will have keyboards in the future, but computers are going to be user-friendly. They'll understand a little bit of common sense, and we'll simply talk to them. And even illiterates with no background in computers will be able to access them. However, as you correctly pointed out, what's on the other side of the screen is going to be infinitely more sophisticated than what we have today, because computer power doubles every 18 months. Okay, the fastest computer in the world, by the way, operates at a trillion floating point operations per second, one teraflop, and that is built at Livermore National Laboratories. President Clinton allocated $3 million to build that machine, and our brain, by the way, our brain operates at about a thousand teraflops, which is about 1,000 times more powerful than the fastest computer in the world. But then you can calculate using Moore's law, mathematically, when we will have computers that will rival the speed of the human brain. It's a very simple calculation, and it comes out to about 30 to 50 years. Between 30 to 50 years from now, our computers will be so powerful they will begin to rival the speed and memory capability of the human brain.
 
 [02:00:57] Art Bell:  
 Will they attain what we think we understand consciousness to be?
@@ -1472,7 +1472,7 @@ Well, you know, in the era of genetic engineering, it's possible that some perso
 Well, I believe back in Reston, Virginia, they did have a form of it that was airborne. It just that it was just that it hit monkeys, not humans.
 
 [02:47:27] Michio Kaku:  
-Uh huh. And that's the danger because you know these viruses mutate at an incredible rate. You know, a million times faster than the rate at which we evolve. And so that's the danger that one of these days, one of these genes is going to incorporate a gene for being airborne, like the rhinovirus, the cold virus. In which case, we're in deep trouble if that happens.
+Uh huh. And that's the danger because you know these viruses mutate at an incredible rate. You know, 1 million times faster than the rate at which we evolve. And so that's the danger that one of these days, one of these genes is going to incorporate a gene for being airborne, like the rhinovirus, the cold virus. In which case, we're in deep trouble if that happens.
 
 [02:47:49] Art Bell:  
 I recall a 60 Minutes segment in which a scientist, in reviewing what had occurred at Reston, Virginia, said, "Genetically, we were that close," and he held his fingers as close as he could get to having airborne Ebola.

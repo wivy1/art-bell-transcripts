@@ -1750,7 +1750,7 @@ Well, they're not good for you. Why not quit now? That's what you're saying abou
 I would love to. Now, I'm admitting I'm not. I'm not dealing out hypocrisy to you. I fully admit that I'm utterly, absolutely hooked, and I ain't happy about it at all.
 
 [02:18:20] Caller 25:  
-You know that sixty times more people die from cigarette use than do all the illegal drugs combined every year.
+You know that 60 times more people die from cigarette use than do all the illegal drugs combined every year.
 
 [02:18:27] Art Bell:  
 And why is that? That's because that's because of the wide availability. So many people using.

@@ -1361,7 +1361,7 @@ Yeah, they're called mind pirates, and they're not cool. They tend to, you know,
 Yes, I would.
 
 [01:25:37] Bruce Goldberg:  
-Next 25 years, your PCs will be a million times more powerful. We will have something called mechatronics, mechanical and electrical engineering techniques to replace just about every internal body part. In fact, there'll be device developed so that we'll be able to - dead person- a person is about to die- will be able to have an audiovisual image of the last memory of his awareness. Therefore, murders will be almost nonexistent.
+Next 25 years, your PCs will be 1 million times more powerful. We will have something called mechatronics, mechanical and electrical engineering techniques to replace just about every internal body part. In fact, there'll be device developed so that we'll be able to - dead person- a person is about to die- will be able to have an audiovisual image of the last memory of his awareness. Therefore, murders will be almost nonexistent.
 
 [01:26:01] Art Bell:  
 So, in other words, in the future commercials when they say "Intel Inside", they're really serious.

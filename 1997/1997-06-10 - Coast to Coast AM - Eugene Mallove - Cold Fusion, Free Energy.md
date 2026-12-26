@@ -566,7 +566,7 @@ So you don't get a hair dryer heating effect. I'm sure most of your listeners wo
 I agree.
 
 [01:14:17] Eugene Mallove:  
-There's no mistake. Now the issue has to do with power and energy. Now the energy is the interesting thing. Power is just what you measure on one instant. Okay, it's a thousand times the input power, and that's impressive. But you know, a match can do that. Ah,
+There's no mistake. Now the issue has to do with power and energy. Now the energy is the interesting thing. Power is just what you measure on one instant. Okay, it's 1,000 times the input power, and that's impressive. But you know, a match can do that. Ah,
 
 [01:14:33] Art Bell:  
 Instantaneously.

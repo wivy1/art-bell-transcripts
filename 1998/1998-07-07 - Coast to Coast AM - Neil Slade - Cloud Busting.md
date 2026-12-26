@@ -2279,7 +2279,7 @@ Okay.
 I mean, when you hold it up and say, "Whose is this?"
 
 [02:37:39] Neil Slade:  
-Who is this? No one claimed it. She was clicked into her frontal lobe, so her perceptions. When you click into more advanced cooperative parts of your brain and out of self defense counterattack, your peripheral sensitivity is ten times that of a person who is clicked into their reptile brain. So, you know, that's one way to look at this shifting and seeing.
+Who is this? No one claimed it. She was clicked into her frontal lobe, so her perceptions. When you click into more advanced cooperative parts of your brain and out of self defense counterattack, your peripheral sensitivity is 10 times that of a person who is clicked into their reptile brain. So, you know, that's one way to look at this shifting and seeing.
 
 [02:38:03] Art Bell:  
 Well, I'd like to see. I'd like to see you try that same experiment in Las Vegas, maybe on a crowd in the Strip somewhere. All right, Wildcard Line, you're on the air with Neil Slade. Hello.

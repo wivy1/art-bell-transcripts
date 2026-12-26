@@ -2055,7 +2055,7 @@ Is it possible to make a knife so sharp that it would cut through the molecules 
 Huh.
 
 [03:22:37] Paul LaViolette:  
-I don't know. I'm - I don't have too much expertise in material science. I do know that if you grow crystals, like iron crystals, for example, are a hundred times stronger than steel. It might be possible to fabricate something that's very thin and extremely strong. Who knows? Maybe what you're saying might be possibility. But it could probably be done in other ways too, maybe with sound waves or microwave maser-type beam of some sort.
+I don't know. I'm - I don't have too much expertise in material science. I do know that if you grow crystals, like iron crystals, for example, are 100 times stronger than steel. It might be possible to fabricate something that's very thin and extremely strong. Who knows? Maybe what you're saying might be possibility. But it could probably be done in other ways too, maybe with sound waves or microwave maser-type beam of some sort.
 
 [03:23:18] Art Bell:  
 Doctor, I've got to ask you to speak up. You're kind of dropping away on me there.

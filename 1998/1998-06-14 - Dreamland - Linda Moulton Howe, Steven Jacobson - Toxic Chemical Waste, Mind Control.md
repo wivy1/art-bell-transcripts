@@ -140,7 +140,7 @@ Okay, and it probably is a false report. And the scientists who recorded it sent
 Yes,
 
 [00:17:14] Art Bell:  
-But one more thing, Linda. There's a follow-up that is on the internet today, indicating that Europe, including France and a whole swath of Europe, experienced one or two days of intense radiation, about a thousand times above normal.
+But one more thing, Linda. There's a follow-up that is on the internet today, indicating that Europe, including France and a whole swath of Europe, experienced one or two days of intense radiation, about 1,000 times above normal.
 
 [00:17:35] Linda Moulton Howe:  
 All right, I will get into that more. I tried actually to access that site that was supposed to be the originator, and they would there was like a firewall up. You could not get through, and it was mysterious, and that's what I heard too, that it was an error. But if there has been radiation reported, that does change this whole story.

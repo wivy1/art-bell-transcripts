@@ -985,7 +985,7 @@ It served its purpose.
 Huh. All right. What could be so big that they would pull off this big conspiracy to hide the fact that the spacecraft does still existed? What could it be?
 
 [00:56:40] Richard C. Hoagland:  
-Oh, it's very obvious. The photos of Cydonia, confirmatory, high resolution, fifty times better than Viking photos of Cydonia.
+Oh, it's very obvious. The photos of Cydonia, confirmatory, high resolution, 50 times better than Viking photos of Cydonia.
 
 [00:56:49] Art Bell:  
 But Richard, the reason we're going to space is is for science. I mean, to try and find if there's other microbes. We're even looking for microbes, for goodness sakes, or signs of life. Right. And so, my God, if there's a giant relics of a civilization once there, that's big news, big news. And of course, you're going to say that's why they did it. Why don't they want us to know?
@@ -1514,7 +1514,7 @@ All right. All right. So it's all solid state. Now here's where things get reall
 Okay.
 
 [01:32:03] Richard C. Hoagland:  
-It could detect the flickering of a star 1 million light years away, flickering at over a hundred thousand times per second. It could also detect a flickering coded laser beam, blinking, at a hundred thousand times per second, which is how many bits per second, Art?
+It could detect the flickering of a star 1 million light years away, flickering at over 100,000 times per second. It could also detect a flickering coded laser beam, blinking, at 100,000 times per second, which is how many bits per second, Art?
 
 [01:32:22] Art Bell:  
 A hundred thousand.
@@ -1558,7 +1558,7 @@ Because we're living in a virtual reality world, everybody. We don't see images 
 That's right.
 
 [01:33:43] Richard C. Hoagland:  
-All right. Now, if this was all a very artful dodge to create a foolproof, totally secure way, without the Russians knowing, for one thing, or the American people, that we were securing fifty times better images from Mars Observer, this would have been the way to do it. And then, when Mars went behind the Sun, and that window, that brief window was over, that's when the astronauts went up. Remember, they waited three years. If this telescope was so damn important that the military were willing to step aside to put it up there, why did they wait three years to fix it, Art?
+All right. Now, if this was all a very artful dodge to create a foolproof, totally secure way, without the Russians knowing, for one thing, or the American people, that we were securing 50 times better images from Mars Observer, this would have been the way to do it. And then, when Mars went behind the Sun, and that window, that brief window was over, that's when the astronauts went up. Remember, they waited three years. If this telescope was so damn important that the military were willing to step aside to put it up there, why did they wait three years to fix it, Art?
 
 [01:34:17] Art Bell:  
 All right, let's go from there. So now, so

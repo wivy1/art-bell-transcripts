@@ -377,7 +377,7 @@ Oh, you mean this, this? Yeah, the 2.5 first satellite that's going to be launch
 Okay, later on in there, this thing is two columns and it's six inches long. Anyway, the first Znamya 2. So what I gather from that, the 2.5 must be bigger.
 
 [00:30:19] Art Bell:  
-Yes, you are correct, sir, and it will radiate about ten times the brightness of a full moon. And this is still only a test shot. The real program lays down line a bit, and it would produce hundreds of satellites. Each one, I repeat, each one capable of producing one hundred times the brightness of a full moon. You gotta lay back a little bit and think about that. That's a lot of light. Just what the Antarctic needs. West of the Rockies, you're on the air.
+Yes, you are correct, sir, and it will radiate about 10 times the brightness of a full moon. And this is still only a test shot. The real program lays down line a bit, and it would produce hundreds of satellites. Each one, I repeat, each one capable of producing 100 times the brightness of a full moon. You gotta lay back a little bit and think about that. That's a lot of light. Just what the Antarctic needs. West of the Rockies, you're on the air.
 
 [00:30:59] Caller 7:  
 Hi. Hi, Art.
@@ -542,7 +542,7 @@ It's great to have you. Let's see. There are a couple of things that I wish to a
 Good, I'm excited.
 
 [00:42:03] Art Bell:  
-Just before we get into the real meat of where we're going here, there is a very, very interesting. I know that you did work on satellites, and there's a very interesting story. I don't know if you heard me talking about it on the air or not, but it seems the Russians have some pretty interesting plans. They are going to launch November 9th or within days of that date, a reflector into space that will reflect back to Earth about ten times the light of a full moon. Now, that will be a test that will last just a few days. It is then going to be followed by this is Energia, the big consortium. Energia. Then they are going to launch hundreds of satellites, each one capable of reflecting back Earth one hundred times the light of a full moon. Now, how does that idea strike you?
+Just before we get into the real meat of where we're going here, there is a very, very interesting. I know that you did work on satellites, and there's a very interesting story. I don't know if you heard me talking about it on the air or not, but it seems the Russians have some pretty interesting plans. They are going to launch November 9th or within days of that date, a reflector into space that will reflect back to Earth about 10 times the light of a full moon. Now, that will be a test that will last just a few days. It is then going to be followed by this is Energia, the big consortium. Energia. Then they are going to launch hundreds of satellites, each one capable of reflecting back Earth 100 times the light of a full moon. Now, how does that idea strike you?
 
 [00:43:06] Albert Taylor:  
 Well, I don't think it's that as big a deal as they're making it out to be. The space station when it's built, you will be able to see it crossing over the sky with the naked eye.
@@ -560,7 +560,7 @@ Okay, the goal is to turn night into day.
 For what purpose, though? Just to so just to say I can do it or?
 
 [00:43:31] Art Bell:  
-Well, of course they have in some parts of Russia very long winter nights, and I suppose for productivity, for to eliminate the need for streetlights, it said in the story, for all kinds of reasons. But to imagine now a satellite capable of reflecting back to Earth light one hundred times the brightness of the full moon-that's quite a bit of light. It's not the sun, but it's a hell of a lot of light.
+Well, of course they have in some parts of Russia very long winter nights, and I suppose for productivity, for to eliminate the need for streetlights, it said in the story, for all kinds of reasons. But to imagine now a satellite capable of reflecting back to Earth light 100 times the brightness of the full moon-that's quite a bit of light. It's not the sun, but it's a hell of a lot of light.
 
 [00:44:02] Albert Taylor:  
 Yeah.

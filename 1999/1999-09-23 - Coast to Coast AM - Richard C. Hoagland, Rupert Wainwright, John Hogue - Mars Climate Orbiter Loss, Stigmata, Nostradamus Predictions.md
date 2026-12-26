@@ -570,7 +570,7 @@ He posted another version of the happy face crater, which I frankly interpret as
 Yeah, I know. I kind of, I agree. By the way, I agree with you there. That whole happy face release thing was definitely an up yours, and the yours was Richard C. Hoagland's.
 
 [00:39:29] Richard C. Hoagland:  
-Yeah, but think of this: this new image on the 27th was supposed to be, in essence, a duplication at probably fifty times the resolution of the 1976 high sun angle of the face looking straight down. I recall, two o'clock in the afternoon and all that.
+Yeah, but think of this: this new image on the 27th was supposed to be, in essence, a duplication at probably 50 times the resolution of the 1976 high sun angle of the face looking straight down. I recall, two o'clock in the afternoon and all that.
 
 [00:39:46] Art Bell:  
 Yup, yup, yup. It was an opportunity to get a similar photograph from a similar angle with a similar sun.

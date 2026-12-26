@@ -637,7 +637,7 @@ It's somewhere near. Yeah, Colombia just had one the day before. Now, from what 
 They have?
 
 [00:29:06] Vance Davis:  
-Yes, and they're having emergency preparedness meetings right now. They're seeing smoke coming out of the mountain. The ground off the coast has risen almost ten times faster than normal in the past three months. So something is occurring there, and they had a 4.5 right by the mountain about three weeks ago.
+Yes, and they're having emergency preparedness meetings right now. They're seeing smoke coming out of the mountain. The ground off the coast has risen almost 10 times faster than normal in the past three months. So something is occurring there, and they had a 4.5 right by the mountain about three weeks ago.
 
 [00:29:29] Art Bell:  
 So the big one in California is coming in '96.

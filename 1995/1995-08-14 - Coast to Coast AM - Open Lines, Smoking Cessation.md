@@ -1101,13 +1101,13 @@ No, it isn't.
 Not, not for a month. 9,600, you'd take that in under 5 minutes, guaranteed.
 
 [01:14:44] Caller 17:  
-That Hale-Bopp- did a few calculations. The- I got the orbital elements. This thing, when it's farthest away from the sun, is 300 astronomical units away, and that's about ten times as far as Pluto. So this is far out, probably the outer range of what they call the Kuiper Belt.
+That Hale-Bopp- did a few calculations. The- I got the orbital elements. This thing, when it's farthest away from the sun, is 300 astronomical units away, and that's about 10 times as far as Pluto. So this is far out, probably the outer range of what they call the Kuiper Belt.
 
 [01:15:01] Art Bell:  
 Yeah, it's out past Jupiter in Sagittarius, I believe.
 
 [01:15:04] Caller 17:  
-Well, it's even farther than that. 300 astronomical units is ten times as far as Pluto. It's out really in interstellar space.
+Well, it's even farther than that. 300 astronomical units is 10 times as far as Pluto. It's out really in interstellar space.
 
 [01:15:10] Art Bell:  
 Right. Well, see, that's why everybody is so concerned. It ought not look that big, that far away.

@@ -1152,7 +1152,7 @@ What we're waiting for here is with this Korean problem. I guess this is going t
 I recall that.
 
 [01:51:24] Caller 16 (Martin):  
-The single megaton is ten times more destructive than the atom bomb. Our common medium-sized missile carries ten megatons, or a hundred times the destructive power of Hiroshima. Before we start getting into kilotons,
+The single megaton is 10 times more destructive than the atom bomb. Our common medium-sized missile carries ten megatons, or a hundred times the destructive power of Hiroshima. Before we start getting into kilotons,
 
 [01:51:42] Art Bell:  
 Right?

@@ -128,13 +128,13 @@ Yes.
 Very much like the microwave energy comes from a microwave oven that cooks food, right?
 
 [00:11:57] David Kagan:  
-Exactly. Exactly. Only in this case, it'll be like a billion times more intense.
+Exactly. Exactly. Only in this case, it'll be like 1 billion times more intense.
 
 [00:12:04] Art Bell:  
 Uh huh. A billion times.
 
 [00:12:07] David Kagan:  
-Yes, sir. Up in space, it will be well over a billion times more intense than the interior of a microwave oven set on high.
+Yes, sir. Up in space, it will be well over 1 billion times more intense than the interior of a microwave oven set on high.
 
 [00:12:14] Art Bell:  
 Mm hmm. So the idea then is to beam that electricity, in a microwave form or a beam.
@@ -1139,7 +1139,7 @@ Out of St. Louis.
 St. Louis, yes, sir.
 
 [01:32:53] Caller 2:  
-Mm-hmm. Yeah, you did get a little bit of one of my questions answered too, because I was wondering if you had some sort of a steered feedback to overload the system. Of course, I do believe you have a possibility of defeating it temporarily with something like a chaff field, like we used against the Germans, and maybe you know some sort of a reflector to help shield you if you're beneath it. But I was thinking, with something as powerful as this, you could defocus it as much as maybe even a hundred times, and still have enough radiation there to be fatal to people on the ground. In other words, you could probably cover better than 250 miles square, you know, like something the size of Kansas, maybe. And another thing I was thinking that the way he was talking, maybe we ought to have a thirty thousand foot tall antenna because we'd more than double our efficiency. It's
+Mm-hmm. Yeah, you did get a little bit of one of my questions answered too, because I was wondering if you had some sort of a steered feedback to overload the system. Of course, I do believe you have a possibility of defeating it temporarily with something like a chaff field, like we used against the Germans, and maybe you know some sort of a reflector to help shield you if you're beneath it. But I was thinking, with something as powerful as this, you could defocus it as much as maybe even 100 times, and still have enough radiation there to be fatal to people on the ground. In other words, you could probably cover better than 250 miles square, you know, like something the size of Kansas, maybe. And another thing I was thinking that the way he was talking, maybe we ought to have a thirty thousand foot tall antenna because we'd more than double our efficiency. It's
 
 [01:33:47] Art Bell:  
 An interesting point. It's an interesting point. Thank you, David. How how well are they going to be able to focus this beam on the ground? And is he correct when he suggests that the higher the antenna, the less the loss?

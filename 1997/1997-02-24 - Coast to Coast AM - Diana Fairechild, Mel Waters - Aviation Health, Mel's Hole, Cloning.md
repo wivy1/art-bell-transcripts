@@ -124,7 +124,7 @@ Mm-hmm.
 What are they breathing?
 
 [00:16:11] Diana Fairechild:  
-They get, I think, ten times more air than an economy passenger.
+They get, I think, 10 times more air than an economy passenger.
 
 [00:16:18] Art Bell:  
 Oh, now wait a minute. Economy. What? What about first class? You mean there's a difference in the air between first class and an economy?

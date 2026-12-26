@@ -583,7 +583,7 @@ No, no, no,
 The Earth would have had any stars in any NASA photo ever.
 
 [00:58:20] Richard C. Hoagland:  
-Wait a critical point, James. You asked a question. I'm going to answer. Go ahead. Stars, the brightest star in the sky, and I wish I had a table in front of me here. Something I have to do this for memory. Compared to the sun, is probably at least a million times dimmer than sunlight. The film that Charlie developed was only good for ten thousand to one, not a million to one. So you're basically photographing astronauts on a bright, sunlit landscape in broad daylight.
+Wait a critical point, James. You asked a question. I'm going to answer. Go ahead. Stars, the brightest star in the sky, and I wish I had a table in front of me here. Something I have to do this for memory. Compared to the sun, is probably at least 1 million times dimmer than sunlight. The film that Charlie developed was only good for ten thousand to one, not a million to one. So you're basically photographing astronauts on a bright, sunlit landscape in broad daylight.
 
 [00:58:52] James Collier:  
 Yeah, but
@@ -595,7 +595,7 @@ You're asking, and you're doing it at a hundredth of a second or something.
 Whoa, wait!
 
 [00:58:57] Richard C. Hoagland:  
-You're asking that film to simultaneously record stars that are a million times dimmer than that landscape, and there's no film that exists that can do that. Not even Charlie's film.
+You're asking that film to simultaneously record stars that are 1 million times dimmer than that landscape, and there's no film that exists that can do that. Not even Charlie's film.
 
 [00:59:08] James Collier:  
 Then what happened to the camera built by Westinghouse that's in the museum in Washington?
@@ -613,10 +613,10 @@ They set it up. They set it up in the shadow of the lunar module. It was not a c
 Then how come the Earth with reflected light got picked up?
 
 [01:00:19] Richard C. Hoagland:  
-Because the Earth is eighty times brighter than full moonlight is seen from the Moon.
+Because the Earth is 80 times brighter than full moonlight is seen from the Moon.
 
 [01:00:23] James Collier:  
-All right, if the Earth is eighty times brighter, how much brighter is the Sun in no atmosphere?
+All right, if the Earth is 80 times brighter, how much brighter is the Sun in no atmosphere?
 
 [01:00:30] Richard C. Hoagland:  
 Well, it's probably maybe one order of magnitude brighter, maybe two and a half times brighter as seen from the Moon than it is seen from the Earth.
@@ -2190,7 +2190,7 @@ So how can you put out a 90-minute tape and not provide the best evidence?
 Wait, I'll give you what I've got. Believe me, this tape is just the beginning of my investigation. Because remember, I did it to send to NASA. So what I've got is the analysis. What I do have, and several of the things I do have, we've already talked about the shadows that obviously show you that keep altering themselves on the moon surface, and when they walk out from outside the LM, their shadow, the LM is one time its length, and they go to three, and then it goes to less than their leg. But that isn't the thing now.
 
 [02:30:12] Richard C. Hoagland:  
-When wait wait wait, we have already documented that NASA has a lot more footage than it's publicly admitting. There are eleven, maybe twelve, now copies of one Apollo ten frame, AS 4822, AS10-32-4822. Twelve different versions, all masquerading under one frame number. That means if you use that rule of thumb, there's twelve times more film that we haven't seen. So when they put it out in various formats, I can see where they might get a bit confused. That proves is there's something weird going on. You know, Jim, look, you strike me, particularly when you wrote that first book, Vote Scam, as a pretty decent guy out for the truth. What I want to know is why not once this evening have you even raised the possibility that our model for this weirdness might be right, and that what you could be seeing is part of a bigger problem? I was, and the government went and found out something extraordinary, and because of people like Pat Robertson, remember how the show started?
+When wait wait wait, we have already documented that NASA has a lot more footage than it's publicly admitting. There are eleven, maybe twelve, now copies of one Apollo ten frame, AS 4822, AS10-32-4822. Twelve different versions, all masquerading under one frame number. That means if you use that rule of thumb, there's 12 times more film that we haven't seen. So when they put it out in various formats, I can see where they might get a bit confused. That proves is there's something weird going on. You know, Jim, look, you strike me, particularly when you wrote that first book, Vote Scam, as a pretty decent guy out for the truth. What I want to know is why not once this evening have you even raised the possibility that our model for this weirdness might be right, and that what you could be seeing is part of a bigger problem? I was, and the government went and found out something extraordinary, and because of people like Pat Robertson, remember how the show started?
 
 [02:31:14] James Collier:  
 Yeah.
@@ -2802,7 +2802,7 @@ Why? Why would we commit to doing something that we couldn't do? What was the wo
 There's a lot of money in it, and you can fool the American people like glass domes on the moon.
 
 [03:14:54] Richard C. Hoagland:  
-Wait, wait! There is so much more money to be made on black projects where there is no accountability. There is no congressional oversight. There aren't any Jim Colliers asking pesky questions. Nobody asked. We sweep it under the rug, and it amounts to ten times the Apollo budget.
+Wait, wait! There is so much more money to be made on black projects where there is no accountability. There is no congressional oversight. There aren't any Jim Colliers asking pesky questions. Nobody asked. We sweep it under the rug, and it amounts to 10 times the Apollo budget.
 
 [03:15:10] James Collier:  
 You were there, Richard C. Hoagland, when they had the LEM in that time, and you never asked once how that LEM fit into the side. And I'm saying that all the science writers from the Washington Post, the New York Times, and everybody else, nobody asked. And I'm telling you, it didn't fit. And if it didn't fit, all of you were derelict, or you knew. And I don't know what your particular thing is here, but I'm telling you right now that the American public has been stolen from and cheated by NASA. Out for money.

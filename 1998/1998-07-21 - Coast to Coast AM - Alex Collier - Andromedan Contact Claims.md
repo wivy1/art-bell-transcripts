@@ -157,7 +157,7 @@ We'll be right back.
 Gee, I've got an idea. Just ’cause we can do it, maybe we ought to block the sun during the day, and then put up artificial suns at night, so we can turn the whole thing upside down.
 
 [00:19:59] Art Bell:  
-Yep. Why don't we just turn it all around, huh? A hundred, a hundred satellites, or even hundreds of satellites, each producing light one hundred times the brightness of the full moon. That's what the Russians want to do. Maybe we could intentionally melt the ice caps to see what'll happen. Brain dead ideas. You know, the Russians really have cojones to be doing something like this, to be taking away nighttime. Now I don't care whether they want to take away their nighttime; even that I worry about. But taking away our nighttime—what
+Yep. Why don't we just turn it all around, huh? A hundred, a hundred satellites, or even hundreds of satellites, each producing light 100 times the brightness of the full moon. That's what the Russians want to do. Maybe we could intentionally melt the ice caps to see what'll happen. Brain dead ideas. You know, the Russians really have cojones to be doing something like this, to be taking away nighttime. Now I don't care whether they want to take away their nighttime; even that I worry about. But taking away our nighttime—what
 
 [00:20:50] Art Bell:  
 right do they have? International line, you're on the air. Hi. Hello there. Going once. Going twice. Gone. West of the Rockies, you're on the air. Hi.
@@ -418,7 +418,7 @@ they want to see massive unrest. I'll show them massive unrest. I'm feeling mass
 Yeah, this it is kind of strange. I'll have to agree. Well, thanks.
 
 [00:31:25] Art Bell:  
-Moscow wants to launch a constellation of several hundred mirrors, each up to 100 times brighter than the full moon. Now, imagine something a hundred times brighter than the full moon. That's pretty damn bright, right?
+Moscow wants to launch a constellation of several hundred mirrors, each up to 100 times brighter than the full moon. Now, imagine something 100 times brighter than the full moon. That's pretty damn bright, right?
 
 [00:31:40] Caller 7 (Jed):  
 Yeah.

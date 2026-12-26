@@ -430,7 +430,7 @@ So that was what people bought, and up until about a year ago, that constituted 
 Sure.
 
 [00:42:37] Gary North:  
-Now, what began happening in the middle of last year was the purchase, as I had recommended to my subscribers, of the tenth ounce coins, and the reason is you get more transactions per ounce, ten times as many. Now you had to pay a slight premium to get that. It was more expensive to buy an ounce of tenth ounce coins than a one-ounce gold coin. You had to pay about 10% more to buy the tenth ounce coins.
+Now, what began happening in the middle of last year was the purchase, as I had recommended to my subscribers, of the tenth ounce coins, and the reason is you get more transactions per ounce, 10 times as many. Now you had to pay a slight premium to get that. It was more expensive to buy an ounce of tenth ounce coins than a one-ounce gold coin. You had to pay about 10% more to buy the tenth ounce coins.
 
 [00:43:15] Art Bell:  
 Gotcha.

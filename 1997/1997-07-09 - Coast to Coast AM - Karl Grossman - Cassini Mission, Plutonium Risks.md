@@ -2351,7 +2351,7 @@ About 45 and a half feet across, and I it has a signature off to the side, which
 Yes,
 
 [02:30:00] Caller 21 (Marianne Koch):  
-And they were telling me that in the signature, or the funny little down graph on the side, that the anomalies that they find when they examine it are about a hundred times more active or more changed than in the actual circle itself.
+And they were telling me that in the signature, or the funny little down graph on the side, that the anomalies that they find when they examine it are about 100 times more active or more changed than in the actual circle itself.
 
 [02:30:19] Art Bell:  
 In the signature.

@@ -1507,7 +1507,7 @@ Antenna. Who knows where it's pointing?
 Oh, of course. Yes. Okay.
 
 [02:07:33] H. Paul Shuch:  
-So there's the problem of repeats. And let's say, let's use the Ohio State Wow! signal as an example. That was detected on August 15th of 1977. They looked again a hundred times. It never repeated. And here's why.
+So there's the problem of repeats. And let's say, let's use the Ohio State Wow! signal as an example. That was detected on August 15th of 1977. They looked again 100 times. It never repeated. And here's why.
 
 [02:07:47] Art Bell:  
 How much of a Wow was it, Doctor?
@@ -1555,7 +1555,7 @@ Yes, it was just off to the side of the hydrogen line, right where we'd hoped a 
 Oh, that's a wow, all right.
 
 [02:09:22] H. Paul Shuch:  
-It sure was, but it didn't repeat, and the reason it didn't repeat is simple. Big Ear, the Ohio State Radio Observatory, saw one millionth of the sky at a given moment. Let's assume that signal was transmitting from a similar antenna that only illuminated one millionth of the sky. What are the chances that the two antennas are pointing at each other simultaneously? And the statistician says that's easy. One part in ten to the sixth squared is one part in ten to the twelfth. That's a trillion to one long shot. Yet we looked a hundred times and it didn't repeat. We hardly looked.
+It sure was, but it didn't repeat, and the reason it didn't repeat is simple. Big Ear, the Ohio State Radio Observatory, saw one millionth of the sky at a given moment. Let's assume that signal was transmitting from a similar antenna that only illuminated one millionth of the sky. What are the chances that the two antennas are pointing at each other simultaneously? And the statistician says that's easy. One part in ten to the sixth squared is one part in ten to the twelfth. That's a trillion to one long shot. Yet we looked 100 times and it didn't repeat. We hardly looked.
 
 [02:09:57] Art Bell:  
 How it was really a serious wow. In other words, if you simply examine the one signal received, what are the odds that it was what we are talking about tonight?
@@ -1711,7 +1711,7 @@ It rules out for us satellite interference because two widely separated stations
 That's right.
 
 [02:22:15] H. Paul Shuch:  
-And now, so let's assume that right now our systems are range limited, and that range limitation is partly because of our computers. Let's say right now we can only see out to a hundred light years, and I'm just pulling that number out of my hat. But if we can only right now see signals out to a hundred light years, 10 years from now, if present trends continue, our computers will be about a thousand times more powerful than they are today. If range is directly related to computer horsepower, then 10 years from now, instead of seeing 100 light years, we should be able to see 100,000 light years, and Art, that's the diameter of the Milky Way galaxy.
+And now, so let's assume that right now our systems are range limited, and that range limitation is partly because of our computers. Let's say right now we can only see out to a hundred light years, and I'm just pulling that number out of my hat. But if we can only right now see signals out to a hundred light years, 10 years from now, if present trends continue, our computers will be about 1,000 times more powerful than they are today. If range is directly related to computer horsepower, then 10 years from now, instead of seeing 100 light years, we should be able to see 100,000 light years, and Art, that's the diameter of the Milky Way galaxy.
 
 [02:22:51] Art Bell:  
 Wow! So keeps getting better. So it's a good time to get in on the ground floor.

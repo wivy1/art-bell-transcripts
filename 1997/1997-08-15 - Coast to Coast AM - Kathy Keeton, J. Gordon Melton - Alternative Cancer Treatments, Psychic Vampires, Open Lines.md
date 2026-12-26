@@ -2092,7 +2092,7 @@ And this is a book that's very, very important to Western culture. It's been tra
 Really.
 
 [01:49:20] J. Gordon Melton:  
-Eighteen times, Dracula has been made into a movie, and there are about 150 movies with Dracula as a character. He's right up there with Tarzan and Sherlock Holmes as the most popular fictional character, and the movies have latched on to.
+18 times, Dracula has been made into a movie, and there are about 150 movies with Dracula as a character. He's right up there with Tarzan and Sherlock Holmes as the most popular fictional character, and the movies have latched on to.
 
 [01:49:41] Art Bell:  
 Why do you think? What accounts for the popularity of movies about vampires?

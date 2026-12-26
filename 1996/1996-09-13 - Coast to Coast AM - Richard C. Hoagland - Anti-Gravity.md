@@ -833,7 +833,7 @@ Little, tiny Life Saver shaped wafer-thin weights, and they supply a series of t
 Correct.
 
 [01:51:07] Richard C. Hoagland:  
-Now, here is the $64 question for everybody all across America tonight. You've got two permanent magnets. The strength of the magnets is on the order of a hundred times the strength of the earth's magnet field. We measured this with lab data.
+Now, here is the $64 question for everybody all across America tonight. You've got two permanent magnets. The strength of the magnets is on the order of 100 times the strength of the earth's magnet field. We measured this with lab data.
 
 [01:51:25] Art Bell:  
 Yes, sir.

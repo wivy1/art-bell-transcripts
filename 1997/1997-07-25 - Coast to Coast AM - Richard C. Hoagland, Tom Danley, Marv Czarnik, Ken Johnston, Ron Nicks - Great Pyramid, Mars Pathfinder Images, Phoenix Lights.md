@@ -812,7 +812,7 @@ Because it seems to be that what we've landed in is the middle of an ancient cit
 I don't see a city.
 
 [01:19:48] Richard C. Hoagland:  
-Well, because it's underneath. It's buried under the floodplain of all the detritus and all the rubble and all the junk that flowed down from the southern highlands when all hell broke loose and these floods, ten thousand times the volume of the water of the Amazon in flood, flowed down across this plain. Now, what was left sticking up out of this flood, out of this boulder this detritus, this sand and mud and gravel and all kinds of other junk that basically settled in this vast river valley. Sticking up a half a mile away, apparently, are the tips of two Cydonia type archeology pyramids. One of them still closed, so we're seeing the exterior facing. That's the left one.
+Well, because it's underneath. It's buried under the floodplain of all the detritus and all the rubble and all the junk that flowed down from the southern highlands when all hell broke loose and these floods, 10,000 times the volume of the water of the Amazon in flood, flowed down across this plain. Now, what was left sticking up out of this flood, out of this boulder this detritus, this sand and mud and gravel and all kinds of other junk that basically settled in this vast river valley. Sticking up a half a mile away, apparently, are the tips of two Cydonia type archeology pyramids. One of them still closed, so we're seeing the exterior facing. That's the left one.
 
 [01:20:37] Art Bell:  
 You're talking about what they're calling the Twin Peaks, right?

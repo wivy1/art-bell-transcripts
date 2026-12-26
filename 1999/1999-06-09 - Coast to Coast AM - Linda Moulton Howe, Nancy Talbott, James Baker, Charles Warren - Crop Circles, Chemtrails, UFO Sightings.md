@@ -895,7 +895,7 @@ And you know something? There to follow up your comment on the changing weather.
 Yes.
 
 [01:13:45] Linda Moulton Howe:  
-It was the June 3rd Nature journal, and I talked with this atmospheric physicist, Drew Shindell, at NASA's Goddard Institute for Space Studies at Columbia University in New York, and his paper that's reprinted in Nature confirms that over the past 30 years, winter temperatures in the Northern Hemisphere have warmed up a full ten times more than the global average increase, which is now about point - almost one degree Fahrenheit, and that means, Art, that the West Coast of the U.S., Canada, and most of Europe now have winters that are a full 10 degrees Fahrenheit warmer than they were in the 1960s.
+It was the June 3rd Nature journal, and I talked with this atmospheric physicist, Drew Shindell, at NASA's Goddard Institute for Space Studies at Columbia University in New York, and his paper that's reprinted in Nature confirms that over the past 30 years, winter temperatures in the Northern Hemisphere have warmed up a full 10 times more than the global average increase, which is now about point - almost one degree Fahrenheit, and that means, Art, that the West Coast of the U.S., Canada, and most of Europe now have winters that are a full 10 degrees Fahrenheit warmer than they were in the 1960s.
 
 [01:14:31] Art Bell:  
 I hear you.

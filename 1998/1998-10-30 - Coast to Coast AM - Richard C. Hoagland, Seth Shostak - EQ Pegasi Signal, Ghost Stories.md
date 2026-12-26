@@ -50,7 +50,7 @@ His name is Paul Dore, D O R E, and if you go to your website to the links that 
 Right.
 
 [00:14:21] Richard C. Hoagland:  
-Number two, he is working with two radio astronomers from the Effelsberg Radio Observatory in Effelsberg, Germany, which is a 300-foot steerable radio telescope. It's 50 feet bigger than Jodrell Bank, which is in England. It's the biggest radio telescope in Europe, and apparently he was able to convince two astronomers there, who prefer at the moment tonight to remain unknown, to confirm his observations. Now their dish is 10 times bigger than the one he was using, which was 30 feet. So the signal will be a hundred times greater. And remember, earlier in the evening when you called me, we had an interesting little discussion about what this might be.
+Number two, he is working with two radio astronomers from the Effelsberg Radio Observatory in Effelsberg, Germany, which is a 300-foot steerable radio telescope. It's 50 feet bigger than Jodrell Bank, which is in England. It's the biggest radio telescope in Europe, and apparently he was able to convince two astronomers there, who prefer at the moment tonight to remain unknown, to confirm his observations. Now their dish is 10 times bigger than the one he was using, which was 30 feet. So the signal will be 100 times greater. And remember, earlier in the evening when you called me, we had an interesting little discussion about what this might be.
 
 [00:15:02] Art Bell:  
 Yes.

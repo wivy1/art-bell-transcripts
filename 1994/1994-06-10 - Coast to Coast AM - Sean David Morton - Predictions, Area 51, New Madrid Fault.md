@@ -282,7 +282,7 @@ It's right up close. We've got a I've got video of the base. I'll send you some 
 I would love it. What about video of craft? What have you got?
 
 [00:27:25] Sean David Morton:  
-I've got a video that was taken with a twelve times lens from about in the middle of valley that was probably hovering seventy five to hundred feet off the ground. From about maybe four miles away.
+I've got a video that was taken with a 12 times lens from about in the middle of valley that was probably hovering seventy five to hundred feet off the ground. From about maybe four miles away.
 
 [00:27:38] Art Bell:  
 All right,

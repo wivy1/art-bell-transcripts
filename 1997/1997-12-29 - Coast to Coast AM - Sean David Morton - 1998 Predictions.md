@@ -887,7 +887,7 @@ Yeah, well, he was never really out anywhere. So, I mean, for all we know, he co
 Yeah, wasn't that some very spooky stuff?
 
 [01:12:31] Sean David Morton:  
-All right. So anyway, getting back to this, what was the last point I wanted to make? Just about the Delphi Associates. Let me just real quick, because we haven't done this for the hour. If anybody wants to get the newsletter, the hotline number is 310-217-7579, 310-217-7579. Newsletter is $50 a year. You know it comes out approximately twelve times a year. I say approximately because it's not like this information comes out of a computer. I have to, you know, I have to think it up and do the research and do whatever. But it's $50 for a 12-issue subscription. You can send it to PRI, which is the Prophecy Research Institute, and very slowly we're at 2207 Hermosa Avenue. That's H-E-R-M-O-S-A. That means beautiful in Spanish, and we're in Hermosa Beach, California 90254.
+All right. So anyway, getting back to this, what was the last point I wanted to make? Just about the Delphi Associates. Let me just real quick, because we haven't done this for the hour. If anybody wants to get the newsletter, the hotline number is 310-217-7579, 310-217-7579. Newsletter is $50 a year. You know it comes out approximately 12 times a year. I say approximately because it's not like this information comes out of a computer. I have to, you know, I have to think it up and do the research and do whatever. But it's $50 for a 12-issue subscription. You can send it to PRI, which is the Prophecy Research Institute, and very slowly we're at 2207 Hermosa Avenue. That's H-E-R-M-O-S-A. That means beautiful in Spanish, and we're in Hermosa Beach, California 90254.
 
 [01:13:29] Art Bell:  
 All right,

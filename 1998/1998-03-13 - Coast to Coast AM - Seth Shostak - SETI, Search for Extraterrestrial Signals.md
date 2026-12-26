@@ -392,7 +392,7 @@ Yeah. Yeah. I mean, you know, minute for minute, the Arecibo telescope is much b
 Twice as good as you have now.
 
 [00:27:56] Seth Shostak:  
-Well, you know, very crudely, you could say, look, it's a thousand feet across. The one we're using now is a hundred and forty feet across, so that's six times the diameter, and what's that's thirty six times the area. So, you know, depending on how you want to look at it, you could say it's thirty six times better, or put it another way, you could hear the same transmitter six times farther away. So,
+Well, you know, very crudely, you could say, look, it's a thousand feet across. The one we're using now is a hundred and forty feet across, so that's six times the diameter, and what's that's 36 times the area. So, you know, depending on how you want to look at it, you could say it's 36 times better, or put it another way, you could hear the same transmitter six times farther away. So,
 
 [00:28:16] Art Bell:  
 Wow.

@@ -2117,7 +2117,7 @@ Right.
 Now, how about this one, Wayne? If that was true, the Russians would have screamed bloody murder.
 
 [01:46:56] Wayne Green:  
-René covered that pretty well in his book. By magic, at that time, we increased our gift of food to Russia by about ten times.
+René covered that pretty well in his book. By magic, at that time, we increased our gift of food to Russia by about 10 times.
 
 [01:47:09] Art Bell:  
 So we bribed them, is what you say.

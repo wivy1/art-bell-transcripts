@@ -3131,7 +3131,7 @@ I've, in fact, I've got the original copy of that at the house.
 A lot of it makes absolute sense. Now, his the way he manifested a solution doesn't make sense, but a lot of the manifesto is makes for very interesting reading, actually.
 
 [02:46:27] Caller 55 (Jeff):  
-Well, this planet is, as far as I'm concerned, a bigger threat to itself than we can ever be to it. I mean, take a look at the Chicxulub asteroid off the Yucatan Peninsula. I mean, that thing was created by a comet strike that rended this planet with a blast ten thousand times greater than the total explosive yield of all the world's nuclear warheads that made one spot. We're not going to go to the stars.
+Well, this planet is, as far as I'm concerned, a bigger threat to itself than we can ever be to it. I mean, take a look at the Chicxulub asteroid off the Yucatan Peninsula. I mean, that thing was created by a comet strike that rended this planet with a blast 10,000 times greater than the total explosive yield of all the world's nuclear warheads that made one spot. We're not going to go to the stars.
 
 [02:46:51] Art Bell:  
 Yeah, that's a big bang, sir. But the danger that we may face. The planet will remain. You know, it's just the planet. It will remain. Whether we remain on it is another question.

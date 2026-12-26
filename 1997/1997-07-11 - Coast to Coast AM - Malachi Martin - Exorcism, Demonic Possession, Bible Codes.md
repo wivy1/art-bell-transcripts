@@ -1499,7 +1499,7 @@ I'm in the low desert. My name is Debbie.
 Okay.
 
 [01:57:50] Caller 7 (Debbie):  
-Doctor Malachi, I believe in both the dark and light, and that they should be together and not split apart like the Catholics have done. And I just wondered, in your studies, I study astrology and not the esoteric kind. And at the time of change, like the one that happened just before Jesus was born, there were big floods for a few years, and about ten times as many years there were droughts. And I wondered if in your studies there has been reference to that, because most of the references were lost when the library was burned at Alexandria.
+Doctor Malachi, I believe in both the dark and light, and that they should be together and not split apart like the Catholics have done. And I just wondered, in your studies, I study astrology and not the esoteric kind. And at the time of change, like the one that happened just before Jesus was born, there were big floods for a few years, and about 10 times as many years there were droughts. And I wondered if in your studies there has been reference to that, because most of the references were lost when the library was burned at Alexandria.
 
 [01:58:25] Malachi Martin:  
 There were, there are references. There's, there is a set of men called the Church Fathers, and they lived between, or between 100 A.D. and 600 A.D. Taken those as cliche dates, and their writings are considered to be very valuable for the for Christianity, and they do speak about such things. They speak about such climactic changes, climatological changes, I should say, and calamities of various kinds with water and earthquakes, and mainly. Floods and volcanoes. They do. You're right.

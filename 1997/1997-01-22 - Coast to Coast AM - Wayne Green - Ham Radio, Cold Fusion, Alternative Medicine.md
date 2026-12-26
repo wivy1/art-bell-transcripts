@@ -773,7 +773,7 @@ That was originally. Now I'm using it on the wrist, and in my booklet, I have a 
 All right.
 
 [00:53:47] Wayne Green:  
-And they're very simple. They're available in kit form. They're even available from several sources in manufactured form, if you don't mind paying ten times as much as the parts.
+And they're very simple. They're available in kit form. They're even available from several sources in manufactured form, if you don't mind paying 10 times as much as the parts.
 
 [00:53:59] Art Bell:  
 Right.

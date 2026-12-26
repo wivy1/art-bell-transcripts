@@ -1007,7 +1007,7 @@ You're right, and it could well be that it's innate in us. I haven't heard that 
 Is that why we only use some portion of our brains?
 
 [01:56:38] Lloyd Pye:  
-Yes, that's why we only use 10% of our brains. Exactly. They had to give us fundamentally their bodies because the creatures of Earth, all primates. Most people aren't aware of this, but all primates have about ten times our relative strength. If you were, for example, to take a male chimpanzee, not a gorilla,
+Yes, that's why we only use 10% of our brains. Exactly. They had to give us fundamentally their bodies because the creatures of Earth, all primates. Most people aren't aware of this, but all primates have about 10 times our relative strength. If you were, for example, to take a male chimpanzee, not a gorilla,
 
 [01:56:56] Art Bell:  
 Right,
