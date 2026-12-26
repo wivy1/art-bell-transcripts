@@ -421,7 +421,19 @@ All right. And your soul is, and we've proven this scientifically over many year
 Wait, wait a minute. You're running too fast. We can weigh the soul?
 
 [00:44:39] Bruce Goldberg:  
-Well, interestingly, there was a man named MacDougall in the early part of the century who did a study where he had people on these. They had, of course, signed permission for this. He had these on these very large analytical balances. When I was studying chemistry, we used to use these very fine balances to measure very small weights of matter, solids. Sure. Well, he had a gigantic version of these analytical balances, and what he did was he had people who were about to die, and they had they give him permission or to allow them to weigh them while they were dying, and what happened was that at the moment of death, upon the expiration, and of course they were hooked up with various you know machines to show when they actually physically crossed to spirit as we call it or clinically died.
+Well, interestingly, there was a man named MacDougall in the early part of the century who did a study where he had people on these. They had, of course, signed permission for this. He had these on these very large analytical balances. When I was studying chemistry, we used to use these very fine balances to measure very small weights of matter.
+
+[00:44:56] Art Bell:  
+Sure.
+
+[00:44:57] Bruce Goldberg:  
+Solids.
+
+[00:44:57] Art Bell:  
+Sure.
+
+[00:44:57] Bruce Goldberg:  
+Well, he had a gigantic version of these analytical balances, and what he did was he had people who were about to die, and they had they give him permission or to allow them to weigh them while they were dying, and what happened was that at the moment of death, upon the expiration, and of course they were hooked up with various you know machines to show when they actually physically crossed to spirit as we call it or clinically died.
 
 [00:45:18] Art Bell:  
 Yes,

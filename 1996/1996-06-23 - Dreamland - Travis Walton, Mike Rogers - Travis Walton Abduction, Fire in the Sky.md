@@ -1370,10 +1370,16 @@ Nah, I got no no no intention of going beyond that.
 When the two of you, I'd like to get your reaction because it's not everybody that has a movie made about their experience. But as you sat, did you get to see it before everybody else?
 
 [01:32:02] Travis Walton:  
-Well, I attended a screening with the actors in Hollywood.
+Well, I attended a screening with the actors
+
+[01:32:06] Art Bell:  
+Uh-huh.
+
+[01:32:06] Travis Walton:  
+In Hollywood.
 
 [01:32:07] Art Bell:  
-Okay,
+Okay.
 
 [01:32:08] Travis Walton:  
 And it was a pretty intense experience.

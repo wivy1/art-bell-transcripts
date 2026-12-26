@@ -1085,16 +1085,22 @@ I don't know. I don't know.
 But as far as the scientific efforts, I believe some of the big agencies in geology have a study going on in Parkfield, California.
 
 [01:54:15] Art Bell:  
-That's right,
+That's right.
 
 [01:54:16] Caller 19 (Ed):  
-And I think that their one of their forecast windows is that an earthquake could occur any time starting back in July.
+And I think that their- one of their forecast windows is that an earthquake could occur any time starting back in July.
 
 [01:54:24] Art Bell:  
 Well, they missed a couple predictions in Parkfield, I believe.
 
 [01:54:28] Caller 19 (Ed):  
-Right, they have. So it's a budding science, and hopefully they'll get better with it.
+Right.
+
+[01:54:28] Art Bell:  
+Mm-hmm.
+
+[01:54:29] Caller 19 (Ed):  
+They have. So it's a budding science, and hopefully they'll get better with it.
 
 [01:54:34] Art Bell:  
 Hopefully, all right. Thank you. Art, today during a newscast on the same station that Mike Reagan comes on, whatever that is. This is from Phoenix. It was announced the old volcano at Mammoth Lake was giving off poison gas, and that they had closed the area to tourists. Did you hear about it? In view of the volcanic action you're talking about in the Atlantic, and the four-plus earthquake in central Japan today, these are certainly quickening things, Elaine. There was also a shaker, a small one, I believe, near Santa Rosa. There's just been a lot of it going on. There's been a whole lot of it going on. So I don't even look. A lot of people try to say, "Well, Art's talking from a religious point of view." No, I'm not. I'm really not, and I'm not ascribing this to a religious occurrence that is ahead, or a scientific one, or anything else, I refuse to do that. I'm simply noting for you, as a talk show host who has been covering this and looking at it and monitoring it very carefully, that it is going on. I'll leave the conclusions about where it's leading and where it's from to all of you. Wildcard line, you're on the air.

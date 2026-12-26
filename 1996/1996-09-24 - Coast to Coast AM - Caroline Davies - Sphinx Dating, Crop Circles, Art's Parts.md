@@ -3032,7 +3032,7 @@ How you doing?
 I just heard you talking about that sexual harassment thing.
 
 [02:52:10] Art Bell:  
-Yeah,
+Yup.
 
 [02:52:11] Caller 45 (Tim):  
 We've gone too far. I mean, it's all well and good to try and protect kids, but you got to realize that sooner or later they have to learn about life.

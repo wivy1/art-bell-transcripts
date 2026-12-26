@@ -921,10 +921,10 @@ Very good.
 And I was very interested in the facts that you received earlier about the big leap to euthanasia against the patient's will.
 
 [01:02:24] Art Bell:  
-Yes,
+Yes.
 
 [01:02:25] Caller 12 (Virginia):  
-I happen to be a registered nurse, and this already has happened.
+I happen to be a registered nurse, and this already has happened. I- and-
 
 [01:02:29] Art Bell:  
 I'm sure it has. There have been nurses arrested for what amounts to murder.

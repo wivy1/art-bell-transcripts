@@ -2522,10 +2522,16 @@ I know. Well, getting on to my topic, have you ever heard Ed Dames before? Well,
 The answer is yes, I have.
 
 [02:17:10] Caller 33 (Mitch):  
-No, no, no, no. I didn't mean. I wasn't finished with yet. Comma. Have you ever heard him before this conversation that you had with him say what he did about the Bible, the biblical prophetical layout being right on?
+No, no, no, no. I didn't mean. I wasn't finished with yet. Comma. Have you ever heard him before this conversation that you had with him say what he did about the Bible, the biblical prophetical layout
+
+[02:17:25] Art Bell:  
+No.
+
+[02:17:25] Caller 33 (Mitch):  
+Being right on?
 
 [02:17:26] Art Bell:  
-No,
+No.
 
 [02:17:27] Caller 33 (Mitch):  
 I hadn't either, and so I was a bit taken aback by that because I remember you had him on about six or eight months ago, and you had him on back to back with another fellow that was from Texas or someplace.

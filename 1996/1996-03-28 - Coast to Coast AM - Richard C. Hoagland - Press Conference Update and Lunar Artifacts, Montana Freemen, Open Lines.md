@@ -905,16 +905,28 @@ What did I do wrong?
 Carter and Clinton. They were replaced by Carter and Clinton.
 
 [01:17:03] Caller 7 (Brian):  
-Well, I'm saying there was Nixon and Reagan, yeah, who were in turn replaced by Ford and Bush.
+Well, I'm saying there was Nixon and Reagan.
+
+[01:17:05] Art Bell:  
+Yeah.
+
+[01:17:05] Caller 7 (Brian):  
+Who were in turn replaced by Ford and Bush.
 
 [01:17:08] Art Bell:  
-Yes,
+Yes.
 
 [01:17:09] Caller 7 (Brian):  
 And then they were in turn replaced by Carter and Clinton.
 
 [01:17:13] Art Bell:  
-No, that's true. Carter did not replace Bush.
+No, uh-
+
+[01:17:14] Caller 7 (Brian):  
+That's true.
+
+[01:17:15] Art Bell:  
+Carter did not replace Bush.
 
 [01:17:17] Caller 7 (Brian):  
 No, I'm saying that. No, I know, I know. I said, God, he got me confused now. I thought I got it right.

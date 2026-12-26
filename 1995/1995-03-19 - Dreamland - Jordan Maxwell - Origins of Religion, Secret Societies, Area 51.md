@@ -1140,10 +1140,10 @@ Hello, Art. I agree with a lot of the points that are being made by by your gues
 All right, well, I'm hearing echo on you for some reason.
 
 [01:30:04] Caller 17:  
-Yeah,
+Oh, really?
 
 [01:30:05] Art Bell:  
-You're a 32nd-degree Mason?
+Yeah. You're a 32nd-degree Mason?
 
 [01:30:07] Caller 17:  
 Yes. And one point that I would like to make is that, as like a hammer, a hammer can be used to build or destroy, and religion and so many of these societies have been used for either good or bad.

@@ -739,7 +739,7 @@ Well, towards actually, we're heading to Gulf Breeze. Gulf Breeze, visit a coupl
 Right,
 
 [00:33:29] Vance Davis:  
-And we're told in the prophecies that gun laws would be passed, that other rights would be taken, that all this stuff would be taken away. In my mind, I felt we had a domestic enemy working within the government, and I wanted to be. We wanted to make an impact to let people know that things were going on, or things could go on, that weren't right.
+And we're told in the prophecies that gun laws would be passed, that other rights would be taken, that all this stuff would be taken away. In my mind, I felt we had a domestic enemy working within the government, and I wanted to be- I want- we wanted to make an impact to let people know that things were going on, or things could go on, that weren't right.
 
 [00:33:52] Art Bell:  
 All right, why couldn't you do that from Germany?
@@ -2871,7 +2871,7 @@ Well, okay. When I was 11 years old, I got a ham radio license, and I had to tak
 Yes,
 
 [01:56:20] Caller 20 (Chris):  
-And I found listening to shortwave and also to ham radio, that the propagation at certain times of the night, certain times of the day, and it varied over an 11-year cycle.
+And I found listening to shortwave and also to ham radio, that the propagation at certain times of the night, certain times of the day, and it varied over an 11-year cycle, would-
 
 [01:56:36] Art Bell:  
 That is correct.

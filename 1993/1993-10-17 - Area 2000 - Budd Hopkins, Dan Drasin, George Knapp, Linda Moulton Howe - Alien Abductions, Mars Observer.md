@@ -1063,10 +1063,16 @@ Bye bye.
 Yeah, really, really a good idea. Two clocks. Is- have you ever tried something like this before? Have you heard a similar story to that?
 
 [01:25:38] Budd Hopkins:  
-Well, there are a lot of anomalies around clocks for some reason in these cases. I recently was aware that there was an abduction in someone's apartment, and the clocks in the bedroom were flashing as if they had you know been on electricity had failed.
+Well, there are a lot of anomalies around clocks for some reason in these cases. I recently was aware that there was an abduction in someone's apartment, and the clocks in the bedroom were flashing as if they had, you know-
+
+[01:26:03] Art Bell:  
+Been unplugged.
+
+[01:26:03] Budd Hopkins:  
+Electricity had failed.
 
 [01:26:04] Art Bell:  
-Right,
+Right.
 
 [01:26:05] Budd Hopkins:  
 And yet there was no power outage in the rest of the house, and none of the other clocks are doing no no power outage anywhere around in the neighborhood. Just- just the bedroom from which the person was evidently taken, this sort of thing happens frequently.
