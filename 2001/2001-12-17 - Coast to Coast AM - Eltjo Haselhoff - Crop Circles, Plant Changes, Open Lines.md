@@ -995,10 +995,16 @@ What about residual effects measured? Radiation? I've heard of electrostatic cha
 That is right. People tend to monitor these formations with electrostatic voltmeters. Personally, I believe I've never done it myself because I think it is a very difficult experiment to perform. Because if you're in a particularly in the summertime, when you're in a wheat field, I mean, there's a tremendous amount of electrostatic energy anyway. There's this these dry sort of straw-like stems. There's the wind blowing over it. There's all the atmospheric things. I can imagine that if you measure electrostatic potential, you will always measure something, and it will be very difficult to distinguish anything unnatural from the chaos of electrostatic energy that's around everywhere.
 
 [01:47:11] Art Bell:  
-All right, professor. Hold on. We're at the bottom of the hour once again, so we'll take a quick break.
+All right, professor.
 
-[01:47:15] Eltjo Haselhoff:  
-In this case, it was many many times normal background.
+[01:47:12] Eltjo Haselhoff:  
+So-
+
+[01:47:12] Art Bell:  
+Hold on. We're at the bottom of the hour once again, so we'll take a quick break.
+
+[01:47:15] Art Bell:  
+In this case, it was many, many times normal background.
 
 [01:47:21] Art Bell:  
 From the high desert, this is Coast to Coast AM.

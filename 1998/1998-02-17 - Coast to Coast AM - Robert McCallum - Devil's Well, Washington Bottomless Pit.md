@@ -299,7 +299,13 @@ That really doesn't make sense. And they got the line down how far again without
 Down to sea level, which is above 1,800 feet.
 
 [00:10:47] Art Bell:  
-God. How- do you know how they did that offhand? Did they attach a weight to- you know, in Mel's hole they used a monofilament line, a fishing line-
+God. How- do you know how they did that offhand? Did they attach a weight to-
+
+[00:10:52] Robert McCallum:  
+I don't- I don't-
+
+[00:10:52] Art Bell:  
+You know, in Mel's hole they used a monofilament line, a fishing line-
 
 [00:10:56] Robert McCallum:  
 Right.

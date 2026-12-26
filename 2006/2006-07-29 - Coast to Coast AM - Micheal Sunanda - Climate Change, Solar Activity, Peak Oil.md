@@ -884,7 +884,19 @@ Yes, and I'm very thankful for that question. In Eugene, Oregon, and Portland, a
 Well, let's talk about the domes for just a moment. I'm hearing something in the background there. What is it about the domes that specifically makes them so efficient, Michael?
 
 [01:54:43] Micheal Sunanda:  
-Well, they're based on a sphere of triangles, and it goes back to the platonic solids. And Da Vinci also was did a few things with the designs of platonic solids. The triangle is the strongest structure in the universe. You could argue that a sphere, like a real sphere, is very strong. But nature doesn't make many many real spheres. Nature makes more egg-shaped things and tetrahedrons. If you look at tetrahedrons, which is your basic three-sided pyramid, not a four-sided pyramid, a three-sided pyramid with a base, it is by far the strongest structure. And if you look at a building that's square, they're not inherently strong. They have to put triangles in the corners to make them strong. So your corners of the buildings are buttressed by triangles and tetrahedrons, and the dome itself is like a bubble, that's very rigid, but yet will somehow flex when the wind or earthquakes hit it. And that's why the military got it in the '50s and have been using it. And the hippies have been using these structures. They're pretty much against building codes in the cities. There are a few cities actually. They did bring the domes up to code in Eugene and a few cities where they were very aware. But the people have to be aware and willing to analyze what is efficiency and what is...
+Well, they're based on a sphere of triangles, and it goes back to the platonic solids. And Da Vinci also was did a few things with the designs of platonic solids. The triangle is the strongest structure in the universe. You could argue that a sphere, like a real sphere, is very strong. But nature doesn't make many many real spheres.
+
+[01:55:09] Art Bell:  
+No, it doesn't.
+
+[01:55:09] Micheal Sunanda:  
+Nature makes more egg-shaped things-
+
+[01:55:11] Art Bell:  
+Mm-hmm.
+
+[01:55:11] Micheal Sunanda:  
+and tetrahedrons. If you look at tetrahedrons, which is your basic three-sided pyramid, not a four-sided pyramid, a three-sided pyramid with a base, it is by far the strongest structure. And if you look at a building that's square, they're not inherently strong. They have to put triangles in the corners to make them strong. So your corners of the buildings are buttressed by triangles and tetrahedrons, and the dome itself is like a bubble, that's very rigid, but yet will somehow flex when the wind or earthquakes hit it. And that's why the military got it in the '50s and have been using it. And the hippies have been using these structures. They're pretty much against building codes in the cities. There are a few cities actually. They did bring the domes up to code in Eugene and a few cities where they were very aware. But the people have to be aware and willing to analyze what is efficiency and what is...
 
 [01:56:08] Art Bell:  
 Okay. Are there advantages to them, Michael, that go beyond action? You know, physical strength. Not that that's a minor matter; it's a big matter. But anything that goes beyond that?

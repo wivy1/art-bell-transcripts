@@ -661,7 +661,13 @@ Absolutely true. Yes, there are two problems I think with the internet now, I'm 
 Oh, as am I.
 
 [01:41:18] Nick Pope:  
-It's done many, many good things, of course. But the two problems, which will be familiar to you and all your listeners, I'm sure. Firstly, is just the you know the signal to noise ratio, the amount of just bogus information, false claims, forged documents, etc., etc. It's just phenomenal. And secondly, as you say, just the hatred, the abuse, the jealousy. The trouble is that the internet has given a voice to people who previously would never and should never have been published, and you know everyone can be king of the castle, or so they think.
+It's done many, many good things, of course. But the two problems, which will be familiar to you and all your listeners, I'm sure. Firstly, is just the you know the signal to noise ratio, the amount of just bogus information, false claims, forged documents, etc., etc.
+
+[01:41:44] Art Bell:  
+Oh yes.
+
+[01:41:44] Nick Pope:  
+It's just phenomenal. And secondly, as you say, just the hatred, the abuse, the jealousy. The trouble is that the internet has given a voice to people who previously would never and should never have been published, and you know everyone can be king of the castle, or so they think.
 
 [01:42:05] Art Bell:  
 Mm-hmm.
