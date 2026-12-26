@@ -430,16 +430,16 @@ Right.
 So I'm, I'm, you know, I was watching Talkback Live on CNN yesterday, and they were trying to feed us this crap. Compassion, my tail end. The compassion we ought to be feeling is for our own people.
 
 [00:40:22] Caller 5 (Chris):  
-Correct. She made the comment of why did he have to do this, especially at Christmas time? Don't she know that they're tearing families apart? And a little light bulb just lit up above my head, and it dawned on me, well, that President Clinton, you know, I believe he is a communist, and they really the Communist Manifesto doesn't really protect families; they protect individuals. So he wants he's
+Correct. She made the comment of why did he have to do this, especially at Christmas time? Don't she know that they're tearing families apart? And a little light bulb just lit up above my head, and it dawned on me, well, that President Clinton, you know, I believe he is a communist, and they really the Communist Manifesto doesn't really protect families; they protect individuals. So he wants to disrupt the families.
 
 [00:40:48] Art Bell:  
-Not The families, sir.
+He's not- sir, sir.
 
-[00:40:50] Caller 5 (Chris):  
-He's
+[00:40:51] Caller 5 (Chris):  
+Yeah.
 
 [00:40:51] Art Bell:  
-Not. He's not a communist.
+He's not. He's not a communist.
 
 [00:40:52] Caller 5 (Chris):  
 Well, then he wants to disrupt the families.

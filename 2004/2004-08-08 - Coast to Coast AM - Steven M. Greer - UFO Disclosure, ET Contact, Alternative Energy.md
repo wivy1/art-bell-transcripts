@@ -962,16 +962,16 @@ Right. Take care. From the cell phone. East of the Rockies, you're on the air, C
 Hey, Art.
 
 [00:40:15] Art Bell:  
-Hey,
+Hey.
 
 [00:40:15] Caller 12 (Iris):  
-Iris, calling from Howard Beach, New York City.
+This is Iris, calling from Howard Beach, New York City.
 
 [00:40:18] Art Bell:  
 Ah, New York City, yes, sir.
 
 [00:40:20] Caller 12 (Iris):  
-Yes.
+Yes, I'm-
 
 [00:40:20] Art Bell:  
 77 WABC.
@@ -983,13 +983,13 @@ That's correct.
 Yes.
 
 [00:40:24] Caller 12 (Iris):  
-I just want to let you know, I also saw one of those large black triangular UFOs.
+I just want to let you know, I also saw one of those large black triangular UFOs here in Manhattan
 
-[00:40:28] Caller 12 (Iris):  
-Here in
+[00:40:29] Art Bell:  
+Ah.
 
 [00:40:29] Caller 12 (Iris):  
-Manhattan five years or six years ago.
+Five years or six years ago.
 
 [00:40:32] Art Bell:  
 Now I see in Manhattan. How many people live in Manhattan?
@@ -1013,10 +1013,28 @@ Well, I was just walking down Eighth Avenue at about 11:05 p.m. and this crazy g
 I've seen those guys in Manhattan.
 
 [00:40:55] Caller 12 (Iris):  
-Yep, there's plenty of them. And he said, "Me." He says, "Look." Yeah, he yells at me while he doesn't yell. He just says, "Look," and he points his finger up in the sky. Yes. And I said, "Okay, why? What are you looking at?"
+Yep.
+
+[00:40:55] Art Bell:  
+Yeah.
+
+[00:40:55] Caller 12 (Iris):  
+There's plenty of them. And he said, "Me."
+
+[00:40:57] Art Bell:  
+He says, "Look!"
+
+[00:40:58] Caller 12 (Iris):  
+Yeah, he yells at me. Well, he doesn't yell. He just says, "Look," and he points his finger up in the sky.
+
+[00:41:02] Art Bell:  
+Yes.
+
+[00:41:03] Caller 12 (Iris):  
+And I said, "Okay, why? What are you looking at?"
 
 [00:41:05] Art Bell:  
-Huh.
+Uh-huh.
 
 [00:41:05] Caller 12 (Iris):  
 He said, "No, look again." And there, in the sky, what? And you could barely make it out because it was very dark where it was flying. It was, you know, some cloud cover, and I had the Empire State Building in view, so it gave me kind of a sense of how big this thing was.
