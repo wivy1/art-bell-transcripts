@@ -1169,7 +1169,7 @@ And Zahi Hawass is going to say that's a lot of nonsense, that we've dug up, you
 And we've got, as a matter of fact, he's got further proof in the burial ground of those who built it. You know, I was there
 
 [02:09:43] Boris Said:  
-20,000 workers. That's let's say that conservatively that's fifteen thousand loads of bread a day.
+20,000 workers. Let's say that conservatively that's 15,000 loaves of bread a day.
 
 [02:09:51] Art Bell:  
 Yeah, yeah, but you know, even Zahi will admit, workers or not, he doesn't have a clue how they were how the stones were actually moved. He showed how they could be split.

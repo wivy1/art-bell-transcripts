@@ -2093,7 +2093,13 @@ Right about 1:32 o'clock our time. I mean, Art, it looked like a Hollywood openi
 Well, in today's society, you might suggest it was, and people would believe it. Hollywood did it.
 
 [02:45:51] Caller 26:  
-Well, I can imagine what would happen if some of our ancient ancestors had seen that. That's true. So it was. I mean, I just stood there for a half hour and just watched it. It's about 10 degrees out there too.
+Well, I can imagine what would happen if some of our ancient ancestors had seen that.
+
+[02:45:57] Art Bell:  
+That's true.
+
+[02:45:57] Caller 26:  
+So it was. I mean, I just stood there for a half hour and just watched it. It's about 10 degrees out there too.
 
 [02:46:03] Art Bell:  
 Do you happen to recall, Father Martin?
@@ -2102,10 +2108,10 @@ Do you happen to recall, Father Martin?
 Yes.
 
 [02:46:09] Art Bell:  
-Do you remember what he said about seven to ten days or so, something in the skies? Watch it. Correct.
+Do you remember what he said about seven to ten days or so, something in the skies? Watch for it.
 
-[02:46:15] Caller 26:  
-And I don't know if that's it because, quite simply, it could have been that part of that flare that we're supposed to go through from the sun.
+[02:46:14] Caller 26:  
+Correct. And I don't know if that's it because, quite simply, it could have been that part of that flare that we're supposed to go through from the sun.
 
 [02:46:21] Art Bell:  
 Oh, it probably was.

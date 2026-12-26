@@ -80,7 +80,7 @@ Let me tell you something else. You once said talking to me is like opening a bo
 No, I do remember. You're wrong. I remember you. I remember putting down my lunch, and I think I was carrying a thermos, and I put that down too.
 
 [00:17:58] Caller 1:  
-Yeah, you thought I was going to put my hand, I was going to clip you on or something.
+Yeah, you thought I was going to put my hand, I was going to clip you one or something.
 
 [00:18:02] Art Bell:  
 Yeah, no, I remember.
@@ -92,16 +92,22 @@ Well, bless your cotton pickin' heart. You've been around a time or two since th
 I'm afraid to ask, but let's ask. How old?
 
 [00:18:16] Caller 1:  
-Should I tell him? My maniacal laughter. Well, one third into the next 365 days, the 20th of October next, I will be how old? Four months ago. Four months ago, ten days and fourth of March, the 14th.
+Should I tell him? My maniacal laughter. Well, one third into the next 365 days, the 20th of October next, I will be how old? Four months ago.
+
+[00:18:32] Art Bell:  
+All right.
+
+[00:18:33] Caller 1:  
+Four months ago, ten days and fourth of March, the 14th.
 
 [00:18:37] Art Bell:  
 All right, you're going to have to give it to me. We don't have a lot of time. So, how old?
 
 [00:18:41] Caller 1:  
-95. 90. I'm 94. 94,
+95. 90- I'm 94.
 
 [00:18:43] Art Bell:  
-And you're going to be 95. Well, all right. Congratulations, and a happy birthday too. Yes, I do recall. Apparently, my memory is quite good. That's a very, very long time ago. And that man is right. He somehow or another got through the a door that is normally closed, and went to. He raised his hand in a way that just didn't look friendly. And nevertheless, I put everything down, shook hands with him, and gave him a tour of the radio station at that time, KDWN in Las Vegas, my alma mater for about a decade.
+94, and you're going to be 95. Well, all right. Congratulations, and a happy birthday too. Yes, I do recall. Apparently, my memory is quite good. That's a very, very long time ago. And that man is right. He somehow or another got through the a door that is normally closed, and went to. He raised his hand in a way that just didn't look friendly. And nevertheless, I put everything down, shook hands with him, and gave him a tour of the radio station at that time, KDWN in Las Vegas, my alma mater for about a decade.
 
 Boy, I was there a long, long time, and that's actually KDWN is where the change that produced present day Coast to Coast took place. That would be worth writing about. When I decided that we had talked about politics one time too many, 365 days minus an occasional Sunday, we talked about politics, and it just got to the point where I couldn't handle it anymore. I just couldn't handle it anymore, and so I thought, what's going to happen if we just throw everything out the window and start talking about you know the paranormal? I've always been fascinated by the paranormal, and I thought, what the- let's just throw it all out the window and start talking about the paranormal. And I did, and oh boy, did they scream bloody murder! And I mean bloody murder! Until the ratings came in, then they scratched their head real hard, went away for a while, were quiet, came back, and said, "Good boy." I'm Art Bell.
 

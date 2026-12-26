@@ -3545,13 +3545,25 @@ To be honest, and I was talking about this a little earlier. I think this before
 In the New York Post article, it says you will have spent about a quarter million dollars, about $250,000. Is that still a realistic figure, or-
 
 [03:26:12] Brian Walker:  
-Yes and no. The budget's gone up a bit. For instance, I had never really put in the you know going to Russia. The couple trips I've made to Russia has been you know training in the sense of getting me used to certain situations, and I hadn't really given that a whole lot of thought. I've probably got that about that much into it right now, and we'll probably spend about half again that much. I expect to probably have speed of four hundred thousand into it.
+Yes and no. The budget's gone up a bit. For instance, I had never really put in the you know going to Russia. The couple trips I've made to Russia has been you know training in the sense of getting me used to certain situations, and I hadn't really given that a whole lot of thought. I've probably got that about that much into it right now, and we'll probably spend about half again that much.
+
+[03:26:39] Art Bell:  
+I thought so.
+
+[03:26:39] Brian Walker:  
+I expect to probably have three to four hundred thousand into it.
 
 [03:26:41] Art Bell:  
 I see. Larry in Santa Clara asks via computer, "Art, at what minimum altitude would Brian call the launch a success?"
 
 [03:26:52] Brian Walker:  
-I mean, if I went to a certain point and came back. Yes. Well, I'll tell you what. If I launched this thing and it actually went up and only went to, well, I would call it a success if I got 35 miles high and come back. I will call it a. I'm trying to think of a word that would be not success, but not anything close to failure. If this thing goes 20 miles high, I'm going to be probably just exactly as thrilled as I'd be if it went 35, and I'd probably feel the same way if it went 10 miles, and if the thing went up 5,000 feet, and I still managed to make it down safely and walk away, I probably have just as much of a feeling of pride as if I'd gone the full distance.
+I mean, if I went to a certain point and came back?
+
+[03:26:56] Art Bell:  
+Yes.
+
+[03:26:57] Brian Walker:  
+Well, I'll tell you what. If I launched this thing and it actually went up and only went to, well, I would call it a success if I got 35 miles high and come back. I will call it a. I'm trying to think of a word that would be not success, but not anything close to failure. If this thing goes 20 miles high, I'm going to be probably just exactly as thrilled as I'd be if it went 35, and I'd probably feel the same way if it went 10 miles, and if the thing went up 5,000 feet, and I still managed to make it down safely and walk away, I probably have just as much of a feeling of pride as if I'd gone the full distance.
 
 [03:27:39] Art Bell:  
 Is there any chance that you could go significantly higher than you think you're going to go? In other words, that without a full bore test, what if you went a lot higher than you thought?
