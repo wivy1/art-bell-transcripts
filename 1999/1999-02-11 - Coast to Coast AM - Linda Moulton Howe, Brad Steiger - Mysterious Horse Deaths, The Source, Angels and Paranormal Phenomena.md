@@ -1341,13 +1341,13 @@ So am I. So am I. So am I, Brad. All right. So there you have it, folks.
 Good morning. How can you not hear this without being reminded of that great silent ballet in space? How can you not hear this without being reminded of those apes dancing about that obelisk and the intervention that may indeed have occurred? I know, I know, it's heresy, but it sure could have happened. All right, back now to Brad Steiger. I'm Art Bell, and Brad, yeah, I'm going to give you a stab at answering this if you can. Okay. Why do you think that all of the things that we covered in our book are of so much more intense interest to the public today, as opposed to just ten years ago or twenty years ago? This kind of book would have never made it out of the chute 10 or 20 years ago, and yet. Today, it's is it's absolutely. You know, I just don't know what to say about it. I mean, the amount of interest is unexplained, or inexplicable, or maybe it isn't. Maybe there is a way to explain the amount of interest in what in the things that we have written about in here. Why why the sudden change?
 
 [02:02:37] Brad Steiger:  
-I think it's one of those. Certainly, there's been a lot of media attention. The Y two K problem has accentuated the fact that maybe something that we have created, a Frankenstein monster of our own, is about to turn on us. We found that nature. We thought we were the lords of the planet for certain, and now we see that weather we can't control it. You realize. Oh, what am I talking to? Of course, you realize that there were more deaths caused by natural disasters last year than any time in the last century. I'm
+I think it's one of those. Certainly, there's been a lot of media attention. The Y two K problem has accentuated the fact that maybe something that we have created, a Frankenstein monster of our own, is about to turn on us. We found that nature. We thought we were the lords of the planet for certain, and now we see that weather we can't control it. You realize. Oh, what am I talking to? Of course, you realize that there were more deaths caused by natural disasters last year than any time in the last century.
 
 [02:03:20] Art Bell:  
-intensely aware of it, yes,
+I'm intensely aware of it, yes.
 
 [02:03:22] Brad Steiger:  
-and all of these things-the volcanisms that are beginning, the earthquakes that are beginning-all these things are showing us that we are not in control. There are forces unseen That are natural forces that, in comparison, we're nothing but puny little little digits. We are focusing on this and realizing this, and then of course throwing in the mixture of many people's religious thoughts.
+And all of these things-the volcanisms that are beginning, the earthquakes that are beginning-all these things are showing us that we are not in control. There are forces unseen That are natural forces that, in comparison, we're nothing but puny little little digits. We are focusing on this and realizing this, and then of course throwing in the mixture of many people's religious thoughts.
 
 [02:04:02] Art Bell:  
 Yes,
@@ -1446,10 +1446,10 @@ Who's a kind of a fundamentalist mainstream kind of guy.
 Yeah, well,
 
 [02:14:02] Art Bell:  
-Yes. And he said that it is his view that those who have lived to see the formation of the nation of Israel will be the generation that will see the beginning of the end of it all. That that would be us. That
+Yes. And he said that it is his view that those who have lived to see the formation of the nation of Israel will be the generation that will see the beginning of the end of it all. That that would be us.
 
 [02:14:26] Brad Steiger:  
-would be us.
+That would be us.
 
 [02:14:27] Art Bell:  
 So I guess, you know, when I'm talking about what are your expectations for the next millennium, I guess I was asking whether you think this great, whatever it is that's coming, some people say it's something coming back. A lot of people say that something coming. There is something coming back. Whether we'll get to see it in our lifetimes?
@@ -1524,13 +1524,13 @@ That's a great title.
 Yeah, they made it into the one with Harrison Ford that has entirely different. Oh, anyway, as you know, I'm not. You had to help me so I could get my email to return. I mean, this is a brave new world for me, and I'm fascinated by it. I'm a little frightened by it. I guess when something has self-awareness, when something has self-consciousness, that that raises. I mean, that's one of the definitions, of course. And it seems to me that it's still, boy, I don't know. Those are questions, I guess, for theologians of the next century.
 
 [02:19:59] Art Bell:  
-Yeah, if the computer could feel jealousy, it could feel. It gets
+Yeah, if the computer could feel jealousy, it could feel-
 
 [02:20:02] Brad Steiger:  
-that far. I mean, I
+If it gets that far. I mean, I-
 
 [02:20:05] Art Bell:  
-anger.
+Anger.
 
 [02:20:06] Brad Steiger:  
 Yeah, yeah.
@@ -1698,16 +1698,25 @@ They did.
 They had a guy from Lick Observatory.
 
 [02:28:13] Art Bell:  
-Ah, I told you,
+Ah, I told you.
 
 [02:28:14] Caller 2 (Dave):  
-right? The obligatory astronomer comes out and says, "Well, we, you know, there there is a meteor shower scheduled this month, and and but but this thing was moving really slow, and then well, that happened. I think in 1970 we had one. Yeah, okay. Anyway, this was
+Right. The obligatory astronomer comes out and says,
+
+[02:28:16] Art Bell:  
+That's right.
+
+[02:28:17] Caller 2 (Dave):  
+"Well, we, you know, there there is a meteor shower scheduled this month, and and but but this thing was moving really slow, and then well, that happened. I think in 1970 we had one." Yeah, okay. Anyway-
 
 [02:28:30] Brad Steiger:  
-the advanced scout for the meteor shower.
+This was the advanced scout for the meteor shower.
+
+[02:28:32] Caller 2 (Dave):  
+Yeah.
 
 [02:28:32] Art Bell:  
-Yeah, I really love this. I mean, how how how can they possibly call these things meteors until they find them.
+I really love this. I mean, how how how can they possibly call these things meteors until they find them.
 
 [02:28:40] Caller 2 (Dave):  
 Exactly.

@@ -1994,22 +1994,28 @@ I just think this is kind of appalling about the.
 Kind of appalling.
 
 [02:59:09] Caller 36 (Terry):  
-Yeah. Kind
+Yeah.
 
 [02:59:10] Art Bell:  
-of appalling.
+Kind of appalling.
 
 [02:59:10] Caller 36 (Terry):  
-That's kind of a major understatement,
+That's kind of a major understatement there.
 
 [02:59:12] Art Bell:  
-there. Yeah, it sure is.
+Yeah, it sure is.
 
 [02:59:15] Caller 36 (Terry):  
-What happened to our checks and balance system of?
+What happened to our checks and balance system of the Constitution?
 
 [02:59:21] Art Bell:  
-Constitution. Yeah, that's a good question too. The Constitution, somewhere in there, I'm sure it says the government should not gas without notification its people.
+Yeah, that's a good question too.
+
+[02:59:24] Caller 36 (Terry):  
+Yeah.
+
+[02:59:25] Art Bell:  
+The Constitution, somewhere in there, I'm sure it says the government should not gas without notification its people.
 
 [02:59:33] Caller 36 (Terry):  
 Yeah. I was just wondering if how how could someone go through legal means of trying to do something about that?
@@ -2105,10 +2111,28 @@ Ah, that's me.
 Art, I hate to make your morning here, but the topic here that you've had about gassing American citizens, unfortunately, it's been done before.
 
 [03:04:01] Art Bell:  
-I know that I know that there was an experiment in San Francisco, for example. I know about that. Well, but I mean, these are things that the government has come forward and admitted to. As in, here's what we did in the past. It was horrible. Hazel O'Leary did some more of it, right? Right. But we've never exactly set it down in some sort of some sort of U.S. code that that we can do
+I know that I know that there was an experiment in San Francisco, for example.
+
+[03:04:06] Caller 38:  
+Mm-hmm.
+
+[03:04:06] Art Bell:  
+I know about that.
+
+[03:04:08] Caller 38:  
+Well,
+
+[03:04:08] Art Bell:  
+But I mean, these are things that the government has come forward and admitted to. As in, here's what we did in the past. It was horrible. Hazel O'Leary did some more of it, right?
+
+[03:04:17] Caller 38:  
+Right.
+
+[03:04:19] Art Bell:  
+But we've never exactly set it down in some sort of some sort of U.S. code that that we can do it.
 
 [03:04:28] Caller 38:  
-it. Right. Well, that that's what amazes me. That I read two years ago in the Kansas City Star, that the cities of Minneapolis, St. Paul, and the city of St. Louis in 1963 was actually sprayed with a nerve agent, and it was just a little article in the one of the weekend stars. I don't know, you know, the exact publication, but it was either a UPI or Associated Press story, and I was shocked. And but now to hear that there's actually a code and a law that allows them to do it, I mean, just it just blows me away enough to get up in the morning to call you at five o'clock in the morning on your show and say, you know, enough is enough here.
+Right. Well, that that's what amazes me. That I read two years ago in the Kansas City Star, that the cities of Minneapolis, St. Paul, and the city of St. Louis in 1963 was actually sprayed with a nerve agent, and it was just a little article in the one of the weekend stars. I don't know, you know, the exact publication, but it was either a UPI or Associated Press story, and I was shocked. And but now to hear that there's actually a code and a law that allows them to do it, I mean, just it just blows me away enough to get up in the morning to call you at five o'clock in the morning on your show and say, you know, enough is enough here.
 
 [03:05:10] Art Bell:  
 Well, I'm not sure there's any going back. I'm I think that frankly, we're past the point of no return. Really, I do.
@@ -2135,10 +2159,10 @@ Oh yes.
 Listen, just very quickly, I wanted to say like three things. Cayenne pepper, I have found, is really good for circulation and for temporary relief of numbness in extremities. It can be very helpful if you just take a little cayenne pepper and drink it in water.
 
 [03:06:01] Art Bell:  
-Well, it'll get. So
+Well, it'll get-
 
 [03:06:01] Caller 39 (Paul):  
-that's helped me personally.
+So that's helped me personally.
 
 [03:06:03] Art Bell:  
 One way or the other, it'll get you going,
@@ -2147,10 +2171,10 @@ One way or the other, it'll get you going,
 right? And I just wanted to say that I hope that that the people that I cannot trust what I hear on the news, and I just want everybody to know that you just cannot trust the news media. It's just not telling you the truth about what's happening. And I just appreciate the truth, and I think the truth is something that we as Americans have to stand up for.
 
 [03:06:26] Art Bell:  
-Well, what you
+Well, what you got to do-
 
 [03:06:26] Caller 39 (Paul):  
-got to do. I appreciate your show so much, and there was one other thing I wanted to say if I can remember.
+And that's why I appreciate your show so much, and there was one other thing I wanted to say if I can remember.
 
 [03:06:32] Art Bell:  
 What what what you got to do is just generally find somebody like me who doesn't give a damn.
@@ -2384,10 +2408,16 @@ Ah, hi, Art. This is Mike in Reno.
 Hello, Mike.
 
 [03:21:14] Caller 44 (Mike):  
-Yeah, God, I just heard about that DOD
+Yeah, God, I just heard about that DOD thing. That, was it fifty? What was the year?
 
-[03:21:18] Art Bell:  
-thing. That was it, fifty. What was the year? Fifty USC S fifteen twenty. There's a link from our web page. You can go read it at the Cornell Law Library.
+[03:21:21] Art Bell:  
+Fifty USC S fifteen twenty.
+
+[03:21:25] Caller 44 (Mike):  
+Gosh.
+
+[03:21:26] Art Bell:  
+There's a link from our web page. You can go read it at the Cornell Law Library.
 
 [03:21:29] Caller 44 (Mike):  
 Ah, I remember about five years ago, I was really active about all these conspiracy things, and after listening to your program for about three years, I kind of calmed down and, you know, started to believe. Well, maybe it's not that bad. And then you hear something like this.
@@ -2525,25 +2555,25 @@ Was that was that you? You hear the beating of wings when you're asleep or almos
 No, not it. It no. This has actually happened about maybe five or six times over the last 10 years.
 
 [03:25:29] Art Bell:  
-Have you on each occasion gone outside to make sure it wasn't a giant flock migrating over your house? In other words, they. No,
+Have you on each occasion gone outside to make sure it wasn't a giant flock migrating over your house? In other words, they-
 
 [03:25:36] Caller 47:  
-that's the first thing I checked. Was you know, is there a moth here or something, or whatever? But it felt like more like a big raven, or maybe even a small eagle, or something like that. About that size, it wasn't so much a physical presence as it was like a, you know, like you know, it's
+No, that's the first thing I checked. Was you know, is there a moth here or something, or whatever? But it felt like more like a big raven, or maybe even a small eagle, or something like that. About that size, it wasn't so much a physical presence as it was like a, you know, like you know-
 
 [03:25:54] Art Bell:  
-bad,
+It's bad.
 
 [03:25:54] Caller 47:  
-very close to the ear,
+Very close to the ear.
 
 [03:25:55] Art Bell:  
-very bad.
+Very bad.
 
 [03:25:56] Caller 47:  
-Well, I don't know. Yeah, I didn't have any fear about it. It was just really fascinating. And when I put it up on the email list with other people, I received about five or six people that had the same kind of thing happen. One, especially from a guy named Dean in Arizona, mentioned that he was a college professor and he went down to a deal where where there was a like an Indian shaman or whatever, and what he did is he had like about twenty or so people in the room, and he rubbed like an eagle feather in his hand just back and forth, you know, like like he would roll a cigarette or whatever in his hand, just really fast, and everybody in the room heard it, and they were all in kind of a meditative state. I'm just wondering, you know, maybe to toss it out on the old airwaves here, if if you know, because it seems that it's not that uncommon. So I thought maybe we could toss it out there and see if
+Well, I don't know. Yeah, I didn't have any fear about it. It was just really fascinating. And when I put it up on the email list with other people, I received about five or six people that had the same kind of thing happen. One, especially from a guy named Dean in Arizona, mentioned that he was a college professor and he went down to a deal where where there was a like an Indian shaman or whatever, and what he did is he had like about twenty or so people in the room, and he rubbed like an eagle feather in his hand just back and forth, you know, like like he would roll a cigarette or whatever in his hand, just really fast, and everybody in the room heard it, and they were all in kind of a meditative state. I'm just wondering, you know, maybe to toss it out on the old airwaves here, if if you know, because it seems that it's not that uncommon. So I thought maybe we could toss it out there and see if other people-
 
 [03:26:57] Art Bell:  
-anybody else has experienced it. All right, sure, the beating of wings, the beating of wings. Any of the rest of you heard that? Not nearly so disturbing as the clump of the. of the four horsemen, but disturbing nevertheless. East of the Rockies, you're on the air. Hello.
+Anybody else has experienced it. All right, sure, the beating of wings, the beating of wings. Any of the rest of you heard that? Not nearly so disturbing as the clump of the. of the four horsemen, but disturbing nevertheless. East of the Rockies, you're on the air. Hello.
 
 [03:27:19] Caller 48 (Charles):  
 Good morning, Art.

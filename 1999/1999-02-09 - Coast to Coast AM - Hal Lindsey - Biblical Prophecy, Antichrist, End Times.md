@@ -65,13 +65,13 @@ Absolutely. Well, thank you for putting it up. I think that it was definitely a 
 Okay. Do you do listen? Do you have any thoughts, on Jerry Falwell? On you know, Jerry Falwell was talking about the Antichrist being alive now, right? And then you had to apologize for that because he said he was Jewish, and now he's saying that Teletubby is gay. I mean, that's one of that. That's a let's see. One, we've got U.S. urges Serbs to accept NATO force. Senate debates impeachment charges. U.N. wants settlement summit. And then the next story is Falwell calls Teletubby gay.
 
 [00:24:38] Caller 1 (Sean):  
-Yeah, I think I had the same reaction that you did when you first announced that earlier on. I just started laughing. I think it's going a little too far. I'm not sure. I don't know a lot about Jerry Falwell, but it seems to me that he seems to like to say a lot of things, and he seems to like to, you know, to get attention. Is I'm not. I don't know. I I
+Yeah, I think I had the same reaction that you did when you first announced that earlier on. I just started laughing. I think it's going a little too far. I'm not sure. I don't know a lot about Jerry Falwell, but it seems to me that he seems to like to say a lot of things, and he seems to like to, you know, to get attention. Is I'm not. I don't know. I think that-
 
 [00:24:59] Art Bell:  
-wouldn't rule that out.
+I wouldn't rule that out.
 
 [00:25:00] Caller 1 (Sean):  
-No.
+Who knows?
 
 [00:25:01] Art Bell:  
 Well, I've invited him on the show. Would he make an interesting interview?
@@ -80,7 +80,7 @@ Well, I've invited him on the show. Would he make an interesting interview?
 Absolutely.
 
 [00:25:04] Art Bell:  
-Yeah.
+Yeah, that's what I think too.
 
 [00:25:05] Caller 1 (Sean):  
 Absolutely.
@@ -233,10 +233,10 @@ Having having a handicapped dad at home, we stayed isolated, so we're out of the
 What?
 
 [00:28:46] Caller 4 (Gail):  
-Well, the Sunday paper is all we bother to get up here for, you know, for the ads. And they have that magazine supplement. I don't know if it's nationwide, but that Parade magazine
+Well, the Sunday paper is all we bother to get up here for, you know, for the ads. And they have that magazine supplement. I don't know if it's nationwide, but that Parade magazine supplement.
 
 [00:28:58] Art Bell:  
-supplement. Parade. Oh, yes. Uh-huh. Sure, it is.
+Parade. Oh, yes. Uh-huh. Sure, it is nationwide.
 
 [00:29:00] Caller 4 (Gail):  
 For the last three weeks, there is now a black box in the sort of international news page that Mr. Bennett, our representative from Utah, who's in charge of the Y2K thing, the first week he told us that it's in our lap. If we want to do anything about our medicines or prescriptions, we're to go to the HMOs and the pharmacists and tell them to get Y2K ready, or we will take our business away, which is a joke. You can't. And this week, just last Sunday's paper said, "Well, you better get ready and take part of your money out." It said to do that.
@@ -437,13 +437,13 @@ Anyways, calling you, listening to you on WIMA 1150.
 Yes, sir.
 
 [00:35:01] Caller 6:  
-And wanted to know. I heard a story a couple months back about a primer cap in a rifle shell;
+And wanted to know. I heard a story a couple months back about a primer cap in a rifle shell-
 
 [00:35:08] Art Bell:  
-it would
+Yes.
 
 [00:35:09] Caller 6:  
-disintegrate after a certain amount of time.
+It would disintegrate after a certain amount of time.
 
 [00:35:11] Art Bell:  
 Well, they do have a specific shelf life. It is true.

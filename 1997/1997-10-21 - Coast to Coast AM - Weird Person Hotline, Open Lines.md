@@ -3607,10 +3607,10 @@ Right.
 So if you were to suddenly start pouring a bunch of lubricant down, in effect, down the fault line, you might actually cause an earthquake. In other words, you might just give it enough, enough freedom to suddenly jerk and move, killing millions of people. Had you thought about that?
 
 [02:55:02] Caller 31 (Peter):  
-No, I hadn't. But suppose
+No, I hadn't. But suppose it got-
 
 [02:55:04] Art Bell:  
-that that could be a minor fault in your scheme.
+That that could be a minor fault in your scheme.
 
 [02:55:07] Caller 31 (Peter):  
 That could be. Let me try another idea on you.
@@ -3622,7 +3622,7 @@ Okay.
 I would put a squadron of satellites over the Earth, armed with missiles.
 
 [02:55:17] Art Bell:  
-Generally, you don't talk about a squadron of satellites. You talk about a constellation of Constellation, satellites.
+Generally, you don't talk about a squadron of satellites. You talk about a constellation of satellites.
 
 [02:55:23] Caller 31 (Peter):  
 Constellation, okay.
@@ -4051,7 +4051,13 @@ I did.
 Yeah, you did find my watch.
 
 [03:08:59] Caller 34 (Ten):  
-Yeah, you all tell people that. That blew me away. Totally blew me away. The little Ten Commandments story, which I heard while you're on vacation.
+Yeah, you always tell people-
+
+[03:08:59] Art Bell:  
+That blew me away. Totally blew me away.
+
+[03:09:00] Caller 34 (Ten):  
+That nasty little Ten Commandments story, which I heard while you're on vacation.
 
 [03:09:04] Art Bell:  
 That wasn't nasty. That was the truth.
@@ -4072,10 +4078,10 @@ Because people want to know why you're called Ten.
 No, because you love to say it.
 
 [03:09:17] Art Bell:  
-I just want to try a little. Love
+I just want to try a little-
 
 [03:09:18] Caller 34 (Ten):  
-to say it.
+Love to say it.
 
 [03:09:19] Art Bell:  
 I want to try a little test.
@@ -4084,13 +4090,7 @@ I want to try a little test.
 Admit it.
 
 [03:09:22] Art Bell:  
-Okay, I love to say it.
-
-[03:09:24] Caller 34 (Ten):  
-Now,
-
-[03:09:24] Art Bell:  
-Now, I want to try a little test.
+Okay, I love to say it. Now, now, I want to try a little test.
 
 [03:09:27] Caller 34 (Ten):  
 Okay, chips.
@@ -4120,7 +4120,13 @@ Say Play Misty for me.
 Play Misty for me. Uh huh. Right. See, you think that.
 
 [03:09:40] Art Bell:  
-No, there was just a test. You're the one who brought it up, and so I thought I'd try the test.
+No, there was just a test.
+
+[03:09:41] Caller 34 (Ten):  
+You actually think that.
+
+[03:09:42] Art Bell:  
+You're the one who brought it up, and so I thought I'd try the test.
 
 [03:09:46] Caller 34 (Ten):  
 Well, did it scare you?
@@ -4150,10 +4156,10 @@ Oh, means to harm me.
 If I was going to use means to harm you, I would use some that I don't even have to leave the house. I could just sit right here.
 
 [03:10:12] Art Bell:  
-I mean, a certain level of obsession is okay, anyway. It's like I wouldn't want to have you wandering around in my house late at night, like Letterman has. Like,
+I mean, a certain level of obsession is okay, anyway. It's like I wouldn't want to have you wandering around in my house late at night, like Letterman has with that-
 
 [03:10:20] Caller 34 (Ten):  
-Ooh, yes, that's scary.
+Like- ooh, yes, that's scary.
 
 [03:10:22] Art Bell:  
 Yeah.
@@ -4165,10 +4171,10 @@ But as I was pointing out to Mister Good Positive Wednesday, which I should say 
 I absolutely do. I certainly do.
 
 [03:10:40] Caller 34 (Ten):  
-So I
+So I think-
 
 [03:10:40] Art Bell:  
-admit it.
+I admit it.
 
 [03:10:41] Caller 34 (Ten):  
 That you should expect some of this.
@@ -4177,7 +4183,7 @@ That you should expect some of this.
 I do.
 
 [03:10:44] Caller 34 (Ten):  
-Okay. Well,
+Okay. Well, then-
 
 [03:10:45] Art Bell:  
 I do. I do.

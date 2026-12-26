@@ -1897,10 +1897,10 @@ If he didn't, he'd make a real good president. I'd go a step further. I'd be.
 That's pretty cold.
 
 [01:54:16] Caller 29 (Rick):  
-I'd be willing to donate $25 to his
+I'd be willing to donate $25 to his-
 
 [01:54:19] Art Bell:  
-defense fund.
+Defense fund?
 
 [01:54:20] Caller 29 (Rick):  
 Defense fund, you betcha.
@@ -1918,7 +1918,13 @@ Well,
 I don't know how many of your callers feel that way, but
 
 [01:54:32] Art Bell:  
-They feel every way from Sunday. If you've been listening, you already know that. All night. Yeah, so there you are. Interesting. Interesting problem for me in this, and I've got some thinking to do about it.
+They feel every way from Sunday. If you've been listening, you already know that.
+
+[01:54:35] Caller 29 (Rick):  
+Oh, I have. All night.
+
+[01:54:36] Art Bell:  
+Yeah, so there you are. Interesting. Interesting problem for me in this, and I've got some thinking to do about it.
 
 [01:54:44] Caller 29 (Rick):  
 Oh yeah, I can see that.
@@ -2585,16 +2591,34 @@ I appreciate your strong but almost silent pro-life stance in the book.
 Oh well, that's me. I was just the truth.
 
 [02:31:16] Caller 39:  
-Well, the picture of your mother being pregnant with you-you did not say with a fetus, or you did not say, you know-that's
+Well, the picture of your mother being pregnant with you-
+
+[02:31:22] Art Bell:  
+Uh-huh.
+
+[02:31:22] Caller 39:  
+You did not say with a fetus, or you did not-
+
+[02:31:25] Art Bell:  
+No.
+
+[02:31:25] Caller 39:  
+Say, you know-
 
 [02:31:26] Art Bell:  
-right. It was me.
+That's right. It was me.
 
 [02:31:27] Caller 39:  
 It was you. Yes,
 
 [02:31:28] Art Bell:  
-No doubt about it. It's what I turned out to be. I was not a tadpole. I was not a frog. I am me.
+No doubt about it. It's what I-
+
+[02:31:30] Caller 39:  
+Yes.
+
+[02:31:30] Art Bell:  
+Turned out to be. I was not a tadpole. I was not a frog. I am me.
 
 [02:31:34] Caller 39:  
 Aha! Did you realize you were saying that at the time?

@@ -2300,10 +2300,10 @@ And I'm really happy with everything that you know with the way the elections we
 What's that?
 
 [02:21:00] Caller 40 (Jason):  
-They're talking about abortion, and they're saying that everyone elected, or 40, or I think 44, anyway, many of the people that were elected were all pro-lifers. And well,
+They're talking about abortion, and they're saying that everyone elected, or 40, or I think 44, anyway, many of the people that were elected were all pro-lifers. And-
 
 [02:21:10] Art Bell:  
-won't make any difference. Look, number one, there is a Supreme Court ruling with regard to abortion.
+Well, won't make any difference. Look, number one, there is a Supreme Court ruling with regard to abortion.
 
 [02:21:16] Caller 40 (Jason):  
 Right.
@@ -2312,16 +2312,22 @@ Right.
 Number two, the president is still the president, and he would veto any anti-abortion legislation that came his way without question.
 
 [02:21:25] Caller 40 (Jason):  
-Well, what what scares me are things like reinstating the gag rule, and maybe you
+Well, what what scares me are things like reinstating the gag rule, and maybe you can give me a little-
 
 [02:21:29] Art Bell:  
-could get. That that's a different story.
+That that's a different story.
 
 [02:21:31] Caller 40 (Jason):  
-Right. And it's just the idea of if we did get a Republican president in ’96, that they would start to head that direction because that's what what Dornan was hinting at today. And from well,
+Right. And it's just the idea of if we did get a Republican president in ’96,
+
+[02:21:36] Art Bell:  
+Mm-hmm.
+
+[02:21:36] Caller 40 (Jason):  
+That they would start to head that direction because that's what what Dornan was hinting at today. And from what-
 
 [02:21:44] Art Bell:  
-look, if we get a Republican president, then you're darn right, we may head in that direction.
+Well, look, if we get a Republican president, then you're darn right, we may head in that direction.
 
 [02:21:49] Caller 40 (Jason):  
 Well, see, that's what the reason I disagree with that is because I don't believe that's the mandate. At least that's not the mandate that I sent with the people I elected to go to Washington to represent me.
@@ -2567,10 +2573,10 @@ Well, I agree. I think the demonstrations are showing that also right now.
 Yeah,
 
 [02:28:32] Caller 43:  
-In California, I saw this one illegal stand up there, and he said, "Better get used to it. We're here to stay." Well, I like to tell the illegals, you better get used to it. One eighty-seven's here to stay, and the other states are going to start all suit. Here,
+In California, I saw this one illegal stand up there, and he said, "Better get used to it. We're here to stay." Well, I like to tell the illegals, you better get used to it. One eighty-seven's here to stay, and the other states are going to start follow suit.
 
 [02:28:50] Art Bell:  
-here. Well, it shouldn't have to happen, sir. One eighty-seven will be tested in the courts, and it will eventually force the federal government to do what they should be doing. We don't need individual states trying to enforce their own border areas, trying to enforce their own. You see, immigration and law and the border-that's the job of the federal government. And what we want to do is force them to do their job.
+Hear, hear. Well, it shouldn't have to happen, sir. One eighty-seven will be tested in the courts, and it will eventually force the federal government to do what they should be doing. We don't need individual states trying to enforce their own border areas, trying to enforce their own. You see, immigration and law and the border-that's the job of the federal government. And what we want to do is force them to do their job.
 
 [02:29:12] Caller 43:  
 Absolutely, and I think they're in for a very big surprise. I really believe that.

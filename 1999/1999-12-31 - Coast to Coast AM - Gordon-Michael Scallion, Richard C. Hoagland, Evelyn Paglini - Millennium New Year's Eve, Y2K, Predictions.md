@@ -3228,10 +3228,10 @@ But you got out of there before that occurred.
 Yeah, I moved out of town, and I just have a bad feeling now about the Bay Area.
 
 [04:12:57] Art Bell:  
-Well, everybody's always nervous about the Bay Area. Everybody's always nervous, and they have reason to be because there's a big fault line there, and every now and then it hiccups. To make this commercial. Okay, very good. We have got to get our little sound on there, and and then we'll be back underway. Little sound, where are you? That's more like it. All right, west of the Rockies, you are on the air. Hi,
+Well, everybody's always nervous about the Bay Area. Everybody's always nervous, and they have reason to be because there's a big fault line there, and every now and then it hiccups. To make this commercial. Okay, very good. We have got to get our little sound on there, and and then we'll be back underway. Little sound, where are you? That's more like it. All right, west of the Rockies, you are on the air. Hi.
 
 [04:13:39] Caller 25 (Doug):  
-hi, Eric.
+Hi, Art.
 
 [04:13:40] Art Bell:  
 Hello.

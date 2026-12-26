@@ -1427,13 +1427,19 @@ Hi, Art. This is Jeff in Golden, Colorado.
 Hi, Jeff.
 
 [01:48:12] Caller 7 (Jeff):  
-Been hoping to have a chance to talk to you and to Wayne, so I'm glad I got through tonight. All right. First of all, I miss Byte Magazine, Wayne.
+Been hoping to have a chance to talk to you and to Wayne, so I'm glad I got through tonight.
+
+[01:48:16] Art Bell:  
+All right.
+
+[01:48:16] Caller 7 (Jeff):  
+First of all, I miss Byte Magazine, Wayne.
 
 [01:48:19] Wayne Green:  
-Well,
+Well, thank you.
 
-[01:48:19] Caller 7 (Jeff):  
-thank you. And I'm an avid computer user. My wife and I spend about 70 hours a month on MindSpring, which we had before Art started plugging that and put in a plug for the CCRadio. I bought her one for Christmas, and we can get you on five different stations.
+[01:48:20] Caller 7 (Jeff):  
+And I'm an avid computer user. My wife and I spend about 70 hours a month on MindSpring, which we had before Art started plugging that and put in a plug for the CCRadio. I bought her one for Christmas, and we can get you on five different stations.
 
 [01:48:35] Art Bell:  
 Oh, that's a hot radio.
@@ -1763,13 +1769,19 @@ Yeah, me too. I'm feel the same way. So let's just hope he sends it off, and who
 I'm comfortable with Maxwell's equations and so forth.
 
 [01:57:31] Art Bell:  
-Uh huh. All right. West of the Rockies, you're on the air with the infamous Wayne Green. Good evening,
+Uh huh. All right. West of the Rockies, you're on the air with the infamous Wayne Green.
 
 [01:57:37] Caller 9 (Wayne):  
-Art. Hello. Hi, it's Wayne from Portland. Yes,
+Good evening, Art.
+
+[01:57:38] Art Bell:  
+Hello.
+
+[01:57:38] Caller 9 (Wayne):  
+Hi, it's Wayne from Portland. How you doing?
 
 [01:57:40] Art Bell:  
-sir. Fine.
+Yes, sir. Fine.
 
 [01:57:41] Caller 9 (Wayne):  
 Wondering. Good evening, Wayne.

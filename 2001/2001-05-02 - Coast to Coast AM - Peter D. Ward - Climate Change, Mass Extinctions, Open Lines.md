@@ -1604,22 +1604,16 @@ I'm calling from North Carolina.
 Okay,
 
 [02:19:22] Caller 6:  
-And I had a question. This was about the agricultural part, and it was just talking about the so-called terminating seed or the suicide genes. If anybody was familiar with that, yes, we talked about that. That's a really
+And I had a question. This was about the agricultural part, and it was just talking about the so-called terminating seed or the suicide genes. If anybody was familiar with that?
 
-[02:19:42] Peter D. Ward:  
-great problem and something for us to be worried about. And for the listeners who aren't familiar with it, it is a genetically engineered gene that can make render seeds incapable of germinating after a certain amount of time. Because when you build these genetic seeds, obviously it's a super breed, and what happens is that it goes out in the field? You can justly take the seeds and not buy it anymore. So let's engineer into the seed then an ability that self-destructs it after a year or two years. Art is not as you understand these things.
+[02:19:39] Peter D. Ward:  
+Yes, we talked about that. That's a really great problem and something for us to be worried about. And for the listeners who aren't familiar with it, it is a genetically engineered gene that can make render seeds incapable of germinating after a certain amount of time. Because when you build these genetic seeds, obviously it's a super breed, and what happens is that it goes out in the field? You can justly take the seeds and not buy it anymore. So let's engineer into the seed then an ability that self-destructs it after a year or two years. Art, isn't that as you understand these things?
 
 [02:20:15] Art Bell:  
 Yes.
 
 [02:20:16] Peter D. Ward:  
-So the scary part is what if that gene escapes out of these two or three crop types and gets into normal wheat, so that wheat no longer germinates? We start producing plants that can't build seeds. Well, the seeds are built; they just won't germinate. If that gene escapes, we are doomed. Absolutely doomed
-
-[02:20:41] Caller 6:  
-to starvation.
-
-[02:20:44] Peter D. Ward:  
-That's scary.
+So the scary part is what if that gene escapes out of these two or three crop types and gets into normal wheat, so that wheat no longer germinates? We start producing plants that can't build seeds. Well, the seeds are built; they just won't germinate. If that gene escapes, we are doomed. Absolutely doomed to starvation. That's scary.
 
 [02:20:44] Art Bell:  
 That answer your question, caller?
@@ -1637,10 +1631,10 @@ Evolutionists are finding that genes do jump, and they jump not only between clo
 Right.
 
 [02:21:17] Peter D. Ward:  
-And let's face it; these organisms don't care whose DNA
+And let's face it; these organisms don't care whose DNA it is.
 
 [02:21:20] Art Bell:  
-it is. But they assure us this can't happen. There was I forget maybe it was wheat or some crop, and I saw a news report about it, and it said even though the scientists assured everybody that it couldn't affect anything else, it was killing butterflies or something or another,
+But they assure us this can't happen. There was I forget maybe it was wheat or some crop, and I saw a news report about it, and it said even though the scientists assured everybody that it couldn't affect anything else, it was killing butterflies or something or another,
 
 [02:21:35] Peter D. Ward:  
 Correct. Monarch butterflies are being killed off by this. The Union of Concerned Scientists has been waging a war against this agricultural practice for years, quite unsuccessfully. Because there's huge money for these genetic crops,
@@ -1673,16 +1667,16 @@ for while we're here for seemingly increasingly brief times, for any of us with 
 Within a kilometer, they say.
 
 [02:22:54] Caller 7:  
-Yeah, but whale scientists say that their hearing could be damaged out to 15 miles, and behavior totally goofed up to an area bigger than the area size of Texas. Right.
+Yeah, but whale scientists say that their hearing could be damaged out to 15 miles, and behavior totally goofed up to an area bigger than the area size of Texas.
 
 [02:23:04] Art Bell:  
-It'll actually start generating around 215 to maybe 230 decibels. That's really loud. About the volume experienced by a person standing next to a fighter jet during takeoff. That's real loud. That's
+Right. It'll actually start generating around 215 to maybe 230 decibels. That's really loud. About the volume experienced by a person standing next to a fighter jet during takeoff. That's real loud.
 
 [02:23:17] Caller 7:  
-real scary.
+That's real scary.
 
 [02:23:18] Art Bell:  
-Yes. Are you aware of this thing or military?
+Yes. Are you aware of this thing our military is doing?
 
 [02:23:21] Peter D. Ward:  
 Yes, I certainly heard about it. And in earlier phase of my career, I was working with killer whales and got to know them. Actually, I was a diver with them for a while. I think it's just ludicrous that our navy thinks that there will not be an effect. I'm certainly on the side of those conservationists who think we ought to at least do a moratorium and just think about it before we go ahead and do this. It seems like the height of folly to me.
@@ -1787,19 +1781,19 @@ Now here's an interesting question, Professor. Somebody named Breeze from Hilo, 
 It's a great question, and the stuff of wonderful science fiction. As a matter of fact, I think Kevin Costner already did it in that all-time flop, Waterworld.
 
 [02:35:02] Art Bell:  
-I love that movie. Actually, it's
+I love that movie, actually.
 
 [02:35:04] Peter D. Ward:  
-an interesting new view, isn't it?
+It's an interesting new view, isn't it?
 
 [02:35:06] Art Bell:  
 Yes.
 
 [02:35:07] Peter D. Ward:  
-The trouble with genetic engineering is that we read about it every single day in the papers, and it seems like it's something that we have mastered. The reality is that we are just in the first days of this technology. We can do it with pretty simple things, one or two genes in crops, and the examples of changing the susceptibility to an insecticide or some of those are very simple fixes. What your listener is asking is something far more, a much bigger proposition, let's say, and we at the present time can't do anything close to that. But we
+The trouble with genetic engineering is that we read about it every single day in the papers, and it seems like it's something that we have mastered. The reality is that we are just in the first days of this technology. We can do it with pretty simple things, one or two genes in crops, and the examples of changing the susceptibility to an insecticide or some of those are very simple fixes. What your listener is asking is something far more, a much bigger proposition, let's say, and we at the present time can't do anything close to that.
 
 [02:35:48] Art Bell:  
-can, though, cause something that would make make us perhaps need that kind of technology.
+But we can, though, cause something that would make make us perhaps need that kind of technology.
 
 [02:35:55] Peter D. Ward:  
 Well, yes. I mean, and who's to say next century that we won't get closer? But I think we overestimate what we will be able to do with genetic engineering. I mean, anything as radical as giving us back gills, taking us back to a fish ancestry, would involve such a huge portion of the genome. And much of what genes are doing, we now know, it isn't simply one-to-one gene makes a protein. It is that genes are really involved in producing proteins that regulate things. They're kind of the hand on the faucet that itself has a downstream consequence.
@@ -1847,16 +1841,10 @@ I know. Egypt. I wanted to touch a little bit on Egypt, since you're a geologist
 Well, I think it's the same phenomenon we see in slightly older contexts in the Sahara. You know, Art. The Sahara was a wonderful place several thousand years ago, even just slightly before the Egyptians started building pyramids. The Sahara was a much more livable place, and this was again because of one of these climate changes. It was far wetter in that region, and it suffered subsequently from a drying. It's not to say that we won't go back to a Sahara that is once again wetter as climate unfolds and changes, but the directionality that we're going seems to be not towards more wetness, but to more dryness. The amount of deserts might increase instead of decrease. The fact that you find water in the back of the pyramids doesn't surprise me. That ancient Egypt-it looks as if that climate, that area, when the pyramids were built, was more livable than today. It was a slightly wetter climate.
 
 [02:40:44] Art Bell:  
-Well, I live in one of the more arid deserts in the United States. I'm closer to Death Valley than I am to Las Vegas, actually. In such a change, of course, we don't know really which way it would go. But what kind of-we already have a very harsh environment here, 115, 118 degrees at times during the summer. It's a serious desert I live in. What might happen to
+Well, I live in one of the more arid deserts in the United States. I'm closer to Death Valley than I am to Las Vegas, actually. In such a change, of course, we don't know really which way it would go. But what kind of-we already have a very harsh environment here, 115, 118 degrees at times during the summer. It's a serious desert I live in. What might happen to it?
 
 [02:41:10] Peter D. Ward:  
-It could
-
-[02:41:10] Art Bell:  
-get harsher, not
-
-[02:41:12] Peter D. Ward:  
-in terms of temperature, because you're already approaching, in a sense, for that region, maximal temperatures. It'd be tough to get it much hotter. It could get a little hotter, because you know every degree makes an awful.
+It could get harsher, not in terms of temperature, because you're already approaching, in a sense, for that region, maximal temperatures. It'd be tough to get it much hotter. It could get a little hotter, because you know every degree makes an awful.
 
 [02:41:24] Art Bell:  
 Oh, it sure does.
