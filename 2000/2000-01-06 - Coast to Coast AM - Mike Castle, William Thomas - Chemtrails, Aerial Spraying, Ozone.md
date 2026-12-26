@@ -589,7 +589,13 @@ I'm on? All right. Okay. Well, I live near Glacier Park, and all summer and even
 Yeah, that's a good point. But it's you know that's a kind of an investigative sort of thing on the ground that would take a lot of resources. It seems to me Mike's got a pretty good idea. You know about just going up to altitude and getting a sample and analyzing it.
 
 [00:58:07] Caller 2:  
-Well, even the towers, the when they're landing and they're leaving, and you see them in the air, you could probably catch that on the internet. You know, you can hear the towers coming in, jets coming in here and leaving, and I mean they do sound different, and they definitely have a different spray on them. I mean, I see jets in the air, and this morning the first one was. I mean, it dissipated really quick. This afternoon they stay, they fall, and then the cloud cover is amazing.
+Well, even the towers, the when they're landing and they're leaving, and you see them in the air, you could probably catch that on the internet. You know, you can hear the towers coming in, jets coming in here and leaving, and I mean they do sound different, and they definitely have a different spray on them. I mean, I see jets in the air, and-
+
+[00:58:34] Art Bell:  
+Yeah, I hear you.
+
+[00:58:35] Caller 2:  
+And this morning the first one was- I mean, it dissipated really quick. This afternoon they stay, they fall, and then the cloud cover is amazing.
 
 [00:58:43] Art Bell:  
 I know. You are describing exactly what we all know to be true. Believe me.

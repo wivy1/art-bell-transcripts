@@ -375,13 +375,13 @@ No, it just literally stands the hairs on the back of my neck up. I mean, thinki
 But we harm no one. No, a young.
 
 [00:14:23] Art Bell:  
-Well, now how can you say that? You're putting big old, you know, puncture marks somewhere. No,
+Well, now how can you say that? You're putting big old, you know, puncture marks somewhere.
 
 [00:14:29] Morgan:  
-No, no,
+No, no, no.
 
 [00:14:30] Art Bell:  
-No.
+No?
 
 [00:14:31] Morgan:  
 No, we draw blood from the vein from a willing donor.
@@ -1232,13 +1232,19 @@ Thank you, Dave.
 All right, so there you are, neighbor or close friend of a vampire. Ha! Oh, my. Wildcard Line, you're on the air with Morgan the Vampire. Hello. Hello. Going once, going twice, gone. East of the Rockies, you're on the air with Morgan. Hello.
 
 [00:36:30] Caller 7 (Jazz Cat):  
-Hey, how you doing?
+Hey, how you doing, Art?
 
 [00:36:32] Art Bell:  
 I'm pretty well, sir.
 
 [00:36:34] Caller 7 (Jazz Cat):  
-Hey, hello. Good morning, Morgan. Mhm. I was just wondering. This is Jazz Cat in the Yahoo chat room. I'm just wondering, Morgan, do you shop at Hot Topic?
+Hey, hello. Hey, good morning, Morgan.
+
+[00:36:36] Morgan:  
+Mm-hmm.
+
+[00:36:37] Caller 7 (Jazz Cat):  
+I was just wondering. This is Jazz Cat in the Yahoo chat room. I'm just wondering, Morgan, do you shop at Hot Topic?
 
 [00:36:44] Morgan:  
 No.

@@ -2134,7 +2134,13 @@ Okay.
 That's a little better.
 
 [02:04:36] Art Bell:  
-So you mean the group taking the real thing is beginning to lose time? That's the thing. I want some of those.
+So you mean the group taking the real thing is beginning to lose time?
+
+[02:04:43] Caller 27:  
+That's the thing.
+
+[02:04:45] Art Bell:  
+I want some of those pills.
 
 [02:04:45] Caller 27:  
 I am the group taking the real thing.
