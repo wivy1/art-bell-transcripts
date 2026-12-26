@@ -988,7 +988,7 @@ Someone who rejects the teachings of the one true Catholic Church are unfortunat
 Got it. All right, Brent in Minnesota, you're on the air with Brother Dimond,
 
 [01:59:58] Caller 17 (Brent):  
-Art and Mike, it's a pleasure to be on the air with both of you. And Art, you just you keep serving up one great show after the other.
+Art and Mike, it's a pleasure to be on the air with both of you. And, Art, you just you keep serving up one great show after the other.
 
 [02:00:08] Art Bell:  
 Glad you're enjoying it.

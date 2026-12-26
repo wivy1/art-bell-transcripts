@@ -212,7 +212,7 @@ This is Jackie in Colorado.
 Hi, Jackie.
 
 [00:33:09] Caller 5 (Jackie):  
-And Art, I've been listening to you since '94 for sure. And I almost got through one night, but I guess it didn't really work. Anyway, I was in California at that time. First of all, I just want to say congratulations on your recent marriage.
+And, Art, I've been listening to you since '94 for sure. And I almost got through one night, but I guess it didn't really work. Anyway, I was in California at that time. First of all, I just want to say congratulations on your recent marriage.
 
 [00:33:26] Art Bell:  
 Thank you.
@@ -930,7 +930,7 @@ I said, number one, I started off with, "You're a snake," and number two, what?
 At the least.
 
 [01:35:56] Caller 16 (Paul):  
-At least, right? Anyway, but Art, I want to tell you. So, after this, I thought, you know, I was just tripping. It was something that I saw, and my friend invites me to go to Washington State with him, and I'm in the back of a big rig truck. And George had somebody on - I'd never really thought about Coast to Coast before. George had somebody on the radio that said that he saw somebody turn into a reptilian, and when he described it, he said it started by the eyebrow. And I'm sitting in the back of this big rig, going up the 5 Freeway, and it occurred to me I didn't hallucinate. That doesn't happen. There are no pink elephants out there. He really did, you know. And Art, my life has been so strange since that occurrence.
+At least, right? Anyway, but Art, I want to tell you. So, after this, I thought, you know, I was just tripping. It was something that I saw, and my friend invites me to go to Washington State with him, and I'm in the back of a big rig truck. And George had somebody on - I'd never really thought about Coast to Coast before. George had somebody on the radio that said that he saw somebody turn into a reptilian, and when he described it, he said it started by the eyebrow. And I'm sitting in the back of this big rig, going up the 5 Freeway, and it occurred to me I didn't hallucinate. That doesn't happen. There are no pink elephants out there. He really did, you know. And, Art, my life has been so strange since that occurrence.
 
 [01:36:44] Art Bell:  
 I see. I'm sure it has.

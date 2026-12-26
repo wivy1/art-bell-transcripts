@@ -1523,7 +1523,7 @@ All right.
 Okay.
 
 [01:49:20] Caller 1 (Marcy):  
-Well, thank you so much. And Art, you have a good evening.
+Well, thank you so much. And, Art, you have a good evening.
 
 [01:49:23] Art Bell:  
 Marcy, thank you. Take care.

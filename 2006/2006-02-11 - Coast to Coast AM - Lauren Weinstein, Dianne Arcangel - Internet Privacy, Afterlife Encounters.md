@@ -932,7 +932,7 @@ I have, but and during my near-death experience, I did see apparitions. I talked
 Yes.
 
 [01:08:15] Dianne Arcangel:  
-And there was all this turmoil going around. And Art, I want you to know, I wrote it for them. I wrote to try to help the world, to try to make it a better place. And the final analysis is: This helped me. This is what's gotten me through. I could honestly say this book is what's gotten me through the toughest time of my life. I turn back to these stories. I read them. I believe them.
+And there was all this turmoil going around. And, Art, I want you to know, I wrote it for them. I wrote to try to help the world, to try to make it a better place. And the final analysis is: This helped me. This is what's gotten me through. I could honestly say this book is what's gotten me through the toughest time of my life. I turn back to these stories. I read them. I believe them.
 
 [01:08:40] Art Bell:  
 All right, Dianne, but you did have the experience that you related a moment ago. That would suggest that consciousness survives, and indeed can move from the physical. At least it would suggest that much. Of course, that still might be the what kind of NDE did you really, I mean what were the physical conditions that produced what you had?

@@ -1477,7 +1477,7 @@ Well, I think you probably could say one thing for certain that you're not a mat
 You're right about that. Absolutely.
 
 [03:23:31] Michael Heiser:  
-And I think again that again, if we were you know pals at the coffeehouse, I would say that that's a great that's an excellent place to start. And Art, this is a really good segue for your earlier question about UFO stuff.
+And I think again that again, if we were you know pals at the coffeehouse, I would say that that's a great that's an excellent place to start. And, Art, this is a really good segue for your earlier question about UFO stuff.
 
 [03:23:45] Art Bell:  
 Yeah.

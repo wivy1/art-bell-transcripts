@@ -1827,7 +1827,7 @@ Big big time.
 Yeah.
 
 [02:26:26] Caller 12 (Missing Learjet Tim):  
-I wonder though. Did you mention Art? Did you mention to Ed about this butt kicking photograph you've got of an alien that looks like in a military lockup?
+I wonder though. Did you mention, Art? Did you mention to Ed about this butt kicking photograph you've got of an alien that looks like in a military lockup?
 
 [02:26:39] Art Bell:  
 I know. All right. Let's mention that right now, Ed. I don't know if you have access to the web while you're on with me. I have no idea. Do you?

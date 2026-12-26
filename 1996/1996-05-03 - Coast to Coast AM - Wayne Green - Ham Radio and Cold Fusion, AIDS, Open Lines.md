@@ -3562,7 +3562,7 @@ Okay, I'd love to. My address is Wayne Green, Peterborough, New Hampshire, zero 
 I
 
 [02:38:57] Wayne Green:  
-I do try to answer everybody. The last time I was on Art, I got over 2,500 letters and faxes.
+I do try to answer everybody. The last time I was on, Art, I got over 2,500 letters and faxes.
 
 [02:39:03] Art Bell:  
 My goodness! And

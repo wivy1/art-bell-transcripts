@@ -381,7 +381,7 @@ Not really. I mean, I think it's the same thing that would be wonderful if you c
 All right, let's go to the phones. Hello there, you're on the air.
 
 [01:20:28] Caller 2:  
-Hi, Art. Thank you for taking my call, and thank you so much to Dr. Trenberth for being a guest tonight. And Art, just you know, every one of your fans is wishing the best for your daughter tonight and hoping that she gets well soon.
+Hi, Art. Thank you for taking my call, and thank you so much to Dr. Trenberth for being a guest tonight. And, Art, just you know, every one of your fans is wishing the best for your daughter tonight and hoping that she gets well soon.
 
 [01:20:38] Art Bell:  
 Well, thank you.

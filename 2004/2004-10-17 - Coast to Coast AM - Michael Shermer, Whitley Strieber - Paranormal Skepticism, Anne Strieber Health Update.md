@@ -383,7 +383,7 @@ Yes, and I wanted to mention that. You know, I do think there's a reason not to 
 Listen, I'm sorry, I can tell you right. Hold it, I can tell you right now. In the Review-Journal, which is the Las Vegas newspaper. Yes. It quoted Kerry as saying definitively, "No wiggle room. If he's elected president, there will be no dump site at Yucca Mountain." Period. He made that absolute statement. Okay. This, we're in a swing state here in Nevada, right? And so that means a lot. We'll see how much it means shortly.
 
 [00:36:18] Caller 9:  
-And Art, I wanted to ask you, isn't that site about 75 miles by the crow flies from where you are?
+And, Art, I wanted to ask you, isn't that site about 75 miles by the crow flies from where you are?
 
 [00:36:24] Art Bell:  
 Oh, probably about that. Yeah.
@@ -779,7 +779,7 @@ And there's two different physics going on, and no one has figured out how to un
 But that should be a problem for you too. I mean, you can't have two different sets of physics, right? Or,
 
 [00:59:40] Michael Shermer:  
-But Art, the fact that there's something we can't explain doesn't open the door for all mysteries to be real.
+But, Art, the fact that there's something we can't explain doesn't open the door for all mysteries to be real.
 
 [00:59:46] Art Bell:  
 Well, it does open a lot of doors, though. You know, when you talk to the remote viewers and you do observe.

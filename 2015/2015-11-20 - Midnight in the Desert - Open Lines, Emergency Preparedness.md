@@ -1930,7 +1930,7 @@ Worse than anything that would ever happen on The Walking Dead.
 Yeah, there's a lot of things I miss out. I mean, for example, on The Walking Dead, you don't see people scrounging for gas. They find cars that are filled with gas, and it's now been presumably years since the whole thing happened, but they, you know, just find cars with the gas.
 
 [02:03:04] Caller 25 (Jerry):  
-You'd see about 20 people in the back of one truck. But Art, I had another story I wanted to tell you.
+You'd see about 20 people in the back of one truck. But, Art, I had another story I wanted to tell you.
 
 [02:03:10] Art Bell:  
 Sure,
@@ -1996,7 +1996,7 @@ I ran out there. I was going to ask him if he's going to pay for that coffee. Th
 That's right.
 
 [02:10:50] Caller 25 (Jerry):  
-I went back inside. I was scared. And Art, I called my mom.
+I went back inside. I was scared. And, Art, I called my mom.
 
 [02:10:57] Art Bell:  
 You called your mom?

@@ -567,7 +567,7 @@ But only he would know. And I know it's my grandfather because he even he. My gr
 Are you able to see him?
 
 [00:38:36] Caller 9:  
-I can feel his presence. And Art, it's incredible because he tells me things to do. Like I started my own publishing business with my fiance. And can I mention the name of it, Art?
+I can feel his presence. And, Art, it's incredible because he tells me things to do. Like I started my own publishing business with my fiance. And can I mention the name of it, Art?
 
 [00:38:49] Art Bell:  
 No, I'd rather you don't. I know you want the plug, but I'm sorry, but really not.

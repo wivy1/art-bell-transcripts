@@ -706,7 +706,7 @@ Thank you for taking my call.
 Sure.
 
 [01:44:36] Caller 5 (Mike):  
-And Art, nothing against George Noory and Ian Punnett, but it's nice hearing from you again.
+And, Art, nothing against George Noory and Ian Punnett, but it's nice hearing from you again.
 
 [01:44:44] Art Bell:  
 Great to be heard.

@@ -1970,7 +1970,7 @@ Great. Deborah, I wanted to ask you if you ever did any research on Prince. Actu
 You know, we had Todd Hendrickson, who's a researcher right now, looking into it, and he hasn't found anything that matches it completely yet. He's still looking. He's still researching, but no one can come up with it. But you'll see if you see some of the pictures in the book. I mean, he put this symbol everywhere, so it was his mark.
 
 [01:59:24] Caller 5 (Chase):  
-Wow, it's very interesting. That's only one question I had. And Art, times like this, it really makes me miss Father Malachi Martin hearing these kind of stories.
+Wow, it's very interesting. That's only one question I had. And, Art, times like this, it really makes me miss Father Malachi Martin hearing these kind of stories.
 
 [01:59:31] Art Bell:  
 All right, thank you very much for the call, and take care. This is just an odd night all the way around. Hello there, you're on the air with Deborah.

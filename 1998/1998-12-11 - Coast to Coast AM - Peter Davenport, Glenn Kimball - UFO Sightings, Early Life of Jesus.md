@@ -228,7 +228,7 @@ Yeah.
 I'm not looking up at the sky unless it's nighttime and the sky lights up because of something, I don't see it, and that's going to be true of the majority of the population. So, the fact that we're getting the percentage increase in reports that we're getting, I think, means something.
 
 [00:24:59] Peter Davenport:  
-Yeah, it says several things. I think Art, the same thing has occurred to me. It gives food to our skeptics on the UFO phenomenon because they would say, "Well, what people saw was, for example, the Leonid meteors."
+Yeah, it says several things. I think, Art, the same thing has occurred to me. It gives food to our skeptics on the UFO phenomenon because they would say, "Well, what people saw was, for example, the Leonid meteors."
 
 [00:25:13] Art Bell:  
 Yes.

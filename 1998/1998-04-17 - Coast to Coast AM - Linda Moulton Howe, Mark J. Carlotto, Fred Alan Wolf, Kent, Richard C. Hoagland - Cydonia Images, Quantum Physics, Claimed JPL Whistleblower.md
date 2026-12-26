@@ -158,7 +158,7 @@ And the easiest way to reach Dr. Carlotto's website to look at his own compariso
 All right, Linda. I don't want to go into it in any detail because I don't think that would be wise prior to the event. I received a three-page fax from a young man earlier tonight that is shocking.
 
 [00:27:50] Linda Moulton Howe:  
-I think it's extraordinary, and I think that we are going to make a very important contribution tonight, assuming that the details are true. And I personally feel this is a voice that should be listened to. And if Art, this is true, then it means that the United States government already has very clear pictures of not only the face but of structures on Mars.
+I think it's extraordinary, and I think that we are going to make a very important contribution tonight, assuming that the details are true. And I personally feel this is a voice that should be listened to. And if, Art, this is true, then it means that the United States government already has very clear pictures of not only the face but of structures on Mars.
 
 [00:28:19] Art Bell:  
 Do you consider that well within the realm of possibility?

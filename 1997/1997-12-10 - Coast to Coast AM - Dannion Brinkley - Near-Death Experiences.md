@@ -194,7 +194,7 @@ No doubt in my mind.
 All right, we'll leave it right there at the bottom of the hour. That's a good place to leave it. We'll pick it up at that point. My guest is Dannion Brinkley, and what comes next, you're not going to want to miss. A number of times, every time I hear it, I hear a new detail that I somehow missed before, or that you thought of.
 
 [00:17:41] Dannion Brinkley:  
-Well, I think Art, because we've done it, and we're so close.
+Well, I think, Art, because we've done it, and we're so close.
 
 [00:17:45] Art Bell:  
 Yeah,

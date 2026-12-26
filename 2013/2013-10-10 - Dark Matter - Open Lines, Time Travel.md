@@ -963,7 +963,7 @@ Oh wait,
 I don't know. I mean, we're a program that considers and listens to anything.
 
 [01:07:03] Caller 19 (John):  
-Yeah, but boy, that guy's nose must have been growing. So I tell you, it was just like unbelievable. I was just rolling my... In fact, my eyes actually rolled in the back of my head that night. But Art, one thing I wanted to ask you about.
+Yeah, but boy, that guy's nose must have been growing. So I tell you, it was just like unbelievable. I was just rolling my... In fact, my eyes actually rolled in the back of my head that night. But, Art, one thing I wanted to ask you about.
 
 [01:07:18] Art Bell:  
 Yes.

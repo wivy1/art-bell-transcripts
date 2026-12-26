@@ -1987,7 +1987,7 @@ Good evening, Art, and good evening, Doctor.
 Hi.
 
 [02:11:07] Caller 16 (Andrew):  
-I have a quick comment, and then a question about a reoccurring dream that I have. And Art, I will say that, yes, I do occasionally fall asleep to your show at night. And a few several weeks ago, you had someone on who had recorded the sounds of the Sasquatch talking to one another.
+I have a quick comment, and then a question about a reoccurring dream that I have. And, Art, I will say that, yes, I do occasionally fall asleep to your show at night. And a few several weeks ago, you had someone on who had recorded the sounds of the Sasquatch talking to one another.
 
 [02:11:29] Art Bell:  
 Oh yes,

@@ -2435,7 +2435,7 @@ It was really me pushing them to try and get it on your show and on my show that
 Yeah, it was kind of realizing, you know, we do this for a reason. I mean, we treat these ghosts as people. I mean, that's how we've done this. And then to hear something like that, you can only hope that's a radio station. And it goes back to my whole thing of rationalizing. Yeah,
 
 [02:42:15] Jimmy Chunga:  
-And Art, you know that's no radio station,
+And, Art, you know that's no radio station,
 
 [02:42:19] Art Bell:  
 Right? No, no, no, no, no, no. Number nineteen.

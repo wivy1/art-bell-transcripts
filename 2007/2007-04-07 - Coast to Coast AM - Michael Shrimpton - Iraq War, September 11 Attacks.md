@@ -50,7 +50,7 @@ I'm in Columbus, Georgia. So this is Stephen, your fireworks buddy. How you doin
 I'm well.
 
 [00:24:41] Caller 2 (Stephen):  
-Look here, someone nobody has brought this up. You know, you were mentioning the bees. Yeah, I've kept excellent records for the past 23 years on the hummingbird return every spring. And Art, the hummingbird should be here every new moon in March without fail, and they have yet to show up yet. Nowhere here in Columbus, Georgia, or the Chattahoochee Valley.
+Look here, someone nobody has brought this up. You know, you were mentioning the bees. Yeah, I've kept excellent records for the past 23 years on the hummingbird return every spring. And, Art, the hummingbird should be here every new moon in March without fail, and they have yet to show up yet. Nowhere here in Columbus, Georgia, or the Chattahoochee Valley.
 
 [00:25:06] Art Bell:  
 No kidding, you are kidding. All right, nobody has said a word about humming bees until you.

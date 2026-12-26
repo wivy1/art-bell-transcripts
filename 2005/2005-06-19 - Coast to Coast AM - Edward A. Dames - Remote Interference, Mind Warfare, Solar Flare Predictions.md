@@ -2455,7 +2455,7 @@ And I am a world event psychic. I am one of those individuals that you were just
 Thank you for both.
 
 [02:23:35] Caller 19 (Souliman):  
-And Art, I want you to know that I've used my abilities. I have a lot of cats and dogs and some magnificent animals that have passed. And I want you to know that I've seen the other side, absolutely beautiful. And I communicate with my animals constantly, and always know.
+And, Art, I want you to know that I've used my abilities. I have a lot of cats and dogs and some magnificent animals that have passed. And I want you to know that I've seen the other side, absolutely beautiful. And I communicate with my animals constantly, and always know.
 
 [02:23:56] Art Bell:  
 Okay. Do you have a question for the major?

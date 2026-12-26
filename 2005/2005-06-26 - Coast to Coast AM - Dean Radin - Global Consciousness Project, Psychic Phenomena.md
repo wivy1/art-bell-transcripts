@@ -353,7 +353,7 @@ Yeah, yeah. Well, you know, love is the constant. You know, and even though ther
 Of course.
 
 [00:25:54] Caller 7 (Blair):  
-Yeah, you can't measure it though, and then that's the part about the free will. Love is at the root of everything. It's what we're seeking in every relationship and everything. We're seeking love, and the fact that we get distracted or feel unworthy or not enough attention or we go for money or this or that-it's our free will at work, walking away from love. We can walk right into it. It's our choice in every moment, every situation, and every day. And Art, you're the man. And have a good night.
+Yeah, you can't measure it though, and then that's the part about the free will. Love is at the root of everything. It's what we're seeking in every relationship and everything. We're seeking love, and the fact that we get distracted or feel unworthy or not enough attention or we go for money or this or that-it's our free will at work, walking away from love. We can walk right into it. It's our choice in every moment, every situation, and every day. And, Art, you're the man. And have a good night.
 
 [00:26:21] Art Bell:  
 Like a great line in a great movie, "Free will. It's a bitch." One of my favorite sins. East of the Rockies, you're on the air. Hi.

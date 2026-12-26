@@ -584,7 +584,7 @@ Well, it's really hard to tell because when you have a tornado, you have a lot o
 There you go.
 
 [01:25:34] Caller 2:  
-Yeah, no doubt, no doubt. And Art, how long have you been? Now, are you on short? I'm picking up on WTWW on shortwave,
+Yeah, no doubt, no doubt. And, Art, how long have you been? Now, are you on short? I'm picking up on WTWW on shortwave,
 
 [01:25:44] Art Bell:  
 Right?

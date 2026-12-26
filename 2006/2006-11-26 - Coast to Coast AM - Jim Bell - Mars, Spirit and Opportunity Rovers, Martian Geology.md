@@ -1050,7 +1050,7 @@ Yeah, a few weeks. Three weeks in,
 Yeah.
 
 [02:14:16] Caller 8 (Jeff):  
-That kind of rang a bell with me, and I said, I wonder if they, you know, found something and didn't want us to see it. So I jumped on the web and started looking into the recent images. Now this image is still posted on the gallery for Spirit. And Art, if you can check your fast blast, you'll see.
+That kind of rang a bell with me, and I said, I wonder if they, you know, found something and didn't want us to see it. So I jumped on the web and started looking into the recent images. Now this image is still posted on the gallery for Spirit. And, Art, if you can check your fast blast, you'll see.
 
 [02:14:35] Art Bell:  
 You know, I thought that myself, so I was quite surprised when it was Apollo 17. So I thought it was more recent.

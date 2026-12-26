@@ -26,7 +26,7 @@ Yeah, no doubt. I gotta tell you, Art, this is on the level. In around June or J
 Yes.
 
 [00:24:54] Caller 1:  
-I was taking out the trash one night on a Sunday night. They pick up on Monday morning. I spotted a UFO above my neighbor's house, and that's how it appeared to me. I was setting the trash out with two other people. When I pointed the object out to them above the neighbor's roof, they both ran into the house and locked the door behind them. I was left out on the curb alone. And Art, I gotta tell you, when I was looking at this thing, I was tracing it with my index finger, pointing at it. It was moving so slow and changing color. Gradually, I could - I thought my eyes were playing games with me.
+I was taking out the trash one night on a Sunday night. They pick up on Monday morning. I spotted a UFO above my neighbor's house, and that's how it appeared to me. I was setting the trash out with two other people. When I pointed the object out to them above the neighbor's roof, they both ran into the house and locked the door behind them. I was left out on the curb alone. And, Art, I gotta tell you, when I was looking at this thing, I was tracing it with my index finger, pointing at it. It was moving so slow and changing color. Gradually, I could - I thought my eyes were playing games with me.
 
 [00:25:29] Art Bell:  
 All right, are you able to give us a sense of the size of it? I compared to the house, for example.

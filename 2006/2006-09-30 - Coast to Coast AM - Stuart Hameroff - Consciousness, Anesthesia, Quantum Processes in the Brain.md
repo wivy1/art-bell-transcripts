@@ -1183,7 +1183,7 @@ Hi, Art and Dr. Stuart. How are you doing?
 Good. How are you?
 
 [02:36:15] Caller 20 (Greg):  
-Good. This is Greg calling you from Cape Cod. And Art, you're right. This is the best show you've ever done on consciousness.
+Good. This is Greg calling you from Cape Cod. And, Art, you're right. This is the best show you've ever done on consciousness.
 
 [02:36:22] Art Bell:  
 I think so.

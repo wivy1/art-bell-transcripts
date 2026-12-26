@@ -1426,7 +1426,7 @@ Hi, this is Steve from Indiana.
 Yes.
 
 [02:21:45] Caller 9 (Steve):  
-And Art, it's a pleasure talking to you. And Mr. Friedman, I followed your career for years, and I'm entitled to agree with you. And the reason I say that is, how would you explain if we had such advanced technology at the time and we were using it? How would you explain the Apollo 13 that Tom Hanks brought to light?
+And, Art, it's a pleasure talking to you. And Mr. Friedman, I followed your career for years, and I'm entitled to agree with you. And the reason I say that is, how would you explain if we had such advanced technology at the time and we were using it? How would you explain the Apollo 13 that Tom Hanks brought to light?
 
 [02:22:13] Stanton Friedman:  
 What do I have to explain? You've got some smart astronauts doing clever things.

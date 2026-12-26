@@ -661,7 +661,7 @@ Yeah, people seem to. What Art's talking about for the listeners is that on the 
 That's right.
 
 [01:03:57] Stephen Simon:  
-And dinner and everyone comes dressed in 1912 costumes and I guess Art, we're going to take our shot at that and do our best.
+And dinner and everyone comes dressed in 1912 costumes and I guess, Art, we're going to take our shot at that and do our best.
 
 [01:04:08] Art Bell:  
 It's exciting to know you're going to be there. When did you make that decision?

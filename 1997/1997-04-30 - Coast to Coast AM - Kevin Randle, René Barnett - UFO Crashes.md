@@ -1309,7 +1309,7 @@ All right, hint hint.
 West of the Rockies, you're on the air with Kevin Randle. Hello.
 
 [01:48:48] Caller 11:  
-Okay. Am I on Art?
+Okay. Am I on, Art?
 
 [01:48:49] Art Bell:  
 Yes, you are.

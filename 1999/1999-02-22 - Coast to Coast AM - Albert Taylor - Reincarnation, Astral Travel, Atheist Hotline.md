@@ -2962,7 +2962,7 @@ And to me, that is what God is. God is love.
 Well, I couldn't. I couldn't dispute that at all. I would say that times ten.
 
 [02:35:37] Caller 15 (Scott):  
-Yeah. And Art.
+Yeah. And, Art.
 
 [02:35:38] Art Bell:  
 Yes, sir.

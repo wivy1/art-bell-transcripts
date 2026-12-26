@@ -88,7 +88,7 @@ I am. In fact, I'm aware of the climatology situation, not only in the past but 
 Well, let me tell you, sir, when you start seeing headlines like "climate change irreversible" as Arctic sea ice fails to reform, that's important.
 
 [00:14:51] Caller 2:  
-Yes, but art. There's also an argument that
+Yes, but, Art. There's also an argument that
 
 [00:14:56] Art Bell:  
 What what kind of arguments left?

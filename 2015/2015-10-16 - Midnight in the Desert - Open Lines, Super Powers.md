@@ -241,7 +241,7 @@ Yes.
 Yeah.
 
 [00:25:20] Caller 5 (Mark):  
-But Art, did you see the news this week?
+But, Art, did you see the news this week?
 
 [00:25:23] Art Bell:  
 Did I see the news this week? Listen, I got. I'm going to have to take a break. But what news?

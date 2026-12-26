@@ -3020,7 +3020,7 @@ Yeah, and you know what? I never know. You know, this evolved from one shape to 
 As people said, you're gonna die.
 
 [02:56:46] Caller 15 (Bill):  
-And Art.
+And, Art.
 
 [02:56:48] Art Bell:  
 Yes.

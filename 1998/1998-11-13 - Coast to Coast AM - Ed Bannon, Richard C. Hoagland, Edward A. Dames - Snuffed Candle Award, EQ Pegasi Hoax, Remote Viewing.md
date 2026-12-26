@@ -2123,7 +2123,7 @@ Because I did. To be totally honest, I didn't want to go to the top of the compa
 That's not a simple matter. That's- everything that we do is that training tape, and it's very important to us. And we're very proud of those tapes, and we're- but- and it's very important to us that- to train people, and that's not a trivial matter. So you should always go to the top anyway. I do.
 
 [02:26:53] Caller 13 (Mark):  
-Okay, I will do that, Major Dames. Thank you very much, and Art?
+Okay, I will do that, Major Dames. Thank you very much, and, Art?
 
 [02:26:57] Art Bell:  
 Yes, sir.

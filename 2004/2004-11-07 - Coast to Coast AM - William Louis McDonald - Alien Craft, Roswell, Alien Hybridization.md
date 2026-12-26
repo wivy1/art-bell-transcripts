@@ -259,7 +259,7 @@ You know,
 Many, many. But I, you know, I disagree with you on your first point. I don't think it's a PR stunt at all. I think that Fallujah is a necessary- I mean, look, wars are won one battle at a time, and Fallujah is going to be a big, important, and bloody battle.
 
 [00:31:01] Caller 5:  
-But Art, look, the Russians, you know, they turned Grozny into rubble by bombing it.
+But, Art, look, the Russians, you know, they turned Grozny into rubble by bombing it.
 
 [00:31:06] Art Bell:  
 Yes.
@@ -277,13 +277,13 @@ You know this problem. I mean, I'm just wondering, do we really want to go down 
 I- Look, I'm not comfortable with the roads we're going down right now. Period. I wasn't comfortable with them before we began down them. Before the war started, I thought it was a poor idea. However, now we're there.
 
 [00:31:40] Caller 5:  
-But Art, you know, you were talking also about, you know, nuclear power. You know, and you know, to me it seems that you know we're as human beings, it almost seems that we're not responsible enough to use, you know, nuclear power. I think that it's because of you know the other applications. I mean, for I think if we could just use it in order to make steam and turn turbines, that'd be great. But you know, if you have-
+But, Art, you know, you were talking also about, you know, nuclear power. You know, and you know, to me it seems that you know we're as human beings, it almost seems that we're not responsible enough to use, you know, nuclear power. I think that it's because of you know the other applications. I mean, for I think if we could just use it in order to make steam and turn turbines, that'd be great. But you know, if you have-
 
 [00:32:03] Art Bell:  
 Well, I'm not sure. I'm not sure it's great, sir. If the result of that is a poison that we have to guard safely and be custodians of inside some mountain here in Nevada for the next 100,000 years.
 
 [00:32:15] Caller 5:  
-But Art, we need power. I mean, give me a break. I mean, it isn't like you know, if we're burning you know hydrocarbons or whatever, that there isn't going to be some kind of you know negative you know effect of that. But I think that it's better to have you know electricity than to not. But-
+But, Art, we need power. I mean, give me a break. I mean, it isn't like you know, if we're burning you know hydrocarbons or whatever, that there isn't going to be some kind of you know negative you know effect of that. But I think that it's better to have you know electricity than to not. But-
 
 [00:32:31] Art Bell:  
 Well, some sort of negative effect doesn't do justice to what we face with nuclear waste, sir. It just doesn't do it justice. We have to be custodians of this for 100,000 years or better. And what have we ever done for 100,000 years, or even a small portion thereof? Answer is nothing. Nothing. So, look, I am not really anti-nuclear myself, necessarily. I think that the French, for example, may have come up with ways to reprocess nuclear fuel rods, and we should be looking at that carefully. The prospect of storing immense amounts of nuclear high-level waste here in Nevada for 100,000 years or whatever-that's not very appealing to me because I don't think we can do it. And so I take this message, the one I read you, in a lot of ways very seriously. No matter who really authored it or how it got to us, I do take it seriously. And I also note that we stopped building new nuclear power plants. Some people might say, well, it was because of the protesters. I don't think so. It's because of the science. It's because of the science of the whole thing, and the fact that we haven't quite got it figured out yet. The French may have a usable idea. We don't know if they could handle the kind of amounts of waste we have or not. I certainly think it's worth looking into. But in the meantime, we have a problem for which we have no solution. On the international line, you're on the air. Good morning.

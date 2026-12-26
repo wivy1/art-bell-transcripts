@@ -1655,7 +1655,7 @@ I think Discovery's made it seem that way. I mean, I do love fire, and I'm I can
 Well, trust me, I you know, short of my nice Bic lighter here, I couldn't make fire in a million years. I watch people do it. I watch the bow thing. I watch the rest of it, but I have this feeling that I wouldn't have much luck. Although I must say, out here in the desert, it's nice and dry. Does make it a little easier, I guess, right?
 
 [02:05:28] Cody Lundin:  
-It does make it a little easier. And Art, if we ever hook up sometime and meet, I will give you your own personal fire lesson.
+It does make it a little easier. And, Art, if we ever hook up sometime and meet, I will give you your own personal fire lesson.
 
 [02:05:37] Art Bell:  
 Oh God, I would love that. I really would love that because it's one of the very early things you need. I mean, water.

@@ -416,7 +416,7 @@ You don't need to call me sir. Dummy, it'll work.
 Well, no, no, you're not a dummy. Honestly, now a legitimate wire story that a guy had found two miniature Tyrannosaurus rexes in Nevada had one of them stored in a metal tool shed, and the damn thing bore a hole right through it and got away. He had the other one, and was going to supply pictures. It was just a whale of a story. Yes,
 
 [00:35:28] Caller 8 (Steve):  
-But Art, that's nonsense. This is a real thing.
+But, Art, that's nonsense. This is a real thing.
 
 [00:35:30] Art Bell:  
 No, it wasn't nonsense. It was a legitimate. There was a photograph of the guy with the thing in his hand.

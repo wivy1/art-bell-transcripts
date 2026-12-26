@@ -1209,7 +1209,7 @@ Cell phones don't get thicker in the future. Cell phones become well, well, basi
 Oh well, we have quite a disparity here between yourself and the other claimed time traveler.
 
 [01:13:07] Caller 9 (Paul):  
-I heard, I heard, I heard. But Art, you know what? I can prove this, and I can prove it with anybody. If you wanted to get on the back of my bike, I know you wouldn't. I'd get a sidecar. We'll do it in a car. I'd do it with you in a car.
+I heard, I heard, I heard. But, Art, you know what? I can prove this, and I can prove it with anybody. If you wanted to get on the back of my bike, I know you wouldn't. I'd get a sidecar. We'll do it in a car. I'd do it with you in a car.
 
 [01:13:20] Art Bell:  
 Well, a car is a little bit safer, but I mean, even then, somebody could have dug a giant hole, and

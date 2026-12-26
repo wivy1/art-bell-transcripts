@@ -1438,7 +1438,7 @@ No, it's wonderful. It's an adventure, Art. It's totally an adventure. It's a wh
 I suppose, in a way, possibly.
 
 [02:09:28] Edward A. Dames:  
-And Art, you and I are both. I mean, we share one thing passionately, and it's this mystery, this UFO ET mystery. I mean, you and I are both on the same sheet of music here. Think of the chance.
+And, Art, you and I are both. I mean, we share one thing passionately, and it's this mystery, this UFO ET mystery. I mean, you and I are both on the same sheet of music here. Think of the chance.
 
 [02:09:40] Art Bell:  
 Well, you're right there, and it's going to be that soon, August.

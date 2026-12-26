@@ -297,7 +297,7 @@ And Colonel Corso, in his book *The Day After Roswell*, has made it very clear t
 Linda, I would like you to do.
 
 [00:41:08] Linda Moulton Howe:  
-And this gets into Art, the issue of extraterrestrial biological entities and who they are, what they are, and why.
+And this gets into, Art, the issue of extraterrestrial biological entities and who they are, what they are, and why.
 
 [00:41:17] Art Bell:  
 All right, Linda. We're about out of time. So what I would like to do is ask you tomorrow after this news conference.

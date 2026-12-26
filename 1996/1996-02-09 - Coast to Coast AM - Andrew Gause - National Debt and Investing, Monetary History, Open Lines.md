@@ -2562,7 +2562,7 @@ For two years. Well, I was down in Connecticut listening to WAVZ.
 Right.
 
 [02:26:17] Caller 28:  
-And then Art, I've gone crazy. I moved up by the mountain. I lost you for three months. Thanks to Bob Crane, that wonderful crew. I got my eight one eight. Uh huh. And now and then I found out. Now I'm listening to you on satellite. I can get five hours of your show.
+And then, Art, I've gone crazy. I moved up by the mountain. I lost you for three months. Thanks to Bob Crane, that wonderful crew. I got my eight one eight. Uh huh. And now and then I found out. Now I'm listening to you on satellite. I can get five hours of your show.
 
 [02:26:34] Art Bell:  
 That's true.

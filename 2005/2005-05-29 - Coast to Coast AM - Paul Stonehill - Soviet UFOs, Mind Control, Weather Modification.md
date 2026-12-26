@@ -1499,7 +1499,7 @@ I'm calling from Richard C. Hoagland country, Albuquerque, New Mexico.
 Welcome.
 
 [02:44:36] Caller 18:  
-All right. Hi, Paul Stonehill. It's a pleasure to speak with you. And Art, I'm so happy you're back on the air.
+All right. Hi, Paul Stonehill. It's a pleasure to speak with you. And, Art, I'm so happy you're back on the air.
 
 [02:44:43] Art Bell:  
 Thank you.

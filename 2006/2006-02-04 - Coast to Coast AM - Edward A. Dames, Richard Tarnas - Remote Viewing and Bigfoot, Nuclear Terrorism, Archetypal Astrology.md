@@ -1388,7 +1388,7 @@ Hello, this is Jim. I'm calling from Cedar Falls, Iowa. Art, how are you today?
 I'm all right, Jim.
 
 [01:53:23] Caller 1 (Jim):  
-Richard and I say today because it's. I agree. This is the only time of day when you could- I'm having this kind of conversation. I'm awed by the fact that we are having such intelligence in a in human conversation on a large media, considering all that we've gone through in the last few years. And the zeitgeist is such a prominent part of the way I think about the way we humans interact. And Art, I was actually privy. I was not part of. I was certainly part of the listening and the perhaps influencing audience when you were going through those
+Richard and I say today because it's. I agree. This is the only time of day when you could- I'm having this kind of conversation. I'm awed by the fact that we are having such intelligence in a in human conversation on a large media, considering all that we've gone through in the last few years. And the zeitgeist is such a prominent part of the way I think about the way we humans interact. And, Art, I was actually privy. I was not part of. I was certainly part of the listening and the perhaps influencing audience when you were going through those
 
 [01:54:04] Art Bell:  
 You heard it then? You heard -

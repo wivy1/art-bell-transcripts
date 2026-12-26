@@ -1103,7 +1103,7 @@ Well, you know, it's in there. I had two DVDs, DVDs that I made with VHS tapes b
 My goodness!
 
 [01:58:44] Ralph Sarchie:  
-And like I said, you'll be able to see that. And Art, I'm going to send you some DVDs of the Father Martin lectures that I taped. I'm going to send them to you uncut and unedited, so you'll get the whole version. And you know, I'm working on that. Just give me a couple more days. But
+And like I said, you'll be able to see that. And, Art, I'm going to send you some DVDs of the Father Martin lectures that I taped. I'm going to send them to you uncut and unedited, so you'll get the whole version. And you know, I'm working on that. Just give me a couple more days. But
 
 [01:59:06] Art Bell:  
 Okay, I'd love to. Wow, I had no idea you sent that to them. Wow,

@@ -431,7 +431,7 @@ Turned off specifically during a best opportunity type deal for imaging Cydonia,
 Mark would want to comment on that. He's been doing a lot of work on the orbit of the Global Surveyor and where it is when. Maybe Mark could take that, Professor.
 
 [00:43:44] Mark J. Carlotto:  
-I think Art, there's been a lot of confusion on both sides. Currently, Global Surveyor is in an aerobraking orbit, and it has limited time, or it has had limited time to take pictures, and some pictures have been released on the internet. They've been really remarkable pictures.
+I think, Art, there's been a lot of confusion on both sides. Currently, Global Surveyor is in an aerobraking orbit, and it has limited time, or it has had limited time to take pictures, and some pictures have been released on the internet. They've been really remarkable pictures.
 
 [00:44:02] Art Bell:  
 Right.

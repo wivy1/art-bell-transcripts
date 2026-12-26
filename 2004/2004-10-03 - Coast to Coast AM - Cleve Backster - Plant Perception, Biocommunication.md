@@ -2576,7 +2576,7 @@ Yeah, but that's why I'd love to show it because plants do, and they do remember
 Oh, I think so.
 
 [02:48:57] Caller 25 (Carol):  
-I think they do. Oh, and thanks for all the information tonight. And Art, you're wonderful. I'm glad you're there on weekends.
+I think they do. Oh, and thanks for all the information tonight. And, Art, you're wonderful. I'm glad you're there on weekends.
 
 [02:49:03] Art Bell:  
 Yes, sweetheart. Thank you very much. It really will provide, I don't know, an awful lot of material for people to think about. I mean, if this is true, it changes our relationship with almost everything, or it should, if we embrace it. And just amazing. East of the Rockies, you're on the air with Cleve Backster. Hi.
@@ -2603,7 +2603,7 @@ Yes, absolutely. Schools of fish and the birds, etc. And I'm not sure just what 
 There is so much on heaven and in heaven and earth that we just don't have a clue about. We really don't, do we?
 
 [02:50:34] Caller 26:  
-I do believe it's a feedback loop that takes place. And Art, you remember when you spoke about your echoes coming back on your on radio?
+I do believe it's a feedback loop that takes place. And, Art, you remember when you spoke about your echoes coming back on your on radio?
 
 [02:50:46] Art Bell:  
 Yes, of course. We're almost out of time here, but yes.

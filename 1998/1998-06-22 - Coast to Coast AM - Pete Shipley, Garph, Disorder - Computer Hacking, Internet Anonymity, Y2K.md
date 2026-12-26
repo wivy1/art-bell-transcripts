@@ -3017,7 +3017,7 @@ But you could do that. You could actually tamper with somebody's credit records.
 Well, that's not that is not the difficult part. The problem is, what is it worth to me to be in jail for 10 years, and what is it worth for me to backstab my ethics?
 
 [02:51:09] Disorder:  
-And Art?
+And, Art?
 
 [02:51:10] Art Bell:  
 Yes.

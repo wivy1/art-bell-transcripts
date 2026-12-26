@@ -440,7 +440,7 @@ So I try to pick myself up like a push-up.
 Mm-hmm.
 
 [01:11:46] Caller 2 (Gregory):  
-And another hand grabs the back of my head and smashes it back in the pillow. And art, you know, this was such superhuman strength. I, you know, it was just unreal. And I try to pick myself up again and again. It pushes my face back into the pillow at the same time. It's still grabbing, you know, my rear buttock over there. This must have happened maybe four or five times where I try to pick up and at the same time I feel this thing on my back and it's still grabbing me. About the sixth time, I finally let out a scream and I was able to push it all the way and it just stopped.
+And another hand grabs the back of my head and smashes it back in the pillow. And, Art, you know, this was such superhuman strength. I, you know, it was just unreal. And I try to pick myself up again and again. It pushes my face back into the pillow at the same time. It's still grabbing, you know, my rear buttock over there. This must have happened maybe four or five times where I try to pick up and at the same time I feel this thing on my back and it's still grabbing me. About the sixth time, I finally let out a scream and I was able to push it all the way and it just stopped.
 
 [01:12:20] Art Bell:  
 I might have screamed long before the fifth or sixth time. Oh my god!
@@ -617,7 +617,7 @@ Well, listen to the rest of this, and it made him mad. I could feel, you know, h
 Yes.
 
 [01:21:36] Caller 5:  
-And at the night sometimes on my back, he takes them and he presses into my flesh. But Art, I don't feel anything. I know they're sharp, but I don't feel anything. I just feel-I feel him really trying to hurt me.
+And at the night sometimes on my back, he takes them and he presses into my flesh. But, Art, I don't feel anything. I know they're sharp, but I don't feel anything. I just feel-I feel him really trying to hurt me.
 
 [01:21:50] Art Bell:  
 Are there physical marks left?

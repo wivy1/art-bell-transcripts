@@ -38,7 +38,7 @@ I had two cats. I had Lady, who used to watch Animal Planet with me, and then I 
 Those are both pretty good age for cats.
 
 [00:18:11] Caller 1 (Pat):  
-Yeah, but Art.
+Yeah, but, Art.
 
 [00:18:12] Art Bell:  
 What happened?

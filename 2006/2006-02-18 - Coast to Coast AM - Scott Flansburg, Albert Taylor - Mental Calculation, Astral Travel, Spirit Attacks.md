@@ -266,7 +266,7 @@ I don't agree with it. You're asking people not to think, which I just can't bel
 I couldn't believe it either. On what basis? So what you're counting? Why you know? So what?
 
 [00:18:14] Scott Flansburg:  
-And Art, I sat down at many a blackjack table and handed them all my money that I had in my pocket and left. The numbers didn't add up. It didn't work out. It's just it's not math. It's gambling. It's defined by math, but it's not math.
+And, Art, I sat down at many a blackjack table and handed them all my money that I had in my pocket and left. The numbers didn't add up. It didn't work out. It's just it's not math. It's gambling. It's defined by math, but it's not math.
 
 [00:18:27] Art Bell:  
 Well, nevertheless, maybe you can answer this: counting the cards. If you can count them as well as you no doubt can, how much of an advantage does that give you in percentage points?

@@ -1716,7 +1716,7 @@ And Barbara, this is a fascinating show because I have an account I would like t
 Yes.
 
 [02:18:39] Caller 11 (Robert):  
-This was back about 30 years ago. I was getting ready to do some Christmas promotion for a station here, and I was doing the voiceovers and the promotion in my house, and I usually do my work late at night when it's very quiet. And Art, if you remember the old Sony TC-630 reel to reels,
+This was back about 30 years ago. I was getting ready to do some Christmas promotion for a station here, and I was doing the voiceovers and the promotion in my house, and I usually do my work late at night when it's very quiet. And, Art, if you remember the old Sony TC-630 reel to reels,
 
 [02:19:00] Art Bell:  
 Oh, of course,

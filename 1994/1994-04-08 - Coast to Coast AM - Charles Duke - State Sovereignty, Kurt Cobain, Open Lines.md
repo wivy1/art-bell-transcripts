@@ -965,7 +965,7 @@ Keep going, buddy. We're behind you, and we'll see you Sunday, April the 17th, a
 Yes, I'm planning to be there.
 
 [01:22:35] Caller 10:  
-Okay, and Art.
+Okay, and, Art.
 
 [01:22:37] Art Bell:  
 Yes, sir.
