@@ -185,7 +185,7 @@ Sunday is the highest viewing night because people are getting ready for the wee
 Sure,
 
 [00:16:03] Bryce Zabel:  
-Anything but sit home and watch your TV or at least watch regular television programming. So it's just it's really climbing a hill to try to succeed on Saturday night. And I and to be honest with you, I feel pretty good about our numbers considering the inappropriateness of the time slot for our show and the night that it was on. On our worst nights, we had eight million people watching us, and that's a lot of people.
+Anything but sit home and watch your TV or at least watch regular television programming. So it's just it's really climbing a hill to try to succeed on Saturday night. And I and to be honest with you, I feel pretty good about our numbers considering the inappropriateness of the time slot for our show and the night that it was on. On our worst nights, we had 8 million people watching us, and that's a lot of people.
 
 [00:16:30] Art Bell:  
 Well, let me tell you, Bryce.
@@ -194,7 +194,7 @@ Well, let me tell you, Bryce.
 Syndication is also not, by any means, is not out of consideration. And the reason I say this is, Strange Universe is doing quite well. Absolutely. And they're aired at midnight or twelve thirty or one o'clock in the morning in a lot of markets, and it just works fine.
 
 [00:16:49] Bryce Zabel:  
-I think syndication is a grand idea. You know, yesterday I flew back from a sci-fi convention next to J. Michael Straczynski, who's the executive producer of Babylon Five, which is syndicated. And I asked him how many people actually watch his show in a given week, and considering it's in all the different time slots, they think around fifteen million people might watch it. Well, that's terrific. I go for those numbers any day. You betcha.
+I think syndication is a grand idea. You know, yesterday I flew back from a sci-fi convention next to J. Michael Straczynski, who's the executive producer of Babylon Five, which is syndicated. And I asked him how many people actually watch his show in a given week, and considering it's in all the different time slots, they think around 15 million people might watch it. Well, that's terrific. I go for those numbers any day. You betcha.
 
 [00:17:16] Art Bell:  
 All right. What about the cast now? With the notice of cancellation, the cast will slowly begin to scatter, won't they?

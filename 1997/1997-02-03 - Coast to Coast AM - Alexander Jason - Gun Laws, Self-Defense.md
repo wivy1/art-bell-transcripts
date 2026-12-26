@@ -566,7 +566,7 @@ That's what happened many times in that in the L.A. riots, which which was cause
 Are there areas in our major cities, Los Angeles, San Francisco, Chicago, and you're being heard in all of these and many more, where the police, for all practical purposes, will not go.
 
 [00:56:17] Alexander Jason:  
-No, not really. The police, most police are are very dedicated, conscientious people, and you hear about that. Oh, police won't even go in there. Oh, they will. Sometimes they won't go in without a backup guy by themself. Won't go in, and that's just being prudent. But I don't think there's any place that police will definitely not go in. If it's that bad, then they'll get forty guys together and go in there and straighten it out. So it isn't that bad. But that's generally a myth.
+No, not really. The police, most police are are very dedicated, conscientious people, and you hear about that. Oh, police won't even go in there. Oh, they will. Sometimes they won't go in without a backup guy by themself. Won't go in, and that's just being prudent. But I don't think there's any place that police will definitely not go in. If it's that bad, then they'll get 40 guys together and go in there and straighten it out. So it isn't that bad. But that's generally a myth.
 
 [00:56:44] Art Bell:  
 Where gangs control turf absolutely in neighborhoods, that sort of thing.

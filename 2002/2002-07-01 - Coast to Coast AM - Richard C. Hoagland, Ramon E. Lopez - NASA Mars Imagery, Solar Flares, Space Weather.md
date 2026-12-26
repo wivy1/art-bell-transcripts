@@ -608,7 +608,7 @@ Good evening, Art.
 Good evening. You come on the program on an interesting evening. You know, as we have this incredible photograph of a gigantic explosion at the sun. It's my understanding. Fortunately, it's not aimed at Earth, but kind of like a recent asteroid path, a pass that I guess, as usual, they found out about. You know these asteroids that zip by Earth, two days after the fact, a day or two after the fact, they always say, "Well, we had a really close call," and the really close calls are never known about until after the fact. With the sun, we get a little bit of warning. I mean, we've got this satellite out there that looks at the sun, and it sees the kind of takes kind of photographs that we've got up on our website tonight, and we get a little bit of warning. But is this one spectacular photograph or what?
 
 [00:48:28] Ramon E. Lopez:  
-It's a really marvelous prominence, and I hope that all of your listeners go and check out your website. The picture was taken by a satellite called SOHO, which sits a million miles upstream of the Earth at the point where the Earth's gravity and the sun's gravity balance, and so it sits there and looks at the sun and takes pictures and is beaming these pictures back constantly.
+It's a really marvelous prominence, and I hope that all of your listeners go and check out your website. The picture was taken by a satellite called SOHO, which sits 1 million miles upstream of the Earth at the point where the Earth's gravity and the sun's gravity balance, and so it sits there and looks at the sun and takes pictures and is beaming these pictures back constantly.
 
 [00:48:49] Art Bell:  
 So, along with attitude control, no doubt, on SOHO, they keep it there by having it at that. Now, the sun is how far?
@@ -1790,7 +1790,7 @@ They know why, if the surface is only 8,000 degrees, why the corona is a million
 Good. If you hadn't asked that, I would have called her. Thank you. Yes, I've been. That just puzzles the heck out of me too, doctor.
 
 [02:26:29] Ramon E. Lopez:  
-Oh, it puzzled scientists for a long time. In fact, when the first coronal observations were made, suggesting that the corona was really that hot, people didn't believe it because how can you start, you know, get get the atmosphere to a million degrees when the surface is only 6,000 degrees? And this is all in Kelvin.
+Oh, it puzzled scientists for a long time. In fact, when the first coronal observations were made, suggesting that the corona was really that hot, people didn't believe it because how can you start, you know, get get the atmosphere to 1 million degrees when the surface is only 6,000 degrees? And this is all in Kelvin.
 
 [02:26:45] Art Bell:  
 Exactly.

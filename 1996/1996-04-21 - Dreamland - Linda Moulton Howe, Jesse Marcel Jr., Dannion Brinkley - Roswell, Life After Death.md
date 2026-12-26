@@ -367,7 +367,7 @@ Yeah, I live there every day. It's a it's my life.
 Isn't it hard? I mean, isn't there a human side of it that's hard? Even though you know what's on the other side, and you're helping them.
 
 [00:38:38] Dannion Brinkley:  
-The hard part is for the family members who have to go on afterwards. Bereavement. It's hard for the people who wish they just had they just would have had the five more minutes. The what people forget that it's heaven or the spiritual world that's gaining that person. That we may be losing them, but the spiritual world is gaining that person. And in that simple moment, Art, and the key to where where eighty million Americans are now is baby boomers losing moms and dads, aunts and uncles, and brothers and sisters, cancer, AIDS, these kinds of things.
+The hard part is for the family members who have to go on afterwards. Bereavement. It's hard for the people who wish they just had they just would have had the five more minutes. The what people forget that it's heaven or the spiritual world that's gaining that person. That we may be losing them, but the spiritual world is gaining that person. And in that simple moment, Art, and the key to where where 80 million Americans are now is baby boomers losing moms and dads, aunts and uncles, and brothers and sisters, cancer, AIDS, these kinds of things.
 
 [00:39:11] Art Bell:  
 Sure,
@@ -663,7 +663,7 @@ Well geophysically, and that's going to happen anyway. And I don't try to get pe
 Well, that's the question. In other words, did you see? Oh yeah. Let's forget earthquakes. Did you see earth changes?
 
 [01:07:43] Dannion Brinkley:  
-Oh, tremendous earth changes. Okay. And when people, when I hear people aren't tell me that they're being punished, and why is God doing this to us, and the earth changes, do you realize that this is one little small planet in a solar system, and in that solar system, the Hubble telescope has just discovered another universe right next to this one, and then a universe slightly to the north of this one. Each one of them contains roughly four billion planets and 150,000 stars. What the Earth is doing is it is in its growth cycle, like we in our physical spiritual cycles. What it's doing is it's working in conjunction with eight billion other planets to keep alignment, to keep evolving the way the universe has set forth for us to spiritually do to evolve.
+Oh, tremendous earth changes. Okay. And when people, when I hear people aren't tell me that they're being punished, and why is God doing this to us, and the earth changes, do you realize that this is one little small planet in a solar system, and in that solar system, the Hubble telescope has just discovered another universe right next to this one, and then a universe slightly to the north of this one. Each one of them contains roughly 4 billion planets and 150,000 stars. What the Earth is doing is it is in its growth cycle, like we in our physical spiritual cycles. What it's doing is it's working in conjunction with eight billion other planets to keep alignment, to keep evolving the way the universe has set forth for us to spiritually do to evolve.
 
 [01:08:33] Art Bell:  
 The American Native has had a long held belief that Earth is almost a living entity. Oh,

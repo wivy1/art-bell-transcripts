@@ -1169,7 +1169,7 @@ And they're largely going to die.
 Well, unless they leave the cities. Yeah.
 
 [01:35:08] Art Bell:  
-So you recommend at least a hundred miles inland.
+So you recommend at least 100 miles inland.
 
 [01:35:11] Nancy Lieder:  
 And 200 feet up.

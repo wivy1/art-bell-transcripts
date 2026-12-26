@@ -728,7 +728,7 @@ Oh, certainly. Yeah. I mean, any scientist has to keep his eyes open and say, yo
 Right?
 
 [00:56:00] Kent Hovind:  
-And totally wiped out the world except for Noah and his family. If you look at the population today, we have you know a little over six billion people on the planet,
+And totally wiped out the world except for Noah and his family. If you look at the population today, we have you know a little over 6 billion people on the planet,
 
 [00:56:08] Art Bell:  
 Right?
@@ -848,7 +848,7 @@ That's the one.
 Sure. Click on that.
 
 [01:01:36] Art Bell:  
-All right. Clicking. We'll see. Now, as we do this, of course, you know, five million people are doing it along with me here. So it's now. It always happens. It's now causing your website to go into brain lock.
+All right. Clicking. We'll see. Now, as we do this, of course, you know, 5 million people are doing it along with me here. So it's now. It always happens. It's now causing your website to go into brain lock.
 
 [01:01:54] Kent Hovind:  
 Okay, we have a T1 line and it takes quite a few calls at a time, but there is a limit to everything.
@@ -2057,7 +2057,7 @@ Your quarter millions are now in danger, sir.
 Well, I mean, not really.
 
 [02:07:01] Caller 12:  
-Okay, well, what about birds? There's ten thousand species of birds which have nostrils.
+Okay, well, what about birds? There's 10,000 species of birds which have nostrils.
 
 [02:07:07] Art Bell:  
 But they can fly, though.
@@ -2069,7 +2069,7 @@ And a spiracle on an insect is basically a nostril. That's the way they breathe.
 Well, it's not a nostril, but well,
 
 [02:07:15] Caller 12:  
-It's a spiracle. It's a nostril function. There are four thousand species of mammals. Okay, but thousand reptile. Who was this Noah?
+It's a spiracle. It's a nostril function. There are 4,000 species of mammals. Okay, but thousand reptile. Who was this Noah?
 
 [02:07:25] Kent Hovind:  
 You have a fundamental flaw in your logic.
@@ -2081,7 +2081,7 @@ No, I don't. I'm talking about thousands and thousands of species. All right, ho
 Okay, hold it, you two. Where? How many nostril beasties do we have, roughly? Anybody know?
 
 [02:07:42] Caller 12:  
-Well, there's six thousand reptile species. There are nine thousand bird species. Four thousand mammals. Let's just stay with the mammals for a second.
+Well, there's six thousand reptile species. There are nine thousand bird species. 4,000 mammals. Let's just stay with the mammals for a second.
 
 [02:07:53] Art Bell:  
 Okay. Making a major point.
@@ -2090,7 +2090,7 @@ Okay. Making a major point.
 Four thousand.
 
 [02:07:55] Art Bell:  
-All right. Well, we'll get to that. Four thousand mammals. Let's just restrict it to the real nostrils here. All right. Right. Birds have nostrils, aren't you? So I'm okay, but sir, just for the sake of this argument, you're winning, I think. Four thousand nostrils in mammals. Now that's a big collection for Noah, and just how big could the ark have been? What are we missing, Doctor?
+All right. Well, we'll get to that. 4,000 mammals. Let's just restrict it to the real nostrils here. All right. Right. Birds have nostrils, aren't you? So I'm okay, but sir, just for the sake of this argument, you're winning, I think. Four thousand nostrils in mammals. Now that's a big collection for Noah, and just how big could the ark have been? What are we missing, Doctor?
 
 [02:08:17] Kent Hovind:  
 Well, he's counting species. Well, the Bible says nothing about species. The Bible says bring the basic kinds. A dog, a wolf, and a coyote are different species, but they're obviously the same kind of animal. And they're still interbreedable.
@@ -2129,7 +2129,7 @@ No, there's more than that.
 Well, about your thinking.
 
 [02:09:09] Caller 12:  
-Well, no, I'm saying creatures that move along the ground, birds in the air. There are nine thousand species of birds.
+Well, no, I'm saying creatures that move along the ground, birds in the air. There are 9,000 species of birds.
 
 [02:09:15] Kent Hovind:  
 There you go with your species again. Here's your whole problem.
@@ -2534,7 +2534,7 @@ I am in San Diego.
 Okay, far away.
 
 [02:26:36] Caller 16:  
-Okay, we're talking evolution tonight, correct? Huh? No. Okay. And we're discussing Noah's Ark. I want to go back to what the gentleman said about the eight thousand species. Okay.
+Okay, we're talking evolution tonight, correct? Huh? No. Okay. And we're discussing Noah's Ark. I want to go back to what the gentleman said about the 8,000 species. Okay.
 
 [02:26:48] Art Bell:  
 All right.

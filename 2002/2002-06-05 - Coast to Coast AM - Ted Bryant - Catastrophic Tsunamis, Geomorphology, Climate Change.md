@@ -595,7 +595,7 @@ Eight seconds.
 And I don't think that many objects would withstand a vapor at 5,000 degrees Celsius coming at high speed, and it would well and truly bake things and burn things. You could burn forests with water vapor at that temperature, even though it's water. When you heat it up that much, you'll incinerate everything that's got carbon in it.
 
 [01:05:49] Art Bell:  
-Then a thirty-foot wave would come along and wipe it all away.
+Then a 30-foot wave would come along and wipe it all away.
 
 [01:05:53] Ted Bryant:  
 It would clean it up nicely. Yeah, yeah. Minimum of 30 feet. Yeah.

@@ -1025,7 +1025,7 @@ As a matter of fact, Greenspan is saying that the cure for Social Security is to
 All right, then the best argument of all, and that is our environment. Look at our air. Look at the air above our cities. Look at the pollution of our rivers and streams. The ozone depletion that's letting all this radiation in from the sun. That's giving us skin cancers and killing frogs and God knows what all. You're talking about having a lot more people on the earth for a lot longer time, Doctor.
 
 [01:40:52] Ronald Klatz:  
-No, I'm not, Art. I'm talking about actually curing the population explosion. Right now, there are six billion people on this planet. True.
+No, I'm not, Art. I'm talking about actually curing the population explosion. Right now, there are 6 billion people on this planet. True.
 
 [01:41:02] Art Bell:  
 About right.
@@ -2183,7 +2183,7 @@ That's right. We had talked about how human growth hormone has just been approve
 All right, look, a lot of people out there are sitting there saying, "Okay, sounds good," but I go into my doctor, I make an appointment. What do I say when I get in there? What do I say to my doctor?
 
 [03:08:14] Ronald Klatz:  
-Ask your doctor if he's a member of the American Academy of Anti-Aging Medicine, and if he's not, then have him call us in Chicago and have him join up. We have over four thousand physicians and scientists in forty countries around the world.
+Ask your doctor if he's a member of the American Academy of Anti-Aging Medicine, and if he's not, then have him call us in Chicago and have him join up. We have over 4,000 physicians and scientists in forty countries around the world.
 
 [03:08:27] Art Bell:  
 Oh no, I understand, but I mean, if I want a, I want to get out of my doctor's office with a prescription for anti-aging hormone. Yes. So what do I say to him, other than have him call and join? If I just want to get out of there with a prescription.

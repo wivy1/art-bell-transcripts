@@ -1958,7 +1958,7 @@ Sometimes we do put it on a tripod. It just depends on the place, how many video
 What kind of video have you come up with?
 
 [02:03:26] Barbara McBeath:  
-Well, we've gotten quite a bit of different things. We've got some. We've got about fourteen clips on our website.
+Well, we've gotten quite a bit of different things. We've got some. We've got about 14 clips on our website.
 
 [02:03:36] Art Bell:  
 Oh, video clips.

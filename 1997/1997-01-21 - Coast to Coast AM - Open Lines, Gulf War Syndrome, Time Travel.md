@@ -381,7 +381,7 @@ Okay, I just turned off my radio. This is Alan calling from Hawaii.
 Yes, sir.
 
 [00:26:24] Caller 9 (Alan):  
-I'm calling from my cell phone. This is great to talk to eight million people from my little sailboat.
+I'm calling from my cell phone. This is great to talk to 8 million people from my little sailboat.
 
 [00:26:30] Art Bell:  
 You're on a sailboat in Hawaii.

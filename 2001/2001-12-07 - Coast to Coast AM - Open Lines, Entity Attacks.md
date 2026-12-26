@@ -1495,7 +1495,7 @@ Well, I was with my girlfriend in the desert, and this happened in March of 1993
 And what happened?
 
 [01:20:53] Caller 15:  
-Well, I was observing some lights about a hundred miles away, coming from the south, going due north, looked like it was coming from San Diego up over Palm Springs, and I observed this for about 10 minutes. I called my girlfriend's attention to this. We were camping out near Twentynine Palms,
+Well, I was observing some lights about 100 miles away, coming from the south, going due north, looked like it was coming from San Diego up over Palm Springs, and I observed this for about 10 minutes. I called my girlfriend's attention to this. We were camping out near Twentynine Palms,
 
 [01:21:16] Art Bell:  
 Right?

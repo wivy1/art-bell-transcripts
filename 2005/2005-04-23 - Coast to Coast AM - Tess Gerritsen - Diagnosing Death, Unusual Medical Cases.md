@@ -42,7 +42,7 @@ Yellowstone.
 Already seen it. Yep, already seen it, of course.
 
 [00:19:56] Caller 1 (Jeffrey):  
-And then they had a show about the volcano that went off in the Indonesians in 1815 and caused major climate change in 1816, and then another show about the potential chaotic events that could be caused by the Cascade Fault that is, you know, in the Pacific Ocean, about a hundred miles off of the coast of Northern California, all the way up to Washington.
+And then they had a show about the volcano that went off in the Indonesians in 1815 and caused major climate change in 1816, and then another show about the potential chaotic events that could be caused by the Cascade Fault that is, you know, in the Pacific Ocean, about 100 miles off of the coast of Northern California, all the way up to Washington.
 
 [00:20:25] Art Bell:  
 Yes, I've seen all of that. I am a Discovery Channel devotee, and I hope you are too. It is an amazing channel, absolutely an amazing channel, and of course, it's wonderful in particularly wonderful in high definition. Perhaps, perhaps the best high definition channel that is produced anywhere. Period. HBO has very high standards for the video they send out, but I'll tell you what: the Discovery Channel is simply unbeatable. So yes, all of that right down my alley. You can depend that I'm watching. Don't forget, coming up at the top of this hour, one of the weirdest, no, the weirdest doctor we've ever had on the program, Tess Gerritsen. And boy, can that woman write a book. From the high desert in the middle of the night, where we do business. I'm Art Bell.
@@ -1853,7 +1853,7 @@ We're not. And compared to other countries, we are in pitiful shape.
 How does a country prepare for it?
 
 [02:05:48] Tess Gerritsen:  
-Well, okay, just take the country of Finland. All right, they have a population of five million people. They their government has decided that the pandemic is coming. Okay. They have stockpiled about one and a half million doses of something called Tamiflu, which is an antiviral.
+Well, okay, just take the country of Finland. All right, they have a population of 5 million people. They their government has decided that the pandemic is coming. Okay. They have stockpiled about one and a half million doses of something called Tamiflu, which is an antiviral.
 
 [02:06:05] Art Bell:  
 I've heard that's the most effective against it. True.

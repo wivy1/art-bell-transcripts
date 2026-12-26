@@ -605,7 +605,7 @@ Terry T. Who is Terry T. Rogers?
 Well, you know who he is because you said you visited his website.
 
 [00:28:55] Richard C. Hoagland:  
-But twenty million people don't.
+But 20 million people don't.
 
 [00:28:56] Art Bell:  
 All right. Actually, there's a Terry T. Rogers that you've mentioned, and then there's also a Kent Steadman who you named as a hoaxer on another radio program. So you've named three people, Richard C. Hoagland.
@@ -2160,7 +2160,7 @@ And I can say whatever I want because I don't work for NASA. I've never worked f
 All right, but I want to be clear again. You're not arguing that weather control is going on. You seem to be arguing that NASA is not the one doing it. Is that correct?
 
 [01:42:39] Robert A.M. Stephens:  
-Yes, I'm saying that, and I want to make it direct so that Richard understands this is not attack against Richard C. Hoagland as a person, as an individual, as a researcher. It's attack against his data. And when you called me a week and a half ago, Art, and I appreciate very much for you giving us this venue. This is an attack against data. I have two hundred questions here for Richard C. Hoagland of data that he presents on his website that I don't even want to debate him on. I want to ask for clarification because I'm saying it's categorically flawed. And I don't see where that's being applied.
+Yes, I'm saying that, and I want to make it direct so that Richard understands this is not attack against Richard C. Hoagland as a person, as an individual, as a researcher. It's attack against his data. And when you called me a week and a half ago, Art, and I appreciate very much for you giving us this venue. This is an attack against data. I have 200 questions here for Richard C. Hoagland of data that he presents on his website that I don't even want to debate him on. I want to ask for clarification because I'm saying it's categorically flawed. And I don't see where that's being applied.
 
 [01:43:09] Richard C. Hoagland:  
 No, in your public postings, you call them lies. There's a difference.

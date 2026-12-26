@@ -1642,7 +1642,7 @@ And if you think you can rehabilitate them, then rehabilitate them, and be done 
 Are you suggesting just taking their stem cells and?
 
 [02:11:40] Ronald Klatz:  
-No, I'm suggesting that there's something wrong with our system, where we have something like seven million Americans who are either in prison or in or on parole right now.
+No, I'm suggesting that there's something wrong with our system, where we have something like 7 million Americans who are either in prison or in or on parole right now.
 
 [02:11:54] Art Bell:  
 Oh yes.

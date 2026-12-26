@@ -1700,7 +1700,7 @@ They would think they missed it. I mean, we know that there's huge holes in this
 Be DEFCON one.
 
 [02:00:25] Peter Ward:  
-Yeah, if you have, say, say it's the worst case scenario, New York City now is gone. Ten million people are killed by the airburst. Somebody's going to pay, right? Who are you going to shoot at? You got to shoot at somebody. So this is the scary scenario that is facing a lot of people who study extinction and impact.
+Yeah, if you have, say, say it's the worst case scenario, New York City now is gone. 10 million people are killed by the airburst. Somebody's going to pay, right? Who are you going to shoot at? You got to shoot at somebody. So this is the scary scenario that is facing a lot of people who study extinction and impact.
 
 [02:00:43] Art Bell:  
 So you are telling me though that there is presently no that NORAD or or you know somebody would not phone the president and say

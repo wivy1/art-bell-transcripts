@@ -742,7 +742,7 @@ Hey, pretty good. How you doing?
 Very well. Glad I got in. My comment, John, is we were talking about how the how to explain this thing got difficult. I'm thinking in the Christian thinking is if this thing came out the way that you're talking, all the Christians or a good percentage of the Christians would probably have a second thought about Christ, and that is the reason that the government is kind of holding this back. Is that the way you're trying to explain it?
 
 [01:12:10] John Lear:  
-Well, that's correct. But when you say all the Christians, you know, you think you're talking about a lot of people. Remember, there's six billion people on this planet, and you know, five billion of them aren't waiting for Jesus to come back.
+Well, that's correct. But when you say all the Christians, you know, you think you're talking about a lot of people. Remember, there's 6 billion people on this planet, and you know, five billion of them aren't waiting for Jesus to come back.
 
 [01:12:23] Caller 4:  
 Yeah. Well, how about the idea of maybe? Satan, who is supposed to be running this world prior to Jesus returning, drumming up this infatuation?

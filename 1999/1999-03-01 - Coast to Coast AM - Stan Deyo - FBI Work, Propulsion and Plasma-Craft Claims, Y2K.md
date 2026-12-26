@@ -1503,7 +1503,7 @@ That's correct.
 Okay. Wildcard line, you're on the air with Stan Deyo. Hi.
 
 [02:30:28] Caller 16:  
-Yeah. Good evening, Art. Stan. Stan, do you think there's any possibility, whatever you know, experiments of mind control, whatever? But do you think there's a possibility? And of course, that's a broad word, but that the public's being jerked around a little bit on this UFO gig, and I mean this idea that Teller would share with you, well, fifty UFOs in Antarctica and the rest of this. And
+Yeah. Good evening, Art. Stan. Stan, do you think there's any possibility, whatever you know, experiments of mind control, whatever? But do you think there's a possibility? And of course, that's a broad word, but that the public's being jerked around a little bit on this UFO gig, and I mean this idea that Teller would share with you, well, 50 UFOs in Antarctica and the rest of this. And
 
 [02:30:59] Art Bell:  
 Are you asking whether Stan was jerked around about it, or whether we're being?

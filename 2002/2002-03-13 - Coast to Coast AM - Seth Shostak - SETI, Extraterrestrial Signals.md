@@ -600,7 +600,7 @@ It is. In fact, it's situated in a bowl-shaped valley, which is not coincidental
 Really?
 
 [00:56:03] Seth Shostak:  
-Yeah, yeah. Now I don't know whether that really happened. Everybody says it did, but you know, it's one of those stories that may or may not be true. But it is so that the bowl in which the antenna sits is—was more or less spherically shaped or round, I should say, to begin with, which minimized the amount of bulldozing they had to do with the local topography. So, the dish itself is a thousand feet across, which makes it the mother of all radio telescopes. It is by far the world's largest radio telescope, and you can name any other one you want, and it will easily get lost in this one. This is big.
+Yeah, yeah. Now I don't know whether that really happened. Everybody says it did, but you know, it's one of those stories that may or may not be true. But it is so that the bowl in which the antenna sits is—was more or less spherically shaped or round, I should say, to begin with, which minimized the amount of bulldozing they had to do with the local topography. So, the dish itself is 1,000 feet across, which makes it the mother of all radio telescopes. It is by far the world's largest radio telescope, and you can name any other one you want, and it will easily get lost in this one. This is big.
 
 [00:56:39] Art Bell:  
 Now, this is interesting. I'm beginning to get one. I've got two camera setups: SETI Cam A, right, which says "Forbidden," and SETI Cam B, which is beginning to show a photograph. I can only see the top part of somebody's head here, and I guess I'm going to get the rest of it as bandwidth will finally allow as the program goes on.
@@ -678,7 +678,7 @@ Well, it turns out if you take a star that's say two or three times as big as th
 Right.
 
 [01:00:52] Seth Shostak:  
-And when it does that, it's you know something's got to stop the collapse. Either that, or it's going to collapse indefinitely and turn into a black hole. Okay. Some stars do that, but stars that aren't quite big enough to collapse to form a black hole will collapse down to about the size of Manhattan Island, say something ten miles across, a very very dense ball of essentially all neutrons, a very peculiar state of matter. One one teaspoonful of a pulsar would weigh ten million tons.
+And when it does that, it's you know something's got to stop the collapse. Either that, or it's going to collapse indefinitely and turn into a black hole. Okay. Some stars do that, but stars that aren't quite big enough to collapse to form a black hole will collapse down to about the size of Manhattan Island, say something ten miles across, a very very dense ball of essentially all neutrons, a very peculiar state of matter. One one teaspoonful of a pulsar would weigh 10 million tons.
 
 [01:01:23] Art Bell:  
 Wow.
@@ -1275,7 +1275,7 @@ It is real close.
 We were, and that was what.
 
 [01:45:41] Seth Shostak:  
-As it turned out, that was the SOHO satellite, which is a European solar research satellite. You know, it's a million miles away and only ten watts, but that's a strong enough signal for us to cause us to think that it might be real. That was another case where we had only one telescope. By the way, our second telescope was not working that particular day, too. Otherwise, we probably wouldn't have been fooled. But it was very interesting because we found out what it might be like if we really got that signal.
+As it turned out, that was the SOHO satellite, which is a European solar research satellite. You know, it's 1 million miles away and only 10 watts, but that's a strong enough signal for us to cause us to think that it might be real. That was another case where we had only one telescope. By the way, our second telescope was not working that particular day, too. Otherwise, we probably wouldn't have been fooled. But it was very interesting because we found out what it might be like if we really got that signal.
 
 [01:46:10] Art Bell:  
 Now, people don't generally know this, but because they watched Contact and they heard Jodie Foster listening to the headphones, you don't ever listen to headphones, do you?
@@ -1533,7 +1533,7 @@ Yeah, well, I like that Chucky Sheen film. I actually did The Arrival. I thought
 Yeah. Oh yes.
 
 [02:05:08] Seth Shostak:  
-So it didn't do so well in the theaters, but I thought it was a good storyline. But I think that in fact, Contact is the more accurate portrayal of what would actually happen. You know, to somehow say, "Hey, we'll build the hardware because we know we can make, you know, some sort of contact that we can have communication." That's pretty unrealistic. Keep keep in mind that if we find a civilization, it's not going to be ten light years away. It just doesn't seem that that's going to be the case. We've looked at all the stars that are ten light years away, and in fact, we've looked at just about all the stars that are within.
+So it didn't do so well in the theaters, but I thought it was a good storyline. But I think that in fact, Contact is the more accurate portrayal of what would actually happen. You know, to somehow say, "Hey, we'll build the hardware because we know we can make, you know, some sort of contact that we can have communication." That's pretty unrealistic. Keep keep in mind that if we find a civilization, it's not going to be ten light years away. It just doesn't seem that that's going to be the case. We've looked at all the stars that are 10 light years away, and in fact, we've looked at just about all the stars that are within.
 
 [02:05:40] Art Bell:  
 You know, since you bring that up, Seth, can you see Zeta Reticuli from where you are?
@@ -1620,7 +1620,7 @@ Well, the telescope is proceeding apace. You know, it's a big engineering job, a
 How will that compare in gain, overall gain, to what you're using now?
 
 [02:16:17] Seth Shostak:  
-Well, in fact, it's smaller. It will be the equivalent of an antenna that's about the size of a football field. In other words, it's like 300 feet in diameter. Okay, and this telescope here is a thousand feet in diameter. So you know it will be less sensitive. But on the other hand,
+Well, in fact, it's smaller. It will be the equivalent of an antenna that's about the size of a football field. In other words, it's like 300 feet in diameter. Okay, and this telescope here is 1,000 feet in diameter. So you know it will be less sensitive. But on the other hand,
 
 [02:16:35] Art Bell:  
 Yes,

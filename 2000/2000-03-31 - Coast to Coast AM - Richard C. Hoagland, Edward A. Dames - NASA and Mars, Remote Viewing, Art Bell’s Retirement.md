@@ -214,7 +214,7 @@ And nobody gives a damn. I do. I mean, really, except for the people who listen 
 Oh, that's a lot of people.
 
 [00:17:40] Richard C. Hoagland:  
-Well, but they're not the majority of the two hundred million Americans.
+Well, but they're not the majority of the 200 million Americans.
 
 [00:17:44] Art Bell:  
 Well, but listen to me, Richard. I think a lot of them are kind of like I have been, and that is naive and a little boy scoutish when it comes to their beliefs about NASA.

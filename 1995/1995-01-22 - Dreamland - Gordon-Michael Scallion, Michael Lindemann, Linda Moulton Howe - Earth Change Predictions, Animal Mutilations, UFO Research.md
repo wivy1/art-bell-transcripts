@@ -471,7 +471,7 @@ Moving east, you have predicted... Brace yourselves, everybody. On the New Madri
 Yes, and that one I may have to update soon because since I published that that particular prediction, it's been several months, and I have seen visions very recently that that are getting intense. I think it will be a larger quake than that. Now that area in in the in 1812, I believe it was in that range. Anyway, they had a tremendous quake there, so it's an area that's waiting to go. I believe it will occur after, however, the the L.A. quakes begin. So I see that later, and that's why I thought '96.
 
 [00:46:41] Art Bell:  
-You additionally see political changes. You see eventually thirteen states seceding from the Union, beginning with Texas. Is that correct?
+You additionally see political changes. You see eventually 13 states seceding from the Union, beginning with Texas. Is that correct?
 
 [00:46:52] Gordon-Michael Scallion:  
 I see. I see thirteen colonies, not thirteen states seceding. But I see when I look to the future, '98 to 2001, I see that there's been a complete change in our geophysical structure of the United States, which would require new maps. And I also see a new economic structure and a new political structure. And what I see is is colonies where several states band together.
@@ -538,13 +538,13 @@ There is going to be major discoveries made momentarily here. I am involved in i
 Plus, we're going to have a record of the people who built them, where they came from, their knowledge that they knew that the changes were going to come, that Earth changes were going to happen during that time period, and so they archived this information to be found at a later time. And this is all going to come to the surface, and it's going to completely change history, and it's going to change our understanding of who we really are. We've really been here a lot longer, and we've gone through Earth changes before.
 
 [00:53:51] Art Bell:  
-You predict twelve volcanoes worldwide are going to go off. Twelve new
+You predict 12 volcanoes worldwide are going to go off. Twelve new
 
 [00:53:56] Gordon-Michael Scallion:  
 Ones,
 
 [00:53:57] Art Bell:  
-Yes. Twelve new ones, yes. And I guess there have been a lot of studies with regard to nuclear warfare about the upper atmosphere and what would happen, and the nuclear winter and all the rest of that. Well, it seems to me, mankind, even with all his bombs, is not going to be able to compete with twelve volcanoes going off at once, and the world, it seems to me, would enter a sort of nuclear winter, would it not?
+Yes. Twelve new ones, yes. And I guess there have been a lot of studies with regard to nuclear warfare about the upper atmosphere and what would happen, and the nuclear winter and all the rest of that. Well, it seems to me, mankind, even with all his bombs, is not going to be able to compete with 12 volcanoes going off at once, and the world, it seems to me, would enter a sort of nuclear winter, would it not?
 
 [00:54:26] Gordon-Michael Scallion:  
 Yes, what we're going to see is a Pinatubo itself was responsible for changing weather more than a half a degree, and so we saw a major change in the amount of usable light just from one volcano.

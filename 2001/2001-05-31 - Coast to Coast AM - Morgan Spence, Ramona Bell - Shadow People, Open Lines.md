@@ -2429,7 +2429,7 @@ I think there is, but you don't hear so much about it. There is one show here; i
 Yes.
 
 [03:07:35] Caller 15:  
-And they recently had a priest on. It was talking about cults, and it really surprised me. So that there are a tenet cult in Spain. There's like forty thousand members, and he said, like in Italy, there are like forty thousand different types of cults, or something like that. Just this huge amount. I was like, what? And I couldn't believe it. And he said that they really don't have the church doesn't have like the power really against them to do anything. And I was really surprised. I thought Spain, being it's like ninety nine percent Catholic, that there would be, and you don't hear about like things like strange killings or anything. But the man went on to talk about certain things that have happened, but you just don't read about them. So I don't know if it's you know what can you say if it's true if it's not true, but I'm sure it's there. It's everywhere.
+And they recently had a priest on. It was talking about cults, and it really surprised me. So that there are a tenet cult in Spain. There's like 40,000 members, and he said, like in Italy, there are like forty thousand different types of cults, or something like that. Just this huge amount. I was like, what? And I couldn't believe it. And he said that they really don't have the church doesn't have like the power really against them to do anything. And I was really surprised. I thought Spain, being it's like ninety nine percent Catholic, that there would be, and you don't hear about like things like strange killings or anything. But the man went on to talk about certain things that have happened, but you just don't read about them. So I don't know if it's you know what can you say if it's true if it's not true, but I'm sure it's there. It's everywhere.
 
 [03:08:29] Art Bell:  
 Well, we've had a number of people, including the late Father Malachi Martin, who had a lot of things to say about the Catholic Church that were pretty shocking, involving what's going on, and so it really doesn't surprise me. It really doesn't surprise me. But I'm glad to hear you say it.
@@ -2756,7 +2756,7 @@ you sound like you're next door.
 Well, are you sound like like I'm talking to somebody just down the hall? It's just fabulous.
 
 [03:29:23] Art Bell:  
-Precisely. I get calls that are much much worse than this in quality that come from twenty five miles away.
+Precisely. I get calls that are much much worse than this in quality that come from 25 miles away.
 
 [03:29:30] Caller 18 (George):  
 Mm No, it's isn't technology wonderful?

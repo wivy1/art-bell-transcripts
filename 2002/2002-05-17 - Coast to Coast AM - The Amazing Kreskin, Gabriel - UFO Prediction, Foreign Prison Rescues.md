@@ -3038,7 +3038,7 @@ Hundred, five hundred, eight hundred, and a thousand. You are not sniper trained
 Really?
 
 [02:46:33] Caller 7 (Derek):  
-Why don't you tell me what the wind deflection would be at 400 yards with a ten mile an hour wind? The most basic question that you have to be able to answer in any sniping advanced marksmanship situation. What is the wind deflection of a hundred sixty-eight grain bullet or a typical match load? You said you use PMC ammunition, which is of generally such poor quality that I can't even imagine why anybody would use that for a sniping application. But maybe you could tell me what the ten mile an hour wind deflection is. Say again.
+Why don't you tell me what the wind deflection would be at 400 yards with a 10 mile an hour wind? The most basic question that you have to be able to answer in any sniping advanced marksmanship situation. What is the wind deflection of a hundred sixty-eight grain bullet or a typical match load? You said you use PMC ammunition, which is of generally such poor quality that I can't even imagine why anybody would use that for a sniping application. But maybe you could tell me what the ten mile an hour wind deflection is. Say again.
 
 [02:47:04] Gabriel:  
 It's what you have available.
@@ -3056,7 +3056,7 @@ Well, you can if you're a sniper trained.
 No, listen, you are.
 
 [02:47:28] Caller 7 (Derek):  
-Let's address the ten mile an hour wind issue, which is very basic, and you're you talk you specifically mentioned that you enjoyed doping the wind, that you enjoyed working with the wind at thousand yard shots. I'm cutting that by 60%. I'm trying to give you an opportunity. Why don't you actually trained in this discipline? Because I am.
+Let's address the 10 mile an hour wind issue, which is very basic, and you're you talk you specifically mentioned that you enjoyed doping the wind, that you enjoyed working with the wind at thousand yard shots. I'm cutting that by 60%. I'm trying to give you an opportunity. Why don't you actually trained in this discipline? Because I am.
 
 [02:47:49] Gabriel:  
 Slow down, please.

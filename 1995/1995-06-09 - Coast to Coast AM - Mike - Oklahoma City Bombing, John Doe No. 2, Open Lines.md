@@ -1268,7 +1268,7 @@ All right, that's a perfect answer, and I appreciate it. Now, now, Mike, if you 
 Basically, we've taken some information as check out leads as people call the news channel up. We've tried to confirm, you know, try to see if they're good leads. Not- we've- we did out a lot of bad leads, a lot of things, you know, bad things that we could definitely knew were you know learned were false, and we stuck with what we could prove and what we could confirm and triple source and and you know source more than once.
 
 [01:37:55] Art Bell:  
-In other words, the witnesses that Channel Four put on television, for example, in shadow. I've got to run you back through this. You sat them down with as many as twenty photographs in a lineup, and you had them pick out, using very careful methods. You had them pick out, and they did pick out this one photograph of this person you believe to be John Doe No. 2. They picked this out, right?
+In other words, the witnesses that Channel Four put on television, for example, in shadow. I've got to run you back through this. You sat them down with as many as 20 photographs in a lineup, and you had them pick out, using very careful methods. You had them pick out, and they did pick out this one photograph of this person you believe to be John Doe No. 2. They picked this out, right?
 
 [01:38:22] Mike:  
 More than one, actually. We showed them approximately, depending on the witnesses, but on average we showed forty to fifty pictures. And out of forty to fifty pictures, there were only approximately six of those which were of our John Doe No. 2 look-alike. So the odds of them not picking him were greater than the odds of them picking him. Of course. So you know, every one of the witnesses picked him out.

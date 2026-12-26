@@ -333,7 +333,7 @@ And at that point we will pick up the story when we come back from the news. We'
 Break? Yeah, good.
 
 [00:43:52] Art Bell:  
-All right, so from the original forty-seven sightings to the Indian reservation to more investigation and more interest and photographs, and so where are we?
+All right, so from the original 47 sightings to the Indian reservation to more investigation and more interest and photographs, and so where are we?
 
 [00:44:07] Greg Long:  
 Well, the activity on the reservation that was recorded by Bill Vogel and his fire lookout and others was very very intense during the 1970s, starting in late 1960s and picking up and increasing through 1972, 1975, 76. UFOs became almost a nightly affair on the reservation.

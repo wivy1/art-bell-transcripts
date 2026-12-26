@@ -2819,7 +2819,7 @@ No, and, well,
 Of course, as religious as you are, you probably said something like, "Oh, darn!" Everybody else, you know, they saw the.
 
 [02:18:18] Caller 25 (Jimmy):  
-Yeah, matter of fact, I didn't say anything. It was just a thought. I just thought I was going into eternity, and boy, we hit. I found out later. Well, my speed limit was 35, and the lady that was is a young lady. She was late for work, and they said that she had passed a string of cars in a straightaway, and came into the corner, and it had been impossible for anyone to have made the corner because it's a flat curve. Slow flat curve, and we hit, and our combined speed was well over a hundred miles per hour.
+Yeah, matter of fact, I didn't say anything. It was just a thought. I just thought I was going into eternity, and boy, we hit. I found out later. Well, my speed limit was 35, and the lady that was is a young lady. She was late for work, and they said that she had passed a string of cars in a straightaway, and came into the corner, and it had been impossible for anyone to have made the corner because it's a flat curve. Slow flat curve, and we hit, and our combined speed was well over 100 miles per hour.
 
 [02:18:52] Art Bell:  
 And let me guess, you went right through her, or she went right through you?

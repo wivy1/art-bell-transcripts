@@ -569,7 +569,7 @@ To the point of nauseating media photographers and policemen, civil defense work
 What does that suggest?
 
 [00:53:04] Scott Corrales:  
-To my mind, as I said, go right back to the paranormal thing. These creatures tend to just either stop abruptly or peter out after a while, or perhaps just reduce or level activity to a maintenance level in which a number of animals are killed here and there. Little calling cards are left. If you recall when we started the show, I was telling you back in 1991, you already had reports of, let's say, a dozen goats being killed, fifty rabbits here, fifty ducks there, right? And yet it never transcended to anything greater than that until 1995. So perhaps there's always a low level of animal mutilations going on, and that it simply reverted to this, what would you call it?
+To my mind, as I said, go right back to the paranormal thing. These creatures tend to just either stop abruptly or peter out after a while, or perhaps just reduce or level activity to a maintenance level in which a number of animals are killed here and there. Little calling cards are left. If you recall when we started the show, I was telling you back in 1991, you already had reports of, let's say, a dozen goats being killed, 50 rabbits here, 50 ducks there, right? And yet it never transcended to anything greater than that until 1995. So perhaps there's always a low level of animal mutilations going on, and that it simply reverted to this, what would you call it?
 
 [00:53:52] Art Bell:  
 It's not unreasonable because Scott, have you followed the way the Ebola virus operates? It suddenly emerges, good word, and kills a town, a city, an area, and then dies off, not to be heard from again until the next outbreak. Kind of weird, huh?

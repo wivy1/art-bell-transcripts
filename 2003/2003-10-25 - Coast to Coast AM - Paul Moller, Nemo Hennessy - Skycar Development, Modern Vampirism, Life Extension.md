@@ -1766,7 +1766,7 @@ Pardon me.
 I guess I'm confused. You're talking about people that are physically dying and things that, in ways you can prepare them for that, but not telling me how you avoid it altogether.
 
 [02:24:07] Nemo Hennessy:  
-Ah, well, the key to this, of course, is that there are about six billion people on the planet.
+Ah, well, the key to this, of course, is that there are about 6 billion people on the planet.
 
 [02:24:12] Art Bell:  
 Yes.

@@ -2885,7 +2885,7 @@ Yeah, it's a funny book. Hey, idiot! It's my eighth book. Like you mentioned, I'
 Sure.
 
 [01:55:51] Leland Gregory:  
-So, hey, idiot! Is a kind of the chronicles of stupid of human stupidity. It's divided into thirteen chapters. Each chapter dealing with a different genre of stupidity, like government stupidity, politically correct morons. There's a lot of stupidity.
+So, hey, idiot! Is a kind of the chronicles of stupid of human stupidity. It's divided into 13 chapters. Each chapter dealing with a different genre of stupidity, like government stupidity, politically correct morons. There's a lot of stupidity.
 
 [01:56:07] Art Bell:  
 See, what you're doing is actually an important thing for humanity. I'm not exactly sure of why, but it is important. Somehow, it's

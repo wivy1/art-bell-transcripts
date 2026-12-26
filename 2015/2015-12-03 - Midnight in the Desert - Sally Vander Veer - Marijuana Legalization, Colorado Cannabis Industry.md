@@ -572,7 +572,7 @@ Well, the limit if you're a Colorado resident and you're purchasing from a recre
 Holy mackerel! I can't imagine anybody smoking an ounce, much less some of the numbers you talked about. Holy moly!
 
 [00:39:27] Sally Vander Veer:  
-Right, a lot of people who buy an ounce will turn that into butter, like a cannabutter, and they'll bake edibles with that, or they'll. There's a lot of other uses for it, and then if you're truly sick, right, you don't want to go to the store every day to get your eighth or your gram or whatever it might be. So it's like going to liquor store and you buy ten bottles of wine, so you don't have to go back every week and get another bottle.
+Right, a lot of people who buy an ounce will turn that into butter, like a cannabutter, and they'll bake edibles with that, or they'll. There's a lot of other uses for it, and then if you're truly sick, right, you don't want to go to the store every day to get your eighth or your gram or whatever it might be. So it's like going to liquor store and you buy 10 bottles of wine, so you don't have to go back every week and get another bottle.
 
 [00:39:53] Art Bell:  
 Okay. So now the big question: you have people that come from adjacent and other states, probably most of the states actually, and they come to Colorado when they come as a visitor. What can they get or not get?

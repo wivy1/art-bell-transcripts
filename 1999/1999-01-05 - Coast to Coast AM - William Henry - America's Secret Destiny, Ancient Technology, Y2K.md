@@ -1041,7 +1041,7 @@ Yeah.
 If we can do this without mythology, if we can stick to what we think happened, and you're doing that now, that would be great. A feminine-oriented civilization. Civilization.
 
 [01:17:25] William Henry:  
-The picture that emerges is that she releases eleven satellites before her destruction, which begin to sound something out of the order of the vehicles that were featured in Independence Day. These massive transgalactic vehicles,
+The picture that emerges is that she releases 11 satellites before her destruction, which begin to sound something out of the order of the vehicles that were featured in Independence Day. These massive transgalactic vehicles,
 
 [01:17:37] Art Bell:  
 Ships, yes,
@@ -1305,7 +1305,7 @@ Yeah, I mean it's just unbelievable. I mean it is talk about an against all odds
 Oh, but how would we know that it was the real McCoy?
 
 [01:39:15] William Henry:  
-Well, that's something that each of us are going to have to decide. If we look at the Book of Revelation, it's divided into twenty-two chapters, and that that series of twenty-two's appears in numerous times. I'm going to digress just for a moment. I'll get right back to it. The twenty-two appears. There's twenty-two human chromosomes. There's twenty-two letters in the Hebrew alphabet. Twenty-two cards, major cards in the tarot deck, which means wheel.
+Well, that's something that each of us are going to have to decide. If we look at the Book of Revelation, it's divided into 22 chapters, and that that series of twenty-two's appears in numerous times. I'm going to digress just for a moment. I'll get right back to it. The twenty-two appears. There's twenty-two human chromosomes. There's 22 letters in the Hebrew alphabet. 22 cards, major cards in the tarot deck, which means wheel.
 
 [01:39:40] Art Bell:  
 Right.
@@ -2292,7 +2292,7 @@ So you simply hold it, William. You simply got that wrong.
 No, Sitchin uses the 22 number plus the - there's an additional Y chromosome as well.
 
 [02:38:18] Caller 14 (Kevin):  
-You say twenty-two X's and the Y, except unless you're female, of course, in which case it's twenty-three X's or twenty-three pairs of X's. Actually, since it's pairings, it's forty-six chromosomes. So twenty-two doesn't really apply, any way you cut it, unless it's.
+You say twenty-two X's and the Y, except unless you're female, of course, in which case it's twenty-three X's or twenty-three pairs of X's. Actually, since it's pairings, it's 46 chromosomes. So twenty-two doesn't really apply, any way you cut it, unless it's.
 
 [02:38:32] William Henry:  
 Take a look at Zecharia Sitchin's book, The Cosmic Code. He addresses this in great detail.
@@ -2418,7 +2418,7 @@ And then also it was the alchemists that really picked up this story. It went un
 Okay, and what's your basis for that statement that it was, or what's your evidence that that religion was created for that purpose, or that element was introduced for that purpose?
 
 [02:43:26] William Henry:  
-Oh well, when you read that's a you know partially an interpretation, but partially, you know, an examination of the fact of the genocides that occurred throughout Europe and the Middle East of the feminine-oriented religions by the Christian patriarchy. The Cathars are an excellent example of this. They lived in France in the 1200s. The Catholic Church exterminated as many as one million men, women, and children because they were reigniting some of these teachings. They believed that they possessed secret mystery teachings that originated from Jesus and were attempting to create a designer reality based upon these teachings. And the Pope wouldn't have anything to do with it, so he sent in his 30,000 warriors, stormtroopers into the Languedoc and exterminated those people.
+Oh well, when you read that's a you know partially an interpretation, but partially, you know, an examination of the fact of the genocides that occurred throughout Europe and the Middle East of the feminine-oriented religions by the Christian patriarchy. The Cathars are an excellent example of this. They lived in France in the 1200s. The Catholic Church exterminated as many as 1 million men, women, and children because they were reigniting some of these teachings. They believed that they possessed secret mystery teachings that originated from Jesus and were attempting to create a designer reality based upon these teachings. And the Pope wouldn't have anything to do with it, so he sent in his 30,000 warriors, stormtroopers into the Languedoc and exterminated those people.
 
 [02:44:13] Art Bell:  
 All right, William, we're going to hold it here. Again, I want to ask you about your book. There's a 1-888 number.

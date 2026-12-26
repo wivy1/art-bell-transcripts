@@ -1425,7 +1425,7 @@ But you know,
 Including with rats, with birds, with snakes, with rabbits, all different kinds of domesticated animals that wouldn't socialize in the wild, end up being very good friends and having great relationships in a domesticated situation.
 
 [02:00:16] Art Bell:  
-Now, can you recommend that the following experiment be tried out where I live, Penelope? We have a lot of wild animals, coyotes. We have big twenty-pound birds that look like they pick you up and take you off. I mean, we have really wild animals out here in the desert, and is it possible when you're near one, and occasionally you can be near one, to communicate with it, that you want to be near it, that you're not going to harm it, and then sort of just sort of sit there and be with that. Will that animal agree to be with you for a while?
+Now, can you recommend that the following experiment be tried out where I live, Penelope? We have a lot of wild animals, coyotes. We have big 20-pound birds that look like they pick you up and take you off. I mean, we have really wild animals out here in the desert, and is it possible when you're near one, and occasionally you can be near one, to communicate with it, that you want to be near it, that you're not going to harm it, and then sort of just sort of sit there and be with that. Will that animal agree to be with you for a while?
 
 [02:00:58] Penelope Smith:  
 Yes, that often happens. Many people have this experience. I have this experience all the time with animals, with wild animals, and I regard it as a great honor and privilege that they decide to stay. You know, they know your again. They get your intentions, and they'll decide whether they want to or not. So they have other business to do, and they go, "No, not right now."

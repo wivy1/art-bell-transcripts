@@ -878,7 +878,7 @@ We have just gotten a website, and I have a computer genius who works for me, an
 So you don't have those photos up there yet?
 
 [01:10:57] Kent Hovind:  
-I don't have them up there yet, but I do have all of my. I use over two thousand slides in my seminar as I speak, and I have it all in PowerPoint program. It includes all those pictures and documentation.
+I don't have them up there yet, but I do have all of my. I use over 2,000 slides in my seminar as I speak, and I have it all in PowerPoint program. It includes all those pictures and documentation.
 
 [01:11:07] Art Bell:  
 All right, listen, listen. I've got a big website, millions of hits. I will have a link up in about five minutes if you give me the words, what is the address of your website?

@@ -1732,7 +1732,7 @@ Yes, they put in some dates. This Bible code thing is computerized. Are you fami
 Certainly, vaguely. In other words, the concept is that if you take a computer and have it go to work on the Bible, there are messages within the text of the Bible, messages that predict all kinds of things, like the assassination of President Kennedy, and on and on and on, and of course a lot more dire predictions for all of us. That sort of thing. That mathematically it has been, they say, proven that these messages are real. It's either that or the hundred monkey thing. I don't know, but that's the extent of my knowledge with regard to the Bible code. You want to expand on that?
 
 [02:34:15] Stewart Best:  
-Well, actually, all it is is what you were saying, and what they do is they use what they call skip coding. In other words, you might skip twenty letters and pick up every twentieth.
+Well, actually, all it is is what you were saying, and what they do is they use what they call skip coding. In other words, you might skip 20 letters and pick up every twentieth.
 
 [02:34:26] Art Bell:  
 Right.

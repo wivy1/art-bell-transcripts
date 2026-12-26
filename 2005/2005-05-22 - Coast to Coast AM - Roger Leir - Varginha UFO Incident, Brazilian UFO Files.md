@@ -898,7 +898,7 @@ And that made her as terrified as the first young girl. And she turned around. T
 How much distance?
 
 [01:15:10] Roger Leir:  
-Not much. In fact, I have some video footage and photos standing on the corner where the police officers, the military intelligence officers, picked up this being, and I could look up the street and see exactly the wall where the girls saw it. So it was probably the same creature. Didn't get too far. Now some rumors have it that as many as eleven creatures were seen around Varginha at various times, but for sure, what we know again from eyewitness testimony is that there were two. Now, there was another episode that occurred a little bit later in the morning, where again a military contingent and the fire department came to the same area where the first creature was captured at eight o'clock in the morning.
+Not much. In fact, I have some video footage and photos standing on the corner where the police officers, the military intelligence officers, picked up this being, and I could look up the street and see exactly the wall where the girls saw it. So it was probably the same creature. Didn't get too far. Now some rumors have it that as many as 11 creatures were seen around Varginha at various times, but for sure, what we know again from eyewitness testimony is that there were two. Now, there was another episode that occurred a little bit later in the morning, where again a military contingent and the fire department came to the same area where the first creature was captured at eight o'clock in the morning.
 
 [01:16:05] Art Bell:  
 Yes.

@@ -248,7 +248,7 @@ Combined with all sorts of negativity, okay? These people have you know this pul
 All right, fine. Let's pin you down a little bit. April 2nd, 16th, 23rd, 28th. What, what do you expect on those dates? You don't pin it down. It could be an earthquake, could be a bad storm, or what?
 
 [00:18:50] Louis Turi:  
-I could, in great detail, to find exactly what would come down. But I want to. I want people to understand what happens. Sometimes those stars, you know, it's like a bunch of people together. Okay, they that you have twelve signs of the zodiac. That's why obviously you have twelve months and twelve hours and twelve apostle and twelve scene and twelve jury. So twelve is a pretty old -
+I could, in great detail, to find exactly what would come down. But I want to. I want people to understand what happens. Sometimes those stars, you know, it's like a bunch of people together. Okay, they that you have 12 signs of the zodiac. That's why obviously you have twelve months and twelve hours and twelve apostle and twelve scene and twelve jury. So twelve is a pretty old -
 
 [00:19:15] Art Bell:  
 There was a story about three weeks or a month ago from some scientists, I believe in Europe, who said, "Oh, gee, we were wrong. There are not twelve signs of the zodiac, and the zodiac dates are wrong. There are thirteen."

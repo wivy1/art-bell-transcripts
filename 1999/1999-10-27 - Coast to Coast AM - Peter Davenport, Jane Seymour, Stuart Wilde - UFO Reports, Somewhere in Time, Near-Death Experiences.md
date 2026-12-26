@@ -536,7 +536,7 @@ And now they're talking in mathematical terms. Not far from the Avery crop circl
 Yes, but why make it cryptic? In other words, if they are messages intended for us, and I'm not sure that's what you're saying, why make it cryptic? Why not write straighten up and fly right, or else, or you know, whatever?
 
 [01:04:16] Stuart Wilde:  
-Well, you know, Jacques Vallée, who I'm sure you're familiar with, wrote Messengers of Deception. Yes. He said it's a control mechanism. You know, there is an authority in another dimension that is establishing some kind of perceptual change in humanity. So, okay, if you fly fifteen UFOs onto the White House lawn, you panic everybody. Silly.
+Well, you know, Jacques Vallée, who I'm sure you're familiar with, wrote Messengers of Deception. Yes. He said it's a control mechanism. You know, there is an authority in another dimension that is establishing some kind of perceptual change in humanity. So, okay, if you fly 15 UFOs onto the White House lawn, you panic everybody. Silly.
 
 [01:04:35] Art Bell:  
 Yes.

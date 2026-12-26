@@ -149,7 +149,7 @@ Well, India doesn't believe it's mutual assured destruction. And for the record,
 Do you think that if there was a war between India and Pakistan that didn't escalate beyond that point, and a hundred million died, would that be enough for the world to say, "Okay, we can see, we learned our lesson. This is something we've all got to get rid of." Bring on!
 
 [00:16:52] Stephen Quayle:  
-I'll tell you why. Because you still have the guy with ten sheep, and the guy with five sheep, and the guy with ten sheep still going to want the other guy's five sheep. In other words, you're not going to get Russia and China lay down their arms. I doubt you're going to get the United States to lay down its arms. You know, it's kind of funny because it's like the old adage: once the genies out of the bottle, and boy, the genies plural are out of the bottle. You know, you can't put them back in. And I think that the point that people-that's
+I'll tell you why. Because you still have the guy with 10 sheep, and the guy with five sheep, and the guy with 10 sheep still going to want the other guy's five sheep. In other words, you're not going to get Russia and China lay down their arms. I doubt you're going to get the United States to lay down its arms. You know, it's kind of funny because it's like the old adage: once the genies out of the bottle, and boy, the genies plural are out of the bottle. You know, you can't put them back in. And I think that the point that people-that's
 
 [00:17:16] Art Bell:  
 Some-that's some serious sheep.

@@ -1031,7 +1031,7 @@ Right?
 Because of cold fusion, where do we stand with cold fusion?
 
 [01:09:26] Wayne Green:  
-Okay, where we stand, and I was just checking with some of the people in the field. We have the, I would say, the leading developer in this country of cold fusion is Jim Patterson down in Sarasota, Florida, and he already four pat - pardon me-six patents issued, and has eight more that have been accepted and are expected to be issued shortly. That will be fourteen patents in this. What he has developed is a very simple approach, and he is selling research cells to companies like Vicell et cetera that want to do research on this for a fairly reasonable price - just a few thousand dollars for a research cell.
+Okay, where we stand, and I was just checking with some of the people in the field. We have the, I would say, the leading developer in this country of cold fusion is Jim Patterson down in Sarasota, Florida, and he already four pat - pardon me-six patents issued, and has eight more that have been accepted and are expected to be issued shortly. That will be 14 patents in this. What he has developed is a very simple approach, and he is selling research cells to companies like Vicell et cetera that want to do research on this for a fairly reasonable price - just a few thousand dollars for a research cell.
 
 [01:10:15] Art Bell:  
 Are you convinced it's real, Wayne?

@@ -2182,7 +2182,7 @@ Well, it was such a shock, I woke up, and I said, "I got to figure out when and 
 Yeah.
 
 [02:07:27] Caller 32 (Lane):  
-So I started walking around, and I concluded I was in Arlington sometime after 2008. Wow! And I ran across the monument, and it was an obelisk that was standing there, and it was showed three Roman soldiers carved on the obelisk. Two had their swords outstretched and were defending their fallen comrade from a pack of wolves. And then I went around and read the other side of the monument, and it commemorated a tactical nuclear war that was fought in the Middle East. Seventeen cities were lost.
+So I started walking around, and I concluded I was in Arlington sometime after 2008. Wow! And I ran across the monument, and it was an obelisk that was standing there, and it was showed three Roman soldiers carved on the obelisk. Two had their swords outstretched and were defending their fallen comrade from a pack of wolves. And then I went around and read the other side of the monument, and it commemorated a tactical nuclear war that was fought in the Middle East. 17 cities were lost.
 
 [02:08:07] Art Bell:  
 Hold on, sir. I've got to take a break. Hold on. All right.

@@ -17,7 +17,7 @@ Well, thank you, Art. I appreciate it.
 Boy, there's so much information about you here. You have so many books now, and you have a brand new one, I hear.
 
 [00:07:55] David M. Jacobs:  
-Well, the new one is an edited one. It's edited by me, and it includes ten authors, and it's published by an academic press also, and it's really only the second academic press book that that takes primarily a positive viewpoint towards UFOs and abductions that's been published in the last half century. It's really a not very very good sort of comment on the academic world and the subject.
+Well, the new one is an edited one. It's edited by me, and it includes 10 authors, and it's published by an academic press also, and it's really only the second academic press book that that takes primarily a positive viewpoint towards UFOs and abductions that's been published in the last half century. It's really a not very very good sort of comment on the academic world and the subject.
 
 [00:08:27] Art Bell:  
 That's amazing enough all by itself. What is it called?

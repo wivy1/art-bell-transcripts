@@ -244,7 +244,7 @@ So it's $39.95. $39.95. It's a big book. I should tell you all. This is a big bo
 
 And now I've got a big surprise for all of you, for fifty lucky people out there. Thanks to the Bigelow Foundation. If you call the Bigelow Foundation at nine o'clock in the morning, not before everybody, everybody starts calling early. Nine o'clock. They won't give you a book before nine o'clock.
 
-If you call them in the morning, there are fifty books to be given to the first fifty callers. That's really nice, isn't it, Linda? That's a big giveaway.
+If you call them in the morning, there are 50 books to be given to the first fifty callers. That's really nice, isn't it, Linda? That's a big giveaway.
 
 [00:20:58] Linda Moulton Howe:  
 Yeah. Yeah. I, I am grateful that the Bigelow Foundation is there and that they can do this because I would welcome feedback from those 50 people who get this book. I really would like to know.

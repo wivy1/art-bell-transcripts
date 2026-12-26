@@ -134,13 +134,13 @@ Very very highly.
 Would it have been an island or a continent?
 
 [00:14:49] Wendy Lockwood:  
-It was a series of ten islands.
+It was a series of 10 islands.
 
 [00:14:52] Art Bell:  
-Ten islands,
+10 islands,
 
 [00:14:53] Wendy Lockwood:  
-Ten large islands. Contrary to what Plato tells us, Plato's information is second hand. He didn't really have the information. It was theoretic more than anything else, but it was a series of ten islands laid out and strung out through the Caribbean down to the coast of South America.
+Ten large islands. Contrary to what Plato tells us, Plato's information is second hand. He didn't really have the information. It was theoretic more than anything else, but it was a series of 10 islands laid out and strung out through the Caribbean down to the coast of South America.
 
 [00:15:15] Art Bell:  
 Okay. Did the did South America at that time and North America as we know them exist?
@@ -2352,7 +2352,7 @@ Well, my father started me out on the Pearl Street Mall in Boulder, Colorado, se
 Fidgets require any maintenance? Oiling from time to time,
 
 [02:15:38] Mr. Fidget:  
-Cleaning. That's going to have to come out on the web. It's going to take the sixty thousand users that have these devices to help define it. See, I can give some ideas, some uses, methods, skills, techniques, experiences, and realities regarding these fidgets.
+Cleaning. That's going to have to come out on the web. It's going to take the 60,000 users that have these devices to help define it. See, I can give some ideas, some uses, methods, skills, techniques, experiences, and realities regarding these fidgets.
 
 [02:15:53] Art Bell:  
 Yeah.
@@ -2907,7 +2907,7 @@ Okay. Okay,
 I haven't seen your fidget. I don't have access to a computer. I am a smoker, and I sit around twiddling my cigarette lighter.
 
 [02:31:29] Mr. Fidget:  
-Let me describe to you how to get your own darn fidget, okay? Because there's six billion people in the world, and if everybody wants a fidget, that's too bad. Because I'm not going to work my fingers to a bloody stub making fidgets. Oh, I. We're going to work on a way to do it. All you got to do is go into the bike shop near you and say, Hey, look, bud, I need some bike chain. I want one speed bike chain. I want three links. I want two roller links and I want one pin link, please. Okay.
+Let me describe to you how to get your own darn fidget, okay? Because there's 6 billion people in the world, and if everybody wants a fidget, that's too bad. Because I'm not going to work my fingers to a bloody stub making fidgets. Oh, I. We're going to work on a way to do it. All you got to do is go into the bike shop near you and say, Hey, look, bud, I need some bike chain. I want one speed bike chain. I want three links. I want two roller links and I want one pin link, please. Okay.
 
 [02:31:51] Caller 18 (Marcia):  
 Two roller and one pin.
@@ -3909,7 +3909,7 @@ I'm gonna say that I'll start. Oh golly, Art! I wish I knew for sure. I've got s
 Two to four weeks.
 
 [03:11:21] Mr. Fidget:  
-And some of the first ones will be sooner. But if it piles up on me, if I get like you know, God help me, ten thousand orders or something like that, because you've got ten million listeners, you know, I've got to create some protocols that I don't currently have in order to deal with that. You know, as far as shipping and stuff, UPS is on
+And some of the first ones will be sooner. But if it piles up on me, if I get like you know, God help me, ten thousand orders or something like that, because you've got 10 million listeners, you know, I've got to create some protocols that I don't currently have in order to deal with that. You know, as far as shipping and stuff, UPS is on
 
 [03:11:40] Art Bell:  
 On strike, but you're all right. Oh, that's right. How do you normally ship?

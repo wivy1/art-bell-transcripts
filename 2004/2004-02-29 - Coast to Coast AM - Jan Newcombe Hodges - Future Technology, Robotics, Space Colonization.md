@@ -770,7 +770,7 @@ They drop at the same rate, and we think, "Well, wait a minute. There's more mas
 Yes.
 
 [00:54:28] Jan Newcombe Hodges:  
-The key is each one of those ping pong balls is trying to get down to the higher concentration. All by themselves, they're individuals. There's ten individuals trying to get down at the same time.
+The key is each one of those ping pong balls is trying to get down to the higher concentration. All by themselves, they're individuals. There's 10 individuals trying to get down at the same time.
 
 [00:54:39] Art Bell:  
 Yeah.

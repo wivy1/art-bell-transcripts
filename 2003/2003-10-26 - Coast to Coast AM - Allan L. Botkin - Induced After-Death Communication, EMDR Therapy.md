@@ -1802,7 +1802,7 @@ We were able to pick up the entire car from the side, all along the driver's sid
 Right.
 
 [02:17:21] Caller 10 (Andrew):  
-I went down to the girl and kind of like what you said with that Marine, half of her face wasn't even there. She had to weigh more than a hundred pounds. I was trying to feel her neck.
+I went down to the girl and kind of like what you said with that Marine, half of her face wasn't even there. She had to weigh more than 100 pounds. I was trying to feel her neck.
 
 [02:17:36] Art Bell:  
 So you had a very, you had a horrible experience. You had a, you haven't had a, you're having a post reaction to this experience.

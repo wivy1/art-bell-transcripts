@@ -262,7 +262,7 @@ Now we should observe. So here's one for you: we can't look at the other side of
 Right.
 
 [00:27:38] Art Bell:  
-Should we be able to? In other words, part prediction would certainly improve incredibly. The way I understand it, we've got a satellite out about a million miles from Earth, between Earth and the Sun, so that we can look at what's actively going on at what's pointed toward Earth. What do you think of the concept of getting a satellite about as far away from the Sun, over on the other side, that could relay information about? Then, just think, Professor, what that would do for forecasting.
+Should we be able to? In other words, part prediction would certainly improve incredibly. The way I understand it, we've got a satellite out about 1 million miles from Earth, between Earth and the Sun, so that we can look at what's actively going on at what's pointed toward Earth. What do you think of the concept of getting a satellite about as far away from the Sun, over on the other side, that could relay information about? Then, just think, Professor, what that would do for forecasting.
 
 [00:28:08] Ramon E. Lopez:  
 Oh, it's a great idea, and in fact, what we really need is like several of them stationed in Earth orbit around the Sun, so that we can develop stereo pictures of the Sun, and there is actually an idea for a mission called STEREO that's supposed to fly sometime in the next decade or so that will put one satellite ahead of the Earth and one satellite behind the Earth in the Earth orbit, so that we can get a stereo view at least on this side of the Sun. Putting them on the other side of the Sun that presents more of a challenge and be a lot more expensive. But oh, absolutely! If we could do that, then we could have great prediction.
@@ -576,7 +576,7 @@ You know after the cumulative results after about I believe about eight years or
 Yes,
 
 [00:51:04] Simeon Hein:  
-If you look at the graph, I mean there are results. There is no doubt. Now this may challenge our idea about reality that you can affect a device sitting a thousand miles away.
+If you look at the graph, I mean there are results. There is no doubt. Now this may challenge our idea about reality that you can affect a device sitting 1,000 miles away.
 
 [00:51:14] Art Bell:  
 I know,
@@ -1056,7 +1056,7 @@ Right. Well, when I heard that show, I think it was about a year ago. My ears pe
 That's a lot.
 
 [01:20:08] Simeon Hein:  
-Yeah, and sometimes it's gone up to a thousand volts.
+Yeah, and sometimes it's gone up to 1,000 volts.
 
 [01:20:10] Art Bell:  
 That's a whole lot.

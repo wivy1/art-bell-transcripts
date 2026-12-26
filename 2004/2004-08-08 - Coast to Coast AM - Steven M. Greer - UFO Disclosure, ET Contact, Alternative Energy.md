@@ -998,7 +998,7 @@ Now I see in Manhattan. How many people live in Manhattan?
 Oh, probably about two million.
 
 [00:40:37] Art Bell:  
-About, or at least at that time of the night, there's at least two million people in Manhattan, right?
+About, or at least at that time of the night, there's at least 2 million people in Manhattan, right?
 
 [00:40:41] Caller 12 (Iris):  
 Yeah.

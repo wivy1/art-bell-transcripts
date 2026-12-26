@@ -611,7 +611,7 @@ Can you give a sense of how you would do that, or what kind? What do you mean by
 [00:57:29] Budd Hopkins:  
 Yeah. Well, this is my projective test. The basic idea is if a child feels that- I mean, if the parents feel a child has had or is having abduction experiences, and that would mean that the child is terrified, doesn't want to sleep in his or her room, and talks about monsters in the room with huge eyes. The child then described maybe being taken outside. Perhaps the parents find the child outside. Physical marks, cuts, and these scoop marks and so forth on the child's body. All the sorts of things that would lead virtually anybody who knows about this the patterns to suspect abduction.
 
-I've developed this test, and it's partly to help the child feel freer to talk about the experience. What the test is, and I present it in the framework of a game, of fun. I, when I do it, I play with the child first, and we fool around. And this is a child anywhere between two and a half and let's say ten. And then I say, now this is a game, and see if you know who or what these people are. And I have ten cards with coloring-book-style drawings of heads on each one on each card.
+I've developed this test, and it's partly to help the child feel freer to talk about the experience. What the test is, and I present it in the framework of a game, of fun. I, when I do it, I play with the child first, and we fool around. And this is a child anywhere between two and a half and let's say ten. And then I say, now this is a game, and see if you know who or what these people are. And I have 10 cards with coloring-book-style drawings of heads on each one on each card.
 
 And they go this way: Santa Claus, Batman, a clown, a policeman, a little girl, a Ninja Turtle, and an alien head. Then a little boy, a witch, and a skeleton head.
 
@@ -694,7 +694,7 @@ Did he win?
 [01:03:56] Budd Hopkins:  
 I don't think he won. I had never met this person, you know, at all. It was just a thing through letters. But you, one would never imagine, you know, in the middle of a relatively going marriage that something like that could happen. And then you can see that the husband could use even something like this in such a vicious way against his wife.
 
-Of course, there are all kinds of problems, and I've only had maybe twelve people or so of all the people I've worked with. Maybe probably in the area of almost five hundred people, I probably had only about twelve willing to come forward and use their full names and describe their accounts.
+Of course, there are all kinds of problems, and I've only had maybe twelve people or so of all the people I've worked with. Maybe probably in the area of almost 500 people, I probably had only about twelve willing to come forward and use their full names and describe their accounts.
 
 And I think that this is the interesting thing, and the in way the terrible thing. Even though those of us who have been looking into this for a long time, Linda and George, and of course many of the other guests you've had in the program, we're in essence very much winning the war. The war against the skeptics who refuse to look at this, who refuse to think about it, who admit its possibility. We're winning the war, but in the meantime, the one battle that they have won is that they have managed to create such a climate of ridicule that witnesses are afraid to come forward and state their names, give their names and their positions, and tell what happened to them.
 

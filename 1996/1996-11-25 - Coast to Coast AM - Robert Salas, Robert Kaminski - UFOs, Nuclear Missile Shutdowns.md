@@ -358,7 +358,7 @@ Wait a minute. This was at another launch site?
 [00:19:30] Robert Salas:  
 Well, I'll get to that, but this was within our own launch complex. Like I said, we we dispatched a team, a security team, to go out to the sites. And while one of them was out there, and we got a report back from them that they had observed a a UFO over one of our launch facilities. Now, again, soon after our missiles shut down, we we received a call from another launch facility, launch control facility, and this was Echo Flight. I was in, believe it was November flight.
 
-The Echo Flight crew called, and or we called them. I don't remember which, but they told us that the same thing happened at their flight. In other words, except they they did lose all ten of their missiles. Now we've got this confirmed. We've got this in writing from the Air Force. We under Freedom of Information Act request that we processed. We were able to retrieve a what's called a unit history, which outlined the the loss of ten missiles at Echo Flight.
+The Echo Flight crew called, and or we called them. I don't remember which, but they told us that the same thing happened at their flight. In other words, except they they did lose all ten of their missiles. Now we've got this confirmed. We've got this in writing from the Air Force. We under Freedom of Information Act request that we processed. We were able to retrieve a what's called a unit history, which outlined the the loss of 10 missiles at Echo Flight.
 
 [00:20:56] Art Bell:  
 Robert, who who filed this?
@@ -412,7 +412,7 @@ Yes.
 What what did they what did they tell you? In other words, did they say, "Look here, keep your mouth shut," or the equivalent thereof, or what did they say?
 
 [00:22:28] Robert Salas:  
-Yes, it was classified. The, the by the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the incident. So I know it was not a an exercise of any kind. We lost to alert at least fifteen weapons. And that would not have and that would not have been an exercise. I mean, we would not have have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never we never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
+Yes, it was classified. The, the by the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the incident. So I know it was not a an exercise of any kind. We lost to alert at least 15 weapons. And that would not have and that would not have been an exercise. I mean, we would not have have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never we never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
 
 [00:23:24] Art Bell:  
 So the great cone of silence descended after your debriefing.
@@ -616,7 +616,7 @@ You're welcome.
 And good night. That's Robert Salas, and you just heard a man who lived down in the Command Launch Center near Malmstrom, and had at least five of his intercontinental ballistic missiles shut down by an object that hovered right over the facility. and then another at least ten missiles, or all the missiles, at what was called E flight. Now that is quite a remarkable revelation when you sit and think about it. Not a threat to national security, huh? My foot.
 
 [00:38:44] Art Bell:  
-Once again, here I am, and we are going to do a follow up to what we just did. Now, for the last hour, for those of you that have missed it, we have talked with Robert Salas, up in the Seattle area, who many years ago, on actually, believe it was March 16, 1967, was sitting down in a launch control facility for a Minuteman site near Malmstrom. A UFO hovered over that launch facility and began shutting down intercontinental ballistic missiles. At least five, where my guest was, he was an officer there, typical sidearm, that sort of thing. Shut down five of our ICBMs. Then that another UFO apparently, or the same one, who knows? In roughly the same time period, hovered over Echo Flight, another launch facility, and shut down all of their missiles, all of them, ten ICBMs, shut down. Now, in a moment, I've received a fax from a man. We'll let you let him give his name to you if he so desires, who works for Boeing, for the Material Improvement Project, whatever that is. I guess we're going to find out here shortly, and he was responsible for dispatching the team to Echo Company to check all of this out. And so, in a moment, that gentleman. Now, to again the Seattle area, which happens to be where Boeing is, and it happens to be where my present guest is. Can we give your name?
+Once again, here I am, and we are going to do a follow up to what we just did. Now, for the last hour, for those of you that have missed it, we have talked with Robert Salas, up in the Seattle area, who many years ago, on actually, believe it was March 16, 1967, was sitting down in a launch control facility for a Minuteman site near Malmstrom. A UFO hovered over that launch facility and began shutting down intercontinental ballistic missiles. At least five, where my guest was, he was an officer there, typical sidearm, that sort of thing. Shut down five of our ICBMs. Then that another UFO apparently, or the same one, who knows? In roughly the same time period, hovered over Echo Flight, another launch facility, and shut down all of their missiles, all of them, 10 ICBMs, shut down. Now, in a moment, I've received a fax from a man. We'll let you let him give his name to you if he so desires, who works for Boeing, for the Material Improvement Project, whatever that is. I guess we're going to find out here shortly, and he was responsible for dispatching the team to Echo Company to check all of this out. And so, in a moment, that gentleman. Now, to again the Seattle area, which happens to be where Boeing is, and it happens to be where my present guest is. Can we give your name?
 
 [00:40:33] Robert Kaminski:  
 Certainly.
@@ -667,7 +667,7 @@ Right?
 Right. All right. How frequently, Bob, did you guys get a call saying ten ICBMs just shut down with a UFO hovering over them?
 
 [00:41:33] Robert Kaminski:  
-Art, to my knowledge, that happened only once to us. Now it happened other places, according to what Bob Salas is saying, but the only project that I know that I was handed was one of them, and it was on Echo Flight because it was the one that had ten missiles go down.
+Art, to my knowledge, that happened only once to us. Now it happened other places, according to what Bob Salas is saying, but the only project that I know that I was handed was one of them, and it was on Echo Flight because it was the one that had 10 missiles go down.
 
 [00:41:52] Art Bell:  
 What are the odds of ten missiles? Impossible. Impossible.
@@ -676,7 +676,7 @@ What are the odds of ten missiles? Impossible. Impossible.
 It's absolutely impossible. Even if the power leading to the sites go down. These sites are so complex in their design and electronics, and they're so duplicated in circuitry and intertied to other sites and other launch control facilities.
 
 [00:42:14] Robert Kaminski:  
-It's virtually impossible to shut down ten sites.
+It's virtually impossible to shut down 10 sites.
 
 [00:42:18] Art Bell:  
 That's what I would think. All right, so you were responsible then for dispatching a team to Echo Company to go and find out what the hell happened.
@@ -724,7 +724,7 @@ He called me and says, Bob, stop everything you're doing. I says, Stop everythin
 You bet.
 
 [00:44:26] Robert Kaminski:  
-In this case, they said stop. No report. They said stop. Do not submit a final report. And then he told me this is under the table. It's been rumored that there was a UFO over the launch control facility that knocked out those ten birds.
+In this case, they said stop. No report. They said stop. Do not submit a final report. And then he told me this is under the table. It's been rumored that there was a UFO over the launch control facility that knocked out those 10 birds.
 
 [00:44:42] Art Bell:  
 Holy smokes!

@@ -444,13 +444,13 @@ So it was quite a feeling to make a landfall after making that voyage.
 Oh, I can only imagine. I mean, that's no normal life. Anybody who would do the kind of things that you've done. So you built ships and did what? Sold them or?
 
 [00:49:51] Robert D. Miles:  
-Well, yeah. As a matter of fact, I did sell sell my vessels, and part of my experience is connected to that. But just to say, after the boat in Hawaii, I later went on to build a very large. At the time, it was the world's largest catamaran, which had three thousand square feet of living and working space.
+Well, yeah. As a matter of fact, I did sell sell my vessels, and part of my experience is connected to that. But just to say, after the boat in Hawaii, I later went on to build a very large. At the time, it was the world's largest catamaran, which had 3,000 square feet of living and working space.
 
 [00:50:12] Art Bell:  
 No kidding.
 
 [00:50:13] Robert D. Miles:  
-It was a hundred ton displacement, and it had an eighty foot tall mast and twin Peugeot diesels.
+It was a hundred ton displacement, and it had an 80 foot tall mast and twin Peugeot diesels.
 
 [00:50:19] Art Bell:  
 Wow!
@@ -1326,7 +1326,7 @@ Yeah, yeah.
 Men and women.
 
 [01:34:34] Robert D. Miles:  
-Okay. And conducted into what I would consider to be like, kind of like an auditorium area, and told to have a seat, and was then introduced to the individuals that would brief me. And what there were also other people there, Art, in in at the briefing, and I would estimate that there were probably another fifty individuals, and I would think that many of those individuals were from planet Earth. and appeared to be other other other individuals like myself. Therefore, the briefing.
+Okay. And conducted into what I would consider to be like, kind of like an auditorium area, and told to have a seat, and was then introduced to the individuals that would brief me. And what there were also other people there, Art, in in at the briefing, and I would estimate that there were probably another 50 individuals, and I would think that many of those individuals were from planet Earth. and appeared to be other other other individuals like myself. Therefore, the briefing.
 
 [01:35:23] Art Bell:  
 Okay.

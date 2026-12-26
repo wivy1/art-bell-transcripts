@@ -1676,7 +1676,7 @@ Hang on to the bitter end.
 Mainly, they're ignoring the fact that this was predicted by a model long in advance.
 
 [02:23:41] Richard C. Hoagland:  
-Well, twenty million people are hearing it's predicted, and they can go to the web, and you can click on the NEAR site at Johns Hopkins, and you can see these amazing images that are confirming Tom over and over again. Then you got Cheng's statement, the project scientist, who says part of a bigger planet. Da.
+Well, 20 million people are hearing it's predicted, and they can go to the web, and you can click on the NEAR site at Johns Hopkins, and you can see these amazing images that are confirming Tom over and over again. Then you got Cheng's statement, the project scientist, who says part of a bigger planet. Da.
 
 [02:23:59] Tom Van Flandern:  
 Yes, and you can see the history of the prediction, and you can see an image showing the trail and the boulder I just mentioned on our Meta Research website too, `metaresearch.org`.

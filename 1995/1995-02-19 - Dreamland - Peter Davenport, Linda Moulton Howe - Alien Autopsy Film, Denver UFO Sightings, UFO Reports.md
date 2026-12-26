@@ -878,7 +878,7 @@ That is an excellent question. I wish I had the answers, definitive answers to t
 
 One of the difficult things we face in this matter is that apparently the state and local officials have been prevailed upon by the federal agents or employees or whoever they are, who have apparently brought pressure to bear against these people. At least that's my understanding from this distance in Seattle, and I'm getting very, very good information from some very capable investigators down there, both UFO investigators and others, but we don't have any hard evidence other than an eight-page fax, and that's one of the things, by the way, that I am willing to provide to our listeners.
 
-If they send a self-addressed stamped envelope with enough postage for about four or five ounces of material, and a list of the things that they might like to have, some of the sighting reports, and I am just touching on a few of the reports. I have fourteen pages.
+If they send a self-addressed stamped envelope with enough postage for about four or five ounces of material, and a list of the things that they might like to have, some of the sighting reports, and I am just touching on a few of the reports. I have 14 pages.
 
 [01:03:34] Art Bell:  
 Boy, I'm telling you, Peter, you're going to have to be careful here. You're talking to a lot of people, and you may get more than you wish for. So-

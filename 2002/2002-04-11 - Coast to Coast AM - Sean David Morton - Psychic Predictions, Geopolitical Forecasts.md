@@ -1664,7 +1664,7 @@ Yes, which you have a link on our bell. You can actually order the newsletter di
 And that would be answered even right now.
 
 [02:28:44] Sean David Morton:  
-Right now, yeah, oh yeah, we got twenty girls on staff.
+Right now, yeah, oh yeah, we got 20 girls on staff.
 
 [02:28:46] Art Bell:  
 And what's the deal? How much?

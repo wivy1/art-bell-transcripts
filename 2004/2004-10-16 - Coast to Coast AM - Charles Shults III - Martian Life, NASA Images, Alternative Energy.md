@@ -1345,7 +1345,7 @@ Yes.
 One of these things on the ground versus one of these things in a polar orbit. In magnitudes of difference of efficiency, how much different?
 
 [02:15:38] Charles Shults III:  
-On the ground, at the very best, you're going to get with the sun at noon directly overhead, you get about a thousand watts per square meter in space. At the same orientation, you get about fourteen hundred watts per square meter.
+On the ground, at the very best, you're going to get with the sun at noon directly overhead, you get about 1,000 watts per square meter in space. At the same orientation, you get about 1,400 watts per square meter.
 
 [02:15:52] Art Bell:  
 Oh my God!
@@ -1504,7 +1504,7 @@ Well, let me tell you a little story that happened since the last time you and I
 Okay.
 
 [02:26:22] Art Bell:  
-One of the since I've got thirteen towers up, one of the things I'm very fearful of course, is lightning.
+One of the since I've got 13 towers up, one of the things I'm very fearful of course, is lightning.
 
 [02:26:29] Charles Shults III:  
 Sure.

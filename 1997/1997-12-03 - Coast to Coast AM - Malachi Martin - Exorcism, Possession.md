@@ -35,7 +35,7 @@ I fully understand. I fully understand. You come out of there, out of this long 
 That's right.
 
 [00:01:15] Art Bell:  
-But here's what was really unusual, Father. My wife is a Catholic, as you know, Ramona, and as soon as we walked into the Sistine Chapel, the first thing we saw was this gigantic globe, and you know what was on the globe? It had all twelve signs of the zodiac.
+But here's what was really unusual, Father. My wife is a Catholic, as you know, Ramona, and as soon as we walked into the Sistine Chapel, the first thing we saw was this gigantic globe, and you know what was on the globe? It had all 12 signs of the zodiac.
 
 [00:01:44] Malachi Martin:  
 That's right.

@@ -356,7 +356,7 @@ I don't think so.
 Stanton Friedman is there, and I think that he's four time zones away from the West Coast. I don't know. I'll ask him about that. I know there some time zones in the Pacific somewhere that are on the half hour.
 
 [00:30:49] Caller 7:  
-Uh huh. Well, it's I don't know why they even want to bother with this thing. I think it's crazy. I mean, they're talking about oh well, we'll have sunset, you know, after eight, it won't be dark till almost nine o'clock at night. Well, that's right. So what? Who cares? You know, I've never bothered setting thirty clocks ahead.
+Uh huh. Well, it's I don't know why they even want to bother with this thing. I think it's crazy. I mean, they're talking about oh well, we'll have sunset, you know, after eight, it won't be dark till almost nine o'clock at night. Well, that's right. So what? Who cares? You know, I've never bothered setting 30 clocks ahead.
 
 [00:31:07] Art Bell:  
 That's right. I thank you. I have never understood the logic of that. I have wanted to start a national movement to change it. It's a nightmare twice a year for me. I've got to change my clocks, and I have more clocks than Carter has little liver pills. Oh, I've got clocks and everything. Clocks and computers, clocks and VCRs, clocks and clocks that do change themselves. I've got, I've just got clocks that go tick tock. You know, with a long pendulum on them. I've got clocks all over the house, and I've. It takes about half the day twice a year, and I just don't understand why we're doing it. First time caller line, you're on the air.

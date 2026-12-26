@@ -329,13 +329,13 @@ Yep.
 I don't know how Americans would feel about it, but I don't think you could find anybody in Canada that would. Not after everything that has happened over there in the last 50 years.
 
 [00:50:29] Art Bell:  
-I rather suspect that the same answer is going to be true in America. If Korea suddenly exploded, and it sure could. You know, they're kind of tight lipped on this, but there are two million people starving to death in North Korea. Making moves in into the DMZ, sending hundreds of heavily armed military into the DMZ, is very serious.
+I rather suspect that the same answer is going to be true in America. If Korea suddenly exploded, and it sure could. You know, they're kind of tight lipped on this, but there are 2 million people starving to death in North Korea. Making moves in into the DMZ, sending hundreds of heavily armed military into the DMZ, is very serious.
 
 [00:50:57] Caller 6:  
 Well, it is, and I think there were enough American youngsters lost in the Vietnam War-that nobody will ever be willing to take a chance on a repeat of something like that.
 
 [00:51:07] Art Bell:  
-I agree with you, and I and I thank you for the call. You know, obviously they're trying to, to some degree, downplay this, and they're suggesting that Korea is, in essence, doing this just to kind of rattle South Korea's cage prior to an election, as China rattled Taiwan's. But there really are about two million people already starving to death in North Korea. North Korea is not a rational country; its people may be, but I'll tell you, if anything will drive a country to war. it is starvation, and if there's anything that will cause an irrational communist government to act, it is internal trouble. They will inevitably cause external trouble to save their people. So, there you've got it. I don't rule it out. You should not either. West of the Rockies, you're on the air. Good morning.
+I agree with you, and I and I thank you for the call. You know, obviously they're trying to, to some degree, downplay this, and they're suggesting that Korea is, in essence, doing this just to kind of rattle South Korea's cage prior to an election, as China rattled Taiwan's. But there really are about 2 million people already starving to death in North Korea. North Korea is not a rational country; its people may be, but I'll tell you, if anything will drive a country to war. it is starvation, and if there's anything that will cause an irrational communist government to act, it is internal trouble. They will inevitably cause external trouble to save their people. So, there you've got it. I don't rule it out. You should not either. West of the Rockies, you're on the air. Good morning.
 
 [00:52:14] Caller 7:  
 Hi, Art.

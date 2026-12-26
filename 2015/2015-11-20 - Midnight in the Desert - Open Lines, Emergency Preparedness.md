@@ -1117,7 +1117,7 @@ August 25th, last year, we threw a big pool party slash birthday party for a fri
 Twelve what?
 
 [01:23:35] Caller 15 (Mike):  
-There were twelve lights in the sky in two formations of that were there were in circles. There were six in the front and six in the back, two circle formations of what we saw as UFOs.
+There were 12 lights in the sky in two formations of that were there were in circles. There were six in the front and six in the back, two circle formations of what we saw as UFOs.
 
 [01:23:50] Art Bell:  
 Well, you know, I've thought about the Luxor for a long time, and that's such a bright light, sir, that you know if anything's out there, including our own space station, the Luxor light is one thing you're not going to miss.
@@ -2107,7 +2107,7 @@ Yeah, just want to make a quick comment before you go on the blast there on the 
 I do.
 
 [02:17:03] Caller 27:  
-I don't think there's a population problem. I think there's a management problem because I'm calling from Canada. I'm one of the rare breeds up there, and we got a little island called Prince Edward Island. It's six billion square meters in size, which means 10 years ago, everybody in the world could have stood comfortably on that island. Now, sure, that's not taking in resources and stuff, but it kind of gives you a bit of a an eye visual of just how big this world really is. And I think people that are saying that there's a population problem are probably the first ones to be up against the wall if there really was a population issue and the culling started.
+I don't think there's a population problem. I think there's a management problem because I'm calling from Canada. I'm one of the rare breeds up there, and we got a little island called Prince Edward Island. It's 6 billion square meters in size, which means 10 years ago, everybody in the world could have stood comfortably on that island. Now, sure, that's not taking in resources and stuff, but it kind of gives you a bit of a an eye visual of just how big this world really is. And I think people that are saying that there's a population problem are probably the first ones to be up against the wall if there really was a population issue and the culling started.
 
 [02:17:43] Art Bell:  
 The culling, what a word, culling. Yes. Well, you could be correct, sir. I appreciate it. Thank you for calling,

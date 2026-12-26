@@ -439,7 +439,7 @@ And it is reasonable to ask why we have not done that. Oh, there was a little sa
 Two years ago,
 
 [00:46:30] Art Bell:  
-Called Clementine. Yes, took two million pictures.
+Called Clementine. Yes, took 2 million pictures.
 
 [00:46:33] Art Bell:  
 Yes,
@@ -483,13 +483,13 @@ Wait a minute. Why wait a minute? Why are they classified?
 [00:47:33] Richard C. Hoagland:  
 Exactly. Good question. Ask Bill Clinton. Don't ask me. Why do we send a military mission to the moon? Why do the SDI people, the Strategic Defense Initiative people, the Star Wars people, now called Ballistic Missile Defense Organization ( BMDO), why did they suddenly two years ago or three years ago now, at about the same time that we were beginning to look at the moon seriously, why did they suddenly craft onto the Clementine mission, which was an unmanned deep space throw a projectile at at a at an asteroid kind of mission.
 
-Why did they craft on the beginning of that mission a lunar probe? Why did they decide suddenly to stick this thing into orbit about the moon, take two million pictures, and then leave from the moon and go off to the asteroid? In other words, the moon the lunar part was an add on. It was an ad hoc, sudden change, an enhancement of the previously defined deep space mission called Clementine.
+Why did they craft on the beginning of that mission a lunar probe? Why did they decide suddenly to stick this thing into orbit about the moon, take 2 million pictures, and then leave from the moon and go off to the asteroid? In other words, the moon the lunar part was an add on. It was an ad hoc, sudden change, an enhancement of the previously defined deep space mission called Clementine.
 
 [00:48:30] Art Bell:  
 Well, on the one hand, you could say it's been all those years since we've been back to the moon. Yep. They would say, well, that's because there's nothing interesting to see on the moon.
 
 [00:48:41] Richard C. Hoagland:  
-So they sent a spacecraft to go and take two million images
+So they sent a spacecraft to go and take 2 million images
 
 [00:48:45] Art Bell:  
 That we can't see.

@@ -1878,7 +1878,7 @@ I look at it like this, Art. If there is a massive cover up going on of somethin
 Yes.
 
 [02:15:30] Caller 42:  
-And so, what it would take was just a close inner circle of people, all brought together into a room, and then they just dictate all the way down the line from that point. In other words, it would only take a roomful of maybe twelve people to dictate the word coming out to the rest of us.
+And so, what it would take was just a close inner circle of people, all brought together into a room, and then they just dictate all the way down the line from that point. In other words, it would only take a roomful of maybe 12 people to dictate the word coming out to the rest of us.
 
 [02:15:49] Art Bell:  
 All right, sir.

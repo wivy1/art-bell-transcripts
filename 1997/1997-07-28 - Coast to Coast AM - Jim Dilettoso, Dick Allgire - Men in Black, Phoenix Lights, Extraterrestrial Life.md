@@ -1997,7 +1997,7 @@ Yes.
 Now, the Phoenix incident, nearly as I can recall, was 106 minutes.
 
 [02:03:45] Jim Dilettoso:  
-That's correct. With a minimum of four separate events, and by multiple witnesses, we can claim evidence of ten events. Remember, eyewitness reports is sufficient evidence to put a man in jail for life.
+That's correct. With a minimum of four separate events, and by multiple witnesses, we can claim evidence of 10 events. Remember, eyewitness reports is sufficient evidence to put a man in jail for life.
 
 [02:04:05] Art Bell:  
 Sure.

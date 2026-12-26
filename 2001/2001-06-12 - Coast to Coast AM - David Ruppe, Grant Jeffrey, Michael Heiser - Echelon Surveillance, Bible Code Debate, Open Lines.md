@@ -784,7 +784,7 @@ Right, every letter shifts. And here's the important part: these, you know, 90% 
 But my point is, even if you assume the worst, and we use the British book and the American book as an example, and assume the worst with the same rate of error that we've been talking about here, you would still find areas in the book where the computer would begin to verify words.
 
 [01:43:20] Michael Heiser:  
-What would happen is what Grant brought up earlier, when he said that that the small letters, okay, he admitted that the small letters can be found accidentally, then you can get that with any text of any length. The thing is here with this example, you don't you can't go fifty letters without a letter insertion needed or deletion.
+What would happen is what Grant brought up earlier, when he said that that the small letters, okay, he admitted that the small letters can be found accidentally, then you can get that with any text of any length. The thing is here with this example, you don't you can't go 50 letters without a letter insertion needed or deletion.
 
 [01:43:41] Art Bell:  
 All right,
@@ -1074,13 +1074,13 @@ Masoretic text that the Bible code scholars and researchers use is not the corre
 Can I-
 
 [02:11:34] Grant Jeffrey:  
-Can I complete it before you rebut? The mathematician Ed Sherman has calculated that the chance of this 22 letter ELS appearing anywhere in the entire Old Testament is one chance out of 685 billion times one billion. That's anywhere, and they did not discover it by chance anywhere in the whole of the Tanakh, except in Isaiah 53, which specifically is a prophecy about the Messiah. Just to put that number one hundred one out of six hundred eighty-five billion times a billion in context, he uses the illustration that if you covered the entire continental U.S. with quarters stacked four hundred fifty feet high, and you took one of those quarters and painted it blue, and you set somebody blindfolded to go search for it, and when they think they're in the right state, the right county, they dig down as deep as they want, they'd have the same chance of finding that blue quarter as this twenty-two letter ELS would have of appearing anywhere in the Tanakh, the Old Testament, let alone even more unlikely that it would appear in Isaiah fifty-three.
+Can I complete it before you rebut? The mathematician Ed Sherman has calculated that the chance of this 22 letter ELS appearing anywhere in the entire Old Testament is one chance out of 685 billion times one billion. That's anywhere, and they did not discover it by chance anywhere in the whole of the Tanakh, except in Isaiah 53, which specifically is a prophecy about the Messiah. Just to put that number one hundred one out of six hundred eighty-five billion times a billion in context, he uses the illustration that if you covered the entire continental U.S. with quarters stacked 450 feet high, and you took one of those quarters and painted it blue, and you set somebody blindfolded to go search for it, and when they think they're in the right state, the right county, they dig down as deep as they want, they'd have the same chance of finding that blue quarter as this twenty-two letter ELS would have of appearing anywhere in the Tanakh, the Old Testament, let alone even more unlikely that it would appear in Isaiah fifty-three.
 
 [02:12:46] Art Bell:  
 All right. What about the blue quarter, Mike?
 
 [02:12:48] Michael Heiser:  
-The blue quarter. Okay. Well, in that example, and this is on my website as well. Just look for the twenty-two letter notation on my website. You can go to this page that I'll be referencing. First of all, that letter sequence begins in Isaiah 53:5, and again, you can look at that on `biblecodedigest.com` if you want that code sequence. If I take Isaiah 53:5 and go to the end of Isaiah 53, there are sixty-three letter differences between that text and the Dead Sea Scrolls of that same passage. Now, Grant said before the break that it doesn't matter. Well, I would say if you dump sixty-three letters into that letter chain, you're only talking seven verses.
+The blue quarter. Okay. Well, in that example, and this is on my website as well. Just look for the twenty-two letter notation on my website. You can go to this page that I'll be referencing. First of all, that letter sequence begins in Isaiah 53:5, and again, you can look at that on `biblecodedigest.com` if you want that code sequence. If I take Isaiah 53:5 and go to the end of Isaiah 53, there are sixty-three letter differences between that text and the Dead Sea Scrolls of that same passage. Now, Grant said before the break that it doesn't matter. Well, I would say if you dump 63 letters into that letter chain, you're only talking seven verses.
 
 [02:13:36] Grant Jeffrey:  
 The question is, why would it be there?
@@ -1155,10 +1155,10 @@ Well, any common letters are common letters. You can't spell out anything withou
 Right. But the point is, as you yourself pointed out at the beginning, you can expect at no odds greater than chance that you can get certain two and three and you even said four letter words meaningful you know letter combinations that that go into words you can expect that by chance.
 
 [02:18:58] Grant Jeffrey:  
-But not twenty two letters. Well, that that that is what is is astonishing.
+But not 22 letters. Well, that that that is what is is astonishing.
 
 [02:19:03] Michael Heiser:  
-When you throw the sixty three letters in there, you are using a rabbinic text. If you want to say that the rabbis divinely produced this code, I mean I don't like.
+When you throw the 63 letters in there, you are using a rabbinic text. If you want to say that the rabbis divinely produced this code, I mean I don't like.
 
 [02:19:12] Art Bell:  
 All right, gentlemen, I have a I have an important question. I think if we took the Webster's dictionary or one of my books or your book, Mike, The Bible Code Myth, that'd be a really good one to take. And we went searching. We went. We went a searching for meaningful phrases.
@@ -1224,7 +1224,7 @@ I'd say it's pretty non-trivial debate, wouldn't you? Grant Jeffrey, one of the 
 Would you like to feel ten years younger in ten weeks? Now there's proof. The effects of aging can be slowed down and even reversed with HGH human growth hormone. For some time now, you've heard me talk about the incredible age reversing benefits of HGH. Well, according to thousands of articles, higher HGH levels can help you look and feel younger. That's why I take Ultimate HGH, a natural formula to help boost my body's own production of HGH. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then Ultimate. Why let Mother Nature get the best of you? Call today and order Ultimate HGH. And when you order two bottles of Ultimate HGH, you get the third absolutely free. About $33 a month. Now that's a tremendous savings off the typical $100 a month for comparable products. Plus, with your order, you'll receive a free book on HGH, a $20 value, absolutely free. So, call my good friends at Great American Products and order Ultimate HGH today at 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627.
 
 [02:31:59] Art Bell:  
-Mike Heiser wrote. He's author of The Bible Code Myth, and you can get a copy of that book by calling 1-800-243-1438. That's 1-800-243-1438. Now, Grant Jeffrey has written seventeen books, and to be fair, I want to give Grant an opportunity to plug the book of his choice, or all seventeen, if you would like. What book, Grant, would you most like to have my listeners read?
+Mike Heiser wrote. He's author of The Bible Code Myth, and you can get a copy of that book by calling 1-800-243-1438. That's 1-800-243-1438. Now, Grant Jeffrey has written 17 books, and to be fair, I want to give Grant an opportunity to plug the book of his choice, or all seventeen, if you would like. What book, Grant, would you most like to have my listeners read?
 
 [02:32:27] Grant Jeffrey:  
 Well, I think The Signature of God, which deals with the Bible Code and other indications of the supernatural origin of the Bible, medical statements in the Bible, over a hundred that are literally thousands of years in advance of their time. But there are three chapters that deal with the Bible Code phenomenon. In fact, this was the first book in the English speaking world that I, as far as I know, to really discuss the Bible Code. About a year before Drosnin's book came out, and they can get it by going to the website `grantjeffrey.com`, and they can see all the various books that I've done.
@@ -2128,7 +2128,7 @@ Orson,
 With our religious figure of Bronson Pinchot.
 
 [04:05:10] Art Bell:  
-Yes. Wow, that's remarkable. Well. Don't know. I'm going to say this again. I really would like to see some serious work done with other texts. In other words, modern texts. The Bible Code Myth would be a good. Now I was joking with Mike in a way, but in a way I'm not. You take something that is written to disprove the Bible Code and go through that, and I'm I would wager you that we would find a number of meaningful words, if not perhaps a whole sentence. I don't know. I heard the debate. I listened to the debate, and I kind of went back and forth. Which I guess, as it was a pretty good debate, but I went back and forth in what I was thinking in my own mind about it. I first had very serious doubts about the Bible code, but then listening to twenty-two letters in a row in a meaningful sentence-that's fairly impressive. I don't know. I kind of went back and forth, but I guess that means it was a good debate. Both sides, I thought, had good ammo. West of the Rockies, you're on the air. Hello.
+Yes. Wow, that's remarkable. Well. Don't know. I'm going to say this again. I really would like to see some serious work done with other texts. In other words, modern texts. The Bible Code Myth would be a good. Now I was joking with Mike in a way, but in a way I'm not. You take something that is written to disprove the Bible Code and go through that, and I'm I would wager you that we would find a number of meaningful words, if not perhaps a whole sentence. I don't know. I heard the debate. I listened to the debate, and I kind of went back and forth. Which I guess, as it was a pretty good debate, but I went back and forth in what I was thinking in my own mind about it. I first had very serious doubts about the Bible code, but then listening to 22 letters in a row in a meaningful sentence-that's fairly impressive. I don't know. I kind of went back and forth, but I guess that means it was a good debate. Both sides, I thought, had good ammo. West of the Rockies, you're on the air. Hello.
 
 [04:06:25] Caller 12 (Tom):  
 Yeah, Art.
@@ -2245,7 +2245,7 @@ Yes, this is Chris from Richmond, Virginia.
 Hello, Chris. You are a first time caller, right?
 
 [04:09:35] Caller 13 (Chris):  
-Yes, I am. All right. You were talking about the forty authors of the Bible.
+Yes, I am. All right. You were talking about the 40 authors of the Bible.
 
 [04:09:41] Art Bell:  
 Yes.

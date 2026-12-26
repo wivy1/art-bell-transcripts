@@ -233,7 +233,7 @@ Well, it seems unlikely to me. But you know, it is especially with past informat
 Uh huh. Like the human brain is a very powerful instrument.
 
 [00:53:27] Charles Seife:  
-Yeah, it absolutely is, and of course we don't know everything that the brain is capable of. But certainly, if imagine if you were a intelligent being two thousand light years away with an extraordinarily powerful telescope, you can see what's going on in 44 B.C. That information is streaming outside in all directions throughout the universe. That information is still there, and with the right instruments and with enough energy, in theory, you can reconstruct everything that happened.
+Yeah, it absolutely is, and of course we don't know everything that the brain is capable of. But certainly, if imagine if you were a intelligent being 2,000 light years away with an extraordinarily powerful telescope, you can see what's going on in 44 B.C. That information is streaming outside in all directions throughout the universe. That information is still there, and with the right instruments and with enough energy, in theory, you can reconstruct everything that happened.
 
 [00:53:59] Art Bell:  
 Well, again, the claim made by remote viewers is that they can retrieve information from the past, the present, and or the future. So it's outside time and space, in the same way you're describing information in general. You believe that it exists and cannot essentially cannot be destroyed. I mean, we'll leave the black hole out of it now for a moment, but otherwise can't be destroyed.

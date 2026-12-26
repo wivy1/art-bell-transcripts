@@ -1047,7 +1047,7 @@ Then you may as well. Then you're going to see the light.
 Then you're going to see the light.
 
 [01:06:54] Albert Taylor:  
-Then you got to think about what you've been doing and how you're going to explain some of the mistakes that you made. But yeah, I have heard a lot of people have had near death experiences. Okay, I mean I've talked to there's eight million people in the United States who've had near death experiences.
+Then you got to think about what you've been doing and how you're going to explain some of the mistakes that you made. But yeah, I have heard a lot of people have had near death experiences. Okay, I mean I've talked to there's 8 million people in the United States who've had near death experiences.
 
 [01:07:09] Art Bell:  
 So an OBE could transition directly from an OBE to a death experience.

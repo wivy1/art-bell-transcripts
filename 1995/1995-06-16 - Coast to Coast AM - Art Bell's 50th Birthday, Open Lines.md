@@ -2229,7 +2229,7 @@ Yeah, yeah, yeah, yeah. Yeah, see, that's the trouble. Once you start a book, it
 [02:12:22] Art Bell:  
 It's been a it really is a wonderful birthday. Thank you from Nostra Babus of San Diego, otherwise known as Bob. This cheery little note that he says appeared in the USA Today 6/12/95. Russian generals also confess that thirty or more warheads have vanished from their nuclear arsenals. Right from the USA Today, huh?
 
-Thirty or more. Now one can only sit here and wonder where do you think those thirty warheads could be, and who do you think has them, and what do you think they're going to do with them? And thirty warheads seems like an awful lot of warheads, and I've never heard that before, but he says that Russian generals have apparently somehow or another confessed this. Can you imagine that? Thirty warheads out there. You know who knows where. People fondling them, thinking about them, salivating over them. Warhead. Nuclear warhead. I have a nuclear warhead, and what am I going to do with it? Can you imagine that? Can you? I'd rather not. If there's anything that'll cause you to not quite sleep so well, it certainly would be something like that. You can imagine all kinds of horrible possibilities. Wild Card line, you're on the air. Hi.
+Thirty or more. Now one can only sit here and wonder where do you think those 30 warheads could be, and who do you think has them, and what do you think they're going to do with them? And 30 warheads seems like an awful lot of warheads, and I've never heard that before, but he says that Russian generals have apparently somehow or another confessed this. Can you imagine that? 30 warheads out there. You know who knows where. People fondling them, thinking about them, salivating over them. Warhead. Nuclear warhead. I have a nuclear warhead, and what am I going to do with it? Can you imagine that? Can you? I'd rather not. If there's anything that'll cause you to not quite sleep so well, it certainly would be something like that. You can imagine all kinds of horrible possibilities. Wild Card line, you're on the air. Hi.
 
 [02:13:50] Caller 30 (Jacqueline):  
 Hi, Art. It's Jacqueline from the Wine Country.
@@ -2353,7 +2353,7 @@ Yep. You wanted an answer. There it is.
 Well, I appreciate that, Art.
 
 [02:17:52] Art Bell:  
-All right. Have a good morning. Yeah, I would think. You know that if I had to guess, that's what I'd guess. Then after that, New York City, Los Angeles. Who knows? Thirty bombs out there.
+All right. Have a good morning. Yeah, I would think. You know that if I had to guess, that's what I'd guess. Then after that, New York City, Los Angeles. Who knows? 30 bombs out there.
 
 Geritol, Grecian Plus, and Geritol. I've now opened two presents, and I have Grecian Plus and Geritol. You know, luckily there's no cards with these, so I could go west of the Rockies. You're on the air. Hi.
 

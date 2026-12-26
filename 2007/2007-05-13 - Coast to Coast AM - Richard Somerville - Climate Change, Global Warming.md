@@ -82,7 +82,7 @@ It's been a long time since I called your show.
 Well, then in that case, it's been a long time since we've talked.
 
 [00:22:07] Caller 3 (Dan):  
-Yeah. Well, I just called to man, you know, just point out something that's kind of peculiar that I think it's kind of interesting how there's like the you know the twelve signs of the zodiac.
+Yeah. Well, I just called to man, you know, just point out something that's kind of peculiar that I think it's kind of interesting how there's like the you know the 12 signs of the zodiac.
 
 [00:22:23] Art Bell:  
 Turn your radio off, sir.
@@ -91,7 +91,7 @@ Turn your radio off, sir.
 It is off.
 
 [00:22:26] Art Bell:  
-Oh, thought I could hear it in the background. All right, twelve signs of the zodiac.
+Oh, thought I could hear it in the background. All right, 12 signs of the zodiac.
 
 [00:22:30] Caller 3 (Dan):  
 It also happens to be the 12 months in the year, and I think it's also interesting in how the Mayan calendar should happen to expire in December of 2012. I was wondering, what do you make of it?

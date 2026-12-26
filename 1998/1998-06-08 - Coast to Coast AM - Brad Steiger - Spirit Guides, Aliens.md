@@ -95,7 +95,7 @@ Yes, I years ago had a radio show called Strange World of Brad Steiger, and it a
 Yes.
 
 [00:08:11] Brad Steiger:  
-I also had a column called A Walk on the Weird Side, which I thought was kind of clever, and then a column that was, we got up to, oh, I guess eighty-seven papers, and Japan, and India, and several foreign countries with my, the strange world of Brad Steiger.
+I also had a column called A Walk on the Weird Side, which I thought was kind of clever, and then a column that was, we got up to, oh, I guess 87 papers, and Japan, and India, and several foreign countries with my, the strange world of Brad Steiger.
 
 [00:08:28] Art Bell:  
 You wrote a book called Children of the Light: Children's Near Death Experiences and How They Illuminate the Beyond. I'm really, really interested in that. Adults are one thing,

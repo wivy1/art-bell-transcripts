@@ -1202,7 +1202,7 @@ So the first thing you discover is that you can wake up in the morning and resid
 Right.
 
 [02:02:25] Russell Targ:  
-And he wrote a book that sold ten million copies because people are tremendously inspired by what he was able to communicate. So he's a great hero.
+And he wrote a book that sold 10 million copies because people are tremendously inspired by what he was able to communicate. So he's a great hero.
 
 [02:02:38] Art Bell:  
 Ah, yes, indeed, a great hero. Well, I think that there were, I guess, in every war, there have been people incarcerated. Certainly in Vietnam, that was true for very long periods of time, isolated for very long periods of time. Inevitably, they came back with really, really interesting stories when you pinned them down about how they turned inward and how it saved them from otherwise a situation they could not have been saved from.

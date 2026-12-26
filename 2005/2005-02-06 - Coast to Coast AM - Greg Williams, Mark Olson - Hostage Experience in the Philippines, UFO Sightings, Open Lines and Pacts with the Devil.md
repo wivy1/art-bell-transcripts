@@ -906,7 +906,7 @@ Yes, and he says, "Let's go down to Green Bank and take a look at it." So we get
 Yes, sir.
 
 [01:12:26] Caller 3 (Bill):  
-And we're cutting through the woods, and I got this big Panasonic camcorder. At that time, it was seventy-five pounds. Had like an electronic image stabilizer system, and it's about 2 feet long. Not like the camcorders they have today. And I'm shooting at snakes. We're going, and we come out into this opening, and there's a pile of debris of steel I-beams, like two stories high, roped off with yellow tape, warning to stay away. And as and it's a one-story structure where some of the beams came down, and these are steel girders that collapsed when they fractured. It was like a flow.
+And we're cutting through the woods, and I got this big Panasonic camcorder. At that time, it was 75 pounds. Had like an electronic image stabilizer system, and it's about 2 feet long. Not like the camcorders they have today. And I'm shooting at snakes. We're going, and we come out into this opening, and there's a pile of debris of steel I-beams, like two stories high, roped off with yellow tape, warning to stay away. And as and it's a one-story structure where some of the beams came down, and these are steel girders that collapsed when they fractured. It was like a flow.
 
 [01:13:10] Art Bell:  
 You were at the site of the collapsed telescope.

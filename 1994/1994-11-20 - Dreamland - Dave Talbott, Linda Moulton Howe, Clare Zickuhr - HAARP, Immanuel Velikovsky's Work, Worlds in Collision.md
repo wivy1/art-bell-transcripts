@@ -724,7 +724,7 @@ I have. Pardon?
 Go ahead.
 
 [01:13:40] Caller 8:  
-Well, I have over seven hundred replies from an ad in the newspaper.
+Well, I have over 700 replies from an ad in the newspaper.
 
 [01:13:49] Art Bell:  
 For what?
@@ -908,13 +908,13 @@ Hi, Art and Dave. This is Al from Joshua Tree, California.
 Yes, sir.
 
 [01:24:29] Caller 12 (Al):  
-Yes. And I'd like to ask Dave a question. In your research, Dave, were you able to find that the mythology of all religions today came from astronomy, astrology, and also the twelve signs of the zodiac?
+Yes. And I'd like to ask Dave a question. In your research, Dave, were you able to find that the mythology of all religions today came from astronomy, astrology, and also the 12 signs of the zodiac?
 
 [01:24:45] Art Bell:  
 All right.
 
 [01:24:47] Dave Talbott:  
-Well, the twelve signs of the zodiac, I personally believe, are late, sir. But the astronomical or celestial origins of the great myths of the world, I have no doubt of that.
+Well, the 12 signs of the zodiac, I personally believe, are late, sir. But the astronomical or celestial origins of the great myths of the world, I have no doubt of that.
 
 The first expressions of the religions were intimately tied to these great mythical traditions. The religions were entirely cosmic in their original orientations, and I mentioned earlier the myth of the original superior sun god. And those religions venerated or worshipped that ancient celestial power around the world. There really is no question on that, and I'd be happy to talk further on that if there's any specific questions that anybody has in that area.
 

@@ -742,7 +742,7 @@ It morphed or it grew literally to accommodate the bulk or the size of the elk.
 We can't guarantee that. There could have been optical illusion. There are a lot of things involved in this case. Speaking for my own part, speaking for the National UFO Reporting Center, and Peter Davenport, I do not speak for MUFON. Bob would have that privilege, but I find this case to be alarming. It is a landmark case. Regrettably, we do not have a photograph. We do not have anything that I would construe to be hard proof.
 
 [00:56:38] Art Bell:  
-Well, fourteen witnesses is pretty good for me.
+Well, 14 witnesses is pretty good for me.
 
 [00:56:41] Peter Davenport:  
 Yes,

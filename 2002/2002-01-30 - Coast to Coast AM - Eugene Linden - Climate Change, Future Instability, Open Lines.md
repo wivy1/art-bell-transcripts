@@ -661,7 +661,7 @@ And temperatures dropped globally by about two degrees Celsius, and it threw the
 Simple, and going back, way back. Very simple equation. So it's a very simple equation. Then it's a good weather. It's a good economy.
 
 [00:45:46] Eugene Linden:  
-Yes, that's right. Good weather, more food, more people, and so if climate changes, it portends instability. And then think about it again. We've now about six billion people on the planet. Population's grown extraordinarily, and so the stakes are that much higher.
+Yes, that's right. Good weather, more food, more people, and so if climate changes, it portends instability. And then think about it again. We've now about 6 billion people on the planet. Population's grown extraordinarily, and so the stakes are that much higher.
 
 [00:46:07] Art Bell:  
 Define instability.

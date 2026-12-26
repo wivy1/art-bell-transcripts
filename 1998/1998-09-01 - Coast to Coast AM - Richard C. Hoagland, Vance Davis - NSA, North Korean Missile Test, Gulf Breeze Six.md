@@ -1168,7 +1168,7 @@ We are the Great Western Snake. Now there used to be an old flag of the Republic
 Yeah,
 
 [01:12:07] Richard C. Hoagland:  
-There is one of the original thirteen colonies. I think it's Vermont, state of Vermont, whose state flag is still the don't tread on me. Today, Yeltsin presented in Moscow a replica of that old flag to William Jefferson Clinton.
+There is one of the original 13 colonies. I think it's Vermont, state of Vermont, whose state flag is still the don't tread on me. Today, Yeltsin presented in Moscow a replica of that old flag to William Jefferson Clinton.
 
 [01:12:28] Vance Davis:  
 And as I told Richard, and Richard kind of knew this, he's seen it. They do have a golden torch in Moscow, given as a gift and built to replace the stolen statue,

@@ -861,7 +861,7 @@ Well, that's why I'm trying to connect it to the fish on people's plates.
 Yeah, that's good.
 
 [01:16:21] Jim Motavalli:  
-And we're facing, I think, globally, we've seen the population increase dramatically. Someone who was born 50 years ago has seen the population double in their lifetime. We now have six billion people on the planet. The prediction is that by 2100 we could have nine, ten billion.
+And we're facing, I think, globally, we've seen the population increase dramatically. Someone who was born 50 years ago has seen the population double in their lifetime. We now have 6 billion people on the planet. The prediction is that by 2100 we could have nine, ten billion.
 
 [01:16:39] Art Bell:  
 Okay, there's another big argument, and you know, for the sake of being the devil here, I'll take the other side of it. People say there are vast unused areas. This whole talk of population increase being a danger is absolute bunk. This planet can support three or four times as many people as here right now, or twenty times, no problem. Don't even talk about it. Don't even worry about it.
@@ -894,7 +894,7 @@ Around four.
 I would put it around there. I mean, you can't give it an exact number. But I've heard scientists like Paul Ehrlich, who's a population scientist, he think he thinks one billion was probably where we should have stopped. One or two billion.
 
 [01:18:16] Art Bell:  
-So if you were the dictator of the world and you stepped forward and made your first edict about population, what is it? What edict would you issue? I mean, we have six billion people, and if we were in excess at one billion, then what do we do?
+So if you were the dictator of the world and you stepped forward and made your first edict about population, what is it? What edict would you issue? I mean, we have 6 billion people, and if we were in excess at one billion, then what do we do?
 
 [01:18:31] Jim Motavalli:  
 Well, I would have to say I don't know what the carrying capacity of the earth is. I would say we should we should study that. We should try to figure out what it is, and then try to live within our means. I think that's always a good idea. I think we have to look at the whole biosphere, the whole planet, and see what it's really capable of. And everything that we're doing right now, all the effects we're having, causing planetary extinctions and loss of plant life around the globe.
@@ -903,7 +903,7 @@ Well, I would have to say I don't know what the carrying capacity of the earth i
 Yes. Yes.
 
 [01:18:58] Jim Motavalli:  
-Are we really capable of sustaining ten billion people? And what quality of life will they have?
+Are we really capable of sustaining 10 billion people? And what quality of life will they have?
 
 [01:19:05] Art Bell:  
 I don't know. It's all a very good question. In the United States, we don't have enforced population control. In China, they do.
@@ -1445,7 +1445,7 @@ Right, and they don't have they don't have themselves that kind of natural resou
 Yes, well, this last summer alone showed how unprepared they were. That much heat, and look how many dead.
 
 [02:00:13] Jim Motavalli:  
-Yeah, in just France alone, fifteen thousand people died, and I think it was nineteen thousand people across Europe and other parts of the world.
+Yeah, in just France alone, 15,000 people died, and I think it was 19,000 people across Europe and other parts of the world.
 
 [02:00:22] Art Bell:  
 You know, they literally don't believe that. A lot of people don't believe that. That's a staggering statistic. That many thousands dead just from the heat.
@@ -1487,7 +1487,7 @@ Yeah, it was. So we did that, and it produced an article for E Magazine in 2000,
 All right, question for you: You mentioned a non-connection between different areas of science, for example, disease or the oceans' a dying off, or the phytoplankton going away, or storms, more frequent storms. In other words, all of this information that should be correlated and connected for some reason is not being connected, and and you say that's one of the reasons awareness hasn't dawned on the American people. How do we get them connected? How do we? Is it laziness on the part of the media which doesn't understand enough of the problem to be connecting these or what?
 
 [02:04:49] Jim Motavalli:  
-Well, the media doesn't always look at the big picture of things. For instance, they might report that fifteen thousand people died last summer in France, but they won't really speculate on the cause for that.
+Well, the media doesn't always look at the big picture of things. For instance, they might report that 15,000 people died last summer in France, but they won't really speculate on the cause for that.
 
 [02:04:59] Art Bell:  
 Exactly.
@@ -1711,7 +1711,7 @@ Hello. Hi. Hi.
 This is David from Connecticut. I'm just a layman, and I can even understand that the fossil fuels are dying out. We must have the knowledge and technology to build something better, and the question that I do have is that there's been ice ages over the millennium, surging back and forth, hot and cold, and then mini ice ages like in Britain. Do you know? Do you know if we are in a recession from an ice age?
 
 [02:22:53] Jim Motavalli:  
-Well, yes, we are in one. For the last ten thousand years, we've been in a recession from an ice age, and we could trigger another one. We were talking about that earlier. That some of the effects we're talking about could actually affect the climate in Western Europe, where it would plunge ten degrees. It doesn't take a very large temperature change to affect an ice age.
+Well, yes, we are in one. For the last ten thousand years, we've been in a recession from an ice age, and we could trigger another one. We were talking about that earlier. That some of the effects we're talking about could actually affect the climate in Western Europe, where it would plunge 10 degrees. It doesn't take a very large temperature change to affect an ice age.
 
 [02:23:17] Art Bell:  
 Most people have no understanding of how it's getting warmer will ultimately make it colder or bring on an ice age. They just can't grasp that.

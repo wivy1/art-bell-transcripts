@@ -92,7 +92,7 @@ I believe that's correct, Art.
 So some people, I heard some people on CNN saying it's better to wait. You might as well wait in view of them coming in. Of course, you wouldn't know to wait, but in retrospect, certainly it would be better to wait. So how I'm hearing power maybe not to the affected areas for three weeks. I mean, this has got a cost on top of the tourist dollars, the damage, the infrastructure damage, just incredible amounts of money and a long time to fix up.
 
 [00:09:25] Joseph Meyer:  
-Well, through Hurricane Ivan, we had over two million people without power, and we were without power here for several days. And when the power did come on, it was really not too reliable. So I think so far with the storm having made landfall about two hours ago, we already have over 150,000 people without power.
+Well, through Hurricane Ivan, we had over 2 million people without power, and we were without power here for several days. And when the power did come on, it was really not too reliable. So I think so far with the storm having made landfall about two hours ago, we already have over 150,000 people without power.
 
 [00:09:48] Art Bell:  
 Oh, I've heard higher figures, perhaps than even that, and I guess it's going up by the minute. Most of the correspondents who were saying they were seeing, you know, transformers exploding, say now they're seeing them much further into the distance. So then, obviously, it's spreading, and the amount of geography in Florida covered by possible or probable even power outages is gigantic.
@@ -1748,7 +1748,7 @@ You have to hit that wave with an equal and opposite wave. If one person jumps i
 Then you, I think it makes sense. So then, 12 million minds, then concentrated properly, would have more power.
 
 [02:28:25] Sean David Morton:  
-Well, that's the key to prophecy, isn't it? If you have somebody that is a prophet, let's say, and that person has a track record. If he's been right about this, this, this, this, and this, and you then have a building belief base, if you will. Let's say, guys that you know have a track record where he's nine for nine, and then on the tenth prophecy in the prediction, you have those twelve million people listening to that prophecy and prediction, and then it doesn't happen because those people have then focused their power and energy against that prediction happening. That's how you change time. That's how you save the world.
+Well, that's the key to prophecy, isn't it? If you have somebody that is a prophet, let's say, and that person has a track record. If he's been right about this, this, this, this, and this, and you then have a building belief base, if you will. Let's say, guys that you know have a track record where he's nine for nine, and then on the tenth prophecy in the prediction, you have those 12 million people listening to that prophecy and prediction, and then it doesn't happen because those people have then focused their power and energy against that prediction happening. That's how you change time. That's how you save the world.
 
 [02:28:59] Art Bell:  
 All right, east of the Rockies, you're on the air with Sean David Morton.

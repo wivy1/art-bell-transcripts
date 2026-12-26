@@ -992,7 +992,7 @@ That's right.
 You don't think it would be malicious.
 
 [01:36:34] Michio Kaku:  
-Yeah. In other words, if they are aggressive toward us, it's not because of deliberate aggressiveness. It's just because we're too small to rate on the radar screen. You know, we are Type Zero. We get our energy from dead plants and oil and coal, and you know we can barely get like a hundred miles off the surface of the Earth in terms of our astronauts. Our astronauts never go more than about a hundred miles off the surface of the Earth.
+Yeah. In other words, if they are aggressive toward us, it's not because of deliberate aggressiveness. It's just because we're too small to rate on the radar screen. You know, we are Type Zero. We get our energy from dead plants and oil and coal, and you know we can barely get like a hundred miles off the surface of the Earth in terms of our astronauts. Our astronauts never go more than about 100 miles off the surface of the Earth.
 
 [01:37:00] Art Bell:  
 Well, we did go to the moon once.

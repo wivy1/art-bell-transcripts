@@ -614,7 +614,7 @@ Unless, well, Mars, sure, of course, Mars would have had it real quick. But the 
 The thing is, Mars was right in the flight path of the signal.
 
 [00:35:44] Art Bell:  
-It was directly in the line. Okay. Well, it would have been. We would have scorched Mars. There was so much power going out, two trillion watts.
+It was directly in the line. Okay. Well, it would have been. We would have scorched Mars. There was so much power going out, 2 trillion watts.
 
 [00:35:50] Caller 8 (Steve):  
 And my second point is that how did these aliens supposedly get the Voyager? Was it signal of the face on Mars? The same lighting, the same photography. I mean, that was only a couple of watt signal.

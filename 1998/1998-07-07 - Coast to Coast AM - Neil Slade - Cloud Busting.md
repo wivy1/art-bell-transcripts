@@ -725,7 +725,7 @@ I had read in the paper that in February, do you know the Piney Woods of Texas, 
 Sure.
 
 [00:36:02] Caller 12 (Meredith):  
-Well, I had read that there was a thunderstorm, no tornado or anything, and four million trees just fell down.
+Well, I had read that there was a thunderstorm, no tornado or anything, and 4 million trees just fell down.
 
 [00:36:09] Art Bell:  
 That's right.

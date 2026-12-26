@@ -108,10 +108,10 @@ And and it's continued to rise since then.
 Ah, how many fewer trees if hemp was in full production for whatever use we wanted to use it for, including paper? How much of the forest, how many trees would be saved?
 
 [00:11:28] Chris Conrad:  
-Well, let's see. I think that a an acre of hemp roughly equates to about fourteen trees.
+Well, let's see. I think that a an acre of hemp roughly equates to about 14 trees.
 
 [00:11:38] Art Bell:  
-Fourteen trees.
+14 trees.
 
 [00:11:39] Chris Conrad:  
 Right, but now you do that on annual basis. Say trees take the fastest growing trees that we have now take eight years to grow, right? And for real sustainable forestry, it's estimated at twenty years to grow it. And nature, of course, trees grow for hundreds of years. So you know, if you do that on annualized basis, that you see that your each acre of hemp is really over a period of time going to save acres and acres of forest land. Basically, the federal government in 1916 did a study of that very point, and they found that each acre of hemp, on a sustainable, continuous basis, produces as much fiber as 4.1 acres of forest land.

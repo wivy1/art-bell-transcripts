@@ -1196,7 +1196,7 @@ And then when you need them, bring them out of hiding. You've still got an extra
 Yeah, I can't dispute that technically what you're suggesting could be done. However, again, it would mean real war. We would know who was behind it. There would be a. Do you doubt there would be a nuclear response?
 
 [02:05:20] Howard Bloom:  
-I don't know whether there would be a nuclear response, but it would certainly if we were talking about a nation that worked with the same kind of logic we do, like the Soviet Union. Then we would have deterrent capabilities. But if you're not deterred by losing a quarter of your population, there's no deterrence anymore. Remember, the Islamic community, according to our demographers, is 1.2 billion people. The Islamic community, according to Islamic demographers, is two billion people. Losing a quarter of your population would bring the Islamic population down to 1.5 billion people. Now, would anybody sane be willing to allow the deaths of 500 million people? No.
+I don't know whether there would be a nuclear response, but it would certainly if we were talking about a nation that worked with the same kind of logic we do, like the Soviet Union. Then we would have deterrent capabilities. But if you're not deterred by losing a quarter of your population, there's no deterrence anymore. Remember, the Islamic community, according to our demographers, is 1.2 billion people. The Islamic community, according to Islamic demographers, is 2 billion people. Losing a quarter of your population would bring the Islamic population down to 1.5 billion people. Now, would anybody sane be willing to allow the deaths of 500 million people? No.
 
 [02:06:05] Art Bell:  
 No.
@@ -1652,7 +1652,7 @@ I'm always fascinated to hear Howard Bloom speak. He's so articulate and a fasci
 He certainly doesn't hold back on things.
 
 [02:40:29] Caller 12 (Michael):  
-No, he doesn't. He doesn't. Unfortunately, though, he hasn't gone to the bottom line on what we're talking about here tonight. If we take his figure of two billion Muslims, we're talking the Muslim
+No, he doesn't. He doesn't. Unfortunately, though, he hasn't gone to the bottom line on what we're talking about here tonight. If we take his figure of 2 billion Muslims, we're talking the Muslim
 
 [02:40:46] Howard Bloom:  
 Figure.
@@ -1832,7 +1832,7 @@ My God, you're really you're hitting something very interesting. My friends in t
 Fascinating. So, if he had them, the likelihood is he would use them here. But what the caller asked about was Iran.
 
 [02:50:25] Howard Bloom:  
-No, he would use them. I think that he would use them to take out as many, and Iran would use its weapons. This is what it's implied in the statements that I just read that it would use its weapons to reach as many of our Middle Eastern capacities as possible. But again, we have so much invested in the Middle East right now. We even have so many of. We're totally dependent on eleven aircraft carriers for our force projection capabilities.
+No, he would use them. I think that he would use them to take out as many, and Iran would use its weapons. This is what it's implied in the statements that I just read that it would use its weapons to reach as many of our Middle Eastern capacities as possible. But again, we have so much invested in the Middle East right now. We even have so many of. We're totally dependent on 11 aircraft carriers for our force projection capabilities.
 
 [02:50:52] Art Bell:  
 Yes,

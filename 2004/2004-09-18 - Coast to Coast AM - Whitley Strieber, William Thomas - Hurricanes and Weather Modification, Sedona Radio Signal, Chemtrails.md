@@ -306,7 +306,7 @@ Yeah, it's true, but I suppose you know at the beginning of any science, there a
 Right, absolutely not. You know, there's another thing going on, and let's get back to those earthquakes just for a minute.
 
 [00:36:49] Art Bell:  
-Two hundred earthquakes, California, Nevada border,
+200 earthquakes, California, Nevada border,
 
 [00:36:52] Whitley Strieber:  
 And you know the Mauna Loa volcano is becoming active. They say, and there is a volcano in Japan, Asama-yama, which is raining ash on Tokyo as literally as we speak.
@@ -561,7 +561,7 @@ Barium, of course, was identified along with the aluminum by two scientists at W
 You think that's absolute proof then that somebody is absolutely injecting materials in what jet fuel or spraying them through with external tanks or what?
 
 [01:13:41] William Thomas:  
-The patent called for it to be put into jet fuel. In fact, using airliners to do this, you just switch to your main tank at altitude, and then emit these ten micron particles. Now, a human hair is a hundred microns across, so these are absolutely microscopic. Sure. They said the airlines might not go for it, and they said people on the ground might get upset over the visual whitening of the sky, which is exactly what so many people have been seeing here in North America since '98.
+The patent called for it to be put into jet fuel. In fact, using airliners to do this, you just switch to your main tank at altitude, and then emit these 10 micron particles. Now, a human hair is 100 microns across, so these are absolutely microscopic. Sure. They said the airlines might not go for it, and they said people on the ground might get upset over the visual whitening of the sky, which is exactly what so many people have been seeing here in North America since '98.
 
 [01:14:16] Art Bell:  
 Well, again, the fellow who wrote the little critical bit that I read, you know, suggested that if what you say is going on is going on, it would be so logistically a nightmare that it would stick out like a sore thumb. What are you? How do you answer that?
@@ -645,7 +645,7 @@ Not really. He hadn't heard of me, and he was very proud of his invention, Art.
 Oh,
 
 [01:19:23] William Thomas:  
-And he liked to talk about. He was very, very proud of it, and of course, he emphasized, and I must emphasize as well, he didn't know this thing. He just said, "Yes, this is all very possible. We built it to do these things, and I'm very proud of what we've accomplished." And if you go to his website now, you'll see a menu of future projects with all kinds of tampering on the menu as they increase and, by the way, ramp up the power of HAARP to. They're heading toward one billion watts of power.
+And he liked to talk about. He was very, very proud of it, and of course, he emphasized, and I must emphasize as well, he didn't know this thing. He just said, "Yes, this is all very possible. We built it to do these things, and I'm very proud of what we've accomplished." And if you go to his website now, you'll see a menu of future projects with all kinds of tampering on the menu as they increase and, by the way, ramp up the power of HAARP to. They're heading toward 1 billion watts of power.
 
 [01:19:56] Art Bell:  
 I know. I know. Holy smokes! I know. I said it at the beginning of this segment when I came in, Will. If I was, you know, the vice president or the president are in charge of something very important at a governmental level, and I saw three hurricanes come sailing in and cause about twenty billion dollars damage. I'm sure, I would turn to the best scientists I have, and I'd ask them, " Look, where are we? Where is the frontier? What can we do? Is there anything we can do to prevent these catastrophic storms from landing on the U.S. mainland, or can we lessen them before they get here? What are our options? If they're not doing that, high up in government, with all the modern technology we live with today, then they're derelict in their duty.

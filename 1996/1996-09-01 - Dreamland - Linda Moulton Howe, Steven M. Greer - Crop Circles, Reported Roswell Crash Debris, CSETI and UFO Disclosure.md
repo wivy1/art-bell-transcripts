@@ -472,7 +472,7 @@ Have opened up channels of communication.
 Like what?
 
 [01:16:08] Steven M. Greer:  
-Well, like they've come and visited, or they-I've been somewhere and they've taken me to a hotel room and we sat till three in the morning, and it was sixty-four questions. I mean, I'm talking some very senior intelligence and other people, and we have discussed this. I mean, this is something we have discussed.
+Well, like they've come and visited, or they-I've been somewhere and they've taken me to a hotel room and we sat till three in the morning, and it was 64 questions. I mean, I'm talking some very senior intelligence and other people, and we have discussed this. I mean, this is something we have discussed.
 
 [01:16:24] Art Bell:  
 Did they? Did they threaten you?

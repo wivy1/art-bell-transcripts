@@ -2088,7 +2088,7 @@ Yes.
 Hi. I was going to mention. I think that it's important that people stock up on open-pollinating seeds. That way, they can grow their own things in their own gardens and not have to worry about contamination in their food. And I think, you know, that's a good example of why we should do that.
 
 [02:39:52] Art Bell:  
-Well, you know, though, if you see today, the world is fed. We're talking about coming on six billion people in the world, and while it's admirable to advise people to keep their own private gardens growing and all the rest of it. The fact of the matter is that if the world's main supply of seeds got wiped out, or if plant plants got wiped out, green things, I'm not sure that we could recover from that based on little gardens.
+Well, you know, though, if you see today, the world is fed. We're talking about coming on 6 billion people in the world, and while it's admirable to advise people to keep their own private gardens growing and all the rest of it. The fact of the matter is that if the world's main supply of seeds got wiped out, or if plant plants got wiped out, green things, I'm not sure that we could recover from that based on little gardens.
 
 [02:40:26] Caller 24 (Jennifer):  
 Well, that's probably true. However, when you grow all one type of thing, one.

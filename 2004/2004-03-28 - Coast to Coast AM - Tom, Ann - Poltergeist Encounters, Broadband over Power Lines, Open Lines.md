@@ -1055,7 +1055,7 @@ Like, for instance, you're sitting on a cot, you're reading a book, and all of a
 Yes.
 
 [01:10:36] Caller 5:  
-You know, it was mostly young people. Maybe ten rooms in this whole barracks were occupied listening to rock and roll.
+You know, it was mostly young people. Maybe 10 rooms in this whole barracks were occupied listening to rock and roll.
 
 [01:10:42] Art Bell:  
 Sure, sure, sure.

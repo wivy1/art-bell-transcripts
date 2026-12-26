@@ -491,7 +491,7 @@ Ten million.
 If I am in my mind, I'm calculating the proportion of people I've been with in this whole field.
 
 [00:52:13] Art Bell:  
-Well, here's a tough question for you. Would we generally, if we could see these ten million people, would we find that they are powerful, the successful, the
+Well, here's a tough question for you. Would we generally, if we could see these 10 million people, would we find that they are powerful, the successful, the
 
 [00:52:26] Malachi Martin:  
 You would none of them are obscure, none of them are failures, none of them are without respect, and means. A lot of them are in high places, and as Charles II said about his ministers, the higher the go, the higher they climb, the blacker their bottoms get. But

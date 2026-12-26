@@ -307,7 +307,7 @@ Can I send you this article from John Quinn?
 Yeah.
 
 [00:35:13] Caller 3:  
-I mean, it's like you have probably more technology than I do in my radio room here. And if you just bring up, just dial in on any search program and hit HAARP, you'll have thirty-seven thousand sites to go to. And just start printing some of that stuff out, and you will see what is going on there.
+I mean, it's like you have probably more technology than I do in my radio room here. And if you just bring up, just dial in on any search program and hit HAARP, you'll have 37,000 sites to go to. And just start printing some of that stuff out, and you will see what is going on there.
 
 [00:35:36] Art Bell:  
 Okay,
@@ -1636,7 +1636,7 @@ Ah, yeah, the light dome. Yep. Well, I'm over here under the light dome, Art, an
 Well, you get sixty-five miles away from that city, and you will see stars. You'll see the Milky Way from one side, all the way to the other side of the horizon.
 
 [01:56:44] George Carlin:  
-Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and take a good look. I do know about the names of about sixty five stars. I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
+Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and take a good look. I do know about the names of about 65 stars. I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
 
 [01:57:28] Art Bell:  
 Have you ever seen anything in that great sky that you cannot explain?

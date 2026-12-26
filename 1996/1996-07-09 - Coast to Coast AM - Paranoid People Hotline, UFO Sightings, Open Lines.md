@@ -3052,13 +3052,13 @@ I got a little cat story to tell you here.
 Cats.
 
 [02:14:42] Caller 39 (Kevin):  
-It's not really a story, but at my house, I have got thirty-nine cats.
+It's not really a story, but at my house, I have got 39 cats.
 
 [02:14:47] Art Bell:  
-You have thirty-nine cats.
+You have 39 cats.
 
 [02:14:49] Caller 39 (Kevin):  
-Thirty-nine cats.
+39 cats.
 
 [02:14:50] Art Bell:  
 You belong on my.
@@ -3067,7 +3067,7 @@ You belong on my.
 Seven dogs.
 
 [02:14:51] Art Bell:  
-You should be on my paranoid line, not here. You have thirty-nine cats and seven dogs. That's impossible.
+You should be on my paranoid line, not here. You have 39 cats and seven dogs. That's impossible.
 
 [02:14:58] Caller 39 (Kevin):  
 Well, that's how many I have, and it takes probably about $40 worth of food a week to feed them.
@@ -4154,7 +4154,7 @@ And so they charged them with having what?
 Well, let's see. With the sixteen pieces, he had sixteen pieces scattered on the table.
 
 [02:53:35] Art Bell:  
-So they charged them with having sixteen guns.
+So they charged them with having 16 guns.
 
 [02:53:38] Caller 54 (Valerie):  
 Sixteen guns plus, he had two that were whole.

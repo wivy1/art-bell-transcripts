@@ -598,7 +598,7 @@ There you go. We've had that before. Anyway, my question: it's so hard for me to
 For the scientific community, there - the, the evidence they require is somewhat different than the evidence we've been searching for. We need to prove the case so we know where to look for the proper evidence, I guess.
 
 [00:49:08] Caller 2 (Stan):  
-Okay. Now, so how do they explain? I mean, the Roswell's been around forever. I can't believe there haven't been ten thousand scientists that aren't curious. But how, how do they explain the absolute evidence of the pyramids and that they could not have been built by anybody here?
+Okay. Now, so how do they explain? I mean, the Roswell's been around forever. I can't believe there haven't been 10,000 scientists that aren't curious. But how, how do they explain the absolute evidence of the pyramids and that they could not have been built by anybody here?
 
 [00:49:23] Art Bell:  
 All right, thank you. The pyramids - have you looked into that at all, Kevin?

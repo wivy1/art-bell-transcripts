@@ -338,7 +338,7 @@ The Apollo program when we sent the Saturn V's to the moon.
 Yes.
 
 [00:24:38] Richard C. Hoagland:  
-The payload was a hundred tons.
+The payload was 100 tons.
 
 [00:24:40] Art Bell:  
 Yes.

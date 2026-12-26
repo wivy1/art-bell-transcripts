@@ -1181,7 +1181,7 @@ I don't know if it can.
 It's going to be incredible. Anyway, it's going to be a whole many times more than would normally be residing in Roswell. Will be there for the event. You will, of course, be there, right?
 
 [01:51:29] Paul Davids:  
-I will be there. I will be one of, I believe, fifteen speakers. I'll be giving a talk on the morning of July 4th, which is believed to be literally the 50th anniversary of the Roswell incident, and it is my hope to break some new ground in that talk in some substantial ways.
+I will be there. I will be one of, I believe, 15 speakers. I'll be giving a talk on the morning of July 4th, which is believed to be literally the 50th anniversary of the Roswell incident, and it is my hope to break some new ground in that talk in some substantial ways.
 
 [01:51:56] Art Bell:  
 Yes, I was about to ask: Are you aware? Everybody's been, you know, heavily speculating that some will choose this fiftieth anniversary to reveal what they have not before revealed, without specifically telling us what it's going to be. Because I wouldn't ask you that. That is there going to be some of that?
@@ -2352,7 +2352,7 @@ I'm with you, friend. Thank you.
 You're welcome.
 
 [03:00:29] Art Bell:  
-Take care. That's it. If they say guilty, I mean that is our system, and I know of no better system. 12 people, twelve citizens, who sit and listen to arguments, heated, passionate evidence presented on both sides, and then make a reasonable judgment. And every time you talk of things of this sort, you have to use the word reasonable, because there is no absolute. There's no absolute, so it has to be. You have to contend with the word reasonable, and you're going to come down to that every time. Guilt beyond any reasonable doubt, or a reasonable conclusion of innocence. Reasonable, reasonable, reasonable. East of the Rockies, you're on the air. Good morning.
+Take care. That's it. If they say guilty, I mean that is our system, and I know of no better system. 12 people, 12 citizens, who sit and listen to arguments, heated, passionate evidence presented on both sides, and then make a reasonable judgment. And every time you talk of things of this sort, you have to use the word reasonable, because there is no absolute. There's no absolute, so it has to be. You have to contend with the word reasonable, and you're going to come down to that every time. Guilt beyond any reasonable doubt, or a reasonable conclusion of innocence. Reasonable, reasonable, reasonable. East of the Rockies, you're on the air. Good morning.
 
 [03:01:18] Caller 24:  
 Oh, good. Pleasant. Good morning to you from Oklahoma. Yes, sir. I've missed quite a bit of your show tonight, but the fax you just read. Apparently, some people's been saying that their Christian belief teaches them to forgive, and therefore they can't go for the death penalty.

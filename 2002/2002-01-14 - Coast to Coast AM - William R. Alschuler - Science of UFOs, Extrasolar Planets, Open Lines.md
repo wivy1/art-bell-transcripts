@@ -908,7 +908,7 @@ Galaxy.
 [00:57:54] Art Bell:  
 All right, Professor, hold on. Three hundred billion in our galaxy-that would be stars, which are suns. The majority of which would have planets around them. Think about the numbers. I'm Art Bell. We'll be right back.
 
-Once again, Doctor Alschuler, welcome back. Three hundred billion suns in our galaxy. Right.
+Once again, Doctor Alschuler, welcome back. 300 billion suns in our galaxy. Right.
 
 [00:58:19] William R. Alschuler:  
 And of those, a very large number are more or less like the sun. A minority are brighter and hotter. The majority are as bright as or fainter than the sun and cooler,
@@ -1121,7 +1121,7 @@ I can't pin it down exactly, but I can give you an example, which is suppose you
 Yes.
 
 [01:11:15] William R. Alschuler:  
-It's a thousand feet in diameter.
+It's 1,000 feet in diameter.
 
 [01:11:17] Art Bell:  
 Right,
@@ -1919,7 +1919,7 @@ It is, and we are honored to have Professor William R. Alschuler, Alschuler or A
 All right. Sounded like a monster to me. Back now to our guest, Professor. I was just reminded by a nice caller that the NASA plan that I explained to you-I left out the energy part. They actually had a plan for how to obtain the energy to move the Earth easily. Yes, and it involved getting a large rock, like the five or ten miler that you were talking about. Yep. And having it make a close pass, just grazing Earth, and they were suggesting that would move us.
 
 [02:17:51] William R. Alschuler:  
-It would, but the amount-it strikes me-would be unlikely to be anywhere near the amount that you'd like to do the trick that you're talking about. A sort of gravity assist slingshot effect type idea, which we've used very successfully to send some of our space probes out to the outer planets, principally using Jupiter as the slingshot. So it's not that outrageous. I mean, it could be. The general principle is certainly not outrageous, but it strikes me unlikely that a ten mile diameter item would do the trick for the Earth. You'd want to have something more the size of the Moon. It seems to me.
+It would, but the amount-it strikes me-would be unlikely to be anywhere near the amount that you'd like to do the trick that you're talking about. A sort of gravity assist slingshot effect type idea, which we've used very successfully to send some of our space probes out to the outer planets, principally using Jupiter as the slingshot. So it's not that outrageous. I mean, it could be. The general principle is certainly not outrageous, but it strikes me unlikely that a 10 mile diameter item would do the trick for the Earth. You'd want to have something more the size of the Moon. It seems to me.
 
 [02:18:27] Art Bell:  
 The Moon.

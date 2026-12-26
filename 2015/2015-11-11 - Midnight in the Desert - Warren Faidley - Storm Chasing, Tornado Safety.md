@@ -695,7 +695,7 @@ It's a good PR story, though.
 Well, yeah, it's a great PR story because everybody started building refineries to keep the tornadoes away.
 
 [01:32:14] Art Bell:  
-That's right. We are being protected by that refinery. I've got something like that going on here where I live. I've got thirteen towers up, Warren. Thirteen tall towers. One of them a hundred feet. The rest 76 feet tall, covering 5 acres. We get lightning storms all the time, but you know what? I've never been hit by lightning. I've never had one of the towers hit, and I have come to believe that these thirteen towers, all of which are grounded, actually protect me. I don't know if that's true, but I believe they discharge before the strike.
+That's right. We are being protected by that refinery. I've got something like that going on here where I live. I've got 13 towers up, Warren. Thirteen tall towers. One of them 100 feet. The rest 76 feet tall, covering 5 acres. We get lightning storms all the time, but you know what? I've never been hit by lightning. I've never had one of the towers hit, and I have come to believe that these 13 towers, all of which are grounded, actually protect me. I don't know if that's true, but I believe they discharge before the strike.
 
 [01:32:53] Warren Faidley:  
 That could be very true because you have buildings now that have lightning systems on it where it'll discharge the lightning, of course, into the ground, or you know, protect the building. So it's very possible, though, that storm is making that connection between the ground and the cloud through those towers. That's quite possible.

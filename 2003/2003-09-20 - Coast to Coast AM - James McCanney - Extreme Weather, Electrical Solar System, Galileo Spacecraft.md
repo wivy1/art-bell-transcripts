@@ -414,7 +414,7 @@ Okay. You know, I'm a ham operator, so I have an antenna, big in my case, a mons
 Right.
 
 [00:49:53] Art Bell:  
-It's a thousand feet around, and then I follow that up by putting another thousand-foot wire. The first one is fed; they're both fed in parallel and in phase at a hundred feet, and then the top antenna goes a thousand feet all the way around the property at 75 feet in altitude, past its feed point, and then there's another one that goes all the way around at 68 feet directly below it, and then I put in a ground system, one inch under the ground, below all of that. And anyway, the net result is between the ground system and between the antenna leads, if I take them off this protective device I have outside my window, I'm telling you, James, I've got almost 400 volts.
+It's 1,000 feet around, and then I follow that up by putting another thousand-foot wire. The first one is fed; they're both fed in parallel and in phase at 100 feet, and then the top antenna goes 1,000 feet all the way around the property at 75 feet in altitude, past its feed point, and then there's another one that goes all the way around at 68 feet directly below it, and then I put in a ground system, one inch under the ground, below all of that. And anyway, the net result is between the ground system and between the antenna leads, if I take them off this protective device I have outside my window, I'm telling you, James, I've got almost 400 volts.
 
 [00:50:39] James McCanney:  
 Yes.
@@ -842,7 +842,7 @@ Right, right. So they do have the bigger storms over there, but the one in Korea
 Yes,
 
 [01:24:01] James McCanney:  
-Mima or something. I can never pronounce that name. Just recently, had a central low pressure cell of only twenty-seven millibars.
+Mima or something. I can never pronounce that name. Just recently, had a central low pressure cell of only 27 millibars.
 
 [01:24:10] Art Bell:  
 Oh,

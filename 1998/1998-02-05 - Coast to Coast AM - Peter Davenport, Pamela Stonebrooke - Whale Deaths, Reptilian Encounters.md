@@ -17,7 +17,7 @@ Welcome to the program.
 Thank you very much again.
 
 [00:06:02] Art Bell:  
-So there you have the late news: sixty whales in Tasmania, up on the beach, dead.
+So there you have the late news: 60 whales in Tasmania, up on the beach, dead.
 
 [00:06:07] Peter Davenport:  
 Yeah, that's very interesting, and I'm delighted to have an opportunity to be addressing this subject. Probably most of our listeners don't know me well enough to realize that I'm as much a biologist as I am a ufologist. Currently, the beaching situation, the beaching phenomenon, is very, very interesting to me. It has been for the last quarter century, ever since I took an extensive course in biological oceanography down in Pacific Grove at a marine biology facility there, the beaching phenomenon, in my opinion, and I think in the opinion of many people who are studying it full time, is probably as totally unexplained as it was 3,000 years ago when the Greeks wrote about it extensively. We really don't know what's going on there, but it is very interesting. And when I stumbled upon that photograph some six years ago, that is apparently on your website tonight. I haven't seen it yet.

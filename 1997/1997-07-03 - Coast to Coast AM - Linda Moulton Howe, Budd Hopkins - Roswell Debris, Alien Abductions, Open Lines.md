@@ -2116,7 +2116,7 @@ Okay. There's one other thing that I did want to mention to you. When Richard Ho
 Yes,
 
 [02:49:04] Caller 25 (Robert):  
-I heard a report that on July the twentieth in Arizona, in a secret area that is completely being guarded, that some sort of a craft is to land, and twelve individuals from different parts of the world, bringing whatever, is to meet with whomever is to emerge from the craft. Have you heard anything about that?
+I heard a report that on July the twentieth in Arizona, in a secret area that is completely being guarded, that some sort of a craft is to land, and 12 individuals from different parts of the world, bringing whatever, is to meet with whomever is to emerge from the craft. Have you heard anything about that?
 
 [02:49:26] Art Bell:  
 No.

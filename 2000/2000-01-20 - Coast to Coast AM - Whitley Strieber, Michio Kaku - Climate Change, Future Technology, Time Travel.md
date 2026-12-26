@@ -620,7 +620,7 @@ Well, that was really a good answer because Hugh Hefner could have gone on forev
 [00:49:09] Michio Kaku:  
 That's right. This sent shock waves in Atlanta last week at the 195th meeting of the American Astronomical Society. There were several blockbuster announcements made at that conference. 
 
-First is they discovered a black hole adrift, a lone wandering black hole, not that far from the planet Earth, that was detected by the Hubble Space Telescope. They've also detected twenty galactic black holes that are way the hell large, gigantic, monstrous black holes. Twenty of them now have been now authenticated. Twenty-eight planets have now been seen outside our solar system. Twenty-eight of them, for God's sake, right?
+First is they discovered a black hole adrift, a lone wandering black hole, not that far from the planet Earth, that was detected by the Hubble Space Telescope. They've also detected twenty galactic black holes that are way the hell large, gigantic, monstrous black holes. Twenty of them now have been now authenticated. 28 planets have now been seen outside our solar system. Twenty-eight of them, for God's sake, right?
 
 [00:49:49] Art Bell:  
 Right.

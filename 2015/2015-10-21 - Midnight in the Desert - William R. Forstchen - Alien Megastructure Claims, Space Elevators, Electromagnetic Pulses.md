@@ -1580,7 +1580,7 @@ Oh,
 Some something incredible like that. Fortunately for us, it was at the edge of the. I think it was on the western edge of the disk of the sun, and so the energy was directed away from us. Had it been pointed toward us, everything you imagine would have happened.
 
 [02:12:42] William R. Forstchen:  
-We've had several near misses. The sun all the time is ejecting CMEs. It's just a mathematical probability that at some point one of them is going to hit this little TV that's orbiting ninety-three million miles out. But about a year or two ago, you might recall there were two that were almost back to back. That if the Earth had been about two or three days back in its orbit, we would have been hit square on. Yes, deep trouble.
+We've had several near misses. The sun all the time is ejecting CMEs. It's just a mathematical probability that at some point one of them is going to hit this little TV that's orbiting 93 million miles out. But about a year or two ago, you might recall there were two that were almost back to back. That if the Earth had been about two or three days back in its orbit, we would have been hit square on. Yes, deep trouble.
 
 [02:13:10] Art Bell:  
 Yes, indeed. All right, let's go here on the phones to Florida, I believe.

@@ -1193,7 +1193,7 @@ Okay, ten billion degrees with no heat radiating out of the reactor.
 Ten billion degrees. All right. Which is ridiculous. Isn't there a problem in containing something that produces that kind of?
 
 [00:54:33] David B. Sereda:  
-That's the first reaction that everybody says. So, to give a comparative model, the government fusion reactor at Princeton, which is tokamak fusion, they fuse deuterium and tritium, and they get about a hundred million degrees, and they have a lot of problems containing the temperature.
+That's the first reaction that everybody says. So, to give a comparative model, the government fusion reactor at Princeton, which is tokamak fusion, they fuse deuterium and tritium, and they get about 100 million degrees, and they have a lot of problems containing the temperature.
 
 [00:54:49] Art Bell:  
 Okay, well, I'm asking that question. Yeah. If you produce something of that temperature, how do you contain it?
@@ -1703,7 +1703,7 @@ He goes out in 1958 where a man named George Van Tassel is allegedly psychically
 Didn't somebody in the Mexican situation actually come out and almost make an official statement, or did make an official statement, suggesting that this was absolute proof of extraterrestrial beings visiting Earth?
 
 [01:40:52] David B. Sereda:  
-It's got to be absolute proof. I mean, to me, what they're doing to explain Mexico properly, I believe, and I have to make this simple for the audience that because Einstein's law prohibits mass or spacecraft from attaining the speed of light, because as you go faster, inertia pushes on you and you get heavier, and the heavier you get, the more energy it takes to go a little bit faster, in subatomic particle accelerators where we test acceleration on protons and muons, you know, that the components of atoms. We have got protons at Fermilab in Chicago, up to 99.99% the speed of light. So how much energy does it take to get a mass that fast? Well, it takes a trillion electron volts of energy. A nuclear bomb releases 200 million using plutonium, 200 million electron volts. So a trillion is 5,000 times more energy than the bomb.
+It's got to be absolute proof. I mean, to me, what they're doing to explain Mexico properly, I believe, and I have to make this simple for the audience that because Einstein's law prohibits mass or spacecraft from attaining the speed of light, because as you go faster, inertia pushes on you and you get heavier, and the heavier you get, the more energy it takes to go a little bit faster, in subatomic particle accelerators where we test acceleration on protons and muons, you know, that the components of atoms. We have got protons at Fermilab in Chicago, up to 99.99% the speed of light. So how much energy does it take to get a mass that fast? Well, it takes 1 trillion electron volts of energy. A nuclear bomb releases 200 million using plutonium, 200 million electron volts. So a trillion is 5,000 times more energy than the bomb.
 
 [01:41:46] Art Bell:  
 Right.

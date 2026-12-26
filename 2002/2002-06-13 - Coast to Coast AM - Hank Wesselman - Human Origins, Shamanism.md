@@ -2259,7 +2259,7 @@ And Gastaut published this back in the fifties in a French publication, a peer-r
 Well, why not? I mean, science is repetition. Why not try to repeat it at least?
 
 [02:27:54] Hank Wesselman:  
-They couldn't find anybody who could do it. Now, this guy Norman Don had been working in Brazil for the past eight years on an NIH grant. He had topographic brainwaves on over a hundred subjects in altered states of consciousness, psychics, trans mediums, shamans, and so forth and so on. And in this group, he found thirteen individuals who could achieve these forty hertz brainwave states. And guess what?
+They couldn't find anybody who could do it. Now, this guy Norman Don had been working in Brazil for the past eight years on an NIH grant. He had topographic brainwaves on over a hundred subjects in altered states of consciousness, psychics, trans mediums, shamans, and so forth and so on. And in this group, he found 13 individuals who could achieve these forty hertz brainwave states. And guess what?
 
 [02:28:22] Art Bell:  
 What?

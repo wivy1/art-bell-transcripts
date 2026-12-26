@@ -2193,7 +2193,7 @@ That's generally true. One of the good researchers, if I can just relay a little
 Sure.
 
 [02:10:23] Ron Regehr:  
-Lee Graham. I don't know if you've heard of him or not, but he's probably written more Freedom of Information Act requests individually than any other ten people you want to name. And he received his wife signed for while he was at work a response to a Freedom of Information Act request. Turned out that someone was on duty in the FOIA office and wasn't aware of the rules and regulations, and because of the wording, the request supplied Lee with a classified document. His wife signed for it. It was double wrapped. He got home and he's no longer employed.
+Lee Graham. I don't know if you've heard of him or not, but he's probably written more Freedom of Information Act requests individually than any other 10 people you want to name. And he received his wife signed for while he was at work a response to a Freedom of Information Act request. Turned out that someone was on duty in the FOIA office and wasn't aware of the rules and regulations, and because of the wording, the request supplied Lee with a classified document. His wife signed for it. It was double wrapped. He got home and he's no longer employed.
 
 [02:11:02] Art Bell:  
 No longer employed.

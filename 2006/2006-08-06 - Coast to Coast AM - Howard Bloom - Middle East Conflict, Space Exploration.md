@@ -1467,7 +1467,7 @@ Well, okay, but let's not be picky. All the races. Islamism is not.
 Sir, you got to pause. Look, you've had a lot to say. Let him answer.
 
 [02:16:57] Howard Bloom:  
-Second, when it comes to the problems of the Middle East, there are approximately six million people in Israel. There are 300 million people in the Arab world of the Middle East. The amount of space that the Arabs have is similarly violently disproportional. The amount of space when 100 people are killed in Kashmir as part of an international jihad. When 50 people are killed in Bosnia, when 1,000 people are killed in Algeria, and this is all part of a contiguous war, it's seen this way by the Islamic world. These are the boundaries of Dar al Harb and Dar al Islam. The world, the community of Islam, versus the house of war, and the house of war is the name given to any country in which you live, rather than some people who believe in Islam.
+Second, when it comes to the problems of the Middle East, there are approximately 6 million people in Israel. There are 300 million people in the Arab world of the Middle East. The amount of space that the Arabs have is similarly violently disproportional. The amount of space when 100 people are killed in Kashmir as part of an international jihad. When 50 people are killed in Bosnia, when 1,000 people are killed in Algeria, and this is all part of a contiguous war, it's seen this way by the Islamic world. These are the boundaries of Dar al Harb and Dar al Islam. The world, the community of Islam, versus the house of war, and the house of war is the name given to any country in which you live, rather than some people who believe in Islam.
 
 [02:17:43] Art Bell:  
 Right, caller.

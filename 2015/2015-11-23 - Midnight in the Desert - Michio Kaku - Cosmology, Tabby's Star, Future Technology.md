@@ -286,7 +286,7 @@ Yeah, well, you know, the physics of being an astronaut on Mars is well establis
 All right. Well, there is this thing going around. I'm sure you've heard about it with people volunteering to take a one-way trip to Mars. Now, this is not exactly a NASA mission we're talking about here. If you could address those people, what would you tell them before they left?
 
 [00:35:27] Michio Kaku:  
-Well, I tell people that I personally would not want to be an astronaut to go into outer space. I'm not that brave. That 1% of the time, your rocket will probably blow up. In fact, the two shuttles blew up on schedule, more or less. 1% of the time they blew up. We had approximately two hundred missions. We had two fatal accidents involving fourteen astronauts. So yeah, we have to worry about that. And then of course, the journey to Mars would take upwards of a year. Coming back would be another year.
+Well, I tell people that I personally would not want to be an astronaut to go into outer space. I'm not that brave. That 1% of the time, your rocket will probably blow up. In fact, the two shuttles blew up on schedule, more or less. 1% of the time they blew up. We had approximately 200 missions. We had two fatal accidents involving 14 astronauts. So yeah, we have to worry about that. And then of course, the journey to Mars would take upwards of a year. Coming back would be another year.
 
 [00:35:59] Art Bell:  
 There's no coming back. This is a one-way mission. They're going to go and they're going to colonize what they can of Mars with no hope of returning.

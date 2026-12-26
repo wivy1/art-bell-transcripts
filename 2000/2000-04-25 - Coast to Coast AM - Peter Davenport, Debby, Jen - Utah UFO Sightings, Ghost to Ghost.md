@@ -236,10 +236,10 @@ Yeah. A good pun.
 Indeed.
 
 [00:10:30] Jen:  
-Well, and then the next set that came across was a set of fourteen lights.
+Well, and then the next set that came across was a set of 14 lights.
 
 [00:10:38] Art Bell:  
-Fourteen lights.
+14 lights.
 
 [00:10:40] Jen:  
 And we both felt that these were maybe two ships together because of the way that they were shaped.

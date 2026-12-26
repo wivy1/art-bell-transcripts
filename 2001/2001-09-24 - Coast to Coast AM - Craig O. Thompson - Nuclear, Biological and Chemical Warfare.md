@@ -725,7 +725,7 @@ Well, Art, one thing when you say that the FAA, which has all good intentions of
 Yeah, basically dirt strips, huh?
 
 [01:04:05] Caller 12 (Earl):  
-They're little bitty dirt strips that can be a thousand feet long, and if you take aircraft such as a bi-wing Stearman, a Grumman Ag Cat, a Piper Pawnee, those aircraft are designed and they are so extremely maneuverable. I used to fly under power lines and around trees because you have to drop down into strips. You can fly those type of aircraft so low and so close to the ground that they would never ever be seen by any radar whatsoever.
+They're little bitty dirt strips that can be 1,000 feet long, and if you take aircraft such as a bi-wing Stearman, a Grumman Ag Cat, a Piper Pawnee, those aircraft are designed and they are so extremely maneuverable. I used to fly under power lines and around trees because you have to drop down into strips. You can fly those type of aircraft so low and so close to the ground that they would never ever be seen by any radar whatsoever.
 
 [01:04:41] Art Bell:  
 That's a good point.
@@ -1073,7 +1073,7 @@ Well, there's no question about it. You know, he wants to create again that cali
 Craig, I note that on all the Sunday shows, all the administration officials who were on refused to rule out the possibility of nuclear weapons. It wouldn't seem likely in response to what happened to us because we don't have a good target for a nuclear weapon, but nevertheless, they're not ruling it out. If we were attacked with biological or chemical weapons, what do you think our position would likely be with reference to the use of nuclear weapons?
 
 [01:49:43] Craig O. Thompson:  
-I can tell you that it has been predicted under some of the mock disasters that has been done in this country that if there were a major biological attack, it could kill upwards of eight million people, not only in this country but spread worldwide pandemically, and could literally be worse than a nuclear attack. Again, because it would continue to spread versus a nuclear attack that, like chemical, would be contained to an area, for the most part, with the exception of you know anything carried on the winds, obviously.
+I can tell you that it has been predicted under some of the mock disasters that has been done in this country that if there were a major biological attack, it could kill upwards of 8 million people, not only in this country but spread worldwide pandemically, and could literally be worse than a nuclear attack. Again, because it would continue to spread versus a nuclear attack that, like chemical, would be contained to an area, for the most part, with the exception of you know anything carried on the winds, obviously.
 
 [01:50:12] Art Bell:  
 Well, my question was with respect to a retaliation,
@@ -1109,7 +1109,7 @@ Hello. This is really interesting. It's really bizarre that you would practicall
 Oh.
 
 [01:54:18] Caller 13:  
-I live in Goldsboro, Pennsylvania, about a thousand yards from Three Mile Island.
+I live in Goldsboro, Pennsylvania, about 1,000 yards from Three Mile Island.
 
 [01:54:23] Art Bell:  
 Mm-hmm.
@@ -1142,7 +1142,7 @@ Hi. This is Gary. I'm calling from Ohio.
 Yes, sir, Gary.
 
 [01:58:26] Caller 14 (Gary):  
-CBN, Cleveland. I'm an over-the-road truck driver, and I have a question for you. How can any of these chemical or biological agents can they be transported on fresh fruits and vegetables? The reason that I ask is that probably a huge percentage of the amount of lettuce and celery and carrots that are consumed in the winter time are consumed on the east coast of the United States, are transported by truck. And my theory is this: anybody with a crop duster who wants to do damage could spray an agent on a crop and not even be suspected. That crop is harvested, loaded onto a truck, and shipped. You know, in three days to the east coast. Forty thousand pounds of contaminated lettuce could do a lot of damage.
+CBN, Cleveland. I'm an over-the-road truck driver, and I have a question for you. How can any of these chemical or biological agents can they be transported on fresh fruits and vegetables? The reason that I ask is that probably a huge percentage of the amount of lettuce and celery and carrots that are consumed in the winter time are consumed on the east coast of the United States, are transported by truck. And my theory is this: anybody with a crop duster who wants to do damage could spray an agent on a crop and not even be suspected. That crop is harvested, loaded onto a truck, and shipped. You know, in three days to the east coast. 40,000 pounds of contaminated lettuce could do a lot of damage.
 
 [01:59:11] Art Bell:  
 Yeah, yeah, I never even thought about that.

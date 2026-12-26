@@ -14,7 +14,7 @@ Howdy, Art. Well, this is pretty big news, and those that watch the website know
 In what manner was it predicted, Jim?
 
 [00:01:34] Jim Berkland:  
-It was the second highest tide period of the month, what I call a secondary window. I handle the primary windows, and he handles the secondary windows, which then constitute half of the time. But if you go back to the start of the year, we have had seven major quakes, and seven of seven have been in a window. And chance would say you know only half, and there have been eleven quakes of at least 6.6, counting today, and ten of the eleven have been in a window, far exceeding any chance.
+It was the second highest tide period of the month, what I call a secondary window. I handle the primary windows, and he handles the secondary windows, which then constitute half of the time. But if you go back to the start of the year, we have had seven major quakes, and seven of seven have been in a window. And chance would say you know only half, and there have been 11 quakes of at least 6.6, counting today, and ten of the eleven have been in a window, far exceeding any chance.
 
 [00:02:06] Art Bell:  
 Well, while the news officially here, the Associated Press sort of seems to suggest there wasn't a lot of damage. I was watching CNN actually when the story broke, and I've watched the damage from the helicopters all day long, and the damage to me looks pretty damn bad.

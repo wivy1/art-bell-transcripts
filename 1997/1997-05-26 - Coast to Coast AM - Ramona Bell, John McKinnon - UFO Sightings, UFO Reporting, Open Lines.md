@@ -1680,7 +1680,7 @@ And last Tuesday, I believe it was Tuesday night, you had the lady on from Phoen
 Oh yes.
 
 [01:47:51] Caller 25 (Kathy):  
-Well, that morning at 5:30, I was watching headline news, and I just had to laugh because, well, they said two things, and I haven't heard you mention them yet. So the first one was that Clinton is starting two new rounds of base closures. He's cutting our that National Guard in half. I'm nervous. Sorry. And he is lowering our armed forces by at least fifty-four thousand troops.
+Well, that morning at 5:30, I was watching headline news, and I just had to laugh because, well, they said two things, and I haven't heard you mention them yet. So the first one was that Clinton is starting two new rounds of base closures. He's cutting our that National Guard in half. I'm nervous. Sorry. And he is lowering our armed forces by at least 54,000 troops.
 
 [01:48:19] Art Bell:  
 Right.
@@ -1722,7 +1722,7 @@ No, I'm a victim. He tried to kill me.
 Oh, he really?
 
 [01:49:43] Caller 26 (Dave):  
-Yeah. Bill Bonin, he was-he killed twenty-one kids. Anyways, I wrote a book after the execution. Yes. And I gave it to a ghost author, and she never did anything with it.
+Yeah. Bill Bonin, he was-he killed 21 kids. Anyways, I wrote a book after the execution. Yes. And I gave it to a ghost author, and she never did anything with it.
 
 [01:49:54] Art Bell:  
 Well, why would you give a book to a ghost author? A ghost, a ghost, a writer would would write a book for you.

@@ -1574,7 +1574,7 @@ And because you've got all that power to spare, you can have lots of ion engines
 Right.
 
 [01:47:07] Richard C. Hoagland:  
-And you basically then refuel in orbit using things like shuttles and expendables to take up the fuel, which can be mercury, it can be cesium, it can be a number of exotic metals, and you use the electricity to ionize the metals, shoot them out the back end of the ion engine at a hundred thousand miles per second, close to the speed of light in some cases, and that little push drives you in the other direction as a rocket.
+And you basically then refuel in orbit using things like shuttles and expendables to take up the fuel, which can be mercury, it can be cesium, it can be a number of exotic metals, and you use the electricity to ionize the metals, shoot them out the back end of the ion engine at 100,000 miles per second, close to the speed of light in some cases, and that little push drives you in the other direction as a rocket.
 
 [01:47:36] Art Bell:  
 Okay. The difference

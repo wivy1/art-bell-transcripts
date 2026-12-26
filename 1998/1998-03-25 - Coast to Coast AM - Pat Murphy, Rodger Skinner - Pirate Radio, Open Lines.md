@@ -8,13 +8,13 @@
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:01:11] Art Bell:  
-Good morning, everybody. We're talking about pirate radio. Well, let me tell you what I've got for you tonight. It is the FX-200 mini FM broadcast station on sale one night only. Bob Crane has them. The regular price is $44.95. Now they're only $39.95, including shipping to all fifty states. What is the FX-200? Well, it plugs right into the headphone jack of a cassette player, CD player, television, or computer, and transmits the audio in the FM band to any radio.
+Good morning, everybody. We're talking about pirate radio. Well, let me tell you what I've got for you tonight. It is the FX-200 mini FM broadcast station on sale one night only. Bob Crane has them. The regular price is $44.95. Now they're only $39.95, including shipping to all 50 states. What is the FX-200? Well, it plugs right into the headphone jack of a cassette player, CD player, television, or computer, and transmits the audio in the FM band to any radio.
 
 So you can start up your own little very short range broadcast station, and perhaps even your neighbors will be able to hear it. I'm not going to tell you commercially a lot more about it than that. Your imagination is the only limit for ways to use the FX-200.
 
 It is, I'll tell you this, a remarkably stable transmitter. I mean, remarkably stable and absolutely legal in its present configuration. And it will transmit just absolutely a remarkably clean. It's actually the FX-200 sounds as good as any FM station that you will hear. So your imagination is all that limits you with the FX-200? It's a one-night-only sale in honor of this broadcast.
 
-$39.95 includes shipping to all fifty states. If you want one, you better note down because I will not be advertising this tomorrow. The number to call at seven thirty in the morning is 1-800-522-8863 1-800-522-8863. The C. Crane Company.
+$39.95 includes shipping to all 50 states. If you want one, you better note down because I will not be advertising this tomorrow. The number to call at seven thirty in the morning is 1-800-522-8863 1-800-522-8863. The C. Crane Company.
 
 Well, in honor of Pat Murphy, who asked about my T-shirt, I took a good close-up shot of the back of my T-shirt for Pat, and I've left it up there, and all of you can see it if you wish. I love wearing creative T-shirts, so it's up there on the studio cam right now. That's in honor of Pat Murphy coming on the radio and sticking his neck out a hundred miles. Thank you, Pat.
 

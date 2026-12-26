@@ -242,7 +242,7 @@ But what about social impact? If this, in fact, is Atlantis, and the big news br
 Well, your guess is as good as mine on that. I think that the- I mean, we've been so purposely kept in the dark. I don't- I understand it in one aspect, but we're so taught that all of our history just began 5,000 years ago that we you know literally just fell out of the sky. If I or you know God created the earth in seven days, and here we are. And the unique thing is, is that the further back in time you go, the more you find that ancient man, whether or not it was the Egyptians or the Mayans or the Aztecs or any of these ancient cultures, seem to know more about the, should I say the pattern and or the frequency or the cycle that humanity would actually go through. Then we know leading up to now, leading up directly to, and this is one of the things that I try to point out over and over and over again is the people that are out there that are listening to this program, the people who are just pounding around in their everyday lives. You have no idea how special and how magical this particular age is.
 
 [00:41:19] Art Bell:  
-Well, yes, but as you point out, they seem to know so much more about this cyclical catastrophic event than we do, and we're sort of coming toward the time when it's going to occur again. And if we know less than they did, and they're twenty two hundred feet below the ocean, where does that leave us?
+Well, yes, but as you point out, they seem to know so much more about this cyclical catastrophic event than we do, and we're sort of coming toward the time when it's going to occur again. And if we know less than they did, and they're 2,200 feet below the ocean, where does that leave us?
 
 [00:41:35] Sean David Morton:  
 Learning to swim.
@@ -521,7 +521,7 @@ Seems to be within scientific experts are saying approximately 50 years that we 
 Two o'clock.
 
 [01:35:49] Sean David Morton:  
-Okay, because I really wanted to give Edgar Cayce some credit here, even though many of his prophecies and predictions were sort of slacked off in 1972 with the eruption of Mount Etna, and Etna's. This is why Etna scares me to death. Etna scares me to death because not only is it the triggering of these volcanoes, because last year, the year 2000, I predicted was going to be the year of the volcanoes. We had, I think, got a record of it. Twenty-nine volcanoes, I think, erupted last year. I talked about volcanoes erupting in the Philippines. Mayon, I think, is going now.
+Okay, because I really wanted to give Edgar Cayce some credit here, even though many of his prophecies and predictions were sort of slacked off in 1972 with the eruption of Mount Etna, and Etna's. This is why Etna scares me to death. Etna scares me to death because not only is it the triggering of these volcanoes, because last year, the year 2000, I predicted was going to be the year of the volcanoes. We had, I think, got a record of it. 29 volcanoes, I think, erupted last year. I talked about volcanoes erupting in the Philippines. Mayon, I think, is going now.
 
 [01:36:22] Art Bell:  
 Yeah, everybody's talked about Etna, Cayce, Scallion. Everybody said, "Watch Etna." It's the key for the beginning.

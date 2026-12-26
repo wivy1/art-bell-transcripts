@@ -2169,7 +2169,7 @@ Okay, I mean, for until we want to get to questions.
 Oh, any minute now. So hurry.
 
 [02:18:50] Richard C. Hoagland:  
-No thanks. So anyway, this thing is, you know, prowling around on those wonderful wheels. It weighs one ton. It's got seventeen cameras alone. On this thing, black and white.
+No thanks. So anyway, this thing is, you know, prowling around on those wonderful wheels. It weighs one ton. It's got 17 cameras alone. On this thing, black and white.
 
 [02:19:05] Art Bell:  
 It is. It is beautiful. It's a beautiful.

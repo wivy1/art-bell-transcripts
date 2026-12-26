@@ -1451,7 +1451,7 @@ No, I think the Chinese have a whole different national directive, and I think i
 I'll bet. All right, but just let me ask you, what do you think the Chinese? What do you think their goals are? What do you think the Chinese ultimately want to do?
 
 [01:58:06] James McCanney:  
-Populate space. They've got two billion people.
+Populate space. They've got 2 billion people.
 
 [01:58:10] Art Bell:  
 Well, you've got a good point.
@@ -1460,7 +1460,7 @@ Well, you've got a good point.
 And putting like my estimate of 100,000 people in space in five years.
 
 [01:58:17] Art Bell:  
-But where would you put them? I mean, you're right. They've got a lot of people, two billion people. It's expensive right now to put people in space. Where would the Chinese put these people?
+But where would you put them? I mean, you're right. They've got a lot of people, 2 billion people. It's expensive right now to put people in space. Where would the Chinese put these people?
 
 [01:58:28] James McCanney:  
 Well, first of all, they would learn how to live in low Earth orbit, just like we should have been doing all along. A good example is when our astronauts go up to space; they don't, you know, except for a couple of very unique experiments, they don't learn how to live there. All of their food is in little packages, and it's all pre-cooked, and they just suck it out of a straw, and that's it.
@@ -1922,7 +1922,7 @@ Well, it seems like the peripherals of the no stars and the multiple shadows can
 There are many arguments,
 
 [02:27:54] Caller 15:  
-Yes. But if you take a ten-pound mass and heat it up to a hundred degrees and put it in a vacuum, aside from photon emissions, there's no conductivity. That item is going to sit there and stay hot. Now, if they walk around on the moon and the surface of the moon's 100, 150 degrees, the only place their heat could go would be down through their shoes. Now, if they, if you say well it was a short stint, then they got back into the lunar module. Well, the lunar module will sit in there baking too, with no air conditioning. Air conditioning doesn't work. Whereas the lunar module sat there on the surface of the moon, baking in the sun with no atmosphere, the skin of that lunar module is going to heat up, heat up, heat up, and there's nowhere to vent that heat.
+Yes. But if you take a 10-pound mass and heat it up to 100 degrees and put it in a vacuum, aside from photon emissions, there's no conductivity. That item is going to sit there and stay hot. Now, if they walk around on the moon and the surface of the moon's 100, 150 degrees, the only place their heat could go would be down through their shoes. Now, if they, if you say well it was a short stint, then they got back into the lunar module. Well, the lunar module will sit in there baking too, with no air conditioning. Air conditioning doesn't work. Whereas the lunar module sat there on the surface of the moon, baking in the sun with no atmosphere, the skin of that lunar module is going to heat up, heat up, heat up, and there's nowhere to vent that heat.
 
 [02:28:34] James McCanney:  
 You're right in the sense that a regular spacecraft that's in orbit has to continually turn.

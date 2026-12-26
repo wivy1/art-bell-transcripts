@@ -1211,7 +1211,7 @@ That sounds good. Can I give our email and phone number?
 Of course you can. Yes, of course. There's
 
 [01:28:15] Steve Grohman:  
-A you know, there's so much, and you know, we have like I mentioned, eleven videotapes, and each of them are about two hours in length. Most of them are right on to it. We use every inch of the tape, and
+A you know, there's so much, and you know, we have like I mentioned, 11 videotapes, and each of them are about two hours in length. Most of them are right on to it. We use every inch of the tape, and
 
 [01:28:24] Art Bell:  
 Right.

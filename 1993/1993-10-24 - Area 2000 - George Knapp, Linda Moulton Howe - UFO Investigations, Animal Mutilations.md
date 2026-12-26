@@ -361,7 +361,7 @@ Abductions would be its own separate topic. The crop circles, the whole ball of 
 How long will it be?
 
 [00:40:50] George Knapp:  
-Well, I've outlined ten programs already.
+Well, I've outlined 10 programs already.
 
 [00:40:54] Art Bell:  
 How long is each one?

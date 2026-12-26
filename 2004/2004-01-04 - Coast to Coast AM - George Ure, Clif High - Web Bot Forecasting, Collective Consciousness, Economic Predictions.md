@@ -1988,7 +1988,7 @@ One big goulash,
 Right? So, is there any way I wonder? Of, I mean, after all, we know what's happened in the past, save those politically resurrected and changed events in history. But basically, we know when large, very large events occurred. Is there any way of calibration by looking back?
 
 [02:10:10] George Ure:  
-Unfortunately, to do that, we would have to have had the bots pretty much continuously deployed and have been building model space more or less continuously. Then, yes, we might be able to go back. Incidentally, there's a run, a very short run. I think it's under two million samples. that Clif did over the past couple of days,
+Unfortunately, to do that, we would have to have had the bots pretty much continuously deployed and have been building model space more or less continuously. Then, yes, we might be able to go back. Incidentally, there's a run, a very short run. I think it's under 2 million samples. that Clif did over the past couple of days,
 
 [02:10:34] Art Bell:  
 Yes,

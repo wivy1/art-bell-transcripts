@@ -867,7 +867,7 @@ Well, look on page thirty six, then.
 I didn't say it was sitting right here. I said I'm well aware of the publication. Yeah, sure.
 
 [01:00:10] Caller 9 (Dave):  
-So anyway, basically, there's a DC charge in the atmosphere of about three hundred volts per meter, and there's a story in this magazine about the Alexanderson alternators at Haiku, Hawaii, in World War II, and these were very low frequency transmitters used for submarine communications, and they had some antennas that were very similar in some ways to your ham antenna. They had cables that were two miles long and twenty two hundred feet high over the valley at the ends.
+So anyway, basically, there's a DC charge in the atmosphere of about 300 volts per meter, and there's a story in this magazine about the Alexanderson alternators at Haiku, Hawaii, in World War II, and these were very low frequency transmitters used for submarine communications, and they had some antennas that were very similar in some ways to your ham antenna. They had cables that were two miles long and twenty two hundred feet high over the valley at the ends.
 
 [01:00:38] Art Bell:  
 They also did it buried in the Midwest for sub communications.
@@ -915,7 +915,7 @@ Yeah.
 And then, with a voltmeter connected to it, I observe that the rise time of the voltage is immediate. In other words, it doesn't slowly rise and build back up as in a static discharge with very low current. It's there immediately, and if I want to, I can sit there and go bang, bang, bang, bang, bang, bang, bang, and discharge it that fast. Now, that wouldn't be the kind of static buildup that you're describing.
 
 [01:02:18] Caller 9 (Dave):  
-Well, in this particular antenna, they've got two hundred thousand volts.
+Well, in this particular antenna, they've got 200,000 volts.
 
 [01:02:22] Art Bell:  
 Oh my God!
@@ -1049,7 +1049,7 @@ Mm-hmm.
 Really?
 
 [01:10:02] Caller 10 (Kimberly):  
-They just they have a very hard time. I generate so much energy; it's kind of like I'm walking around with this aura about ten feet around me.
+They just they have a very hard time. I generate so much energy; it's kind of like I'm walking around with this aura about 10 feet around me.
 
 [01:10:10] Art Bell:  
 Pop, pop, light bulbs, that kind of thing.
@@ -1526,7 +1526,7 @@ Arizona. By the way, ten thousand,
 Yes,
 
 [01:40:06] Caller 17 (Joe):  
-Ten thousand three hundred feet altitude.
+10,300 feet altitude.
 
 [01:40:08] Art Bell:  
 Indeed.
@@ -2558,7 +2558,7 @@ Sure. I was sitting on a couch that my mom and dad had had covered with plastic,
 Yeah, of course. Yes.
 
 [02:30:39] Caller 25 (Phil):  
-And when the lightning came through the phone, a ball of lightning came through the mouthpiece and knocked me about twenty feet, and it was very strange because all of a sudden I was outside my body and I was looking back at the area where the phone was, and I was still sitting there.
+And when the lightning came through the phone, a ball of lightning came through the mouthpiece and knocked me about 20 feet, and it was very strange because all of a sudden I was outside my body and I was looking back at the area where the phone was, and I was still sitting there.
 
 [02:31:02] Art Bell:  
 Sounds an awful lot like an NDE at this point.

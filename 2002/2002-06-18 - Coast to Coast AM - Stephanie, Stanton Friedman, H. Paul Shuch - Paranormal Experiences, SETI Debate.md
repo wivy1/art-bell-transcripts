@@ -994,7 +994,7 @@ I just got some new data on our my favorite pair of sunlike stars, Zeta One and 
 Yeah, I wonder why those are your favorites, Stan.
 
 [00:57:18] Stanton Friedman:  
-Well, for an obvious reason, and I think that if the SETI people were looking, and I've just I've been trying to find if they've done any looking. It's not published yet. Any if they have, these two stars are not only just down the street, thirty nine light years away according to the latest data, but they're both sunlike stars, and they're an eighth of a light year apart. So they're thirty five times closer to each other than our star, the sun, is to the nearest other star, Alpha Centauri.
+Well, for an obvious reason, and I think that if the SETI people were looking, and I've just I've been trying to find if they've done any looking. It's not published yet. Any if they have, these two stars are not only just down the street, 39 light years away according to the latest data, but they're both sunlike stars, and they're an eighth of a light year apart. So they're thirty five times closer to each other than our star, the sun, is to the nearest other star, Alpha Centauri.
 
 [00:57:50] Art Bell:  
 And I'm told we can't really see them with telescopes from the northern hemisphere as well.
@@ -1276,7 +1276,7 @@ In other words, we're kissing cousins.
 We could well be relatives.
 
 [01:25:33] Art Bell:  
-All right, all right. Well then, why not Mars? I mean, look at the big announcement we just had about Mars. My God, enough water frozen on Mars to cover Mars fifteen hundred feet deep with water all the way around. That's a lot of water.
+All right, all right. Well then, why not Mars? I mean, look at the big announcement we just had about Mars. My God, enough water frozen on Mars to cover Mars 1,500 feet deep with water all the way around. That's a lot of water.
 
 [01:25:45] H. Paul Shuch:  
 I believe there probably was life at one point on Mars and may still be.
@@ -2129,7 +2129,7 @@ Maybe so. All right. Well, so we're not going to get to see it. Darn.
 All right.
 
 [02:27:46] Art Bell:  
-And Dr. Paul Shuch, one one more plug, if you would, for the SETI League. You're a really interesting group. You're a ham like I am. I have a very great deal in common with you, and and and you have a I think a great plan, and that is to get people together who've got twelve foot dishes or better, and do a little conversion, and actually be out there looking. And you guys could be the ones, or the SETI@home people could be the ones to find the Wow signal that they're looking for at Arecibo and other big dishes that are very narrow. Right.
+And Dr. Paul Shuch, one one more plug, if you would, for the SETI League. You're a really interesting group. You're a ham like I am. I have a very great deal in common with you, and and and you have a I think a great plan, and that is to get people together who've got 12 foot dishes or better, and do a little conversion, and actually be out there looking. And you guys could be the ones, or the SETI@home people could be the ones to find the Wow signal that they're looking for at Arecibo and other big dishes that are very narrow. Right.
 
 [02:28:17] H. Paul Shuch:  
 Well, we don't know who's going to be the first to make the detection, but I do know that the more telescopes you have looking, the better your odds. And radio amateurs around the world, and hobbyists, and experimenters, and even laymen have the opportunity to be a part of this global grassroots search. You can get involved by going to our website www.setileague.org, or drop us an email. Those of you listening on the radio can email to radio at setileague.org, or for those of you who don't have internet access or email, there is always the old-fashioned telephone line. The membership hotline is 1-800-TAU-SETI. That's T A U S E T I.

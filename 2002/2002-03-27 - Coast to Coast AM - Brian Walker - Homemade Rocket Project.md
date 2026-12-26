@@ -677,7 +677,7 @@ Right. If I had my way, I'd launch rockets a little bit differently than the way
 Yeah, I've got you.
 
 [01:08:14] Brian Walker:  
-Which it had to carry in the first place. It's like if you had to climb a ten mile ladder, and figured it was going to take you a week to climb that ladder. If you had to carry all your own fuel and water, you'd never be able to make. You'd never even be able to do it. If you were being supplied your fuel, your water, and your food on your way up the ladder, you'd be much lighter, and you'd be able to do it much more efficiently. So I'm a big believer that putting things into space should not be done by lighting a fuse and letting it start from scratch at a standstill and having to carry every single bit of its own fuel.
+Which it had to carry in the first place. It's like if you had to climb a 10 mile ladder, and figured it was going to take you a week to climb that ladder. If you had to carry all your own fuel and water, you'd never be able to make. You'd never even be able to do it. If you were being supplied your fuel, your water, and your food on your way up the ladder, you'd be much lighter, and you'd be able to do it much more efficiently. So I'm a big believer that putting things into space should not be done by lighting a fuse and letting it start from scratch at a standstill and having to carry every single bit of its own fuel.
 
 [01:08:46] Art Bell:  
 Well, I would think then that the timely ignition of your rocket would be a really critical item. In other words, you don't want for one second begin falling or tumbling or doing something that's not sound when the engine does ignite.

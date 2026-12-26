@@ -2380,7 +2380,7 @@ I'm sorry, crows.
 It's headed our way, I'm afraid.
 
 [01:52:26] Caller 33 (Keith):  
-Yeah, the Salty's killing his family members, this bet guy today, forty-one deaths in Tokyo. Maybe that's like a little link or something like that. Maybe this crop circles is affecting man.
+Yeah, the Salty's killing his family members, this bet guy today, 41 deaths in Tokyo. Maybe that's like a little link or something like that. Maybe this crop circles is affecting man.
 
 [01:52:42] Art Bell:  
 You know that wouldn't be my first guess. My first guess would be that the crop circles are trying obviously now to tell us something very loudly. But I'm not so sure that the crop circles I would assign as affecting what's going on. More like a reflection of what's going on. I, in other words, I don't think they're a causative factor.

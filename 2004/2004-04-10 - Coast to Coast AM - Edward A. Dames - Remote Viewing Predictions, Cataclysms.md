@@ -971,7 +971,7 @@ Yeah, I'm getting that message.
 I guess it's like the bridge's out ahead type of thing. You're on the freeway and the big sign, bridge out ahead. That's it. That's all she wrote.
 
 [01:33:17] Art Bell:  
-Well, that's not quite all she wrote, Ed. If two billion people die, then by present estimates, that'd be four billion that might live. That's still human beings somehow going forward. Although I suppose I could ask why and would those people wish they were dead, as in the old scenario of, you know, better to die than to live with what the world would be.
+Well, that's not quite all she wrote, Ed. If 2 billion people die, then by present estimates, that'd be four billion that might live. That's still human beings somehow going forward. Although I suppose I could ask why and would those people wish they were dead, as in the old scenario of, you know, better to die than to live with what the world would be.
 
 [01:33:44] Edward A. Dames:  
 I think there's going to be a lot of opportunities for character development in this Mad Max post cataclysm world. A lot more. There may be another two billion that succumb to the after effects.

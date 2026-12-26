@@ -887,7 +887,7 @@ Exactly. I mean, I don't pretend to be able to understand what he just said. Aga
 So right now it just sits. Nobody can see it. Nobody can use it.
 
 [01:33:01] Boris Said:  
-Well, here's what I want to do, and it's one of the reasons that I agreed to come on. You know, I mean, Art, you've been at the forefront in this thing, and a lot of people listen to you. Fifteen million people listen to you. I have for the last six weeks since this problem started with Doctor Schor have had two friends who are cameramen who've been prowling around the plateau with small digital cameras, and they have in fact been reshooting a lot of the stuff that we captured network quality with Betacam and 16 millimeter Arriflex
+Well, here's what I want to do, and it's one of the reasons that I agreed to come on. You know, I mean, Art, you've been at the forefront in this thing, and a lot of people listen to you. 15 million people listen to you. I have for the last six weeks since this problem started with Doctor Schor have had two friends who are cameramen who've been prowling around the plateau with small digital cameras, and they have in fact been reshooting a lot of the stuff that we captured network quality with Betacam and 16 millimeter Arriflex
 
 [01:33:33] Art Bell:  
 Under your auspices.

@@ -1288,7 +1288,7 @@ Rule of thumb.
 Really?
 
 [01:12:47] Edmund Pankau:  
-Really, this is a results-oriented business. If you do one good job, it'll bring you two more. When you do a good job for somebody, whether it's a lawyer or an individual, they'll tell ten friends, and those ten friends will tell ten more, and at least one or two or three of them will need you. Today, you know, I do no advertising. I have more business than I can want to do. I just pick and choose those cases: a) where it's interesting, and b) where there's somebody I want to help.
+Really, this is a results-oriented business. If you do one good job, it'll bring you two more. When you do a good job for somebody, whether it's a lawyer or an individual, they'll tell 10 friends, and those 10 friends will tell ten more, and at least one or two or three of them will need you. Today, you know, I do no advertising. I have more business than I can want to do. I just pick and choose those cases: a) where it's interesting, and b) where there's somebody I want to help.
 
 [01:13:20] Art Bell:  
 Huh. So you get so many cases now that you don't have to choose the seedier side. You can sort of ignore that if you want to.
@@ -3945,7 +3945,7 @@ San Diego. Well, you're definitely west of the Rockies.
 Yes, Ed. When you go to apply at the California Department of Motor Vehicles for a driver's license, they take a thumbprint. Now, if I went in there to get another driver's license under another name, would the same thumbprint be automatically cross-referenced? Are they just passively hanging around in a database for future reference?
 
 [03:11:07] Edmund Pankau:  
-Well, if I understand you right, first off, they don't run you. They don't run that print through the FBI, it's just they get the print so they can have some identity on you. And number two, one fingerprint does not a fingerprint analysis make. They need ten prints to do a good to do it right.
+Well, if I understand you right, first off, they don't run you. They don't run that print through the FBI, it's just they get the print so they can have some identity on you. And number two, one fingerprint does not a fingerprint analysis make. They need 10 prints to do a good to do it right.
 
 [03:11:29] Caller 36:  
 Right.

@@ -1534,7 +1534,7 @@ Dr. Bannon. My name. This is Christina from Albuquerque, KKOB.
 Yes, ma'am.
 
 [02:43:24] Caller 11 (Christina):  
-And I want to thank you for your work and the suffering that your soul must go through because I have my oldest child, a boy, was molested between the ages of two and two and a half in daycare, and he actually blew the whistle. And I pursued it along with a group of twenty parents, but I was the last, only one to stick the course, and ultimately changed the law in the state of Colorado regarding children's testimony and how it could be under professionals.
+And I want to thank you for your work and the suffering that your soul must go through because I have my oldest child, a boy, was molested between the ages of two and two and a half in daycare, and he actually blew the whistle. And I pursued it along with a group of 20 parents, but I was the last, only one to stick the course, and ultimately changed the law in the state of Colorado regarding children's testimony and how it could be under professionals.
 
 [02:44:02] Art Bell:  
 So you actually got a precedent set and changed the law?

@@ -1201,7 +1201,7 @@ Well, there are a whole bunch of applications of nanomedicine, and if you look a
 Right.
 
 [01:24:32] Ralph Merkle:  
-If we could build an artificial red blood cell, we could do a better job if that artificial red blood cell could carry more oxygen. Now, as it happens, there's a proposal which has been published, which would have artificial red blood cells that basically would be very small spheres. They'd hold compressed oxygen at about a thousand atmospheres, and you would inject perhaps 10 cc of these into the body. A few tens of cc's would provide you with enough oxygen for perhaps an hour. And if you had these devices injected prophylactically, suppose you're at risk for a heart attack.
+If we could build an artificial red blood cell, we could do a better job if that artificial red blood cell could carry more oxygen. Now, as it happens, there's a proposal which has been published, which would have artificial red blood cells that basically would be very small spheres. They'd hold compressed oxygen at about 1,000 atmospheres, and you would inject perhaps 10 cc of these into the body. A few tens of cc's would provide you with enough oxygen for perhaps an hour. And if you had these devices injected prophylactically, suppose you're at risk for a heart attack.
 
 [01:25:19] Art Bell:  
 Sure.

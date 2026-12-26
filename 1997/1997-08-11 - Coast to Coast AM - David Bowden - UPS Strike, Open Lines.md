@@ -479,7 +479,7 @@ Right.
 I don't know about that.
 
 [00:44:32] Caller 5 (Troy):  
-We had a district manager come down and talk to us last Thursday, and he told us that you know one of the things that that they've countered them they've asked for ten thousand jobs, and they've countered them with eleven thousand. He said we'll do better than that.
+We had a district manager come down and talk to us last Thursday, and he told us that you know one of the things that that they've countered them they've asked for 10,000 jobs, and they've countered them with eleven thousand. He said we'll do better than that.
 
 [00:44:46] Art Bell:  
 Well, you know, so far I've been unable to get a union representative to call or fax me. Does that surprise you?
@@ -866,7 +866,7 @@ That's about right. That's correct.
 Well, there must be a lot of pressure on you, Byron, from your members to get something done so they can survive. Is there?
 
 [01:02:41] Caller 8 (Byron P. Moore):  
-Well, today, fifteen members crossed the picket line here today.
+Well, today, 15 members crossed the picket line here today.
 
 [01:02:46] Art Bell:  
 Fifteen.

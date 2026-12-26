@@ -964,7 +964,7 @@ I'm hopeful that we'll do the same with terrorism.
 Ah, what happened with terrorism with regard to the millennium? I mean, surely a bunch of terrorists had to be planning bad, nasty stuff to coincide with the millennium change.
 
 [01:33:32] John Hogue:  
-Well, we've had sixteen arrests so far. I think there was one just a few hours ago. It seems that perhaps because people were warned, people were extra vigilant in our agencies, and it looks like we might have broken up that attempt.
+Well, we've had 16 arrests so far. I think there was one just a few hours ago. It seems that perhaps because people were warned, people were extra vigilant in our agencies, and it looks like we might have broken up that attempt.
 
 [01:33:48] Art Bell:  
 Oh, our FBI has been really good at that. They really have had you. You know, I give them a lot of raps on a lot of in a lot of areas. I've done that over the years, but I'll tell you, the FBI really has done a bang up job.

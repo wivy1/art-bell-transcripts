@@ -725,7 +725,7 @@ And so they invited people from the two old parties to come, but they did not in
 Yeah, it's vintage Ross Perot.
 
 [01:32:22] Harry Browne:  
-So these poor people who have been following him around are really getting tossed back and forth. He is going to have a difficult time qualifying to be on the ballot in all fifty states. I have no doubt that the Libertarian Party will be on the ballot in all fifty states, as we were in nineteen ninety-two. We are running a first-class campaign.
+So these poor people who have been following him around are really getting tossed back and forth. He is going to have a difficult time qualifying to be on the ballot in all 50 states. I have no doubt that the Libertarian Party will be on the ballot in all 50 states, as we were in nineteen ninety-two. We are running a first-class campaign.
 
 [01:32:39] Art Bell:  
 Okay, wouldn't wouldn't it be a natural appeal for you, Harry, to appeal to the disaffected who have seen Ross come and go and come and go and come and go?
@@ -2071,7 +2071,7 @@ Are
 They are one and the same. When you have mission creep, you have troop strength creep along with it.
 
 [03:01:47] Caller 24:  
-Well, yeah, but you see, we haven't heard anything about the support force size. I recently heard yesterday. Thing was, we started hearing thirty-eight thousand troops going in.
+Well, yeah, but you see, we haven't heard anything about the support force size. I recently heard yesterday. Thing was, we started hearing 38,000 troops going in.
 
 [03:01:56] Art Bell:  
 Yeah.

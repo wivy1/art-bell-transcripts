@@ -1154,7 +1154,7 @@ Great show, Art.
 Thank you.
 
 [03:16:56] Caller 9 (Mike):  
-Great show. My question is: It seems like the terrorists want to get the biggest bang for their buck. I mean, kill and maim as many people as they can. Is there a biological agent that could be put into the water supply that would you know, kill, kill thousands of people. Because in my area, there's a lake that supplies a major city on the west coast. That's only about a hundred acres. If they were to dump an agent in there, they'd kill thousands of people.
+Great show. My question is: It seems like the terrorists want to get the biggest bang for their buck. I mean, kill and maim as many people as they can. Is there a biological agent that could be put into the water supply that would you know, kill, kill thousands of people. Because in my area, there's a lake that supplies a major city on the west coast. That's only about 100 acres. If they were to dump an agent in there, they'd kill thousands of people.
 
 [03:17:35] Art Bell:  
 At least.

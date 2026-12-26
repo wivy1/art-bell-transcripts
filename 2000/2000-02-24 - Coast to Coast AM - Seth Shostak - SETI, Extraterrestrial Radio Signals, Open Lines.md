@@ -656,7 +656,7 @@ Now the first thing I have to mention is that Puerto Rico is the most densely po
 Wow.
 
 [00:50:35] Seth Shostak:  
-Yeah, it's a small island. This island's maybe 100 by 60 miles or something, and there's something like three million people, if I remember correctly, that live here in Puerto Rico. So, sure, we're in the jungles, but jungle is kind of a relative term because there are houses all around, of course.
+Yeah, it's a small island. This island's maybe 100 by 60 miles or something, and there's something like 3 million people, if I remember correctly, that live here in Puerto Rico. So, sure, we're in the jungles, but jungle is kind of a relative term because there are houses all around, of course.
 
 [00:50:50] Art Bell:  
 Right, right, but but still, the jungle, where the houses are not, you are in that country. It's tropical.

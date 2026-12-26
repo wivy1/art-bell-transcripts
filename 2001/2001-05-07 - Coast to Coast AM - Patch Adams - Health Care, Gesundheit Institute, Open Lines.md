@@ -425,7 +425,7 @@ Well, maybe we have them at the cost of not having low-income housing.
 Well, maybe
 
 [00:35:28] Patch Adams:  
-The implication that we have so often now with money and what it's spent on is that we only have so much money, and that what it's that we are in a real dilemma if that's the case. Because would you rather have say three children who need liver, lung transplants or have low-income housing for fifteen families? It's a very easy decision for me if it's an either-or.
+The implication that we have so often now with money and what it's spent on is that we only have so much money, and that what it's that we are in a real dilemma if that's the case. Because would you rather have say three children who need liver, lung transplants or have low-income housing for 15 families? It's a very easy decision for me if it's an either-or.
 
 [00:36:01] Art Bell:  
 Is it really easy for you?

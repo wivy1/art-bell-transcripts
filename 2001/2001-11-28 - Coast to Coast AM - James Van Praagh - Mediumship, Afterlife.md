@@ -1790,7 +1790,7 @@ Oh, definitely. Why do we think we have bestsellers and movies and TV shows abou
 Well, then, as bleak as some things seem in the world right now, really that is a kind of a positive thing. There's a real spiritual renaissance going on, isn't there?
 
 [01:55:34] James Van Praagh:  
-You bet there is. I mean, the consciousness of the planet is changing so much. You can have me on your show 10 years ago talking. Well, maybe your show I could have, but many shows they wouldn't even go near this type of thing. When I first tried selling my first book, Talking to Heaven, I cannot tell you how many publishers, at least twenty publishers, turned it down. They said no one would be interested in this sort of book. No one would want to talk to the dead. It's morose. Well, now look at it. They can't get enough of them. So yes, there's definitely been a consciousness change.
+You bet there is. I mean, the consciousness of the planet is changing so much. You can have me on your show 10 years ago talking. Well, maybe your show I could have, but many shows they wouldn't even go near this type of thing. When I first tried selling my first book, Talking to Heaven, I cannot tell you how many publishers, at least 20 publishers, turned it down. They said no one would be interested in this sort of book. No one would want to talk to the dead. It's morose. Well, now look at it. They can't get enough of them. So yes, there's definitely been a consciousness change.
 
 [01:55:59] Art Bell:  
 Well, nothing succeeds like success, of course. This is to remind you of that photograph you're going to send me, right?

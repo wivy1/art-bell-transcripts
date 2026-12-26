@@ -1492,10 +1492,10 @@ Well, this stuff is no no doubt. This as opposed to the aluminum pieces, which i
 All right. What what application can you imagine if you were to conjecture a bismuth magnesium layered substance? And there are many many layers. Have you seen the electron scanning no photograph? Oh, it's amazing, Stan. Somebody said
 
 [02:26:17] Stanton Friedman:  
-Fifteen layers.
+15 layers.
 
 [02:26:18] Art Bell:  
-Yeah, something like that. Fifteen layers at the micron level, yeah,
+Yeah, something like that. 15 layers at the micron level, yeah,
 
 [02:26:22] Stanton Friedman:  
 And that's that's not easy to do, evidently.

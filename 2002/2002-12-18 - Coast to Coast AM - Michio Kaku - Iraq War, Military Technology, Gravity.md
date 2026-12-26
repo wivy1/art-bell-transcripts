@@ -616,7 +616,7 @@ And it was, of course, rather shocking when the whole thing happened, and sort o
 Well, two great oceans protecting us for so many generations. In the case, though, of these bugs that might get released, you know damn well New York, Washington, Los Angeles, Chicago, and then on down the list from there, I suppose you can be like New York is going to be like first.
 
 [01:09:21] Michio Kaku:  
-Yes, unfortunately, that's one of the prices of living in the great metropolitan center of New York City, and that is that there's you know it's one of the most densely populated areas of the entire country. Eight million people live within the boundaries of New York City, and even if you chop up Brooklyn, Brooklyn would be, I think, America's second largest city if you just chop up New York City. So I think we have a tremendous.
+Yes, unfortunately, that's one of the prices of living in the great metropolitan center of New York City, and that is that there's you know it's one of the most densely populated areas of the entire country. 8 million people live within the boundaries of New York City, and even if you chop up Brooklyn, Brooklyn would be, I think, America's second largest city if you just chop up New York City. So I think we have a tremendous.
 
 [01:09:46] Art Bell:  
 That's what I think he has in mind, chopping up New York City.
@@ -1539,7 +1539,7 @@ Yeah, well, I think it's natural. I think they traced it to a few individuals th
 You know, you and I have talked a lot about black holes before, and here's an interesting Associated Press science article. The headline says: Telescope sees black holes merging in a looming collision of giants. Two supermassive black holes are drifting toward a violent merger and an eruption of energy that is going to warp the fabric of space. It is all happening in a bright galaxy, only 400 million light years away. Now, Chandra, I guess, found this, this X-ray observatory. Is 400 million light years away a nice, safe distance to observe a couple black holes kissing?
 
 [02:34:01] Michio Kaku:  
-That's right. The nearest galaxy to ours is only two million light years away, and we think that galaxy that you mentioned is a byproduct of two colliding galaxies. When two galaxies collide, their black holes begin to dance around each other.
+That's right. The nearest galaxy to ours is only 2 million light years away, and we think that galaxy that you mentioned is a byproduct of two colliding galaxies. When two galaxies collide, their black holes begin to dance around each other.
 
 [02:34:16] Art Bell:  
 Really.

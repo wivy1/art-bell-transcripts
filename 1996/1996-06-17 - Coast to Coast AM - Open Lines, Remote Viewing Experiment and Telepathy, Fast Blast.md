@@ -3317,7 +3317,7 @@ No, I'm not. East of the Rockies, you're on the air. West of the Rockies, you're
 Hi, Art. [unclear] from L.A. The other day, I saw in our news here that 14 tourists in Scotland saw the Loch Ness monster and confirmed it for about five minutes. Why didn't any of them have a camera?
 
 [02:27:26] Art Bell:  
-It's a good question. I also heard that same news. Fifteen people saw the Loch Ness monster. Wildcard line, you're on the air.
+It's a good question. I also heard that same news. 15 people saw the Loch Ness monster. Wildcard line, you're on the air.
 
 [02:27:32] Caller 93 (Kiwi):  
 This is Kiwi at Honolulu. How you doing? Just one point, everybody. The Bible is a very nice story, but don't take it so seriously. Also, watch A and E biography on A and E.

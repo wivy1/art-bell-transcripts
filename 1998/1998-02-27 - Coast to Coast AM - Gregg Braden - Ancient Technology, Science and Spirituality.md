@@ -755,7 +755,7 @@ They had a Soviet defector who was in charge of biological weapons production an
 That's right.
 
 [00:54:46] Gregg Braden:  
-He said there were to inoculate the interviewer asked a question. Can't we inoculate ourselves against these? He said to do that, you would have to inoculate yourself, our entire Western or you know global civilization against at least fifty-two viruses and bacteria. And he said no one right now can survive fifty-two immunizations. This is the crux of the whole conversation that we're having here.
+He said there were to inoculate the interviewer asked a question. Can't we inoculate ourselves against these? He said to do that, you would have to inoculate yourself, our entire Western or you know global civilization against at least 52 viruses and bacteria. And he said no one right now can survive fifty-two immunizations. This is the crux of the whole conversation that we're having here.
 
 [00:55:15] Art Bell:  
 Yeah.
@@ -1894,7 +1894,7 @@ Now that is astounding.
 Well, it's one of you know we call them anomalies when we compare them, and this is another show we could do. There's a whole thing on this when we compare them with what we have today. They're only anomalous through the view of the paradigm we have today, and through these ancient traditions, not only are they not anomalous, you would expect to see these kinds of things. You would expect to see the miracles in people's bodies. You would expect to see this kind of technology because it was based on honoring the relationship between us and the elements of our world, and that that affords a much fuller science, a much fuller.
 
 [02:15:25] Art Bell:  
-Well, I've heard a good ten shows born that could be birthed from the one we've done this morning. Stay right there, Gregg. We're at the bottom of the hour, and we'll be right back. Gregg Braden is my guest. I'm Art Bell, and this is- It's Coast to-
+Well, I've heard a good 10 shows born that could be birthed from the one we've done this morning. Stay right there, Gregg. We're at the bottom of the hour, and we'll be right back. Gregg Braden is my guest. I'm Art Bell, and this is- It's Coast to-
 
 [02:15:48] Art Bell:  
 Back now to Gregg Braden, and I think you will agree with this, Gregg. Sent to me by Mike in Ohio, there is a principle which is a bar against all information, which is proof against all arguments, and which cannot fail to keep a man in everlasting ignorance. That principle is contempt prior to investigation.

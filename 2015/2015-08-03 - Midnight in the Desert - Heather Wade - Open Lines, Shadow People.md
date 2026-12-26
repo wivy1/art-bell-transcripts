@@ -2409,7 +2409,7 @@ And it's in, and that's in a hard vacuum. And you know they're getting minimal t
 Right.
 
 [02:23:56] Caller 23 (Frank):  
-They'll be able to increase the Q up into the tens of thousands or hundreds of thousands, and be able to get, you know, a million pounds of thrust out of, you know, using electricity to power it, and that's you know that's in five years.
+They'll be able to increase the Q up into the tens of thousands or hundreds of thousands, and be able to get, you know, 1 million pounds of thrust out of, you know, using electricity to power it, and that's you know that's in five years.
 
 [02:24:12] Art Bell:  
 All right. Let me ask this: What is it that motivated that many people to go to Mars?

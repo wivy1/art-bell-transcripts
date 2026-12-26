@@ -3141,7 +3141,7 @@ You shouldn't have told me that. You just spoiled. We didn't even check with the
 Oh.
 
 [01:51:05] Art Bell:  
-Even a ten-foot jump is pretty outstandingly crazy. What do you guys think?
+Even a 10-foot jump is pretty outstandingly crazy. What do you guys think?
 
 [01:51:12] Caller 21 (Sharon):  
 Rob, I have a question for you.

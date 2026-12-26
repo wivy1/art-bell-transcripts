@@ -131,7 +131,7 @@ I'm actually taking a look at it right now. I heard this yesterday, and they've 
 On a golf course, yeah. She mentioned that.
 
 [00:20:55] Caller 1:  
-Yeah. It's still gone. They took it out for testing. They sent it to Guelph, so they still don't have the results. But apparently, last week, another ten birds were found in a elementary school playground.
+Yeah. It's still gone. They took it out for testing. They sent it to Guelph, so they still don't have the results. But apparently, last week, another 10 birds were found in a elementary school playground.
 
 [00:21:09] Art Bell:  
 Wait, that's frightening. And you want to know exactly why this is going on? Because you know, like the parakeet down in the mine, if the smaller animals start dying, well, you want to know why. Let's put it that way.

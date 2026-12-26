@@ -1271,7 +1271,7 @@ Yeah, both. Both. We tried to design the experiments so that, rather than separa
 Right.
 
 [00:51:14] Marilyn Schlitz:  
-And we then agreed that on ten separate days, he would visit one of those sites randomly selected from the pool, and I would describe my impressions of where he was at that time. We then collected all of my impressions and his ten sites and mixed them all up so that they were in a random order, and we presented them to five judges, five objective people who weren't part of the experiment.
+And we then agreed that on ten separate days, he would visit one of those sites randomly selected from the pool, and I would describe my impressions of where he was at that time. We then collected all of my impressions and his 10 sites and mixed them all up so that they were in a random order, and we presented them to five judges, five objective people who weren't part of the experiment.
 
 [00:51:40] Art Bell:  
 Fair enough.
@@ -1403,7 +1403,7 @@ After all, we are having a slumber party.
 Sure, that's true.
 
 [00:57:44] Marilyn Schlitz:  
-Well, what we found in a series of thirteen experiments was that it appears that one person can influence another person's physiology even at a distance and even under double-blind conditions. What this suggested to us is that there is sort of a proof of principle that these distant healers are actually able to cause changes in another person. We then moved it into another sphere, which is clinical studies.
+Well, what we found in a series of 13 experiments was that it appears that one person can influence another person's physiology even at a distance and even under double-blind conditions. What this suggested to us is that there is sort of a proof of principle that these distant healers are actually able to cause changes in another person. We then moved it into another sphere, which is clinical studies.
 
 [00:58:12] Art Bell:  
 Did the may I ask? Did the subjects have any idea what would be attempted?
@@ -2084,7 +2084,7 @@ I think there are some really interesting data to support that idea. Like I said
 Then, if that, if we assume for a second, for the sake of the conversation, that might be true, then why would that not necessarily be part of this non-local consciousness pool?
 
 [01:48:51] Marilyn Schlitz:  
-It would be. It definitely would be, and it's all part of the notion that perhaps consciousness is not just in the brain, but is something that has transcendent qualities, transpersonal qualities. It suggests all of those things. If you can use your mind to somehow go to a geographical location a thousand miles away and accurately describe its characteristics, that's pretty interesting.
+It would be. It definitely would be, and it's all part of the notion that perhaps consciousness is not just in the brain, but is something that has transcendent qualities, transpersonal qualities. It suggests all of those things. If you can use your mind to somehow go to a geographical location 1,000 miles away and accurately describe its characteristics, that's pretty interesting.
 
 [01:49:18] Art Bell:  
 What do you think is the best current definition, or the one you would offer up for consciousness itself? I mean, what is consciousness really?

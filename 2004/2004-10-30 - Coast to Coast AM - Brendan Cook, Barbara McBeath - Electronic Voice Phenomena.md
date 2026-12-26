@@ -183,7 +183,7 @@ Frequencies. Well, they're hitting the ionosphere with a whole bunch of power, s
 Yeah. Well, I'm in Miami, so I'm pretty far from it. I'm sure that's up in the northwest. Ah,
 
 [00:20:14] Art Bell:  
-Alaska, actually, Yeah. It's all the way to Alaska, but I guess the idea would be, you know, just play a wide range and aim them at the ionosphere with enough RF to cook meat, you know, at a hundred miles, and let's see what happens. It's science, folks. Harry, throw the switch now. Goodbye. Those are very wise words.
+Alaska, actually, Yeah. It's all the way to Alaska, but I guess the idea would be, you know, just play a wide range and aim them at the ionosphere with enough RF to cook meat, you know, at 100 miles, and let's see what happens. It's science, folks. Harry, throw the switch now. Goodbye. Those are very wise words.
 
 Good morning, everybody. I'm Art Bell. Now I want you to listen very carefully because our phone numbers on the weekend are a little bit different. So please make note
 

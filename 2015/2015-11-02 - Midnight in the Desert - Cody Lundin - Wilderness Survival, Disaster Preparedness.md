@@ -1690,7 +1690,7 @@ My guest is Cody Lundin. You may know him from the TV show he did called Dual Su
 Yeah.
 
 [02:11:01] Art Bell:  
-Now, see, you got California to the west, LA. Well, you could imagine an earthquake. You could imagine millions of people pouring out of California, one way or the other, or even my friends over the hill in Las Vegas. There, two million people. There have been talks, Cody, by myself and others in this community and some of its leaders, about in a situation of that sort, blowing the roads. Can you understand that?
+Now, see, you got California to the west, LA. Well, you could imagine an earthquake. You could imagine millions of people pouring out of California, one way or the other, or even my friends over the hill in Las Vegas. There, 2 million people. There have been talks, Cody, by myself and others in this community and some of its leaders, about in a situation of that sort, blowing the roads. Can you understand that?
 
 [02:11:33] Cody Lundin:  
 Absolutely. Yeah, I get it.

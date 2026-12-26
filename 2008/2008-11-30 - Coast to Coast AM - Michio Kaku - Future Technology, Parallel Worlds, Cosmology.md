@@ -737,7 +737,7 @@ Something to think about. You know, I wonder, would it be so bad? I mean, you wo
 Well, what happened is Pluto. You would notice that Pluto would be flung into outer space. Neptune would be wobbling. You'd notice that the outer planets were their orbits were being disturbed. And as it got closer to the Earth may be flung into outer space, in which case we'd freeze to death, or we'd be attracted to the black hole, in which case we'd be eaten up, and the black hole would even gobble up our sun. Our solar system wouldn't have a chance if we were to encounter a wandering black hole. And we've tracked these things now. We track them because starlight is bent as it goes around the black hole, even though the black hole itself is invisible. It distorts the background light, and you can actually see this distortion as it arcs across the night sky. That's how we track these things.
 
 [01:50:17] Art Bell:  
-So, how would you tell six billion people that it's the end of the world? The answer is you wouldn't. You probably wouldn't, right?
+So, how would you tell 6 billion people that it's the end of the world? The answer is you wouldn't. You probably wouldn't, right?
 
 [01:50:23] Michio Kaku:  
 There's nothing you can do. The even a comet could conceivably whip around the sun. A virgin comet on its first pass, so that it's covered with soot and has no tail whatsoever. As it whips around the sun, the sun burns off the soot, and then it has a tail.

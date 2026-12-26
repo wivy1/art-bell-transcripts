@@ -35,7 +35,7 @@ Yeah, you should be able to sweep up the dial. You know, not very far, but far e
 Okay, let me try it. Hello, testing one two three four five five four three two one. I'm going to do a count. Okay, one one thousand, two one thousand, three one thousand, four one thousand. That followed me up. That's mighty weird. I'd sure like to witness it.
 
 [00:11:22] Art Bell:  
-So now just one more example, and this one is way over the top. What you're about to hear is a 24-second return. I repeat, a 24-second return. If you do the math, that's about three million miles of travel. Impossible.
+So now just one more example, and this one is way over the top. What you're about to hear is a 24-second return. I repeat, a 24-second return. If you do the math, that's about 3 million miles of travel. Impossible.
 
 [00:11:46] KE7BBX (recording):  
 This is KE7BBX/AE. The time is 5:39. Testing. One, two, three, four, five. Five, four, three, two, one.
@@ -668,7 +668,7 @@ So that was another, you know, very unusual finding. We didn't find any fibrous 
 That would imply the body was accepting it for whatever reason.
 
 [00:58:08] Roger Leir:  
-Yes, and of course now after I've done you know a number of these things, and actually we've gone on since you got that statistical data, we've done 12 cases now and removed thirteen objects and submitted them all for very stringent analysis.
+Yes, and of course now after I've done you know a number of these things, and actually we've gone on since you got that statistical data, we've done 12 cases now and removed 13 objects and submitted them all for very stringent analysis.
 
 [00:58:25] Art Bell:  
 How many of the objects? Thirteen, you say?

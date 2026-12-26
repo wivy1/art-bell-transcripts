@@ -3268,13 +3268,13 @@ You double the food every day.
 Yeah.
 
 [03:04:03] Caller 34:  
-All right, and eventually you've got two hundred mice.
+All right, and eventually you've got 200 mice.
 
 [03:04:06] Art Bell:  
 Right.
 
 [03:04:07] Caller 34:  
-And then all of a sudden, you know, you got sixty-four thousand mice. Yep. Because you keep adding, you double the food every day, without fail. And then, quite simply, once you start taking the food away, all of a sudden the population stops, starts dropping back down.
+And then all of a sudden, you know, you got 64,000 mice. Yep. Because you keep adding, you double the food every day, without fail. And then, quite simply, once you start taking the food away, all of a sudden the population stops, starts dropping back down.
 
 [03:04:23] Art Bell:  
 Not to mention all that mice sex.

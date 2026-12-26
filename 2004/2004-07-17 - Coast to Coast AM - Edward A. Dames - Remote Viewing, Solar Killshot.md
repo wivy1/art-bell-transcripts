@@ -1682,7 +1682,7 @@ What would happen per se if we were in a solar eclipse and the kill shot would h
 It'd be like hitting the lottery, is what it would be, right, Ed?
 
 [02:20:29] Edward A. Dames:  
-The kill shot is a series of solar flares, a series, staccato series of solar flares. If the moon were there and it would be in the eclipse, that remember, it takes even with protons moving a million miles an hour, it takes a little while for them to hit the Earth too, and they're spread out. We have a very good this good diagram on Art Bell's site tonight about what that looks like. So the moon's not going to be in between that big blob-think of a lava lamp.
+The kill shot is a series of solar flares, a series, staccato series of solar flares. If the moon were there and it would be in the eclipse, that remember, it takes even with protons moving 1 million miles an hour, it takes a little while for them to hit the Earth too, and they're spread out. We have a very good this good diagram on Art Bell's site tonight about what that looks like. So the moon's not going to be in between that big blob-think of a lava lamp.
 
 [02:21:01] Art Bell:  
 He was hoping for some miracle shield.

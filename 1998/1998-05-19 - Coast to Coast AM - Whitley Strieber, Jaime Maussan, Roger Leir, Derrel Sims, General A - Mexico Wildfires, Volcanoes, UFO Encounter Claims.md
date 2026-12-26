@@ -177,7 +177,7 @@ And there is another very important thing, Carl. If you allow me to tell this, i
 All right, Whitley. Let's ask him whether there is currently UFO activity going on associated with the volcanism. Are you still getting UFO reports in Mexico, Jaime?
 
 [00:32:05] Jaime Maussan:  
-Yes, we are still having the last videos we have are very important. We have again we have more than ten videos with fleets. That's a fleet where, when we have twenty, thirty, fifty, or a hundred objects hovering in the sky or standing still, we have ten videos to prove that. And the last video was taken, was shot on March eighteenth. We don't have more videos now because we cannot see anything. This is completely covered with smoke. We don't know if the UFOs are there or not any longer.
+Yes, we are still having the last videos we have are very important. We have again we have more than ten videos with fleets. That's a fleet where, when we have twenty, thirty, fifty, or a hundred objects hovering in the sky or standing still, we have 10 videos to prove that. And the last video was taken, was shot on March eighteenth. We don't have more videos now because we cannot see anything. This is completely covered with smoke. We don't know if the UFOs are there or not any longer.
 
 [00:32:38] Art Bell:  
 Oh my God, Whitley!
@@ -363,7 +363,7 @@ Well, we thought that you know that the first thought that comes to your mind is
 Yeah. Okay. Well, Derrel, you're here. You saw it. You're a witness too. Is that an accurate description?
 
 [00:48:50] Derrel Sims:  
-It is not only accurate. It is put as good as I've ever heard it put. The windshield was so lit up when I looked out and saw this, what it appeared to be a meteorite, but it didn't. It really didn't quite make any sense to me because it had. I've never seen a meteorite enter like that, and I've seen over fifty UFOs in my life since childhood, and I've never seen a UFO like that. So I never. It never came across my thinking that it was UFOs, but well, when you
+It is not only accurate. It is put as good as I've ever heard it put. The windshield was so lit up when I looked out and saw this, what it appeared to be a meteorite, but it didn't. It really didn't quite make any sense to me because it had. I've never seen a meteorite enter like that, and I've seen over 50 UFOs in my life since childhood, and I've never seen a UFO like that. So I never. It never came across my thinking that it was UFOs, but well, when you
 
 [00:49:25] Art Bell:  
 Derrel, when you said reenter like that, exactly how did it go? Was this a horizontally moving object or what?

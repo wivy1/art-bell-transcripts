@@ -1403,7 +1403,7 @@ Uh huh.
 So the close up that that I was going to show you, we can't show you.
 
 [01:19:49] Art Bell:  
-There are a total of eleven photographs there.
+There are a total of 11 photographs there.
 
 [01:19:52] Richard C. Hoagland:  
 There should have been twelve.
@@ -1676,7 +1676,7 @@ We're dealing with really fundamental core beliefs, and I'm telling you right no
 Well, I watched.
 
 [01:40:28] Art Bell:  
-And you said you finished telling me that a very few people could accomplish a great deal, a very few very determined people. Yes. And if you had 10% or even a portion thereof, and I've already halved it again, it wouldn't matter. That would be an enormous number of the, however many we are now three hundred million people in America, whatever the current figure is. It's a lot.
+And you said you finished telling me that a very few people could accomplish a great deal, a very few very determined people. Yes. And if you had 10% or even a portion thereof, and I've already halved it again, it wouldn't matter. That would be an enormous number of the, however many we are now 300 million people in America, whatever the current figure is. It's a lot.
 
 [01:40:54] Richard C. Hoagland:  
 Yeah, it's coming up on three hundred million.

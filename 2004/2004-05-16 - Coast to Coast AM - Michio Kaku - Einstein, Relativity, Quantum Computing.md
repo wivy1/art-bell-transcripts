@@ -458,7 +458,7 @@ Right.
 And then eight minutes later, the gravitational pull of the sun would disappear, and we'd be flung into outer space. Now, of course, we've never done that experiment, but we do believe that if the sun were to disappear, it would take eight minutes for the Earth to fly into outer space.
 
 [00:53:03] Art Bell:  
-Disappointing. We wouldn't have any warning at all. Well, maybe we would. We've got that satellite out a million miles, right?
+Disappointing. We wouldn't have any warning at all. Well, maybe we would. We've got that satellite out 1 million miles, right?
 
 [00:53:09] Michio Kaku:  
 Well, we have the Gravity Probe B out there, and it's supposed to measure what is called the missing inch.
@@ -737,7 +737,7 @@ Right.
 All of us had to struggle with these darn orbitals when we were in high school. These orbitals are nothing but parallel states of the electron. The electron is in two places at the same time. Now that's not possible for big people. Electrons do that all the time. It's called electronics. Laser beams are based on this principle that you don't really know where the electron is at any given time. It's the uncertainty principle. Now we think that universes also obey this principle, and so if electrons can exist in multiple states called orbitals, which is the basis of all chemistry, all chemistry is based on uncertainty. This means that the universe is probably also uncertain, and that the universe could exist in parallel states, and there are universes where perhaps you know you were not born, or perhaps you had an older brother that you never knew existed. So, but-
 
 [01:17:08] Art Bell:  
-Still part of this considered eleven universes. I know this would be ordinary three-dimensional. Okay, all right.
+Still part of this considered 11 universes. I know this would be ordinary three-dimensional. Okay, all right.
 
 [01:17:16] Michio Kaku:  
 Even Einstein, back in 1925, had to grapple with this fact that there could be multiple quantum universes existing with us simultaneously. Steven Weinberg, Nobel laureate, likes to look at it this way. Think of your room where many radio signals are coming in from many radio stations at any given time. One of them carrying, of course, the Art Bell show. You exist simultaneously with many frequencies. All these frequencies have decoupled. Okay. Now we believe that if the universe is a wave, that you exist simultaneously with many waves. So that in your own room there are dinosaurs, there are the wave functions of aliens, UFOs, dinosaurs, alternate universes right in your room, but they have decoupled from our frequency. They're at a frequency that we cannot measure. This is called the many worlds theory, and we physicists are gradually leaning toward the resolution of the paradoxes of the quantum theory via the many worlds theory. So, in your room, there could very well be the wave functions of dinosaurs that were never wiped out 65 million years ago that still exist because they split off from our universe.

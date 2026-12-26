@@ -110,13 +110,13 @@ Now that's not enough for an atomic bomb yet. To get an atomic bomb, you have to
 There are even those who say there are actual bombs unaccounted for.
 
 [00:11:57] Michio Kaku:  
-Well, you know, I live in New York City, not that far from the World Trade Center. Right. And there was that blip in the news last month. Time magazine reported the fact that perhaps a ten-kiloton nuclear weapon could be smuggled into New York City, the same way that heroin comes into New York City. And that would really ruin my day if a ten kiloton nuclear bomb were to blow up in New York Harbor.
+Well, you know, I live in New York City, not that far from the World Trade Center. Right. And there was that blip in the news last month. Time magazine reported the fact that perhaps a ten-kiloton nuclear weapon could be smuggled into New York City, the same way that heroin comes into New York City. And that would really ruin my day if a 10 kiloton nuclear bomb were to blow up in New York Harbor.
 
 [00:12:19] Art Bell:  
 Hundreds of thousands, ultimately, of deaths. Correct.
 
 [00:12:23] Michio Kaku:  
-Perhaps millions of deaths. Millions. There are about eight million people just in the New York City metropolitan area.
+Perhaps millions of deaths. Millions. There are about 8 million people just in the New York City metropolitan area.
 
 [00:12:30] Art Bell:  
 Eight million. Some would die very slowly of poisoning, right?

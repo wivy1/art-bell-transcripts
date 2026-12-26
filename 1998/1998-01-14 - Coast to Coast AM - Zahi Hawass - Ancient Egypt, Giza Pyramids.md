@@ -116,7 +116,7 @@ And this is why the thing that we from this massacre, really, that the Egyptians
 Again, I ask, how much has it hurt the tourist industry?
 
 [00:09:57] Zahi Hawass:  
-It hurt a lot. I mean, we used to have four thousand people to visit the pyramids. Now there are seven hundred.
+It hurt a lot. I mean, we used to have 4,000 people to visit the pyramids. Now there are seven hundred.
 
 [00:10:04] Art Bell:  
 Wow!

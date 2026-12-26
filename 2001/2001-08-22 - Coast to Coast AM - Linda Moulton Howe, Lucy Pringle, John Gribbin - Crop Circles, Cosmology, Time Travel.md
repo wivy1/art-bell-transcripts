@@ -79,7 +79,7 @@ Well, the height of the crop is really at its greatest height that is going to b
 Well, that may be because CNN, for example, was quoting this as the largest crop circle in the world history. Do the two of you agree with that?
 
 [00:15:58] Linda Moulton Howe:  
-It is in a sense of having the most circles, Art. In terms of the diameter size, the Windmill Hill of 1996, the triple Julia set, it was said to be a thousand feet in diameter. Andreas Mueller thinks it was probably closer to 800 feet. This one is coming in at his measurement at 787. That would mean that the diameter on this one and Windmill Hill of 1996 might be very close. Nothing has had 409 circles.
+It is in a sense of having the most circles, Art. In terms of the diameter size, the Windmill Hill of 1996, the triple Julia set, it was said to be 1,000 feet in diameter. Andreas Mueller thinks it was probably closer to 800 feet. This one is coming in at his measurement at 787. That would mean that the diameter on this one and Windmill Hill of 1996 might be very close. Nothing has had 409 circles.
 
 [00:16:34] Art Bell:  
 What was the closest?

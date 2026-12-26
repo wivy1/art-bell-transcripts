@@ -949,7 +949,7 @@ Seems far fetched to me, you know. But and in any case, they're going to know, t
 That's right.
 
 [00:56:52] David Darling:  
-And they targeted a globular cluster, twenty-five thousand light years away. So we've got a long wait until we get any kind of reply from that, if ever.
+And they targeted a globular cluster, 25,000 light years away. So we've got a long wait until we get any kind of reply from that, if ever.
 
 [00:56:59] Art Bell:  
 Yes. Yes. Well, the Ukrainians are targeting something. They're

@@ -500,7 +500,7 @@ Can you take two minutes for a crash course on cloning?
 On cloning?
 
 [00:27:38] Caller 5:  
-For example, you've cloned forty-eight copies of President Clinton. Not that anybody would want to, but let's say you did.
+For example, you've cloned 48 copies of President Clinton. Not that anybody would want to, but let's say you did.
 
 [00:27:44] Art Bell:  
 Let's say
@@ -770,7 +770,7 @@ It's something about Phoenix. I don't know what. I've never heard. I mean, there
 Well, one thing that's interesting about Phoenix is that is one of the largest cities in the United States of America, is it not?
 
 [00:35:22] Art Bell:  
-Well, it's on up there. I mean, you know, in the area there would be over two million people, so that's a pretty good size.
+Well, it's on up there. I mean, you know, in the area there would be over 2 million people, so that's a pretty good size.
 
 [00:35:29] Caller 9 (Aileen):  
 Well, I guess if I wanted exposure, I'd want to go to the bigger, one of the biggest cities in the United States, too.

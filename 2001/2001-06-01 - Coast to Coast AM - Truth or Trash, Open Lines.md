@@ -5536,7 +5536,7 @@ So anyway, I follow this map and it takes me down Adam Road.
 Mm-hmm.
 
 [03:31:47] Caller 103 (John):  
-And I had an eighteen-foot box truck, a GMC V6 four thousand.
+And I had an 18-foot box truck, a GMC V6 four thousand.
 
 [03:31:51] Art Bell:  
 Right.

@@ -1062,7 +1062,7 @@ But if you check the link I sent you in the fast blast,
 All right. Well, I've got hundreds of them, but I'll see if I can find it.
 
 [02:14:49] Caller 8 (Jeff):  
-Okay, I would appreciate some clarification on that. I just wanted to bring that to your attention. There's what looks like machine parts. There's ninety-degree angles on rocks, which really isn't, you know, natural, and the skull is very evident.
+Okay, I would appreciate some clarification on that. I just wanted to bring that to your attention. There's what looks like machine parts. There's 90-degree angles on rocks, which really isn't, you know, natural, and the skull is very evident.
 
 [02:15:05] Art Bell:  
 It does appear to be a skull. There's no question about that. But again, the human mind really does try and make sense out of nonsense. I mean, you can just sit on Earth on a cloudy day and look at all the faces and shapes you can find in the clouds, or imagine. Our minds just try and make sense of these things. Let's go to New Orleans. First time caller line. I think it's Shane.

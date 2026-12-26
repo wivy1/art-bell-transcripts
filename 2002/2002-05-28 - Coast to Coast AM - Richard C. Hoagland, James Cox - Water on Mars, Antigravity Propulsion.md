@@ -1034,7 +1034,7 @@ Almost 50%,
 Almost half. That's right. That's really, really, really serious. That means you're on the right track, and that the rest of your theory could absolutely be true. What has kept you from getting a better engine that wouldn't go up in smoke, kicking the breaker as you put it earlier? Why not get you know go out and really get something that's going to crank for you?
 
 [00:50:43] James Cox:  
-Well, right now being retired on a pension, I don't have the funds to get the engine I need. They're about $1,600. These engines are used in the ultralight aircraft. They run. They're typically around fifteen horsepower. There's one company called the Hirth engine. It weighs 28 pounds and puts out 15 horsepower. That would be a perfect.
+Well, right now being retired on a pension, I don't have the funds to get the engine I need. They're about $1,600. These engines are used in the ultralight aircraft. They run. They're typically around 15 horsepower. There's one company called the Hirth engine. It weighs 28 pounds and puts out 15 horsepower. That would be a perfect.
 
 [00:51:07] Art Bell:  
 And that's what you need, and that's all that's holding you up from going to a full scale model.
@@ -1544,7 +1544,7 @@ I think hundred thousand dollars for the engineering and also to do duration tes
 Hundred thousand dollars, would you there? So, minus if you don't get the hundred thousand, which is really it's a lot, and yet it's a drop in the bucket with what you're talking about here. If you don't get the hundred thousand, you're going to proceed anyway, aren't you?
 
 [01:19:23] James Cox:  
-I'm going to plod along at my snail's pace with my limited resources, and the next step is to try to get my hands on that ten horsepower engine.
+I'm going to plod along at my snail's pace with my limited resources, and the next step is to try to get my hands on that 10 horsepower engine.
 
 [01:19:34] Art Bell:  
 Sure. Okay. The picture. I imagine that's going to be easy. The picture of Dean here from 1958. He's using a drill motor. What kind of RPM rotation do you think he got from that motor?

@@ -3158,7 +3158,7 @@ They prove that we're looking at multi-level glass structures extending miles do
 So, in other words, Clementine did nothing but underscore everything you've said.
 
 [02:51:10] Richard C. Hoagland:  
-I think Clementine's reason for existing as a secret government program that came out of nowhere, orbited the moon for two months, took two million images of which you are seeing crap on the Internet.
+I think Clementine's reason for existing as a secret government program that came out of nowhere, orbited the moon for two months, took 2 million images of which you are seeing crap on the Internet.
 
 [02:51:21] Art Bell:  
 Hold, hold it right there.

@@ -456,7 +456,7 @@ In the last 100 years.
 Now earlier you said that there comes a time when there is no magnetic field.
 
 [00:35:56] Gregg Braden:  
-We've seen it happen in geologic history. We've never seen it happen with six billion people living on the planet.
+We've seen it happen in geologic history. We've never seen it happen with 6 billion people living on the planet.
 
 [00:36:03] Art Bell:  
 So in other words, if you had a compass, it would go nowhere. It would just perhaps wander aimlessly.

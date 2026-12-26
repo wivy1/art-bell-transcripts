@@ -2024,7 +2024,7 @@ Right. Well, we have about half of the oil that nature originally gave us left.
 Do we really know that scientifically?
 
 [02:49:00] Richard Heinberg:  
-About a trillion barrels of oil in the ground.
+About 1 trillion barrels of oil in the ground.
 
 [02:49:01] Art Bell:  
 We scientifically know that for sure.

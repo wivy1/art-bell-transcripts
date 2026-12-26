@@ -2166,7 +2166,7 @@ From Charleston, South Carolina. Okay. Do you think in any way, shape, or form t
 Yes.
 
 [01:56:18] Caller 37:  
-Okay. And something else that I was wondering too. if if you look at all the major events that we had, like the earthquakes we had in Hong Kong a couple years back, here and stuff like that. every time, for some reason, every time something like that happens, there's always been sightings in the sky of a cluster of approximately ten lights. They keep showing up.
+Okay. And something else that I was wondering too. if if you look at all the major events that we had, like the earthquakes we had in Hong Kong a couple years back, here and stuff like that. every time, for some reason, every time something like that happens, there's always been sightings in the sky of a cluster of approximately 10 lights. They keep showing up.
 
 [01:56:39] Unknown Speaker 8:  
 Yeah. And
@@ -3296,7 +3296,7 @@ That's right.
 To you know, to throw every the book at him.
 
 [02:33:57] Art Bell:  
-Which is what they're threatening to do over the remaining two thousand documents. And and imagine this: if they gave up those thousand documents, and that was in them, imagine what's in the next two thousand.
+Which is what they're threatening to do over the remaining 2,000 documents. And and imagine this: if they gave up those thousand documents, and that was in them, imagine what's in the next two thousand.
 
 [02:34:08] Caller 58:  
 But my thing is, I think they have enough on him now, because the simple fact is, the thousand documents that he has given up.

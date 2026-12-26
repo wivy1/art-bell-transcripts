@@ -44,7 +44,7 @@ The FBI's Jeff Longza says the suspects aren't going to get away, but they're bo
 In Buenos Aires, they've just begun celebrating. Reporter Don MacInnis is in the center of things there.
 
 [00:03:28] Dawn Makinson:  
-I'm hello. I'm standing on top of a sixteen-story high-rise in the geographic center of Buenos Aires. Very difficult to hear because fireworks are going off all around me. This is a city that gave up on one central party, and instead dispersed parties all over the city for fear of rioting. Three thousand police are all over the city in case of any difficulties. But in the meantime, parties have started up everywhere, and instead of one central fireworks display, there are hundreds of fireworks displays going off all around me. This afternoon in Buenos Aires, the big fear was that a power shortage would take place shortly after midnight. So there are we are told that there are no candles left in the city.
+I'm hello. I'm standing on top of a sixteen-story high-rise in the geographic center of Buenos Aires. Very difficult to hear because fireworks are going off all around me. This is a city that gave up on one central party, and instead dispersed parties all over the city for fear of rioting. 3,000 police are all over the city in case of any difficulties. But in the meantime, parties have started up everywhere, and instead of one central fireworks display, there are hundreds of fireworks displays going off all around me. This afternoon in Buenos Aires, the big fear was that a power shortage would take place shortly after midnight. So there are we are told that there are no candles left in the city.
 
 [00:04:17] Sam Litzinger:  
 Reporter Don Mackinson. I'm Sam Litzinger, CBS News.
@@ -5516,7 +5516,7 @@ Here in Tinseltown, they welcomed the new millennium by turning the Hollywood si
 Two million saw in the new millennium in Times Square. I'm freezing, but I'm lucky and I'm very happy. He saw the big ball drop, which was followed by a street party that's still going on. CBS News correspondent Dan Raviv says it was for the most part a safe and secure event.
 
 [05:32:35] Dan Raviv:  
-Security was unusually tight for such a public event. Eight thousand police officers were on duty in and around these crossroads, keeping a close eye on people while also having friendly conversations with them, like a micro version of community policing. If someone did look odd, and keep in mind a lot of beer was consumed, police asked questions. And in this area, they did arrest at least 14 people, including a man who allegedly had a loaded rifle in his car?
+Security was unusually tight for such a public event. 8,000 police officers were on duty in and around these crossroads, keeping a close eye on people while also having friendly conversations with them, like a micro version of community policing. If someone did look odd, and keep in mind a lot of beer was consumed, police asked questions. And in this area, they did arrest at least 14 people, including a man who allegedly had a loaded rifle in his car?
 
 [05:33:01] Steve Kathan:  
 In the nation's capital, trumpets and fireworks along the Washington Mall. President Clinton was there too to ring in the 21st century.

@@ -1447,7 +1447,7 @@ That's between 16 and 30 hertz.
 Right.
 
 [02:06:43] Martin Caidin:  
-That's the same frequency on which the Earth itself broadcasts. What it does is to render the human being unable to think clearly. He loses his judgment, and he gets immediately some sort of vertigo, which makes him helpless flying his airplane. About sixteen helicopters have been subjected to very-low-frequency or extremely-low-frequency radio waves from experimental radio towers, and all have crashed. So this happens to be true.
+That's the same frequency on which the Earth itself broadcasts. What it does is to render the human being unable to think clearly. He loses his judgment, and he gets immediately some sort of vertigo, which makes him helpless flying his airplane. About 16 helicopters have been subjected to very-low-frequency or extremely-low-frequency radio waves from experimental radio towers, and all have crashed. So this happens to be true.
 
 [02:07:13] Art Bell:  
 Oh my! Nice weapon. West of the Rockies, you're on the air with Martin Caidin. Hi. Hello there. No, east of the Rockies, you're on the air with Martin Caidin. Good evening.

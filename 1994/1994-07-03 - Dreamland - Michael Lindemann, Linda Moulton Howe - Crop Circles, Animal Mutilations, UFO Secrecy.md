@@ -582,7 +582,7 @@ You may be right. That's an interesting strategy. Now, here's something happenin
 Yes.
 
 [01:00:57] Michael Lindemann:  
-And since you've got a bunch of new affiliates now, I want to say it again because the deal is still the way it was. And by the way, the last time I was on your show, Art, I got two hundred responses in the mail, and that, I think, is a tribute to you and your show. I mean, it was absolutely fantastic.
+And since you've got a bunch of new affiliates now, I want to say it again because the deal is still the way it was. And by the way, the last time I was on your show, Art, I got 200 responses in the mail, and that, I think, is a tribute to you and your show. I mean, it was absolutely fantastic.
 
 But here's the thing. There is a - there's a piece of paper called the Roswell Declaration. It is now being widely circulated around the country and in Europe, and we have just learned, I'm happy to say, that it will soon appear as a full-page spread in Omni magazine, which, of course, will present it to millions of people.
 

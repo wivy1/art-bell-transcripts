@@ -32,7 +32,7 @@ Well, there's no question that we ought to be concentrating on adaptation to som
 Well, okay, fair enough. But even if we're just contributing, I mean, certainly at some level, we're contributing to gases in the atmosphere. I don't think anybody could really honestly argue we're not, could they?
 
 [00:14:47] Roy Spencer:  
-No, like I like to say it's kind of hard for the Earth to not know that there's six billion people living here.
+No, like I like to say it's kind of hard for the Earth to not know that there's 6 billion people living here.
 
 [00:14:55] Art Bell:  
 Yeah, exactly. And we are putting gases into the atmosphere. Now we can argue until we're blue in the face about how much effect that's having. One thing we can see is that, oh, for example, at the North Pole, well, gee, most of the ice appears to be going away. And in fact, we're going to be able to navigate the North Pole pretty soon here with a ship. In fact, maybe even now.

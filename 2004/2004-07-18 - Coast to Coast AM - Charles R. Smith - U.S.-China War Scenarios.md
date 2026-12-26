@@ -716,7 +716,7 @@ Well, you have to look at, for example, I have some documents I obtained again b
 Charles, so that the American people might know, if you do know, what is the size of the arsenal that the Chinese have in ready status that could hit the United States, launched from where they are?
 
 [00:58:17] Charles R. Smith:  
-You're talking about 30 intercontinental ballistic missiles, 20 of them armed with one to five megaton thermonuclear warheads, and the other 10 armed with about three thermonuclear warheads at a hundred kilotons each.
+You're talking about 30 intercontinental ballistic missiles, 20 of them armed with one to five megaton thermonuclear warheads, and the other 10 armed with about three thermonuclear warheads at 100 kilotons each.
 
 [00:58:34] Art Bell:  
 Bad, bad, bad.

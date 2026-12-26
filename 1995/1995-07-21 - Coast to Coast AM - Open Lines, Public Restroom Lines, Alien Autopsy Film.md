@@ -867,7 +867,7 @@ Well, hi, Art. This is Rick from Reno.
 Hi, another Reno call, two in a row.
 
 [01:21:06] Caller 15 (Rick):  
-Yes. I'm your mad faxer. Usually I fax you, but had the night off. I wanted to comment on a caller earlier had mentioned that law in California allowing verdicts by ten jurors.
+Yes. I'm your mad faxer. Usually I fax you, but had the night off. I wanted to comment on a caller earlier had mentioned that law in California allowing verdicts by 10 jurors.
 
 [01:21:17] Art Bell:  
 Yes.

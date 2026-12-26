@@ -124,7 +124,7 @@ Because this, when I finish, you're going to understand. This is a very famous s
 Right.
 
 [00:14:37] Caller 3:  
-The place where he died was missile silo kilo eleven. All right. As I said, these missile silos can take a direct hit from a nuclear missile. They have a ten-ton concrete door on top of the missile. Right. On the outside of the missile, there's nothing but a fence. They don't worry about people getting inside, so all you need is a fence. But there are alarms. There are alarms on top of the ground and below the ground. After this incident happened, almost every night, the alarm underneath the ten-ton door inside the missile, where it was impossible for anyone to go, would go off almost every single night.
+The place where he died was missile silo kilo eleven. All right. As I said, these missile silos can take a direct hit from a nuclear missile. They have a 10-ton concrete door on top of the missile. Right. On the outside of the missile, there's nothing but a fence. They don't worry about people getting inside, so all you need is a fence. But there are alarms. There are alarms on top of the ground and below the ground. After this incident happened, almost every night, the alarm underneath the 10-ton door inside the missile, where it was impossible for anyone to go, would go off almost every single night.
 
 [00:15:27] Art Bell:  
 Good Lord.
@@ -754,7 +754,7 @@ Art.
 Yes,
 
 [01:03:45] Caller 15 (Wayne):  
-This is Wayne from Pennsylvania, and my dad he had sixteen brothers and five sisters, and he was the seventh son. And one time I had a he bought me a box of Cracker Jacks with a toy in it, and I took it upstairs and put in my drawer.
+This is Wayne from Pennsylvania, and my dad he had 16 brothers and five sisters, and he was the seventh son. And one time I had a he bought me a box of Cracker Jacks with a toy in it, and I took it upstairs and put in my drawer.
 
 [01:04:05] Art Bell:  
 I remember those toys, yes.
@@ -1522,7 +1522,7 @@ I'm a palm reader, and I was reading up in a little town, just coming from Salt 
 I wonder if Shell Station. Yeah, I wonder if there is a period of time again when you can get something done, get a message across, or perhaps help somebody if they're in some sort of desperate straits, as that girl obviously was. If that can really be done, if it's significant enough, if it's a matter of life and death, maybe you can cross. First time caller line, you're on the air.
 
 [02:15:20] Caller 34:  
-Hey, I was going to tell you a story about when I was young and foolish, reading ghost stories. My husband worked late, and I was reading this classic story about by one, by two, by three, about a man who had a group of friends who got together for a big meal every year, and always one was missing, and got down to two left, and the subject came up. You know what happened to our friends? Well, we really don't know. And so the guy asked him to go down to the cellar to get a bottle of wine. And at that time, when we lived in a little twenty-foot trailer, and it was about twelve o'clock at night, it was really late. And
+Hey, I was going to tell you a story about when I was young and foolish, reading ghost stories. My husband worked late, and I was reading this classic story about by one, by two, by three, about a man who had a group of friends who got together for a big meal every year, and always one was missing, and got down to two left, and the subject came up. You know what happened to our friends? Well, we really don't know. And so the guy asked him to go down to the cellar to get a bottle of wine. And at that time, when we lived in a little 20-foot trailer, and it was about twelve o'clock at night, it was really late. And
 
 [02:16:04] Art Bell:  
 I'll tell you what. I'll tell you what. We're coming up on a break. Hold it right there. When we get back, we'll continue with that story. Okay? Can you hold on?

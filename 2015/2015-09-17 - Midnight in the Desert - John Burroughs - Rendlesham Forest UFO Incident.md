@@ -748,7 +748,7 @@ Well, the interesting thing with that is, it's kind of like with my medical reco
 Right.
 
 [01:08:04] John Burroughs:  
-And the dates that they asked for, they said those dates had been erased already. And then when they went back later, they got the same answer that the data that they should have kept anyway was erased. But that goes even deeper into all the missing files that the British admitted they don't have, and the fact that they're still holding eighteen files after they'd said they'd already released everything.
+And the dates that they asked for, they said those dates had been erased already. And then when they went back later, they got the same answer that the data that they should have kept anyway was erased. But that goes even deeper into all the missing files that the British admitted they don't have, and the fact that they're still holding 18 files after they'd said they'd already released everything.
 
 [01:08:31] Art Bell:  
 And you know, doggone John, they lost all the Roswell records too. It is.
@@ -796,7 +796,7 @@ Down the road. Yeah, I think they finally got a date of sometime in '16. Now, my
 Remarkable.
 
 [01:11:47] John Burroughs:  
-And there were eighteen files.
+And there were 18 files.
 
 [01:11:49] Art Bell:  
 Absolutely remarkable. I guess they figure if they can hold out long enough, we die. I don't know.

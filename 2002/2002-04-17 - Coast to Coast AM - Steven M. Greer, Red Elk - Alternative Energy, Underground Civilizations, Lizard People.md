@@ -1355,7 +1355,7 @@ Well, I do believe that we're in the middle of a change, all right. And the weat
 If my math is correct, sir, ten million on this earth will be left.
 
 [02:36:52] Art Bell:  
-Yes, all right. Well, there are presently almost six billion people on the earth, if not by now more. So, if you're talking about a few million, maybe ten million people surviving, that's almost everybody dying. But of those who do make it, Red Elk, dire as this prediction is, what kind of people are most likely to make it?
+Yes, all right. Well, there are presently almost 6 billion people on the earth, if not by now more. So, if you're talking about a few million, maybe ten million people surviving, that's almost everybody dying. But of those who do make it, Red Elk, dire as this prediction is, what kind of people are most likely to make it?
 
 [02:37:15] Red Elk:  
 Sir, every race, every creed, every color, and a mix mash from rich to the poorest. It is almost like throwing lots, and snake eyes comes up out of four hundred dice at one time.

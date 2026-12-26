@@ -323,7 +323,7 @@ Well, I mean, I have. I'm a friend of Amory and Hunter Lovins up there at the Ro
 Oh yes, let's do that.
 
 [00:36:03] Barbara Marx Hubbard:  
-Along with the environmental movement, here is a really interesting fact: we are the last generation that can keep doubling the population. We have over five billion people. One more doubling is over ten billion. They think it'll happen in 40 years, and if we double that again, we're out. So this means women alive in this generation are the first to know that they cannot continue to have maximum numbers of children. Now I have five children. I'm one of the last to have that many children without thinking.
+Along with the environmental movement, here is a really interesting fact: we are the last generation that can keep doubling the population. We have over 5 billion people. One more doubling is over ten billion. They think it'll happen in 40 years, and if we double that again, we're out. So this means women alive in this generation are the first to know that they cannot continue to have maximum numbers of children. Now I have five children. I'm one of the last to have that many children without thinking.
 
 [00:36:35] Art Bell:  
 You had five children.

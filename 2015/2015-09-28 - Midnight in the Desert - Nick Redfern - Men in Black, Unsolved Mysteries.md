@@ -831,7 +831,7 @@ You have a lot of stories you're telling, but I'm just curious. Are these men in
 All right. Well, I've had. Thank you very much for the call. Very similar questions coming through on the computer, Nick. That you know, these are just stories that you've heard. You're not relating first person stuff, and they're just stories. What do you say?
 
 [02:13:38] Nick Redfern:  
-Well, no. Well, no. I mean, every. I mean, like for the new book, there's like thirty chapters. Everybody apart from two cases is named under their real names with their websites or Facebook pages listed.
+Well, no. Well, no. I mean, every. I mean, like for the new book, there's like 30 chapters. Everybody apart from two cases is named under their real names with their websites or Facebook pages listed.
 
 [02:13:50] Art Bell:  
 Are people reluctant to allow that?

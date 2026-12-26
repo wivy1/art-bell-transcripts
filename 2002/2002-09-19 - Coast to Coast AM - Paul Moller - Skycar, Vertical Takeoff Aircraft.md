@@ -758,7 +758,7 @@ That's correct.
 So you would do that.
 
 [01:20:27] Paul Moller:  
-Yes, yes, that's certainly part of the plan because it's so you can fly, you know, over a hundred miles an hour faster and get the same fuel economy when you're flying at 25,000 feet versus sea level. So you're obviously going to do that, and if you can do it.
+Yes, yes, that's certainly part of the plan because it's so you can fly, you know, over 100 miles an hour faster and get the same fuel economy when you're flying at 25,000 feet versus sea level. So you're obviously going to do that, and if you can do it.
 
 [01:20:44] Art Bell:  
 Well, I presume that you're saying it can be done. That-
@@ -1535,7 +1535,7 @@ Well, we will do what's called monitored maintenance, in the sense that you have
 So you would have the equivalent of check engine soon, you know that light, right?
 
 [02:27:59] Paul Moller:  
-Check engine or some particular component that needs being checked. But you could talk about as much as a million miles between overhauls, while you still would have, as long as you have this preventive thing in place.
+Check engine or some particular component that needs being checked. But you could talk about as much as 1 million miles between overhauls, while you still would have, as long as you have this preventive thing in place.
 
 [02:28:11] Art Bell:  
 So that it would be so good that even the women who just think the check engine soon light is a cute little thing that comes on, they probably live longer.

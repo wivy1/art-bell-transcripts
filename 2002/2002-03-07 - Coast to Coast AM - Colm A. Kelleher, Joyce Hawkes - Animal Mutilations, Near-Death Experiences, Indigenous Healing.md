@@ -44,7 +44,7 @@ So yeah, we were not.
 Well, I'm glad you cleared that up because the lack of any footprints within a mile around these things big problem.
 
 [00:06:27] Colm A. Kelleher:  
-Yeah, it certainly is, and we think that the vast majority of the cults that are being investigated in the 1970s and 1980s, especially, we're very well aware of the kinds of law enforcement investigations that went on in Montana, not to mention New Mexico and Utah and Colorado, and in each of these cases, law enforcement went after the local cults, and in all of the cases, nobody was caught or charged. And most of the cults have a totally different modus operandi. They tend to focus on chickens and goats and other small animals. So, if you want to go into a pasture and tackle a two thousand pound bull who can be very very ornery, most I think most you would say normal cults, so to speak, would shy away from that.
+Yeah, it certainly is, and we think that the vast majority of the cults that are being investigated in the 1970s and 1980s, especially, we're very well aware of the kinds of law enforcement investigations that went on in Montana, not to mention New Mexico and Utah and Colorado, and in each of these cases, law enforcement went after the local cults, and in all of the cases, nobody was caught or charged. And most of the cults have a totally different modus operandi. They tend to focus on chickens and goats and other small animals. So, if you want to go into a pasture and tackle a 2,000 pound bull who can be very very ornery, most I think most you would say normal cults, so to speak, would shy away from that.
 
 [00:07:19] Art Bell:  
 And if they didn't, they definitely want to have the very largest of the cult members do the work.
@@ -428,7 +428,7 @@ That's right.
 They can't be missing them, which would mean what? That they know they can't catch them and don't try, or already know what they are.
 
 [00:39:06] Colm A. Kelleher:  
-It's one of those possibilities. It's almost impossible to distinguish them. You know, we're working a case that just came out, like in at the end of last month, which is only a few days ago, from Lake Havasu City in Arizona. And this was like two girls who were out at 3 a.m. on the 21st of February. They noticed three blinking lights up in the sky, and they were just talking about that when this other object came by and suddenly came in their direction. It had three oblong shaped lights on the front of the thing, and as it came towards them. Another oblong light joined the three to make what looked like a cross at the front. And as it kept coming, it just got bigger and bigger and bigger. They described this thing that went over them at about a hundred feet that literally filled the sky. You know, we were we went through a questionnaire that includes what does it look like? You know, with your hand outstretched, would it cover your thumb? Would it cover your?
+It's one of those possibilities. It's almost impossible to distinguish them. You know, we're working a case that just came out, like in at the end of last month, which is only a few days ago, from Lake Havasu City in Arizona. And this was like two girls who were out at 3 a.m. on the 21st of February. They noticed three blinking lights up in the sky, and they were just talking about that when this other object came by and suddenly came in their direction. It had three oblong shaped lights on the front of the thing, and as it came towards them. Another oblong light joined the three to make what looked like a cross at the front. And as it kept coming, it just got bigger and bigger and bigger. They described this thing that went over them at about 100 feet that literally filled the sky. You know, we were we went through a questionnaire that includes what does it look like? You know, with your hand outstretched, would it cover your thumb? Would it cover your?
 
 [00:40:12] Art Bell:  
 Yes.
@@ -1556,7 +1556,7 @@ Right. Who is? Who is? Do you know?
 Well, right. There's some, as I said, from NIH. Some Cleveland Clinic is supporting. There are little hints of it at the Science and Consciousness meeting that where Dean Radin was. So there's some private work going on, some of the in the public sector. What is exciting?
 
 [01:59:22] Art Bell:  
-Would it be your view that if there is a quantum level effect, that one person in concentration would be as much as one million people in concentration, or trying to heal? In other words, would there be a collective effect? Do you believe, or do you believe the power channels as easily through one as a million?
+Would it be your view that if there is a quantum level effect, that one person in concentration would be as much as 1 million people in concentration, or trying to heal? In other words, would there be a collective effect? Do you believe, or do you believe the power channels as easily through one as a million?
 
 [01:59:52] Joyce Hawkes:  
 Oh, oh, that's fun. Elisabeth Targ did a study. Russell Targ's daughter.

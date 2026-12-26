@@ -367,7 +367,7 @@ Good morning, Art.
 Good morning. I think I've had you two on now. Are you keeping count?
 
 [00:48:34] Brendan Cook:  
-Actually, we just talked about this the other day. I want to say it's close to twenty shows now.
+Actually, we just talked about this the other day. I want to say it's close to 20 shows now.
 
 [00:48:39] Art Bell:  
 20 shows. a caller called in the first hour and said, "Hey, Art, why do you, why do you believe so much in what these two are doing?" And it's really more than two of you. The GIS is made up of how many? It's a pretty small group, right?

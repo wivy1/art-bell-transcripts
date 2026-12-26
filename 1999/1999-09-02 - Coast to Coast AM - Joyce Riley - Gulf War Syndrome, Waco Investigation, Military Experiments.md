@@ -278,7 +278,7 @@ They already have. They already have. Come on. I mean, worldwide, the sightings 
 Maybe yeah, maybe you're right. They're getting bored. That's why I think they may choose to provide a really big demonstration if they get bored enough.
 
 [00:34:55] Caller 3 (Fritz):  
-But Art, they know what's happening? They figure two billion people is easier to educate than six. They're gonna come down when the dust has settled. You understand what I mean?
+But Art, they know what's happening? They figure 2 billion people is easier to educate than six. They're gonna come down when the dust has settled. You understand what I mean?
 
 [00:35:04] Art Bell:  
 I do.

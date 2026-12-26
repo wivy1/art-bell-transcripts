@@ -1072,7 +1072,7 @@ That is extraordinary.
 [01:19:11] Budd Hopkins:  
 So even if you say that's four times too many, say, but to cut it down, mistakes or you know people misread things, you're still dealing with a very high percentage.
 
-And even if it's as we found with the Roper survey, using five basic indicator questions, one of which dealt with the paralysis. Just as both of these people have explained, have described it very eloquently, periods of missing time where they have no idea where they were, how it happened, or why it happened, and so on. With these five questions, we came out with 2% of the American people said yes to four out of five of these questions, which would indicate if they are abductees, and it's certainly likely we're dealing with say perhaps five million Americans who are abduct who have been through this.
+And even if it's as we found with the Roper survey, using five basic indicator questions, one of which dealt with the paralysis. Just as both of these people have explained, have described it very eloquently, periods of missing time where they have no idea where they were, how it happened, or why it happened, and so on. With these five questions, we came out with 2% of the American people said yes to four out of five of these questions, which would indicate if they are abductees, and it's certainly likely we're dealing with say perhaps 5 million Americans who are abduct who have been through this.
 
 [01:19:59] Art Bell:  
 That's a lot of occurrences, but hold on just a moment. We'll come right back to you. Back to the telephones and on the toll free line. You're on the air with Budd Hopkins. Where are you calling from?

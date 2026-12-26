@@ -1181,7 +1181,7 @@ Exactly. Not only did we have scientific information that the symptoms were all 
 Of course, the young and the old.
 
 [01:41:48] Caller 10 (Ellen):  
-And then when we went further to the federal level, and I petitioned the Agency for Toxic Substances and Disease Registry to do a public health survey, they were being told by our state agency that they had it under control. Finally, four years later, eighty deaths and many sick. We finally got the Region Nine director to come down and listen to this.
+And then when we went further to the federal level, and I petitioned the Agency for Toxic Substances and Disease Registry to do a public health survey, they were being told by our state agency that they had it under control. Finally, four years later, 80 deaths and many sick. We finally got the Region Nine director to come down and listen to this.
 
 [01:42:11] Art Bell:  
 All right. Well, does that all sound familiar? Oh, yeah.

@@ -1030,7 +1030,7 @@ You know, I just saw On the Beach. They're running it now. I think is it Showtim
 That that scary, horrifying view of a possible future, or Soylent Green, or the best of all the self-preventing prophecies, George Orwell's 1984, which armed us all with not only the vocabulary "Big Brother" and you know watch out for telescreens that only look one way, which I think we'll talk about later when we talk about transparency. The but also just basically girding us ourselves as citizens to never let that particular failure mode happen, and we won't.
 
 [00:53:48] Art Bell:  
-Ah, you know I hate to just jump to it, but you mentioned to it and I mentioned it, so it occurs to me I have webcams all over the place. I have them all around me, and I use them. You know, I turn them on when I want to smile at the camera and tell the audience, "Yo!" And there's a webcam photo that'll stay up there for 24 hours, or I can change it every minute. But you know, when it's off, it's off, and I relax. I heard the other day that it's possible to get inside somebody else's computer, and if they have a webcam hooked up to their computer, once you're in, you can turn it on and watch them, and they'll never even know you turned it on. They're sitting a thousand miles away, watching everything you do.
+Ah, you know I hate to just jump to it, but you mentioned to it and I mentioned it, so it occurs to me I have webcams all over the place. I have them all around me, and I use them. You know, I turn them on when I want to smile at the camera and tell the audience, "Yo!" And there's a webcam photo that'll stay up there for 24 hours, or I can change it every minute. But you know, when it's off, it's off, and I relax. I heard the other day that it's possible to get inside somebody else's computer, and if they have a webcam hooked up to their computer, once you're in, you can turn it on and watch them, and they'll never even know you turned it on. They're sitting 1,000 miles away, watching everything you do.
 
 [00:54:35] David Brin:  
 Well, that is a scenario. That's a technological scenario, and under the right circumstances, of course, it can happen. The question that we have to face when we're looking at all these things that are rushing toward us is: a) How are you going to stop the advance of technology? And b) You're
@@ -1117,7 +1117,7 @@ Well, for one thing, security as such did not let us down that day. It was not s
 At that time, box cutters.
 
 [01:01:53] David Brin:  
-And in fact, that with proper doctrine could not have enabled them to do what they did. The thing that was wrong that day was doctrine. In other words, the official policy that pilots were trained to hand over planes filled with a hundred thousand gallons of jet fuel to people with box cutters. Now that doctrine.
+And in fact, that with proper doctrine could not have enabled them to do what they did. The thing that was wrong that day was doctrine. In other words, the official policy that pilots were trained to hand over planes filled with 100,000 gallons of jet fuel to people with box cutters. Now that doctrine.
 
 [01:02:20] Art Bell:  
 Well, they were trained to hand over airplanes. Actually, up until that point, we'd never had anything like that. It was always, you know, a hijacking, and you knew pretty well that if you cooperated, you'd have a pretty good chance of staying alive and getting on the ground. So it. Well, there were
@@ -1824,7 +1824,7 @@ Well, it would have ruined Earth's day, would have ruined Earth's year, but it w
 That's right.
 
 [01:49:52] David Brin:  
-A thousand feet is considerably smaller than a thousand meters, which which would blast us to the stone age.
+1,000 feet is considerably smaller than 1,000 meters, which which would blast us to the stone age.
 
 [01:49:58] Art Bell:  
 Still, it would have been a bad event.

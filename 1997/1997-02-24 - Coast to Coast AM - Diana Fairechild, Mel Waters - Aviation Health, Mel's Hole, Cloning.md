@@ -334,7 +334,7 @@ I understand. I am too. I got sick. I got very very sick, and it changed my whol
 We'll certainly get to that in a moment. I was so angry that I swore for a while I was going to wear. You remember Desert Storm? You remember the ABC masks they had? Those chemical masks. I'm serious. I'm serious. I was going to get one. I was going to go on my next long trip in one of those. Now, if I got on an aircraft in a mask like that, what would happen?
 
 [00:31:49] Diana Fairechild:  
-Nothing. You could actually ask for an oxygen bottle, and that's my second strategy. If you notice that the air conditioning hasn't changed, that you don't start feeling better, and that the air conditioning isn't louder, then the next time you see the flight attendant, you just say, you know, I'm feeling very sick, and I would like some oxygen. And they have portable bottles. For example, on a seven forty-seven. They've got seventeen bottles.
+Nothing. You could actually ask for an oxygen bottle, and that's my second strategy. If you notice that the air conditioning hasn't changed, that you don't start feeling better, and that the air conditioning isn't louder, then the next time you see the flight attendant, you just say, you know, I'm feeling very sick, and I would like some oxygen. And they have portable bottles. For example, on a seven forty-seven. They've got 17 bottles.
 
 [00:32:19] Art Bell:  
 Really.

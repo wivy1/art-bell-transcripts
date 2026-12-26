@@ -755,7 +755,7 @@ Oh, sure.
 I think there's definitely something to that.
 
 [01:18:36] Art Bell:  
-One more great question that's irresistible with regard to reincarnation - it'll stop a lot of calls about this - and that is, everybody always asks, well, if there is reincarnation, how is it possible that we have a continuing number of souls appearing? I mean, there are six billion people on Earth now. Once you could count the numbers in the millions or hundreds of thousands, or ultimately, you know, from one or two or four or ten or twenty, where do all these new souls come from?
+One more great question that's irresistible with regard to reincarnation - it'll stop a lot of calls about this - and that is, everybody always asks, well, if there is reincarnation, how is it possible that we have a continuing number of souls appearing? I mean, there are 6 billion people on Earth now. Once you could count the numbers in the millions or hundreds of thousands, or ultimately, you know, from one or two or four or ten or twenty, where do all these new souls come from?
 
 [01:19:11] Carol Bowman:  
 Mm-hmm. That's a provocative question.

@@ -735,7 +735,7 @@ Well, yes. And then the spectrometer data, which actually got to view the whole 
 Oh my!
 
 [00:52:13] James McCanney:  
-And so, just to give perspective, of the forty-five square miles of surface area of this comet nucleus of Tempel 1, only about six football fields in size had any trace of water at all, and that was just a trace which was mixed in with some surface dust, and it was not belching out and forming the tail.
+And so, just to give perspective, of the 45 square miles of surface area of this comet nucleus of Tempel 1, only about six football fields in size had any trace of water at all, and that was just a trace which was mixed in with some surface dust, and it was not belching out and forming the tail.
 
 [00:52:35] Art Bell:  
 Well, James, doesn't this explode some careers?

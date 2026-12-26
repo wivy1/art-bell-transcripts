@@ -740,7 +740,7 @@ And you never know who's going to end up with that.
 It's true.
 
 [01:32:52] Caller 2:  
-Look at it and actually be able to take that congressman out to dinner and go, hey, what's going on? You know. So I think that's a pivotal point, a key thing we should all do is just get it out there, you know, and then encourage the ten people to send the letters, and have them encourage their ten people to send the letters.
+Look at it and actually be able to take that congressman out to dinner and go, hey, what's going on? You know. So I think that's a pivotal point, a key thing we should all do is just get it out there, you know, and then encourage the 10 people to send the letters, and have them encourage their 10 people to send the letters.
 
 [01:33:13] Art Bell:  
 That's a good idea.

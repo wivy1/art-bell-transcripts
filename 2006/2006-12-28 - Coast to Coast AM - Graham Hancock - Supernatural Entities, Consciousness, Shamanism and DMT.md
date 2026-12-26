@@ -217,7 +217,7 @@ My name is Robert. I'm out of Reno, Nevada, the Upper, Upper High Desert. Welcom
 Thank you. Did you go through the big windstorm we're getting?
 
 [00:31:29] Caller 6 (Robert):  
-Ah, yeah, I went through it last night. I drive truck over Donner Summit every night, and boy, I tell you what, going over that with a sheet of ice and about sixty mile an hour winds was a real treat.
+Ah, yeah, I went through it last night. I drive truck over Donner Summit every night, and boy, I tell you what, going over that with a sheet of ice and about 60 mile an hour winds was a real treat.
 
 [00:31:39] Art Bell:  
 Yeah, exactly. You can imagine my poor wife, and for that matter, me too. I've you know I'm used to high eighties and 100% of humidity, and here I get home, and I've been telling Airyn how beautiful the desert usually is during the winter, during the day anyway, and here it is at freezing or below, with like as you said, fifty five, sixty mile an hour winds. My God.
@@ -840,7 +840,7 @@ And this is over years. Not ever have they covered it.
 No, and they never will cover it because they-what they do is they snigger and laugh in a superior manner and say that those of us who consider ideas like this are just slightly deranged and crazy. This is also part of the mind control system. But what I do-I do have hope because I do see, just in my personal experience in daily life, the people I meet. I see more and more people who are questioning the whole basis of consensual reality that our governments foist upon us, who are outraged and angry and not accepting it. The internet is an enormous instrument at the level of consciousness for people to share ideas that will not be considered in the mainstream media. So, really, we should never expect the mainstream media to cover stuff like this because they are part of the mind control system, absolutely part of it.
 
 [02:17:45] Caller 12 (Craig):  
-Do you think that Coast to Coast being a nighttime program actually feeds to the government because if it was a daytime program, this would not be happening? But here you have twenty five million listeners, and nothing comes out.
+Do you think that Coast to Coast being a nighttime program actually feeds to the government because if it was a daytime program, this would not be happening? But here you have 25 million listeners, and nothing comes out.
 
 [02:17:58] Graham Hancock:  
 Well, but what's coming out is that the level of consciousness that people are changing their lives and changing the way that they look at the world, and as that groundswell builds, let's not expect it to happen overnight. It's going to take time, but as that groundswell builds, it becomes more and more irresistible, and eventually we reach a level of critical mass where the whole society turns in a different direction and rejects utterly the lies and the falsehoods that have been foisted on them for so long by their government. And maybe that moment is not so far away as we think.

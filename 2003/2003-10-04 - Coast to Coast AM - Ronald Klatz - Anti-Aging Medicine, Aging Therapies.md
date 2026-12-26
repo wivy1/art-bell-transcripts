@@ -2115,7 +2115,7 @@ Well, the planet will, you know, the carrying capacity of the planet we don't kn
 Yeah
 
 [02:37:38] Ronald Klatz:  
-The current projections are at current rates of growth of population the planet is going to peak out and we'll start heading south after about ten billion people because as the third world develops longer lifespans it becomes economically disadvantageous advantageous to have more and more children and so the longer you live the less children the families tend to have so anti aging tends to be a positive factor towards negative population growth rather than the other way around so even though you're living longer. People have less children, and so
+The current projections are at current rates of growth of population the planet is going to peak out and we'll start heading south after about 10 billion people because as the third world develops longer lifespans it becomes economically disadvantageous advantageous to have more and more children and so the longer you live the less children the families tend to have so anti aging tends to be a positive factor towards negative population growth rather than the other way around so even though you're living longer. People have less children, and so
 
 [02:38:18] Art Bell:  
 Maybe so the situation though would still be extreme, and I can't help but shove the obvious in your face, and that that would be that. I don't know. Society would have to change.
@@ -2193,7 +2193,7 @@ You know, the Academy of Anti AIMS really couldn't exist without its sponsors, a
 Okay, so they're your they're sponsors.
 
 [02:41:22] Ronald Klatz:  
-They're actually sponsors. We have lots of them, but these guys have been really good lately. And if you want to know more about the academy, it's all there, right there, forty thousand pages at `www.worldhealth.net`.
+They're actually sponsors. We have lots of them, but these guys have been really good lately. And if you want to know more about the academy, it's all there, right there, 40,000 pages at `www.worldhealth.net`.
 
 [02:41:33] Art Bell:  
 Trust me, a lot of people are going to want to know more. Trust me. West of the Rockies, you're on the air with Dr. Ronald Klatz. Hello.

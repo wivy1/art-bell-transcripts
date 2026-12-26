@@ -890,7 +890,7 @@ Well, you know, I'm in here in South Florida. Planes fly over, and you're appare
 So you know about that?
 
 [01:50:04] Christopher Ruddy:  
-Oh yeah. Well, it disappeared after leaving some islands just to the south of the Bahamas en route back to the U.S. Great. Back here to Florida from Colombia. Right. And it just went off the road. They don't know what happened to it, and that was Monday a week ago, today, yesterday, and so that disappeared. And then we had those deaths, the death of Bob Stevens, on top of that, and then of course the Bahamas is only a hundred miles away, and you know who's watching plane activity over there? Yeah, it's not something that we're going to easily be able to control.
+Oh yeah. Well, it disappeared after leaving some islands just to the south of the Bahamas en route back to the U.S. Great. Back here to Florida from Colombia. Right. And it just went off the road. They don't know what happened to it, and that was Monday a week ago, today, yesterday, and so that disappeared. And then we had those deaths, the death of Bob Stevens, on top of that, and then of course the Bahamas is only 100 miles away, and you know who's watching plane activity over there? Yeah, it's not something that we're going to easily be able to control.
 
 [01:50:39] Art Bell:  
 Chris, you said earlier that they may have as many as hundreds of sleeper agents in this country, or people that they could activate. One would imagine as we began our retaliation, our bombing, and then what's to come, which I guess is a lot. Well, if they had the capability, they would order something else pretty quick.

@@ -1375,7 +1375,7 @@ All right, I have read some of his books, not all. I understand he has a new one
 That's a very good question. Now, you must ask yourself that all the time. I mean, they have a certain set way of and belief, and they don't consider other things. Science is pretty stubborn, isn't it?
 
 [02:00:38] John Cogan:  
-Oh, it's horrible, and it's narrow. You can go through the anthropology department at any one of these big universities. Let's pick one that might have forty professors. There's a few like that.
+Oh, it's horrible, and it's narrow. You can go through the anthropology department at any one of these big universities. Let's pick one that might have 40 professors. There's a few like that.
 
 [02:00:51] Art Bell:  
 Sure.

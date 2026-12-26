@@ -393,7 +393,7 @@ Yes.
 And what is their view of the Holocaust?
 
 [00:39:21] Caller 5 (Jeff):  
-Well, that it that most of it's a lie. There were not six million Jews in Germany at the time.
+Well, that it that most of it's a lie. There were not 6 million Jews in Germany at the time.
 
 [00:39:30] Art Bell:  
 Do you think that it makes any difference whether it was two million, even one million, or six million that were killed?

@@ -1080,7 +1080,7 @@ We are talking about something that'll stretch across star systems, and its fina
 Right.
 
 [01:57:32] Michio Kaku:  
-And it could be the last ditch effort, the last project ever done by an intelligent species in our universe. It's make or break to create a machine about ten light years across, sufficient to slam particles to reach a temperature approaching that incredible amount. Now you can calculate the size of the wormhole that may be created. Hopefully, it'll be big enough to transport a whole civilization through. But I even give you in the book a worst-case scenario, in which case perhaps only molecules can go through this wormhole that's created. But even at the molecular level, you could probably transport enough data through the wormhole to recreate the DNA of your species on the other side of the wormhole.
+And it could be the last ditch effort, the last project ever done by an intelligent species in our universe. It's make or break to create a machine about 10 light years across, sufficient to slam particles to reach a temperature approaching that incredible amount. Now you can calculate the size of the wormhole that may be created. Hopefully, it'll be big enough to transport a whole civilization through. But I even give you in the book a worst-case scenario, in which case perhaps only molecules can go through this wormhole that's created. But even at the molecular level, you could probably transport enough data through the wormhole to recreate the DNA of your species on the other side of the wormhole.
 
 [01:58:17] Art Bell:  
 Oh my God! So you're not really saying that we escape. You're saying that our DNA escapes.

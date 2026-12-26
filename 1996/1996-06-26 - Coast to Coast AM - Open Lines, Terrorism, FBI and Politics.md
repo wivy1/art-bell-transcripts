@@ -119,7 +119,7 @@ Jerry from Minneapolis.
 Hi, Jerry.
 
 [00:25:50] Caller 2 (Jerry):  
-Hey, one aspect of this situation you did not report on that was reported on a couple of different sources. Apparently, the Clinton White House has their little basement operation going. May possibly have assembled up to ten thousand names, including reporters and congressmen. And guess what they call it?
+Hey, one aspect of this situation you did not report on that was reported on a couple of different sources. Apparently, the Clinton White House has their little basement operation going. May possibly have assembled up to 10,000 names, including reporters and congressmen. And guess what they call it?
 
 [00:26:10] Art Bell:  
 Oh, what?

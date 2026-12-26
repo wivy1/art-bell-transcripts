@@ -1115,7 +1115,7 @@ Okay. And by the way, that this is a nice segue because in the Global Consciousn
 By the way, are you still using computers, Dean, or are computers still being used?
 
 [01:18:41] Dean Radin:  
-Oh yeah, yeah, yeah. The- we now have seventy sites, basically every country around the world.
+Oh yeah, yeah, yeah. The- we now have 70 sites, basically every country around the world.
 
 [01:18:48] Art Bell:  
 Oh,

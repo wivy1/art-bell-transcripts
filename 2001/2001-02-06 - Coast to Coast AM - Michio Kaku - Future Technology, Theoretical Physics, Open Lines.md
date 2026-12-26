@@ -1226,7 +1226,7 @@ And they could just smuggle it, just like they smuggle heroin. They could smuggl
 I know, but I'm still asking the final crunch question: If in the end all the treaties and all the pressure doesn't get the job done, do you do it the hard way?
 
 [01:32:11] Michio Kaku:  
-Well, ultimately, okay, if everything fails, then we are talking in the North Korean area. We are talking about perhaps five million people dying in the first week of a war on the Korean Peninsula. Let's be frank. Every general that I've talked to, every military man that I've come in contact with, and you know, I get invitations to speak at the War College to talk about you know nuclear strategy and nuclear technology on the battlefield. Anyway, they say that in the first week, if everything fails, okay, we're talking about the South Korean capital, which is very close to the border, being overwhelmed in about four or five days.
+Well, ultimately, okay, if everything fails, then we are talking in the North Korean area. We are talking about perhaps 5 million people dying in the first week of a war on the Korean Peninsula. Let's be frank. Every general that I've talked to, every military man that I've come in contact with, and you know, I get invitations to speak at the War College to talk about you know nuclear strategy and nuclear technology on the battlefield. Anyway, they say that in the first week, if everything fails, okay, we're talking about the South Korean capital, which is very close to the border, being overwhelmed in about four or five days.
 
 [01:32:53] Art Bell:  
 Very quickly.
@@ -1250,7 +1250,7 @@ Sure that inspections take place.
 Yeah, there may be some of that though. Some of that holocaust before we get to Type One.
 
 [01:33:42] Michio Kaku:  
-Yes, and that's what I'm afraid of. I mean, whenever I gaze at the stars at night, and I realize that we scientists have identified fifty planets now, orbiting other star systems. That and the stars themselves, you can see with binoculars on an evening. And then I wonder, do any of them have any life on them? Probably not. But if there were planets, Earth-sized planets out there, they would be facing perhaps millions of years ago, the same problem that we're facing today. They will discover element 92, uranium. It's inevitable they will discover element 92, and with that, the ability to perhaps blow themselves to smithereens. And so we are in the most dangerous transition in the history of the human race. Never before has the human race the capability to destroy itself, and that may be the reason why we don't see aliens landing in our backyard every day,
+Yes, and that's what I'm afraid of. I mean, whenever I gaze at the stars at night, and I realize that we scientists have identified 50 planets now, orbiting other star systems. That and the stars themselves, you can see with binoculars on an evening. And then I wonder, do any of them have any life on them? Probably not. But if there were planets, Earth-sized planets out there, they would be facing perhaps millions of years ago, the same problem that we're facing today. They will discover element 92, uranium. It's inevitable they will discover element 92, and with that, the ability to perhaps blow themselves to smithereens. And so we are in the most dangerous transition in the history of the human race. Never before has the human race the capability to destroy itself, and that may be the reason why we don't see aliens landing in our backyard every day,
 
 [01:34:35] Art Bell:  
 Professor. Is it possible that there are no aliens? That there is no other life? I mean, that has to be at least on the table, right?
@@ -1904,7 +1904,7 @@ People in the third world literally give birth to their pension plan because the
 Is that supportable? Well, with the ice chunks breaking off, with the ice thinning, with the ozone problems and all the rest of it. What's the answer to that?
 
 [02:36:48] Michio Kaku:  
-Well, I think in principle we can tolerate eleven billion people. The question is, what kind of lifestyle are they going to live? We don't want to have eleven billion poor people and a tiny fraction of rich people.
+Well, I think in principle we can tolerate 11 billion people. The question is, what kind of lifestyle are they going to live? We don't want to have eleven billion poor people and a tiny fraction of rich people.
 
 [02:36:59] Art Bell:  
 Right.

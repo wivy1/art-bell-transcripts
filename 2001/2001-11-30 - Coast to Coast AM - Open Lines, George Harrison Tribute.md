@@ -1993,7 +1993,7 @@ A clone could be instructed to shovel snow. You know, twelve hours a day.
 Well, that's what kids are for.
 
 [02:04:05] Art Bell:  
-We just pass on twenty-one chromosomes apiece.
+We just pass on 21 chromosomes apiece.
 
 [02:04:10] Caller 30:  
 Those kind of clones. Okay. I really like the imagination that the lady earlier a few minutes ago had.

@@ -329,7 +329,7 @@ Thirty-four times over the next several months.
 Exactly.
 
 [00:25:43] Art Bell:  
-Thirty-four birds.
+34 birds.
 
 [00:25:44] Stan Romanek:  
 And you know, all this stuff, I would have never even told anybody anything about my sightings, about the birds, about anything, other than the fact that there are always so many witnesses around.

@@ -2674,7 +2674,7 @@ Who decides what the president should know?
 [02:48:21] John Lear:  
 MJ-12, and elaborate on that. Within the MJ-12 intelligence community, there's a great disdain for elected and appointed officials, which is why the president or the Congress or any other appointed officials don't know very much.
 
-Security clearances work like this: the lowest security clearance you can get is top secret. Above that, there's 28 levels of which is called top secret crypto, and they run through one to twenty-eight, twenty-eight being the highest. Above that, there's ten names like Umbra, Amber, Ultra, the top being Majestic.
+Security clearances work like this: the lowest security clearance you can get is top secret. Above that, there's 28 levels of which is called top secret crypto, and they run through one to twenty-eight, twenty-eight being the highest. Above that, there's 10 names like Umbra, Amber, Ultra, the top being Majestic.
 
 Now, the President of the United States has a clearance about top secret crypto seventeen. He doesn't know very much. He doesn't need to know very much. He's kind of a figurehead, so they tell him, you know, a little bit. They they tell him probably that there's recovered vehicles and that they maybe have a dead body or so, but he doesn't know the whole story. He doesn't need to know the whole story to perform his job.
 

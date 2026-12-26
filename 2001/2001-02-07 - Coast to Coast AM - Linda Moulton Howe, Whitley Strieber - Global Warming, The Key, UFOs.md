@@ -308,7 +308,7 @@ I think the trap here on the Earth that we are not, we do not have the capacity 
 Well, that's for sure.
 
 [00:35:35] Whitley Strieber:  
-Sending six guys up to the International Space Station. I'm sorry, it doesn't count. We need to be able to send fifty million people into space to find you. Where we have to do it.
+Sending six guys up to the International Space Station. I'm sorry, it doesn't count. We need to be able to send 50 million people into space to find you. Where we have to do it.
 
 [00:35:48] Art Bell:  
 Yeah, I'm with you. I understand completely. We are, in that sense, certainly trapped. Hell, we haven't even been back to the moon,

@@ -1210,7 +1210,7 @@ I don't know.
 It's a hydroelectric power plant. It's a... It's not the dam.
 
 [01:40:05] Art Bell:  
-Yeah, I mean, you can. I mean, look, we got news just recently that the government knew or strongly suspected, you know, at some point that a ten-kiloton nuclear weapon was being brought into New York City.
+Yeah, I mean, you can. I mean, look, we got news just recently that the government knew or strongly suspected, you know, at some point that a 10-kiloton nuclear weapon was being brought into New York City.
 
 [01:40:20] Edward A. Dames:  
 No.
@@ -1246,7 +1246,7 @@ Let's say you took out Diablo Canyon Nuclear Power Plant.
 Yep.
 
 [01:43:05] Edward A. Dames:  
-Which was... happened to be on a target list. That's two million people without power. That's scary because now you have shown you've terrorized two million people plus.
+Which was... happened to be on a target list. That's 2 million people without power. That's scary because now you have shown you've terrorized two million people plus.
 
 [01:43:14] Art Bell:  
 Sure.

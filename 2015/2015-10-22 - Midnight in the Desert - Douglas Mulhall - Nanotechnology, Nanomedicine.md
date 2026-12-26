@@ -761,7 +761,7 @@ A lot of it is sensing. So it's a very inexpensive form of mass sensing. So, jus
 I guess I still don't get it. Smart dust would provide environmental information in what way? For example.
 
 [01:20:28] Douglas Mulhall:  
-For example, let's say you want to have a detailed reading of ground temperatures across ten square miles.
+For example, let's say you want to have a detailed reading of ground temperatures across 10 square miles.
 
 [01:20:39] Art Bell:  
 Okay.

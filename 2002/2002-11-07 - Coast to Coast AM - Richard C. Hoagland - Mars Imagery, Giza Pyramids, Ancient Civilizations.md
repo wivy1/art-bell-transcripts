@@ -1657,7 +1657,7 @@ And a bunch of other monuments to be tested,
 Sure.
 
 [01:39:13] Richard C. Hoagland:  
-And he took fifteen samples in a spiral path going up. You know what it's like because you climbed it.
+And he took 15 samples in a spiral path going up. You know what it's like because you climbed it.
 
 [01:39:19] Art Bell:  
 Yes,

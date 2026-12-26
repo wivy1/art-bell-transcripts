@@ -1791,7 +1791,7 @@ under your search engine,
 Yeah,
 
 [02:45:45] Caller 13 (Tim):  
-you will find this area, and there's about fifty-six chapters on it.
+you will find this area, and there's about 56 chapters on it.
 
 [02:45:49] Art Bell:  
 So instead of being defeated as we all imagined, the Nazis were-they simply took off underground.

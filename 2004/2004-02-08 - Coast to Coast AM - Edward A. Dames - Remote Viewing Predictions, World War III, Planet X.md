@@ -542,7 +542,7 @@ Yeah. But the thing that I found was something that has been seen before histori
 Oh, giants! You mean like the type that live at great depths in the ocean,
 
 [00:51:05] Edward A. Dames:  
-Twenty two hundred meters down, way down. 90% of the planet is habitable. Planet is water, but 90% of that is unexplored, and these guys live way down. There, there. Take a look at their brains when you get a chance. You know, do some research. Look at the brain, although it's built entirely different than mammals, and of course the squid is an entirely different creature for all intents and purposes. Very alien.
+2,200 meters down, way down. 90% of the planet is habitable. Planet is water, but 90% of that is unexplored, and these guys live way down. There, there. Take a look at their brains when you get a chance. You know, do some research. Look at the brain, although it's built entirely different than mammals, and of course the squid is an entirely different creature for all intents and purposes. Very alien.
 
 [00:51:34] Art Bell:  
 How? Yeah, very alien. How smart might this squid be?

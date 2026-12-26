@@ -1775,7 +1775,7 @@ Hi. How are you? Good morning.
 Good morning.
 
 [01:43:16] Caller 1:  
-It's been great listening to you. I just, I was just wondering. I believe, as an Orthodox Jew, that possibly this is just a form of the one Creator, and in His creation, dealing with us as human beings as the as time progresses on, and specifically when you were mentioning something about the Soviet nuclear and the American nuclear, how it was able to push and move away a twenty-ton cover, I was thinking that's possibly that one creator, you know, caring for us as humans, and you know, making sure that we continue and understand that we shouldn't maybe delve into the wrong places. What do you think about that possibly being that one creator? What do you think about that?
+It's been great listening to you. I just, I was just wondering. I believe, as an Orthodox Jew, that possibly this is just a form of the one Creator, and in His creation, dealing with us as human beings as the as time progresses on, and specifically when you were mentioning something about the Soviet nuclear and the American nuclear, how it was able to push and move away a 20-ton cover, I was thinking that's possibly that one creator, you know, caring for us as humans, and you know, making sure that we continue and understand that we shouldn't maybe delve into the wrong places. What do you think about that possibly being that one creator? What do you think about that?
 
 [01:43:59] Art Bell:  
 Okay, Robert.

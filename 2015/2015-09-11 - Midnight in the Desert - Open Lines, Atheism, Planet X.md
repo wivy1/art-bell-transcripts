@@ -288,7 +288,7 @@ That's a little weak, Michelle.
 Yeah, that's my woohoo logic. Recently, though, you had someone on. I think it was you or Richard had someone on that was talking about asteroids and how we measure them and you know the chances of them hitting. And they said that the possibility of us knowing where one's going to hit, even if we knew it was coming, would be virtually impossible until it got you know within say within the moon. Which at that point, it's you know it's either going to
 
 [00:17:43] Art Bell:  
-It's already too late. Two hundred fifty thousand miles out.
+It's already too late. 250,000 miles out.
 
 [00:17:46] Caller 7 (Michelle):  
 Yeah. So like, how could they even pinpoint Puerto Rico unless they're using some sort of, you know, prophecy or some logic like that?

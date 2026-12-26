@@ -187,7 +187,7 @@ Worse yet, sir. How about this? What if it's pressurized in there? And you know,
 Let's say goodbye to mankind then. Yeah, I think that's a bad idea, to be honest. Curiosity once killed a cat, you know.
 
 [00:37:35] Art Bell:  
-Yes, and who knows what it might do to six billion humans?
+Yes, and who knows what it might do to 6 billion humans?
 
 [00:37:38] Caller 6:  
 Oh man, buddy! I mean, or cover the earth with lava.

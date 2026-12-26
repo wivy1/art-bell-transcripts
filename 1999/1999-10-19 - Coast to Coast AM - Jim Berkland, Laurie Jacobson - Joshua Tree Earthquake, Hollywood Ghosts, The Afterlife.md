@@ -624,7 +624,7 @@ Well, yeah, I think once enough was for a major quake for me too. I'll take all 
 Jim. Stay in touch. Thank you for coming on the air.
 
 [00:40:42] Jim Berkland:  
-And if you want my newsletter, I’d like you to have how to get it, I guess. P.O. Box 1926, Glen Ellen, California. Send me a self-addressed stamped envelope and slip a couple of dollar bills in, so I don’t totally overweight, like I did the first time on Art Bell, when I got four thousand requests.
+And if you want my newsletter, I’d like you to have how to get it, I guess. P.O. Box 1926, Glen Ellen, California. Send me a self-addressed stamped envelope and slip a couple of dollar bills in, so I don’t totally overweight, like I did the first time on Art Bell, when I got 4,000 requests.
 
 [00:41:00] Art Bell:  
 All right, you got it, Jim. Thank you, my friend. Good night. That's Jim Berkland. We'll have him back soon. It was a hell of an earthquake. We'll be right back.

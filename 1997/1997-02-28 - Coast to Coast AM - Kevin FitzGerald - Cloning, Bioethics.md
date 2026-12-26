@@ -1368,7 +1368,7 @@ Two weeks ago in Phoenix,
 Yeah,
 
 [02:41:08] Caller 14 (Poker Dave):  
-a fourteen-year-old girl was abducted and gang raped, gang raped by thirty teenagers from a local neighborhood gang. They just rounded them up today.
+a fourteen-year-old girl was abducted and gang raped, gang raped by 30 teenagers from a local neighborhood gang. They just rounded them up today.
 
 [02:41:21] Art Bell:  
 Well, it's just I'll tell you, it's just more of a sort of a disregard for the sanctity of life.

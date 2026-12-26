@@ -2067,7 +2067,7 @@ You're not allowed to replay.
 No, no, that's against the law.
 
 [02:08:28] Caller 30 (Rick):  
-Well, the five million people heard it. He has approximately five million listeners. They heard it here in California today.
+Well, the 5 million people heard it. He has approximately 5 million listeners. They heard it here in California today.
 
 [02:08:34] Art Bell:  
 I understand.

@@ -260,7 +260,7 @@ Yeah, but they're welcome to come forward. They can. They can accuse you know ta
 Have you tried to find Michael Taylor?
 
 [00:36:05] Michael Horn:  
-I could not get anything specifically on a Michael Taylor. But hey, Art, right now you've got five million people around the world. If Michael Taylor and Underground Video are listening, fellas, go to my website. It's real easy to find me.
+I could not get anything specifically on a Michael Taylor. But hey, Art, right now you've got 5 million people around the world. If Michael Taylor and Underground Video are listening, fellas, go to my website. It's real easy to find me.
 
 [00:36:17] Art Bell:  
 Well, no, get hold of me.
@@ -1079,7 +1079,7 @@ The geometry in a regular cold front, and it was regular. There were these odd s
 Okay. Do you think the U.S. is doing this? Do you think there are other countries doing it, and we are not? We're just the victims of it, or what?
 
 [01:26:11] Scott Stevens:  
-What I think, from my understanding, is that there are twenty entities, not countries, but entities. Entities, and there are countries included within that header, entities that do this, and they all have their agendas. They all have their different ways of play. You give an 8-year-old boy BB gun, what's he going to do with it? He's going to play with it. He's going to use it. And once this is, I mean, discovered, it's going to be played with. It's going to be experimented with.
+What I think, from my understanding, is that there are 20 entities, not countries, but entities. Entities, and there are countries included within that header, entities that do this, and they all have their agendas. They all have their different ways of play. You give an 8-year-old boy BB gun, what's he going to do with it? He's going to play with it. He's going to use it. And once this is, I mean, discovered, it's going to be played with. It's going to be experimented with.
 
 [01:26:39] Art Bell:  
 And that's what's going on out there.
@@ -1565,7 +1565,7 @@ True. I mean, but we're at war with somebody. We're definitely at war with someb
 So there's somebody attempting to manipulate one direction whilst we attempt to manipulate in another direction. Is that right?
 
 [01:48:38] Scott Stevens:  
-Twenty entities with twenty different agendas.
+20 entities with twenty different agendas.
 
 [01:48:41] Art Bell:  
 Mm-hmm. It was one of the military services. I can't recall which. Which not long ago, suggested by, what was it, 2050, or some year like that, they would own the weather. That was our military. So I wonder if we've taken, you know, partial possession of the weather already. You've got to see these pictures that Scott is talking about. Then all of a sudden the light begins to go on as you see these squares, these manipulated bits of large systems. We'll be right back.
@@ -2534,7 +2534,7 @@ Yes.
 Right.
 
 [02:44:41] Caller 10 (Tremein):  
-Yeah. There was a question. Few calls back regarding the power. I'm surprised you didn't bring up HAARP at a billion watts at least.
+Yeah. There was a question. Few calls back regarding the power. I'm surprised you didn't bring up HAARP at 1 billion watts at least.
 
 [02:44:49] Art Bell:  
 Well, of course, sir. We did bring up HAARP earlier in the program. You may have missed it.

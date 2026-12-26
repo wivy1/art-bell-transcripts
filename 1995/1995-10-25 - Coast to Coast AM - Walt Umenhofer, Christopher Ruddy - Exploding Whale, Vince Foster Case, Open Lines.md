@@ -1787,7 +1787,7 @@ In other words, the United States is losing its sovereignty.
 Well, you can look at this as you will. Are you now? I'll do the same thing I did. I'm going to give you the same opportunity that I gave Charlie, and that is an opportunity to say honestly, Doc, can you say that the world's foremost forensic handwriting expert and two others, just a notch below him, coming out and saying, absolutely, this is a forgery. Does not deserve headlines and investigation.
 
 [02:21:52] Caller 20 (Doctor Democrat):  
-Well, I'm all for looking into it, but I'll tell you this: handwriting analysis is not a perfect science. And if you line up ten experts, you might get five and five, six and four, seven and three. People will disagree on this.
+Well, I'm all for looking into it, but I'll tell you this: handwriting analysis is not a perfect science. And if you line up 10 experts, you might get five and five, six and four, seven and three. People will disagree on this.
 
 [02:22:06] Art Bell:  
 Yeah, but in this case, see, they got three and three. And the other thing is, Doc, they weren't paid for it.

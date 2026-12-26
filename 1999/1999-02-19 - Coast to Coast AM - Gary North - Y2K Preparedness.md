@@ -343,7 +343,7 @@ They did that immediately. I put out a bulletin, my email bulletin to my subscri
 Sure.
 
 [00:36:14] Gary North:  
-The smaller ones because it's an alternative coin. Now this is happening right now. The public doesn't know it, but it's happening. Now here's the problem, and you and I both know this is the problem. You have let's say eight million listeners. Let's just say that,
+The smaller ones because it's an alternative coin. Now this is happening right now. The public doesn't know it, but it's happening. Now here's the problem, and you and I both know this is the problem. You have let's say 8 million listeners. Let's just say that,
 
 [00:36:32] Art Bell:  
 Okay, sure.

@@ -2948,7 +2948,7 @@ Yeah, I Yeah,
 every time that Clinton, they should not placate this guy. Every time he lies, they should come right back and say, " Well, listen, here's what he said here, and here's what he said last year as a lie."
 
 [02:45:21] Art Bell:  
-Yep. Yep. All right. Gingrich is a bomb thrower. Gingrich says exactly what's on his mind, and I like that. Much as I'm angry at Gingrich for what he did in throwing those forty votes to the wolves on the crime bill, much as I'm angry with him for that, I do enjoy the fact that he says what's on his mind, and he's talking about becoming a different man now that he's going to be Speaker of the House, I hope. I really kind of hope that he does not do that, because as this man points out, if the president lies, if the president does something dumb, somebody needs to call him on it directly, and that still ought to be Newt Gingrich. On the first-time caller line, you're on the air. Hi.
+Yep. Yep. All right. Gingrich is a bomb thrower. Gingrich says exactly what's on his mind, and I like that. Much as I'm angry at Gingrich for what he did in throwing those 40 votes to the wolves on the crime bill, much as I'm angry with him for that, I do enjoy the fact that he says what's on his mind, and he's talking about becoming a different man now that he's going to be Speaker of the House, I hope. I really kind of hope that he does not do that, because as this man points out, if the president lies, if the president does something dumb, somebody needs to call him on it directly, and that still ought to be Newt Gingrich. On the first-time caller line, you're on the air. Hi.
 
 [02:46:09] Caller 49:  
 Hello.

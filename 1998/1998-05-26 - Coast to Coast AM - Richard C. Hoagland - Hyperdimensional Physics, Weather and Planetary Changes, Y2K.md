@@ -2051,7 +2051,7 @@ I, you know, a lot of people think that this is going to destabilize the region.
 They got it.
 
 [02:26:36] Richard C. Hoagland:  
-They got it. There was a time when people were arguing strongly for Pax Americana, that we of the United States should use our nuclear monopoly to enforce a rigid peace worldwide. We didn't do it. In hindsight, it probably was a good thing we didn't do it. What happened is that we got a stalemate, and people who normally went to war at the drop of an eyelash and killed twenty million people, like Stalin,
+They got it. There was a time when people were arguing strongly for Pax Americana, that we of the United States should use our nuclear monopoly to enforce a rigid peace worldwide. We didn't do it. In hindsight, it probably was a good thing we didn't do it. What happened is that we got a stalemate, and people who normally went to war at the drop of an eyelash and killed 20 million people, like Stalin,
 
 [02:27:02] Art Bell:  
 Yes,

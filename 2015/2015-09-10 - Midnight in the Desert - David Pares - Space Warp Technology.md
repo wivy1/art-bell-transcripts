@@ -48,7 +48,7 @@ And it left a definite impression on you.
 Oh God, impression! It changes your life. Yes, this thing was not flying; it was doing maybe thirty, thirty-five miles an hour. It was floating, or defying gravity. It appeared to be metallic, so I would say defying gravity. And yes, when these things happen, of course they do; they change your life. How can you ever be the same?
 
 [00:13:59] David Pares:  
-You can't. And with mine in particular, it was going about twenty miles an hour, and was about five hundred feet off the ground and about twelve hundred feet downrange from us. And I was at sixteen. I was taking flying lessons at the time, so I knew when you bank an aircraft, you know you're going to lose altitude, and unless you're you got a missile, and even then you alter the orientation of the aircraft, you're going to you're going to drop a bit.
+You can't. And with mine in particular, it was going about 20 miles an hour, and was about 500 feet off the ground and about 1,200 feet downrange from us. And I was at sixteen. I was taking flying lessons at the time, so I knew when you bank an aircraft, you know you're going to lose altitude, and unless you're you got a missile, and even then you alter the orientation of the aircraft, you're going to you're going to drop a bit.
 
 [00:14:31] Art Bell:  
 Well, yeah, there's a altitude speed trade off, right? When you oh yeah,
@@ -294,7 +294,7 @@ All right. Well, a typical flight that he would do is about two hundred and ten 
 Right,
 
 [00:30:49] David Pares:  
-And the expenditure of fuel would, with an eighty-gallon tank, he had the extra modifications in the wing tanks to hold eighty gallons on that aircraft. The typical fuel used would be thirty-eight gallons in a round trip. Like I said, there was no refueling when you get there, and so whatever you came in, you leave with.
+And the expenditure of fuel would, with an eighty-gallon tank, he had the extra modifications in the wing tanks to hold eighty gallons on that aircraft. The typical fuel used would be 38 gallons in a round trip. Like I said, there was no refueling when you get there, and so whatever you came in, you leave with.
 
 [00:31:10] Art Bell:  
 Sure.
@@ -306,7 +306,7 @@ So when he hit up into the Bimini Island region, there were the clouds, the thun
 Right.
 
 [00:31:53] David Pares:  
-And as he went through this tunnel, which would have taken him literally minutes to go through, he said within like about a twenty second interval from entering to when he exited, the aircraft just went sped down this tunnel, and the clouds began to rotate within the tunnel and then start to touch the wingtips of the aircraft, which is about a thirty-foot diameter, from tip to tip, and as he came out of it, everything kind of went like a grayish color, gray-white color, where ionization from the cloud adhered to the aircraft because it looks just like an antenna. It looks like an omnidirectional antenna, and this what he calls it electronic fog, but in reality this is just ionization from the intense electrical fields within the thunderstorm, and these things can reach out close to twenty-five to thirty miles away from clouds, ionization of the air, and so it adhered to his aircraft. He can't really see anything. His instruments have gone haywire.
+And as he went through this tunnel, which would have taken him literally minutes to go through, he said within like about a twenty second interval from entering to when he exited, the aircraft just went sped down this tunnel, and the clouds began to rotate within the tunnel and then start to touch the wingtips of the aircraft, which is about a 30-foot diameter, from tip to tip, and as he came out of it, everything kind of went like a grayish color, gray-white color, where ionization from the cloud adhered to the aircraft because it looks just like an antenna. It looks like an omnidirectional antenna, and this what he calls it electronic fog, but in reality this is just ionization from the intense electrical fields within the thunderstorm, and these things can reach out close to twenty-five to thirty miles away from clouds, ionization of the air, and so it adhered to his aircraft. He can't really see anything. His instruments have gone haywire.
 
 [00:33:02] Art Bell:  
 That's what I was going to ask about the instruments.
@@ -324,7 +324,7 @@ That's correct. But as we still explore this particular story, and we relate it 
 I'm sure,
 
 [00:34:51] David Pares:  
-Because nobody knows where they're at, and people are telling we can't see on radar. And you got to remember these approach radar control things. They rotate four revolutions per minute, so he's gone in one of the 15 second rotations, and he reappears on the next scan, another 15 seconds, and he pops up in Miami. Well, I did some calculations. And what we're looking at is this hundred miles. That more than likely he went there. He actually went from Bimini to Miami Beach in about a second, and more than likely less. And once the bubble then dissipated, then he was left back over that that vicinity. Then the electronic fog that disappeared as well, and then he could finally see what was going on beneath him. So that would be three hundred sixty thousand miles an hour.
+Because nobody knows where they're at, and people are telling we can't see on radar. And you got to remember these approach radar control things. They rotate four revolutions per minute, so he's gone in one of the 15 second rotations, and he reappears on the next scan, another 15 seconds, and he pops up in Miami. Well, I did some calculations. And what we're looking at is this hundred miles. That more than likely he went there. He actually went from Bimini to Miami Beach in about a second, and more than likely less. And once the bubble then dissipated, then he was left back over that that vicinity. Then the electronic fog that disappeared as well, and then he could finally see what was going on beneath him. So that would be 360,000 miles an hour.
 
 [00:35:48] Art Bell:  
 Right.
@@ -390,7 +390,7 @@ The fields cross from storm to storm, and they the fields themselves, the way th
 Yes, of course.
 
 [00:41:13] David Pares:  
-In the thunderstorm itself, of what my research and verified by other researchers out there, particularly like Earl Wilson in 1984, talked about the generation of these dipole fields, plus minus, minus plus, an inverted dipole at the bottom of the thunderstorm, and with that information, it became very clear that between these two thunderstorms, when all these fields crossed, there was a sweet spot, and in the freezing level of the thunderstorms, this is where you would find this, and this is where, in this case, Bruce Gernon went through, and in the case of the pilot in England during World War II, during the fall time period when he was flying in through there, the freezing levels were lower, and he didn't require oxygen. And you don't need oxygen unless you go up above ten thousand feet.
+In the thunderstorm itself, of what my research and verified by other researchers out there, particularly like Earl Wilson in 1984, talked about the generation of these dipole fields, plus minus, minus plus, an inverted dipole at the bottom of the thunderstorm, and with that information, it became very clear that between these two thunderstorms, when all these fields crossed, there was a sweet spot, and in the freezing level of the thunderstorms, this is where you would find this, and this is where, in this case, Bruce Gernon went through, and in the case of the pilot in England during World War II, during the fall time period when he was flying in through there, the freezing levels were lower, and he didn't require oxygen. And you don't need oxygen unless you go up above 10,000 feet.
 
 [00:42:09] Art Bell:  
 Right.
@@ -567,7 +567,7 @@ We have ferrous material and non-ferrous material. It pulls the materials, wheth
 Right.
 
 [00:58:18] David Pares:  
-And plus, we're over a hundred and forty centimeters away from the target, and you know, and it's yes, it's in a Faraday cage and all this type of stuff because you know we're still analyzing everything and all that and we want to protect ourselves of course but it's moving these objects and this all occurred at less than a hundred watts and so we have built new linear's that allow us to bring the wattage up to right now we have capability of up to two thousand watts and before the end of this month maybe the first week of October we're going to go to four thousand watts
+And plus, we're over a hundred and forty centimeters away from the target, and you know, and it's yes, it's in a Faraday cage and all this type of stuff because you know we're still analyzing everything and all that and we want to protect ourselves of course but it's moving these objects and this all occurred at less than 100 watts and so we have built new linear's that allow us to bring the wattage up to right now we have capability of up to 2,000 watts and before the end of this month maybe the first week of October we're going to go to four thousand watts
 
 [00:58:59] Art Bell:  
 Is there as you go up in wattage is there a linear
@@ -849,7 +849,7 @@ And so it does not violate anything in general relativity because what we're doi
 All right. Now that doesn't mean there are not dangers that you cannot anticipate on doing this.
 
 [01:26:51] David Pares:  
-Well, and that that's another thing that again research will prove out what happens when a particle enters into a compression wave in front of the craft. Does it go right through there, right through the motor, right through the craft? I can't answer that. I suspect because of the compression, and this is just you know again I will never tell you something unless I know it actually works, and this would be totally speculative. But it appears to me from my observations that it that perhaps would actually rattle around on the compression field and then exit onto the sides of the craft. However, I don't have verification for that. But that's what I'm speculating about. Now we also you'll notice if you've done some research, and that's the audience, inclusive everybody. If you've looked at what space warp is about, many of the proponents of space warp was exotic energy, antimatter, all these other kind of stuff, and generating this big bubble, a thousand meters across, and then putting a craft inside of this thing, which is you know very impractical because you can't steer it. And what we've done in our pod designs is we actually can generate a multiple warp fields and combine them together, and this is how we actually have full axial control on our craft that we're that we're will build and initially just lift it up vertically. But in the lab, we have put motors side by side, energized one with more power than the other, and it always will turn to the strong side. So we have the ability to control the craft, and this is in our constant endeavor to generate the flight control system software. This is the whole evolution of what we do. Is that we know the motors will work, and it's a question now of providing more energy, Scotty. Please.
+Well, and that that's another thing that again research will prove out what happens when a particle enters into a compression wave in front of the craft. Does it go right through there, right through the motor, right through the craft? I can't answer that. I suspect because of the compression, and this is just you know again I will never tell you something unless I know it actually works, and this would be totally speculative. But it appears to me from my observations that it that perhaps would actually rattle around on the compression field and then exit onto the sides of the craft. However, I don't have verification for that. But that's what I'm speculating about. Now we also you'll notice if you've done some research, and that's the audience, inclusive everybody. If you've looked at what space warp is about, many of the proponents of space warp was exotic energy, antimatter, all these other kind of stuff, and generating this big bubble, 1,000 meters across, and then putting a craft inside of this thing, which is you know very impractical because you can't steer it. And what we've done in our pod designs is we actually can generate a multiple warp fields and combine them together, and this is how we actually have full axial control on our craft that we're that we're will build and initially just lift it up vertically. But in the lab, we have put motors side by side, energized one with more power than the other, and it always will turn to the strong side. So we have the ability to control the craft, and this is in our constant endeavor to generate the flight control system software. This is the whole evolution of what we do. Is that we know the motors will work, and it's a question now of providing more energy, Scotty. Please.
 
 [01:28:55] Art Bell:  
 What about the effect on biologics?
@@ -1194,7 +1194,7 @@ Ah, you don't have a ground,
 Right? Not essentially not a ground. That's right.
 
 [02:03:49] David Pares:  
-Well, you literally have to go. I run into this problem. Omaha has a forty ohm resistance at the surface. You go down eight feet, it's thirty four ohms. It doesn't really change a whole lot. Right. So essentially, everybody who has a ground all throughout Omaha and the surrounding metropolitan area, they don't have grounds.
+Well, you literally have to go. I run into this problem. Omaha has a 40 ohm resistance at the surface. You go down eight feet, it's 34 ohms. It doesn't really change a whole lot. Right. So essentially, everybody who has a ground all throughout Omaha and the surrounding metropolitan area, they don't have grounds.
 
 [02:04:08] Art Bell:  
 Right.

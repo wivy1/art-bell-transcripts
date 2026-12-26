@@ -745,7 +745,7 @@ Okay. It is part of the Indian Vedic tradition. It's the most ancient legends an
 May I ask you a quick question, Richard? Really important, I think. What is your best knowledge about how many nuclear weapons India and Pakistan have, and what what megatonnage and delivery systems? In other words, how capable are they? Well, they're
 
 [00:39:22] Richard C. Hoagland:  
-Dirty bombs. They're equivalent to Hiroshima, Nagasaki. They're about twenty kilotons.
+Dirty bombs. They're equivalent to Hiroshima, Nagasaki. They're about 20 kilotons.
 
 [00:39:27] Art Bell:  
 Okay.
@@ -1413,7 +1413,7 @@ Yeah right. Well, we've already had. First of all, there was a spill already in 
 All right. All right. Having said all that, and I understand that the problems associated with it, what would you do instead? I mean, here we've got this stuff right now stored.
 
 [01:28:54] Harvey Wasserman:  
-At around seventy sites.
+At around 70 sites.
 
 [01:28:55] Art Bell:  
 At many potential targets.
@@ -1638,7 +1638,7 @@ Yes, yes, I'm here.
 I understand that hemp, according to the Wall Street Journal, would add about half trillion dollars to our economy. Half trillion dollars-that's a lot of money.
 
 [01:45:26] Harvey Wasserman:  
-Well, it's you know hemp, industrial hemp, the kind you don't smoke, is a tremendous energy crop. If you've ever grown it, and some people, some of us have, it's hard to not grow. You throw the seeds at the ground, you walk away, and you get a ten-foot plant when you come back in the
+Well, it's you know hemp, industrial hemp, the kind you don't smoke, is a tremendous energy crop. If you've ever grown it, and some people, some of us have, it's hard to not grow. You throw the seeds at the ground, you walk away, and you get a 10-foot plant when you come back in the
 
 [01:45:42] Art Bell:  
 Fall. So you were making what a lot of rope, Harvey?

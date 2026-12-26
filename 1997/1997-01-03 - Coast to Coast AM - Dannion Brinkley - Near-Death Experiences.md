@@ -2409,7 +2409,7 @@ I've got a question for you. Your books are million sellers, so when you come on
 I only have done that because it's Art Bell's show.
 
 [03:23:38] Art Bell:  
-Yeah, but you really, really, really stick your neck out because I know I autographed, oh, I don't know, several thousand books, and it killed me. So if you got over five thousand requests last time, you must have been signing books for a long, long time, Dannion.
+Yeah, but you really, really, really stick your neck out because I know I autographed, oh, I don't know, several thousand books, and it killed me. So if you got over 5,000 requests last time, you must have been signing books for a long, long time, Dannion.
 
 [03:23:56] Dannion Brinkley:  
 But you know what, Art? This is my pleasure because the people who listen to your show-I've only ever done this on your show, and I wouldn't do it on another show. But these, listen to the conversations. These are us. We're up at night. We're thinking. We're wondering. We're searching our souls and looking for answers. And it's my way of saying, "Hey guys, this is what I can do," and I will put my personal- This is Dannion Brinkley speaking and trying to give of himself. I had to have all my neighbors, my friends, my parents, my brothers, my sisters, everybody in my house, and I signed every single one of those books, and I put my love around it, and I held each one of them, and I stamped them and stuck them together, and I send them out. But I do it because, Art, the people who listen to your show are me.

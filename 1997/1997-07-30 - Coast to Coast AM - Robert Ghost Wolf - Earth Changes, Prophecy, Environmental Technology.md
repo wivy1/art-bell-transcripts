@@ -474,7 +474,7 @@ Okay, I'll do that. If you let me give one message to you, because I just got a 
 Yeah, fire away.
 
 [01:35:12] Robert Ghost Wolf:  
-There's 50 manuscripts left. Fifty manuscripts. Fifty manuscripts left, and they can get that up on my website.
+There's 50 manuscripts left. 50 manuscripts. 50 manuscripts left, and they can get that up on my website.
 
 [01:35:20] Art Bell:  
 His manuscripts are the single most beautiful thing that has ever been delivered under my hands. I'm not kidding, folks. These are beautiful, but there's only fifty?

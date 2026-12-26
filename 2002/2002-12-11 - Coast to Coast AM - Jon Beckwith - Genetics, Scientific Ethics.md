@@ -53,7 +53,7 @@ Which part do you disagree with, sir?
 I disagree that the use of, let's say, bombing, threats to, is a viable solution.
 
 [00:23:27] Art Bell:  
-In other words, retaliation is not a viable solution, is what you're saying. If they hit us with, oh, let's say, some super bug that kills three million Americans.
+In other words, retaliation is not a viable solution, is what you're saying. If they hit us with, oh, let's say, some super bug that kills 3 million Americans.
 
 [00:23:37] Caller 1 (Burl):  
 No, no, no. The whole approach is ridiculous.

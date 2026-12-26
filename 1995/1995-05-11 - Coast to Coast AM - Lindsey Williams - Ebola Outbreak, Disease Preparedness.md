@@ -179,13 +179,13 @@ It has already exceeded, Art. In fact, two hours ago, only about two hours ago, 
 Yes, sir.
 
 [00:22:27] Lindsey Williams:  
-A person was watching public television, they were giving a documentary on Ebola. They stated that as of two hours ago, as of this afternoon, a province in Zaire of six million people has now been quarantined because it is spreading so rapidly. This was on public television, Minneapolis, Minnesota, two hours ago.
+A person was watching public television, they were giving a documentary on Ebola. They stated that as of two hours ago, as of this afternoon, a province in Zaire of 6 million people has now been quarantined because it is spreading so rapidly. This was on public television, Minneapolis, Minnesota, two hours ago.
 
 [00:22:47] Art Bell:  
-Six million people.
+6 million people.
 
 [00:22:48] Lindsey Williams:  
-Six million people have now been quarantined, according to public television.
+6 million people have now been quarantined, according to public television.
 
 [00:22:53] Art Bell:  
 And
@@ -202,7 +202,7 @@ I was- I was sitting in the studio of KFYI this morning. We were halfway through
 Now, there was only one city as of yesterday, Kikwit. There was 100 people, they said, were dead. Then this morning, look at the progression: 170 people. So they said on Good Morning America, Morning Dean said this morning, 170 people. Now the progression and the rapidity of the multiplication of this thing, and then mid morning this morning, between 11 and 12 o'clock, this off of the newsline saying it had spread to another town. Now just this afternoon, late this afternoon, evening, public television Minneapolis says 6 million are quarantined. I would say this is a rapid spread.
 
 [00:24:01] Art Bell:  
-All right, let's for the sake of- Lindsey, I'm, I'm, you know, you're pretty far out there with this airborne stuff, and I'm gonna- so I'm gonna walk the cautious route here. But, but you're scaring me a little because of this additional quarantine. If they really quarantine six million people, then there might be that problem. From a public health point of view, if you were in charge and the mission was stop this outbreak, what would you do?
+All right, let's for the sake of- Lindsey, I'm, I'm, you know, you're pretty far out there with this airborne stuff, and I'm gonna- so I'm gonna walk the cautious route here. But, but you're scaring me a little because of this additional quarantine. If they really quarantine 6 million people, then there might be that problem. From a public health point of view, if you were in charge and the mission was stop this outbreak, what would you do?
 
 [00:24:35] Lindsey Williams:  
 I think I'd go back and read The Hot Zone as to what the truth was before the outbreak started, and they tried to tell us that it wasn't airborne.
@@ -251,7 +251,7 @@ Well, quarantining Africans, Zaires, is quite a different story too. Now you mus
 Right.
 
 [00:28:17] Lindsey Williams:  
-We're dealing with - you see, I was a pastor for many years prior to becoming an author, and I heard many stories from the missionaries of what the African people are like. I mean, they walk by foot. They walk at night. They can disappear into the woodwork. They can go into the jungle. To quarantine a country of six million people is is really a joke because these people don't do like we do. Whereby, if you don't, if you want people to stay inside of a city, you just block off all the roads going out of the city. No, it doesn't quite work that way in Africa. We're dealing with another culture.
+We're dealing with - you see, I was a pastor for many years prior to becoming an author, and I heard many stories from the missionaries of what the African people are like. I mean, they walk by foot. They walk at night. They can disappear into the woodwork. They can go into the jungle. To quarantine a country of 6 million people is is really a joke because these people don't do like we do. Whereby, if you don't, if you want people to stay inside of a city, you just block off all the roads going out of the city. No, it doesn't quite work that way in Africa. We're dealing with another culture.
 
 And also the question was raised on the talk show this morning. You remember when Desert Storm took place and our troops arrived on the beach?
 
@@ -432,7 +432,7 @@ I want to carefully warn everybody: this is a frightening discussion. We're talk
 [00:43:06] Lindsey Williams:  
 Well, let's say that it started out on yesterday with the news media telling us that we had 100 people that had died from a lethal virus outbreak of Ebola Zaire. It was contained supposedly within one regional area of a town called Kikwit.
 
-Then this morning on the news, they said that 170 people are reported dead. Then this afternoon on the evening news, they said there was only something like, I think, 30, 40 people who had died. The reports are very conflicting. Then public television in Minneapolis, Minnesota, two hours ago approximately, stated on a documentary that they were doing on Ebola that as of this afternoon, a province in Zaire with six million people has now been declared quarantined. That was only a matter of two hours ago.
+Then this morning on the news, they said that 170 people are reported dead. Then this afternoon on the evening news, they said there was only something like, I think, 30, 40 people who had died. The reports are very conflicting. Then public television in Minneapolis, Minnesota, two hours ago approximately, stated on a documentary that they were doing on Ebola that as of this afternoon, a province in Zaire with 6 million people has now been declared quarantined. That was only a matter of two hours ago.
 
 [00:44:03] Art Bell:  
 So they have drawn back and a much larger line in the sand. What I don't get is what it means. And you know, Lindsey, here's something else. It's my understanding that they just started the quarantine. It's a military quarantine, by the way, around Kikwit. Now it's been, what, three or four days ago, but that people had been getting sick for a matter of months prior to this. So if you think about that a little bit, why? How many people walked out? Do you suppose before the quarantine, which doesn't seem to be effective, if they've got to move it anyway, was imposed?
@@ -787,7 +787,7 @@ And it occurs from the inside, coming out.
 And every organ of the body begins to disintegrate. I understand that the blood coagulates in the vessels. It is a horrible death,
 
 [01:32:12] Art Bell:  
-Lindsey. The magnitude of the problem. Now, in what I read you from Reuters, they're still talking about. Well, there was an expansion because Kikwit, of course, is surrounded there by the military at the moment. But Kinshasa now has closed off travel and has that. You've told me that you believe as many as six million people are now under quarantine. Would you, would you give us the source of that again, please?
+Lindsey. The magnitude of the problem. Now, in what I read you from Reuters, they're still talking about. Well, there was an expansion because Kikwit, of course, is surrounded there by the military at the moment. But Kinshasa now has closed off travel and has that. You've told me that you believe as many as 6 million people are now under quarantine. Would you, would you give us the source of that again, please?
 
 [01:32:42] Lindsey Williams:  
 As of three hours ago, because we've been on the air now for about an hour and a half, two hours. As of three hours ago, public television in Minneapolis, Minnesota. A person called me just prior to going on your program and said that they were doing a documentary on Ebola, and they announced that it had just taken place, that they had broadened the scope of the quarantine from Kikwit to include six million people. Now, not six hundred thousand, as is in the town and vicinity of Kikwit, but it has now been broadened to six million- area of six million people quarantined. That took place only a matter of hours ago.
@@ -1473,7 +1473,7 @@ Well, if that's true, then listen to this.
 “Art, this is the way I see it. If this disease is transmitted the same way as AIDS, we're okay. After all, how many people would have AIDS right now? It'll kill you. That would kill you in three weeks. If it's transmitted the same way as the flu, we're in bad, bad, bad shape. Maybe even doomed. Have a nice day.” Jeff.
 
 [02:32:15] Lindsey Williams:  
-Very interesting because you remember two days ago it was 100 people dead. This morning it was 170 people dead. AIDS does not operate that fast. Now they have quarantined six million people. They've spread it way past that original town where it was. This doesn't sound like the slow-moving AIDS.
+Very interesting because you remember two days ago it was 100 people dead. This morning it was 170 people dead. AIDS does not operate that fast. Now they have quarantined 6 million people. They've spread it way past that original town where it was. This doesn't sound like the slow-moving AIDS.
 
 [02:32:37] Art Bell:  
 It doesn't really. Wildcard line two, you're on the air with Lindsey Williams. Hello.

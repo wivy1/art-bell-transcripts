@@ -94,7 +94,7 @@ Oh.
 At first, they were missing. I guess it would be wrong to say that they were murdered immediately. They were missing, one right after another. It soon got to the point where parents were not letting their children go out to play at nighttime.
 
 [00:12:53] Art Bell:  
-That would occur very quickly. I mean, seventy-four children in a small community is a very, very, very large number.
+That would occur very quickly. I mean, 74 children in a small community is a very, very, very large number.
 
 [00:13:00] Caller 1:  
 Well, yeah, but it was in ranging age, from probably six or seven to high school. And parents began keeping their children home from school. And my grandfather was the chief of police at the time, and there were two kids who had went out to an old hydraulic plant that we have on the outskirts of our village.

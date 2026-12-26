@@ -809,7 +809,7 @@ Yes, I think we both know who we're talking about. Sure.
 A very very successful person who is bound and determined to unlock some of the secrets, and now he has another way of doing it, and has been very successful in that endeavor.
 
 [01:28:35] Art Bell:  
-Okay, of the now twelve surgeries that you've done with eleven objects removed, are there any of these objects that you can? Let's see. What's the right way to phrase this? Without qualification, say, are not from Earth?
+Okay, of the now 12 surgeries that you've done with 11 objects removed, are there any of these objects that you can? Let's see. What's the right way to phrase this? Without qualification, say, are not from Earth?
 
 [01:28:54] Roger Leir:  
 Yes, unqualified. Yes, is the answer to that question. We have certain physical enigmas that don't allow any other theory other than the fact that they're not from here. You know, and the it's not just the fact that biologically there's no portal of entry to where any of these objects go in, or that when you remove the tissue that's around them, there's no inflammatory reaction or rejection reaction. Now, how in the heck are you going to get a piece of something in you and not have the body react? It doesn't happen. So that's just the biological stuff. But then when we look at the metal stuff, you know, we have noted labs like New Mexico Tech and Los Alamos and Seal Labs and York Laboratories and Toronto University, and on and on and on. And you know, I don't mind mentioning those that I can't.

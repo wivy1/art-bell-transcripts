@@ -814,7 +814,7 @@ It cannot.
 It cannot, right?
 
 [01:22:44] John Hogue:  
-Unless we have a quantum change leap in our technologies, I mean, we could sustain fifty billion people on this planet and and spaciously, but to do that, we would have to change 180 degrees. A lot of what we hold as hallowed icons of truth and justice, morality. I mean, it would be a very different world. I mean, that is possible.
+Unless we have a quantum change leap in our technologies, I mean, we could sustain 50 billion people on this planet and and spaciously, but to do that, we would have to change 180 degrees. A lot of what we hold as hallowed icons of truth and justice, morality. I mean, it would be a very different world. I mean, that is possible.
 
 However, the way the trend is going, we are too divided right now, too split, too schizophrenic in our dividing the world into 300 nations, 300 mindsets on God. Three, you know, it goes on and on. This, this is one of the things that will not survive well in the coming century, simply because of the necessity of human survival to drop anything that does not help planned parenting, does not help population control.
 

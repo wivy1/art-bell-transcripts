@@ -1751,7 +1751,7 @@ Yeah, like trying to confiscate like trying to demonize guns when it's clearly a
 That's for sure.
 
 [01:38:11] Caller 23:  
-I mean the pills that they issue these guys literally have suicide warnings in the commercials, and has anybody thought like maybe we should just prescribe them medical marijuana, which by the way hasn't killed one single person in the history of mankind. I'm not talking about ingesting. I'm talking about smoking. You physically can't die from it. It's impossible. That's pretty good for ten billion people, you know, total in the history of the mankind. But anyways, I'm kind of going a little rampant. I've had two and a half drinks, so I'll be honest with you.
+I mean the pills that they issue these guys literally have suicide warnings in the commercials, and has anybody thought like maybe we should just prescribe them medical marijuana, which by the way hasn't killed one single person in the history of mankind. I'm not talking about ingesting. I'm talking about smoking. You physically can't die from it. It's impossible. That's pretty good for 10 billion people, you know, total in the history of the mankind. But anyways, I'm kind of going a little rampant. I've had two and a half drinks, so I'll be honest with you.
 
 [01:38:47] Art Bell:  
 Ah, see, you're over the limit. I could tell, and when you first called, I could tell you were just all splintered off. You didn't know what you wanted to talk about.

@@ -2528,7 +2528,7 @@ All right, thank you.
 Proceed.
 
 [02:15:26] Caller 12 (Dave):  
-You know, they talk about ghosts. I got a belief that they're on a mission to either scare or a mission to save. And in my case, they saved me. By the way, I'm calling. I'm Dave from calling from Hawaii. And as a child, I was raised in Japan as a missionary kid, and we lived about a quarter mile from the railroad tracks. And it's back then it's those locomotives are huge, a hundred feet long.
+You know, they talk about ghosts. I got a belief that they're on a mission to either scare or a mission to save. And in my case, they saved me. By the way, I'm calling. I'm Dave from calling from Hawaii. And as a child, I was raised in Japan as a missionary kid, and we lived about a quarter mile from the railroad tracks. And it's back then it's those locomotives are huge, 100 feet long.
 
 [02:15:57] Art Bell:  
 What what what part of Japan were you in?

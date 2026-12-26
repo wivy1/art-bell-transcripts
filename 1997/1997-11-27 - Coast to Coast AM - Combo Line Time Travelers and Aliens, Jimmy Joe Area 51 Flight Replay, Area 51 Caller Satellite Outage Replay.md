@@ -250,7 +250,7 @@ Oh, with your kid?
 Yeah.
 
 [00:22:18] Art Bell:  
-All right. Way out in the middle of nowhere with a, and you've got twelve dogs, a dog sled.
+All right. Way out in the middle of nowhere with a, and you've got 12 dogs, a dog sled.
 
 [00:22:24] Caller 2 (Jessie):  
 Yeah. Siberian Huskies.
@@ -271,7 +271,7 @@ You know what? I used to think I had the ugliest dog in the world, but you win. 
 Now that's it. You're about to get blown off my line. Only I can call her ugly. Anyway, I thought it was very interesting that you would live out there by yourself in such country. Why would? Why would you choose to do that? I mean, what is the psychology? Why do you love it?
 
 [00:22:55] Caller 2 (Jessie):  
-Because it's quiet and it's clean, and I don't have to worry about anybody hassling my kids, and I can have my dogs. I can try having twelve dogs and living in town. Can't do it.
+Because it's quiet and it's clean, and I don't have to worry about anybody hassling my kids, and I can have my dogs. I can try having 12 dogs and living in town. Can't do it.
 
 [00:23:06] Art Bell:  
 Can't do it, huh?

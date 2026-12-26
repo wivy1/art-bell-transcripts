@@ -810,7 +810,7 @@ Yeah, but aren't a lot of these impulses- let's take the 10 loaves of bread.
 Uh huh.
 
 [01:30:55] Art Bell:  
-Aren't they much more basic than frontal lobe considerations? In other words, our reptilian portion of- the reptilian portion of our brain is what considers the ten loaves of bread. Is it not?
+Aren't they much more basic than frontal lobe considerations? In other words, our reptilian portion of- the reptilian portion of our brain is what considers the 10 loaves of bread. Is it not?
 
 [01:31:09] Matthew Alper:  
 Well, in times of normal fight or flight circumstance, we're not in recession. There's a balance of community of population growth where we usually keep a pace where there's the right number of loaves for the right number of people.

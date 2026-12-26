@@ -1104,7 +1104,7 @@ Otherwise, why would they invite us to come and tell them what we found?
 West of the Rockies, you're on the air with Richard C. Hoagland.
 
 [01:53:53] Caller 6 (Evelyn):  
-Oh, hello, Art Bell. This is Evelyn from Durham, with proud owner of twenty cats.
+Oh, hello, Art Bell. This is Evelyn from Durham, with proud owner of 20 cats.
 
 [01:53:58] Art Bell:  
 Durham, North Carolina.

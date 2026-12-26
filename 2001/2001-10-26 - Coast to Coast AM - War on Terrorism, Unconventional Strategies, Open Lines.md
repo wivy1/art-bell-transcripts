@@ -2506,7 +2506,7 @@ Right, and so that would drive them over the border, and that's where you set up
 And how would you get rid of it though? After you were done,
 
 [02:01:15] Caller 35 (Tom):  
-It will wash out. But the thing is that for about three or four years, and I'm not talking about one. I'm talking about you know, put down three or four hundred of these bunker busters, send them down a thousand feet into the ground.
+It will wash out. But the thing is that for about three or four years, and I'm not talking about one. I'm talking about you know, put down three or four hundred of these bunker busters, send them down 1,000 feet into the ground.
 
 [02:01:29] Art Bell:  
 Maybe if we took my last caller's idea about Tang and simply turned all of their water, including their well water, into Tang, they would throw up their hands and run out.

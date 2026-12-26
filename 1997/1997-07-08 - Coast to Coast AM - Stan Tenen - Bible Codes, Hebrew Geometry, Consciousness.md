@@ -50,7 +50,7 @@ That's right. That's right. And there's absolutely every reason to believe that 
 All right. When you look at the original text, how do you find these codes?
 
 [00:11:06] Stan Tenen:  
-Well, it's really, really quite simple. First, let's describe the statistical codes that have been reported on in Michael Drosnin's book and the statistics. They're very simple. What the statisticians did is they asked the computer search for a wide range of possible so-called equal interval letter skip patterns. They would count through, say, ten letters,
+Well, it's really, really quite simple. First, let's describe the statistical codes that have been reported on in Michael Drosnin's book and the statistics. They're very simple. What the statisticians did is they asked the computer search for a wide range of possible so-called equal interval letter skip patterns. They would count through, say, 10 letters,
 
 [00:11:28] Art Bell:  
 Yes,

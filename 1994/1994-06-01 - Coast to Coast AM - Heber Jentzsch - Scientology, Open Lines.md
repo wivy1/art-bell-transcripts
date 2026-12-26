@@ -140,7 +140,7 @@ And it's you know it's a it's regimen. It's not something easily or simply given
 I'm sure there is. How big is Scientology? Will you tell how many members you have?
 
 [00:15:13] Heber Jentzsch:  
-We now have over eight million members internationally. We are located in 102 countries. We now have some 1,500 organizations internationally. Scientology and its books and works have been translated into over 40 different languages, and you know, Scientology has been growing tremendously in Europe. The Dianetics books are very popular in Russia right now, and Germany, of all places, where we have probably the greatest amount of problems dealing with the old neo-fascism problems over there. At the same time, Scientology is growing very strongly in that country.
+We now have over 8 million members internationally. We are located in 102 countries. We now have some 1,500 organizations internationally. Scientology and its books and works have been translated into over 40 different languages, and you know, Scientology has been growing tremendously in Europe. The Dianetics books are very popular in Russia right now, and Germany, of all places, where we have probably the greatest amount of problems dealing with the old neo-fascism problems over there. At the same time, Scientology is growing very strongly in that country.
 
 [00:15:53] Art Bell:  
 I could imagine Scientology would grow very quickly indeed in Russia. It's very troubled right now. There have not been a lot of traditional religions there, and so it just would thrive. It would make sense that it would thrive in Russia.
@@ -257,7 +257,7 @@ That's right.
 I think that's insane. I think that the problem is that look at how many thousands of deaths are created by alcoholism in America, and for them to say, " Well, let's just give people drugs now and go full blast with that. What they're saying is, so let's kill a few thousand more. What the heck? You know, it works with alcohol. Well, the main add another piece to that devastation,
 
 [00:30:53] Art Bell:  
-Right? Right, but the main argument appears to be our jails are full. We now have just short of one million people in jail in America. About 60% of them are in there on drug-related offenses. America, Reverend, is falling apart.
+Right? Right, but the main argument appears to be our jails are full. We now have just short of 1 million people in jail in America. About 60% of them are in there on drug-related offenses. America, Reverend, is falling apart.
 
 [00:31:08] Heber Jentzsch:  
 It's a very good point you bring up, Art. There are seven hundred and fifty thousand prisoners in America. By the way, the highest per capita of any place in the world. We put more people in prison than anyone else.
@@ -718,7 +718,7 @@ Well, well, God bless you, and I'll tell you that you know, in America, person h
 It it yeah, I believe that you guys can believe what you want, but why take everybody's money? Why not preach it, but then let them have what they have?
 
 [01:11:47] Heber Jentzsch:  
-Well, let me just say this. I mean, first of all, there are eight million members, and we've done some studies, which is information shows on What Is Scientology that people tend to make more money in Scientology. You giving me an unnamed person an unnamed case, I'm not sure what that situation is about or whether it exists or not. But people do become more capable in Scientology, and they tend to earn more money.
+Well, let me just say this. I mean, first of all, there are 8 million members, and we've done some studies, which is information shows on What Is Scientology that people tend to make more money in Scientology. You giving me an unnamed person an unnamed case, I'm not sure what that situation is about or whether it exists or not. But people do become more capable in Scientology, and they tend to earn more money.
 
 The other thing is, I think it's kind of like Tom Snyder once said to me. He said, " You know, it's interesting." He said, " The people who complain about contributions to Scientology are generally not in Scientology."
 

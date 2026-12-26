@@ -947,7 +947,7 @@ Yeah, that's where it came from. Thank you very much. First-time caller line, yo
 Yeah, Mr. Bell. Yes. And Mr. Davenport, I'd like to ask you a question. With all your expertise, why isn't it that any of these alien supposives show up in the metropolitan areas and whatnot? It always seems to be in these remote areas.
 
 [01:15:07] Art Bell:  
-Well, Phoenix, sir, is that metropolitan enough for you? Well, that's two million people, nearly or over now, I guess. Two million people. That's pretty urban.
+Well, Phoenix, sir, is that metropolitan enough for you? Well, that's 2 million people, nearly or over now, I guess. 2 million people. That's pretty urban.
 
 [01:15:18] Caller 14:  
 Yeah, that is quite urban. What do you think is going on, Art? Do you think we're going to be under invasion, or will we stir it up here?

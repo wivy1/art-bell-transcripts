@@ -548,7 +548,7 @@ Well, this is again incredibly controversial, and I've seen studies where they a
 Yes,
 
 [00:26:14] Richard C. Hoagland:  
-There was another astronaut who died of cancer, and I just remember when I went to get a cup of coffee during the break, and that was Alan Shepard. So you've got twelve guys that actually go down to the lunar surface. Two of those guys, you know, of the eighteen that went into lunar orbit.
+There was another astronaut who died of cancer, and I just remember when I went to get a cup of coffee during the break, and that was Alan Shepard. So you've got 12 guys that actually go down to the lunar surface. Two of those guys, you know, of the eighteen that went into lunar orbit.
 
 [00:26:29] Art Bell:  
 But Richard, the show- I hear you, I hear you. But the show made exactly the opposite point, saying that there were no overt problems at all.

@@ -178,10 +178,10 @@ Yeah, but that's what you did.
 That's what you did. That's what you did. You you did terrorism. You did terrorism.
 
 [00:13:11] The Amazing Kreskin:  
-Well, but I'd like to finish. I'd like to finish what happened. As I've said since Monday, from a quarter of ten to midnight was the time spectrum of this whole phenomena. At eleven o' at eleven o' three, as the crews were packing. Now, the suggestion I planted in the minds of the forty-one people was basically something of a green light type effect. Although some people were crying because they felt noise and vibrations and so forth, but that's a very subjective phenomena.
+Well, but I'd like to finish. I'd like to finish what happened. As I've said since Monday, from a quarter of ten to midnight was the time spectrum of this whole phenomena. At eleven o' at eleven o' three, as the crews were packing. Now, the suggestion I planted in the minds of the 41 people was basically something of a green light type effect. Although some people were crying because they felt noise and vibrations and so forth, but that's a very subjective phenomena.
 
 [00:13:43] Art Bell:  
-Forty-one people.
+41 people.
 
 [00:13:45] The Amazing Kreskin:  
 Forty-one because of the nine, the nine college students that ran into the distance and came back to the casino.
@@ -1889,7 +1889,7 @@ And it is actually me in the back room.
 You know, you got that one right on the money. I'm Art Bell, and this is Coast.
 
 [02:01:35] Art Bell:  
-Where the evil winds are forecast to blow later in the kingdom of Nye. They're going to tell us we're going to have sixty mile an hour gusts. Should be an interesting Saturday. We'll get back to our caller in a moment. Well, all right. It was a long wait, but you're back on the air again, sir. And I think you left off by saying I sound like one guy in one back room having fun, right?
+Where the evil winds are forecast to blow later in the kingdom of Nye. They're going to tell us we're going to have 60 mile an hour gusts. Should be an interesting Saturday. We'll get back to our caller in a moment. Well, all right. It was a long wait, but you're back on the air again, sir. And I think you left off by saying I sound like one guy in one back room having fun, right?
 
 [02:02:12] Caller 17:  
 Yeah, that's right, yeah.

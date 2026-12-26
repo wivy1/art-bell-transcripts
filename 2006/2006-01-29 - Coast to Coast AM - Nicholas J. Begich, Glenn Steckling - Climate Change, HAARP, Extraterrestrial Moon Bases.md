@@ -383,7 +383,7 @@ Well, it would depend as well. First of all, let's take a look at some of the ev
 Okay.
 
 [00:42:54] Glenn Steckling:  
-And over a period of time, forty members with a with their telescopes were looking at various geometrically shaped light patterns, confirmed sightings, fifty mile long opaque objects, great wide domes, long bridge like structures, and in 1958, the Russian scientists saw as well huge oval glowing objects that were unexplained. And this is just one of tens of thousands of reports. I have another document here in front of me that came from NASA. In fact, it's a chronological listings of lunar events. This was put out in 1966 at Goddard Space Flight Center.
+And over a period of time, 40 members with a with their telescopes were looking at various geometrically shaped light patterns, confirmed sightings, fifty mile long opaque objects, great wide domes, long bridge like structures, and in 1958, the Russian scientists saw as well huge oval glowing objects that were unexplained. And this is just one of tens of thousands of reports. I have another document here in front of me that came from NASA. In fact, it's a chronological listings of lunar events. This was put out in 1966 at Goddard Space Flight Center.
 
 [00:43:38] Art Bell:  
 Yes.
@@ -1173,7 +1173,7 @@ All right. Well, in a moment, you'll have a chance to do exactly that. I am not 
 I believe absolutely so. I mean, on good seeing conditions, with a 12 and a half inch reflector, or a machine that's even a little bit larger, or depending on the model refractor that you have, watching the moon and recording it. I have a very good friend in Phoenix, a gentleman by the name of Allen. He was a witness to one of these UFOs touching down on the Adamski property, and he may be one of your callers. But he has a very sophisticated telescope system that's hooked up through video through the television, and he watches and photographs it quite diligently. And he has some extremely interesting.
 
 [01:57:17] Art Bell:  
-Well, if guys with twelve-inch telescopes can do it, then what about the University of Hawaii, where they have a telescope that'll knock your socks right off? I mean, it would eat that twelve-incher and not even burp.
+Well, if guys with 12-inch telescopes can do it, then what about the University of Hawaii, where they have a telescope that'll knock your socks right off? I mean, it would eat that twelve-incher and not even burp.
 
 [01:57:29] Glenn Steckling:  
 Actually, I was a guest in Maui up there to the Air Force Observatory many years ago, and I had to obtain a security and DoD clearance for that. And you would be amazed at the photographs they have.

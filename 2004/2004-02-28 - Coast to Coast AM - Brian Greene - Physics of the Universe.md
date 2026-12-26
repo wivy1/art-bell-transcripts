@@ -660,7 +660,7 @@ So it would really seem like an ordinary year had passed for you.
 To me.
 
 [00:54:33] Brian Greene:  
-That's right. So let's say you can read ten books a year. You'll have read ten books.
+That's right. So let's say you can read ten books a year. You'll have read 10 books.
 
 [00:54:37] Art Bell:  
 Right. Right.

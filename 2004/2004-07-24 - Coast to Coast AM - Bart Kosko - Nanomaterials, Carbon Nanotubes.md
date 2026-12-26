@@ -1655,7 +1655,7 @@ Great show. And do you mind if I just ask the professor a question that doesn't 
 No, not at all, Professor.
 
 [02:46:42] Caller 14 (John):  
-About the nanotechnology and its possible effects on soft body armor. We're issued. I'm a police officer. We're issued threat level two armor, which will purportedly stop up to a 9-millimeter full metal jacket. Now, I wear a trauma plate as well to cover my great vessels in case a rifle round or something comes in. Do you think nanotechnology is going to add a lot of weight? And I'll tell you why. Because even up here, a lot of people may not understand it, but it can get up to a hundred degrees in the shade and be very humid. And body armor is quite heavy.
+About the nanotechnology and its possible effects on soft body armor. We're issued. I'm a police officer. We're issued threat level two armor, which will purportedly stop up to a 9-millimeter full metal jacket. Now, I wear a trauma plate as well to cover my great vessels in case a rifle round or something comes in. Do you think nanotechnology is going to add a lot of weight? And I'll tell you why. Because even up here, a lot of people may not understand it, but it can get up to 100 degrees in the shade and be very humid. And body armor is quite heavy.
 
 [02:47:13] Bart Kosko:  
 That's a good question, and the usual answer is it will add some weight, but hopefully not a prohibitive amount of weight.

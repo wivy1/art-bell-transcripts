@@ -292,7 +292,7 @@ Some people have described that described me as that, but I have to mention that
 Well, you've had a lot of students. Do you, without naming any, because I wouldn't want you to, are any of them out there doing this kind of work?
 
 [00:34:27] Edward A. Dames:  
-Yes, they're out there doing the work. Most I I just trained a team of about ten Germans, extremely good remote viewers, and they're putting together their own team.
+Yes, they're out there doing the work. Most I I just trained a team of about 10 Germans, extremely good remote viewers, and they're putting together their own team.
 
 [00:34:36] Art Bell:  
 Suppose again, I was on the Bob Dole campaign, and I came in, laid cash on the table, and said, "All right, I understand you can't do it. Give me some names."

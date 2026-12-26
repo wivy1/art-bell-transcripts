@@ -2376,7 +2376,7 @@ And instantly made me think about that other night that I called in when you had
 Oh, she definitely was. Yes.
 
 [01:58:32] Caller 30 (Quake Guy):  
-And the whole concept of souls being special and how souls are rare made me start to think about you know how there's seven billion people in the world, populations continuing to climb, and just more and more youth these days. And I say youth,
+And the whole concept of souls being special and how souls are rare made me start to think about you know how there's 7 billion people in the world, populations continuing to climb, and just more and more youth these days. And I say youth,
 
 [01:58:50] Art Bell:  
 Maybe it's actually sir. Maybe it's cheapening souls. The fact that there are seven billion almost doesn't that somewhat cheapen the whole thing?

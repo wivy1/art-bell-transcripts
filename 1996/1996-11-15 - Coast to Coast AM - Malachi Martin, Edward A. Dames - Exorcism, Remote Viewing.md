@@ -1886,7 +1886,7 @@ Well, I'll tell you. Here's the point that what Lucy did say and has said more t
 Sure,
 
 [02:25:20] Malachi Martin:  
-That that hasn't even started. True enough, since the disappearance of the USSR and the rise of Russia as a separate nation with the other former nations in what they call the the the CIS, the the Confederation of Independent States, the the the the four thousand churches have been opened, reopened. They were closed by the Bolsheviks.
+That that hasn't even started. True enough, since the disappearance of the USSR and the rise of Russia as a separate nation with the other former nations in what they call the the the CIS, the the Confederation of Independent States, the the the the 4,000 churches have been opened, reopened. They were closed by the Bolsheviks.
 
 [02:25:44] Caller 5:  
 Yeah.

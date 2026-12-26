@@ -548,7 +548,7 @@ You're welcome.
 That's how all this began. I wonder if it's possible to start by actually having you describe what a virus is. I mean, most people know virus causes a cold, virus causes the flu, and what's a virus?
 
 [00:42:15] Gary C. Ridenour:  
-Well, actually, there are about 80 families of viruses, and twenty families of the virus family infect human beings, and they're classified as viral A, B, and C. A is the bad one. B is a little bit, and not so bad. C has never infected humans. They're about. You could probably line up thirty million viruses to one inch, that's really how small they are. They're about a hundred nanometers in diameter, which is a millionth of a millimeter. And they're they come in rods and crystals and helices and polyhedrons and filaments and spears. And the spherical one is the most common for human beings. The problem is is that they're very very special because they're very small. They may be considered the most advanced parasite in the world because they have no locomotion, they have no metabolism, they do not have to go out and find food. The only thing they do is infect and replicate and go out and infect and replicate again. So it's basically they're the ideal parasite.
+Well, actually, there are about 80 families of viruses, and twenty families of the virus family infect human beings, and they're classified as viral A, B, and C. A is the bad one. B is a little bit, and not so bad. C has never infected humans. They're about. You could probably line up thirty million viruses to one inch, that's really how small they are. They're about 100 nanometers in diameter, which is a millionth of a millimeter. And they're they come in rods and crystals and helices and polyhedrons and filaments and spears. And the spherical one is the most common for human beings. The problem is is that they're very very special because they're very small. They may be considered the most advanced parasite in the world because they have no locomotion, they have no metabolism, they do not have to go out and find food. The only thing they do is infect and replicate and go out and infect and replicate again. So it's basically they're the ideal parasite.
 
 [00:43:30] Art Bell:  
 Okay, we've got this horrible thing in front of us. I'll tell you what. Before I even get to that, is there a difference that you can describe between, say, the common flu, the rhinovirus, and this horrid virus we're going to talk about tonight? Is there a difference that one could actually talk about?
@@ -1313,7 +1313,7 @@ That's certainly frightening.
 It is the it's you know it's just amazing that it's coming back again, and the you know the death tolls for 1918, for example, India lost 16 million people in one year,
 
 [01:52:31] Art Bell:  
-Sixteen million people in one year.
+16 million people in one year.
 
 [01:52:32] Gary C. Ridenour:  
 One year, because what their problem was that the doctors that they had were British trained. They were all at the front in the war. Our problem here is is that let's say you're in New York City and you've lost power because of the flu and you've got rioting. You have to get on the telephone and call up Afghanistan and say, "Can I have the New York National Guard back, please?" Because all of our guard and everybody's over, you know, out of the country.

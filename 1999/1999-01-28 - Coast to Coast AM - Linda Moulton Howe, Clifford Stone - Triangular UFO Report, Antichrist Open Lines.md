@@ -895,7 +895,7 @@ Okay, now imagine you wake up.
 That'd be hell.
 
 [01:15:05] Caller 4:  
-Wait, you wake up, and you look around, and there's six billion people standing one foot from each other.
+Wait, you wake up, and you look around, and there's 6 billion people standing one foot from each other.
 
 [01:15:13] Art Bell:  
 That's hell.

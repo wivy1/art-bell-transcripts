@@ -47,7 +47,7 @@ Yes. Yes.
 And it's this little pebble, and there's these huge. There's this huge ray that dissects, that covers it. And they say that it's a solar ray, and looking at that photo, I think of the sun as like a parent, and we're like this little garden that it's children, you know, cultivating.
 
 [00:23:11] Art Bell:  
-Yes, yes, indeed. But like any garden, there can be an overnight freeze. What am I laughing about? There can be an overnight change in your garden. It's all the weather, and the weather is also controlled by the sun. Increasing evidence, so the sun controls everything. He mentioned seeing the Earth from four million miles out, little dot, right? To put it in perspective, as you traveled in space, the Earth would disappear very, very quickly. We are an insignificant, barely viewable speck from any serious space distance at all. There's much bigger, brighter stuff going on out there than ourselves. Also, something you might keep in mind. Wildcard line, you're on the air. Good morning.
+Yes, yes, indeed. But like any garden, there can be an overnight freeze. What am I laughing about? There can be an overnight change in your garden. It's all the weather, and the weather is also controlled by the sun. Increasing evidence, so the sun controls everything. He mentioned seeing the Earth from 4 million miles out, little dot, right? To put it in perspective, as you traveled in space, the Earth would disappear very, very quickly. We are an insignificant, barely viewable speck from any serious space distance at all. There's much bigger, brighter stuff going on out there than ourselves. Also, something you might keep in mind. Wildcard line, you're on the air. Good morning.
 
 [00:24:03] Caller 2 (John):  
 Yes, good evening, Art. This is John in Scottsdale. Welcome back, my friend, to the show that must never end.
@@ -1388,7 +1388,7 @@ No, no, no. I'm saying that everybody's thinking that this area off of Cuba sank
 Well, but there are some things we know about. I mean, the ice age, for example, we know that the change there, right, Linda?
 
 [02:22:14] Linda Moulton Howe:  
-Yes, and it was an average of a hundred feet down lower than it is now. But there were parts of the Earth that were 400 feet exposed land compared to today.
+Yes, and it was an average of 100 feet down lower than it is now. But there were parts of the Earth that were 400 feet exposed land compared to today.
 
 [02:22:25] Art Bell:  
 But that was the most we know of.

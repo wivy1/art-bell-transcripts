@@ -491,7 +491,7 @@ Another thing I don't understand, and I've struggled to understand, and I've don
 [00:49:13] Michael H. Brown:  
 So many people, of course, you know. So as you know, millions of people have had these experiences, and I want to start out by saying that I, you know, as I hope I have an open mind in some regards, and I, and I, I don't, I don't discount the possibility that a small percentage of these are extraterrestrial, but I'll - but I'll say that I've seen tremendous indication that it's more of a spiritual phenomenon than a physical phenomenon. In other words, something something from another dimension as opposed to another planet.
 
-And we have to once again, we have to be careful of the dark side. We're told in the Bible that Satan will send lying wonders in the air. Wonders in the air, we're warned about biblically as well as through some of these Marian prophecies. And we look - I think that there was one study that indicates as many as eight million Americans are claiming sometime in their lives to have been abducted by UFOs.
+And we have to once again, we have to be careful of the dark side. We're told in the Bible that Satan will send lying wonders in the air. Wonders in the air, we're warned about biblically as well as through some of these Marian prophecies. And we look - I think that there was one study that indicates as many as 8 million Americans are claiming sometime in their lives to have been abducted by UFOs.
 
 [00:50:15] Art Bell:  
 That's right. That's right.
@@ -549,13 +549,13 @@ Yeah, I mean, I think that can happen. I think that anyone from any perspective 
 For example, if extraterrestrials, or what what some would think as extraterrestrials were actually to ever land, and the door opens up, and the little green or gray guys, whatever they are, walk out, I am convinced that enough Christians in this country would be absolutely convinced they were devils, that they'd be filled full of lead and they'd never make it to the bottom of the ramp.
 
 [00:55:02] Michael H. Brown:  
-Well, that might be. Again, my - I think I said that I don't discount the possibility of life on other planets. Matter of fact, it seems to me nearly absurd that Earth would be the only inhabited planet. But I hasten to add that when you have eight million people claiming these experiences, that -
+Well, that might be. Again, my - I think I said that I don't discount the possibility of life on other planets. Matter of fact, it seems to me nearly absurd that Earth would be the only inhabited planet. But I hasten to add that when you have 8 million people claiming these experiences, that -
 
 [00:55:25] Art Bell:  
 Something's happening.
 
 [00:55:27] Michael H. Brown:  
-Something's happening, but I don't think it's from outer space because I think that there would be, if it was extraterrestrial, and it affected eight million people, we would have seen a lot more of it. In other words, we would have had a lot more physical evidence.
+Something's happening, but I don't think it's from outer space because I think that there would be, if it was extraterrestrial, and it affected 8 million people, we would have seen a lot more of it. In other words, we would have had a lot more physical evidence.
 
 [00:55:41] Art Bell:  
 There are many people predicting that there will be many beings, many craft, and many people talk about 1995, believe it or not, and the years between now and the year 2000 as having - I'm sure you've heard these rumors.

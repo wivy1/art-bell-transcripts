@@ -1174,7 +1174,7 @@ On.
 Okay. What's
 
 [01:21:21] Caller 11 (Tom):  
-Really amazing is there are times that you could smell. He would wear the grease in his hair is more like a Vaseline, and it's just her and I in the house now. It's a very large home, three thousand square feet. Just
+Really amazing is there are times that you could smell. He would wear the grease in his hair is more like a Vaseline, and it's just her and I in the house now. It's a very large home, 3,000 square feet. Just
 
 [01:21:38] Art Bell:  
 Her and I. You can also smell it,

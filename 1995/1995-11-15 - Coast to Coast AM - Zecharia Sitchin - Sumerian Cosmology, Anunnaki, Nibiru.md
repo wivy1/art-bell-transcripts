@@ -37,7 +37,7 @@ Yes.
 [00:03:37] Zecharia Sitchin:  
 Because to that planet and whoever might be on it, one orbit is just one year, and that explains such other problems as the so-called immortality of the gods from Greek mythology, etc.
 
-So that planet became a member, and according to the Sumerians, the twelfth member of the solar system because they counted the sun. They said this is the family of the sun. They included the moon as a member in its own right for reasons that are given in those ancient texts. And ten planets, the nine we know about, and one more, the twelfth member. So, from our astronomical viewpoint, it would be the tenth planet. It is the planet which is the twelfth member.
+So that planet became a member, and according to the Sumerians, the twelfth member of the solar system because they counted the sun. They said this is the family of the sun. They included the moon as a member in its own right for reasons that are given in those ancient texts. And 10 planets, the nine we know about, and one more, the twelfth member. So, from our astronomical viewpoint, it would be the tenth planet. It is the planet which is the twelfth member.
 
 So the publisher of my first book, and by the way, it was 20 years ago, condensed this title, 'the planet which is the twelfth member,' and made it *The 12th Planet*. So this is the story of the twelfth planet, and it goes back to the very beginnings of our own solar system of the Earth and the heavens as we know them. And this is really the source of the biblical tale and the beginning of the book of Genesis.
 

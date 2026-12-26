@@ -272,7 +272,7 @@ And the political class in the European Union is not there, if it ever was.
 Well, it may be nudged a bit tonight.
 
 [00:37:25] John Batchelor:  
-Anglo American is the leader of Europe's banks and the leader of Europe's future, and Angela Merkel, her government has ruled that they will accept one million refugees fleeing Mesopotamia.
+Anglo American is the leader of Europe's banks and the leader of Europe's future, and Angela Merkel, her government has ruled that they will accept 1 million refugees fleeing Mesopotamia.
 
 [00:37:44] Art Bell:  
 That

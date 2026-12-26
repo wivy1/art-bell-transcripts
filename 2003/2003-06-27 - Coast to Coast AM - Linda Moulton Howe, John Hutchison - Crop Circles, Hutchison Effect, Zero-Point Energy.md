@@ -1168,7 +1168,7 @@ Straight out of the ether. The old days that the old timers seem to know and hav
 But coming from nowhere, you're really saying coming from nowhere. Yeah,
 
 [01:30:02] John Hutchison:  
-It's like when I did an experiment with a fifty-foot length of wire that ran right to a tree, and you put a copper tack into the tree and hold the wire there because actually you got the sky wave and the ground waves and that kind of neat stuff.
+It's like when I did an experiment with a 50-foot length of wire that ran right to a tree, and you put a copper tack into the tree and hold the wire there because actually you got the sky wave and the ground waves and that kind of neat stuff.
 
 [01:30:18] Art Bell:  
 Yes,

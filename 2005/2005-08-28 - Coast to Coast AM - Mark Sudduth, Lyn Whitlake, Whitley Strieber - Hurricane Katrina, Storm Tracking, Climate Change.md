@@ -251,7 +251,7 @@ That's right. This is the most crucial time coming up from New Orleans, the next
 What would that so far? Okay, Mark. What would that mean for New Orleans if it continued and stayed on the track it's on right now? What should they? What would they expect in New Orleans?
 
 [00:28:04] Mark Sudduth:  
-They would expect winds in excess of a hundred miles per hour sustained for a long time, several hours. Driving rain. They will hear things breaking. The power will go out. There will be this enormous power flashes around. It'll look very much like some of those deadly lasers in the War of the Worlds movie, and the sound is very similar to that. Thankfully, though, we're not being attacked by aliens. Although people are going to think that it is unearthly because it is an incredible experience to go through the core of a major hurricane, much less a Category Five hurricane, the worst of them all.
+They would expect winds in excess of 100 miles per hour sustained for a long time, several hours. Driving rain. They will hear things breaking. The power will go out. There will be this enormous power flashes around. It'll look very much like some of those deadly lasers in the War of the Worlds movie, and the sound is very similar to that. Thankfully, though, we're not being attacked by aliens. Although people are going to think that it is unearthly because it is an incredible experience to go through the core of a major hurricane, much less a Category Five hurricane, the worst of them all.
 
 [00:28:44] Art Bell:  
 All right. Also, before hitting land, many times hurricanes either do a quick strengthening or a quick weakening. Sometimes that happens. Are you seeing any of that?

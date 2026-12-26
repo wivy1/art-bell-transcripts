@@ -327,7 +327,7 @@ Well, you'd get a lot of publicity.
 Yeah, you sure would.
 
 [00:29:57] Peter Gersten:  
-You know, you would get an acknowledgement that the object exists at least, but you know, basically the agency has done it in the past, and they're still you know the CIA still withholding the fifty-seven documents after what twenty-something years.
+You know, you would get an acknowledgement that the object exists at least, but you know, basically the agency has done it in the past, and they're still you know the CIA still withholding the 57 documents after what twenty-something years.
 
 [00:30:12] Art Bell:  
 Yeah, I noticed also the president just the other day, without referring to Area 51 by name, said the military facility or secret facility near Groom Lake, and he signed another document holding that as secret.

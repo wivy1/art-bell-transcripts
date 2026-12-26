@@ -83,7 +83,7 @@ Actually, not so much that I mentioned it, but we had a string of callers who be
 Well, just go out and look at the full moon now. It's sure a hell of a lot brighter than it was in the '60s, '70s, and '80s. I mean, that's one thing a lot of people are noticing when they're out of the city. The full moons they comment, you know, hey, look at the full moon. It's brighter. So we got some solar energy that's coming down. Wouldn't you think that this also adds a boost to whatever we decide we want to believe or focus on? It sort of gives us that extra solar boost for either good or bad.
 
 [00:28:21] Art Bell:  
-Oh, gee, I don't know. I worry more that thank you. If there has been a change in solar output, which is measured frequently, by the way, the satellite that measures that about a million miles out is having some difficulty right now. As a result, I believe of the latest large flares from the sun, and so they've got what they describe as a voltage problem. And so, one of the sites where you would normally see the sun from a satellite out there, it's simply not available right now. First-time caller line, you are on the air. Hello.
+Oh, gee, I don't know. I worry more that thank you. If there has been a change in solar output, which is measured frequently, by the way, the satellite that measures that about 1 million miles out is having some difficulty right now. As a result, I believe of the latest large flares from the sun, and so they've got what they describe as a voltage problem. And so, one of the sites where you would normally see the sun from a satellite out there, it's simply not available right now. First-time caller line, you are on the air. Hello.
 
 [00:28:57] Caller 4 (Rob):  
 Hi, Art. This is Rob in Kansas City.

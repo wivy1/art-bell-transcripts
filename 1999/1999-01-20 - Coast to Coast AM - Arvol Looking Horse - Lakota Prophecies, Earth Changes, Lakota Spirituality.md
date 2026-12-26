@@ -1924,7 +1924,7 @@ I think it's an absolute fact. It's validated. It's documented journals. These m
 I understand that. But that is why I am so concerned about our present path, because most of the actions of today and I'm afraid tomorrow, are in the negative column, and it better be true that a few people, concentrating on something good, can have a lot more power than what I see going on right now spiritually in the world. Otherwise, as I told an earlier caller, we're toast.
 
 [02:33:22] Caller 22 (Amadeus):  
-Well, Art, the light of one small candle casts away much darkness, and when the light of the sun comes up, there's no room for the darkness. It catches and dispels the darkness, and it's completely true that ten people of powerful force, or even one individual of extreme powerful force, can override a million negative forces. I truly believe that. To me, it's factual. Well, I wanted to ask you one question before you cut me off.
+Well, Art, the light of one small candle casts away much darkness, and when the light of the sun comes up, there's no room for the darkness. It catches and dispels the darkness, and it's completely true that 10 people of powerful force, or even one individual of extreme powerful force, can override a million negative forces. I truly believe that. To me, it's factual. Well, I wanted to ask you one question before you cut me off.
 
 [02:33:51] Art Bell:  
 Yeah.

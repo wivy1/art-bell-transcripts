@@ -236,7 +236,7 @@ Well, let me give an interesting contrast here. I grew up in a house in Detroit 
 Oh yes, of course.
 
 [00:24:17] Phil Cousineau:  
-Well, somebody must out there because I think it ranks right behind the Bible as the biggest selling book or book series of books in all of history. Something like eighty million copies.
+Well, somebody must out there because I think it ranks right behind the Bible as the biggest selling book or book series of books in all of history. Something like 80 million copies.
 
 [00:24:27] Art Bell:  
 Really.

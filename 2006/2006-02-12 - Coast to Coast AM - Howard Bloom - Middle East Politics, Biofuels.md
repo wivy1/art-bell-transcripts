@@ -1094,7 +1094,7 @@ Right. Well, it's. I think it's a good idea because Mecca and Medina are very, v
 War mongering.
 
 [01:17:42] Howard Bloom:  
-That's exactly it. Now, if we had taken on Germany and Japan in 1936, we would have saved forty million lives because Germany at that point wasn't strong enough to stand up to us because of our newspapers, because of people who claimed that FDR was a war monger, they gave the Germans an extra three years in which to arm themselves, and the result was forty million deaths. So who are the war mongers?
+That's exactly it. Now, if we had taken on Germany and Japan in 1936, we would have saved forty million lives because Germany at that point wasn't strong enough to stand up to us because of our newspapers, because of people who claimed that FDR was a war monger, they gave the Germans an extra three years in which to arm themselves, and the result was 40 million deaths. So who are the war mongers?
 
 [01:18:13] Art Bell:  
 Well, there was a time when America never hit back until we were hit, even if we had to make it up, you know.
@@ -1472,7 +1472,7 @@ Right. So they were kind enough to make me a part of their group about four mont
 Yes, I know.
 
 [01:39:48] Howard Bloom:  
-And there are five million cars capable of operating on biofuels on the road in America today,
+And there are 5 million cars capable of operating on biofuels on the road in America today,
 
 [01:39:54] Art Bell:  
 As opposed to how many otherwise?

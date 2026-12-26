@@ -839,7 +839,7 @@ Well, yeah, but it talks about one third of all all these things happening, righ
 No, one third of mankind will die. One third of the waters. One third of everything. So I don't think it's as bad as they think, as far as nine out of ten.
 
 [01:08:10] Art Bell:  
-You got to admit, though, even a third, that would be Real serious. I mean, there's six billion people on the planet right now, so that would mean what? Two billion people would die. Two billion people, even if it's just as you say.
+You got to admit, though, even a third, that would be Real serious. I mean, there's 6 billion people on the planet right now, so that would mean what? 2 billion people would die. 2 billion people, even if it's just as you say.
 
 [01:08:27] Caller 12:  
 Correct. What I would do, I think, the whole purpose that we're here for, is if you have children that you want to protect and you want to take care of them.

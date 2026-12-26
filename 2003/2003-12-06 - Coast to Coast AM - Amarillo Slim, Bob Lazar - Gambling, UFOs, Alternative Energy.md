@@ -620,7 +620,7 @@ So I scolded him and had him pick my stuff up and it to me, and I said, " Well, 
 We're almost out of time here, y'all.
 
 [00:41:46] Amarillo Slim:  
-All right, let me tell you. So anyway, we called thirty cabs, and I paid off the last seventeen drivers because the thirteenth driver had the same birthday as number nine.
+All right, let me tell you. So anyway, we called thirty cabs, and I paid off the last 17 drivers because the thirteenth driver had the same birthday as number nine.
 
 [00:41:57] Art Bell:  
 In your gambling life, Amarillo, Lazar. How much money? Just guessing. How much money do you think you bet, one way or the other, win and lose and all together? How much money passed through your hands in bets?
@@ -752,7 +752,7 @@ While we were out of the area, or while I was actually working there in the area
 Well, yeah, they're two separate things. No, I meant when you took John and others up there. What? How? Is what you saw was it convincing for those who came along with you? There was no question in their mind about what they were seeing.
 
 [00:52:09] Bob Lazar:  
-Oh no, there was no question. I mean, John hauled out his. Even though we got much closer in than you can today near the area, well, I have no idea what it's like today. But at least when I was last in Las Vegas a few years ago, you really couldn't get very far out on the road. But we drove in close to 10 miles, and you can't do that anymore. But John hauled out his Celestron ten-inch telescope, and from there it was quite a view. So, and
+Oh no, there was no question. I mean, John hauled out his. Even though we got much closer in than you can today near the area, well, I have no idea what it's like today. But at least when I was last in Las Vegas a few years ago, you really couldn't get very far out on the road. But we drove in close to 10 miles, and you can't do that anymore. But John hauled out his Celestron 10-inch telescope, and from there it was quite a view. So, and
 
 [00:52:43] Art Bell:  
 You were seeing saucers.

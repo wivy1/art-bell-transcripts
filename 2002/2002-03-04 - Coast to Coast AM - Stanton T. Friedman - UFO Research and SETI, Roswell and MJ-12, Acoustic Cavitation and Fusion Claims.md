@@ -2006,7 +2006,7 @@ Yes, I've got copies of the articles.
 Ammo dump blew up.
 
 [02:21:52] Stanton T. Friedman:  
-Well, it was seen from a hundred miles away. You got to say so.
+Well, it was seen from 100 miles away. You got to say so.
 
 [02:21:55] Art Bell:  
 You got to say something. Yeah, I suppose so.

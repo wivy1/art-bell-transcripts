@@ -977,7 +977,7 @@ Well, I went walking around. I said, "Well, maybe there's some debris around her
 Of course, good.
 
 [01:17:26] William H. Doleman:  
-About a hundred yards away from it, I found a weather balloon.
+About 100 yards away from it, I found a weather balloon.
 
 [01:17:29] Art Bell:  
 Oh, yeah. Of course, I saw that, and I saw. Well, I'll be whatever it was.

@@ -1595,7 +1595,7 @@ They would know which trash bags to take, and so the security manager thought th
 I've got you. So the answer is it's very easy.
 
 [02:12:41] John A. Nolan:  
-Yeah, and most people. I mean, if you want to know the most dangerous trash can in the company. It's the one immediately adjacent to the photocopy machine, and the principle operating there is that if the secretary goes down and makes ten copies, and nine of them come out fine, and one of them comes out somewhat skewed, and she knows that her boss isn't going to want to pass those around the table because it doesn't look as pretty as the rest of them,
+Yeah, and most people. I mean, if you want to know the most dangerous trash can in the company. It's the one immediately adjacent to the photocopy machine, and the principle operating there is that if the secretary goes down and makes 10 copies, and nine of them come out fine, and one of them comes out somewhat skewed, and she knows that her boss isn't going to want to pass those around the table because it doesn't look as pretty as the rest of them,
 
 [02:13:05] Art Bell:  
 In it goes.

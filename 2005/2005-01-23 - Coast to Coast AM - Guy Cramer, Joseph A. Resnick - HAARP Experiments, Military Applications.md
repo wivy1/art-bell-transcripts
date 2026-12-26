@@ -275,7 +275,7 @@ I got it. All right.
 The ice age survivable.
 
 [00:35:20] Art Bell:  
-I've got it. All right. So HAARP saving our butts from otherwise what would be a rough ride in a magnetic reversal. I don't know. Good, good theory actually with a sound basis behind it, but theory. I don't know, and it could be anything from that to the scientists just can do it, so they're doing it, and they're going to see what happens. These are you know some of the questions that we're going to be asking tonight. I mean, do they really know what is going to happen when they hit the ionosphere with a billion watts of power and modulated frequencies designed to actually have a sum and difference and produce a chain reaction in the ionosphere? Do we really know what that's going to do? Probably not. So is it one of those cases where the scientists are just going to go ahead and do it because they can do it and see what happens, or do we really have solid reason to believe it will do some certain specific thing? On the first-time caller line, you're on the air.
+I've got it. All right. So HAARP saving our butts from otherwise what would be a rough ride in a magnetic reversal. I don't know. Good, good theory actually with a sound basis behind it, but theory. I don't know, and it could be anything from that to the scientists just can do it, so they're doing it, and they're going to see what happens. These are you know some of the questions that we're going to be asking tonight. I mean, do they really know what is going to happen when they hit the ionosphere with 1 billion watts of power and modulated frequencies designed to actually have a sum and difference and produce a chain reaction in the ionosphere? Do we really know what that's going to do? Probably not. So is it one of those cases where the scientists are just going to go ahead and do it because they can do it and see what happens, or do we really have solid reason to believe it will do some certain specific thing? On the first-time caller line, you're on the air.
 
 [00:36:22] David Kagan:  
 Yes, Mr. Bell. This is David calling from Salton City, California. I'm a longtime fan and a past guest on your fabulously informative program. I wrote a book called Sunstroke.
@@ -368,7 +368,7 @@ Yes, sir. Possibility. I would like to say real quick that Sir Charles repeatedl
 And that it would have a heating effect of one one hundredth of a degree, I believe,
 
 [00:39:10] David Kagan:  
-Centigrade. Yes, I would just like to point out that according to the U.S. Office of Technological Assessment, a document that I still have right before me in my desk, it's titled "Solar Power Satellites." Anybody in your listening audience around the world can Google "Solar Power Satellites." Go up to an actual document that I printed out here, and it will explain that such a satellite, according to the magnitude that Sir Charles is speaking about, would induce heating of at least twenty-three milliwatts per square centimeter on the ground, which the document does state is enough to cook biological tissues and people, animals, and plants. I in no way wish to infringe on the success of the Space Island Group's solar power satellite deployment in 2012. My objective in writing Sunstroke is just to educate folks regarding some of these environmental concerns,
+Centigrade. Yes, I would just like to point out that according to the U.S. Office of Technological Assessment, a document that I still have right before me in my desk, it's titled "Solar Power Satellites." Anybody in your listening audience around the world can Google "Solar Power Satellites." Go up to an actual document that I printed out here, and it will explain that such a satellite, according to the magnitude that Sir Charles is speaking about, would induce heating of at least 23 milliwatts per square centimeter on the ground, which the document does state is enough to cook biological tissues and people, animals, and plants. I in no way wish to infringe on the success of the Space Island Group's solar power satellite deployment in 2012. My objective in writing Sunstroke is just to educate folks regarding some of these environmental concerns,
 
 [00:40:09] Art Bell:  
 Possible dangers, even.
@@ -1435,7 +1435,7 @@ There is a patent that the company actually that designed HAARP holds. That pate
 Yes.
 
 [01:42:01] Guy Cramer:  
-And HAARP itself likely has some things it can do that we're not fully aware of yet. There is a link on the website that shows what a cut a grape cut in half placed in a microwave oven of a thousand watts gives off basically ball lightning, and it'll give off maybe fifteen large pulses of ball lightning. Now, if you multiply that by three million times, you have HAARP, and we show on there that you just need a larger grape in order to produce this.
+And HAARP itself likely has some things it can do that we're not fully aware of yet. There is a link on the website that shows what a cut a grape cut in half placed in a microwave oven of 1,000 watts gives off basically ball lightning, and it'll give off maybe fifteen large pulses of ball lightning. Now, if you multiply that by three million times, you have HAARP, and we show on there that you just need a larger grape in order to produce this.
 
 [01:42:35] Art Bell:  
 God.

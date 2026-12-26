@@ -1170,7 +1170,7 @@ Oh, absolutely, yeah.
 Big time app.
 
 [01:52:58] Wil McCarthy:  
-Right now, when we build magnets, we're very very limited by the kinds of atoms that we find in nature. Again, we have only ninety two atoms on the periodic table that are stable that we can work with.
+Right now, when we build magnets, we're very very limited by the kinds of atoms that we find in nature. Again, we have only 92 atoms on the periodic table that are stable that we can work with.
 
 [01:53:12] Art Bell:  
 Right.

@@ -353,7 +353,7 @@ You be sure you get an energy saving refrigerator. You leave the car at home two
 This is the sort of thing the Canadian Prime Minister was recommending that sort of went nowhere. But I mean, Whitley's absolutely right. You take a standard 60 watt light bulb and compare it to one of these new light bulbs. And to produce 60 watts of light, you only require 18 watts of energy. Well, that's you know that's less than a quarter. That's less than a quarter of the amount of electricity we're using. On top of that, you'll notice you can put your hand on one of these new ones. The old one would take skin away. That's how much difference in heat there is. Heat is energy.
 
 [00:36:22] Whitley Strieber:  
-If you make switch out two of those bulbs in your house, just two, you save a thousand pounds of CO2 a year.
+If you make switch out two of those bulbs in your house, just two, you save 1,000 pounds of CO2 a year.
 
 [00:36:30] Art Bell:  
 Right.

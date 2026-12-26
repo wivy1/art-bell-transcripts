@@ -359,7 +359,7 @@ Well, all right. Seth Shostak, it's been quite a while for you and I. Welcome to
 Thanks, Art. It's good to be here.
 
 [00:40:19] Art Bell:  
-Yeah, it's good to have you back. It really is. I, you know, I looked, Seth, over the, I don't know what it is, twelve questions that you submitted. I guess you submitted for tonight's program,
+Yeah, it's good to have you back. It really is. I, you know, I looked, Seth, over the, I don't know what it is, 12 questions that you submitted. I guess you submitted for tonight's program,
 
 [00:40:31] Seth Shostak:  
 Well -
@@ -524,7 +524,7 @@ So with a wide angle lens, you don't have to aim very accurately, of course. But
 Seth, when it's all finished and done, how will it compare to Arecibo?
 
 [00:54:18] Seth Shostak:  
-Well, it won't be quite as sensitive as Arecibo. Arecibo is a big antenna; it's a thousand feet across. It's really a very special place. I think you've heard, by the way, that there's some danger that Arecibo will be shut down. That's another story. But in any case -
+Well, it won't be quite as sensitive as Arecibo. Arecibo is a big antenna; it's 1,000 feet across. It's really a very special place. I think you've heard, by the way, that there's some danger that Arecibo will be shut down. That's another story. But in any case -
 
 [00:54:34] Art Bell:  
 No, no, no, I had not heard.
@@ -1070,7 +1070,7 @@ Well, of course. I mean, if we're coming from the moon, you know, or as it was, 
 But even a signal from say Zeta Reticuli was Zeta Reticuli, right? Would certainly have some national security concerns.
 
 [01:36:44] Seth Shostak:  
-Well, I don't know why. Mean, that's as we said, 35 light years away. I think that's a long way. Each light year is six trillion miles. Multiply that by 35, and the facts are that just picking up the signal doesn't alert the Zeta Reticulans, right? If I pick up Art Bell in my car, I don't expect that Art Bell is going to jump into the back seat, right? Because you don't know who's tuned you in, and they don't know that we've tuned them in. So, if you want to...
+Well, I don't know why. Mean, that's as we said, 35 light years away. I think that's a long way. Each light year is 6 trillion miles. Multiply that by 35, and the facts are that just picking up the signal doesn't alert the Zeta Reticulans, right? If I pick up Art Bell in my car, I don't expect that Art Bell is going to jump into the back seat, right? Because you don't know who's tuned you in, and they don't know that we've tuned them in. So, if you want to...
 
 [01:37:13] Art Bell:  
 All of this though is based on the speed of light, right? In other words, based on the fact that they cannot travel faster than the speed of light.
@@ -1121,7 +1121,7 @@ And well, in a way, but then again, you know, so is having the BBC on the air in
 Right? Because not quite the same way. I mean, there is a big difference, isn't there, Seth, between regular radio and TV and leakage into space versus a high power pulse signal into deep space. There's a big difference.
 
 [01:42:01] Seth Shostak:  
-Well, there is, but on the other hand, it's true that this signal would be much more powerful. It was a one million watt transmitter with an antenna that's a thousand feet across. That makes, you know, one humongous signal, but only on a little tiny spot on the sky, right? You have to be somewhere in that little tight beam, which is about the size of a, you know, sort of a big crater on the moon as seen from the Earth. I mean, it's a tiny spot on the sky, and if you actually look at that spot, you know, there's really not much there until you get to this star cluster, which is twenty. I think it's 22,000 light years away. Well, doggone it, it's going to be 22,000 years
+Well, there is, but on the other hand, it's true that this signal would be much more powerful. It was a 1 million watt transmitter with an antenna that's 1,000 feet across. That makes, you know, one humongous signal, but only on a little tiny spot on the sky, right? You have to be somewhere in that little tight beam, which is about the size of a, you know, sort of a big crater on the moon as seen from the Earth. I mean, it's a tiny spot on the sky, and if you actually look at that spot, you know, there's really not much there until you get to this star cluster, which is twenty. I think it's 22,000 light years away. Well, doggone it, it's going to be 22,000 years
 
 [01:42:46] Art Bell:  
 Till it gets there.
@@ -1157,7 +1157,7 @@ Okay, but they do not say you can't aim your antenna at Zeta Reticuli, for examp
 No, they don't say that. But if you were transmitting somewhere in the microwave region and you really were transmitting into space, inevitably you'd collide with somebody's satellite. You'd be on the input frequency of somebody's satellite somewhere, and you'd end up getting in trouble. I bet you.
 
 [01:45:33] Seth Shostak:  
-Well, I'm not so sure of that. Work it out. I mean, I'm not going to work it out here now. But you know, if you work out the numbers, if you have some backyard antenna that's you know it's maybe 10 feet across. It's maybe 15 feet across. It's not thousand feet across. So, and then you put your fifteen hundred watt transmitter on it. You aim it up in the sky, and some satellite zips through the beam there in a matter of two seconds. I don't think you're going to cause it a heck of a lot of damage.
+Well, I'm not so sure of that. Work it out. I mean, I'm not going to work it out here now. But you know, if you work out the numbers, if you have some backyard antenna that's you know it's maybe 10 feet across. It's maybe 15 feet across. It's not thousand feet across. So, and then you put your 1,500 watt transmitter on it. You aim it up in the sky, and some satellite zips through the beam there in a matter of two seconds. I don't think you're going to cause it a heck of a lot of damage.
 
 [01:46:00] Art Bell:  
 Unless you're anywhere near the Clarke Belt, then you do all kinds of damage. You might even black out HBO or something.
@@ -1283,7 +1283,7 @@ Well, that's okay too. All right, so that's another 2 years, right? 1945. So we'
 No. Although, actually, you can go right back to the Stone Age, and there were some interesting scrawlings, very interesting scrawlings in stone. So, these sightings may have been going on for as long as we're able to record them.
 
 [01:54:56] Seth Shostak:  
-Yes, that's true. But there are other, of course. But there are other explanations that I'm, you know, there are. There you have a problem where the evidence is old and it's ambiguous. I guess what I would ask you is what I would ask the people who send me the emails about this sort of thing, and that is, give me your best case. You know what is the case that convinces you? Because having ten thousand sightings, that doesn't necessarily mean a thing.
+Yes, that's true. But there are other, of course. But there are other explanations that I'm, you know, there are. There you have a problem where the evidence is old and it's ambiguous. I guess what I would ask you is what I would ask the people who send me the emails about this sort of thing, and that is, give me your best case. You know what is the case that convinces you? Because having 10,000 sightings, that doesn't necessarily mean a thing.
 
 [01:55:23] Art Bell:  
 Well, that is see, that is what I would say. I don't think that I would say there's any single case that's convincing beyond all reason, but collectively, certainly there's enough. So any scientist who really investigates the number of sightings would have to say, "There's probably something going on here, or there's very likely something going on here."
@@ -1514,7 +1514,7 @@ It is. Yes.
 Yeah.
 
 [02:15:13] Seth Shostak:  
-It's true, and of course that's something that's also possibly relevant to SETI because you know the radio waves only go at the speed of light, and the same is true of gravity waves and just about anything else you might want to use. But what about you know quantum entanglement, which is kind of a buzzword these days, where you have a couple of particles separated by who knows how many light years, and you shake this one and it immediately shakes the other one. You do something to this one, and its twin a thousand light years away immediately, not at the speed of light, but immediately, changes. Could you use that to communicate faster than the speed of light?
+It's true, and of course that's something that's also possibly relevant to SETI because you know the radio waves only go at the speed of light, and the same is true of gravity waves and just about anything else you might want to use. But what about you know quantum entanglement, which is kind of a buzzword these days, where you have a couple of particles separated by who knows how many light years, and you shake this one and it immediately shakes the other one. You do something to this one, and its twin 1,000 light years away immediately, not at the speed of light, but immediately, changes. Could you use that to communicate faster than the speed of light?
 
 [02:15:51] Art Bell:  
 So far, they say no. That any communication attempts have always failed, but nevertheless, it occurs. And to the human mind, it can't occur without some kind of communication, right?
@@ -1601,7 +1601,7 @@ Yes. Good evening. Thank you for taking my call. I have three questions. What is
 Okay. I'll answer number three first. There's always a possibility of it. I'm in communication with some people on that subject now. The most powerful radio transmitter, Seth?
 
 [02:24:57] Seth Shostak:  
-Well, the most powerful transmission I think George asked is probably the one we were talking about a little earlier in the show. That 1974 broadcast from Arecibo. Actually, you know, probably their ionosphere experiments of today are maybe a little bit more powerful. But here you had a million watt transmitter. That's you know, that's what the power usage is on that transmitter. It's a pretty impressive thing when you stand next to it. Giant klystron tubes. You know, they'd be impressive in your living room. A million watt transmitter. You've got a thousand foot diameter dish, which means it has a gain, and this is something that the radio propeller heads would like. But it has a gain of 10 million. In other words, it makes that signal 10 million times stronger in the direction in which it's aimed. So a million watts, and then amplified by the antenna by a factor of 10 million. That's one honking signal. And indeed, that signal is so strong that if you had one of our SETI experiments, even you know a thousand light years away, you could pick up that one. So that's maybe you know typical of the strongest signals we've ever sent.
+Well, the most powerful transmission I think George asked is probably the one we were talking about a little earlier in the show. That 1974 broadcast from Arecibo. Actually, you know, probably their ionosphere experiments of today are maybe a little bit more powerful. But here you had a million watt transmitter. That's you know, that's what the power usage is on that transmitter. It's a pretty impressive thing when you stand next to it. Giant klystron tubes. You know, they'd be impressive in your living room. A million watt transmitter. You've got a thousand foot diameter dish, which means it has a gain, and this is something that the radio propeller heads would like. But it has a gain of 10 million. In other words, it makes that signal 10 million times stronger in the direction in which it's aimed. So 1 million watts, and then amplified by the antenna by a factor of 10 million. That's one honking signal. And indeed, that signal is so strong that if you had one of our SETI experiments, even you know 1,000 light years away, you could pick up that one. So that's maybe you know typical of the strongest signals we've ever sent.
 
 [02:26:01] Art Bell:  
 Okay. Anything? You mentioned a reflected signal.

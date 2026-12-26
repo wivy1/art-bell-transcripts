@@ -397,7 +397,7 @@ Okay.
 All right, great. You're listening to Sheriff Arpaio, a very brave man, I think most would say. Some are saying foolish, perhaps, too much of a cowboy, perhaps. But he sure sounds like the kind of guy who gets the job done, and increasingly, that's what a lot of you are looking for out there. This is Coast to Coast AM.
 
 [00:22:27] Art Bell:  
-Operation Summer Heat, I believe that he's calling it. Sheriff Arpaio, down near the Phoenix area, has deputized literally a couple of thousand people, civilians. Trained them. He's got them on the street, running prostitutes out, running criminals out. Now, twenty-five arrests in the operation so far tonight. Back down now to him, and hopefully we're still connected. Sheriff, are you still there?
+Operation Summer Heat, I believe that he's calling it. Sheriff Arpaio, down near the Phoenix area, has deputized literally a couple of thousand people, civilians. Trained them. He's got them on the street, running prostitutes out, running criminals out. Now, 25 arrests in the operation so far tonight. Back down now to him, and hopefully we're still connected. Sheriff, are you still there?
 
 [00:22:57] Joe Arpaio:  
 Yes.

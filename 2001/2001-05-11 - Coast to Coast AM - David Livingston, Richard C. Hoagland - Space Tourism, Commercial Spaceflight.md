@@ -281,7 +281,7 @@ That's right.
 Yeah, well, these white cargo planes need to be stopped. I don't know who's sending them around.
 
 [00:33:29] Art Bell:  
-Well, you're making a bit of a jump here. I agree with you that the whole chemtrail thing is terrible, but you're making a jump without scientific basis. We don't know that's what's. We don't know. It's not, and I'll allow it as a possibility. But we don't know that it's doing it. I have a rather another theory, frankly, about this emerging disease thing. A mad cow, all the problems in Europe, the slaughter of two million animals, and now all of a sudden these mysterious things popping up here. I think that it has to do with a change in our climate. More likely, it has to do with the contaminants that we're putting into the air ourselves. More likely, I don't rule out the white planes and what are said to be chemtrails. I don't rule them out. But I really think that a larger environmental picture is what is at work here, and that we better begin to change it pretty soon, or it will change us. East of the Rockies, you're on the air. Good morning.
+Well, you're making a bit of a jump here. I agree with you that the whole chemtrail thing is terrible, but you're making a jump without scientific basis. We don't know that's what's. We don't know. It's not, and I'll allow it as a possibility. But we don't know that it's doing it. I have a rather another theory, frankly, about this emerging disease thing. A mad cow, all the problems in Europe, the slaughter of 2 million animals, and now all of a sudden these mysterious things popping up here. I think that it has to do with a change in our climate. More likely, it has to do with the contaminants that we're putting into the air ourselves. More likely, I don't rule out the white planes and what are said to be chemtrails. I don't rule them out. But I really think that a larger environmental picture is what is at work here, and that we better begin to change it pretty soon, or it will change us. East of the Rockies, you're on the air. Good morning.
 
 [00:34:43] Caller 6:  
 Good morning. Hey, I don't know if you heard about the. I was watching this one TV show, and they had it was frozen methane gas in the ocean bottom, and you could use that as a fuel. Did you hear anything about that?
@@ -761,7 +761,7 @@ Absolutely, it's fraught with conflicts of interest. So for the people who think
 Right.
 
 [01:17:43] David Livingston:  
-The space shuttle employs roughly twenty-five thousand people in very high-paying jobs at over five NASA centers. There's not one congressman around who wants to see that cut from their district.
+The space shuttle employs roughly 25,000 people in very high-paying jobs at over five NASA centers. There's not one congressman around who wants to see that cut from their district.
 
 [01:17:54] Art Bell:  
 But the space shuttle now is really-it's long in the tooth, isn't it? Getting pretty old.
@@ -1583,7 +1583,7 @@ Well, as I pointed out, everything that goes on the Antarctic continent is suppo
 And we support our government, so we're paying for it. In other words, we're paying for it. So you're paying for it
 
 [02:20:12] Richard C. Hoagland:  
-Because the money goes from the Congress to the National Science Foundation, the National Science Foundation then turns around and contracts, in this case, with Raytheon for the workers and the logistics and the supply people and all that. So every one of these people who came out was there on our nickel, came out on our nickel, and the idea that the doctor has his medical history blasted all over the world, and these eleven people get to tiptoe out with no one knowing why they had to leave is is weird.
+Because the money goes from the Congress to the National Science Foundation, the National Science Foundation then turns around and contracts, in this case, with Raytheon for the workers and the logistics and the supply people and all that. So every one of these people who came out was there on our nickel, came out on our nickel, and the idea that the doctor has his medical history blasted all over the world, and these 11 people get to tiptoe out with no one knowing why they had to leave is is weird.
 
 [02:20:43] Art Bell:  
 Well, this is why we're asking questions. All right. Well, you got some emails briefly. So what's the update? What do you know?
@@ -2267,7 +2267,7 @@ And that would be subsidizing our tax dollars. So why the hell not?
 Well, NASA policy.
 
 [03:02:52] Richard C. Hoagland:  
-What was so interesting about the hearing that I've been watching, you know, with Goldin and the senators is how all the senators kept talking about how Dennis Tito, visiting the station on his own nickel, was somehow demeaning this world-class research facility, which in the same hearings they pointed out can't do any research because it's only got three astronauts and two and a half of them are required to simply keep the thing in orbit. So Barbara Mikulski, you know this very intriguing lady who was demeaning Tito at every breath, was making the point that well, how can you do any real research if you only have half an astronaut devoted to doing research, Dr. Goldin? Of course the questions were never answered. You know this is all well and good, but we need to do something in the political realm to kickstart this thing further along than it is tonight, and I have two recommendations. One is our old friend John McCain. When we needed John McCain to come out and go to bat for us on the Mars imagery, we got seventy thousand images because Mike Malin was scared to death, and NASA behind him, that John McCain would begin to delve and dig and probe beneath the surface as to why these pictures were being held for years past the contract date for Mike Malin.
+What was so interesting about the hearing that I've been watching, you know, with Goldin and the senators is how all the senators kept talking about how Dennis Tito, visiting the station on his own nickel, was somehow demeaning this world-class research facility, which in the same hearings they pointed out can't do any research because it's only got three astronauts and two and a half of them are required to simply keep the thing in orbit. So Barbara Mikulski, you know this very intriguing lady who was demeaning Tito at every breath, was making the point that well, how can you do any real research if you only have half an astronaut devoted to doing research, Dr. Goldin? Of course the questions were never answered. You know this is all well and good, but we need to do something in the political realm to kickstart this thing further along than it is tonight, and I have two recommendations. One is our old friend John McCain. When we needed John McCain to come out and go to bat for us on the Mars imagery, we got 70,000 images because Mike Malin was scared to death, and NASA behind him, that John McCain would begin to delve and dig and probe beneath the surface as to why these pictures were being held for years past the contract date for Mike Malin.
 
 [03:04:13] Art Bell:  
 Yes. Yes.

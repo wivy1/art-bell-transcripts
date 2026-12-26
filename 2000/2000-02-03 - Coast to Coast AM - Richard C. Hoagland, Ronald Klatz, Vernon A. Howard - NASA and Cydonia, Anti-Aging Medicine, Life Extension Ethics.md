@@ -827,7 +827,7 @@ I just listened to Doctor Howard, and really, shouldn't you be slowing down?
 No, I don't think so because the benefits of the ageless society are so incredible. I mean, look-I'm a doctor, Art, and I'm pledged to help save life and to fight disease and to prevent, you know, degeneration. And I think that anti-aging is a great thing. I mean, I don't like to. You know, Alzheimer's disease bothers me personally. Parkinson's disease doesn't look too good in my eyes.
 
 [01:14:22] Art Bell:  
-No, of course not. But there are six billion people on the planet right now, Doctor Klatz.
+No, of course not. But there are 6 billion people on the planet right now, Doctor Klatz.
 
 [01:14:27] Vernon A. Howard:  
 You put your finger on It.

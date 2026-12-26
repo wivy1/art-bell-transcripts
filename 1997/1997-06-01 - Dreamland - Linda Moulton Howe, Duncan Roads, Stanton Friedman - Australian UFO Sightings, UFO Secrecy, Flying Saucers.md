@@ -239,7 +239,7 @@ And you need a constant altitude balloon, so that's tricky. You've got ballast, 
 Well, they called Mogul a train, indicating it was more than a single.
 
 [00:52:33] Stanton Friedman:  
-Yeah, it was like twenty-three balloons, standard weather balloons.
+Yeah, it was like 23 balloons, standard weather balloons.
 
 [00:52:37] Art Bell:  
 Uh huh.

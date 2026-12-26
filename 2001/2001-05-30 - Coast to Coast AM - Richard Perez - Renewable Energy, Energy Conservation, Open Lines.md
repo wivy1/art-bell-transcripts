@@ -1904,7 +1904,7 @@ You know, I think the answer to you, caller, is you can't get off grid really, n
 No, paying attention to your appliances and how you use electricity can easily cut your power bill by 25 to 50%.
 
 [02:04:59] Caller 12 (Al):  
-Well, that's not too bad. My other concern is I'm very scared of our governor saying that you know the city of Los Angeles with its three million people are going away scot-free right now, and I'm afraid that he just may say, you know what, the state's just going to take over your utility and give it to the rest of the grid. So yeah, I hope that doesn't happen, but that's a fear of mine too.
+Well, that's not too bad. My other concern is I'm very scared of our governor saying that you know the city of Los Angeles with its 3 million people are going away scot-free right now, and I'm afraid that he just may say, you know what, the state's just going to take over your utility and give it to the rest of the grid. So yeah, I hope that doesn't happen, but that's a fear of mine too.
 
 [02:05:18] Richard Perez:  
 Well, in which case, you're a candidate for the Midnight Special. So put in a battery and inverter system, and when the grid goes down, you'll still have electricity.

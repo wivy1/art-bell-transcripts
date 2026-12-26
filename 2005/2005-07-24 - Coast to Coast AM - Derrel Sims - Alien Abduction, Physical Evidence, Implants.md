@@ -1448,7 +1448,7 @@ You commit a federal crime if you sign that, knowing that there are errors on it
 Okay.
 
 [01:35:28] Derrel Sims:  
-I mean, I literally am handing somebody what they need. You know, if you want to get me, this is the way to do it. If I never was in the CIA, and in fact, when I talked about being a martial arts instructor in for civilian and for some of their personnel as well, which I did this on for a while there is a letter that went to Langley from our installation by our station chief, and he forwarded this, and there are approximately oh, there must be about approximately twenty names. I haven't counted them, but those names that are all hand signatures on that recommendation letter to my of how well I'm conducting my classes and all of this sort of thing. If you get Frank Agee's book, the exposé on the Central Intelligence Agency, the case officer that finally turned on the company,
+I mean, I literally am handing somebody what they need. You know, if you want to get me, this is the way to do it. If I never was in the CIA, and in fact, when I talked about being a martial arts instructor in for civilian and for some of their personnel as well, which I did this on for a while there is a letter that went to Langley from our installation by our station chief, and he forwarded this, and there are approximately oh, there must be about approximately 20 names. I haven't counted them, but those names that are all hand signatures on that recommendation letter to my of how well I'm conducting my classes and all of this sort of thing. If you get Frank Agee's book, the exposé on the Central Intelligence Agency, the case officer that finally turned on the company,
 
 [01:36:23] Art Bell:  
 It is listed in there?

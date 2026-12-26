@@ -1771,7 +1771,7 @@ Seven thousand five hundred feet, almost exactly.
 Okay.
 
 [01:47:18] Mike Rogers:  
-That's pretty high. I was up in the fir country. Ponderosa pine grows all the way down to around five thousand foot elevation, but at this elevation, we were in mixed conifer, a lot of fir, pretty dense area, and very very steep country right there on top of the rim.
+That's pretty high. I was up in the fir country. Ponderosa pine grows all the way down to around 5,000 foot elevation, but at this elevation, we were in mixed conifer, a lot of fir, pretty dense area, and very very steep country right there on top of the rim.
 
 [01:47:35] Art Bell:  
 So you were winding your way down.

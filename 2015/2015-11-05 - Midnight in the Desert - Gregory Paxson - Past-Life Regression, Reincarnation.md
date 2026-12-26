@@ -2215,7 +2215,7 @@ I mean, I learned about entities by interviewing them through my client when the
 I suppose if you ask a demon how he's feeling today, you get something like,
 
 [02:14:12] Gregory Paxson:  
-And a string of profanities. The last time that happened, I was working with a client on a, you know, a warm afternoon, and he outweighed me by a hundred pounds, and he was in the recliner, and the screaming and spitting and yelling and cursing started, and it got louder and louder, and I suddenly realized this guy could be a handful if he gets out of that chair. Then I realized I've got neighbors. I'm in the city,
+And a string of profanities. The last time that happened, I was working with a client on a, you know, a warm afternoon, and he outweighed me by 100 pounds, and he was in the recliner, and the screaming and spitting and yelling and cursing started, and it got louder and louder, and I suddenly realized this guy could be a handful if he gets out of that chair. Then I realized I've got neighbors. I'm in the city,
 
 [02:14:39] Art Bell:  
 Right?

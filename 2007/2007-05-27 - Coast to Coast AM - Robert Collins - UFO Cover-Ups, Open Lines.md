@@ -306,7 +306,7 @@ Calling from North Carolina.
 Right.
 
 [00:30:18] Caller 8 (John):  
-And I just wanted to share about a ten thousand mile ghost hunt on a motorcycle. I'm going to take off on June the first and cover the entire United States, mostly in the Northwest, down the West Coast, and then back the Southern route all the way back to North Carolina.
+And I just wanted to share about a 10,000 mile ghost hunt on a motorcycle. I'm going to take off on June the first and cover the entire United States, mostly in the Northwest, down the West Coast, and then back the Southern route all the way back to North Carolina.
 
 [00:30:37] Art Bell:  
 Okay.
@@ -1371,7 +1371,7 @@ Correct. Well, what the scientists found out was that after the three days that 
 Well, I would think warmer, sir, if more sunlight was reaching Earth, which would be the presumed thing that would occur if contrails were not in the sky. Then you would think it would get warmer.
 
 [01:36:56] Caller 15:  
-Well, I think they were testing like the smog and the jet fuel, I guess, from all the you know, like there's about four thousand jets in the air at one time.
+Well, I think they were testing like the smog and the jet fuel, I guess, from all the you know, like there's about 4,000 jets in the air at one time.
 
 [01:37:07] Art Bell:  
 Oh, you bet, four or five thousand. Yes,
