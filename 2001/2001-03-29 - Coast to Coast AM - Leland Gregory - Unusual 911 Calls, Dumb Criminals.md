@@ -403,8 +403,53 @@ And some you can't explain.
 [00:25:43] Art Bell:  
 And some you'd rather not. Here comes number one. Listen carefully, everybody. Here we go. Oh, no, wait a minute. Oh, that wasn't helpful. That was the trash can sound. Here we go. Here we go.
 
-[00:26:00] 911 Call (recording):  
-The number you have reached, 911, has been changed to a non-published number. Nine- This is something you got to see. This is unbelievable. And what's the problem there? I got a man in the pool. He's got his private stuck in the pump line. What? You're kidding me! I'm telling you, honest to God, something you really got to see. The police. North Florida. Yes, ma'am. 243. You got to stop laughing, Kelly. Yeah, this is something you just don't see every day. And he's in the pool? He's in the pool. He said he's been in there for three hours. It's got to be shrivel up like jelly. I'm sorry. Okay, he's doing this. Okay, are you security there? Yeah, but I'm the night clerk here. You're the night clerk. You can't keep up.
+[00:26:00] Unknown Speaker 1 (recording):  
+The number you have reached, 911, has been changed to a non-published number.
+
+[00:26:14] Unknown Speaker 2 (recording):  
+911 emergency.
+
+[00:26:16] Unknown Speaker 3 (recording):  
+This is something you got to see. This is unbelievable.
+
+[00:26:18] Unknown Speaker 2 (recording):  
+And what's the problem there?
+
+[00:26:19] Unknown Speaker 3 (recording):  
+I got a man in the pool. He's got his privates stuck in the pump line.
+
+[00:26:24] Unknown Speaker 2 (recording):  
+What? You're kidding me!
+
+[00:26:27] Unknown Speaker 3 (recording):  
+I'm telling you, honest to God, something you really got to see to believe.
+
+[00:26:31] Unknown Speaker 2 (recording):  
+North Florida?
+
+[00:26:32] Unknown Speaker 3 (recording):  
+Yes, ma'am.
+
+[00:26:33] Unknown Speaker 2 (recording):  
+243\. You got to stop laughing, Kelly.
+
+[00:26:40] Unknown Speaker 3 (recording):  
+Yeah, this is something you just don't see every day now.
+
+[00:26:44] Unknown Speaker 2 (recording):  
+And he's in the pool?
+
+[00:26:46] Unknown Speaker 3 (recording):  
+He's in the pool. He said he's been in there for three hours. It's got to be shriveled up like hell. I'm sorry.
+
+[00:26:56] Unknown Speaker 2 (recording):  
+Yeah, he's doing this. Okay, are you security there?
+
+[00:26:59] Unknown Speaker 3 (recording):  
+Yeah, but I'm the night clerk here.
+
+[00:27:01] Unknown Speaker 2 (recording):  
+You're the night clerk. You can't keep laughing. Okay-
 
 [00:27:09] Art Bell:  
 We don't even have to talk about that one. It was all probably self-evident. Yeah, I might like to hear a follow-up to it. I wonder if the fellow had a long recovery or-
@@ -469,8 +514,35 @@ Yeah.
 [00:28:44] Art Bell:  
 All right. Here it is.
 
-[00:28:45] 911 Call (recording):  
-Yes, dead body over in front of my house. How do you know it's dead? Cause the boy across the street in the lot is yelling for somebody call the police. He's yelling, call the police, call the police. He is dead. Is he shot? He said he's dead. We get a lot of dead bodies sometimes. You hear the guy calling help now? All right, we'll be there. Thanks.
+[00:28:45] Unknown Speaker 4 (recording):  
+Yes, dead body over here in front of my house.
+
+[00:28:49] Unknown Speaker 5 (recording):  
+How do you know it's dead?
+
+[00:28:51] Unknown Speaker 4 (recording):  
+Cause the boy across the street in the lot is hollering for somebody call the police. He's yelling, "Call the police, call the police."
+
+[00:28:59] Unknown Speaker 5 (recording):  
+He is dead? Is he shot?
+
+[00:29:01] Unknown Speaker 4 (recording):  
+He said he's dead! Miss-
+
+[00:29:03] Unknown Speaker 5 (recording):  
+Oh, we get a lot of dead bodies. Sometimes they're-
+
+[00:29:05] Unknown Speaker 4 (recording):  
+Look, you hear the guy calling help now?
+
+[00:29:08] Unknown Speaker 6 (recording):  
+Help!
+
+[00:29:09] Unknown Speaker 5 (recording):  
+All right, we'll be there. Thanks.
+
+[00:29:11] Unknown Speaker 4 (recording):  
+Damn!
 
 [00:29:15] Leland Gregory:  
 "We'll be there." Damn. A lot of people ask me. They say, "Well, you know, why didn't they dispatch somebody immediately?" And it's like, "Well, a dead body is not a life-or-death emergency."
@@ -502,11 +574,179 @@ We get dead bodies all the time. How do you know he's dead?
 [00:30:02] Art Bell:  
 A key question. All right, here we go.
 
-[00:30:04] 911 Call (recording):  
-911\. I am a victim of a robbery. I am bound and gagged and tied up with extension cords. I need the police. Sir, I can't understand you. Okay, he said that he's a victim of a robbery. He's been tied up and gagged. Where is he at? Can you give us your address? 600 Orange. 600 what? Orange. Walnut? Orange? Orange. Gag. Gagged. Olive, sir? Olive? Do you want me to have the operator, do you want me to have someone check this out? Please. Okay. I understand that there's 600 Four, four, four, four. I understand it's for 600 Olive. Are you saying Olive? Orange. I forget what he's saying. Is it Atlantic? Orange. Almond. Like a nut. O l I s o n d. Almond, right? 600 Almond? Okay, that won't be necessary. You don't have to write a check. How long ago did this happen? Oh, it's happened very years ago. Okay, listen to me. Listen to me. Do you live in a house or an apartment there? Apartment. What apartment do you live in? One, two. One, two? All right. What two? Two. What apartment? Two. What two? Okay. And what's his last name? Okay, so we're gonna send the police out, all right? Okay, fine. Let me go. So I can send the police, all right? Oh, bye, bye. Oh, because they keep asking questions. What's your last name, sir? I.
+[00:30:04] Unknown Speaker 7 (recording):  
+911\.
+
+[00:30:05] Unknown Speaker 8 (recording):  
+I am a victim of a robbery. I am bound and gagged and tied up with extension cords. I need the police.
+
+[00:30:17] Unknown Speaker 7 (recording):  
+Sir, I can't understand you.
+
+[00:30:18] Unknown Speaker 9 (recording):  
+Okay, he said that he's a victim of a robbery. He's been tied up and gagged.
+
+[00:30:22] Unknown Speaker 7 (recording):  
+Where is he at?
+
+[00:30:24] Unknown Speaker 9 (recording):  
+Can you give us your address?
+
+[00:30:26] Unknown Speaker 8 (recording):  
+600 Almond.
+
+[00:30:30] Unknown Speaker 7 (recording):  
+600 what?
+
+[00:30:31] Unknown Speaker 8 (recording):  
+Almond.
+
+[00:30:33] Unknown Speaker 7 (recording):  
+Walnut?
+
+[00:30:35] Unknown Speaker 7 (recording):  
+Orange?
+
+[00:30:35] Unknown Speaker 8 (recording):  
+Yeah, Almond.
+
+[00:30:37] Leland Gregory:  
+He's gagged. Gagged.
+
+[00:30:37] Unknown Speaker 7 (recording):  
+Olive?
+
+[00:30:38] Unknown Speaker 9 (recording):  
+Olive.
+
+[00:30:39] Unknown Speaker 7 (recording):  
+Olive, sir?
+
+[00:30:40] Unknown Speaker 8 (recording):  
+Almond.
+
+[00:30:44] Unknown Speaker 7 (recording):  
+Olive?
+
+[00:30:46] Unknown Speaker 9 (recording):  
+Um, you want me to have the operator, you want me to have someone check this out?
+
+[00:30:51] Unknown Speaker 7 (recording):  
+Please.
+
+[00:30:52] Unknown Speaker 9 (recording):  
+Okay, [inaudible] moment.
+
+[00:30:53] Unknown Speaker 8 (recording):  
+Please, [inaudible] somebody to help me.
+
+[00:30:55] Unknown Speaker 7 (recording):  
+I understand it, sir. 600 Olive? Are you saying Olive?
+
+[00:31:00] Unknown Speaker 8 (recording):  
+Almond.
+
+[00:31:03] Unknown Speaker 9 (recording):  
+I can't figure out what he's saying.
+
+[00:31:04] Unknown Speaker 7 (recording):  
+Is it Atlantic?
+
+[00:31:05] Unknown Speaker 8 (recording):  
+Almond.
+
+[00:31:08] Unknown Speaker 9 (recording):  
+Almond.
+
+[00:31:08] Unknown Speaker 8 (recording):  
+Like a nut. Almond. A L M O N D.
+
+[00:31:10] Unknown Speaker 7 (recording):  
+Almond!
+
+[00:31:13] Unknown Speaker 7 (recording):  
+Almond, right? 600 Almond? Okay, that won't be necessary. You don't have to run a check.
+
+[00:31:17] Unknown Speaker 9 (recording):  
+Okay.
+
+[00:31:18] Unknown Speaker 7 (recording):  
+How long ago did this happen?
+
+[00:31:20] Unknown Speaker 8 (recording):  
+Well, [inaudible] years [inaudible] somebody [inaudible] help me.
+
+[00:31:22] Unknown Speaker 7 (recording):  
+Okay, listen to me. Listen to me. Do you live in a house or an apartment there?
+
+[00:31:27] Unknown Speaker 8 (recording):  
+Apartment.
+
+[00:31:27] Unknown Speaker 7 (recording):  
+What apartment do you live in?
+
+[00:31:30] Unknown Speaker 8 (recording):  
+One, two.
+
+[00:31:32] Unknown Speaker 7 (recording):  
+One, two? All right. What-
+
+[00:31:33] Unknown Speaker 8 (recording):  
+Two, [inaudible] two.
+
+[00:31:35] Unknown Speaker 7 (recording):  
+What apartment?
+
+[00:31:37] Unknown Speaker 8 (recording):  
+Two!
+
+[00:31:38] Unknown Speaker 7 (recording):  
+What-
+
+[00:31:39] Unknown Speaker 9 (recording):  
+Two.
+
+[00:31:39] Unknown Speaker 7 (recording):  
+Two? Okay. And what's his last name?
+
+[00:31:42] Unknown Speaker 8 (recording):  
+[inaudible]
+
+[00:31:45] Unknown Speaker 7 (recording):  
+Okay, sir, we're gonna send the police out, all right?
+
+[00:31:47] Unknown Speaker 8 (recording):  
+Well, please go ahead [inaudible] not very funny.
+
+[00:31:50] Unknown Speaker 7 (recording):  
+We will.
+
+[00:31:51] Unknown Speaker 7 (recording):  
+Okay, bye-bye.
+
+[00:31:52] Unknown Speaker 8 (recording):  
+[inaudible]
+
+[00:31:54] Unknown Speaker 7 (recording):  
+Okay, sir, let me go so I can send the police, all right?
+
+[00:31:57] Unknown Speaker 8 (recording):  
+[inaudible]
+
+[00:31:57] Unknown Speaker 7 (recording):  
+Bye-bye.
+
+[00:32:00] Leland Gregory:  
+I love it 'cause they keep asking him questions. What's your last name, sir?
 
 [00:32:06] Art Bell:  
-For those who didn't know, that guy was bound and gagged, right? And somehow he got the phone up there. How'd he do that?
+I- For those who didn't know, that guy was bound and gagged.
+
+[00:32:10] Leland Gregory:  
+Right.
+
+[00:32:10] Art Bell:  
+And somehow he got the phone up there. How'd he do that?
 
 [00:32:13] Leland Gregory:  
 That I don't know. He must- I've had stories of people who've knocked the phones off with their nose and dialed 911 with their tongue.
@@ -532,10 +772,49 @@ But I just love that almond, all nut, oh moon, and then he finds it like the nut
 [00:32:53] Art Bell:  
 Yeah, you've got. This is very serious. This poor son of a gun is tied up, bound and gagged. Somehow he gets a phone. Just listen to a moment more of it.
 
-[00:33:03] 911 Call (recording):  
-911\. I am a victim of a robbery. I am bound and gagged and tied up with extension cords. I need the police. Sir, I can't understand you. Okay, he said that he's a victim of a robbery. He's been tied up and gagged. Where is he at? Can you give us your address? 600 [unclear]. 600 what? Orange. Walnut? Orange? Yes, orange. Orange? Orange.
+[00:33:03] Unknown Speaker 7 (recording):  
+911\.
 
-[00:33:33] Art Bell:  
+[00:33:04] Unknown Speaker 8 (recording):  
+I am a victim of a robbery. I am bound and gagged and tied up with extension cords. I need the police.
+
+[00:33:15] Unknown Speaker 7 (recording):  
+Sir, I can't understand you.
+
+[00:33:17] Unknown Speaker 9 (recording):  
+Okay, he said that he's a victim of a robbery. He's been tied up and gagged.
+
+[00:33:21] Unknown Speaker 7 (recording):  
+Where is he at?
+
+[00:33:23] Unknown Speaker 9 (recording):  
+Can you give us your address?
+
+[00:33:25] Unknown Speaker 8 (recording):  
+600 [unclear].
+
+[00:33:28] Unknown Speaker 7 (recording):  
+600 what?
+
+[00:33:29] Unknown Speaker 8 (recording):  
+Almond.
+
+[00:33:32] Unknown Speaker 7 (recording):  
+Walnut?
+
+[00:33:33] Unknown Speaker 7 (recording):  
+Orange?
+
+[00:33:34] Unknown Speaker 8 (recording):  
+Yeah, Almond.
+
+[00:33:35] Unknown Speaker 7 (recording):  
+Olive?
+
+[00:33:37] Unknown Speaker 9 (recording):  
+Olive.
+
+[00:33:38] Art Bell:  
 Well, all right, there, all right.
 
 [00:33:39] Leland Gregory:  
@@ -556,13 +835,13 @@ But if you listen to it over and over again, you can hear him say, "I'm a victim
 [00:34:08] Art Bell:  
 All right. We've got so many to go through. Here we go.
 
-[00:34:12] Unknown Speaker 1 (recording):  
+[00:34:12] Unknown Speaker 10 (recording):  
 Hi. Can I help you?
 
-[00:34:13] Unknown Speaker 2 (recording):  
+[00:34:13] Unknown Speaker 11 (recording):  
 I hope so. This is the third night in a row we've had to report the crime of disturbing the peace against the same person at the same address. Just one. Okay. And they have an alarm that keeps going off all night long, on and off, on and off. It's just driving us crazy. We can't sleep. Would you please put them under arrest? Please. Thank you.
 
-[00:34:32] Unknown Speaker 1 (recording):  
+[00:34:32] Unknown Speaker 10 (recording):  
 Hello.
 
 [00:34:35] Art Bell:  
@@ -628,8 +907,29 @@ Yeah.
 [00:35:51] Art Bell:  
 All right. Here we are.
 
-[00:35:52] 911 Call (recording):  
-Yeah, you have got people working in the school right now and have been working all night long, violating the noise code over here. You're reporting a noise complaint. That's not an emergency call, so you'll have to call the business line. Really? Yes, really. This is for emergency calls only. Well, how about if I shoot him? Would it be an emergency then? Sure would. All right, you'll have to call back on the business line. Thank you.
+[00:35:52] Unknown Speaker 12 (recording):  
+Yeah, you have got people working in the school right now and have been working all night long, violating the noise code over here.
+
+[00:36:02] Unknown Speaker 13 (recording):  
+You're reporting a noise complaint. That's not an emergency call, so you'll have to call the business line.
+
+[00:36:07] Unknown Speaker 12 (recording):  
+Really?
+
+[00:36:08] Unknown Speaker 13 (recording):  
+Yes, really. This is for emergency calls only.
+
+[00:36:10] Unknown Speaker 12 (recording):  
+Well, how about if I shoot him? Would it be an emergency then?
+
+[00:36:13] Unknown Speaker 13 (recording):  
+Sure would.
+
+[00:36:14] Unknown Speaker 12 (recording):  
+All right.
+
+[00:36:14] Unknown Speaker 13 (recording):  
+But you'll have to call back on the business line. Thank you.
 
 [00:36:18] Leland Gregory:  
 See, there's that dark sense of humor. If I shoot him, would it be an emergency? Sure would. Sure would. Then you can call me back, but until then, call the business line.
@@ -667,8 +967,53 @@ But if the expletives are cut out, grownups still know what they're saying. You 
 [00:38:34] Art Bell:  
 Well, I don't know if we've got enough time to play it, but I'm going to try before the top of the hour. Here's Joe versus the Deer.
 
-[00:38:40] 911 Call (recording):  
-This is the ambulance emergency line. Do you have an emergency? I need a ambulance. Who is this? Joe. Okay. Where do you need us? I'm in my phone booth. Okay. What's the address there? Hold on. Okay, Joe. I need a location. What street are you on? I'm in my phone booth at the stop and go. I'm in the. That's it. I'm in the muth stop and go on on Wayman. Hops. Why the muth? Hopsmith. Car road in Southland. At the muth stop and go. Yo. Huh. Hello. Let me see. I'm in the muth phone booth. Let me tell you what. I'm in. I'm going down the muth road, driving my car, minding my own damn business, and a muth deer jumping out and hit my car. Okay, sir, are you injured? Now let me tell you. I get out and pick the muth deer up. I thought he's dead. I put the motherfucker deer in my back seat, and I'm driving down the motherfucker road and minding my own business. The motherfucker woke up and bit me in the back of my damn neck. He bit me and he done kicked the out of my car. I'm in the motherfucking phone booth. The deer bit me in the neck. A big motherfucking dog came up and bit me in the leg. I hit him with the motherfucking tire iron, and I stabbed him. I stabbed him with my knife. So I got a hurt leg, and the motherfucking deer bit me in the neck. And the deer and the dog won't let me out of my phone booth because he wants the deer. Now who gets the deer? Me or the dog? Okay, sir, are you injured? Yeah, my motherfucking deer bit me in the neck. Hold on. The fucking dog is biting me. Hold on. Get out of here. Hold on.
+[00:38:40] Unknown Speaker 14 (recording):  
+This is the ambulance emergency line. Do you have an emergency?
+
+[00:38:43] Unknown Speaker 15 (recording):  
+I need a bambulance.
+
+[00:38:45] Unknown Speaker 14 (recording):  
+Who is this?
+
+[00:38:47] Unknown Speaker 15 (recording):  
+Joe.
+
+[00:38:48] Unknown Speaker 14 (recording):  
+Okay. Where do you need us?
+
+[00:38:50] Unknown Speaker 15 (recording):  
+I'm in the muth[inaudible] phone booth.
+
+[00:38:52] Unknown Speaker 14 (recording):  
+Okay. What's the address there?
+
+[00:38:55] Unknown Speaker 15 (recording):  
+Hold on.
+
+[00:38:56] Unknown Speaker 14 (recording):  
+Okay, Joe. I need a location. What street are you on?
+
+[00:38:59] Unknown Speaker 15 (recording):  
+I'm in a muth[inaudible] phone booth at the stop and go. Yeah, I'm at this- That's it. I'm at the muth[inaudible] stop and go on, uh, on, uh, wait a minute. [unclear]- What's the muth[inaudible]ing street? [unclear] Road in [unclear]. At the muth[inaudible] stop and go. Yo!
+
+[00:39:19] Unknown Speaker 14 (recording):  
+Uh-huh.
+
+[00:39:20] Unknown Speaker 15 (recording):  
+Hello? Let me see. I'm in the muth[inaudible] phone booth. Let me tell you what. I'm in- I'm going down the muth[inaudible]ing road, driving my car, minding my own [inaudible] damn business, and a muth[inaudible] deer jumped out and hit my car.
+
+[00:39:38] Unknown Speaker 14 (recording):  
+Okay, sir, are you injured?
+
+[00:39:39] Unknown Speaker 15 (recording):  
+Now let me tell you. I get out and pick the muth[inaudible] deer up. I thought he's dead. I put the motherf[inaudible] deer in my back seat, and I'm driving down the muth[inaudible] road and minding my own business. The muth[inaudible] woke up and bit me in the back of my [inaudible] damn neck. He bit me and he done kicked the [inaudible] out of my car. I'm in the muth[inaudible]ing phone booth. The deer bit me in the neck. A big muth[inaudible]ing dog came up and bit me in the leg. I hit him with the muth[inaudible]ing tire iron, and I stabbed him. I stabbed him with my knife. So I got a hurt leg, and the muth[inaudible]ing deer bit me in the neck. And the deer and the dog won't let me out of the motherf[inaudible] phone booth because he wants the deer. Now who gets the deer? Me or the dog?
+
+[00:40:24] Unknown Speaker 14 (recording):  
+Okay, sir, are you injured?
+
+[00:40:26] Unknown Speaker 15 (recording):  
+Yeah, my muth[inaudible] deer bit me in the neck. Hold on. [unclear] The muth[inaudible]ing dog is biting me. Hold on. [inaudible] damn it, get out of here, muth- Hold on. The muth[inaudible]ing dog is biting me.
 
 [00:40:44] Leland Gregory:  
 The greatest call. The greatest call ever.
@@ -766,8 +1111,92 @@ This one you can't explain.
 [00:45:13] Art Bell:  
 All right, here it comes.
 
-[00:45:15] 911 Call (recording):  
-911 emergency. I don't know what- something is happening to me right now. I don't know what is going on. It's just hard. It's hard to explain because things are just growing out of my mouth. Huh? And I am not calling it. This is no joke. Did you need the police or you need an ambulance? I need the ambulance. I need to go to the hospital because something. Things are just growing my mouth, like what? I don't know what. All right, hold on. Let me connect, Damon. What? Shut him up. Oh yes. I don't know what is going on, but something is growing. Things are growing in my mouth. Things are growing in your mouth? Yes, I don't know what is going on. I was in the bed, and now things are growing in my mouth. Things are growing in your mouth? Yes. What kind of things are growing in your mouth? I don't know what they are, I can't see them. Can you feel them? Feel them? Well, yes, I feel them in my mouth, but I don't know what they are. What do they feel? Do they feel like trees or just limbs or what? Like circles. Like circles? Oh, like little balls or something. I don't know what they are. Have you looked in the mirror? I'm afraid to. Oh, God.
+[00:45:15] Unknown Speaker 16 (recording):  
+911 emergency.
+
+[00:45:16] Unknown Speaker 17 (recording):  
+I don't know what- something is happening to me right now. I don't know what is going on. It's just- it's hard. It's hard to explain because things are just growing out of my mouth.
+
+[00:45:32] Art Bell:  
+Huh?
+
+[00:45:33] Unknown Speaker 17 (recording):  
+And I am not calling it. This is no joke.
+
+[00:45:37] Unknown Speaker 16 (recording):  
+Did you need the police or did you need an ambulance?
+
+[00:45:39] Unknown Speaker 17 (recording):  
+I need the ambulance. I need to go to the hospital because something- things are just growing in my mouth.
+
+[00:45:46] Unknown Speaker 16 (recording):  
+Like what?
+
+[00:45:48] Unknown Speaker 17 (recording):  
+I don't know what.
+
+[00:45:49] Unknown Speaker 16 (recording):  
+All right, hold on. Let me connect the ambulance.
+
+[00:45:55] Art Bell:  
+What?
+
+[00:45:57] Unknown Speaker 18 (recording):  
+Fire department.
+
+[00:45:58] Unknown Speaker 17 (recording):  
+Oh yes. I don't know what is going on, but something is growing. Things are growing in my mouth.
+
+[00:46:12] Unknown Speaker 18 (recording):  
+Things are growing in your mouth?
+
+[00:46:14] Unknown Speaker 17 (recording):  
+Yes, I don't know what is going on. I was in the bed, and now things are growing in my mouth.
+
+[00:46:23] Unknown Speaker 18 (recording):  
+Things are growing in your mouth?
+
+[00:46:25] Unknown Speaker 17 (recording):  
+Yes.
+
+[00:46:26] Unknown Speaker 18 (recording):  
+What kind of things are growing in your mouth?
+
+[00:46:28] Unknown Speaker 17 (recording):  
+Uh, I don't know what they are, I can't see them.
+
+[00:46:33] Unknown Speaker 18 (recording):  
+Can you feel them? Feel them?
+
+[00:46:35] Unknown Speaker 17 (recording):  
+Well, yes, I feel them in my mouth, but I don't know what they are.
+
+[00:46:38] Unknown Speaker 18 (recording):  
+What do they feel? Do they feel like trees or-
+
+[00:46:41] Unknown Speaker 17 (recording):  
+Oh, just little-
+
+[00:46:41] Unknown Speaker 18 (recording):  
+Or limbs or what?
+
+[00:46:44] Unknown Speaker 17 (recording):  
+Like circles.
+
+[00:46:46] Unknown Speaker 18 (recording):  
+Like circles?
+
+[00:46:48] Unknown Speaker 17 (recording):  
+Oh, like little balls or something. I don't know what they are.
+
+[00:46:52] Unknown Speaker 18 (recording):  
+Have you looked in the mirror?
+
+[00:46:54] Unknown Speaker 17 (recording):  
+I'm afraid to.
+
+[00:46:57] Art Bell:  
+Oh, God.
 
 [00:46:59] Art Bell:  
 That's a riot, geez. That's an absolute riot. I, growing in his mouth. Do you ever, Leland, get follow-ups to any of these to know what was growing in this guy's mouth?
@@ -820,8 +1249,101 @@ Oh, go to the next one, track 7. This is a man who somehow thinks that the opera
 [00:48:25] Art Bell:  
 All right, here it comes.
 
-[00:48:27] 911 Call (recording):  
-911\. Let me speak to Chris a minute, please. I'm sorry, what do you need? Chris. This is 911. Did you need the police? Ah yes, ma'am, I sure do. Well, who's Chris? Ah, he was the policeman that did all my paperwork. Huh. I think I need the assistance of emergency. I'm dialing 9 plus 911. I've got an immediate fax to be back to doctor immediately, and the hotel is not cooperating with me. It's for two whole bucks worth of money. I took all the cash in this room somewhere, but I can't find it. I've got to get the fax off to doctor. Now, I was told by your police department that when I needed them at the right time, they'd come and take care of the situation. Is that true or is that a lie? Let me just verify why you're calling. You're calling 911. Yes, ma'am. 9 plus 911. Okay. Got an emergency. You have an emergency because you need to send a fax for $2. Do you need the paramedics or something? That would be good. Okay, so you need the paramedics to respond to the most. Well, I do. They got $2 to lend me until I can get to the bank and get my nine hundred and twenty. Oh, yeah. You know what? That's not going to happen. What's going to happen? You know what? Where do I go and get the damn $2 from? I'm your most prominent new citizen. Doesn't Doctor Stone have any clout even in this town? Ain't he always no prominent citizen? Am I not going to go to work for him full-time? Isn't that why I came here to begin with? I think so. Okay. Well, I don't have $2 to lend you, sir. So I'm not sure what to tell you. Tell me where I can find two measly dollars in this house? No, I don't know, sir. I'll find it. Uh-huh. Okay. Bye.
+[00:48:27] Unknown Speaker 19 (recording):  
+911\.
+
+[00:48:27] Unknown Speaker 20 (recording):  
+Let me speak to Chris a minute, please.
+
+[00:48:29] Unknown Speaker 19 (recording):  
+I'm sorry, what do you need?
+
+[00:48:30] Unknown Speaker 20 (recording):  
+Chris.
+
+[00:48:32] Unknown Speaker 19 (recording):  
+This is 911. Did you need the police?
+
+[00:48:34] Unknown Speaker 20 (recording):  
+Ah yes, ma'am, I sure do.
+
+[00:48:36] Unknown Speaker 19 (recording):  
+Well, who's Chris?
+
+[00:48:37] Unknown Speaker 20 (recording):  
+Ah, he was the policeman that did all my paperwork.
+
+[00:48:40] Unknown Speaker 19 (recording):  
+Uh-huh.
+
+[00:48:41] Unknown Speaker 20 (recording):  
+I think I need the assistance of emergency. I'm dialing 9 plus 911. I've got an immediate fax due back to Doctor [inaudible] immediately, and the hotel is not cooperating with me. It's for two whole bucks worth of money. I took all the cash in this room somewhere, but I can't find it. I've got to get the fax off to Doctor [inaudible]. Now, I was told by your police department that when I needed them at the right time, they'd come and take care of the situation. Is that true or is that a lie?
+
+[00:49:14] Unknown Speaker 19 (recording):  
+Okay, let me just verify why you're calling. You're calling 911.
+
+[00:49:19] Unknown Speaker 20 (recording):  
+Yes, ma'am. 9 plus 911.
+
+[00:49:21] Unknown Speaker 19 (recording):  
+Okay.
+
+[00:49:22] Unknown Speaker 20 (recording):  
+Got an emergency.
+
+[00:49:24] Unknown Speaker 19 (recording):  
+You have an emergency because you need to send a fax.
+
+[00:49:27] Unknown Speaker 20 (recording):  
+For two bucks.
+
+[00:49:29] Unknown Speaker 19 (recording):  
+Do you need the paramedics or something?
+
+[00:49:31] Unknown Speaker 20 (recording):  
+That would be good.
+
+[00:49:33] Unknown Speaker 19 (recording):  
+Okay, so you need the paramedics to respond to the [inaudible]?
+
+[00:49:35] Unknown Speaker 20 (recording):  
+Provided they got two bucks to lend me until I can get to the bank and get my nine hundred and twenty.
+
+[00:49:41] Unknown Speaker 19 (recording):  
+Oh, yeah. You know what? That's not going to happen.
+
+[00:49:43] Unknown Speaker 20 (recording):  
+What's going to happen?
+
+[00:49:44] Unknown Speaker 19 (recording):  
+You know what?
+
+[00:49:44] Unknown Speaker 20 (recording):  
+Where do I go and get the damn $2 from? I'm your most prominent new citizen. Doesn't Doctor [inaudible] have any clout even in this town? Ain't he [inaudible]'s most prominent citizen? Am I not going to go to work for him full-time? Isn't that why I came here to begin with? I think so.
+
+[00:50:09] Unknown Speaker 19 (recording):  
+Okay. Well, I don't have two bucks to lend you, sir. So I'm not sure what to tell you.
+
+[00:50:13] Unknown Speaker 20 (recording):  
+Tell me where I can find two measly dollars in this town.
+
+[00:50:18] Unknown Speaker 19 (recording):  
+No, I don't know, sir.
+
+[00:50:21] Unknown Speaker 20 (recording):  
+I'll find it.
+
+[00:50:22] Unknown Speaker 19 (recording):  
+Uh-huh.
+
+[00:50:23] Unknown Speaker 20 (recording):  
+Uh.
+
+[00:50:23] Unknown Speaker 19 (recording):  
+Okay. Good night.
+
+[00:50:25] Unknown Speaker 21 (recording):  
+One ten twenty-eight.
 
 [00:50:28] Leland Gregory:  
 I'm sure that's a man who everybody has run into in their life. Someone with that kind of attitude.
@@ -883,31 +1405,46 @@ Yeah, that's fine. The next two are short ones in a row.
 [00:52:45] Art Bell:  
 All right, then we'll do them in a row. Here we go.
 
-[00:52:47] 911 Call (recording):  
-911\. Yeah, I don't know if I need like emergency, emergency, but who do I talk to if somebody just walked off with all your laundry at the laundromat? Call two thousand. Thanks. Uh huh. One five. One zero five North Avenue.
+[00:52:47] Unknown Speaker 22 (recording):  
+911\.
+
+[00:52:49] Unknown Speaker 23 (recording):  
+Yeah, I don't know if I need like emergency, emergency, but who do I talk to if somebody just walked off with all your laundry at the laundromat?
+
+[00:52:57] Unknown Speaker 22 (recording):  
+Call two thousand.
+
+[00:52:59] Unknown Speaker 23 (recording):  
+Thanks.
+
+[00:52:59] Unknown Speaker 22 (recording):  
+Uh huh.
+
+[00:53:00] Unknown Speaker 24 (recording):  
+Eight five, code six. One oh five North Avenue, fif-
 
 [00:53:04] Art Bell:  
 Laundry gone. Laundry gone.
 
-[00:53:06] Unknown Speaker 3 (recording):  
+[00:53:06] Unknown Speaker 25 (recording):  
 Yeah. Hi. Is this 911?
 
-[00:53:07] Unknown Speaker 4 (recording):  
+[00:53:07] Unknown Speaker 26 (recording):  
 Yes, it is.
 
-[00:53:08] Unknown Speaker 3 (recording):  
+[00:53:08] Unknown Speaker 25 (recording):  
 Yeah. Listen now. If somebody comes in my house and my fiancée, okay, and takes my TV and sells it, when I went to go get her some rolled tacos, now can you get her busted for that?
 
-[00:53:18] Unknown Speaker 4 (recording):  
+[00:53:18] Unknown Speaker 26 (recording):  
 What city are you talking about, man?
 
-[00:53:20] Unknown Speaker 3 (recording):  
+[00:53:20] Unknown Speaker 25 (recording):  
 She took my TV and stole it out of my house.
 
-[00:53:23] Unknown Speaker 4 (recording):  
+[00:53:23] Unknown Speaker 26 (recording):  
 Okay, let me get you to the police department. Okay.
 
-[00:53:25] Unknown Speaker 3 (recording):  
+[00:53:25] Unknown Speaker 25 (recording):  
 All right, thank you.
 
 [00:53:28] Leland Gregory:  
@@ -917,10 +1454,94 @@ Just like, can you get her? He's out buying rolled tacos, which is something tha
 And she took his TV.
 
 [00:53:38] Leland Gregory:  
-And stole his TV. Yeah, while he was out getting her dinner. So it's a- go on. Number 12 is very funny because Joe versus the Deer was 11, but go to 12 and this is another one where, well I won't give away the ending of what happens, but it's a non-emergency call as they all are.
+And stole his TV. Yeah, while he was out getting her dinner. So it's a- go on. Number 12 is very funny because Joe versus the Deer was 11, but go to 12 and this is another one where, well I won't give away the ending of what happens.
 
-[00:53:55] 911 Call (recording):  
-911\. This isn't really an emergency, but it's sort of one to this little lady. Well, I've been terribly upset, and I thought the only thing I could do-I don't think of sleep pills and all of that. I went out and bought myself a couple of small bottles of beer. I thought that would relax me. What's the problem? The problem is I can't open the bottle. Could you send a man over and I'll be downstairs and have him open the bottle? Okay, now wait a minute. Okay, wait a minute. Am I correct that you can't sleep, so you went out and bought two bottles of beer, and you want a policeman to come by and open them for you? Yes, please, because I don't have any equipment here that seems to handle that kind of a top, and I have never gone in. I think I had a ketchup bottle once, and a neighbor broke the top off. Oh. Well, listen. I'm going to get you someone out there to open those beer bottles. Well, you just stay in your apartment now, and I'll send him up to the apartment. What's your phone number? Well, I take a look at it. It's a new one, and I don't remember it very well. I won't be able to hardly see it. It's all blotted and blurred. It looks like I can't see it without a magnifying glass. Okay, you can't see it without a magnifying glass. That's okay, but I don't know your phone number now. Well, it looks like it. It has been put in by the operator or the one that put the phone in, and it's down below, and that was it, and then they put another one on the top, and they're sort of overblurred. I'm sorry about that. That's okay. I'll just get it. I'm cold sober, and I know you are. Yeah, and I don't have any bad intent or anything. I just want to be able to go to sleep. I know. Well, we'll get you out there to open that beer bottle. Thank you. You're welcome. Huh. Can I hang up? Yes. Okay. Okay. Bye-bye. Bye-bye.
+[00:53:53] Art Bell:  
+All right.
+
+[00:53:53] Leland Gregory:  
+But it's a non-emergency call as they all are.
+
+[00:53:55] Art Bell:  
+Here-
+
+[00:53:55] Unknown Speaker 27 (recording):  
+911\.
+
+[00:53:57] Unknown Speaker 28 (recording):  
+This isn't really an emergency, but it is sort of one to this little old lady. Well, I've been terribly upset, and I thought the only thing I could do- I don't think of sleep pills and all of that. I went out and bought myself a couple of small bottles of beer. I thought that would relax me.
+
+[00:54:13] Unknown Speaker 27 (recording):  
+What's the problem?
+
+[00:54:15] Unknown Speaker 28 (recording):  
+The problem is I can't open the bottle. Could you send a man over and I'll be downstairs and have him open the bottle?
+
+[00:54:23] Unknown Speaker 27 (recording):  
+Okay, now wait a minute. Okay, wait a minute. Am I correct that you can't sleep, so you went out and bought two bottles of beer, and you want a policeman to come by and open them for you?
+
+[00:54:32] Unknown Speaker 28 (recording):  
+Yes, please, because I don't have any equipment here that seems to handle that kind of a top, and I have never gone in. I think I had a ketchup bottle once, and a neighbor broke the top off.
+
+[00:54:45] Unknown Speaker 27 (recording):  
+Oh. Well, listen. I'm going to get you someone out there to open those beer bottles. Well, you just stay in your apartment now.
+
+[00:54:51] Unknown Speaker 28 (recording):  
+Yes.
+
+[00:54:51] Unknown Speaker 27 (recording):  
+And I'll send him up to the apartment. What's your phone number?
+
+[00:54:54] Unknown Speaker 28 (recording):  
+Uh, well, I take a look at it. It's a new one, and I don't remember it very well. Oh, what the hell, I can hardly see it. It's all blotted and blurred. It looks like I can't see it without a magnifying glass.
+
+[00:55:08] Unknown Speaker 27 (recording):  
+Okay, you can't see it without a magnifying glass. That's okay that I don't know your phone number now.
+
+[00:55:13] Unknown Speaker 28 (recording):  
+Well, it looks like it. It has been put in by the operator or the one that put the phone in, and it's down below, and that is- was it, and then they put another one on the top, and they're sort of overblurred. I'm sorry about that.
+
+[00:55:28] Unknown Speaker 27 (recording):  
+Oh, that's okay. I'll just get it.
+
+[00:55:31] Unknown Speaker 28 (recording):  
+I'm cold sober, and I-
+
+[00:55:33] Unknown Speaker 27 (recording):  
+I know you are.
+
+[00:55:34] Unknown Speaker 28 (recording):  
+Yeah, and I don't have any, any bad intent or anything. I just-
+
+[00:55:38] Unknown Speaker 27 (recording):  
+I know.
+
+[00:55:38] Unknown Speaker 28 (recording):  
+Want to be able to go to sleep.
+
+[00:55:39] Unknown Speaker 27 (recording):  
+I know. Well, we'll get you a unit out there to open that beer bottle.
+
+[00:55:42] Unknown Speaker 28 (recording):  
+Thank you kindly, dear.
+
+[00:55:43] Unknown Speaker 27 (recording):  
+You're welcome. Uh-huh.
+
+[00:55:45] Unknown Speaker 28 (recording):  
+Shall I hang up?
+
+[00:55:46] Unknown Speaker 27 (recording):  
+Yes.
+
+[00:55:46] Unknown Speaker 28 (recording):  
+Okay.
+
+[00:55:47] Unknown Speaker 27 (recording):  
+Okay. Bye-bye.
+
+[00:55:48] Unknown Speaker 28 (recording):  
+Bye-bye.
 
 [00:55:50] Art Bell:  
 Incredible. Absolutely incredible.
@@ -931,11 +1552,35 @@ Now, the funny- the interesting part is that after they hang up, there's a littl
 [00:56:19] Art Bell:  
 Maybe I can get this.
 
-[00:56:20] 911 Call (recording):  
-Okay. Female. Just a minute. What? Charlie, she has been okay. Per the lieutenant, we prefer not to give the code out on the air. Okay. Okay.
+[00:56:20] Leland Gregory:  
+Okay.
+
+[00:56:21] Unknown Speaker 29 (recording):  
+Female.
+
+[00:56:22] Unknown Speaker 30 (recording):  
+Assist her to do what?
+
+[00:56:25] Unknown Speaker 29 (recording):  
+Uh... Uh, Charlie, she- it's been okayed per the lieutenant. We prefer not to give the code out on the air.
+
+[00:56:35] Unknown Speaker 30 (recording):  
+Okie-dokie.
 
 [00:56:37] Leland Gregory:  
-So that tells me one thing: they have a code. There is a code to dispatch a police officer to open beer bottles.
+Okie-dokie.
+
+[00:56:38] Art Bell:  
+Okay, there it is.
+
+[00:56:38] Leland Gregory:  
+So that tells me one thing: they have a code.
+
+[00:56:43] Art Bell:  
+There is a code.
+
+[00:56:43] Leland Gregory:  
+To dispatch a police officer to open beer bottles.
 
 [00:56:45] Art Bell:  
 I have no idea what it would be. I dispatched. There was no such code. There can't be any such code.
@@ -1006,121 +1651,121 @@ Yeah, please. Homework helper.
 [00:58:08] Art Bell:  
 Here we go.
 
-[00:58:09] Unknown Speaker 5 (recording):  
+[00:58:09] Unknown Speaker 31 (recording):  
 Yeah, I need some help.
 
-[00:58:11] Unknown Speaker 6 (recording):  
+[00:58:11] Unknown Speaker 32 (recording):  
 What's the matter?
 
-[00:58:12] Unknown Speaker 5 (recording):  
+[00:58:12] Unknown Speaker 31 (recording):  
 With my math.
 
-[00:58:14] Unknown Speaker 6 (recording):  
+[00:58:14] Unknown Speaker 32 (recording):  
 With your mouth?
 
-[00:58:15] Unknown Speaker 5 (recording):  
+[00:58:15] Unknown Speaker 31 (recording):  
 No, with my math. I have to do it. Will you help me?
 
-[00:58:20] Unknown Speaker 6 (recording):  
+[00:58:20] Unknown Speaker 32 (recording):  
 Sure. Where do you live?
 
-[00:58:22] Unknown Speaker 5 (recording):  
+[00:58:22] Unknown Speaker 31 (recording):  
 No, it's my math.
 
-[00:58:25] Unknown Speaker 6 (recording):  
+[00:58:25] Unknown Speaker 32 (recording):  
 Yeah, I know it. Where do you live, though?
 
-[00:58:27] Unknown Speaker 5 (recording):  
+[00:58:27] Unknown Speaker 31 (recording):  
 No, I want you to talk to me on the phone.
 
-[00:58:30] Unknown Speaker 6 (recording):  
+[00:58:30] Unknown Speaker 32 (recording):  
 No, I can't do that. I can call someone else to help you.
 
-[00:58:33] Unknown Speaker 5 (recording):  
+[00:58:33] Unknown Speaker 31 (recording):  
 Okay.
 
-[00:58:35] Unknown Speaker 6 (recording):  
+[00:58:35] Unknown Speaker 32 (recording):  
 What kind of math do you have that you need help with?
 
-[00:58:39] Unknown Speaker 5 (recording):  
+[00:58:39] Unknown Speaker 31 (recording):  
 I have takeaways.
 
-[00:58:42] Unknown Speaker 6 (recording):  
+[00:58:42] Unknown Speaker 32 (recording):  
 Oh, you got to do the takeaways?
 
-[00:58:43] Unknown Speaker 5 (recording):  
+[00:58:43] Unknown Speaker 31 (recording):  
 Yeah.
 
-[00:58:44] Unknown Speaker 6 (recording):  
+[00:58:44] Unknown Speaker 32 (recording):  
 All right. What's the problem?
 
-[00:58:46] Unknown Speaker 5 (recording):  
+[00:58:46] Unknown Speaker 31 (recording):  
 You have to help me with my math.
 
-[00:58:50] Unknown Speaker 6 (recording):  
+[00:58:50] Unknown Speaker 32 (recording):  
 Okay. Tell me what the math is.
 
-[00:58:52] Unknown Speaker 5 (recording):  
+[00:58:52] Unknown Speaker 31 (recording):  
 Okay. 16.
 
-[00:58:56] Unknown Speaker 6 (recording):  
+[00:58:56] Unknown Speaker 32 (recording):  
 Yeah.
 
-[00:58:56] Unknown Speaker 5 (recording):  
+[00:58:56] Unknown Speaker 31 (recording):  
 Take away 8.
 
-[00:58:58] Unknown Speaker 6 (recording):  
+[00:58:58] Unknown Speaker 32 (recording):  
 Uh-huh.
 
-[00:58:59] Unknown Speaker 5 (recording):  
+[00:58:59] Unknown Speaker 31 (recording):  
 Is what?
 
-[00:59:00] Unknown Speaker 6 (recording):  
+[00:59:00] Unknown Speaker 32 (recording):  
 You tell me. How much do you think it is?
 
-[00:59:02] Unknown Speaker 5 (recording):  
+[00:59:02] Unknown Speaker 31 (recording):  
 I don't know, one?
 
-[00:59:04] Unknown Speaker 6 (recording):  
+[00:59:04] Unknown Speaker 32 (recording):  
 No. How old are you?
 
-[00:59:07] Unknown Speaker 5 (recording):  
+[00:59:07] Unknown Speaker 31 (recording):  
 I'm only four.
 
-[00:59:09] Unknown Speaker 6 (recording):  
+[00:59:09] Unknown Speaker 32 (recording):  
 Four?
 
-[00:59:09] Unknown Speaker 5 (recording):  
+[00:59:09] Unknown Speaker 31 (recording):  
 Yeah.
 
-[00:59:10] Unknown Speaker 6 (recording):  
+[00:59:10] Unknown Speaker 32 (recording):  
 Yeah. What's another problem? That was a tough one.
 
-[00:59:16] Unknown Speaker 5 (recording):  
+[00:59:16] Unknown Speaker 31 (recording):  
 Oh, here's one. 5 take away 5.
 
-[00:59:23] Unknown Speaker 6 (recording):  
+[00:59:23] Unknown Speaker 32 (recording):  
 5 take away 5. And how much do you think that is?
 
-[00:59:26] Unknown Speaker 5 (recording):  
+[00:59:26] Unknown Speaker 31 (recording):  
 5.
 
-[00:59:28] Unknown Speaker 7 (recording):  
+[00:59:28] Unknown Speaker 33 (recording):  
 Charlie, what are you doing?
 
-[00:59:31] Unknown Speaker 5 (recording):  
+[00:59:31] Unknown Speaker 31 (recording):  
 The policeman is helping me with my math.
 
-[00:59:34] Unknown Speaker 7 (recording):  
+[00:59:34] Unknown Speaker 33 (recording):  
 What did I tell you about going on the phone?
 
-[00:59:37] Unknown Speaker 6 (recording):  
+[00:59:37] Unknown Speaker 32 (recording):  
 It's the mother.
 
-[00:59:38] Unknown Speaker 5 (recording):  
+[00:59:38] Unknown Speaker 31 (recording):  
 You said if I need help to call somebody.
 
-[00:59:40] Unknown Speaker 7 (recording):  
+[00:59:40] Unknown Speaker 33 (recording):  
 I didn't mean the police.
 
 [00:59:46] Leland Gregory:  
@@ -1288,8 +1933,92 @@ Let's see. Eh, not the funniest. Let's go to 15.
 [01:07:33] Art Bell:  
 All right, 15 it is. Here we go.
 
-[01:07:35] 911 Call (recording):  
-911 emergency. What are you reporting? There hasn't. 911. Hello. 911. What are you reporting? I don't know. You don't know what you're reporting? What's on? This is 911. Do you have an emergency there? What? Is there anybody else there that can tell me whether you're having an emergency? No, just that one. Just your phone. Well, your phone's the one that called us. I wonder if that's it. You're going to New York next week. Is that an emergency? I know. You still there? I'm still. Well, I'm still here too. Okay. Is there anybody else there? No. So you're all by yourself? I was. Can I say something? No, but it is when you call 911 and we're trying to help you. You don't want that. You don't want that. No. 911 was the emergency. Well then, why did you call 911? Just. You didn't call 911. You didn't call 911? Did I? Okay, so if I hang up, you're going to be okay. Oh man, I'm fine. You're gonna be fine if I hang up. I will be. You have to dial the number. Fine. Okay, now if you have an emergency, you know you can call us. I will do that. Okay. Okay. Okay. Bye bye.
+[01:07:35] Unknown Speaker 34 (recording):  
+911 emergency. What are you reporting?
+
+[01:07:38] Unknown Speaker 35 (recording):  
+There hasn't.
+
+[01:07:39] Unknown Speaker 34 (recording):  
+911\.
+
+[01:07:40] Unknown Speaker 35 (recording):  
+Hello.
+
+[01:07:41] Unknown Speaker 34 (recording):  
+911\. What are you reporting?
+
+[01:07:44] Unknown Speaker 35 (recording):  
+I don't know.
+
+[01:07:46] Unknown Speaker 34 (recording):  
+You don't know what you're reporting?
+
+[01:07:48] Unknown Speaker 35 (recording):  
+What's on?
+
+[01:07:52] Unknown Speaker 34 (recording):  
+This is 911. Do you have an emergency there?
+
+[01:07:57] Unknown Speaker 35 (recording):  
+What?
+
+[01:07:59] Unknown Speaker 34 (recording):  
+Is there anybody else there that can tell me whether you're having an emergency?
+
+[01:08:03] Unknown Speaker 35 (recording):  
+No, just that one.
+
+[01:08:05] Unknown Speaker 34 (recording):  
+Just your phone. Well, your phone's the one that called us.
+
+[01:08:08] Unknown Speaker 35 (recording):  
+I'm going to New York next week.
+
+[01:08:11] Unknown Speaker 34 (recording):  
+You're going to New York next week? Is that an emergency?
+
+[01:08:16] Unknown Speaker 35 (recording):  
+I know.
+
+[01:08:20] Unknown Speaker 34 (recording):  
+You still there?
+
+[01:08:21] Unknown Speaker 35 (recording):  
+I'm still.
+
+[01:08:23] Unknown Speaker 34 (recording):  
+Well, I'm still here too.
+
+[01:08:25] Unknown Speaker 35 (recording):  
+Okay.
+
+[01:08:27] Unknown Speaker 34 (recording):  
+Is there anybody else there?
+
+[01:08:29] Unknown Speaker 35 (recording):  
+No.
+
+[01:08:31] Unknown Speaker 34 (recording):  
+So you're all by yourself?
+
+[01:08:33] Unknown Speaker 35 (recording):  
+I was. Can I say something?
+
+[01:08:36] Unknown Speaker 34 (recording):  
+No, but it is when you call 911 and we're trying to help you.
+
+[01:08:40] Unknown Speaker 35 (recording):  
+You don't want that.
+
+[01:08:42] Unknown Speaker 34 (recording):  
+You don't want that.
+
+[01:08:44] Unknown Speaker 35 (recording):  
+No.
+
+[01:08:44] 911 Call (recording):  
+911 was the emergency. Well then, why did you call 911? Just. You didn't call 911. You didn't call 911? Did I? Okay, so if I hang up, you're going to be okay. Oh man, I'm fine. You're gonna be fine if I hang up. I will be. You have to dial the number. Fine. Okay, now if you have an emergency, you know you can call us. I will do that. Okay. Okay. Okay. Bye bye.
 
 [01:09:21] Leland Gregory:  
 Well, I say alcohol plays a big part in a lot of 911 calls.
@@ -1321,8 +2050,59 @@ Oh yeah.
 [01:10:06] Art Bell:  
 All right, here we go.
 
-[01:10:07] 911 Call (recording):  
-Hello, is this the police? Yeah. All right, it's an emergency- not really a bad emergency, but let me talk to a policeman. It's going to be one pretty soon. What's the problem? Can I talk to you? Yes. What's the problem? I'm sorry. I'm all excited. My wife is invalid. She goes back and forth through the house here, roaring, ranting, and raving, and she's threatening me with one of those CD things. What do I do? What's a CD thing? I don't know. One of those squirter things you do when somebody attacks you. That's not for attack purposes, is it? You know what I mean. You mean mace? Whatever it is in the little tube. Yeah. Okay. Isn't that for defense? Sure. Okay. Now she has a permit to carry it. What do I do to get rid of it? Throw it away. Okay. Okay. Thank you. You're welcome.
+[01:10:07] Unknown Speaker 36 (recording):  
+Hello, is this the police?
+
+[01:10:08] Unknown Speaker 37 (recording):  
+Yeah.
+
+[01:10:09] Unknown Speaker 36 (recording):  
+All right, it's an emergency- not really a bad emergency, but let me talk to a policeman. It's going to be one pretty soon.
+
+[01:10:15] Unknown Speaker 37 (recording):  
+What's the problem?
+
+[01:10:17] Unknown Speaker 36 (recording):  
+Can I talk to you?
+
+[01:10:18] Unknown Speaker 37 (recording):  
+Yes. What's the problem?
+
+[01:10:19] Unknown Speaker 36 (recording):  
+Okay. I'm sorry. I'm all excited. My wife is invalid. She goes back and forth through the house here, roaring, ranting, and raving, and she's threatening me with one of those CD things. What do I do?
+
+[01:10:32] Unknown Speaker 37 (recording):  
+What's a CD thing?
+
+[01:10:33] Unknown Speaker 36 (recording):  
+I don't know. One of those squirter things you do when somebody attacks you. That's not for attack purposes, is it? You know what I mean.
+
+[01:10:42] Unknown Speaker 37 (recording):  
+You mean mace?
+
+[01:10:43] Unknown Speaker 36 (recording):  
+Whatever it is in the little tube.
+
+[01:10:45] Unknown Speaker 37 (recording):  
+Yeah.
+
+[01:10:46] Unknown Speaker 36 (recording):  
+Okay. Isn't that for defense?
+
+[01:10:48] Unknown Speaker 37 (recording):  
+Sure.
+
+[01:10:49] Unknown Speaker 36 (recording):  
+Okay. Now she has a permit to carry it. What do I do to get rid of it?
+
+[01:10:54] Unknown Speaker 37 (recording):  
+Throw it away.
+
+[01:10:57] Unknown Speaker 36 (recording):  
+Okay. Okay. Thank you.
+
+[01:10:59] Unknown Speaker 37 (recording):  
+You're welcome.
 
 [01:11:02] Leland Gregory:  
 Just need a little dose of common sense. It's like, how do I get rid of it?
@@ -1378,8 +2158,29 @@ So it's that whole secondary smoke thing. It must be true.
 [01:13:54] Art Bell:  
 Yeah, there must be something to it. All right, here we go.
 
-[01:13:58] 911 Call (recording):  
-Son of a- don't you ever hang up on me again! Ma'am, what's the problem? You just hung up on me. No, I didn't talk to you. What's the problem? Well, the one I was talking to, she hung up on me, and I don't go for that. Ma'am, she was answering 911 life-and-death emergency calls. What's the emergency? I bet. You tell her not to ever hang up on me again. I'm a citizen of the United States. I have a right to complain, and if you guys don't like it, you're going to get a complaint. Okay. Just make sure you follow that up with the traffic division, okay?
+[01:13:58] Unknown Speaker 38 (recording):  
+Son of a- don't you ever hang up on me again!
+
+[01:14:02] Unknown Speaker 39 (recording):  
+Ma'am, what's the problem?
+
+[01:14:04] Unknown Speaker 38 (recording):  
+You just hung up on me.
+
+[01:14:06] Unknown Speaker 39 (recording):  
+No, I didn't talk to you. What's the problem?
+
+[01:14:07] Unknown Speaker 38 (recording):  
+Well, the one I was talking to, she hung up on me, and I don't go for that.
+
+[01:14:12] Unknown Speaker 39 (recording):  
+Ma'am, she was answering 911 life-and-death emergency calls. What's your emergency?
+
+[01:14:16] Unknown Speaker 38 (recording):  
+Mm, bet. I bet. You tell her not to ever hang up on me again. I'm a citizen of the United States. I have a right to complain, and if you guys don't like it, you're going to get a complaint. This is America.
+
+[01:14:30] Unknown Speaker 39 (recording):  
+Okay. Just make sure you follow that up with the traffic division, okay?
 
 [01:14:36] Leland Gregory:  
 What I like about that was the lady said, "I have a right to complain, and if you don't like it, I'm going to file a complaint." And so the operator says, "Okay, ma'am, but you'll have to take that up with the traffic division," which makes no sense whatsoever.
@@ -1447,11 +2248,380 @@ Yeah, exactly.
 [01:16:43] Art Bell:  
 Yeah, can't do that to people. All right, here we go.
 
-[01:16:45] 911 Call (recording):  
-I'm dying. Well, how do you know you're dying? Have you taken any medication today? No. And do you have any weapons on you? Of course not. Have you had anything to drink tonight? No. Never would I have a drink. Okay, well I'm going to send the police out, but I- nice of you. Finally, get their asses out of here, please. Okay, sir. Well. Yeah, I'm going to send the police out, but I need to know, do you need an ambulance also? I don't know. You don't know? No. Sir? Look, the police are coming. When shall they be here? In a few minutes, but I need... Yes. Sir? When they get here, you may speak with them. I may speak with who? The police. I don't need to speak to the police, sir. You do. Oh, okay. Okay, but I need to know, sir. Yeah. You're saying that you're dying. Yes, I'm dying. Okay, I need to know if you need an ambulance, and if so, they're gonna have to- I don't know. I may just pass away. Okay, sir. Yeah. Okay. When I call the fire department, for them to send an ambulance? You called the fire department? Yeah, they're the ones who sent the ambulance. Call the fire department? Yeah, they're the ones who send the ambulance out. They're gonna need to know why. So I need to tell them. Yes. What? Yes. That would be nice. Okay. Are you in there alone? Of course, of course. Except for my three grandchildren. Yes, three cats. Okay, you're the only human inside that room. Is that correct? Yes. Okay. Those two cats are very dear to me. Yeah. Of course it could be that my grandchildren- Okay, where are your grandchildren at? I don't know. Oh. Okay. Why did you mention them then? Oh, because the cats are sort of substitute for grandchildren. Ah, okay. Is that where you live, sir, or do you live somewhere else? I live. I live at. Ma'am, I live at. Yeah. Okay. Where do your grandchildren live? They live with me. They live with you at the. Of course, of course, in the bathroom. Okay, where are they at right now? In the bathroom. So they are there? They are here. Okay, all right. Are you telling me that they weren't there? Only the cats were there? No, the cats are my grandchildren. Oh, okay. So you don't have any actual human grandchildren then? Oh, okay. Okay. Are you married? No. No. Okay. Well, what's going on though? I don't know. I don't know. I'm dying. Okay. But you don't know why you're dying? No, I don't know why I'm dying. Okay. I heart. Uh, Hark. Hark. Uh, would you excuse me, please? Sure, I'm fine. Uh, may I call you back? Why don't you just leave the phone line open? Oh, of course. I'll leave the phone line open. Good morning! Oh, police! Police are here. Yeah. That's who you called, sir. What? That's who you called. Remember? The police are here. Right. They may not cross the threshold. They may not cross. They may not cross the threshold, though. Well, sir, you called. You said you were dying. Yes. And you needed help. Yes. That's why I sent the police. Oh, look. What? Close the door as you leave. Hello. Yeah. Sure. Uh huh. Okay. What is it you'd like us to help you with? You called 911. Yes. Okay. You said you were dying. Yeah. Okay. And so I sent you the police. Is there something else I can help you with? No. Send the police back. Why? Send the paramedic. Okay, so you don't want the police then? Oh, I do. I do. I do. I do. Why don't you go step outside and talk to them then? Oh, I will. Okay, go ahead. Seven eight point five, Coast 60.104.
+[01:16:45] Unknown Speaker 40 (recording):  
+911?
+
+[01:16:47] Unknown Speaker 41 (recording):  
+I'm dying.
+
+[01:16:48] Unknown Speaker 40 (recording):  
+Well, how do you know you're dying?
+
+[01:16:50] Unknown Speaker 41 (recording):  
+Uh, I have a strange premonition about death.
+
+[01:16:54] Unknown Speaker 40 (recording):  
+Have you taken any medication today?
+
+[01:16:57] Unknown Speaker 41 (recording):  
+No.
+
+[01:16:59] Unknown Speaker 40 (recording):  
+And do you have any weapons on you?
+
+[01:17:01] Unknown Speaker 41 (recording):  
+Oh, of course not.
+
+[01:17:02] Unknown Speaker 40 (recording):  
+Have you had anything to drink tonight?
+
+[01:17:03] Unknown Speaker 41 (recording):  
+Oh, no. Never would I have a drink.
+
+[01:17:06] Unknown Speaker 40 (recording):  
+Okay, well I'm going to send the police out, but I-
+
+[01:17:08] Unknown Speaker 41 (recording):  
+Nice of you. Finally, get their asses out here, please.
+
+[01:17:13] Unknown Speaker 40 (recording):  
+Okay, sir.
+
+[01:17:14] Unknown Speaker 41 (recording):  
+Well.
+
+[01:17:15] Unknown Speaker 40 (recording):  
+Yeah, I'm going to send the police out, but I need to know, do you need an ambulance also?
+
+[01:17:19] Unknown Speaker 41 (recording):  
+I don't know.
+
+[01:17:21] Unknown Speaker 40 (recording):  
+You don't know?
+
+[01:17:21] Unknown Speaker 41 (recording):  
+No. When-
+
+[01:17:22] Unknown Speaker 40 (recording):  
+Sir?
+
+[01:17:23] Unknown Speaker 41 (recording):  
+Look, the police are coming. When shall they be here?
+
+[01:17:29] Unknown Speaker 40 (recording):  
+In a few minutes, but I need...
+
+[01:17:30] Unknown Speaker 41 (recording):  
+Yes.
+
+[01:17:30] Unknown Speaker 40 (recording):  
+Sir?
+
+[01:17:31] Unknown Speaker 41 (recording):  
+When they get here,
+
+[01:17:33] Unknown Speaker 40 (recording):  
+Mm-hmm.
+
+[01:17:33] Unknown Speaker 41 (recording):  
+you may speak with them.
+
+[01:17:36] Unknown Speaker 40 (recording):  
+I may speak with who?
+
+[01:17:38] Unknown Speaker 41 (recording):  
+The police.
+
+[01:17:39] Unknown Speaker 40 (recording):  
+I don't need to speak to the police, sir. You do.
+
+[01:17:42] Unknown Speaker 41 (recording):  
+Oh, okay.
+
+[01:17:44] Unknown Speaker 40 (recording):  
+Okay, but I need to know, sir.
+
+[01:17:46] Unknown Speaker 41 (recording):  
+Yeah.
+
+[01:17:46] Unknown Speaker 40 (recording):  
+Now, you're saying that you're dying.
+
+[01:17:48] Unknown Speaker 41 (recording):  
+Yes, I'm dying.
+
+[01:17:49] Unknown Speaker 40 (recording):  
+Okay, I need to know if you need an ambulance, and if so, they're gonna have to-
+
+[01:17:52] Unknown Speaker 41 (recording):  
+I don't know. I may just pass away.
+
+[01:17:57] Unknown Speaker 40 (recording):  
+Okay, sir.
+
+[01:17:58] Unknown Speaker 41 (recording):  
+Yeah.
+
+[01:17:59] Unknown Speaker 40 (recording):  
+Okay. When I call the fire department, for them to send an ambulance?
+
+[01:18:04] Unknown Speaker 41 (recording):  
+You called the fire department?
+
+[01:18:07] Unknown Speaker 40 (recording):  
+Yeah, they're the ones who send the ambulance out. They're gonna need to know why.
+
+[01:18:11] Unknown Speaker 41 (recording):  
+Why?
+
+[01:18:11] Unknown Speaker 40 (recording):  
+So I need to tell them.
+
+[01:18:12] Unknown Speaker 41 (recording):  
+Why I'm dying?
+
+[01:18:14] Unknown Speaker 40 (recording):  
+Yes.
+
+[01:18:14] Unknown Speaker 41 (recording):  
+I don't know. May I tell you where I'm located?
+
+[01:18:18] Unknown Speaker 40 (recording):  
+Yes. That would be nice. Okay. Are you in there alone?
+
+[01:18:24] Unknown Speaker 41 (recording):  
+Of course, of course. Except for my three grandchildren.
+
+[01:18:28] Unknown Speaker 40 (recording):  
+Yes, three-
+
+[01:18:29] Unknown Speaker 41 (recording):  
+My cat, my three cats.
+
+[01:18:32] Unknown Speaker 40 (recording):  
+Okay, you're the only human inside that room. Is that correct?
+
+[01:18:36] Unknown Speaker 41 (recording):  
+Yeah.
+
+[01:18:37] Unknown Speaker 40 (recording):  
+Okay.
+
+[01:18:39] Unknown Speaker 41 (recording):  
+And my cats are very dear to me. They're more important to me than my grandchildren.
+
+[01:18:47] Unknown Speaker 40 (recording):  
+Okay, where are your grandchildren at?
+
+[01:18:49] Unknown Speaker 41 (recording):  
+I don't know.
+
+[01:18:51] Unknown Speaker 40 (recording):  
+Oh. Okay. Why did you mention them then?
+
+[01:18:55] Unknown Speaker 41 (recording):  
+Oh, because the cats are sort of substitute for grandchildren.
+
+[01:19:04] Unknown Speaker 40 (recording):  
+Ah.
+
+[01:19:04] Unknown Speaker 41 (recording):  
+Yeah.
+
+[01:19:04] Unknown Speaker 40 (recording):  
+Okay. Is that where you live, sir, or do you live somewhere else? Are you-
+
+[01:19:12] Unknown Speaker 41 (recording):  
+I live. I live at. Ma'am, I live at.
+
+[01:19:16] Unknown Speaker 40 (recording):  
+You do?
+
+[01:19:17] Unknown Speaker 41 (recording):  
+Yeah.
+
+[01:19:17] Unknown Speaker 40 (recording):  
+Okay. Where do your grandchildren live?
+
+[01:19:21] Unknown Speaker 41 (recording):  
+They're here with me at-
+
+[01:19:24] Unknown Speaker 40 (recording):  
+They live with you at the-
+
+[01:19:26] Unknown Speaker 41 (recording):  
+Of course, of course, in the bathroom.
+
+[01:19:29] Unknown Speaker 40 (recording):  
+Okay, where are they at right now?
+
+[01:19:31] Unknown Speaker 41 (recording):  
+In the bathroom.
+
+[01:19:32] Unknown Speaker 40 (recording):  
+So they are there?
+
+[01:19:34] Unknown Speaker 41 (recording):  
+They are here.
+
+[01:19:36] Unknown Speaker 40 (recording):  
+Okay, all right. You tell me that, uh, they weren't there? Only the cats were there?
+
+[01:19:42] Unknown Speaker 41 (recording):  
+No, the cats are my grandchildren.
+
+[01:19:47] Unknown Speaker 40 (recording):  
+Oh, okay. So you don't have any actual human grandchildren then?
+
+[01:19:51] Unknown Speaker 41 (recording):  
+Oh, no.
+
+[01:19:52] Unknown Speaker 40 (recording):  
+Oh, okay. Okay. Are you married?
+
+[01:19:55] Unknown Speaker 41 (recording):  
+No.
+
+[01:19:55] Unknown Speaker 40 (recording):  
+No. Okay. Well, what's going on though?
+
+[01:19:59] Unknown Speaker 41 (recording):  
+I don't know. I don't know. I'm dying.
+
+[01:20:04] Unknown Speaker 40 (recording):  
+Okay. But you don't know why you're dying?
+
+[01:20:06] Unknown Speaker 41 (recording):  
+No, I don't know why I'm dying.
+
+[01:20:10] Unknown Speaker 40 (recording):  
+Okay.
+
+[01:20:12] Unknown Speaker 41 (recording):  
+I- Hark! Hark! Uh, would you excuse me, please?
+
+[01:20:18] Unknown Speaker 40 (recording):  
+Certainly.
+
+[01:20:18] Unknown Speaker 41 (recording):  
+Uh, may I call you back?
+
+[01:20:20] Unknown Speaker 40 (recording):  
+Why don't you just leave the phone line open?
+
+[01:20:22] Unknown Speaker 41 (recording):  
+Oh, of course. I'll leave the phone line open. Good morning! Oh, police! Police are here.
+
+[01:20:41] Unknown Speaker 40 (recording):  
+Yeah. That's who you called, sir.
+
+[01:20:43] Unknown Speaker 41 (recording):  
+What?
+
+[01:20:44] Unknown Speaker 40 (recording):  
+That's who you called. Remember?
+
+[01:20:48] Unknown Speaker 41 (recording):  
+Uh, the police are here.
+
+[01:20:51] Unknown Speaker 40 (recording):  
+Right.
+
+[01:20:52] Unknown Speaker 41 (recording):  
+They may not cross the threshold.
+
+[01:20:54] Unknown Speaker 40 (recording):  
+They may not cross-
+
+[01:20:55] Unknown Speaker 41 (recording):  
+They may not cross the threshold, though.
+
+[01:20:57] Unknown Speaker 40 (recording):  
+Well, sir, you called.
+
+[01:20:58] Unknown Speaker 41 (recording):  
+Yes.
+
+[01:20:58] Unknown Speaker 40 (recording):  
+You said you were dying.
+
+[01:21:00] Unknown Speaker 41 (recording):  
+Yes.
+
+[01:21:01] Unknown Speaker 40 (recording):  
+And you needed help.
+
+[01:21:02] Unknown Speaker 41 (recording):  
+Yes.
+
+[01:21:02] Unknown Speaker 40 (recording):  
+That's why I sent the police.
+
+[01:21:04] Unknown Speaker 41 (recording):  
+Oh, look. What? Close the door as you leave. Hello.
+
+[01:21:13] Unknown Speaker 40 (recording):  
+Yeah. Sir?
+
+[01:21:16] Unknown Speaker 41 (recording):  
+Uh-huh.
+
+[01:21:17] Unknown Speaker 40 (recording):  
+Okay. What is it you'd like us to help you with? You called 911.
+
+[01:21:20] Unknown Speaker 41 (recording):  
+Yes.
+
+[01:21:21] Unknown Speaker 40 (recording):  
+Okay.
+
+[01:21:22] Unknown Speaker 41 (recording):  
+Uh.
+
+[01:21:23] Unknown Speaker 40 (recording):  
+You said you were dying.
+
+[01:21:24] Unknown Speaker 41 (recording):  
+Yeah.
+
+[01:21:25] Unknown Speaker 40 (recording):  
+Okay. And so I sent you the police. Is there something else I can help you with?
+
+[01:21:31] Unknown Speaker 41 (recording):  
+Yeah. Uh, send the police back.
+
+[01:21:34] Unknown Speaker 40 (recording):  
+Why?
+
+[01:21:35] Unknown Speaker 41 (recording):  
+Send the paramedics.
+
+[01:21:38] Unknown Speaker 40 (recording):  
+Okay, so you don't want the police then?
+
+[01:21:40] Unknown Speaker 41 (recording):  
+Oh, I do. I do. I do. I do.
+
+[01:21:41] Unknown Speaker 40 (recording):  
+Well, why don't you go step outside and talk to them then?
+
+[01:21:44] Unknown Speaker 41 (recording):  
+Oh, I will. Hold the line, please.
+
+[01:21:46] Unknown Speaker 40 (recording):  
+Okay, go ahead.
+
+[01:21:47] Unknown Speaker 24 (recording):  
+Seven eight two eight five, code six, one oh five North Avenue.
 
 [01:21:49] Art Bell:  
-Oh my God! I know. You all right? We're at the top of the hour. I'm presuming and hoping you can stay, right? Leland, you can stay, right?
+Oh my God!
+
+[01:21:50] Leland Gregory:  
+I know.
+
+[01:21:51] Art Bell:  
+You all right? We're at the top of the hour. I'm presuming and hoping you can stay, right? Leland, you can stay, right?
 
 [01:21:57] Leland Gregory:  
 I would love that.
@@ -1513,16 +2683,16 @@ Oh, great!
 [01:27:38] Art Bell:  
 No kidding. So you're absolutely right about inadvertent dials. All right. Well, here it is.
 
-[01:27:45] Unknown Speaker 8 (recording):  
+[01:27:45] Unknown Speaker 42 (recording):  
 Hello?
 
-[01:27:46] Unknown Speaker 9 (recording):  
+[01:27:46] Unknown Speaker 43 (recording):  
 Yes, this is 911. We just got a hang-up call from this cell phone. Is there an emergency there?
 
-[01:27:51] Unknown Speaker 8 (recording):  
+[01:27:51] Unknown Speaker 42 (recording):  
 You know what? It must have been hit when the dog stepped on it.
 
-[01:27:55] Unknown Speaker 9 (recording):  
+[01:27:55] Unknown Speaker 43 (recording):  
 Okay, watch the phone, please.
 
 [01:27:59] Leland Gregory:  
@@ -1583,7 +2753,13 @@ He wants to be. Oh no! Wait a minute.
 Yeah. He's a little nutty.
 
 [01:30:06] Art Bell:  
-All right. Let me. You want to? Want to go ahead? Yeah, I'm going to race ahead if I can.
+All right. Let me, uh, let me-
+
+[01:30:08] Leland Gregory:  
+You want to- want to go ahead and play-
+
+[01:30:09] Art Bell:  
+Yeah, I'm going to race ahead if I can.
 
 [01:30:11] Leland Gregory:  
 Sure. Track 28.
@@ -1591,14 +2767,119 @@ Sure. Track 28.
 [01:30:13] Art Bell:  
 All right. Here it comes.
 
-[01:30:14] 911 Call (recording):  
-911 emergency. This is Elijah. What? Elijah? You know Elijah? No, I don't. Well, then you'll be down at the police station. Why does that keep doing like that? It's on a recording. Oh, hey, a recording. That's great. You're not being recorded? Yes, sir. Hey, that's great. I want everybody to hear about me. Pretty sure I'll be real famous. That's a shame. I'm going to Jerusalem soon. God's going to take me this way. A spaceship. UFOs. You better believe it. They're everywhere. Everybody's seen. Millions of people have seen them all around the world. Well, that's good. Yeah, that's right. And I've brought with the police officers and the scientists and ordinary people to talk about these UFOs, so they do exist. And I know all about it. I'm a geologist. I'm the number one scientist on this planet. I'm a scientist. I'm a scientist. Okay. Yeah, you heard about Einstein? No, but I'm gonna have to go. I got other. That's a strange theory. It's called relativity. Well, I don't have time to hear Einstein. Why? But it's very simple. He doesn't do in T Square. That's right. Okay. Emanuel Einstein aside, coming the second scientist, how many can like you, Watson? Einstein is a killer. How many? And very few people in the world understood him. That's right. I'm an engineer. I'm an electrician, a plumber, everything. I can do anything. Well, that's when the one of the world's greatest worth about $50 million a year. Elijah, I got to go now. Okay, okay. God bless you. Bye bye. Bye bye.
+[01:30:14] Unknown Speaker 44 (recording):  
+911 emergency.
+
+[01:30:16] Unknown Speaker 45 (recording):  
+This is Elijah.
+
+[01:30:18] Unknown Speaker 44 (recording):  
+What?
+
+[01:30:18] Unknown Speaker 45 (recording):  
+Elijah. You know Elijah?
+
+[01:30:20] Unknown Speaker 44 (recording):  
+No, I don't.
+
+[01:30:21] Unknown Speaker 45 (recording):  
+Well, they know me down at the police station. Why does that keep beeping like that?
+
+[01:30:25] Unknown Speaker 44 (recording):  
+It's on a recording.
+
+[01:30:26] Unknown Speaker 45 (recording):  
+Oh, hey, a recording. That's great.
+
+[01:30:28] Unknown Speaker 44 (recording):  
+Yeah.
+
+[01:30:28] Unknown Speaker 45 (recording):  
+You know I'm being recorded?
+
+[01:30:30] Unknown Speaker 44 (recording):  
+Yes, sir.
+
+[01:30:31] Unknown Speaker 45 (recording):  
+Hey, that's great. I want everybody to hear about me. Pretty soon I'll be real famous.
+
+[01:30:34] Unknown Speaker 44 (recording):  
+That's a shame.
+
+[01:30:35] Unknown Speaker 45 (recording):  
+Oh, yeah. I'm going to Jerusalem pretty soon. God's going to take me his way. A spaceship. UFOs. You better believe it. They're everywhere. Everybody's seen. Millions of people have seen them all around the world.
+
+[01:30:44] Unknown Speaker 44 (recording):  
+Well, that's great.
+
+[01:30:45] Unknown Speaker 45 (recording):  
+Yeah, that's right. And God bless the police officers and the scientists and ordinary people that talk about these UFOs, so they do exist. And I know all about them. I'm a ufologist. I'm the number one scientist on this planet.
+
+[01:30:56] Unknown Speaker 44 (recording):  
+I see.
+
+[01:30:56] Unknown Speaker 45 (recording):  
+I'm an authority on them. I'm a scientist.
+
+[01:30:58] Unknown Speaker 44 (recording):  
+Okay.
+
+[01:30:59] Unknown Speaker 45 (recording):  
+Yeah, you heard of Albert Einstein?
+
+[01:31:01] Unknown Speaker 44 (recording):  
+No, but I'm gonna have to go. I got other emergency calls.
+
+[01:31:03] Unknown Speaker 45 (recording):  
+Well, I can explain it to you, his formula of relativity.
+
+[01:31:06] Unknown Speaker 44 (recording):  
+Well, I don't have time to hear Einstein's theory of relativity.
+
+[01:31:08] Unknown Speaker 45 (recording):  
+Why, I am [inaudible] too. Oh, but it's very simple. E does equal MC squared.
+
+[01:31:12] Unknown Speaker 44 (recording):  
+That's right.
+
+[01:31:13] Unknown Speaker 45 (recording):  
+Okay. Emanuel is the Messiah coming the second time. It's elementary, my dear Watson. Einstein was a Jew and I'm a Jew, and very few people in the world understood him. That's right. I'm an engineer. I'm an electrician, a plumber, everything. I can do anything.
+
+[01:31:27] Unknown Speaker 44 (recording):  
+Well, that's wonderful.
+
+[01:31:28] Unknown Speaker 45 (recording):  
+One of the world's greatest entertainers.
+
+[01:31:30] Unknown Speaker 44 (recording):  
+Well, I-
+
+[01:31:30] Unknown Speaker 45 (recording):  
+I'm worth about $50 million a year.
+
+[01:31:33] Unknown Speaker 44 (recording):  
+Elijah, I got to go anyhow.
+
+[01:31:34] Unknown Speaker 45 (recording):  
+Okay, okay. God bless you.
+
+[01:31:36] Unknown Speaker 44 (recording):  
+Bye bye.
+
+[01:31:36] Unknown Speaker 45 (recording):  
+Bye bye.
 
 [01:31:38] Art Bell:  
-God bless her is right. Yeah, really. What a tolerant lady!
+Yeah. God bless her is right.
+
+[01:31:39] Leland Gregory:  
+Yeah, really.
+
+[01:31:40] Art Bell:  
+What a tolerant lady!
 
 [01:31:41] Leland Gregory:  
-Very, like Einstein's a Jew, and I'm a Jew, and no one understood him.
+Very. I like, "Einstein's a Jew, and I'm a Jew, and no one understood him."
 
 [01:31:44] Art Bell:  
 Yeah. All right, I've got something here that you're going to love. This is I'm able to take messages from the internet as we go through the program. Bob from can't tell you New York says, "Where can us 911 operators and police dispatchers send our favorite calls?"
@@ -1667,10 +2948,154 @@ All right. Yeah, that's not gut. That's definitely not.
 Yeah, you want to skip the next three.
 
 [01:34:03] Art Bell:  
-I see. All right.
+I see. All right, here it comes.
 
-[01:34:05] 911 Call (recording):  
-Yes, I had a blonde woman, nude in a white Mitsubishi, and somebody stole her. Somebody put a gun to her and took her. She's a blonde, and she was. When did this happen, sir? Just about five minutes ago. Okay. Do you like a family member? Yes. How old is this person? She's 45. Who took her? Huh? Who took her? I don't know. She was in the car by herself or with someone else. I wasn't with her. I want her to come back. Somebody stole her. What do you mean somebody stole her, sir? Somebody robbed her, took her. Dude. Okay. Go on. This is a 40-year-old lady who lives with you? No, no, no. She's yeah, forty-year-old. Yeah, who's with me? Or she's supposed to live with me. Now, was she in the car by herself or was she taken? By herself. And how was she stolen? What? How was she stolen? If she's riding in the car by herself. I don't know. I don't know. Who? Armed robbery, I guess. I'm sorry? Armed robbery. Armed robbery? Yeah, armed robbery. I bet. Did she steal something from you? Huh? Did she steal something from you? No, no, no, no, no, no. Okay. So, what's missing is the lady. The lady in a car. In her car? Yeah, in her car. Miss Suzuki. Go on. What? Okay, sir. Have you been drinking or anything? Yes, I have. Okay. What I'm getting from your story is that you're telling me that this lady was stolen. Yeah. Okay, sir. That's really not possible. Oh, okay. And she's driving in the car by herself, and no one took her. Okay, she's sneaking out. Yeah. Okay. Okay. Okay. Bye, bye.
+[01:34:05] Unknown Speaker 46 (recording):  
+911 emergency.
+
+[01:34:07] Unknown Speaker 47 (recording):  
+Yes, I had a blonde woman, nude in a white Mitsubishi, and somebody stole her. Somebody put a gun to her and took her. She's a blonde, and she was-
+
+[01:34:23] Unknown Speaker 46 (recording):  
+When did this happen, sir?
+
+[01:34:25] Unknown Speaker 47 (recording):  
+Just a matter of five minutes ago.
+
+[01:34:27] Unknown Speaker 46 (recording):  
+Okay. Is she like a family member?
+
+[01:34:30] Unknown Speaker 47 (recording):  
+Yes.
+
+[01:34:31] Unknown Speaker 46 (recording):  
+How old is this person?
+
+[01:34:32] Unknown Speaker 47 (recording):  
+She's 45.
+
+[01:34:35] Unknown Speaker 46 (recording):  
+And who took her?
+
+[01:34:36] Unknown Speaker 47 (recording):  
+Huh?
+
+[01:34:37] Unknown Speaker 46 (recording):  
+Who took her?
+
+[01:34:38] Unknown Speaker 47 (recording):  
+I don't know. She was in her car.
+
+[01:34:41] Unknown Speaker 46 (recording):  
+By herself or with someone else?
+
+[01:34:42] Unknown Speaker 47 (recording):  
+By herself. I wasn't with her. I'm waiting for her to come back. Somebody stole her.
+
+[01:34:49] Unknown Speaker 46 (recording):  
+What do you mean someone stole her, sir?
+
+[01:34:51] Unknown Speaker 47 (recording):  
+Somebody robbed her, took her. Nude!
+
+[01:34:56] Unknown Speaker 46 (recording):  
+Okay.
+
+[01:34:56] Unknown Speaker 47 (recording):  
+Blonde!
+
+[01:34:57] Unknown Speaker 46 (recording):  
+This is a 40-year-old lady who lives with you?
+
+[01:35:00] Unknown Speaker 47 (recording):  
+No, no, no. She's, yeah, forty-year-old. Yeah, lives with me. Or she's supposed to live with me.
+
+[01:35:05] Unknown Speaker 46 (recording):  
+Okay. Now, was she in the car by herself or was she taken?
+
+[01:35:09] Unknown Speaker 47 (recording):  
+By herself.
+
+[01:35:10] Unknown Speaker 46 (recording):  
+And how was she stolen?
+
+[01:35:13] Unknown Speaker 47 (recording):  
+What?
+
+[01:35:14] Unknown Speaker 46 (recording):  
+How was she stolen if she's riding in the car by herself?
+
+[01:35:17] Unknown Speaker 47 (recording):  
+I don't know. I don't know. Who is- Armed robbery, I guess.
+
+[01:35:26] Unknown Speaker 46 (recording):  
+I'm sorry?
+
+[01:35:27] Unknown Speaker 47 (recording):  
+Armed robbery. At gunpoint.
+
+[01:35:29] Unknown Speaker 46 (recording):  
+Armed robbery?
+
+[01:35:31] Unknown Speaker 47 (recording):  
+Yeah, armed robbery, I bet.
+
+[01:35:33] Unknown Speaker 46 (recording):  
+Did she steal something from you?
+
+[01:35:35] Unknown Speaker 47 (recording):  
+Huh?
+
+[01:35:36] Unknown Speaker 46 (recording):  
+Did she steal something from you?
+
+[01:35:38] Unknown Speaker 47 (recording):  
+No, no, no, no, no, no.
+
+[01:35:40] Unknown Speaker 46 (recording):  
+Okay. So, what's missing is the lady?
+
+[01:35:46] Unknown Speaker 47 (recording):  
+The lady and her car.
+
+[01:35:48] Unknown Speaker 46 (recording):  
+And her car?
+
+[01:35:49] Unknown Speaker 47 (recording):  
+Yeah, and her car. Mitsubishi. Gone. White.
+
+[01:35:53] Unknown Speaker 46 (recording):  
+Okay, sir. Have you been drinking or anything?
+
+[01:35:57] Unknown Speaker 47 (recording):  
+Yes, I have.
+
+[01:35:58] Unknown Speaker 46 (recording):  
+Okay. What I'm getting from your story is that you're telling me that this lady was stolen?
+
+[01:36:08] Unknown Speaker 47 (recording):  
+Yes.
+
+[01:36:09] Unknown Speaker 46 (recording):  
+Okay, sir. That's really not possible.
+
+[01:36:13] Unknown Speaker 47 (recording):  
+Oh, okay.
+
+[01:36:14] Unknown Speaker 46 (recording):  
+If she's driving in the car by herself, then no one took her.
+
+[01:36:19] Unknown Speaker 47 (recording):  
+Okay, she's sneaking out. Yeah. Okay? Okay?
+
+[01:36:23] Unknown Speaker 46 (recording):  
+Okay.
+
+[01:36:24] Unknown Speaker 47 (recording):  
+Bye bye.
+
+[01:36:25] Unknown Speaker 46 (recording):  
+Bye.
 
 [01:36:27] Leland Gregory:  
 My favorite line on that one is, "Sir, have you been drinking?" Yes, I have.
@@ -1721,13 +3146,19 @@ Isn't that beautiful? And the cop is being so cool. "No, no, I'm not stoned. No,
 "You haven't smoked anything tonight?" "No, no, I don't. I don't touch that stuff." And all the time, it's behind his ear, and the cop is being so cool about it all.
 
 [01:38:23] Leland Gregory:  
-And then they just play. Oh, so what's this behind your ear? Oh, shit! You know, it's like I got busted.
+And then they just play. Oh, so what's this behind your ear? Oh, shit! You know, it's like I got busted. But, uh, so-
 
-[01:38:29] Art Bell:  
-But there's also one which you may have seen, where they have this guy, and he's obviously drunk as a skunk, but he's laughing. He's the best-humored drunk you ever saw in your life, and he's trying to touch his nose, and he's falling back. He falls down.
+[01:38:30] Art Bell:  
+There's also one which you may have seen, where they have this guy, and he's obviously drunk as a skunk, but he's laughing. He's the best-humored drunk you ever-
+
+[01:38:40] Leland Gregory:  
+Mm-hmm.
+
+[01:38:41] Art Bell:  
+Saw in your life, and he's trying to touch his nose, and he's falling backwards.
 
 [01:38:44] Leland Gregory:  
-Yeah.
+He falls down, yeah.
 
 [01:38:45] Art Bell:  
 Oh God, that's funny.
@@ -1736,7 +3167,19 @@ Oh God, that's funny.
 Very funny stuff.
 
 [01:38:47] Art Bell:  
-All right, onward to. Yeah, go ahead. I'm crazy. I can play. I'm crazy.
+All right, onward to, uh-
+
+[01:38:49] Leland Gregory:  
+Yeah, go ahead.
+
+[01:38:50] Art Bell:  
+Where am I?
+
+[01:38:50] Leland Gregory:  
+"I'm Crazy."
+
+[01:38:51] Art Bell:  
+I'm cr- I can play "I'm Crazy"?
 
 [01:38:52] Leland Gregory:  
 Yes, sir.
@@ -1753,14 +3196,83 @@ You know, like the gut one.
 [01:38:56] Leland Gregory:  
 Yeah, exactly.
 
-[01:38:57] 911 Call (recording):  
-Emergency line. Hello, emergency police department. I have someone out here that's going crazy, and they need to be taken away because they can't drive themselves to the hospital. They can't drive themselves to the hospital. That's right. What kind of hospital? Mental hospital. Yeah. Can you drive him to the hospital? No. Is this a friend or relative? No. Me and my parents won't take me. It's what it is. Well, call a taxi. No, they have an emergency. This is an emergency. They have an emergency takeaway service. Who? Every city has an emergency takeaway service, Miss. Not this city. Fine. Thank you. You're welcome. Seven eight five coast six one zero five North Avenue.
+[01:38:57] Art Bell:  
+Yeah, all right.
 
-[01:39:43] Leland Gregory:  
-Oh, oh, oh! Takeaway service. I like this. Like, do you want fries? Takeaway things. That's right. So, really, it's been a lot of fun putting this stuff together, and particularly, especially, like I said, with the attitudes of the 911 dispatchers. Like the guy that just emailed you saying, "Hey, you know, where can I send the tapes?"
+[01:38:57] Unknown Speaker 48 (recording):  
+Emergency line.
+
+[01:38:59] Unknown Speaker 49 (recording):  
+Hello, emergency police department? I have someone out here that's going crazy, and they need to be taken away because they can't drive theirself to the hospital.
+
+[01:39:10] Unknown Speaker 48 (recording):  
+They can't drive themselves to the hospital?
+
+[01:39:12] Unknown Speaker 49 (recording):  
+That's right.
+
+[01:39:13] Unknown Speaker 48 (recording):  
+What kind of hospital? Mental hospital?
+
+[01:39:14] Unknown Speaker 49 (recording):  
+Yeah.
+
+[01:39:15] Unknown Speaker 48 (recording):  
+Can you drive him to the hospital?
+
+[01:39:16] Unknown Speaker 49 (recording):  
+No.
+
+[01:39:18] Unknown Speaker 48 (recording):  
+Is this a friend or relative of yours?
+
+[01:39:19] Unknown Speaker 49 (recording):  
+No, it's me, and my parents won't take me. It's what it is.
+
+[01:39:24] Unknown Speaker 48 (recording):  
+Well, call a taxi.
+
+[01:39:25] Unknown Speaker 49 (recording):  
+No, they have an emergency. This is an emer- They have an emergency takeaway service.
+
+[01:39:31] Unknown Speaker 48 (recording):  
+Who?
+
+[01:39:32] Unknown Speaker 49 (recording):  
+Every city has an emergency takeaway service, Miss.
+
+[01:39:36] Unknown Speaker 48 (recording):  
+Not this city.
+
+[01:39:39] Unknown Speaker 49 (recording):  
+Fine. Thank you.
+
+[01:39:40] Unknown Speaker 48 (recording):  
+You're welcome.
+
+[01:39:40] Unknown Speaker 24 (recording):  
+Seven eight two eight five, code six, one oh five North Avenue fifty-two.
+
+[01:39:43] Art Bell:  
+Oh, oh, oh!
+
+[01:39:45] Leland Gregory:  
+Takeaway service. I like that. It's like, do you want fries with that insane person?
+
+[01:39:47] Art Bell:  
+Takeaway service. That's right. Oh, God.
+
+[01:39:52] Leland Gregory:  
+So, really, it's been a lot of fun putting this stuff together, and particularly, especially, like I said, with the attitudes of the 911 dispatchers. Like the guy that just emailed you saying, "Hey, you know-"
+
+[01:40:05] Art Bell:  
+Yeah, wh-
+
+[01:40:05] Leland Gregory:  
+"Let me get- you know, where, where can I send the tapes?" Because-
 
 [01:40:07] Art Bell:  
-I've got stuff. Where do I send it?
+I've got stuff. Where do I send it? Actually-
 
 [01:40:08] Leland Gregory:  
 Yeah, exactly. I mean, what a great attitude is that? It's like, yeah, I think everyone understands that. I'm certainly not out to insult the intelligence of the 911 operators. That's a group of people that I respect very highly.
@@ -1903,8 +3415,149 @@ That's an irate caller who doesn't have a clue.
 [01:46:59] Art Bell:  
 All right, here it is.
 
-[01:47:00] 911 Call (recording):  
-Sorry, Mr. Lundy. Would you connect me with stolen cars, please? You want to report your car stolen? That's why I called. Okay, this is the correct number, then. Pardon me. This is the correct number. All right, you're in charge. Where the results from here? You want to report your car stolen, detective? That's what I said three times, yes. Okay. Do you now have any idea who took your car or when? I have a strong suspicion I'm not the one who took it. Okay. When was the last time you saw your car? About a week ago, perhaps a day or two. Did you loan it to anybody? Does anybody else have keys to it? No. The guest had a key, but I have some. Well, who did you think has it? Because I loaned it to him for an evening, and he hasn't yet returned it. Okay. So you don't want to report it stolen? You want to report your friend not returning it yet, correct? I want the car. As far as I am concerned, it is stolen. No, it's not. But because he didn't have my permission to keep it for a week. No, but you gave him permission to use it, so he didn't steal it. There's a difference in stealing it and. No, this is true. But what is the difference? Well, he didn't steal it. You gave it to him. You gave it to him. Well, honey, honey, I'm misinterpreting. I gave it to him for. Okay, but you're misinterpreting the word steal. He did not steal it. All right. Well, think of it. We want this money. He did not keep his end of the bargain. This is true. True. But he did not steal the car. He is keeping it past his deadline, and he does need to give it back to you. All right. Now where do we go from here? I need for you to call the auto theft detective tomorrow. Hold on. Hold on. God Almighty, what is this damn machine? Tomorrow morning, call who? The auto theft detective. Yeah. In other words, there's nothing that you can do until the morning. Right. Thank you so much. You're very welcome. You're very welcome too. God, thank you. You're very welcome too.
+[01:47:00] Unknown Speaker 50 (recording):  
+Emergency line.
+
+[01:47:01] Unknown Speaker 51 (recording):  
+Would you connect me with stolen cars, please?
+
+[01:47:04] Unknown Speaker 50 (recording):  
+You want to report your car stolen?
+
+[01:47:05] Unknown Speaker 51 (recording):  
+That's why I called.
+
+[01:47:06] Unknown Speaker 50 (recording):  
+Okay, well, this is the correct number, then.
+
+[01:47:08] Unknown Speaker 51 (recording):  
+Pardon me?
+
+[01:47:08] Unknown Speaker 50 (recording):  
+This is the correct number.
+
+[01:47:09] Unknown Speaker 51 (recording):  
+All righty, you're in charge. Where do we go from here?
+
+[01:47:15] Unknown Speaker 50 (recording):  
+You want to report your car stolen, is that correct?
+
+[01:47:16] Unknown Speaker 51 (recording):  
+That's what I said three times, yes.
+
+[01:47:18] Unknown Speaker 50 (recording):  
+Okay. Do you now have any idea who took your car or when?
+
+[01:47:21] Unknown Speaker 51 (recording):  
+I have a strong suspicion. I'm not positive.
+
+[01:47:23] Unknown Speaker 50 (recording):  
+Okay. When was the last time you saw your car?
+
+[01:47:26] Unknown Speaker 51 (recording):  
+About a week ago, perhaps a day or two.
+
+[01:47:28] Unknown Speaker 50 (recording):  
+Did you loan it to anybody? Does anybody else have keys to it?
+
+[01:47:31] Unknown Speaker 51 (recording):  
+No.
+
+[01:47:32] Unknown Speaker 50 (recording):  
+And you ha-
+
+[01:47:32] Unknown Speaker 51 (recording):  
+There's a guest set of keys, but I have them.
+
+[01:47:35] Unknown Speaker 50 (recording):  
+Well, who is it you think has it?
+
+[01:47:37] Unknown Speaker 51 (recording):  
+Because I loaned it to him for an evening, and he hasn't-
+
+[01:47:39] Unknown Speaker 50 (recording):  
+Uh-huh, uh-huh.
+
+[01:47:40] Unknown Speaker 51 (recording):  
+Yet returned it.
+
+[01:47:41] Unknown Speaker 50 (recording):  
+Okay. So you don't want to report it stolen? You want to report your friend not returning it yet, correct?
+
+[01:47:46] Unknown Speaker 51 (recording):  
+I want the car.
+
+[01:47:48] Unknown Speaker 50 (recording):  
+Uh-huh.
+
+[01:47:48] Unknown Speaker 51 (recording):  
+And as far as I am concerned, it is stolen.
+
+[01:47:50] Unknown Speaker 50 (recording):  
+No, it's not.
+
+[01:47:51] Unknown Speaker 51 (recording):  
+But because he didn't have my permission to keep it for a week.
+
+[01:47:54] Unknown Speaker 50 (recording):  
+No, but you gave him permission to use it, so he didn't steal it. There's a difference in stealing it and-
+
+[01:47:59] Unknown Speaker 51 (recording):  
+True. This is true. But what is the difference?
+
+[01:48:02] Unknown Speaker 50 (recording):  
+Well, he didn't steal it. You gave it to him. You gave it to him. Well-
+
+[01:48:05] Unknown Speaker 51 (recording):  
+Oh, honey, honey, you're misinterpreting. I gave it to him for an evening.
+
+[01:48:08] Unknown Speaker 50 (recording):  
+Okay, but you're misinterpreting the word "steal." He did not steal it.
+
+[01:48:12] Unknown Speaker 51 (recording):  
+All righty. Well, think of the word we want to come up with.
+
+[01:48:15] Unknown Speaker 50 (recording):  
+He did not keep his end of the bargain.
+
+[01:48:17] Unknown Speaker 51 (recording):  
+This is true.
+
+[01:48:18] Unknown Speaker 50 (recording):  
+True. But he did not steal the car. He is keeping it past his deadline, and he does need to give it back to you.
+
+[01:48:24] Unknown Speaker 51 (recording):  
+All right. Now where do we go from here, then?
+
+[01:48:25] Unknown Speaker 50 (recording):  
+Okay. I need for you to call the auto theft detective tomorrow.
+
+[01:48:29] Unknown Speaker 51 (recording):  
+Hold on. Hold on. God Almighty, what is this damn machine? Tomorrow morning, call who?
+
+[01:48:35] Unknown Speaker 50 (recording):  
+The auto theft detective.
+
+[01:48:37] Unknown Speaker 51 (recording):  
+Yeah. In other words, there's nothing that you can do until the morning.
+
+[01:48:39] Unknown Speaker 50 (recording):  
+Right.
+
+[01:48:40] Unknown Speaker 51 (recording):  
+Thank you so much.
+
+[01:48:41] Unknown Speaker 50 (recording):  
+You're very welcome.
+
+[01:48:42] Unknown Speaker 51 (recording):  
+You're very welcome too. God da-
+
+[01:48:43] Unknown Speaker 50 (recording):  
+Thank you.
+
+[01:48:46] Leland Gregory:  
+You're very welcome too.
 
 [01:48:47] Leland Gregory:  
 Well, I got to tell you, Art, thank you so much for this because I just got an email. I was checking my email too. I got an email from the original dispatcher who took the Joe versus the Deer call.
@@ -1996,19 +3649,19 @@ Yes, you can.
 [01:50:56] Art Bell:  
 "Boastful Robber." Somebody would boast about robbing someone right here.
 
-[01:50:59] Unknown Speaker 10 (recording):  
+[01:50:59] Unknown Speaker 52 (recording):  
 911\.
 
-[01:51:01] Unknown Speaker 11 (recording):  
+[01:51:01] Unknown Speaker 53 (recording):  
 Yes, can I have the officer in charge, please?
 
-[01:51:04] Unknown Speaker 10 (recording):  
+[01:51:04] Unknown Speaker 52 (recording):  
 Okay, there aren't any deputies in here. What we have to do is take a name and a message or a number, and have one of the sergeants call you. They're on the road. This is the communications building.
 
-[01:51:14] Unknown Speaker 11 (recording):  
+[01:51:14] Unknown Speaker 53 (recording):  
 Okay. I just, I'm the guy that robs all your stores in Lakeland. I was just letting you guys know that you ain't never going to catch me, you stupid punk.
 
-[01:51:24] Unknown Speaker 10 (recording):  
+[01:51:24] Unknown Speaker 52 (recording):  
 Okay.
 
 [01:51:25] Leland Gregory:  
@@ -2041,52 +3694,52 @@ Really, it's amazing. Yeah, I know. Let's see, 31 would be fun. "What Day Is It?
 [01:52:22] Art Bell:  
 Here we go.
 
-[01:52:22] Unknown Speaker 12 (recording):  
+[01:52:22] Unknown Speaker 54 (recording):  
 911 emergency.
 
-[01:52:23] Unknown Speaker 13 (recording):  
+[01:52:23] Unknown Speaker 55 (recording):  
 Yes, I'd like to know the date and day today.
 
-[01:52:26] Unknown Speaker 12 (recording):  
+[01:52:26] Unknown Speaker 54 (recording):  
 I'm sorry, you what?
 
-[01:52:27] Unknown Speaker 13 (recording):  
+[01:52:27] Unknown Speaker 55 (recording):  
 The date and day today.
 
-[01:52:29] Unknown Speaker 12 (recording):  
+[01:52:29] Unknown Speaker 54 (recording):  
 Okay, do you have an emergency?
 
-[01:52:31] Unknown Speaker 13 (recording):  
+[01:52:31] Unknown Speaker 55 (recording):  
 Yes, I want to know the day, date. Come on now. Don't talk about any further.
 
-[01:52:35] Unknown Speaker 12 (recording):  
+[01:52:35] Unknown Speaker 54 (recording):  
 You just want to know what the day is.
 
-[01:52:37] Unknown Speaker 13 (recording):  
+[01:52:37] Unknown Speaker 55 (recording):  
 Yeah.
 
-[01:52:38] Unknown Speaker 12 (recording):  
+[01:52:38] Unknown Speaker 54 (recording):  
 Well, today's Saturday.
 
-[01:52:40] Unknown Speaker 13 (recording):  
+[01:52:40] Unknown Speaker 55 (recording):  
 And it's the 23rd.
 
-[01:52:41] Unknown Speaker 12 (recording):  
+[01:52:41] Unknown Speaker 54 (recording):  
 23rd.
 
-[01:52:42] Unknown Speaker 13 (recording):  
+[01:52:42] Unknown Speaker 55 (recording):  
 Okay, thank you, ma'am.
 
-[01:52:44] Unknown Speaker 12 (recording):  
+[01:52:44] Unknown Speaker 54 (recording):  
 Yeah, you're.
 
-[01:52:44] Unknown Speaker 13 (recording):  
+[01:52:44] Unknown Speaker 55 (recording):  
 Thank you.
 
-[01:52:45] Unknown Speaker 12 (recording):  
+[01:52:45] Unknown Speaker 54 (recording):  
 You're so welcome. Goodbye.
 
-[01:52:46] Unknown Speaker 13 (recording):  
+[01:52:46] Unknown Speaker 55 (recording):  
 Bye bye.
 
 [01:52:48] Art Bell:  
@@ -2170,8 +3823,80 @@ See, there's a cute one. See, we're kind of running out of- "Escaped Cow" is kin
 [01:54:56] Art Bell:  
 Here we go.
 
-[01:54:56] 911 Call (recording):  
-Hi, can I help you? Yeah, just the guy before didn't really believe me, but I just saw a cow in the street. I'm dead serious. I'm not. No, I totally believe you. I just think it's kind of funny. Where's it at? Was it right in the middle of the street? It was on the opposite side of the street, but it was in the street. Actually, we will check on that. This big black cow. I couldn't see it, but at first I thought it was a person in the middle of the street, just crossing it. But then I looked again, and it had four legs, or two pairs, or- What kind of- We will go check on it. Okay. Thanks. Thank you. Bye. Cow? Didn't believe them. No, I didn't believe them. Is there any place in the city that has cows? Don't know. Okay. Bye. Bye. 63 Alpha 905 stray at the CED. A large black cow in the street. The RP is at one-three-one-nine-two Cedars, Plumb Dooley. We found the cow. The cow is running southbound toward the canal. We got some rope and a harness in the back of my truck. If worse comes to worse, I can go get it. Can you ride it back to the station? It just walked into a fenced-in yard. So it's now. I found out the cow jumped the fence. It's westbound, but still toward Golden West now. 42 Bravo. 42 Bravo. It is off and running. Westbound, eastbound, stay home. Maybe if somebody hums a theme to Rawhide, it'll stop. It's so funny. Come over and try to catch it. You can't run the perimeter because the thing charges at you. It's hard to stop it. 10-45 Bravo. 42 Bravo. Can you ask the owner if it is a meat cow or a milk cow? A what cow? 56 for info, it just runs around our cars so it's kind of hard to try to keep it contained, as you guys can see. 41, Charlie, it's a 41 now. He just ran over a car. 41, we got him in the front yard now, with a gate. On Chestnut, 13731. We found the owner, and they'll be over this collective crime.
+[01:54:56] Unknown Speaker 56 (recording):  
+911\.
+
+[01:54:58] Unknown Speaker 57 (recording):  
+Hi.
+
+[01:54:59] Unknown Speaker 56 (recording):  
+Can I help you?
+
+[01:54:59] Unknown Speaker 57 (recording):  
+Yeah, just the guy before didn't really believe me, but I just saw a cow in the street. I'm dead serious. I'm not, I am not-
+
+[01:55:07] Unknown Speaker 56 (recording):  
+No, I totally believe you. I just think it's kind of funny. Where's it at? Was it right in the middle of the street?
+
+[01:55:11] Unknown Speaker 57 (recording):  
+It was on the opposite side of the street, but it was in the street.
+
+[01:55:14] Unknown Speaker 56 (recording):  
+Okay. We will check on this.
+
+[01:55:18] Unknown Speaker 57 (recording):  
+This big black cow. I couldn't see it, but at first I thought it was a person in the middle of the street, just crossing it. But then I looked again, and it had four legs, or two pairs, or-
+
+[01:55:27] Unknown Speaker 56 (recording):  
+Yeah. Okay. We will go check on it.
+
+[01:55:32] Unknown Speaker 57 (recording):  
+Okay.
+
+[01:55:32] Unknown Speaker 56 (recording):  
+Thanks.
+
+[01:55:33] Unknown Speaker 57 (recording):  
+Thank you.
+
+[01:55:33] Unknown Speaker 56 (recording):  
+Bye.
+
+[01:55:34] Unknown Speaker 57 (recording):  
+Bye.
+
+[01:55:36] Unknown Speaker 56 (recording):  
+Dispatch.
+
+[01:55:37] Unknown Speaker 58 (recording):  
+Moo.
+
+[01:55:38] Unknown Speaker 56 (recording):  
+Yeah.
+
+[01:55:39] Unknown Speaker 58 (recording):  
+Are you dispatching somebody on this?
+
+[01:55:41] Unknown Speaker 56 (recording):  
+They're going. He said you didn't believe him.
+
+[01:55:44] Unknown Speaker 58 (recording):  
+No, I didn't believe him. Is there any place in the city that has cows?
+
+[01:55:48] Unknown Speaker 56 (recording):  
+Don't know.
+
+[01:55:49] Unknown Speaker 58 (recording):  
+Okay.
+
+[01:55:50] Unknown Speaker 56 (recording):  
+Bye.
+
+[01:55:51] Unknown Speaker 58 (recording):  
+Bye.
+
+[01:55:53] 911 Call (recording):  
+63 Alpha 905 stray at the CED. A large black cow in the street. The RP is at one-three-one-nine-two Cedars, Plumb Dooley. We found the cow. The cow is running southbound toward the canal. We got some rope and a harness in the back of my truck. If worse comes to worse, I can go get it. Can you ride it back to the station? It just walked into a fenced-in yard. So it's now. I found out the cow jumped the fence. It's westbound, but still toward Golden West now. 42 Bravo. 42 Bravo. It is off and running. Westbound, eastbound, stay home. Maybe if somebody hums a theme to Rawhide, it'll stop. It's so funny. Come over and try to catch it. You can't run the perimeter because the thing charges at you. It's hard to stop it. 10-45 Bravo. 42 Bravo. Can you ask the owner if it is a meat cow or a milk cow? A what cow? 56 for info, it just runs around our cars so it's kind of hard to try to keep it contained, as you guys can see. 41, Charlie, it's a 41 now. He just ran over a car. 41, we got him in the front yard now, with a gate. On Chestnut, 13731. We found the owner, and they'll be over this collective crime.
 
 [01:57:32] Art Bell:  
 God, that was great. You could hear the cops, who are actually in pursuit of the cow, beginning to lose their temper at the end.
@@ -2192,13 +3917,13 @@ Here I am again. Oh Lord, these are great.
 Let's see. Let's see. "Double Crossed Wires." Yeah, we can get away with that one.
 
 [01:58:02] Art Bell:  
-It's been-
+All right.
 
 [01:58:03] Leland Gregory:  
-Censored.
+It's been censored.
 
 [01:58:04] Art Bell:  
-All right. All right. I like the way you're deciding for me.
+All right. I like the way you're deciding for me.
 
 [01:58:06] Leland Gregory:  
 Okay.
@@ -2212,20 +3937,350 @@ Oh no, trust me. They're all censored. They're all safe for airplay, and this on
 [01:58:15] Art Bell:  
 All right.
 
-[01:58:16] 911 Call (recording):  
+[01:58:16] Unknown Speaker 59 (recording):  
 911\.
 
-[01:58:16] Leland Gregory:  
-Yeah,
+[01:58:16] Unknown Speaker 60 (recording):  
+Yeah, no problem. My central station alarm company called you 35 minutes ago.
 
-[01:58:17] 911 Call (recording):  
-No problem. My central station alarm company called you 35 minutes ago. Uh huh. And I called 20 minutes ago, and my partner got down to our store 10 minutes after the alarm was called in, and no police has shown up, even though he did discover it was a false alarm. Your alarm, a baby? Your alarm. Who's this? This is the police department. Wrong. Check your alarm. Hey, that isn't the police department saying that. Wow. I don't know who that was. Wow. I was just as surprised as you. Wow, that was really strange. I don't know where that came from. This is wrong. This is- hold on a second. What's going on on the phone? Somebody cut in on the line with some alarm. That's bizarre. It sure is. Wow. Huh? You have that on tape, I assume. Yes, it is on tape. What if I could retrieve My data's too short. Yeah. Who's this? You punk! You check your own alarm. Don't be wasting the taxpayers' money. You want to take it on me? Damn the liar! Tell me who you are, man. Go kiss my ass, you punk! Hey, tell me who you are. We'll take so you stay. Go check your own alarm. Hey, who are you, man? Wasting taxpayers' money up the ass. Go check your own. Get your own security alarm. A guard over there and check your own business. Come on, man. I'll take you on. What's your name? Who's this? Hello. Hello. This is the police department. Wow. Hello. Yeah. What can I do for you? I was just speaking to a lady. Yeah. I'm still here. This other guy comes on the phone and saying all this stuff and saying he's the police department. Oh well, he's not. We are. Okay. I don't know where that's coming from. She is too. Yeah. She's with the police department too, sir. Well, who's on the line? We can't tell you. I don't know. This is really strange. Yeah. Well, wires got crossed or something. Oh, okay. Well, my central station called in an alarm 35 minutes ago. Now 40 minutes ago. Uh huh. My partner got down there 10 minutes later. No police have showed up. Okay. Okay. He did discover that it was a false alarm, but you know, sir, if it was a real thing, I'm kind of worried. Can you hang on? This guy will handle it from here. Okay. All right. That's strange. Yeah, it really is strange. I don't know what the cause of that is. I bet it's the weather. Well, probably what set our alarm off also. Yeah, but please. Okay, let me check for the call. Right. If my partner did discover definitely, it is a false alarm. But I'm kind of worried why nobody was rolled on it. Right. That sounds unusual too. Yeah. Is that him on there again? I don't know. What is it? Police department. Boy, this line must be really crossed. It must be. Not the police department. This is the police department. I have the 14th unit, and one of my tenants just called. There's a mad outside her window. Okay, we'll send somebody out. I've had a hip hop race, so I can't go down. I'm in bed. Okay, you stay where you are. I'll send the police out. I appreciate it. Right now, dear. Okay. Are you still there, sir? I sure am. I'm sorry. I don't know what to tell you. Hey, we'll all go to TPE tomorrow. Race for help. Yes, sir. They said it's possibly a bad alarm. Is it? Right. They just finished installing it today, as a matter of fact. All right. Your alarm, you old ass. Your alarm. Again. Wow. I don't know. Well, I wish you a lot of luck. Okay, thanks, sir. Thanks very much for the help. Okay. Okay. Take care. Bye bye. We're all on.
+[01:58:21] Unknown Speaker 59 (recording):  
+Uh huh.
 
-[02:02:18] Leland Gregory:  
+[01:58:21] Unknown Speaker 60 (recording):  
+And I called 20 minutes ago, and my partner got down to our store 10 minutes after the alarm was called in, and no police has shown up, even though he did discover it was a false alarm.
+
+[01:58:32] Unknown Speaker 61 (recording):  
+[inaudible] your alarm.
+
+[01:58:34] Unknown Speaker 60 (recording):  
+I beg your pardon?
+
+[01:58:35] Unknown Speaker 61 (recording):  
+[inaudible] your alarm.
+
+[01:58:36] Unknown Speaker 60 (recording):  
+Who's this?
+
+[01:58:37] Unknown Speaker 61 (recording):  
+This is the police department.
+
+[01:58:39] Unknown Speaker 59 (recording):  
+Wrong!
+
+[01:58:40] Unknown Speaker 61 (recording):  
+Check your alarm.
+
+[01:58:41] Unknown Speaker 59 (recording):  
+Hey!
+
+[01:58:42] Unknown Speaker 60 (recording):  
+Wha-
+
+[01:58:42] Unknown Speaker 59 (recording):  
+That isn't- Hey, that isn't the police department saying that.
+
+[01:58:46] Unknown Speaker 60 (recording):  
+Wow!
+
+[01:58:47] Unknown Speaker 59 (recording):  
+I don't know who that was.
+
+[01:58:49] Unknown Speaker 60 (recording):  
+Wow!
+
+[01:58:50] Unknown Speaker 59 (recording):  
+I was just as surprised as you.
+
+[01:58:51] Unknown Speaker 60 (recording):  
+Wow, that was really strange.
+
+[01:58:54] Unknown Speaker 59 (recording):  
+I don't know where that came from.
+
+[01:58:56] Unknown Speaker 60 (recording):  
+This is wild. You should- Hold on a se- You should have heard what went on on the phone. Somebody cut in on the line, was saying, "[inaudible] your alarm." That's bizarre.
+
+[01:59:07] Unknown Speaker 59 (recording):  
+It sure is.
+
+[01:59:08] Unknown Speaker 60 (recording):  
+Wow. Huh? You have that on tape, I assume.
+
+[01:59:13] Unknown Speaker 59 (recording):  
+Yes, it is on tape.
+
+[01:59:14] Unknown Speaker 60 (recording):  
+I wonder if that could be traced. I doubt it. Too short.
+
+[01:59:17] Unknown Speaker 59 (recording):  
+You-
+
+[01:59:17] Unknown Speaker 61 (recording):  
+[inaudible] you.
+
+[01:59:19] Unknown Speaker 60 (recording):  
+Who's this?
+
+[01:59:20] Unknown Speaker 61 (recording):  
+You're a punk, you! Check your own [inaudible] alarm. Don't be wasting the taxpayers' money.
+
+[01:59:25] Unknown Speaker 60 (recording):  
+Hey, you want to take it on me?
+
+[01:59:25] Unknown Speaker 59 (recording):  
+Hey, stay on the line with [inaudible].
+
+[01:59:26] Unknown Speaker 60 (recording):  
+Tell me who you are, man.
+
+[01:59:27] Unknown Speaker 61 (recording):  
+[inaudible] you! Go kiss my ass, you punk!
+
+[01:59:30] Unknown Speaker 60 (recording):  
+Hey, tell me who you are. We'll take [inaudible] so you stay.
+
+[01:59:31] Unknown Speaker 61 (recording):  
+[inaudible] you [inaudible] ass[inaudible]! Go check your own alarm.
+
+[01:59:35] Unknown Speaker 60 (recording):  
+Hey, who are you, man?
+
+[01:59:36] Unknown Speaker 61 (recording):  
+All the taxpayers' money up the ass. Go check your own [inaudible]. Get your own security alarm- a guard over there and check your own [inaudible] business.
+
+[01:59:45] Unknown Speaker 60 (recording):  
+Come on, man. I'll take you on. What's your name? Who's this? Hello?
+
+[01:59:51] Unknown Speaker 62 (recording):  
+Hello. This is the police department.
+
+[01:59:53] Unknown Speaker 60 (recording):  
+Wow. Hello.
+
+[01:59:54] Unknown Speaker 62 (recording):  
+Yeah, what can I do for you?
+
+[01:59:55] Unknown Speaker 60 (recording):  
+I was just speaking to a lady, and-
+
+[01:59:57] Unknown Speaker 59 (recording):  
+Yeah. I'm still here. This other guy comes on the phone and saying all this stuff and saying he's the police department.
+
+[02:00:06] Unknown Speaker 62 (recording):  
+Oh well, he's not. We are. Okay?
+
+[02:00:09] Unknown Speaker 59 (recording):  
+I don't know where that's coming from.
+
+[02:00:10] Unknown Speaker 60 (recording):  
+She is too?
+
+[02:00:12] Unknown Speaker 62 (recording):  
+Yeah, she's-
+
+[02:00:12] Unknown Speaker 59 (recording):  
+Yeah. Yeah.
+
+[02:00:13] Unknown Speaker 62 (recording):  
+She's with the police department too, sir.
+
+[02:00:15] Unknown Speaker 60 (recording):  
+Well, who's on the line?
+
+[02:00:17] Unknown Speaker 62 (recording):  
+We can't tell you. I don't know.
+
+[02:00:20] Unknown Speaker 60 (recording):  
+This is really strange.
+
+[02:00:22] Unknown Speaker 62 (recording):  
+Yeah, well-
+
+[02:00:22] Unknown Speaker 59 (recording):  
+He's done it twice.
+
+[02:00:23] Unknown Speaker 62 (recording):  
+Wires got- wires got crossed or something. I don't know.
+
+[02:00:25] Unknown Speaker 60 (recording):  
+Oh, okay. Well, my central station called in an alarm 35 minutes ago. Now 40 minutes ago.
+
+[02:00:30] Unknown Speaker 62 (recording):  
+Uh huh.
+
+[02:00:31] Unknown Speaker 60 (recording):  
+My partner got down there 10 minutes later. No police have showed up.
+
+[02:00:35] Unknown Speaker 62 (recording):  
+Okay.
+
+[02:00:36] Unknown Speaker 60 (recording):  
+Now, he did-
+
+[02:00:36] Unknown Speaker 59 (recording):  
+I'll take care of it now.
+
+[02:00:37] Unknown Speaker 60 (recording):  
+He did discover that it was a false alarm, but you know-
+
+[02:00:38] Unknown Speaker 62 (recording):  
+What, sir? Sir?
+
+[02:00:40] Unknown Speaker 60 (recording):  
+If it was a real thing, I'm kind of worried.
+
+[02:00:42] Unknown Speaker 62 (recording):  
+Can you hang on? This gal will handle it from here, okay?
+
+[02:00:44] Unknown Speaker 60 (recording):  
+Okay.
+
+[02:00:45] Unknown Speaker 59 (recording):  
+All right. Thank you.
+
+[02:00:46] Unknown Speaker 60 (recording):  
+Okay. Boy, is that strange.
+
+[02:00:50] Unknown Speaker 59 (recording):  
+Yeah, it really is strange. I don't know what the cause of that is.
+
+[02:00:53] Unknown Speaker 60 (recording):  
+I bet you it's the weather.
+
+[02:00:55] Unknown Speaker 59 (recording):  
+Well, I-
+
+[02:00:55] Unknown Speaker 60 (recording):  
+Probably what set our alarm off also.
+
+[02:00:57] Unknown Speaker 59 (recording):  
+Yeah, but- Yeesh!
+
+[02:01:00] Unknown Speaker 60 (recording):  
+Yeah.
+
+[02:01:01] Unknown Speaker 59 (recording):  
+Okay, let me check for the call.
+
+[02:01:05] Unknown Speaker 60 (recording):  
+Right. If my partner did discover definitely, it is a false alarm. But I'm kind of worried why nobody was rolled on it.
+
+[02:01:10] Unknown Speaker 59 (recording):  
+Right. That sounds unusual too.
+
+[02:01:12] Unknown Speaker 60 (recording):  
+Yeah.
+
+[02:01:16] Unknown Speaker 59 (recording):  
+Is that him on there again?
+
+[02:01:17] Unknown Speaker 60 (recording):  
+I don't know.
+
+[02:01:18] Unknown Speaker 63 (recording):  
+What is it? Police department?
+
+[02:01:21] Unknown Speaker 60 (recording):  
+Boy, this line must be really crossed.
+
+[02:01:23] Unknown Speaker 59 (recording):  
+It must be.
+
+[02:01:24] Unknown Speaker 63 (recording):  
+Is it not the police department?
+
+[02:01:26] Unknown Speaker 59 (recording):  
+This is the police department.
+
+[02:01:28] Unknown Speaker 63 (recording):  
+I have the 14 units, and one of my tenants just called. There's a man outside her window.
+
+[02:01:34] Unknown Speaker 59 (recording):  
+Okay, we'll send somebody out.
+
+[02:01:36] Unknown Speaker 63 (recording):  
+I've had a hip operation. I can't go down. I'm in bed.
+
+[02:01:40] Unknown Speaker 59 (recording):  
+Okay, you stay where you are. I'll send the police out there.
+
+[02:01:41] Unknown Speaker 63 (recording):  
+I appreciate it right now, dear.
+
+[02:01:44] Unknown Speaker 59 (recording):  
+Okay. Are you still there, sir?
+
+[02:01:46] Unknown Speaker 60 (recording):  
+I sure am.
+
+[02:01:47] Unknown Speaker 59 (recording):  
+I'm sorry. I don't know what to tell you.
+
+[02:01:49] Unknown Speaker 60 (recording):  
+Hey, we'll all go to GTE tomorrow, raise some hell.
+
+[02:01:52] Unknown Speaker 59 (recording):  
+I guess so. They said it's possibly a bad alarm. Is it-
+
+[02:01:58] Unknown Speaker 60 (recording):  
+Right. They just finished installing it today, as a matter of fact.
+
+[02:02:01] Unknown Speaker 59 (recording):  
+All right.
+
+[02:02:01] Unknown Speaker 61 (recording):  
+[inaudible] your alarm, you old ass[inaudible]! [inaudible] your alarm!
+
+[02:02:05] Unknown Speaker 59 (recording):  
+Again.
+
+[02:02:07] Unknown Speaker 60 (recording):  
+Wow.
+
+[02:02:08] Unknown Speaker 59 (recording):  
+I don't know.
+
+[02:02:09] Unknown Speaker 60 (recording):  
 Well, I wish you a lot of luck.
 
+[02:02:10] Unknown Speaker 59 (recording):  
+Okay, thank you, sir.
+
+[02:02:11] Unknown Speaker 60 (recording):  
+Thanks very much for the help.
+
+[02:02:13] Unknown Speaker 59 (recording):  
+Okay.
+
+[02:02:13] Unknown Speaker 60 (recording):  
+Okay.
+
+[02:02:14] Unknown Speaker 59 (recording):  
+Right.
+
+[02:02:14] Unknown Speaker 60 (recording):  
+Take care.
+
+[02:02:14] Unknown Speaker 59 (recording):  
+Uh huh.
+
+[02:02:15] Unknown Speaker 60 (recording):  
+Bye bye.
+
+[02:02:15] Unknown Speaker 59 (recording):  
+Bye.
+
+[02:02:16] Unknown Speaker 61 (recording):  
+[inaudible] your alarm!
+
+[02:02:18] Art Bell:  
+Oh, geez!
+
+[02:02:20] Leland Gregory:  
+I think that was- Well, I wish you a lot of luck.
+
 [02:02:22] Art Bell:  
-I wish him a lot of luck. That's right. Oh man. All right. Listen, I have one last hour of the program, which I can devote either to open lines or I can give it to you because you've earned it. Your choice. I don't know. Want to get some sleep? Want to keep going? Up to you.
+Yeah, "I wish you a lot of luck" is right. Oh man. All right. Listen, I have one last hour of the program, which I can devote either to open lines or I can give it to you because you've earned it. Your choice. I don't know. Want to get some sleep? Want to keep going? Up to you.
 
 [02:02:36] Leland Gregory:  
 Oh, I'll keep going.
@@ -2245,10 +4300,166 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [02:04:34] Art Bell:  
 That's what it's all about, talk, folks. That's what we do. Good morning. I'm Art Bell. Leland Gregory is my guest, and we're talking all about 911. So stay with us. There's more. All right. I wouldn't normally do this, but I cannot resist. Before we bring Leland back, I actually think that I hurt something in my side earlier tonight. It was, you know, just one of the first few that we played, and I didn't realize until somewhere into it what I was listening to, and maybe you didn't either. This is this poor guy has been no doubt robbed. Somebody has bound and gagged him. Somehow he's managed to get off his chair or stick his leg out, tip the telephone over, and probably dial 911 with his nose. For all I know, but he's bound and gagged, and here's the 911 call.
 
-[02:05:34] 911 Call (recording):  
-911\. I am a victim of a robbery. I am bound and gagged and tied up with extension cords. I need the police. Sir, I can't understand you. I said he said that he's a victim of a robbery. He's been tied up and gagged. Where is he at? Can you give us your address? 600 Orange. 600 what? Orange. Walnut? Orange? Olive? Olive? Olive, sir? Olive? Do you want me to have the operator, do you want me to have someone check this out? Please. Okay, coming. Four, four, four, four. I understand it. So 600 Olive? Are you saying Olive? Orange. I can't figure out what he's saying. Is it Atlantic? Orange. Almond. Like a nut. Almond. A L O N G. Almond, right? 600 Almond? Okay, that won't be necessary. You don't have to write a check. How long ago did this happen? Well, it's probably three years. You got so many. Okay, listen to me. Listen to me. Do you live in a house or an apartment there? Apartment. What apartment do you live in? One, two. One, two? All right. What two? Two. What apartment? Two. What two? Okay. And what's his last name? Okay, so we're gonna send the police out. All right. Okay, bye bye. Let me go. Let me send the police. All right.
+[02:05:34] Unknown Speaker 7 (recording):  
+911\.
 
-[02:07:19] Art Bell:  
+[02:05:36] Unknown Speaker 8 (recording):  
+I am a victim of a robbery. I am bound and gagged and tied up with extension cords. I need the police.
+
+[02:05:47] Unknown Speaker 7 (recording):  
+Sir, I can't understand you.
+
+[02:05:49] Unknown Speaker 9 (recording):  
+Okay, he said that he's a victim of a robbery. He's been tied up and gagged.
+
+[02:05:52] Unknown Speaker 7 (recording):  
+Where is he at?
+
+[02:05:55] Unknown Speaker 9 (recording):  
+Can you give us your address?
+
+[02:05:57] Unknown Speaker 8 (recording):  
+600 Almond.
+
+[02:06:00] Unknown Speaker 7 (recording):  
+600 what?
+
+[02:06:02] Unknown Speaker 8 (recording):  
+Almond.
+
+[02:06:04] Unknown Speaker 7 (recording):  
+Walnut?
+
+[02:06:05] Unknown Speaker 7 (recording):  
+Orange?
+
+[02:06:06] Unknown Speaker 8 (recording):  
+Yeah, Almond.
+
+[02:06:07] Unknown Speaker 7 (recording):  
+Olive?
+
+[02:06:08] Unknown Speaker 9 (recording):  
+Olive.
+
+[02:06:09] Unknown Speaker 7 (recording):  
+Olive, sir?
+
+[02:06:11] Unknown Speaker 8 (recording):  
+Almond.
+
+[02:06:15] Unknown Speaker 7 (recording):  
+Olive?
+
+[02:06:17] Unknown Speaker 9 (recording):  
+Um, you want me to have the operator, you want me to have someone check this out?
+
+[02:06:21] Unknown Speaker 7 (recording):  
+Please.
+
+[02:06:22] Unknown Speaker 9 (recording):  
+Okay, [inaudible] moment.
+
+[02:06:23] Unknown Speaker 8 (recording):  
+Please, [inaudible] somebody to help me.
+
+[02:06:25] Unknown Speaker 7 (recording):  
+I understand it, sir. 600 Olive? Are you saying Olive?
+
+[02:06:31] Unknown Speaker 8 (recording):  
+Almond.
+
+[02:06:33] Unknown Speaker 9 (recording):  
+I can't figure out what he's saying.
+
+[02:06:34] Unknown Speaker 7 (recording):  
+Is it Atlantic?
+
+[02:06:35] Unknown Speaker 8 (recording):  
+Almond.
+
+[02:06:38] Unknown Speaker 9 (recording):  
+Almond.
+
+[02:06:38] Unknown Speaker 8 (recording):  
+Like a nut. Almond. A L M O N D.
+
+[02:06:40] Unknown Speaker 7 (recording):  
+Almond!
+
+[02:06:43] Unknown Speaker 7 (recording):  
+Almond, right? 600 Almond? Okay, that won't be necessary. You don't have to run a check.
+
+[02:06:48] Unknown Speaker 9 (recording):  
+Okay.
+
+[02:06:48] Unknown Speaker 7 (recording):  
+How long ago did this happen?
+
+[02:06:50] Unknown Speaker 8 (recording):  
+Well, [inaudible] years [inaudible] somebody [inaudible] help me.
+
+[02:06:53] Unknown Speaker 7 (recording):  
+Okay, listen to me. Listen to me. Do you live in a house or an apartment there?
+
+[02:06:57] Unknown Speaker 8 (recording):  
+Apartment.
+
+[02:06:58] Unknown Speaker 7 (recording):  
+What apartment do you live in?
+
+[02:07:00] Unknown Speaker 8 (recording):  
+One, two.
+
+[02:07:02] Unknown Speaker 7 (recording):  
+One, two? All right. What-
+
+[02:07:03] Unknown Speaker 8 (recording):  
+Two, [inaudible] two.
+
+[02:07:06] Unknown Speaker 7 (recording):  
+What apartment?
+
+[02:07:07] Unknown Speaker 8 (recording):  
+Two!
+
+[02:07:09] Unknown Speaker 7 (recording):  
+What-
+
+[02:07:09] Unknown Speaker 9 (recording):  
+Two.
+
+[02:07:09] Unknown Speaker 7 (recording):  
+Two? Okay. And what's his last name?
+
+[02:07:12] Unknown Speaker 8 (recording):  
+[inaudible]
+
+[02:07:15] Unknown Speaker 7 (recording):  
+Okay, sir, we're gonna send the police out, all right?
+
+[02:07:18] Unknown Speaker 8 (recording):  
+Well, please go ahead [inaudible] not very funny.
+
+[02:07:20] Unknown Speaker 7 (recording):  
+We will.
+
+[02:07:21] Unknown Speaker 7 (recording):  
+Okay, bye-bye.
+
+[02:07:22] Unknown Speaker 8 (recording):  
+[inaudible]
+
+[02:07:24] Unknown Speaker 7 (recording):  
+Okay, sir, let me go so I can send the police, all right?
+
+[02:07:27] Unknown Speaker 8 (recording):  
+[inaudible]
+
+[02:07:27] Unknown Speaker 7 (recording):  
+Bye-bye.
+
+[02:07:29] Art Bell:  
 Oh my God! I had to keep the microphone down during that thing.
 
 [02:07:34] Leland Gregory:  
@@ -2395,28 +4606,28 @@ I don't remember what "Don't Get Mad" is, so let's skip that and go down to 35.
 [02:12:42] Art Bell:  
 All right. Be on the safe side. Here we go.
 
-[02:12:49] Unknown Speaker 14 (recording):  
+[02:12:49] Unknown Speaker 64 (recording):  
 911 emergency.
 
-[02:12:50] Unknown Speaker 15 (recording):  
+[02:12:50] Unknown Speaker 65 (recording):  
 Oh, hello. Could I ask for a request?
 
-[02:12:54] Unknown Speaker 14 (recording):  
+[02:12:54] Unknown Speaker 64 (recording):  
 Sure.
 
-[02:12:55] Unknown Speaker 15 (recording):  
+[02:12:55] Unknown Speaker 65 (recording):  
 Would you say something by the Case Brothers, Martin and Gibson?
 
-[02:12:58] Unknown Speaker 14 (recording):  
+[02:12:58] Unknown Speaker 64 (recording):  
 Who is this?
 
-[02:13:00] Unknown Speaker 15 (recording):  
+[02:13:00] Unknown Speaker 65 (recording):  
 Is this W.S.?
 
-[02:13:01] Unknown Speaker 14 (recording):  
+[02:13:01] Unknown Speaker 64 (recording):  
 This is the police department.
 
-[02:13:03] Unknown Speaker 15 (recording):  
+[02:13:03] Unknown Speaker 65 (recording):  
 I got the wrong place. Oh, man.
 
 [02:13:07] Leland Gregory:  
@@ -2437,59 +4648,59 @@ That's a safe one.
 [02:13:20] Art Bell:  
 All right, 36 up and coming.
 
-[02:13:21] Unknown Speaker 16 (recording):  
+[02:13:21] Unknown Speaker 66 (recording):  
 911.
 
-[02:13:22] Unknown Speaker 17 (recording):  
+[02:13:22] Unknown Speaker 67 (recording):  
 Hello.
 
-[02:13:23] Unknown Speaker 16 (recording):  
+[02:13:23] Unknown Speaker 66 (recording):  
 911. Do you have an emergency?
 
-[02:13:25] Unknown Speaker 17 (recording):  
+[02:13:25] Unknown Speaker 67 (recording):  
 Yeah. There's a little elephant.
 
-[02:13:28] Unknown Speaker 16 (recording):  
+[02:13:28] Unknown Speaker 66 (recording):  
 An elephant?
 
-[02:13:30] Unknown Speaker 17 (recording):  
+[02:13:30] Unknown Speaker 67 (recording):  
 Yeah. Not an elephant. Sorry, not an elephant. A little deer, and it's still alive over here. Hello?
 
-[02:13:42] Unknown Speaker 16 (recording):  
+[02:13:42] Unknown Speaker 66 (recording):  
 I'm here. Okay. Did you hit the deer, or did-
 
-[02:13:45] Unknown Speaker 17 (recording):  
+[02:13:45] Unknown Speaker 67 (recording):  
 No, no, I didn't hit it. Somebody else hit it. I don't know who hit it.
 
-[02:13:48] Unknown Speaker 16 (recording):  
+[02:13:48] Unknown Speaker 66 (recording):  
 Okay. Okay, we'll have an officer check the area.
 
-[02:13:51] Unknown Speaker 17 (recording):  
+[02:13:51] Unknown Speaker 67 (recording):  
 Will you please?
 
-[02:13:52] Unknown Speaker 16 (recording):  
+[02:13:52] Unknown Speaker 66 (recording):  
 Okay, and it's still alive, correct?
 
-[02:13:54] Unknown Speaker 17 (recording):  
+[02:13:54] Unknown Speaker 67 (recording):  
 Yeah, yeah.
 
-[02:13:55] Unknown Speaker 16 (recording):  
+[02:13:55] Unknown Speaker 66 (recording):  
 Okay, we'll go check it out.
 
-[02:13:57] Unknown Speaker 17 (recording):  
+[02:13:57] Unknown Speaker 67 (recording):  
 Okay, thanks. I'm waiting over here. All right?
 
-[02:13:59] Unknown Speaker 16 (recording):  
+[02:13:59] Unknown Speaker 66 (recording):  
 Okay.
 
-[02:14:00] Unknown Speaker 17 (recording):  
+[02:14:00] Unknown Speaker 67 (recording):  
 Okay, thanks. Bye.
 
-[02:14:01] Unknown Speaker 16 (recording):  
+[02:14:01] Unknown Speaker 66 (recording):  
 Bye-bye.
 
-[02:14:02] Unknown Speaker 18 (recording):  
-Coast six one zero five North Avenue fifty two.
+[02:14:02] Unknown Speaker 24 (recording):  
+Eight five, code six, one oh five North Avenue fifty-two.
 
 [02:14:07] Art Bell:  
 And so he couldn't tell whether it was an elephant or a little deer.
@@ -2614,94 +4825,94 @@ No, it's not that nasty.
 [02:17:18] Art Bell:  
 Right, here we go.
 
-[02:17:19] Unknown Speaker 19 (recording):  
+[02:17:19] Unknown Speaker 68 (recording):  
 Oh, I'm sorry. I thought I dialed information.
 
-[02:17:22] Unknown Speaker 20 (recording):  
+[02:17:22] Unknown Speaker 69 (recording):  
 No, sir. That would be 411.
 
-[02:17:25] Unknown Speaker 19 (recording):  
+[02:17:25] Unknown Speaker 68 (recording):  
 Of course.
 
-[02:17:26] Unknown Speaker 21 (recording):  
+[02:17:26] Unknown Speaker 70 (recording):  
 This is a recording. 911 is not a working emergency number for your area. For emergencies, hang up for a moment and dial your operator.
 
 [02:17:38] Art Bell:  
 That was a joke. And then the next one.
 
-[02:17:41] Unknown Speaker 22 (recording):  
+[02:17:41] Unknown Speaker 71 (recording):  
 911\.
 
-[02:17:43] Unknown Speaker 23 (recording):  
+[02:17:43] Unknown Speaker 72 (recording):  
 Hi. This isn't really an emergency per se, but I don't know who else to call. We're on Highway 101, and there's a-
 
-[02:17:52] Unknown Speaker 22 (recording):  
+[02:17:52] Unknown Speaker 71 (recording):  
 Which direction?
 
-[02:17:53] Unknown Speaker 23 (recording):  
+[02:17:53] Unknown Speaker 72 (recording):  
 We're going south, but the thing I'm reporting is that gas station and mini-mart. The public health officials really need to take a look at that bathroom there.
 
-[02:18:03] Unknown Speaker 22 (recording):  
+[02:18:03] Unknown Speaker 71 (recording):  
 Okay, you might want to call them then. And was there emergency? Does anyone need an ambulance?
 
-[02:18:10] Unknown Speaker 23 (recording):  
+[02:18:10] Unknown Speaker 72 (recording):  
 No, no, no.
 
-[02:18:11] Unknown Speaker 22 (recording):  
+[02:18:11] Unknown Speaker 71 (recording):  
 Does anyone need a fire truck?
 
-[02:18:12] Unknown Speaker 23 (recording):  
+[02:18:12] Unknown Speaker 72 (recording):  
 No.
 
-[02:18:13] Unknown Speaker 22 (recording):  
+[02:18:13] Unknown Speaker 71 (recording):  
 Okay, you just want to report a health hazard?
 
-[02:18:15] Unknown Speaker 23 (recording):  
+[02:18:15] Unknown Speaker 72 (recording):  
 Yeah.
 
-[02:18:15] Unknown Speaker 22 (recording):  
+[02:18:15] Unknown Speaker 71 (recording):  
 Okay, then you should call the health officials.
 
-[02:18:19] Unknown Speaker 23 (recording):  
+[02:18:19] Unknown Speaker 72 (recording):  
 Now, how would I-
 
-[02:18:20] Unknown Speaker 22 (recording):  
+[02:18:20] Unknown Speaker 71 (recording):  
 You can find that in your phone book or 411.
 
-[02:18:22] Unknown Speaker 23 (recording):  
+[02:18:22] Unknown Speaker 72 (recording):  
 So I would have to pull off and find a phone booth. You guys can't report it.
 
-[02:18:25] Unknown Speaker 22 (recording):  
+[02:18:25] Unknown Speaker 71 (recording):  
 Or 411.
 
-[02:18:27] Unknown Speaker 23 (recording):  
+[02:18:27] Unknown Speaker 72 (recording):  
 411?
 
-[02:18:27] Unknown Speaker 22 (recording):  
+[02:18:27] Unknown Speaker 71 (recording):  
 Yeah, you can call 411 information.
 
-[02:18:30] Unknown Speaker 23 (recording):  
+[02:18:30] Unknown Speaker 72 (recording):  
 You guys can't-
 
-[02:18:30] Unknown Speaker 22 (recording):  
+[02:18:30] Unknown Speaker 71 (recording):  
 And they should be able to have phone numbers for you.
 
-[02:18:33] Unknown Speaker 23 (recording):  
+[02:18:33] Unknown Speaker 72 (recording):  
 You can't report it?
 
-[02:18:34] Unknown Speaker 22 (recording):  
+[02:18:34] Unknown Speaker 71 (recording):  
 This is a 911 line.
 
-[02:18:36] Unknown Speaker 23 (recording):  
+[02:18:36] Unknown Speaker 72 (recording):  
 Okay, thank-
 
-[02:18:36] Unknown Speaker 22 (recording):  
+[02:18:36] Unknown Speaker 71 (recording):  
 For health problems, you need to report it to the proper authorities.
 
-[02:18:40] Unknown Speaker 23 (recording):  
+[02:18:40] Unknown Speaker 72 (recording):  
 Thank you.
 
-[02:18:40] Unknown Speaker 22 (recording):  
+[02:18:40] Unknown Speaker 71 (recording):  
 Okay.
 
 [02:18:42] Art Bell:  
@@ -2761,46 +4972,46 @@ And what he says is kind of unique too, but it's just the way he speaks. Sometim
 [02:20:09] Art Bell:  
 Listen, this is radio. Audio is everything. There you go. Here we go.
 
-[02:20:12] Unknown Speaker 24 (recording):  
+[02:20:12] Unknown Speaker 73 (recording):  
 Good morning.
 
-[02:20:14] Unknown Speaker 25 (recording):  
+[02:20:14] Unknown Speaker 74 (recording):  
 Hi. I'm a retired detective.
 
-[02:20:17] Unknown Speaker 24 (recording):  
+[02:20:17] Unknown Speaker 73 (recording):  
 Okay.
 
-[02:20:18] Unknown Speaker 25 (recording):  
+[02:20:18] Unknown Speaker 74 (recording):  
 Across the street from me, there is like somebody trapped in a bag or something.
 
-[02:20:26] Unknown Speaker 24 (recording):  
+[02:20:26] Unknown Speaker 73 (recording):  
 In a bag?
 
-[02:20:26] Unknown Speaker 25 (recording):  
+[02:20:26] Unknown Speaker 74 (recording):  
 Yeah.
 
-[02:20:27] Unknown Speaker 24 (recording):  
+[02:20:27] Unknown Speaker 73 (recording):  
 Is it on the lawn?
 
-[02:20:29] Unknown Speaker 25 (recording):  
+[02:20:29] Unknown Speaker 74 (recording):  
 No. It's across from the garage. I'm looking at it right now, but I can't figure it out.
 
-[02:20:36] Unknown Speaker 24 (recording):  
+[02:20:36] Unknown Speaker 73 (recording):  
 Is it small?
 
-[02:20:37] Unknown Speaker 25 (recording):  
+[02:20:37] Unknown Speaker 74 (recording):  
 No. Big.
 
-[02:20:39] Unknown Speaker 24 (recording):  
+[02:20:39] Unknown Speaker 73 (recording):  
 A sleeping bag or a plastic bag?
 
-[02:20:42] Unknown Speaker 25 (recording):  
+[02:20:42] Unknown Speaker 74 (recording):  
 Well, it looks like a bread sheet or something.
 
-[02:20:46] Unknown Speaker 24 (recording):  
+[02:20:46] Unknown Speaker 73 (recording):  
 Okay, we'll be out in a minute.
 
-[02:20:48] Unknown Speaker 25 (recording):  
+[02:20:48] Unknown Speaker 74 (recording):  
 Thank you.
 
 [02:20:50] Leland Gregory:  
@@ -2821,40 +5032,40 @@ Well, I think the last one that we can work on, on this one would be track 41, "
 [02:21:17] Art Bell:  
 All right, here you go.
 
-[02:21:18] Unknown Speaker 26 (recording):  
+[02:21:18] Unknown Speaker 75 (recording):  
 911 emergency. 911 emergency. Hello.
 
-[02:21:33] Unknown Speaker 27 (recording):  
+[02:21:33] Unknown Speaker 76 (recording):  
 Hello.
 
-[02:21:34] Unknown Speaker 26 (recording):  
+[02:21:34] Unknown Speaker 75 (recording):  
 Hi, this is 911. Do you have an emergency there?
 
-[02:21:37] Unknown Speaker 27 (recording):  
+[02:21:37] Unknown Speaker 76 (recording):  
 No, I'm sorry. I don't- I must have hit the wrong button. I'm sorry.
 
-[02:21:41] Unknown Speaker 26 (recording):  
+[02:21:41] Unknown Speaker 75 (recording):  
 Okay, ma’am, do you have your 911 button on a one-button dial?
 
-[02:21:46] Unknown Speaker 27 (recording):  
+[02:21:46] Unknown Speaker 76 (recording):  
 I don't. I didn't think I did, but I will put my look at it and turn it off if it is.
 
-[02:21:51] Unknown Speaker 26 (recording):  
+[02:21:51] Unknown Speaker 75 (recording):  
 Okay. Were you like on a roller coaster or what?
 
-[02:21:53] Unknown Speaker 27 (recording):  
+[02:21:53] Unknown Speaker 76 (recording):  
 Yeah, I was on a ride.
 
-[02:21:55] Unknown Speaker 26 (recording):  
+[02:21:55] Unknown Speaker 75 (recording):  
 Okay. Because I heard a lot of excited whoos.
 
-[02:21:58] Unknown Speaker 27 (recording):  
+[02:21:58] Unknown Speaker 76 (recording):  
 Yeah.
 
-[02:21:59] Unknown Speaker 26 (recording):  
+[02:21:59] Unknown Speaker 75 (recording):  
 Okay.
 
-[02:22:00] Unknown Speaker 27 (recording):  
+[02:22:00] Unknown Speaker 76 (recording):  
 Bye-bye.
 
 [02:22:02] Art Bell:  
@@ -3337,14 +5548,68 @@ And I said this wasn't an emergency. I just accidentally hit the button. They sa
 [02:40:49] Art Bell:  
 That's a good one, yeah, that is. That's a very good one. Thank you very much. We're so out of time. If we don't do this, we're not going to get a chance. So here it is, folks.
 
-[02:40:59] 911 Call (recording):  
-This is the ambulance emergency line. Do you have an emergency? I need a ambulance. Who is this? Joe. Okay. Where do you need us? I'm in my phone booth. Okay. What's the address there? Okay, Joe. I needed a location. What street are you on? I'm in a motherfucking phone booth at the stop and go. Yeah, I'm in the. That's it. I'm in the motherfucking stop and go. On, on. Wait a minute. What's the motherfucking street? Hudson, Harvard in Southfield. It's a motherfucking stop and go, Joe. Uh huh. Let me see. I'm in the motherfucking phone booth. Let me tell you what. I'm going down the motherfucking road, driving my car, minding my own damn business, and a motherfucking deer jumped out and hit my car. Okay, sir. You injured? Now let me tell you. I get out and pick the mother deer up. I thought he's dead. I put the mother deer in my back seat and I'm driving down the mother road and minding my own business. The mother woke up and bit me in the back of my neck. He bit me and he done kicked the out of my car. I'm in the mother phone booth. The deer bit me in the neck. A big mother dog came up and bit me in the leg. I hit him with the mother tire iron and I stabbed him. I stabbed him with my knife, so I got a hurt leg and the mother deer bit me in the neck. And the deer and the dog won't let me out of my phone booth because he wants the deer. Now who gets the deer? Me or the dog? Okay, sir, are you injured? Yeah, my deer bit me in the neck. Hold on. There was a multiple hush. The dog is biting me. Hold on. Get out of here! Hold on. The dog is biting me.
+[02:40:59] Unknown Speaker 14 (recording):  
+This is the ambulance emergency line. Do you have an emergency?
 
-[02:43:00] Art Bell:  
-A good way of ending the show. Yeah, that's an absolute forever classic. Whether it was real or whether somebody cooked it up, sometimes it just doesn't matter, does it? It really. So classic.
+[02:41:03] Unknown Speaker 15 (recording):  
+I need a bambulance.
+
+[02:41:05] Unknown Speaker 14 (recording):  
+Who is this?
+
+[02:41:06] Unknown Speaker 15 (recording):  
+Joe.
+
+[02:41:07] Unknown Speaker 14 (recording):  
+Okay. Where do you need us?
+
+[02:41:09] Unknown Speaker 15 (recording):  
+I'm in the muth[inaudible] phone booth.
+
+[02:41:11] Unknown Speaker 14 (recording):  
+Okay. What's the address there?
+
+[02:41:15] Unknown Speaker 15 (recording):  
+Hold on.
+
+[02:41:15] Unknown Speaker 14 (recording):  
+Okay, Joe. I needed a location. What street are you on?
+
+[02:41:18] Unknown Speaker 15 (recording):  
+I'm in a muth[inaudible] phone booth at the stop and go. Yeah, I'm at this- That's it. I'm at the muth[inaudible] stop and go on, uh, on, uh, wait a minute. [unclear]- What's the muth[inaudible]ing street? [unclear] Road in [unclear]. At the muth[inaudible] stop and go. Yo!
+
+[02:41:39] Unknown Speaker 14 (recording):  
+Uh-huh.
+
+[02:41:40] Unknown Speaker 15 (recording):  
+Hello? Let me see. I'm in the muth[inaudible] phone booth. Let me tell you what. I'm in- I'm going down the muth[inaudible]ing road, driving my car, minding my own [inaudible] damn business, and a muth[inaudible] deer jumped out and hit my car.
+
+[02:41:57] Unknown Speaker 14 (recording):  
+Okay, sir. You injured?
+
+[02:41:59] Unknown Speaker 15 (recording):  
+Now let me tell you. I get out and pick the muth[inaudible] deer up. I thought he's dead. I put the motherf[inaudible] deer in my back seat and I'm driving down the muth[inaudible] road and minding my own business. The muth[inaudible] woke up and bit me in the back of my [inaudible] damn neck. He bit me and he done kicked the [inaudible] out of my car. I'm in the muth[inaudible]ing phone booth. The deer bit me in the neck. A big muth[inaudible]ing dog came up and bit me in the leg. I hit him with the muth[inaudible]ing tire iron and I stabbed him. I stabbed him with my knife, so I got a hurt leg and the muth[inaudible]ing deer bit me in the neck. And the deer and the dog won't let me out of the motherf[inaudible] phone booth because he wants the deer. Now who gets the deer? Me or the dog?
+
+[02:42:43] Unknown Speaker 14 (recording):  
+Okay, sir, are you injured?
+
+[02:42:45] Unknown Speaker 15 (recording):  
+Yeah, my muth[inaudible] deer bit me in the neck. Hold on. [unclear] The muth[inaudible]ing dog is biting me. Hold on. [inaudible] damn it, get out of here, muth- Hold on. The muth[inaudible]ing dog is biting me.
+
+[02:43:02] Leland Gregory:  
+A good way of ending the show.
+
+[02:43:04] Art Bell:  
+Yeah, that's an absolute forever classic. Whether it was real or whether somebody cooked it up, some guy-
+
+[02:43:12] Leland Gregory:  
+It just doesn't matter, does it?
+
+[02:43:13] Art Bell:  
+It really- So classic.
 
 [02:43:15] Leland Gregory:  
-So funny.
+Just so funny.
 
 [02:43:16] Art Bell:  
 All right, listen, folks. Last opportunity. You can get this CD. It's got a total of, let me see, 44 tracks on it, and some of them are hilarious, as you already know. Some of them are unairable, and thank God I didn't just hit them. You know I did during the show. I did that a couple times. I just hit the next track. Thank God I didn't. And so you can get Wacky 911 the CD. It's only how much?
