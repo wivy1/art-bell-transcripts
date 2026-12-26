@@ -1607,7 +1607,7 @@ Yeah, there's some sort of structure in the background that looks really, really
 All right. Well, I have another one. Now this is a total urban legend. My friend told me this, and he heard it from another friend, that on the internet, there's a man who actually showed live human mutilation over the internet. Yeah,
 
 [01:46:41] Richard Roeper:  
-That's version of the of the snuff film legend. There are all sorts of little grainy films you can supposedly see, but you're right, you're hearing an urban legend there.
+That's version of the snuff film legend. There are all sorts of little grainy films you can supposedly see, but you're right, you're hearing an urban legend there.
 
 [01:46:50] Art Bell:  
 Ah, all right, it is one. Wildcard line, you're on the air with Richard Roeper. Good morning.

@@ -337,7 +337,7 @@ So I just called to say that's really neat and I appreciate it. And I had no ide
 There was actually not. It was felt there. It swayed buildings in Mexico City. So that's one. And the other one is in China, and that one killed a whole bunch of people and made thousands homeless. So
 
 [00:39:46] Caller 7 (Linda):  
-Yeah, all they said was on the on the news tonight was they killed twenty four, which of course is still a lot. But they didn't say anything about homeless or a lot of homeless.
+Yeah, all they said was on the news tonight was they killed twenty four, which of course is still a lot. But they didn't say anything about homeless or a lot of homeless.
 
 [00:39:54] Art Bell:  
 Listen, do you think the people of Earth should get their cleaning deposit back for Earth?

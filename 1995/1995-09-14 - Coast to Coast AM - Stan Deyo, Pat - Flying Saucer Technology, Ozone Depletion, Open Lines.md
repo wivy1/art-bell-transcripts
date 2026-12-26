@@ -964,7 +964,7 @@ Okay, I would like to let a couple of people who, you know, whenever we discuss 
 Absolutely, bring them on.
 
 [01:34:08] Art Bell:  
-Bring them on, huh? Okay, folks, you know the numbers. Pat is here. He says this is real. Let's do that on the wild card line. You're on the on the air with Pat in New Orleans. Hi. Hello. Hello.
+Bring them on, huh? Okay, folks, you know the numbers. Pat is here. He says this is real. Let's do that on the wild card line. You're on the air with Pat in New Orleans. Hi. Hello. Hello.
 
 [01:34:22] Caller 9 (Pete Martin):  
 Yeah, this is Pete Martin.

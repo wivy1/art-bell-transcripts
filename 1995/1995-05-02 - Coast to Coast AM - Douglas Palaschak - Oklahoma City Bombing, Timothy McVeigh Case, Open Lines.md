@@ -1475,7 +1475,7 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255, e
 [01:20:45] Art Bell:  
 Yes, it is. Good morning. You've missed two important hours if you're just joining us, but I realize that many of you are on some stations across the West. I'm going to catch you up as best I can in just a quick moment here.
 
-I have a guest. His name is Douglas Palaschak. He sent me a fax the previous day. The fax has his has his letterhead on it. He is an attorney at law practicing in California. We'll inquire further about his practice in a moment. The reason I've got him on the air is because he sent me a fax saying that he would like to represent Mr. McVeigh. Or giving due her due to the lady who called McVeigh, who is accused of the bombing in Oklahoma City. So far, I have detected, and we're going to call him Douglas for the purpose of this talk show. And Douglas, you're back on the air now.
+I have a guest. His name is Douglas Palaschak. He sent me a fax the previous day. The fax has his letterhead on it. He is an attorney at law practicing in California. We'll inquire further about his practice in a moment. The reason I've got him on the air is because he sent me a fax saying that he would like to represent Mr. McVeigh. Or giving due her due to the lady who called McVeigh, who is accused of the bombing in Oklahoma City. So far, I have detected, and we're going to call him Douglas for the purpose of this talk show. And Douglas, you're back on the air now.
 
 [01:21:50] Douglas Palaschak:  
 Yes, I am.

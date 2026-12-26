@@ -883,7 +883,7 @@ Basically. My comment. Look, it's more of a general comment on humanity and how 
 [01:06:04] Elton Elliott:  
 Yes.
 
-Well, I'll tell you something. The original mission of Sandia, of course, was to you know was to was to essentially monitor nuclear weapons.
+Well, I'll tell you something. The original mission of Sandia, of course, was to you know was to essentially monitor nuclear weapons.
 
 [01:06:14] Art Bell:  
 Yes.

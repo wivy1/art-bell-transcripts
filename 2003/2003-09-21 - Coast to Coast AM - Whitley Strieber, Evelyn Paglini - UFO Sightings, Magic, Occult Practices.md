@@ -704,7 +704,7 @@ To assist you.
 I call on the elements. I will call upon the watchers. I will call upon a specific entity or deity that will help me and aid me and assist me in accomplishing my goal.
 
 [00:59:34] Art Bell:  
-Is there is there any way that you know that what this spell that you have cast has taken effect? I mean, is it immediate? Is it two weeks, three weeks, a few months, as you mentioned, or do these things always happen right away? Or do they sometimes take time? Or do you know the way they're going to manifest? I mean, do you know he's going to end up in handcuffs on the way to jail?
+Is there any way that you know that what this spell that you have cast has taken effect? I mean, is it immediate? Is it two weeks, three weeks, a few months, as you mentioned, or do these things always happen right away? Or do they sometimes take time? Or do you know the way they're going to manifest? I mean, do you know he's going to end up in handcuffs on the way to jail?
 
 [00:59:56] Evelyn Paglini:  
 That's what I saw. How it was going to come about, I did not know. I just put it out there, and I see it in its completion. Now, depending on what the ritual is, it can be an immediate reaction, or it can be something that may take a little bit of time. When you are dealing with a person, especially one of that ill repute, you realize that they are going to increase their, let's say, con, and so therefore they're going to become more and more daring. So what you're doing is waiting for the ultimates where they're going to be caught, where they're going to do something and make a mistake, and you make sure that that's what happens. That you give them false pride, false ego, false power, and then you destroy them.

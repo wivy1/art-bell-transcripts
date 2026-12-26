@@ -499,7 +499,7 @@ little pipes going all over the ship,
 right?
 
 [00:33:22] Caller 8 (John):  
-And they ended up on the in a in a box, a glass enclosed box. And somebody sat there looking for smoke.
+And they ended up on the in a box, a glass enclosed box. And somebody sat there looking for smoke.
 
 [00:33:32] Art Bell:  
 Really?

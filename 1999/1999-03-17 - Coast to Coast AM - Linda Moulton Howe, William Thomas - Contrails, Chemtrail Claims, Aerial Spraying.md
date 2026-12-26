@@ -1837,7 +1837,7 @@ Hello.
 Suggestion for some of your bumper music, maybe by Bob Dylan. That song, “you're going to have to serve somebody.”
 
 [03:23:44] Art Bell:  
-All right. Do you do you have a question for my guest?
+All right. Do you have a question for my guest?
 
 [03:23:46] Caller 14 (Lady of Knik):  
 I'd like to speak at Mr. William for a minute. And sir?

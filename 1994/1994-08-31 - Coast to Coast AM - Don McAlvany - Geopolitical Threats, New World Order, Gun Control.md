@@ -862,7 +862,7 @@ Everett, Washington.
 Everett. All right, go ahead.
 
 [01:40:38] Caller 1:  
-Well, I think on the on the medical, you know, the health bill and the crime bill, both they can be boiled down with you know free enterprise. If you ban these guns, people make these guns, and that's their enterprise, that's their livelihood. If you ban that, you're banning their livelihood.
+Well, I think on the medical, you know, the health bill and the crime bill, both they can be boiled down with you know free enterprise. If you ban these guns, people make these guns, and that's their enterprise, that's their livelihood. If you ban that, you're banning their livelihood.
 
 The same way with health, if everyone is supposed to be guaranteed health benefits or whatever, that's just like all the doctors and the health providers are slaves or whatever. You know, they have to do it.
 

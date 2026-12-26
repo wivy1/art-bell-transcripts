@@ -1791,7 +1791,7 @@ I am.
 All right. Do you see any kind of cosmic coincidence or whatnot of the year 2012, the planet Nibiru, his year 3760, our year zero, all this combining into one big old thing?
 
 [02:36:36] Edward A. Dames:  
-Not to interrupt you too much, but I don't. I'm not wedded to the year of 2012, but I do. I do agree with Dr. Sitchin on the on the Nibiru, the existence of Nibiru, and the it does appear that there is a large passing space body, whether or not it's called Nibiru or not, that is going to have an extreme effect on this planet and has had at times in the past, depending on how close it's passed to Earth, coming and going.
+Not to interrupt you too much, but I don't. I'm not wedded to the year of 2012, but I do. I do agree with Dr. Sitchin on the Nibiru, the existence of Nibiru, and the it does appear that there is a large passing space body, whether or not it's called Nibiru or not, that is going to have an extreme effect on this planet and has had at times in the past, depending on how close it's passed to Earth, coming and going.
 
 [02:37:08] Art Bell:  
 But no connection to 2012. All right, caller.

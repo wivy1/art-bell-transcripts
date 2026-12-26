@@ -857,7 +857,7 @@ That's right. Wasn't it used for that?
 As a matter of fact, yeah, that's exactly what it was used for. In fact, that was why it was built. The whole thing about going out and studying the oceans-that was just a cover story.
 
 [01:42:49] Art Bell:  
-Is the- is the Cold War over, Jim?
+Is the Cold War over, Jim?
 
 [01:42:53] Jim Marrs:  
 Ah, yeah, the old confrontation between the Soviets and us-I think obviously that's changed radically. In fact, this is what's presenting the problem. See, they need the people who are the arms dealers and their financiers and all like that. These guys-they they really need some trouble so that they can continue business as usual, and that's kind of a bad situation because then every little hot spot becomes now becomes a United Nations battleground. You know, when President Clinton first ordered troops into Bosnia, I told everybody would listen. I said those guys aren't coming back. You know, and they're not going to pull them out of there. And sure enough, now he's announced that yeah, they're in for the duration, whatever that is.

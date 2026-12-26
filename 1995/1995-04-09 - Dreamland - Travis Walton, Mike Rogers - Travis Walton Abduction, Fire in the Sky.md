@@ -295,7 +295,7 @@ Mm-hmm.
 And as soon as I raised up to go, wham! That's when I went out.
 
 [00:11:27] Art Bell:  
-Just at the very moment, common sense overtook you. Now, in the movie, it showed this bolt of light that came down and literally threw you up in the air. Is that- is that accurate or is that dramatic license?
+Just at the very moment, common sense overtook you. Now, in the movie, it showed this bolt of light that came down and literally threw you up in the air. Is that accurate or is that dramatic license?
 
 [00:11:43] Mike Rogers:  
 What they did there in the movie didn't quite look the way it actually happened. In fact, the movie didn't make it quite dramatic enough. The movie did some things that were a little, a little exaggerated. In other places, they underexaggerated, and that's one of the places where the movie didn't make it as dramatic as it was in real life.

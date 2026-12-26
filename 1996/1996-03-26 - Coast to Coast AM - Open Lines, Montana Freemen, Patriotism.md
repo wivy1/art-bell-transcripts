@@ -2744,7 +2744,7 @@ I have read it.
 Well, then, on what basis are you suggesting the American people have rejected this?
 
 [02:36:31] Caller 27 (Kevin):  
-On the basis that that what you're advocating is called is called a constitutional monarchy and democracy, because in this country, the people gather into convention and create enumerated powers for the government, and they are. We have elected delegates that go to convention, and then they come home and live with those laws that they passed. When we elected these legislative representatives, they go in and create rules and regulations underneath these enumerated powers, and that's what a republic is.
+On the basis that that what you're advocating is called a constitutional monarchy and democracy, because in this country, the people gather into convention and create enumerated powers for the government, and they are. We have elected delegates that go to convention, and then they come home and live with those laws that they passed. When we elected these legislative representatives, they go in and create rules and regulations underneath these enumerated powers, and that's what a republic is.
 
 [02:37:06] Art Bell:  
 Ah, sir. Well, then you could knock me over with a feather. Here, I thought Congress actually debated and passed laws that then went to the president and became signed and then became laws. You mean that's incorrect?

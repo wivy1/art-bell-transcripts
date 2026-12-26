@@ -346,7 +346,7 @@ Any idea what will precipitate it?
 I believe that the sunspots on the sun will definitely have something to do with the cell phones. I don't know if it's alien interaction or what, but I know that I see the major communication letdown, and that'll be good for C-SPAN and C. Crane because they're going to want to get their walkie-talkies out, and people will definitely want that. They'll be in high demand because there is definitely going to be a shutdown of communication.
 
 [00:36:58] Art Bell:  
-Well, I hope that doesn't come true. All right, your prediction is now is now recorded officially as number nine.
+Well, I hope that doesn't come true. All right, your prediction is now recorded officially as number nine.
 
 [00:37:07] Caller 9 (Robin):  
 Thank you very much. All right.

@@ -610,7 +610,7 @@ Yes, this is a one of my visions back in '92, '82 rather, guided me to come up t
 Is New Hampshire through all of this that's coming, Gordon, a good place to be?
 
 [01:01:11] Gordon-Michael Scallion:  
-Parts of it are the fifty miles from where I am would not be towards the coast. Anything anything near a coastal area or any kind of a tributary, a river, major rivers like the Saint Louis, Saint Lawrence Seaway, or the Mississippi, which will break all the way and go down to the Gulf. So you want to be away from water. And I, and personally, I love water. So you know, given my choice, I would still be down in Florida. But the place where I am is, my visions have indicated is a is a solid long-term area.
+Parts of it are the fifty miles from where I am would not be towards the coast. Anything anything near a coastal area or any kind of a tributary, a river, major rivers like the Saint Louis, Saint Lawrence Seaway, or the Mississippi, which will break all the way and go down to the Gulf. So you want to be away from water. And I, and personally, I love water. So you know, given my choice, I would still be down in Florida. But the place where I am is, my visions have indicated is a solid long-term area.
 
 [01:01:47] Art Bell:  
 Well, you mentioned Florida just before we go. You predict hundred mile an hour winds hitting the south, hitting Florida. I guess the Florida Keys, Georgia, the southeast.

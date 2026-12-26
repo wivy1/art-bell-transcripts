@@ -1541,7 +1541,7 @@ It's not like I am not part of that. I'm a consumer. I'm a very enthusiastic par
 Me too. The sacred American life, the way of American life, is true.
 
 [02:07:48] Jim Motavalli:  
-It's grilling on the on the grill in the in your apron in the summer and
+It's grilling on the grill in the in your apron in the summer and
 
 [02:07:53] Art Bell:  
 Yeah, that's it. All right.

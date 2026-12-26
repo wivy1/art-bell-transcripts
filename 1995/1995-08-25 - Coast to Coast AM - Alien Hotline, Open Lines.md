@@ -2271,7 +2271,7 @@ I'm curious to see how it turns out. Anyway.
 [01:42:16] Art Bell:  
 Me too. Thanks. Very, very curious.
 
-On the, on the wild card line. You're on the air,
+On the wild card line. You're on the air,
 
 [01:42:24] Caller 26 (Charlie Liberal):  
 Charlie Liberal in California. You know something? As far as this gal who wants to torture the guy who raped her,

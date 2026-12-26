@@ -356,7 +356,7 @@ In the first few pages, by the way, is from the standpoint of the extreme secrec
 But one of the things I say is this type of secrecy, especially coming from the military, in the case of Roswell, in the case of the underground installations, which are very real, by the way, which are all over the country, does not inspire confidence. And in fact, I know from my studies in Latin American politics that it is just this climate of secrecy and official arrogance which is often associated with a trend towards military rule.
 
 [00:45:35] Art Bell:  
-All right, on that on that note, Richard, and we also have to be brief because we're all right. Good, we'll come back to it. Indeed, we will, and more right after the news. This is Dreamland.
+All right, on that note, Richard, and we also have to be brief because we're all right. Good, we'll come back to it. Indeed, we will, and more right after the news. This is Dreamland.
 
 Underground bases and tunnels. We'll get back to that in just a moment.
 

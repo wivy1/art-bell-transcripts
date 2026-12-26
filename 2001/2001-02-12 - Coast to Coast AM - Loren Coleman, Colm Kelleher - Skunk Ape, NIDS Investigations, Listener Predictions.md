@@ -1436,7 +1436,7 @@ No, I don't. I don't know yet. But that's a hunch. And then I saw something impa
 What do you mean? What do you mean you saw it?
 
 [03:03:08] Caller 2:  
-On their on their live cam, on their webcam.
+On their live cam, on their webcam.
 
 [03:03:12] Art Bell:  
 You're kidding.

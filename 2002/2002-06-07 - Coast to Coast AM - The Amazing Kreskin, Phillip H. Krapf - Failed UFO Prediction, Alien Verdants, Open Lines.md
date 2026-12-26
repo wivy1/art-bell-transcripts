@@ -2498,7 +2498,7 @@ And then I thought, wait a minute. You know, maybe these are people who might ha
 Well, in a way, it's a good thing. People will see more of America. People will patronize places like yours. It's a good thing.
 
 [02:28:41] Caller 23 (Brandy):  
-Yeah, I just I just dawned on me. I was like, hey, I bet that's it. But just that that occurred to me. Have a have a good vacation.
+Yeah, I just I just dawned on me. I was like, hey, I bet that's it. But just that that occurred to me. Have a good vacation.
 
 [02:28:50] Art Bell:  
 Yeah, thank you very much. That'll be not till the 20th of June, so it's while yet.

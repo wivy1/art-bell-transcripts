@@ -486,7 +486,7 @@ The San Andreas Fault and a lot of the fault teams that run off the San Andreas 
 
 The New Madrid Fault, on the other hand, and the edge of the New Madrid Fault actually runs underneath Austin, Texas, and then runs down by the Mississippi, and then comes up through sections of Arkansas and Tennessee, and it's a large granite plate. And the center part of Texas, for example, hasn't had a really a legitimate earthquake, I think, for about 160 years or so, because it's all solid. There aren't any faults there.
 
-The New Madrid Fault, on the other on the on the other hand, has the potential of basically building up energy over a long period of time and then releasing violently all at once because it's just one big piece.
+The New Madrid Fault, on the other on the other hand, has the potential of basically building up energy over a long period of time and then releasing violently all at once because it's just one big piece.
 
 [00:49:34] Art Bell:  
 Yeah, it's got a big reputation for storing up the energy.
@@ -1686,7 +1686,7 @@ Sean, there are a lot of people worried about this country and about where it's 
 [02:10:47] Sean David Morton:  
 Not this summer, but I think you will see. It is my prediction that you will see martial law in seven major cities by the by late 1995. And I think that this will be because of a combination of natural catastrophes, steps taken by the government, some and basically economic upheaval. Primarily, I, as many other people think, and I don't think it takes psychic powers to predict this. I think that the federal government is actually going to go bankrupt by late '95 to mid early 1996. Well, there are a lot of economists would agree with you. And but I don't think they take it a step further. I think what you're going to see is that in Los Angeles, Chicago, Detroit, Philadelphia, Miami, Washington D.C., and New York, in those seven major cities, you're going to see the Constitution suspended for a period of time, 90 to maybe 120 days.
 
-You're going to see sweeps for guns throughout most of the cities. You're going to see gangs actually working in concert with as shock troops, I guess you might say, working with. Well, I can't even call them federal authorities because I think that a lot of them will actually be like like Hessians, like foreign mercenaries. But it's just going to be in the major cities, and a lot of this is going is going to have to do with my with the breakup of the federal union.
+You're going to see sweeps for guns throughout most of the cities. You're going to see gangs actually working in concert with as shock troops, I guess you might say, working with. Well, I can't even call them federal authorities because I think that a lot of them will actually be like like Hessians, like foreign mercenaries. But it's just going to be in the major cities, and a lot of this is going to have to do with my with the breakup of the federal union.
 
 And my long-range prediction for this is that by the year 2005, I see no longer the United States of America. I see something called the NAU, which is the North American Union, which consists of what is left of Mexico and Canada, and then 11 other nation states or independent republics that are comprised of a number of city states within the United States.
 

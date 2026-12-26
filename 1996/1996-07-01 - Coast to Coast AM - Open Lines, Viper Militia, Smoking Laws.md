@@ -104,7 +104,7 @@ All right. How you How you doing?
 Fine.
 
 [00:28:42] Caller 2 (American Observer):  
-Yeah. Like I said last time I called you, Bill Clinton is getting is getting harangued and harassed by the Republican Party, and I think the American people realize that the Republicans are looking like a bunch of desperate desperate people.
+Yeah. Like I said last time I called you, Bill Clinton is getting harangued and harassed by the Republican Party, and I think the American people realize that the Republicans are looking like a bunch of desperate desperate people.
 
 [00:28:58] Art Bell:  
 Well, they have sounded a little that way over the last a couple of years.

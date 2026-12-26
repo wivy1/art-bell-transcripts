@@ -1087,7 +1087,7 @@ Well, you know, there's a very specific practice involving opening the third eye
 Yeah,
 
 [01:13:11] Whitley Strieber:  
-I've been thinking about it, and I'm getting ready to actually finally, after three or four years of struggling with it, to create a videotape about this whole meditation process that I've learned from them. What you described is very familiar to me, and it's important because the opening of the third eye, which is quite real, it's a very much of an organic part of the body, is a is a incredibly valuable tool. When you open your third eye, you also open your mind, and it's a you begin to become a completely new kind of person.
+I've been thinking about it, and I'm getting ready to actually finally, after three or four years of struggling with it, to create a videotape about this whole meditation process that I've learned from them. What you described is very familiar to me, and it's important because the opening of the third eye, which is quite real, it's a very much of an organic part of the body, is a incredibly valuable tool. When you open your third eye, you also open your mind, and it's a you begin to become a completely new kind of person.
 
 [01:13:51] Art Bell:  
 All right, Wildcard Line, you're on the air with Whitley Strieber and Art Bell. Hi.

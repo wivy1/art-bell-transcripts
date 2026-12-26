@@ -701,7 +701,7 @@ Yes, sir.
 I was wondering. Well, I have these dreams, but I wake up. I feel like I slept. I sleepwalked. Mhm. That's how vivid it is,
 
 [01:03:58] Bruce Goldberg:  
-Right? Do you- do you find yourself actually in different physical positions, like in a different room, when you come out of these dreams?
+Right? Do you find yourself actually in different physical positions, like in a different room, when you come out of these dreams?
 
 [01:04:05] Caller 3 (Rensel):  
 No.
