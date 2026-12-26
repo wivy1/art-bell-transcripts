@@ -759,7 +759,7 @@ Something happened to me in Paris that I would like to ask you about, Father.
 What is that?
 
 [01:30:31] Art Bell:  
-I have had over the years many, many guests on what is called an out of body experience, where people think that their soul or their being actually leaves their body.
+I have had over the years many, many guests on what is called an out-of-body experience, where people think that their soul or their being actually leaves their body.
 
 [01:30:42] Malachi Martin:  
 Yeah.

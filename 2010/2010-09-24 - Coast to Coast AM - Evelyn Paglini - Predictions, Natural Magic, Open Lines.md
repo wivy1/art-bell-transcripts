@@ -1570,7 +1570,7 @@ Any information you can give on that? Because I've been using that recently, and
 Unfortunately, I cannot, no, sir.
 
 [02:28:08] Art Bell:  
-Okay, Evelyn, is there any? You know, I've done shows over the years on out of body OBEs. Is there any danger in out of body experiences?
+Okay, Evelyn, is there any? You know, I've done shows over the years on out of body OBEs. Is there any danger in out-of-body experiences?
 
 [02:28:20] Evelyn Paglini:  
 Well, most of the time, people are going to be traveling to a specific destination. Sometimes they will go way out, but there is no real danger. You're always going to come back.

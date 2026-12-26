@@ -245,7 +245,7 @@ I was calling because earlier you was mentioning about clones and their right to
 Yeah.
 
 [00:31:00] Caller 3 (Diana):  
-So my anyway, I died. Well, I was having my son, and I was dead for 47 minutes, but I didn't have the out of body experience like I'm always hearing about.
+So my anyway, I died. Well, I was having my son, and I was dead for 47 minutes, but I didn't have the out-of-body experience like I'm always hearing about.
 
 [00:31:11] Art Bell:  
 Well, it is not a majority of the people that have it.

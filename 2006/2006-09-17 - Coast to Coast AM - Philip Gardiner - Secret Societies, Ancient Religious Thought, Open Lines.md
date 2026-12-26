@@ -868,7 +868,7 @@ Here, yeah. And I'm not saying that Gnosis does that because I don't want to sel
 Philip, have you ever had this experience yourself?
 
 [01:34:53] Philip Gardiner:  
-No, I've had mini ones. You know, I can't say to you that I have had this full blown out of body experience, but I've had moments where I have sat there and I have just completely known, and within a second it's gone, and it's felt so incredibly profound that you know exactly what I mean by that.
+No, I've had mini ones. You know, I can't say to you that I have had this full blown out-of-body experience, but I've had moments where I have sat there and I have just completely known, and within a second it's gone, and it's felt so incredibly profound that you know exactly what I mean by that.
 
 [01:35:15] Art Bell:  
 That's one all right.
@@ -1174,7 +1174,7 @@ All right, I've had the kundalini up in my body for about 16 years now, and I ca
 By all means.
 
 [01:56:38] Caller 13 (Chris):  
-At the initial activation point, it'll start in the tailbone, and that tailbone will start to pulse, or it will start to collect a lot of heat. As the heat builds, a pressure will build, and at a certain point, the kundalini will sweep up the spine, go up to the top of the head, expand at the top of the head, and sometimes come down to the brow points, which would be right between the eyebrows. What this is is, it's a tremendous experience. It's much, much more than an out of body experience. It amplifies every part of a of the human nature. It'll amplify your fears. It'll amplify your loves. It'll amplify your you know the errors that you're making in life. And the other caller that called up regarding Jesus, when you have this experience. The veil that separates the realities is somewhat thinned, somewhat lifted, and many I do teach the kundalini. I've been able to awaken kundalini in other people using certain practices.
+At the initial activation point, it'll start in the tailbone, and that tailbone will start to pulse, or it will start to collect a lot of heat. As the heat builds, a pressure will build, and at a certain point, the kundalini will sweep up the spine, go up to the top of the head, expand at the top of the head, and sometimes come down to the brow points, which would be right between the eyebrows. What this is is, it's a tremendous experience. It's much, much more than an out-of-body experience. It amplifies every part of a of the human nature. It'll amplify your fears. It'll amplify your loves. It'll amplify your you know the errors that you're making in life. And the other caller that called up regarding Jesus, when you have this experience. The veil that separates the realities is somewhat thinned, somewhat lifted, and many I do teach the kundalini. I've been able to awaken kundalini in other people using certain practices.
 
 [01:58:01] Art Bell:  
 Okay, let me ask you a question, Chris. If you've had that experience, the difficulty that I had with it, Chris, was that while I can apply certain words to it, like all-knowing and this incredible joyous experience, I can't answer any specific questions, any universal questions that none of us are really able to deal with here on Earth. You know, about God or about our creation or about you know all these big questions that we all want to know about. If I knew them in that, if I knew them in that instant, Chris, I don't know them now. Do you?
@@ -1228,7 +1228,7 @@ Well, what I'm saying is a chemical experience can also trigger it.
 Yeah, exactly.
 
 [02:02:58] Caller 13 (Chris):  
-Okay, there are multiple triggering platforms for the Kundalini. Okay, what you're describing in your out of body experience sensations is the type of activation to awakening that occurs when a person does it on purpose. Okay, and yes, as the energy comes up and it flowers at the top of the seventh chakra, you become at one with everything. You become at one with the All That Is. You become at one with God. If you're a follower of Christianity, you will see Christ, and Christ does exist. If you're a follower of Buddhism, you'll see Buddha or Allah, you'll see Allah. All these religious figures do exist.
+Okay, there are multiple triggering platforms for the Kundalini. Okay, what you're describing in your out-of-body experience sensations is the type of activation to awakening that occurs when a person does it on purpose. Okay, and yes, as the energy comes up and it flowers at the top of the seventh chakra, you become at one with everything. You become at one with the All That Is. You become at one with God. If you're a follower of Christianity, you will see Christ, and Christ does exist. If you're a follower of Buddhism, you'll see Buddha or Allah, you'll see Allah. All these religious figures do exist.
 
 [02:03:48] Art Bell:  
 Oh, okay.
@@ -1243,7 +1243,7 @@ You will be drawn to them. Okay, so that does happen. It doesn't happen twenty-f
 Yeah, that's a - yeah, perfect description, Chris. That's exactly what I experienced.
 
 [02:04:26] Caller 13 (Chris):  
-Well, okay, well, people who have out-of-body experiences are prone to having a kundalini experience if they choose to pursue it. When I teach, you know, I encourage people to have out of body experiences, and there are certain techniques that you can use to get yourself out of body as well. But with the kundalini and public safety issues, if you're doing drugs or if you're experimenting with the kundalini and not knowing what you're doing, you can really, really get yourself in a lot of trouble very quickly. It has
+Well, okay, well, people who have out-of-body experiences are prone to having a kundalini experience if they choose to pursue it. When I teach, you know, I encourage people to have out-of-body experiences, and there are certain techniques that you can use to get yourself out of body as well. But with the kundalini and public safety issues, if you're doing drugs or if you're experimenting with the kundalini and not knowing what you're doing, you can really, really get yourself in a lot of trouble very quickly. It has
 
 [02:05:00] Art Bell:  
 Chris, I wonder how many head-on collisions have been the result of kundalini experiences.
@@ -1264,7 +1264,7 @@ Kind of like a connection point. Okay.
 Exactly.
 
 [02:07:18] Art Bell:  
-All right. Well, listen, Chris, I've got to scoot. This has been extremely informative. I really, really appreciate your call and you described right down to the very last bit exactly what I experienced. Those of you who have never had this experience, I, as I said earlier, I can't. I really can't. Other than the words that he used to describe the feeling involved with it, I can't go beyond that. I can't tell you that I learned any universal truths that I can bring back and tell you like yes, it was a hand of God, not as science said, or something like that. I did not come back with any of that, but I did come back. This experience occurred to me in Paris when I was on vacation many years ago, and I simply had a very instantaneous, unbeckoned, out of body experience, and all of that was true, and all of what I'm telling you now is true as well. So he's certainly onto something there. That was a very, very interesting call. First-time caller line. You're on the air. Hi. No, I'm sorry. A wildcard line.
+All right. Well, listen, Chris, I've got to scoot. This has been extremely informative. I really, really appreciate your call and you described right down to the very last bit exactly what I experienced. Those of you who have never had this experience, I, as I said earlier, I can't. I really can't. Other than the words that he used to describe the feeling involved with it, I can't go beyond that. I can't tell you that I learned any universal truths that I can bring back and tell you like yes, it was a hand of God, not as science said, or something like that. I did not come back with any of that, but I did come back. This experience occurred to me in Paris when I was on vacation many years ago, and I simply had a very instantaneous, unbeckoned, out-of-body experience, and all of that was true, and all of what I'm telling you now is true as well. So he's certainly onto something there. That was a very, very interesting call. First-time caller line. You're on the air. Hi. No, I'm sorry. A wildcard line.
 
 [02:08:21] Caller 14 (Colin):  
 Hello. My name is Colin, and yes, I'm a first-time caller on the wildcard line. And first of all, Art, you're my hero. Thank you for taking my call.

@@ -974,7 +974,7 @@ Yeah. I just have a question for Mr. Hopkins. When these people say that they ha
 Well, first of all, I haven't used the term astral projection, and it's not a term that I feel is applicable to the UFO experience. This is the UFO experience, the abduction experience is quite physical. The person is taken out of wherever they were.
 
 [01:21:33] Caller 5:  
-All right, so it's not an out of body experience.
+All right, so it's not an out-of-body experience.
 
 [01:21:35] Budd Hopkins:  
 No, it's not. It's an out of the house experience. That's right.

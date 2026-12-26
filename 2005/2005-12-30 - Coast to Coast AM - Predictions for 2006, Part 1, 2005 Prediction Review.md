@@ -670,7 +670,7 @@ Actually from the star beings,
 From the star beings,
 
 [00:40:20] Caller 13 (Ari):  
-Specifically from the Pleiadians. Okay. I had a contact experience with them this spring that was an out of body experience.
+Specifically from the Pleiadians. Okay. I had a contact experience with them this spring that was an out-of-body experience.
 
 [00:40:30] Art Bell:  
 Okay, you've got to cut to the chase here. What do they predict?

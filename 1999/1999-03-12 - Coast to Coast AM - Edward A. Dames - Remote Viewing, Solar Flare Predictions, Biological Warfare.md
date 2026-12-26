@@ -1379,7 +1379,7 @@ Or a teleportation portal?
 Do you think we'll learn that ability to look into other realities?
 
 [01:47:45] Edward A. Dames:  
-I've discussed this with my vice president in the last couple of days, and that's certainly a goal. I don't know if it'll happen on our watch, but I mean the easiest way to do that would be once we're able to communicate to exchange information with some of these races, to be able to learn how to use the standardized procedure, and it does involve a technology. By the way, it isn't strictly a mind type of out of body experience. It is a there's a technology involved. It is very advanced. Maybe we maybe they can give it to us. I mean, what harm would that be?
+I've discussed this with my vice president in the last couple of days, and that's certainly a goal. I don't know if it'll happen on our watch, but I mean the easiest way to do that would be once we're able to communicate to exchange information with some of these races, to be able to learn how to use the standardized procedure, and it does involve a technology. By the way, it isn't strictly a mind type of out-of-body experience. It is a there's a technology involved. It is very advanced. Maybe we maybe they can give it to us. I mean, what harm would that be?
 
 [01:48:21] Caller 1:  
 Well, it wouldn't be any harm at all. It answer a lot of questions.

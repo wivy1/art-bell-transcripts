@@ -961,7 +961,7 @@ Hey, how are you doing? My name is Alan from Florida.
 Yes, sir.
 
 [02:35:26] Caller 17 (Alan):  
-And my question is that with the crop circle and your out of body experience that you had in the middle of the crop circle? How much do you know of the out of body experiences that connected to your experience in the crop circle? And as well, a question about the individuals in the houses that were next to the alien crop circle that was pointing at the code. Exactly. Is there anybody else that can validate for your claims that they saw these people there?
+And my question is that with the crop circle and your out-of-body experience that you had in the middle of the crop circle? How much do you know of the out-of-body experiences that connected to your experience in the crop circle? And as well, a question about the individuals in the houses that were next to the alien crop circle that was pointing at the code. Exactly. Is there anybody else that can validate for your claims that they saw these people there?
 
 [02:35:59] Freddy Silva:  
 The answer to the second one is that I seem to be in a minority of people who are willing to say the truth and to be objective about what I hear.

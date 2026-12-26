@@ -91,7 +91,7 @@ Well, the Monroe Institute, you understand, Monroe Institute, they're developing
 Oh, I understand. No, I meant with respect to your definition of the various levels.
 
 [00:08:28] Bruce Goldberg:  
-Right. Well, they're doing is they're trying to use frequencies to separate the left and right brain, so the actual participant, if you will, the subject, can experience an out of body experience, and in a way that is sort of like preparing them. Indirectly, they're really doing this without really using the terms or the actual specifics, because they don't really promote themselves as assuring enlightenment or or trying to make that connection, the conscious out of body experience of the COBE, if you will, is a term I coined several years ago. But the what what they're doing is in principle they're doing a regular OBE, out of body experience. All of our dreams are examples of out of body experiences. There, you and your listeners have all had dreams of flying or falling, but not splatting. You know, of course, these these are out of body experience remnants, which of course we know from the research of Krippner and Ullman from Maimonides in Brooklyn many years ago, and currently UCLA, Stanford, and others have also confirmed it, many others. So this is a form of like using the ultimate level of the out of body experience to not only do that, but also there's many other things you can do. One is that you can also, in addition to cleansing or raising your soul's energy, naturally one of the side effects will be increasing your psychic development, and that includes but not limited to progression or seeing into the future.
+Right. Well, they're doing is they're trying to use frequencies to separate the left and right brain, so the actual participant, if you will, the subject, can experience an out-of-body experience, and in a way that is sort of like preparing them. Indirectly, they're really doing this without really using the terms or the actual specifics, because they don't really promote themselves as assuring enlightenment or or trying to make that connection, the conscious out of body experience of the COBE, if you will, is a term I coined several years ago. But the what what they're doing is in principle they're doing a regular OBE, out-of-body experience. All of our dreams are examples of out-of-body experiences. There, you and your listeners have all had dreams of flying or falling, but not splatting. You know, of course, these these are out of body experience remnants, which of course we know from the research of Krippner and Ullman from Maimonides in Brooklyn many years ago, and currently UCLA, Stanford, and others have also confirmed it, many others. So this is a form of like using the ultimate level of the out-of-body experience to not only do that, but also there's many other things you can do. One is that you can also, in addition to cleansing or raising your soul's energy, naturally one of the side effects will be increasing your psychic development, and that includes but not limited to progression or seeing into the future.
 
 [00:09:42] Art Bell:  
 May I ask you about something?
@@ -183,13 +183,13 @@ And that's one that's been underrated. You don't hear about that as much as the 
 Well, that seems to come after that. In other words, there's a there's what I call paralysis. this numbness, this rushing, this loud noise. I've actually come to that point, but I'm kind of a control freak, and when I get there, I don't feel at all in control. I feel almost nauseated, and I pull back immediately from it.
 
 [00:13:24] Bruce Goldberg:  
-This is the experience that a lot of people have with out of body experiences. I've met lots of people. A lot of my patients have been to either the Monroe Institute or tried tapes. Have been to many therapists, and and and the reason why you're right, it is the control issue because it's fear of the unknown, if you will. People feel they're going over the line. They may think they're going to flatline or something like that.
+This is the experience that a lot of people have with out-of-body experiences. I've met lots of people. A lot of my patients have been to either the Monroe Institute or tried tapes. Have been to many therapists, and and and the reason why you're right, it is the control issue because it's fear of the unknown, if you will. People feel they're going over the line. They may think they're going to flatline or something like that.
 
 [00:13:43] Art Bell:  
 Well, they are going over the line. Now they may not flatline, but it sure feels like something awful.
 
 [00:13:47] Bruce Goldberg:  
-But it's not going to lead to a near-death experience. It's going to lead to a full blown out of body experience. But if you don't know that and don't have that Vulcan mind meld confidence about it, then what happens is people think they're going to you know go over the edge. Now the other advantages, by the way, we'll go continue with that. But the other advantages are you can contact angels or spirit guides in the conscious out of body experience state. You can eliminate the need to reincarnate, as we'll discuss later on. You can also guide your departed loved ones. This is a bereavement thing too. Now, let's say you've lost someone, and by the way, it could also be pets. You have three cats. I have two dogs, and to me, they're the same as humans as far as their future is concerned.
+But it's not going to lead to a near-death experience. It's going to lead to a full blown out-of-body experience. But if you don't know that and don't have that Vulcan mind meld confidence about it, then what happens is people think they're going to you know go over the edge. Now the other advantages, by the way, we'll go continue with that. But the other advantages are you can contact angels or spirit guides in the conscious out of body experience state. You can eliminate the need to reincarnate, as we'll discuss later on. You can also guide your departed loved ones. This is a bereavement thing too. Now, let's say you've lost someone, and by the way, it could also be pets. You have three cats. I have two dogs, and to me, they're the same as humans as far as their future is concerned.
 
 [00:14:22] Art Bell:  
 I know.
@@ -255,7 +255,7 @@ Yes,
 Good.
 
 [00:20:55] Bruce Goldberg:  
-I want you to know that I have nothing to do with Dr. Kavorkian in this technique. By the way, for the benefit of your listeners, they may have seen the first televised example of an actual age regression to a near death experience if they saw the Richard Bey Show on September 12th.
+I want you to know that I have nothing to do with Dr. Kavorkian in this technique. By the way, for the benefit of your listeners, they may have seen the first televised example of an actual age regression to a near-death experience if they saw the Richard Bey Show on September 12th.
 
 [00:21:10] Art Bell:  
 All right.
@@ -498,7 +498,7 @@ Of problems spiritually.
 I agree with you. I agree with you, doctor. And I too want to know how to do it. I said at the beginning the half hour. I don't have the proper body parts to do it because I just refuse to let go. But let's say that somebody wants to do it. They want to let go. What is the process they use to very simply?
 
 [00:34:08] Bruce Goldberg:  
-I developed a very simple self hypnotic technique which I call the conscious out of body experience, which is a marrying of two major techniques that I use. One is the super conscious mind tap, which is a way of accessing the higher self, and the other is a standard out of body experience. If you grasp the two together, two thirds super conscious, one third out of body experience, you get what I call the COBE or conscious out of body experience. Now let me just go over this system just for a moment, and then this will really give you a much better understanding. Normally, when you die, whether it's a near-death experience leading to death, which is the usual pattern, sometimes you don't necessarily have to have that, or do I? I do feel you do. You die, and then because you haven't consciously died, which is 99.99% of the population, what you do is enter what we call unconscious dying. Near-death experiences are examples of unconscious dying. This is not what you want to do. What you do then is go to what we call the you experience the disorienting forces of the karmic cycle, which is very, very confusing to say the least.
+I developed a very simple self hypnotic technique which I call the conscious out of body experience, which is a marrying of two major techniques that I use. One is the super conscious mind tap, which is a way of accessing the higher self, and the other is a standard out-of-body experience. If you grasp the two together, two thirds super conscious, one third out-of-body experience, you get what I call the COBE or conscious out of body experience. Now let me just go over this system just for a moment, and then this will really give you a much better understanding. Normally, when you die, whether it's a near-death experience leading to death, which is the usual pattern, sometimes you don't necessarily have to have that, or do I? I do feel you do. You die, and then because you haven't consciously died, which is 99.99% of the population, what you do is enter what we call unconscious dying. Near-death experiences are examples of unconscious dying. This is not what you want to do. What you do then is go to what we call the you experience the disorienting forces of the karmic cycle, which is very, very confusing to say the least.
 
 [00:35:11] Art Bell:  
 Yes, sir. Can I just one second stop you? Is among that group of people, is that how we end up with what we call ghosts?
@@ -867,7 +867,7 @@ Very, I'm very. It's a very good question, too. I'm really glad you brought this
 All right, ma'am. Thank you very much. It was such a good question. I look. Why? Why would you say that it could not have been, in effect, a guardian angel, the guides, whoever you want to, whatever you want to call it, whatever entity, saying, no, wait a minute, this is dangerous. You're not headed for a good place. Whoa, protecting.
 
 [00:53:29] Bruce Goldberg:  
-Well, because first of all, the guides, the higher self or the angelic spirit, the spirit guide, would be surrounded by the white light that they represent. They would protect Sue, Sue's physical body as well as her astral body. And we all know that out of body experiences are not dangerous. So therefore, the only thing then, because we're getting... she's being fed false information, which would suggest a minor demonic entity, or it's some little poltergeist who decides that, you know, they think they're just going to make somebody's life a little miserable for the evening. There's no way any higher spirit would ever do that. It just goes against every rule in the world.
+Well, because first of all, the guides, the higher self or the angelic spirit, the spirit guide, would be surrounded by the white light that they represent. They would protect Sue, Sue's physical body as well as her astral body. And we all know that out-of-body experiences are not dangerous. So therefore, the only thing then, because we're getting... she's being fed false information, which would suggest a minor demonic entity, or it's some little poltergeist who decides that, you know, they think they're just going to make somebody's life a little miserable for the evening. There's no way any higher spirit would ever do that. It just goes against every rule in the world.
 
 [00:54:01] Art Bell:  
 West of the Rockies, you're on the air with Doctor Bruce Goldberg. Hello.
@@ -939,7 +939,7 @@ Evidently.
 Okay, which means I think what you were trying to say is that maybe you thought that you were going to cross over or die, and they were telling you that you, you know, you still have a life to live.
 
 [00:55:44] Caller 2:  
-No, when I had the out of body experiences, it didn't bother me at all. I'd see my body laying on the bed.
+No, when I had the out-of-body experiences, it didn't bother me at all. I'd see my body laying on the bed.
 
 [00:55:49] Bruce Goldberg:  
 Mm-hmm. But I think what you're talking about here is maybe the idea that if you entered into that white light, that would escort you to the soul plane, and you weren't ready yet. You had many years to go.
@@ -960,13 +960,13 @@ You you asked now. This this brings up. You did what we call a precognition or a
 I'm going to be on the moon and witness the first murder. I've told my 13 grandkids. And I remember past lives.
 
 [00:56:15] Bruce Goldberg:  
-Okay. See, and this, and this is, I'm assuming this never happened before you had your out of body experience.
+Okay. See, and this, and this is, I'm assuming this never happened before you had your out-of-body experience.
 
 [00:56:21] Caller 2:  
 No.
 
 [00:56:21] Bruce Goldberg:  
-Okay. This is because when you had your out of body experience, what you were doing was actually raising your own quality of your soul's growth, and therefore you became a little bit more psychic. Have you been more psychic over the years now as far as like? Oh, I always was.
+Okay. This is because when you had your out-of-body experience, what you were doing was actually raising your own quality of your soul's growth, and therefore you became a little bit more psychic. Have you been more psychic over the years now as far as like? Oh, I always was.
 
 [00:56:34] Caller 2:  
 I could tell my kids just what they'd already done.
@@ -1073,7 +1073,7 @@ Okay.
 Okay. Because I've been trying this for years. All right. Unsuccessfully, and I'm also curious if it's dangerous in any way. If it's successful, and what are exactly mechanics possibly to succeed in doing this?
 
 [00:59:56] Bruce Goldberg:  
-Now you're trying the astral projection, which is the old term for what we call today simply remote viewing or out of body experiences. The best way, the most efficient way I know for anyone, regardless of your background, is really self hypnosis. The reason being is because it's a very controlling technique that you can control. It's perfectly safe, and if you're not really sure of what you're doing with hypnosis, I have a whole series of tapes of out of body experience tapes and conscious out of body experiences, a special tape, which all you have to do is put on some headphones, a cassette player, push a button, relax, chill out, and allow yourself to guide yourself into this level. Understand one thing, David, and this is very important: out of body experiences are by far the most one of the most complicated techniques with hypnosis. If you just wanted to relax your body, and that's easy, but out of body experiences require you to pretty much remove as much physical distraction, as much psychological, emotional, and even spiritual distractions from your awareness. So I would suggest a room or some place in your home or apartment, wherever you are, that's as quiet as possible. Some people like to do this in the spa, you know, nice and comfortable.
+Now you're trying the astral projection, which is the old term for what we call today simply remote viewing or out-of-body experiences. The best way, the most efficient way I know for anyone, regardless of your background, is really self hypnosis. The reason being is because it's a very controlling technique that you can control. It's perfectly safe, and if you're not really sure of what you're doing with hypnosis, I have a whole series of tapes of out of body experience tapes and conscious out of body experiences, a special tape, which all you have to do is put on some headphones, a cassette player, push a button, relax, chill out, and allow yourself to guide yourself into this level. Understand one thing, David, and this is very important: out of body experiences are by far the most one of the most complicated techniques with hypnosis. If you just wanted to relax your body, and that's easy, but out-of-body experiences require you to pretty much remove as much physical distraction, as much psychological, emotional, and even spiritual distractions from your awareness. So I would suggest a room or some place in your home or apartment, wherever you are, that's as quiet as possible. Some people like to do this in the spa, you know, nice and comfortable.
 
 [01:01:01] Art Bell:  
 Doctor, he asked you if there was any danger.
@@ -1088,7 +1088,7 @@ All right?
 Can you freak out and like lose your way and not come back?
 
 [01:01:47] Bruce Goldberg:  
-No, you can't. This is not like Houdini under the ice in Detroit, you know, in 1906. You know, it doesn't happen that way. The worst that can happen. Remember, your higher self is always with you, so you're going to have a presence there that's going to get you back on the track if you think you're just wandering around. And the worst scenario is you'll just come back into the body. That's all. You'll just flip right back, and you travel the speed of light anyway, so it won't take very long. And you just wake up, or maybe fall asleep if it's late at night, and you'll just do your thing. Remember, every night that you dream, which is three hours a night, those are out of body experiences, and you do tend to wake up in the morning, right?
+No, you can't. This is not like Houdini under the ice in Detroit, you know, in 1906. You know, it doesn't happen that way. The worst that can happen. Remember, your higher self is always with you, so you're going to have a presence there that's going to get you back on the track if you think you're just wandering around. And the worst scenario is you'll just come back into the body. That's all. You'll just flip right back, and you travel the speed of light anyway, so it won't take very long. And you just wake up, or maybe fall asleep if it's late at night, and you'll just do your thing. Remember, every night that you dream, which is three hours a night, those are out-of-body experiences, and you do tend to wake up in the morning, right?
 
 [01:02:19] Caller 3 (David):  
 Right.
@@ -1118,7 +1118,7 @@ Right.
 I would say, what about all the people that die in their sleep?
 
 [01:02:50] Bruce Goldberg:  
-Okay, well, obviously they die in their sleep not because of the trauma of the out of body experience. They die in their sleep because their heart gives in, or because of some medical or biological reason of aging. That's just part of life. What I'm saying is that their soul is what I'm referring to, not the physical body. See, let's explain the idea of dying in sleep. It's a good point. When you awake during the day, we are what we call the beta brain wave level, the normal conscious awareness, the analytical willpower, whatever you want to call this. The alpha level, hypnosis or meditation, is considered a very relaxed state. And if you really you want to chill out, do some alpha. All right. Now, when you go to sleep at night, your only choices are unconsciousness or the REM cycle of night, which is an alpha level too, which is hypnosis. The problem is there, the REM cycle or the alpha level at night in the dreams is traumatic compared to the unconscious mind because of what you're comparing it to. So, if you're going to die in your sleep, and most people do, by the way, die in their sleep, that's equivalent to stress, whereas during the waking day it's equivalent to relaxation.
+Okay, well, obviously they die in their sleep not because of the trauma of the out-of-body experience. They die in their sleep because their heart gives in, or because of some medical or biological reason of aging. That's just part of life. What I'm saying is that their soul is what I'm referring to, not the physical body. See, let's explain the idea of dying in sleep. It's a good point. When you awake during the day, we are what we call the beta brain wave level, the normal conscious awareness, the analytical willpower, whatever you want to call this. The alpha level, hypnosis or meditation, is considered a very relaxed state. And if you really you want to chill out, do some alpha. All right. Now, when you go to sleep at night, your only choices are unconsciousness or the REM cycle of night, which is an alpha level too, which is hypnosis. The problem is there, the REM cycle or the alpha level at night in the dreams is traumatic compared to the unconscious mind because of what you're comparing it to. So, if you're going to die in your sleep, and most people do, by the way, die in their sleep, that's equivalent to stress, whereas during the waking day it's equivalent to relaxation.
 
 [01:03:49] Art Bell:  
 Well, my point was, though, a lot of people have passed on in their sleep, sometimes for relatively undetectable cause, and we never get to talk to them again, so they never get to say, you know what, I was having an out of body experience,
@@ -1136,7 +1136,7 @@ Okay,
 And away I went like a balloon. Right,
 
 [01:04:16] Bruce Goldberg:  
-Lucy, but I have spoken to thousands of them whose superconscious minds have subconscious out of body experiences, and so have my patients. And now no one has ever described that, even in crib death. I had a woman whose baby died of crib death, which you know what that is-unknown cause. The baby just and she spoke to the soul of her three-day-old baby, and the baby described from the perspective telepathically, of course, that what happened was that it was a poor choice, it was a poor karmic choice, and it decided to leave and go back to the soul plane to reincarnate, and it was sorry that it caused her any kind of bereavement and discomfort emotionally.
+Lucy, but I have spoken to thousands of them whose superconscious minds have subconscious out-of-body experiences, and so have my patients. And now no one has ever described that, even in crib death. I had a woman whose baby died of crib death, which you know what that is-unknown cause. The baby just and she spoke to the soul of her three-day-old baby, and the baby described from the perspective telepathically, of course, that what happened was that it was a poor choice, it was a poor karmic choice, and it decided to leave and go back to the soul plane to reincarnate, and it was sorry that it caused her any kind of bereavement and discomfort emotionally.
 
 [01:04:48] Art Bell:  
 All right, West of the Rockies, you're on the air with Dr. Bruce Goldberg. Hi.
@@ -1355,7 +1355,7 @@ Mm.
 Right.
 
 [01:09:23] Bruce Goldberg:  
-Okay. You can do that. Let me show you a much better way of doing that. If you just do like, let's say you play an out of body experience tape. It doesn't. There's a million of them on the market. That's not really going to solve your problem. What I would suggest, what I do with my patients is I teach them to do the super conscious mind tap technique first. This is accessing your higher self. And remember, I told you earlier, if you listen to the early part of the show, the conscious out of body experience is a melding of the superconscious mind tap with the out of body experience that eliminates pretty much the paralysis, unless you're a somnambul patient, which is very rare.
+Okay. You can do that. Let me show you a much better way of doing that. If you just do like, let's say you play an out of body experience tape. It doesn't. There's a million of them on the market. That's not really going to solve your problem. What I would suggest, what I do with my patients is I teach them to do the super conscious mind tap technique first. This is accessing your higher self. And remember, I told you earlier, if you listen to the early part of the show, the conscious out of body experience is a melding of the superconscious mind tap with the out-of-body experience that eliminates pretty much the paralysis, unless you're a somnambul patient, which is very rare.
 
 [01:09:52] Caller 5 (Randy):  
 Right.
@@ -1367,7 +1367,7 @@ So now what you can do is access the higher self, which will get you out of the 
 Right. That's what I think that maybe there is something I don't know evil or wrong about it because one time I was paralyzed in a in darkness to start coming in.
 
 [01:10:16] Bruce Goldberg:  
-Well, again, see now when you do this yourself and if you're not protecting yourself with a white light, that's a problem. I always recommend always, and all my tapes have white light protection. If you use, for example, the superconscious mind tap and then follow with the out of body experience, both of them have white light protection.
+Well, again, see now when you do this yourself and if you're not protecting yourself with a white light, that's a problem. I always recommend always, and all my tapes have white light protection. If you use, for example, the superconscious mind tap and then follow with the out-of-body experience, both of them have white light protection.
 
 [01:10:30] Art Bell:  
 Well, you said a problem. That that implies danger.
@@ -1385,7 +1385,7 @@ Okay,
 Doctor, why do some religions, Christian, Islamic, consider the OBE to be evil, where some religions, Buddhism, many Asian, African, and Central American religions, aspire to the OBE state, I would appreciate your opinion.
 
 [01:11:16] Bruce Goldberg:  
-Because the Christian religions basically all came from the mystery schools, and they didn't forget their forefathers. And in the mystery schools, as well as negative uses of shamanism, there was some nasty uses of the out of body experience techniques. Not so much the out of body experience, but the conjuring up of black magic techniques. And they incorrectly associate all metaphysics with conjuring up evil spirits and conjuring black magic mentalities. And that's really the proverbial old wives' tale that they never really shook. Just like the idea that priests are supposed to be celibate, when the New Testament never said that. You know, I mean, it's just simply an add-on that was done to keep the masses in line. The Eastern people didn't have that problem because they believe in the incarnation and karma, and they don't have a problem with the theoretical paradigms. Although they came from mystery school too.
+Because the Christian religions basically all came from the mystery schools, and they didn't forget their forefathers. And in the mystery schools, as well as negative uses of shamanism, there was some nasty uses of the out-of-body experience techniques. Not so much the out of body experience, but the conjuring up of black magic techniques. And they incorrectly associate all metaphysics with conjuring up evil spirits and conjuring black magic mentalities. And that's really the proverbial old wives' tale that they never really shook. Just like the idea that priests are supposed to be celibate, when the New Testament never said that. You know, I mean, it's just simply an add-on that was done to keep the masses in line. The Eastern people didn't have that problem because they believe in the incarnation and karma, and they don't have a problem with the theoretical paradigms. Although they came from mystery school too.
 
 [01:11:59] Art Bell:  
 All right, Well, that's a good answer. Wildcard line, you're on the air with Doctor Bruce Goldberg. Hi.
@@ -1430,7 +1430,7 @@ You know, the first thing that comes to my mind, and that is that, did you check
 I didn't, sir. But again, the OBEs seem to pass into that direction occasionally, about 35%. Well, okay.
 
 [01:13:43] Bruce Goldberg:  
-I I think most. You're describing something. Again, that would be one thing I would like to eliminate to make sure there wasn't any either electronic disturbance or even a UFO sighting. But let's say there wasn't. Let's say this was all your own experience of an OBE. I think most of your discomfort that you're describing was really due to the lack of knowledge of what that was. The fear of the unknown, not so much that some entity was trying to pull your body apart or to do some psychic dismemberment, which people sometimes think out of body experiences are. They're not. I think it's just simply a matter of like a little child will be afraid of the dark if he sees a monster movie. You see, the fear of the unknown.
+I I think most. You're describing something. Again, that would be one thing I would like to eliminate to make sure there wasn't any either electronic disturbance or even a UFO sighting. But let's say there wasn't. Let's say this was all your own experience of an OBE. I think most of your discomfort that you're describing was really due to the lack of knowledge of what that was. The fear of the unknown, not so much that some entity was trying to pull your body apart or to do some psychic dismemberment, which people sometimes think out-of-body experiences are. They're not. I think it's just simply a matter of like a little child will be afraid of the dark if he sees a monster movie. You see, the fear of the unknown.
 
 [01:14:16] Art Bell:  
 Let's talk a little bit about UFOs. You mentioned them earlier in the program. You seem to scoff a little bit at them, and now you mentioned them as if, well, maybe that's an explanation.
@@ -1490,7 +1490,7 @@ Please, please call in or send your mouse to the to the discussion.
 That's right.
 
 [01:16:25] Bruce Goldberg:  
-But what I'm saying is that when you see this, you'll see people who, of course, will respond to fear of the unknown, but no one's going to really report. And I'll be happy. Listen, I'm willing to—believe me, I'm more than willing to talk to them. But unless you're getting some demonic entity, which is possible, very, very rare and unlikely. When you talk to people who are the priests who do exorcisms, when you ask them about the percentage of people they have to do that to, it's really the proverbial drop in the bucket, the pebble on Santa Monica Beach, as we say. So basically, these out of body experiences are safe. The only reason I recommend white lights and using more conscious out of body experience techniques is because they're far more controllable. You don't have the physical discomforts of the paralysis or the numbness. You can maintain. You can be a lot more efficient in what you want to do with it, as well as obviously prepare yourself so that you don't have to reincarnate and ascend spiritually.
+But what I'm saying is that when you see this, you'll see people who, of course, will respond to fear of the unknown, but no one's going to really report. And I'll be happy. Listen, I'm willing to—believe me, I'm more than willing to talk to them. But unless you're getting some demonic entity, which is possible, very, very rare and unlikely. When you talk to people who are the priests who do exorcisms, when you ask them about the percentage of people they have to do that to, it's really the proverbial drop in the bucket, the pebble on Santa Monica Beach, as we say. So basically, these out-of-body experiences are safe. The only reason I recommend white lights and using more conscious out of body experience techniques is because they're far more controllable. You don't have the physical discomforts of the paralysis or the numbness. You can maintain. You can be a lot more efficient in what you want to do with it, as well as obviously prepare yourself so that you don't have to reincarnate and ascend spiritually.
 
 [01:17:13] Art Bell:  
 Do you think that you should devise a name that is more attractive than conscious dying?
@@ -1694,7 +1694,7 @@ Boston, Massachusetts.
 Boston. All right. So is that true, Doctor?
 
 [01:21:46] Bruce Goldberg:  
-I've never heard of that one particular part of the brain. You can bring an out of body experience by stimulating any part of the cerebral cortex with electric with electricity.
+I've never heard of that one particular part of the brain. You can bring an out-of-body experience by stimulating any part of the cerebral cortex with electric with electricity.
 
 [01:21:53] Art Bell:  
 You can.

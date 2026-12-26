@@ -80,7 +80,7 @@ I have a question. This is Bonnie in North Carolina.
 Yes, Bonnie.
 
 [00:07:25] Caller 1 (Bonnie):  
-I want to know what they think about when you wake up and you can't decide whether you're dreaming, you're having an out of body experience, or how can you tell the difference between the two? And also, when you're waking up and you know you're waking, you think you're awake, and you're laying there trying to decide whether your eyes are open or shut because you're seeing these things so clearly. And then you finally realize your eyes are still shut, but you know they're open. It's real confusing to me in the morning.
+I want to know what they think about when you wake up and you can't decide whether you're dreaming, you're having an out-of-body experience, or how can you tell the difference between the two? And also, when you're waking up and you know you're waking, you think you're awake, and you're laying there trying to decide whether your eyes are open or shut because you're seeing these things so clearly. And then you finally realize your eyes are still shut, but you know they're open. It's real confusing to me in the morning.
 
 [00:07:57] Trish MacGregor:  
 Well, I think as far as the out of body thing, that's fairly easy to determine. Basically, all you have to do is try and turn around or to lay down or something. I mean, if because in an out of body state, you generally nothing is solid. So, like, try and touch something that's solid. You know, if you're OBE, your hand's going to go through whatever it is, or your feet.
@@ -92,7 +92,7 @@ You two firmly believe it's possible to go out of body.
 Oh yeah, yes, I think it is. And Rob?
 
 [00:08:35] Rob MacGregor:  
-I think out of body experiences and lucid dreams are two areas that are very close together, and it's hard to distinguish them sometimes. But there have been some examples where people have had dreams where they've gone so-called out of their body, visiting a friend, seeing something within that house that they didn't know was there-something new or whatever-and then talking to the person on the phone the next day and mentioning that object, and the person verifying that it was there, which seemed to be a verification of
+I think out-of-body experiences and lucid dreams are two areas that are very close together, and it's hard to distinguish them sometimes. But there have been some examples where people have had dreams where they've gone so-called out of their body, visiting a friend, seeing something within that house that they didn't know was there-something new or whatever-and then talking to the person on the phone the next day and mentioning that object, and the person verifying that it was there, which seemed to be a verification of
 
 [00:09:20] Art Bell:  
 The. What are what yes? What are we doing when we travel out of body? How do we do that? What is happening?
@@ -131,7 +131,7 @@ Oh, that's absolutely correct.
 Yeah, I mean, he, you know, he was working in the dark.
 
 [00:10:58] Art Bell:  
-Well, there seems to be a moment, and I've come to this moment when you're on the edge of an out of body experience. You begin your entire body begins to vibrate. You may hear a very loud noise, and I have never been able to let go. And I have interviewed people about out of body experiences, but I have never been able to let go. For me, it's too frightening giving up that kind of control. Absolutely, desperately frightening, and I jerk myself back from it.
+Well, there seems to be a moment, and I've come to this moment when you're on the edge of an out-of-body experience. You begin your entire body begins to vibrate. You may hear a very loud noise, and I have never been able to let go. And I have interviewed people about out-of-body experiences, but I have never been able to let go. For me, it's too frightening giving up that kind of control. Absolutely, desperately frightening, and I jerk myself back from it.
 
 [00:11:33] Trish MacGregor:  
 Right.

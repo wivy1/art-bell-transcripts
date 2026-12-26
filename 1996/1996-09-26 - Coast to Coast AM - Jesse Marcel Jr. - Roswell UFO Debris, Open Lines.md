@@ -1372,7 +1372,7 @@ Good. This is Steve from Santa Barbara.
 Hi there.
 
 [01:20:24] Caller 10 (Steve):  
-I had an idea. The gentleman you were talking to last night, he was talking about out of body experiences and how he could go anywhere.
+I had an idea. The gentleman you were talking to last night, he was talking about out-of-body experiences and how he could go anywhere.
 
 [01:20:31] Art Bell:  
 Yes.

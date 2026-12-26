@@ -721,7 +721,7 @@ Oh yeah, you can definitely feel it. And and like I shared with you before, it's
 It must be, or I guess I'll ask: Is it frustrating to be able to feel an object like that and yet not be able to affect it?
 
 [01:13:24] Albert Taylor:  
-No, because I really you really don't care. It's something more of a you marvel at it no matter what happens, I would say that if if you were permanently in that state, like when you die, when you die, and if you don't know you're dead, because when you have an out of body experience and you exist outside of the body, that is dead as you're ever going to get. So a lot of people who have died don't know right away that they have passed on, and they become very frustrated because they can't, they can no longer talk to people, they can no longer open doors, they can no longer move items or touch things or move items and experience life in the physical plane. So that would be very frustrating.
+No, because I really you really don't care. It's something more of a you marvel at it no matter what happens, I would say that if if you were permanently in that state, like when you die, when you die, and if you don't know you're dead, because when you have an out-of-body experience and you exist outside of the body, that is dead as you're ever going to get. So a lot of people who have died don't know right away that they have passed on, and they become very frustrated because they can't, they can no longer talk to people, they can no longer open doors, they can no longer move items or touch things or move items and experience life in the physical plane. So that would be very frustrating.
 
 [01:14:01] Art Bell:  
 You're telling me that you're able to go into the exact same realm that people go to when they die.
@@ -1211,7 +1211,7 @@ Isn't could not dreams fall into the category of an out of body experience? Yes,
 It is possible.
 
 [01:41:53] Caller 3:  
-I mean, an out of body experience is something you're aware of. Dreams happen almost all the time. But you're not aware of it.
+I mean, an out-of-body experience is something you're aware of. Dreams happen almost all the time. But you're not aware of it.
 
 [01:42:01] Caller 3:  
 So, wouldn't they counteract?
@@ -2389,7 +2389,7 @@ Not at all. I wouldn't rule it out at all.
 But it's a rough way to go.
 
 [02:44:46] Albert Taylor:  
-Yeah, because well, first of all, you don't need it. But you know the thing is, is some people have described having out of body experiences during sex or at the point of orgasm without LSD. So I don't know if the LSD helped or whatever, but some people have had the experience without that.
+Yeah, because well, first of all, you don't need it. But you know the thing is, is some people have described having out-of-body experiences during sex or at the point of orgasm without LSD. So I don't know if the LSD helped or whatever, but some people have had the experience without that.
 
 [02:45:02] Art Bell:  
 By the way, folks, the big three networks tripped over themselves. The orgasm pill was a myth, and they all reported it. All three of them, just like robots. West of the Rockies, you're on the air with Albert Taylor. Hi. Going once, going twice, gone. East of the Rockies, you're on the air with Albert Taylor. Where are you?

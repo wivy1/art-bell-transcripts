@@ -1607,10 +1607,10 @@ That may well be so. The man is 80 years old. He has a pretty bad cold right now
 Well, I'm a researcher. I've been researching like a lot of the different subjects, and everything he said tied into a lot of the things that I've researched. And I would just back whatever I could, up if you know someone picked a specific subject like you said.
 
 [01:16:35] Art Bell:  
-Well, you know we went from Sasquatch to Sasquatch living in the fifth dimension to aliens protecting the Earth, being in touch with Sasquatch to out of body experiences.
+Well, you know we went from Sasquatch to Sasquatch living in the fifth dimension to aliens protecting the Earth, being in touch with Sasquatch to out-of-body experiences.
 
 [01:16:50] Caller 14:  
-Well, touching on the out of body experiences thing, that's a very easy thing to do for I think everyone can do that.
+Well, touching on the out-of-body experiences thing, that's a very easy thing to do for I think everyone can do that.
 
 [01:16:59] Art Bell:  
 Right, I believe that. And

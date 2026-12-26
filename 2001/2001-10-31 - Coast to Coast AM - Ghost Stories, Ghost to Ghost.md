@@ -1300,7 +1300,7 @@ Right.
 It began this way. Night after night after night, I would watch it. One morning, the closet doors were completely open. I questioned everybody in the house. No one had touched it. Okay, this is how it began. Secondly, I had one of these things I learned from your program was a, I guess, an out of body experience. I was frozen on my bed. Okay, I was tingling all over, and I could not move, and I was scared to death, and I just began praying to Jesus, please, Jesus, please.
 
 [01:02:03] Art Bell:  
-That's a precursor to an out of body experience. Well,
+That's a precursor to an out-of-body experience. Well,
 
 [01:02:05] Caller 12 (Alan):  
 I also did the same thing with the door to my room. It was the closet door and my door to the room that I would watch, and there would be a crack in the door, and I would watch that crack every 10 minutes. I would look at it.

@@ -1689,7 +1689,7 @@ Hi, Art. This is Jody from Rochester, Minnesota.
 Yes.
 
 [02:17:21] Caller 10 (Jody):  
-Hi, Barbara. I've got a actually an experiment that you guys may want to try. How about getting somebody that can do an out of body experience and actually go up to the tape recorder and try to talk to it?
+Hi, Barbara. I've got a actually an experiment that you guys may want to try. How about getting somebody that can do an out-of-body experience and actually go up to the tape recorder and try to talk to it?
 
 [02:17:38] Barbara McBeath:  
 Well, I know that there are people that are able to do that almost on command. I don't. I would have to definitely know that this that the person that we would bring with us to try that can actually do it.

@@ -167,7 +167,7 @@ However, I and my childhood colleagues, I like to say that we were small mediums
 Okay, this very typical target for a remote viewing.
 
 [00:28:49] Andrew D. Basiago:  
-Right. We were doing conventional remote viewing for the United States Navy. Then they began manipulating our environment, or at least our perception. One of the things they were doing was spinning us, and by spinning us, inducing out of body experiences. During one of those OBEs, I came to a mechanical limit beyond which my consciousness could not go any farther. When I described that machine or that limit to the astral plane, this was a direct quote from the lady from DARPA who was debriefing me.
+Right. We were doing conventional remote viewing for the United States Navy. Then they began manipulating our environment, or at least our perception. One of the things they were doing was spinning us, and by spinning us, inducing out-of-body experiences. During one of those OBEs, I came to a mechanical limit beyond which my consciousness could not go any farther. When I described that machine or that limit to the astral plane, this was a direct quote from the lady from DARPA who was debriefing me.
 
 [00:29:26] Art Bell:  
 Yeah.

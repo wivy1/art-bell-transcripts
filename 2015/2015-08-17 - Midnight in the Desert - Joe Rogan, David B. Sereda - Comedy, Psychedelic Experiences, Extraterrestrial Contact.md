@@ -1566,7 +1566,7 @@ The point is you know we've made the contact? It's happening to so many people, 
 Okay, let's go to Missouri. Hello, Missouri.
 
 [02:06:40] Caller 9 (Christy):  
-Yes, actually, it's Christy from Oregon. I just wanted to go ahead and ask you guys your viewpoints on how frequency waves connected with binaural beats, lucid dreaming, out of body experiences, and sleep paralysis. I've been practicing lucid dreaming for about six years now, and you know meditating with binaural beats, and I have found some crazy reactions from it. That's for sure. I was just a little more curious about those frequency waves that we were hearing earlier and how they connected and change our signals in our brain.
+Yes, actually, it's Christy from Oregon. I just wanted to go ahead and ask you guys your viewpoints on how frequency waves connected with binaural beats, lucid dreaming, out-of-body experiences, and sleep paralysis. I've been practicing lucid dreaming for about six years now, and you know meditating with binaural beats, and I have found some crazy reactions from it. That's for sure. I was just a little more curious about those frequency waves that we were hearing earlier and how they connected and change our signals in our brain.
 
 [02:07:10] Art Bell:  
 You want that one, David? David?

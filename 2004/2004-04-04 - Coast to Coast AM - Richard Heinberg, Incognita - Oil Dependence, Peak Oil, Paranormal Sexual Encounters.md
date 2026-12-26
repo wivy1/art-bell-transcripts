@@ -149,7 +149,7 @@ Gotcha. All right. Well, listen. Thank you very much.
 You're welcome.
 
 [00:26:45] Art Bell:  
-And take care. So, to cast down angels, maybe, but what about all the rest of it? What about the people having out of body experiences, either voluntary or involuntary? What about those? Those are not fallen angels, right? So the whole subject could use an awful lot more research, and I sincerely hope that some of my experts in these kinds of areas will allow themselves to do that research. Wildcard line, you're on the air. Hi.
+And take care. So, to cast down angels, maybe, but what about all the rest of it? What about the people having out-of-body experiences, either voluntary or involuntary? What about those? Those are not fallen angels, right? So the whole subject could use an awful lot more research, and I sincerely hope that some of my experts in these kinds of areas will allow themselves to do that research. Wildcard line, you're on the air. Hi.
 
 [00:27:19] Caller 2 (James):  
 Hi, Art. How you doing this evening?

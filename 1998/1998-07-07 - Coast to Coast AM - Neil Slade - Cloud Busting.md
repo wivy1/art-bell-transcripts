@@ -2699,7 +2699,7 @@ It was in '94, and it was on Jones and Lake Mead, and I suffered severe skull tr
 Oh boy.
 
 [03:01:49] Caller 21 (Elizabeth):  
-And for about six months after that, all sorts of out of body experiences.
+And for about six months after that, all sorts of out-of-body experiences.
 
 [03:01:55] Art Bell:  
 Mm-hmm.

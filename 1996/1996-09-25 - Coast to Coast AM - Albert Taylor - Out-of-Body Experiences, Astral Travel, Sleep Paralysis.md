@@ -298,7 +298,7 @@ Yes, I do. I teach a weekly class every Thursday at twelve twelve Lincoln Boulev
 Really?
 
 [00:33:15] Albert Taylor:  
-And you know what's interesting about this is that it has nothing to do with your age. I mean, my 6-year-old son experiences it, and my 74-year-old mother experiences it. And what's interesting about my 74-year-old mother, she's had this paralysis practically all her life too. But only about four years ago, I shared with her what was going on, and she used some of the techniques that I listed in my book. And the very first time she tried it, she had an out of body experience, a wonderful one.
+And you know what's interesting about this is that it has nothing to do with your age. I mean, my 6-year-old son experiences it, and my 74-year-old mother experiences it. And what's interesting about my 74-year-old mother, she's had this paralysis practically all her life too. But only about four years ago, I shared with her what was going on, and she used some of the techniques that I listed in my book. And the very first time she tried it, she had an out-of-body experience, a wonderful one.
 
 [00:33:42] Art Bell:  
 All right, let's start with this. Are there any dangers?
@@ -316,7 +316,7 @@ No, no, it has you know, and see, this is what a lot of people don't know is tha
 Yeah, but Al, a lot of people also die in their sleep.
 
 [00:34:17] Albert Taylor:  
-That's true. That's true. But everybody has an out of body experience. But you know, I mean, if you take 100 people at night and 100 people come back to the room, there's very few chances of anybody being dead at that time. I mean, everybody experiences, but only a few remember it. And what I've done with my classes and my techniques is I've increased it to about 60%. So all you're doing is remembering what you do normally at night, and it's very-it's a very natural. It's not something new that you're stepping into a new area. It's just becoming aware of something you already do.
+That's true. That's true. But everybody has an out-of-body experience. But you know, I mean, if you take 100 people at night and 100 people come back to the room, there's very few chances of anybody being dead at that time. I mean, everybody experiences, but only a few remember it. And what I've done with my classes and my techniques is I've increased it to about 60%. So all you're doing is remembering what you do normally at night, and it's very-it's a very natural. It's not something new that you're stepping into a new area. It's just becoming aware of something you already do.
 
 [00:34:51] Art Bell:  
 All right. When I-
@@ -373,7 +373,7 @@ Yes, and it will go on and on and on. And that,
 And that is what leaves your body.
 
 [00:37:16] Albert Taylor:  
-Yes, exactly, exactly. And what I tell people, see, this is see a lot of wonderful things can happen from having out of body experiences. First of all, in 1993, I had a profound OBE which totally removed the fear of death. I mean, completely. I do not fear death in any way, shape, or form.
+Yes, exactly, exactly. And what I tell people, see, this is see a lot of wonderful things can happen from having out-of-body experiences. First of all, in 1993, I had a profound OBE which totally removed the fear of death. I mean, completely. I do not fear death in any way, shape, or form.
 
 [00:37:32] Art Bell:  
 Why?
@@ -670,7 +670,7 @@ Or Jesus or whatever, depending on your beliefs to whatever type of entity or an
 Yeah, but you seem to allude to the fact that not as a norm, but that in out of body you can go to these same locations.
 
 [01:10:22] Albert Taylor:  
-Yeah, that and see the thing is is during the near-death experience you're drawn there. During the out of body experience, you choose to go there, which is a big difference. In other words, you choose to go there, and you can choose to come back whenever you want.
+Yeah, that and see the thing is is during the near-death experience you're drawn there. During the out-of-body experience, you choose to go there, which is a big difference. In other words, you choose to go there, and you can choose to come back whenever you want.
 
 [01:10:34] Art Bell:  
 I see.
@@ -913,7 +913,7 @@ Coming out of the closet theory.
 Yeah, yeah, coming out of the closet. But is it possible that something else, something bigger, is going on?
 
 [01:20:38] Albert Taylor:  
-Well, I would say yes. I would say that we, as a race of humans, are becoming more spiritual. We are waking up to the reality of what we really are and what the capabilities of the soul is. And there, they say, new age. Yes, it is a new age. It's almost like a tidal wave, and we all are becoming more evolved, and we're all having more and more of these type of experiences-not just out of body experiences, but clairvoyance, clairaudience, and spirit encounters, psychic healing, where you're able to heal the body. Deepak Chopra wrote about that. So we're all kind of evolving together, and now these things are starting to manifest more and more often.
+Well, I would say yes. I would say that we, as a race of humans, are becoming more spiritual. We are waking up to the reality of what we really are and what the capabilities of the soul is. And there, they say, new age. Yes, it is a new age. It's almost like a tidal wave, and we all are becoming more evolved, and we're all having more and more of these type of experiences-not just out-of-body experiences, but clairvoyance, clairaudience, and spirit encounters, psychic healing, where you're able to heal the body. Deepak Chopra wrote about that. So we're all kind of evolving together, and now these things are starting to manifest more and more often.
 
 [01:21:27] Art Bell:  
 Have you done any? You know, your background is in science, so have you? Scientists like to prove things; they like repeatability.
@@ -1399,7 +1399,7 @@ Hi, Mr. Taylor.
 Hi.
 
 [02:18:53] Caller 4 (Brent):  
-This is Brent in Fort Myers, Florida. Hi. I work in a sleep disorder center, and we have our patients fill out a very detailed questionnaire. And I'm always impressed by the number of people that say they experience sleep paralysis. Also, I was wondering, has there been any studies done to correlate REM sleep with out of body experiences?
+This is Brent in Fort Myers, Florida. Hi. I work in a sleep disorder center, and we have our patients fill out a very detailed questionnaire. And I'm always impressed by the number of people that say they experience sleep paralysis. Also, I was wondering, has there been any studies done to correlate REM sleep with out-of-body experiences?
 
 [02:19:17] Albert Taylor:  
 The Monroe Institute is, as I say, they have done about the most extensive research that I can think of regarding altered states of consciousness, because that's basically what we're talking about. If you wanted to, they have, I believe there's website information, or you can write to the Monroe Institute if you want to,
@@ -1495,7 +1495,7 @@ Well, that's right. With that diagnosis, of course, you did not
 Nothing at all.
 
 [02:22:42] Art Bell:  
-All right, Al. Bottom of the hour. Stay right there. We'll be right back. We're talking about OBEs, out of body experiences, which are what follows sleep paralysis, which is what we've been talking about for days. This is a man who knows. He's Al Taylor. He'll be right back.
+All right, Al. Bottom of the hour. Stay right there. We'll be right back. We're talking about OBEs, out-of-body experiences, which are what follows sleep paralysis, which is what we've been talking about for days. This is a man who knows. He's Al Taylor. He'll be right back.
 
 [02:29:03] Art Bell:  
 There may be more to this world than is immediately obvious. That's what we're talking about this morning. My guest is Al Taylor.
@@ -1756,7 +1756,7 @@ If you can go into more detail, maybe I can understand a little further.
 Well, I've had like six of these where I constantly, when I go to sleep, it's like a soap opera. It's a continuing thing, you know. I'll meet certain people and we'll hug. Or in this one dream, I meet this little boy who's in a hospital in a bed, and his brother standing next to him, and we'll hug every time we meet. And they'll say, "How come you haven't visited us for all this time? You know, why don't you come more often?" And it's not like we're talking, but it's more like we're thinking to each other. And I remember like telling them or thinking to them that it's hard to get to them all the time.
 
 [02:47:50] Caller 7 (Debbie):  
-And the little boy he reached up the last time I had this. I think it's an out of body experience.
+And the little boy he reached up the last time I had this. I think it's an out-of-body experience.
 
 [02:47:58] Art Bell:  
 Oh, that... this is weird. Now I've never heard of a dream like that where they're expecting you or they've seen you before and they're welcoming you back.
@@ -2071,7 +2071,7 @@ We're going to talk about crystal quartz now.
 Well, chemicals in general. Chemicals produce altered states. Chemicals produce sleep disturbance. What do you say about chemicals?
 
 [03:14:37] Albert Taylor:  
-Well, this is what I tell people. I believe that chemicals, illegal drugs, and legal drugs like alcohol, things like that, inhibit or sometimes prevent you from having an out of body experience. Sometimes, but there are some drugs that people have claimed that they have had these experiences. But what I say is, this is a very, very natural thing, and you don't want to do something that's possibly going to cause you some physical damage to your body because it's very easy to do it very naturally. And if you do it naturally, you can do it over and over again without worrying about any ramifications like being locked up.
+Well, this is what I tell people. I believe that chemicals, illegal drugs, and legal drugs like alcohol, things like that, inhibit or sometimes prevent you from having an out-of-body experience. Sometimes, but there are some drugs that people have claimed that they have had these experiences. But what I say is, this is a very, very natural thing, and you don't want to do something that's possibly going to cause you some physical damage to your body because it's very easy to do it very naturally. And if you do it naturally, you can do it over and over again without worrying about any ramifications like being locked up.
 
 [03:15:15] Art Bell:  
 So just say I don't need it.
@@ -2197,7 +2197,7 @@ And a pleasure to speak with you, and a pleasure to meet you, Al.
 Great.
 
 [03:20:21] Caller 10 (Don):  
-Thank you. I have a question. I had an out of body experience about 10 years ago, and I did it intentionally after reading Robert Monroe's book. And
+Thank you. I have a question. I had an out-of-body experience about 10 years ago, and I did it intentionally after reading Robert Monroe's book. And
 
 [03:20:32] Caller 10 (Don):  
 Well, I tried for about a year to have one, and you fall asleep 99% of the time.
@@ -2299,13 +2299,13 @@ Hi, this is Christy from the Tri Cities, Washington.
 Yes, Christy.
 
 [03:35:40] Caller 11 (Christy):  
-And I, when I was 16, I used to have out of body experiences, and with the buzzing you were talking about, I didn't really. I had that, but I also, after I left my body, I'd be like up above. I felt like, and I felt like I was spinning around really fast. I don't know what that was, and. I didn't really know a whole lot about it, but I didn't really go anywhere. I kind of went around my house and that, the simple things. And then after I read about it and I started getting into it more, I something else started happening. I would go into you know the paralysis and go beyond that, and I would go into like a dream. It wasn't like an out of body experience. It was more, you know, like a dream. Weird things would go on. You know, just you know how dreams are.
+And I, when I was 16, I used to have out-of-body experiences, and with the buzzing you were talking about, I didn't really. I had that, but I also, after I left my body, I'd be like up above. I felt like, and I felt like I was spinning around really fast. I don't know what that was, and. I didn't really know a whole lot about it, but I didn't really go anywhere. I kind of went around my house and that, the simple things. And then after I read about it and I started getting into it more, I something else started happening. I would go into you know the paralysis and go beyond that, and I would go into like a dream. It wasn't like an out-of-body experience. It was more, you know, like a dream. Weird things would go on. You know, just you know how dreams are.
 
 [03:36:35] Albert Taylor:  
 And
 
 [03:36:36] Caller 11 (Christy):  
-But I could control it like an out of body experience.
+But I could control it like an out-of-body experience.
 
 [03:36:39] Caller 11 (Christy):  
 And then they started turning into like nightmares. And then I would try to come out of it to wake up, and I would have to say, I found you know I thought if I said you know I want to wake up, that I could you know come out of it, and I couldn't say it. And then finally, if I did say it, I would think that I woke up. You know, I would you know sit up in bed, but the dream you know the nightmare would continue, and I'd have to do this five or six times before I would actually wake up.

@@ -1889,7 +1889,7 @@ We can know?
 Absolutely, and that's why I totally support Barrow Institute Foundation because they are the cutting edge research foundation for the brain.
 
 [01:27:56] Art Bell:  
-Pun intended, I guess. Pam, I want to tell you about a quick experience I had because it seems to parallel something that happened to you. This is the only time it ever happened in my life. I, you know, for years I've interviewed people about out of body experiences and all the rest of it, and it was all very interesting, but nothing had ever happened to me. My wife and I had the opportunity; it was really cool to go to Paris on the Concorde. You know, it was one of those deals where we got to ride along as part of a sort of a radio station thing.
+Pun intended, I guess. Pam, I want to tell you about a quick experience I had because it seems to parallel something that happened to you. This is the only time it ever happened in my life. I, you know, for years I've interviewed people about out-of-body experiences and all the rest of it, and it was all very interesting, but nothing had ever happened to me. My wife and I had the opportunity; it was really cool to go to Paris on the Concorde. You know, it was one of those deals where we got to ride along as part of a sort of a radio station thing.
 
 [01:28:31] Pamela Reynolds:  
 Very cool.

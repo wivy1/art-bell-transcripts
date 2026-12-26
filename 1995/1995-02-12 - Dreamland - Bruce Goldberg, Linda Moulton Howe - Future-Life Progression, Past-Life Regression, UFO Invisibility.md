@@ -393,7 +393,7 @@ Now, when they do actually come true, like a precognitive dream, or when you re-
 Have said that the random firing of synapses.
 
 [00:40:39] Bruce Goldberg:  
-Well, I mean, do you think people all want to take a swan dive into some fjord? I mean, a lot of these dreams, which are really nothing but out of body experiences, are when people are floating in the air and they feel like they're they're they go into the splat on the ground, but they never quite splat. You know, they just sort of like fall, but they keep on falling. And these beautiful dreams. Some.
+Well, I mean, do you think people all want to take a swan dive into some fjord? I mean, a lot of these dreams, which are really nothing but out-of-body experiences, are when people are floating in the air and they feel like they're they're they go into the splat on the ground, but they never quite splat. You know, they just sort of like fall, but they keep on falling. And these beautiful dreams. Some.
 
 What about the sexual dreams? Does that mean that all these sexual dreams people have, they're trying to do have to county? I mean, you know, it's not quite. Some of them are just wishful thinking, sure. Some of them are actual reviews of real past and future experiences, and some of them are nothing but a big, you might say, antipasto of just things that are going on in different levels. So I wouldn't sell the farm, based on a dream.
 
@@ -615,7 +615,7 @@ This is Rod calling from Round Lake Beach, from Illinois.
 Illinois. All right.
 
 [00:58:15] Caller 1 (Rod):  
-Okay. Yeah. I had a dream. I was wondering if Doctor Goldberg would understand this. Now I'm a paranoid schizophrenic. Yeah. And I have these out of body experiences. I have them every night. I go into these deep meditations.
+Okay. Yeah. I had a dream. I was wondering if Doctor Goldberg would understand this. Now I'm a paranoid schizophrenic. Yeah. And I have these out-of-body experiences. I have them every night. I go into these deep meditations.
 
 And what I dreamt was that I had this girlfriend and I was walking under these power lines by my home, and my pants started to glow, and they were like under a black light. I seen three gold statues coming out of the sky, one of them was me, one of them was my sister, one of them was my brother. I came down and I got bigger. As they got bigger and they got closer, they got bigger. I could walk and meditate as at the same time. 
 

@@ -841,7 +841,7 @@ Well, I so then a lot of people, including me, wonder how you go from nuts and b
 Yeah, I still wonder that.
 
 [00:58:53] Art Bell:  
-Hardcore aeronautics and all the interesting stuff you were doing to out of body experiences.
+Hardcore aeronautics and all the interesting stuff you were doing to out-of-body experiences.
 
 [00:58:59] Albert Taylor:  
 Right, and you know, I that's the thing. I planned my career, my aerospace career.
@@ -1854,7 +1854,7 @@ But
 That's why you and I are always arguing about this,
 
 [01:51:46] Albert Taylor:  
-Right? Now this is the thing, though. This is the kicker that I found. Out of all the people who've had a near-death experience, most of them, except for Dannion, he's so fortunate. He's had three. Most people have one, one experience, and usually they don't understand it at the time, and maybe it was before the term near death was coined, and now they talk about it, and it's been years later on what they remember. One of the things that I found that if I were to just tell you about my first out of body experience, and if that were the only experience I'd ever had, it would be totally wrong and totally based on fear and totally negative because I was so afraid and horrible things happened. But I found out that a lot of the things that happen, I was creating. Because when you get in that state, it's almost like becoming a genie. Any kind of things you think about can manifest, but it doesn't mean that it's real. It can just contaminate the out-of-body experience that you're having.
+Right? Now this is the thing, though. This is the kicker that I found. Out of all the people who've had a near-death experience, most of them, except for Dannion, he's so fortunate. He's had three. Most people have one, one experience, and usually they don't understand it at the time, and maybe it was before the term near death was coined, and now they talk about it, and it's been years later on what they remember. One of the things that I found that if I were to just tell you about my first out-of-body experience, and if that were the only experience I'd ever had, it would be totally wrong and totally based on fear and totally negative because I was so afraid and horrible things happened. But I found out that a lot of the things that happen, I was creating. Because when you get in that state, it's almost like becoming a genie. Any kind of things you think about can manifest, but it doesn't mean that it's real. It can just contaminate the out-of-body experience that you're having.
 
 [01:52:45] Art Bell:  
 So you're saying then that an out-of-body experience is like an acid trip, set and setting. You know,
@@ -1872,7 +1872,7 @@ It's not. It can be very, very frightening.
 Well, people who have taken LSD in negative circumstances have extremely negative experiences.
 
 [01:53:07] Albert Taylor:  
-Yeah, you can because you're open to extreme emotional levels, be it fear or love, and when you get into a fear mode, which most of us set off with that foot first, unfortunately, that that sets the tone for the experience, and when that happens, all of a sudden your imagination, because that's something that you really have to control in the out of body experience, because you can really have a negative experience if your imagination runs amok.
+Yeah, you can because you're open to extreme emotional levels, be it fear or love, and when you get into a fear mode, which most of us set off with that foot first, unfortunately, that that sets the tone for the experience, and when that happens, all of a sudden your imagination, because that's something that you really have to control in the out-of-body experience, because you can really have a negative experience if your imagination runs amok.
 
 [01:53:34] Art Bell:  
 But see, what you're really preaching, though, Al, is...
@@ -1896,7 +1896,7 @@ Well, I don't want to imply that I'm painting with a broad brush, because that p
 So then you are backing off a little.
 
 [01:54:28] Albert Taylor:  
-But I no, but I can't say this that there are a lot of experiences that you can misinterpret, especially if you've only done it once or been there once, that you would definitely think were negative and real, but it doesn't mean that it's real. It's taken me, and this is why I say this, because here it is, all these years later, that I haven't had any more negative experiences once I understood how to control it. So if there was something negative to experience, I still should be having them, but that doesn't happen anymore. And I talk to a lot of people who have had out of body experiences. Bill Buhlman is one of my dear friends,
+But I no, but I can't say this that there are a lot of experiences that you can misinterpret, especially if you've only done it once or been there once, that you would definitely think were negative and real, but it doesn't mean that it's real. It's taken me, and this is why I say this, because here it is, all these years later, that I haven't had any more negative experiences once I understood how to control it. So if there was something negative to experience, I still should be having them, but that doesn't happen anymore. And I talk to a lot of people who have had out-of-body experiences. Bill Buhlman is one of my dear friends,
 
 [01:55:04] Art Bell:  
 Right?
@@ -1932,7 +1932,7 @@ Well, I don't. You know, I just I look at this. Maybe that's where
 Maybe that's where ghosts come from, Al.
 
 [01:57:41] Albert Taylor:  
-Well, let me tell you this: leaving the body is one thing, but then there's something that happens every once in a while when you leave the body, and it's far more than just an activity. And it happened to me for the first time, and I never even imagined it or even knew it was even possible. It happened to me in 1993 in July. I never ever will forget it. I was I was. This is when I was leaving the body and thinking, okay, what do I want to do now? I would go to friends' houses. I would fly around and that type of thing. But while I was hovering there in my bedroom, and it's in my book. This is what happened. All of a sudden, I felt as if my consciousness was literally opened up, and everything you could possibly want to know about anything was temporarily poured in. I had this awareness that I had never ever experienced, and what happened was I suddenly realized who and what I truly was, and who and why I really came here to experience this life as Albert Taylor. And what and the thing about it is, what's the difference between what happened to me and a dream? Is when I came back to the physical body, and I haven't had a near death experience. But when I came back to the physical body after this experience, the fear of death has left me and has never ever returned. And one of the things that I realized was, oh my God! After I started meeting all these people who had near death experiences, they were talking about the exact same thing. So there's consistency across the board.
+Well, let me tell you this: leaving the body is one thing, but then there's something that happens every once in a while when you leave the body, and it's far more than just an activity. And it happened to me for the first time, and I never even imagined it or even knew it was even possible. It happened to me in 1993 in July. I never ever will forget it. I was I was. This is when I was leaving the body and thinking, okay, what do I want to do now? I would go to friends' houses. I would fly around and that type of thing. But while I was hovering there in my bedroom, and it's in my book. This is what happened. All of a sudden, I felt as if my consciousness was literally opened up, and everything you could possibly want to know about anything was temporarily poured in. I had this awareness that I had never ever experienced, and what happened was I suddenly realized who and what I truly was, and who and why I really came here to experience this life as Albert Taylor. And what and the thing about it is, what's the difference between what happened to me and a dream? Is when I came back to the physical body, and I haven't had a near-death experience. But when I came back to the physical body after this experience, the fear of death has left me and has never ever returned. And one of the things that I realized was, oh my God! After I started meeting all these people who had near-death experiences, they were talking about the exact same thing. So there's consistency across the board.
 
 [01:59:12] Art Bell:  
 Well, suppose suppose I were to suggest to you, playing devil's advocate, I like to say when I'm doing that, that these people who have had NDEs and now no longer fear death are delusional. In other words, they've had a delusion, they've had an experience that they has convinced them surely in belief. I mean, I know you believe what you're saying.
@@ -1941,7 +1941,7 @@ Well, suppose suppose I were to suggest to you, playing devil's advocate, I like
 Well, you know that's one way of looking at it, but I look at it like they were delusional before they had the experience.
 
 [01:59:45] Art Bell:  
-And that the out of body experience is the reality.
+And that the out-of-body experience is the reality.
 
 [01:59:49] Albert Taylor:  
 Yes, it clarified things. And
@@ -1968,7 +1968,7 @@ So the five senses automatically we know they don't tell us everything. Even sci
 That's true. They are.
 
 [02:00:20] Albert Taylor:  
-So there are far more things out there than our puny little five senses can tell us, and through the out of body experience, that's tapping into that sixth or seventh area, and the experience brings on a knowing. It's not about belief because I wasn't a believer. Believe me, I wasn't a believer at all. I didn't buy into any of this stuff, but through the experiences, it has changed my awareness and it has let me know that I took the whole kit and caboodle. I bet the farm on what the five senses were telling me, and I was wrong.
+So there are far more things out there than our puny little five senses can tell us, and through the out-of-body experience, that's tapping into that sixth or seventh area, and the experience brings on a knowing. It's not about belief because I wasn't a believer. Believe me, I wasn't a believer at all. I didn't buy into any of this stuff, but through the experiences, it has changed my awareness and it has let me know that I took the whole kit and caboodle. I bet the farm on what the five senses were telling me, and I was wrong.
 
 [02:00:51] Art Bell:  
 Bet the farm. Well, look, I fail to understand how you can believe in a creator, how you can believe in angelic beings, and the basic goodness of all that is without belief. There's a ying, there's a yang, there's a good, there's a bad, there's a creator, there's probably an enemy of the creator. I mean, why wouldn't all of that follow that if there's one, there would be the other? Because in every other aspect of life, or even what we know about death, there is both,
@@ -2076,7 +2076,7 @@ I would say no. It's more of of a and see, we can't talk about you experiencing 
 Right.
 
 [02:10:54] Albert Taylor:  
-Because when you die, what happens is the first thing you have, and you don't usually have this during out of body experience, is you have the pan panoramic past life review, and that's where you see how you've affected and made everyone feel that you've ever encountered in your life. now,
+Because when you die, what happens is the first thing you have, and you don't usually have this during out-of-body experience, is you have the pan panoramic past life review, and that's where you see how you've affected and made everyone feel that you've ever encountered in your life. now,
 
 [02:11:11] Art Bell:  
 Yeah, that's some hell for you.
@@ -2394,7 +2394,7 @@ So in other words, people would be actually wise if they can get the hardbound e
 Exactly, it's not going to be around soon. I'm not exactly sure because Dutton is the publisher, but it's still available on `Amazon.com`. I think it's about $19 or something like that.
 
 [02:32:43] Art Bell:  
-A lot of people, Al, who are having these precursor symptoms to an out of body experience, are going to want to either read your book or talk to you. So you do have an email address.
+A lot of people, Al, who are having these precursor symptoms to an out-of-body experience, are going to want to either read your book or talk to you. So you do have an email address.
 
 [02:32:54] Albert Taylor:  
 Yes, yeah.
@@ -2493,13 +2493,13 @@ A real honor. I'd like to share an experience with you.
 Fire away. Sure.
 
 [02:35:08] Caller 7:  
-And specifically, I'd like to ask Dr. Taylor. I'd like to get his take on this to see if to determine whether it wasn't indeed an out of body experience or whether it was a dream. And basically, about four months ago, I had this out of body experience or whatever it was. Ironically enough, while I was listening to your show, because I tend to go to sleep to your show, so I'm in bed.
+And specifically, I'd like to ask Dr. Taylor. I'd like to get his take on this to see if to determine whether it wasn't indeed an out-of-body experience or whether it was a dream. And basically, about four months ago, I had this out of body experience or whatever it was. Ironically enough, while I was listening to your show, because I tend to go to sleep to your show, so I'm in bed.
 
 [02:35:34] Art Bell:  
 I get that all the time.
 
 [02:35:35] Caller 7:  
-So I mean, it could very easily have been a dream, and it was very intense. It was more intense than most dreams. So, so basically, I'm in my room, lights are out, and listening to your show. I guess I'm drifting off to sleep because my next conscious thought is very exhilarating, drifting up and off to the right of my bed. Now I look back. towards my bed, and I'm seeing basically the room as I saw it when I went to sleep, dark, and this is pretty cool. I'm hearing the audio from your show, and ironically enough, it was about out of body experiences. So I don't know how much that influenced this, but yeah, I'm drifting off and up to the right of my bed, and I'm looking back, and it was very exhilarating.
+So I mean, it could very easily have been a dream, and it was very intense. It was more intense than most dreams. So, so basically, I'm in my room, lights are out, and listening to your show. I guess I'm drifting off to sleep because my next conscious thought is very exhilarating, drifting up and off to the right of my bed. Now I look back. towards my bed, and I'm seeing basically the room as I saw it when I went to sleep, dark, and this is pretty cool. I'm hearing the audio from your show, and ironically enough, it was about out-of-body experiences. So I don't know how much that influenced this, but yeah, I'm drifting off and up to the right of my bed, and I'm looking back, and it was very exhilarating.
 
 [02:36:20] Art Bell:  
 And could you see yourself?
@@ -2559,7 +2559,7 @@ No, I felt them. I'm not seeing at this point.
 Okay, because it could have been your astral arms and your physical arms. They feel the same until you look and see, then you'll realize, oh my God, I'm controlling something else. So it may probably, I would say, or probably your astral arms or your second body, as Robert Monroe would call it, because that usually that's what happens to me. Is those arms and those legs of that second body are the first ones to start floating upward or dislodging, dislocating, or disassociating with the physical body.
 
 [02:38:32] Caller 7:  
-Yeah, this is one of the things that kind of led me to believe that it could very well have been an out of body experience. Because when I started exploring, when I started to try to figure out slowly what was going on with my body, I was moving my fingers, and this was very slowly, very gradual. But when I moved my fingers, and finally I had controlled my arms, they were flat down next to me on the bed, not above me.
+Yeah, this is one of the things that kind of led me to believe that it could very well have been an out-of-body experience. Because when I started exploring, when I started to try to figure out slowly what was going on with my body, I was moving my fingers, and this was very slowly, very gradual. But when I moved my fingers, and finally I had controlled my arms, they were flat down next to me on the bed, not above me.
 
 [02:38:55] Albert Taylor:  
 Makes perfectly good sense. Classic OBE.
@@ -2634,7 +2634,7 @@ But you know, she has not just ceased to exist.
 Right.
 
 [02:41:26] Albert Taylor:  
-Right. Okay. And you will not cease to exist. That's what the. That's what's wonderful about the out of body experience. It gives you a glimpse of your immortality.
+Right. Okay. And you will not cease to exist. That's what the. That's what's wonderful about the out-of-body experience. It gives you a glimpse of your immortality.
 
 [02:41:36] Caller 8:  
 Oh wow. Okay. Well, thank you very much.
@@ -2705,7 +2705,7 @@ Sure, of course it, of course it jives.
 Yeah, about how you know the greatest trick he could pull would be to get people to believe that he doesn't exist, or even things like you know not fearing death because if you don't fear death, then you don't worry about this eternal rewards and punishments and all that kind of stuff. Yep. And you know, and like again, you know, we could talk about.
 
 [02:44:45] Art Bell:  
-All right, all right. Well, let's separate this little bit for a second. Now, Al, having an out of body experience as such, a generic OBE, in other words, rising out of your body, maybe like the guy was talking about here on the phone a little while ago, being above the bed. That would not necessarily lead you to believe suddenly stop fearing death, to lead you to believe that there is an existence after death, because you would have to conclude logically in your own mind that, insofar as that experience was concerned, it's a function of a normal human living brain.
+All right, all right. Well, let's separate this little bit for a second. Now, Al, having an out-of-body experience as such, a generic OBE, in other words, rising out of your body, maybe like the guy was talking about here on the phone a little while ago, being above the bed. That would not necessarily lead you to believe suddenly stop fearing death, to lead you to believe that there is an existence after death, because you would have to conclude logically in your own mind that, insofar as that experience was concerned, it's a function of a normal human living brain.
 
 [02:45:22] Albert Taylor:  
 Right. No, that didn't convince me at all. Nothing more. Leaving the body and moving around the room-that is not what did it.
@@ -2735,7 +2735,7 @@ I do actually. All right, the book, folks. `Amazon.com` is where you can get wha
 We'll be right back.
 
 [02:49:55] Art Bell:  
-This hour is all you and Al Taylor. We're going to stick to the phones as much as possible because I know you have very serious questions about OBEs, out of body experiences. That's what we're talking about, and they are real. They absolutely are real. I'm just not exactly sure what they are and what they aren't, and that's what we've been talking about tonight. But Al, he's pretty sure. He wrote the book on it. He'll be right back.
+This hour is all you and Al Taylor. We're going to stick to the phones as much as possible because I know you have very serious questions about OBEs, out-of-body experiences. That's what we're talking about, and they are real. They absolutely are real. I'm just not exactly sure what they are and what they aren't, and that's what we've been talking about tonight. But Al, he's pretty sure. He wrote the book on it. He'll be right back.
 
 [02:51:46] Art Bell:  
 All right, back to the lines we go. And line one, you're on the air with Albert Taylor. Good morning.
@@ -2750,7 +2750,7 @@ Hello.
 Good morning.
 
 [02:51:56] Caller 10:  
-Yes. Good morning, Art Bell and Albert Taylor. I've been wanting to tell my out of body experience for the last 22 years since it first occurred to me.
+Yes. Good morning, Art Bell and Albert Taylor. I've been wanting to tell my out-of-body experience for the last 22 years since it first occurred to me.
 
 [02:52:02] Art Bell:  
 Tell it.
@@ -2863,13 +2863,13 @@ I hope this morning finds you as well as it does me. Okay. And actually, first o
 Sure, you betcha. All right, my pleasure. Just listen. We should do that on every program, and I guess we do. So here's that moment.
 
 [02:58:16] Albert Taylor:  
-Okay, the most valuable piece of information that I can possibly offer you, and it works for me eight out of ten times, which is about 80. Is what I found is that normally, see, this has been happening to me naturally since I was five. So what I did is I didn't try to have an out of body experience. I tried to find out why I was having out of body experiences. And what I found out that I had more out of body experiences on nights that I didn't sleep all the whole night through. That I didn't go into a deep, deep, deep sleep. So what I did, I found that I would have them a lot when I like I would go to bed at night and then wake up with a little bit of insomnia around 1 o'clock and then stay up for a little while, then go back to bed. And within a half hour to an hour after going back to bed, that's when I would have these experiences. So what I did is I set my alarm clock one night to wake up about one thirty in the morning. I woke myself up. I got out of the bed. I listened to art, which almost put me back to sleep. No, I'm just kidding. I live for art. Never attack the host, right?
+Okay, the most valuable piece of information that I can possibly offer you, and it works for me eight out of ten times, which is about 80. Is what I found is that normally, see, this has been happening to me naturally since I was five. So what I did is I didn't try to have an out-of-body experience. I tried to find out why I was having out-of-body experiences. And what I found out that I had more out-of-body experiences on nights that I didn't sleep all the whole night through. That I didn't go into a deep, deep, deep sleep. So what I did, I found that I would have them a lot when I like I would go to bed at night and then wake up with a little bit of insomnia around 1 o'clock and then stay up for a little while, then go back to bed. And within a half hour to an hour after going back to bed, that's when I would have these experiences. So what I did is I set my alarm clock one night to wake up about one thirty in the morning. I woke myself up. I got out of the bed. I listened to art, which almost put me back to sleep. No, I'm just kidding. I live for art. Never attack the host, right?
 
 [02:59:18] Art Bell:  
 It's all right. I came after you all night long.
 
 [02:59:22] Albert Taylor:  
-I went. I set my alarm. I stayed up for about an hour or two. Then I went back to sleep and I laid there perfectly still. Now what I found out is that the physical body still requires about two to four more hours of sleep. And if you lay perfectly still, it will fall asleep by itself. Just like if you've been really tired while driving down the highway and no matter how you try to concentrate, you nod out just for a brief second. Well, this you're doing this in a very controlled and safe place, like laying in your bed, and the body will fall asleep. Now what happens though? Because you've interrupted the sleep pattern, the consciousness or the soul awareness, if you want to call it that, stays very, very alert. So when the body falls asleep, that's when you usually people report finding themselves in that night paralysis state. So I recommend in my book it also talks about and describes how to do this. It talks about what I call the interrupted sleep technique, and that's where you interrupt your sleep pattern, wake up, and then when you go back to bed and lay perfectly still, and there is an 80% chance that you will truly have an out of body experience. Just do not get frustrated.
+I went. I set my alarm. I stayed up for about an hour or two. Then I went back to sleep and I laid there perfectly still. Now what I found out is that the physical body still requires about two to four more hours of sleep. And if you lay perfectly still, it will fall asleep by itself. Just like if you've been really tired while driving down the highway and no matter how you try to concentrate, you nod out just for a brief second. Well, this you're doing this in a very controlled and safe place, like laying in your bed, and the body will fall asleep. Now what happens though? Because you've interrupted the sleep pattern, the consciousness or the soul awareness, if you want to call it that, stays very, very alert. So when the body falls asleep, that's when you usually people report finding themselves in that night paralysis state. So I recommend in my book it also talks about and describes how to do this. It talks about what I call the interrupted sleep technique, and that's where you interrupt your sleep pattern, wake up, and then when you go back to bed and lay perfectly still, and there is an 80% chance that you will truly have an out-of-body experience. Just do not get frustrated.
 
 [03:00:29] Art Bell:  
 I have interrupted sleep all the time. I live my life as interrupted sleep, as a matter of fact, and for the most part, the only thing it does for me is cause me to dream like crazy, Albert. I've never. Well, I've had the warning signs of the beginning of an OBE, but I've really, other than what occurred in Paris, which was unmistakable, the rest of the time it's caused me to just dream like crazy. Right,
@@ -2929,7 +2929,7 @@ And Albert.
 Yes, sir.
 
 [03:02:50] Caller 13:  
-You know, I used to have out of body experiences quite a bit. I spent a lot of my time trying to and reading about it. Mm-hmm. And in one particular experience, once I realized what they were, I traveled around and made my way to New York City. And while I was there, you know, I saw the Statue of Liberty, and I wanted to return to my body. I drifted back towards the direction of California, where I am. And when I got here, I couldn't find myself. I flew into a state of panic and was sucked back while in panic and just woke up with a start, sweating. Right. And I just wonder if you'd ever heard of this before.
+You know, I used to have out-of-body experiences quite a bit. I spent a lot of my time trying to and reading about it. Mm-hmm. And in one particular experience, once I realized what they were, I traveled around and made my way to New York City. And while I was there, you know, I saw the Statue of Liberty, and I wanted to return to my body. I drifted back towards the direction of California, where I am. And when I got here, I couldn't find myself. I flew into a state of panic and was sucked back while in panic and just woke up with a start, sweating. Right. And I just wonder if you'd ever heard of this before.
 
 [03:03:31] Albert Taylor:  
 Oh yeah, it's happened to me. I couldn't find my way back either.
@@ -2971,7 +2971,7 @@ Hi, Art. This is Andrew from Boston.
 Yes.
 
 [03:04:39] Caller 14 (Andrew):  
-And I just wanted to let your guests know that I've had a lot of experiences with out of body experiences also, and I've seen the figure that he's talking about that's helping him out. Yes. And it says in the Bible that these figures will come as a figure of light. These are fallen spirits, demons.
+And I just wanted to let your guests know that I've had a lot of experiences with out-of-body experiences also, and I've seen the figure that he's talking about that's helping him out. Yes. And it says in the Bible that these figures will come as a figure of light. These are fallen spirits, demons.
 
 [03:05:02] Art Bell:  
 Mm-hmm. Here we go.
@@ -3256,7 +3256,7 @@ I got to comment a little bit on this.
 Go ahead.
 
 [03:20:03] Albert Taylor:  
-Because, and and I really do believe that there has been some abductions from things we can't explain, possibly extraterrestrials or whatever. I do believe that there are some cases like that. I also do believe that some people confuse some of their out of body experiences and visitations with like abductions. So what you experience, I'm not saying putting it in either category, but it does sound like something that Whitley would talk about. But because of the fact that you said you went to bed and then you realized that you hadn't gone to bed, that sounds like a classic out-of-body experience. Where you, when you're in your astral body, it really feels like you're in your physical body, and you'll walk around and you'll even sometimes go into the bathroom as if you're going to use the bathroom. But and then all of a sudden you find that you never did any of those things. So yours is borderline, and I would have to like know a little bit more about it to really understand it.
+Because, and and I really do believe that there has been some abductions from things we can't explain, possibly extraterrestrials or whatever. I do believe that there are some cases like that. I also do believe that some people confuse some of their out-of-body experiences and visitations with like abductions. So what you experience, I'm not saying putting it in either category, but it does sound like something that Whitley would talk about. But because of the fact that you said you went to bed and then you realized that you hadn't gone to bed, that sounds like a classic out-of-body experience. Where you, when you're in your astral body, it really feels like you're in your physical body, and you'll walk around and you'll even sometimes go into the bathroom as if you're going to use the bathroom. But and then all of a sudden you find that you never did any of those things. So yours is borderline, and I would have to like know a little bit more about it to really understand it.
 
 [03:21:01] Art Bell:  
 All right, west of the Rockies, you're on the air with Dr. Albert Taylor. Cheerio.
@@ -3283,7 +3283,7 @@ Albert, I have had two partial out-of-body experiences. First time was during th
 Right,
 
 [03:21:46] Caller 17 (Leonard):  
-And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a knee operation. By this time, I've read a lot of books on out of body experiences. Laveine, Maldoon, the whole no everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out of body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience."
+And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a knee operation. By this time, I've read a lot of books on out-of-body experiences. Laveine, Maldoon, the whole no everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out of body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience."
 
 [03:22:25] Albert Taylor:  
 Right, right.

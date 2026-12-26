@@ -461,7 +461,7 @@ Yeah, been far off. I've listened to you.
 Okay, but here you are. What's up?
 
 [00:33:57] Caller 9:  
-Oh yeah, can't see. One time that, you know, he's talking about the out of body experience and stuff.
+Oh yeah, can't see. One time that, you know, he's talking about the out-of-body experience and stuff.
 
 [00:34:05] Art Bell:  
 Well, you heard that trucker call in toward the bottom of the hour, didn't you?
@@ -515,7 +515,7 @@ Yeah. Well, one time that I went out through the what I classify was the lights 
 Okay, but how do you see? Here's the problem. Fine, you went all. You may have visited the world's capitals for all I know. But unless you can produce, and I've had a few guests who have done this, so I don't deny that it's a possibility. Unless you can produce some real world evidence that you were someplace and affected something, or were, for example, recognized by somebody as having been there, or were able to move something, or in some way document the fact that while ostensibly asleep or out of your body-in other words, proof, folks, hard proof. There's not a lot of it out there, but some of the OBE people you talk to do tell anecdotal stories that involve real proof. So I haven't made up my mind about it yet. I do know it's something that the human brain can do, or that really does happen one way or the other. It's a real experience. I've had one myself, so to that degree, I understand it, but as for the rest of it, I don't know yet. West of the Rockies, you're on the air. Hello.
 
 [00:36:52] Caller 10:  
-Yes, hello. I want to talk to Art about an out of body experience.
+Yes, hello. I want to talk to Art about an out-of-body experience.
 
 [00:36:56] Art Bell:  
 You too, huh?

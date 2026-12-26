@@ -1049,7 +1049,7 @@ Yeah, there are also different realms and some structured areas. Some places loo
 Do you believe that we are meant to understand this much of the nature of what we call the other side?
 
 [01:41:39] Robert Bruce:  
-I think so. Yes, I think it's a part of man's natural evolution, spiritual, intellectual evolution, to understand these things. Out of body experience, for example, is a very natural thing that everybody does every night.
+I think so. Yes, I think it's a part of man's natural evolution, spiritual, intellectual evolution, to understand these things. Out-of-body experience, for example, is a very natural thing that everybody does every night.
 
 [01:41:52] Art Bell:  
 Yes,
@@ -1061,7 +1061,7 @@ They're just not aware of it. Normally, a person just floats out of their body, 
 And again, you suggest that there's a mind split effect, that there is one essential copy of you, the original. We can think of it that way, I suppose. Correct me if I'm wrong. And then a sort of a duplicate you that's able to travel outside the body in what we call an OBE.
 
 [01:42:32] Robert Bruce:  
-Yes, and this is actually provable if you have the skills. If you examine a lot of case histories on out of body experiences, you'll frequently come across people saying they're having symptoms of duality and bilocation, where they are they aware of themselves being in their bedroom, the clock ticking on the wall, the dog snoring, and but they're also aware of themselves being somewhere else.
+Yes, and this is actually provable if you have the skills. If you examine a lot of case histories on out-of-body experiences, you'll frequently come across people saying they're having symptoms of duality and bilocation, where they are they aware of themselves being in their bedroom, the clock ticking on the wall, the dog snoring, and but they're also aware of themselves being somewhere else.
 
 [01:42:55] Art Bell:  
 Right.
@@ -1127,7 +1127,7 @@ And a continual falling sensation.
 Yeah. Oh yes.
 
 [01:52:28] Robert Bruce:  
-And this is all unknown territory. If you don't know what's happening, it is terrifying. But knowledge replaces fear. If you understand the mechanics of the process, which I focus on in my book, Astral Dynamics, it explains the process and takes a lot of the fear out of it. If you understand what's happening, and then you can go and do it and experience out of body experiences.
+And this is all unknown territory. If you don't know what's happening, it is terrifying. But knowledge replaces fear. If you understand the mechanics of the process, which I focus on in my book, Astral Dynamics, it explains the process and takes a lot of the fear out of it. If you understand what's happening, and then you can go and do it and experience out-of-body experiences.
 
 [01:52:49] Art Bell:  
 But you know what it's like, Robert. It's like standing up on top of a cliff and looking down and seeing rocks 1,000 feet below, and jumping. And you know, having someone say, "Go ahead and jump. You'll be all right. You'll be okay. Jump."
@@ -1151,7 +1151,7 @@ So, did you go fall asleep after this, or did you find yourself paralyzed, or di
 Usually, what I've done is I haven't even gotten out of bed. I just, you know, you break out in a cold sweat and you yank yourself away from it. You lie there for a while, and then you finally manage to fall back into a normal sleep. That's my experience. But I hold myself totally away from this stuff. It scares the Jesus out of me.
 
 [01:54:39] Robert Bruce:  
-Right. Well, if you did that and you just shut your mind off to it, fell asleep, you probably had a successful OBE at that time, but lost the memory download of it. When the projected double is generated and there are two of you, it comes out of the body. There was a problem with the physical brain storing more than one memory at the same time. The brain is used to storing linear life experiences. When you have two sets or three sets, if the dream mind becomes active at the same time, it causes a lot of problems, and you either get a mixture or what normally happens: the out of body experience side of the memory is just totally wiped. So you can have multiple OBEs successfully, but you will lose the if you lose the memory download without the memory, you've never had one.
+Right. Well, if you did that and you just shut your mind off to it, fell asleep, you probably had a successful OBE at that time, but lost the memory download of it. When the projected double is generated and there are two of you, it comes out of the body. There was a problem with the physical brain storing more than one memory at the same time. The brain is used to storing linear life experiences. When you have two sets or three sets, if the dream mind becomes active at the same time, it causes a lot of problems, and you either get a mixture or what normally happens: the out-of-body experience side of the memory is just totally wiped. So you can have multiple OBEs successfully, but you will lose the if you lose the memory download without the memory, you've never had one.
 
 [01:55:28] Art Bell:  
 Well, exactly what I was going to say. In other words, if you have no memory of it, then you have done nothing that adds to your life experience.
@@ -1640,7 +1640,7 @@ Yeah.
 All right, Robert. So obviously, then, when you're in the same state, when you're in the same realm, these creatures or these entities, even the elemental ones, they understand very well that you can see them.
 
 [02:41:16] Robert Bruce:  
-Yes. Keep in mind, elemental is a very inapt. It's not a very appropriate term for them. Elemental is quite a different thing. But these little beings, they're like a low astral wildlife. They appear a lot with new projectors, whether that you're having spontaneous out of body experiences or wake-induced ones. And a lot of projectors, they appear around their beds and try to scare them just by their presence. It's almost as if they are attracted to people who are having OBEs, and their job is to scare them back into their bodies. But they are totally harmless.
+Yes. Keep in mind, elemental is a very inapt. It's not a very appropriate term for them. Elemental is quite a different thing. But these little beings, they're like a low astral wildlife. They appear a lot with new projectors, whether that you're having spontaneous out-of-body experiences or wake-induced ones. And a lot of projectors, they appear around their beds and try to scare them just by their presence. It's almost as if they are attracted to people who are having OBEs, and their job is to scare them back into their bodies. But they are totally harmless.
 
 [02:41:51] Art Bell:  
 Well, it certainly would work for me, scaring me. That is on the international line. You're on the air with Robert Bruce in Australia. Where are you, please?

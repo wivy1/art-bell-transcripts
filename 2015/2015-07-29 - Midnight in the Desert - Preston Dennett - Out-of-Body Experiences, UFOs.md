@@ -256,7 +256,7 @@ So, you can. It's actually a really wonderful experience because you can have li
 Okay, the way you're talking about it leaves not much question in anybody's mind. You've been there.
 
 [00:24:09] Preston Dennett:  
-You know, I absolutely believe I have. You know, I really do. I think that we actually all have out of body experiences, but the trick is really remembering them. And I'm not alone with this. This is what other out of body travelers say as well.
+You know, I absolutely believe I have. You know, I really do. I think that we actually all have out-of-body experiences, but the trick is really remembering them. And I'm not alone with this. This is what other out of body travelers say as well.
 
 [00:24:21] Art Bell:  
 Oh, really?
@@ -1234,7 +1234,7 @@ Thank you.
 For you.
 
 [01:25:36] Caller 2 (Gary):  
-Yeah, this is one of my favorite subjects. I was back in. I've had like four out of body experiences. The first one was back in 1996 or 97, and I was having that sleep paralysis thing with the vibration, and I was always be terrified. It happened periodically throughout my life, and then I actually heard your program, and I forget who you had on there, but he was saying about directing your energy
+Yeah, this is one of my favorite subjects. I was back in. I've had like four out-of-body experiences. The first one was back in 1996 or 97, and I was having that sleep paralysis thing with the vibration, and I was always be terrified. It happened periodically throughout my life, and then I actually heard your program, and I forget who you had on there, but he was saying about directing your energy
 
 [01:26:10] Art Bell:  
 Yes
@@ -1630,7 +1630,7 @@ And lived to be on a radio program and tell about it, right? All right, Preston,
 Midnight Matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:39:57] Art Bell:  
-You know, I really wish that was true. That I know, I knew how. I know how to move in the darkness. I know how to do talk radio in the darkness. But when it comes to astral travel or out of body experiences, not so much. I've had one that just was wonderful and scared me really seriously on the other side, and none since. And I think it's the fear. I do believe that it's the fear. And Preston may have helped you tonight, but on the other hand, he may not have. Some scary stuff. Actually, Preston, you're back, and I think somebody's with you on the international line named Luke. Luke, are you there?
+You know, I really wish that was true. That I know, I knew how. I know how to move in the darkness. I know how to do talk radio in the darkness. But when it comes to astral travel or out-of-body experiences, not so much. I've had one that just was wonderful and scared me really seriously on the other side, and none since. And I think it's the fear. I do believe that it's the fear. And Preston may have helped you tonight, but on the other hand, he may not have. Some scary stuff. Actually, Preston, you're back, and I think somebody's with you on the international line named Luke. Luke, are you there?
 
 [01:40:43] Caller 6 (Luke):  
 That's right. I am actually, yeah.
@@ -1801,7 +1801,7 @@ Right. Well, most people who look into this agree that they're connected. There'
 Well, because but I've gone. I have felt the whole out of body experience thing. I you know one time I was asleep on a couch and I was in a strange place and all of a sudden I was half awake half asleep and I felt like there was a someone sitting on my chest. A scary voice kind of came into my head and I sort of saw myself in the room, but that only happened one time. But I've had lucid dreamings happen. I've had lucid dreams a lot more than that. And I felt like there was a distinct difference between those two things. Do you don't think there's a distinct you know difference between the two?
 
 [01:51:18] Preston Dennett:  
-Well, there's sort of gradations. I would say you know it's very hard to divide them apart because some people feel that the lucid dream is superior to the normal out of body experience. I think they're separate. You know, there are certain levels to dreaming. In the very beginning, you have dreams which are just the things you did throughout the day, the movies you saw. Then you move up to a psychological level of dreaming where you're dealing with your fears and desires. Then you bring in lucid dreaming, and you can deal with those in a conscious way. But at some point, you don't dream like a normal person. You're awake all night and never actually fall asleep, and you understand the difference between a mental projection in front of you, depending on where you are. I mean, if you're on the physical world, or on the other side where you're manipulating things, or you're in a consensus reality like you know the heavenly realms where everyone agrees this is you know the way it is.
+Well, there's sort of gradations. I would say you know it's very hard to divide them apart because some people feel that the lucid dream is superior to the normal out-of-body experience. I think they're separate. You know, there are certain levels to dreaming. In the very beginning, you have dreams which are just the things you did throughout the day, the movies you saw. Then you move up to a psychological level of dreaming where you're dealing with your fears and desires. Then you bring in lucid dreaming, and you can deal with those in a conscious way. But at some point, you don't dream like a normal person. You're awake all night and never actually fall asleep, and you understand the difference between a mental projection in front of you, depending on where you are. I mean, if you're on the physical world, or on the other side where you're manipulating things, or you're in a consensus reality like you know the heavenly realms where everyone agrees this is you know the way it is.
 
 [01:52:17] Art Bell:  
 Okay,

@@ -1741,7 +1741,7 @@ Good luck.
 Thank you.
 
 [01:49:37] Art Bell:  
-To him. Well, you know, it's again. I've talked to a lot of OBE researchers, and they all know damn well this is a big part of out of body experience and research. It's just a part that they don't talk much about. They just spend a lot of time telling you how safe it is and all the positive, flowery, beautiful little aspects of it. And rarely do you hear stories like the ones you're hearing tonight. You just don't hear them. But trust me when I tell you, it's an integral part, a very integral part of these sorts of experiences. I mean, so much so that it's probably the majority of these kinds of experiences. But it's one of those things that people normally just won't talk about, and can you blame them? First time caller line, you're on the air. Hello.
+To him. Well, you know, it's again. I've talked to a lot of OBE researchers, and they all know damn well this is a big part of out-of-body experience and research. It's just a part that they don't talk much about. They just spend a lot of time telling you how safe it is and all the positive, flowery, beautiful little aspects of it. And rarely do you hear stories like the ones you're hearing tonight. You just don't hear them. But trust me when I tell you, it's an integral part, a very integral part of these sorts of experiences. I mean, so much so that it's probably the majority of these kinds of experiences. But it's one of those things that people normally just won't talk about, and can you blame them? First time caller line, you're on the air. Hello.
 
 [01:50:33] Caller 17:  
 Yes. Hello, Art. Good morning.
@@ -1999,7 +1999,7 @@ Well, I was wondering if you've ever heard anyone describe during astral project
 I don't either. No, I have never heard that, and the researchers that I've had on would all say maybe it could happen, but if it did, you would instantly return to your body.
 
 [02:08:45] Caller 19:  
-I've been having involuntary out of body experiences since childhood.
+I've been having involuntary out-of-body experiences since childhood.
 
 [02:08:49] Art Bell:  
 Involuntary?

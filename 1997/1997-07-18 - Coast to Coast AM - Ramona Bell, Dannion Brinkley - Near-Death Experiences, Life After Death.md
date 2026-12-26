@@ -770,7 +770,7 @@ Oh, wasn't there? I was depressed that she wasn't dressed as Rambo. I mean, I go
 I think that's right.
 
 [01:40:34] Dannion Brinkley:  
-And it really goes through a lot of stuff because I want to know all the facets of my spiritual self, knowing from the near death experience that you don't die, and knowing that you will pass through all this experience. And then these crystal cities, I read in her books, which I'd never heard of before, something that Mark Prophet brought back, or whatever how he wrote it down, that describes these brotherhoods or places of learning. And I realized there's just another description of the same place that I went. I just had no information about this stuff.
+And it really goes through a lot of stuff because I want to know all the facets of my spiritual self, knowing from the near-death experience that you don't die, and knowing that you will pass through all this experience. And then these crystal cities, I read in her books, which I'd never heard of before, something that Mark Prophet brought back, or whatever how he wrote it down, that describes these brotherhoods or places of learning. And I realized there's just another description of the same place that I went. I just had no information about this stuff.
 
 [01:41:07] Art Bell:  
 So were you just passing through these, by them, in motion? Were you in motion?

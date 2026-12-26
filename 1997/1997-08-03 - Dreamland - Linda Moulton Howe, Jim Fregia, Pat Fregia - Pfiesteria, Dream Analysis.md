@@ -644,7 +644,7 @@ Another, absolutely.
 Really?
 
 [01:14:51] Pat Fregia:  
-Yes. We have had so many people that do this. So many people that experience this. I was going to mention this earlier in the show, and I was a little leery to do so, but this is one way you can verify things that are happening to you because see, this is not in the realm of dreaming. This is an experience. It is an out of body experience. So you can't say that you did this in a dream. But when you have these out of body experiences and you go somewhere, and you're going to school or you're facilitating somebody and you meet somebody or you see somebody there that you know, I frequently will call them the next day and say, just tell me what happened to you last night. Well, they had the same experience from a different perspective that I have had because they had the experience, and it is a literal leaving of the body. It is a changing of dimension.
+Yes. We have had so many people that do this. So many people that experience this. I was going to mention this earlier in the show, and I was a little leery to do so, but this is one way you can verify things that are happening to you because see, this is not in the realm of dreaming. This is an experience. It is an out-of-body experience. So you can't say that you did this in a dream. But when you have these out-of-body experiences and you go somewhere, and you're going to school or you're facilitating somebody and you meet somebody or you see somebody there that you know, I frequently will call them the next day and say, just tell me what happened to you last night. Well, they had the same experience from a different perspective that I have had because they had the experience, and it is a literal leaving of the body. It is a changing of dimension.
 
 [01:15:45] Art Bell:  
 When one soul travels or leaves a body, are they in the same realm as one is in when one dreams?
@@ -1298,7 +1298,7 @@ Hi. Hi. How are you?
 Fine.
 
 [02:20:50] Caller 8 (Nancy):  
-It's nice listening to you too. I have a question about two different situations. One, it would be the feeling of flying, but it's a, it's like I'm catapulted, so strong that I just keep going and going, and I end up flying with the angels, and they have all these beautiful clothes on. And I've had this dream, oh, about three or four times, and it's always I wake up just feeling hilarious, almost laughing about it. But we, but I've flown over Paris, I've flown lots of places. Like we never go down and visit anywhere, but I've gone flying over lots of places, and I don't know if that's a dream or an out of body experience.
+It's nice listening to you too. I have a question about two different situations. One, it would be the feeling of flying, but it's a, it's like I'm catapulted, so strong that I just keep going and going, and I end up flying with the angels, and they have all these beautiful clothes on. And I've had this dream, oh, about three or four times, and it's always I wake up just feeling hilarious, almost laughing about it. But we, but I've flown over Paris, I've flown lots of places. Like we never go down and visit anywhere, but I've gone flying over lots of places, and I don't know if that's a dream or an out-of-body experience.
 
 [02:21:27] Art Bell:  
 Haha.
@@ -1307,10 +1307,10 @@ Haha.
 I have one more question.
 
 [02:21:29] Art Bell:  
-Oh no, let's tackle that one first. How do you know? How do you know if you're having a dream or an out of body experience?
+Oh no, let's tackle that one first. How do you know? How do you know if you're having a dream or an out-of-body experience?
 
 [02:21:36] Pat Fregia:  
-By the sense of realness that you come up with. If you wake up and you can't tell whether it's a dream or an out of body experience, it's usually not a body experience.
+By the sense of realness that you come up with. If you wake up and you can't tell whether it's a dream or an out-of-body experience, it's usually not a body experience.
 
 [02:21:46] Caller 8 (Nancy):  
 Well, it felt real. It felt real. It felt great. Yes, it did. I can remember what I can remember seeing things, but not ever touching down anywhere. But the angels were real. I could.

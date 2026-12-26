@@ -1178,7 +1178,7 @@ Wow.
 And then finally, I think that there are some cases that I would say are demonic.
 
 [01:51:16] Art Bell:  
-All right, I'm going to toss one at you, Father. I've done a number of I would call them very, very impressive shows on out of body experiences. I'm sure you're familiar with the term OBE, right?
+All right, I'm going to toss one at you, Father. I've done a number of I would call them very, very impressive shows on out-of-body experiences. I'm sure you're familiar with the term OBE, right?
 
 [01:51:33] Jack Ashcraft:  
 Yes.

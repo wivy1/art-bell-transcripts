@@ -374,7 +374,7 @@ I was calling about spirits.
 Yes.
 
 [00:40:04] Caller 7:  
-I had an out of body experience. I was violently attacked and cut up and burned and left for dead. And it's
+I had an out-of-body experience. I was violently attacked and cut up and burned and left for dead. And it's
 
 [00:40:14] Art Bell:  
 You mean while you were out of body? Whoa, slow up, slow, slow. Okay. While you were out of body or in your body?

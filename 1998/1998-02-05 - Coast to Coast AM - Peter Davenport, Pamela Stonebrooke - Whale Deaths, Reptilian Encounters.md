@@ -2606,7 +2606,7 @@ In other words, kind of a reptile.
 Yeah, the eyes were. I mean, when I opened my eyes, my room was spinning, and the thing was still there for at least a second or two.
 
 [02:25:00] Art Bell:  
-Well, see now, look, that can happen. In other words, if you go flitting about, in that state, you are liable to meet creatures. In other words, Pamela, isn't it entirely possible that in an out of body experience, you could meet a creature that then you could have a later physical encounter with in the real world?
+Well, see now, look, that can happen. In other words, if you go flitting about, in that state, you are liable to meet creatures. In other words, Pamela, isn't it entirely possible that in an out-of-body experience, you could meet a creature that then you could have a later physical encounter with in the real world?
 
 [02:25:21] Pamela Stonebrooke:  
 I think so. I think that we're our physical reality is extremely tenuous. I think we could turn our head and look into an alternate, parallel reality. I mean, that's how electric and awesome this experience of life is when you tap into the multi-dimensional being that you are. You know, I think Stephen Bassett said it that once abductees have walked past this physical domain into a post-paradigm world where nothing looks the same.

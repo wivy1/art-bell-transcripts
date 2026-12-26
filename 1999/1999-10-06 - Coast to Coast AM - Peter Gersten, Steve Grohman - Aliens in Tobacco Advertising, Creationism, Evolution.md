@@ -2282,7 +2282,7 @@ I'm calling Art Bell, right?
 Well, what do you think?
 
 [02:15:13] Caller 12:  
-Well, I hear Art Bell in the background and he's talking to some woman that's pregnant about out of body experience.
+Well, I hear Art Bell in the background and he's talking to some woman that's pregnant about out-of-body experience.
 
 [02:15:19] Art Bell:  
 That's true. That's what I was doing. But see, it's a delay system, and you have your radio on, and you ought not be listening to that when you're calling.

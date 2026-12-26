@@ -1946,7 +1946,7 @@ Isn't that interesting?
 Yes, yes. It was fascinating. All right, east of the Rockies, you're on the air with Dr. Schwartz. Hi.
 
 [02:55:23] Caller 6:  
-Evening, Art. Actually, that that whole conversation just made me think of. Have you ever had any guests on that discuss whether out of body experiences can, in fact, be caused by guilt?
+Evening, Art. Actually, that that whole conversation just made me think of. Have you ever had any guests on that discuss whether out-of-body experiences can, in fact, be caused by guilt?
 
 [02:55:34] Art Bell:  
 No, I have not.

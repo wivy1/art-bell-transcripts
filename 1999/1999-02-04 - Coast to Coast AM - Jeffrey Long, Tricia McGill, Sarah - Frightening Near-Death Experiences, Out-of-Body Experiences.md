@@ -1789,7 +1789,7 @@ We can correct this course here at the top of the hour.
 Okay.
 
 [01:57:31] Art Bell:  
-Tricia, from your point of view, since we have you most strongly, do you see any parallel between NDEs, Sarah's, the doctor's, the others that have been described so far, and out of body experiences, or induced NDEs, like with drug X and so forth and so on, are we talking about the same thing or not?
+Tricia, from your point of view, since we have you most strongly, do you see any parallel between NDEs, Sarah's, the doctor's, the others that have been described so far, and out-of-body experiences, or induced NDEs, like with drug X and so forth and so on, are we talking about the same thing or not?
 
 [01:57:55] Tricia McGill:  
 Well, let me explain to you. This is what I told on the last show I was on about OBEs,
@@ -2468,7 +2468,7 @@ Okay, let's give them information that will allow them to do that. First of all,
 Email?
 
 [02:39:08] Jeffrey Long:  
-Yes, we're the NDERF stands for Near Death Experience Research Foundation, and we are hearing some absolutely phenomenal stories tonight of what the near death experience is really all about, and why Dr. Tricia and myself are so very, very interested in this. And there's a lot of stories out there like that. We'd be very interested in people either emailing their stories if they could type it up, or if they want to write their stories, we do have a post office box. You can mail them to NDERF, and that's post office box 36543. That's in Las Vegas, Nevada, and the zip is 89133. Very much appreciate hearing from any experiencers out there. Your stories certainly touch me and Tricia's life, and certainly, as we're very clear from the show tonight, Art, can touch the world.
+Yes, we're the NDERF stands for Near Death Experience Research Foundation, and we are hearing some absolutely phenomenal stories tonight of what the near-death experience is really all about, and why Dr. Tricia and myself are so very, very interested in this. And there's a lot of stories out there like that. We'd be very interested in people either emailing their stories if they could type it up, or if they want to write their stories, we do have a post office box. You can mail them to NDERF, and that's post office box 36543. That's in Las Vegas, Nevada, and the zip is 89133. Very much appreciate hearing from any experiencers out there. Your stories certainly touch me and Tricia's life, and certainly, as we're very clear from the show tonight, Art, can touch the world.
 
 [02:40:02] Art Bell:  
 Yeah, obviously. I want to thank you both for being here, and I've heard things tonight that I have never ever heard before. Period. So, thank you both.

@@ -862,7 +862,7 @@ Well, it was a big blank, but I couldn't. I came back with a feeling that I've b
 Ah, all right. Thank you so much for your call. In other words, maybe you were not meant. Maybe you were not meant to remember it. Maybe it was a very great deal in that period of time. In 30 days in a coma, you could have had a lifetime of experience because the time there is not necessarily. It doesn't necessarily equate with the time here in any way whatsoever. No relevance at all. So it may be you had another lifetime during that period. Very interesting. Very interesting. Wildcard line, you're on the air. Hi.
 
 [01:39:46] Caller 11:  
-Hi. Yeah, I've never had any out of body experiences.
+Hi. Yeah, I've never had any out-of-body experiences.
 
 [01:39:51] Art Bell:  
 Yes, sir.

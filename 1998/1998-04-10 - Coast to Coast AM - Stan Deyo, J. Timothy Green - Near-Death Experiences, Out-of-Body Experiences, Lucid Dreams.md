@@ -419,7 +419,7 @@ No doubt in my mind. After speaking to hundreds, literally hundreds of these peo
 In other words, you're suggesting that there are other ways to get there other than nearly dying or dying for a period of time.
 
 [00:50:31] J. Timothy Green:  
-Absolutely. See, for instance, the International Association for Near-Death Studies, way back in 1980, when they were forming, and this was the group that whose mission is to study near death experiences. They started receiving letters from people, and all of the letters said basically the same thing, which was, “I had an experience like the one you're describing, but I was not near death.” Now, at that time, they were trying to carve out a field of investigation, and they couldn't include anything, so they made a conscious decision to include only death experiences. But if you, for instance, if you, an out of body experience is one of the things that is associated with a near death experience. But if you go to the literature on out of body experiences, you find that only 10% of out-of-body experiences occur when a person is near death.
+Absolutely. See, for instance, the International Association for Near-Death Studies, way back in 1980, when they were forming, and this was the group that whose mission is to study near death experiences. They started receiving letters from people, and all of the letters said basically the same thing, which was, “I had an experience like the one you're describing, but I was not near death.” Now, at that time, they were trying to carve out a field of investigation, and they couldn't include anything, so they made a conscious decision to include only death experiences. But if you, for instance, if you, an out of body experience is one of the things that is associated with a near-death experience. But if you go to the literature on out-of-body experiences, you find that only 10% of out-of-body experiences occur when a person is near death.
 
 [00:51:19] Art Bell:  
 All right. Before we're going to rapidly move forward, but before we do and away from NDEs, there really are a couple of questions I have. For example, not everybody who's had an NDE has had a necessarily good experience. There is a study underway right now that's looking at people who have had terrible experiences going on in Britain, and now it's not as easily researched because if you have a hellish experience, you're not very likely to come back and start telling the world about it.
@@ -635,7 +635,7 @@ If you are afraid of it, that's going to be the biggest barrier that you have to
 Right.
 
 [01:10:36] J. Timothy Green:  
-If you have had this sleep paralysis, you're very very close to having an out of body experience.
+If you have had this sleep paralysis, you're very very close to having an out-of-body experience.
 
 [01:10:41] Art Bell:  
 I know
@@ -647,13 +647,13 @@ From the sleep state. Let me say something. The best way to understand this enti
 Are you able to document that an OBE, for example, is in the same realm as an NDE? In other words, do people out of body meet dead relatives?
 
 [01:12:27] J. Timothy Green:  
-Yeah. Actually, there's a wonderful study by two psychiatrists at the University of Kansas, and their book is called *With the Eyes of the Mind*. And they did a very large study of people who reported out of body experiences. One thing they found is that the person, the average person who reports an out of body experience, is pretty typical of the average American in most ways. The other thing that they found is that about a quarter of out of body experiences start to take on transcendental features. For instance, people start going down the tunnel, seeing lights, seeing dead relatives and friends, having this wonderful sense of peace, calm, and painlessness that is described so often by people who have near-death experiences.
+Yeah. Actually, there's a wonderful study by two psychiatrists at the University of Kansas, and their book is called *With the Eyes of the Mind*. And they did a very large study of people who reported out of body experiences. One thing they found is that the person, the average person who reports an out of body experience, is pretty typical of the average American in most ways. The other thing that they found is that about a quarter of out-of-body experiences start to take on transcendental features. For instance, people start going down the tunnel, seeing lights, seeing dead relatives and friends, having this wonderful sense of peace, calm, and painlessness that is described so often by people who have near-death experiences.
 
 [01:13:17] Art Bell:  
 So ecstasy, an interesting term for it. In other words, any time for whatever reason that you're out of your body, you're experiencing ecstasy.
 
 [01:13:28] J. Timothy Green:  
-You experience ecstasy as I'm defining it, which is the that is we usually when we think of ecstasy, we think of it in emotional terms, but the ancients used the word ecstasy as when they used it, they were thinking of the out of body experience. It's a very interesting thing because 95% of cultures believe in out of body experiences that they occur sometime, either during sleep or during trauma or something. You know, our culture up until the last couple of decades, we probably anybody who said they had an out of body experience was probably told they were crazy, and yet it is it happens very very frequently. In fact, probably somewhere between one in ten and one in four people during the course of their lifetime will have an out of body experience. One in twenty people will say that they can have out of body experiences at will, which is absolutely remarkable and it's remarkable, and it's
+You experience ecstasy as I'm defining it, which is the that is we usually when we think of ecstasy, we think of it in emotional terms, but the ancients used the word ecstasy as when they used it, they were thinking of the out-of-body experience. It's a very interesting thing because 95% of cultures believe in out-of-body experiences that they occur sometime, either during sleep or during trauma or something. You know, our culture up until the last couple of decades, we probably anybody who said they had an out-of-body experience was probably told they were crazy, and yet it is it happens very very frequently. In fact, probably somewhere between one in ten and one in four people during the course of their lifetime will have an out-of-body experience. One in twenty people will say that they can have out of body experiences at will, which is absolutely remarkable and it's remarkable, and it's
 
 [01:14:30] Art Bell:  
 Absolutely amazing thing. Have you done it?
@@ -707,7 +707,7 @@ Right?
 To yield control completely, to allow this paralyzed, and then you hear this loud buzzing sound. Right, I've gone there, believe me. But it is so frightening. There's no way that I can let go of it. I intentionally yank myself back from it. Usually, I startle myself, and I'm back. Thank goodness. And I'm scared.
 
 [01:17:53] J. Timothy Green:  
-If you could do some work around that fear and relax and allow yourself to have the experience once, you would that would really get you over that fear. For instance, the other thing that happens to many people, and this is what really kept me for a long time from having the experience, is a belief system. I believed that other people had these experiences, but I didn't believe it would ever happen to me, and it wasn't until I started having lucid dreams and out of body experiences that, in retrospect, I was able to see how much that belief system was interfering with me being able to actually have the experience.
+If you could do some work around that fear and relax and allow yourself to have the experience once, you would that would really get you over that fear. For instance, the other thing that happens to many people, and this is what really kept me for a long time from having the experience, is a belief system. I believed that other people had these experiences, but I didn't believe it would ever happen to me, and it wasn't until I started having lucid dreams and out-of-body experiences that, in retrospect, I was able to see how much that belief system was interfering with me being able to actually have the experience.
 
 [01:18:29] Art Bell:  
 All right, you're a clinical psychologist. You have published on these things. Now your peers read this material.
@@ -827,7 +827,7 @@ Absolutely.
 Doctor, hold on. We're at the top of the hour. You've got a good long break. This is Coast to Coast AM.
 
 [01:29:36] Art Bell:  
-We're talking about NDEs. We're talking about out of body experiences and lucid dreaming. And I'm going to one more time try and pin down exactly what lucid dreaming is, and we'll go from there with J. Timothy Green, PhD, a clinical psychologist in Irvine, California, and he says all of this is absolutely real.
+We're talking about NDEs. We're talking about out-of-body experiences and lucid dreaming. And I'm going to one more time try and pin down exactly what lucid dreaming is, and we'll go from there with J. Timothy Green, PhD, a clinical psychologist in Irvine, California, and he says all of this is absolutely real.
 
 [01:32:30] Art Bell:  
 All right, Dr. Green, welcome back again.
@@ -977,7 +977,7 @@ Oh.
 In this, how do we know that a lot of people who have died in their sleep didn't meet up with a danger and just can't come back to tell us about it?
 
 [01:40:47] J. Timothy Green:  
-Well, there's no way to know that. But if you had a group of people, for instance, who were having out-of-body experiences or lucid dreams on a regular basis, and they stop coming back. Then I think you have cause for concern. We have, for instance, Robert Monroe was a man who just died recently, but he had out of body experiences over a 40-year period.
+Well, there's no way to know that. But if you had a group of people, for instance, who were having out-of-body experiences or lucid dreams on a regular basis, and they stop coming back. Then I think you have cause for concern. We have, for instance, Robert Monroe was a man who just died recently, but he had out-of-body experiences over a 40-year period.
 
 [01:41:10] Art Bell:  
 Yes,
@@ -989,7 +989,7 @@ Never ever ever had a problem and died of old age.
 I was, as a matter of fact, I was very honored to have interviewed him before he passed away.
 
 [01:41:19] J. Timothy Green:  
-Yes, I spent some time at his ranch too, and he, and so he is an example of someone who had repeated out of body experiences, and he did have some that were not very nice, where he met up with things that he did not particularly like, but he suffered no physical or psychological mishaps over a 40-year period.
+Yes, I spent some time at his ranch too, and he, and so he is an example of someone who had repeated out-of-body experiences, and he did have some that were not very nice, where he met up with things that he did not particularly like, but he suffered no physical or psychological mishaps over a 40-year period.
 
 [01:41:48] Art Bell:  
 I interview a priest whose name is Father Malachi Martin. He is the exorcist. He's the real McCoy. Is possession real?
@@ -1031,7 +1031,7 @@ Right. Well, and there are some people who are obviously have for instance are s
 Isn't that interesting? Then, let me ask you this: We have mental health hospitals across the nation filled with people who have been so diagnosed. What percentage of them do you think have been misdiagnosed?
 
 [01:45:08] J. Timothy Green:  
-Well, that would be difficult to say, but I really have not given much thought to that. But I think a better question is: How many can we help? See, for instance, people in the field of near-death experiences has always been theoretical and academic. I gave a paper a couple of years ago on the overlap between near death experiences and shamanism.
+Well, that would be difficult to say, but I really have not given much thought to that. But I think a better question is: How many can we help? See, for instance, people in the field of near-death experiences has always been theoretical and academic. I gave a paper a couple of years ago on the overlap between near-death experiences and shamanism.
 
 [01:45:36] Art Bell:  
 Right.
@@ -1823,10 +1823,10 @@ I have actually two questions for Dr. Green this morning. First one pertaining t
 Right.
 
 [02:46:34] Caller 10 (Mike):  
-And now this happens quite often for me, and not as often for me. Maybe about once a month, I have the experience that Art can relate to of the body paralysis with buzzing, and it's an acknowledge. I can acknowledge that it's the onset or probable onset of an out of body experience, and it's not fear that's holding me back. I think it's a conscious acknowledgement that it's happening and trying too hard to let go of it.
+And now this happens quite often for me, and not as often for me. Maybe about once a month, I have the experience that Art can relate to of the body paralysis with buzzing, and it's an acknowledge. I can acknowledge that it's the onset or probable onset of an out-of-body experience, and it's not fear that's holding me back. I think it's a conscious acknowledgement that it's happening and trying too hard to let go of it.
 
 [02:47:17] J. Timothy Green:  
-Trying too hard to have the out of body experience.
+Trying too hard to have the out-of-body experience.
 
 [02:47:20] Caller 10 (Mike):  
 Correct. I. was I was just wondering if you might be able to recommend useful techniques for you know something like that happening. The lucid dreaming I think I you know I've got down,
@@ -1844,16 +1844,16 @@ Right, and it can be very frightening, and if you don't know what it is, but wha
 Sure.
 
 [02:48:20] J. Timothy Green:  
-But my recommendation to you, if you wanted to have an out of body experience from that state, would be simply imagine yourself in your kitchen or in your bathroom, and quite often people will find themselves suddenly there.
+But my recommendation to you, if you wanted to have an out-of-body experience from that state, would be simply imagine yourself in your kitchen or in your bathroom, and quite often people will find themselves suddenly there.
 
 [02:48:33] Caller 10 (Mike):  
-Well, you know, it's to the point where I've wanted to have an out of body experience very badly, and I know that it would just take one time the experience of it doing it the first time to be able to start controlling it, just like the lucid dreaming.
+Well, you know, it's to the point where I've wanted to have an out-of-body experience very badly, and I know that it would just take one time the experience of it doing it the first time to be able to start controlling it, just like the lucid dreaming.
 
 [02:48:51] Art Bell:  
 Is that generally true? Once you have done it, then you have the key.
 
 [02:48:56] J. Timothy Green:  
-Well, the first time I had an out of body experience, I wanted to have one the next night. I mean, it's I wouldn't say it's the key, but the more of these experiences you have, the closer you get to being to mastering it. And when you've had your first out of body experience, if you have been well prepared for it, the only people I think that get frightened are people who aren't prepared. But if you're prepared, if you're trying to do it and you have it, most people find it's just a fascinating.
+Well, the first time I had an out-of-body experience, I wanted to have one the next night. I mean, it's I wouldn't say it's the key, but the more of these experiences you have, the closer you get to being to mastering it. And when you've had your first out-of-body experience, if you have been well prepared for it, the only people I think that get frightened are people who aren't prepared. But if you're prepared, if you're trying to do it and you have it, most people find it's just a fascinating.
 
 [02:49:28] Art Bell:  
 Oh yes, I know. Maybe I'll finally, finally, finally be able to do it if I keep listening to enough people like you and those who talk about OBEs are very consistent in what they say.

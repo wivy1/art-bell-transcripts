@@ -1037,7 +1037,7 @@ Oh, it's so scary.
 No, that's right. It is frightening. They tell me though that if you can conquer that fear and then just sort of go, you know, with the flow, that you're going to leave your body and have a wonderful experience.
 
 [01:09:37] Caller 5:  
-Oh, you know, in subsequent years, I've had three or four out of body experiences that were not like that one. Where you different techniques, but this was-I felt as though someone were dragging me out of my body against my will. Is what I felt.
+Oh, you know, in subsequent years, I've had three or four out-of-body experiences that were not like that one. Where you different techniques, but this was-I felt as though someone were dragging me out of my body against my will. Is what I felt.
 
 [01:09:52] Art Bell:  
 Well, basically, that's what was happening.

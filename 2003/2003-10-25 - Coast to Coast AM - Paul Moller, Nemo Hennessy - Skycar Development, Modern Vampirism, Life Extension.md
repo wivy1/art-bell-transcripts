@@ -1778,7 +1778,7 @@ Yes. Yes. If you try to hold a viewpoint that is contradicted internally-it's go
 Does it, if you take enough, enable immortality? I'm trying to nail that down, kind of here.
 
 [02:22:26] Nemo Hennessy:  
-Yes. Then the stage beyond that is that we do a lot of work with lucid dreaming and out of body experience, and one of the big keys to out of body experience is to wake up. We take the perspective that whenever a person sleeps, they're out of body anyway. The key is can you become aware of the fact that that's happening, when it's happening. And so then there are other details that are attached to this, but fundamentally, when a person physically dies, what we expect happens is that the conscious divides from the unconscious. There simply isn't enough coherence, cohesion, energy, to keep everything together. And so one of the features of learning to practice the taking of life force, we call vampirism, order so that when a person does physically die, if they don't make it through to where we can keep the same physical bodies, then they'll be able to maintain consciousness, keep the link to the unconscious where all of your memories are, and thereby be able to continue. Now that continuation, we also hold all of these things come through the temple teachings, which have been transmitted to us from people who have succeeded in doing this, and as a consequence, we arrange to preserve the body as opposed to cremating if we can possibly do so, because that gives you more time.
+Yes. Then the stage beyond that is that we do a lot of work with lucid dreaming and out-of-body experience, and one of the big keys to out-of-body experience is to wake up. We take the perspective that whenever a person sleeps, they're out of body anyway. The key is can you become aware of the fact that that's happening, when it's happening. And so then there are other details that are attached to this, but fundamentally, when a person physically dies, what we expect happens is that the conscious divides from the unconscious. There simply isn't enough coherence, cohesion, energy, to keep everything together. And so one of the features of learning to practice the taking of life force, we call vampirism, order so that when a person does physically die, if they don't make it through to where we can keep the same physical bodies, then they'll be able to maintain consciousness, keep the link to the unconscious where all of your memories are, and thereby be able to continue. Now that continuation, we also hold all of these things come through the temple teachings, which have been transmitted to us from people who have succeeded in doing this, and as a consequence, we arrange to preserve the body as opposed to cremating if we can possibly do so, because that gives you more time.
 
 [02:23:51] Art Bell:  
 Yeah, but you're talking about people that are physically dying, right?
@@ -2771,7 +2771,7 @@ What do you mean about vampires having sunlight?
 Yeah, the aversion to sunlight. Is there anything to that? I mean, sometimes myths have little particles of reality in their base somewhere way back there.
 
 [03:25:13] Nemo Hennessy:  
-It does seem that when people are working with out of body experience initially, that there is a large problem with electromagnetic forces in their presence, which can cause difficulty.
+It does seem that when people are working with out-of-body experience initially, that there is a large problem with electromagnetic forces in their presence, which can cause difficulty.
 
 [03:25:24] Art Bell:  
 Interesting.

@@ -233,7 +233,7 @@ Yes?
 Yes, it may relieve somebody's fear or change their fear of dying. And I wanted to ask if it's because this experience, doctor, I guess introduces somebody to the concept of something beyond the physical, and that is where the relief comes for them.
 
 [00:32:01] Dennis McKenna:  
-Yeah, I think so. I mean, it introduces them to the idea that you know, not necessarily that death is not the end, but the psychedelics sometimes resemble the near death experience, you know, and whatever goes on in the near death experience, whether it's a transient, you know, neurochemical event or whether it's really an entry to some other place, I don't think science can really say. But the psilocybin experience, when you know, in these folks that are they're facing death, it helps reduce their anxiety, and maybe that's because they experience a profoundly altered state, and maybe they say, "Well, hey, this isn't so bad," you know.
+Yeah, I think so. I mean, it introduces them to the idea that you know, not necessarily that death is not the end, but the psychedelics sometimes resemble the near-death experience, you know, and whatever goes on in the near-death experience, whether it's a transient, you know, neurochemical event or whether it's really an entry to some other place, I don't think science can really say. But the psilocybin experience, when you know, in these folks that are they're facing death, it helps reduce their anxiety, and maybe that's because they experience a profoundly altered state, and maybe they say, "Well, hey, this isn't so bad," you know.
 
 [00:32:47] Art Bell:  
 Okay, could it be? I'm sorry, doctor. Could it be that the wire connecting to your headphones or something is moving around? It's kind of constant.

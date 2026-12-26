@@ -142,7 +142,7 @@ Hey, Gerald. How are you?
 I'm very good. I'm glad to finally get through to you. I got one thing. If you would like to hear about a personal documented OBE.
 
 [00:29:43] Art Bell:  
-OBE. Out of body experience.
+OBE. Out-of-body experience.
 
 [00:29:45] Caller 4 (Gerald):  
 Yes. And first, I watched that Maury Povich show. It was great. It was great.

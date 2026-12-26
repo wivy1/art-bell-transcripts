@@ -388,7 +388,7 @@ Yes, that's next thing I'm going to ask you about Allagash.
 Yeah. See, that started when the twins involved in that were again, you know, five or six years old. They didn't know that. They thought they were dealing with ghosts and paranormal phenomena.
 
 [00:48:50] Art Bell:  
-Sure. I can imagine that people would attach all kinds of different scenarios to it based on their life. In other words, if they're devoutly religious, they're probably having a religious experience. Or if they're into sort of a new, new age sort of thing, they calculate they've had an out of body experience. They probably attach all kinds of scenarios to this, don't they?
+Sure. I can imagine that people would attach all kinds of different scenarios to it based on their life. In other words, if they're devoutly religious, they're probably having a religious experience. Or if they're into sort of a new, new age sort of thing, they calculate they've had an out-of-body experience. They probably attach all kinds of scenarios to this, don't they?
 
 [00:49:18] Raymond Fowler:  
 Yeah, and I, I think that, uh, it's possible [unclear: over] the Andreasson Affair that Betty has, uh, superimposed her religious, religious beliefs on her experience. But I wouldn't, I I wouldn't, you know, be dogmatic about that. It could possibly be that they in turn are using her religious beliefs to help to calm and assuage her fears, and then it could be a possible connection. You've got three things there, and what I try to do is stay neutral and say that these are three possibilities because she's not the only one that seems to have a theological content, as it were, to their abduction experiences. And at the MIT conference, I guess was Budd Hopkins was saying that he felt that that theological content should be ignored and that it was a waste of time to look into it. And apparently, a lot of investigators are saying that the paraphysical part of the abduction is a waste of time. Let's deal with the nuts and bolts.
@@ -489,7 +489,7 @@ All right. Well, it sounds a little better. We'll see how it. What kind of storm
 Well, we had a tremendous rainstorm with maybe a couple of inches of rain, and now we're getting a sort of a cold wave behind it, a lot of wind blowing, and I think it's probably blowing the telephone lines. I've changed a couple of to a couple of different channels here. I think it's a lot better.
 
 [00:56:43] Art Bell:  
-Yeah, it does sound better. Good. All right. To finish up with the out of body experiences, it is a fascinating aspect, and you're right. I found that a lot of researchers, if it involves this aspect or the religious aspect, run away from it, and that seems to me to be sort of a deviation from what ought to be a real scientific approach.
+Yeah, it does sound better. Good. All right. To finish up with the out-of-body experiences, it is a fascinating aspect, and you're right. I found that a lot of researchers, if it involves this aspect or the religious aspect, run away from it, and that seems to me to be sort of a deviation from what ought to be a real scientific approach.
 
 [00:57:03] Raymond Fowler:  
 Yeah, I finally decided that. Well, I've watched Dr. Hynek and I watched Dr. Jacques Vallée move from a strictly nuts and bolts interest in the phenomenon to in more interest in the paraphysical side of it. And

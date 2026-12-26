@@ -1894,7 +1894,7 @@ I don't like them either. It scared me, and if that happened more than once, I c
 Yeah.
 
 [01:39:14] Caller 18 (Mary):  
-That's the only way I can describe. It was a battle of will to get this thing off of me. I have had out of body experiences, and I've been chased by them.
+That's the only way I can describe. It was a battle of will to get this thing off of me. I have had out-of-body experiences, and I've been chased by them.
 
 [01:39:24] Art Bell:  
 I know. I really like to ask this question: If you hadn't resisted, if you had let this thing, this black thing with red eyes, proceed to what it was going to do, if you had been frozen in fear and couldn't have moved, what do you think would have happened?

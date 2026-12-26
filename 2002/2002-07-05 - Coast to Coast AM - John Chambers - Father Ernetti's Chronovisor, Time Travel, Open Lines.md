@@ -816,7 +816,7 @@ All right, then. All right, fine. Describe to me then what you felt, saw, or sen
 Mostly, when you call light and sound vibration, you're more cognizant of sound than you are of light. Sound has a deeper vibration. It is in the beginning was the word. This is an intuition of that. It is a sound vibration that carries you, and what you feel is absolute joy. You expand over time, and it can become like. And once again, it's not time. Expand over space, where you where what you witness are crystallic cells.
 
 [01:16:04] Art Bell:  
-All right. Well, that you know. All right. Thank you very much. In my mind, then, what you did, you may think of time travel. It sounds like an out of body experience. You know, the joy that you described is consistent with an OBE. Now, whether you actually traveled in time or not, and did it within your mind, I don't know. And for all I know, OBEs are a manner of travel in time. I'm not sure. I guess none of us are really sure about that, are we? Wildcard line, you're on the air. Hello.
+All right. Well, that you know. All right. Thank you very much. In my mind, then, what you did, you may think of time travel. It sounds like an out-of-body experience. You know, the joy that you described is consistent with an OBE. Now, whether you actually traveled in time or not, and did it within your mind, I don't know. And for all I know, OBEs are a manner of travel in time. I'm not sure. I guess none of us are really sure about that, are we? Wildcard line, you're on the air. Hello.
 
 [01:16:40] Caller 4 (John):  
 Yes, this is John in Boulder, listening on KHOW out of Denver.

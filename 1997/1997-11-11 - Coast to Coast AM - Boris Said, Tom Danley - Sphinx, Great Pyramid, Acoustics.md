@@ -1298,7 +1298,7 @@ Yeah, I mean, I think definitely that that it has to do with vibrations and awar
 I know it sounds to the audience who has never experienced it kind of touchy feely, but believe me, folks, once you've been there, you know something serious is going on. Really serious is going on.
 
 [02:22:51] Boris Said:  
-Well, that's the thing. I mean, people have had out of body experiences for real in those pyramids, and they're documented. I had one. A lot of people I know have had them, and there are things that happen to you in Egypt physically, which are unavoidable. I don't care how skeptical you are, so I wouldn't rule that out at all. And I think that the lady is quite right that it has to do with possibly changing the vibrations of our own body mind complex to the point where we become aware of some of these directions instructions passages or whatever.
+Well, that's the thing. I mean, people have had out-of-body experiences for real in those pyramids, and they're documented. I had one. A lot of people I know have had them, and there are things that happen to you in Egypt physically, which are unavoidable. I don't care how skeptical you are, so I wouldn't rule that out at all. And I think that the lady is quite right that it has to do with possibly changing the vibrations of our own body mind complex to the point where we become aware of some of these directions instructions passages or whatever.
 
 [02:23:25] Art Bell:  
 Boris, could it be true that what Cayce meant and what is true is what that lady said that those who would go down to that chamber and go through that tunnel, the ones who would make it would be the ones who had reached a larger understanding imparted within the pyramid within the king's chamber within perhaps even the sarcophagus?

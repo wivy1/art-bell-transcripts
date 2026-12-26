@@ -2433,7 +2433,7 @@ Oh. And yeah, it was really freaky, and
 Yeah,
 
 [02:21:25] Caller 20:  
-And I woke up and I was just in my bed or whatever. But later on in life, I was 18 years old, and I'd fallen asleep on the couch in the afternoon and sort of had an out of body experience, I guess. And in my dream, the shadow person was coming towards me, and I woke up and I was in that out of body that state where you can't hardly move, I guess.
+And I woke up and I was just in my bed or whatever. But later on in life, I was 18 years old, and I'd fallen asleep on the couch in the afternoon and sort of had an out-of-body experience, I guess. And in my dream, the shadow person was coming towards me, and I woke up and I was in that out of body that state where you can't hardly move, I guess.
 
 [02:21:44] Art Bell:  
 Well, in a state like that, a shadow person ought to be able to get you.

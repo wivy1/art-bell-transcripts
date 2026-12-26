@@ -1642,7 +1642,7 @@ You know, and you know, people are saying there's something more out there than 
 All right, and that website is `www.livingthefield.com`, all together. Right?
 
 [02:50:15] Lynne McTaggart:  
-That's it, and I also want to mention about our conference. We've got people like Edgar Mitchell and Raymond Moody, Stanley Krippner, remote viewing people like Skip Atwater and Joe McMoneagle, and the whole purpose of that is it's on the 9th and 10th of October in London, and the whole purpose is to help people really understand and work on developing the remote viewing, out of body experience, dream forecasting powers, and it's you know it's it we've had some of them before, and they are usually transforming experiences.
+That's it, and I also want to mention about our conference. We've got people like Edgar Mitchell and Raymond Moody, Stanley Krippner, remote viewing people like Skip Atwater and Joe McMoneagle, and the whole purpose of that is it's on the 9th and 10th of October in London, and the whole purpose is to help people really understand and work on developing the remote viewing, out-of-body experience, dream forecasting powers, and it's you know it's it we've had some of them before, and they are usually transforming experiences.
 
 [02:50:51] Art Bell:  
 All right, and it's going to be where and when again, please?

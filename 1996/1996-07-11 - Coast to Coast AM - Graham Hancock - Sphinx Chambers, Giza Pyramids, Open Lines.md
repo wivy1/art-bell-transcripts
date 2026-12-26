@@ -392,7 +392,7 @@ I'm in Las Vegas.
 Las Vegas. All right.
 
 [00:57:04] Caller 2:  
-When I was 11 years old, I had an out of body experience. A priest from ancient Egypt actually pulled me out of my body, and I learned that I was the reincarnation of Khufu's daughter. Later on, I joined the Illuminati, and I went to Egypt, and I was initiated in the pyramid. When I went, I went to Cairo. When I came out of one of the mosques there, we were touring. A young boy came up to me, and he said, "I know you." And thinking he might be a relative of someone I knew in the states, I said, "Oh, you do?" And he said, "Yes, you're a pharaoh's daughter. Your pictures are in all the tombs."
+When I was 11 years old, I had an out-of-body experience. A priest from ancient Egypt actually pulled me out of my body, and I learned that I was the reincarnation of Khufu's daughter. Later on, I joined the Illuminati, and I went to Egypt, and I was initiated in the pyramid. When I went, I went to Cairo. When I came out of one of the mosques there, we were touring. A young boy came up to me, and he said, "I know you." And thinking he might be a relative of someone I knew in the states, I said, "Oh, you do?" And he said, "Yes, you're a pharaoh's daughter. Your pictures are in all the tombs."
 
 [00:57:43] Art Bell:  
 How do you react when you hear this kind of thing, Graham?

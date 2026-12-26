@@ -2339,7 +2339,7 @@ Off neurons and all that.
 That's right, protective actions by the brain.
 
 [02:21:33] James Van Praagh:  
-Yeah, but it's pretty amazing that the people that have out of body experiences can actually see what's going on with the body. The doctors are doing to them when they come back into the body, tells them exactly the procedure they did to the body. That's right. It's very common. It's a very common experience that this lady is experiencing. Does happen quite frequently. Many times you'll hear people speaking to them. Also, happens quite frequently. Yes, you are a medium. If I were you, I'd definitely sit in a meditation circle, on a disciplined development meditation circle, and develop that part of yourself. Don't be afraid of it, because fear closes the door.
+Yeah, but it's pretty amazing that the people that have out-of-body experiences can actually see what's going on with the body. The doctors are doing to them when they come back into the body, tells them exactly the procedure they did to the body. That's right. It's very common. It's a very common experience that this lady is experiencing. Does happen quite frequently. Many times you'll hear people speaking to them. Also, happens quite frequently. Yes, you are a medium. If I were you, I'd definitely sit in a meditation circle, on a disciplined development meditation circle, and develop that part of yourself. Don't be afraid of it, because fear closes the door.
 
 [02:22:06] Art Bell:  
 International line, you're on the air with James Van Praagh.

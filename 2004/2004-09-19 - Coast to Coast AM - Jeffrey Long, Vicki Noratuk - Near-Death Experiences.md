@@ -1091,7 +1091,7 @@ Yes. And as weird as this sounds, it meant nothing. I felt very detached from th
 You know what? I can understand that since you had never seen that body before, blind since birth, you would it would give it would be easier to feel detached, wouldn't it? I guess.
 
 [01:17:40] Vicki Noratuk:  
-I imagine, but I gather that this is common to some near death experiencers, so that they feel this detachment. But I was up looking down at everything. I was up on the ceiling with my what would be termed as my back up against the ceiling, and I had a body that was made of light, and it was similar to my own body except that it was made out of light, and that's the only way I can describe it to you. And the one doctor said, "Well, it's a pity now that she could be deaf as well as blind because she's got blood on her left eardrum." And I thought, "Oh man, is that me they're talking about? Am I dead or what?"
+I imagine, but I gather that this is common to some near-death experiencers, so that they feel this detachment. But I was up looking down at everything. I was up on the ceiling with my what would be termed as my back up against the ceiling, and I had a body that was made of light, and it was similar to my own body except that it was made out of light, and that's the only way I can describe it to you. And the one doctor said, "Well, it's a pity now that she could be deaf as well as blind because she's got blood on her left eardrum." And I thought, "Oh man, is that me they're talking about? Am I dead or what?"
 
 [01:18:16] Art Bell:  
 Really?
@@ -1985,7 +1985,7 @@ Sure. About several thousand years ago.
 Oh.
 
 [02:28:11] Jeffrey Long:  
-The oldest surviving explicit report of a near death experience in Western literature was actually written by Plato, and Plato wrote his legendary book called The Republic. And in Plato's book, The Republic, he discusses the story of Er. I don't know if I'm pronouncing it right, but it's spelled E R. This amazing account is a soldier who went out to do battle and was killed. And as part of the Greek culture, what they did with their deceased is they would build a funeral pyre and basically place them on top of a pile of logs and they would be burned.
+The oldest surviving explicit report of a near-death experience in Western literature was actually written by Plato, and Plato wrote his legendary book called The Republic. And in Plato's book, The Republic, he discusses the story of Er. I don't know if I'm pronouncing it right, but it's spelled E R. This amazing account is a soldier who went out to do battle and was killed. And as part of the Greek culture, what they did with their deceased is they would build a funeral pyre and basically place them on top of a pile of logs and they would be burned.
 
 [02:28:44] Art Bell:  
 Yes.
@@ -2171,7 +2171,7 @@ Uh huh.
 Yet when I tried to explain that, and I have a number of times to my audience and to others, the word there are not words for it. There are not words for it, other than the best I can do. But that still doesn't describe it, and there just aren't words for it. That's all, and I guess that's what we're running into here with all of these folks.
 
 [02:43:00] Jeffrey Long:  
-Yeah, and that's very typical. A very high percentage of people that have near-death experiences because their thought is so speeded up, and you know things are so non ordinary. An awful lot of near death experiencers literally can't put it in words. And Art, I'm you know you certainly can have some empathy with that as much as about anybody for your own out of body experience.
+Yeah, and that's very typical. A very high percentage of people that have near-death experiences because their thought is so speeded up, and you know things are so non ordinary. An awful lot of near death experiencers literally can't put it in words. And Art, I'm you know you certainly can have some empathy with that as much as about anybody for your own out-of-body experience.
 
 [02:43:22] Art Bell:  
 Yes,

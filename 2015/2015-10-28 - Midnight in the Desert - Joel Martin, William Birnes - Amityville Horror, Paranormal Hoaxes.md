@@ -716,7 +716,7 @@ Yes.
 Okay. Fire away.
 
 [00:58:12] William Birnes:  
-He was part of a group that was investigating all kinds of paranormal phenomena. It had to do with exorcism. Had to do with out of body experiences. But this particular group was working. There were people from former administrations that were in this group, and they were basically a funding operation. They were channeling money to individuals or groups that would carry out investigations into the paranormal. And in this one case, there was some kind of college professor, a scholar, who they had commissioned to go to Egypt because there was a story floating around.
+He was part of a group that was investigating all kinds of paranormal phenomena. It had to do with exorcism. Had to do with out-of-body experiences. But this particular group was working. There were people from former administrations that were in this group, and they were basically a funding operation. They were channeling money to individuals or groups that would carry out investigations into the paranormal. And in this one case, there was some kind of college professor, a scholar, who they had commissioned to go to Egypt because there was a story floating around.
 
 [00:59:00] Art Bell:  
 Can we slow down for one moment? I mean, you just said something that doesn't make sense to me. Why would the government, through the CIA or any other arm, funnel money to people investigating the paranormal?

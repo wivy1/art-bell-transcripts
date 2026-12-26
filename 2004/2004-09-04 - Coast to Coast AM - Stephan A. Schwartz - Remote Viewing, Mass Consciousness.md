@@ -2579,7 +2579,7 @@ This is a very good question. Boy, your question's been really good tonight.
 And the answer?
 
 [02:49:48] Stephan A. Schwartz:  
-And the answer is yes. They are both forms of anomalous perception. The difference is that an out of body experience is where the whole locus of your awareness moves outside of your physical body, and one of the components of that is that you turn around and see yourself, what's called autoscopy. And actual out of body experiences don't happen very often, but they must happen enough that there is a whole literature, and they are they appear in the pilgrimage stories of almost every spiritual path. Remote viewing is a much more it's much more like daydreaming, and it's a way of touching the signal under normal circumstances with no trances, no drugs, no special equipment.
+And the answer is yes. They are both forms of anomalous perception. The difference is that an out-of-body experience is where the whole locus of your awareness moves outside of your physical body, and one of the components of that is that you turn around and see yourself, what's called autoscopy. And actual out-of-body experiences don't happen very often, but they must happen enough that there is a whole literature, and they are they appear in the pilgrimage stories of almost every spiritual path. Remote viewing is a much more it's much more like daydreaming, and it's a way of touching the signal under normal circumstances with no trances, no drugs, no special equipment.
 
 [02:50:32] Art Bell:  
 Buddy, listen, that's it. We're done. We're out of time. We gotta go. Stephan, it's been wonderful. Thank you.

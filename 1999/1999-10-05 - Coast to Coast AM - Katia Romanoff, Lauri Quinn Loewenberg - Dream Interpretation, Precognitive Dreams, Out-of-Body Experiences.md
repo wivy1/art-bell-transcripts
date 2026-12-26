@@ -986,7 +986,7 @@ Now, now that's interesting. But I'd be a lot more interested if two people saw 
 Actually, yes, but someone else might see a red chair. But there was always one significant thing that would make them all believe that they all were there and saw each other in some form, because you know how dreams speak to us in weird symbols and images.
 
 [01:34:12] Art Bell:  
-Do you believe that? Well, do you believe that actual out of body experiences are possible?
+Do you believe that? Well, do you believe that actual out-of-body experiences are possible?
 
 [01:34:20] Lauri Quinn Loewenberg:  
 Well, Cox is pretty good at answering that kind of question.
@@ -1925,7 +1925,7 @@ Or as Lauri says, it could have been a contact dream. There are countless, count
 Well, that's neat. I guess. I mean, I wish there was like some like way, like I could have had like more dreams about her. But I don't know. Could is there any way possible that maybe I'm just thinking too much about it and wishing it so much that that could possibly just not let me have a dream of her, possibly?
 
 [02:21:22] Lauri Quinn Loewenberg:  
-Yes, I think so. A lot of people who deal with this type of thing, out of body experiences and contacting the beyond, would tell you, don't ask it to come to you. Just leave yourself open, and they will come when they need to tell you something, or when they feel that you need them.
+Yes, I think so. A lot of people who deal with this type of thing, out-of-body experiences and contacting the beyond, would tell you, don't ask it to come to you. Just leave yourself open, and they will come when they need to tell you something, or when they feel that you need them.
 
 [02:21:44] Art Bell:  
 Be careful what you ask for.
@@ -2003,7 +2003,7 @@ Instead of a, oh yeah, yeah. I don't know.
 Well, I don't know what kind of stuff did you have?
 
 [02:25:23] Caller 11 (David):  
-I mean, oh, I've had out of body experiences. I've seen objects appear and disappear. I've had precognitive dreams. I've had.
+I mean, oh, I've had out-of-body experiences. I've seen objects appear and disappear. I've had precognitive dreams. I've had.
 
 [02:25:30] Art Bell:  
 Why would somebody call you a mentally ill for that?

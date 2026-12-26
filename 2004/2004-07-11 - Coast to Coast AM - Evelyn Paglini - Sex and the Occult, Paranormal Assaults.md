@@ -2133,7 +2133,7 @@ Hi. I'm just looking through a 1975 Doubleday publication of The People's Almana
 Yes.
 
 [02:24:51] Caller 14:  
-And in it, they're talking about astral projection. A section there talks about out of body experience, and this relates directly to my past experience. Says here, many people believe that astral projection during sleep is normal, though unremembered, and that floating or falling dreams can be converted to true OBEs by programming the mind beforehand.
+And in it, they're talking about astral projection. A section there talks about out-of-body experience, and this relates directly to my past experience. Says here, many people believe that astral projection during sleep is normal, though unremembered, and that floating or falling dreams can be converted to true OBEs by programming the mind beforehand.
 
 [02:25:16] Art Bell:  
 Yes.

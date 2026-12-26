@@ -223,13 +223,13 @@ Well, I do teach little classes on this and give people techniques. I think it's
 Why?
 
 [00:21:31] Gillian Holloway:  
-Well, it has a reputation kind of like out of body experiences, where people feel that you can go off and meet some dastardly characters in other realms.
+Well, it has a reputation kind of like out-of-body experiences, where people feel that you can go off and meet some dastardly characters in other realms.
 
 [00:21:43] Art Bell:  
 Well, are you sure it's not combined with OBE?
 
 [00:21:48] Gillian Holloway:  
-No, I'm not sure. I mean, I do think many of what people are having when they talk about lucid dream experiences are out of body experiences.
+No, I'm not sure. I mean, I do think many of what people are having when they talk about lucid dream experiences are out-of-body experiences.
 
 [00:21:56] Art Bell:  
 Oh,

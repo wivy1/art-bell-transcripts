@@ -2200,7 +2200,7 @@ That assumes that the consciousness is strictly biology related.
 Well, it assumes it's correlated with a biological function. You don't have to assume that that's all there is, but if you assume that an important component of consciousness is a neurological activity, and that seems to be the case. Certainly, if you take someone and use surgery today, cooling surgery, for example, where the body and the brain are cooled down, the brain stops at some point. Or if you use anesthetics that stop nerve impulses, if you use some sort of technique which stops nerve impulses, we observe that consciousness appears to go away. So that's our best guess at this point, based on what we know of these things.
 
 [02:32:05] Caller 17:  
-Well, it just seems worrisome that there would be a situation like an out of body experience where the body may seem dead, but the consciousness would still be there.
+Well, it just seems worrisome that there would be a situation like an out-of-body experience where the body may seem dead, but the consciousness would still be there.
 
 [02:32:16] Ralph Merkle:  
 Ultimately, if it depends on how you define consciousness, like I say, if you define consciousness in some particular way, then perhaps we can start asking a specific question as to whether or not it does or does not have that particular property. But as far as we can tell, all the evidence today is, if you cool the brain, if the nerve impulses in the brain are no longer present, then you are not conscious. You are not aware.

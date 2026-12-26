@@ -686,7 +686,7 @@ I mean, there was a surprise and a joy at it having happened, but there was a le
 Yeah, it's kind of like you know, Batman: The Ride out here. You stand in line for like you know 30 minutes, and the ride only lasts a minute. You really, it's an exciting thing, but then it's over way too quick.
 
 [00:54:43] Art Bell:  
-Now, are most out of body experiences fast?
+Now, are most out-of-body experiences fast?
 
 [00:54:48] Albert Taylor:  
 No, no, they vary. It all depends on the individual. I've been out for three hours at one time, and so it just depends on the individual.
@@ -755,7 +755,7 @@ Well, it sounds like if you didn't see your hands, your astral hands. Which, if 
 It was nothing slow about this. It was like that. I was just, I was gone. I was up there suddenly, and I was in this state of ecstasy.
 
 [01:03:34] Albert Taylor:  
-Right. And that's another indication because generally when you just have an astral projection, because not all out of body experiences are astral projection. There's some beyond the astral plane. So generally, when you have an astral projection, you don't necessarily get that wonderful feeling that you got. The wonderful feeling comes when you get closer back to where we originated, back to our natural self. So that's what it sounds like you experienced, which I think is fantastic. It's wonderful. You can't believe how happy that makes me.
+Right. And that's another indication because generally when you just have an astral projection, because not all out-of-body experiences are astral projection. There's some beyond the astral plane. So generally, when you have an astral projection, you don't necessarily get that wonderful feeling that you got. The wonderful feeling comes when you get closer back to where we originated, back to our natural self. So that's what it sounds like you experienced, which I think is fantastic. It's wonderful. You can't believe how happy that makes me.
 
 [01:04:05] Art Bell:  
 Well, it made me happy too. I mean, that-that is the right word. It made me more than happy. Happy is insufficient, and I wish that I could come up with the right words to impart to my audience how absolutely amazing this was. Right. The words won't come. There are simply not words for this.
@@ -965,7 +965,7 @@ Hi, Arthur. This is Dan in Virginia.
 Yes, sir.
 
 [01:23:25] Caller 11 (Dan):  
-Sounds like you're getting ready to have another out of body experience sooner than you think with that weather out there.
+Sounds like you're getting ready to have another out-of-body experience sooner than you think with that weather out there.
 
 [01:23:31] Albert Taylor:  
 Oh, near death experience.
@@ -1076,7 +1076,7 @@ Well,
 Well, right.
 
 [01:27:20] Albert Taylor:  
-Well, what we're talking about here is perception, and you perceived it to be evil. And if you think in that direction, everything else will quickly follow. You will perceive, and your, and matter of fact, the fear that you would feel in that state will be ten times as much as the fear that you feel in the normal state. But what we're really talking about here is a perception, because what happened, it didn't do anything to indicate any type of evil? You just perceived it that way. Now, the next time you have that type of experience, try to just be neutral. Try not to judge what it is. Try not to guess because what you're drawing on is your life here on earth. I don't know how many horror movies you've seen, but I've seen tons of them, and I don't want to draw on any of that. And that's what I was finding out was contaminating my out of body experiences, and I was really scaring myself. But next time, try to be neutral, and then you'll you might see something a little different unfold.
+Well, what we're talking about here is perception, and you perceived it to be evil. And if you think in that direction, everything else will quickly follow. You will perceive, and your, and matter of fact, the fear that you would feel in that state will be ten times as much as the fear that you feel in the normal state. But what we're really talking about here is a perception, because what happened, it didn't do anything to indicate any type of evil? You just perceived it that way. Now, the next time you have that type of experience, try to just be neutral. Try not to judge what it is. Try not to guess because what you're drawing on is your life here on earth. I don't know how many horror movies you've seen, but I've seen tons of them, and I don't want to draw on any of that. And that's what I was finding out was contaminating my out-of-body experiences, and I was really scaring myself. But next time, try to be neutral, and then you'll you might see something a little different unfold.
 
 [01:28:16] Art Bell:  
 All right, West of the Rockies, you're on the air with Al Taylor and Art Bell. Hi.
@@ -1382,7 +1382,7 @@ Hi, Jerry.
 Doctor Taylor. I haven't read your book, but I was just wondering if the circumstance, the process that you're discussing here, could be precipitated by a chemical like some of the Native Americans use in their rituals, like mescaline or something along that line.
 
 [01:44:10] Albert Taylor:  
-I would say yes. There are some chemicals that will probably induce an out of body experience. I don't know what they are, and I don't try them myself. But I would say it is possible because you know I think the Native Americans have done a lot of experiments with peyote things like that, and you know what I find is that a lot of indigenous people have experimented with different natural substances which have caused them or helped them to achieve the state. But I always say you don't need any of that stuff. True key is relaxation.
+I would say yes. There are some chemicals that will probably induce an out-of-body experience. I don't know what they are, and I don't try them myself. But I would say it is possible because you know I think the Native Americans have done a lot of experiments with peyote things like that, and you know what I find is that a lot of indigenous people have experimented with different natural substances which have caused them or helped them to achieve the state. But I always say you don't need any of that stuff. True key is relaxation.
 
 [01:44:43] Caller 17 (Jerry):  
 Okay. Can you make a distinction between OBE and astral projection, or is there any?
@@ -1490,7 +1490,7 @@ as dead as you get and things like that?
 Oh.
 
 [01:48:36] Albert Taylor:  
-Well, the thing is, is that through the out of body experience, you can have encounters with the light that these that people who have near-death experiences talk about. You can matter of fact, not just an encounter. You can actually understand who and what that light really is.
+Well, the thing is, is that through the out-of-body experience, you can have encounters with the light that these that people who have near-death experiences talk about. You can matter of fact, not just an encounter. You can actually understand who and what that light really is.
 
 [01:48:53] Art Bell:  
 Hey Al, you know what I'd say? I'd say if you have to ask, it was a dream.
@@ -3092,7 +3092,7 @@ Okay. Darren calling from Reno.
 Yes.
 
 [03:08:44] Caller 42 (Darren):  
-I just wanted to make a comment. The guy that called earlier about the out of body experience and possibly seeing somebody sitting next to him on his couch.
+I just wanted to make a comment. The guy that called earlier about the out-of-body experience and possibly seeing somebody sitting next to him on his couch.
 
 [03:08:53] Art Bell:  
 Oh yes.

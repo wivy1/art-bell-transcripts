@@ -270,7 +270,7 @@ And I was almost for sure that, you know, I would get up and check it and everyt
 Yes.
 
 [00:38:21] Caller 6:  
-I've experienced what you guys have explained as out of body experiences, OBEs, tremendously. Like what would happen is I would be laying down, not sleeping, and I would almost like raise to the ceiling and be looking down at myself, and it was like something else was inhabiting my body while I was sitting there looking down at myself.
+I've experienced what you guys have explained as out-of-body experiences, OBEs, tremendously. Like what would happen is I would be laying down, not sleeping, and I would almost like raise to the ceiling and be looking down at myself, and it was like something else was inhabiting my body while I was sitting there looking down at myself.
 
 [00:38:42] Art Bell:  
 Well, something happens when you begin to open yourself to all of this, and it may have to do with what you believe possible. I mean, if you're one of those people who pooh-poohs the whole thing, it may be that this just never happens to you because your mind is not open to it.

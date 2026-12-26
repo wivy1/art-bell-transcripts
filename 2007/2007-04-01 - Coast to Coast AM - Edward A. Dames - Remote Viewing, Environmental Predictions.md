@@ -1120,7 +1120,7 @@ I won't call it a parallel universe. What we, in our business, we call an optimu
 Okay, have you ever had an experience with remote viewing? And I don't know if it's like maybe astral traveling, crossing over into remote viewing, but of going of ever having any contact with anyone or speaking to anyone, I had that happen to me one time, and I both astral travel and remote view, but to where I actually
 
 [02:01:22] Edward A. Dames:  
-Yes, and that's that those are out-of-body experiences and astral travel, and that's not what we do in our profession. Remote viewing is an information collection skill. It's a skill, and astral travel, out of body experiences are very real. But that's not what we're in the business to do. And yes, I have had those experiences, and they're quite wonderful.
+Yes, and that's that those are out-of-body experiences and astral travel, and that's not what we do in our profession. Remote viewing is an information collection skill. It's a skill, and astral travel, out-of-body experiences are very real. But that's not what we're in the business to do. And yes, I have had those experiences, and they're quite wonderful.
 
 [02:01:45] Art Bell:  
 You actually remote viewed, of course, Satan, right?

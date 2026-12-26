@@ -454,7 +454,7 @@ All right, doctor.
 I'm sorry. If I can just ask one question before I forget it, and that is I've heard that it's possible to create this near-death experience, this separation from the body experience, with electrical stimulation to certain part of the brain. A certain part of the brain is that is that true?
 
 [00:53:33] Raymond Moody:  
-Yes, and not just by various kinds of brain stimulation, but also as the shamans knew by all sorts of other techniques as well. Even gazing into a mirror will do it. You know, the many shamans catapulted themselves over into other realms of reality by mirror gazing, or as with the Cherokee, gazing into clear ponds and lakes and so on, or us conditions of sensory deprivation, or sometimes just spontaneously, you know, it's a fairly common experience apparently for astronomers standing at and gazing into the interstellar reaches through their telescopes to have out of body experiences, or performing artists playing great music sometimes talk about these out of body experiences. What I'm telling you really is that I don't know. I mean, there's all kinds of people who will give you firm opinions. Well,
+Yes, and not just by various kinds of brain stimulation, but also as the shamans knew by all sorts of other techniques as well. Even gazing into a mirror will do it. You know, the many shamans catapulted themselves over into other realms of reality by mirror gazing, or as with the Cherokee, gazing into clear ponds and lakes and so on, or us conditions of sensory deprivation, or sometimes just spontaneously, you know, it's a fairly common experience apparently for astronomers standing at and gazing into the interstellar reaches through their telescopes to have out-of-body experiences, or performing artists playing great music sometimes talk about these out-of-body experiences. What I'm telling you really is that I don't know. I mean, there's all kinds of people who will give you firm opinions. Well,
 
 [00:54:39] Art Bell:  
 I had I had a caller in the last hour who screamed toward the end of his call something about DMT and then laughed hysterically and hung up. So that would might be another yet.
@@ -1197,7 +1197,7 @@ For example, like astronomers looking through their telescopes, sometimes
 Yes.
 
 [02:31:23] Raymond Moody:  
-Get out of body, or it happens to people sometimes just spontaneously. So you don't have to be near death to have an out of body experience, but if you are near death, that's a very common circumstance in which people get out of their bodies.
+Get out of body, or it happens to people sometimes just spontaneously. So you don't have to be near death to have an out-of-body experience, but if you are near death, that's a very common circumstance in which people get out of their bodies.
 
 [02:31:39] Art Bell:  
 So far, each person has said exactly that, and then I've talked to all these people, interviewed many people on OBEs, and it does seem like they're sort of exactly a similar process at that point. In other words, out of the body, but able to observe everything around them.

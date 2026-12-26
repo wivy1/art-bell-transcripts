@@ -3135,7 +3135,7 @@ This is Joe calling from Santa Monica.
 How you doing, Joe?
 
 [02:44:23] Caller 44 (Joe):  
-I'm pretty good. I just gotta say, you really changed my life. After listening to you for a few weeks, I had an out of body experience.
+I'm pretty good. I just gotta say, you really changed my life. After listening to you for a few weeks, I had an out-of-body experience.
 
 [02:44:31] Art Bell:  
 You did?

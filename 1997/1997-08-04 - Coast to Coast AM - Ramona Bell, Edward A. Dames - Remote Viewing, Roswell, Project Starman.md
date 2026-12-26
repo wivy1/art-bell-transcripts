@@ -779,7 +779,7 @@ If we're looking at the present location of a person, and that person has alread
 Who? That's really eerie. That must be one of the more difficult, unpleasant parts of remote viewing. Remote viewing is not all pleasant by any means, is it?
 
 [01:18:30] Ed Dames:  
-I think it is very exciting, but those kinds of cases will cause many people to actually begin to cry, and they have to break away from their remote viewing session for a number of minutes and come back and restart. It's very similar. You're not really there. It's not like being there. You're picking up a person the way they exist as a pattern of information. So you're not. It's not really like being next to the person in an out of body experience.
+I think it is very exciting, but those kinds of cases will cause many people to actually begin to cry, and they have to break away from their remote viewing session for a number of minutes and come back and restart. It's very similar. You're not really there. It's not like being there. You're picking up a person the way they exist as a pattern of information. So you're not. It's not really like being next to the person in an out-of-body experience.
 
 [01:19:02] Art Bell:  
 Right.
@@ -788,7 +788,7 @@ Right.
 Very much like watching a documentary, let's say a documentary about a Waco, something like that.
 
 [01:19:13] Art Bell:  
-Okay, we've talked in the past about out of body experiences and the plane that people travel in when they're out of body. Is that the same plane that remote viewers use?
+Okay, we've talked in the past about out-of-body experiences and the plane that people travel in when they're out of body. Is that the same plane that remote viewers use?
 
 [01:19:25] Ed Dames:  
 Negative. Absolutely not.

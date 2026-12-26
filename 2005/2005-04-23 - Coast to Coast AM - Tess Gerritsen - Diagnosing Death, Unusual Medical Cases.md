@@ -1178,7 +1178,7 @@ Maybe yeah, but do you want to take that chance?
 I would not do that. No, no, no. But I'm worried that there are people out there preparing to try, and I'm not sure you've helped them. What do you think of the idea, period, of seeking knowledge about whether there is something after physical death? Are you absolutely sure? I suppose, as a physician,
 
 [01:22:34] Tess Gerritsen:  
-I don't know. I don't think any of us knows. I mean, there are patients who come back from near death experiences and say they had certain, you know, they saw lights.
+I don't know. I don't think any of us knows. I mean, there are patients who come back from near-death experiences and say they had certain, you know, they saw lights.
 
 [01:22:43] Art Bell:  
 They and listen, they see relatives.

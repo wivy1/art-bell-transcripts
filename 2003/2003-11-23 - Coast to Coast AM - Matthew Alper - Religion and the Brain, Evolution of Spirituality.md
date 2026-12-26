@@ -757,7 +757,7 @@ Right,
 And it will stimulate that region in the brain. So, based on Ramachandran's experiments with these temporal lobe epileptics, Doctor Persinger decided to take his helmet and point it at people's temporal lobe.
 
 [01:10:38] Art Bell:  
-Matthew, were these the same experiments that were said to have produced what are known as near death experiences and that sort of thing?
+Matthew, were these the same experiments that were said to have produced what are known as near-death experiences and that sort of thing?
 
 [01:10:47] Matthew Alper:  
 No, actually, that's done with a guy Jansen, a neurophysiologist, who injected people with a drug, ketamine.

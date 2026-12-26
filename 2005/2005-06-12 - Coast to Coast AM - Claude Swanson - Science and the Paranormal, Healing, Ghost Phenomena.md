@@ -1288,7 +1288,7 @@ Yeah.
 Energy. That is what. Do you believe that to be true of orbs? That they're souls? You do.
 
 [01:28:40] Claude Swanson:  
-I do. I think there's a variety of different kinds of experiences, like in out of body experiences, for example. Keith Harary was doing an out of body experiment, trying to visit his doctor's office. While he was doing it, his doctor, who did not know this was happening, just happened to see this small little reddish orb flitting around in the office.
+I do. I think there's a variety of different kinds of experiences, like in out-of-body experiences, for example. Keith Harary was doing an out of body experiment, trying to visit his doctor's office. While he was doing it, his doctor, who did not know this was happening, just happened to see this small little reddish orb flitting around in the office.
 
 [01:29:02] Art Bell:  
 Really.
@@ -1330,7 +1330,7 @@ And he was very skeptical. "Oh no, you never can photograph a ghost. They never 
 Darn little balls of light. Well, do you? How much do you think you know about the nature of these orbs? I mean, you're saying you believe them to be souls.
 
 [01:30:48] Claude Swanson:  
-Well, I don't think we, I don't really claim to have the final answer. And also, I don't think we really quite know what a soul is anyway. You know, we have some general idea that it is the consciousness of the person, or something, some part of the identity, is an energy form of some kind that continues when the body dies, and it probably also is part of what goes out of body during out of body experiences, or some types of remote viewing experiences.
+Well, I don't think we, I don't really claim to have the final answer. And also, I don't think we really quite know what a soul is anyway. You know, we have some general idea that it is the consciousness of the person, or something, some part of the identity, is an energy form of some kind that continues when the body dies, and it probably also is part of what goes out of body during out-of-body experiences, or some types of remote viewing experiences.
 
 [01:31:15] Art Bell:  
 Could some of these orbs be people on OBEs?

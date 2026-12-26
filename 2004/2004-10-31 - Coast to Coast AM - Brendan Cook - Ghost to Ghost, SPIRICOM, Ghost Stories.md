@@ -599,7 +599,7 @@ Yeah. Hello, Art. Hi. Are you going to be able to sleep tonight, hearing all the
 I don't know. Let's see what you contribute.
 
 [01:18:19] Caller 5:  
-Well, before I tell you mine, what happened to me, I just want to clarify that I'm a spiritual person, and I have been since I was two years old. And this essence came around me about 12 years ago when my beloved sister died, and he still pops in and out to this day. The time he got angry and violent with me happened one night when I was going through an out of body experience. I was laying in my bed and I was lifted from my body to the left and was on top of it with what I thought was angels holding me under my shoulders and under my ankles. And they were this is the best way I can describe it, Art. They were rippling my body. I felt it rippling and it was giving me such great pleasure. I was laughing out loud and I was thanking them.
+Well, before I tell you mine, what happened to me, I just want to clarify that I'm a spiritual person, and I have been since I was two years old. And this essence came around me about 12 years ago when my beloved sister died, and he still pops in and out to this day. The time he got angry and violent with me happened one night when I was going through an out-of-body experience. I was laying in my bed and I was lifted from my body to the left and was on top of it with what I thought was angels holding me under my shoulders and under my ankles. And they were this is the best way I can describe it, Art. They were rippling my body. I felt it rippling and it was giving me such great pleasure. I was laughing out loud and I was thanking them.
 
 [01:19:20] Art Bell:  
 You wouldn't think that angels would hold you down somehow, but okay.

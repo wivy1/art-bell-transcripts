@@ -249,7 +249,7 @@ Both. These people were just vicious animals. While I was there, I witnessed the
 They weren't acting very Islamic. If they were raping and
 
 [00:30:37] Greg Williams:  
-Exactly, they certainly weren't godly people. And but during the height of that, when they were pulling my fingernails out, I had an out of body experience. I thought I was dying, and the Lord just lifted me up. And I was in a very-I was looking down on myself. That's why I thought I was dying. And it was just very tranquil. I felt very safe and secure, and it really changed me spiritually. And after that point, I never again had any fear.
+Exactly, they certainly weren't godly people. And but during the height of that, when they were pulling my fingernails out, I had an out-of-body experience. I thought I was dying, and the Lord just lifted me up. And I was in a very-I was looking down on myself. That's why I thought I was dying. And it was just very tranquil. I felt very safe and secure, and it really changed me spiritually. And after that point, I never again had any fear.
 
 [00:31:08] Art Bell:  
 They beheaded your friend?

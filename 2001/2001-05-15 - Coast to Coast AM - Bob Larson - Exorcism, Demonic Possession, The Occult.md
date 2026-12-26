@@ -1406,7 +1406,7 @@ Yes, sir.
 I have two questions for your guest. One is, I've had these what they call paralysis dreams. Sometimes they're known as hypnagogic sleep, and there's always a feeling of like a malevolent being there. And this is a common thread with people who have had these dreams.
 
 [01:59:03] Art Bell:  
-And they usually precede out of body experiences. Actually, if you're talking about the paralysis, right?
+And they usually precede out-of-body experiences. Actually, if you're talking about the paralysis, right?
 
 [01:59:09] Caller 4 (Joe):  
 Yes. It seems like your soul clicks out, but it doesn't click out all the way. Yes, yes. I'm wondering what your guest has to say about that.

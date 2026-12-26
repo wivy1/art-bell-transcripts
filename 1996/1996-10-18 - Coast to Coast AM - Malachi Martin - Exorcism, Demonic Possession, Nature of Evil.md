@@ -1321,13 +1321,13 @@ Yes, I will briefly.
 And I wanted to just mention. I wanted to talk about how was a youth minister after getting out of seminary, and we were asked by the bishop to go to Ogden. We were told why the bishop wanted us to be in Ogden, and we did a retreat for 110 Hispanics, and dozens fell on the ground frothing, and I realized that I was not prepared for that, and so I fasted for about three days while we were doing that retreat, and no ills happened. But later on in Oregon, I met somebody who was heavily involved in New Age and occult, yeah. And I got an inner word that says, "Get out of the room fast," and I was trapped. Between it was a real small room and crowded, and couldn't get out without making a scene. So I waited a couple minutes, and that night I had my first out of body experience. I was basically grabbed by a demon.
 
 [02:35:01] Caller 2:  
-And I've had occasional out of body experiences since then, and basically they are stopped by the name of Jesus.
+And I've had occasional out-of-body experiences since then, and basically they are stopped by the name of Jesus.
 
 [02:35:09] Malachi Martin:  
 That's right. The only means at that stage, get free of it all as soon as possible.
 
 [02:35:14] Caller 2:  
-Yeah, those people are involved in out of body experiences. Say the name Jesus.
+Yeah, those people are involved in out-of-body experiences. Say the name Jesus.
 
 [02:35:19] Art Bell:  
 Dangerous, Doctor? Thank you for the call.

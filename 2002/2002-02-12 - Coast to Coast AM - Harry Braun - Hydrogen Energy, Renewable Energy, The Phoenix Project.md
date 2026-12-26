@@ -90,7 +90,7 @@ All right, great. Well, I was listening to your show last night about with the m
 Yes.
 
 [00:14:45] Caller 2:  
-And well, I guess I sort of had an out of body experience in a sense. Kind of jogged my memory yesterday. I was in a dentist's office. I was about seven years old.
+And well, I guess I sort of had an out-of-body experience in a sense. Kind of jogged my memory yesterday. I was in a dentist's office. I was about seven years old.
 
 [00:14:56] Art Bell:  
 And I'll tell you, sir, if I could voluntarily have OBEs, that definitely would be the place. Get me out of here! I can't stand the dentist. I just can't stand the dentist. Anyway, proceed, proceed.

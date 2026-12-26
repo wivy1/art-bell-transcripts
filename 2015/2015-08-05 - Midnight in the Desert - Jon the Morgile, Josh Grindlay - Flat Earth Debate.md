@@ -1564,7 +1564,7 @@ Yeah, hi, Art. I'm debating whether to talk about this previous segment or not b
 Oh, I know.
 
 [01:41:28] Caller 3:  
-But instead, I think I'll thank you very much for having Preston Dennett on last week. He cleared something up for me that I've been wondering about for like more than 30 years. And if he's correct, what I had more than 30 years ago was an out of body experience, but it involved witnessing something from a past life. And that something that I witnessed was my being executed in an electric chair.
+But instead, I think I'll thank you very much for having Preston Dennett on last week. He cleared something up for me that I've been wondering about for like more than 30 years. And if he's correct, what I had more than 30 years ago was an out-of-body experience, but it involved witnessing something from a past life. And that something that I witnessed was my being executed in an electric chair.
 
 [01:41:59] Art Bell:  
 Oh my!

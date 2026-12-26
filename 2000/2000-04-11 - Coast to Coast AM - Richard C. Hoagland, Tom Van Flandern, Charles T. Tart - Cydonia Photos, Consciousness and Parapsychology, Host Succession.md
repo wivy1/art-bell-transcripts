@@ -1757,7 +1757,7 @@ Yeah, that's where I have a real problem. I have a real problem.
 What's your problem?
 
 [02:48:49] Art Bell:  
-My problem is that I do understand that an out of body experience may well be a function of a living brain.
+My problem is that I do understand that an out-of-body experience may well be a function of a living brain.
 
 [02:48:59] Charles T. Tart:  
 Okay.
@@ -2678,7 +2678,7 @@ I read his book several years ago, and I think that one of the suggestions he ma
 Right.
 
 [04:21:33] Caller 7 (John):  
-And just when you were just talking about hypnosis, that was my question. I was going to ask you if hypnosis can be used as a tool to help induce lucid dreams or even out of body experiences.
+And just when you were just talking about hypnosis, that was my question. I was going to ask you if hypnosis can be used as a tool to help induce lucid dreams or even out-of-body experiences.
 
 [04:21:50] Charles T. Tart:  
 I planned on investigating that some years ago. I'd already done a lot of research to show that post hypnotic suggestion can affect what you dream about in ordinary dreams during the night. I could suggest you'll dream about A, B, C, D, and E, and you know three or four of those things would be in there.
