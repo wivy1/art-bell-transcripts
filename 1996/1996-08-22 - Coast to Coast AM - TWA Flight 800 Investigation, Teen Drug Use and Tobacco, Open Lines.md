@@ -1576,22 +1576,46 @@ Well, I guess Hawaii is not by itself. It's perhaps lagging a little bit, but he
 Yeah, I know. I when I go to Los Angeles or San Diego or just about any big city, it's just unbelievable. I think what we might have to do is legalize some of the lesser drugs like marijuana, and we have to start cracking down on these gangs. And whether we like a particular brand of religion or not, you know, it does have an effect of helping people.
 
 [02:05:59] Art Bell:  
-Sure, it does, but but you can't mandate that. No,
+Sure, it does, but-
+
+[02:06:00] Caller 23 (Dave):  
+You know-
+
+[02:06:01] Art Bell:  
+But- but you can't mandate that.
 
 [02:06:04] Caller 23 (Dave):  
-But we could put prayer back in the schools. I mean, we put condoms in the schools. I don't really see. I don't go to church myself, so and I do believe in God, but I don't believe in some of this far out religion. You know, some of the. But what I'm saying is, I don't really see that prayer hurts. I mean, you know, we've got guns in schools and condoms. Why can't we have
+No, but we could put prayer back in the schools. I mean, we put condoms in the schools. I, you know-
+
+[02:06:10] Art Bell:  
+It's true.
+
+[02:06:10] Caller 23 (Dave):  
+I don't really see- I don't go to church myself, so and I do believe in God, but I don't believe in some of this far out religion. You know, some of the. But what I'm saying is, I don't really see that prayer hurts. I mean, you know, we've got-
+
+[02:06:21] Art Bell:  
+No!
+
+[02:06:22] Caller 23 (Dave):  
+Guns in schools and condoms. Why can't we have-
 
 [02:06:23] Art Bell:  
 Prayer?
 
 [02:06:24] Caller 23 (Dave):  
-The Bible, yeah.
+The Bible, yeah. You know what I mean?
 
 [02:06:25] Art Bell:  
-No, it's a good argument. It's a good argument. I...
+No, it's a- it's a- it's a good argument. It's a good argument.
+
+[02:06:29] Caller 23 (Dave):  
+Right. And-
+
+[02:06:29] Art Bell:  
+I- I-
 
 [02:06:30] Caller 23 (Dave):  
-I'm sorry, sir.
+I'm sorry, sir?
 
 [02:06:31] Art Bell:  
 No, we've got a little delay here. Go ahead.

@@ -3188,13 +3188,19 @@ Yeah, because he knows all about Clinton.
 He'd, he'd definitely run a hell of a campaign against Clinton. No question about that.
 
 [03:12:49] Caller 52:  
-I call him Clint Kid.
+I call him Clinkhead. Isn't that awful?
 
-[03:12:51] Art Bell:  
-Isn't that awful? Well, yeah, it is sort of. We should have.
+[03:12:53] Art Bell:  
+Well, yeah, it is, sort of. We- we should have-
+
+[03:12:56] Caller 52:  
+I'm naughty.
+
+[03:12:57] Art Bell:  
+We-
 
 [03:12:58] Caller 52:  
-Well, I have my the excuse I have is early in the morning. I'm half asleep.
+Well, I have my- the excuse I have, it's early in the morning. I'm half asleep.
 
 [03:13:02] Art Bell:  
 Yeah, I think Rush would be an effective candidate.

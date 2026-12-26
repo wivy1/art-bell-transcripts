@@ -2047,16 +2047,22 @@ Well, I think if we get a signal, it probably will have a message on it. Now, mi
 Well, all right, but even when you consider the carrier, as I recall, the first contact in the movie Contact, it was pulsing prime numbers. Would that be a reasonable a mathematical communication that could be done with the carrier itself?
 
 [02:44:39] Seth Shostak:  
-Well, you could do that. That's sort of like Morse code. You know, any ham knows that you can take a carrier, you know, just essentially a pure tone, and just turn it on and off with your hand there and make Morse code. And if they were doing that, you might pick up some of that. They'd have to have a really slow fist. They'd have to be sending the those characters really slowly for.
+Well, you could do that. That's sort of like Morse code. You know, any ham knows that you can take a carrier, you know, just essentially a pure tone, and just turn it on and off with your hand there and make Morse code. And if they were doing that, you might pick up some of that. They'd have to have a really slow fist. They'd have to be sending the- those characters really slowly for-
 
 [02:44:59] Art Bell:  
 Yeah, but the likelihood that the equivalent of Morse would have invented something like that elsewhere is very slim. But but prime numbers are prime numbers, and
 
 [02:45:11] Seth Shostak:  
-They might do that. They might do that. It's hardly necessary, though. I mean, just that narrow carrier automatically tells you that it's somebody with a transmitter, so they don't need to send prime numbers. That's you know not necessary. We would recognize right away.
+They might do that. They might do that. It's hardly necessary, though. I mean, just that narrow carrier automatically tells you that it's somebody with a transmitter, so they don't need to send prime numbers. That's you know not necessary. We would recognize right away-
 
 [02:45:23] Art Bell:  
-Any any kind of carrier would be enough. Yep. Okay. Wildcard line, you're on the air with Dr. Seth Shostak. Hello.
+Any- any kind of carrier would be enough.
+
+[02:45:27] Seth Shostak:  
+Yep.
+
+[02:45:27] Art Bell:  
+Okay. Wildcard line, you're on the air with Dr. Seth Shostak. Hello.
 
 [02:45:32] Caller 14:  
 Hello.

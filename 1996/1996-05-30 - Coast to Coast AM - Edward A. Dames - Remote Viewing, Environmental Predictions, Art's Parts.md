@@ -824,10 +824,28 @@ Let me turn. Do you think it's possible that the debris that you've got is not n
 Yeah. You know how how am I going to answer this? I don't know what I've got. It seems anomalous, very anomalous at this point. But I don't know where it's from. I have no idea. I'm going by the letter. I presume the man is telling me the story. His grandfather told him that it came from the Roswell team. And until I know otherwise, I will continue to think that may be so. But another dimension. Sure, it could be another dimension.
 
 [01:39:24] Caller 10:  
-Well, it seems to me that it doesn't matter what you get from any part of the universe, the galaxy, that it's going to weigh the same. And
+Well, it seems to me that it doesn't matter what you get from any part of the universe, the galaxy, that it's going to weigh the same. And-
 
 [01:39:33] Art Bell:  
-Not necessarily weigh the same. Well, but but the elements the elements certainly are going to be similar. If the Big Bang is the way it all began, then elements are going to be similar throughout. Yes. So, so could it be from another dimension? Yeah, sure. Thanks for the call, sir. I don't know. How do you answer a question like that? You can't. I can't. I wouldn't even endeavor to do so. Look, I report to you as they come along as they occur, and that's all I can do. But I'm not going to make guesses that I'm not qualified to make. I'm barely even qualified to have this material. I'm not even very confident that that I should. You know, I'm not comfortable having it. I guess I had to put it that way. You have no idea. This is not the most comfortable thing in the world. Period. Not at all. On the first-time caller line, you're on the air.
+Not necessarily weigh the same.
+
+[01:39:35] Caller 10:  
+Well, the volume-
+
+[01:39:36] Art Bell:  
+But- but- but the elements, the elements certainly are going to be similar. If the Big Bang is the way it all began-
+
+[01:39:42] Caller 10:  
+Yes.
+
+[01:39:42] Art Bell:  
+Then elements are going to be similar throughout. Yes.
+
+[01:39:46] Caller 10:  
+Well-
+
+[01:39:46] Art Bell:  
+So, so could it be from another dimension? Yeah, sure. I- thanks for the call, sir. I don't know. How do you answer a question like that? You can't. I can't. I wouldn't even endeavor to do so. Look, I report to you as they come along as they occur, and that's all I can do. But I'm not going to make guesses that I'm not qualified to make. I'm barely even qualified to have this material. I'm not even very confident that that I should. You know, I'm not comfortable having it. I guess I had to put it that way. You have no idea. This is not the most comfortable thing in the world. Period. Not at all. On the first-time caller line, you're on the air.
 
 [01:40:46] Caller 11:  
 Hi, I'm in Perris, California.

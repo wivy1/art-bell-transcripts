@@ -425,10 +425,10 @@ Oh yes.
 I mean, the prevalence in our subconscious and our conscious mind is. I mean, our conscious mind now is so overwhelming. It's because we are becoming an enlightened population of beings, if you will. Where we're moving towards a greater awareness of our role in the universe.
 
 [00:29:12] Art Bell:  
-So you're pretty sure we are evolving and not...
+So you're pretty sure we are evolving and not devolving?
 
 [00:29:15] Joy Gilbert:  
-The, the illusion that things are being you know destroyed is is fabulous. I mean, any time you take a seed in the ground and you plant it, the seed has to die in order for the plant to emerge out from the ground into the sun.
+Absolutely. The- the illusion that things are being, you know, destroyed is- is fabulous. I mean, any time you take a seed in the ground and you plant it, the seed has to die in order for the plant to emerge out from the ground into the sun.
 
 [00:29:31] Art Bell:  
 That's true.

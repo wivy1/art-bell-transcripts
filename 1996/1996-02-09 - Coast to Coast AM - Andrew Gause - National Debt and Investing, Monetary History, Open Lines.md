@@ -1013,19 +1013,31 @@ Yeah, it's the annual interest payment that's going to tell the whole story. You
 So, when you factor in all the smoke and mirrors and all the trust funds they can dip into and the manipulations and everything they can do, it's still going to come apart in that time span.
 
 [01:06:13] Andrew Gause:  
-That's right. They've just about run out of tricks, as as Secretary Rubin, honorable Secretary Rubin, pointed out. He's used every financial trick that he has. He's taken all the money that he can take, and he only has one or two options left. So he, the Secretary of the Treasury, has admitted that under current circumstances, he cannot go past February 29th. Now, you know what else do they need to tell you, folks? When the Secretary of the Treasury tells you he's already spent every dime in the Treasury, taken every bond that he can take, taken every dollar and every trust fund and replaced it with a bond, he's done everything he can do. Now we're either going to raise the debt ceiling, create more money, or we're going to default on our debt. My bet is they're going to raise the debt ceiling, create the additional money. Inflation is the answer. I'm not one of those who sees a complete financial collapse, although there is that possibility. What I see instead is a steady hyperinflation over the next seven years. So we'll all be talking about $2 candy bars and $3 gas and $100,000 cars, like it was you know nothing. Just like we talk about billions now, you know billions.
+That's right. They've just about run out of tricks, as as Secretary Rubin, honorable Secretary Rubin, pointed out. He's used every financial trick that he has. He's taken all the money that he can take, and he only has one or two options left. So he, the Secretary of the Treasury, has admitted that under current circumstances, he cannot go past February 29th. Now, you know what else do they need to tell you, folks? When the Secretary of the Treasury tells you he's already spent every dime in the Treasury, taken every bond that he can take, taken every dollar and every trust fund and replaced it with a bond, he's done everything he can do. Now we're either going to raise the debt ceiling, create more money, or we're going to default on our debt. My bet is they're going to raise the debt ceiling, create the additional money. Inflation is the answer. I'm not one of those who sees a complete financial collapse, although there is that possibility. What I see instead is a steady hyperinflation over the next seven years. So we'll all be talking about $2 candy bars and $3 gas and $100,000 cars, like it was you know nothing. Just like we talk about billions now. You know, billions, billions.
 
 [01:07:22] Art Bell:  
-The the days of Germany, exactly revisited,
+The- the days of Germany-
+
+[01:07:24] Andrew Gause:  
+Exactly.
+
+[01:07:24] Art Bell:  
+Revisited.
 
 [01:07:25] Andrew Gause:  
-Right?
+Right.
 
 [01:07:25] Art Bell:  
 Wheelbarrow money.
 
 [01:07:26] Andrew Gause:  
-Yeah. Before you see a collapse, you will see inflation. That's the thing I think most economists missed: Ravi Batra, Howard Ruff, and others, is that you must have an inflationary cycle before a collapse. All of those writers predicted inflation in the early '80s. They never expected that the government of the United States would allow us to go this far before inflating the currency.
+Yeah. Before you see a collapse, you will see inflation. That's the thing I think most economists missed: Ravi Batra, Howard Ruff, and others, is that you must have an inflationary cycle before a collapse.
+
+[01:07:38] Art Bell:  
+Mm-hmm.
+
+[01:07:38] Andrew Gause:  
+All of those writers predicted inflation in the early '80s. They never expected that the government of the United States would allow us to go this far before inflating the currency.
 
 [01:07:48] Art Bell:  
 All right, west of the Rockies, you're on the air with Andrew Gause. Hi.

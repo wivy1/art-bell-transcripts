@@ -1363,13 +1363,19 @@ And the numbers were slightly different, but it still showed that there was one 
 Do you remember? Do you remember the percentage?
 
 [02:27:18] David Jacobs:  
-Well, Budd and I, we did not ask the question, "Have you ever been abducted?" Because that question people will say no to automatically. Because what they've done is they've taken odd things that have happened in their lives and they've slotted them into seeing religious figures or traveling on the astral plane.
+Well, Budd and I, we did not ask the question, "Have you ever been abducted?" Because that question people will say no to automatically. Because what they've done is they've taken odd things that have happened in their lives and they've slotted them into seeing religious figures or traveling on the astral plane and stuff like that.
 
 [02:27:35] Art Bell:  
 Oh yes, yes, yes, sure.
 
 [02:27:37] David Jacobs:  
-So, but we know that people who are not abductees say no to these questions in very high frequency, and people who are say yes a lot. So we were able to extrapolate that that you know a fairly high percentage of the people out there, maybe 6, 7%, maybe even more, were saying yes to these. But but we cooked the figures to get them down to 2% because we figured that politically going going forward in the media,
+So, but we know that people who are not abductees say no to these questions in very high frequency, and people who are say yes a lot. So we were able to extrapolate that that you know a fairly high percentage of the people out there, maybe 6, 7%, maybe even more, were saying yes to these. But-
+
+[02:27:53] Art Bell:  
+Huh.
+
+[02:27:53] David Jacobs:  
+But we cooked the figures to get them down to 2% because we figured that politically going going forward in the media,
 
 [02:27:59] Art Bell:  
 You're kidding.
@@ -1378,10 +1384,16 @@ You're kidding.
 With 5 or 6% was just was crazy.
 
 [02:28:02] Art Bell:  
-You're kidding. You actually had to cook the figures the other way because they were much higher than you thought.
+You're kidding. You actually had to cook the figures the other way because they were much higher than you thought?
 
 [02:28:08] David Jacobs:  
-That is exactly right. I actually I talked a little bit about this in *The Threat* where where we we decide we we broke the poll in half. We decided we were only going to accept yes answers to what we call higher indicator questions, which were sort of higher indicator but not quite. And then we refused to accept any people who had answered less than four or all five of the questions positively, and you could have answered eight out of the ten questions positively in that poll and not made it to the final statistics.
+That is exactly right.
+
+[02:28:08] Art Bell:  
+That's incredible!
+
+[02:28:09] David Jacobs:  
+I actually- I talked a little bit about this in *The Threat* where where we we decide we we broke the poll in half. We decided we were only going to accept yes answers to what we call higher indicator questions, which were sort of higher indicator but not quite. And then we refused to accept any people who had answered less than four or all five of the questions positively, and you could have answered eight out of the ten questions positively in that poll and not made it to the final statistics.
 
 [02:28:40] Art Bell:  
 Doctor, our time is up. Your book, *UFOs and Abductions: Challenging the Borders of Knowledge*, sounds like some book that somebody had to run right out and get if they want to know more about what we've been talking about. I thank you for being here.

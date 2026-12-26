@@ -1260,19 +1260,25 @@ Hi, this is Chris from Chicago.
 Yes, Chris.
 
 [01:09:00] Caller 3 (Chris):  
-And one of the things I first wanted to comment was about the Philadelphia Experiment, and actually they weren't trying to make a ship invisible or disappear or teleport or anything. It started out first as electronic camouflage or projectile or you know deflecting incoming firepower projectiles, sort of like the deflectors on Star Trek, the reflector shields, that sort of thing.
+And one of the things I first wanted to comment was about the Philadelphia Experiment, and actually they weren't trying to make a ship invisible or disappear or teleport or anything. It started out first as electronic camouflage or projectile or you know deflecting incoming firepower projectiles, sort of like the deflectors on Star Trek, the reflector shields-
 
 [01:09:31] Art Bell:  
 Yeah.
 
+[01:09:31] Caller 3 (Chris):  
+That sort of thing.
+
+[01:09:32] Art Bell:  
+Yeah.
+
 [01:09:33] Caller 3 (Chris):  
-Yeah. And if you were to read the book, the Philadelphia Experiment by Let's see, William Moore and I forget the other guy's name right now, but anyway, it's out currently in paperback. It has been for a few years, and they go into some detail about this. I, for one, when I first heard of it, thought it was you know so much science fiction. It was a few lines in a book by Vincent H. Gaddis back in the the '60s, and I thought you know. No,
+And if you were to read the book, The Philadelphia Experiment by- let's see, William Moore and I forget the other guy's name right now, but anyway, it's out currently in paperback. It has been for a few years, and they go into some detail about this. I, for one, when I first heard of it, thought it was, you know, so- so much science fiction. It was a few lines in a book by Vincent H. Gaddis back in the- the '60s, and I thought, you know, it was a bunch of nonsense.
 
 [01:10:12] Art Bell:  
-No, no. I, you know, I've vacillated back and forth too about the Philadelphia Experiment. However, I've had too many people describe the essence of what the Philadelphia Experiment was, beginning with Al Bielek, and winding through people who describe different propulsion. propulsion machines, and then people who, like yourself, Doctor Bell, who talk about time shifting, or time travel, or whatever you want to call it,
+No, no, no. I, you know, I've vacillated back and forth too about the Philadelphia Experiment. However, I've had too many people describe the essence of what the Philadelphia Experiment was, beginning with Al Bielek, and winding through people who describe different propulsion machines, and then people who, like yourself, Doctor Bell, who talk about time shifting, or time travel, or whatever you want to call it-
 
-[01:10:41] Caller 3 (Chris):  
-Right?
+[01:10:41] Fred Bell:  
+Right.
 
 [01:10:41] Art Bell:  
 Using almost identical technologies, and so I've got this feeling there's something to it, and I personally would be inclined to experiment with it myself if I weren't doing what I'm doing, and I might be inclined to do it anyway. But it's probably very dangerous. West of the Rockies, you're on the air with Doctor Bell. Hello.
@@ -1281,10 +1287,10 @@ Using almost identical technologies, and so I've got this feeling there's someth
 Thank you, Art and Doctor Bell. Nice to meet you.
 
 [01:11:10] Fred Bell:  
-Hi.
+Hi, how you doing?
 
 [01:11:11] Caller 4:  
-How you doing? My question I have is directly orientated towards the Great Pyramid on the Giza Plateau.
+My- question I have is directly orientated towards the Great Pyramid on the Giza Plateau.
 
 [01:11:20] Art Bell:  
 All right,

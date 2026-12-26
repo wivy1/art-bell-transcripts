@@ -89,7 +89,7 @@ What did the senator who owned this cow? What did he say?
 He didn't really actually wanted to to us to you know investigate more with details. But what happened is that the mayor of that of that town of Aguas Buenas, he actually wanted to and make a big investigation. He wanted the senate to start putting pressure that the government should start investigating more details of all these kinds of animals that been attacked.
 
 [00:14:58] Linda Moulton Howe (recording):  
-If I understand correctly, it has cattle, horses, chickens. Is the the mark these two puncture holes in the side of the neck? Has that been reported in every case?
+If I understand correctly, it has affected cats, goats, sheep, cattle, horses, chickens. Is the- this mark, these two puncture holes in the side of the neck, has that been reported in every case?
 
 [00:15:14] Eddie Deese Conde (recording):  
 Everything that has been reported to the police, it's been exactly the same way. Everybody's been attacked the same way. I mean, and that they've been attacked by sort of an animal that nobody knows. That's the only thing that we have up to now.

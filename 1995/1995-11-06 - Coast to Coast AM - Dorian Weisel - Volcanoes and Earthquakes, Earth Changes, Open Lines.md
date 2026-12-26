@@ -2064,25 +2064,46 @@ Really good.
 No, where?
 
 [02:29:11] Caller 20:  
-Oh, where am I? Peoria, Illinois.
+Oh, where am I?
+
+[02:29:11] Art Bell:  
+Yeah.
+
+[02:29:11] Caller 20:  
+Peoria, Illinois.
 
 [02:29:12] Art Bell:  
-Oh, all right. We're glad you're really good.
+Oh, all right.
+
+[02:29:13] Dorian Weisel:  
+We're glad you're really good.
 
 [02:29:15] Caller 20:  
 The- the movie is Dr. Strangelove,
 
 [02:29:18] Art Bell:  
-Or
+Right.
 
 [02:29:18] Caller 20:  
-How I Learned to Love the Bomb.
+Or How I Learned to Love the Bomb.
 
 [02:29:20] Art Bell:  
-That's right. That's right, and that's how I'm thinking of Dorian.
+That's right. That's right-
+
+[02:29:21] Caller 20:  
+And-
+
+[02:29:21] Art Bell:  
+And that's how I'm thinking of Dorian.
 
 [02:29:23] Caller 20:  
-About first of all, one big thing. A lot of people. I mean, when you stop and think of the changes that you guys are talking about, and I really believe that it's going to happen. It's one thing for it to happen over the course of a year. It's quite another thing for a lot of people get terrified at the aspect of it happening all in one day, especially people who live on the New Madrid fault.
+About- first of all, one big thing. A lot of people. I mean, when you stop and think of the changes that you guys are talking about, and I really believe that it's going to happen. It's one thing for it to happen over the course of a year. It's quite another thing for a lot of people get terrified at the aspect of it happening all in one day-
+
+[02:29:41] Art Bell:  
+Mm.
+
+[02:29:41] Caller 20:  
+Especially people who live on the New Madrid fault.
 
 [02:29:45] Dorian Weisel:  
 Well, they've got a pretty good history of having pretty catastrophic stuff happening in one day.

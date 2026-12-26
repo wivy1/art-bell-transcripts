@@ -2477,31 +2477,61 @@ So they timed the attack on Iraq.
 Oh no, I'm not saying that. I wouldn't.
 
 [02:54:54] Art Bell:  
-Well, why not? I mean, take it a step further. They timed the attack on Iraq so that CBS would have to break in and interrupt the Morris story, saving the president.
+Well, why not? I mean, take it a step further. They timed the attack on Iraq so that CBS would have to break in and interrupt the Morris story-
+
+[02:55:05] Caller 30 (Charlie):  
+Oh, no. I think the local-
+
+[02:55:05] Art Bell:  
+Saving the president.
 
 [02:55:07] Caller 30 (Charlie):  
-I think the local affiliates did that. Oh,
+I think the local affiliates did that.
 
 [02:55:10] Art Bell:  
-I couldn't be mistaken. You are mistaken because it was CBS that broke in.
+Oh!
 
-[02:55:17] Caller 30 (Charlie):  
-Huh. Uh huh. Sure, but but it was a local affiliate.
+[02:55:11] Caller 30 (Charlie):  
+I could be mistaken.
+
+[02:55:11] Art Bell:  
+No, see, now you- you are mistaken because it was CBS that broke in.
+
+[02:55:16] Caller 30 (Charlie):  
+Uh-huh.
+
+[02:55:17] Art Bell:  
+Uh-huh.
+
+[02:55:18] Caller 30 (Charlie):  
+Sure, but- but it was a local affiliate-
 
 [02:55:21] Art Bell:  
-No, no, is it? No, it wasn't. I see
+No, no, is it?
+
+[02:55:21] Caller 30 (Charlie):  
+That didn't want it aired.
+
+[02:55:22] Art Bell:  
+No, it was- no.
 
 [02:55:23] Caller 30 (Charlie):  
-That here.
+I see that here.
 
 [02:55:24] Art Bell:  
 It was CBS, sir. In fact, the caller said that it was CBS that broke in.
 
 [02:55:30] Caller 30 (Charlie):  
-Yeah, but it was a local affiliate that did that. You don't understand what I'm. I'm trying.
+Yeah, but it was a local affiliate that did that. You don't understand what I'm- I'm trying to say to you.
 
 [02:55:35] Art Bell:  
-I do, but according to the caller, now I'm not in L.A. I didn't see it, but according to the caller, he said the network broke in.
+I do, but-
+
+[02:55:36] Caller 30 (Charlie):  
+I- I-
+
+[02:55:37] Art Bell:  
+According to the caller, now I'm not in L.A. I didn't see it, but according to the caller, he said the network broke in.
 
 [02:55:42] Caller 30 (Charlie):  
 Right, and it was a local affiliate because I see that here on local television, for instance, where we live.
