@@ -2192,7 +2192,7 @@ Yes, sir. And I'll tell you one other thing. I was watching. I just flipped into
 Oh, did they?
 
 [03:10:55] Caller 19 (Jim):  
-They sure did. And they were talking about asteroids that had a possibility. There was this one they called X something. I don't remember what it was. They said if it ever developed a wobble, that it would strike the Earth. And they were talking about a meteor shower that we were supposed to be getting in the year two thousand.
+They sure did. And they were talking about asteroids that had a possibility. There was this one they called X something. I don't remember what it was. They said if it ever developed a wobble, that it would strike the Earth. And they were talking about a meteor shower that we were supposed to be getting in the year 2000.
 
 [03:11:10] Art Bell:  
 Yes.

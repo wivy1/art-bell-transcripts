@@ -146,7 +146,7 @@ I wish I could give a definitive bottom line answer.
 Since you can't, best guess.
 
 [00:24:06] Linda Moulton Howe:  
-Well, it's as complex as they are, and by that I mean we know that there are the common links of this strange, mysterious lights to them, and they have been there and seen and videotaped over formations since the formations began being reported intensively in the modern age, like around 1990, and we're at 2003, and many people have wondered if they had something to do with the geopolitical situation, the environment situation, something having to do with the dynamics between humans on the Earth, and that really, I guess, jumped out at me when I saw the extraordinary aerial photograph taken of this most recent Belgium formation that looks so identical, really, to the Gog Magog Hills Angel of July twenty fifth, two thousand and one, three years ago, and that was in Cambridge. This new one in Belgium is near a place called Gingelom, and it is in a place where they've never had any formations ever before. This is absolutely brand new.
+Well, it's as complex as they are, and by that I mean we know that there are the common links of this strange, mysterious lights to them, and they have been there and seen and videotaped over formations since the formations began being reported intensively in the modern age, like around 1990, and we're at 2003, and many people have wondered if they had something to do with the geopolitical situation, the environment situation, something having to do with the dynamics between humans on the Earth, and that really, I guess, jumped out at me when I saw the extraordinary aerial photograph taken of this most recent Belgium formation that looks so identical, really, to the Gog Magog Hills Angel of July 25th, 2001, three years ago, and that was in Cambridge. This new one in Belgium is near a place called Gingelom, and it is in a place where they've never had any formations ever before. This is absolutely brand new.
 
 [00:25:22] Art Bell:  
 Have you ever considered the power of consciousness?
@@ -164,7 +164,7 @@ Well, and when it comes to Gog Magog, when you go back, whether you're dealing w
 That's the cradle of humanity. So where it began, so shall it end.
 
 [00:26:51] Linda Moulton Howe:  
-Right, but Gog and Magog specifically linked to war, and July twenty fifth, two thousand and one, was about five or six weeks before September 11th, and after September 11th, the world changed forevermore. And it is eerie to me that now, in what would be on June 15th, that this beautiful formation-it is extraordinarily beautiful-but it is also linked to the words Gog Magog, and that formation came before that one terrible event. Could this be anticipating yet another world event? And these are the kinds of thoughts and conversations that many of us have who have tried to answer that question you were just raising. What could these symbols mean? I think there's also the issue of mathematical relationships. Most of the geometry people, including now deceased Gerald Hawkins, God rest his soul, a brilliant man, astronomer and mathematician who gave some wonderful insights into the geometries of the crop formations, and concluded that based on the geometries alone that he was studying as a mathematician, that he was encountering an intellectual profile. Those were the words he used. That was beyond normal human geometry understanding. In other words, it forced him to discover new theorems in geometry, and that does not still say what are these, but it leads us back to the issue of the small balls of light that Robbert van den Broeke, the young man in Holland, has said for the last five or six years that he thinks are angels. Then you are back to the question of what does that mean, and what would another dimension mean, and how could another dimension, another frequency, interact with the growing crops of this planet in this seasonal way, and to what end? If it is a mathematical language, does it have something to do with its vested interest in the planet, or is there or are there events upcoming in time that these crop formations may actually be trying to avert some kind of destructive future? There are many people who think that may be part of what's going on, even if we don't understand it. And I thought it would be interesting just to hear briefly from Andy Thomas, who edits Swirled News in England, has written the wonderful book *Vital Signs*, that's now out in the United States, and he has kind of an overview of the mysterious lights.
+Right, but Gog and Magog specifically linked to war, and July 25th, 2001, was about five or six weeks before September 11th, and after September 11th, the world changed forevermore. And it is eerie to me that now, in what would be on June 15th, that this beautiful formation-it is extraordinarily beautiful-but it is also linked to the words Gog Magog, and that formation came before that one terrible event. Could this be anticipating yet another world event? And these are the kinds of thoughts and conversations that many of us have who have tried to answer that question you were just raising. What could these symbols mean? I think there's also the issue of mathematical relationships. Most of the geometry people, including now deceased Gerald Hawkins, God rest his soul, a brilliant man, astronomer and mathematician who gave some wonderful insights into the geometries of the crop formations, and concluded that based on the geometries alone that he was studying as a mathematician, that he was encountering an intellectual profile. Those were the words he used. That was beyond normal human geometry understanding. In other words, it forced him to discover new theorems in geometry, and that does not still say what are these, but it leads us back to the issue of the small balls of light that Robbert van den Broeke, the young man in Holland, has said for the last five or six years that he thinks are angels. Then you are back to the question of what does that mean, and what would another dimension mean, and how could another dimension, another frequency, interact with the growing crops of this planet in this seasonal way, and to what end? If it is a mathematical language, does it have something to do with its vested interest in the planet, or is there or are there events upcoming in time that these crop formations may actually be trying to avert some kind of destructive future? There are many people who think that may be part of what's going on, even if we don't understand it. And I thought it would be interesting just to hear briefly from Andy Thomas, who edits Swirled News in England, has written the wonderful book *Vital Signs*, that's now out in the United States, and he has kind of an overview of the mysterious lights.
 
 [00:29:47] Art Bell:  
 Okay, good.
@@ -928,7 +928,7 @@ Well, they probably think that you know, whitewash it with it, calling it PK or 
 Or well, yeah, but PK is an entirely different thing. That's an effect of the mind or of some other unknown force on material objects. But it's not specific technology involved to either change the atomic structure of something or to levitate it to bring it to defy gravity and put it in the air.
 
 [01:15:27] John Hutchison:  
-No, if I had PK abilities like that, it'd be a walking disaster. That's for sure. But it was whitewashed like that one time. But basically, I learned in two thousand and one that was a TLC TV special as Nick Cook put on there that he interviewed senior members of Lockheed Martin Skunk Works.
+No, if I had PK abilities like that, it'd be a walking disaster. That's for sure. But it was whitewashed like that one time. But basically, I learned in 2001 that was a TLC TV special as Nick Cook put on there that he interviewed senior members of Lockheed Martin Skunk Works.
 
 [01:15:47] Art Bell:  
 Yes,
@@ -1816,10 +1816,10 @@ I know I have an article here about the the government raid.
 Yeah.
 
 [01:57:23] Art Bell:  
-Let's see, headline: John Hutchison raided at gunpoint by Canadian police. I have that whole story here. That occurred in March of two thousand, right?
+Let's see, headline: John Hutchison raided at gunpoint by Canadian police. I have that whole story here. That occurred in March of 2000, right?
 
 [01:57:31] John Hutchison:  
-Two thousand. Okay, about that. I then had some antique weapons here.
+2000. Okay, about that. I then had some antique weapons here.
 
 [01:57:35] Art Bell:  
 Saturday, March 18th.
@@ -1828,7 +1828,7 @@ Saturday, March 18th.
 That's right.
 
 [01:57:38] Art Bell:  
-Yeah. Two thousand.
+Yeah. 2000.
 
 [01:57:38] John Hutchison:  
 Yeah. Mark A. Solis there wrote that up. It was actually during a film crew. I actually was out here from Miramax Motion Pictures. Still, there's a lot of people who want to do my whole life story.

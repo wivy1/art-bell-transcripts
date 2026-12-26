@@ -649,7 +649,7 @@ Nothing. Then, of course, we try to go on your show to say, hey, somebody, look 
 Well, first of all, when was this?
 
 [00:34:51] Caller 6 (Wayne):  
-It was November seventh, Saturday night.
+It was November 7th, Saturday night.
 
 [00:34:53] Art Bell:  
 Okay. Well, that's you know like long time ago now.
@@ -3865,7 +3865,7 @@ But you might be interested to know about what happened tonight before I called 
 Why?
 
 [02:45:30] Caller 32 (Steve):  
-Because, I'm not supposed to be heard by a great number of people until January the first.
+Because, I'm not supposed to be heard by a great number of people until January the 1st.
 
 [02:45:38] Art Bell:  
 Boy, do I have some disappointing. Well, I'm not even going to tell you.
@@ -4513,7 +4513,7 @@ Well, I recorded that original incident and I played it many times, searching fo
 So have I.
 
 [03:05:57] Caller 40:  
-And when he called in, he couldn't hide the fact that his vocal tones were there. Real quickly, we got a couple more things we'd like to share with you regarding that that flying object that the person saw. I think it was November seventh. Yeah. My wife and I, and two other witnesses at a bus stop, observed it the previous Wednesday to that day. It appeared as a crescent Venus, some twenty odd, thirty odd degrees away from the sun, about quarter of the size of a full moon. However, it could not have been Venus for it was on the wrong side of the sun. And finally, here's the lovely Martha with a question for you.
+And when he called in, he couldn't hide the fact that his vocal tones were there. Real quickly, we got a couple more things we'd like to share with you regarding that that flying object that the person saw. I think it was November 7th. Yeah. My wife and I, and two other witnesses at a bus stop, observed it the previous Wednesday to that day. It appeared as a crescent Venus, some twenty odd, thirty odd degrees away from the sun, about quarter of the size of a full moon. However, it could not have been Venus for it was on the wrong side of the sun. And finally, here's the lovely Martha with a question for you.
 
 [03:06:41] Art Bell:  
 The lovely Martha.

@@ -1810,7 +1810,7 @@ Hi, Wayne. Ken here, up in Seattle.
 Hi, Ken.
 
 [01:44:54] Caller 14 (Ken):  
-You probably recall I had the longest article CQ hundred in the August fifty six QST on forwards and antennas. I've had about thirty or forty since, and then about forty in other magazines, guns, and whatever. Anyhow, good to hear you again. And in regard to the, the current technique you was describing with batteries, you're probably familiar with the Rife machine, also, which is AC.
+You probably recall I had the longest article CQ hundred in the August '56 QST on forwards and antennas. I've had about thirty or forty since, and then about forty in other magazines, guns, and whatever. Anyhow, good to hear you again. And in regard to the, the current technique you was describing with batteries, you're probably familiar with the Rife machine, also, which is AC.
 
 [01:45:19] Wayne Green:  
 Well, one of the books that I recommend is called A Cure for All Cancers, and it has to do with the life of Royal Raymond Rife, which everybody really ought to read and find out that this fellow discovered what caused cancer and had a cure for it, and as a result they threw him in prison and destroyed all of his super microscopes.

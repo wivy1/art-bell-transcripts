@@ -1307,7 +1307,7 @@ Yeah, fair enough, but I mean, you know, a lot would have changed if your body h
 Yeah, I mean, that's well, that's the thing from my point of view. It only took a couple seconds.
 
 [01:21:59] Art Bell:  
-When okay, so when did you first learn? Oh my God, it's the year two thousand.
+When okay, so when did you first learn? Oh my God, it's the year 2000.
 
 [01:22:07] Michael Marcum:  
 At the homeless shelter. Long story short, I ended up. There, I mentioned we got to the homeless shelter in downtown Cincinnati.

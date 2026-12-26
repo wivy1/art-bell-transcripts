@@ -2756,7 +2756,7 @@ Okay, for Dr. Paglini. Yeah, my name is Judy. I've kind of had a bad run. And ju
 Well, first of all, how long has it been happening?
 
 [02:26:29] Caller 30 (Judy):  
-Since ninety six.
+Since '96.
 
 [02:26:32] Evelyn Paglini:  
 All right, that's too long. Normally, if you're in a negative cycle, a negative cycle will last a number of years, and usually no more than seven.

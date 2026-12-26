@@ -410,7 +410,7 @@ Yes, I do.
 Uh huh.
 
 [00:31:01] Caller 8 (Louis):  
-It has everything to do with the fact that you will not be smoking in two thousand eight.
+It has everything to do with the fact that you will not be smoking in 2008.
 
 [00:31:06] Art Bell:  
 Well, I hope you're right.

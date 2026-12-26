@@ -125,7 +125,7 @@ Yeah, as some people are trying to do by the point of the sword, it seems. But i
 Yeah, so it is written, right?
 
 [00:29:08] Caller 3:  
-Right, and I believe that the false Christ will appear in 2008 after a period of international chaos, followed in eleven eleven, which is not the day and the hour, but it's the month and the year, November two thousand eleven.
+Right, and I believe that the false Christ will appear in 2008 after a period of international chaos, followed in eleven eleven, which is not the day and the hour, but it's the month and the year, November 2011.
 
 [00:29:20] Art Bell:  
 So you don't know the exact time, but you think you've got the rough time nailed down, right?

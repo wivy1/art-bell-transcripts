@@ -287,7 +287,7 @@ Well, I had a lot of equipment running at that time, and I set the units on once
 Right.
 
 [00:14:21] John Hutchison:  
-So in this particular case, I had some friends there, a fellow from Germany actually holding the camera one time while I was doing this. Actually, the German government got involved in this stuff too. In eighty nine, ninety, and then I'd hold the camera. You keep an eye on the lab so you know spontaneous fires coming out of the walls or concrete, which is recorded. I know it sounds wild.
+So in this particular case, I had some friends there, a fellow from Germany actually holding the camera one time while I was doing this. Actually, the German government got involved in this stuff too. In '89, '90, and then I'd hold the camera. You keep an eye on the lab so you know spontaneous fires coming out of the walls or concrete, which is recorded. I know it sounds wild.
 
 [00:14:47] Art Bell:  
 No, no, no. With what's happening here, I would be very concerned about other things happening.

@@ -2781,7 +2781,7 @@ He sounds pretty credible, or he's just a damn good actor. But if he's listening
 Right.
 
 [03:11:29] Caller 30 (Robert):  
-This program could solve in a matter of seconds. It has progressed, and if this man, if he really has accomplished what he says, what he needs to do between now and the year two thousand, throughout, he's not going to get his answers in Utah, in Los Alamos, out of Dallas, Texas. IBM has their offices there, which in the building, which is high security, on each floor.
+This program could solve in a matter of seconds. It has progressed, and if this man, if he really has accomplished what he says, what he needs to do between now and the year 2000, throughout, he's not going to get his answers in Utah, in Los Alamos, out of Dallas, Texas. IBM has their offices there, which in the building, which is high security, on each floor.
 
 [03:11:53] Art Bell:  
 You know what I'm saying about IBM is correct.

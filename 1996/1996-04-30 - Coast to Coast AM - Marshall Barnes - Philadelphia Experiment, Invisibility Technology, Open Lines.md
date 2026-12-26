@@ -259,7 +259,7 @@ Yeah, which means the Office of Naval Research a lot. I mean, you know, I mean, 
 Okay, how do how do you know that? How do you know they had those people working on this?
 
 [00:26:45] Marshall Barnes:  
-Well, because for example, it's some people claim that there are records that show Einstein worked for them for the Navy, but I found in two separate articles from Time Magazine, one was July five, nineteen forty three, the other one was August, I believe, 9th, 1943, mentioning that Einstein was working for the Navy and he was working on quote mathematical problems unquote. Also, there's all kinds of records about John von Neumann's involvement with various branches of the military and intelligence community, both during World War II and after. So I mean, we know those guys are around. There's no question about that. So you know, when you talk about people of that caliber, I mean, it seems to me they would have been able to figure out at least how to get to the point where they could try to do that with a boat. Now there was problems that happened when they tried to do it because of the crew, but with in terms of the the you know the idea, the idea it worked. It just wasn't safe to do it around human beings.
+Well, because for example, it's some people claim that there are records that show Einstein worked for them for the Navy, but I found in two separate articles from Time Magazine, one was July 5, 1943, the other one was August, I believe, 9th, 1943, mentioning that Einstein was working for the Navy and he was working on quote mathematical problems unquote. Also, there's all kinds of records about John von Neumann's involvement with various branches of the military and intelligence community, both during World War II and after. So I mean, we know those guys are around. There's no question about that. So you know, when you talk about people of that caliber, I mean, it seems to me they would have been able to figure out at least how to get to the point where they could try to do that with a boat. Now there was problems that happened when they tried to do it because of the crew, but with in terms of the the you know the idea, the idea it worked. It just wasn't safe to do it around human beings.
 
 [00:27:41] Art Bell:  
 Do you know was it the Eldridge that was involved?
@@ -823,7 +823,7 @@ I was in the Navy for some time, and I had a lot of friends that were in the int
 When was this? When was this?
 
 [01:09:39] Caller 10 (Brian):  
-This was eighty-one through eighty-five.
+This was '81 through '85.
 
 [01:09:42] Marshall Barnes:  
 Now, see, that's that that is an outgrowth of what allegedly they were trying to do at the Philadelphia experiment in terms of the radar stuff, right? Because they were trying, they were going for both optical and radar visibility, and because radar was big in World War II, I mean that's when all the developments in radar really start to take off,
@@ -1993,7 +1993,7 @@ The Air Force finally admitted that they built a - it's called the Tacit Blue.
 What's that?
 
 [02:12:00] Caller 29 (Andreas):  
-It's an aircraft that was designed in eighty eight or built in eighty eight, and they finally just admitted that they built it.
+It's an aircraft that was designed in '88 or built in '88, and they finally just admitted that they built it.
 
 [02:12:09] Art Bell:  
 What was it?

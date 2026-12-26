@@ -556,7 +556,7 @@ And the other into a landmass, which will, whatever landmass it hits, essentiall
 Bring, bring so much devastation to the continent that it will that it in many places will be totally vacant of of life.
 
 [00:47:43] Art Bell:  
-Vacant of life. And you believe this is going to occur prior to the year two thousand, in other words, soon.
+Vacant of life. And you believe this is going to occur prior to the year 2000, in other words, soon.
 
 [00:47:52] Larry Wilson:  
 Yes. Not not you know I can't pinpoint time and location to a resolution that goes beyond what the Bible seems to indicate, but I believe that it's before we reach the seventh millennium, which occurs somewhere between 1998 and shortly thereafter. I can't. I don't know exactly where. But we are about to enter a new age.

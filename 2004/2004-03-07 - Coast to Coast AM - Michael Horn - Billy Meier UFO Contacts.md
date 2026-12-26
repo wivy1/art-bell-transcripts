@@ -633,7 +633,7 @@ In starting in 1956.
 1956\.
 
 [01:00:21] Michael Horn:  
-And this Meier was told that there was a connection between atomic bomb tests and the ozone damage. And he said that they told him that this would affected things like there would be magnetic disturbances, polar displacement, environmental damage to the ozone layer, and all of that. Now, this, as I say, this is 1956, but they start a series of official contacts with him in 1975, wherein the information is now to be published. So, in February 25th of 75, and again on September 16th, they gave him updated information on the connection of the A-bomb testing to the ozone damage. And what they said was there were what they called high frequency elementary radiation.
+And this Meier was told that there was a connection between atomic bomb tests and the ozone damage. And he said that they told him that this would affected things like there would be magnetic disturbances, polar displacement, environmental damage to the ozone layer, and all of that. Now, this, as I say, this is 1956, but they start a series of official contacts with him in 1975, wherein the information is now to be published. So, in February 25th of '75, and again on September 16th, they gave him updated information on the connection of the A-bomb testing to the ozone damage. And what they said was there were what they called high frequency elementary radiation.
 
 [01:01:13] Art Bell:  
 All right, let me stop you there. Yeah, yeah. Where in science do we now understand that there was a connection between the atomic testing and the ozone depletion?

@@ -962,7 +962,7 @@ Well, it's documented only in military circles, but they made public announcemen
 Sure, not where I am, and I watch very carefully. What can I refer to? The Washington Post. Do you know the date of the article? Do you know? Can you give me anything that my audience can refer to?
 
 [01:19:57] Joel Skousen:  
-Well, I heard it with my own ears. I heard the reports. I heard James Bell speaking on the radio. I heard the announcements on December 10th. Now that was National Public Radio. We'll have transcripts of what they reported on that day. I know that the Washington Times during that same week did minor reporting on it, and there have been several subsequent articles that have referred to the change in military doctrine. But December eighth through the tenth is when those announcements were the talk of the town in Washington.
+Well, I heard it with my own ears. I heard the reports. I heard James Bell speaking on the radio. I heard the announcements on December 10th. Now that was National Public Radio. We'll have transcripts of what they reported on that day. I know that the Washington Times during that same week did minor reporting on it, and there have been several subsequent articles that have referred to the change in military doctrine. But December 8th through the 10th is when those announcements were the talk of the town in Washington.
 
 [01:20:29] Art Bell:  
 Okay, all right. Wildcard line, you're on the air.

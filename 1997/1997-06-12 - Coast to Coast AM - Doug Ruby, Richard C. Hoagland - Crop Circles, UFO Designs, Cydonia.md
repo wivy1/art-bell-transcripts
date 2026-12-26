@@ -328,7 +328,7 @@ This is stunning. It’s stunning. I never, and I don't know why. When you look 
 Sure. Exactly. Once you get finished, and I'm not pushing the book here, but a lot of people I've talked to, a gal up in New Hampshire, I was doing a, she was interviewing me for a little thing in a magazine. She said, Doug, I just read the book, and did you see the crop circle on TV last night? And I said, Yeah. I said, since you've read the book, tell me, Eileen, do you know what it is? She says, I knew what it was immediately. She said, it's so easy once you see it. And there is a caution here. There are many, many different forms of information conveyed by each of these information. These folks are extremely intelligent. They are going to hit you on subconscious level. There is a sacredness about them that when you visit the crop circles that you will feel this energy. And
 
 [00:37:53] Art Bell:  
-Doug, how specific is the message that we're getting? Now you said of the early crop circles back in ninety, you were able to discern through the process you've described, and I'm afraid I'm going to have to make you describe it again after the next hour. Now, when I asked you about the crop circle that we've got up on the website, the brand new You said it's part of a propulsion system or a drive system.
+Doug, how specific is the message that we're getting? Now you said of the early crop circles back in '90, you were able to discern through the process you've described, and I'm afraid I'm going to have to make you describe it again after the next hour. Now, when I asked you about the crop circle that we've got up on the website, the brand new You said it's part of a propulsion system or a drive system.
 
 [00:38:23] Doug Ruby:  
 Sure. All they're showing you here is a specific harmonic, and this is very simple to understand. Geometry, sacred geometry, platonic geometry. This is not tough stuff, okay? If I understand it, it's not tough stuff. Geometry equals frequency equals energy, and you can put those in any order you want. They have shown us the geometry here. If we can convert that just by up by looking at this picture and setting up what I told you before, your magnets with your pan and running your frequency, what you think it is close to, that that iron dust in the pan, you will at some point match what you've got. Look at what you're looking at there. When you do, you have that frequency that you need for that portion of the power plant. And how do you know what portion of the power plant? Because this crop circle that you see right here, that was created within the last 24 hours,
@@ -628,7 +628,7 @@ These are of the early ones, yes,
 Yes, 1990, 1991.
 
 [01:16:38] Art Bell:  
-All right, there's a lot of water and crop circles under the bridge since ninety and ninety-one. So, if we were getting the early models of the ship in those years, what have we been getting since?
+All right, there's a lot of water and crop circles under the bridge since '90 and '91. So, if we were getting the early models of the ship in those years, what have we been getting since?
 
 [01:16:55] Doug Ruby:  
 There's been a smattering of a small smattering of formations that deal with biology, astronomy, our solar system, and somewhat a little bit with communication.
@@ -637,7 +637,7 @@ There's been a smattering of a small smattering of formations that deal with bio
 Communication.
 
 [01:17:12] Doug Ruby:  
-Aside from that, we're looking at the ship. We're looking at after. After ninety one and maybe a few in ninety two, the rest have all been basically addressing the ship. And by that, the large pictograms disappeared, and now we started to get just circular patterns, very complex. Or, in ninety six, these unbelievable gigantic formations, which deal with fractal geometry, as is what people are looking at them at, since the Julia set and the triple armed spiral. These things are gigantic in size.
+Aside from that, we're looking at the ship. We're looking at after. After ninety one and maybe a few in ninety two, the rest have all been basically addressing the ship. And by that, the large pictograms disappeared, and now we started to get just circular patterns, very complex. Or, in '96, these unbelievable gigantic formations, which deal with fractal geometry, as is what people are looking at them at, since the Julia set and the triple armed spiral. These things are gigantic in size.
 
 [01:17:54] Art Bell:  
 Yeah. Oh yes.

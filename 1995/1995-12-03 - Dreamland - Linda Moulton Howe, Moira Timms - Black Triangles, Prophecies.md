@@ -848,7 +848,7 @@ I'd like to add a little something to that. Thank you, caller.
 Sure.
 
 [01:23:20] Moira Timms:  
-I would just add, it is very clear that what was being prophesied, because they said it would happen within the lifetime of disciples, was the destruction of Jerusalem in seventy A.D. But because this is an archetypal prophecy, it is good for all time, for all people, and it repeats itself in different ways. So it wouldn't invalidate it in any way. The fact that something that was a fulfillment of that prophecy happened in seventy A.D. The same prophecy is still valid now, just on a larger scale, you see?
+I would just add, it is very clear that what was being prophesied, because they said it would happen within the lifetime of disciples, was the destruction of Jerusalem in 70 A.D. But because this is an archetypal prophecy, it is good for all time, for all people, and it repeats itself in different ways. So it wouldn't invalidate it in any way. The fact that something that was a fulfillment of that prophecy happened in 70 A.D. The same prophecy is still valid now, just on a larger scale, you see?
 
 [01:23:51] Art Bell:  
 Okay, Moira, what is your view, your personal take on Gordon Michael Scallion?

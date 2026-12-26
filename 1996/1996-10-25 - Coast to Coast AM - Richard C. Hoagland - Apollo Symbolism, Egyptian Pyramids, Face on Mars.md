@@ -908,7 +908,7 @@ This is this is democracy. This is what it's all about. This is how you really d
 All right.
 
 [01:12:09] Richard C. Hoagland:  
-That landing date, July twentieth, sixty nine, has bothered me for a long time.
+That landing date, July 20th, '69, has bothered me for a long time.
 
 [01:12:14] Art Bell:  
 Why?

@@ -1386,7 +1386,7 @@ And now I'm 28 years old, and I'm intelligent. I know for a fact that I've got a
 You're not the only one.
 
 [01:08:08] Caller 8:  
-Yeah. No, I'm from Suffolk County. I'm from Huntington, and I moved in. It was July of eighty one, of ninety one rather. July of ninety one, I moved from Suffolk County. I moved into Elmont in Nassau. That was where I had.
+Yeah. No, I'm from Suffolk County. I'm from Huntington, and I moved in. It was July of '81, of ninety one rather. July of '91, I moved from Suffolk County. I moved into Elmont in Nassau. That was where I had.
 
 [01:08:24] Preston Nichols:  
 We call Suffolk County and Nassau County.

@@ -5,7 +5,7 @@
 **Topics:** Nostradamus, Prophecies  
 
 [00:00:03] Art Bell:  
-Nostradamus: The Complete Prophecies, the first examination of all fourteen hundred and seventy-seven prophecies and prophetic letters of Nostradamus, and now, due to be released in May and June of ninety-seven, I already have my copy right here. The Millennium Book of Prophecy, and it examines not just Nostradamus, though it does that in detail, but Edgar Cayce and so many others-a sort of compilation of all of those who have seen. Here is John Hogue. John, welcome to the program.
+Nostradamus: The Complete Prophecies, the first examination of all fourteen hundred and seventy-seven prophecies and prophetic letters of Nostradamus, and now, due to be released in May and June of '97, I already have my copy right here. The Millennium Book of Prophecy, and it examines not just Nostradamus, though it does that in detail, but Edgar Cayce and so many others-a sort of compilation of all of those who have seen. Here is John Hogue. John, welcome to the program.
 
 [00:00:46] John Hogue:  
 It's great to be on, Art.
@@ -692,7 +692,7 @@ And I think I would stake my reputation as a scholar that it will not happen tha
 All right, east of the Rockies, you're on the air with John Hogue. Hi.
 
 [01:15:47] Caller 9:  
-Yes. Hi, John. Hi. Two questions for you. Question number one: I want to ask you a question about whether has to do with Nostradamus and or other prophets have they've talked about our first contact with extraterrestrial life? And let me relate that to something that will happen in 1997, and also relates to Richard C. Hoagland, who Art Bell has had on many times on the show. As you know, the Mars Global Surveyor will orbit Mars September 97, and starting about January 98, it will begin its mapping mission of Mars. What I want to ask you for question number one is in relation to Richard C. Hoagland's theories, which I feel does have some merit and may be true of the so-called face on Mars. Have there been any prophets who've said, in one form or another, that something like a spacecraft like coming up Mars, Global Surveyor, will or will not verify, test, you know, make a testable the theory that there is maybe in fact an artificial face on Mars?
+Yes. Hi, John. Hi. Two questions for you. Question number one: I want to ask you a question about whether has to do with Nostradamus and or other prophets have they've talked about our first contact with extraterrestrial life? And let me relate that to something that will happen in 1997, and also relates to Richard C. Hoagland, who Art Bell has had on many times on the show. As you know, the Mars Global Surveyor will orbit Mars September '97, and starting about January '98, it will begin its mapping mission of Mars. What I want to ask you for question number one is in relation to Richard C. Hoagland's theories, which I feel does have some merit and may be true of the so-called face on Mars. Have there been any prophets who've said, in one form or another, that something like a spacecraft like coming up Mars, Global Surveyor, will or will not verify, test, you know, make a testable the theory that there is maybe in fact an artificial face on Mars?
 
 [01:16:41] Art Bell:  
 All right, all right, sir. Where are you calling from?

@@ -1514,7 +1514,7 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 Yes, certainly is. Good morning, everybody. We've got the visuals up now to go with the discussion we're about to have. Let me tell you how to get to them. All right, you go to `artbell.com`, and when you get there, you go to program over on the left hand side. Simply go to tonight's guest info. Repeating tonight's guest info. There you will see the name Richard C. Hoagland. The first thing you'll see is images, Mars illustrations for tonight. Click on that. There are going to be nine illustrations there that we're going to be talking about. So if you start up to the web right now, you'll be able to follow along with us. Again, `artbell.com`. Go to program tonight's guest info, and right under the name Richard C. Hoagland, you'll see the images for tonight. Click on those and follow along with us. Richard C. will be right back. Stay right where you are.
 
 [01:21:26] Art Bell:  
-All right, back now to Richard C. Hoagland. Figure number one, the first figure is sort of an introductory photograph, I suppose. It's a photograph of Mars, and boy, is it a good photograph of Mars, Richard?
+All right, back now to Richard C. Hoagland. Figure number 1, the first figure is sort of an introductory photograph, I suppose. It's a photograph of Mars, and boy, is it a good photograph of Mars, Richard?
 
 [01:21:37] Art Bell:  
 That's really a pretty picture of Mars.

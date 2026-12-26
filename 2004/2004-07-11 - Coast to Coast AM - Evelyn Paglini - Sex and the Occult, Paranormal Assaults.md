@@ -543,7 +543,7 @@ Welcome back to the program.
 Thank you so much. It's always a pleasure to be with you.
 
 [00:49:27] Art Bell:  
-Listen, I want to thank you. Evelyn sent me for my fifty-ninth birthday, which occurred June seventeenth. This incredible, incredible globe! Oh, it's a globe! It's really awesome. It's a pretty good, giant-sized globe that's made entirely of gemstones. Oh my God! What an incredible piece, Evelyn! You should not have done it, but thank you.
+Listen, I want to thank you. Evelyn sent me for my fifty-ninth birthday, which occurred June 17th. This incredible, incredible globe! Oh, it's a globe! It's really awesome. It's a pretty good, giant-sized globe that's made entirely of gemstones. Oh my God! What an incredible piece, Evelyn! You should not have done it, but thank you.
 
 [00:49:49] Evelyn Paglini:  
 I'm glad I put a smile on your face.

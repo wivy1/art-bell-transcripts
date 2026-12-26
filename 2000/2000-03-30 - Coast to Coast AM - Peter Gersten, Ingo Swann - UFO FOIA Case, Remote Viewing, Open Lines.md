@@ -2750,7 +2750,7 @@ I'm absolutely addicted to your show. I could listen to three shows back to back
 I do. Yes, I do.
 
 [03:04:13] Caller 7:  
-Okay. Yeah, I've had many more sightings. There was one back. Oh, let's see, the fourth of August of ninety.
+Okay. Yeah, I've had many more sightings. There was one back. Oh, let's see, the 4th of August of '90.
 
 [03:04:22] Art Bell:  
 Do you know what, sir? I've got a fax from a driver like yourself who claims to have hit an alien?

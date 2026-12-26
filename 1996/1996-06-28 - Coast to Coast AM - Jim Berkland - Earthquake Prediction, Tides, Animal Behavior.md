@@ -452,7 +452,7 @@ Extremely high tide month.
 Right. Here's my question for you. I've been watching them. I get a fax report whenever an earthquake occurs, and there have been gigantic quakes, as you're pointing out, all around the Ring of Fire, very nearly, except the U.S. West Coast.
 
 [00:28:29] Jim Berkland:  
-Yes, the last really prominent one was that May 2nd, 5.5 up at Seattle, and my newsletter recipients got their newsletter on the first or second of May, and I had a dozen calls that night, saying thank you. I kept my kids from going to the the Kingdome. Thank you. I did work on the. You were talking about work working on maintenance of all of your equipment.
+Yes, the last really prominent one was that May 2nd, 5.5 up at Seattle, and my newsletter recipients got their newsletter on the 1st or 2nd of May, and I had a dozen calls that night, saying thank you. I kept my kids from going to the the Kingdome. Thank you. I did work on the. You were talking about work working on maintenance of all of your equipment.
 
 [00:28:56] Art Bell:  
 Yes.
@@ -482,7 +482,7 @@ Oh,
 Wow!
 
 [00:29:46] Jim Berkland:  
-Now I've hit the only two Seattle quakes of five magnitude since 1965. The one last January 28th of 95 and May 2nd of 96. And I both of those I predicted on their media just before the actual quakes.
+Now I've hit the only two Seattle quakes of five magnitude since 1965. The one last January 28th of '95 and May 2nd of '96. And I both of those I predicted on their media just before the actual quakes.
 
 [00:30:03] Art Bell:  
 I've got the Seattle story here. huh. Yeah. How do your contemporaries look at you when you do this sort of thing publicly? Is there a lot of scorn still, or are they beginning to pay you know some homage to you?
@@ -1080,7 +1080,7 @@ And in 1983 in July in that issue, they projected ahead to November of '87, 4 ye
 Right.
 
 [01:13:45] Jim Berkland:  
-I noticed that my pendulum-I have just a carpenter's plumb bob on about a five-foot catgut, right, hanging from the ceiling. It was swaying about two inches, and everybody was leaving around dusk. And I said, look at that-it was doing that same thing back in 1979 when they had the six and a half magnitude quake down at the in Brawley. And sure enough, it was the Superstition Hills fault that cut loose with a 6.3 near dusk, just as predicted by Dr. Knopoff and Steve Kilston, the astronomer, in their article. And the next morning, near dawn, as predicted by them, a 6.8 followed. So they got two quakes in November of 87, predicted four years in advance. And Steve Kilston, the astronomer, was elated. I've heard him speak. I sat in the audience and heard him talking about syzygies and perigees and perihelions and saying, "The U.S. Geological Survey won't return my calls."
+I noticed that my pendulum-I have just a carpenter's plumb bob on about a five-foot catgut, right, hanging from the ceiling. It was swaying about two inches, and everybody was leaving around dusk. And I said, look at that-it was doing that same thing back in 1979 when they had the six and a half magnitude quake down at the in Brawley. And sure enough, it was the Superstition Hills fault that cut loose with a 6.3 near dusk, just as predicted by Dr. Knopoff and Steve Kilston, the astronomer, in their article. And the next morning, near dawn, as predicted by them, a 6.8 followed. So they got two quakes in November of '87, predicted four years in advance. And Steve Kilston, the astronomer, was elated. I've heard him speak. I sat in the audience and heard him talking about syzygies and perigees and perihelions and saying, "The U.S. Geological Survey won't return my calls."
 
 [01:14:38] Art Bell:  
 Well,
@@ -2000,7 +2000,7 @@ Yeah,
 wouldn't you have to sit down and think pretty hard about it before you?
 
 [02:10:24] Jim Berkland:  
-Well, see, that's exactly what happened in the case of the Loma Prieta quake. Early on in January, I said that period of October fourteenth to twenty-first had an 85% chance of a three-point-five to five-point-five. And then, as all of the animals begin to disappear and the springs begin to change the temperature, and the deer were clustering around the homes and all these missing animals.
+Well, see, that's exactly what happened in the case of the Loma Prieta quake. Early on in January, I said that period of October 14th to 21st had an 85% chance of a three-point-five to five-point-five. And then, as all of the animals begin to disappear and the springs begin to change the temperature, and the deer were clustering around the homes and all these missing animals.
 
 [02:10:48] Art Bell:  
 Yes.

@@ -1063,7 +1063,7 @@ We had to do that one more time. That was such a production. Thank you all. Peop
 
 Now we are about to enter an area that is very sensitive indeed. We discussed Egypt and how sensitive that is, and the information that we are going to be releasing soon. And we're beginning to talk about something that is going to blow your mind. Richard is going to predict that Mars Pathfinder will be lost. He is going to predict the date it will be lost, and then the date it will be again found, and why. That's what's coming up. Stay right where you are.
 
-All right. Mars Pathfinder was launched December 4th. It is due to arrive in the vicinity of Mars July fourth of this year. July fourth, Independence Day. Interesting day, huh? Richard C. Hoagland is predicting Mars Pathfinder will mysteriously, or not so, disappear and then reappear. He's got his neck out a million miles. He has not yet given us the dates when this will occur. Everybody is always saying of prophets and other people I have on the show, "Damn it, give us something in the short term you think is going to happen." You know, pinning people down. Richard C. Hoagland is not a prophet. He is a scientist, and so he's basing this prediction not on something gleaned by Chen or some voice that came to him in the night, but by good hard science. Richard, when is Mars Pathfinder going to disappear?
+All right. Mars Pathfinder was launched December 4th. It is due to arrive in the vicinity of Mars July 4th of this year. July fourth, Independence Day. Interesting day, huh? Richard C. Hoagland is predicting Mars Pathfinder will mysteriously, or not so, disappear and then reappear. He's got his neck out a million miles. He has not yet given us the dates when this will occur. Everybody is always saying of prophets and other people I have on the show, "Damn it, give us something in the short term you think is going to happen." You know, pinning people down. Richard C. Hoagland is not a prophet. He is a scientist, and so he's basing this prediction not on something gleaned by Chen or some voice that came to him in the night, but by good hard science. Richard, when is Mars Pathfinder going to disappear?
 
 [01:34:22] Richard C. Hoagland:  
 Within the next two or three days.
@@ -1297,7 +1297,7 @@ And when they looked down, ostensibly, they claimed that there were too many roc
 Okay.
 
 [01:46:04] Richard C. Hoagland:  
-And they looked and they looked and they looked and they finally, after well, they were supposed to also land on July fourth. Did you know that?
+And they looked and they looked and they looked and they finally, after well, they were supposed to also land on July 4th. Did you know that?
 
 [01:46:11] Art Bell:  
 No.
@@ -1706,7 +1706,7 @@ And so you do believe that will occur?
 I'm looking at the data. I'm trying to organize this in a pattern that makes sense.
 
 [02:16:30] Art Bell:  
-All right, so this is the first moment that I've heard you hedge a little bit. Now let me go back and ask you a very hard question, Richard. You've got your neck out a million miles on this one. If a Pathfinder lands as programmed, July fourth, not July twentieth, and you are wrong, does that collapse the entire carefully constructed scenario that you've laid out so carefully for us?
+All right, so this is the first moment that I've heard you hedge a little bit. Now let me go back and ask you a very hard question, Richard. You've got your neck out a million miles on this one. If a Pathfinder lands as programmed, July 4th, not July 20th, and you are wrong, does that collapse the entire carefully constructed scenario that you've laid out so carefully for us?
 
 [02:17:05] Richard C. Hoagland:  
 Well, remember, we have two camps here. We have two forces at war for control. We have the suppression camp and the I'll call it the empowerment camp,

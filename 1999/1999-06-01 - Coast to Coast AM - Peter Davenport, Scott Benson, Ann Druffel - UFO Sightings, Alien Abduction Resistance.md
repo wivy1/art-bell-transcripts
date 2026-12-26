@@ -426,7 +426,7 @@ And if people want to see it with their own eyes, they can just type in crop cir
 Yeah, that's right. They'll get enough returns to stay busy for weeks.
 
 [00:30:51] Peter Davenport:  
-Yeah, that's right. There's a lot going on. With few minutes remaining here, I would like, if you would permit, I'd like to play another audio cut, just about 50 seconds long, because it forms an appeal or represents an appeal I would like to make to the ladies and gentlemen in Louisville, Kentucky, who may have been attending the Kentucky Derby on the first of May this year, because a gentleman allegedly has succeeded in getting something very interesting on videotape, and if there's anybody who just before the first of ten races in the Kentucky Derby, saw something unusual in the skies above Louisville, Kentucky, we'd certainly like to hear from them. Let me just go to this audio cut, and I'll share with our listeners, if I may, what came in to us, and let them judge for themselves whether there's any merit to this.
+Yeah, that's right. There's a lot going on. With few minutes remaining here, I would like, if you would permit, I'd like to play another audio cut, just about 50 seconds long, because it forms an appeal or represents an appeal I would like to make to the ladies and gentlemen in Louisville, Kentucky, who may have been attending the Kentucky Derby on the 1st of May this year, because a gentleman allegedly has succeeded in getting something very interesting on videotape, and if there's anybody who just before the first of ten races in the Kentucky Derby, saw something unusual in the skies above Louisville, Kentucky, we'd certainly like to hear from them. Let me just go to this audio cut, and I'll share with our listeners, if I may, what came in to us, and let them judge for themselves whether there's any merit to this.
 
 [00:31:47] Art Bell:  
 All right.
@@ -444,7 +444,7 @@ Oh, really?
 And when you frame-by-frame it, it takes- it cuts to and fro about 50 to 60 times. I mean it is moving faster than you can see.
 
 [00:32:34] Peter Davenport:  
-That occurred on the first of May, just about a month ago, and in a matter of days we may have that videotape in hand. I think we'd like to share it with you for your website if it turns out to be anything interesting.
+That occurred on the 1st of May, just about a month ago, and in a matter of days we may have that videotape in hand. I think we'd like to share it with you for your website if it turns out to be anything interesting.
 
 [00:32:47] Art Bell:  
 Well, you know me. So by all means, Peter, you get it to me and I'll get it up there right away.

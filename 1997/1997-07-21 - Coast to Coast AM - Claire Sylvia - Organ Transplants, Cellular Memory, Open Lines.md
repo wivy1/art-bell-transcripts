@@ -1609,7 +1609,7 @@ That's what I did, and it was very helpful. I felt that if this was going to be 
 When did all of this then come to a crisis point for you? Where
 
 [01:26:33] Claire Sylvia:  
-Well, in 1988, I began to go downhill, and I knew that that drug at some point would lose its efficacy, and sure enough, it did. In 88, I started slipping downhill, and I found out about a transplant program at Johns Hopkins in Maryland. And I, in February of 88, I flew there. A friend came with me, and I was evaluated for a transplant, put on a list, and given a beeper. So was my daughter, so that if and when it came through, we would be flown immediately by helicopter to Johns Hopkins for the transplant.
+Well, in 1988, I began to go downhill, and I knew that that drug at some point would lose its efficacy, and sure enough, it did. In 88, I started slipping downhill, and I found out about a transplant program at Johns Hopkins in Maryland. And I, in February of '88, I flew there. A friend came with me, and I was evaluated for a transplant, put on a list, and given a beeper. So was my daughter, so that if and when it came through, we would be flown immediately by helicopter to Johns Hopkins for the transplant.
 
 [01:27:12] Art Bell:  
 All of this, of course, is horrendously expensive. Were they doing this gratis somehow, or?

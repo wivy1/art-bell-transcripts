@@ -773,13 +773,13 @@ Good evening. How long has Home Power magazine been around?
 Since November of 1987.
 
 [00:50:29] Art Bell:  
-November of 87. Well, in November of 87, things were really different.
+November of '87. Well, in November of 87, things were really different.
 
 [00:50:35] Richard Perez:  
 Oh, they certainly were,
 
 [00:50:37] Art Bell:  
-And people were not as aware of the rising cost of electricity, the increasing scarcity of fuel, and all the political controversy about it. But most of all, their electric bills in November of 87. Well, nothing like they are now.
+And people were not as aware of the rising cost of electricity, the increasing scarcity of fuel, and all the political controversy about it. But most of all, their electric bills in November of '87. Well, nothing like they are now.
 
 [00:50:59] Richard Perez:  
 No, in '87, the only folks who were seriously interested in making their own electricity or in energy efficiency were folks that were living off grid, people who had moved to a piece of property that was beyond the end of the power line, an unaffordable distance from the end of the power line. And these days, that distance is about a quarter of a mile. In those days, the distance was about 4 miles. The systems were more expensive. Electricity was cheaper, but there were folks who moved out into the back country, and the power company wanted too much money to run the lines in. Our particular place is 6 miles from the end of the power line.

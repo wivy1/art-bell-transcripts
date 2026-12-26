@@ -620,7 +620,7 @@ One of my favorite examples from history of willing yourself to stay alive is ou
 Tell me.
 
 [01:08:42] Larry Dossey:  
-He died on the on July fourth, which was the 50th anniversary of the signing of the Declaration of Independence, which he drafted. And Jefferson's final words, and we know this because his physician was sitting at the bedside taking all this down. His final words were, " were, "Is it the fourth yet?"
+He died on the on July 4th, which was the 50th anniversary of the signing of the Declaration of Independence, which he drafted. And Jefferson's final words, and we know this because his physician was sitting at the bedside taking all this down. His final words were, " were, "Is it the fourth yet?"
 
 [01:09:02] Art Bell:  
 Yeah.

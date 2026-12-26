@@ -1840,7 +1840,7 @@ Office talk,
 Office talk at NASA about Planet X?
 
 [01:52:47] Caller 25 (Mary):  
-Well, not so much like we're talking about the end of the world, but you do hear them talking about planets that may be out there. Whether it's an asteroid, and they did notice one that was big. But I started out there in ninety nine, and I was just a contractor. And since December, I've been home with my grandchildren, helping my daughter with them. But as time goes by, you just start putting little pieces together. Well, if it was so, if the government was going to hide it, why would people be talking about it? That they had labeled it as a number at that time, Nebulan, or I can't remember the name. That they talked about this one planet that was way out there, that they just you know they knew what it was, but they weren't saying it was like Planet X. They called it another name. I think it's on the internet. I want to say Nebulan, or I can't remember the name of it. But I just try to keep an open mind about it. And it's in my grandchildren. I've got one a little girl that's four and a grandson that's three. And they're and it's funny that you know how animals have a keen instinct.
+Well, not so much like we're talking about the end of the world, but you do hear them talking about planets that may be out there. Whether it's an asteroid, and they did notice one that was big. But I started out there in '99, and I was just a contractor. And since December, I've been home with my grandchildren, helping my daughter with them. But as time goes by, you just start putting little pieces together. Well, if it was so, if the government was going to hide it, why would people be talking about it? That they had labeled it as a number at that time, Nebulan, or I can't remember the name. That they talked about this one planet that was way out there, that they just you know they knew what it was, but they weren't saying it was like Planet X. They called it another name. I think it's on the internet. I want to say Nebulan, or I can't remember the name of it. But I just try to keep an open mind about it. And it's in my grandchildren. I've got one a little girl that's four and a grandson that's three. And they're and it's funny that you know how animals have a keen instinct.
 
 [01:53:58] Art Bell:  
 Yes,
@@ -2274,7 +2274,7 @@ Ah, all right. Well, have you? Are you aware of what we're discussing tonight?
 You know, I just signed up for that that through video.
 
 [02:11:12] Art Bell:  
-Yeah, we're talking about okay. We're talking about Planet X. That's this sun or planet or whatever it is that a lot of people are now starting to say is going to sweep by in the year two thousand and three, tilt the Earth on its axis, and more or less kill nine out of ten people.
+Yeah, we're talking about okay. We're talking about Planet X. That's this sun or planet or whatever it is that a lot of people are now starting to say is going to sweep by in the year 2003, tilt the Earth on its axis, and more or less kill nine out of ten people.
 
 [02:11:27] Caller 30 (Paul):  
 Well, I follow some of the predictions that a lot of your guests have been making. Yeah, you know, I signed up for that streaming video, so I heard like the very beginning, but then I couldn't call for a couple hours, and but I knew that you're talking about Planet. I heard the interview with Mr. Hazlewood.

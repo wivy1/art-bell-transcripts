@@ -1342,7 +1342,7 @@ Exactly. And what I've noticed too is, at least where I live, people will joke a
 All right. I've got a question that comes by computer, Jim, Peter in Redondo Beach, California. Given that different countries may already have this weather technology, and we've already kind of given that. How do you know that we are not already in a secret weather war with another country?
 
 [02:06:11] Jim Larranaga:  
-That's part two of my book. How about that?
+That's part 2 of my book. How about that?
 
 [02:06:12] Art Bell:  
 How about that?

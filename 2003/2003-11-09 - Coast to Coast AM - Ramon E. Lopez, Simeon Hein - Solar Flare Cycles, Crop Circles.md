@@ -19,7 +19,7 @@ Thanks, thanks, Art.
 You're very, very welcome. I mentioned to you briefly before the program. I've been a ham operator licensed since, I don't know, '58 or so, a long time, and I have watched sun cycles come and go, and I've watched them on a daily basis. I look at all the charts, the X-rays, the proton flux, all the rest of it every day, and so I've watched the behavior of our sun for all those years daily. That doesn't make me an expert; it still makes me an amateur. But I have never, in all my life, seen any behavior from our sun that rivals what just happened in the last couple of weeks. What's up?
 
 [00:07:55] Ramon E. Lopez:  
-Well, hard to say, but it has been pretty spectacular. And you're right; there's nothing really to rival that last flare that we had on November fourth. I mean, that was that's the largest explosion that has been recorded on the sun by modern scientific instruments. It's hard to say whether it's the largest solar flare in recorded history because in 1859 there was an enormous solar flare that caused a huge magnetic storm on Earth. It was the first documented case of real space weather, and in fact, the magnetic storm produced by the coronal mass ejection from the flare knocked out telegraph communications in Europe and North America for the better part of a week.
+Well, hard to say, but it has been pretty spectacular. And you're right; there's nothing really to rival that last flare that we had on November 4th. I mean, that was that's the largest explosion that has been recorded on the sun by modern scientific instruments. It's hard to say whether it's the largest solar flare in recorded history because in 1859 there was an enormous solar flare that caused a huge magnetic storm on Earth. It was the first documented case of real space weather, and in fact, the magnetic storm produced by the coronal mass ejection from the flare knocked out telegraph communications in Europe and North America for the better part of a week.
 
 [00:08:37] Art Bell:  
 Would that have been during a solar maximum?
@@ -391,7 +391,7 @@ It used to be.
 Well, okay, yeah, used to be is right because I guess we just we need more instruments, different instruments.
 
 [00:38:00] Ramon E. Lopez:  
-Well, the thing is that, yeah, the flare on November fourth did actually saturate the detectors, and they had to try to figure it out from other means, just really how big it was, and you're correct. It was they've settled on X28. The way that they classify flares is by how much power there is, how many watts per square meter in a certain range of X-ray wavelengths from one to eight angstroms.
+Well, the thing is that, yeah, the flare on November 4th did actually saturate the detectors, and they had to try to figure it out from other means, just really how big it was, and you're correct. It was they've settled on X28. The way that they classify flares is by how much power there is, how many watts per square meter in a certain range of X-ray wavelengths from one to eight angstroms.
 
 [00:38:31] Art Bell:  
 Yes,

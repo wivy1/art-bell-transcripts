@@ -1717,7 +1717,7 @@ And now, so let's assume that right now our systems are range limited, and that 
 Wow! So keeps getting better. So it's a good time to get in on the ground floor.
 
 [02:22:56] H. Paul Shuch:  
-Absolutely, the SETI League was founded right after the NASA SETI program was terminated. We're in our fifth year of operation now. Our search went online. We're just coming up on our third anniversary, April twenty-first of ninety-six. Our first five stations went on the air.
+Absolutely, the SETI League was founded right after the NASA SETI program was terminated. We're in our fifth year of operation now. Our search went online. We're just coming up on our third anniversary, April 21st of '96. Our first five stations went on the air.
 
 [02:23:13] Art Bell:  
 Has the SETI League ever had their own version of a Wow, or even close to a Wow?
@@ -1735,7 +1735,7 @@ And I looked at it and I agreed with them that there was something a little fish
 Boy, that's exciting! Boy, that's exciting! So in the next few years, if you grow as you hope you might grow, the chances of actually finding something go up almost logarithmically as you get thousands and thousands of stations on the air.
 
 [02:26:04] H. Paul Shuch:  
-Well, that is certainly our hope. Now, our technical advisor, Sir Arthur C. Clarke, told me when we first went online 3 years ago that he expected that we would have achievable, achieved, verifiable results by two thousand one. Now, Arthur, I'd like to do it, but I don't think we're going to make it. On the other hand, I'm hoping I'm wrong.
+Well, that is certainly our hope. Now, our technical advisor, Sir Arthur C. Clarke, told me when we first went online 3 years ago that he expected that we would have achievable, achieved, verifiable results by 2001. Now, Arthur, I'd like to do it, but I don't think we're going to make it. On the other hand, I'm hoping I'm wrong.
 
 [02:26:22] Art Bell:  
 So it could, but it. What do you think he based that on?

@@ -560,7 +560,7 @@ Publication of Communion. Yeah, when we were still in paper letters, we still ge
 Sure. I have heard through the grapevine that you have had, after a very long period of a drought, if you will, that you've had another contact. Is it true?
 
 [00:49:42] Whitley Strieber:  
-Oh yeah, it's. If listeners go to my journal on my website, what you do is you go to `unknowncountry.com` and you look on the left hand column and down the middle of that column, you will see Whitley's journal and click on it, and you will see a journal called A Most Complex Encounter, and it happened on December the seventh.
+Oh yeah, it's. If listeners go to my journal on my website, what you do is you go to `unknowncountry.com` and you look on the left hand column and down the middle of that column, you will see Whitley's journal and click on it, and you will see a journal called A Most Complex Encounter, and it happened on December the 7th.
 
 [00:50:04] Art Bell:  
 All right. Well, for those who aren't going to be able to do that, this is radio. Just tell me what happened.

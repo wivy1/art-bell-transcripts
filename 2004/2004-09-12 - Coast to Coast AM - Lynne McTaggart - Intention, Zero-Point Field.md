@@ -850,7 +850,7 @@ Yes, I'm trying very hard to stay up on the story. It's said to be a thousand li
 Well, I think it would verify a lot of people's beliefs in one sense, and then I think in another sense, there'd be a lot of people who'd be fearful based on a lot of the stuff that's come out of Hollywood that these people are going to come and eat us or destroy us. I think that there would be a mixture of excitement, awe, and fear. Yes, of course, there would be the official, you know, poo pooing of most of this, and because you know the governments have believed that we can't handle information like this.
 
 [01:02:56] Art Bell:  
-Well, that's a pretty good question by itself. This apparently initially occurred back in February of two thousand and three, and we're just now hearing about it. Now, I've been told by SETI and have interviewed many people in SETI that we would be told right away if they got some kind of signal. Now, I don't know that I'm buying that. How about you?
+Well, that's a pretty good question by itself. This apparently initially occurred back in February of 2003, and we're just now hearing about it. Now, I've been told by SETI and have interviewed many people in SETI that we would be told right away if they got some kind of signal. Now, I don't know that I'm buying that. How about you?
 
 [01:03:17] Lynne McTaggart:  
 I don't buy it at all. I mean, it's just as I say, like the Stargate psychic spying program. I mean, that took it. Still, we still haven't got all of the information about that. Only a tiny bit of it has been declassified, and here was extremely good, solid evidence that remote viewing works. That you know that we can actually spy on the Russians as they did in the '70s and spy on other countries through remotely, just through thought, and that way, you know, it was hidden. And despite the fact that everybody knows about it now, they still hide the, you know, the data about it. They still haven't declassified all the information.
@@ -1120,7 +1120,7 @@ It's taking us completely away. The current view of biology is moving more and m
 Tell me about your book, The Field. How long has your book been out, and where can people get it?
 
 [01:56:48] Lynne McTaggart:  
-People can get it in bookstores, hopefully still on Amazon, and also through our website, which is `livingthefield.com`. We have it there, and we, you know, we've gone on. I published the book in two thousand and two, and I got hundreds and thousands of letters from people all over the world saying, you know, I really believe this. So, what do I do about it?
+People can get it in bookstores, hopefully still on Amazon, and also through our website, which is `livingthefield.com`. We have it there, and we, you know, we've gone on. I published the book in 2002, and I got hundreds and thousands of letters from people all over the world saying, you know, I really believe this. So, what do I do about it?
 
 [01:57:15] Art Bell:  
 Yes,
@@ -1144,7 +1144,7 @@ Well, a lot of people don't think it does, but that's been a big big thing. But 
 Does
 
 [01:59:07] Lynne McTaggart:  
-And we are trying to do that in local places where people are setting up little groups to practice some of this together. You know, groups of eight and ten and twenty in their community, and we are holding conferences, which are educative conferences and workshops and things. And as I said, we have a big conference coming up on in October, on ninth and tenth of October, which brings a lot of experts together who are trying to teach people and hold workshops to help people expand their consciousness and expand their ability in remote viewing, cosmic consciousness, and understanding how to do forecasting through their dreams and you know how to live a more holistic life.
+And we are trying to do that in local places where people are setting up little groups to practice some of this together. You know, groups of eight and ten and twenty in their community, and we are holding conferences, which are educative conferences and workshops and things. And as I said, we have a big conference coming up on in October, on 9th and 10th of October, which brings a lot of experts together who are trying to teach people and hold workshops to help people expand their consciousness and expand their ability in remote viewing, cosmic consciousness, and understanding how to do forecasting through their dreams and you know how to live a more holistic life.
 
 [01:59:51] Art Bell:  
 Lynne, I guess I've got to bring up this topic with you. How do you feel about mass experiments? I toyed with some experiments. I think you're probably aware that just frankly, at the end of it all, scared the hell out of me. I realized that what we were doing was working, but then I, you know, asking millions of people to change the weather, for example, or to manipulate the course of a hurricane-something I've definitely stopped doing. That kind of scale, too, too early for that kind of thing, I would think. What about you?
@@ -1642,13 +1642,13 @@ You know, and you know, people are saying there's something more out there than 
 All right, and that website is `www.livingthefield.com`, all together. Right?
 
 [02:50:15] Lynne McTaggart:  
-That's it, and I also want to mention about our conference. We've got people like Edgar Mitchell and Raymond Moody, Stanley Krippner, remote viewing people like Skip Atwater and Joe McMoneagle, and the whole purpose of that is it's on the ninth and tenth of October in London, and the whole purpose is to help people really understand and work on developing the remote viewing, out of body experience, dream forecasting powers, and it's you know it's it we've had some of them before, and they are usually transforming experiences.
+That's it, and I also want to mention about our conference. We've got people like Edgar Mitchell and Raymond Moody, Stanley Krippner, remote viewing people like Skip Atwater and Joe McMoneagle, and the whole purpose of that is it's on the 9th and 10th of October in London, and the whole purpose is to help people really understand and work on developing the remote viewing, out of body experience, dream forecasting powers, and it's you know it's it we've had some of them before, and they are usually transforming experiences.
 
 [02:50:51] Art Bell:  
 All right, and it's going to be where and when again, please?
 
 [02:50:53] Lynne McTaggart:  
-It's in London, and it's on the ninth and tenth of October. It's in central London, and they can find out more details through our website.
+It's in London, and it's on the 9th and 10th of October. It's in central London, and they can find out more details through our website.
 
 [02:51:00] Art Bell:  
 All right, perhaps one last question. First time caller line, you're on the air. Hi.

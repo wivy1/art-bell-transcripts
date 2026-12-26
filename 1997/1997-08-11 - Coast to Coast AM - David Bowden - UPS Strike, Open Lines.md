@@ -161,7 +161,7 @@ Yeah.
 What kind of pay scale?
 
 [00:27:42] Caller 2 (Jeff):  
-I got in on the old contract back in seventy nine. Presently, I'm making $17.89 an hour.
+I got in on the old contract back in '79. Presently, I'm making $17.89 an hour.
 
 [00:27:50] Art Bell:  
 $17.89 an hour.

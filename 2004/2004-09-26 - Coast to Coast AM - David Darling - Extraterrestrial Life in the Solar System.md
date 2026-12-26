@@ -38,7 +38,7 @@ It's true. You start to feel like a fool when you start hitting light switches a
 Well, I too, sir. Thank you very much. I listened to my own guests on this subject, and I don't know. It was a few years ago. I one day I went and said, "Hun, I'm going to try something." I went out and threw off the master switch, came in the house, and I probably have more electronics than just about anybody you know, and so for me it was particularly dramatic. But I mean, even the things, the very basic things that he just mentioned. I mean, it's an eerie, strange, quiescent sort of-you know-stands the hair on the back of your neck up kind of feeling to go into a house like that. It's D E A D dead. West of the Rockies, you're on the air. Hi.
 
 [00:16:49] Caller 2 (Neil):  
-Hi, Art. This is Neil from San Diego. Yes, I wanted to talk about the track of the three hurricanes, Ivan, Frances, and Charley. That I was looking at a website, and they stated that the tracks all followed a pattern through all the counties that were won by George Bush in the election in two thousand, and then up on top was a quote from a high-ranking general from the Pentagon, and I guess he said that to paraphrase something that the public should not rule out that the Defense Department has the ability to control the weather, and so what I've come to the conclusion is that the people in the Pentagon might think that this present president is in bad taste, so to speak.
+Hi, Art. This is Neil from San Diego. Yes, I wanted to talk about the track of the three hurricanes, Ivan, Frances, and Charley. That I was looking at a website, and they stated that the tracks all followed a pattern through all the counties that were won by George Bush in the election in 2000, and then up on top was a quote from a high-ranking general from the Pentagon, and I guess he said that to paraphrase something that the public should not rule out that the Defense Department has the ability to control the weather, and so what I've come to the conclusion is that the people in the Pentagon might think that this present president is in bad taste, so to speak.
 
 [00:18:03] Art Bell:  
 Uh huh. So the Pentagon, in a demonstration of power to the American people, and demonstrating their feelings about the current sitting president, just took those hurricanes over the exact counties that had gone for Bush. Well, some things are a little bit too much of a stretch for even me to embrace. So I'm not going to grab that one. But if you want to, you're welcome to it. First time caller line, you're on the air. Hello.
@@ -262,7 +262,7 @@ Well, have a great
 Sorry.
 
 [00:25:43] Art Bell:  
-Yeah, that's better. All right, have a great time in two thousand and four. Is all I can say.
+Yeah, that's better. All right, have a great time in 2004. Is all I can say.
 
 [00:25:46] Caller 3:  
 Oh, I am definitely one of the coolest things is driving the gas powered car. This thing in the world. I mean, I understand the damage they do and how dangerous and everything, but
@@ -1060,7 +1060,7 @@ But they didn't say it wasn't.
 They... Well, you can never disprove a negative. You know, I mean, the thing is, it... We don't know what it is, but what he's saying is that statistically, it's not significant, and that, you know, the story got all around the world within half an hour. You know, it was being reported everywhere.
 
 [01:01:52] Art Bell:  
-Well, one thing I noted about the story, David, was that it broke. I mean, it was all the way back in February of two thousand and three, and then was just now reported, what, two, three weeks ago, right?
+Well, one thing I noted about the story, David, was that it broke. I mean, it was all the way back in February of 2003, and then was just now reported, what, two, three weeks ago, right?
 
 [01:02:06] David Darling:  
 Yeah. Well, he was the reporter was picking through the data, and you know, he kind of noticed that there's been this repeat signal, and then got excited about it and produced the story, without really consulting, you know, the scientists involved in the project.

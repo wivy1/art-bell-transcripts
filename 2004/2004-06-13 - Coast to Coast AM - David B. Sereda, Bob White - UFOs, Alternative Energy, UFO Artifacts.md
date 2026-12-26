@@ -2441,7 +2441,7 @@ Okay. Of what?
 Of this month. It was last week.
 
 [02:39:29] David B. Sereda:  
-Sixth of June.
+6th of June.
 
 [02:39:30] Caller 3 (Tammy):  
 Yes.

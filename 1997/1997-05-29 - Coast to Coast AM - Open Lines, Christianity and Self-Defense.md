@@ -2761,7 +2761,7 @@ Look, I'm not even sure about tomorrow.
 Yeah.
 
 [02:31:45] Art Bell:  
-It's a day at a time, but there is an interesting event out there somewhere after or near two thousand.
+It's a day at a time, but there is an interesting event out there somewhere after or near 2000.
 
 [02:31:52] Caller 34 (Mike):  
 Well, the other thing, what I like about your show is you're more interested in reporting the news rather than trying to formulate public opinion.

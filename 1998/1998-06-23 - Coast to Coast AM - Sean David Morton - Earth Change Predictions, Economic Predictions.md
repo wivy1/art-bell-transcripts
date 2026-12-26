@@ -101,7 +101,7 @@ Okay. Well, we'll just, I'll just ramble then. It's usually a free train of thou
 Why don't we start at the top? You say here a precise charting of what is going to happen to Bill Clinton during and after his presidency.
 
 [00:07:15] Sean David Morton:  
-Well, it's a, as I, gosh, I mean that was one of the biggest hits that we had probably when I was on the show. It was December 28th of 97 when we were talking about the upcoming things that were going on for the year.
+Well, it's a, as I, gosh, I mean that was one of the biggest hits that we had probably when I was on the show. It was December 28th of '97 when we were talking about the upcoming things that were going on for the year.
 
 [00:07:28] Art Bell:  
 Yes.

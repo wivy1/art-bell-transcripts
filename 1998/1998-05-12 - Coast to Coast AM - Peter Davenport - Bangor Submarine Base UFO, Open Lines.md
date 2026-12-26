@@ -605,7 +605,7 @@ Yeah, that would be great. I know they're working on it. They did mention it las
 Well, in more ways than one, this is a very strange day because, as you know, India lit off three and caught our security people, intelligence people, napping. They were all home in bed asleep, even with the hours of notice that we had. And there's just some pretty strange times, Peter. Yeah. Pretty strange times, and I would think the reason I mention that is I would think that these, whatever they are, these objects that we see, have a disproportionate interest in our nuclear facilities.
 
 [01:02:34] Peter Davenport:  
-That could be. I wouldn't be surprised if that were the case. There is a story circulating about Chernobyl in 1986 when it blew up. April 86, I think it was when it blew its top.
+That could be. I wouldn't be surprised if that were the case. There is a story circulating about Chernobyl in 1986 when it blew up. April '86, I think it was when it blew its top.
 
 [01:02:46] Art Bell:  
 Right.
@@ -1745,7 +1745,7 @@ And it was talking about when I got into it, I thought they were talking about w
 In fact, this has happened. Yes.
 
 [01:55:05] Caller 17 (Wolf):  
-Okay, but this was not wolves. It turned out that these were huge birds. Apparently, in seventy six, I believe they said in Mexico, giant
+Okay, but this was not wolves. It turned out that these were huge birds. Apparently, in '76, I believe they said in Mexico, giant
 
 [01:55:18] Art Bell:  
 Birds swooping down and grabbing babies.

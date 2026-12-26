@@ -479,7 +479,7 @@ Oh yes.
 Okay, I'll call up number one. I have number one sitting.
 
 [00:26:05] Art Bell:  
-All right, we're talking about `artbell.com`. The way you just go up to the website `artbell.com`, go to program, go to tonight's guest info. When you get there, under the name Richard C. Hoagland, which will be immediately apparent, you'll see images. Second thing down, second link down, images one, two, three, four, five, six, seven.
+All right, we're talking about `artbell.com`. The way you just go up to the website `artbell.com`, go to program, go to tonight's guest info. When you get there, under the name Richard C. Hoagland, which will be immediately apparent, you'll see images. Second thing down, second link down, images 1, 2, 3, 4, 5, 6, 7.
 
 [00:26:24] Richard C. Hoagland:  
 Exactly. Listed them
@@ -974,10 +974,10 @@ Yeah, the face, you know, is 1,500 feet tall. We always said the face was 1,500 
 All right, to me, Richard, I'm just a common person, but you have made the case to me that you are looking through this dirt at what is below, but you have not proven to me yet that this is anything other than looking down through the dirt at the geology below.
 
 [00:37:14] Richard C. Hoagland:  
-Okay, this is where you need to go to photograph number two.
+Okay, this is where you need to go to photograph number 2.
 
 [00:37:18] Art Bell:  
-Okay. All right. Absolutely, all right. I'm on my way, and there comes photograph number two. Looks like a oh wow, kind of pretty anyway. All right. What am I? Oh, wait a minute. Oh my God.
+Okay. All right. Absolutely, all right. I'm on my way, and there comes photograph number 2. Looks like a oh wow, kind of pretty anyway. All right. What am I? Oh, wait a minute. Oh my God.
 
 [00:37:36] Richard C. Hoagland:  
 Look closely.
@@ -1031,7 +1031,7 @@ Yes.
 Wrong, paleface. Wrong. The MOLA data itself at 10.6 microns is going down 3,000 feet and coming back up through this stuff. Now, our operative model, and this is where things get really interesting, Art, is that it's not just dust.
 
 [00:39:59] Art Bell:  
-Wow! This is a real wow. Everybody out there needs to go to my website, and after you peruse the initial data, which to you and me won't mean much, go to photograph or picture number two and just look at it, and it's going to jump right out at you.
+Wow! This is a real wow. Everybody out there needs to go to my website, and after you peruse the initial data, which to you and me won't mean much, go to photograph or picture number 2 and just look at it, and it's going to jump right out at you.
 
 [00:40:17] Richard C. Hoagland:  
 Now it jumps out even more if you cant your head a little bit to the left.
@@ -1055,7 +1055,7 @@ All right, hold on, Richard. Stay right there. That's exactly who we're going to
 From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:43:46] Art Bell:  
-I'm just a talk show host, you know. I'm not a scientist, but and nor am I easily impressed with a lot of photographs Richard has brought forth to me. But I've got to tell you, this photograph number two really is an oh my god photograph. Image number two, holy smokes! It's L.A. It's any suburban city viewed from a helicopter at night from above. We'll get some idea of the size, the relative size of these objects, in a moment, as we continue with Richard C. Hoagland and coming up the man who supplied these images, who works with NASA. I'm Art Bell. Well, I'll say it one more time. This second image, image number two of the seven, is astounding, and I'm wondering if the rest of you are seeing it the way I am. I'll be damned if this doesn't look like a suburb. You know, it could be factories, it could be homes, it could be a combination thereof. It could be L.A. No question. Richard,
+I'm just a talk show host, you know. I'm not a scientist, but and nor am I easily impressed with a lot of photographs Richard has brought forth to me. But I've got to tell you, this photograph number 2 really is an oh my god photograph. Image number 2, holy smokes! It's L.A. It's any suburban city viewed from a helicopter at night from above. We'll get some idea of the size, the relative size of these objects, in a moment, as we continue with Richard C. Hoagland and coming up the man who supplied these images, who works with NASA. I'm Art Bell. Well, I'll say it one more time. This second image, image number 2 of the seven, is astounding, and I'm wondering if the rest of you are seeing it the way I am. I'll be damned if this doesn't look like a suburb. You know, it could be factories, it could be homes, it could be a combination thereof. It could be L.A. No question. Richard,
 
 [00:44:53] Richard C. Hoagland:  
 Let me tell you how we produced it. All right.
@@ -1082,7 +1082,7 @@ My name is Jeff. I'm calling from Watford in England.
 Okay.
 
 [00:45:25] Caller 1 (Jeff):  
-I've made an observation. I've seen the image number two, and it does seem to show something rectilinear near subsurface. The curious thing to me, though, is it is actually parallel to the edges of the image. Now, if this is the full image, it would strike me that this isn't the first infrared image they've taken. I mean, it could be coincidental, but how would it be lined up unless you had a prior image?
+I've made an observation. I've seen the image number 2, and it does seem to show something rectilinear near subsurface. The curious thing to me, though, is it is actually parallel to the edges of the image. Now, if this is the full image, it would strike me that this isn't the first infrared image they've taken. I mean, it could be coincidental, but how would it be lined up unless you had a prior image?
 
 [00:45:48] Art Bell:  
 Ah, Richard.
@@ -1094,13 +1094,13 @@ Well, because we have tilted the image. This is not the raw image. This has been
 Okay.
 
 [00:45:57] Richard C. Hoagland:  
-Because the actual images were released in a tilted format, nine bands side by side, and if you look at the image number one,
+Because the actual images were released in a tilted format, nine bands side by side, and if you look at the image number 1,
 
 [00:46:07] Art Bell:  
 Yeah.
 
 [00:46:07] Richard C. Hoagland:  
-Back, Art, to image number one.
+Back, Art, to image number 1.
 
 [00:46:08] Art Bell:  
 Yes.
@@ -1130,7 +1130,7 @@ No, no, no.
 Okay.
 
 [00:46:40] Richard C. Hoagland:  
-Now let me go in a minute before we bring Keith on as to how we did this. You're back to image number one.
+Now let me go in a minute before we bring Keith on as to how we did this. You're back to image number 1.
 
 [00:46:46] Art Bell:  
 Yes.
@@ -1190,7 +1190,7 @@ I want to say two things about it. Look at number one. You see the decorrelated 
 Yes.
 
 [00:48:42] Richard C. Hoagland:  
-On the right, you see another color version. If you look at the very top, you'll see it's really two images. All right. Underlying is the color image on the left, and over top of it, he has very carefully superimposed a black and white Odyssey image of Cydonia taken, or rather, released on April twelfth, thirteenth this year.
+On the right, you see another color version. If you look at the very top, you'll see it's really two images. All right. Underlying is the color image on the left, and over top of it, he has very carefully superimposed a black and white Odyssey image of Cydonia taken, or rather, released on April 12th, 13th this year.
 
 [00:49:06] Art Bell:  
 I see it. Yeah, I can see the overlay. Right.
@@ -1220,7 +1220,7 @@ I was reading your mind.
 Okay.
 
 [00:49:50] Richard C. Hoagland:  
-If you look in the upper left of the image number two,
+If you look in the upper left of the image number 2,
 
 [00:49:54] Art Bell:  
 Yes,
@@ -1541,7 +1541,7 @@ All right, hold on, both of you. We'll be right back from the High Desert. I'm A
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:03:22] Art Bell:  
-Indeed, so I am Art Bell, and I'm gotta say this. I hope that you all have computers out there, because if you do, you've got to make your way. I'm you know I'm not that great with the raw strip photography. However, I can see how the strip photography, like in image one, relates to what we see in image two. I think when you get to image two, and to get to that, you go to my website at `artbell.com`, click on Program Tonight's Guest Info, and you'll see images one through seven. Now, image number two, I, I'm looking at a city. This is not ambiguous. There's no way in hell, if this is a real image, there's no way in hell this is any natural formation, and I'm certain that anybody out there would agree with me. There's just... there's no way. There's no way. This is a city. In image number two, if the image is legitimate, if what we're seeing is real, then this is artificial, and this is proof of artificial structures on Mars. Perhaps better photographic proof than we have of what is said to lay beneath the city off the coast of Cuba. Quite some bit better, as a matter of fact. This is startling. It jumps out at you. You don't have to dig in to look for it. It does, as Richard and Keith have suggested. If you look at the geography from that which is above ground, it is coexistent with and contiguous with the rest of the image geographically. You can see if somebody were to try and fake something like this, I just don't know how they could do it. If they slipped an image to Keith and Richard that was fake, they did a damn good job of it because it looks truly authentic. And if it is authentic, then we are looking at a city on Mars. I'm willing to say that much. In image number two, I don't think anybody out there could sit and say that this would be any sort of noise. Now they might say that. We'll ask about that. Could this be some sort of pixelated noise that we're looking at? There's a good question. We'll ask in a moment. Let's do exactly that right now. Let's ask both Richard C. Hoagland and Keith Laney, who's been doing photographic analysis for NASA for about a year now. Why? The one thing I guess I would ask myself is what is at contention here, and that is how are we not to know that this is some not some sort of pixelated noise that we're looking at, even as artificial as it would appear to be. After all, a camera is an artificial mechanism, and it will at times produce artificial artifacts.
+Indeed, so I am Art Bell, and I'm gotta say this. I hope that you all have computers out there, because if you do, you've got to make your way. I'm you know I'm not that great with the raw strip photography. However, I can see how the strip photography, like in image 1, relates to what we see in image 2. I think when you get to image 2, and to get to that, you go to my website at `artbell.com`, click on Program Tonight's Guest Info, and you'll see images 1 through 7. Now, image number 2, I, I'm looking at a city. This is not ambiguous. There's no way in hell, if this is a real image, there's no way in hell this is any natural formation, and I'm certain that anybody out there would agree with me. There's just... there's no way. There's no way. This is a city. In image number 2, if the image is legitimate, if what we're seeing is real, then this is artificial, and this is proof of artificial structures on Mars. Perhaps better photographic proof than we have of what is said to lay beneath the city off the coast of Cuba. Quite some bit better, as a matter of fact. This is startling. It jumps out at you. You don't have to dig in to look for it. It does, as Richard and Keith have suggested. If you look at the geography from that which is above ground, it is coexistent with and contiguous with the rest of the image geographically. You can see if somebody were to try and fake something like this, I just don't know how they could do it. If they slipped an image to Keith and Richard that was fake, they did a damn good job of it because it looks truly authentic. And if it is authentic, then we are looking at a city on Mars. I'm willing to say that much. In image number 2, I don't think anybody out there could sit and say that this would be any sort of noise. Now they might say that. We'll ask about that. Could this be some sort of pixelated noise that we're looking at? There's a good question. We'll ask in a moment. Let's do exactly that right now. Let's ask both Richard C. Hoagland and Keith Laney, who's been doing photographic analysis for NASA for about a year now. Why? The one thing I guess I would ask myself is what is at contention here, and that is how are we not to know that this is some not some sort of pixelated noise that we're looking at, even as artificial as it would appear to be. After all, a camera is an artificial mechanism, and it will at times produce artificial artifacts.
 
 [01:06:35] Richard C. Hoagland:  
 Well, for one thing, the structures you're seeing are light years practically above the level of pixels. I mean, we're talking 10 to 100 times the size of each individual pixel.
@@ -1706,13 +1706,13 @@ It's not the same.
 It's not the same.
 
 [01:11:13] Richard C. Hoagland:  
-And that's where you go to picture number three.
+And that's where you go to picture number 3.
 
 [01:11:15] Art Bell:  
 So then, okay.
 
 [01:11:16] Richard C. Hoagland:  
-Go to picture number three.
+Go to picture number 3.
 
 [01:11:19] Art Bell:  
 Okay.
@@ -1748,7 +1748,7 @@ That's what we're here to find out, aren't we?
 Well, all right. So how do we?
 
 [01:12:10] Richard C. Hoagland:  
-Only as good as your data integrity. And what we have done is we have emailed Dr. Christensen, who pays Mr. Gorelick's salary. He has admitted that Neil Noel Gorelick is the person he claims to be. That he's been in the Enterprise chat room and has only raised certain questions about our handling of the data. So to me, there's no doubt that BAMF is Gorelick is the guy who's processing these images, is the guy who guided who bamfed Keith to getting this image, and for some reason he won't admit it. Now, why wouldn't he admit it? This is this gets really intriguing, folks, and there is no end to the mysteries here or the implications of the mysteries. Back to image number three. If you look at the image, Art, on the right is the pristine version that Keith got and worked with.
+Only as good as your data integrity. And what we have done is we have emailed Dr. Christensen, who pays Mr. Gorelick's salary. He has admitted that Neil Noel Gorelick is the person he claims to be. That he's been in the Enterprise chat room and has only raised certain questions about our handling of the data. So to me, there's no doubt that BAMF is Gorelick is the guy who's processing these images, is the guy who guided who bamfed Keith to getting this image, and for some reason he won't admit it. Now, why wouldn't he admit it? This is this gets really intriguing, folks, and there is no end to the mysteries here or the implications of the mysteries. Back to image number 3. If you look at the image, Art, on the right is the pristine version that Keith got and worked with.
 
 [01:12:58] Art Bell:  
 Yes.
@@ -1760,7 +1760,7 @@ The image on the left, at least we think it's the image you're going to find, is
 Right.
 
 [01:13:22] Richard C. Hoagland:  
-The image on the left is noisy, streaky, faded, full of stuff you can't even analyze, and if you go to image number four,
+The image on the left is noisy, streaky, faded, full of stuff you can't even analyze, and if you go to image number 4,
 
 [01:13:31] Art Bell:  
 Yeah, but Richard, what you must be suggesting here, before you go on, is that Keith was sent the real McCoy. Keith was actually solicited, if I heard him correctly, to manipulate, to look for ways to make it more like the image on the left. You're telling me he downloaded this at a perhaps on not on the same website, but redirected to some other website by, you believe, BAMF.
@@ -1772,10 +1772,10 @@ That's a possibility.
 Where he was supplied with his real image, real image, and obviously the image on the left is tremendously noisier, and there's not nearly so much detail in it.
 
 [01:14:15] Richard C. Hoagland:  
-Now go to image number four. This is kind of my crème de la crème.
+Now go to image number 4. This is kind of my crème de la crème.
 
 [01:14:19] Art Bell:  
-All right, image number four. I am there.
+All right, image number 4. I am there.
 
 [01:14:23] Richard C. Hoagland:  
 Okay, this is the familiar D and M five-sided pyramid.
@@ -2030,7 +2030,7 @@ All right. If this B-A-M-F, whoever he is, wants to supply phone number. Now wou
 Wanna take a ride? Call Art Bell from west of the Rockies, at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:25:02] Art Bell:  
-Oh, we're on a ride, all right. Question is, what kind of ride are we on now? With regard to what Richard has said of these images, I am of the opinion that when you look at them, if these are genuine, underline big underline under if because we're going to get to that part in a moment. If they're genuine, then the image number two clearly is a city, a city on Mars. Now, that's what's at stake here. However, there's a part of this that I'm having real difficulty digesting, and that is the sort of the way that it has come to Keith and to Richard, the manner in which it's come. I mean, it's very, very suspect in from my point of view. Secret acronyms, innuendo, secret messages by spoofed people on the internet. I really have a difficult time with that. And when you're considering balancing in your, you know, the way I do with everything, and I hope you do too, you sit out there and balance what we've got here. On the one hand, do we have a real city on Mars? That's not trivial news, is it? And it does look like a city if it's genuine. But is it genuine? Well, we're dealing with people sending messages in chat rooms and crap like that. That really begins to weigh heavily. In the other hand, on the BS scale, you know, it starts to weigh pretty heavily in my mind. I've had plenty of experience with the internet, and as wonderful an instrument as the internet is, and it is a wonderful instrument, it's absolutely all rules not applied to anything. I mean, our society needs to get around to that. There needs to be some way that you can be identified on the internet, and there are certain ways, but anything, nearly anything, a good hacker will tell you, can be spoofed. Period. So either this is the real McCoy and there's a big damn city under Mars, or it's not the real McCoy. And as we trace how this has all come to pass, I'm I worry very heavily about the way the information has been passed, handled, and the discussion has taken place in internet chat rooms. Not good. We'll be right back. All right. Once again, Richard C. Hoagland, and of course Keith Laney in North Carolina. All right. So Richard, I said what I wanted to say there. I mean,
+Oh, we're on a ride, all right. Question is, what kind of ride are we on now? With regard to what Richard has said of these images, I am of the opinion that when you look at them, if these are genuine, underline big underline under if because we're going to get to that part in a moment. If they're genuine, then the image number 2 clearly is a city, a city on Mars. Now, that's what's at stake here. However, there's a part of this that I'm having real difficulty digesting, and that is the sort of the way that it has come to Keith and to Richard, the manner in which it's come. I mean, it's very, very suspect in from my point of view. Secret acronyms, innuendo, secret messages by spoofed people on the internet. I really have a difficult time with that. And when you're considering balancing in your, you know, the way I do with everything, and I hope you do too, you sit out there and balance what we've got here. On the one hand, do we have a real city on Mars? That's not trivial news, is it? And it does look like a city if it's genuine. But is it genuine? Well, we're dealing with people sending messages in chat rooms and crap like that. That really begins to weigh heavily. In the other hand, on the BS scale, you know, it starts to weigh pretty heavily in my mind. I've had plenty of experience with the internet, and as wonderful an instrument as the internet is, and it is a wonderful instrument, it's absolutely all rules not applied to anything. I mean, our society needs to get around to that. There needs to be some way that you can be identified on the internet, and there are certain ways, but anything, nearly anything, a good hacker will tell you, can be spoofed. Period. So either this is the real McCoy and there's a big damn city under Mars, or it's not the real McCoy. And as we trace how this has all come to pass, I'm I worry very heavily about the way the information has been passed, handled, and the discussion has taken place in internet chat rooms. Not good. We'll be right back. All right. Once again, Richard C. Hoagland, and of course Keith Laney in North Carolina. All right. So Richard, I said what I wanted to say there. I mean,
 
 [01:27:45] Richard C. Hoagland:  
 No, no, no. You're absolutely right. This is the Hobson's choice. It's either real or it's fake.
@@ -2297,7 +2297,7 @@ It's all our supporters.
 Perhaps Keith is excepted. Everybody else they'd love to get.
 
 [01:37:28] Richard C. Hoagland:  
-But if you look at the data, all right. Forget all the you know the politics around it. Just look at the data. Look at image number four, the D and M comparison.
+But if you look at the data, all right. Forget all the you know the politics around it. Just look at the data. Look at image number 4, the D and M comparison.
 
 [01:37:40] Art Bell:  
 Yeah.
@@ -2309,7 +2309,7 @@ There is no way you can go from the left-hand crappy image to the right-hand exq
 Well, I agree with that.
 
 [01:37:58] Richard C. Hoagland:  
-If you go to image number five, let's stay with images for a moment here. Call up image number five.
+If you go to image number 5, let's stay with images for a moment here. Call up image number 5.
 
 [01:38:03] Art Bell:  
 Okay.
@@ -2492,7 +2492,7 @@ Yeah, blown sky high. Maybe it's hard to know. Is this the real McCoy or is it a
 75-727-1222. Or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:44:01] Art Bell:  
-Boy, I don't know. On the one hand, we've got pictures of a city on Mars. I mean, if you believe they're real, then you know you look at it. I mean, it's a city. It's L.A. It's New York. Well, maybe not New York. It'd be bigger. But you know, it's a U.S. city. And that's image number two. It's one that startles me that actually will send chills down your spine. But then on the other hand, we have as much we have more intrigue in our other hand than there is red dust red poof dirt on Mars. I mean, we've got chat rooms and redirect websites where secret pictures were passed and then later denied. And we have other people in chat rooms calling people liars and the rest of it. And a lot of this done through the internet, and I'm very, very, very leery of the internet. Very leery. I love the internet. I have a particularly high-speed connection. Got about a T3 here, actually. So I dearly love it. We use the hell out of it. It's a useful tool, but it's also totally subject. You know, I saw something earlier on CNN that about 40-some percent of what's sent on the to anybody, the average person in email on the internet today is about 40% is spam. 40% is spam, and I can tell you personally because I recognize the viruses so easily that of the email I get every day, and that would be, you know, thousands of emails, two or three thousand typically, very typically. 10% of them are viruses. Ten fully, 10% of the emails I'm getting are viruses. Now I don't use a virus protection program. I occasionally scan with one. I don't need it. They're so recognizable. My beautiful white wife. Dot bat. Japanese girl versus Playboy. It goes on and on with EXEs, BATs, PIFs, every kind of imaginable access they can try to get to your machine to give you a virus. There's a million of them out there, and they're very easy to spot. The internet is just rife with people who are masquerading, people who are spoofing, people who are using computers to send out spam email. It's just a wreck, a disaster up there, and so you've got to measure that in your other hand as you listen to the history of this information. So far, you've got to put that into the equation. It's a pretty heavy weight, I would say. Well, all right, back to it we go. All right,
+Boy, I don't know. On the one hand, we've got pictures of a city on Mars. I mean, if you believe they're real, then you know you look at it. I mean, it's a city. It's L.A. It's New York. Well, maybe not New York. It'd be bigger. But you know, it's a U.S. city. And that's image number 2. It's one that startles me that actually will send chills down your spine. But then on the other hand, we have as much we have more intrigue in our other hand than there is red dust red poof dirt on Mars. I mean, we've got chat rooms and redirect websites where secret pictures were passed and then later denied. And we have other people in chat rooms calling people liars and the rest of it. And a lot of this done through the internet, and I'm very, very, very leery of the internet. Very leery. I love the internet. I have a particularly high-speed connection. Got about a T3 here, actually. So I dearly love it. We use the hell out of it. It's a useful tool, but it's also totally subject. You know, I saw something earlier on CNN that about 40-some percent of what's sent on the to anybody, the average person in email on the internet today is about 40% is spam. 40% is spam, and I can tell you personally because I recognize the viruses so easily that of the email I get every day, and that would be, you know, thousands of emails, two or three thousand typically, very typically. 10% of them are viruses. Ten fully, 10% of the emails I'm getting are viruses. Now I don't use a virus protection program. I occasionally scan with one. I don't need it. They're so recognizable. My beautiful white wife. Dot bat. Japanese girl versus Playboy. It goes on and on with EXEs, BATs, PIFs, every kind of imaginable access they can try to get to your machine to give you a virus. There's a million of them out there, and they're very easy to spot. The internet is just rife with people who are masquerading, people who are spoofing, people who are using computers to send out spam email. It's just a wreck, a disaster up there, and so you've got to measure that in your other hand as you listen to the history of this information. So far, you've got to put that into the equation. It's a pretty heavy weight, I would say. Well, all right, back to it we go. All right,
 
 [01:46:59] Richard C. Hoagland:  
 I want to bring the conversation back to something that approaches some science here,
@@ -2576,7 +2576,7 @@ Sure.
 And in fact, we tried to get some of that data from our source, and there was a bit of a tizzy because when we asked for it, some people thought we'd actually been given classified data, and we had a bit of a dust up earlier last week until it was clarified that no one had given us anything that we weren't supposed to have. So we're looking at every aspect of this, and I want to bring you now back to more data. Look at image number, I think it's six. All right.
 
 [01:50:44] Art Bell:  
-Hold on. Image number six.
+Hold on. Image number 6.
 
 [01:50:48] Richard C. Hoagland:  
 It's a side by side comparison.
@@ -2837,7 +2837,7 @@ This is the kind of chicanery that demands to be in a court of law, where you ha
 Oh yes.
 
 [02:00:38] Richard C. Hoagland:  
-And the stakes are non-trivial. Look at that image number two, Art. Look at that picture.
+And the stakes are non-trivial. Look at that image number 2, Art. Look at that picture.
 
 [02:00:45] Art Bell:  
 Yeah.
@@ -2894,7 +2894,7 @@ All right, hold tight, hold tight, hold tight, everybody. Top of the hour. We'll
 Call Art Bell in the Kingdom of Nye from west of the Rockies, at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:06:34] Art Bell:  
-Ah, good morning everybody. Richard C. Hoagland is here with something really serious, and with him Keith Laney from Charlotte, North Carolina, WBT Country, and you know clearly. On the one hand, what we do have, if you care to check out image number two, is a city on Mars. We have a city on Mars. Now, the other side of the coin is there's been there's an off. There's a hell of a lot of intrigue here on the internet. People in chat rooms, and shadowy figures, and innuendo, and all the rest of it regarding the way the material arrived, and all just everything. It's extremely complicated. And somebody, Justin in Arizona, says, Hey, why are you so skeptical about tonight's topic? When I've heard many of your guests with more unbelievable stories. Number one, Keith, you should Justin, rather, you should not assume because I listened to somebody without comment, or even encourage them to go ahead and make their comment. That equals I buy it. I'm a fairly skeptical person in most regards. Now, there are shows we do, and shows we do. We do a lot of different kind of shows here on Coast, a lot of them, and so I treat them differently. But when you get something like this, with a very serious charge of, and it's a charge of manipulation of images by our own government, our own government lying to us, with specific individuals involved or alleged to be involved over the internet, and so I have a duty to be skeptical about this and to be very serious about this, because no matter which way you look at this, whether you view it as real and hidden, or a hoax, a very complex, well-executed hoax, and it could be that. Either way, it's a big story. I've got to say that I'm riding the line, and I couldn't tell you which I think it is. I can tell you I think I'm very suspicious of the internet, and I've got good reason to be. I've been burned a bunch of times, and I'm sure a lot of you out there have too. There's reason for doubt, and that's why I'm being as I am being tonight. Richard's been a friend of mine for more years than I really care to count.
+Ah, good morning everybody. Richard C. Hoagland is here with something really serious, and with him Keith Laney from Charlotte, North Carolina, WBT Country, and you know clearly. On the one hand, what we do have, if you care to check out image number 2, is a city on Mars. We have a city on Mars. Now, the other side of the coin is there's been there's an off. There's a hell of a lot of intrigue here on the internet. People in chat rooms, and shadowy figures, and innuendo, and all the rest of it regarding the way the material arrived, and all just everything. It's extremely complicated. And somebody, Justin in Arizona, says, Hey, why are you so skeptical about tonight's topic? When I've heard many of your guests with more unbelievable stories. Number one, Keith, you should Justin, rather, you should not assume because I listened to somebody without comment, or even encourage them to go ahead and make their comment. That equals I buy it. I'm a fairly skeptical person in most regards. Now, there are shows we do, and shows we do. We do a lot of different kind of shows here on Coast, a lot of them, and so I treat them differently. But when you get something like this, with a very serious charge of, and it's a charge of manipulation of images by our own government, our own government lying to us, with specific individuals involved or alleged to be involved over the internet, and so I have a duty to be skeptical about this and to be very serious about this, because no matter which way you look at this, whether you view it as real and hidden, or a hoax, a very complex, well-executed hoax, and it could be that. Either way, it's a big story. I've got to say that I'm riding the line, and I couldn't tell you which I think it is. I can tell you I think I'm very suspicious of the internet, and I've got good reason to be. I've been burned a bunch of times, and I'm sure a lot of you out there have too. There's reason for doubt, and that's why I'm being as I am being tonight. Richard's been a friend of mine for more years than I really care to count.
 
 [02:09:01] Richard C. Hoagland:  
 Thank you very much.
@@ -2915,7 +2915,7 @@ I mean, look, science is all about tests.
 Yep.
 
 [02:10:27] Richard C. Hoagland:  
-It's all about prediction. What really turned me on was when Ron and I were having the conversation after literally weeks of going around on this, and I suddenly realized we have a totally separate data set-the MOLA profiler, the laser-which could give us some insight. And when I looked at that data, I could not believe what I saw because no one had pointed out that at Cydonia we have these extraordinary swings. I mean, if you go back and look at image number seven, Art.
+It's all about prediction. What really turned me on was when Ron and I were having the conversation after literally weeks of going around on this, and I suddenly realized we have a totally separate data set-the MOLA profiler, the laser-which could give us some insight. And when I looked at that data, I could not believe what I saw because no one had pointed out that at Cydonia we have these extraordinary swings. I mean, if you go back and look at image number 7, Art.
 
 [02:10:59] Art Bell:  
 Yes.
@@ -3257,7 +3257,7 @@ Okay. I mean, there's no doubt to me that I got this THEMIS image. I mean, and i
 Yeah.
 
 [02:22:56] Keith Laney:  
-I mean, I started processing these images and see, there's more to it than just the one image that you see. Like if you go to image number one on your site,
+I mean, I started processing these images and see, there's more to it than just the one image that you see. Like if you go to image number 1 on your site,
 
 [02:23:03] Art Bell:  
 Yes.
@@ -3272,7 +3272,7 @@ Right?
 So, and when I take the other bands and correlate them in the same way, in the same type of combinations that those bands are made out of, that those banded pictures are made out of, they come out with variations. The colors are in the different places, but still in the same general pattern. The blocks are different on each one of the banded images, even in black and white. You can look at them and you can tell that the IR is picking up different, which is different from visual.
 
 [02:23:42] Art Bell:  
-But Keith, you're pretty tight with people at NASA. I mean, you've done volunteer work for them. They like your work. They asked you to go ahead and do work. And so, once you had like image number two with the city, why didn't why did why you know why can't you just go to somebody at NASA?
+But Keith, you're pretty tight with people at NASA. I mean, you've done volunteer work for them. They like your work. They asked you to go ahead and do work. And so, once you had like image number 2 with the city, why didn't why did why you know why can't you just go to somebody at NASA?
 
 [02:24:03] Keith Laney:  
 Well, I sent them some representative pictures yesterday, and they were thrilled.

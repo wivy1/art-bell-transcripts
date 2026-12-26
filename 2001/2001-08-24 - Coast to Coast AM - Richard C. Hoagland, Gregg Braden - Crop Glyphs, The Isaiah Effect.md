@@ -131,10 +131,10 @@ Now, what we've had a lot of input from is people who have suggested that we do 
 It's easy to do. You don't need to do that, Richard. All you need to do is squint your eyes at this, and it does
 
 [00:08:05] Richard C. Hoagland:  
-Slide your cursor down. Image number two.
+Slide your cursor down. Image number 2.
 
 [00:08:09] Art Bell:  
-Image number two. So you have blurred it for us. Oh, I see.
+Image number 2. So you have blurred it for us. Oh, I see.
 
 [00:08:12] Richard C. Hoagland:  
 Yes.
@@ -146,10 +146,10 @@ That's exactly what you see. If you blur your eyes, that's exactly what you see,
 Now you can see this guy is a human. He's an ancestor.
 
 [00:08:23] Art Bell:  
-All right, but I want to be clear on this now, Richard. How was this done? You simply took picture number one.
+All right, but I want to be clear on this now, Richard. How was this done? You simply took picture number 1.
 
 [00:08:28] Richard C. Hoagland:  
-Picture number one.
+Picture number 1.
 
 [00:08:29] Art Bell:  
 And blurred it.
@@ -203,7 +203,7 @@ Well, they achieved it by knowing what they're doing. This is a sophisticated te
 Oh yeah. By the way, we there wasn't very good news. Yeah, we'll get to that. We'll get to that. All right.
 
 [00:09:52] Richard C. Hoagland:  
-Anyway, so once you satisfy yourself that this is pretty damn interesting, then you go down to image number three. This is now the beginning of ground truth. These are images that came from the Crop Circle Connector. Wow. This was taken by Charles Mallett, who's one of the really nifty guys over there. Now this is looking right down the face from the forehead down toward the chin, and what do you see in the distance on the horizon at the edge of the field?
+Anyway, so once you satisfy yourself that this is pretty damn interesting, then you go down to image number 3. This is now the beginning of ground truth. These are images that came from the Crop Circle Connector. Wow. This was taken by Charles Mallett, who's one of the really nifty guys over there. Now this is looking right down the face from the forehead down toward the chin, and what do you see in the distance on the horizon at the edge of the field?
 
 [00:10:16] Art Bell:  
 You see the big radio telescope.
@@ -257,7 +257,7 @@ So this gives you your scale, everybody. All right. And the neat part of what Ke
 That is so amazing to be looking at that same image, that complicated image of the supposed answer to the Arecibo message, and looking at it from this angle is incredible, Richard. God, I don't believe humans did this. I don't believe it. I don't believe it.
 
 [00:11:17] Richard C. Hoagland:  
-No, humans didn't. So down to image number four. Now you can see the detail. This is by Julian Gibson, taken a few days ago. Now you can see the detail.
+No, humans didn't. So down to image number 4. Now you can see the detail. This is by Julian Gibson, taken a few days ago. Now you can see the detail.
 
 [00:11:26] Art Bell:  
 Holy mackerel!
@@ -287,13 +287,13 @@ It's wheat.
 Wheat. Very good close-ups of the wheat.
 
 [00:11:44] Richard C. Hoagland:  
-And it's just ripe. You can see some green in there. All right. Yeah. But look at the pattern. Look at the. Imagine a bunch of guys in the middle of the night doing this with flashlights and a board, coming out with the precision. Because, Art, let's slide back up to image number one. All right.
+And it's just ripe. You can see some green in there. All right. Yeah. But look at the pattern. Look at the. Imagine a bunch of guys in the middle of the night doing this with flashlights and a board, coming out with the precision. Because, Art, let's slide back up to image number 1. All right.
 
 [00:12:02] Art Bell:  
 Yes.
 
 [00:12:02] Richard C. Hoagland:  
-If you understand now that this is well, all right. Let me go back down. Go to image number four. See the grain standing there.
+If you understand now that this is well, all right. Let me go back down. Go to image number 4. See the grain standing there.
 
 [00:12:10] Art Bell:  
 Right. Yes. Yes.
@@ -347,7 +347,7 @@ Very intricate. He said the lay was pristine. Nothing is broken. There were no m
 Doctor Levengood, who will look at this, and normally what they see is something that approximates microwave that has done it.
 
 [00:13:47] Richard C. Hoagland:  
-Exactly, some kind of energy is applied to this, and but just visually looking at this and looking at the incredible sophistication. Because remember, if you go to image number one, the light is really coming from the bottom right, yet the impression is of sun angle from the upper left, like the face on Mars, and that is not trivial to accomplish. In a field of waving wheat, remember, this is not a piece of paper. This is moving living stuff. Okay. Okay. At the bottom, Keith has marked Part Deux. I love his little French there.
+Exactly, some kind of energy is applied to this, and but just visually looking at this and looking at the incredible sophistication. Because remember, if you go to image number 1, the light is really coming from the bottom right, yet the impression is of sun angle from the upper left, like the face on Mars, and that is not trivial to accomplish. In a field of waving wheat, remember, this is not a piece of paper. This is moving living stuff. Okay. Okay. At the bottom, Keith has marked Part Deux. I love his little French there.
 
 [00:14:22] Art Bell:  
 Part Deux.
@@ -389,7 +389,7 @@ Anyway, has yours come up yet?
 Well, the little box, the little boxes came up, Richard. They haven't filled yet. You have a lot of people hitting there, so. Okay.
 
 [00:15:32] Richard C. Hoagland:  
-Image number six is an aerial wide-angle that we had last night, which was taken from an airplane, probably thousand feet up or so, by Steve Alexander. Again, he's one of the premier photographers of the phenomenon over there, and we got his credit on tonight, which we didn't have on last night. So don't want to leave anybody out. And in the bottom right, you'll see the dish. This is the 25 meter, 80 foot dish of the Chilbolton Radio Telescope, which is used for all kinds of neat and jazzy things, measuring quasars and you know listening for SETI and doing other you know radio astronomy stuff.
+Image number 6 is an aerial wide-angle that we had last night, which was taken from an airplane, probably thousand feet up or so, by Steve Alexander. Again, he's one of the premier photographers of the phenomenon over there, and we got his credit on tonight, which we didn't have on last night. So don't want to leave anybody out. And in the bottom right, you'll see the dish. This is the 25 meter, 80 foot dish of the Chilbolton Radio Telescope, which is used for all kinds of neat and jazzy things, measuring quasars and you know listening for SETI and doing other you know radio astronomy stuff.
 
 [00:16:06] Art Bell:  
 By the way, I spoke briefly with Seth Shostak about a half hour before showtime. SETI's Seth.
@@ -419,7 +419,7 @@ And so are they. So I got to thinking: the medium in this case is the biology. T
 Well, from SETI's point of view, they want it returned the way they sent it.
 
 [00:19:06] Richard C. Hoagland:  
-Now, well, that's terrestrial. And the neat part is they finally sent us a message in the language that we dumb guys can understand. Meaning, it's images like a face, and it's our own message sent back to us. So now everybody should have loaded image number six. You got image number six up?
+Now, well, that's terrestrial. And the neat part is they finally sent us a message in the language that we dumb guys can understand. Meaning, it's images like a face, and it's our own message sent back to us. So now everybody should have loaded image number 6. You got image number 6 up?
 
 [00:19:22] Art Bell:  
 No.
@@ -437,7 +437,7 @@ There's millions of people trying to get in.
 That's obviously the case. This is going to be very difficult.
 
 [00:19:29] Richard C. Hoagland:  
-We will then describe this because just be patient. It will load. It will eventually load. All right. So image number six is this wide angle showing that a few hundred feet away from our friendly glyph, you know, our face, our ancient face looking up at the stars. We have this rectangular carpet-looking thing. You said it looked like a Navajo rug. I said somebody people compared it to a Persian, you know, carpet.
+We will then describe this because just be patient. It will load. It will eventually load. All right. So image number 6 is this wide angle showing that a few hundred feet away from our friendly glyph, you know, our face, our ancient face looking up at the stars. We have this rectangular carpet-looking thing. You said it looked like a Navajo rug. I said somebody people compared it to a Persian, you know, carpet.
 
 [00:19:53] Art Bell:  
 Right.
@@ -452,7 +452,7 @@ Richard, we're not going to be able to get this in. We'll have to do it after th
 All right, see here. Premiere Radio Networks built the web serverville land that could not sink like the Titanic. Unfortunately, the Titanic has gone down. We've broken our own website, so we're going to have to revert to radio. In other words, in describing all of this to you, at least until our technicians can get on the spot, we're going to revert to radio, and we're going to try to, as sad as it may be, we're going to have to try and do all of this with words. For those of you who have not yet seen the pictures, the website is in fact locked up tighter than a drum. So stand by, and we'll try and do this with words and get pictures, perhaps before the half hour is out. Right now, rest your keyboard.
 
 [00:23:56] Art Bell:  
-Wow, I got image six. It took until just now, but I got image six. Anyway, for all intents and purposes, right now the website is down for the count. Richard, that tells you the number of people out there that are trying to get information on this. All right, so back to radio we go for now.
+Wow, I got image 6. It took until just now, but I got image 6. Anyway, for all intents and purposes, right now the website is down for the count. Richard, that tells you the number of people out there that are trying to get information on this. All right, so back to radio we go for now.
 
 [00:24:12] Richard C. Hoagland:  
 Well, in 1974, we sent a message, as you said, the most powerful message ever sent from this planet, apart from BMEWS and the radar stuff. That's kind of you know the early warning system and all the early Cold War you know signals and all that.
@@ -506,7 +506,7 @@ So we sent that out in 1974. By the way, I do have finally the color rendition h
 Okay.
 
 [00:27:51] Art Bell:  
-So as we're talking about it, that's what I'm looking at. Would be image number seven.
+So as we're talking about it, that's what I'm looking at. Would be image number 7.
 
 [00:27:55] Richard C. Hoagland:  
 All right.
@@ -515,7 +515,7 @@ All right.
 Everybody else may not be so lucky. Now, what we suddenly received what appears to be an answer in a field.
 
 [00:28:05] Richard C. Hoagland:  
-Yeah, that was image number five at the very top. You got that wide-angle image showing that in the same field that the face glyph appeared,
+Yeah, that was image number 5 at the very top. You got that wide-angle image showing that in the same field that the face glyph appeared,
 
 [00:28:12] Art Bell:  
 Pointing right at the telescope.

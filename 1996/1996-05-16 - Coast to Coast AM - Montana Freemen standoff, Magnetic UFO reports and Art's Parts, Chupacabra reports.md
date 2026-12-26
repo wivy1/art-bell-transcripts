@@ -1116,7 +1116,7 @@ Did you get it?
 I believe I did. Yes.
 
 [01:30:53] Caller 19 (John):  
-I was in. I never got an answer. I was in Moscow last April of ninety-five.
+I was in. I never got an answer. I was in Moscow last April of '95.
 
 [01:30:57] Art Bell:  
 Uh huh.
@@ -1134,7 +1134,7 @@ That. Do not travel alone. Other than that, it's cool. You'll love it.
 Yeah, I'm bound and determined. You know, St. Petersburg is the safe and pretty place to go. But while I'm there, I really want to see Moscow, and so I'm going to go.
 
 [01:31:20] Caller 19 (John):  
-Well, on April tenth last year, I was in Lenin's tomb looking at Lenin.
+Well, on April 10th last year, I was in Lenin's tomb looking at Lenin.
 
 [01:31:24] Art Bell:  
 Is that right? It's

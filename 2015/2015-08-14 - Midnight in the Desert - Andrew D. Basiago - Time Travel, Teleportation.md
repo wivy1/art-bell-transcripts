@@ -191,13 +191,13 @@ So that again is very fuzzy logic time travel.
 All right, we have a long way to go to get to eight modalities here.
 
 [00:30:54] Andrew D. Basiago:  
-Okay, now then, in fall of seventy, well, in they actually started some of the physical time travel first, but let me stick you know within the logic of the spectrum that I'm describing.
+Okay, now then, in fall of '70, well, in they actually started some of the physical time travel first, but let me stick you know within the logic of the spectrum that I'm describing.
 
 [00:31:07] Art Bell:  
 Sure, sure, sure.
 
 [00:31:08] Andrew D. Basiago:  
-Okay, then in fall of seventy, they took us to the General Manufacturing Company, the map making facility of Standard Oil, which was then in, I think it still was until very recently, in Convent Station, New Jersey, and there they had a device called a chronovisor. A chronovisor is an electrooptical device that propagates a hologram that is so dense that it has the effect of lensing a non-local event into the laboratory-an event from what we would call the past or the future. If you stand away from the hologram, you can see something going on inside this cubical field of light generated from a crystal array in the ceiling that has either happened in the past on some timeline or has happened in the future on some timeline.
+Okay, then in fall of '70, they took us to the General Manufacturing Company, the map making facility of Standard Oil, which was then in, I think it still was until very recently, in Convent Station, New Jersey, and there they had a device called a chronovisor. A chronovisor is an electrooptical device that propagates a hologram that is so dense that it has the effect of lensing a non-local event into the laboratory-an event from what we would call the past or the future. If you stand away from the hologram, you can see something going on inside this cubical field of light generated from a crystal array in the ceiling that has either happened in the past on some timeline or has happened in the future on some timeline.
 
 [00:32:00] Art Bell:  
 So, being able to watch the future or the past-was it actually controllable? Could you design what you would see, or was it random?
@@ -295,7 +295,7 @@ I was present in a kind of a sidebar discussion between the defense attaché to 
 I've got it. But as he sent you back, particularly multiple times to the same location. Had they already determined that there were not going to be paradox problems, or was that a possible danger for you when you went back and met yourself or whatever?
 
 [00:44:29] Andrew D. Basiago:  
-No. After deciding that children had to be used, and my dad having the faith in me as a tough, blocky headed, very bright young man, we were still dealing with the threat, in fact, of catastrophe. Let me just cite one example: when we were trained by Jack Pruitt in summer of seventy to begin Tesla teleporting, we had some contingency training that if, for example, we jumped through the device at Curtiss-Wright in 1971, and we found to our dismay that it was 1791 in Santa Fe when we got there.
+No. After deciding that children had to be used, and my dad having the faith in me as a tough, blocky headed, very bright young man, we were still dealing with the threat, in fact, of catastrophe. Let me just cite one example: when we were trained by Jack Pruitt in summer of '70 to begin Tesla teleporting, we had some contingency training that if, for example, we jumped through the device at Curtiss-Wright in 1971, and we found to our dismay that it was 1791 in Santa Fe when we got there.
 
 [00:45:07] Art Bell:  
 Right,

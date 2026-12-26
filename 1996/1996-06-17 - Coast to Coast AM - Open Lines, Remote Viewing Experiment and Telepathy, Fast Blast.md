@@ -2032,7 +2032,7 @@ Okay.
 When did when did they start making those?
 
 [01:42:23] Caller 31:  
-In eighty four.
+In '84.
 
 [01:42:24] Art Bell:  
 Eighty four. Wow. Think I should have heard of them by now.
@@ -3400,7 +3400,7 @@ Robert, Berdakapla, Oil, New Orleans. Happy fifty one, and may you have fifty on
 Thank you, my friend. West of the Rockies, you're on the air.
 
 [02:29:35] Caller 101:  
-Yes, in eighty nine, the communism supposedly died, and the head of the beast was supposedly wounded unto death, and now they're coming back to communism, and all the world wondered after the beast.
+Yes, in '89, the communism supposedly died, and the head of the beast was supposedly wounded unto death, and now they're coming back to communism, and all the world wondered after the beast.
 
 [02:29:47] Art Bell:  
 East of the Rockies, you're on the air. Not bad. Wildcard line, you're on the air. Hey now. Hey now. Or maybe he said K now. That's Denver. West of the Rockies, you're on the air.

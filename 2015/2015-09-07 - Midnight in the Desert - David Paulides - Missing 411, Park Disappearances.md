@@ -349,7 +349,7 @@ No.
 No bones. No no nothing that could yield up the DNA and says that you know that says this is Morgan Heimer.
 
 [00:35:36] David Paulides:  
-Nothing has ever come up. They I'm sure that they went to his parents and got some DNA material to put in a database, but at this point, happened June second, two thousand fifteen. Gone.
+Nothing has ever come up. They I'm sure that they went to his parents and got some DNA material to put in a database, but at this point, happened June 2nd, 2015. Gone.
 
 [00:35:49] Art Bell:  
 That's weird. Really weird. If somebody had grabbed grabbed him, I mean, they weren't that far apart in the line, were they? I ask that because you'd grunt, you'd scream, you'd do something if somebody grabbed you.
@@ -421,7 +421,7 @@ Well, and that's kind of the way it goes because you only hear about these peopl
 Well, maybe it's normal on TV. You know, the last guy in line disappears, just gets snatched away. Doesn't happen that way in real life. Only you're saying it does.
 
 [00:43:47] David Paulides:  
-So, talk about another case this year, June ninth, two thousand fifteen.
+So, talk about another case this year, June 9th, 2015.
 
 [00:43:52] Art Bell:  
 Okay,

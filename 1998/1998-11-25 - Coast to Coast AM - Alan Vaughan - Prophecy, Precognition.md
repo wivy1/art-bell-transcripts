@@ -367,7 +367,7 @@ In Mexico now?
 Yeah, this is from Since August, I found out the information, so it's going to be a year from August.
 
 [00:33:56] Art Bell:  
-A year from August. Well, I okay, I appreciate that. I hear all kinds of dates. The one circular circulating around the states now is that there is going to be a landing December sixth or seventh. Those are the dates I'm hearing. Some kind of landing, but we get a lot of dates. They come, they go, and still the saucers don't land. Nevertheless, you've got to imagine one of these days they might. Very persistent rumor of the sixth or the seventh. Even Richard C. Hoagland has been mentioning it. East of the Rockies. You're on the air.
+A year from August. Well, I okay, I appreciate that. I hear all kinds of dates. The one circular circulating around the states now is that there is going to be a landing December 6th or 7th. Those are the dates I'm hearing. Some kind of landing, but we get a lot of dates. They come, they go, and still the saucers don't land. Nevertheless, you've got to imagine one of these days they might. Very persistent rumor of the sixth or the seventh. Even Richard C. Hoagland has been mentioning it. East of the Rockies. You're on the air.
 
 [00:34:36] Caller 6 (Kevin):  
 Hi, Art.
@@ -1444,7 +1444,7 @@ Oh, okay.
 But at any rate, every 11 years. Yeah, we're headed toward them. We're in the ascension portion of this cycle now. And do you know that in the last oh, I don't know, six days we've had four or five X-class what are called X-class flares. The sun is really going bananas.
 
 [01:54:23] Alan Vaughan:  
-Well, I believe in the year two thousand we're going to have a magnetic flare that is going to disrupt communications considerably everywhere, including computers. Though I think we'll also be forewarned of that with this new satellite to have keeping an eye on the sun. It's called
+Well, I believe in the year 2000 we're going to have a magnetic flare that is going to disrupt communications considerably everywhere, including computers. Though I think we'll also be forewarned of that with this new satellite to have keeping an eye on the sun. It's called
 
 [01:54:45] Art Bell:  
 SOHO.

@@ -759,7 +759,7 @@ Yeah, they're big tunnels, and you can drive you could drive a Ford pickup truck
 And how much do we know about what's stored in these vaults?
 
 [00:58:19] Robert Collins:  
-Well, there's nothing stored there anymore. All this was they move faster. They keep track of the public attitudes and public ideas and what the public might know about this stuff, and as soon as they think they're in trouble, they take all the stuff and they move it. So all the stuff was moved out of Wright-Patt in eighty two and eighty three.
+Well, there's nothing stored there anymore. All this was they move faster. They keep track of the public attitudes and public ideas and what the public might know about this stuff, and as soon as they think they're in trouble, they take all the stuff and they move it. So all the stuff was moved out of Wright-Patt in '82 and '83.
 
 [00:58:39] Art Bell:  
 To where?

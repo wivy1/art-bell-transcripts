@@ -689,7 +689,7 @@ That's right.
 And I believe that they have through sonar somewhere or another proven that there is a chamber there, and as to what or not they what they found there, I haven't heard yet. Are you up on that story?
 
 [01:13:44] Art Bell:  
-I'll tell you where I am with that story. I'm going to Egypt, October fourth. I'll be at the pyramids, and I had a scheduled interview with a fellow named Zahi Hawass, who is the antiquities director. In other words, he's the guy in charge, Al Batki's of you know the whole affair there, all the pyramids and the Sphinx and all the rest of it. And he called me. He's a very unusual fella. He called me the other day and said, "Art, I'll tell you what. Let's put this interview off. You come to Giza. I'm going to personally take you into all of the new digs." And he admits there are new digs. You can see for yourself, and then interview me, and it's going to be a very dramatic program.
+I'll tell you where I am with that story. I'm going to Egypt, October 4th. I'll be at the pyramids, and I had a scheduled interview with a fellow named Zahi Hawass, who is the antiquities director. In other words, he's the guy in charge, Al Batki's of you know the whole affair there, all the pyramids and the Sphinx and all the rest of it. And he called me. He's a very unusual fella. He called me the other day and said, "Art, I'll tell you what. Let's put this interview off. You come to Giza. I'm going to personally take you into all of the new digs." And he admits there are new digs. You can see for yourself, and then interview me, and it's going to be a very dramatic program.
 
 [01:14:35] Merle Haggard:  
 Oh boy, that's got spine tingling.
@@ -1316,7 +1316,7 @@ Yeah. He.
 Yeah, I think so.
 
 [02:06:55] Caller 2:  
-I know he would have probably been, you know, a lot when you were younger. It was like early eighty, late seventies. He passed away in seventy-seven, I believe.
+I know he would have probably been, you know, a lot when you were younger. It was like early eighty, late seventies. He passed away in '77, I believe.
 
 [02:07:02] Merle Haggard:  
 Yeah, I'm sure I have. Yes.

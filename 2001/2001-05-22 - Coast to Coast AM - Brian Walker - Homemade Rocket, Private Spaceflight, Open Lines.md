@@ -170,7 +170,7 @@ Yeah.
 But if it's I've seen it happen. You've seen it happen.
 
 [00:26:57] Art Bell:  
-You said January first, two thousand one, didn't you?
+You said January 1st, 2001, didn't you?
 
 [00:27:00] Caller 2:  
 Yes.
@@ -179,7 +179,7 @@ Yes.
 Okay.
 
 [00:27:02] Caller 2:  
-Or January two thousand one. This being May two thousand one.
+Or January 2001. This being May 2001.
 
 [00:27:05] Art Bell:  
 Exactly. That's it. So you have to prevent it. You have to go back.
@@ -1172,7 +1172,7 @@ All right, once again, back to the rocket guy, Brian Walker. Brian, welcome back
 Thanks. How you doing?
 
 [01:27:29] Art Bell:  
-Fine. All right. Listen, you're launching. Did you say May second?
+Fine. All right. Listen, you're launching. Did you say May 2nd?
 
 [01:27:35] Brian Walker:  
 No, May 2002. I don't have an actual day date yet. My proposed launch would be a year from now in May.
@@ -1181,7 +1181,7 @@ No, May 2002. I don't have an actual day date yet. My proposed launch would be a
 A year from now?
 
 [01:27:44] Brian Walker:  
-Yeah, May thirtieth would be my proposed date. That's my birthday, which doesn't mean much, but you know.
+Yeah, May 30th would be my proposed date. That's my birthday, which doesn't mean much, but you know.
 
 [01:27:51] Art Bell:  
 Oh no, it does. You know, well, yeah, a lot of ways actually.

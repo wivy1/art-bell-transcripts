@@ -128,7 +128,7 @@ All right, but perhaps we can get specific, a very specific about our request an
 Well, we might. They're pretty good at avoiding these things. I should add that there's another card being played right now. The new government in England, one of its platform planks, if you will, was the finally the installation of a Freedom of Information Act. There isn't one as of now, but there's been a lot of pressure to put one in. In Canada, we have an Access to Information Act, and there are modest charges. The copy charges can hit you sometimes, but in England, they're talking about how they will install this new system. And you know, in England, they've got the Official Secrets Act, and a researcher named Nicholas Redfern went after UFO stuff, and some of it will indeed be released in the year 2075.
 
 [00:33:52] Linda Moulton Howe:  
-Two thousand seventy five.
+2075.
 
 [00:33:55] Stanton Friedman:  
 Yeah, I don't think I'm going to be around then.

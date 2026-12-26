@@ -905,7 +905,7 @@ Yes, I have. I have been able to follow it very closely since about noon today.
 So, okay, what do you make of it so far?
 
 [01:29:31] John Liebert:  
-It's very different than the hundreds of cases that I've been studying and following since two thousand eight, when I first began researching and writing about the subject of suicidal rampage murders.
+It's very different than the hundreds of cases that I've been studying and following since 2008, when I first began researching and writing about the subject of suicidal rampage murders.
 
 [01:29:59] Art Bell:  
 I don't know that this is an accurate figure, but I heard on CNN earlier today that a out of the last two hundred and some odd incidents of the type you just described, almost all of them were committed by single, mentally disturbed people, and so that makes this, of course, very very rare. Is that a fair statement?

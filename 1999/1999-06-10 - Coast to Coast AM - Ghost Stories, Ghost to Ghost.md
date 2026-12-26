@@ -607,7 +607,7 @@ After a few weeks there, I was assigned to an APA, and we went to the Pacific.
 Right.
 
 [00:44:38] Caller 3 (Michael):  
-Carrying on a bit. My ghost story was precipitated from a day that I'll never forget. Probably not a week or a day goes by that I don't think about it. April the first, Easter Sunday, was the day we invaded and landed on Okinawa, and we were assigned to carry the troops in waves, as you know. I'm sure you're familiar with it.
+Carrying on a bit. My ghost story was precipitated from a day that I'll never forget. Probably not a week or a day goes by that I don't think about it. April the 1st, Easter Sunday, was the day we invaded and landed on Okinawa, and we were assigned to carry the troops in waves, as you know. I'm sure you're familiar with it.
 
 [00:45:11] Art Bell:  
 Yes.
@@ -658,7 +658,7 @@ Yes.
 And after smelling a while, realized what was happening. I looked at my watch. It was around three o'clock, and I fell back to sleep. And that was the end of the incident. And about two weeks later, I got a letter from my mother, who told me that my aunt Melanie had died on Easter Sunday in the afternoon.
 
 [00:47:40] Art Bell:  
-April the first.
+April the 1st.
 
 [00:47:41] Caller 3 (Michael):  
 And it was devastating to me. But I, you know, thought about it quite a bit. And then a couple of weeks later, I realized-

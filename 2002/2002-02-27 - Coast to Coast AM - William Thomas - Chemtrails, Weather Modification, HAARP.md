@@ -1059,7 +1059,7 @@ Well, I understand you have helped me tremendously, and I won't do anything or a
 About?
 
 [01:15:18] S. T. Brendt (recording):  
-Were you asked to reroute air traffic Tuesday and today for the same reason as Monday, the twelfth of March?
+Were you asked to reroute air traffic Tuesday and today for the same reason as Monday, the 12th of March?
 
 [01:15:25] Deep Sky (recording):  
 Yes.
@@ -1149,7 +1149,7 @@ But you've since proven to yourself that I wouldn't see much international traff
 Yes.
 
 [01:17:03] S. T. Brendt (recording):  
-You also saw a lot of activity on your screen on the twelfth. You told me you witnessed stepped up activity on the twelfth, the twentieth, and the twenty-first of March.
+You also saw a lot of activity on your screen on the twelfth. You told me you witnessed stepped up activity on the 12th, the 20th, and the 21st of March.
 
 [01:17:11] Deep Sky (recording):  
 Yes.

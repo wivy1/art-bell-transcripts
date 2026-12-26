@@ -1400,7 +1400,7 @@ Now, if we put anywhere near that effort into sort of a grand jury on UFOs, we'd
 Well, if you were to try to blow the lid off of all of this, Stan, how would you do it? You talk about the cosmic conspiracy.
 
 [02:11:48] Stanton Friedman:  
-Cosmic. But the fact that there's a new Executive Order 12958 that makes it harder to keep old stuff classified, stuff more than 25 years old, unless the agencies will all be declassified. More than 25 years old, and April of two thousand. I know it is a week. Would you believe? And you know, so I'm an optimist on that. What I would do would be to go through the old stuff, hire a group of people to do it. You know, the Washington Post was using. I'm told 16 people full time when they blew the lid off the political Watergate, going through financial records, phone call lists. You know, all that sort of stuff. Well, we're dealing with the same thing. I was going to say last year, but in 1996, 195 million pages were declassified.
+Cosmic. But the fact that there's a new Executive Order 12958 that makes it harder to keep old stuff classified, stuff more than 25 years old, unless the agencies will all be declassified. More than 25 years old, and April of 2000. I know it is a week. Would you believe? And you know, so I'm an optimist on that. What I would do would be to go through the old stuff, hire a group of people to do it. You know, the Washington Post was using. I'm told 16 people full time when they blew the lid off the political Watergate, going through financial records, phone call lists. You know, all that sort of stuff. Well, we're dealing with the same thing. I was going to say last year, but in 1996, 195 million pages were declassified.
 
 [02:12:37] Art Bell:  
 Wow.

@@ -569,7 +569,7 @@ And seeing it work,
 I found the exception that didn't work.
 
 [01:01:02] Art Bell:  
-Pathfinder suddenly didn't work. For it to arrive on July fourth, didn't fit. Nothing fit. Nothing worked. For it to work, Pathfinder would have to arrive, not on the fourth, but on the twentieth. And you said last night.
+Pathfinder suddenly didn't work. For it to arrive on July 4th, didn't fit. Nothing fit. Nothing worked. For it to work, Pathfinder would have to arrive, not on the fourth, but on the twentieth. And you said last night.
 
 [01:01:18] Richard C. Hoagland:  
 Well, I ran the twentieth, and this is why I ran the twentieth, because everything else about Pathfinder is tetrahedral. It is the encapsulation, the epitomization, of this whole nineteen point business.

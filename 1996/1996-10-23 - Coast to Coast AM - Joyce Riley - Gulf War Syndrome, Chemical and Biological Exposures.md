@@ -218,7 +218,7 @@ It is essentially a government contractor. I guess you would say yes. It is the 
 During what years?
 
 [00:25:41] Joyce Riley:  
-My evidence, like I said, is eighty-two through eighty-nine. However, I have evidence coming to me that shows ninety through ninety-two. So that these biologicals have been sold to Saddam Hussein in a time period, and I believe without any hesitation, I can say that they were sold through May of 1990. Now you will understand that war was essentially declared in August of 1990. Right. Why we were doing this, I cannot answer that question. The issue is we were doing it.
+My evidence, like I said, is '82 through '89. However, I have evidence coming to me that shows '90 through '92. So that these biologicals have been sold to Saddam Hussein in a time period, and I believe without any hesitation, I can say that they were sold through May of 1990. Now you will understand that war was essentially declared in August of 1990. Right. Why we were doing this, I cannot answer that question. The issue is we were doing it.
 
 [00:26:10] Art Bell:  
 We did it.
@@ -1271,7 +1271,7 @@ That's correct.
 Showing a 600% increase in tumors in how many years? From
 
 [01:48:31] Joyce Riley:  
-Ninety one through ninety four. Yes, I do. Representative Shays also.
+'91 through '94. Yes, I do. Representative Shays also.
 
 [01:48:37] Art Bell:  
 Can you get wait a minute, Joyce? Can you get me copies of that?
@@ -1283,7 +1283,7 @@ Yes, I can.
 Because I can get it up on a web page and available to millions.
 
 [01:48:45] Joyce Riley:  
-Now, I don't have the full study. Representative Shays has been attempting to get it also, and the Pentagon has denied him three times. But we do have the figures showing the tumor death, the tumor rates in ninety-one, ninety-two, ninety-three, and ninety-four, which I can provide to you.
+Now, I don't have the full study. Representative Shays has been attempting to get it also, and the Pentagon has denied him three times. But we do have the figures showing the tumor death, the tumor rates in '91, '92, '93, and '94, which I can provide to you.
 
 [01:48:58] Art Bell:  
 You should do that then. In fact, you should send me a package of any relevant information, and I'll get it up on our web page. All right?

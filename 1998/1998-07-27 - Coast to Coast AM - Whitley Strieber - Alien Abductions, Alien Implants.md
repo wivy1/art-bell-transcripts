@@ -1285,7 +1285,7 @@ Yeah, and so people seem moved toward that. Do you think, Whitley, that it's mil
 You can measure the changes. It's too obvious. The situation with the weather. Some years ago, I read a study. I mean, this was quite a number of years ago, in the late '70s, which theorized that if we began to see a temperature increases on the order of half a degree a year, we would that would mean that we were in a runaway global warming situation, a run away atmosphere, weather discontinuity, and we saw that very amount of increase last year, and the way this year is looking, it's going to be even more.
 
 [01:08:43] Art Bell:  
-On Friday, July third, the largest eruption of Montserrat since December of '97 occurred, and I'm beginning. You know, geologists say, "Look, volcanoes cannot possibly be connected," and I think they're full of it. I mean, I look around the world right now, and they're all going at once. Now, how can that be an accident? I don't believe in that much synchronicity. Do you?
+On Friday, July 3rd, the largest eruption of Montserrat since December of '97 occurred, and I'm beginning. You know, geologists say, "Look, volcanoes cannot possibly be connected," and I think they're full of it. I mean, I look around the world right now, and they're all going at once. Now, how can that be an accident? I don't believe in that much synchronicity. Do you?
 
 [01:09:14] Whitley Strieber:  
 No, it's obvious that there's something going on with the interior of the planet, and I personally, you know, we just we really, you know, we have such wonderful science, but in one respect, we seem to just live in the dark ages, and that is, we've never been able to get enough different scientific disciplines together to where they could work together to understand the total picture well enough to predict what's going to happen next.
@@ -1390,7 +1390,7 @@ No. Yes. But there are a couple of things that I've been told, or that I've hear
 Not every encounter you've had. You've had a recent one, haven't you?
 
 [01:17:51] Whitley Strieber:  
-Well, I'm going to try to talk about it later tonight. It happened on June the sixth.
+Well, I'm going to try to talk about it later tonight. It happened on June the 6th.
 
 [01:17:56] Art Bell:  
 June six.
@@ -1405,7 +1405,7 @@ The ultimate encounter. Oh, in that sense.
 In my life, yeah. I mean, my encounters have, for the most part, been very brief and pretty enigmatic.
 
 [01:18:18] Art Bell:  
-How would you characterize, briefly, before we get into the story? How would you characterize this one on June sixth?
+How would you characterize, briefly, before we get into the story? How would you characterize this one on June 6th?
 
 [01:18:24] Whitley Strieber:  
 It was like being with an ordinary person. In other words, it didn't have any sense of dream about it at all. It was a straightforward meeting.
@@ -1489,12 +1489,12 @@ All right, so you're not going to hold back, are you tonight? You're going to ac
 I'll give you as much detail about it as I possess.
 
 [01:20:53] Art Bell:  
-Okay, stay right there, Whitley. My guest is Whitley Strieber. An encounter, June sixth. Will I be happy? Will you be happy with what we hear? The answer is, uh-uh. We'll be right back.
+Okay, stay right there, Whitley. My guest is Whitley Strieber. An encounter, June 6th. Will I be happy? Will you be happy with what we hear? The answer is, uh-uh. We'll be right back.
 
 [01:22:28] Art Bell:  
 Good morning, everybody. Well, NBC is still here, but they have taken themselves outside. Now, listen we've got a new feature, a very unusual new feature that I think is absolutely totally cool. What we've got is my studio cam, which, as you know, sometimes takes outside shots and can take shots of me in here doing the program. We now have a studio cam coupled with a night vision scope. Occasionally, you will see it go black. Now, it works automatically, and when I say automatically, I mean when there is any significant amount of light outside, as in when outside lights go on, it automatically turns itself off. There is a sensor to protect the night vision scope, which automatically cuts the voltage to the night vision scope and turns it off. But during the time, so it'll be, it'll go totally black. During the time that it is on, you're getting a look at the northwest portion of my sky from here in Pahrump, and those little white dots you see are stars. Now, it takes a photograph every 30 seconds, so I have no way of knowing. But one of these hours, one of these days soon, it's going to take a picture of something pretty odd, and I'm sure there's lots of people out there monitoring what's showing up on that studio cam right now. So you might kind of keep your eyes fixed on it for a while and see what you see. Because here in Pahrump, every now and then, now it's not like it's an hourly event. It's not like Old Faithful or anything, but we do have some rather odd things in the sky here. So you know, I've been working on this for a long time, and I've got it up now.
 
-Whitley Strieber is my guest. He had an encounter with some visitors on June sixth. He got to actually communicate vocally with them, and that's how much we found out so far. He got to ask questions. Prior to the top of the hour, I asked him if I were to hear the answers to those questions, would I be happy? And he said no. So, in a moment, we'll find out exactly what the questions were, and more to the point, what the answers were.
+Whitley Strieber is my guest. He had an encounter with some visitors on June 6th. He got to actually communicate vocally with them, and that's how much we found out so far. He got to ask questions. Prior to the top of the hour, I asked him if I were to hear the answers to those questions, would I be happy? And he said no. So, in a moment, we'll find out exactly what the questions were, and more to the point, what the answers were.
 
 [01:27:31] Art Bell:  
 Here once again is Whitley Strieber. Whitley, welcome back. Hi. All right, you had a significant encounter on June 6. Actually, I guess of all the encounters you have had, this must be the most significant.
@@ -1743,7 +1743,7 @@ Yeah. No, it's true. When we get back, I would like to ask you specifically some
 Sure.
 
 [01:42:46] Art Bell:  
-All right. Good. Stay right there. Whitley Strieber is my guest. He's had a recent visit, June sixth. He asked questions. He got answers. We'll find out in a moment.
+All right. Good. Stay right there. Whitley Strieber is my guest. He's had a recent visit, June 6th. He asked questions. He got answers. We'll find out in a moment.
 
 [01:44:49] Art Bell:  
 Good morning, everybody. I'm Art Bell. My guest is Whitley Strieber, and we're about to get down to where the rubber meets the road and ask some questions. However, before we do that, a couple of things. One, I would like to again say you have got to see my studio cam because we have done something really, really, really, really cool. I think it's totally cool. We have put together with the assistance of Bob Crane and a lot of brainstorming. We have managed to couple a night vision scope with a video camera, and I have it mounted outside. And right now, I just changed the position, and I moved the camera to an area roughly over Mount Charleston. In other words, I came from the west a little more toward the north. And what you're seeing are stars, bright stars, and not so bright stars. And of course, because of the atmosphere, you're seeing one appear a little brighter one moment than the next. It'll take a picture about every 30 seconds. But what you're seeing is live. Over my house right now, to give you some idea of what the stars look like out here in the desert, it's absolutely astounding. You can't know what stars look like in the desert until you come out here and get a look see for yourself. But I'm able. It took. We've been working on this for about two months, and tonight it's really paying off. So about every 30 seconds, you will see a new picture. Now a little more toward the north. I went out during the break and moved a little more toward the north. It is an astounding thing to see for those of you particularly who live in the city and don't see it this way. I think you'll just be blown away by what's up there. It's amazing.
@@ -1898,7 +1898,7 @@ It's both, because the other side of the coin is nature is nature, and nature is
 I don't think so either, and that's why I said earlier that if we're waiting for someone to come and save our butts, I think we're playing a loser's game.
 
 [02:00:44] Whitley Strieber:  
-We're barking up the wrong trees. Yeah, I never, I didn't have that impression at all. In fact, I have that impression less now after the after June the sixth that I had before. I before I was a sense of maybe, but then I felt afterwards absolutely no way.
+We're barking up the wrong trees. Yeah, I never, I didn't have that impression at all. In fact, I have that impression less now after the after June the 6th that I had before. I before I was a sense of maybe, but then I felt afterwards absolutely no way.
 
 [02:00:59] Art Bell:  
 Huh?
@@ -2808,7 +2808,7 @@ Carefully consider what we all face in the very near future, and if we are to su
 Well, if that's what has to happen, then we're doomed.
 
 [03:07:10] Caller 20 (Yhoen):  
-There will be signs given to the whole world again. I've had many other signs given about me and what's going on. Again, on August the eighth, it's a Saturday. I would suggest that each one of you take a look at the evening sky in the east on that evening at eight p.m.
+There will be signs given to the whole world again. I've had many other signs given about me and what's going on. Again, on August the 8th, it's a Saturday. I would suggest that each one of you take a look at the evening sky in the east on that evening at eight p.m.
 
 [03:07:30] Art Bell:  
 All right. Well, I'll focus my studio cam in that direction just in case. West of the Rockies, you're on the air with Whitley Strieber and Art Bell.
@@ -2865,7 +2865,7 @@ I don't think so. I think we've pretty well covered everything. We, I would just
 Why do you think it went unreviewed?
 
 [03:16:06] Whitley Strieber:  
-Because I think that there is a large part of this society, the society is breaking in half. It is literally splitting in half. There are people who can handle this material, like what has been being discussed tonight. Because after all, I offer no proof at all of this encounter that I had on June the sixth, except my own sincerity. There are a lot of people out there who can't handle, who can't, who just can't deal with that. And when I handed them a book that had hard evidence in it, that there may be something very solid and very physically real behind all of these kinds of experiences, literally couldn't stand it. A new world, if you can take it, and they can't take it.
+Because I think that there is a large part of this society, the society is breaking in half. It is literally splitting in half. There are people who can handle this material, like what has been being discussed tonight. Because after all, I offer no proof at all of this encounter that I had on June the 6th, except my own sincerity. There are a lot of people out there who can't handle, who can't, who just can't deal with that. And when I handed them a book that had hard evidence in it, that there may be something very solid and very physically real behind all of these kinds of experiences, literally couldn't stand it. A new world, if you can take it, and they can't take it.
 
 [03:16:59] Art Bell:  
 Well, you know, if it was just Whitley Strieber who had these encounters, boy would I be in trouble. And the rest of the world didn't. Yeah, boy would you be in trouble. But more and more people are coming forward, so I sense a sort of a sea change in the way these things are greeted. Anyway, back to the lines. First time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
@@ -2916,7 +2916,7 @@ Were something else. They weren't like a dream because you came away from them s
 Right.
 
 [03:18:25] Whitley Strieber:  
-And physically wrecked. Sometimes, I mean, they were intense, but I never felt that they were as real, fundamentally, as sitting down and talking with someone across a living room. This experience that happened on June the sixth was, I had one a year ago October, as I said,
+And physically wrecked. Sometimes, I mean, they were intense, but I never felt that they were as real, fundamentally, as sitting down and talking with someone across a living room. This experience that happened on June the 6th was, I had one a year ago October, as I said,
 
 [03:18:51] Caller 22 (Mike):  
 Right.

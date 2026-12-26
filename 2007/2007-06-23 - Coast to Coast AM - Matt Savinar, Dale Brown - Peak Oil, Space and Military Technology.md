@@ -521,7 +521,7 @@ We would be the second ones in there. We would have to deconflict our weapons wi
 Yeah, we usually we try to hold Israel down. We try to tell Israel, look, stay the hell out of it. Let us go do the job. Is that how you see this would come down, or do you think Israel we would not be able to hold Israel down?
 
 [00:50:15] Dale Brown:  
-We would. Israel feels the pressure from Iran. Iran has a stated national security posture to take down Israel, and they know this. They know Iran is set up militarily militarily to oppose them. They know they know who the enemy is. Iran knows who their main enemy is. Israel knows it also. So so both nations have active ongoing intelligence and reconnaissance plans for a first strike against each other. That's that's been ongoing for many many years. The United States is playing catch up now. We're trying to do it do it do it more diplomatically. Israel has no diplomatic plans with Iran. We've had back channel negotiations with Iran for several years, easily since two thousand and three, since the invasion of Iraq. But but Israel has no such plans at all. They know.
+We would. Israel feels the pressure from Iran. Iran has a stated national security posture to take down Israel, and they know this. They know Iran is set up militarily militarily to oppose them. They know they know who the enemy is. Iran knows who their main enemy is. Israel knows it also. So so both nations have active ongoing intelligence and reconnaissance plans for a first strike against each other. That's that's been ongoing for many many years. The United States is playing catch up now. We're trying to do it do it do it more diplomatically. Israel has no diplomatic plans with Iran. We've had back channel negotiations with Iran for several years, easily since 2003, since the invasion of Iraq. But but Israel has no such plans at all. They know.
 
 [00:51:18] Art Bell:  
 Yeah, understandably. I mean, they're mortal enemies, so they they don't even talk to them.
@@ -869,7 +869,7 @@ Just just three weeks ago we had 2 inches of snow up here.
 Crazy.
 
 [02:09:13] Caller 1 (Bruce):  
-Border security. How come in seventy two they were suggesting a inland waterway between San Diego to Corpus Christi? This is a extension that exists from Corpus Corpus Christi to Jacksonville, Florida. How come nobody's considering this?
+Border security. How come in '72 they were suggesting a inland waterway between San Diego to Corpus Christi? This is a extension that exists from Corpus Corpus Christi to Jacksonville, Florida. How come nobody's considering this?
 
 [02:09:32] Dale Brown:  
 I haven't heard of that that plan itself. I mean that's a it's a monstrous project, you know. That but but monstrous projects have been done before. They I lived I lived back in Western New York. We used to take take vacations all the time down the Erie Canal, which was a monstrous project back when it was first conceived. Back then, so so it's it it's doable, but but but as far as border security is concerned, you think about the workers that would be necessary to do a project like that, or even a project a tenth of that that size. But I mean, you're not going to find that number of workers in the United States. It's a it's a it's an issue that that we need to deal with, but but I think we can deal with it.

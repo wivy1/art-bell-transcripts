@@ -2468,7 +2468,7 @@ This that's where this thing looked like it could have grown itself.
 Oh, I hear you, caller. Anything else?
 
 [03:10:55] Caller 12 (Francis):  
-Yes. On this, how would our space system be affected if this computer year two thousand compliance wasn't is not corrected?
+Yes. On this, how would our space system be affected if this computer year 2000 compliance wasn't is not corrected?
 
 [03:11:08] David Adair:  
 I'm not following. It's a computer two thousand appliance.

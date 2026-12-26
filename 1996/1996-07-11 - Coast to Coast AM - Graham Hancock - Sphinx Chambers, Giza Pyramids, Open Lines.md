@@ -1006,7 +1006,7 @@ I am in Portland, Oregon.
 Okay.
 
 [01:57:24] Caller 13:  
-And I had a question for Mr. Hancock, and that is, is my now 10-year-old son will be travelling with his grandmother November of ninety seven with John Anthony West.
+And I had a question for Mr. Hancock, and that is, is my now 10-year-old son will be travelling with his grandmother November of '97 with John Anthony West.
 
 [01:57:37] Graham Hancock:  
 Oh, wonderful! They're going to go to Egypt with John.

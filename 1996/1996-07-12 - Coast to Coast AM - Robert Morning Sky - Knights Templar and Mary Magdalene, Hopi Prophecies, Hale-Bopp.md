@@ -287,7 +287,7 @@ Well, this gentleman has hit it right on the head. I was not aware of how alive 
 All right. I want to just be general for a second. Then we're going to open the phone lines, and I suspect the crucifixion will begin. We'll see. As you know, Robert, I'm just an observer, a talk show host. I hear many people of many faiths and beliefs, and all of them seem to suggest the same thing coming. I call it the quickening. Doesn't matter what you call it. Events are certainly quickening, accelerating. Something we're you know we're headed toward a change, whether it's Robert Morning Sky or Scallion or Graham Hancock or you know, I really could go on with a list that's nearly endless. Everybody from different directions is saying roughly the same thing: there's a big change coming, and it's not very far down the road. You agree with that?
 
 [00:40:10] Robert Morning Sky:  
-Oh, absolutely, absolutely. I'd even go so far as to take my neck out and put a date on it: seven years from April first, ninety-seven. Absolutely.
+Oh, absolutely, absolutely. I'd even go so far as to take my neck out and put a date on it: seven years from April 1st, '97. Absolutely.
 
 [00:40:18] Art Bell:  
 You know, like you need your neck any further out than it is.

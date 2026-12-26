@@ -208,7 +208,7 @@ Do you know how long it might take? Could you just give an estimated guess of ho
 It would probably take, and I'm making kind of a guess here. Probably with the very best equipment available, you might be able to lay out each point in about two to three minutes, and with some of the less expensive equipment. It would probably be about 45 minutes per point.
 
 [00:30:06] Linda Moulton Howe:  
-And you can do the math yourself. Take 409 circles times 45 minutes for the most common, and you're talking about way more time than seven hours between sunset and sunrise between the eleventh and the twelfth of August.
+And you can do the math yourself. Take 409 circles times 45 minutes for the most common, and you're talking about way more time than seven hours between sunset and sunrise between the 11th and the 12th of August.
 
 [00:30:25] Art Bell:  
 Besides that, Linda, I've look. Anybody who looks at this knows that humans did not do this. They simply could not have maintained this kind of accuracy and complexity, the preciseness with which they did it, without an incredible team. And even then, I don't believe no.

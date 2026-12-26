@@ -1900,7 +1900,7 @@ Years ago, I grew up in the state of Washington, in Kitsap County.
 Yes.
 
 [02:40:28] Caller 11 (Colleen):  
-Was in the year of seventy two, seventy three, and I was standing outside waiting for the school bus the morning. It was around 6:30 a.m.
+Was in the year of '72, '73, and I was standing outside waiting for the school bus the morning. It was around 6:30 a.m.
 
 [02:40:36] Art Bell:  
 How old were you?

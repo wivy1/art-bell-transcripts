@@ -878,7 +878,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 I begin to sense the possibility of a contact night. Is that what it's going to be about? Is contact? If so, then let it be. Good morning, everybody. Open lines. Anything you want to talk about is fair game. A recently seen bumper sticker: Eagles may soar, but weasels don't get sucked into jet engines. On our international line, you're on the air. Hello.
 
 [01:05:15] Caller 5 (Jeff):  
-Hello, Art. It's Jeff from the UK. I was just going to point out that in 1995 there was a Tichborne formation which showed a planet realignment. Now, because these things are pretty predictable to dates-wise, it's interesting that this alignment actually pointed to a specific date of September the sixth, two thousand and three.
+Hello, Art. It's Jeff from the UK. I was just going to point out that in 1995 there was a Tichborne formation which showed a planet realignment. Now, because these things are pretty predictable to dates-wise, it's interesting that this alignment actually pointed to a specific date of September the 6th, 2003.
 
 [01:05:35] Art Bell:  
 That's right. So you're obviously not only are you up on all this, but you are there in Great Britain. So I've got a couple of questions for you here. Why do you think that all of a sudden these messages have either stopped or been stopped?

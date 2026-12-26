@@ -1100,7 +1100,7 @@ Don't- call me Dean, please. Mr. Koontz reminds me of when I taught high school 
 It's fine, Dean. Your book Intensity was wonderful, but the question that I have for you is, I was just totally overcome with Fear Nothing and Seize the Night, and I'm wondering, are you going to write a sequel to that?
 
 [02:42:28] Dean Koontz:  
-Ah, it. I promised at the beginning there were going to be three books, or I may I implied that there would, and as I started book three, I wrote the first two one after the other, and as I started book three, I was expecting it to be just as long as the first two, and I suddenly realized as I was working on it that it was going to turn into this huge book, and that kind of spooked me. I said, "I don't understand why it's a huge book. I have to think about it some more." So I put it aside, and I've written a few other books in the meantime. But it will come out probably in 2004, and it's going to be big.
+Ah, it. I promised at the beginning there were going to be three books, or I may I implied that there would, and as I started book 3, I wrote the first two one after the other, and as I started book 3, I was expecting it to be just as long as the first two, and I suddenly realized as I was working on it that it was going to turn into this huge book, and that kind of spooked me. I said, "I don't understand why it's a huge book. I have to think about it some more." So I put it aside, and I've written a few other books in the meantime. But it will come out probably in 2004, and it's going to be big.
 
 [02:43:02] Caller 5 (Jim):  
 So that's great. That's great. Well, thank you very much.

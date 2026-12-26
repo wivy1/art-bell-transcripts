@@ -1380,7 +1380,7 @@ The movie Fire in the Sky, made about the Walton case. Listen, hold on with,
 Once again, here I am. Well, you're listening to Robert O. Dean. Robert O. Dean was an intelligence analyst at NATO. Robert O. Dean worked in a war room. Robert O. Dean worked for FEMA. And listen to what he's telling you. So what do you conclude? You've got to either conclude that he's crazy as a loon, or there's a real good chance he knows a lot of stuff we don't. And to me, the last one seems the greater possibility. We'll get back to him in a moment. We'll start taking calls. I want to talk a little bit about abduction, then we'll take calls.
 
 [01:10:52] Art Bell:  
-A current issue of Newsweek magazine lists as one of its pictures of the year what I'm going to tell you about now. If you appreciate the epic grandeur of landscapes like the ones captured by Ansel Adams, you've got to see What we've got, this picture of Hale-Bopp, the definitive Hale-Bopp portrait, was captured in March of 97 by Alaskan photographer Kerry Anderson. This comet is pictured in the night sky, blazing across a clear night sky over snow-capped Alaskan mountains inside the northern lights, the Aurora Borealis. It is something that'll take your breath away. It's 18 by 24-inch gallery reproduction on 80-pound stock, individually numbered, and then hand-signed by both Alan Hale and Thomas Bopp, who are under exclusive contract to Dr. Nick Begich of Earth Pulse Press. Now, you can get one. It's $100 plus $10 shipping. And it is a bargain. The number is 1-888-690-1277. That's 1-888-690-1277. It's on my wall, and I guarantee it will take your breath away.
+A current issue of Newsweek magazine lists as one of its pictures of the year what I'm going to tell you about now. If you appreciate the epic grandeur of landscapes like the ones captured by Ansel Adams, you've got to see What we've got, this picture of Hale-Bopp, the definitive Hale-Bopp portrait, was captured in March of '97 by Alaskan photographer Kerry Anderson. This comet is pictured in the night sky, blazing across a clear night sky over snow-capped Alaskan mountains inside the northern lights, the Aurora Borealis. It is something that'll take your breath away. It's 18 by 24-inch gallery reproduction on 80-pound stock, individually numbered, and then hand-signed by both Alan Hale and Thomas Bopp, who are under exclusive contract to Dr. Nick Begich of Earth Pulse Press. Now, you can get one. It's $100 plus $10 shipping. And it is a bargain. The number is 1-888-690-1277. That's 1-888-690-1277. It's on my wall, and I guarantee it will take your breath away.
 
 [01:12:16] Art Bell:  
 All right, well, I'm keeping my eye on this story, as you know. Here's another one, Art. When you mentioned the mystery flu in L.A., it put a shiver up my back. I'm from Somerville, New Jersey, and a couple of local hospitals have closed their doors here because they're full of people with a mystery flu. First hospital to turn away people was in Phillipsburg, New Jersey. I'll try and find the newspaper article and send you a copy regards George, and I won't give his last name.
@@ -1937,7 +1937,7 @@ I was talking with him and mentioned that I was a medical reporter, and he says,
 January of ninety-seven.
 
 [01:53:00] Caller 5 (Dick):  
-January of ninety-seven. Yeah, you would probably have to talk to Mr. Dames.
+January of '97. Yeah, you would probably have to talk to Mr. Dames.
 
 [01:53:06] Art Bell:  
 What did you do with it?

@@ -428,7 +428,7 @@ They've begun to close what on the internet?
 Well, what do you think the dot-com was about? The dot-com bust.
 
 [00:19:51] Art Bell:  
-In review, the predictions you all made for two thousand and five were very dire, very apocalyptic, and I think that was probably due to the fact that we had just had the tsunami, and everybody was looking at this just this horrible mess, and so they had a sort of an apocalyptic mood about them, and many of them, more than normal, I would say are wrong. Now, contrasting that to this year's predictions thus far, have been very different. I mean, very different. Not the normal. I mean, of course, we get the earthquakes and volcanoes and floods and the rest of that, but they've been sort of all over the place and very interesting. So, next year is going to be a lot of fun to review. First-time caller line, you're on the air. Good morning.
+In review, the predictions you all made for 2005 were very dire, very apocalyptic, and I think that was probably due to the fact that we had just had the tsunami, and everybody was looking at this just this horrible mess, and so they had a sort of an apocalyptic mood about them, and many of them, more than normal, I would say are wrong. Now, contrasting that to this year's predictions thus far, have been very different. I mean, very different. Not the normal. I mean, of course, we get the earthquakes and volcanoes and floods and the rest of that, but they've been sort of all over the place and very interesting. So, next year is going to be a lot of fun to review. First-time caller line, you're on the air. Good morning.
 
 [00:20:39] Caller 8 (Raymond Sanchez):  
 Hello.

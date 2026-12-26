@@ -977,7 +977,7 @@ Do you agree at this time, Kal, that you and I have had no conversations on the 
 I didn't say on the telephone.
 
 [01:30:30] Peter Davenport:  
-You had a conversation on the telephone or in person since July of ninety five.
+You had a conversation on the telephone or in person since July of '95.
 
 [01:30:34] Art Bell:  
 Yeah, you can answer that, Kal.
@@ -1580,7 +1580,7 @@ I do.
 Go ahead, Kal.
 
 [02:01:56] Jim Dilettoso:  
-Do you have them from Friday, sixth March?
+Do you have them from Friday, 6th March?
 
 [02:02:00] Kal Korff:  
 No, because as I said before, I'm at a phone where I can be on this show.

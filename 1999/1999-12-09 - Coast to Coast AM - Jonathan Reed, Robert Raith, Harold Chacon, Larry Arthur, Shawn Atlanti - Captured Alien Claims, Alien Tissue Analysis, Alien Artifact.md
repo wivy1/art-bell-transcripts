@@ -374,7 +374,7 @@ When did you receive the samples, Doctor?
 These samples were given to me about June 1999.
 
 [00:55:11] Art Bell:  
-In June of 99. Yeah. And you received exactly what tissue and blood?
+In June of '99. Yeah. And you received exactly what tissue and blood?
 
 [00:55:18] Harold Chacon:  
 Okay, there was actually three samples, tissue samples in vials, and there was one fluid that at the beginning cannot say exactly what it was at that moment, but after studying, yeah, we realized that yeah, we were working with blood.

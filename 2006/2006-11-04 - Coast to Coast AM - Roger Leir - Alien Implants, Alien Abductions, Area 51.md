@@ -1590,7 +1590,7 @@ Okay. Question. I was yeah. One quick comment. Could Doctor Leir give a little m
 All right, sir. We're going to have to hold it. We're going to have to hold it right there. We're out of time on the San Diego conference. Nobody's finding it on any of the websites, Doctor. Very quickly.
 
 [02:41:09] Roger Leir:  
-`nationalufoconference.com` and it's at the Bahia Hotel, I believe, December the second and third.
+`nationalufoconference.com` and it's at the Bahia Hotel, I believe, December the 2nd and 3rd.
 
 [02:41:18] Art Bell:  
 Are you going to have something on your website about it?

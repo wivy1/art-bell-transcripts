@@ -192,7 +192,7 @@ Hey, Art, thanks for having me on the show. I'm a big fan of yours, so I've alwa
 I have heard nothing at all lately about Titor. So, actually, I saw a rumor that there might be a movie about Titor's exploits, but that's the only thing I've heard in a long time now. Otherwise, I've not heard any new information at all.
 
 [00:36:46] Caller 6 (Chris):  
-Yeah, that's I've looked on you know the internet and whatnot, and it's all old information. And especially with September eleventh, that kind of gets you to think a little bit. You know, maybe this. You know, what he was kind of alluding to. Of course, it could be a hoax, but for people like us, why not think out of the box?
+Yeah, that's I've looked on you know the internet and whatnot, and it's all old information. And especially with September 11th, that kind of gets you to think a little bit. You know, maybe this. You know, what he was kind of alluding to. Of course, it could be a hoax, but for people like us, why not think out of the box?
 
 [00:37:04] Art Bell:  
 You know, here's what I'll say: all the time travel people, from Dr. Anderson to I won't even read off the list, but there are many, many, many time travel people over the years that I've interviewed that I consider to be legitimate in their fields, and I must tell you, they all have disappeared. They're gone. Now, they may have just simply chosen to disappear, or they may have done what they do, and that is to say, they may be in a different time. Who knows? It certainly is fascinating to consider, isn't it? East of the Rockies, you're on the air in Houston, Texas, Mike.

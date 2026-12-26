@@ -188,7 +188,7 @@ Oh good lord! But anyway, thank you so much for everything you've done.
 You're very welcome.
 
 [00:16:00] Caller 2:  
-Like I said, I'm a driver, been a driver all my life, and I found you back in I think in ninety one or ninety two, and I've never tried calling in because I knew I just wouldn't make it.
+Like I said, I'm a driver, been a driver all my life, and I found you back in I think in '91 or '92, and I've never tried calling in because I knew I just wouldn't make it.
 
 [00:16:12] Art Bell:  
 Well, see, you made it, so it can happen. Thank you very much. I very much of course enjoy all the truckers out there, and I'll tell you, it was a lot of fun when I was RVing, and you know I'd get out there in the RV and I turn on the CB radio. I'm not ashamed of it. I've got a CB radio in the RV, and you know, you get talking to the truckers, and a very, very-I think, to be honest with you-more truckers, and I've said this before on the program, listen to this program as they traverse the highways and byways of America than any other radio program in existence. Period. I mean, there was never a trucker out there that I could not talk to on CB who didn't know who I was and what the show was all about. Now, some of them didn't believe it was me, but that's all right. East of the Rockies, you're on the air. Hi.

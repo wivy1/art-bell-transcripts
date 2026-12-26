@@ -335,7 +335,7 @@ If Egypt is what we were talking about, then I would say okay, that would be int
 And if I can prove, then it had to be before 1492. And if it's right, you know, as I begin to truly look at it, knowing the Egyptian parts, knowing it, and at the same time, in the end of the year, and the capstone's not going on, then the point that is revealed in this storage place or this sacred place was to tell us, to show it to us that that capstone must be on, and they know something. And I look at Cayce and all the predictions, and then I can prove because of my nature and knowledge of Egypt, first that point, and there's a bunch of objects, that can prove that point, and how geologically old this place is. Then look when it begins to steady go through each of those things.
 
 [00:19:46] Art Bell:  
-These are impossible. Even some of the ones, even some of the other photographs. That I'm only a layman, but some of the other photographs, number twenty-one. I'm looking at, for example, no way. The you know some people might say, all right, well this is Native American. Obviously, it's not. I trusty and I mean
+These are impossible. Even some of the ones, even some of the other photographs. That I'm only a layman, but some of the other photographs, number 21. I'm looking at, for example, no way. The you know some people might say, all right, well this is Native American. Obviously, it's not. I trusty and I mean
 
 [00:20:04] Dannion Brinkley:  
 I know a bunch of what those pictures are and their time periods because I love to study that kind of stuff. But what's really fun is I watch this discovery, look at all that stuff. Watch Robert change, and all of a sudden, when you look all your life for something, and maybe in a little cynical way, you all of a sudden begin to find there is a basic truth to the native traditions and what they believed and knew over here. What I love about it, the most part, is this discovery is in the United States. All these things are here. Yeah, they can be tested at the universities, controlled and looked at, done step by step, not sensationalized, verified and reported step by step to you.
@@ -809,7 +809,7 @@ American archaeologists are going to totally freak out.
 Yeah, I like it when they do that, don't you?
 
 [00:53:26] Art Bell:  
-I guess. I mean, they really are going to blow it on this one. When the picture number eleven in pictures that I have numbered, the clear Egyptian picture.
+I guess. I mean, they really are going to blow it on this one. When the picture number 11 in pictures that I have numbered, the clear Egyptian picture.
 
 [00:53:40] Dannion Brinkley:  
 Yes.
@@ -1652,10 +1652,10 @@ But yes, and that their fear was that what would come, because the pale ones wou
 All right, Robert, hold it right there. We'll be right back. Robert Ghost Wolf, it's been a very long time since we've had him on the air. Robert, welcome back. How's it going?
 
 [01:52:25] Robert Ghost Wolf:  
-It's going great. Did you see picture eighteen?
+It's going great. Did you see picture 18?
 
 [01:52:28] Art Bell:  
-Let's see, picture eighteen. People are hitting the websites like crazy. You know, I'm telling you, this is going to shake up the world.
+Let's see, picture 18. People are hitting the websites like crazy. You know, I'm telling you, this is going to shake up the world.
 
 [01:52:40] Art Bell:  
 That's going to take maybe needs shaking.

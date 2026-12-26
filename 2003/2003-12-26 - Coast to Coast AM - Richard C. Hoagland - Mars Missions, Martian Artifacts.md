@@ -1103,7 +1103,7 @@ All right, sure, fine.
 Because we have remarkable information now that is waiting to be verified.
 
 [01:07:57] Art Bell:  
-All right. Picture number one is sunrise, and these are all at `coasttocoastam.com`, right on the website. There, can't miss them. Picture number one, and they're numbered. Sunrise color image confirms high reflectivity and original geometry of eastern surface of the face.
+All right. Picture number 1 is sunrise, and these are all at `coasttocoastam.com`, right on the website. There, can't miss them. Picture number 1, and they're numbered. Sunrise color image confirms high reflectivity and original geometry of eastern surface of the face.
 
 [01:08:13] Richard C. Hoagland:  
 Yep.
@@ -1136,7 +1136,7 @@ Well, unless the thing was solid obsidian, which is of course a volcanic extrusi
 Yes.
 
 [01:09:28] Richard C. Hoagland:  
-And there's no evidence of volcanic activity in the Cydonia region. You can talk to our geologists if you don't believe that. This thing looks like it's burnished metal. Now, what things that look statue-like also glow like burnished metal. Artificial burnished metal statues. In other words, this is an extraordinary piece of evidence. But as with all good science, we need confirmation. So what we have asked Dr. Neukum, who is running that camera now in orbit around Mars as I speak right now, there's this amazing color stereo camera capable of giving us a color image ten times better, ten times closer, and in stereo than this picture that you're seeing on the website. And that's what's so important. Now, if you go to picture number two, all right, this is a larger chunk of the whole image, Art.
+And there's no evidence of volcanic activity in the Cydonia region. You can talk to our geologists if you don't believe that. This thing looks like it's burnished metal. Now, what things that look statue-like also glow like burnished metal. Artificial burnished metal statues. In other words, this is an extraordinary piece of evidence. But as with all good science, we need confirmation. So what we have asked Dr. Neukum, who is running that camera now in orbit around Mars as I speak right now, there's this amazing color stereo camera capable of giving us a color image ten times better, ten times closer, and in stereo than this picture that you're seeing on the website. And that's what's so important. Now, if you go to picture number 2, all right, this is a larger chunk of the whole image, Art.
 
 [01:10:32] Art Bell:  
 Okay.
@@ -1208,7 +1208,7 @@ Look at how incredibly bright that side is.
 Just shining like crazy.
 
 [01:11:55] Richard C. Hoagland:  
-Yeah. Now, if you go to the next picture, number three.
+Yeah. Now, if you go to the next picture, number 3.
 
 [01:11:59] Art Bell:  
 Okay.

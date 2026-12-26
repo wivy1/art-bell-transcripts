@@ -604,7 +604,7 @@ Or they can write for a free information package from our institute, and they ca
 That is where you are, is in New Hampshire.
 
 [01:00:55] Gordon-Michael Scallion:  
-Yes, this is a one of my visions back in ninety-two, eighty-two rather, guided me to come up to this area.
+Yes, this is a one of my visions back in '92, '82 rather, guided me to come up to this area.
 
 [01:01:06] Art Bell:  
 Is New Hampshire through all of this that's coming, Gordon, a good place to be?

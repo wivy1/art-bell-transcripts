@@ -986,7 +986,7 @@ That's always been my thought. I've spent my life staring at my feet because, we
 A green sky, huh?
 
 [01:54:31] Peter Ward:  
-Yeah, we think it's not pure green. It's going to be just a faint green tinge to it, and this is because in a globally warmed world, you're going to have cloud systems, water systems at altitudes we don't have now higher, and the physics of it is that light is going to refract through them to produce a very slight green tinge. So it'll be a blue-green sky. So, book one, it's a two-parter. Book one is Out of Thin Air, and book two is Under a Newly Green Sky. And one is on oxygen, and the other is on carbon dioxide and carbon dioxide catastrophe.
+Yeah, we think it's not pure green. It's going to be just a faint green tinge to it, and this is because in a globally warmed world, you're going to have cloud systems, water systems at altitudes we don't have now higher, and the physics of it is that light is going to refract through them to produce a very slight green tinge. So it'll be a blue-green sky. So, book 1, it's a two-parter. Book 1 is Out of Thin Air, and book 2 is Under a Newly Green Sky. And one is on oxygen, and the other is on carbon dioxide and carbon dioxide catastrophe.
 
 [01:55:05] Art Bell:  
 Well, it seems to me that, for example, at the North Pole, if we had a lot of high clouds that we do not now have, I mean, at night we depend on a lot of cooling atmospheric cooling because the clouds are not there. So if there are clouds there, that's going to prevent the cooling that would normally be freezing that ice nice and tight, right?

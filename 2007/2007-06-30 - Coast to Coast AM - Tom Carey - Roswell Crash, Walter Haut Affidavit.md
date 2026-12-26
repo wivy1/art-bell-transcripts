@@ -410,10 +410,10 @@ Okay,
 He was a bombardier in World War II, B-29s, and he and Blanchard hooked up at Roswell. And I think Haut was also in that famous Operation Crossroads in 1946 in some capacity, and in which Blanchard was the already the commander of the five hundred ninth bomb group.
 
 [00:48:50] Art Bell:  
-So he was probably it was what five years prior to his death, right? Two thousand two, you said he wrote this.
+So he was probably it was what five years prior to his death, right? 2002, you said he wrote this.
 
 [00:48:58] Tom Carey:  
-December of two thousand two.
+December of 2002.
 
 [00:49:01] Art Bell:  
 Did who was aware of the fact that he wrote this?
@@ -1145,7 +1145,7 @@ Yes.
 Has there been, in all the years, in all the attempts, has there been anything at all found? Any small anything?
 
 [01:57:07] Tom Carey:  
-Well, in two thousand and two, we had the financial backing of a Sci Fi Channel, and we had a team of archaeologists, degreed archaeologists from the University of New Mexico, leading us. And one of the we did find some things. And before I tell you, I just want to say that we dug in an area that, in my opinion, was not prime for finding what we were looking for. And that I mean a piece of metal, you know, some of that memory metal or some of the rigid metal.
+Well, in 2002, we had the financial backing of a Sci Fi Channel, and we had a team of archaeologists, degreed archaeologists from the University of New Mexico, leading us. And one of the we did find some things. And before I tell you, I just want to say that we dug in an area that, in my opinion, was not prime for finding what we were looking for. And that I mean a piece of metal, you know, some of that memory metal or some of the rigid metal.
 
 [01:57:51] Art Bell:  
 So what did you find?

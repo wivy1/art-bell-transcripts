@@ -461,7 +461,7 @@ I had three actual predictions.
 No, no, no, no, no, no. Only one. Give me your best shot.
 
 [00:58:34] Caller 6:  
-One. I'll go with the one. I think that China will have a manned space flight by the end of two thousand three.
+One. I'll go with the one. I think that China will have a manned space flight by the end of 2003.
 
 [00:58:43] Art Bell:  
 China launches manned space flight. That's entirely possible. They could really, I think, do it right now.

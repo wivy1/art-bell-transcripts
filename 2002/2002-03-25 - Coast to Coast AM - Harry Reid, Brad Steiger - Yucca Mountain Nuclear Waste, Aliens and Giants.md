@@ -608,7 +608,7 @@ See, I
 At a million miles an hour.
 
 [01:14:26] Brad Steiger:  
-And maybe it's supposed to. But what I want to say to amend what you just said: remember, my this book came out in seventy two. Where were you? Where was your program in seventy two? Nothing like it was not. See,
+And maybe it's supposed to. But what I want to say to amend what you just said: remember, my this book came out in '72. Where were you? Where was your program in '72? Nothing like it was not. See,
 
 [01:14:39] Art Bell:  
 No.

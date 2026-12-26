@@ -532,10 +532,10 @@ All right, I thought there were two good questions asked in the videotape, and s
 What we're talking about, I understand the question, but as a simple man, I am telling you that this is the kind of in terms of a military operation or a commercial operation, this is right around our corner, not another corner. This is going to happen. We will see it with our eyes. That it is not a moving target in terms of what we're looking at in our future. No, we're not talking about another timeline. Unfortunately, we're talking about our timeline, the one that we're on.
 
 [00:55:26] Art Bell:  
-We're talking about the summer of ninety eight, and we're not talking about a maybe; we're talking about a commercial-sized investigation targeting of this that you have done. So it is not a 70% probability, as far as you're concerned. It's an eventuality.
+We're talking about the summer of '98, and we're not talking about a maybe; we're talking about a commercial-sized investigation targeting of this that you have done. So it is not a 70% probability, as far as you're concerned. It's an eventuality.
 
 [00:55:46] Edward A. Dames:  
-We're facing in the summer of ninety-eight the beginning of a global economic collapse, not not caused by war or other things, but by disease.
+We're facing in the summer of '98 the beginning of a global economic collapse, not not caused by war or other things, but by disease.
 
 [00:55:58] Art Bell:  
 And to be fair, not only the you know what's produced by the plant pathogen, but a lot of other disease. Can you be any more specific beyond the pathogen part?
@@ -1108,7 +1108,7 @@ And that, and that, and that this is the, well, the antidote or the penicillin f
 Yes, we're very anthropocentric. We're very human-oriented thinking that we're on the top of the food chain, and that we can destroy the very the very ground that we stand on that gives us life. And this is an antidote for Earth. That's our perspective in house, an antibiotic, antibio, and is going to have a very great curative effect. It's going to take away the food supply for the disease.
 
 [01:56:44] Art Bell:  
-And and because of this barrier, that you see, out not very far before or right around two thousand, you simply can't tell us how we're going to fare. You can tell us in the short term, how we can live, and survive, and survive, but you can't tell us, can you, long term, about our children's survival?
+And and because of this barrier, that you see, out not very far before or right around 2000, you simply can't tell us how we're going to fare. You can tell us in the short term, how we can live, and survive, and survive, but you can't tell us, can you, long term, about our children's survival?
 
 [01:57:09] Edward A. Dames:  
 I'll say one thing, Art, and that is that our children and their children will be here with another race, and they will rebuild the planet together. There will be another race that's here after this specific event that I'm talking about, this discontinuity, and together, a la alienation, they will rebuild the planet.

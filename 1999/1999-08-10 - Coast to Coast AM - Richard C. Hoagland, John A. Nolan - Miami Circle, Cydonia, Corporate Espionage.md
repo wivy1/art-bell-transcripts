@@ -341,7 +341,7 @@ And that look, all right. One of the things that we're planning for the fall, an
 Really?
 
 [00:23:07] Richard C. Hoagland:  
-And we're going to have some of the talent that you and I really, really, really love, Art. All right. I can't mention any names yet because contracts have not been signed. But I was instructed tonight to go ahead and let people know that in the coming weeks, up to the second and third of October, which is when this dual night concert will take place, we're going to be giving people information how they can get tickets, where it's going to be held, who's going to be involved, and how it will help the circle. And of course, the neat part is that on October 4th begins the trial. So our plan here is to raise consciousness, raise funds, have some fun at the same time.
+And we're going to have some of the talent that you and I really, really, really love, Art. All right. I can't mention any names yet because contracts have not been signed. But I was instructed tonight to go ahead and let people know that in the coming weeks, up to the 2nd and 3rd of October, which is when this dual night concert will take place, we're going to be giving people information how they can get tickets, where it's going to be held, who's going to be involved, and how it will help the circle. And of course, the neat part is that on October 4th begins the trial. So our plan here is to raise consciousness, raise funds, have some fun at the same time.
 
 [00:23:50] Art Bell:  
 Sure.
@@ -623,7 +623,7 @@ We'll have time to do some analysis. We'll obviously want to hit again on Mr. Go
 Yes,
 
 [00:36:23] Richard C. Hoagland:  
-And in part the Stevens business and all that. There is some exquisitely substantive new data which we're putting up on the web methodically. We have part one and part two up there now.
+And in part the Stevens business and all that. There is some exquisitely substantive new data which we're putting up on the web methodically. We have part 1 and part 2 up there now.
 
 [00:36:33] Art Bell:  
 People can go see that now.

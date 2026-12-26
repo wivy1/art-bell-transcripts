@@ -106,7 +106,7 @@ Yeah, just for some of your listeners that have joined your program in the last 
 Now they won't even tell us whether we're here in the probe on Mars or not.
 
 [00:16:48] Stephen Bassett:  
-So true. And this is this has been going on a long time. And two things prevented, I believe, the timetable that seemed to be in play. One was the impeachment, unprecedented in modern times. And the second was the candidacy of Hillary Clinton, also unprecedented in modern times, which really took the president completely out of the picture. But we're back in the track, and as it happens tonight, very interesting evening. It is the night before the State of the Union, the year two thousand. It is also six days before the New Hampshire primary, the real beginning of this election, which I honestly believe will be one of the most important elections in the history of the country.
+So true. And this is this has been going on a long time. And two things prevented, I believe, the timetable that seemed to be in play. One was the impeachment, unprecedented in modern times. And the second was the candidacy of Hillary Clinton, also unprecedented in modern times, which really took the president completely out of the picture. But we're back in the track, and as it happens tonight, very interesting evening. It is the night before the State of the Union, the year 2000. It is also six days before the New Hampshire primary, the real beginning of this election, which I honestly believe will be one of the most important elections in the history of the country.
 
 [00:17:24] Art Bell:  
 Boy, you're really an optimist. Do you know it?
@@ -2091,7 +2091,7 @@ So if you want, if you're an amateur radio astronomer, you can find everything y
 Four thirty seven point one. Oh yes, that's different.
 
 [02:47:50] Richard C. Hoagland:  
-And and they involved amateurs in the early relay test back in ninety six. And there's a whole listing there in QSO did something or QSL.
+And and they involved amateurs in the early relay test back in '96. And there's a whole listing there in QSO did something or QSL.
 
 [02:47:58] Art Bell:  
 Sure, I can listen to that with high gain. Okay. All right. Listen, Richard. Here's some hard questions.
@@ -2138,7 +2138,7 @@ And no, what you do is you send the data by a laser, and Hubble is the pickup re
 I got you. All right, I've got you.
 
 [02:50:13] Richard C. Hoagland:  
-All right. Now on December of ninety six, and this will be part of our web posting. There was an official test in space between Earth and Mars of the downlink signal processing capability of using the onboard laser to carry information back to Earth.
+All right. Now on December of '96, and this will be part of our web posting. There was an official test in space between Earth and Mars of the downlink signal processing capability of using the onboard laser to carry information back to Earth.
 
 [02:50:32] Art Bell:  
 I remember reading about that. Yes, we've

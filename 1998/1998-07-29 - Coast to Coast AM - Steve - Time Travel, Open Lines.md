@@ -455,7 +455,7 @@ That is remarkable. May I ask about a couple of things? Everybody today is worri
 Can you tell me a little bit more about it? The Y2K itself doesn't ring a bell, from what I know.
 
 [00:44:57] Art Bell:  
-Oh, it doesn't. Well, then it could not have been a big deal. It is otherwise called the Millennium Bug, which is supposed to crash computers in the year two thousand.
+Oh, it doesn't. Well, then it could not have been a big deal. It is otherwise called the Millennium Bug, which is supposed to crash computers in the year 2000.
 
 [00:45:08] Caller 6 (Jameson):  
 Oh, I think there was some sort of large conspiracy with computers, but it turned out to just be hype. But I don't remember exactly what it was. If it was that, I don't want to shoot anything down. But I remember some sort of. It might have. I think it was. It did have something to do with the year 2000.

@@ -536,7 +536,7 @@ Well, now you're right about that because they said the thickness of the ice at 
 That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that that the weather patterns that we have seen this year, which are off the charts, will continue next year and and more so. We we've got a we've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this planetary alignment that's coming up this spring,
 
 [01:13:28] Art Bell:  
-May fifth, two thousand.
+May 5th, 2000.
 
 [01:13:33] Gordon-Michael Scallion:  
 To take hold somewhere around March. We start to see some of the effects. By April, it's swinging pretty close. When we get into May, we're sitting there with a with with a grouping of planets. We've got Saturn, Jupiter, Venus, Mercury, Mars on one side of the sun, and then on the other side of the sun, we've got the Earth and Pluto. And so, all of those planets will affect not necessarily the Earth directly, but I believe they will affect the sun. So as we're hitting this solar cycle 23 peak, where the sun is really starting to go ballistic as part of its natural cycle, now you've got all these planets lining up, you know, adding their own energy.
@@ -650,7 +650,7 @@ Well, it depends on what what scientific group is studying it. There is no conse
 Well, except that it's not all that stable right now. And as you look at the current signs that we know about and can document, what's your feeling with regard to where we are? I mean, here we are moving along with all these signs we all can see. Where are we with respect to the shift?
 
 [01:27:11] Gordon-Michael Scallion:  
-Well, the window that I published in ninety one and wrote about it extensively in my book was that there would be two time periods where we really had to watch out for the triggers. A visionary or a futurist can see can see things very clearly, but to put a date on things becomes very difficult for any intuitive. You have to either have a dream where you actually see a newspaper that gives you a date, or you have to study the signs that you're seeing. You know, is it spring? Is it summer? Is it snow in the ground? Can you see license plates? You know, you have to look for things that give you a clue.
+Well, the window that I published in '91 and wrote about it extensively in my book was that there would be two time periods where we really had to watch out for the triggers. A visionary or a futurist can see can see things very clearly, but to put a date on things becomes very difficult for any intuitive. You have to either have a dream where you actually see a newspaper that gives you a date, or you have to study the signs that you're seeing. You know, is it spring? Is it summer? Is it snow in the ground? Can you see license plates? You know, you have to look for things that give you a clue.
 
 [01:27:56] Art Bell:  
 Sure.
@@ -698,7 +698,7 @@ Yeah. We had to go. It had to be four of them. Four of them. Yeah. It was like a
 And people say, well, you know, it never happened. Well, most of it happened actually.
 
 [01:31:27] Gordon-Michael Scallion:  
-Eleven of the 12 happened, but the 12th one did not happen. It happened, but the yield was much much less. There was a scenario that was active during ninety seven, ninety eight, and that scenario probably still is active. I have not seen it recently, but it says that if there is a quake in the Indian Ocean that's greater than seven, then that triggers through the internal mechanism of the Earth quakes that would occur in Japan, then South America, then the West Coast of the United States.
+Eleven of the 12 happened, but the 12th one did not happen. It happened, but the yield was much much less. There was a scenario that was active during '97, '98, and that scenario probably still is active. I have not seen it recently, but it says that if there is a quake in the Indian Ocean that's greater than seven, then that triggers through the internal mechanism of the Earth quakes that would occur in Japan, then South America, then the West Coast of the United States.
 
 [01:32:01] Art Bell:  
 Do you now think that scenario less likely or?
@@ -1383,7 +1383,7 @@ Sir.
 All right, number
 
 [02:47:32] Art Bell:  
-Forty-four. It shall be. Ah, the Pope will expire, unfortunately. I fear you may be right, but you know, you've got to give it to him. I think, as I said last night, sheer willpower. Oh yeah. Seems to have kept him alive to the year two thousand. He wanted to see it. He wanted to see it.
+Forty-four. It shall be. Ah, the Pope will expire, unfortunately. I fear you may be right, but you know, you've got to give it to him. I think, as I said last night, sheer willpower. Oh yeah. Seems to have kept him alive to the year 2000. He wanted to see it. He wanted to see it.
 
 [02:47:53] Caller 5:  
 I think that was fantastic. Just willpower.
@@ -2821,7 +2821,7 @@ Just good luck to us all.
 Okay, all right.
 
 [03:55:14] Art Bell:  
-See you later. Good luck to us all. About nine and one half minutes. It's really racing toward me right now. Well, you know, I can say no matter whatever else happens, I made it to the year two thousand. I bet there's a lot of people out there saying that. You've got to think about it. You've got to sit back and relax a little bit and think about it. That there are not many human beings who get to experience the 1,000-year change. I mean, there just aren't. You are a very privileged group. We are all a very privileged group to greet the year 2000. To see it come and go, it's an eventful thing for humanity for all of us. West of the Rockies, you're on the air. Hi.
+See you later. Good luck to us all. About nine and one half minutes. It's really racing toward me right now. Well, you know, I can say no matter whatever else happens, I made it to the year 2000. I bet there's a lot of people out there saying that. You've got to think about it. You've got to sit back and relax a little bit and think about it. That there are not many human beings who get to experience the 1,000-year change. I mean, there just aren't. You are a very privileged group. We are all a very privileged group to greet the year 2000. To see it come and go, it's an eventful thing for humanity for all of us. West of the Rockies, you're on the air. Hi.
 
 [03:56:05] Caller 20:  
 Hi. Hello. Who am I calling?
@@ -3172,7 +3172,7 @@ Well, that's it. The millennium is here. It has now swept across the contiguous 
 Five five. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [04:08:44] Art Bell:  
-It certainly is, and it is here. The year two thousand. Well, we made it here on the West Coast. How about that? Listen, I've got this. I've got two things for you. One is I took a remarkably cool Webcam shot right at the moment. Just there's a lot of zeros in there. I'll tell you that that was pretty close. So check it out.
+It certainly is, and it is here. The year 2000. Well, we made it here on the West Coast. How about that? Listen, I've got this. I've got two things for you. One is I took a remarkably cool Webcam shot right at the moment. Just there's a lot of zeros in there. I'll tell you that that was pretty close. So check it out.
 
 [04:09:12] Art Bell:  
 Check out the photo on my webcam right now. It's kind of cute. I think that I'm going to leave it up there. Other than that, the streaming video continues, and I might add, I've got this little guy, this little fuzzy animal, and when you squeeze his right hand, I don't know if you're going to be able to hear this or not. I'm going to try it. You squeeze this little, this little. I don't exactly know what he is. He's a millennium creature watch this. Listen to this. It's not gonna do it. Not gonna do it.
@@ -3484,7 +3484,7 @@ I've got a prediction. What number will it be?
 Fifty-nine.
 
 [04:19:37] Caller 27:  
-Fifty-nine. Well, the Messiah will not return in the year two thousand.
+Fifty-nine. Well, the Messiah will not return in the year 2000.
 
 [04:19:44] Art Bell:  
 And what do you base that on?
@@ -3493,7 +3493,7 @@ And what do you base that on?
 Bible studies.
 
 [04:19:51] Art Bell:  
-Ah, but in the Bible it says nobody will know. So it could as easily be two thousand as not.
+Ah, but in the Bible it says nobody will know. So it could as easily be 2000 as not.
 
 [04:19:57] Caller 27:  
 Yeah, but at the same time it says if you see clouds coming out of the west, you know there's a storm coming. When the wind blows from the south, you know it's going to be warm. It gives you several things to look at as a sign before the Messiah comes. These signs are not in place yet.
@@ -3502,7 +3502,7 @@ Yeah, but at the same time it says if you see clouds coming out of the west, you
 Okay.
 
 [04:20:13] Art Bell:  
-All right. That's not a base. No Messiah in two thousand. I got you, sir. Good to talk to you. And you, and the trains are not not running. Yeah, I think they've done that actually with quite a number of systems that they were concerned about. They simply shut them down. Now, will there be problems over the next few days? Yes, I suspect so. But you have to admit the early going with regard to the millennium has been damn good. I mean, you've got a whole world to worry about out there, and there are going to be some sporadic problems, and we're having a few of them, but nothing too serious yet. West of the Rockies, you're on the air. Hi.
+All right. That's not a base. No Messiah in 2000. I got you, sir. Good to talk to you. And you, and the trains are not not running. Yeah, I think they've done that actually with quite a number of systems that they were concerned about. They simply shut them down. Now, will there be problems over the next few days? Yes, I suspect so. But you have to admit the early going with regard to the millennium has been damn good. I mean, you've got a whole world to worry about out there, and there are going to be some sporadic problems, and we're having a few of them, but nothing too serious yet. West of the Rockies, you're on the air. Hi.
 
 [04:20:56] Caller 28:  
 Hello.
@@ -3838,7 +3838,7 @@ AM 840 KXNT.
 Look back on your-
 
 [04:28:31] Art Bell:  
-It's here, everybody. Year two thousand has arrived. How do you feel? Do you feel any different? I do a little bit. But then again, that might be the glass of champagne.
+It's here, everybody. Year 2000 has arrived. How do you feel? Do you feel any different? I do a little bit. But then again, that might be the glass of champagne.
 
 [04:28:40] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -4711,7 +4711,7 @@ Well, even look, even in Las Vegas right now, some of our television anchors we 
 Huh.
 
 [04:48:23] Art Bell:  
-You know, you don't get to the year two thousand actually ever.
+You know, you don't get to the year 2000 actually ever.
 
 [04:48:28] Caller 39:  
 Yeah.

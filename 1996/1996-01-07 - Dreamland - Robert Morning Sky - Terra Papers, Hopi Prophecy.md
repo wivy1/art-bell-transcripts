@@ -257,7 +257,7 @@ Yes, I say that with a measure of sadness.
 Sure.
 
 [00:20:40] Robert Morning Sky:  
-I'm very proud of what we have done in the short year. I will honor a few engagements that take us beyond February the 1st in the United States and then in Germany. But the pace has been horrendous. We did 45 lectures and workshops in 48 weeks. I have three more to go in the last 4 weeks, and the response. And I'm very, very pleased. I'm very honored to have had the kind of response that we've had from the general public. Duncan Roads in Australia, he's the publisher of Nexus Magazine, was extraordinarily kind to us when we were there a couple of years ago. I would like to count him as a friend. It was through his encouragement that we actually decided to speak out in the United States. And so, come February the first of ninety-six, with great pride and again a measure of sadness, I will retire. It is time. I have done everything that I could to fulfill a promise to my grandfather, and the time has come to rest.
+I'm very proud of what we have done in the short year. I will honor a few engagements that take us beyond February the 1st in the United States and then in Germany. But the pace has been horrendous. We did 45 lectures and workshops in 48 weeks. I have three more to go in the last 4 weeks, and the response. And I'm very, very pleased. I'm very honored to have had the kind of response that we've had from the general public. Duncan Roads in Australia, he's the publisher of Nexus Magazine, was extraordinarily kind to us when we were there a couple of years ago. I would like to count him as a friend. It was through his encouragement that we actually decided to speak out in the United States. And so, come February the 1st of '96, with great pride and again a measure of sadness, I will retire. It is time. I have done everything that I could to fulfill a promise to my grandfather, and the time has come to rest.
 
 [00:21:45] Art Bell:  
 Right, then let me ask you this: Why are there not more in your shadow? Why are there not more Hopi Indians? Why are there not other Indian nations that speak out publicly the way you do, or that have people that speak out publicly? I'm sure there are some, but frankly, I haven't heard of them. And so, what's going on?
@@ -975,7 +975,7 @@ Right.
 The other, I think, Robert, is roughly what Zecharia Sitchin refers to as the 12th planet.
 
 [01:36:43] Robert Morning Sky:  
-I am suggesting that again, if the data is accurate, that this figure, this Hale-Bopp comet that is going to be appearing in ninety seven, is very likely the twelfth planet, Nebechu. The Hopi prophecies that I am speaking of are about a figure called Bahana, the Great White Brother, which I think is a very loose translation. But I am suggesting that there will be a brother to Hale-Bopp, which will probably appear roughly seven years after.
+I am suggesting that again, if the data is accurate, that this figure, this Hale-Bopp comet that is going to be appearing in '97, is very likely the twelfth planet, Nebechu. The Hopi prophecies that I am speaking of are about a figure called Bahana, the Great White Brother, which I think is a very loose translation. But I am suggesting that there will be a brother to Hale-Bopp, which will probably appear roughly seven years after.
 
 [01:37:13] Art Bell:  
 Would it be a comet?

@@ -714,7 +714,7 @@ They asked these people who would they vote for for president.
 Yes.
 
 [01:17:03] Caller 11:  
-And so we're a town of about a hundred and fifty thousand, and this is how this straw poll of April ninety-five came out: Buchanan thirteen, Graham three, Lamar Alexander one, Specter zero, Dole one, Powell eleven, Wilson one, Hatfield. Now maybe you know where I'm calling from, and one none of the above.
+And so we're a town of about a hundred and fifty thousand, and this is how this straw poll of April '95 came out: Buchanan thirteen, Graham three, Lamar Alexander one, Specter zero, Dole one, Powell eleven, Wilson one, Hatfield. Now maybe you know where I'm calling from, and one none of the above.
 
 [01:17:33] Art Bell:  
 Well, shows you how truly wrong they were.

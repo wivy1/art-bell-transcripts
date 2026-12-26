@@ -1232,7 +1232,7 @@ Now we came back, in there, as I said, the beginning of '42, and we were in for 
 Were the two of them competitive, Al?
 
 [01:32:27] Al Bielek:  
-In a certain sense, that was true. They both highly respected each other's abilities, and von Neumann never doubted the capability of Tesla. He had an impeccable reputation up to the point of the test failure in March forty-two.
+In a certain sense, that was true. They both highly respected each other's abilities, and von Neumann never doubted the capability of Tesla. He had an impeccable reputation up to the point of the test failure in March '42.
 
 [01:32:40] Art Bell:  
 Were there professional jealousies?
@@ -1301,7 +1301,7 @@ Yeah, I actually, I'll tell you, Al. For a few moments there, I really did exper
 [01:37:35] Al Bielek:  
 Right. On July 22nd, we had our first field test in the harbor. The volunteer crew actually only used a skeleton crew, about 15 enlisted men and some eight officers, two of whom were Duncan and myself, who were trained to run the equipment for the test. The equipment was housed in a special, completely enclosed room on deck, which was part of the main structure of the ship.
 
-So we were on station at about 900 hours. We were told to go ahead with the test by radio link, and there was a carrier with its observer ship, with certain personnel on board, including Dr. von Neumann. So we fired up the equipment. You see, there were no computers in those days. Everything had to be done by hand, and we knew what the procedure was. So we fired up the equipment, and the ship became invisible to sight as well as to radar. By forty-three, they had very good radar, and they were concerned about radar invisibility.
+So we were on station at about 900 hours. We were told to go ahead with the test by radio link, and there was a carrier with its observer ship, with certain personnel on board, including Dr. von Neumann. So we fired up the equipment. You see, there were no computers in those days. Everything had to be done by hand, and we knew what the procedure was. So we fired up the equipment, and the ship became invisible to sight as well as to radar. By '43, they had very good radar, and they were concerned about radar invisibility.
 
 Everything went very well. After about 20 minutes, the commander, who was in charge of the test, Captain Harrison, who is now deceased, ordered the test discontinued.
 
@@ -1607,7 +1607,7 @@ And he did.
 Yes, and he sent me back to the project in the '80s, eighty two, eighty three, and more than once. I brought back eventually proof of the fact that I had been there and that he had been there or was to be there in terms of 1943.
 
 [02:02:32] Al Bielek:  
-And eventually was satisfied, and he then went on to other projects. In October of forty three, he became involved with the Los Alamos bomb project. And in summer of forty four, in July forty four, at his request and the Navy's very happy agreement, I was shipped with family because by that time I was married and had a baby son. I was up to Los Alamos and helped work on the project along with von Neumann, who was actually not resident there, but a consultant and a visitor.
+And eventually was satisfied, and he then went on to other projects. In October of '43, he became involved with the Los Alamos bomb project. And in summer of '44, in July '44, at his request and the Navy's very happy agreement, I was shipped with family because by that time I was married and had a baby son. I was up to Los Alamos and helped work on the project along with von Neumann, who was actually not resident there, but a consultant and a visitor.
 
 Remained at Los Alamos until July 4, 1947, at which time I was arrested, charged with espionage, which was absolutely ridiculous, but nonetheless I was arrested.
 
@@ -1891,7 +1891,7 @@ Okay, I became part of the Phoenix Project Montauk, if you want to call it that,
 Now I went there in 1983 at the last day with Duncan as Edward Cameron and Duncan Cameron because of the Eldridge incident.
 
 [02:26:39] Al Bielek:  
-And at the time of the last two days, three days of the project before it crashed in August 12, 83, I, as Al Bielek, was removed from the project and told to go take a hike. In other words, take a vacation. They did not want me there when I arrived as Ed Cameron. Now the project crashed that night. It's a long story in itself. It's covered in the Montauk Project book by Preston Nichols. The factors involved in that are very involved, but the project was basically sabotaged and crashed. I was no longer attached to it. I am no longer attached to it.
+And at the time of the last two days, three days of the project before it crashed in August 12, '83, I, as Al Bielek, was removed from the project and told to go take a hike. In other words, take a vacation. They did not want me there when I arrived as Ed Cameron. Now the project crashed that night. It's a long story in itself. It's covered in the Montauk Project book by Preston Nichols. The factors involved in that are very involved, but the project was basically sabotaged and crashed. I was no longer attached to it. I am no longer attached to it.
 
 [02:27:18] Al Bielek:  
 The project has been revived since. In fact, as we have found out in recent months, it never really died. They just left it dead on the surface and let it appear to be dead while they spent four years rebuilding and redesigning the project underground and added two more levels to the underground. There were six levels originally. There are now eight levels underground at Montauk Point, and the bottom two levels extend for miles.
@@ -2547,7 +2547,7 @@ Well, it's an interesting question. Tesla, of course, got into trouble around ri
 
 So he was, he became over a period of time deliberately thrust into the position of being a nonentity, a word almost in the dictionary, and the only credit they gave him was the invention of the Tesla coil.
 
-He did develop improved free energy. He did develop particle beam weapon systems, a death ray system in thirty-eight, thirty-nine. Allegedly, I have not been able to prove it. An anti-gravity system, many advanced ideas. He was well known, better known in Europe than here, but the scientific fraternity knew him here very well. But he was a political nonentity, and it was an embarrassment, apparently, to certain other interests. He could have prevented the problems we have with air pollution today from the excessive use of fossil fuels, and he wanted to do that. He warned about it, but he was not allowed to do it.
+He did develop improved free energy. He did develop particle beam weapon systems, a death ray system in '38, '39. Allegedly, I have not been able to prove it. An anti-gravity system, many advanced ideas. He was well known, better known in Europe than here, but the scientific fraternity knew him here very well. But he was a political nonentity, and it was an embarrassment, apparently, to certain other interests. He could have prevented the problems we have with air pollution today from the excessive use of fossil fuels, and he wanted to do that. He warned about it, but he was not allowed to do it.
 
 [02:58:21] Art Bell:  
 All right, very quickly because we're almost out of time, caller. Did you have one other question?

@@ -602,7 +602,7 @@ Yeah, it was taken on the 1-year anniversary, exactly on the 1-year anniversary 
 So you say?
 
 [00:48:21] Richard C. Hoagland:  
-Well, in their own published data, they took this on October twenty-four, two thousand two, which was one year after they arrived, exactly one year.
+Well, in their own published data, they took this on October 24, 2002, which was one year after they arrived, exactly one year.
 
 [00:48:32] Art Bell:  
 They probably take it at nineteen point five minutes after the hour in your honor or something, right? So anyway, one year after the satellite went up, they take the photo.
@@ -1766,7 +1766,7 @@ Yes. Yes. Yes. And
 Who is the guy here on the panel who has done more politics on this than anybody else over the last 20 years?
 
 [01:42:29] Richard C. Hoagland:  
-One of my most interesting and surprising results, data folks, real data, is when I was asked to do a piece on CBN, Christian Broadcasting Network, for Pat Robertson. This was back. Oh, I'm trying to remember. It was right after Monuments was published, which means it would have been in the summer fall of eighty seven, spring of eighty eight, somewhere around there.
+One of my most interesting and surprising results, data folks, real data, is when I was asked to do a piece on CBN, Christian Broadcasting Network, for Pat Robertson. This was back. Oh, I'm trying to remember. It was right after Monuments was published, which means it would have been in the summer fall of '87, spring of '88, somewhere around there.
 
 [01:42:53] Art Bell:  
 Yeah.

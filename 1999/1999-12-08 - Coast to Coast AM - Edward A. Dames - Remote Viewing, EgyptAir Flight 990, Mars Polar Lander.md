@@ -269,7 +269,7 @@ Mm.
 That's the paradox.
 
 [00:21:39] Art Bell:  
-All right, we're looking at January thirtieth of two thousand for Super Bowl, and it's going to be in Atlanta.
+All right, we're looking at January 30th of 2000 for Super Bowl, and it's going to be in Atlanta.
 
 [00:21:46] Edward A. Dames:  
 In Atlanta.

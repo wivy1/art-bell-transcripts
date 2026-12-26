@@ -1637,7 +1637,7 @@ Yes.
 Oh, I said VMS because that yeah that was my favorite system to hack back in the day, so it was kind of a joke.
 
 [01:55:19] Caller 3 (Carly):  
-I was like, okay. All right, and I, you mentioned PGP as being a secure way of actually communicating, and I was just curious as to why. Because in my like one-on-one classes, they were mentioning that was already hackable back in two thousand five.
+I was like, okay. All right, and I, you mentioned PGP as being a secure way of actually communicating, and I was just curious as to why. Because in my like one-on-one classes, they were mentioning that was already hackable back in 2005.
 
 [01:55:40] Kevin Mitnick:  
 Well, I don't know anybody that's broken RSA. You know, the I don't know anyone that's broken PGP. And I'd like, you know, if you could send me, it hasn't been done. Okay. No, PGP hasn't been broken.

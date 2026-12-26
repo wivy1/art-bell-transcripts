@@ -2346,7 +2346,7 @@ Oh nope. Oh yeah, Art. Over the millennium, when I was there for two nights, I s
 Oh, it's amazing that you would talk about orbs because a guest of mine, Peter Davenport, all of a sudden we're getting all these orb reports, orange glowing frequently.
 
 [02:20:07] Chad Martin:  
-Oh, Art, in ninety two, I seen an orb very close, and this I want to call it a cloud, but it looked like a fake cloud. It's kind of a dirty cloud, and was oscillating so fast back and forth. I could see the trails of it. It was moving so quick in the sun. It was only maybe four, five, six telephone poles high. We stacked telephone poles on end to end.
+Oh, Art, in '92, I seen an orb very close, and this I want to call it a cloud, but it looked like a fake cloud. It's kind of a dirty cloud, and was oscillating so fast back and forth. I could see the trails of it. It was moving so quick in the sun. It was only maybe four, five, six telephone poles high. We stacked telephone poles on end to end.
 
 [02:20:29] Art Bell:  
 Yeah, yeah. And and so, when are you going back next? For everybody out there who might want to connect with you in the middle of nowhere.

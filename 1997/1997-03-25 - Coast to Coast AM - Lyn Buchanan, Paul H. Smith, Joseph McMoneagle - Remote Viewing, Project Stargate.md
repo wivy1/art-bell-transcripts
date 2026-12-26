@@ -1520,7 +1520,7 @@ Yes.
 Project Stargate. Were there all manner of ranks? In other words, officers, enlisted? Was it a mixed bag, or only officers, or what?
 
 [02:32:01] Lyn Buchanan:  
-The slots were all when I came in were all for officers. Mel Riley had been there before. After I came in, another person whose name is still not publicly known. Her first name was Don. Came in, and she was a sergeant as well. She left about, I guess, about nine or ten months after that. And then later, I think, in around eighty-six, Mel came back to the unit for his last hitch before retirement. All of the other slots were either civilian or officer. When I went in, I took the slot of database manager, which was a warrant officer position that Joe had left. I also was property book officer, and you know we all wore many hats.
+The slots were all when I came in were all for officers. Mel Riley had been there before. After I came in, another person whose name is still not publicly known. Her first name was Don. Came in, and she was a sergeant as well. She left about, I guess, about nine or ten months after that. And then later, I think, in around '86, Mel came back to the unit for his last hitch before retirement. All of the other slots were either civilian or officer. When I went in, I took the slot of database manager, which was a warrant officer position that Joe had left. I also was property book officer, and you know we all wore many hats.
 
 [02:33:17] Art Bell:  
 Sure.

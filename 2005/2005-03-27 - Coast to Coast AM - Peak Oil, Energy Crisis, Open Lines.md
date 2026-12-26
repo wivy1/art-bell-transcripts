@@ -399,7 +399,7 @@ Yeah, take care. Bad Moon Rising. At least. So, if you have a comment, here we a
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [00:45:11] Art Bell:  
-Good morning, everybody. We're talking about oil, gas, and whether it's all coming to an end. Really, that's the first and most important question. Do you believe this whole crisis is manufactured or real? It is a crisis. Now, I think it's real. I must tell you, I do think these peak oil things are real. There's less than there was, and worldwide, the year two thousand five. That's what jolted me. This year, that's peak oil for the world. You know, I've had plenty of guests on about peak oil and about the crisis and the economic side of it and all the rest. None seem to fit entirely tonight, and so I told the producers, "Forget it. You know, forget it. Stop trying. We'll just go to the audience. We'll let them talk about this. That's what we're going to do." First-time caller line, you're on the air. Hello.
+Good morning, everybody. We're talking about oil, gas, and whether it's all coming to an end. Really, that's the first and most important question. Do you believe this whole crisis is manufactured or real? It is a crisis. Now, I think it's real. I must tell you, I do think these peak oil things are real. There's less than there was, and worldwide, the year 2005. That's what jolted me. This year, that's peak oil for the world. You know, I've had plenty of guests on about peak oil and about the crisis and the economic side of it and all the rest. None seem to fit entirely tonight, and so I told the producers, "Forget it. You know, forget it. Stop trying. We'll just go to the audience. We'll let them talk about this. That's what we're going to do." First-time caller line, you're on the air. Hello.
 
 [00:46:19] Caller 6 (Brian):  
 Hello, Art. Hi.
@@ -2474,7 +2474,7 @@ Gone. Surely
 You've really gone native. You've gone native, haven't you?
 
 [02:36:33] Caller 30:  
-Well, I've been here since eighty seven.
+Well, I've been here since '87.
 
 [02:36:35] Art Bell:  
 Yes. Yeah. Well, then you are native.

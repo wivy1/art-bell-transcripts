@@ -1631,7 +1631,7 @@ It's a great conference, and I hope to see some of the listeners there.
 All right. East of the Rockies.
 
 [02:30:21] Timothy Good:  
-The eighth to the tenth of April inclusive.
+The 8th to the 10th of April inclusive.
 
 [02:30:23] Art Bell:  
 That's important. East of the Rockies, you're on the air with Timothy Good. Hello.

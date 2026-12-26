@@ -95,7 +95,7 @@ It sure was, and sent out. It was only a three-minute-long signal, right?
 That's correct. Yeah, it was. You know, it was intended as kind of a demo. I don't think that anybody at the observatory figured there was a big chance that the aliens were going to hear this because if you're only turning the transmitter on for three minutes, it's going to be pretty lucky if they happen to be listening when that signal washes over them.
 
 [00:04:54] Art Bell:  
-Okay, if you go down on the web page, I know you're on the one that says Hoagland crop glyphs part three, and you go down to image number three on the right. There is what appears to be, I don't know what you would call this, a glyph. It looks like a glyph, sort of, which is supposed to be what was sent out from Arecibo on that day in 1974. Is that a representation of the zeros and ones, the digital signal that roughly was sent out?
+Okay, if you go down on the web page, I know you're on the one that says Hoagland crop glyphs part three, and you go down to image number 3 on the right. There is what appears to be, I don't know what you would call this, a glyph. It looks like a glyph, sort of, which is supposed to be what was sent out from Arecibo on that day in 1974. Is that a representation of the zeros and ones, the digital signal that roughly was sent out?
 
 [00:05:29] Seth Shostak:  
 Yes, it is. In fact, it is the signal that was sent out. With the only caveat there is that this picture here on the website it's been colored in just so you can make it a little easier to separate one thing from another.
@@ -490,7 +490,7 @@ Right. So if you go down, you know, the thing I find most intriguing with this l
 Yes.
 
 [00:26:47] Richard C. Hoagland:  
-Like if you go down to, let me see, where are we here? You go down to image number. It would be image number five.
+Like if you go down to, let me see, where are we here? You go down to image number. It would be image number 5.
 
 [00:26:57] Art Bell:  
 Right.

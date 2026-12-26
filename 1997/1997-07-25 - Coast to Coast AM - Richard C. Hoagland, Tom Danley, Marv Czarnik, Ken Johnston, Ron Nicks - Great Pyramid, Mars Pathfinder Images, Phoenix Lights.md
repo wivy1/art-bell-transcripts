@@ -410,7 +410,7 @@ That's incredible. Nobody would take bags of limestone up such a terrible, treac
 Yes, it really would have been a pain in the rear to move those.
 
 [00:39:37] Art Bell:  
-So somebody's doing something clandestine up above the king's chamber as of November ninety six.
+So somebody's doing something clandestine up above the king's chamber as of November '96.
 
 [00:39:45] Richard C. Hoagland:  
 Now Zahi is telling Cherady and Hunter nothing is going on. Hawass is a liar. Larry, you're a liar. There's no digging. There's no tunneling. Whatever. He's telling Dannion Brinkley, I'm tunneling. I'm going to make some amazing discoveries. He's telling the English folks that he's cleaning hieroglyphics, which Mister Hawass is real. And would he please stand up, or at least stand still?

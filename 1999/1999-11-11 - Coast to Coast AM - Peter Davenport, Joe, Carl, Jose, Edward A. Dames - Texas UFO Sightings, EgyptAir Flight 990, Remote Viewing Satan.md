@@ -852,7 +852,7 @@ We had to.
 I would think so. Of course, Jose had the additional advantage of being able to see us. We could not see him because he was kind of behind us, but also gives him some a little bit maybe better perspective on their movement because he had something to compare it to in the sky. We had nothing.
 
 [00:57:29] Art Bell:  
-All right, gentlemen, if you would hold on for a moment, we're at the bottom of the hour. We'll take a brief break and come back and finish with you. I don't think you've ever heard this on the radio before. I'm Art Bell. This is Coast to Coast AM, and we're talking about something that happened in the skies over Texas on 26 October 99. It just happened. We'll be right back. Don't touch that dial.
+All right, gentlemen, if you would hold on for a moment, we're at the bottom of the hour. We'll take a brief break and come back and finish with you. I don't think you've ever heard this on the radio before. I'm Art Bell. This is Coast to Coast AM, and we're talking about something that happened in the skies over Texas on 26 October '99. It just happened. We'll be right back. Don't touch that dial.
 
 [00:58:47] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

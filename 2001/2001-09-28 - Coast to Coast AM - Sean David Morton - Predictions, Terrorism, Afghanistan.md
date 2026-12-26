@@ -1166,7 +1166,7 @@ So when the sun goes crazy like this, it begins to do a number of different thin
 I think that's right.
 
 [01:55:49] Sean David Morton:  
-Fifth of April on your show, we had a gigantic solar flare that dove the Nasdaq, and then there was a huge quiet period on the sun, which is when the market then recovered. Now I expected, logically, after this massive solar flare, because remember April was the like they it went off the chart. It was like a Y one.
+5th of April on your show, we had a gigantic solar flare that dove the Nasdaq, and then there was a huge quiet period on the sun, which is when the market then recovered. Now I expected, logically, after this massive solar flare, because remember April was the like they it went off the chart. It was like a Y one.
 
 [01:56:08] Art Bell:  
 Of course I remember, Sean. This is a great place to hang people up, so I'm going to do exactly that. We're at the top of the hour. Sean David Morton will be right back, and we'll talk the stock market and the sun.

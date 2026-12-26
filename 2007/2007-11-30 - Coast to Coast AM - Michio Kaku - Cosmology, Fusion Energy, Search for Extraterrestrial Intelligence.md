@@ -299,7 +299,7 @@ Hey, how's it going? Yes, I'd like to. First of all, let's say hi to my pals on 
 No, actually, Dr. Kaku wants to talk about SETI, which is something of a surprise to me.
 
 [00:35:15] Caller 6 (Kevin):  
-Yes, well, if you want to talk about SETI, I think you don't have to look any further than the Arecibo reply. Do you remember the Arecibo reply back in two thousand and one?
+Yes, well, if you want to talk about SETI, I think you don't have to look any further than the Arecibo reply. Do you remember the Arecibo reply back in 2001?
 
 [00:35:23] Art Bell:  
 No.

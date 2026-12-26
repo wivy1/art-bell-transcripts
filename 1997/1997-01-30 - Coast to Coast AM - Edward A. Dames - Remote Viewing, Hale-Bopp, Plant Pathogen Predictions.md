@@ -493,7 +493,7 @@ So, with respect to the remote viewing part of it, Courtney made his error in yo
 That that's correct. And all
 
 [00:54:10] Art Bell:  
-Right, now let's get down to the harder aspect of it, the one that I have addressed. The photograph that we were given, ostensibly from a top ten university professor, has, to my satisfaction, and almost everybody else, has been shown to have been a fraud, a perpetrated hoax, a fraud taken originally from a photograph posted on the University of Hawaii's website, and it had been there since I think September one of ninety five. And can you? Will you? Would you be willing to remote view? Who committed that fraud? Because right now, if you've read Courtney's statement, and I'm sure you have, he is unwilling to allow us to pursue any of the alleged existing physical evidence.
+Right, now let's get down to the harder aspect of it, the one that I have addressed. The photograph that we were given, ostensibly from a top ten university professor, has, to my satisfaction, and almost everybody else, has been shown to have been a fraud, a perpetrated hoax, a fraud taken originally from a photograph posted on the University of Hawaii's website, and it had been there since I think September 1 of '95. And can you? Will you? Would you be willing to remote view? Who committed that fraud? Because right now, if you've read Courtney's statement, and I'm sure you have, he is unwilling to allow us to pursue any of the alleged existing physical evidence.
 
 [00:55:09] Ed Dames:  
 We'd be perfectly willing to do that, but you have to make a decision what you would like first, Mr. Kramer, or or the perpetrator.

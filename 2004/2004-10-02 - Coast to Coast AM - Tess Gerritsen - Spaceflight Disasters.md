@@ -798,7 +798,7 @@ And I understand that they show pictures of their children, et cetera, at that k
 I see.
 
 [01:09:49] Tess Gerritsen:  
-Now down to the number, I ask that question. Now, when I did my research for Gravity, this was in ninety-seven, ninety eight. This was before Columbia. I asked several people. I said, "What? How dangerous is it?" I've heard, you know, in the press they say anywhere from oh, you know, one in a thousand things will go wrong, and the man who I asked finally looked at me and he says, "You want to know the honest truth? What we believe, we believe that one out of fifty missions will end in disaster."
+Now down to the number, I ask that question. Now, when I did my research for Gravity, this was in '97, '98. This was before Columbia. I asked several people. I said, "What? How dangerous is it?" I've heard, you know, in the press they say anywhere from oh, you know, one in a thousand things will go wrong, and the man who I asked finally looked at me and he says, "You want to know the honest truth? What we believe, we believe that one out of fifty missions will end in disaster."
 
 [01:10:18] Art Bell:  
 Wow.

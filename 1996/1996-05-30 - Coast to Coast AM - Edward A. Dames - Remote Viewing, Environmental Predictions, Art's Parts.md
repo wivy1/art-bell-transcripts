@@ -881,7 +881,7 @@ Let's see. Have you heard anything about the mad cow disease? It was over in Eng
 Yes.
 
 [01:53:06] Caller 12 (Dorothy):  
-There was a big article in the Lake City newspaper, Lake City, Florida, that that had been in Florida for the last ten years, from eighty-five to ninety-five, one hundred and some people died.
+There was a big article in the Lake City newspaper, Lake City, Florida, that that had been in Florida for the last ten years, from '85 to '95, one hundred and some people died.
 
 [01:53:19] Art Bell:  
 Yes, yes, I have been hearing these things,

@@ -298,10 +298,10 @@ I have. First of all, I've been a science fiction fan for 40 years. I've seen ev
 What is the issue of After Dark?
 
 [00:34:16] Caller 5 (Leonard):  
-It is December 1996. December. Volume two, number 12.
+It is December 1996. December. Volume 2, number 12.
 
 [00:34:22] Art Bell:  
-Volume two, number 12.
+Volume 2, number 12.
 
 [00:34:24] Caller 5 (Leonard):  
 It's on page 5.

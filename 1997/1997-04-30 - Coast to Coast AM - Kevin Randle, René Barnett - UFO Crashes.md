@@ -1606,7 +1606,7 @@ But if we degenerate into calling each other names, well, you cannot trust Kevin
 As if to suggest that if we could just get the date right, why they admit it?
 
 [02:14:47] Kevin Randle:  
-Yeah, exactly. Or that somehow that we've created this big problem for us because there's no agreement on the date. How can they possibly research their files and find anything? Well, geez, we agree on it happening somewhere between the second of July and the fifth of July, the crash taking place. This does not seem to me to present a big, major problem. And if we had access to the files, and the FOIA requests that we filed, then then we could answer that question specifically. But the fact we don't agree on the precise date is really irrelevant.
+Yeah, exactly. Or that somehow that we've created this big problem for us because there's no agreement on the date. How can they possibly research their files and find anything? Well, geez, we agree on it happening somewhere between the 2nd of July and the 5th of July, the crash taking place. This does not seem to me to present a big, major problem. And if we had access to the files, and the FOIA requests that we filed, then then we could answer that question specifically. But the fact we don't agree on the precise date is really irrelevant.
 
 [02:15:19] Art Bell:  
 Okay. Wildcard line, you're on the air with Kevin Randle.

@@ -1031,7 +1031,7 @@ This is wonderful. Yes. I have a dimensional experience story for you.
 Oh.
 
 [02:04:10] Caller 6 (Ann):  
-Back in 1992, I was living in the Colorado Rocky Mountains, and this was in November of 92.
+Back in 1992, I was living in the Colorado Rocky Mountains, and this was in November of '92.
 
 [02:04:17] Art Bell:  
 Yes.

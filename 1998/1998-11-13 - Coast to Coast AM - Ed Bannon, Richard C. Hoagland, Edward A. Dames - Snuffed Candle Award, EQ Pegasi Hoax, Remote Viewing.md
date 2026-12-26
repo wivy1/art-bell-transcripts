@@ -926,7 +926,7 @@ Right.
 So just about that same time frame will occur this massive solar event. And now we know that we're talking about 2001 for this kill shot.
 
 [01:08:15] Art Bell:  
-So the kill shot is two thousand and one? So you finally put a date to it.
+So the kill shot is 2001? So you finally put a date to it.
 
 [01:08:19] Edward A. Dames:  
 We finally have it down within a date that we're comfortable with. That we're comfortable with.

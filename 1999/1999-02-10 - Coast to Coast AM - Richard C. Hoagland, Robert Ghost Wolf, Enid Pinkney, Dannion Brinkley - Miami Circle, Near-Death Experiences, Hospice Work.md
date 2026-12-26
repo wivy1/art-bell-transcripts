@@ -1369,7 +1369,7 @@ These things are ancient.
 No, I know.
 
 [01:42:49] Dannion Brinkley:  
-And to be able to be a part, you know, you and I talked when I was visiting you. To be able to be a part of the unfoldment of mysteries that literally will change the whole anthropological way that we look at ourselves, our heritage, our history, our religions, our traditions, and to watch what happens in this next between now and the year two thousand and one, and much of the stuff I talk about in the predictions are things that I see that can be affected. I would not miss this debate.
+And to be able to be a part, you know, you and I talked when I was visiting you. To be able to be a part of the unfoldment of mysteries that literally will change the whole anthropological way that we look at ourselves, our heritage, our history, our religions, our traditions, and to watch what happens in this next between now and the year 2001, and much of the stuff I talk about in the predictions are things that I see that can be affected. I would not miss this debate.
 
 [01:43:21] Art Bell:  
 That's coming in March, Dan. We'll talk about it
@@ -2178,7 +2178,7 @@ Yes, sir.
 They can't figure out how to do it. All he thought he'd just get a helicopter to fly it up and set it there. They have every construction company in the world trying to figure out how to put that capstone. I just laughed.
 
 [02:36:41] Art Bell:  
-All right. Well, so we're going to have this. No, I have to be careful here. There is going to be this gigantic debate May eighth through the sixteenth. The public can come along if they want. Contact, contact Visions Travel. Now I haven't made up my mind yet. I've got some thinking to do about this.
+All right. Well, so we're going to have this. No, I have to be careful here. There is going to be this gigantic debate May 8th through the 16th. The public can come along if they want. Contact, contact Visions Travel. Now I haven't made up my mind yet. I've got some thinking to do about this.
 
 [02:36:59] Dannion Brinkley:  
 Well, I mean, you know, I agree with that.

@@ -671,7 +671,7 @@ Where it is now, and and we've subsequently we've been having sunspots, big suns
 I've always wondered, Whitley, whether the Maya actually knew that this was going to happen, or whether the guy who was making calendars just got sick of it.
 
 [01:22:43] Whitley Strieber:  
-I don't know the answer to that. We can talk about that in a couple of minutes. You know, before we go into the past, I thought it would be interesting to run down just the extreme weather events for the United States in that happened in 2006. It is an astonishing story. One, one that we didn't talk about that we probably should is this snowstorm, 2 feet of snow, hitting Buffalo in October, October twelfth and thirteenth. Now Buffalo is a city that gets a lot of snow.
+I don't know the answer to that. We can talk about that in a couple of minutes. You know, before we go into the past, I thought it would be interesting to run down just the extreme weather events for the United States in that happened in 2006. It is an astonishing story. One, one that we didn't talk about that we probably should is this snowstorm, 2 feet of snow, hitting Buffalo in October, October 12th and 13th. Now Buffalo is a city that gets a lot of snow.
 
 [01:23:24] Art Bell:  
 Oh yes.
@@ -701,7 +701,7 @@ In November, Seattle had nearly 16 inches of rain, surpassing a record that it h
 Right.
 
 [01:26:37] Whitley Strieber:  
-Unbelievable thunderstorms hit St. Louis and hit all different areas of the country, especially in odd seasons. All during 2006, it could be. It's probably going to be the second warmest year on record, and the first 11 months of 2006 were the second warmest, I think, on record since, and and the you know the thing is, all the warmest years on record are since two thousand. In other words, they're all in the in in in just in the in they're all recent years, and right now, like in New York, and they have had a very warm winter up there, and yet you go out to Colorado and you wouldn't know it, you would not
+Unbelievable thunderstorms hit St. Louis and hit all different areas of the country, especially in odd seasons. All during 2006, it could be. It's probably going to be the second warmest year on record, and the first 11 months of 2006 were the second warmest, I think, on record since, and and the you know the thing is, all the warmest years on record are since 2000. In other words, they're all in the in in in just in the in they're all recent years, and right now, like in New York, and they have had a very warm winter up there, and yet you go out to Colorado and you wouldn't know it, you would not
 
 [01:27:30] Art Bell:  
 Know it. Now here's something I'm worried about, Whitley, and I know you're not a forecaster, and you have no way of knowing which way this totally mixed up system is going to go. Nobody knows; it's chaos. But I'm here in the desert, and as you know, in the summer near Death Valley, our temperatures well, they can hover between one fifteen and one twenty at its worst. Now, there wouldn't be a whole lot of change that would be required in an upward movement, kind of way, Whitley, to make this area uninhabitable for human beings.

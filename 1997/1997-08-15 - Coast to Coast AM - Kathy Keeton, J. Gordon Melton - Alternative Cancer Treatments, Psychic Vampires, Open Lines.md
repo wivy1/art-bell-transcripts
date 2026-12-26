@@ -755,7 +755,7 @@ Amazing, isn't it?
 Yes, it is amazing.
 
 [00:33:45] Kathy Keeton:  
-A million people a year are going to die of cancer by the year two thousand, and just think of being able to save more than half. By the way, that number of 65% comes from studies on hydrazine that were done over a 17-year period in Russia.
+A million people a year are going to die of cancer by the year 2000, and just think of being able to save more than half. By the way, that number of 65% comes from studies on hydrazine that were done over a 17-year period in Russia.
 
 [00:34:05] Art Bell:  
 Where do people get hydrazine sulfate?

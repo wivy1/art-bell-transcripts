@@ -422,7 +422,7 @@ Surely does.
 So, what are they doing? They're planning for martial law.
 
 [00:38:26] Gary North:  
-Yes, they are doing that. They generally do not discuss year two thousand as the basis of it, though there is one document in which it is marginally mentioned, and that is on the President's Commission, what's called the PCCIP, the President's Commission on Critical Infrastructure Protection. This was created by executive order in July of '96, and they have a fact list, a Frequently Asked Questions list, And if you go to that fact list, and I've got it on my site, they do say that the effects of the year 2000 problem are comparable to a terrorist attack. That's all they say. They don't go into it. They don't talk about dealing with it, but they do admit it.
+Yes, they are doing that. They generally do not discuss year 2000 as the basis of it, though there is one document in which it is marginally mentioned, and that is on the President's Commission, what's called the PCCIP, the President's Commission on Critical Infrastructure Protection. This was created by executive order in July of '96, and they have a fact list, a Frequently Asked Questions list, And if you go to that fact list, and I've got it on my site, they do say that the effects of the year 2000 problem are comparable to a terrorist attack. That's all they say. They don't go into it. They don't talk about dealing with it, but they do admit it.
 
 [00:39:20] Art Bell:  
 Great. All right, Gary, hold on. We're at the top of the hour. You've got a good rest here. I know I need one after hearing all of this. And I thought I was the Doctor Doom of talk show hosts. My guest is Gary North. He knows about Y2K. I suspect by now we've got your attention. If not, keep listening. Well, actually, if we don't have your attention by now, probably you're not educable, so stay right where you are. We'll be back. This is Coast to Coast AM.
@@ -491,7 +491,7 @@ So you're saying yes, it is too late.
 It's too late.
 
 [00:50:06] Art Bell:  
-All right, you go so far as to say there will be no elections in the year two thousand.
+All right, you go so far as to say there will be no elections in the year 2000.
 
 [00:50:12] Gary North:  
 That's my belief. Yes, I don't see how you would run them, and besides, what would be the point if the federal government cannot collect taxes because the banks are down? If the federal government cannot distribute money because Medicare and Medicaid are down, because the Social Security system didn't make it, because it's not compliant, if you can't distribute the money and you can't collect the money, what's the point? The military won't be functioning.

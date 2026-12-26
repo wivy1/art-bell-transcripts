@@ -926,7 +926,7 @@ I see it coming in the next six to twelve months.
 Wow.
 
 [01:34:12] Andrew Gause:  
-On the basis of figure this out, as Ross Perot so adroitly pointed out in the campaign of ninety two, fully 80% of our total debt was due and payable within five years.
+On the basis of figure this out, as Ross Perot so adroitly pointed out in the campaign of '92, fully 80% of our total debt was due and payable within five years.
 
 [01:34:25] Art Bell:  
 Right.
@@ -1205,7 +1205,7 @@ Give them a call.
 Numismatic gold. Yeah.
 
 [01:54:19] Andrew Gause:  
-Exactly. Call them up and say, you know, I want to buy gold and silver coins. Find a broker that deals in lawful issued constitutional gold and silver coins, and buy some. I mean, if you if you're not familiar with the market, familiarize yourself because we've all we've seen this so many times before that by now it's almost scientific. At that period from seventy-seven to eighty, for example, when inflation was raging, saw the average gold coin increase in value by a thousand percent.
+Exactly. Call them up and say, you know, I want to buy gold and silver coins. Find a broker that deals in lawful issued constitutional gold and silver coins, and buy some. I mean, if you if you're not familiar with the market, familiarize yourself because we've all we've seen this so many times before that by now it's almost scientific. At that period from '77 to '80, for example, when inflation was raging, saw the average gold coin increase in value by a thousand percent.
 
 [01:54:49] Art Bell:  
 They should know, by the way, you have no connection whatsoever to North American Trading.
@@ -1898,7 +1898,7 @@ Hi, Art. This is Barb in Bellevue.
 Hello, Barb.
 
 [02:31:05] Caller 9 (Barb):  
-I want to confirm what I heard Andrew saying about the metals. When I look at the futures prices, can you believe that in two thousand and in December 1999, the gold and silver are costing more then than today? Now that is an indication of a real problem coming. What else would be?
+I want to confirm what I heard Andrew saying about the metals. When I look at the futures prices, can you believe that in 2000 and in December 1999, the gold and silver are costing more then than today? Now that is an indication of a real problem coming. What else would be?
 
 [02:31:26] Andrew Gause:  
 Exactly. Exactly. And those people, remember those people who are charged with marking those assets to the market. In other words, the guys who get to decide what they're going to sell an option for in November, December of 1999, they're operating with a full deck. You know, they know as much as anybody can, and that's a real good indicator, man. That's a good thing to point out.
@@ -2099,7 +2099,7 @@ Bill Clinton. Yes, unquestionably, the Federal Reserve will orchestrate a boomin
 And so then, what do you project based on that assumption?
 
 [02:38:10] Andrew Gause:  
-A rerun of seventy-seven to eighty, a slow, steady inflationary cycle. By the end of his second term, we'll have double-digit interest rates, double-digit inflation, skyrocketing commodity prices, a Republican president, and a Democratic House.
+A rerun of '77 to '80, a slow, steady inflationary cycle. By the end of his second term, we'll have double-digit interest rates, double-digit inflation, skyrocketing commodity prices, a Republican president, and a Democratic House.
 
 [02:38:23] Art Bell:  
 You've been a wonderful, wonderful guest. Time is-it's about five o'clock back there, isn't it?

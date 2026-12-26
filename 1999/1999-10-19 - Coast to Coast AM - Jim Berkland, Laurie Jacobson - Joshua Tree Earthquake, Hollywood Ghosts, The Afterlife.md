@@ -366,7 +366,7 @@ Yeah, that's right. In fact, that's the very same time frame, October 22nd to 29
 Day wise, not month wise.
 
 [00:27:37] Jim Berkland:  
-Right. Well, month it was. Oh, excuse me. This time we're in now. Yeah. Confused with the current window that's coming up. That's why I'm following up. It's the twenty third to the thirtieth of October is the next window, but it's not a super syzygy. It's just a pretty good one.
+Right. Well, month it was. Oh, excuse me. This time we're in now. Yeah. Confused with the current window that's coming up. That's why I'm following up. It's the 23rd to the 30th of October is the next window, but it's not a super syzygy. It's just a pretty good one.
 
 [00:27:55] Art Bell:  
 Yeah, you're saying the big one is around the end of December.
@@ -471,7 +471,7 @@ too. We certainly may.
 Uh huh.
 
 [00:34:06] Art Bell:  
-So it's going to be an interesting time between now and I think the spring of two thousand. A very, very rock and roll—
+So it's going to be an interesting time between now and I think the spring of 2000. A very, very rock and roll—
 
 [00:34:13] Jim Berkland:  
 No question about it in my mind.
@@ -1893,7 +1893,7 @@ Hi. Good. Thanks for taking my call.
 You bet.
 
 [02:36:26] Caller 6 (Andy):  
-Oh, Laurie, I was looking at Art's ghost page, page 2, where he's got his, where the listeners send in their enhanced images, image number nine, where the listener drew like a red circle and says, "What is this?"
+Oh, Laurie, I was looking at Art's ghost page, page 2, where he's got his, where the listeners send in their enhanced images, image number 9, where the listener drew like a red circle and says, "What is this?"
 
 [02:36:40] Art Bell:  
 I don't think that she's had an opportunity to see it, so but go ahead.

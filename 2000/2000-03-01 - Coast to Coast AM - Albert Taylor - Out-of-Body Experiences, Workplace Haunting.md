@@ -2043,7 +2043,7 @@ You can understand, then, can't you? When before I talk to you, when I saw Soul 
 Oh yeah.
 
 [02:10:06] Art Bell:  
-In summer of two thousand and one, I thought, ha ha ha. He's found out.
+In summer of 2001, I thought, ha ha ha. He's found out.
 
 [02:10:13] Albert Taylor:  
 And you know, and I picked that topic, that subtitle, for a very good reason, because I am going to talk about in that book, and I'm probably getting way ahead of my publisher, who's going to call me tomorrow, tell me I should be talking about the paperback coming out in April, but the reason I picked that that subtitle is because in the astral plane there are areas that you can experience what people would probably consider to be a hell. Oh. But it's not Lucifer's hell. It's not something that is always there.

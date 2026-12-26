@@ -2068,7 +2068,7 @@ Well, if that's the standard, then Bill Clinton should not be paid attention to 
 Right. Right, right. But I'm just saying in regards to this contract with America and this idea of having a what do you call it? Starts with an M, a mandate. I don't really know that that the Republicans really had the mandate that they thought they had.
 
 [02:21:31] Art Bell:  
-Well, if Bill Clinton can claim a mandate, then the Republicans in the elections of ninety four can claim and did claim, rightfully so, a mandate. Just because an election is swung with less than half of the vote doesn't mean there's no mandate. The number of House and Senate seats that were gained could be argued to be a mandate. All right, we're going to break here at the bottom of the hour. Don't forget tomorrow night at 1:00 a.m. Pacific time, 4:00 a.m. Eastern time, the Hoagland-Mitchell debate. That should be something.
+Well, if Bill Clinton can claim a mandate, then the Republicans in the elections of '94 can claim and did claim, rightfully so, a mandate. Just because an election is swung with less than half of the vote doesn't mean there's no mandate. The number of House and Senate seats that were gained could be argued to be a mandate. All right, we're going to break here at the bottom of the hour. Don't forget tomorrow night at 1:00 a.m. Pacific time, 4:00 a.m. Eastern time, the Hoagland-Mitchell debate. That should be something.
 
 [02:22:16] Unknown Speaker 2:  
 The world was on fire,

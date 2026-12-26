@@ -1098,7 +1098,7 @@ Right. And indeed, if we could only continue at the speed at which we're going n
 Wow.
 
 [01:38:47] Seth Shostak:  
-And by the year twenty twenty, if technology keeps its frenetic pace, then that that telescope will be able to check out a few million stars, and that's the number you have to check out in order to hear something. So, you know, the bottom line is, no, we don't know when success is going to come. But any kind of reasonable estimate would tell you that this is not a project for the ages. This is not a project that may require till the 22nd century or the 23rd century. This is something that's going to happen in the lifetime of folks around today.
+And by the year 2020, if technology keeps its frenetic pace, then that that telescope will be able to check out a few million stars, and that's the number you have to check out in order to hear something. So, you know, the bottom line is, no, we don't know when success is going to come. But any kind of reasonable estimate would tell you that this is not a project for the ages. This is not a project that may require till the 22nd century or the 23rd century. This is something that's going to happen in the lifetime of folks around today.
 
 [01:39:19] Art Bell:  
 Yeah, I was going to say, with 20 years, say, of technological advance, we could anticipate contact in our lifetimes.
@@ -1745,7 +1745,7 @@ The event of the pole shift.
 Okay, so there's somebody who's saying there's going to be a pole shift, Doctor, and ET is waiting on the moon for this to occur, no doubt, so they can scarf up our real estate, and.
 
 [02:25:08] Seth Shostak:  
-Let me just say this to you, Gordon. You know that's a pretty dramatic thing to say. Obviously, clearly, I'm not, not. I don't. I don't believe it, but, but you have at least made a prediction. You said by two thousand three we're going to see something. A pole shift is that a pole shift of the Earth or a pole shift of the Moon?
+Let me just say this to you, Gordon. You know that's a pretty dramatic thing to say. Obviously, clearly, I'm not, not. I don't. I don't believe it, but, but you have at least made a prediction. You said by 2003 we're going to see something. A pole shift is that a pole shift of the Earth or a pole shift of the Moon?
 
 [02:25:27] Art Bell:  
 Oh no, the the Earth.

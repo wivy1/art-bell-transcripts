@@ -422,7 +422,7 @@ And I saw this "extraterrestrial," and I thought, "This is a wow, wow, wow," you
 Yeah.
 
 [00:37:12] Zecharia Sitchin:  
-And then others called me and said, "Hey, did you see that?" They say maybe it's even an extraterrestrial intelligence that is the so-called, the great designer, etc., etc. And then before, when I arranged the papers, the document- I mean, there's so much more to talk about, so I'm going to have to do it another time. All the papers in this, including the front page, and I'm looking for that sentence and I don't see it. To myself, "What, did I imagine it? What about all those who called me about it?" And then I read word for word, comparing paragraph five, and I see that on my front page, the city- Late City Edition, it just continues as if those words "possibly involving extraterrestrial intelligence" were never in the text. So this revelation came to me as I was preparing for this interview with you tonight.
+And then others called me and said, "Hey, did you see that?" They say maybe it's even an extraterrestrial intelligence that is the so-called, the great designer, etc., etc. And then before, when I arranged the papers, the document- I mean, there's so much more to talk about, so I'm going to have to do it another time. All the papers in this, including the front page, and I'm looking for that sentence and I don't see it. To myself, "What, did I imagine it? What about all those who called me about it?" And then I read word for word, comparing paragraph 5, and I see that on my front page, the city- Late City Edition, it just continues as if those words "possibly involving extraterrestrial intelligence" were never in the text. So this revelation came to me as I was preparing for this interview with you tonight.
 
 [00:38:23] Art Bell:  
 That passed, huh? My. Well, so they haven't had time to call them up. I- then will you do that?
@@ -440,7 +440,7 @@ That's up to them. But I suggest that they look up the New York Times website fr
 Yes, and then compare it to the-
 
 [00:38:48] Zecharia Sitchin:  
-And then compare paragraph five to the latest. But some people who called me had a version of the New York Times which had that- those, you know, crucial words.
+And then compare paragraph 5 to the latest. But some people who called me had a version of the New York Times which had that- those, you know, crucial words.
 
 [00:39:02] Art Bell:  
 So it was between editions that these words just somehow disappeared.

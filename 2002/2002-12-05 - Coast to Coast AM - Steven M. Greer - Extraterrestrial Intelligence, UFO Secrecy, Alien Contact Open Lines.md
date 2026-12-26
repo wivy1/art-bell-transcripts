@@ -2490,7 +2490,7 @@ Well, no, you know, having heard number one, I'm not really inclined. But I appr
 We'll save number.
 
 [02:37:38] Art Bell:  
-We'll save number. Yeah, thank you very much. We'll save number two for a future program after January first. East of the Rockies, you're on the air. Good morning.
+We'll save number. Yeah, thank you very much. We'll save number two for a future program after January 1st. East of the Rockies, you're on the air. Good morning.
 
 [02:37:50] Caller 22:  
 Good morning, Art. How are you?

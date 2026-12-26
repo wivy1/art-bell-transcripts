@@ -971,7 +971,7 @@ My first question is, did Major Dames skip town with our money or what?
 Not. No, he did not. I talked to Major Dames yesterday.
 
 [01:25:24] Caller 13 (Phil):  
-Oh, he said the tapes were going to come out May first, and then he came back and said June first, and it's been a while.
+Oh, he said the tapes were going to come out May 1st, and then he came back and said June first, and it's been a while.
 
 [01:25:30] Art Bell:  
 Yeah, they got delayed, but they're coming.

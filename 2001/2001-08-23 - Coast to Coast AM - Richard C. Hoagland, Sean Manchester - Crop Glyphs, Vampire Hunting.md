@@ -110,7 +110,7 @@ Let us scroll down from where we have Hoagland images on your site.
 Okay, we've got to redirect people a little bit. In other words, go to my website, `artbell.com`, then go to Program Tonight's Guest Info, then down to Richard C. Hoagland's name right there at the top, actually, and then simply click on New Crop Formation Images. That's what Richard has put up tonight for us to look at.
 
 [00:09:07] Richard C. Hoagland:  
-Yeah, we've got seven images arrayed one through seven, top to bottom. Right. And the one we've been discussing is the first image. So you're now going to want to, when you get to that link, go down to image number two, and this is where things for me about midday got really exciting, because what you see there is a wide angle aerial shot taken in the last few days. This, by the way, image appeared on August 19th, as near as we can find out.
+Yeah, we've got seven images arrayed one through seven, top to bottom. Right. And the one we've been discussing is the first image. So you're now going to want to, when you get to that link, go down to image number 2, and this is where things for me about midday got really exciting, because what you see there is a wide angle aerial shot taken in the last few days. This, by the way, image appeared on August 19th, as near as we can find out.
 
 [00:09:32] Art Bell:  
 Right. All right. You're referring to the face, right?
@@ -158,7 +158,7 @@ To the left and bottom, there's this. It looks like somebody's rug. In fact, it 
 I thought Native American when I saw it.
 
 [00:11:05] Richard C. Hoagland:  
-Well, somebody said Persian. So now, if you scroll down to image number three, this is a close-up of the Persian rug, which appeared around the 14th, 14th, but five days before the quote face. We'll come back to the face.
+Well, somebody said Persian. So now, if you scroll down to image number 3, this is a close-up of the Persian rug, which appeared around the 14th, 14th, but five days before the quote face. We'll come back to the face.
 
 [00:11:18] Art Bell:  
 Yeah, by Lucy Pringle, as a matter of fact.
@@ -194,7 +194,7 @@ Just the layout. The fact that it was rectangular. That it had dots and dashes. 
 Right.
 
 [00:12:15] Richard C. Hoagland:  
-And lo and behold, other people had figured this out. And on image number four, you see our face image in the middle. On the left is the Persian rug, and on the right is Frank Drake and Carl Sagan's Arecibo message. It was sent from the Arecibo telescope toward the galactic globular cluster M13. God, you know, in mid-November of 1974.
+And lo and behold, other people had figured this out. And on image number 4, you see our face image in the middle. On the left is the Persian rug, and on the right is Frank Drake and Carl Sagan's Arecibo message. It was sent from the Arecibo telescope toward the galactic globular cluster M13. God, you know, in mid-November of 1974.
 
 [00:12:37] Art Bell:  
 Yeah, that really sends chills down my spine. Are you sure, Richard?
@@ -206,19 +206,19 @@ What?
 Are you sure? I mean, are you sure there's enough of a connection to be calling this?
 
 [00:12:48] Richard C. Hoagland:  
-Oh, if you look at it, and we're not the only ones. This is all over the web tonight, all over the world. People have spotted, and the anomalists in this country, you know, people like Mac Tonnies and Chris Joseph and many others, have been commenting about this all evening, that it's a one to one correlation, except there are interesting differences, and the differences are where we have a stunning story. All right. So let me now go down to image five, because as I delved deeper into this, like about three or four in the afternoon, I found that exactly one year ago, on this date, August 14th, nineteen- 2000, another crop circle had appeared in the same field, across from the- By God, there it is, right out there. Yep, the radio dish.
+Oh, if you look at it, and we're not the only ones. This is all over the web tonight, all over the world. People have spotted, and the anomalists in this country, you know, people like Mac Tonnies and Chris Joseph and many others, have been commenting about this all evening, that it's a one to one correlation, except there are interesting differences, and the differences are where we have a stunning story. All right. So let me now go down to image 5, because as I delved deeper into this, like about three or four in the afternoon, I found that exactly one year ago, on this date, August 14th, nineteen- 2000, another crop circle had appeared in the same field, across from the- By God, there it is, right out there. Yep, the radio dish.
 
 [00:13:35] Art Bell:  
 Yep, yep.
 
 [00:13:36] Richard C. Hoagland:  
-Look at this extraordinary, highly geometric glyph that appeared. If you go back up to image number two, can you see where the bend of the field is?
+Look at this extraordinary, highly geometric glyph that appeared. If you go back up to image number 2, can you see where the bend of the field is?
 
 [00:13:47] Art Bell:  
 Yes.
 
 [00:13:47] Richard C. Hoagland:  
-And go back down to image number five.
+And go back down to image number 5.
 
 [00:13:50] Art Bell:  
 Yes.
@@ -236,10 +236,10 @@ As the message.
 Yes.
 
 [00:13:53] Richard C. Hoagland:  
-Now, if you go to image number four, and you look at the very bottom of the Arecibo message on the right, you'll see at the very bottom.
+Now, if you go to image number 4, and you look at the very bottom of the Arecibo message on the right, you'll see at the very bottom.
 
 [00:14:01] Art Bell:  
-Okay, Richard. Let me understand. Let everybody understand. Image four is very important to Richard's argument. Oh my God, I see it myself. I clearly, I. Oh, Richard! Oh my God! The image on the right, you're telling me, is the Arecibo message that was sent? The image on the left is the crop circle.
+Okay, Richard. Let me understand. Let everybody understand. Image 4 is very important to Richard's argument. Oh my God, I see it myself. I clearly, I. Oh, Richard! Oh my God! The image on the right, you're telling me, is the Arecibo message that was sent? The image on the left is the crop circle.
 
 [00:14:21] Richard C. Hoagland:  
 Yes.
@@ -254,7 +254,7 @@ Crop glyph. It's not a circle.
 Come on. Well, okay. I guess we can't avoid calling them that when they're in crops. Crop glyph, then. The image in the center
 
 [00:14:32] Richard C. Hoagland:  
-Is the face that appears up in image number two, right a few hundred feet away.
+Is the face that appears up in image number 2, right a few hundred feet away.
 
 [00:14:39] Art Bell:  
 Holy crap. Here five days
@@ -314,19 +314,19 @@ That's the biggest difference.
 Yes.
 
 [00:15:39] Richard C. Hoagland:  
-But if you look down at image number five, the mystery is resolved. That glyph there is the glyph that appeared outside this telescope one year ago in the field. So it's a recursive, redundant message.
+But if you look down at image number 5, the mystery is resolved. That glyph there is the glyph that appeared outside this telescope one year ago in the field. So it's a recursive, redundant message.
 
 [00:16:00] Art Bell:  
 Oh.
 
 [00:16:00] Richard C. Hoagland:  
-All right, now go down, image number six. This is now the detailed binary decoding. Remember, this Arecibo message was a series of ones and zeros sent in binary code.
+All right, now go down, image number 6. This is now the detailed binary decoding. Remember, this Arecibo message was a series of ones and zeros sent in binary code.
 
 [00:16:12] Art Bell:  
 That's right.
 
 [00:16:12] Richard C. Hoagland:  
-By our your friends Carl and Frank out to M13. It would take 26,000 light-years to get there. 26,000 years because that's as far away as M13 is, and obviously nobody's going to get the message for many many years because it was only sent in '74. Somebody quote intercepted the message, knew we had sent it. Now, if you go through this decoding, if you look at image number six on the right, you'll see a series of English subtitles, numbers one to ten, number labels, atomic numbers. This is your code for decoding the message. All right. And if you look about midway down, around where the little figure of the guy is in the middle, there's a little humanoid figure.
+By our your friends Carl and Frank out to M13. It would take 26,000 light-years to get there. 26,000 years because that's as far away as M13 is, and obviously nobody's going to get the message for many many years because it was only sent in '74. Somebody quote intercepted the message, knew we had sent it. Now, if you go through this decoding, if you look at image number 6 on the right, you'll see a series of English subtitles, numbers one to ten, number labels, atomic numbers. This is your code for decoding the message. All right. And if you look about midway down, around where the little figure of the guy is in the middle, there's a little humanoid figure.
 
 [00:16:57] Art Bell:  
 I see him. Yes.
@@ -356,7 +356,7 @@ And then there's a solar system thingy down underneath the little hominid figure
 Right.
 
 [00:17:14] Richard C. Hoagland:  
-Okay. If you go. Let's go back up. Let's go up to image number four, and you look carefully at the glyph on the left. There are differences between what they sent from Arecibo and what came back in the field near Chilbolton five days ago. And those differences, there are a number of people. Mac Tonnies is one, and others who are working tonight on comparing the differences to see what, in fact, whoever sent this is trying to say.
+Okay. If you go. Let's go back up. Let's go up to image number 4, and you look carefully at the glyph on the left. There are differences between what they sent from Arecibo and what came back in the field near Chilbolton five days ago. And those differences, there are a number of people. Mac Tonnies is one, and others who are working tonight on comparing the differences to see what, in fact, whoever sent this is trying to say.
 
 [00:17:48] Art Bell:  
 But Richard, put simply, I think you have just proven to me that either one of two things: either somebody incredibly technical is driving these two guys with boards and chains, or we have just been answered.
@@ -389,7 +389,7 @@ Yes,
 The intelligence of your aliens is measured by the size of their heads.
 
 [00:18:55] Art Bell:  
-All right, listen, hold it, hold it right there, Richard. We'll come back and talk about the size of heads in a moment. Richard C. Hoagland is my guest. Good morning, everybody. Image four will cause little tingly feelings to go down your spine. The right hand image is the one we sent. The message we sent from Arecibo. The left hand, whatever it is, appeared in a crop circle a few days ago in England. It would be an answer, wouldn't it?
+All right, listen, hold it, hold it right there, Richard. We'll come back and talk about the size of heads in a moment. Richard C. Hoagland is my guest. Good morning, everybody. Image 4 will cause little tingly feelings to go down your spine. The right hand image is the one we sent. The message we sent from Arecibo. The left hand, whatever it is, appeared in a crop circle a few days ago in England. It would be an answer, wouldn't it?
 
 [00:19:39] Art Bell:  
 Once again, Richard C. Hoagland. Richard, welcome back.
@@ -479,7 +479,7 @@ There's a change. That crop circle or that crop glyph is in the place of the tel
 And if I were to guess what it was showing, Richard, there's a box in the middle, and there are there appears to be.
 
 [00:22:34] Richard C. Hoagland:  
-Well, look at image five. All right, remember this is a schematic. They had to scrunch it into this little place that they used to place it. But the real one is right down below it in image five.
+Well, look at image 5. All right, remember this is a schematic. They had to scrunch it into this little place that they used to place it. But the real one is right down below it in image 5.
 
 [00:22:44] Art Bell:  
 I would say it shows a two-way transmission. That's right. It could even be a repeater.
@@ -497,7 +497,7 @@ Send this message now. Everybody's wondered for years.
 Or Richard to repeat the message. If you look carefully, it's a box with emanations on both sides.
 
 [00:23:00] Richard C. Hoagland:  
-But that's the glyph that appeared a year ago. Right. Look at image number five. See where it says PRS? That's what's her name, Pringle. At year 2000.
+But that's the glyph that appeared a year ago. Right. Look at image number 5. See where it says PRS? That's what's her name, Pringle. At year 2000.
 
 [00:23:10] Art Bell:  
 Yes.
@@ -551,7 +551,7 @@ Yeah.
 Anyway, my yes, many statues.
 
 [00:25:43] Richard C. Hoagland:  
-All right, let's go down to the last image, image number seven.
+All right, let's go down to the last image, image number 7.
 
 [00:25:51] Art Bell:  
 Okay.
@@ -593,7 +593,7 @@ All right, if you go back up at the top,
 Up at the top,
 
 [00:27:27] Richard C. Hoagland:  
-And up at the top, yes, the image number two. Notice how close it is. Notice it's also oriented with the forehead toward the little reservation where the telescope and the labs are and all that.
+And up at the top, yes, the image number 2. Notice how close it is. Notice it's also oriented with the forehead toward the little reservation where the telescope and the labs are and all that.
 
 [00:27:37] Art Bell:  
 Yes.
@@ -605,7 +605,7 @@ I think it's connected. I don't think it's an accident that that's connected. An
 Yes.
 
 [00:28:09] Richard C. Hoagland:  
-It's a global matrix, and we don't have time to describe how it works, but it really does work. All right. Michael Morton has picked up the cudgels, and actually a couple, three years ago we had Michael on as a guest when we were in Miami doing the crop circle stuff, not crop circle, the Miami Circle stuff, because he found that the Miami circle was on this ancient global grid. Michael has been doing an extraordinary amount of work, and he has his own websites, and we're going to have all these connected up on a rather lengthy post that we'll have posted sometime tomorrow afternoon, probably. We couldn't get it up by tonight, but we'll have it there, and we'll have all the links to the English sites and the Crop Circle Connector and Michael's site. What Michael found, working on the crop glyph that appeared a year ago, image number five,
+It's a global matrix, and we don't have time to describe how it works, but it really does work. All right. Michael Morton has picked up the cudgels, and actually a couple, three years ago we had Michael on as a guest when we were in Miami doing the crop circle stuff, not crop circle, the Miami Circle stuff, because he found that the Miami circle was on this ancient global grid. Michael has been doing an extraordinary amount of work, and he has his own websites, and we're going to have all these connected up on a rather lengthy post that we'll have posted sometime tomorrow afternoon, probably. We couldn't get it up by tonight, but we'll have it there, and we'll have all the links to the English sites and the Crop Circle Connector and Michael's site. What Michael found, working on the crop glyph that appeared a year ago, image number 5,
 
 [00:28:54] Art Bell:  
 Yes,
@@ -641,7 +641,7 @@ That's a lot of stars. Now it was beamed in one direction, and there are. It was
 Yes.
 
 [00:30:15] Richard C. Hoagland:  
-Morton has proven that this field, this piece of real estate, is mathematically linked to Cydonia, the face on Mars. So when I realized that, when I did a little homework today and found that he'd already done that a year ago and published it, I then was really, really convinced that this face that you're so excited about is supposed to represent our friend at Cydonia. But what it would be if both halves were symmetrical? In other words, the hominid half and the right half with subtleties. Now, if you look carefully at the image, go back up to image number one.
+Morton has proven that this field, this piece of real estate, is mathematically linked to Cydonia, the face on Mars. So when I realized that, when I did a little homework today and found that he'd already done that a year ago and published it, I then was really, really convinced that this face that you're so excited about is supposed to represent our friend at Cydonia. But what it would be if both halves were symmetrical? In other words, the hominid half and the right half with subtleties. Now, if you look carefully at the image, go back up to image number 1.
 
 [00:30:49] Art Bell:  
 I'm here.
@@ -698,16 +698,16 @@ Tonight, we have just been contacted.
 Now, if we're right, this field will have other things appear in it.
 
 [00:32:55] Art Bell:  
-Damn it, Richard, you should have labeled image number four. You know, for everybody going on, I mean, people are going to be calling their friends. We should get some labels up on image number four.
+Damn it, Richard, you should have labeled image number 4. You know, for everybody going on, I mean, people are going to be calling their friends. We should get some labels up on image number 4.
 
 [00:33:06] Richard C. Hoagland:  
 Well, Keith can do that. He's good at it.
 
 [00:33:08] Art Bell:  
-Keith, can you put some labels on image number four, please?
+Keith, can you put some labels on image number 4, please?
 
 [00:33:11] Richard C. Hoagland:  
-And also then related to image number six, which is the decoding of the Arecibo message.
+And also then related to image number 6, which is the decoding of the Arecibo message.
 
 [00:33:16] Art Bell:  
 And they also need to see the placement of these messages with respect to the telescope. I agree. God.
@@ -737,7 +737,7 @@ They call area 408-266-4749. That's 408-266-4749. And we'll have this up on our 
 All right.
 
 [00:34:18] Richard C. Hoagland:  
-We'll have you know like a couple three hours to go into the details. There's many more little subtleties here. By that time, maybe Tonnies and the other guys will have decoded the DNA part and tell me specifically how it differs. There's also a change in the solar system line. In other words, if you go down to the image number four, below the hominid figure, there's a little row of thingies.
+We'll have you know like a couple three hours to go into the details. There's many more little subtleties here. By that time, maybe Tonnies and the other guys will have decoded the DNA part and tell me specifically how it differs. There's also a change in the solar system line. In other words, if you go down to the image number 4, below the hominid figure, there's a little row of thingies.
 
 [00:34:39] Art Bell:  
 That's right.
@@ -806,7 +806,7 @@ All right. Get to my website. Crawl, run. Get to my website. You're just not goi
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:40:23] Art Bell:  
-I have never had the pleasure, the honor, speaking to a bishop in the church, and I'm about to have that. We're going all the way to Great Britain to speak with the Right Reverend Sean Manchester, who is a bishop and a vampire hunter. He's written things like The Highgate Vampire, The World of the Undead Unearthed at London's Highgate Cemetery. We'll, I'm sure we'll hear all about that. First, just very briefly, the first hour tonight was so incredibly important that I've just got to repeat it for those of you who might be just joining. For heaven's sakes, go to my website `artbell.com`. Click on program and guest tonight's guest, and go look at the images, particularly image number four. On the left is a. I'll put it down. You'll see where it actually was in front of a radio telescope, which we didn't know. It's a glyph, obviously, on the left that was just received, and on the right, transmitted in November of 1974 from Arecibo. I happen to be wearing an Arecibo T-shirt tonight. You can see if you take a look at my webcam. The message transmitted from Arecibo, and on the left, obviously the answer just received from space. In the middle, the face. First time we ever received a face in a crop circle of what seems to be a human, early perhaps early human. Richard C. Hoagland says face. It's all on my website right now. Go take a look for yourself. In a moment, we kind of switch gears, go all the way to Great Britain, and this one's going to probably be a little scary. So, if you're easily scared, you might want to tune out right now. If you think your constitution can handle it, stick around. Now we go all the way to Great Britain to talk to a bishop, the Reverend Sean Manchester, Bishop and Primate, holding dignity of Archbishop Bishop in the Old Catholic Church, consecrated 4 October of 1991, Lord Bishop of the Ancient See of Glastonbury, much more. He's written so much, The Highgate Vampire, From Satan to Christ, Mad, Bad, and Dangerous to Know, The Grail Church, The Vampire Hunter's Handbook, Carmel: A Vampire Tale, born towards the end of a nightmare that reduced much of Europe to a wasteland. Sean Manchester, as an only child, played in the avenues of somber forest trees in Lord Byron's gloomy abode, Newstead Abbey Park, where the fading twilight, coupled with the moan in leafy woods, heralded the last tangible breath of the Romantic movement. His beloved mother was born at the end of the Great War, and it is via this side of the family that the Byron connection is inherited.
+I have never had the pleasure, the honor, speaking to a bishop in the church, and I'm about to have that. We're going all the way to Great Britain to speak with the Right Reverend Sean Manchester, who is a bishop and a vampire hunter. He's written things like The Highgate Vampire, The World of the Undead Unearthed at London's Highgate Cemetery. We'll, I'm sure we'll hear all about that. First, just very briefly, the first hour tonight was so incredibly important that I've just got to repeat it for those of you who might be just joining. For heaven's sakes, go to my website `artbell.com`. Click on program and guest tonight's guest, and go look at the images, particularly image number 4. On the left is a. I'll put it down. You'll see where it actually was in front of a radio telescope, which we didn't know. It's a glyph, obviously, on the left that was just received, and on the right, transmitted in November of 1974 from Arecibo. I happen to be wearing an Arecibo T-shirt tonight. You can see if you take a look at my webcam. The message transmitted from Arecibo, and on the left, obviously the answer just received from space. In the middle, the face. First time we ever received a face in a crop circle of what seems to be a human, early perhaps early human. Richard C. Hoagland says face. It's all on my website right now. Go take a look for yourself. In a moment, we kind of switch gears, go all the way to Great Britain, and this one's going to probably be a little scary. So, if you're easily scared, you might want to tune out right now. If you think your constitution can handle it, stick around. Now we go all the way to Great Britain to talk to a bishop, the Reverend Sean Manchester, Bishop and Primate, holding dignity of Archbishop Bishop in the Old Catholic Church, consecrated 4 October of 1991, Lord Bishop of the Ancient See of Glastonbury, much more. He's written so much, The Highgate Vampire, From Satan to Christ, Mad, Bad, and Dangerous to Know, The Grail Church, The Vampire Hunter's Handbook, Carmel: A Vampire Tale, born towards the end of a nightmare that reduced much of Europe to a wasteland. Sean Manchester, as an only child, played in the avenues of somber forest trees in Lord Byron's gloomy abode, Newstead Abbey Park, where the fading twilight, coupled with the moan in leafy woods, heralded the last tangible breath of the Romantic movement. His beloved mother was born at the end of the Great War, and it is via this side of the family that the Byron connection is inherited.
 
 [00:43:16] Art Bell:  
 Here is the Right Reverend Sean Manchester. Welcome to the program.

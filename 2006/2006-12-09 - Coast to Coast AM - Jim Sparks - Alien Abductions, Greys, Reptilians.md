@@ -356,7 +356,7 @@ Thanks.
 You're very welcome. Thank you. I wonder why somebody of your stature, somebody who has been very financially successful, even if you had all of these experiences, which I don't doubt that you've had in such great detail, we're going to hear so much tonight, would have the cojones to come on a national radio program and talk about it.
 
 [00:41:57] Jim Sparks:  
-Well, it's been an evolving situation. In the beginning years, well, you know, I'm straightforward, logical, down to earth, honest. And in the early years, meaning starting in eighty eight, these experiences were abrupt and in my face and without warning, like overnight. And it the first, particularly the first six years, I had nothing but well, loathing and hate. And so
+Well, it's been an evolving situation. In the beginning years, well, you know, I'm straightforward, logical, down to earth, honest. And in the early years, meaning starting in '88, these experiences were abrupt and in my face and without warning, like overnight. And it the first, particularly the first six years, I had nothing but well, loathing and hate. And so
 
 [00:42:32] Art Bell:  
 You didn't you did not talk publicly then about this.

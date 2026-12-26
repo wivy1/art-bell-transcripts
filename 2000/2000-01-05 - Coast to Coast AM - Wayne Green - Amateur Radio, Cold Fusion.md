@@ -62,7 +62,7 @@ Will you quit? Quit doing that. What are you? What are you doing?
 The phone. Hello, did you hear about May 5th?
 
 [00:25:14] Art Bell:  
-You need a phone. You mean May fifth, two thousand one? The planets are going to align, right?
+You need a phone. You mean May 5th, 2001? The planets are going to align, right?
 
 [00:25:20] Caller 1:  
 Yes.

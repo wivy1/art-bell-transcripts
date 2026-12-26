@@ -719,7 +719,7 @@ And so they invited people from the two old parties to come, but they did not in
 Yeah, it's vintage Ross Perot.
 
 [01:32:22] Harry Browne:  
-So these poor people who have been following him around are really getting tossed back and forth. He is going to have a difficult time qualifying to be on the ballot in all 50 states. I have no doubt that the Libertarian Party will be on the ballot in all 50 states, as we were in nineteen ninety-two. We are running a first-class campaign.
+So these poor people who have been following him around are really getting tossed back and forth. He is going to have a difficult time qualifying to be on the ballot in all 50 states. I have no doubt that the Libertarian Party will be on the ballot in all 50 states, as we were in 1992. We are running a first-class campaign.
 
 [01:32:39] Art Bell:  
 Okay, wouldn't it be a natural appeal for you, Harry, to appeal to the disaffected who have seen Ross come and go and come and go and come and go?
@@ -848,7 +848,7 @@ All right, Harry, hold it right there. You are listening to the Libertarian Way,
 One more time, here I am, along with Harry Browne, who would be Libertarian candidate for president, may well be. So, if you've been curious about libertarianism, its beliefs, Harry's beliefs, and that's an interesting question: whether there's any delta between his core beliefs and that of the Libertarian Party itself. And we'll ask that question in just a moment. I'm Art Bell, and this, of course, is Coast to Coast AM. All right, let's try a couple of quick questions, Harry. If you do differ anywhere at all with the general Libertarian Party platform, are there any areas you could tell us there's a delta between?
 
 [01:44:15] Harry Browne:  
-I don't believe so. I've been a libertarian for, I guess, thirty-five or forty years, and probably an individualist all my life. And when I first decided to run as a libertarian in nineteen ninety-four, made the decision. Then I read the Libertarian Party platform, and I was very, very pleased to see how much I agreed in all respects. And the other two gentlemen who are running are very fine libertarians. Also, they're named Rick Tompkins and Irwin Schiff.
+I don't believe so. I've been a libertarian for, I guess, thirty-five or forty years, and probably an individualist all my life. And when I first decided to run as a libertarian in 1994, made the decision. Then I read the Libertarian Party platform, and I was very, very pleased to see how much I agreed in all respects. And the other two gentlemen who are running are very fine libertarians. Also, they're named Rick Tompkins and Irwin Schiff.
 
 [01:44:43] Art Bell:  
 Yes,
@@ -1253,7 +1253,7 @@ No, no, no. I've lived long enough to know what an isolationist means. They call
 All right, sir. Well, I have no problem with the fact that you agree with Pat Buchanan. Well,
 
 [02:17:03] Caller 12:  
-Okay, I really didn't call you to talk about that. I called you to talk about something. The one time I did talk to you for one minute was right at the end of the show when I reached you and I told you that I had the most important topic in the whole world to discuss with you. I'd like to be your guest some night and talk with you about it, and that is the great lying conspiracy of evil that has embroiled the minds of everyone in the world, especially our country, for the last well since they founded the National Liberal Reform League in eighteen seventy.
+Okay, I really didn't call you to talk about that. I called you to talk about something. The one time I did talk to you for one minute was right at the end of the show when I reached you and I told you that I had the most important topic in the whole world to discuss with you. I'd like to be your guest some night and talk with you about it, and that is the great lying conspiracy of evil that has embroiled the minds of everyone in the world, especially our country, for the last well since they founded the National Liberal Reform League in 1870.
 
 [02:17:35] Art Bell:  
 Right. What is it?
@@ -1684,7 +1684,7 @@ WKY.
 WKY. Indeed, yes, sir.
 
 [02:46:50] Caller 19:  
-Yeah, I call you quite often. I was wondering how a little Irish boy could figure out what happened in nineteen forty seven in New Mexico, because they said that Clinton got a letter from him and he agreed with him. Clinton did about that there wasn't anything going on, did you hear about that?
+Yeah, I call you quite often. I was wondering how a little Irish boy could figure out what happened in 1947 in New Mexico, because they said that Clinton got a letter from him and he agreed with him. Clinton did about that there wasn't anything going on, did you hear about that?
 
 [02:47:09] Art Bell:  
 No.

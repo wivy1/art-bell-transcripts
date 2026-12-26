@@ -335,7 +335,7 @@ And the complaints from the people were that the ordnance that had actually boun
 Yes,
 
 [00:33:55] Sean David Morton:  
-Supposedly actually took place at Area 51, back in nineteen fifty-five. That that big bowl-shaped valley where the Groom Lake facility was, that a ship physically came down, and that the agreement was that they could pretty much that they could, for long as they provided us with lists of people that were to be abducted, and that the people that were abducted were not harmed, that their memories were wiped, and that they were put back, pretty much at the exact same place where they found them. Everything would be fine.
+Supposedly actually took place at Area 51, back in 1955. That that big bowl-shaped valley where the Groom Lake facility was, that a ship physically came down, and that the agreement was that they could pretty much that they could, for long as they provided us with lists of people that were to be abducted, and that the people that were abducted were not harmed, that their memories were wiped, and that they were put back, pretty much at the exact same place where they found them. Everything would be fine.
 
 [00:34:24] Art Bell:  
 God, what a story! Do you believe all that?
@@ -654,7 +654,7 @@ I am. Let me just mention for anybody that wants to actually get the Gulf Breeze
 Of course.
 
 [01:06:17] Sean David Morton:  
-The telephone number is 310-217-7579. That's 310-217-7579. And I have the Delphi Associates newsletter, which you can subscribe to. Twelve issue subscription. We've also got the Millennium Factor, which I wrote, and then of course the Gulf Breeze Prophecies, which has Vance's predictions and prophecies. That was written in ninety three, and then my book was written in nineteen
+The telephone number is 310-217-7579. That's 310-217-7579. And I have the Delphi Associates newsletter, which you can subscribe to. Twelve issue subscription. We've also got the Millennium Factor, which I wrote, and then of course the Gulf Breeze Prophecies, which has Vance's predictions and prophecies. That was written in '93, and then my book was written in nineteen
 
 [01:06:45] Art Bell:  
 By the way, you have reviewed Sean's prophecies, Vance's prophecies, and how? What is his percentage of success?
@@ -852,7 +852,7 @@ And Shockwave was going to ignite these bombs, and they were-they said they were
 Cheese cutters.
 
 [01:19:58] Sean David Morton:  
-Well, that's because they're made out of fertilizer. That's why they call them cheese cutters. And these bombs were going to be detonated in two to six minute intervals, creating a sympathetic resonance wave, which was then going to go to China Lake and then come down to Twenty Nine Palms. Well, the Landers quake in June twenty eighth of nineteen ninety two. actual epicenter of this huge 7.6 quake was the southwest corner of the Twenty Nine Palms Marine Corps Base. Now there was such an uproar about this that the and it got so much publicity that the USGS and the military announced that they were going to postpone the testing for, I believe it was nine months. And of course that means that October 25th was when it was supposed to start. So they're going to start testing this stuff again when the end of July, which is right, right smack dab in the center of when California is going to be the most vulnerable as far as earthquakes go because it's very hot during the day and very cold at night. And then you had a whole operation that was going on directly off the coast, which was called Operation Ship Shock, in which they were burying 75,000 pound ammonium nitrate bombs right on the continental shelf, not only on the continental shelf, but at the mouth of the Camarillo Fault, which is exactly where the Northridge quake happened. Now, hang with me because this relates to Vallejo. There are three major ELF testing stations in California and Nevada: Edwards Air Force Base, Beatty, Nevada, and Moffett Field in Northern California. Because they're working with sound, I began to work with a map. And if you draw concentric circles outwards from those three areas, you will notice that the three concentric circles from those areas counter, or should I say, intersect at Flagstaff, Arizona, where they had a 5.6 quake in April. It was the first quake they'd had there in almost 65 years.
+Well, that's because they're made out of fertilizer. That's why they call them cheese cutters. And these bombs were going to be detonated in two to six minute intervals, creating a sympathetic resonance wave, which was then going to go to China Lake and then come down to Twenty Nine Palms. Well, the Landers quake in June 28th of 1992. actual epicenter of this huge 7.6 quake was the southwest corner of the Twenty Nine Palms Marine Corps Base. Now there was such an uproar about this that the and it got so much publicity that the USGS and the military announced that they were going to postpone the testing for, I believe it was nine months. And of course that means that October 25th was when it was supposed to start. So they're going to start testing this stuff again when the end of July, which is right, right smack dab in the center of when California is going to be the most vulnerable as far as earthquakes go because it's very hot during the day and very cold at night. And then you had a whole operation that was going on directly off the coast, which was called Operation Ship Shock, in which they were burying 75,000 pound ammonium nitrate bombs right on the continental shelf, not only on the continental shelf, but at the mouth of the Camarillo Fault, which is exactly where the Northridge quake happened. Now, hang with me because this relates to Vallejo. There are three major ELF testing stations in California and Nevada: Edwards Air Force Base, Beatty, Nevada, and Moffett Field in Northern California. Because they're working with sound, I began to work with a map. And if you draw concentric circles outwards from those three areas, you will notice that the three concentric circles from those areas counter, or should I say, intersect at Flagstaff, Arizona, where they had a 5.6 quake in April. It was the first quake they'd had there in almost 65 years.
 
 [01:21:39] Art Bell:  
 Right.
@@ -866,7 +866,7 @@ All right, let me try and pin down exactly how you predicted the quake, Sean. In
 [01:22:10] Sean David Morton:  
 I because we got on the air so quickly here, I sent a whole stack of material to you, newsletters and what have you.
 
-I published my newsletter on the fifteenth of October, nineteen ninety-three, and I had said that we were beginning to enter a phase where you would see massive fires in a ring around L.A. County, and I named the cities where they would up in Malibu and all the way around in a ring to Laguna Beach, and that at that point once the fire started, you would then get approximately a sixty-day cycle, and then within 60 days we would have a major event in Southern California, and I pinpointed the quake as being Northridge because I saw that was where the ELF testing was going on.
+I published my newsletter on the 15th of October, 1993, and I had said that we were beginning to enter a phase where you would see massive fires in a ring around L.A. County, and I named the cities where they would up in Malibu and all the way around in a ring to Laguna Beach, and that at that point once the fire started, you would then get approximately a sixty-day cycle, and then within 60 days we would have a major event in Southern California, and I pinpointed the quake as being Northridge because I saw that was where the ELF testing was going on.
 
 [01:22:48] Art Bell:  
 Okay, that's in print. In other words, I can go someplace and with the materials you send me, I'll read that you're predicting a quake in the Northridge area.
@@ -1032,9 +1032,9 @@ Yeah,
 But nevertheless, we're talking about the safety of the president.
 
 [01:39:07] Sean David Morton:  
-Right. So you can't bump off a king without having the cooperation of the palace guard. So anyway, we gave the warning, and we felt it was going to happen between between the first of June and the twenty fifth of July, and that it would have something to do with Serbia, that it could in fact be a Serbian who assassinates President Clinton, possibly. And this is weird because it fits into a whole other pattern with him getting involved in Serbia.
+Right. So you can't bump off a king without having the cooperation of the palace guard. So anyway, we gave the warning, and we felt it was going to happen between between the 1st of June and the 25th of July, and that it would have something to do with Serbia, that it could in fact be a Serbian who assassinates President Clinton, possibly. And this is weird because it fits into a whole other pattern with him getting involved in Serbia.
 
-McKinley in the eighteen nineties, who was elected in eighteen ninety two, who was the eighth president after the after Lincoln, was assassinated by a Serbian.
+McKinley in the 1890s, who was elected in 1892, who was the eighth president after the after Lincoln, was assassinated by a Serbian.
 
 Now we've got Clinton, who's the eighth president after Kennedy, who's getting involved with the Serbians once again. once again elected in 1992, 100 years later, with the possibility here of him actually of the Serbians doing something.
 
@@ -1072,7 +1072,7 @@ The Antichrist.
 Yes.
 
 [01:42:17] Sean David Morton:  
-He was born February fifth, nineteen sixty-two. That's a direct prediction that came originally from Edgar Cayce, then came through Jeane Dixon in the nineteen fifties. I believe he was born somewhere in Jerusalem.
+He was born February 5th, 1962. That's a direct prediction that came originally from Edgar Cayce, then came through Jeane Dixon in the 1950s. I believe he was born somewhere in Jerusalem.
 
 [01:42:30] Art Bell:  
 Sean.
@@ -2022,7 +2022,7 @@ Yeah.
 Is that going to be available through Wendell Stevens UFO Archives?
 
 [02:41:48] Sean David Morton:  
-I presume. I Wendell, you know Wendell prints the books himself, and he only makes about 5,000 copies of them a year. Yeah. But book three is out, and it's fascinating. He really saved a lot of the good stuff for the end, and he talks all about Atlantis and Lemuria and an exact timeline of Earth history, and it's pretty fascinating stuff.
+I presume. I Wendell, you know Wendell prints the books himself, and he only makes about 5,000 copies of them a year. Yeah. But book 3 is out, and it's fascinating. He really saved a lot of the good stuff for the end, and he talks all about Atlantis and Lemuria and an exact timeline of Earth history, and it's pretty fascinating stuff.
 
 [02:42:06] Caller 15 (Carol):  
 Oh, because we have followed the thing with Billy Meier since 1980, and I mean the whole thing is just totally fascinating. And you know they've had a real hard time trying to debunk any of his stuff, even you know under scientific evaluation.

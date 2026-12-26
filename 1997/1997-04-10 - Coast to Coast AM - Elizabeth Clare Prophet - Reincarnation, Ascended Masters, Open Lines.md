@@ -251,7 +251,7 @@ Yes.
 Loved ones should pray for them that their souls be taken out of that mansion and to a plane of existence where they can understood they can understand where they went wrong and why suicide is never acceptable in the sight of God. They need a lot of prayers; otherwise, they're going to be stuck right where they are.
 
 [00:29:22] Art Bell:  
-Elizabeth, when say these thirty-nine, actually in America, in the last year we had stats for it. Nineteen ninety-five, thirty thousand eight hundred people committed suicide. Now, there are a lot of records of hauntings and spirits seen or heard or felt or poltergeist, or there's a million names for them. Are these beings that, for the reasons we're talking about now, are stuck here in effect?
+Elizabeth, when say these thirty-nine, actually in America, in the last year we had stats for it. 1995, thirty thousand eight hundred people committed suicide. Now, there are a lot of records of hauntings and spirits seen or heard or felt or poltergeist, or there's a million names for them. Are these beings that, for the reasons we're talking about now, are stuck here in effect?
 
 [00:29:53] Elizabeth Clare Prophet:  
 The soul of the deceased is is stuck where what is the saying that goes? Wherever we are, that's where we lie. You know, in a conclusion, after a fashion.
@@ -1427,7 +1427,7 @@ Diego. San Diego, April 12 and and 13.
 Right.
 
 [01:57:12] Elizabeth Clare Prophet:  
-Saturday and Sunday, and that's 45 a day and 75 for the weekend, 50 off to students. April 19 and April 20, Sheraton Gateway Airport, Century Boulevard, and that's in Los Angeles for the weekend seminar. San Francisco was a weekend seminar, May 3rd and May 4th, Practical Art of Living a Spiritual Life, and then June 7 and June 8, Crown Plaza, Seattle downtown. We also have events happening happening at Cal State University Long Beach on April fifteenth and Thursday the seventeenth in Los Angeles at UCLA, and that's seven dollars admission fee for the evening for students and professors and whoever else wants to come.
+Saturday and Sunday, and that's 45 a day and 75 for the weekend, 50 off to students. April 19 and April 20, Sheraton Gateway Airport, Century Boulevard, and that's in Los Angeles for the weekend seminar. San Francisco was a weekend seminar, May 3rd and May 4th, Practical Art of Living a Spiritual Life, and then June 7 and June 8, Crown Plaza, Seattle downtown. We also have events happening happening at Cal State University Long Beach on April 15th and Thursday the 17th in Los Angeles at UCLA, and that's seven dollars admission fee for the evening for students and professors and whoever else wants to come.
 
 [01:57:58] Art Bell:  
 All right, and your book *Reincarnation: The Missing Link in Christianity* is available Barnes and Noble, just about every place across the country. Is that right? All right, it has been a pleasure having you on. I really want to thank you and let us do it again someday.

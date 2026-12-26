@@ -275,7 +275,7 @@ It's American tax dollars that are paid for this Dawn mission, but it is the UK 
 Embargoed?
 
 [00:58:16] Linda Moulton Howe:  
-This was- This is an interview that I did with Professor Christopher Russell, and everybody listening can go to my September third Earthfiles and read part one, "Where Are New Images of the Bright Spots on Ceres from the Lower 915-Mile Orbit?" And I say the NASA Dawn spacecraft is in its new lower mapping orbit of 915 miles above the dwarf planet surface. But an embargo by the journal Nature is preventing the release of new images taken closer to the Occator.
+This was- This is an interview that I did with Professor Christopher Russell, and everybody listening can go to my September third Earthfiles and read part 1, "Where Are New Images of the Bright Spots on Ceres from the Lower 915-Mile Orbit?" And I say the NASA Dawn spacecraft is in its new lower mapping orbit of 915 miles above the dwarf planet surface. But an embargo by the journal Nature is preventing the release of new images taken closer to the Occator.
 
 [00:58:52] Art Bell:  
 Wait a minute, Linda. Wait a minute. How can a British publication?

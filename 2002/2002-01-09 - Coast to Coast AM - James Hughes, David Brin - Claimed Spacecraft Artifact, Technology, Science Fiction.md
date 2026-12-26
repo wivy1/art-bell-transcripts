@@ -1003,7 +1003,7 @@ No banner ads.
 This was done how long ago?
 
 [00:51:57] David Brin:  
-This was around. Well, I started the novel in eighty eight.
+This was around. Well, I started the novel in '88.
 
 [00:52:00] Art Bell:  
 Well, banner ads shouldn't have been too hard to imagine.

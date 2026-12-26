@@ -2718,7 +2718,7 @@ Falling here in the Four Corners area.
 Do you plan to move?
 
 [02:36:34] Caller 41 (Jim):  
-No, but I'm concerned about it. If I live through it, and I think I do, but I think there'll be upwards to a dozen, maybe eighteen, or a few more, is very scary. Oh, spring of ninety-seven.
+No, but I'm concerned about it. If I live through it, and I think I do, but I think there'll be upwards to a dozen, maybe eighteen, or a few more, is very scary. Oh, spring of '97.
 
 [02:36:50] Art Bell:  
 Blocks of ice. Yeah, as in entering the atmosphere.

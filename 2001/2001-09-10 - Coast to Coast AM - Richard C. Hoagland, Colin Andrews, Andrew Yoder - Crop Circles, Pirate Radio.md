@@ -90,19 +90,19 @@ Andreas Mueller. He has actually done a very careful point by point comparison w
 Right. No matter though what you believe, there can be no question. You look at it on my website; it's a face.
 
 [00:08:26] Richard C. Hoagland:  
-Image number one at the top of the tonight's crop glyphs, crop circles. You know, images.
+Image number 1 at the top of the tonight's crop glyphs, crop circles. You know, images.
 
 [00:08:32] Art Bell:  
 Yeah, you don't have to wonder about this, folks.
 
 [00:08:34] Richard C. Hoagland:  
-It'll just it looks like a face. Now, what Colin's going to talk to is the way it was created, the structure underneath the crop that was made to lie down, and you're going to hear that there's some pretty sophisticated stuff going on here. Well, a few days later, about a week later, on the 19th, if you scan down image number two, and there you can see the telescope in the bottom right hand portion pointed up where they park these things. They point them, you know, straight up across the fence, and that little bend there in the fence is this other thing that appeared about what five days after the first one, which was initially called the Persian carpet because it looked like you know a Navajo rug, Persian carpet, whatever. And you can see in the image there are some writing, there's some kind of iconography, glyphs, whatever.
+It'll just it looks like a face. Now, what Colin's going to talk to is the way it was created, the structure underneath the crop that was made to lie down, and you're going to hear that there's some pretty sophisticated stuff going on here. Well, a few days later, about a week later, on the 19th, if you scan down image number 2, and there you can see the telescope in the bottom right hand portion pointed up where they park these things. They point them, you know, straight up across the fence, and that little bend there in the fence is this other thing that appeared about what five days after the first one, which was initially called the Persian carpet because it looked like you know a Navajo rug, Persian carpet, whatever. And you can see in the image there are some writing, there's some kind of iconography, glyphs, whatever.
 
 [00:09:24] Art Bell:  
 This didn't dawn on everybody. In other words, what it was, it didn't dawn on everybody right away.
 
 [00:09:29] Richard C. Hoagland:  
-Oh no, because you can't really see these things as anything from the telescope. Even if you climbed up on the top of the telescope, they were just able to see there had been something created in the field. In order to really see what you're seeing, you got to get an airplane or a helicopter. And because of you know the hoof and mouth, and a lot of other reasons. There's been fewer overflights of some of these remote areas. This is an area that's about two hours, I understand, west of London. So it's in an isolated region of England that isn't normally frequented by crop circle investigators. And it took a few days, you know, for it to finally wind up as a kind of a cause celeb. So if you go down now to image number three, you'll see a moderate view taken by a very talented gal named Lucy Pringle, who hangs out of Cessnas and takes crop glyph pictures.
+Oh no, because you can't really see these things as anything from the telescope. Even if you climbed up on the top of the telescope, they were just able to see there had been something created in the field. In order to really see what you're seeing, you got to get an airplane or a helicopter. And because of you know the hoof and mouth, and a lot of other reasons. There's been fewer overflights of some of these remote areas. This is an area that's about two hours, I understand, west of London. So it's in an isolated region of England that isn't normally frequented by crop circle investigators. And it took a few days, you know, for it to finally wind up as a kind of a cause celeb. So if you go down now to image number 3, you'll see a moderate view taken by a very talented gal named Lucy Pringle, who hangs out of Cessnas and takes crop glyph pictures.
 
 [00:10:18] Art Bell:  
 So she went up in a small airplane,
@@ -126,7 +126,7 @@ Trillions of power, 20 trillion watts.
 And the message give us a very brief overview of what was sent in 1974.
 
 [00:10:46] Richard C. Hoagland:  
-Well, if you go down to image number four on the right-hand side, is the glyph of the actual message that was transmitted.
+Well, if you go down to image number 4 on the right-hand side, is the glyph of the actual message that was transmitted.
 
 [00:10:52] Art Bell:  
 Right, and describe for those who don't have computers, top to bottom, what it is in the message. In other words, SETI sat down, decided to send a message.
@@ -192,7 +192,7 @@ God, here comes English crop field.
 Yeah.
 
 [00:14:52] Richard C. Hoagland:  
-This answer appears because as you compare, and I'll go to image four, right, and compare the left image with the right image, you'll see that it's a lot of it's there, but there's some interesting differences, and the
+This answer appears because as you compare, and I'll go to image 4, right, and compare the left image with the right image, you'll see that it's a lot of it's there, but there's some interesting differences, and the
 
 [00:15:08] Art Bell:  
 At first glance, folks, it's identical. But as you sit and stare at what happened in this wheat field, it's not quite identical to the signal transmitted by Arecibo in '74. There are subtle differences, and you've pretty well mapped them out, right, Richard?
@@ -270,10 +270,10 @@ It could be somebody with a very big ego.
 I'll restrain myself. All right, and any other differences?
 
 [00:18:43] Richard C. Hoagland:  
-Well, the solar system line. If you look where our solar system is on the one on the right, and the one on the left here, you've got three raised planets, which indicate that whoever these guys are, they're claiming that we live on three planets in our quote solar system. And then at the very bottom, and now what you can do is slide your cursor down and kind of straddle the screen so you see image five, and you keep part of image four just the bottom at the top of your screen.
+Well, the solar system line. If you look where our solar system is on the one on the right, and the one on the left here, you've got three raised planets, which indicate that whoever these guys are, they're claiming that we live on three planets in our quote solar system. And then at the very bottom, and now what you can do is slide your cursor down and kind of straddle the screen so you see image 5, and you keep part of image 4 just the bottom at the top of your screen.
 
 [00:19:10] Art Bell:  
-All right, Richard, hold that thought as we have people going to image five. We're going to break here at the bottom of the hour. Colin Andrews just ahead. A lot of people wanting to know what it is Colin's going to have to say about this because he's made some pretty wild statements about 80% of the crop circles out there being fake. We'll get into all that. I'm Art Bell. This is Coast to Coast AM.
+All right, Richard, hold that thought as we have people going to image 5. We're going to break here at the bottom of the hour. Colin Andrews just ahead. A lot of people wanting to know what it is Colin's going to have to say about this because he's made some pretty wild statements about 80% of the crop circles out there being fake. We'll get into all that. I'm Art Bell. This is Coast to Coast AM.
 
 [00:19:59] Art Bell:  
 Good morning. Good afternoon. Good evening. I hope you'd remember all that. Covered so many time zones around the world. Colin Andrews coming up shortly. Richard C. Hoagland here. The story of the year, I say, and maybe a lot more. Either we've had an answer from deep space from someone else, or our own government is doing things in the air or in space. But why would they do something like that? Now, maybe we'll get an answer to that question. Maybe not tonight. But we've got breaking news for you on all of this, so stay right where you are. All right, let's get it on with this. Richard C. Hoagland, back on. Colin Andrews, waiting to come on in just a second. Richard, you want to introduce Colin and sort of tell everybody, I guess, how Colin got in a little trouble with some of the people out there who study crop circles.
@@ -1282,7 +1282,7 @@ So ends the career of Uncle Mouth, the radio pusher. This is a true story, but i
 Hi kids, this is FCC Field Officer Jay Eager Heaver. You can be a pirate buster too. Here's how.
 
 [01:34:02] Unknown Speaker 4 (recording):  
-Calling all Junior Pirate Busters. Calling all Junior Pirate Busters. Be on the lookout for public radio enemy number one, the so-called Voice of America, also known as Radio Free Europe and AFRTS. This illegal broadcaster claims to be a legitimate outlet of the United States Information Services. It is rumored that they broadcast information about the United States to the commies and other enemies of United States. The Voice of America uses several different frequencies to try to avoid capture. The first broadcast noted by the FCC was February sixteenth of this year. Do not attempt to apprehend. I repeat, do not attempt to apprehend. Suspect is high powered and very boring. If you hear the Voice of America, contact the FCC field office nearest you. That is all.
+Calling all Junior Pirate Busters. Calling all Junior Pirate Busters. Be on the lookout for public radio enemy number one, the so-called Voice of America, also known as Radio Free Europe and AFRTS. This illegal broadcaster claims to be a legitimate outlet of the United States Information Services. It is rumored that they broadcast information about the United States to the commies and other enemies of United States. The Voice of America uses several different frequencies to try to avoid capture. The first broadcast noted by the FCC was February 16th of this year. Do not attempt to apprehend. I repeat, do not attempt to apprehend. Suspect is high powered and very boring. If you hear the Voice of America, contact the FCC field office nearest you. That is all.
 
 [01:34:52] Unknown Speaker 3 (recording):  
 Anyway, tune in next time when Pirate Busters presents the case of the one thousand mile cordless telephone.

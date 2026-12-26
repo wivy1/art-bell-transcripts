@@ -1784,7 +1784,7 @@ Oh, this summer. This summer. This summer.
 [01:49:04] Lori Toye:  
 But I want to talk about something that's very important. Collective consciousness can change those things, and in fact, we've proven that.
 
-there was quite an energy going towards California around the first of May of last year, and a lot of people who are doing this kind of work had made predictions that that an earthquake was going to hit and start everything out in California, around the Los Angeles area.
+there was quite an energy going towards California around the 1st of May of last year, and a lot of people who are doing this kind of work had made predictions that that an earthquake was going to hit and start everything out in California, around the Los Angeles area.
 
 I checked in and discovered that there was too an energy that was happening at that time. That yes, there could be some type of cataclysmic earthquake.
 

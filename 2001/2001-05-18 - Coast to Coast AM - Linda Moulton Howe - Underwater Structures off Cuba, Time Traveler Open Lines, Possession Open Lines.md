@@ -155,7 +155,7 @@ And the Cuban Academy of Sciences. Yeah.
 But we aren't working with any of them for sure yet. It's just what we're considering.
 
 [00:19:17] Linda Moulton Howe (recording):  
-And that if you do, it would be this summer of two thousand and one?
+And that if you do, it would be this summer of 2001?
 
 [00:19:23] Barbara Moffet (recording):  
 I don't know if that question has been answered, but I think that we'd like to do it as soon as possible if it does happen.
@@ -1274,7 +1274,7 @@ Yeah, thank you for taking my call.
 From when are you calling?
 
 [01:29:20] Caller 8:  
-I am calling from Minnesota. From the present timeline, two thousand and one.
+I am calling from Minnesota. From the present timeline, 2001.
 
 [01:29:25] Art Bell:  
 Present. Oh, really? Is this call about time in some way?

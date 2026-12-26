@@ -841,7 +841,7 @@ We went two years back trying to, and we said, hey, it's a non event. I remember
 That's right.
 
 [01:52:56] Ed Dames:  
-So I think because it, I think it's very close to the year two thousand.
+So I think because it, I think it's very close to the year 2000.
 
 [01:53:02] Art Bell:  
 All right, all right, all right. Ed, hold on. We'll be right back. We're at the top of the hour already. Ed did indeed say that about Y2K. Timelines are the most difficult thing. All remote viewers say that, but Ed has been consistent with what he said about the sun. We'll be right back.

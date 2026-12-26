@@ -1376,7 +1376,7 @@ Oh, yes,
 That were supposedly picked up, according to the article, using the Arecibo Observatory in Puerto Rico, and the BBC was happy about this because indeed the tapes were gone and this sort of thing, and they could get Doctor Who back into their archive. However, it's maybe worth noting that this article was published on the 1st of April.
 
 [01:36:12] Art Bell:  
-Okay. First of April. Well, I bet that's a bad day for you all around, isn't it? Let's go back for a second to protocols. You said you wrote the protocols. Okay. But
+Okay. 1st of April. Well, I bet that's a bad day for you all around, isn't it? Let's go back for a second to protocols. You said you wrote the protocols. Okay. But
 
 [01:36:31] Seth Shostak:  
 I didn't write them, but I was, well, chair of the committee that revised the protocols. Yeah, we never got to the protocols, did we?

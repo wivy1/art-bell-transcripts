@@ -5152,7 +5152,7 @@ Yes.
 Well.
 
 [03:14:19] Caller 98:  
-On June twentieth.
+On June 20th.
 
 [03:14:20] Art Bell:  
 All right. Listen, I gotta go, but

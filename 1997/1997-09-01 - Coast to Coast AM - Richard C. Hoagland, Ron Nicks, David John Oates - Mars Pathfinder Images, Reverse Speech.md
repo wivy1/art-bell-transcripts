@@ -1709,7 +1709,7 @@ Calls on the wild card line at seven zero two seven one two nine five. That's 70
 Once again, here I am. Top of the morning, Richard C. Hoagland and David John Oates, an unlikely combination with us at the same time. We'll be right back. All right, back now to David John Oates Richard C. Hoagland, David.
 
 [02:25:30] David John Oates:  
-Yes, sir. Okay, we're going to run with some reversals now from the press conferences on July the fourth, and I'm going to. These aren't necessarily played in order like I usually do. I'm just going to pick out some fairly obvious ones first.
+Yes, sir. Okay, we're going to run with some reversals now from the press conferences on July the 4th, and I'm going to. These aren't necessarily played in order like I usually do. I'm just going to pick out some fairly obvious ones first.
 
 [02:25:46] Art Bell:  
 All right, this was the day that it landed.

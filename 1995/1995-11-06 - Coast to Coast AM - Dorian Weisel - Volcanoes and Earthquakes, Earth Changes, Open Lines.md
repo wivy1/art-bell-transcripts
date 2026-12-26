@@ -1408,7 +1408,7 @@ I'd like to ask actually several different things, but they relate to a seven-pl
 I don't know of any that are. No. I don't know of any that that cross over in such a dramatic way in the disciplines that they study.
 
 [01:46:36] Art Bell:  
-Then don't forget the twelve planet conjunction coming up after two thousand. So no, they generally don't, sir. What what is your next question?
+Then don't forget the twelve planet conjunction coming up after 2000. So no, they generally don't, sir. What what is your next question?
 
 [01:46:44] Caller 11 (Greg):  
 Well, I guess I was wondering with regard to that, astrologers are kind of looking at this as the possibly the cause of a major shift in human consciousness, and I guess that if some of these events did start to occur, we would certainly see a major shift in human consciousness.

@@ -2339,7 +2339,7 @@ Yeah.
 Unless you can tell it in 10 seconds.
 
 [02:04:10] Caller 20:  
-Back in seventy one, another kid and I were on a Ouija board, and it spelled out D E V I L twice. This kid said, "Oh man, his his spirit guide is just going nuts." And old Indian, he closed up the board and just just walked out.
+Back in '71, another kid and I were on a Ouija board, and it spelled out D E V I L twice. This kid said, "Oh man, his his spirit guide is just going nuts." And old Indian, he closed up the board and just just walked out.
 
 [02:04:24] Art Bell:  
 Tell them all good night, sir.

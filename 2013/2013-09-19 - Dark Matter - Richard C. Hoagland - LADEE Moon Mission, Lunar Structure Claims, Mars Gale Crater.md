@@ -570,13 +570,13 @@ No, oh, the idea is when you put this into orbit, you do it in such a way that i
 Right?
 
 [00:37:32] Richard C. Hoagland:  
-Let me. I want you to go to photo number two.
+Let me. I want you to go to photo number 2.
 
 [00:37:36] Art Bell:  
 All right.
 
 [00:37:36] Richard C. Hoagland:  
-This is really important. Remember, the photo number one is a print I scanned, and my detractors say, "Oh, you just you know didn't clean your scanner, and all that crud is on your screen." Yeah, really, guys.
+This is really important. Remember, the photo number 1 is a print I scanned, and my detractors say, "Oh, you just you know didn't clean your scanner, and all that crud is on your screen." Yeah, really, guys.
 
 [00:37:50] Art Bell:  
 Okay. Here I am.
@@ -696,7 +696,7 @@ Oh, you caught me!
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:43:08] Art Bell:  
-Ah, my, had the mic open, that I actually started singing. I do that with my bumper music, and I think I got the first little tiny syllable out and realized, oh no! Welcome back to Dark Matter, everybody. I'm Art Bell. My guest is Richard C. Hoagland, and, here's somebody who says, "Art, I have absolutely no idea what Richard is talking about. I'm not following this dome on the moon thing. No idea." All right. Well, look, it's up to you. But what we're talking about is at `artbell.com`, my website. So go there, `artbell.com`. Look for the photographs. We're now on the second photograph, which is photograph number two of a dome on the moon. Now, this would have to be a dome that either we put there. I'll get back to that in a moment, or the Russians put there, or ET put there. One of the three. If it was us, then it would have been an earlier civilization, and you have to admit that's certainly a possibility-that it was an earlier civilization. After all, it is our moon. Why would somebody want to build a condo on somebody else's moon? So, I'm going for the "it was us a long time ago" idea at best, Richard. Hello, Richard.
+Ah, my, had the mic open, that I actually started singing. I do that with my bumper music, and I think I got the first little tiny syllable out and realized, oh no! Welcome back to Dark Matter, everybody. I'm Art Bell. My guest is Richard C. Hoagland, and, here's somebody who says, "Art, I have absolutely no idea what Richard is talking about. I'm not following this dome on the moon thing. No idea." All right. Well, look, it's up to you. But what we're talking about is at `artbell.com`, my website. So go there, `artbell.com`. Look for the photographs. We're now on the second photograph, which is photograph number 2 of a dome on the moon. Now, this would have to be a dome that either we put there. I'll get back to that in a moment, or the Russians put there, or ET put there. One of the three. If it was us, then it would have been an earlier civilization, and you have to admit that's certainly a possibility-that it was an earlier civilization. After all, it is our moon. Why would somebody want to build a condo on somebody else's moon? So, I'm going for the "it was us a long time ago" idea at best, Richard. Hello, Richard.
 
 [00:44:35] Richard C. Hoagland:  
 Yeah, I'm right here. Sorry. Okay.
@@ -819,7 +819,7 @@ No, not if it's a small hole and the dome is huge. It's about a volume thing. It
 Trying to be humorous.
 
 [00:50:14] Richard C. Hoagland:  
-Okay, so you got plenty of time to get the robots up there and fix it. The key thing is, I want you to go now to image number three.
+Okay, so you got plenty of time to get the robots up there and fix it. The key thing is, I want you to go now to image number 3.
 
 [00:50:23] Art Bell:  
 Happily,
@@ -1029,7 +1029,7 @@ And see, these are not our only examples. I mean, you and I could spend days goi
 I'd need special medicine for it, but.
 
 [00:58:25] Richard C. Hoagland:  
-If now let's get to image number four because this is where the MacGuffin is. This is where Hitchcock's, you know, end of the story comes to a point.
+If now let's get to image number 4 because this is where the MacGuffin is. This is where Hitchcock's, you know, end of the story comes to a point.
 
 [00:58:35] Art Bell:  
 All right, we're on `artbell.com`, folks. So when you hear him say image four, that means you should be following along with this, or it's going to be hard for you to even comment. `artbell.com`. All right, now that's a nice picture.
@@ -1791,7 +1791,7 @@ Which means there must be a bigger counterforce that keeps them from doing it. O
 But there's only so dead you can be. But yes, go ahead. I mean, have there been that many?
 
 [01:57:51] Richard C. Hoagland:  
-It doesn't have to be the right people, or in this case, the wrong people at the wrong place at the wrong time, up to and including some astronauts like Pete Conrad years ago. He was the commander of Apollo 12 that took the pictures that are picture number three, corroborates the geometry taken by Surveyor. A few years ago, Pete Conrad, who was very much into space industrialization, he was one of those guys who couldn't figure out why we hadn't aggressively taken advantage of all the amazing resources in space, created a space bound civilization to do some of the economic things that we've been talking about tonight. Pete is about to speak at a major space conference in Houston, and Conrad loved to ride his motorbike, you know, big chopper. I think it may even have been a Harley. He's out with some friends. He takes a curve a little too fast. He skids and he falls over on the road. He gets up and his friends say, you know, that was a pretty bad spill. You should go to the hospital. And he's well, he's fine. You know, he's got some scrapes and nothing is wrong with him. He goes to the hospital. He never comes out.
+It doesn't have to be the right people, or in this case, the wrong people at the wrong place at the wrong time, up to and including some astronauts like Pete Conrad years ago. He was the commander of Apollo 12 that took the pictures that are picture number 3, corroborates the geometry taken by Surveyor. A few years ago, Pete Conrad, who was very much into space industrialization, he was one of those guys who couldn't figure out why we hadn't aggressively taken advantage of all the amazing resources in space, created a space bound civilization to do some of the economic things that we've been talking about tonight. Pete is about to speak at a major space conference in Houston, and Conrad loved to ride his motorbike, you know, big chopper. I think it may even have been a Harley. He's out with some friends. He takes a curve a little too fast. He skids and he falls over on the road. He gets up and his friends say, you know, that was a pretty bad spill. You should go to the hospital. And he's well, he's fine. You know, he's got some scrapes and nothing is wrong with him. He goes to the hospital. He never comes out.
 
 [01:59:09] Art Bell:  
 So what was he doing? I don't need more bodies. I'm sure you're going to come up with a lot of people.
@@ -1962,7 +1962,7 @@ Five. All right, folks. Go to `artbell.com` and
 Frog.
 
 [02:07:57] Art Bell:  
-And go to picture number five. It is a pretty cool picture, actually. It's a frog right in the middle of the launch. Here is this airborne frog. Well,
+And go to picture number 5. It is a pretty cool picture, actually. It's a frog right in the middle of the launch. Here is this airborne frog. Well,
 
 [02:08:06] Richard C. Hoagland:  
 When the Minotaur rockets lighted up, obviously, if it's a real picture, he jumped. You know, freaked out. How would you like to have your quiet lily pad disturbed by a mission of
@@ -1983,7 +1983,7 @@ You too, Art.
 Or a jumping-off point, or yeah.
 
 [02:09:12] Richard C. Hoagland:  
-When I really like yours because it goes with number six. Let's cut to photograph number six.
+When I really like yours because it goes with number six. Let's cut to photograph number 6.
 
 [02:09:20] Art Bell:  
 Oh, good. We need to make it through these.
@@ -2121,7 +2121,7 @@ Well? It is sitting on a bunch of like flagstones. Very good.
 That's what I said.
 
 [02:16:56] Richard C. Hoagland:  
-Terrace are the lowest area of the crater it could reach in the last year. It's going to go to the mountain, you know, in the next year. But they sent it to the lowest place because that's, of course, as you're going to see when you read part one and part two of my Curiosity expose on Enterprise on `enterprisemission.com` called It Only Takes One White Crow. You know this old Apache saying, right?
+Terrace are the lowest area of the crater it could reach in the last year. It's going to go to the mountain, you know, in the next year. But they sent it to the lowest place because that's, of course, as you're going to see when you read part 1 and part 2 of my Curiosity expose on Enterprise on `enterprisemission.com` called It Only Takes One White Crow. You know this old Apache saying, right?
 
 [02:17:23] Art Bell:  
 Not really.
@@ -2199,7 +2199,7 @@ Okay, so they got down to the surface in this miracle sky crane landing, on the 
 Yeah, it was amazing.
 
 [02:20:09] Richard C. Hoagland:  
-Absolutely amazing. So then let's go to photograph number eight.
+Absolutely amazing. So then let's go to photograph number 8.
 
 [02:20:14] Art Bell:  
 Okay. I like it. Let's go to eight, and presume a lot of people are following with us. By the way, things are crashing. My little message wormhole has just been down about 10 times. Anyway, okay, here we are on eight, and right away I kind of don't like it.
@@ -2316,7 +2316,7 @@ All right, I see it. All right, folks. If you haven't looked at anything else, y
 Nine. Number nine.
 
 [02:24:42] Art Bell:  
-Number nine. Look at picture number nine. What in the hell is this?
+Number nine. Look at picture number 9. What in the hell is this?
 
 [02:24:48] Richard C. Hoagland:  
 See,
@@ -2349,10 +2349,10 @@ It only takes one white crow. Art, you have just officially confirmed the presen
 Oh darn it! Have I really done that? I mean, hundreds.
 
 [02:25:29] Richard C. Hoagland:  
-I've got so many damn images. I've been spending months trying to write part two of the One White Crow series because I've got too many examples, and I'm trying to distill the best context.
+I've got so many damn images. I've been spending months trying to write part 2 of the One White Crow series because I've got too many examples, and I'm trying to distill the best context.
 
 [02:25:41] Art Bell:  
-All right, this is undeniable in the sense that there is no way this is natural. Picture number nine. There is no way it's natural. The only thing I can do is say, Richard, are you sure this was not somehow in from our spacecraft or previous spacecrafts or whatever?
+All right, this is undeniable in the sense that there is no way this is natural. Picture number 9. There is no way it's natural. The only thing I can do is say, Richard, are you sure this was not somehow in from our spacecraft or previous spacecrafts or whatever?
 
 [02:26:01] Richard C. Hoagland:  
 Well, for one thing, what are the odds that previous missions will be able to land on a planet with a surface area equivalent to all the continents on Earth within a couple hundred feet of the one that came after? Second, we've never been to Gale Crater.
@@ -3128,7 +3128,7 @@ Look at that. Okay. First of all, Art, I'd like to say Roswells, and-
 You've started something, my friend.
 
 [03:09:02] Caller 16:  
-Yes, and I wanted to say Roswells quite dramatically, in such a way because it is quite a dramatic thing to have him back. Picture nine, it's quite interesting. It kind of.
+Yes, and I wanted to say Roswells quite dramatically, in such a way because it is quite a dramatic thing to have him back. Picture 9, it's quite interesting. It kind of.
 
 [03:09:18] Art Bell:  
 Yes, you're good. I'm glad you said that. Please, your impressions of number nine.
@@ -3281,7 +3281,7 @@ Okay.
 The current Curiosity mission has a very complicated gadget inside called the SAM instrument, which stands for Sampling Atmosphere on Mars. They have been running atmospheric tests. In fact, the story came out today: no methane, no methane, which I find very suspicious, since there's been Earth-based astronomers who found copious methane, like Mumma, out of Goddard a few years ago. Anyway, what they've been running is a profile of all the constituents in the current atmosphere, which include things like CO2, nitrogen, oxygen, carbon monoxide. The oxygen is like down at the 0.01 level or something. It's really, really a tiny, tiny percentage. If you bury metallic things like made of steel or iron or aluminum or whatever, magnesium, under sand, under dust on Mars, it is basically the same as having the stuff on the floor of the Atlantic from the Titanic, which did not corrode in almost 100 years because there's no oxygen 2 miles down under the North Atlantic because of the pressure, and there's no oxygen on Mars even a few inches under those sands and dust. So without oxygen, you don't have corrosion and rust. If it's protected under dust, it's like the Sphinx, which spends most of its life buried up to its neck in sand. You don't get windblown abrasion and erosion and sandstorm problems of basically cutting away material. So you could have on Mars stuff artifacts that would be in almost pristine condition even after millions of years, because with an atmosphere that's mostly CO2. If you know anything about basic chemistry or fluid physics, if you have an atmosphere with heavy molecules and then you put light molecules in amongst the heavy ones, the light stuff floats on top, which means the heavy atmosphere of Mars CO2 forces the oxygen to rise, so it doesn't even touch the ground. It's thousands and tens of thousands of feet higher than the surface of Mars, for most of Mars' current history. Meaning stuff will be preserved almost in pristine condition.
 
 [03:19:02] Art Bell:  
-All right, all right, Richard, sit tight. We've got a short break ahead. You're listening to Dark Matter, and I must say, number nine, number nine, number nine. If you see any photograph on my website, `artbell.com`, this picture, number nine. My goodness, it's just about got me.
+All right, all right, Richard, sit tight. We've got a short break ahead. You're listening to Dark Matter, and I must say, number nine, number nine, number nine. If you see any photograph on my website, `artbell.com`, this picture, number 9. My goodness, it's just about got me.
 
 [03:21:01] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
@@ -3347,7 +3347,7 @@ Given the stakes, which is nothing less than the future destiny of the human rac
 Thank you.
 
 [03:25:22] Richard C. Hoagland:  
-You know, the concept of peer review is people who have enough background to understand anomalies when they see them, and not just go to sleep or, you know, play the party line. The fact that you see number nine for what it is, and you're going to see a lot more when you go to Enterprise Mission and read part one and part two of "It Only Takes One White Crow," because I think the real mission of Curiosity is to prepare us by dumping hundreds and hundreds and hundreds of things like number nine, and it's just you know we don't have the staff to go through and clean them up and make sure that the colors are balanced and that the contrast is good because they're covered by all this icky icky yellowish dust, which makes it impossible to see anything, and that's what they want. They want to delay the inevitable as long as possible while they figure out, and I think what ultimately is the political agenda here is that when ultimately someone says yes, there was stuff on Mars, NASA can point back to the Curiosity mission and say, "Well, we published it all along, just like we said we would. We're not hiding anything. If you're too damn dumb to notice it, it's not our fault." It's called plausible deniability. It's an old game in Washington.
+You know, the concept of peer review is people who have enough background to understand anomalies when they see them, and not just go to sleep or, you know, play the party line. The fact that you see number nine for what it is, and you're going to see a lot more when you go to Enterprise Mission and read part 1 and part 2 of "It Only Takes One White Crow," because I think the real mission of Curiosity is to prepare us by dumping hundreds and hundreds and hundreds of things like number nine, and it's just you know we don't have the staff to go through and clean them up and make sure that the colors are balanced and that the contrast is good because they're covered by all this icky icky yellowish dust, which makes it impossible to see anything, and that's what they want. They want to delay the inevitable as long as possible while they figure out, and I think what ultimately is the political agenda here is that when ultimately someone says yes, there was stuff on Mars, NASA can point back to the Curiosity mission and say, "Well, we published it all along, just like we said we would. We're not hiding anything. If you're too damn dumb to notice it, it's not our fault." It's called plausible deniability. It's an old game in Washington.
 
 [03:26:44] Art Bell:  
 I wonder if that's what ultimately they will say. Well, we had it up there; you could have seen it any, you know, any old time.

@@ -1022,7 +1022,7 @@ Well, we spent a lot of time in the UFO conference in Las Vegas together, and I 
 And I thank you very much for that, John. And I will say that I have not made arrangements to make any appearances, save one with Brother John in Hawaii next. I think it's in November, sir. Yeah, thank you for the opportunity.
 
 [02:03:05] Caller 8 (Jonathan):  
-November fourteenth, fifteenth, and sixteenth.
+November 14th, 15th, and 16th.
 
 [02:03:07] Robert Morning Sky:  
 Yes, sir. Thank you.

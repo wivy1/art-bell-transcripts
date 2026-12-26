@@ -383,7 +383,7 @@ Well, I'm looking forward to it.
 Oh, it's a marvelous thing! It's simply marvelous, and Rome has some aura which exists no place else. And they say non si parte the Roma. Nobody ever leaves Rome once you've been there, and it's true. But before you go, I must know your dates. And before I mean before you go to Rome.
 
 [00:44:07] Art Bell:  
-Oh, indeed, I will let you know. I'll be in Rome. Actually, I believe October second.
+Oh, indeed, I will let you know. I'll be in Rome. Actually, I believe October 2nd.
 
 [00:44:14] Malachi Martin:  
 October two.

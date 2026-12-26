@@ -32,7 +32,7 @@ Yeah, that's just scary. That sort of thing gives me the creeps.
 Yeah, I know. I wonder. I mean, I wonder if that could even possibly be true. You know, it's just a rumor. It's about Boeing, but it actually be pretty cool if it was true.
 
 [00:27:53] Caller 1 (Patrick):  
-Yeah, I think they would probably regulate it pretty pretty heavily. But I got a question about one a show I heard like in two thousand one, and it was like a year before a year off the air, I think. And you were talking to some woman who said she could fly by using a trampoline to like I don't know get off the air, and then somehow she would.
+Yeah, I think they would probably regulate it pretty pretty heavily. But I got a question about one a show I heard like in 2001, and it was like a year before a year off the air, I think. And you were talking to some woman who said she could fly by using a trampoline to like I don't know get off the air, and then somehow she would.
 
 [00:28:09] Art Bell:  
 You mean she would launch herself with a trampoline?

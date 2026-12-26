@@ -307,7 +307,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Mysterious, reassuring, indeed. Harry Helms is my guest, and sometimes the U.S. government transmits strange signals on the broadcast band. That's right, the regular AM broadcast band. Maybe you actually have heard something like is going to be described in a moment, so stay right where you are. A number of months ago, the rumors were wild, absolutely wild. For those who listened to the AM broadcast band, there was some strange, unidentified signal just above eleven on the dial eleven thirty, eleven forty. I can't remember. Just above eleven on the AM dial, there was this weird signal that people were hearing. You know something about that, Harry?
 
 [00:23:51] Harry Helms:  
-Well, Art, that was one of the more interesting experiences I had lately. In February of two thousand one, at night, listeners throughout the country were hearing what sounded like a high pitched whistle or a pulsing sound near eleven forty on the AM dial.
+Well, Art, that was one of the more interesting experiences I had lately. In February of 2001, at night, listeners throughout the country were hearing what sounded like a high pitched whistle or a pulsing sound near eleven forty on the AM dial.
 
 [00:24:07] Art Bell:  
 Yes.

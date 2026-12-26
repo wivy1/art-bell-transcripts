@@ -185,7 +185,7 @@ I see it coming in the next six to twelve months.
 Wow.
 
 [00:13:28] Andrew Gause:  
-On the basis of figure this out, as Ross Perot so adroitly pointed out in the campaign of ninety two, fully 80% of our total debt was due and payable within five years.
+On the basis of figure this out, as Ross Perot so adroitly pointed out in the campaign of '92, fully 80% of our total debt was due and payable within five years.
 
 [00:13:41] Art Bell:  
 Right.
@@ -466,7 +466,7 @@ Give them a call.
 Numismatic gold. Yeah.
 
 [00:34:07] Andrew Gause:  
-Exactly. Call them up and say, you know, I want to buy gold and silver coins. Find a broker that deals in lawful issued constitutional gold and silver coins, and buy some. I mean, if you if you're not familiar with the market, familiarize yourself because we've all we've seen this so many times before that by now it's almost scientific. At that period from seventy seven to eighty, for example, when inflation was raging, saw the average gold coin increase in value by a thousand percent.
+Exactly. Call them up and say, you know, I want to buy gold and silver coins. Find a broker that deals in lawful issued constitutional gold and silver coins, and buy some. I mean, if you if you're not familiar with the market, familiarize yourself because we've all we've seen this so many times before that by now it's almost scientific. At that period from '77 to '80, for example, when inflation was raging, saw the average gold coin increase in value by a thousand percent.
 
 [00:34:37] Art Bell:  
 They should know. By the way, you have no connection whatsoever to North American Trading.
@@ -2045,7 +2045,7 @@ Bill Clinton. Yes, unquestionably, the Federal Reserve will orchestrate a boomin
 And so then, what do you project based on that assumption?
 
 [01:59:52] Andrew Gause:  
-A rerun of seventy-seven to eighty. A slow, steady inflationary cycle by the end of his second term will have double-digit interest rates, double-digit inflation, skyrocketing commodity prices. A Republican president and a Democratic House.
+A rerun of '77 to '80. A slow, steady inflationary cycle by the end of his second term will have double-digit interest rates, double-digit inflation, skyrocketing commodity prices. A Republican president and a Democratic House.
 
 [02:00:05] Art Bell:  
 You've been a wonderful, wonderful guest. Time is it's about five o'clock back there, isn't it?

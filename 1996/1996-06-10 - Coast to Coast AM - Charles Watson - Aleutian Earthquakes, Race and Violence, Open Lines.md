@@ -1868,7 +1868,7 @@ So historically, the chances of her being not her not having some black ancestry
 Well, how did your dad reconcile that? Do you know?
 
 [01:51:42] Caller 18:  
-I don't know. I never spoke with him about it, and didn't you know? Wasn't aware of this while he was alive. He died in seventy one, and so you know, I never. I don't know. I was you know, I was only fifteen when he died, and never confronted him with a lot of these things because I didn't you know, it just didn't fall together for me until after he was gone.
+I don't know. I never spoke with him about it, and didn't you know? Wasn't aware of this while he was alive. He died in '71, and so you know, I never. I don't know. I was you know, I was only fifteen when he died, and never confronted him with a lot of these things because I didn't you know, it just didn't fall together for me until after he was gone.
 
 [01:52:03] Art Bell:  
 Have you? Is your mother alive?

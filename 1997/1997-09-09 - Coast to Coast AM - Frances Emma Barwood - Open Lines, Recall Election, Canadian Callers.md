@@ -3392,7 +3392,7 @@ Okay, I just wanted to make sure that was still on.
 Yes, Story called me and said that it would be about a month. He had a lot of things going on in his life, and it'd be about a month before he could be on. But he would call me as soon as he's ready.
 
 [02:57:34] Caller 38 (Bob):  
-Okay. And one more quick thing, I sent you a fax. I know you don't remember, but I'll say it. I sent it. It was a Friday, August eighth, and it was three faxes because I know that's your limit. And it had to do with a dog, Ginny, and 300 cats.
+Okay. And one more quick thing, I sent you a fax. I know you don't remember, but I'll say it. I sent it. It was a Friday, August 8th, and it was three faxes because I know that's your limit. And it had to do with a dog, Ginny, and 300 cats.
 
 [02:57:53] Art Bell:  
 You know what? I don't remember it. I would have remembered 300 cats.

@@ -157,7 +157,7 @@ Yeah, but then I guess if they weren't there, why did Bill Clinton attack Iraq?
 Well,
 
 [00:16:31] Caller 3 (Jeff):  
-December of ninety-eight.
+December of '98.
 
 [00:16:33] Art Bell:  
 Well, again, well, because there was this threat, you know, to our president that we trace back there, and so

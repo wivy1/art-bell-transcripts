@@ -1565,7 +1565,7 @@ Let me say that even today, this was... George, when was that we first encounter
 Let's see. That I think that was when we were right after we did Attack on House or Assembly.
 
 [01:35:00] Clif High:  
-That would have been November ish of two thousand and one, perhaps.
+That would have been November ish of 2001, perhaps.
 
 [01:35:03] George Ure:  
 Yeah, yeah, right around the time of the anthrax attack, which we unfortunately, because I'm on a different computer than I was on the boat, and yada yada, we had numerous other hits along the way when we ran the bots, we picked up some aspects of attack on house or assembly. We got some some aspects of the American 587 crash, and interestingly, in February of 2003, we were picking up all kinds of things having to do with maritime disaster, great maritime disaster,
@@ -1829,7 +1829,7 @@ But we've also had some discussions with those people that might be considered t
 Okay. Well, here's the road that I think you're going to have to take. You're going to have to refine this to the point where you do what you just did, even as unsavory as it may seem. You sent me an email with a timestamp on it. You're going to have to begin to log, record predictions, even if they're just very general predictions for a certain time. I don't know how specific you can get at this point, but you know you're going to have to begin to log a record. And at least, if nothing else, at the end of the day or quite a few days, you all will develop a record that will defy somebody not to look into how you're doing it. That may be an unsavory way for you to pursue this, but I don't see any other course right now. Do you?
 
 [01:53:54] Clif High:  
-I don't think we're opposed to that, and we've in fact been doing that ever since what August, George, George, August of two thousand and one, when we first started time stamping with the military.
+I don't think we're opposed to that, and we've in fact been doing that ever since what August, George, George, August of 2001, when we first started time stamping with the military.
 
 [01:54:03] George Ure:  
 Right, right. So, so yeah, we've got time stamps on, I think four or five of the of the web bots so far,
@@ -1862,7 +1862,7 @@ And in fact, it's kind of curious. One of the readers of my website actually sen
 Yeah, absolutely, absolutely, and there may be others out there. Who knows what kind of research is going on? Again, when was that real aha moment? When you when you describe that again, when you realize that instead of just seeing a sort of a return expected on economic data that you were seeking, which is a legitimate reason to have started into all of this, to begin to see these other these other things.
 
 [01:56:05] Clif High:  
-It was really in June of two thousand and one. Now, bear in mind, I'd been plotting this since perhaps mid-1999 in IntelliCAD, and I was used to seeing, for all intents and purposes, it looks like fireworks. I mean, there are various different little colored dots that appear to move in short little bursts as I advance the program, and all of a sudden there was this aha movement, a moment, because the movement of the dots no longer was sort of little jerky and random. They all coalesced into what I was specifically looked like a tipping point, and that's when I contacted George and said, "George, it's amazing."
+It was really in June of 2001. Now, bear in mind, I'd been plotting this since perhaps mid-1999 in IntelliCAD, and I was used to seeing, for all intents and purposes, it looks like fireworks. I mean, there are various different little colored dots that appear to move in short little bursts as I advance the program, and all of a sudden there was this aha movement, a moment, because the movement of the dots no longer was sort of little jerky and random. They all coalesced into what I was specifically looked like a tipping point, and that's when I contacted George and said, "George, it's amazing."
 
 [01:56:42] Art Bell:  
 All right, listen. Aside from the work you're doing right now, you wrote that you have some concerns about the future of the internet itself. What are those? What are you worried about?
@@ -2303,7 +2303,7 @@ Oh yeah, yeah, gold's been great.
 And and what I mean, how else have you done?
 
 [02:37:57] George Ure:  
-Well, specifically when when we had the entities pointing to the U.S. dollar becoming irrelevant and and in other words, the Federal Reserve note becoming more or less irrelevant at the end of two thousand three, I tried going short in a massive way with put options on various indexes, and and what we expected would happen, the fall of the dollar, began right on schedule.
+Well, specifically when when we had the entities pointing to the U.S. dollar becoming irrelevant and and in other words, the Federal Reserve note becoming more or less irrelevant at the end of 2003, I tried going short in a massive way with put options on various indexes, and and what we expected would happen, the fall of the dollar, began right on schedule.
 
 [02:38:27] Art Bell:  
 But guess what?

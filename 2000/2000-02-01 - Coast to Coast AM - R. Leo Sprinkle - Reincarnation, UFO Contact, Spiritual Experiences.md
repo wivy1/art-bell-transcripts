@@ -1791,7 +1791,7 @@ I got a question for you.
 All right.
 
 [02:25:11] Caller 17:  
-With what year two thousand problem? What did you expect from it?
+With what year 2000 problem? What did you expect from it?
 
 [02:25:16] Art Bell:  
 I had no expectations other than what I was told. You know that there were a lot of embedded chips that there couldn't be anything done about, but it got here and nothing happened.

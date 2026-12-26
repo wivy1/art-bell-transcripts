@@ -25,7 +25,7 @@ So is this clear tonight?
 Clear as a bell.
 
 [00:02:12] Linda Moulton Howe:  
-All right. Well, I want to say to our new Missouri listeners that the fourth annual Midwest UFO Conference in Springfield, Missouri, is on September ninth and tenth, and there is a number for tickets. This has been a wonderful conference. Susan Bedell has been an organizer there for the last three or four years, and if it's, if we can, I'd like to give a phone number for people who could contact Susan Bedell because I think this is a very good conference worth attending. It's area code 417-882-6847 in Springfield, Missouri, and that will be September ninth and tenth, and it's good to know we've got another station in Missouri.
+All right. Well, I want to say to our new Missouri listeners that the fourth annual Midwest UFO Conference in Springfield, Missouri, is on September 9th and 10th, and there is a number for tickets. This has been a wonderful conference. Susan Bedell has been an organizer there for the last three or four years, and if it's, if we can, I'd like to give a phone number for people who could contact Susan Bedell because I think this is a very good conference worth attending. It's area code 417-882-6847 in Springfield, Missouri, and that will be September 9th and 10th, and it's good to know we've got another station in Missouri.
 
 [00:03:03] Art Bell:  
 Yes, it is, Linda. Where are you in England, actually?
@@ -168,7 +168,7 @@ And before you do, George, I just want to make clear to our Dreamland listeners,
 And it's also important now to note that the cameraman himself is placing the location of the crash retrieval that he was involved in filming parts and the autopsies near Socorro and not the Brazel Ranch in near Roswell, which raises the possibility that we're dealing with two different crashes or more and different bodies. And George, I'd like you to address that confusion as well.
 
 [00:20:36] George Wingfield:  
-Well, this is very confusing. But the crash the cameraman refers to occurred on June the 1st, 1947, and we believe that whatever crash the Brazel Ranch crashed a bit later than that, possibly mid June, possibly even July the 3rd, which has come to be about the July the second or third, the established date in the literature. But these could have been two entirely separate incidents. That I simply don't know.
+Well, this is very confusing. But the crash the cameraman refers to occurred on June the 1st, 1947, and we believe that whatever crash the Brazel Ranch crashed a bit later than that, possibly mid June, possibly even July the 3rd, which has come to be about the July the 2nd or 3rd, the established date in the literature. But these could have been two entirely separate incidents. That I simply don't know.
 
 [00:21:00] Art Bell:  
 All right, I have one more question. Then we've got to get out of here. It is the following: You have seen the film. The American public has not yet seen the film when it is broadcast in America. And Linda, maybe you'll be qualified to speak on this, or both of you. How is it going to, in your opinion, affect the American public?
@@ -410,7 +410,7 @@ Issues and ideals, conversation and controversy, you have it all on Talk One and
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:59:27] Art Bell:  
-My guest, Robert Morning Sky, Native American of the Hopi Nation. Back in a moment. We're about to talk about the new comet. Now, Robert, there has been, as a matter of fact, let me take one more second and say we have the most remarkable photograph of a comet called Hale-Bopp, which is at its smallest, 100 miles in diameter or larger. Estimates going up to ten times that size. It's big. It's out beyond the orbit of Jupiter. It will, by present estimates, now miss Earth, but they say it may be the astronomical show of all time, and it's coming this way, due in March or April of ninety-seven. We have the most remarkable photograph of it, going in our next newsletter.
+My guest, Robert Morning Sky, Native American of the Hopi Nation. Back in a moment. We're about to talk about the new comet. Now, Robert, there has been, as a matter of fact, let me take one more second and say we have the most remarkable photograph of a comet called Hale-Bopp, which is at its smallest, 100 miles in diameter or larger. Estimates going up to ten times that size. It's big. It's out beyond the orbit of Jupiter. It will, by present estimates, now miss Earth, but they say it may be the astronomical show of all time, and it's coming this way, due in March or April of '97. We have the most remarkable photograph of it, going in our next newsletter.
 
 This newsletter, the one hitting everybody now, has got the photographs of the Roswell creature. The next one has Hale-Bopp. Now our newsletter is going from twenty-nine ninety-five to thirty-nine ninety-five. So if you want it at present price, call now. Keep calling till you get through. The number is 1-800-917-4278. One more time, 1-800-917-4278 to get it a full year at the current price.
 

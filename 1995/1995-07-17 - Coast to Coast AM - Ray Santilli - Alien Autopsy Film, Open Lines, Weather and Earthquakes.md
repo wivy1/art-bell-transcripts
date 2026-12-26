@@ -2468,7 +2468,7 @@ Ray, America right now is absolutely adrift in myth and rumor and it's going cra
 Well, most of that is correct. We have approximately 30 minutes of viewable, good quality footage, which we believe is quite sensational, and that footage will be transmitted worldwide on the 28th of August, approximately in each territory.
 
 [02:23:42] Art Bell:  
-Twenty-eighth of August.
+28th of August.
 
 [02:23:43] Ray Santilli:  
 Yeah,

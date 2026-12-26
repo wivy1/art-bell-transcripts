@@ -400,7 +400,7 @@ Hi, Jed. Yell at me. You're not very loud.
 I'm sorry. I was just thinking. The reason why the Russians might be doing this is because of the Y2K thing. They figure that the power's going to go out.
 
 [00:30:16] Art Bell:  
-Well, the Russian attitude about Y2K is really wonderful. I mean, here these people have old code, like everybody else. They've got embedded chips. They've got a much more serious situation than we do. Their atomic power plants are run by computers that are not Y2K compliant. And the other day, the Russians announced that because of their financial situation, same people that are launching this, going to end nighttime, are going to wait until January first of two thousand, and see what happens. Now, is that an attitude or what?
+Well, the Russian attitude about Y2K is really wonderful. I mean, here these people have old code, like everybody else. They've got embedded chips. They've got a much more serious situation than we do. Their atomic power plants are run by computers that are not Y2K compliant. And the other day, the Russians announced that because of their financial situation, same people that are launching this, going to end nighttime, are going to wait until January 1st of 2000, and see what happens. Now, is that an attitude or what?
 
 [00:30:55] Caller 7 (Jed):  
 Well, I guess this is their attempt to kind of. Try to restore order, maybe or prevent massive unrest.

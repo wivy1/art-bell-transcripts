@@ -1733,7 +1733,7 @@ Let me just say that I was turned on to your show just only a couple of months a
 Okay, Ray,
 
 [02:11:27] Caller 7 (Ray):  
-Listening on CJOB six eighty. Yes, sir. And I don't know. I just had an interesting thought. I'd heard him. I'd heard Rich saying like thirty three a whole lot, and it's something that I came up with. I don't know. Basically, taken from the Aztec calendar and like some of your shows and whatnot with the year two thousand twelve. I don't know. It was just a weird thought, and I was like…
+Listening on CJOB six eighty. Yes, sir. And I don't know. I just had an interesting thought. I'd heard him. I'd heard Rich saying like thirty three a whole lot, and it's something that I came up with. I don't know. Basically, taken from the Aztec calendar and like some of your shows and whatnot with the year 2012. I don't know. It was just a weird thought, and I was like…
 
 [02:11:54] Art Bell:  
 Go ahead, lay it out.

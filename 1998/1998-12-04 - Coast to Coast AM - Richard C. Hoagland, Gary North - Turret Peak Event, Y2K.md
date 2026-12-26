@@ -294,7 +294,7 @@ All right. Thank you, my friend. We'll be watching. And good night.
 Stay tuned.
 
 [00:18:23] Art Bell:  
-Stay tuned is right. All right. There you have it. We all should stay tuned. Everybody's been talking about the sixth or seventh of December in Arizona. So now you know what we know, which isn't much, but it's going to be interesting to see what happens. As Richard said, you are adults. Take the information I've just given you and do with it what you will. But be cautious. This is Coast to Coast AM.
+Stay tuned is right. All right. There you have it. We all should stay tuned. Everybody's been talking about the 6th or 7th of December in Arizona. So now you know what we know, which isn't much, but it's going to be interesting to see what happens. As Richard said, you are adults. Take the information I've just given you and do with it what you will. But be cautious. This is Coast to Coast AM.
 
 [00:18:56] Unknown Speaker 1 (recording):  
 The Talk Station, AM 1500 KSTP.

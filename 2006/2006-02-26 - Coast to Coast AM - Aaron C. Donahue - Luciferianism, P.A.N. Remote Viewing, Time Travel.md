@@ -2027,7 +2027,7 @@ How's it going? Hey,
 Wow.
 
 [02:20:19] Caller 18 (Steve Oak):  
-Art, I have to tell you, the first time I listened to Aaron C. Donahue was on the October two thousand three show that George Noory did, and again on the February two thousand four show that you did, and I was just breathless. Aaron spoke right to my heart, and ever since then, I have been following him, and I'm currently learning from his sister, and I have to tell you the things that I have seen and heard are just astounding. They're they're hard to say that they are not real, and I have to tell you after perusing his father's site and his site, it's just amazing, Art. You just you you cannot believe it.
+Art, I have to tell you, the first time I listened to Aaron C. Donahue was on the October 2003 show that George Noory did, and again on the February 2004 show that you did, and I was just breathless. Aaron spoke right to my heart, and ever since then, I have been following him, and I'm currently learning from his sister, and I have to tell you the things that I have seen and heard are just astounding. They're they're hard to say that they are not real, and I have to tell you after perusing his father's site and his site, it's just amazing, Art. You just you you cannot believe it.
 
 [02:21:02] Art Bell:  
 I'm beginning to get the vibe here that Aaron has loaded the phone lines with people. Did you make any?

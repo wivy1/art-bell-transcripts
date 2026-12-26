@@ -413,7 +413,7 @@ That's right, and that well, now I am in the imaging because my business now is 
 All right, all right, fine. And now you are a state field investigator for MUFON in Arizona. How long? How long have you held that position?
 
 [00:44:36] Caller 1 (Richard Motzer):  
-I have held it probably two and a half years. I don't have the exact date. I joined MUFON approximately. I would think it would have been June of ninety two.
+I have held it probably two and a half years. I don't have the exact date. I joined MUFON approximately. I would think it would have been June of '92.
 
 [00:44:46] Art Bell:  
 All right, all right. So there is some background on you. You've heard Jim talk about the work he's done on the Phoenix images for the last hour. Yes. Do you have any specific questions or disagreements with Jim on what he has said?

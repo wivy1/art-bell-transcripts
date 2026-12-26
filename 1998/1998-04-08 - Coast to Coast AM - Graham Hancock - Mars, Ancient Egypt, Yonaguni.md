@@ -218,7 +218,7 @@ All right. When we come back, your opportunity with Graham Hancock. I'm Art Bell
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies. Dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial their access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:42:54] Art Bell:  
-It is indeed, and I'll tell you what-we are going on this incredible cruise next month, May tenth through the seventeenth. There's going to be a great debate on board. It will be Doctor Zahi Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, a Doctor Ed Krupp, and I will moderate all of this. And it's really going to be something. And of course, it's going to be a wonderful cruise. Now, at the bottom of the hour, I'll tell you how. I'll give you a number to call if you wish to come along, because we can still fit you in. I think. Come back.
+It is indeed, and I'll tell you what-we are going on this incredible cruise next month, May 10th through the 17th. There's going to be a great debate on board. It will be Doctor Zahi Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, a Doctor Ed Krupp, and I will moderate all of this. And it's really going to be something. And of course, it's going to be a wonderful cruise. Now, at the bottom of the hour, I'll tell you how. I'll give you a number to call if you wish to come along, because we can still fit you in. I think. Come back.
 
 [00:43:29] Graham Hancock:  
 Hi Art. Yes.

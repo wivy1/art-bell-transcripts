@@ -2491,7 +2491,7 @@ East of the Rockies, but I couldn't get a hold of you, and then I called your fi
 Well, you've got me now.
 
 [01:52:12] Caller 29:  
-Cool. I got something really weird to tell you. I had a friend pass away back in ninety seven, and it's like every now and then at night when I go to bed, I get like this weird presence in my room, like somebody is there, but they're not really, but I can't see them.
+Cool. I got something really weird to tell you. I had a friend pass away back in '97, and it's like every now and then at night when I go to bed, I get like this weird presence in my room, like somebody is there, but they're not really, but I can't see them.
 
 [01:52:30] Art Bell:  
 But you can feel the presence of what you're saying, right?

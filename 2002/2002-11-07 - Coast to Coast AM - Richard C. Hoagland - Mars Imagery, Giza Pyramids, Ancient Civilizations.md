@@ -619,10 +619,10 @@ Racked up.
 Oh yes.
 
 [00:47:03] Richard C. Hoagland:  
-And if you click on image number one.
+And if you click on image number 1.
 
 [00:47:05] Art Bell:  
-So everybody knows you go to `artbell.com`, then you click on program tonight's guest info, Richard C. Hoagland's name, and here we are, related images number one through fourteen.
+So everybody knows you go to `artbell.com`, then you click on program tonight's guest info, Richard C. Hoagland's name, and here we are, related images number 1 through 14.
 
 [00:47:18] Richard C. Hoagland:  
 Yep.
@@ -691,7 +691,7 @@ Well, we don't know when it was taken. It was released on July 24th, the officia
 Well, I was willing to go along with the possibility that you were hoaxed, I mean, you and I talked privately, and I said, "Richard, are you sure?" But then, when you came up with the Russian photograph, that was too much for even me.
 
 [00:49:39] Richard C. Hoagland:  
-Okay, so now what you want to do is you want to go to image number three.
+Okay, so now what you want to do is you want to go to image number 3.
 
 [00:49:44] Art Bell:  
 Okay. Why? Why am I skipping number two?
@@ -865,7 +865,7 @@ With perspective and I mean, when I first created this, you know, in the image p
 All right.
 
 [00:58:17] Richard C. Hoagland:  
-As a portent to getting a lot more. Anyway, that's kind of prologue. So let's now go back to image number two, if you want.
+As a portent to getting a lot more. Anyway, that's kind of prologue. So let's now go back to image number 2, if you want.
 
 [00:58:27] Art Bell:  
 All right. This is nighttime IR NASA just released. When you say just released, when?
@@ -985,7 +985,7 @@ But you're perceptive. You're looking at the right kind of stuff.
 All right, hold on, Richard. We're at the bottom of the hour. My guest is Richard C. Hoagland, the Enterprise fellow. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:04:58] Art Bell:  
-You know, no matter what you believe about all of this, if you'll just take a moment, go to your computer, go to `artbell.com`, program tonight's guest info, and look at picture number one beneath Richard C. Hoagland's name. Picture number one is actually several photographs. The two most important in my mind, the top two, on the left, a very nice clear photograph of downtown Cairo, Egypt, from the air, and then on the right, a photograph taken by the spacecraft, the IR photograph of what apparently sits beneath the sand on Mars. Now, how could anybody, anybody deny that what we're looking at is a city? So that means 250,000 or 300,000 or 500,000 years ago, there was a city on Mars. It was above ground. It was bustling. It was full of people, and that may have been all over the planet, not just at Cydonia, but it may have been all over the planet. Very likely was, and then, and then something terrible happened.
+You know, no matter what you believe about all of this, if you'll just take a moment, go to your computer, go to `artbell.com`, program tonight's guest info, and look at picture number 1 beneath Richard C. Hoagland's name. Picture number 1 is actually several photographs. The two most important in my mind, the top two, on the left, a very nice clear photograph of downtown Cairo, Egypt, from the air, and then on the right, a photograph taken by the spacecraft, the IR photograph of what apparently sits beneath the sand on Mars. Now, how could anybody, anybody deny that what we're looking at is a city? So that means 250,000 or 300,000 or 500,000 years ago, there was a city on Mars. It was above ground. It was bustling. It was full of people, and that may have been all over the planet, not just at Cydonia, but it may have been all over the planet. Very likely was, and then, and then something terrible happened.
 
 [01:06:30] Art Bell:  
 All right. Hopefully, there's a fairly reasonably quick way to get through this. The Russians, Richard says, lied. Not the Russians. I'm sorry, NASA. About when this photograph was released. For what reason, we don't know yet.
@@ -1003,10 +1003,10 @@ Either doesn't know what's going on, or they just do know what's going on.
 It's true. All right, Richard. Number one, come on out with it. How do you know they lie?
 
 [01:07:17] Richard C. Hoagland:  
-Okay, go to image number four.
+Okay, go to image number 4.
 
 [01:07:20] Art Bell:  
-Now you've got to remember, Richard, we've got a lot of people in trucks out there. We've got a lot of people who are not with computers right now, and I'm happy to go to image number four. But everybody's not going to be able to do that.
+Now you've got to remember, Richard, we've got a lot of people in trucks out there. We've got a lot of people who are not with computers right now, and I'm happy to go to image number 4. But everybody's not going to be able to do that.
 
 [01:07:32] Richard C. Hoagland:  
 This is radio of the internet.
@@ -1015,7 +1015,7 @@ This is radio of the internet.
 All right, I'm there.
 
 [01:07:35] Richard C. Hoagland:  
-Okay, on image number four, what I've done is I put the two side by side images.
+Okay, on image number 4, what I've done is I put the two side by side images.
 
 [01:07:40] Art Bell:  
 Yes.
@@ -1159,7 +1159,7 @@ At the top, you'll see there is more stuff there, and there's no way that's just
 Yes.
 
 [01:11:09] Richard C. Hoagland:  
-Then the question you have to ask yourself is, well, where does it come from? Now go to image number five.
+Then the question you have to ask yourself is, well, where does it come from? Now go to image number 5.
 
 [01:11:18] Art Bell:  
 Okay, where does it come from?
@@ -2107,7 +2107,7 @@ Unless there is technology there which could be extraordinarily important here, 
 Well, you know what NASA would say. They would say, "Look, you're out of your mind. If we had evidence of a city on Mars or libraries that we could go and visit, we'd be screaming from the top of the building here in Houston for all to hear that we need the money for a manned mission to Mars to go read what's in the libraries. I mean, we are NASA. That's our business to go into space. We love manned missions. We are NASA. We'd scream it at the top of our lungs."
 
 [01:58:22] Richard C. Hoagland:  
-And they're lying. Let's go back to the pictures. Click on picture number five.
+And they're lying. Let's go back to the pictures. Click on picture number 5.
 
 [01:58:29] Art Bell:  
 Okay.
@@ -2557,7 +2557,7 @@ Okay. And that is. To hide the truth, which is this confirms an extraterrestrial
 Hold it right there, Richard.
 
 [02:09:31] Art Bell:  
-Richard C. Hoagland is my guest. We're discussing our possible Martian ancestry, the pyramids, Egypt, and of course Mars. And again, for those of you that are even the hard-bitten skeptics out there, go and look at photograph number one on Richard's site, particularly the one on the right, and tell me that he hasn't got something.
+Richard C. Hoagland is my guest. We're discussing our possible Martian ancestry, the pyramids, Egypt, and of course Mars. And again, for those of you that are even the hard-bitten skeptics out there, go and look at photograph number 1 on Richard's site, particularly the one on the right, and tell me that he hasn't got something.
 
 [02:10:21] Art Bell:  
 Of course, if we ever did get to Mars, we might be able to get a sample of some DNA from something or another, and you've got to wonder what kind of comparison there'd be between Martian DNA and human DNA, don't you?
@@ -2701,7 +2701,7 @@ I made the sun image, daytime image, red. The nighttime image, blue. Super them 
 Sure.
 
 [02:13:30] Richard C. Hoagland:  
-So you basically increase the signal, and lo and behold, image number three, there is the face.
+So you basically increase the signal, and lo and behold, image number 3, there is the face.
 
 [02:13:37] Art Bell:  
 Right.
@@ -2821,7 +2821,7 @@ Because there's so much noise in this, and the noise, of course, would have been
 Yeah.
 
 [02:17:26] Richard C. Hoagland:  
-Let's go ahead. Let's go to image number thirteen.
+Let's go ahead. Let's go to image number 13.
 
 [02:17:29] Art Bell:  
 Okay.

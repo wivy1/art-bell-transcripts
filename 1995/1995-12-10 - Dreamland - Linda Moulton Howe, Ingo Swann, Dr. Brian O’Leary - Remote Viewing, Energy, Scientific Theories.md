@@ -854,7 +854,7 @@ It's area code 970-482-3731.
 Three seven three one, and that's where you can see them actually demonstrated.
 
 [01:24:53] Dr. Brian O'Leary:  
-Well, it's an organization called the International Association for New Science. It's an organization that I co-founded, and it's out of Fort Collins, Colorado, and we will be hosting this meeting in Denver, April twenty seventh to twenty ninth. Okay, and that that would be a great meeting to come to. And the other thing is to just yes, buy my books because they give you all the information you need to go to the resources that you need to get into this field more in depth.
+Well, it's an organization called the International Association for New Science. It's an organization that I co-founded, and it's out of Fort Collins, Colorado, and we will be hosting this meeting in Denver, April 27th to 29th. Okay, and that that would be a great meeting to come to. And the other thing is to just yes, buy my books because they give you all the information you need to go to the resources that you need to get into this field more in depth.
 
 [01:25:23] Art Bell:  
 All right, and the number to buy your book again is 1-800-

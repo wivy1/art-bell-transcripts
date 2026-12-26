@@ -373,7 +373,7 @@ Okay, well that was Steve's project, and he sent Alan to me with a sealed envelo
 Of course, that's exactly what occurred. The O-ring seal was malfunctioned, and we were all able to see the ring of fire, and then the explosion. When did you get this information versus when it occurred?
 
 [00:19:18] Beverly Jaegers:  
-March thirteenth, nineteen eighty-one.
+March 13th, 1981.
 
 [00:19:22] Art Bell:  
 March third, and what did you do with the information?

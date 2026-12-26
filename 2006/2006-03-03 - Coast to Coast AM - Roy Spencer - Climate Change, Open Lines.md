@@ -311,7 +311,7 @@ Which would really reduce the timescale of the events they find down there. So t
 Well, if they look back, I guess in ice cores in certain places, they can see when something apparently hit the Earth an asteroid and probably wiped out the dinosaurs. Some scientists or most.
 
 [00:32:55] Roy Spencer:  
-Well, but that's all indirect dating too. I think the only thing we have good dates for is known volcanic eruptions in specific years, you know, let's say a volcano back in fifteen thirty-two or something, when we have historical records of what happened. Otherwise, all you're doing is replacing one dating technique with another. You know, so the whole sixty-five million years thing, I don't trust a whole lot either.
+Well, but that's all indirect dating too. I think the only thing we have good dates for is known volcanic eruptions in specific years, you know, let's say a volcano back in 1532 or something, when we have historical records of what happened. Otherwise, all you're doing is replacing one dating technique with another. You know, so the whole sixty-five million years thing, I don't trust a whole lot either.
 
 [00:33:17] Art Bell:  
 Uh huh. Okay. How good are our current satellites in terms of helping us try and decide who's right about this climate thing? How much? I guess they're of large assistance, right?
@@ -713,7 +713,7 @@ Yeah, yeah. So I dodge, I dodge the question, and then all the senators laugh at
 I see. So well, that is a pressure of a kind, though, isn't it?
 
 [01:05:07] Roy Spencer:  
-Yeah, it is. But I could understand their position that I'm only speaking on what I'm an expert in and so I played that game. It was their rules. That's fine with me. But then I decided to leave. Now Jim Hansen is still there, but he has political power. I mean, he has he's done more than anybody probably in the world in terms of bringing global warming into the consciousness of humanity. You know, it started with him testifying for Al Gore back in eighty eight or eighty nine, whatever it was. And he's a very good scientist, so he could take the risk. I mean, I they wouldn't be able to fire him without a huge political backlash.
+Yeah, it is. But I could understand their position that I'm only speaking on what I'm an expert in and so I played that game. It was their rules. That's fine with me. But then I decided to leave. Now Jim Hansen is still there, but he has political power. I mean, he has he's done more than anybody probably in the world in terms of bringing global warming into the consciousness of humanity. You know, it started with him testifying for Al Gore back in '88 or '89, whatever it was. And he's a very good scientist, so he could take the risk. I mean, I they wouldn't be able to fire him without a huge political backlash.
 
 [01:05:51] Art Bell:  
 Oh, that would be bad.

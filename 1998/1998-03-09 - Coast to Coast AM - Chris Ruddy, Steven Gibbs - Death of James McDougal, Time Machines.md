@@ -956,7 +956,7 @@ That was an awesome movie.
 It was an awesome movie. I agree with you. Anyway, how long ago, Steven, did you build your first time machine?
 
 [01:02:10] Steven Gibbs:  
-Well, I guess my first early time machines. This is something I never even talked about yet. I was back in, oh, must have been in eighty two or eighty three.
+Well, I guess my first early time machines. This is something I never even talked about yet. I was back in, oh, must have been in '82 or '83.
 
 [01:02:26] Art Bell:  
 Wow.
@@ -1568,7 +1568,7 @@ Oh, they just send one dollar to Steven Gibbs, RR 1, Box 79, Clearwater. That's 
 Ooh, that's pretty pricey.
 
 [01:34:01] Steven Gibbs:  
-And now, if there are some people, you know, I wanted to state that if there are some people who order machines, that they would probably the early ones who come in, the early orders that come in, I can probably have them processed before the end of this year. Whereas the late comers will probably have to wait till around the middle of ninety nine or towards the end of ninety nine.
+And now, if there are some people, you know, I wanted to state that if there are some people who order machines, that they would probably the early ones who come in, the early orders that come in, I can probably have them processed before the end of this year. Whereas the late comers will probably have to wait till around the middle of '99 or towards the end of '99.
 
 [01:34:26] Art Bell:  
 Yeah, you build these by hand, and you can only build a certain number every year.

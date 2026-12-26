@@ -1585,7 +1585,7 @@ Go.
 [02:40:44] Caller 1:  
 Question number one regarding a Type 1 civilization. Question number two regarding the MAP, the Microwave Anisotropy Probe spacecraft. Number one. Question number one. Since George W. Bush is in favor of oil and is in favor of Star Wars, and Al Gore is against Star Wars, and also as environmentalist wrote the book Earth in the Balance in 1970. From a Type 1 civilization point of view, wouldn't it be prudent to vote for Al Gore over George W. Bush?
 
-Question number two, happening almost at the same day as Election Day, November sixth or seventh, will be the launch of the Microwave Anisotropy Probe. Question number two, which you discuss in detail, the Microwave Anisotropy Probe spacecraft.
+Question number two, happening almost at the same day as Election Day, November 6th or 7th, will be the launch of the Microwave Anisotropy Probe. Question number two, which you discuss in detail, the Microwave Anisotropy Probe spacecraft.
 
 [02:41:28] Art Bell:  
 All right, there they are. The first one is an obviously politically charged question. It might be noted here that though Gore, earlier in his political life, seemed very environmentally friendly, in the campaign, it hasn't been quite the same. And there are a lot of us who feel it won't make a whole lot of difference one way or the other. But he's right about what was said, and George Bush is an oil guy,

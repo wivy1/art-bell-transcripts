@@ -38,7 +38,7 @@ No, it used the ILS to do that.
 Okay. All right. Fascinating.
 
 [00:05:57] John Lear:  
-That's what was taking him back and forth and moving us back and forth. Went back to Geneva in 1960, and went back to that boarding school. But I didn't like that too much, so I went to work for my dad and my brother, flying a twin Beech that they had flying around for all these business deals. And then in June of 61, I was out. I was a. I had the Swiss aerobatic license, and I was out doing aerobatics. And I made a slight miscalculation and crashed. And I had pretty severe injuries. I broke both legs in three places. And yeah, yeah.
+That's what was taking him back and forth and moving us back and forth. Went back to Geneva in 1960, and went back to that boarding school. But I didn't like that too much, so I went to work for my dad and my brother, flying a twin Beech that they had flying around for all these business deals. And then in June of '61, I was out. I was a. I had the Swiss aerobatic license, and I was out doing aerobatics. And I made a slight miscalculation and crashed. And I had pretty severe injuries. I broke both legs in three places. And yeah, yeah.
 
 [00:06:37] Art Bell:  
 What did you crash in?

@@ -1671,7 +1671,7 @@ The yeah, right? There was an area where there was you know the where the water 
 I just, I, I, I really would love to understand the psychological. I mean, there must have been something other than dyslexia. I mean, what kind of family did you come from? What makes a person like you? I
 
 [02:00:39] Ky Michaelson:  
-Have a picture of my great uncle coming off a ski jump in nineteen hundred and five on a bicycle. If you go on my website, you'll see
+Have a picture of my great uncle coming off a ski jump in 1905 on a bicycle. If you go on my website, you'll see
 
 [02:00:45] Art Bell:  
 Genetics,

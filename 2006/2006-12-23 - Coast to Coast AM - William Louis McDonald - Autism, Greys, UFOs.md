@@ -808,7 +808,7 @@ And that is right, you know, less than a mile from the foot of the famous Supers
 Right?
 
 [02:09:31] William Louis McDonald:  
-And this is not a boomerang. This is not the same thing as the Phoenix Lights. What this is is the same thing that you saw in June of ninety four.
+And this is not a boomerang. This is not the same thing as the Phoenix Lights. What this is is the same thing that you saw in June of '94.
 
 [02:09:39] Art Bell:  
 Can you estimate the speed?

@@ -230,7 +230,7 @@ She went to the doctor, and the doctor said it's an extremely unusual burn. It l
 How long ago did the initial incident occur?
 
 [00:19:51] Whitley Strieber:  
-July the thirty first.
+July the 31st.
 
 [00:19:53] Art Bell:  
 So not long ago.

@@ -539,7 +539,7 @@ Oh, yes, I do.
 You remember the big circle in the ice? You remember that?
 
 [00:45:35] Peter Davenport:  
-Yeah. You know, we talked about that briefly on a prior program about a month ago or so. I can't help but wonder. That came out, I think, in fifty or perhaps 1951.
+Yeah. You know, we talked about that briefly on a prior program about a month ago or so. I can't help but wonder. That came out, I think, in '50 or perhaps 1951.
 
 [00:45:46] Art Bell:  
 Right.

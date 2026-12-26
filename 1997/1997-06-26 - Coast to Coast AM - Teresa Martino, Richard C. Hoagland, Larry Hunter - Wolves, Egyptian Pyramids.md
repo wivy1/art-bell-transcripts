@@ -1583,7 +1583,7 @@ Under investigation,
 Investigation, for how many felony counts?
 
 [02:01:07] Larry Hunter:  
-There were about 21 different items that Muhammad Bucker had against him. This was in the spring of ninety three. Right, and then after those came down, then the Minister of Culture Farouk Husni started to investigate the Chairman of Antiquities Muhammad Bucker for his activities investigating Hawass, and removed from office, and then a new one came in, a doctor Abd al-Halim Nor El Dean. And Hawass was in a better America, just without the passport and the visa. And then, about the time of the August time frame, he was brought back and by the American Embassy and put back in his job as the director of the Pyramid Plateau.
+There were about 21 different items that Muhammad Bucker had against him. This was in the spring of '93. Right, and then after those came down, then the Minister of Culture Farouk Husni started to investigate the Chairman of Antiquities Muhammad Bucker for his activities investigating Hawass, and removed from office, and then a new one came in, a doctor Abd al-Halim Nor El Dean. And Hawass was in a better America, just without the passport and the visa. And then, about the time of the August time frame, he was brought back and by the American Embassy and put back in his job as the director of the Pyramid Plateau.
 
 [02:01:54] Art Bell:  
 All right. Ah, Richard, by the U.S. Embassy.
@@ -1853,7 +1853,7 @@ These are the rocks of the opening.
 So this digging, this secret digging by Zahi and company, has been going on for how long?
 
 [02:29:37] Richard C. Hoagland:  
-Well, it's November of ninety six to June of ninety seven,
+Well, it's November of '96 to June of '97,
 
 [02:29:41] Art Bell:  
 And we just finally got the proof we need.
