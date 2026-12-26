@@ -1048,8 +1048,11 @@ Yeah, I know, I know.
 [01:24:34] Caller 13 (Libertarian Nationalist):  
 Said that.
 
-[01:24:36] Art Bell:  
-Call us toll free at 1-800-618-8255. I think so.
+[01:24:36] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[01:24:42] Art Bell:  
+I think so.
 
 [01:24:43] Caller 13 (Libertarian Nationalist):  
 They said that in Frank's home state of Massachusetts, that Armey actually could have been charged with some kind of hate speech.
@@ -1062,9 +1065,6 @@ So, if somebody could be charged for calling somebody else a name, I would certa
 
 [01:25:13] Art Bell:  
 Well, a faxer, I think, had it a little bit earlier. Maybe they ought to be charged with conduct unbecoming a human. But I think there's, there's really no legal, legal charge they can lay on somebody. You know, look, the story stands. NBC finally had it right. It stands as a comment on the state of humanity. It stands as an indictment of modern society. We'll be right back.
-
-[01:25:47] Unknown Speaker 1:  
-Tonight we'll put all of us together. Give in this time and show me some affection. We're going for those
 
 [01:26:52] Art Bell:  
 Here again, I am catching up a little here. West of the Rockies. You're on the air. Hello.
@@ -1947,15 +1947,28 @@ All right, thanks. Good night.
 Yep, you too.
 
 [02:16:21] Art Bell:  
-No, no, no! Who can? Who? How did this happen? The Space Needle is the symbol of Seattle. The symbol of Seattle. I mean, when you think of Seattle, other than the movie Sleepless in Seattle, you think of the Space Needle. How can this be? On my Seattle line, you're on the air. Are you in Seattle? Hello.
+No, no, no! Who can? Who? How did this happen? The Space Needle is the symbol of Seattle. The symbol of Seattle. I mean, when you think of Seattle, other than the movie Sleepless in Seattle, you think of the Space Needle. How can this be? On my Seattle line, you're on the air. Are you in Seattle?
 
-[02:16:57] Caller 27 (Joseph):  
+[02:16:55] Caller 27 (Joseph):  
 Hello.
 
+[02:16:56] Art Bell:  
+Hello.
+
+[02:16:57] Caller 27 (Joseph):  
 Yeah, I'm calling Art Bell.
 
-[02:16:59] Art Bell:  
-First time callers, area 702-727-1222. Oh no, Joseph, Joseph, you're not allowed to give your last name on the air. Oh. So give us only your first name, Joseph, right?
+[02:16:59] Unknown Speaker 1 (recording):  
+First time callers, area 702-727-1222.
+
+[02:17:04] Art Bell:  
+Oh no, Joseph, Joseph, you're not allowed to give your last name on the air.
+
+[02:17:09] Caller 27 (Joseph):  
+Oh.
+
+[02:17:10] Art Bell:  
+So give us only your first name, Joseph, right?
 
 [02:17:13] Caller 27 (Joseph):  
 Right.
@@ -2294,13 +2307,7 @@ Yeah, I think that when it came down to it, and you knew you only had a map for 
 [02:28:40] Art Bell:  
 He says, "Then Hale-Bopp." The the emphasis makes such a difference. All right, we'll be right back.
 
-[02:29:08] Unknown Speaker 2:  
-No,
-
-[02:29:39] Unknown Speaker 3:  
-No, no. I know, I know, I know, I know, I know, I want you,
-
-[02:30:48] Unknown Speaker 4 (recording):  
+[02:30:48] Ross Mitchell (recording):  
 Radio Network.
 
 [02:30:49] Art Bell:  
@@ -3072,7 +3079,10 @@ Sure. Where are you?
 I am in Everett, Washington.
 
 [03:10:58] Art Bell:  
-Everett, yes. Yeah.
+Everett, yes.
+
+[03:10:59] Caller 43:  
+Yeah.
 
 [03:11:00] Caller 43:  
 I wanted to say something about the the Wheel of Fortune deal.
@@ -3083,7 +3093,7 @@ Oh,
 [03:11:05] Caller 43:  
 Just real quick.
 
-[03:11:06] Unknown Speaker 5:  
+[03:11:06] Art Bell:  
 Yes.
 
 [03:11:07] Caller 43:  

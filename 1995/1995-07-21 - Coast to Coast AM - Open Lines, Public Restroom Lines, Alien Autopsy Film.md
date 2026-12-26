@@ -568,10 +568,10 @@ Hi, Art.
 Welcome to the show.
 
 [01:06:37] Caller 9 (Robert):  
-How you doing? This is Robert in Everett. Robert Washington,
+How you doing? This is Robert in Everett.
 
 [01:06:40] Art Bell:  
-KBI. Yes.
+Everett, Washington? KVI. Yes.
 
 [01:06:41] Caller 9 (Robert):  
 Yeah, I want to ask you a question.
@@ -592,34 +592,43 @@ Okay, and one more thing.
 Yes,
 
 [01:07:20] Caller 9 (Robert):  
-I want to
+I want to-
 
-[01:07:21] Art Bell:  
+[01:07:21] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [01:07:27] Caller 9 (Robert):  
 For that,
 
 [01:07:27] Art Bell:  
-Well, you're not. Look, now you just use the word again. I can't allow that word to go on the air.
+Well, you're not allo- Look, now you just used the word again. I can't allow that word to go on the air.
 
 [01:07:33] Caller 9 (Robert):  
-Okay, then. So
+Okay, then.
 
 [01:07:34] Art Bell:  
-Now, so now, don't.
+So now, so-
+
+[01:07:34] Caller 9 (Robert):  
+Let me tell you this.
+
+[01:07:35] Art Bell:  
+So now, don't say-
 
 [01:07:35] Caller 9 (Robert):  
-I'm like is the jerk. Okay. Well,
+Tom Leykis is the jerk. Okay?
 
 [01:07:37] Art Bell:  
-Now when it's not necessary to say that either. I mean, even if it's true.
+Well, now, it- When you- It's not necessary to say that either. I mean-
+
+[01:07:41] Caller 9 (Robert):  
+Even if it's true?
 
 [01:07:43] Caller 9 (Robert):  
 All right, I apologize.
 
-[01:07:45] Art Bell:  
-All right, all right, all right. Goodbye. Before he says anything else, I can't hear. I've got a. Well, I'm going to hold. I think I'm going to just hold this. It'll start too much trouble. First time caller line. You're on the air. Hello.
+[01:07:44] Art Bell:  
+Good, good, good. All right, all right, all right. Goodbye. Before he says anything else I can't air. I've got a. Well, I'm going to hold. I think I'm going to just hold this. It'll start too much trouble. First time caller line. You're on the air. Hello.
 
 [01:08:05] Caller 10 (Joseph):  
 Hey, hello, Mister Bell. This is Joseph calling from Southern Pines, WEEB land.
@@ -1295,8 +1304,8 @@ Right.
 [02:02:52] Caller 20:  
 And he's with the n—
 
-[02:02:53] Unknown Speaker 1:  
-First-time callers, area code 702-727-1222.
+[02:02:53] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
 
 [02:02:58] Art Bell:  
 Well, I had heard that story.
@@ -1305,7 +1314,7 @@ Well, I had heard that story.
 You didn't know about it, or
 
 [02:03:04] Art Bell:  
-had heard the story.
+No, I had heard the story.
 
 [02:03:04] Caller 20:  
 Oh, okay. His wife did not put charges on him, but in the state of Texas, I guess they can do it.
@@ -2348,9 +2357,6 @@ Yeah, a little bit.
 I get one woman who claims to be a rebel from Montana, but all my life, and I never thought about it until the guy faxed me. All my life, I've noticed it's a truth. Women do that, but I just never-it never occurred to me before. Except now they've got this big thing where women are complaining there's not enough bathrooms for women, and so they're going into men's rooms. And so there's some very serious reasons, sir. Thank you. Why they go together? Sociological reason. I don't know what it could be, but I know that it is part of the problem. And the sooner they realize that, the sooner they'll have to stop breaking into men's rooms because they don't have enough time. That's what I think.
 
 Well, I'm going to take the time now to pre-read a couple of these faxes, so that I don't lose my career instantly. My, my, my language, people, language. I know you're you get upset about these issues, but come on now. We'll be right back.
-
-[02:43:41] Unknown Speaker 2:  
-Oh,
 
 [02:44:36] Art Bell:  
 Hey, Art Limbell, why when you thought that both kids in the pipe beating were black, you thought it was relevant to mention their race? When you found out the truth that one of the beaters was in fact a white boy, then you changed your racist tune to say that race wasn't important. I dare you to read this over the air, unsigned, of course.

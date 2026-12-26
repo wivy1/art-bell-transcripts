@@ -165,12 +165,12 @@ Yeah.
 It still got water in it.
 
 [00:16:52] Art Bell:  
-Uh huh. So whatever it is, hit hard enough to crack the bottom of your pool,
+Uh huh. So whatever it is, hit hard enough to crack the bottom of your pool?
 
 [00:16:57] Caller 3:  
-Right?
+Right.
 
-[00:16:57] Unknown Speaker 1:  
+[00:16:57] Art Bell:  
 Ooh.
 
 [00:16:59] Art Bell:  
@@ -293,7 +293,7 @@ Yeah. I was thinking if you knew anybody that would trade like the meteor for li
 [00:19:23] Art Bell:  
 You want a Tickle Me Elmo? Yeah, that seems like a very cheap trade to me, sir. You're selling out cheap. I mean, NASA says if we find the big green meteorite, you get $5,000, and you could tickle yourself to death for 5 grand. So, I don't know. You decide. Tickle Me Elmo doll. From the high desert, this is CBC.
 
-[00:19:57] Ross Mitchell (recording):  
+[00:19:57] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:14] Ross Mitchell (recording):  
@@ -767,8 +767,11 @@ Yes, sir.
 [00:36:02] Caller 9 (James):  
 Above Detroit. Okay. A couple things. First of all,
 
-[00:36:06] Art Bell:  
-First-time callers call area 702-727-1222. Well, it has to do just with the truckers' network.
+[00:36:06] Unknown Speaker 2 (recording):  
+First-time callers call area 702-727-1222.
+
+[00:36:11] Art Bell:  
+Well, it has to do just with the truckers' network.
 
 [00:36:15] Caller 9 (James):  
 I see. Well, see, I am a truck driver.
@@ -816,16 +819,19 @@ That thought has. That that. And with our company, we I've talked to other drive
 There's one other thing you might want to worry about.
 
 [00:38:09] Art Bell:  
-And that is that during that time that's gone, you were asleep.
+And that is that during that time that's gone-
+
+[00:38:12] Caller 9 (James):  
+Mm-hmm.
+
+[00:38:13] Art Bell:  
+You were asleep.
 
 [00:38:14] Caller 9 (James):  
 No.
 
-[00:38:15] Art Bell:  
-No,
-
-[00:38:15] Unknown Speaker 2:  
-No.
+[00:38:15] Caller 9 (James):  
+No, no.
 
 [00:38:16] Caller 9 (James):  
 I don't want to entertain that. Believe me, I'm conscious of the song on the radio.
@@ -863,7 +869,7 @@ Thank you.
 [00:39:05] Art Bell:  
 Thank you very much. All right, we're going to break here at the top of the hour. You're listening to the CBC Radio Network, American Style.
 
-[00:39:28] Ross Mitchell (recording):  
+[00:39:28] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:40:29] Ross Mitchell (recording):  
@@ -1299,7 +1305,7 @@ Yes, but the organization that that pulled the stats
 [01:00:00] Art Bell:  
 Yeah. Okay. I've already got you. I've got a question for you, sir. Sure. Yes. And I'll let you consider it during the break if you can hold on. And that is, not so much arguing about the increase in drug use, but the why of it. Why people are driven today more than ever to use drugs. Think about that. We'll be right back to you. This is CBC.
 
-[01:00:32] Ross Mitchell (recording):  
+[01:00:32] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:00:44] Art Bell (recording):  
@@ -1565,7 +1571,7 @@ That's some kind of hole. Well, there's nothing natural about it, of course. Tha
 [01:25:21] Art Bell:  
 This is the American CBC Radio Network.
 
-[01:25:42] Ross Mitchell (recording):  
+[01:25:42] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:26:56] Ross Mitchell (recording):  
@@ -2084,7 +2090,7 @@ Order.
 [01:44:47] Art Bell:  
 Yes, I'm going to be part of the ruling class. Thank you. Oh my God. We'll be right back. This is CBC.
 
-[01:45:05] Ross Mitchell (recording):  
+[01:45:05] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:45:16] Ross Mitchell (recording):  
@@ -2484,10 +2490,19 @@ Yes, sir,
 Has added A the last hour of the program and and B, Dreamland.
 
 [01:59:37] Caller 38 (Jeff):  
-I was gonna. That's what I was going about. One of the things. Do the wild thing at 702-727-1295.
+I was gonna- That's what I was calling about.
+
+[01:59:39] Art Bell:  
+Mm-hmm.
+
+[01:59:40] Caller 38 (Jeff):  
+One of the things-
+
+[01:59:41] Unknown Speaker 2 (recording):  
+Do the wild thing at 702-727-1295.
 
 [01:59:47] Caller 38 (Jeff):  
-Make these the best.
+Might be the best-
 
 [01:59:47] Art Bell:  
 All right, you just put touch tones on the line, sir, and I can't. I can't allow that.
@@ -2738,7 +2753,7 @@ Thanks, sir.
 [02:06:53] Art Bell:  
 Right, thank you. From a member. We'll be right back. Here's a little song about the devil. That's right, is.
 
-[02:07:51] Ross Mitchell (recording):  
+[02:07:51] Unknown Speaker 1 (recording):  
 You’re listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:08:59] Ross Mitchell (recording):  
@@ -2781,7 +2796,13 @@ Yeah.
 Okay, thank you.
 
 [02:11:28] Art Bell:  
-Thank you, dear. See you later. Yeah, if you can't have fun in life, what's the point? And you know, I've got a serious side. You know, I do. I do serious programs. But then again, sometimes it's just it's better to have fun. More interesting to have fun. Apparently, Miss Beekman has no sense of humor. Ah well. I really should feed this. First time caller line. Call us toll free at 1-800-618-8255. Gone, gone like the wind. Wildcard line, you're on the air. Hello.
+Thank you, dear. See you later. Yeah, if you can't have fun in life, what's the point? And you know, I've got a serious side. You know, I do. I do serious programs. But then again, sometimes it's just it's better to have fun. More interesting to have fun. Apparently, Miss Beekman has no sense of humor. Ah well. I really should feed this. First time caller line.
+
+[02:11:57] Unknown Speaker 2 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[02:12:03] Art Bell:  
+Gone, gone like the wind. Wildcard line, you're on the air. Hello.
 
 [02:12:08] Caller 44 (Ten):  
 MGM Century California.
@@ -3311,7 +3332,7 @@ Please send me a copy of that. I think it's because there's so many cat lovers a
 [02:26:44] Art Bell:  
 That's true. Thank you very much for the call. And my cat Comet, by the way, Comet Report, is doing so well. Comet now spends 80% of his time out with the rest of us, as opposed to being under the bed, it used to be the other way around. You would only come out when people went to sleep. Now, Comet comes out and is becoming a social cat. I mean, not completely social, mind you. He has yet to intentionally come up and rub up against me, but that day is coming. That day is coming, and I can pick him up and I can cuddle him. It's a really weird thing. I can pick Comet up and cuddle him, but he doesn't like sitting on laps. But boy, if you cuddle him, he'll start to purr. Ooh, Comet is my wild cat, and when I say wild, we're talking 10 on a scale of 10. This cat was get me near a human, and I'm going to bite him and scratch him and die if I have to stay, you know, that kind of wild. So that's a long way. We've come a long way. It's been about what nine or ten months. Breaking here at the bottom of the hour. I'm your trilateral guy at CBC.
 
-[02:28:18] Ross Mitchell (recording):  
+[02:28:18] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:28:53] Ross Mitchell (recording):  
@@ -3432,24 +3453,19 @@ All right, thank you very much, Mike. First time caller line, you're on the air.
 Yeah, Art Bell. This is like playing Russian roulette with this redial.
 
 [02:32:31] Art Bell:  
-You know, there was a story about a guy the other day, a true idiot, and this is a true story, who decided in a in a in an office lunch break room that he was going to be real macho and play Russian roulette in front of the other employees. I'm serious now. The idiot forgot to take out all the bullets but one. I
+You know, there was a story about a guy the other day, a true idiot, and this is a true story, who decided in a in a in an office lunch break room that he was going to be real macho and play Russian roulette in front of the other employees. I'm serious now. The idiot forgot to take out all the bullets but one.
 
 [02:32:55] Caller 51:  
-Heard about that.
+I heard about that.
 
 [02:32:56] Art Bell:  
-Blew his brains out. He
+Blew his brains out.
 
 [02:32:57] Caller 51:  
-Left all the bullets in, right?
-
-Talk
+He left all the bullets in, right?
 
 [02:32:58] Art Bell:  
-About dumb.
-
-[02:33:00] Unknown Speaker 3:  
-Dumb.
+Talk about dumb.
 
 [02:33:02] Caller 51:  
 Oh man, I was calling because I heard that chick on the air-the one that was the goddess.
@@ -3773,7 +3789,16 @@ Why did you move from Cincinnati to San Diego?
 For the weather. Definitely.
 
 [02:41:15] Art Bell:  
-It's a good answer. First time callers, area 702-727-1222. Call the wild card line, area 702-727-1295. Excellent. All right, thank you very much for the call, and do not ever, ever call me again. Crazy people. East of the Rockies, you're on the air. Hello.
+It's a good answer.
+
+[02:41:17] Unknown Speaker 2 (recording):  
+First time callers, area 702-727-1222.
+
+[02:41:24] Unknown Speaker 2 (recording):  
+Call the wild card line, area 702-727-1295.
+
+[02:41:30] Art Bell:  
+Excellent. All right, thank you very much for the call, and do not ever, ever call me again. Crazy people. East of the Rockies, you're on the air. Hello.
 
 [02:41:41] Caller 57 (Steve):  
 Hello, Art. Steve from South Dakota.
@@ -4012,10 +4037,10 @@ Well, you're wonderful, Art, and thanks for your, your keeping me awake all nigh
 [02:47:32] Art Bell:  
 All right, my friend. Take care, and report immediately to the John Birch Society. All right. Well, we're going to pause here. And again, if you want proof of my power in my recent trilateral association, check out the Las Vegas Sun newspaper. I ordered them to print an article. You'll see it.
 
-[02:48:10] Unknown Speaker 4 (recording):  
+[02:48:12] Art Bell:  
 This is CBC.
 
-[02:48:30] Ross Mitchell (recording):  
+[02:48:30] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:49:48] Ross Mitchell (recording):  
@@ -4837,23 +4862,17 @@ But I've seen a drawing of it, and it looks sort of like the down you'd see on a
 [03:08:34] Art Bell:  
 Interesting. All right. Well, listen. I got a break at the bottom of the hour. Thank you very much. Take care. Just for everybody in Ohio. You people be careful out there. It's dangerous.
 
-[03:09:27] Ross Mitchell (recording):  
+[03:09:27] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:10:08] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:10:32] Art Bell:  
-She is classy, very classy, isn't
-
-[03:10:37] Art Bell:  
-She? You don't have to answer. There's no need
+She is classy. Very classy, isn't she?
 
 [03:10:44] Art Bell:  
-To see. Coming to Boulder City
-
-[03:10:46] Unknown Speaker 5:  
-Too. I'll see your belly dance, dancer, and you can be my.
+Coming to Boulder City, too.
 
 [03:10:53] Art Bell:  
 This woman can belt out some jazz. Now I'll tell you, she's into jazz. Okay, back to the lines we go. And east of the Rockies, you're on the air. Good morning.
@@ -5243,9 +5262,9 @@ Yes, sir. This is Marcus from Portland, the aforementioned pistol-packing pagan.
 Oh, Marcus, how you doing?
 
 [03:22:40] Caller 74 (Marcus):  
-I'm fine, sir. And I wanted to thank the Perfect Ten for her very kind words. Unfortunately, I follow the W. C. Fields School of Child Rearing. Yes, W. C. Fields came up with the notion that
+I'm fine, sir. And I wanted to thank the Perfect Ten for her very kind words. Unfortunately, I follow the W. C. Fields School of Child Rearing. Yes, W. C. Fields came up with the notion that-
 
-[03:22:52] Art Bell:  
+[03:22:52] Unknown Speaker 2 (recording):  
 Call toll free 1-800-618-8255.
 
 [03:22:58] Caller 74 (Marcus):  
@@ -5255,16 +5274,37 @@ And you decide whether or not you're going to drive in the bung. Cruel, but you 
 Either that, or in the oven at three seventy-five for about an hour.
 
 [03:23:15] Caller 74 (Marcus):  
-I love children, indeed I do. Boiled, broiled, or in a stew. Yeah, well, there's that dietary preference. Well, there you go. I'm afraid you you burst her bubble. Oh well, you know, another illusion bites the best. But we have a good time on the way out.
+I love children, indeed I do. Boiled, broiled, or in a stew. Yeah, well, there's that dietary preference. Let's-
+
+[03:23:20] Art Bell:  
+Well, there you go. I'm afraid you're- You have burst her bubble.
+
+[03:23:24] Caller 74 (Marcus):  
+Oh well, you know, another illusion bites the dust. But we have a good time on the way out.
+
+[03:23:27] Art Bell:  
+Mm-hmm.
 
 [03:23:27] Caller 74 (Marcus):  
-I also wanted to comment. You had a response from a lady who was Miss Nude Oregon, I believe, on last night's show. Oh yeah. Well, it's a small universe because I also participated as one of the staff people to help produce the Miss Nude Oregon pageant for 1995 and 1996. Rough job. Actually, it was pretty thankless because we were involved in the front end, doing security and selling tickets, so we didn't really get to see much of the pageant per se.
+I also wanted to comment. You had a response from a lady who was Miss Nude Oregon, I believe, on last night's show. Oh yeah. Well, it's a small universe because I also participated as one of the staff people to help produce the Miss Nude Oregon pageant for 1995 and 1996.
+
+[03:23:46] Art Bell:  
+Rough job.
+
+[03:23:47] Caller 74 (Marcus):  
+Actually, it was pretty thankless because we were involved in the front end, doing security and selling tickets, so we didn't really get to see much of the pageant per se.
 
 [03:23:54] Art Bell:  
 That is thankless.
 
 [03:23:55] Caller 74 (Marcus):  
-But I do want to have one word on that. I think the ladies who participated in that contest and participate in the topless industry generally are given a bad rap. I've known many of them; they are sweethearts and wonderful people, and they don't deserve 1% of the grief that they get. So, guys, if you're out there, be polite and tip hearty because they're working for a living. Oh, absolutely. And it's it sort of parallels my own, you know, particularly libertarian bent of sticking the thumb in the religious right eye. It's sort of a pinch of my night. I really can't help resist.
+But I do want to have one word on that. I think the ladies who participated in that contest and participate in the topless industry generally are given a bad rap. I've known many of them; they are sweethearts and wonderful people, and they don't deserve 1% of the grief that they get. So, guys, if you're out there, be polite and tip hearty because, you know, they're working for a living.
+
+[03:24:21] Art Bell:  
+Oh, absolutely.
+
+[03:24:22] Caller 74 (Marcus):  
+And it's- It sort of parallels my own, you know, particularly libertarian bent of sticking the thumb in the religious right eye. It's sort of a pinch of my night. I really can't help resist.
 
 [03:24:32] Art Bell:  
 Well, Ted, don't try not to take so much public joy in it.
