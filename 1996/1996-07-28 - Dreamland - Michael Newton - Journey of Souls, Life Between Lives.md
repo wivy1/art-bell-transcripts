@@ -35,7 +35,7 @@ At this point, restricting childhood traumas to the ones in this life.
 Exactly. What happened to me, Art, was that my first case. I had a gentleman who came to me who complained of having sharp pains in his side, and he told me that he was considered by doctors to be someone with a psychosomatic illness. All his X-rays proved to be fine, and
 
 [00:03:37] Michael Newton:  
-He he didn't come to me particularly for past lives at all. Or I think I would have rejected him. He came to simply discuss his other problems, which involved depression and so forth, and during the course of my intake interview, this pain came up, and that that he had been living with since childhood.
+He didn't come to me particularly for past lives at all. Or I think I would have rejected him. He came to simply discuss his other problems, which involved depression and so forth, and during the course of my intake interview, this pain came up, and that that he had been living with since childhood.
 
 [00:03:55] Art Bell:  
 Right.

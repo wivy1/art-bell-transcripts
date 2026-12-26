@@ -1265,7 +1265,7 @@ Oh, quite a while back. I couldn't give you the exact date.
 Then what? What exactly is done by a priest when he visits a recently a person passing away who has just passed away? What is it they do?
 
 [01:26:31] Rama P. Coomaraswamy:  
-They won't come anymore if the person isn't alive. They they refuse to come. They say we we no longer are obliged to come for someone who's dead,
+They won't come anymore if the person isn't alive. They refuse to come. They say we we no longer are obliged to come for someone who's dead,
 
 [01:26:42] Art Bell:  
 Father.

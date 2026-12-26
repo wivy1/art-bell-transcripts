@@ -647,7 +647,7 @@ We've had some success at what we do here, and we've had some failures at it. Th
 As a general rule, and I'm sure there's a lot of people across the country, Gordon, that keep track of your accuracy record. What percentage of the time on these calls that you publish, which must be the ones you feel surest of, what's your percentage of accuracy?
 
 [00:57:53] Gordon-Michael Scallion:  
-It varies. We we publish it each issue. We each year in January I publish my major forecast for the year, and then in February I we we do a synopsis of what we said from the year before, and so we say these are the ones that we were right, these are the ones we were wrong, and these are the ones that we can't tell.
+It varies. We publish it each issue. We each year in January I publish my major forecast for the year, and then in February I we we do a synopsis of what we said from the year before, and so we say these are the ones that we were right, these are the ones we were wrong, and these are the ones that we can't tell.
 
 [00:58:14] Art Bell:  
 All right. So-

@@ -3218,7 +3218,7 @@ The the church burning.
 Yes.
 
 [02:56:22] Caller 38 (Steve):  
-Well, I don't think we've proven who's doing it. Actually, we we blame the white person for the for all the child children that were killed in Atlanta. When they come to find out, it was a black male that was doing it. So I think we need to wait and see what the evidence shows. I don't think it's been proven yet.
+Well, I don't think we've proven who's doing it. Actually, we blame the white person for the for all the child children that were killed in Atlanta. When they come to find out, it was a black male that was doing it. So I think we need to wait and see what the evidence shows. I don't think it's been proven yet.
 
 [02:56:38] Art Bell:  
 Well, of those that have been arrested thus far, they're white.

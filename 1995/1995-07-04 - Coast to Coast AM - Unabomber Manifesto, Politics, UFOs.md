@@ -242,7 +242,7 @@ Oregon.
 Beaverton.
 
 [00:44:15] Caller 4 (Nomad):  
-They nicknamed me Nomad, but anyway, I guess we, we have lost our cultural virginity. Yeah, I could say that. I mean, I - as a matter of fact, this morning I was watching television. You know, I-
+They nicknamed me Nomad, but anyway, I guess we have lost our cultural virginity. Yeah, I could say that. I mean, I - as a matter of fact, this morning I was watching television. You know, I-
 
 [00:44:30] Art Bell:  
 Don't even - I don't even know where I came up with that phrase. It just seemed about right. I mean, the Japanese seem like they are in the process right now of losing their cultural virginity, and they really had it. Japanese were serious cultural virgins.

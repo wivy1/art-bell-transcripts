@@ -1410,7 +1410,7 @@ It says- And then there's a thing printed by- It says, "The ad hoc committee to 
 Well, we still look. We still have the First Amendment here in America. Well, what about that down in Australia, Stan? Can you print anything, or are there things banned in Australia?
 
 [01:36:00] Stan Deyo:  
-Well, I'm not aware of them. If they are, I think they they do their fair share of censoring, you know, pretty weird porno magazines and pedophile magazines. But other than that, I think it's fairly open slather down here.
+Well, I'm not aware of them. If they are, I think they do their fair share of censoring, you know, pretty weird porno magazines and pedophile magazines. But other than that, I think it's fairly open slather down here.
 
 [01:36:14] Art Bell:  
 What about scientific literature that's out on the edge?

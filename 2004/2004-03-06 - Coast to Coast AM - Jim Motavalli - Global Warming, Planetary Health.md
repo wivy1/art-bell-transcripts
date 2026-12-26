@@ -475,7 +475,7 @@ Oh, it's coming out like this week.
 Oh yeah, it says "Advanced Uncorrected Proof." I see. I've got a really early one here, huh?
 
 [00:47:11] Jim Motavalli:  
-Yeah, we we fixed all the mistakes since then.
+Yeah, we fixed all the mistakes since then.
 
 [00:47:14] Art Bell:  
 I see. All right. Well, since the book is not in hands out there yet, let's see if we can whet their appetites and talk about it a little bit. It's a timely publication, certainly, Jim, because boy, Woods Hole began it, and then Fortune, and now NASA and the Pentagon report, and we've been blitzed recently with all of this. Look out! Here comes rapid climate change, maybe stuff.

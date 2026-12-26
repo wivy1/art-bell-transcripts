@@ -1298,7 +1298,7 @@ Well, that's me.
 Tapes of me, tapes of me making calls when I was present to the two one one conference with my voice.
 
 [01:04:00] Art Bell:  
-Even worse. So they they had you.
+Even worse. So they had you.
 
 [01:04:04] John Draper:  
 Yeah, pretty much. What happened later was I was offered a deal.

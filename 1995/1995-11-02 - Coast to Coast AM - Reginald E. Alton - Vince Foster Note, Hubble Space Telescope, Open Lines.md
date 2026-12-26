@@ -1465,7 +1465,7 @@ Yes, sir.
 Ah, okay. You were talking earlier about this FBI tapping phones. I didn't catch whole deal. You kind of faded out on that. What was the deal on that now?
 
 [01:41:45] Art Bell:  
-Okay, well it's simple. They, they are seeking permission, congressionally, to be able to tap in, in major cities across the nation about 1% of the phone lines, or about one in one hundred phone conversations.
+Okay, well it's simple. They are seeking permission, congressionally, to be able to tap in, in major cities across the nation about 1% of the phone lines, or about one in one hundred phone conversations.
 
 [01:42:05] Caller 16 (Mark):  
 Are you sure this isn't the KGB? We're moving so close to such a socialist society. It's pathetic.
@@ -1861,7 +1861,7 @@ He's a great guy.
 Yeah, yeah.
 
 [01:56:40] Art Bell:  
-And we have a lot in common, and so you know, we, we get along very well, and we just have a lot of fun.
+And we have a lot in common, and so you know, we get along very well, and we just have a lot of fun.
 
 [01:56:46] Caller 20:  
 Well, I'm a night owl, so I really enjoy your show. This first time I called, but
@@ -2524,7 +2524,7 @@ And then we get back to this. What do they call it when Hillary is trying to swi
 Travelgate.
 
 [02:42:06] Caller 27:  
-And they, they called in the FBI to validate what you know they claim was wrong with that bunch of people.
+And they called in the FBI to validate what you know they claim was wrong with that bunch of people.
 
 [02:42:14] Art Bell:  
 Yes.

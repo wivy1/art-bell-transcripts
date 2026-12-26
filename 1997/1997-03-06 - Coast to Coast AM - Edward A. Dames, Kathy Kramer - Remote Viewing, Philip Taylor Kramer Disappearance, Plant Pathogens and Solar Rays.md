@@ -868,7 +868,7 @@ And that's why we're running into this problem.
 How hard are you working on it?
 
 [01:38:04] Edward A. Dames:  
-Well, not as much as we will be working much harder, very fast, because we've solved this survival this food problem. We've identified the food source, and we're very happy about that. So now, we after we we promulgate that information and give it to whoever wants it. You know, for free, by the way. There's no newsletter that you have to buy. We're posting on our website, and we we provide it to anyone that wants.
+Well, not as much as we will be working much harder, very fast, because we've solved this survival this food problem. We've identified the food source, and we're very happy about that. So now, we after we we promulgate that information and give it to whoever wants it. You know, for free, by the way. There's no newsletter that you have to buy. We're posting on our website, and we provide it to anyone that wants.
 
 [01:38:30] Art Bell:  
 I'm sorry. What is the name of that algae again?

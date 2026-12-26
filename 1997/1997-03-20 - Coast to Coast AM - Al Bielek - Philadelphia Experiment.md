@@ -490,7 +490,7 @@ Yeah, well, they were fully involved then. Everybody was still fully involved. I
 They thought that they had proven you can make an object invisible. You can make a ship invisible. Therefore, it's only a matter of scaling the equipment to make a large ship of the fleet invisible, such as a battleship, which is what Roosevelt gave Tesla next.
 
 [00:32:12] Art Bell:  
-Okay, so they they didn't surmise there was any time travel or any that baloney going on. They saw the ocean disappeared as well. So the object they surmised was still there in that time frame, simply invisible.
+Okay, so they didn't surmise there was any time travel or any that baloney going on. They saw the ocean disappeared as well. So the object they surmised was still there in that time frame, simply invisible.
 
 [00:32:26] Al Bielek:  
 Correct.

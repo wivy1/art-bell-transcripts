@@ -1216,7 +1216,7 @@ And I said, "Why don't you close the door?" And she said, "Why don't you do it?"
 That'd be enough for me.
 
 [01:19:53] Caller 17:  
-Well, we moved. We, we got the heck out of there, but that trailer definitely had some problems. But it was so weird the way that cat would just watch that. And and then-
+Well, we moved. We got the heck out of there, but that trailer definitely had some problems. But it was so weird the way that cat would just watch that. And and then-
 
 [01:20:02] Art Bell:  
 I know they know. Sir, I've got to go. Thank you. Thank you very much for the call. Have a good morning. This is Ghost to Ghost AM.
@@ -2061,7 +2061,7 @@ I stopped and looked down at a headstone. I remember the woman's name was Mary. 
 Yes.
 
 [02:20:45] Caller 31 (Rick):  
-Anyway, other members of the Oregon delegation saw me running. There's a wooded area, you know, nearby. It was probably about a half a mile away. I mean, I was just running. I don't know where I was running to, Art, you know, but I was leaving. I mean, I was- I was gone. They- they ran. They caught up to me. They stopped me.
+Anyway, other members of the Oregon delegation saw me running. There's a wooded area, you know, nearby. It was probably about a half a mile away. I mean, I was just running. I don't know where I was running to, Art, you know, but I was leaving. I mean, I was- I was gone. They ran. They caught up to me. They stopped me.
 
 No one had reported the vandalism. I believe to this very day that the woman wanted someone to see what had happened in there.
 
@@ -2117,7 +2117,7 @@ Yeah, and there's, you know, no expect- you know, I mean, they just shouldn't ha
 Yes.
 
 [02:24:44] Caller 32 (Greg):  
-And what- this house was located probably one of the oldest houses in Berkeley, and it was kind of a creepy old house to begin with. The landlord said he could never keep a tenant in there for more than a few months, and I didn't think much of it. I worked on it once before, and anyway, I spent all morning. We- we built a scaffold. We were very careful. I was taking all the precautions and just lowering bricks down to him in a bucket.
+And what- this house was located probably one of the oldest houses in Berkeley, and it was kind of a creepy old house to begin with. The landlord said he could never keep a tenant in there for more than a few months, and I didn't think much of it. I worked on it once before, and anyway, I spent all morning. We built a scaffold. We were very careful. I was taking all the precautions and just lowering bricks down to him in a bucket.
 
 [02:25:17] Art Bell:  
 Sure.

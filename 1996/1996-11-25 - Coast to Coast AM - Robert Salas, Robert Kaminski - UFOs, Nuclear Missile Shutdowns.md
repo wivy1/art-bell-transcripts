@@ -185,7 +185,7 @@ We're down there for a 24-hour tour.
 24 hours.
 
 [00:07:59] Robert Salas:  
-Right. So we we take turns with rest, you know, sleeping. But we'd have to be awake. One of us would have to be awake for a 24-hour period.
+Right. So we take turns with rest, you know, sleeping. But we'd have to be awake. One of us would have to be awake for a 24-hour period.
 
 [00:08:13] Art Bell:  
 But what the other could sleep, huh?

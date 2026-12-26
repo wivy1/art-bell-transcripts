@@ -132,7 +132,7 @@ Now, the old Soviet Empire was intentionally dismantled. It wasn't working. It w
 
 Remember, long live the new king. The new Russian Federation will include Russia. It may include Afghanistan. It will probably include India. It will include the new axis that Russia is putting together right now in the Middle East, which will include Iraq, Iran, Syria, Ethiopia, Sudan, radical Sudan now is under radical Islamic government, Libya, Yemen, the Marxist-Leninist Republic of South Africa. South Africa was handed by the world powers was handed over to the communists on April 27 of this year, and maybe we can come back and talk about that because that's probably the most critical loss to the West since the loss of China. China will be part of the new federation, Vietnam, South- North Korea, and so forth.
 
-We're talking about a federation of two and a half to three billion people, but communist, communist. Now we, we need to understand communism is dead, right? But it still controls a third of the world's population, about a third of the world's landmass, and approximately 61 countries that are still under communism.
+We're talking about a federation of two and a half to three billion people, but communist, communist. Now we need to understand communism is dead, right? But it still controls a third of the world's population, about a third of the world's landmass, and approximately 61 countries that are still under communism.
 
 [00:16:18] Art Bell:  
 Let me ask you about something that's not apparently so well controlled: this large Russian arsenal that you've been talking about. We're hearing a lot of information about the Russian mafia and about the possibility of a few loose nuclear weapons making it to Iran. Iran has been shopping about with large amounts of money trying to get hold of them. What's going on?
@@ -174,7 +174,7 @@ Indeed, indeed. And so people still insure it. By the way, I'll make a predictio
 I agree with you.
 
 [00:20:55] Don McAlvany:  
-But let me tell you something. Don't ever underestimate Bill Clinton. They've been telling him telling us he was down and out ever since the primaries in 1992, and this guy, this guy is, you know, he, he is a real rebounder.
+But let me tell you something. Don't ever underestimate Bill Clinton. They've been telling him telling us he was down and out ever since the primaries in 1992, and this guy, this guy is, you know, he is a real rebounder.
 
 But in answer to your question, it's accelerating dramatically under Bill Clinton. They are rapidly dismantling our defense industry. They are closing down our production lines all over the country. We are closing down our military bases. We are closing down bases all over the world, and so we are rapidly downsizing the U.S. military, and that's part of it. The downsizing of the military, the closing of our defense industry, but then even equally ominous, we are moving what's going to be left of the military under the command of the United Nations.
 
@@ -270,7 +270,7 @@ Yeah, let me tell you about these expos. These expos are really pretty cool. A g
 Survivalist sort of stuff.
 
 [00:34:49] Don McAlvany:  
-Yeah, I would say an awful lot of them are survivalist-type people. A guy named Ed McCabe will be speaking on AIDS and ozone therapy and alternate medicine. Nancy Lord is an attorney who's just won some really good cases against the FDA. Larry Pratt, who is in my opinion one of the great American heroes, he's the head of Gun Owners of America, who almost single-handedly stopped the crime control bill while the NRA laid down, rolled over, played dead, and didn't even have a any kind of grassroots lobbying. But Gun Owners of America, with 125,000 members, launched hundreds of thousands of phone calls, faxes, and so forth against the House and Senate. Stopped it in the House, and then they they came back and stole the fetus anyway. Larry Pratt, yeah, the pit bulldog of the pro-gun movement, will be a speaker.
+Yeah, I would say an awful lot of them are survivalist-type people. A guy named Ed McCabe will be speaking on AIDS and ozone therapy and alternate medicine. Nancy Lord is an attorney who's just won some really good cases against the FDA. Larry Pratt, who is in my opinion one of the great American heroes, he's the head of Gun Owners of America, who almost single-handedly stopped the crime control bill while the NRA laid down, rolled over, played dead, and didn't even have a any kind of grassroots lobbying. But Gun Owners of America, with 125,000 members, launched hundreds of thousands of phone calls, faxes, and so forth against the House and Senate. Stopped it in the House, and then they came back and stole the fetus anyway. Larry Pratt, yeah, the pit bulldog of the pro-gun movement, will be a speaker.
 
 Jack McLamb, a highly decorated police officer from Arizona, will be one of the speakers. Jack has a newsletter called Aid & Abet, and Jack is trying to wake up police officers all over the country as to how they are being pulled in under the new world order and under under Clinton's national police force and are to be used by the federal government. So he'll be speaking.
 

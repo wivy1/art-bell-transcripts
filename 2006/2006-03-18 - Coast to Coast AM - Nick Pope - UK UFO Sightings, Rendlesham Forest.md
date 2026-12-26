@@ -322,7 +322,7 @@ Okay.
 If America, in a few, a little handful of countries, can and are allowed to have nuclear weapons, why the bleep can't anybody else? And I'm not supporting what any other country does or regime, but you know, it isn't it pretty pretty obvious that these people have a right to look at us with a very skeptical eye?
 
 [00:23:23] Art Bell:  
-Well, yeah. I mean, your argument has merit, but look, think of it this way: nuclear weapons are endgame things. They're you know for mankind. Yeah, they're endgame things. So you know, we we got them. The Russians got them now. What the Pakistani? We think they have the Israelis. They have those ones that they don't have in the desert.
+Well, yeah. I mean, your argument has merit, but look, think of it this way: nuclear weapons are endgame things. They're you know for mankind. Yeah, they're endgame things. So you know, we got them. The Russians got them now. What the Pakistani? We think they have the Israelis. They have those ones that they don't have in the desert.
 
 [00:23:48] Caller 4:  
 Right.

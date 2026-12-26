@@ -2509,7 +2509,7 @@ So it was it was pretty it was definitely interesting. I had another quick story
 Yeah, I'm sure it did.
 
 [02:37:59] Caller 28 (Jeremy):  
-Freaked everybody else out. He put it away for like a month, and then all of a sudden, about a month later, he pulled it out and started listening to it again. And he was really completely compelled to keep listening to it. He he was always listening to it. Finally, his wife got it and recorded over it because she said he was just getting a
+Freaked everybody else out. He put it away for like a month, and then all of a sudden, about a month later, he pulled it out and started listening to it again. And he was really completely compelled to keep listening to it. He was always listening to it. Finally, his wife got it and recorded over it because she said he was just getting a
 
 [02:38:17] Art Bell:  
 Obsessive,

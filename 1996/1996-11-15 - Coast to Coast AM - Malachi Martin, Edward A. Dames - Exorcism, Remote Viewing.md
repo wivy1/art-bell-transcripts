@@ -2214,7 +2214,7 @@ Well, it is because the formation of the Vatican Library was started very early 
 Ah.
 
 [02:29:56] Malachi Martin:  
-And they went into a certain section. And by the way, there is a section. It's going to make you laugh out, but it's true. There's a section there which is for pornography, and you know that we we theologians were over there. We used to refer to as hell. It is there. Why? Why
+And they went into a certain section. And by the way, there is a section. It's going to make you laugh out, but it's true. There's a section there which is for pornography, and you know that we theologians were over there. We used to refer to as hell. It is there. Why? Why
 
 [02:30:17] Malachi Martin:  
 What?

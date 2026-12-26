@@ -226,7 +226,7 @@ Okay.
 That's your radio station in Portland, KEX. Katharina, I like to be able to allow my guests to unfold their story, their own way. So, how in the world did all this begin for you? I mean, there you were leading a normal life.
 
 [00:22:02] Katharina Wilson:  
-Well, we, we think I was living a normal life. Actually, I had quite a bit of memory since the time I was six years old, and I managed to kind of put things on the back shelf as they would occur. At first, when I was six, I used to think, well, these unusual things that were being done to me had to be happening because God was making them happen. You know, as a six-year-old, that's pretty much where I put it.
+Well, we think I was living a normal life. Actually, I had quite a bit of memory since the time I was six years old, and I managed to kind of put things on the back shelf as they would occur. At first, when I was six, I used to think, well, these unusual things that were being done to me had to be happening because God was making them happen. You know, as a six-year-old, that's pretty much where I put it.
 
 [00:22:30] Art Bell:  
 Were you a religious youngster?

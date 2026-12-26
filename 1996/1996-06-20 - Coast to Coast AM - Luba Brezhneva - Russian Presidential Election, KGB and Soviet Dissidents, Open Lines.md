@@ -555,7 +555,7 @@ Yes, it's enough to be killed sometimes.
 That's really frightening.
 
 [00:57:28] Luba Brezhneva:  
-Yeah, because now it's a you know a lot of young people. I mean, even children, children, they are living outside in the streets, for example, in Saint Petersburg. About thirty thousand of children, from five years old to 15 years old, they they live in the street. They left their families because the families aren't able to support them anymore. So and very high criminality, criminality,
+Yeah, because now it's a you know a lot of young people. I mean, even children, children, they are living outside in the streets, for example, in Saint Petersburg. About thirty thousand of children, from five years old to 15 years old, they live in the street. They left their families because the families aren't able to support them anymore. So and very high criminality, criminality,
 
 [00:58:00] Art Bell:  
 Yes, yes, yes,

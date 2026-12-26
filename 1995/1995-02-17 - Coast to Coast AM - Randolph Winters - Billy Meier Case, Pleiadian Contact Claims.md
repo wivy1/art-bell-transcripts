@@ -797,7 +797,7 @@ I have two quick questions. I'm wondering, I usually hear that there are seven s
 Oh yeah, okay, good. The Nordics, do Nordics equal Pleiadians?
 
 [01:03:10] Randolph Winters:  
-We, we haven't figured that out. We've been suspicious of that for a long time. If they're Pleiadians, they haven't admitted it because the Nordics, the so-called Nordics, these tall blondes that have been associated with the Grays on several occasions, have been mentioned by any number of people who have had abduction cases. But we don't know. We don't have any evidence yet to say that they're Pleiadians. But they seem to look and act the same, so it might be of the same family chain someplace.
+We haven't figured that out. We've been suspicious of that for a long time. If they're Pleiadians, they haven't admitted it because the Nordics, the so-called Nordics, these tall blondes that have been associated with the Grays on several occasions, have been mentioned by any number of people who have had abduction cases. But we don't know. We don't have any evidence yet to say that they're Pleiadians. But they seem to look and act the same, so it might be of the same family chain someplace.
 
 [01:03:35] Art Bell:  
 All right, good. With regard to souls, this is something I've always wondered about too. Is there- are there a fixed number of souls? It's always been a great mystery to people with the population increase on Earth. If there are a fixed number of souls, where do the new ones come from? That's what the question is.

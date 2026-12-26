@@ -687,7 +687,7 @@ We don't get many of these, and I got in the business because I just I get goose
 So why is the mass media, which has reported in the past on quakes of far less magnitude. Ignoring why is the mass media suddenly ignoring these major events? What's going on here, Charles?
 
 [01:23:25] Charles Watson:  
-I'm not sure. I really don't know. But it's kind of silly that when you get a quake of this magnitude, they they don't report it. They did report the Kuril Island quake. I saw that one on CNN.
+I'm not sure. I really don't know. But it's kind of silly that when you get a quake of this magnitude, they don't report it. They did report the Kuril Island quake. I saw that one on CNN.
 
 [01:23:37] Art Bell:  
 Indeed, they did.
@@ -919,7 +919,7 @@ Try to give a little bit of seismic history behind it. You know, if it's of sign
 All right, there's where I want to stop you and ask you what in the world is going on at Mammoth Lakes now? I get pages and pages of earthquakes. This this what do they call swarming earthquakes at Mammoth Lakes? And then all of a sudden USGS issued some sort of alert about volcanic activity. What can you tell us about what's going on there?
 
 [01:37:47] Charles Watson:  
-Mammoth Lakes is just down the road for me. I'm very familiar with what goes on down there. I know the people personally at the USGS that are studying it. They've got laser telemetry. They've got monitors up the yin-yang down there. They they know this thing better than any other thing, any other volcano on the planet. It seems like this is a really well monitored place. They've got tons of equipment. Anyway, all that aside, is that earthquake bursts or surges or swarms that occur, like the one we just had a couple weeks ago, are not uncommon for Mammoth Lakes. It is a relatively active place for microseismicity. And what happens is that because it's a volcano, all right, and it hasn't erupted for 700,000 years.
+Mammoth Lakes is just down the road for me. I'm very familiar with what goes on down there. I know the people personally at the USGS that are studying it. They've got laser telemetry. They've got monitors up the yin-yang down there. They know this thing better than any other thing, any other volcano on the planet. It seems like this is a really well monitored place. They've got tons of equipment. Anyway, all that aside, is that earthquake bursts or surges or swarms that occur, like the one we just had a couple weeks ago, are not uncommon for Mammoth Lakes. It is a relatively active place for microseismicity. And what happens is that because it's a volcano, all right, and it hasn't erupted for 700,000 years.
 
 [01:38:40] Art Bell:  
 700,000 years?

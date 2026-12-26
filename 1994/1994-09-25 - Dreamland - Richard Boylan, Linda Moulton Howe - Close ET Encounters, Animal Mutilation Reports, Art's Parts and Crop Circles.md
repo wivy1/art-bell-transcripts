@@ -759,7 +759,7 @@ If by deception we're saying that the ETs at time find it useful or necessary, f
 Or, or, or, or, Doctor, deception in order to cloak their- the reality of their presence.
 
 [01:15:56] Richard Boylan:  
-Yes. Well, they, they certainly can do invisibility technology at both the- at the individual and at the- at the craft level.
+Yes. Well, they certainly can do invisibility technology at both the- at the individual and at the- at the craft level.
 
 In fact, that's part of what bedevils our military is that they have no defense against the extraterrestrials. The extraterrestrials can cross into any base. They can walk through walls into a room. Security means nothing to them. They can take on the appearance of a highly placed Air Force colonel and walk in, and everybody salutes them. And-
 
@@ -773,7 +773,7 @@ They do indeed exactly that. That is quite clear that the National Security Agen
 Well, when they closed Project Blue Book, I believe the statement was, these, whatever they are, pose no threat to national security.
 
 [01:17:18] Richard Boylan:  
-Well, they, they pose no threat to the well-being of the United States in the sense that these are not hostile invaders. When, when we talk about national security, I was using it in the sense of the military and intelligence establishment, which is used to being in charge of- of, in the running of the affairs of the United States and of the world, being bested by a higher culture and technology that can run circles around them.
+Well, they pose no threat to the well-being of the United States in the sense that these are not hostile invaders. When, when we talk about national security, I was using it in the sense of the military and intelligence establishment, which is used to being in charge of- of, in the running of the affairs of the United States and of the world, being bested by a higher culture and technology that can run circles around them.
 
 [01:17:49] Art Bell:  
 Well, then, do you think their statement then meant no threat to the security of the social structure of the United States or the people of the United States?

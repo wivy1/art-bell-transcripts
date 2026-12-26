@@ -660,7 +660,7 @@ Well, I have a respect for our president as well, so I don't do things like that
 Maybe not all your students will.
 
 [01:24:03] Courtney Brown:  
-Well, actually, to be quite honest, we we do teach them how to enter the minds of people and training. That's part of the training process. It's called a deep mind probe. And I just had a student the other day.
+Well, actually, to be quite honest, we do teach them how to enter the minds of people and training. That's part of the training process. It's called a deep mind probe. And I just had a student the other day.
 
 [01:24:15] Art Bell:  
 No Fourth Amendment problems here, eh?
@@ -1260,7 +1260,7 @@ exciting time to live.
 Listen, it must be 12 fingers down from their point of view on ID4.
 
 [02:17:18] Courtney Brown:  
-Oh yeah, but you know, Independence Day was a really fun movie, I enjoyed watching it. You know why it was so great? It's not really realistic. We're not being invaded. But uh, it's very useful from a very important sense. There is an underlying sense, tremendous sense, with regard to the human populace, with regard to the ETs. Most everybody realizes there's something out there. And the government -- and I'll explain why, I explain it in detail in the book, Cosmic Voyage -- but the government has had a very difficult time getting to the point where it can explain things to people. The reality is however, what good does Independence Day, the movie, do? It gets all of that fear out onto the surface. It's like your therapist telling you to go over and punch that couch. What happens with Independence Day? The worst of our fears comes out, and we can just let it vent. The idea of an invasion from outside. And, what also happens is, something very useful. What's the human response? Well, Will Smith, remember what he does, he, he fights with, in a, in a fighter, a jet fighter
+Oh yeah, but you know, Independence Day was a really fun movie, I enjoyed watching it. You know why it was so great? It's not really realistic. We're not being invaded. But uh, it's very useful from a very important sense. There is an underlying sense, tremendous sense, with regard to the human populace, with regard to the ETs. Most everybody realizes there's something out there. And the government -- and I'll explain why, I explain it in detail in the book, Cosmic Voyage -- but the government has had a very difficult time getting to the point where it can explain things to people. The reality is however, what good does Independence Day, the movie, do? It gets all of that fear out onto the surface. It's like your therapist telling you to go over and punch that couch. What happens with Independence Day? The worst of our fears comes out, and we can just let it vent. The idea of an invasion from outside. And, what also happens is, something very useful. What's the human response? Well, Will Smith, remember what he does, he fights with, in a, in a fighter, a jet fighter
 
 [02:18:32] Art Bell:  
 Well I don't wanna get away from --

@@ -1078,7 +1078,7 @@ But the safety thing that everybody's looking at, having gone to a Saudi school 
 Yeah, and we're doing that now.
 
 [01:20:13] Caller 17:  
-They think that's correct. And my mother and father work in Saudi Arabia, and they've been there for 25 years. My mom drives on the compound. That's it. Where the Saudi women started seeing American women driving was during Desert Storm. Pardon me, Desert Storm. We we have integrated several societies, tried to go into their societies and make them what we are. It's not going to work with the Saudis. And the sooner that our government figures out that you know human rights mean different things if you're from different cultures, and whether what we believe is correct or not, we're not going to change their concept of things. That's how I feel about the Saudi thing. But
+They think that's correct. And my mother and father work in Saudi Arabia, and they've been there for 25 years. My mom drives on the compound. That's it. Where the Saudi women started seeing American women driving was during Desert Storm. Pardon me, Desert Storm. We have integrated several societies, tried to go into their societies and make them what we are. It's not going to work with the Saudis. And the sooner that our government figures out that you know human rights mean different things if you're from different cultures, and whether what we believe is correct or not, we're not going to change their concept of things. That's how I feel about the Saudi thing. But
 
 [01:20:59] Art Bell:  
 Well, all right, but we have a national security interest in seeing to it that the oil that people like you go help them pump out of their ground continues to get to us. So we're our presence is going to be continually required in that area of the world.

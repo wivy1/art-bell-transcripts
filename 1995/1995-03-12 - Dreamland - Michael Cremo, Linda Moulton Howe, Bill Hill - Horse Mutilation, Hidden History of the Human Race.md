@@ -895,7 +895,7 @@ On the surface of the Earth at all. Maybe there would have been some marine crea
 Michael, what about-
 
 [01:12:35] Michael Cremo:  
-Those prints are there. And we did a computer analysis of them. We, we found that the shape of that print did not deviate in the slightest from a modern human shoeprint.
+Those prints are there. And we did a computer analysis of them. We found that the shape of that print did not deviate in the slightest from a modern human shoeprint.
 
 [01:12:46] Art Bell:  
 Michael, what about the possibility that that print was somehow, somehow put in that older rock in more recent times? How do you discount that possibility?
@@ -1276,7 +1276,7 @@ Oh, that's you know, we were talking about that human skeleton found in the coal
 And as far as these similarities with other creatures, that might just be a good design process where you start with a template and then you simply modify it to get different creatures rather than building each one up from scratch. I think that's a very common thing in engineering and software, computer software. You don't try to invent the wheel every time, but you start with some template or model and vary it slightly. So you might expect to find, if you do have, say, as the ancient Sanskrit writings say, 400,000 types of human beings.
 
 [01:35:33] Art Bell:  
-So we, we would simply then, in essence, be the Rembrandt work of some greater intelligence, some extraterrestrial intelligence. We would have been the final grand work to date of that intelligence. Correct?
+So we would simply then, in essence, be the Rembrandt work of some greater intelligence, some extraterrestrial intelligence. We would have been the final grand work to date of that intelligence. Correct?
 
 [01:35:49] Michael Cremo:  
 That, that may be giving too much credit. I'd say the higher-

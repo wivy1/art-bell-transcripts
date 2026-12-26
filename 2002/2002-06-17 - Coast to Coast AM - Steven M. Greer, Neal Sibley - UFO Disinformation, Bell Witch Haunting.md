@@ -187,7 +187,7 @@ Imagine the danger to the national security.
 But imagine our biggest national security people sitting around a table, maybe with some scientific advisors or whatever, and as you pointed out yourself, these would be beings who cross, you know, more light years than we could even imagine, very quickly who could probably dispose of entire worlds, and you're sitting there making a decision to shoot one of these craft down. Now, you know, well, that'd be some conversation.
 
 [00:37:43] Steven M. Greer:  
-It is, but I think they know that they're essentially not hostile, and that this is the other point they they would like to see situations evolve where they could justify a conflict. And I think this is what is so dangerous. I mean, you have to know that there are enormous vested interests, not only in terms of finances and funding, but in terms of worldview paradigm, a sort of a way of controlling the way things are through centralized, fear-oriented military control, as opposed to other more positive things. This is not in any way to slam the legitimate defense needs of the United States or other countries. Oh
+It is, but I think they know that they're essentially not hostile, and that this is the other point they would like to see situations evolve where they could justify a conflict. And I think this is what is so dangerous. I mean, you have to know that there are enormous vested interests, not only in terms of finances and funding, but in terms of worldview paradigm, a sort of a way of controlling the way things are through centralized, fear-oriented military control, as opposed to other more positive things. This is not in any way to slam the legitimate defense needs of the United States or other countries. Oh
 
 [00:38:22] Art Bell:  
 No, fear is fear is great motivator. Look at what 9/11 has accomplished. And my God, it's slammed the economy. It's I can't even begin to detail all it's actually done, other than bring down the buildings and hit the Pentagon. It's stunned the entire nation.
@@ -1742,7 +1742,7 @@ You already told me. Okay, but I want to say something though. Be sure and give 
 Yeah. Oh, yeah, both. If you don't, I'll like I said, I'm coming through the phone at you. So, so go ahead.
 
 [02:10:06] Neal Sibley:  
-Okay. So we we were at the point to where this ratchet extension had gone through the car, the tire. Like
+Okay. So we were at the point to where this ratchet extension had gone through the car, the tire. Like
 
 [02:10:14] Art Bell:  
 It was fired out of a cannon.

@@ -470,7 +470,7 @@ And to a certain extent, until recently, in the scientific community, it receive
 Well, except that, of course, we have no way of knowing what's going on in secret underground labs and all this.
 
 [00:36:18] Elton Elliott:  
-That's true. That's true. We we can say certain things. We do know that there were. I mean, I know, for instance, the scientists at Boeing were considering stuff like this back in the early 1980s, which they called cellular automata. I know that I know that that the Japanese right now are spending $200 million a year on nanometer scale types of scientific efforts, and in the case of Germany in Europe, I've heard that it's around $100 million a year. Outside of Tokyo in Japan, there's a 40-foot, 40-story tall building that that is devoted to nothing but nanotech research. So I know foreign governments are doing it and doing it almost in a crash program. And as for the United States, it looks like in this case, I think we're behind the curve.
+That's true. That's true. We can say certain things. We do know that there were. I mean, I know, for instance, the scientists at Boeing were considering stuff like this back in the early 1980s, which they called cellular automata. I know that I know that that the Japanese right now are spending $200 million a year on nanometer scale types of scientific efforts, and in the case of Germany in Europe, I've heard that it's around $100 million a year. Outside of Tokyo in Japan, there's a 40-foot, 40-story tall building that that is devoted to nothing but nanotech research. So I know foreign governments are doing it and doing it almost in a crash program. And as for the United States, it looks like in this case, I think we're behind the curve.
 
 [00:37:20] Art Bell:  
 The nano curve,
@@ -1156,7 +1156,7 @@ I mean, it. Any anything that that can that can alter what you look like, how sm
 Color of your eyes,
 
 [01:23:58] Elton Elliott:  
-The color of your eyes. We we haven't even talked about about one of the most profound impacts of nanotechnology, and
+The color of your eyes. We haven't even talked about about one of the most profound impacts of nanotechnology, and
 
 [01:24:05] Art Bell:  
 That would be

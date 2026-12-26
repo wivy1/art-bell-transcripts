@@ -1408,7 +1408,7 @@ Good evening, Michael.
 I just have one question. I travel back and forth from Europe a couple of times every year. And is there any scenes from the European side? Do you have any reports of any concentrated sightings over in Europe?
 
 [01:33:45] Art Bell:  
-All right, it's a good question. We, we get all the reports here. What about elsewhere, not just Europe, but the Orient, anywhere else?
+All right, it's a good question. We get all the reports here. What about elsewhere, not just Europe, but the Orient, anywhere else?
 
 [01:33:51] Peter Davenport:  
 We have gotten a few international sightings, several from South America. Regrettably, I've not been able to handle them as well as I would have liked because of my broken Spanish. We've taken some calls from South Africa. I was on Johannesburg radio following a major flap down there. That is one of the very frustrating things about this job, is that these events are taking place, but we don't yet have an infrastructure that collects all of them and disseminates them to those people who are interested.

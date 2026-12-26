@@ -3180,7 +3180,7 @@ Really?
 Maybe it was over a week ago.
 
 [02:17:52] Art Bell:  
-Well, we, we had a call, very troubling call, from a man who talked about well levels and water tables -
+Well, we had a call, very troubling call, from a man who talked about well levels and water tables -
 
 [02:17:59] Caller 25:  
 Maybe that's what it was.
@@ -4207,7 +4207,7 @@ Oh, he hasn't been on this morning, has he?
 Oh, no, I don't think so. And Charlie, and, and Leonard, and, you know, it's just fun to hear them, even though I don't always agree with what they say. I think Leonard has things pretty right because I think he reads his Bible a lot, and isn't too screwed up by-
 
 [03:04:37] Art Bell:  
-Well, he, he occasionally may go off the extremist edge a little bit.
+Well, he occasionally may go off the extremist edge a little bit.
 
 [03:04:41] Caller 38:  
 Well, I'm not sure. I haven't listened to him enough to know exactly what he believes. If you really study the Bible, you have things straight. And I feel kind of sorry for people who are so caught up with all this UFO stuff because, I don't know. It seems like there's an intentional effort to be deceiving. Something is, is deceiving. Well, that's part. I don't know. I don't have it all straight.

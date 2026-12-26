@@ -756,7 +756,7 @@ Well, I will say this: in an area where you have extinct volcanoes, you would ce
 Precisely.
 
 [01:14:06] Richard Sauder:  
-Because in New Mexico, for example, we- we have those types of tubes, and also other areas here in the West where you have the empty tubes after- after the magma stops flowing, the tubes empty out, and so you do have these passageways. That there is no question about whatever, and they are associated with extinct volcanoes.
+Because in New Mexico, for example, we have those types of tubes, and also other areas here in the West where you have the empty tubes after- after the magma stops flowing, the tubes empty out, and so you do have these passageways. That there is no question about whatever, and they are associated with extinct volcanoes.
 
 [01:14:26] Art Bell:  
 All right.

@@ -912,7 +912,7 @@ You can create that into DNA. You know, if that's negative sound techniques, we 
 That's otherwise called mind control.
 
 [00:53:57] Fred Bell:  
-Right. It's more than mind. It's control of everything, and you can do that through music. We do a positive aspect of that and create healing powers out of it. You know, also we are into a black box technology now, which once again the music. You know, we we started developing sounds from recordings of extraterrestrial Pleiadian ships, where we got sound impressions. We took them and spectrum analyzers broke down the sound frequencies, and came up with different timber characters. And timbers are you know how if you play a piano and then you play a violin, they're both the middle note C, but they both sound different. That's a timber characteristic. And if you look at the sitar, which is an Indian instrument, it's a consciousness-raising instrument.
+Right. It's more than mind. It's control of everything, and you can do that through music. We do a positive aspect of that and create healing powers out of it. You know, also we are into a black box technology now, which once again the music. You know, we started developing sounds from recordings of extraterrestrial Pleiadian ships, where we got sound impressions. We took them and spectrum analyzers broke down the sound frequencies, and came up with different timber characters. And timbers are you know how if you play a piano and then you play a violin, they're both the middle note C, but they both sound different. That's a timber characteristic. And if you look at the sitar, which is an Indian instrument, it's a consciousness-raising instrument.
 
 [00:54:40] Art Bell:  
 Right.

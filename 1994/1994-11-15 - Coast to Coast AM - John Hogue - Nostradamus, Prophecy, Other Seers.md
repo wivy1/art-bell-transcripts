@@ -802,7 +802,7 @@ Greetings, John Hogue. A question: Are there any prophecies concerning people be
 [01:21:11] John Hogue:  
 Well, one concerning Osho again, actually just recently before he died, said that many of the great masters and adepts and bodhisattvas-that's you know people devotees that are dedicated their many lives to helping humanity grow and kind of hurdle over this most difficult passage that we'll probably ever see-are are among us today, and perhaps that again is another reason why some people authentically are experiencing something angelic and attributing that label to it.
 
-But there's a lot of energy and a lot of forces, and a lot of souls in the world right now trying to help this world move through this. And I would add that we we have you know 5.5 billion souls actually in Earth bodies right now.
+But there's a lot of energy and a lot of forces, and a lot of souls in the world right now trying to help this world move through this. And I would add that we have you know 5.5 billion souls actually in Earth bodies right now.
 
 [01:22:05] Art Bell:  
 Yes.

@@ -1099,7 +1099,7 @@ And I've been telling people, fight them.
 Oh boy, how do you get to do that? These people seem like they guard that with a militancy.
 
 [01:08:34] James Collier:  
-That's scary. You're talking billion-dollar business vote rigging in America. It isn't just here. It isn't there. And it isn't dead people. It's billion-dollar organized business. They have a newsletter that every election supervisor gets. Election administration report. You can get it in the Library of Congress. They they meet. Election supervisors meet in little Appalachia-type meetings in big resorts in America every year.
+That's scary. You're talking billion-dollar business vote rigging in America. It isn't just here. It isn't there. And it isn't dead people. It's billion-dollar organized business. They have a newsletter that every election supervisor gets. Election administration report. You can get it in the Library of Congress. They meet. Election supervisors meet in little Appalachia-type meetings in big resorts in America every year.
 
 [01:09:00] Caller 4:  
 Oh boy,

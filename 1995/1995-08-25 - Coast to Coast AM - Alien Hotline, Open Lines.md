@@ -730,7 +730,7 @@ Yes,
 That could mean a lot of things, including some of us.
 
 [00:48:42] Caller 9:  
-No, no, no. We, we don't take people. We just things. The way we do it, we just- we, we go to the store. See, we look human enough that we wouldn't stand out in a crowd.
+No, no, no. We, we don't take people. We just things. The way we do it, we just- we go to the store. See, we look human enough that we wouldn't stand out in a crowd.
 
 [00:48:51] Art Bell:  
 If now, let me delve into this. This is very interesting because there are a lot of people say there are aliens here that look very much like humans with very subtle differences. How can I tell when I see one of you?
@@ -968,7 +968,7 @@ Well, see, we, we- there's another liquid from our planet that allows ourselves 
 Little tiny aliens.
 
 [00:55:43] Caller 11:  
-Yeah, we, we compact ourselves into little caplets, kind of.
+Yeah, we compact ourselves into little caplets, kind of.
 
 [00:55:48] Art Bell:  
 Caplets. That's fascinating. And how far down into the earth do you have to go?

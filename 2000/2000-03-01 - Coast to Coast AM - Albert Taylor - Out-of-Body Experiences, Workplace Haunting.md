@@ -446,7 +446,7 @@ I feel that spirits, after they leave bodies,
 Yes,
 
 [00:35:47] Caller 2 (Towasi):  
-Continue to have a will. Like they, they consciously choose what they want to do.
+Continue to have a will. Like they consciously choose what they want to do.
 
 [00:35:54] Art Bell:  
 Well, then that's saying a lot because you're saying that consciousness continues after death. Full consciousness.

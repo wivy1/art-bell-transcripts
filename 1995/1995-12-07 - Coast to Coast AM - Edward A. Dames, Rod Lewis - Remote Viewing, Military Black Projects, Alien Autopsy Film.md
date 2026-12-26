@@ -1117,7 +1117,7 @@ Received from two workers at Los Alamos National Laboratories, that's working on
 Figures. Figures. Every every science fiction movie that one can ever see of this sort always is in that realm. In other words, they've always got the dark colonel who is trying to take some sort of new science and apply it to a weapons system. And I guess it's the nature of the military to do that kind of thing. So whether it's a movie or real life, it does happen.
 
 [01:50:09] Dr. Rod Lewis:  
-Well, that's what our organization is all about. We we work very closely with the Stephen Aftergood's Federation of American Scientists, and we're very concerned about these new discoveries. We believe we're on the brink of some major discoveries in the area, what they generally refer to as the new physics, which will give us a very good understanding of how parapsychological phenomena work.
+Well, that's what our organization is all about. We work very closely with the Stephen Aftergood's Federation of American Scientists, and we're very concerned about these new discoveries. We believe we're on the brink of some major discoveries in the area, what they generally refer to as the new physics, which will give us a very good understanding of how parapsychological phenomena work.
 
 [01:50:33] Art Bell:  
 Does the-

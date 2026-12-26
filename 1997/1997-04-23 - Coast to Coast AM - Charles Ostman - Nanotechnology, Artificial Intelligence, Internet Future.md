@@ -655,7 +655,7 @@ But they've got a very big chunk of their budget in nanotech. I don't even know 
 What are they trying to do?
 
 [01:06:10] Charles Ostman:  
-Well, I have no doubt molecular computing is big on their list, but specialized materials in general. And I want to jump ahead just a little bit because we we talked just earlier about the idea that if we suddenly get off this planetary surface, we're going to be in somebody else's backyard. Maybe I don't like that so much, and that's why they're dropping the visitus now. Well, the nanotech realm is what facilitates that. Why? Because there's a whole plethora of physicists and theoreticians out there who've come up with some very nice, very doable, in my belief, models, mathematical models of how to contrive a gravity well, or how to do a time space manipulation. Wait,
+Well, I have no doubt molecular computing is big on their list, but specialized materials in general. And I want to jump ahead just a little bit because we talked just earlier about the idea that if we suddenly get off this planetary surface, we're going to be in somebody else's backyard. Maybe I don't like that so much, and that's why they're dropping the visitus now. Well, the nanotech realm is what facilitates that. Why? Because there's a whole plethora of physicists and theoreticians out there who've come up with some very nice, very doable, in my belief, models, mathematical models of how to contrive a gravity well, or how to do a time space manipulation. Wait,
 
 [01:06:49] Art Bell:  
 Wait, wait! How to contrive a gravity well?

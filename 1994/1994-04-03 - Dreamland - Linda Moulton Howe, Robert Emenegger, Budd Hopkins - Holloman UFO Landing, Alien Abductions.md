@@ -1527,7 +1527,7 @@ Yeah, exactly. Exactly.
 Tell me about the man in the orange jumpsuit. How did he move? And did he look normal and so forth?
 
 [01:48:56] Caller 15:  
-He he was walking apparently like a normal human being. Uh huh. And I'm telling you, I've never seen anything like this. I have no explanation for what happened.
+He was walking apparently like a normal human being. Uh huh. And I'm telling you, I've never seen anything like this. I have no explanation for what happened.
 
 [01:49:08] Budd Hopkins:  
 Well, I would like to hear from you about that, sir. If you could write to me at the address that I'm sure Art will give again, I would like to follow up on this because we have cases like this which involve quite a few cars.

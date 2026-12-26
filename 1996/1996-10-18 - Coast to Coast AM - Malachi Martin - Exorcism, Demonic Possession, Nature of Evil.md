@@ -649,7 +649,7 @@ No, except unless in exceptional cases, you have children born and quickly devel
 How? Let's see. What's the right word? What word am I looking for? In a generational case of possession, is the does the parent actively actively teach this child in the dark ways?
 
 [01:21:18] Malachi Martin:  
-Oh, yes. Yes. They they assign the child to their demon. They're satisfied with that. The demon becomes what they call a familiar of theirs, and they give it a name. They call it Philip. They call it George. They call it John. They call it James. They call it Mary, whatever. And they assign the child to it. They teach the child to do obeisance to it, and they make the child participate in ceremonies, satanist ceremonies.
+Oh, yes. Yes. They assign the child to their demon. They're satisfied with that. The demon becomes what they call a familiar of theirs, and they give it a name. They call it Philip. They call it George. They call it John. They call it James. They call it Mary, whatever. And they assign the child to it. They teach the child to do obeisance to it, and they make the child participate in ceremonies, satanist ceremonies.
 
 [01:21:46] Art Bell:  
 Wow, there's a lot of that going on in America today?

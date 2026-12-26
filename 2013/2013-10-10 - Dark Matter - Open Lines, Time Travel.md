@@ -1963,7 +1963,7 @@ I am technically within that. What you need to understand, Art, is that time is 
 Well, you're telling us to look out for 29, 2029. Why?
 
 [02:20:58] Caller 39:  
-Look to the skies, Art. Look to the skies. There, there are certain astrological, there's an astrological momentum taking place right now, and it is of epic proportions. The Mayans were close to their predictions, but given their technology at the time, they, they were close, but they got it. They were off by a bit, and there's something going on here. Art, it is, it is, it is not. It's good and bad at the same time, Art. It is good and bad at the same time.
+Look to the skies, Art. Look to the skies. There, there are certain astrological, there's an astrological momentum taking place right now, and it is of epic proportions. The Mayans were close to their predictions, but given their technology at the time, they were close, but they got it. They were off by a bit, and there's something going on here. Art, it is, it is, it is not. It's good and bad at the same time, Art. It is good and bad at the same time.
 
 [02:21:31] Art Bell:  
 Can you be more specific? What's going to happen in 29?

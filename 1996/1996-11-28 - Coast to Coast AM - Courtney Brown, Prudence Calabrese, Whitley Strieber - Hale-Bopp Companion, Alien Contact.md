@@ -2160,7 +2160,7 @@ Well, they they they have a they have an enormous policy problem, and I think th
 Well, think of it this way, Whitley. To you, perhaps to me and others, these, whatever these are, whatever this craft is, does not represent an immediate threat to our power, because we don't have power. It is the government. It is the government that has power, and they will panic and imagine that their power will be lessened or controlled by whatever this is.
 
 [03:13:09] Whitley Strieber:  
-Well, they they got to forget that because I mean, you know, your power, we don't have any of us any power in comparison to this thing.
+Well, they got to forget that because I mean, you know, your power, we don't have any of us any power in comparison to this thing.
 
 [03:13:18] Art Bell:  
 That's right.

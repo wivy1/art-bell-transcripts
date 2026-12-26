@@ -662,7 +662,7 @@ It does it does to me um
 Is the idea that peter russell and others have of and uh of Gaia or Gaia.
 
 [01:00:09] Edward A. Dames:  
-Yes, it's real. The Earth has a consciousness. One that we think that humans are very anthropocentric. We we really think we're the center of the universe, not the world. But all we are these little particles and corpuscles. We're composites of something much bigger. And really, the Earth is the Earth Mother. It gave birth to us, but our egos won't accept that. However, in remote viewing, we have ways of very interesting discoveries. You can find that planets have as do stars, in ways that we we cannot comprehend. Very interesting discoveries. You can find that planets have consciousnesses, as do stars, in ways that we we cannot comprehend. They are alive, and not just stone without a consciousness. In fact, the consciousness is so huge that it's beyond our comprehension. They are conscious living entities. So then,
+Yes, it's real. The Earth has a consciousness. One that we think that humans are very anthropocentric. We really think we're the center of the universe, not the world. But all we are these little particles and corpuscles. We're composites of something much bigger. And really, the Earth is the Earth Mother. It gave birth to us, but our egos won't accept that. However, in remote viewing, we have ways of very interesting discoveries. You can find that planets have as do stars, in ways that we we cannot comprehend. Very interesting discoveries. You can find that planets have consciousnesses, as do stars, in ways that we we cannot comprehend. They are alive, and not just stone without a consciousness. In fact, the consciousness is so huge that it's beyond our comprehension. They are conscious living entities. So then,
 
 [01:01:12] Art Bell:  
 Ed, there could be a planetary system somewhere, planets revolving about a sun, without evolved life upon them, that would have a consciousness. Those worlds themselves would have a huge consciousness. Is that correct? Yes,
@@ -1163,7 +1163,7 @@ Be an interesting project, though, wouldn't it?
 I've always been drawn to Antarctica, as you know. It was once in the Paleozoic. I think it was
 
 [01:34:30] Art Bell:  
-The way, folks, the the Chernobyl reactor that they had restarted is now shut down. Apparently, they they restarted the Chernobyl reactor and the last reactor they had there, and now they had a leak, a potentially dangerous leak, and it was shut down. Anything on the nuclear plants around the world, Ed, with regard to coming Earth changes and or just accidents? Nothing
+The way, folks, the the Chernobyl reactor that they had restarted is now shut down. Apparently, they restarted the Chernobyl reactor and the last reactor they had there, and now they had a leak, a potentially dangerous leak, and it was shut down. Anything on the nuclear plants around the world, Ed, with regard to coming Earth changes and or just accidents? Nothing
 
 [01:35:05] Edward A. Dames:  
 That I want to talk about right now.
@@ -1398,7 +1398,7 @@ Thanks. Good morning, Art. And oh, I'm so glad I got through, Major Dames. I've 
 All right, all right. All right, that's a clear question, and I think we've dealt with it before. The question really is: Does a natural psychic ability predispose one to be a better remote viewer?
 
 [01:49:05] Edward A. Dames:  
-If they follow the protocols that I have established for these tapes, the same ones that I use to teach the military team, if the natural does that, they can become instead of just a professional an all star. But I have found my experience as a teacher. I've been teaching this since 1983. Is that naturals? They they have to unlearn what they think they know to be good, and that's difficult for many of them to do. They, you know, they've had these experiences. They've grown to trust them, and but many times they've been wrong, as often as not. So naturals can have a hard time with the very rigorous structure that remote readers use. I was a psychic as a rock. I had no psychic ability whatsoever. Now I'm damn good because I've been doing this a long time. But naturals who maintain the same type of rigor can far exceed what I could do. But they've got to be able to toe the line.
+If they follow the protocols that I have established for these tapes, the same ones that I use to teach the military team, if the natural does that, they can become instead of just a professional an all star. But I have found my experience as a teacher. I've been teaching this since 1983. Is that naturals? They have to unlearn what they think they know to be good, and that's difficult for many of them to do. They, you know, they've had these experiences. They've grown to trust them, and but many times they've been wrong, as often as not. So naturals can have a hard time with the very rigorous structure that remote readers use. I was a psychic as a rock. I had no psychic ability whatsoever. Now I'm damn good because I've been doing this a long time. But naturals who maintain the same type of rigor can far exceed what I could do. But they've got to be able to toe the line.
 
 [01:50:13] Art Bell:  
 I talked not long ago, and he is going to come on the program pretty soon.

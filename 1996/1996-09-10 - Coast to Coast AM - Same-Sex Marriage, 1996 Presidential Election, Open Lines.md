@@ -715,7 +715,7 @@ Well, here's another part to it. Afterwards,
 That is not to dismiss the entire missile theory by any means. I just don't. You know, I wouldn't think it would be a tow.
 
 [00:58:46] Caller 11 (John):  
-Yes, I understand that. But here's the thing: he he also does contract work for the the defense work and stuff, and he was down at Quantico Marine Base. And going in, he had no problems. But when they were coming out, they were checking every car with missile with explosive sniffing dogs, seeing what was being taking off the base.
+Yes, I understand that. But here's the thing: he also does contract work for the the defense work and stuff, and he was down at Quantico Marine Base. And going in, he had no problems. But when they were coming out, they were checking every car with missile with explosive sniffing dogs, seeing what was being taking off the base.
 
 [00:59:12] Art Bell:  
 Well, I think that's prudent.

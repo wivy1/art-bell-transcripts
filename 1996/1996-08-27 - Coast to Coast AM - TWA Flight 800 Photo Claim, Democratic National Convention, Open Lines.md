@@ -2048,7 +2048,7 @@ Microsoft, NBC.
 Oh, I see.
 
 [02:32:23] Art Bell:  
-They, they had this big merger a while ago, remember?
+They had this big merger a while ago, remember?
 
 [02:32:26] Caller 38 (Ron):  
 No, I'm afraid not.

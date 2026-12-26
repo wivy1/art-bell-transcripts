@@ -1290,7 +1290,7 @@ Oh, in the movie, of course, it showed this really weird membrane-like stuff bei
 Yeah. Apparently, I just went out real quick, and the next thing I knew, I was waking up on the roadway outside the town nearest where this happened.
 
 [01:04:26] Art Bell:  
-Okay, that's something they never showed. They, they showed you at a sort of a gas station, store-type affair, all curled up and naked, and wet, I might add.
+Okay, that's something they never showed. They showed you at a sort of a gas station, store-type affair, all curled up and naked, and wet, I might add.
 
 [01:04:39] Travis Walton:  
 So it wasn't raining, and I was dressed. But, you know, I looked around after the craft left, and, you know, figured out where I was.
@@ -1423,7 +1423,7 @@ Yeah.
 Even though, you know, I'm still there to a certain extent, I do, you know, feel a little easier to talk about it than I used to.
 
 [01:10:29] Art Bell:  
-All right. Right at the end of the movie, Mike, this is for you. They, they rolled something that said, and I think this audience ought to know, that another lie detector test was administered, and every single one of you passed.
+All right. Right at the end of the movie, Mike, this is for you. They rolled something that said, and I think this audience ought to know, that another lie detector test was administered, and every single one of you passed.
 
 [01:10:45] Mike Rogers:  
 Well, there were only three of us that took these- this new series of tests.

@@ -2320,7 +2320,7 @@ Yes.
 Yes.
 
 [02:47:53] Caller 35 (Ron):  
-You know about six or seven years ago, I don't know if you're aware that the space shuttle they they were going to do a test or something experiment with these metals of making them up there because they couldn't do it here.
+You know about six or seven years ago, I don't know if you're aware that the space shuttle they were going to do a test or something experiment with these metals of making them up there because they couldn't do it here.
 
 [02:48:10] Art Bell:  
 Yes,

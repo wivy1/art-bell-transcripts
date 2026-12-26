@@ -772,7 +772,7 @@ Actually, it scares me.
 How can you know that he won't go to the vampires and identify the werewolves?
 
 [00:59:24] Caller 10 (Maja):  
-That's what scares me. This guy was not a vampire, but he he was able to pick us and some vampires, and it. Well,
+That's what scares me. This guy was not a vampire, but he was able to pick us and some vampires, and it. Well,
 
 [00:59:31] Art Bell:  
 Think of his incredible bargaining position.

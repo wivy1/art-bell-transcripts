@@ -1763,7 +1763,7 @@ Yes.
 If Vince Foster had had a gun, he might be alive today.
 
 [01:46:49] Caller 29 (Bill):  
-Well, he did have a gun, sir, and that's why he's dead. He he put it to his own head.
+Well, he did have a gun, sir, and that's why he's dead. He put it to his own head.
 
 [01:46:53] Art Bell:  
 Uh huh. Well, we'll maybe we'll find out. Thank you very much for the call.

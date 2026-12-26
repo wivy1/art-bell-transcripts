@@ -650,7 +650,7 @@ Oh, on a personal level, I was very fortunate. I was on the road. I was not here
 Ah, no, but we are dependent on Mother Earth, absolutely. And I know that Native American peoples believe that Mother Earth is, in fact, a living organism. Is that going too far? Is that about right?
 
 [01:07:44] Robert Morning Sky:  
-Oh no, that that is again part of the very basic existence daily. Mother Earth is a living thing; she she is teeming with life. She does take a breath. She grows. There are parts that are regenerated, and I would suggest, along with other Native Americans who have gone out and said, Mother Earth is in pain. She is crying. She is hurting.
+Oh no, that that is again part of the very basic existence daily. Mother Earth is a living thing; she is teeming with life. She does take a breath. She grows. There are parts that are regenerated, and I would suggest, along with other Native Americans who have gone out and said, Mother Earth is in pain. She is crying. She is hurting.
 
 [01:08:07] Art Bell:  
 That's what I was going to ask you if you were to describe Mother Earth's present attitude. Well, you just did. She, you would say, she is in pain.

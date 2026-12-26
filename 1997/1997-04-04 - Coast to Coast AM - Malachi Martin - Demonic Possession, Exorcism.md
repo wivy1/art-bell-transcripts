@@ -2123,7 +2123,7 @@ Yes, pick your seminary very carefully. Not all seminaries are good. Not all sem
 Wow. How? How?
 
 [02:52:03] Malachi Martin:  
-You go and talk to them. You go and talk to. Find out with the professors. Talk to the professors and find out. Do you like them? Are they saying what they should say? Are they giving traditional doctrine, or are they inventing things? And then when you when you go for your usually in the seminaries today, Art, but you won't believe this. I know you won't, with your tender soul. But in most seminaries today that I know of, in this area and elsewhere, you have three committees face. First of all, there's the academic committee, wants to find out have you got your exams, you know, are you capable of doing the rest of the studies, philosophy and theology in preparation for priesthood. Number two, then you have the, and they they find out about your health, you know, are you capable of sustaining the pressures, normally good health. And thirdly, then there's the spiritual committee, usually headed by a nun, and a
+You go and talk to them. You go and talk to. Find out with the professors. Talk to the professors and find out. Do you like them? Are they saying what they should say? Are they giving traditional doctrine, or are they inventing things? And then when you when you go for your usually in the seminaries today, Art, but you won't believe this. I know you won't, with your tender soul. But in most seminaries today that I know of, in this area and elsewhere, you have three committees face. First of all, there's the academic committee, wants to find out have you got your exams, you know, are you capable of doing the rest of the studies, philosophy and theology in preparation for priesthood. Number two, then you have the, and they find out about your health, you know, are you capable of sustaining the pressures, normally good health. And thirdly, then there's the spiritual committee, usually headed by a nun, and a
 
 [02:52:54] Art Bell:  
 Nun,
@@ -2309,7 +2309,7 @@ Question number one. Let me form a question. I have a second question. I'll ask 
 All right, all right. Number two. No, no, no. Hold up for number one. One at a time.
 
 [03:00:24] Malachi Martin:  
-Well, number the the answer to number one is this. My comment on it is this: that we say that not because we're interpreting, but because this is the doctrine of Jesus. This is what he taught, and we follow his revelation. You can choose not to, and that's fine and dandy. I'll defend your right to not follow him and not be persecuted for it, but we followed. We we give that interpretation because that was the interpretation Jesus gave.
+Well, number the the answer to number one is this. My comment on it is this: that we say that not because we're interpreting, but because this is the doctrine of Jesus. This is what he taught, and we follow his revelation. You can choose not to, and that's fine and dandy. I'll defend your right to not follow him and not be persecuted for it, but we followed. We give that interpretation because that was the interpretation Jesus gave.
 
 [03:00:52] Caller 10 (Bill):  
 Okay, I would say I'll give you question number two in one second. I would just say that that theology that what what Jesus said came from human beings. So my...

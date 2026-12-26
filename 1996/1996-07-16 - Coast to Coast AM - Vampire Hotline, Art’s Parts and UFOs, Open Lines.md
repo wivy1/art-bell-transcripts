@@ -871,7 +871,7 @@ Well, I'm going to be doing that.
 You said you're going to come down from Montego on one of these years. You got
 
 [01:16:42] Art Bell:  
-The. And I'm, I'm going to. Yes, I'm going to. But you need to understand, they, they chain me here.
+The. And I'm, I'm going to. Yes, I'm going to. But you need to understand, they chain me here.
 
 [01:16:47] Caller 13 (Robert):  
 Believe that.

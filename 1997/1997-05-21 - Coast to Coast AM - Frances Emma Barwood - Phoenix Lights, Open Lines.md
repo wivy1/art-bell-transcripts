@@ -1066,7 +1066,7 @@ In Cottonwood, Arizona.
 All right.
 
 [01:12:16] Caller 6:  
-And just Monday night, I didn't see the ones in Prescott because they were way west of me. But Monday night, out on the porch, you could see four. Well, actually, we could see three above the horizon, orangey, yellowish globes, balls, just kind of sitting there, hovering. And as we watched, just two or three minutes later, one came up from ground level. Of course, there was trees out there, so I could see it through the trees, and I could see it coming up, and it came up and kind of joined the others, and one of them floated off to the left a little ways and then came back and they all started moving away from us. But we we stood there and watched them for a good five ten minutes.
+And just Monday night, I didn't see the ones in Prescott because they were way west of me. But Monday night, out on the porch, you could see four. Well, actually, we could see three above the horizon, orangey, yellowish globes, balls, just kind of sitting there, hovering. And as we watched, just two or three minutes later, one came up from ground level. Of course, there was trees out there, so I could see it through the trees, and I could see it coming up, and it came up and kind of joined the others, and one of them floated off to the left a little ways and then came back and they all started moving away from us. But we stood there and watched them for a good five ten minutes.
 
 It was really kind of neat.
 
@@ -1206,7 +1206,7 @@ Through our senator.
 Through your senator.
 
 [01:17:59] Frances Emma Barwood:  
-We, we have a senator who's sort of interested in this, and I'm going to call him and ask, you know, if he could ask the Air Force to investigate this, I was hoping that the city would initiate that. As because I mean, I'm just a council person.
+We have a senator who's sort of interested in this, and I'm going to call him and ask, you know, if he could ask the Air Force to investigate this, I was hoping that the city would initiate that. As because I mean, I'm just a council person.
 
 [01:18:15] Caller 8:  
 Sure.

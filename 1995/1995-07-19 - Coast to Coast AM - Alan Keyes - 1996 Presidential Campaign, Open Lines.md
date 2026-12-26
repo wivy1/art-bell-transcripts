@@ -1942,7 +1942,7 @@ It was, it was really weird. I'm looking for - if I dialed everything correctly,
 Oh, they're unbelievable. Yeah, someone called in the other night and said, you know, there was some flack about why were they all female?
 
 [02:25:07] Caller 18 (Midiana):  
-Well, even our own Air Force - I realize this is Earth - but they, they did studies on, you know, women would be better pilots because of coordination or something.
+Well, even our own Air Force - I realize this is Earth - but they did studies on, you know, women would be better pilots because of coordination or something.
 
 [02:25:15] Art Bell:  
 So why would we even assume that their sexual organs, whatever they might have or might not have? In fact, how do we even know they have them?

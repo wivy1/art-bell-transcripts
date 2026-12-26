@@ -215,7 +215,7 @@ Well, indium is a metal in group three of the periodic table, and antimony is an
 Very unusual.
 
 [00:16:32] James Hughes:  
-Well, it's it seems to have been more unusual back in the days when we we picked up the pieces first. First picked it up.
+Well, it's it seems to have been more unusual back in the days when we picked up the pieces first. First picked it up.
 
 [00:16:42] Art Bell:  
 More common perhaps today. Others have made.
@@ -1443,7 +1443,7 @@ Well, you know that's a pretty interesting point. I've got to say. Listen, you'v
 Yeah,
 
 [01:27:28] Art Bell:  
-I've done a lot with aliens, and I have a feeling that we we may be at opposite ends of this spectrum. You are actually a participant in SETI, aren't you?
+I've done a lot with aliens, and I have a feeling that we may be at opposite ends of this spectrum. You are actually a participant in SETI, aren't you?
 
 [01:27:39] David Brin:  
 Yes, I've been I've been on the International Astronomical Union's Committee, Committee 51 on the search for extraterrestrial life. I'm a member of one of the NASA groups on exobiology, the study of the possibility of life. And my, I have a paper that people can download from my website, `davidbrin.com`, that was one of the one of the main review articles about the whole idea of why we don't seem to be in contact and the list of maybe about 40 or 50 possible explanations.
@@ -2018,7 +2018,7 @@ Doing it, Mr. Brin. I'm a big fan of yours. I'm very familiar with the Earth ser
 Well, thank you very much.
 
 [01:59:28] Caller 1 (Devin):  
-As far as your comments on the UFO situation and as to whether or not we're being visited, I don't think you've considered the full mythological and cosmological evidence as folklore. For example, every religion in the world has a sense of the supernatural that can date back thousands of years, and specifically in the last, oh, I'd say 300, 400 years, we we had similar alien concepts that can be attributed to things like leprechauns and demons and things that today in the 21st century we see as aliens. And I wanted to know what your comments on the folk aspect of this and whether or not that could be another angle for you.
+As far as your comments on the UFO situation and as to whether or not we're being visited, I don't think you've considered the full mythological and cosmological evidence as folklore. For example, every religion in the world has a sense of the supernatural that can date back thousands of years, and specifically in the last, oh, I'd say 300, 400 years, we had similar alien concepts that can be attributed to things like leprechauns and demons and things that today in the 21st century we see as aliens. And I wanted to know what your comments on the folk aspect of this and whether or not that could be another angle for you.
 
 [02:00:18] David Brin:  
 Excellent, excellent question. And it really latches onto something that my wife noticed one day when she picked up a book, Whitley Strieber's book on aliens, and it had one of these greys on it. And she said, "Huh." When I just glanced at this out the corner of my eye, I thought it was about elves. And it suddenly occurred to me that that's exactly what they are. They fit exactly the same profile: meddlesome, long-fingered creatures that sneak in and snatch people and give them something exciting in exchange for a viscerally fearful experience. That's exactly what happened at the rim of the firelight. Only our ancestors always glimpsed these people just beyond the fire at the mouth of the cave. Then, when they had towns, it was always the woods nearby that they warned the children not to go into. Today, Cub Scouts go running through the same woods with flashlights, and middle class Americans go up into the Himalayas screaming Yeti, Yeti. So I decided to write a story called Those Eyes, which is the one that I cribbed for my little taunting rant. And you can download it from `davidbrin.com`. And Art in particular should will get a giggle out of it because it's about a late-night talk show host, and it's the notion that every culture has these myths for a reason, and that is grandpas. Grandpas can be counted on to be curmudgeons and say that things were better when they were kids. Every previous civilization believed in the look backward notion towards a golden age that there was a golden age from which we fell because of arrogance or because of some sin or something. We're the first civilization in all of human history that has reversed the direction to which we look to a golden age, and science fiction is part of this. We tend to see a golden age as something that we will eventually, with hard work and goodwill, build for our grandchildren, or maybe that they'll build, having learned from our mistakes. It's a sea change. It's a total change in our direction.

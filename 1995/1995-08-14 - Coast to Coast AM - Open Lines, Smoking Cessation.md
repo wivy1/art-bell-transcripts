@@ -390,7 +390,7 @@ It is. I mean, there must be a mission,
 Right? You have to be carrying stuff like that. There has to be something wrong because they had guns and also
 
 [00:36:45] Art Bell:  
-Really? So they- they weren't out to blow a bunch of tree stumps or something.
+Really? So they weren't out to blow a bunch of tree stumps or something.
 
 [00:36:49] Caller 5 (Tracy):  
 No, I wouldn't think so. They were probably up to something, and thank God they got caught.
@@ -3082,7 +3082,7 @@ But anyhow, Dad was in New Mexico. We didn't. We. I think my mother thought he w
 Right.
 
 [02:38:03] Caller 42:  
-He he died in his 90s, a little over a year ago. Sharp as a tack, like everybody in my family is. We live forever, and we we keep our minds. We lose our bodies. Our drives. We keep our minds. Dad had told me about 20 years ago, when we were talking with some of his buddies, some Navy buddies. All of them were physicians, as he was. That there was an awful lot to it. The subject came up. He was at the autopsy. Now I don't know if he performed it because he didn't tell me that. But
+He died in his 90s, a little over a year ago. Sharp as a tack, like everybody in my family is. We live forever, and we we keep our minds. We lose our bodies. Our drives. We keep our minds. Dad had told me about 20 years ago, when we were talking with some of his buddies, some Navy buddies. All of them were physicians, as he was. That there was an awful lot to it. The subject came up. He was at the autopsy. Now I don't know if he performed it because he didn't tell me that. But
 
 [02:38:40] Art Bell:  
 He told you he saw it?

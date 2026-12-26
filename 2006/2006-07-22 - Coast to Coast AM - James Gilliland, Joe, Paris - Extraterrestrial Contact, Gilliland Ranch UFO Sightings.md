@@ -937,7 +937,7 @@ No, I don't. There has been a lot of upbreeding, you might say, and a lot of pos
 Well, that's because it goes to motive. Everybody wants to understand why they're here, and if the primary reason they're here is genetics. Gee, I don't know. Well,
 
 [01:59:19] James Gilliland:  
-Two reasons: the genetics they're getting to up upbreed themselves because we have the genes of the gods, basically, but they're just inactive and they're not activated. We we can activate them through technology and spiritual practices, and that's what they're here for. And you know, on the other line, they're actually helping us to activate you know other DNA lines and you know clean up our consciousness here and things of that level. So it's not just to take genetics; they're actually adding. There's higher benevolent groups that are actually upgrading humanity at the same time.
+Two reasons: the genetics they're getting to up upbreed themselves because we have the genes of the gods, basically, but they're just inactive and they're not activated. We can activate them through technology and spiritual practices, and that's what they're here for. And you know, on the other line, they're actually helping us to activate you know other DNA lines and you know clean up our consciousness here and things of that level. So it's not just to take genetics; they're actually adding. There's higher benevolent groups that are actually upgrading humanity at the same time.
 
 [01:59:57] Art Bell:  
 Are you now making your living doing this, James? In other words, you hold conferences and you talk to people. Are you able to make a living doing this, or do you make your living otherwise?

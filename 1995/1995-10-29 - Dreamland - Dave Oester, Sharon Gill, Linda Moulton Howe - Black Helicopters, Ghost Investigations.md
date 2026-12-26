@@ -483,10 +483,10 @@ That was the night I got the picture of the entity behind me.
 So.
 
 [00:33:59] Dave Oester:  
-Yeah, I walked up those same stairs with the EMF meter, found absolutely nothing. It's kind of like they can come and go as they want, and I think the only time we, we can find them is when they want us to be found.
+Yeah, I walked up those same stairs with the EMF meter, found absolutely nothing. It's kind of like they can come and go as they want, and I think the only time we can find them is when they want us to be found.
 
 [00:34:12] Art Bell:  
-When they want to be found. When they want to be found. Do you think they, they enjoy people like Dave and Sharon and ah some ghost investigators? Let's have some fun here.
+When they want to be found. When they want to be found. Do you think they enjoy people like Dave and Sharon and ah some ghost investigators? Let's have some fun here.
 
 [00:34:24] Dave Oester:  
 I think sometimes they like attention. They just they're like like, like you and I. That's why you like to have attention given to you.
@@ -992,7 +992,7 @@ Yeah, there are several stories we get where it's almost like when you die, you 
 That would be very confusing.
 
 [01:14:56] Dave Oester:  
-I'm sure because no, if you watch and read a lot, a lot of stories have been documented where someone has died and has communicated with someone, or there's been a multi-car accident, and one has come back, and the other ones have not. And they, they all say the same thing. They don't. They didn't realize they were dead. They couldn't believe it. Couldn't accept it.
+I'm sure because no, if you watch and read a lot, a lot of stories have been documented where someone has died and has communicated with someone, or there's been a multi-car accident, and one has come back, and the other ones have not. And they all say the same thing. They don't. They didn't realize they were dead. They couldn't believe it. Couldn't accept it.
 
 [01:15:15] Art Bell:  
 Maybe because of the instant nature of it.

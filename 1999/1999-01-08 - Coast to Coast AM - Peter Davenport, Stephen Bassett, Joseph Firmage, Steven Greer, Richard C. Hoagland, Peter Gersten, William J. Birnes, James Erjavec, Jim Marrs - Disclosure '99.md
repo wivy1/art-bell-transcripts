@@ -1443,7 +1443,7 @@ Yeah, there's no question we need that. I mean, that's a big part of it. You kno
 You don't have any of your own launch vehicles.
 
 [02:53:26] Art Bell:  
-James, this is Art. I'm curious. You have this collection of professionals. How far are they willing to stick their necks out? I mean, they, they communicate privately and say a lot of things, but when it comes to going public, how many of them really are willing to step forward?
+James, this is Art. I'm curious. You have this collection of professionals. How far are they willing to stick their necks out? I mean, they communicate privately and say a lot of things, but when it comes to going public, how many of them really are willing to step forward?
 
 [02:53:47] James Erjavec:  
 You mean in going public, you know, making claims that we have found artificial structures or just,

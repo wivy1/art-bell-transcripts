@@ -428,7 +428,7 @@ And we have I don't know how many of the people will be there, and a guy that yo
 Oh yes.
 
 [00:23:22] Stan Johnson:  
-He he will be there, and we will be down there, and we'll be on CNN.
+He will be there, and we will be down there, and we'll be on CNN.
 
 [00:23:28] Art Bell:  
 All right, I've got to get some things straightened out in my mind. That's

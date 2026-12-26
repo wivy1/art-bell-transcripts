@@ -319,7 +319,7 @@ I don't think it's a- I don't think it's a matter of refusing to or not being al
 Okay, but Mike, before we go on again, you haven't really exactly answered my question. The question is kind of, why is Jayna not doing interviews now? Is it just her personal choice? She just doesn't want to do interviews. In other words, it's her story, and it's your story, I guess. And you would think that she would want to get it out and get it out accurately. And I'll accept that as your reason for being here. I'm just asking, why isn't Jayna?
 
 [00:27:10] Mike:  
-I do not really know. Jayna is still employed by the news channel. The story isn't completely over. We're kind of looking for a finish to the story. We, we like a resolve. The big question in our mind is, once this is resolved, with a yes, it could be him, or yes, we've arrested him, or yes, we've cleared him, we've questioned him, then it's over. It can go either way.
+I do not really know. Jayna is still employed by the news channel. The story isn't completely over. We're kind of looking for a finish to the story. We like a resolve. The big question in our mind is, once this is resolved, with a yes, it could be him, or yes, we've arrested him, or yes, we've cleared him, we've questioned him, then it's over. It can go either way.
 
 We're still kind of in the hanging stages as far as her personal reasons, or maybe it's the news channel reasons. I'm not in, you know, I'm not in the decision-making part as to her personal or
 
@@ -2808,7 +2808,7 @@ Right. Well, you see, the business as usual climate in Washington is not going t
 I know.
 
 [03:03:33] Caller 33 (Mike):  
-And he, he is a brilliant man.
+And he is a brilliant man.
 
 [03:03:35] Art Bell:  
 I know, sir. You're, you're absolute- Look, you're absolutely right. But do you doubt for one second that if Pat Buchanan, with political miracles on his side, caught fire, became- was nominated, became the nominee, they'd do a job on Pat Buchanan that would curl your hair?

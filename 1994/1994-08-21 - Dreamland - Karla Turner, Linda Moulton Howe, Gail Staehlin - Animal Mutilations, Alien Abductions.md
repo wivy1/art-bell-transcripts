@@ -901,7 +901,7 @@ Instead of making hybrid children as the point of their work, it may be a resour
 All right, thank you. So, Doctor, the Grays, as we call them, you may regard as sort of worker bees?
 
 [01:05:44] Karla Turner:  
-Well, I certainly had- in my physical encounters with them- had a very strong and deep and clear impression that they- they were not soul-bearing creatures. People have reported over and over again that they don't seem alive. There's no emotion. There's no soul energy, a number of these worker sorts that come in and do sort of routine procedures.
+Well, I certainly had- in my physical encounters with them- had a very strong and deep and clear impression that they were not soul-bearing creatures. People have reported over and over again that they don't seem alive. There's no emotion. There's no soul energy, a number of these worker sorts that come in and do sort of routine procedures.
 
 Yes, and they are remarkably fetal. They're remarkably humanoid. They may be a genetically manipulated version of the fetus, grown and developed in certain ways as a dedicated program machine.
 

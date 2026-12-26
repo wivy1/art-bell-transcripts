@@ -197,7 +197,7 @@ This is like well, when it happens to me, it would shake. I think it was part of
 Yes.
 
 [00:10:27] Stephanie:  
-I'm actually like half asleep and half awake, but he was awake because he had, you know, he hadn't fallen asleep yet. And then he, he was terrified. You know, he's a small kid, so I know when, you know, when he's really scared. So I try to comfort him, and then we shut the light again. I says maybe it'll go away, you know.
+I'm actually like half asleep and half awake, but he was awake because he had, you know, he hadn't fallen asleep yet. And then he was terrified. You know, he's a small kid, so I know when, you know, when he's really scared. So I try to comfort him, and then we shut the light again. I says maybe it'll go away, you know.
 
 [00:10:46] Art Bell:  
 Right.

@@ -281,7 +281,7 @@ And that's- it's very possible. Now, you see, again, though, I have to say here 
 And
 
 [00:31:19] David Scott:  
-But most people they- they seem to live their lives in such a way as to negate any possibility of a hereafter or a life after death or any consequences thereafter, or any blessings thereafter, and we merrily go along with the flow.
+But most people they seem to live their lives in such a way as to negate any possibility of a hereafter or a life after death or any consequences thereafter, or any blessings thereafter, and we merrily go along with the flow.
 
 [00:31:38] Art Bell:  
 David, let me ask you about the nature of the soul, since it is apparently the thing that traverses from one existence to another. I guess- is it?
@@ -299,7 +299,7 @@ Yes, the spirit. Yeah, people have. It's essential to understand that spirit is 
 Is it matter in the sense it is energy?
 
 [00:32:34] David Scott:  
-Well, energy is matter. Matter is energy. You know, but the thing is that the soul, the spirit, is actually a refined- is refined matter, and it vibrates at a higher frequency than your physical body. If you consider everything around you is one huge vibration, everything in the universe vibrates at some sort of level, and as I've discovered, and as are related in Life in the World Unseen and Heavenly Ways of Earth's Graduates, they- they talk a great deal about the vibrational level of an individual. And so, yes, when a spirit leaves the body, you're actually losing matter from the body. So, yes, I would say it could be measured.
+Well, energy is matter. Matter is energy. You know, but the thing is that the soul, the spirit, is actually a refined- is refined matter, and it vibrates at a higher frequency than your physical body. If you consider everything around you is one huge vibration, everything in the universe vibrates at some sort of level, and as I've discovered, and as are related in Life in the World Unseen and Heavenly Ways of Earth's Graduates, they talk a great deal about the vibrational level of an individual. And so, yes, when a spirit leaves the body, you're actually losing matter from the body. So, yes, I would say it could be measured.
 
 [00:33:22] Art Bell:  
 That's remarkable. Hold that thought, David. I'll come right back to you. That's one.
@@ -532,7 +532,7 @@ He, you know, was the epitome of a Greek god. He was a picture of health.
 Mm-hmm.
 
 [00:48:59] David Scott:  
-And he- he graduated BYU in exercise physiology. He had the body to prove it. You know all that stuff.
+And he graduated BYU in exercise physiology. He had the body to prove it. You know all that stuff.
 
 [00:49:04] Art Bell:  
 Sure.

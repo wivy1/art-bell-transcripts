@@ -162,7 +162,7 @@ Well, but wouldn't the primary motive have been Russian? Wouldn't the Soviets ha
 Absolutely.
 
 [00:14:07] Whitley Strieber:  
-Of course. I mean, there was certainly a windfall handed to the American defense industry, but I'm not. I don't think you can look that far for a conspiracy. I mean, they-they were-and-and also there's another factor in that that and that that the military buildup we we engaged in in those days may very well have been a destabilizing influence in the Soviet Union because it required them to spend so much of their more of their GNP on military.
+Of course. I mean, there was certainly a windfall handed to the American defense industry, but I'm not. I don't think you can look that far for a conspiracy. I mean, they-they were-and-and also there's another factor in that that and that that the military buildup we engaged in in those days may very well have been a destabilizing influence in the Soviet Union because it required them to spend so much of their more of their GNP on military.
 
 [00:14:36] Art Bell:  
 Mm-hmm.

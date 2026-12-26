@@ -2950,7 +2950,7 @@ Sac pods?
 Yeah, like in Fire in the Sky and Aliens. You know.
 
 [02:26:01] Art Bell:  
-I mean, like where the pods come down and they, they jump on your face or your back.
+I mean, like where the pods come down and they jump on your face or your back.
 
 [02:26:05] Caller 37 (Nikki):  
 No, like the multiply—multiplication or whatever it would be called, where they keep the babies. You know.

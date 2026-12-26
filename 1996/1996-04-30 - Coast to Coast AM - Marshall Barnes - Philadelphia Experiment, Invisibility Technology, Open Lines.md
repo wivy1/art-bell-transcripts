@@ -952,7 +952,7 @@ And it was not Alene as is in here, but rather was Allende.
 So you say you have a picture of Allende with Albert Einstein?
 
 [01:12:51] Caller 11:  
-I don't actually have the picture. No, he. I knew Carlos, and he showed me the pictures and years ago. And he he had studied with Einstein for a period of time before the experiment. Ah.
+I don't actually have the picture. No, he. I knew Carlos, and he showed me the pictures and years ago. And he had studied with Einstein for a period of time before the experiment. Ah.
 
 [01:13:06] Art Bell:  
 What did he tell you about the experiment?

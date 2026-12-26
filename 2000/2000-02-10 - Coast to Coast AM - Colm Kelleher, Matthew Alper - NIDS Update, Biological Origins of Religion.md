@@ -26,7 +26,7 @@ Yeah, I thought it was too, because naturally, being cops, they were probably su
 Yeah. In fact, they have been. In fact, now SciComp is after them today. There you go. So, anyway, you sent some people out. Tell us what happened.
 
 [00:03:55] Colm Kelleher:  
-Yeah, we we sent two people out there for several days and interviewed a bunch of eyewitnesses, and we think we've been able to construct a flight path for this very large, low flying black triangle that that came in off the Lake Michigan, just north of Chicago, traveling in a southwesterly direction. It was first picked up about 10 p.m. on the night of the fourth, and then
+Yeah, we sent two people out there for several days and interviewed a bunch of eyewitnesses, and we think we've been able to construct a flight path for this very large, low flying black triangle that that came in off the Lake Michigan, just north of Chicago, traveling in a southwesterly direction. It was first picked up about 10 p.m. on the night of the fourth, and then
 
 [00:04:27] Art Bell:  
 Picked up. When you say picked up, you mean by an eyewitness? Picked

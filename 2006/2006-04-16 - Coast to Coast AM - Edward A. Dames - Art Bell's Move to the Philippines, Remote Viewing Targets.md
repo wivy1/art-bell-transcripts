@@ -566,7 +566,7 @@ We are able to? We looked at what was working in terms of the search problem. Wh
 Well, it's wonderful to hear that. I guess remote viewing really would you call it a science?
 
 [00:46:51] Edward A. Dames:  
-Well, I would now. In fact, right now with this technique, with this Geofix technique, we we can outperform any technology based system. Outperform every time. We can tell you where a threat submarine is parked, where Osama bin Laden is. I mean, I'm like a kid in the candy store. What do you go after? Noah's Ark, Osama bin Laden, Atlantis?
+Well, I would now. In fact, right now with this technique, with this Geofix technique, we can outperform any technology based system. Outperform every time. We can tell you where a threat submarine is parked, where Osama bin Laden is. I mean, I'm like a kid in the candy store. What do you go after? Noah's Ark, Osama bin Laden, Atlantis?
 
 [00:47:10] Art Bell:  
 Well, that's a serious, very, very serious improvement. If you've really done this, I would think the military would be most immediately interested in such an increase in capability. I mean, it is an emerging and changing. We've not heard the last word on remote viewing. Obviously, it's morphing, right?
