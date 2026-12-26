@@ -1577,16 +1577,22 @@ Right.
 And you basically then refuel in orbit using things like shuttles and expendables to take up the fuel, which can be mercury, it can be cesium, it can be a number of exotic metals, and you use the electricity to ionize the metals, shoot them out the back end of the ion engine at 100,000 miles per second, close to the speed of light in some cases, and that little push drives you in the other direction as a rocket.
 
 [01:47:36] Art Bell:  
-Okay. The difference
+Okay. Here-
 
-[01:47:37] Richard C. Hoagland:  
-Is it keeps pushing
+[01:47:36] Richard C. Hoagland:  
+And the difference is it keeps pushing and pushing and pushing.
 
 [01:47:38] Art Bell:  
-And pushing and pushing, and so you build up
+And pushing and pushing, and so you build up-
 
 [01:47:40] Richard C. Hoagland:  
-Velocity. Instead of coasting between planets, yeah, you're under constant acceleration, even if it's only a tenth or hundreds of a g, over several weeks that mounts up to incredible speeds.
+So instead of coasting between planets-
+
+[01:47:41] Art Bell:  
+Velocity. Yeah.
+
+[01:47:42] Richard C. Hoagland:  
+You're under constant acceleration, even if it's only a tenth or a hundredth of a g. Over several weeks that mounts up to incredible speeds.
 
 [01:47:50] Art Bell:  
 And then you're braking.
@@ -2075,22 +2081,22 @@ Right, right.
 And what I've done is we've overlaid three views: just an ordinary view, a view with a line down the center, and then a flipped version where we where I outline basically in white the edges of the perimeter of the original pyramid that we saw in the Viking data and then the new additional material that we now see at the new sun angle taken by the Odyssey camera
 
 [02:20:29] Art Bell:  
-Right
+Right.
 
 [02:20:30] Richard C. Hoagland:  
-Because the Odyssey image is not the same sunlight perspective as the old Viking data and as you all know if you ever fly over terrain and look down as the sunlight changes the ground changes because you're seeing different relief at different angles
+Because the Odyssey image is not the same sunlight perspective as the old Viking data. And as you all know, if you ever fly over terrain and look down, as the sunlight changes, the ground changes because you're seeing different relief at different angles.
 
 [02:20:44] Art Bell:  
-Right
+Right.
 
 [02:20:44] Richard C. Hoagland:  
-So what we're seeing here is this incredibly symmetrical object which has this five-sided symmetry. Scroll down a little further now
+So what we're seeing here is this incredibly symmetrical object, which has this five-sided symmetry. Scroll down a little further now.
 
 [02:20:53] Art Bell:  
-Yep
+Yep.
 
 [02:20:54] Richard C. Hoagland:  
-And you'll see on the left I've got the original five sided geometry with the buttress there in the shadow
+And you'll see on the left I've got the original five-sided geometry with the buttress there in the shadow.
 
 [02:21:00] Art Bell:  
 Right?
@@ -2249,13 +2255,19 @@ This is telling us something incredibly profound. Remember the night that I talk
 Yes.
 
 [02:35:25] Richard C. Hoagland:  
-And this was years ago, and I was having this dinner in this rather palatial place, somewhere up in the Pasadena Hills, and the conversation turned to you know he obviously was trying to impress me with what his sources were telling him inside NASA about why all this is secret and
+And this was years ago, and I was having this dinner in this rather palatial place, somewhere up in the Pasadena Hills, and the conversation turned to- you know, he obviously was trying to impress me with what his sources were telling him inside NASA about why all this is secret and-
 
 [02:35:44] Art Bell:  
-Yes
+Yes.
 
 [02:35:44] Richard C. Hoagland:  
-Covered up and all that, and he says you know he says it's because of the feline half, and I had my laptop with me, and I turned it around on the table, and I pressed a couple of keys, and bingo, there appeared the image that we had done for my UN presentation 10 years ago.
+Covered up and all that. And he says, "You know," he says, "it's because of the feline half." And I had my laptop with me, and I turned it around on the table, and I pressed a couple of keys, and bingo, there appeared the image-
+
+[02:35:58] Art Bell:  
+There it was.
+
+[02:35:59] Richard C. Hoagland:  
+That we had done for my UN presentation 10 years ago.
 
 [02:36:02] Art Bell:  
 Right.
@@ -2978,10 +2990,16 @@ Okay.
 So they programmed a computer to look at the Pathfinder Super Mosaic in these various spectral bands, looking for the telltale signature of chlorophyll.
 
 [03:17:39] Art Bell:  
-Very important. This is
+Very important. Anything that grows.
 
-[03:17:41] Richard C. Hoagland:  
-The active molecule in green plants that allows them to convert sunlight into energy and break down water and
+[03:17:40] Richard C. Hoagland:  
+This is the active molecule in green plants-
+
+[03:17:42] Art Bell:  
+Right.
+
+[03:17:43] Richard C. Hoagland:  
+That allows them to convert sunlight into energy and break down the water and-
 
 [03:17:49] Art Bell:  
 That would mean there's growing stuff.
