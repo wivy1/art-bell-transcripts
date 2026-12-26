@@ -2949,46 +2949,52 @@ Mega kilos.
 Hey, I requested the information from. Oh, this is Matt from Eugene.
 
 [02:21:42] Art Bell:  
-Yeah,
+Yes, Matt.
 
 [02:21:43] Caller 40 (Matt):  
-That's me.
-
-[02:21:43] Art Bell:  
 KPNW.
 
 [02:21:44] Art Bell:  
 Right.
 
 [02:21:44] Caller 40 (Matt):  
-And I requested the information from Valdada Menu.
+And I requested the information from Valdada Manu.
 
 [02:21:48] Art Bell:  
-Oh yes,
+Oh yes.
 
 [02:21:48] Caller 40 (Matt):  
 And I am very impressed.
 
 [02:21:50] Art Bell:  
-Oh my God, do they put out a product?
+Oh my God, do they put out a product! I-
 
 [02:21:52] Caller 40 (Matt):  
-And they sent me about eight eight pages. I don't know exactly if eight or not. I'm not kind of count them, but I've got several pages of products with full color pictures,
+And- and they sent me about eight, eight pages. I don't know exactly if eight or not. I'm not kind of count them, but I've got several pages of products with full color pictures-
 
 [02:22:02] Art Bell:  
-Huh,
+Uh-huh.
 
 [02:22:03] Caller 40 (Matt):  
-Statistics, and
+Statistics and, um, specifications.
 
 [02:22:04] Art Bell:  
-Anything you buy from them, sir, is going to take your breath away. Yeah,
+Anything you buy from them, sir, is going to take your breath away. I-
 
 [02:22:08] Caller 40 (Matt):  
-I'm very impressed, and the prices are definitely competitive.
+Yeah, I'm- I'm very impressed.
+
+[02:22:09] Art Bell:  
+Uh-huh.
+
+[02:22:10] Caller 40 (Matt):  
+And the prices are definitely competitive.
 
 [02:22:12] Art Bell:  
-Oh man, for what's on the market.
+Oh, man.
+
+[02:22:12] Caller 40 (Matt):  
+For what's on the market today.
 
 [02:22:13] Art Bell:  
 I know, I know.
@@ -3006,7 +3012,7 @@ So I'm pretty impressed. But if if I would have known 20 years ago what I know t
 Yes.
 
 [02:22:32] Caller 40 (Matt):  
-Okay, I would have started a nighttime talk show called Coast to Coast with Matt. And then I would be advertising Valdano Manu.
+Okay, I would have started a nighttime talk show called Coast to Coast with Matt. And, uh, and then I would be advertising, uh, Valdada Manu.
 
 [02:22:40] Art Bell:  
 Yeah, there you go. I'm very lucky. I know that.

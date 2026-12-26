@@ -1633,7 +1633,7 @@ No, it takes a little bit of. You know. You know what? Look, we're both adults. 
 Yes.
 
 [02:49:29] Malachi Martin:  
-And what you know, verve, and as the French call it, sans tatache.
+And what you know, verve, and as the French call it, sens d'attaque.
 
 [02:49:34] Art Bell:  
 Yes,

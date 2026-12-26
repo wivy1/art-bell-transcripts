@@ -1340,13 +1340,19 @@ Yeah, that's what I was. I was hoping the other guy would say. Well, that that h
 There you are,
 
 [01:36:08] Caller 16:  
-And then too, even if everything that that all of the reasons that they cite were accurate, there is nothing Christian, and there was no moral reason that they can give for holding women and children. I was thinking, even in the here in Texas, we sort of romanticized the Alamo, which was sort of a standoff type situation.
+And then too, even if everything that that all of the reasons that they cite were accurate, there is nothing Christian, and there was no moral reason that they can give for holding women and children. I was thinking, even in the here in Texas, we sort of romanticized the Alamo, which was sort of a standoff type situation, but-
 
 [01:36:34] Art Bell:  
-Sure,
+Sure.
 
 [01:36:34] Caller 16:  
-It's interesting that even the men in the Alamo allowed the women and the children to leave before it got bad. The only woman, the only white woman that is that stayed was Emily Dickinson, and she not Emily Dickinson. I forgot her first name. Dickinson, Dickinson's wife, and she only stayed because she wanted to stay with her husband, but they allowed all of those people to leave, and so these men are nothing more than a. And I know this is weird, and a lot of people that are sympathetic to them just sometimes happen to be, people who would, as you said, that the guy I forget his name, but the guy they wish wishes that all blacks and Jews would leave.
+It's interesting that even the men in the Alamo allowed the women and the children to leave
+
+[01:36:42] Art Bell:  
+Mm.
+
+[01:36:42] Caller 16:  
+Before it got bad. The only woman, the only white woman that is that stayed was Emily Dickinson, and she not Emily Dickinson. I forgot her first name. Dickinson, Dickinson's wife, and she only stayed because she wanted to stay with her husband, but they allowed all of those people to leave, and so these men are nothing more than a. And I know this is weird, and a lot of people that are sympathetic to them just sometimes happen to be, people who would, as you said, that the guy I forget his name, but the guy they wish wishes that all blacks and Jews would leave.
 
 [01:37:16] Art Bell:  
 Oh yeah, yeah, yeah. You know I'm going to have him on the air.

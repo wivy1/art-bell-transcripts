@@ -698,16 +698,22 @@ In that quest, is government our enemy?
 I think there are forces involved that protect the status quo very, very actively.
 
 [01:07:55] Art Bell:  
-Let us say that government, for one reason or another, got its hands on a document that would be very, very controversial and provocative and cause lots of trouble in religious communities and socially and all the rest of it. Would they release that document, or would they put some kind of stamp on it, buried it, buried deeper than the Kennedy report?
+Let us say that government, for one reason or another, got its hands on a document that would be very, very controversial and provocative and cause lots of trouble in religious communities and socially and all the rest of it. Would they release that document, or would they put some kind of stamp on it and buried it, buried deeper than the Kennedy report?
 
 [01:08:18] James Redfield:  
 I think they would try to hide it.
 
 [01:08:20] Art Bell:  
-Yeah,
+Yeah, me too.
 
 [01:08:20] James Redfield:  
-I think if the Vatican got its hands on it, it would try to hide it. I think you know there, you know, large institutions coming from a lot of different places. If they got their hands on that information, will try to hide it. And I'm sure there's a lot more information out there about our early origins that's being hidden now. You know, but I think again, it's you know somewhere there's a heroic individual who will have his mind changed or his mind will change. That's deep within some of these organizations that'll begin to leak this information. But see, it won't come out in my view until we can until we ourselves reach a kind of state of awareness in which it makes sense. In other words, I think there are a lot of abilities that people had in early civilizations that we've totally lost.
+I think if the Vatican got its hands on it, it would try to hide it.
+
+[01:08:24] Art Bell:  
+Try to- you bet.
+
+[01:08:25] James Redfield:  
+I think you know there, you know, large institutions coming from a lot of different places. If they got their hands on that information, will try to hide it. And I'm sure there's a lot more information out there about our early origins that's being hidden now. You know, but I think again, it's you know somewhere there's a heroic individual who will have his mind changed or his mind will change. That's deep within some of these organizations that'll begin to leak this information. But see, it won't come out in my view until we can until we ourselves reach a kind of state of awareness in which it makes sense. In other words, I think there are a lot of abilities that people had in early civilizations that we've totally lost.
 
 [01:09:18] Art Bell:  
 No doubt.

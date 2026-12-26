@@ -2155,22 +2155,28 @@ Hi. Looking for Art Bell.
 That's me.
 
 [02:28:49] Caller 30 (Jim):  
-Hi, Art. I'm just curious. I saw the C-SPAN, the replay of the nozzle.
-
-[02:28:53] Art Bell:  
-Yeah,
-
-[02:28:53] Caller 30 (Jim):  
-It was really great, huh? I just want to know. As the man mentioned, there was 2,500 balloon tests run at a time. I'm surprised there wasn't a ton more of these sightings. You know.
+Hi, Art. I'm just curious. I saw the C-SPAN, uh, the replay of the, uh, Roswell. Yeah, it was really great, huh? I just want to know. As the man mentioned, there was 2,500 balloon tests run at a time. I'm surprised there wasn't a ton more of these sightings. You know.
 
 [02:29:07] Art Bell:  
-Well, that's a good point. Actually, I, you know, it's a very good point. I mean, from 1952 or three, whatever it was that they really got going with this, there should have been all kinds of sightings. And one more thing, nobody ever saw that I know of one of their dummies coming down in a parachute. That's right. And somehow you wouldn't think of aliens as parachuting in anyway.
+Well, that's a good point. Actually, I, you know, it's a very good point. I mean, from 1952 or three, whatever it was that they really got going with this, there should have been all kinds of sightings. And one more thing, nobody ever saw that I know of one of their dummies coming down in a parachute?
+
+[02:29:27] Caller 30 (Jim):  
+That's right.
+
+[02:29:28] Art Bell:  
+And somehow you wouldn't think of aliens as parachuting in anyway.
 
 [02:29:31] Caller 30 (Jim):  
-Yeah. I don't know.
+Yeah.
 
 [02:29:33] Art Bell:  
-They just they had it all messed up. I. It was so bad that I really did feel sorry for the colonel because I feel he was sent out there against all his better instincts to sell the unsellable.
+I don't know.
+
+[02:29:33] Caller 30 (Jim):  
+Yeah.
+
+[02:29:33] Art Bell:  
+They just- they had it all messed up. I- it was so bad that I really did feel sorry for the colonel because I feel he was sent out there against all his better instincts to sell the unsellable.
 
 [02:29:44] Caller 30 (Jim):  
 Yeah, his knees were shaking apparently. So. Yeah. Well, can you blame him? Tell you something, yeah. That's why I wanted to tell you, Art, and I really love your show. And first-time caller, by the way.

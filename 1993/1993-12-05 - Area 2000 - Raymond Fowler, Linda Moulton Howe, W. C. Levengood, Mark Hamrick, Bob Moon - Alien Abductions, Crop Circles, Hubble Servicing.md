@@ -790,13 +790,25 @@ Oh, they have done this over and over again in the Blue Book days. Excellent, in
 Fascinating. Wildcard line three. Good evening. You're on the air with Ray Fowler in Massachusetts.
 
 [01:28:11] Caller 3:  
-Oh, good evening, Art, and Mr. Ray Fowler. Good evening. You know, as far as I'm loud and noisy, been here, and I live up here in Upward in Northeast California, and they've been sending B-52s, Art, of our region. I guess over that scrapyard in Arizona. Anyway, I'll get quick to the point. I've been hearing a lot about these missing children, and you know a lot of them can't be found. I was just kind of wondering if Ray knew that has any information about maybe are they being abducted or what's the situation of a lot of these children that can't be found.
+Oh, good evening, Art, and Mr. Ray Fowler.
+
+[01:28:13] Raymond Fowler:  
+Good evening.
+
+[01:28:14] Caller 3:  
+Uh, you know, as far as I'm loud and noisy, been here, and I live up here in Upward in Northeast California, and they've been sending B-52s, Art.
+
+[01:28:23] Art Bell:  
+Hmm.
+
+[01:28:23] Caller 3:  
+Uh, over our region, I guess over that scrapyard in Arizona. Anyway, I'll get quick to the point. I've been hearing a lot about these missing children, and you know a lot of them can't be found. I was just kind of wondering if Ray knew that has any information about maybe are they being abducted or what's the situation of a lot of these children that can't be found?
 
 [01:28:47] Art Bell:  
-Yeah,
+Yeah. Good-
 
 [01:28:47] Caller 3:  
-Good. Let's not be here.
+I'll listen off the air.
 
 [01:28:48] Art Bell:  
 All right, it's a good question. There are a lot of missing children, Ray. Some of them are coming to no good because of foul play right here on Earth. I wonder how many of them might be meeting some other fate.

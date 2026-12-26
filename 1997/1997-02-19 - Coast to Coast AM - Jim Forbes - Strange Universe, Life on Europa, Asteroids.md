@@ -1912,10 +1912,16 @@ Well, what bothered me a little bit was they allowed Kansas City to be struck wi
 Yeah,
 
 [02:08:53] Art Bell:  
-I mean that didn't occur to them until the bigger one showed up. See, that part didn't make sense either.
+I mean that didn't occur to them until the bigger one showed up. See, that-
+
+[02:08:57] Caller 19:  
+And-
+
+[02:08:57] Art Bell:  
+That part didn't make sense either.
 
 [02:08:59] Caller 19:  
-The probability.
+The probability of-
 
 [02:08:59] Art Bell:  
 No, no matter how much you don't like Kansas City.

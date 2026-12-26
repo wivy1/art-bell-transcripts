@@ -1275,7 +1275,7 @@ And in fact, they have details in there of how the wave increases its wavelength
 Yes,
 
 [02:22:33] Paul LaViolette:  
-And this is something you have to find out by doing computer simulations on these systems to really know. That's a subtlety. When you see things like that, you realize that whoever designed this was not just coming up with broad speculations.
+And this is something, it's- you have to find out by doing computer simulations on these systems to really know. That's a subtlety. When you see things like that, you realize that whoever designed this was not just coming up with broad speculations.
 
 [02:22:48] Caller 2 (Mike):  
 Yes. Are you familiar with the physicist David Bohm?

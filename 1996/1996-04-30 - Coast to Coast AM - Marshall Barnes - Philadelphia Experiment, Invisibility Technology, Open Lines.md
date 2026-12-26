@@ -2197,13 +2197,13 @@ Well, but I have a question here, Art. That's an Islamic ritual. We have a Jewis
 Well, look, but it's not something that you are absolutely forced to do. It's not something you're forced to do. And this is something that is done to adult women. I consider it to be a violation of human rights. Human rights. That's a mutilation. And that's done as an adult. So come on, don't serve me up that. Back to it we go. West of the Rockies, you’re on the air.
 
 [02:14:26] Caller 30:  
-I heard. I wanted to throw this thought out to you and your listeners when, when and if the government comes out talking about yes, there definitely are alien beings. They're invisible to us and all this. Just think what will happen when it. Well, you look at the insurance implications. Where you see airplanes that had what they used to call mechanical or person failure. They'd say, "Oh no, that was going through like an alien village or something," and they messed with the controls. So you can't blame the people for messing around with the.
+I heard. I wanted to throw this thought out to you and your listeners when, when and if the government comes out talking about yes, there definitely are alien beings. They're invisible to us and all this. Just think what will happen when it. Well, you look at the insurance implications. Where you see airplanes that had what they used to call mechanical or person failure. They'd say, "Oh no, that was going through like an alien village or something," and they messed with the controls. So you can't blame the people for, uh, messing around with the, uh-
 
 [02:15:04] Art Bell:  
 Hey, no problem.
 
 [02:15:05] Caller 30:  
-Yeah,
+Yeah, reall-
 
 [02:15:05] Art Bell:  
 All you do is get alien insurance.
@@ -2212,10 +2212,16 @@ All you do is get alien insurance.
 Yeah, and then what if these aliens have pets, pet gremlins or something?
 
 [02:15:11] Art Bell:  
-Well, they do. They're called the chupacabra.
+Well, they do. They're called la chupacabra.
 
 [02:15:14] Caller 30:  
-Uh huh. So,
+Uh-huh.
+
+[02:15:15] Art Bell:  
+Mm-hmm.
+
+[02:15:16] Caller 30:  
+So-
 
 [02:15:17] Art Bell:  
 And they don't react well to a leash.
@@ -2938,13 +2944,25 @@ Well, it is one way or the other. I'm sure that this audience will come up with 
 Yeah, I have two others.
 
 [02:44:58] Art Bell:  
-All right,
+All right.
 
 [02:44:58] Caller 39 (Paul):  
-Two other suggestions. There is a very good, as I recall, horn sound.
+I have two other suggestions.
+
+[02:44:59] Art Bell:  
+Yes.
+
+[02:45:00] Caller 39 (Paul):  
+Um, there is a very good, as I recall, horn sound.
 
 [02:45:03] Art Bell:  
-By the way, I've got to tell you, this is not easy. I our network has a sound library, and I stumped them. I called yesterday and said I need Gabriel's horn. They looked all day for it.
+By the way, I've got to tell you, this is not easy. I our network has a sound library, and I stumped them. I called yesterday and said I need Gabriel's horn.
+
+[02:45:11] Caller 39 (Paul):  
+I-
+
+[02:45:11] Art Bell:  
+They looked all day for it.
 
 [02:45:12] Caller 39 (Paul):  
 I think I could get you two. There, there, there. Two films that I recall have very good horn sounds by themselves, clear, ringing, exactly the kind of thing you're looking for. One of the films is Planet of the Apes.

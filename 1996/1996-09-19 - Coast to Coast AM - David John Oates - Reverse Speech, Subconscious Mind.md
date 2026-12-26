@@ -1829,10 +1829,10 @@ Well, I appreciate that. Thank you.
 Much delighted. I, I'm a well, I'm a patient, and sometimes I have some real problems with insomnia.
 
 [01:53:38] Art Bell:  
-Yes,
+Yes.
 
 [01:53:38] Caller 3 (Bennett):  
-You've been a blessing.
+You have been a blessing.
 
 [01:53:39] Art Bell:  
 Thank you very much. Glad to help out. Yeah, I've had some insomnia problems myself from time to time. Maybe because of the hours that I work, I don't know. I sleep in split shifts, and that's probably not good. You know how I got started with that. I used to sleep solidly during the day, and you know who I have to thank for that? O.J. Simpson. Because I had to see that trial, I was hooked on it, and so I would sleep early in the morning, get up, watch the trial. That generally would start around ten, sometimes eleven or twelve. They would delay it endlessly, and I would watch the trial during the day and then go back to sleep at night. And I got into that habit, and I am still not out of it. East of the Rockies, you're on the air. Hi.

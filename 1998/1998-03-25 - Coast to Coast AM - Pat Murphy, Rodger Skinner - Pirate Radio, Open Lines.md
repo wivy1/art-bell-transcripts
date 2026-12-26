@@ -1062,7 +1062,13 @@ As a matter of fact, tomorrow night, David Oates is going to be here. Tomorrow n
 West of the Rockies, you're on the air. Good morning.
 
 [00:51:38] Caller 9 (Johnny):  
-Morning, Art. Hi. This is Johnny down in Ground Zero again.
+Morning, Art.
+
+[00:51:39] Art Bell:  
+Hi.
+
+[00:51:39] Caller 9 (Johnny):  
+This is Johnny down in Ground Zero again.
 
 [00:51:41] Art Bell:  
 Yes, sir.
@@ -1074,10 +1080,16 @@ I had a couple of things I wanted to relay to you that led into last night's gue
 Yes,
 
 [00:51:50] Caller 9 (Johnny):  
-And both these things are kind of verifiable. I would say you're familiar with Edgar Mitchell.
+And both these things are kind of verifiable, I would say. You familiar with Edgar Mitchell?
 
 [00:51:57] Art Bell:  
-Ah, I've interviewed Edgar many times.
+Ah, I've interviewed Edgar
+
+[00:51:58] Caller 9 (Johnny):  
+Yeah.
+
+[00:51:58] Art Bell:  
+Many times.
 
 [00:51:59] Caller 9 (Johnny):  
 Yeah, and after his flight, you know, where he had his spiritual experience at Apollo 14.
@@ -1872,12 +1884,18 @@ Well, but I think that that the proper means of dealing with that would be what 
 Ah, Howard's funny,
 
 [01:30:51] Pat Murphy:  
-But I don't think they should be fining him for the language he uses because you've got a dial on there that turns the radio off. That's not the function of the government to tell us what we can listen to, other than maybe just to control the property rights.
+But I don't think they should be fining him for the language he uses because you've got a dial on there that turns the radio off.
+
+[01:31:00] Art Bell:  
+Mm-hmm.
+
+[01:31:00] Pat Murphy:  
+That's not the function of the government to tell us what we can listen to, other than maybe just to control the property rights.
 
 [01:31:06] Art Bell:  
 I don't think he paid the fines.
 
-[01:31:08] Pat Murphy:  
+[01:31:08] Art Bell:  
 Actually, they fined the station.
 
 [01:31:10] Art Bell:  
@@ -1902,7 +1920,7 @@ You bet.
 Oh, I thought they were fighting that to the death.
 
 [01:31:17] Pat Murphy:  
-Last I heard, they paid that fine and that was done with.
+No. Last I heard, they'd paid that fine. That was done with.
 
 [01:31:20] Art Bell:  
 Oh, no kidding.
@@ -1910,7 +1928,7 @@ Oh, no kidding.
 Has he stopped saying the words?
 
 [01:31:23] Pat Murphy:  
-Not that I know of, and nor should he. I just don't think it's the government's fine. In fact, Congress will make no law bridging the right to freedom of speech. If you don't like it, don't listen to it.
+Not that I know of, and nor should he. I just don't think it's the government's fine. In fact, Congress will make no law abridging the right to freedom of speech. If you don't like it, don't listen to it.
 
 [01:31:34] Art Bell:  
 Yeah, I really generally agree with that. I don't use that language on the air, but I choose to do so.

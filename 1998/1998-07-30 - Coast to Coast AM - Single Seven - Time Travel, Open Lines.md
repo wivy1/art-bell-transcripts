@@ -446,7 +446,13 @@ Yes, an extraterrestrial species, highly advanced. We don't believe that they ar
 What would you say to people who are listening to this who say this guy is a complete delusional mess? Even though I'm here to say you don't sound that way. You sound quite together to me. But there are people out there who will say, Bah humbug! What a delusional pile of crap.
 
 [00:25:21] Single Seven:  
-Yes, of course. This is a problem I have with many people trying to speak. They can't comprehend the fourth dimension of the MIM, and that is quite hard. I understand, and all I can look at it as if is that they're ancient peoples. They don't, they just don't quite understand. It would be somewhat analogous if you went back 80 years with computers and but you didn't actually own these things, but you were able to go back and you talked about them.
+Yes, of course. This is a problem I have with many people trying to speak. They can't comprehend the fourth dimension of the MIM, and that is quite hard. I understand, and all I can look at it as if is that they're ancient peoples. They don't, they just don't quite understand. It would be somewhat analogous if you went back 80 years with computers and-
+
+[00:25:52] Art Bell:  
+Sure.
+
+[00:25:52] Single Seven:  
+But you didn't actually own these things, but you were able to go back and you talked about them.
 
 [00:25:57] Art Bell:  
 Of course,
@@ -458,7 +464,7 @@ People of that time would think that you were delusional.
 Magic? Yeah, that I would be delusional. You're absolutely correct.
 
 [00:26:03] Single Seven:  
-I don't think they would think it was magic unless you could produce results. If you just talked about it, then you would be considered a heretic.
+No, I don't think they would think it was magic unless you could produce results. But if you just talked about it, then you would be considered a heretic.
 
 [00:26:11] Art Bell:  
 All right. One thing that people would ask is if you are from the year 2036,

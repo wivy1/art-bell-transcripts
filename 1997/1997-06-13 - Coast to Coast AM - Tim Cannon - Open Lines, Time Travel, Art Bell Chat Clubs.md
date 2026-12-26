@@ -405,16 +405,40 @@ Well, let me give you my scenario,
 Please.
 
 [00:31:57] Caller 3 (Fritz):  
-Independence Day was about released about a year ago. Alien technology, you know, coming to this world. Oh yeah. Alien thrashing. Big ships. Mars Attacks. Alien thrashing. Yep. Television series, Dark Skies. Alien thrashing.
+Independence Day was about released about a year ago. Alien technology, you know, coming to this world.
+
+[00:32:04] Art Bell:  
+Oh yeah.
+
+[00:32:04] Caller 3 (Fritz):  
+Alien thrashing.
+
+[00:32:05] Art Bell:  
+Big ships.
+
+[00:32:06] Caller 3 (Fritz):  
+Mars Attacks. Alien thrashing.
+
+[00:32:09] Art Bell:  
+Yep.
+
+[00:32:09] Caller 3 (Fritz):  
+Television series, Dark Skies. Alien thrashing.
 
 [00:32:11] Art Bell:  
 Yes.
 
 [00:32:12] Caller 3 (Fritz):  
-Coming soon, Men in Black. Yes. Comedy. Alien thrashing.
+Coming soon, Men in Black.
+
+[00:32:14] Art Bell:  
+Yes.
+
+[00:32:14] Caller 3 (Fritz):  
+Comedy. Alien thrashing.
 
 [00:32:15] Art Bell:  
-Yes,
+Yes.
 
 [00:32:15] Caller 3 (Fritz):  
 And let's don't forget that the first week in May, Invasion was a four-hour miniseries by NBC.
@@ -423,7 +447,13 @@ And let's don't forget that the first week in May, Invasion was a four-hour mini
 You betcha.
 
 [00:32:23] Caller 3 (Fritz):  
-Alien thrashing, and where did it take place? The heavens gate. You know, the gateway was over Phoenix. That's what's supposed to be the bad aliens were supposed to come in here. So, put it this way: the aliens think like we do. They're people, they have a collective consciousness. They made a statement. That's my scenario. My opinion.
+Alien thrashing, and where did it take place? The Heaven's Gate, you know,
+
+[00:32:29] Art Bell:  
+Yes.
+
+[00:32:29] Caller 3 (Fritz):  
+The gateway was over Phoenix. That's what's supposed to be the bad aliens were supposed to come in here. So, put it this way: the aliens think like we do. They're people, they have a collective consciousness. They made a statement. That's my scenario. My opinion.
 
 [00:32:45] Art Bell:  
 Why do you think? Why now? Now, why do you wait? Wait a minute. Wait a minute. Why do you think they chose your town, Phoenix?

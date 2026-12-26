@@ -281,35 +281,56 @@ All right. What do we know as a next question about how effective subliminal mes
 [00:35:07] Steven Jacobson:  
 Okay, let me ask you this. You ever buy something and later on wonder why did you buy it?
 
-[00:35:13] Art Bell:  
+[00:35:14] Steven Jacobson:  
 All right.
 
+[00:35:15] Art Bell:  
+Well, yeah, but I mean-
+
 [00:35:15] Steven Jacobson:  
-Right. Well, yeah, but another one.
+Here's another one.
 
 [00:35:16] Art Bell:  
-Yeah,
+I'm not-
 
-[00:35:16] Steven Jacobson:  
+[00:35:17] Steven Jacobson:  
 Many of your listeners may be able to relate to this.
 
 [00:35:19] Art Bell:  
 But Steven, I'm an impulsive buyer, so how would I know?
 
 [00:35:23] Steven Jacobson:  
-Well, gee, that's the conditioning, the programming to be impulsive, but to be impulsive with a preference for a particular product.
+Well, gee, that's the conditioning. That's the programming to be impulsive, but to be impulsive with a preference
+
+[00:35:31] Art Bell:  
+Yeah.
+
+[00:35:31] Steven Jacobson:  
+For a particular product.
 
 [00:35:33] Art Bell:  
 Oh yeah.
 
 [00:35:34] Steven Jacobson:  
-Or a particular idea. Now, in the case of ideas, this carries over into other areas, not just products, selling products. Well,
+Or a particular idea.
+
+[00:35:36] Art Bell:  
+Uh-huh.
+
+[00:35:36] Steven Jacobson:  
+Now, in the case of ideas, this carries over into other areas, not just products, selling products.
 
 [00:35:42] Art Bell:  
-Steven, I have absolute preferences about the products I buy. There's no question about it. But I would like to think they're my own.
+Well, Steven, I have absolute preferences about the products I buy. There's no question about it. But I would like to think they're my own.
 
 [00:35:50] Steven Jacobson:  
-Well, yes, wouldn't we all? The very idea that our thoughts may not be our own is a very unsettling idea that most people would not even want to contemplate at all. That's for darn sure. But by giving it some consideration, we can shed some light on some of the problems that we face today. And by looking at it dispassionately, we can gain information that we need to better to deal better with the world as we find it, and as and with situations that are going to arise as time goes on. But this idea of having a preference for a product, or even sometimes, if you have ever said something or done something, and then later on wondered, well, why did I say that? Why did I do that?
+Well, yes, wouldn't we all? The very idea that our thoughts may not be our own is a very unsettling idea that most people would not even want to contemplate at all.
+
+[00:36:04] Art Bell:  
+That's for doggone sure.
+
+[00:36:05] Steven Jacobson:  
+But by giving it some consideration, we can shed some light on some of the problems that we face today. And by looking at it dispassionately, we can gain information that we need to better to deal better with the world as we find it, and as and with situations that are going to arise as time goes on. But this idea of having a preference for a product, or even sometimes, if you have ever said something or done something, and then later on wondered, well, why did I say that? Why did I do that?
 
 [00:36:44] Art Bell:  
 Oh yes.

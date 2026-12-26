@@ -1018,31 +1018,76 @@ You know, I'm not afraid of death, so that really doesn't bother me. I just don'
 Naturally,
 
 [01:36:16] Albert Taylor:  
-No, but it doesn't. It doesn't scare me at all. As a matter of fact, I was sitting in an IANDS meeting recently, and there were a bunch of you know these people who've had near-death experience who are psychic, and they were saying there's going to be volcanic eruptions, there's going to be tidal waves, earthquakes, and all that. And I raised my hand and I said, "Excuse me, can I say something?" And they said, "Sure, Al." And I said, "You know, the worst thing that could possibly ever happen to us is that we all end up in a permanent out of body state, and that's not really that bad. So that's how I look at it.
+No, but it doesn't. It doesn't scare me at all. As a matter of fact, I was sitting in an IANDS meeting recently, and there were a bunch of you know these people who've had near-death experience who are psychic, and they were saying there's going to be volcanic eruptions, there's going to be tidal waves, earthquakes, and all that. And I raised my hand and I said, "Excuse me, can I say something?" And they said, "Sure, Al." And I said, "You know, the worst thing that could possibly ever happen to us is that we all end up in a permanent out of body state, and that's not really that bad." So that's how I look at it.
+
+[01:36:49] Art Bell:  
+I- I-
 
 [01:36:49] Albert Taylor:  
-Doesn't matter what happens, you're still going to survive.
+It doesn't matter what happens, you're still going to survive.
 
 [01:36:51] Art Bell:  
-No, I do understand what you're saying, but there are a lot of people out there who, nevertheless, will look at it in a different way, in not as quite an esoteric manner. Well, they don't have the knowledge you have right now.
+No, I do understand what you're saying, but there are a lot of people out there who, nevertheless, will look at it in a different way,
+
+[01:36:59] Albert Taylor:  
+Mm-hmm. Mm-hmm.
+
+[01:36:59] Art Bell:  
+In not as quite an esoteric manner. Well, they don't have the knowledge you have right now, and-
 
 [01:37:04] Albert Taylor:  
-Right, it's fear of the unknown. They think death is final.
+Right, it's fear of the unknown.
+
+[01:37:06] Art Bell:  
+Well-
+
+[01:37:06] Albert Taylor:  
+They think death is final.
 
 [01:37:08] Art Bell:  
-Yeah,
+Yeah.
 
 [01:37:08] Albert Taylor:  
 I'm not going to be able to think after death. I'm not going to be exist. If you don't believe in you know spirit, you think that it's over. I won't be able to experience life anymore.
 
 [01:37:19] Art Bell:  
-But in a lot of ways, it is. Let me well, let me challenge that. Let me.
+But in a lot of ways, it is. Let me-
+
+[01:37:21] Albert Taylor:  
+No.
+
+[01:37:21] Art Bell:  
+Well,
+
+[01:37:22] Albert Taylor:  
+Well-
+
+[01:37:22] Art Bell:  
+Let me challenge that. Let me-
 
 [01:37:23] Albert Taylor:  
-It depends on if you believe in reincarnation.
+It depends on if you believe in reincarnation, too.
 
 [01:37:24] Art Bell:  
-Okay, right, exactly. That's where I'm going. Let us say that reincarnation, for the sake of the following discussion is an absolute fact. All right. Let us say that I have lived before. I have no conscious recollection of living before.
+Okay, right, exactly. That's where I'm going.
+
+[01:37:26] Albert Taylor:  
+Mm-hmm.
+
+[01:37:27] Art Bell:  
+Let us say that reincarnation, for the sake of the following discussion is an absolute fact. All right?
+
+[01:37:31] Albert Taylor:  
+Mm-hmm.
+
+[01:37:32] Art Bell:  
+Let us say that I have lived before.
+
+[01:37:34] Albert Taylor:  
+Mm-hmm.
+
+[01:37:35] Art Bell:  
+I have no conscious recollection of living before.
 
 [01:37:39] Albert Taylor:  
 Right.

@@ -2416,14 +2416,11 @@ Yeah.
 [02:51:03] Caller 24:  
 And we - it's about 100 yards away, and there's about a 60-mile-an-hour Chinook wind blowing. We get behind the gate, and we're watching this, and it's got this dog by the tail, and it's beating this dog on the head with the - had the dog in the left hand, stick in the right, holding it out, you know, and my friend's name was Jody, and I turned to him, and I whispered - I forget what I whispered. I think I said, you know, 'Can you believe this?' or, you know, whatever. This thing turned its head towards us,
 
-[02:51:38] Art Bell:  
-And
-
 [02:51:39] Caller 24:  
-We're talking 100 yards.
+And we're talking 100 yards.
 
 [02:51:40] Art Bell:  
-Yeah,
+Yes.
 
 [02:51:41] Caller 24:  
 Heavy wind. We were downwind from it.
@@ -2432,7 +2429,13 @@ Heavy wind. We were downwind from it.
 Right.
 
 [02:51:44] Caller 24:  
-It took off running, covered 200 yards in I'd say four seconds, and jumped a big galvanized ranch gate.
+It took off running, covered 200 yards in I'd say four seconds,
+
+[02:51:49] Art Bell:  
+Hmm.
+
+[02:51:50] Caller 24:  
+And jumped a big galvanized ranch gate.
 
 [02:51:57] Art Bell:  
 Maybe we ought to call him Fastfoot.

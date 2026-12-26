@@ -2643,16 +2643,16 @@ Well, what was the malady that caused all this? What did you have?
 Well, in 1995, November, I lost my right-hand kidney to cancer, and they think one of the renal cells got in there. And they checked my whole body with the bone scan and the CAT scan and things of that nature to ensure that was the only mass that was right in my body. Of course, that qualified me for this Gamma Knife down at the Jefferson, and it's so wonderful that this technology is there that it's non-invasive. They put sort of like a crown on your head, and then they put you in an MRI to register it exactly where the mass is.
 
 [02:28:34] Art Bell:  
-And then, boosh! They and
+And then, boosh! They-
 
 [02:28:36] Caller 45:  
-they put you in a machine which exposes you to cobalt-60.
+And they put you in a machine which exposes you to cobalt-60.
 
 [02:28:41] Art Bell:  
 Right,
 
 [02:28:41] Caller 45:  
-And the whole operation for the cobalt-60 only took 6 minutes.
+And the whole operation for the cobalt-60 only took 6 minutes. It-
 
 [02:28:46] Art Bell:  
 Well, that is the upside of technology. I appreciate the call. That's absolutely the upside, and I'm very pleased for you. There's a lot of upside to technology. Don't get me wrong. As a matter of fact, I admit it. I use technology in almost every aspect of my life more than the average person does, and it saves lives. That's the upside to technology. But make no mistake about it, there is a downside. In the sense that we immerse ourselves in it, there is that great danger, and I'm trying to pace myself in that area. And we've become so immersed in new technology that we lose track of human things, human emotions, human connections, human feelings, and there's a great danger in that. It's a, it's very much a two-edged sword. East of the Rockies, you're on the air. Hi.

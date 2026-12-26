@@ -2942,10 +2942,16 @@ Yes, I think so, too, and I was really quite pleased that they ran that story ba
 Yes.
 
 [02:27:53] Caller 33:  
-I think that even helped it more. Truly. Oh, we're in Foley country up here in Spokane, listening on KSBN.
+I think that even helped it more. Truly. Oh, we're in Foley country up here in Spokane,
+
+[02:28:00] Art Bell:  
+Oh, oh, oh yes.
+
+[02:28:00] Caller 33:  
+Listening on KSBN.
 
 [02:28:02] Art Bell:  
-Yes,
+Yes.
 
 [02:28:02] Caller 33:  
 And we have a couple of really conservative candidates running against him this year. This is his last year in office, I think. We have an attorney, George Nethercutt, who's running. Also, Duane Alton, who is a local tire store owner, who is the- a sponsor for Rush Limbaugh, running.

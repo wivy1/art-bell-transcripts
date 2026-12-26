@@ -650,10 +650,16 @@ I think that if the event is very large, then you would need a an extraordinary 
 It would be a mass remote influencing experiment. I guess that's the way you put it.
 
 [00:48:16] Ed Dames:  
-Maybe close enough. Close enough in terms of descriptive terms, yes. But I don't think humankind is that close yet. I mean, remember the old days when we talked. You saw advertisements about the Maharishi effect, where if a hundred thousand or 144,000 people got together and that kind of thing. I think that there is something to that. Obvious. I think you would agree. But are we going to do it? No, we can't get our act together as humans.
+Maybe close enough. Close enough in terms of descriptive terms, yes. But I don't think humankind is that close yet. I mean, remember the old days when we talked. You saw advertisements about the Maharishi effect, where if a hundred thousand or 144,000 people got together and-
+
+[00:48:37] Art Bell:  
+Yes.
+
+[00:48:37] Ed Dames:  
+That kind of thing. I think there- I- I think that there is something to that, obvious- obviously. I think you- you would agree. But are we going to do it? No, we can't get our act together as humans.
 
 [00:48:48] Art Bell:  
-All right,
+All right, Ed.
 
 [00:48:48] Ed Dames:  
 We're not united enough to do that.

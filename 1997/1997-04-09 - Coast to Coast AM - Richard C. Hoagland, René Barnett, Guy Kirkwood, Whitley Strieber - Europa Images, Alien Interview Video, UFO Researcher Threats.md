@@ -949,16 +949,40 @@ Oozing or
 Some liquid. Yes, it's very hard to see. I didn't see it except on the second viewing, and it's obviously in distress. It opens its mouth and begins to sink down. It's a terrible, terrible image. To my mind, it was just dreadful.
 
 [01:03:26] Art Bell:  
-All right,
+All right. I-
 
 [01:03:26] Whitley Strieber:  
-It was the saddest things I've ever seen.
+One of the saddest things I've ever seen.
 
 [01:03:28] Art Bell:  
-Whitley, you remember the photograph that we had up of the alien being, the one in which you said if it's not the real thing, it might as well be. If it's fake, it's so good that that you might as well use it as an example of what the real thing is. Yes. Well, all right. That photograph compares pretty favorably, particularly in the eyes, to this photograph. I look at this photograph and I see these large, shiny.
+Whitley, you remember the photograph that we had up of the alien being, the one in which you said if it's not the real thing, it might as well be.
+
+[01:03:38] Whitley Strieber:  
+Yes.
+
+[01:03:38] Art Bell:  
+If it's fake, it's so good that, um, that you might as well use it as an example-
+
+[01:03:43] Whitley Strieber:  
+Mm-hmm.
+
+[01:03:44] Art Bell:  
+Of what the real thing is.
+
+[01:03:45] Whitley Strieber:  
+Yes.
+
+[01:03:45] Art Bell:  
+Well, all right. That photograph compares pretty favorably, particularly in the eyes, to this photograph. I look at this photograph and I see these large, shiny-
 
 [01:03:55] Whitley Strieber:  
-Yes, both large eyes are characteristic of this whole experience. large shiny eyes. The one in the video, or ones in the video, are round. I have seen those beings with eyes like that once or twice. I wish that Raven Dana, who came face to face with one of these beings in my cabin a few years ago, could have seen the video because she could give an assessment because the one that she came face to face with had round eyes.
+Yes.
+
+[01:03:56] Art Bell:  
+Eyes.
+
+[01:03:56] Whitley Strieber:  
+Both large eyes are characteristic of this whole experience. Large shiny eyes. The one in the video, or ones in the video, are round. I have seen those beings with eyes like that once or twice. I wish that Raven Dana, who came face to face with one of these beings in my cabin a few years ago, could have seen the video because she could give an assessment because the one that she came face to face with had round eyes.
 
 [01:04:28] Art Bell:  
 All right. Now here's something that blew me away. I've got the still photograph, thanks to Sean Morton. It's on my web page, folks. If you want to see this creature, `www.artbell.com`, and the skin tone of this creature is, I would say, closer to human than what we know of as a gray. I mean, it's kind of orangey.

@@ -487,7 +487,7 @@ It has a clause in it that states it that it would make it a criminal act for a 
 I've heard that,
 
 [00:53:05] Dannion Brinkley:  
-And they're voting on it. And everyone should write their congressman.
+And they're voting on it. And everyone should write their congressman, and-
 
 [00:53:08] Art Bell:  
 I believe it's seven years, possibly in prison. Isn't that the penalty?
@@ -496,16 +496,16 @@ I believe it's seven years, possibly in prison. Isn't that the penalty?
 That's exactly what it is.
 
 [00:53:13] Art Bell:  
-Right,
+Right.
 
 [00:53:13] Dannion Brinkley:  
-We have to alert people to that, because I believe are that without us establishing our freedom in our own medical treatments and what we go after, we were losing a battle that is one of the serious, most important quality battles for the quality of human dignity that will ever come about. And do you know also that one of my predictions that that came about that I had was where America would be.
+And we have to alert people to that, because I believe, Art, that without us establishing our freedom in our own medical treatment and what we go after, we were losing a battle that is one of the serious, most important quality battles for the quality of human dignity that will ever come about. And do you know also that one of my predictions that that came about that I had was where America would be.
 
 [00:53:42] Art Bell:  
 Yes, that that is what I want to ask you about.
 
 [00:53:45] Dannion Brinkley:  
-Watch this 2002 thing that they were seeing in your commercial.
+Watch this 2002 thing that they were saying in your commercial.
 
 [00:53:48] Art Bell:  
 Oh yes, but I would like to ask you specifically what what you saw. What you saw in terms of prophecy, what what could be, not necessarily what will be.
@@ -783,19 +783,19 @@ And just in 15,000 feet, the Andes mountains for 15 days.
 Yeah, it's like you're still at 15,000 feet, Dannion.
 
 [01:17:33] Dannion Brinkley:  
-Oh, you calm down.
+Oh, you think I should calm down?
 
 [01:17:33] Art Bell:  
-No, no, no, no, no. I'm just noting it, and maybe I ought to just ask you. You must have been spiritually renewed, or that's
+I mean, you're- you're- no, no, no, no, no. I'm just noting it, and maybe I ought to just ask you. You must have been spiritually renewed, or-
 
 [01:17:45] Dannion Brinkley:  
-Exactly what happens there.
+That's exactly what happens, and Art,
 
 [01:17:46] Art Bell:  
-Yeah,
+Yeah.
 
 [01:17:47] Dannion Brinkley:  
-I go there, and I take a group of people, and it's the moments where I get outside the United States. I travel with visions, travel a bath with Mustafa Nadim, and they're the best tour because how they handle it, and they allow me to take twenty-five or thirty people, and well, it's forty people, and I sit with those people, and we take in the most mystical place in the Americas. We do volunteer work in nursing and nursing homes and orphanages as a part of the tour, and we sit and we go through a program that I've developed based on near-death experiences. I take people through a near-death experience in the high Andes mountains with all of that, and it really affects me.
+I go there, and I take a group of people, and it's the moments where I get outside the United States. I travel with visions, travel a bath with Mustafa Nadim, and they're the best tour there is because how they handle it, and they allow me to take twenty-five or thirty people, and well, it's forty people, and I sit with those people, and we take in the most mystical place in the Americas. We do volunteer work in nursing and nursing homes and orphanages as a part of the tour, and we sit and we go through a program that I've developed based on near-death experiences. I take people through a near-death experience in the high Andes mountains with all of that, and it really affects me.
 
 [01:18:30] Art Bell:  
 One one quick question: Have you been to a place called Cusco, Peru?

@@ -1203,28 +1203,46 @@ Yes.
 About the quake, I missed something, I guess. Well, this is news to me until I tuned you in this evening. What happened?
 
 [01:16:17] Art Bell:  
-Well, the Aleutian chain has had they had a 7.9 quake, and it's been followed up in the last 48 hours by I don't know 30 or 40 earthquakes. I mean, it's really just
+Well, the Aleutian chain has had they had a 7.9 quake, and it's been followed up in the last 48 hours by I don't know 30 or 40 earthquakes. I mean, it's really just pop-
 
 [01:16:29] Caller 10:  
 Any major, any major damage in any big city, Anchorage, you know?
 
 [01:16:32] Art Bell:  
-No, no, no, no, no. This is the Aleutian chain out between Alaska and Russia. Okay. And so, with the exception of the guys on Adak, who don't seem to be talking, it's uninhabited. But this much geologic activity is very interesting to those of us who follow this kind of thing.
+No, no, no, no, no. This is the Aleutian chain out between Alaska and Russia.
+
+[01:16:36] Caller 10:  
+Oh, okay.
+
+[01:16:37] Art Bell:  
+And so, with the exception of the guys on Adak, who don't seem to be talking, it's uninhabited. But this much geologic activity is very interesting to those of us who follow-
+
+[01:16:51] Caller 10:  
+Of course.
+
+[01:16:51] Art Bell:  
+This kind of thing.
 
 [01:16:52] Caller 10:  
-Yes,
+Yes, well-
 
 [01:16:52] Art Bell:  
 And it could mean more coming.
 
 [01:16:54] Caller 10:  
-Yes, I you know I've heard you mention before the quickening, and I'm sure if you've followed the geological logical activity and not only here in the United States but throughout the world. I mean, if you look at the Tethys, if you look at Southeast Asia, if you look at Asia itself, even you know Egypt, Asia Minor. No matter what part of the Earth you look at, the geological activity.
+Yes, I you know I've heard you mention before the quickening, and I'm sure if you've followed the geological logical activity and not only here in the United States but throughout the world. I mean, if you look at the- at the Japans, if you look at Southeast Asia-
+
+[01:17:12] Art Bell:  
+Mm-hmm.
+
+[01:17:13] Caller 10:  
+If you look at Asia itself, even you know Egypt, Asia Minor. No matter what part of the Earth you look at, the geological activity has-
 
 [01:17:22] Art Bell:  
 Except maybe Toledo.
 
 [01:17:24] Caller 10:  
-Has oh true we haven't yeah no not I take that back now we had a I think it was about a 2.7 here about three months ago, and that was like a, you know, major thing. And
+Has- oh, oh, true. We haven't- yeah, no, not- I take that back now. We had a- I think it was about a 2.7 here about three months ago, and that was like a, you know, major thing. And
 
 [01:17:37] Art Bell:  
 2.7, you've got to strain to feel a 2.7. I mean, you've got to be in a high building, purchased delicately on something to even detect.
@@ -3611,22 +3629,34 @@ Good morning. Good morning.
 Well, I would like to make a comment about what they said about discipline being the reason for people to be more superior. But that was what Hitler had, right down to the hiney.
 
 [03:20:28] Art Bell:  
-Yeah,
+Yeah, he had a lot of discipline.
 
 [03:20:28] Caller 45:  
-He had a lot of control.
+Total control.
 
 [03:20:29] Art Bell:  
 That's true.
 
 [03:20:30] Caller 45:  
-Total control. And the other thing I'd like to mention is that I'm Aryan. I live in a neighborhood that's all colors, and I feel closer to them. I mean, I'm more safe with some of them in my neighborhood than I'm with my own Aryan class because there is always a chicken in the henhouse that gets picked to death by the rest of the chickens. As you know, if you ever ever heard the story about farming, chickens do pick on one chicken, and they pick on it until there's a bloody mess, and it dies. And you know, our society represents that very much. If we haven't got superiority somewhere and someone to pick at, you see.
+Total control. And the other thing I'd like to mention is that I'm Aryan. I live in a neighborhood that's all colors, and I feel closer to them. I mean, I'm more safe with some of them in my neighborhood than I'm with my own Aryan class because there is always a chicken in the henhouse-
+
+[03:20:49] Art Bell:  
+Hmm.
+
+[03:20:49] Caller 45:  
+That gets picked to death by the rest of the chickens. As you know, if you ever ever heard the story about farming, chickens do pick on one chicken-
+
+[03:20:59] Art Bell:  
+Mm.
+
+[03:20:59] Caller 45:  
+And they pick on it until there's a bloody mess, and it dies. And you know, our society represents that very much. If we haven't got superiority somewhere and someone to peck at, you see?
 
 [03:21:12] Art Bell:  
-I guess I do. And
+I guess I do, yes.
 
 [03:21:13] Caller 45:  
-And hey, here's another humorous vein. Do you realize how much chicken we're eating, and how much turkey we're consuming? So what are we turning into a bunch of chickens and turkeys?
+And- and hey, here's another humorous vein. Do you realize how much chicken we're eating, and how much turkey we're consuming? So what are we turning into a bunch of chickens and turkeys?
 
 [03:21:26] Art Bell:  
 Well, in more-

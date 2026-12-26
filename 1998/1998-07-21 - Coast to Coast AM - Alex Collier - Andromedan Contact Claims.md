@@ -628,7 +628,7 @@ You would think so. I mean, I would think it'd be a hell of a lot more money to 
 Yeah, that's one of them. You know, I think it probably has something to do with productivity. In other words, they think that they can have around-the-clock shifts doing all kinds of work, and productivity will double or something like that. I think they're out of their minds. I don't know what I'm going to do about this, Alex, but something. And you might be right. I have heard from a lot of sources, not just you, that there's an awful lot of comings and goings at the pole.
 
 [00:50:38] Alex Collier:  
-Oh yeah,
+Oh yeah. Yeah.
 
 [00:50:39] Art Bell:  
 That is true, huh?

@@ -201,10 +201,10 @@ Well, I think the biggest disagreement, and one that actually exemplifies a fund
 But I do not accept the notion that immigration overall is to blame for America's problem, and we need a ban on immigration and so forth and so on, which Pat Buchanan has accepted.
 
 [00:16:27] Art Bell:  
-Yeah,
+Yeah, I think he wants-
 
 [00:16:27] Alan Keyes:  
-I think that's important.
+And I think that's important.
 
 [00:16:28] Art Bell:  
 He wants, he says, a timeout, a period for assimilation.

@@ -868,13 +868,13 @@ A battle.
 It is not a question of right against left, or conservative against liberal.
 
 [01:09:05] Art Bell:  
-It is good versus
+It is good versus evil.
 
 [01:09:07] Caller 13 (Leonard):  
-Evil. Or Democrat against Republican, or White against Black, rich against poor.
+Or Democrat against Republican, or White against Black, rich against poor.
 
-[01:09:11] Art Bell:  
-Yes,
+[01:09:10] Art Bell:  
+I'm just guessing. Yes.
 
 [01:09:11] Caller 13 (Leonard):  
 It is a question of right against wrong.
@@ -883,7 +883,13 @@ It is a question of right against wrong.
 I knew it.
 
 [01:09:13] Caller 13 (Leonard):  
-Of good against evil. Of hate against love.
+Of good against evil.
+
+[01:09:15] Art Bell:  
+Mm-hmm.
+
+[01:09:15] Caller 13 (Leonard):  
+Of hate against love.
 
 [01:09:17] Art Bell:  
 Yes.
@@ -892,7 +898,13 @@ Yes.
 Of sin against righteousness.
 
 [01:09:18] Art Bell:  
-Yes. Okay, Leonard. Leonard. Leonard. Leonard. We get the idea. Which side is winning?
+Yes. Okay, Leonard. Leonard. Leonard. Leonard.
+
+[01:09:22] Caller 13 (Leonard):  
+Yeah.
+
+[01:09:22] Art Bell:  
+We get the idea. Which side is winning?
 
 [01:09:24] Caller 13 (Leonard):  
 Which side is winning?

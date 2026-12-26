@@ -1475,10 +1475,10 @@ You know, when I say show, I mean it. I mean a big event.
 It will be a major event, and it's as major as the issue we're trying to resolve. Getting back to the physics, just for a second, if this physics means anything, it can avert or ameliorate the coming Earth changes that everybody is developing a consensus are coming.
 
 [02:32:21] Art Bell:  
-Right,
+Mm-hmm.
 
 [02:32:21] Richard C. Hoagland:  
-That's point number one. Number two, at the human level, at the level of people suffering from strange diseases and very anomalous mental conditions. You were asking the question before tonight, why these two lovely little kids simply decided to blow away, you know, half a dozen of their classmates.
+Right? That's point number one. Number two, at the human level, at the level of people suffering from strange diseases and very anomalous mental conditions. You were asking the question before tonight, why these two lovely little kids simply decided to blow away, you know, half a dozen of their classmates.
 
 [02:32:39] Art Bell:  
 Of course.
@@ -1487,16 +1487,16 @@ Of course.
 Marianne and the people she works with, a whole network, can offer possible answers to that critical question. And it gets back to the changing physics, which in fact affects consciousness, and that is one heck of a show that I hope you will seriously consider.
 
 [02:32:57] Art Bell:  
-Well, I saw a MD psychiatrist on CNN, I think yesterday, actually showing brain scans of young children that have been sexually abused, and showing a portion of the brain which is significantly profoundly different than the normal brain. And he was suggesting that at some point they're like ticking time bombs, and something to break up with a girlfriend, whatever, will key this, and they will turn suddenly violent and do the kind of thing that occurred in Arkansas.
+Well, I saw a MD psychiatrist on CNN, I think yesterday, actually showing brain scans of young children that have been sexually abused, and showing a portion of the brain which is significantly profoundly different than the normal brain. And he was suggesting that at some point they're like ticking time bombs, and something to break up with a girlfriend, whatever, will key this, and they will turn suddenly violent and do the kind of thing that occurred in Arkansas. All right.
 
 [02:33:31] Richard C. Hoagland:  
 Well, of course, that's the standard psychological question.
 
 [02:33:35] Art Bell:  
-Yeah,
+Yeah, I know.
 
 [02:33:35] Richard C. Hoagland:  
-I know. Now, what I'm proposing is extending the envelope, looking beyond the known. Remember, that's what this investigation enterprise is supposed to stand for: looking beyond the known, because that's where the real insights and the real discoveries are to be found. And I'm just proposing that you're going to have one heck of a show if you set this up correctly. And I'm willing to offer my services to do that.
+Now, what I'm proposing is extending the envelope, looking beyond the known. Remember, that's what this investigation enterprise is supposed to stand for: looking beyond the known, because that's where the real insights and the real discoveries are to be found. And I'm just proposing that you're going to have one heck of a show if you set this up correctly. And I'm willing to offer my services to do that.
 
 [02:33:58] Art Bell:  
 Okay, I'm up for it. Now to the phones. To the phones. I mean, there's going to be reaction to all this.

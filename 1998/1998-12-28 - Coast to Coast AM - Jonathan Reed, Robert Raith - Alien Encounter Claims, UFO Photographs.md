@@ -1969,7 +1969,19 @@ I'm in Silver Spring, Maryland.
 All right.
 
 [01:42:18] Caller 14 (Felix):  
-My name is Felix. I wanted to just sort of commend Doctor Reed for his bravery, and I wish him best of luck as far as getting his life back. The thing, one comment I wanted to make was that I've heard the term government thrown out a lot, you know, tonight, and I think people need to take a really hard look at what the word government really means. And there is a book. You've had a guest on the show before, David Icke, I C K E.
+My name is Felix. I wanted to just sort of commend Doctor Reed for his bravery, and I wish him best of luck as far as getting his life back.
+
+[01:42:26] Jonathan Reed:  
+Thank you.
+
+[01:42:26] Caller 14 (Felix):  
+Um, the thing- one comment I wanted to make was that I've heard the term government thrown out a lot, you know, tonight, and I think people need to take a really hard look at what the word government really means. And there is a book. You've had a guest on the show before, David Icke.
+
+[01:42:41] Art Bell:  
+Sure.
+
+[01:42:41] Caller 14 (Felix):  
+I C K E.
 
 [01:42:42] Art Bell:  
 Sure.
@@ -1996,10 +2008,16 @@ I agree.
 Because it's a very detailed book and it pieces a lot of things together. And I, you know, I don't want to tell anyone what to believe, but you know, I say read the book.
 
 [01:43:00] Art Bell:  
-All right,
+All right.
+
+[01:43:01] Jonathan Reed:  
+Exactly.
 
 [01:43:01] Caller 14 (Felix):  
 Think about it.
+
+[01:43:02] Jonathan Reed:  
+Thank you.
 
 [01:43:02] Art Bell:  
 I couldn't agree more. Thank you very much, and take care. All right. I want to give out your email address again because somebody sent me a message and said no, it's too long. It's not a valid AOL address. It is too. I tried it. It's D R Reed R-E-E-D, Link, L-I-N-K at AOL dot com. That's `drreedlink@aol.com`.

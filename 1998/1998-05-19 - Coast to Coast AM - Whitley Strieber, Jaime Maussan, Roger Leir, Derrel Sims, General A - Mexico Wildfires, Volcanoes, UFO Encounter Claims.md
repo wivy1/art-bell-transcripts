@@ -1167,16 +1167,16 @@ Okay,
 There's just too many things about this guy. I don't think he's a general.
 
 [02:09:06] Art Bell:  
-Okay,
+Okay.
 
 [02:09:07] Caller 2 (Ken):  
-I just don't. I'm a former drill sergeant. I live within blocks of former Fort Ord. I was a drill sergeant at Fort Ord, and there's too many things, too many discrepancies in what that man's saying.
+I just don't. I mean, I'm a former drill sergeant. I live within blocks of former Fort Ord. I was a drill sergeant at Fort Ord, and there's too many things, too many discrepancies in what that man's saying.
 
 [02:09:24] Art Bell:  
-Okay,
+Okay.
 
 [02:09:25] Caller 2 (Ken):  
-I want to say this you know I think that I think your program, and I'll be very honest. I have to be honest because I'm an honest sort of person. I think that your program is a lot of sensational radio.
+Just I- and I- you know, I want to say this. You know, I think that- I think your program, and I'll be very honest. I have to be honest because I'm an honest sort of person. I think that your program is a lot of sensational radio.
 
 [02:09:38] Art Bell:  
 Okay,

@@ -2060,13 +2060,13 @@ Yeah, and she was just a year and a half, almost two years old, but she had been
 It's sad in itself.
 
 [02:23:45] Malachi Martin:  
-It's very sad. The only thing is that this life is sad in several aspects, and we can't let that dominate because we have a glorious Savior, and we have a glorious God, and that He has allowed evil is one of the biggest mysteries we have to face.
+It's very sad. The only thing is that this life is sad in several aspects, and we can't let that dominate because we have a glorious Savior, and we have a glorious God, and that He has allowed evil is one of the biggest mysteries we have to face. But He has-
 
-[02:24:05] Caller 11 (Keith):  
-Yes, I agree with that.
+[02:24:06] Caller 11 (Keith):  
+Yes, sir, I agree with that.
 
 [02:24:08] Malachi Martin:  
-Yeah,
+Yes.
 
 [02:24:08] Caller 11 (Keith):  
 Have one more key question.
@@ -2099,13 +2099,25 @@ There's only everlasting happiness and love.
 Yes.
 
 [02:24:27] Caller 11 (Keith):  
-Let's say, for example, take Art, for example. Yeah. We all know how close he is to his mother, how much he loves his mother.
+Let's say, for example, take Art, for example.
+
+[02:24:30] Malachi Martin:  
+Yeah.
+
+[02:24:30] Caller 11 (Keith):  
+We all know how close he is to his mother, how much he loves his mother.
 
 [02:24:35] Malachi Martin:  
-I tell you,
+Art Bell you're talking about?
 
 [02:24:35] Caller 11 (Keith):  
-Let's yes, yes. Let's say he gets to heaven.
+Let's- yes, yes.
+
+[02:24:37] Malachi Martin:  
+Yes.
+
+[02:24:37] Caller 11 (Keith):  
+Let's say he gets to heaven.
 
 [02:24:39] Malachi Martin:  
 Yes.
@@ -2117,19 +2129,22 @@ And for some reason, it was just an example. His mother isn't there.
 Yes.
 
 [02:24:44] Caller 11 (Keith):  
-How do you explain that? How do you account for that? I mean, how do you? How can you have happiness?
+How do you explain that? How do you account for that? I mean, how do you- how can you have happiness
 
 [02:24:49] Malachi Martin:  
-Well,
+Well, if-
 
 [02:24:49] Caller 11 (Keith):  
-If the people you love are not around you.
+If the people you love are not around you?
+
+[02:24:51] Art Bell:  
+Hmm.
 
 [02:24:52] Malachi Martin:  
 Well, the happiness in heaven. First of all, it doesn't spring from the people around you. It springs from God. And number two, I really would be very surprised if Art Bell's mummy isn't there.
 
 [02:25:01] Caller 11 (Keith):  
-No, I know. I was just.
+No, I know. I was just using it as an example.
 
 [02:25:02] Malachi Martin:  
 I really would be. It is. I really mean that.
@@ -2137,8 +2152,11 @@ I really would be. It is. I really mean that.
 [02:25:06] Caller 11 (Keith):  
 No, I understand. I was just using it as an example.
 
+[02:25:08] Malachi Martin:  
+Yeah, yeah.
+
 [02:25:08] Art Bell:  
-Look, it's more likely that you'll be missing me.
+Look, it's more than likely that she'll be missing me.
 
 [02:25:11] Malachi Martin:  
 No, no, no, no, no. We won't be missing you. We're going to make sure that you come upstairs with us all. But the point is this: that when you get to heaven, when you are in God's presence, you are absorbed in Him, and any body or anything not absorbed in Him, once this cosmos has passed away, fades out of your existence, fades out of your memory, fades out of life.

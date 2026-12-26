@@ -1346,16 +1346,34 @@ Well, one would presume the pilot would, as the scientists say, be failsafe, and
 Yes, ideally it would be best if we had a, for instance, a televised forum where representatives of the U.S. government would debate the merits of these black projects with the American public, but no, that's not the case right now, anyway. And we'll just have to put up and bear with these projects as they come.
 
 [01:49:43] Art Bell:  
-Wonderful.
+Wonderful. East-
+
+[01:49:44] David Kagan:  
+But-
+
+[01:49:45] Art Bell:  
+Oh.
 
 [01:49:45] David Kagan:  
-Just one other thing.
+Just one other thing,
 
 [01:49:46] Art Bell:  
-Yes,
+Yes, go ahead.
 
 [01:49:46] David Kagan:  
-Mr. Bell is in reference to the Arkansas caller. He mentioned about a ball of light. Oh yes. What brings to mind is ball lightning. That's also another possible explanation for his sighting.
+Mr. Bell, is in reference to the Arkansas caller. He mentioned about a ball of light.
+
+[01:49:55] Art Bell:  
+Oh yes.
+
+[01:49:55] David Kagan:  
+What brings to mind is ball lightning. That's also another possible
+
+[01:50:00] Art Bell:  
+Sure.
+
+[01:50:00] David Kagan:  
+Explanation for his sighting.
 
 [01:50:02] Art Bell:  
 Sure, it could have been anything. East of the Rockies, you're on the air with David Kagan. Hi.

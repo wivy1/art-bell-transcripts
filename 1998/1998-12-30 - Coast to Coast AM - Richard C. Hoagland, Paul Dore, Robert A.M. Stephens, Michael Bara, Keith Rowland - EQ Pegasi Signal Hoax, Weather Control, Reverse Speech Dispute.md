@@ -641,16 +641,16 @@ That was one of the potential possibles, because Richard C. Hoagland still to th
 Okay, Richard, what evidence do you have, specific evidence that Paul Dore, if that's who we have on the phone now, is the hoaxer?
 
 [00:30:25] Richard C. Hoagland:  
-Well, this is a case of circumstantial errors from beginning to end, and of course it's a cat chasing his tail because it's going nowhere. The real story is out there on the landscape, and we're arguing among ourselves as to who did what to whom. When in fact, whoever is really doing something is getting away quote scot free. But let me try to give a little clarity. Only hard evidence we have, electronic evidence, of anyone forging material in Mister Dore's name to that site, to that GeoCities site, is traceable back to Paul Dore, and he is.
+Well, this is a case of circumstantial errors from beginning to end, and of course it's a cat chasing his tail because it's going nowhere. The real story is out there on the landscape, and we're arguing among ourselves as to who did what to whom. When in fact, whoever is really doing something is getting away quote scot free. But let me try to give a little clarity here. The only hard evidence we have, electronic evidence, of anyone forging material in Mister Dore's name to that site, to that GeoCities site, is traceable back to Paul Dore, and he is.
 
 [00:30:58] Paul Dore:  
 I never posted anything to that site.
 
 [00:31:01] Richard C. Hoagland:  
-All right,
+All right?
 
 [00:31:01] Paul Dore:  
-Never to the original site. I never posted anything.
+Never to- never to the original site. I never posted anything to the-
 
 [00:31:03] Richard C. Hoagland:  
 My point is, in comparing it to a bank robbery, this has either got to be one of the dumbest things you ever do if you want to stay uninvolved to throw yourself into the middle by faking IP codes and mailing addresses.
@@ -659,13 +659,25 @@ My point is, in comparing it to a bank robbery, this has either got to be one of
 How can you stay uninvolved when you've got on your website stuff that compares me with O.J. Simpson? You've got stuff
 
 [00:31:21] Richard C. Hoagland:  
-That's comparing apples and oranges. The point is, as a reporter, may I go back?
+Sir, you're comparing apples and oranges. The point is, as a reporter-
 
-[00:31:27] Paul Dore:  
-Okay, your website.
+[00:31:24] Paul Dore:  
+It's not apples and oranges.
 
-[00:31:28] Richard C. Hoagland:  
-Okay, as a reporter, the metaphor, the analogy, the comparison between someone in this country who's very famous and claims he didn't do something, and yet we don't see any visible evidence he's trying to find out who did, and the Paul Dore, who's making the same claims and pointing fingers at everybody else, is pretty apt.
+[00:31:25] Richard C. Hoagland:  
+As a reporter, may I go back? May I-
+
+[00:31:26] Paul Dore:  
+I'd love to stay uninvolved. This is on your website.
+
+[00:31:27] Art Bell:  
+Okay.
+
+[00:31:28] Art Bell:  
+Okay.
+
+[00:31:29] Richard C. Hoagland:  
+As a reporter, the metaphor, the analogy, the comparison between someone in this country who's very famous and claims he didn't do something, and yet we don't see any visible evidence he's trying to find out who did, and the Paul Dore, who's making the same claims and pointing fingers at everybody else, is pretty apt.
 
 [00:31:48] Art Bell:  
 Paul, it is true that the only evidence, hard evidence, we have of anybody who faked an email address, and there may be many people who did, is the one instance of your forging that email address.

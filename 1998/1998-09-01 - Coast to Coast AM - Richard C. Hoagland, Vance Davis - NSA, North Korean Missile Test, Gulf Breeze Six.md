@@ -506,16 +506,22 @@ You have part of the pieces. Yes.
 What am I missing?
 
 [00:24:55] Vance Davis:  
-That Ouija board was part of it. Yes, but there are other things that were going on at the time, and we, because of our position, had certain access to information. In that interview, we also talked about the Gulf War, and that that was all prepared and set up in many ways, and that we weren't the only ones that knew that. So yes, that was the interview, and we were given certain predictions, certain events that we had to research close to 1,500 pages of notes, on top of other things that we had been working with in Augsburg is the place where we were at, and that's six soldiers that did that. We
+That Ouija board was part of it. Yes, but there are other things that were going on at the time, and we, because of our position, had certain access to information. In that interview, we also talked about the Gulf War, and that that was all prepared and set up in many ways, and that we weren't the only ones that knew that. So yes, that was the interview, and we were given certain predictions, certain events that we had to research close to 1,500 pages of notes, on top of other things that we had been working with in Augsburg is the place where we were at, and that's six soldiers that did that. We basically-
 
 [00:25:37] Art Bell:  
 I remember the wire reports about that.
 
 [00:25:40] Vance Davis:  
-Yeah,
+Yeah, there was a lot of stories on us.
 
 [00:25:41] Art Bell:  
-I mean that was a big. It was a big story in the wire services and the networks all covered it about you guys who went AWOL out of the blue, and then like so many stories of that sort, it died, kaboom, yeah, like that.
+I mean, that was a big- it was a big story in the wire services and the networks all covered it about you guys who went AWOL out of the blue, and then like so many stories of that sort, it died, kaboom.
+
+[00:25:58] Vance Davis:  
+Yes.
+
+[00:25:59] Art Bell:  
+Like that.
 
 [00:26:00] Vance Davis:  
 It did. It's like an axe fell on it and cut off.
@@ -1561,10 +1567,22 @@ Who?
 Name is Nostradamus.
 
 [01:26:47] Art Bell:  
-Oh. All right, trick question. Second level.
+Oh. All right.
+
+[01:26:48] Richard C. Hoagland:  
+Right.
+
+[01:26:49] Art Bell:  
+Trick question. Second level
 
 [01:26:49] Richard C. Hoagland:  
-No, it's not. Open question. If Nostradamus is real, if Ed Dames is real, if Vance Davis is real, if Ingo Swann is real, there is a physics to this. There is a model. There is a rational mechanism to figure out how it works.
+No, it's not.
+
+[01:26:50] Art Bell:  
+Hoagland question.
+
+[01:26:50] Richard C. Hoagland:  
+Because if- if Nostradamus is real, if Ed Dames is real, if Vance Davis is real, if Ingo Swann is real, there is a physics to this. There is a model. There is a rational mechanism to figure out how it works. I think-
 
 [01:27:05] Art Bell:  
 Hyperdimensional physics, right?
@@ -1573,10 +1591,22 @@ Hyperdimensional physics, right?
 And I think we're onto it.
 
 [01:27:08] Art Bell:  
-Yes,
+Okay.
 
 [01:27:08] Richard C. Hoagland:  
-That's my personal prejudice, and we will see. Let me read. My point is that Nostradamus somehow foresaw certain interesting events, which various people now claim have come true or have not come true. The most intriguing of which is events around the end times, the Armageddon script, the end of the world, the end of history.
+Yes. That's my personal prejudice,
+
+[01:27:10] Art Bell:  
+I recognize that.
+
+[01:27:11] Richard C. Hoagland:  
+And we will see.
+
+[01:27:12] Art Bell:  
+Let me read-
+
+[01:27:12] Richard C. Hoagland:  
+My point is- my point is that Nostradamus somehow foresaw certain interesting events, which various people now claim have come true or have not come true. The most intriguing of which is events around the end times, the Armageddon script, the end of the world, the end of history.
 
 [01:27:31] Art Bell:  
 Yeah.

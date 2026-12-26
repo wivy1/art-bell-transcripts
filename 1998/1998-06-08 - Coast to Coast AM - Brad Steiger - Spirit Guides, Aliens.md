@@ -371,7 +371,13 @@ I want to tell you something and get your reaction to this. And I hope you didn'
 The God module,
 
 [00:34:23] Art Bell:  
-The God module, whatever you want to call it, that as a defensive mechanism against death, and sure enough, we discovered another new tribe. I think today, down in South America, in the rainforest, what's left of it, and all of them worship something, even if they've not had any contact with anybody with Bible proselytizing or anything else, or in the Eastern religion or anything else. Everybody believes in something, and I just haven't been able to shake the reasoning behind that. It seems fairly solid to me. It would be a natural reaction for the brain to develop this, wouldn't it?
+The God module, whatever you want to call it, that as a defensive mechanism against death, and sure enough, we discovered another new tribe. I think today, down in South America, in the rainforest, what's left of it, and all of them worship something, even if they've not had any contact with anybody with Bible proselytizing or anything else, or in the Eastern religion or anything else. Everybody believes in something, and I just haven't been able to shake the reasoning behind that. It seems fairly solid to me.
+
+[00:35:03] Brad Steiger:  
+Mm-hmm.
+
+[00:35:03] Art Bell:  
+It would be a natural, um, reaction for the brain to develop this, wouldn't it?
 
 [00:35:09] Brad Steiger:  
 Well, I think it's fascinating because that is an evolutionary process, and I've seen you know some preliminary aspects of this work with the God module, the God part of the brain.
@@ -575,7 +581,7 @@ Okay,
 And a complete series of geometric patterns, and then he began to acquire this ability to see various possible futures, and so I would ask you, what do you think these geometric patterns are trying to say to us? What do they mean?
 
 [01:04:44] Brad Steiger:  
-Oh boy, I think they're almost living designs. I think they're almost living symbols that that pulsate with a lifelike, if it's not life, it's a lifelike energy. And I think there is an instant communication that goes to the very essence of oneself.
+Oh boy, I think they're almost living, living designs. I think they're almost living symbols that that pulsate with a lifelike, if it's not life, it's a lifelike energy. And I think there is an instant communication that goes to the very essence of oneself.
 
 [01:05:04] Art Bell:  
 Yes,
@@ -1072,10 +1078,16 @@ That's right.
 So, but again, I am nervous about any machine because I think it will take a very skilled interpreter to distinguish between stress from some other situation and when someone is prevaricating, telling a lie.
 
 [01:39:43] Art Bell:  
-Yes,
+Yes, I- I know.
 
 [01:39:43] Brad Steiger:  
-I'm of the generation. I mean, you can say you disagree with me. You can say I'm mistaken. You can say I'm ignorant. That won't upset me. But call me a liar, and you will see me revert to my Viking ancestors, and you'll see a berserker coming right at you because, damn it, I don't lie. But you can disagree, and you can say I'm wrong, but don't say I'm lying. Now, when part of what I've learned as an interviewer and going all around the country and going in different foreign countries is what I call the Pork Chop Hill syndrome. Someone telling a story as if it happened to him or her, and it really happened to someone else.
+Now, I'm of the generation. I mean, you can say you disagree with me. You can say I'm mistaken. You can say I'm ignorant. That won't upset me. But call me a liar, and you will see me revert to my Viking ancestors, and you'll see a berserker coming right at you because-
+
+[01:39:58] Art Bell:  
+Yeah.
+
+[01:39:58] Brad Steiger:  
+Damn it, I don't lie. But you can disagree, and you can say I'm wrong, but don't say I'm lying. Now, when part of what I've learned as an interviewer and going all around the country and going in different foreign countries is what I call the Pork Chop Hill syndrome. Someone telling a story as if it happened to him or her, and it really happened to someone else.
 
 [01:40:26] Art Bell:  
 That's right.

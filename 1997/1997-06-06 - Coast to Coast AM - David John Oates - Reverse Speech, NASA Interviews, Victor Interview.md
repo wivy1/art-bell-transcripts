@@ -464,34 +464,40 @@ Right, that is obvious. I'm aware of that, you know, and quite frankly, I need h
 Yeah, but David, you had been on my program nationwide exposure. I don't know what two or three times at least prior to the fire.
 
 [00:53:31] David John Oates:  
-Yes, yeah, I had been
+Yes, well, yeah, I had been several times.
 
 [00:53:33] Art Bell:  
-Several times. And they're aware you're doing. What do you think of the most dangerous reversals you do? Political reversals? Oh,
+And, um, they're aware you're doing- I- what do you think are the most dangerous reversals you do? Political reversals?
 
 [00:53:43] David John Oates:  
-It's just hard to tell. I think they're all dangerous. You know, I mean, I certainly the ones I did. I know, Jason got me some flack. You know,
+Oh, it's just hard to tell. I think they're all dangerous. You know, I mean, I was- certainly the ones I did on O.J. Simpson got me some flack. Um, you know, the-
 
 [00:53:52] Art Bell:  
-Oh, I know one. I want you to play for me.
+Oh, I- I know one I want you to play for me.
 
 [00:53:54] David John Oates:  
-Yeah,
+Yeah.
 
 [00:53:55] Art Bell:  
-Clinton, and the kiss.
+Um, Clinton. Uh, Clinton and the kiss.
 
-[00:53:57] David John Oates:  
-Oh, okay. Let me see. Let me see if I can find that. And once we do that, I will start to play the reversals. That will also get me into trouble, and that's the one on NASA.
+[00:53:59] David John Oates:  
+Oh, okay. Let me see if I can find that. And let- once we do that, I will start to play the reversals. That will also get me into trouble, and that's the one on NASA.
 
 [00:54:07] Art Bell:  
-No,
+No, I know.
+
+[00:54:09] David John Oates:  
+Yeah.
+
+[00:54:09] Art Bell:  
+I know.
 
 [00:54:10] David John Oates:  
-I know, I know. These reversals are going to blow you out, quite frankly. I've just been so excited and hyped up, waiting to play these ones. I know
+And these reversals are going to blow you out, quite frankly. I've just been so excited and hyped up, waiting to play these ones.
 
 [00:54:18] Art Bell:  
-They're dying too, so they're probably all sitting out there saying, "Come on, get to it, David."
+I know they're dying too, so they're probably all sitting out there saying, "Come on, get to it, David."
 
 [00:54:22] David John Oates:  
 Okay, we'll do the Clinton. We'll do the Clinton kiss. He's been asked a question by someone about how does he avoid being compromised in office. Give you money or give you services in your campaigns?
@@ -1766,25 +1772,64 @@ I mean, what do you say? You know, what do you say?
 Huh?
 
 [02:17:39] David John Oates:  
-Okay. Okay. Now these next two reversals I'm going to play you now are the only two reversals that made me suspect there's something fishy about the video itself. While the information he's giving is obviously true, these two reversals have me wondering about the video.
+Okay. Okay. Now these next two reversals I'm going to play you now are the only two reversals that made me suspect there's something fishy about the video itself.
+
+[02:17:50] Art Bell:  
+Mm-hmm.
+
+[02:17:51] David John Oates:  
+While the- while the information he's giving is obviously true, these two reversals have me wondering about the video.
 
 [02:17:58] Victor (recording):  
-That that was another statement that.
+That- that was another statement that, uh, Mr., uh, uh, Schreiber, uh, uh, Str- Strieber.
+
+[02:18:06] Art Bell (recording):  
+Strieber.
+
+[02:18:06] Victor (recording):  
+Made, uh, on your program that-
 
 [02:18:09] David John Oates:  
-It is, and he's just talking about the video. And in reverse, he says "produced close up." The P on the close up is not all that clear. Produced close up. Produced close up. Can you hear that?
+Okay, there it is, and, uh, he's just talking about the video. And in reverse, he says "produced close up." The P on the close up's not all that clear.
+
+[02:18:18] Victor (recording):  
+Produced close up.
+
+[02:18:21] Victor (recording):  
+Produced close up.
+
+[02:18:23] David John Oates:  
+Can you hear that?
 
 [02:18:24] Art Bell:  
-What I hear is, I think "produced." I hear that clearly, but I'm not sure about close up.
+What I hear is, I think "produced." I hear that clearly-
+
+[02:18:27] David John Oates:  
+Yeah.
+
+[02:18:27] Art Bell:  
+But I'm not sure about close up.
 
 [02:18:29] David John Oates:  
-I'm not sure of it either, you know. And I really wasn't going to play it, but I figured I should because it's, you know, it's certainly not enough to say the video is fake, but. Right. Produced close up. Anyway, so there we go. For what it's worth, you know. I certainly wouldn't use that reversal to say it was fake. And then the
+I'm not sure of it either, you know. And I really wasn't going to play it, but I figured I should because it's, you know, it's certainly not enough to say the video is fake, but-
+
+[02:18:39] Art Bell:  
+Right.
+
+[02:18:40] David John Oates:  
+Um.
+
+[02:18:41] Victor (recording):  
+Produced close up.
+
+[02:18:43] David John Oates:  
+Anyway, so there we go. For what it's worth, you know. I certainly wouldn't use that reversal to say it was fake. And, um, uh, then the-
 
 [02:18:51] Art Bell:  
-Do me a favor, David.
+Do- do me a favor, David.
 
 [02:18:52] David John Oates:  
-Yeah,
+Yeah.
 
 [02:18:53] Art Bell:  
 Give me the forward and reverse on the Pleiades again. That's a serious, very serious one.
@@ -1795,23 +1840,59 @@ Oh, okay. And let me just pull that file back up.
 [02:19:01] Art Bell:  
 Yes.
 
-[02:19:04] David John Oates:  
-Again, Victor sixteen. I'm just I just I've got hundreds of files. I know. Go ahead. Okay. All right, here it is. And forward, yeah, forwards.
+[02:19:01] David John Oates:  
+Again. Um, Victor sixteen. I'm just- I just- yeah, I've got hundreds of files.
 
-[02:19:14] Victor (recording):  
-The alien. The aliens do not speak.
+[02:19:07] Art Bell:  
+I know. Go ahead.
+
+[02:19:08] David John Oates:  
+Yeah, okay. Um, all right, here it is. And, um-
+
+[02:19:12] Art Bell:  
+Forward?
+
+[02:19:13] David John Oates:  
+Yep, forwards. Uh, the ali-
+
+[02:19:16] Victor (recording):  
+The- the aliens do not speak.
 
 [02:19:18] David John Oates:  
-And backwards, it's on the Pleiades. Forwards,
+And backwards.
 
-[02:19:23] Victor (recording):  
-The aliens do not speak.
+[02:19:20] Victor (recording):  
+It's on the Pleiades.
 
 [02:19:23] David John Oates:  
-And backwards, it's on the Pleiades. I mean, you told me you tell me that's not there. I mean, no.
+Forwards.
+
+[02:19:24] Victor (recording):  
+The- the aliens do not speak.
+
+[02:19:26] David John Oates:  
+And backwards.
+
+[02:19:28] Victor (recording):  
+It's on the Pleiades.
+
+[02:19:30] David John Oates:  
+I mean, you tell me that's not there. I mean-
 
 [02:19:33] Art Bell:  
-You know, no, that's there, David. That's there. I mean, this is clear as day. That's gonna floor a lot of people out there. All right, David, stand by. We'll be right back. Holy mackerel! Of all things to hear in reverse, the Pleiades. I'm Art Bell, and this is CBC.
+No.
+
+[02:19:34] David John Oates:  
+You know, that-
+
+[02:19:34] Art Bell:  
+No, that's there, David. That's there. That's-
+
+[02:19:37] David John Oates:  
+I mean, it's as clear as day.
+
+[02:19:38] Art Bell:  
+That's gonna floor a lot of people out there. All right, David, stand by. We'll be right back. Holy mackerel! Of all things to hear in reverse, the Pleiades. I'm Art Bell, and this is CBC.
 
 [02:19:55] Unknown Speaker 6 (recording):  
 The Talk Station, AM 1500 KSTP.
