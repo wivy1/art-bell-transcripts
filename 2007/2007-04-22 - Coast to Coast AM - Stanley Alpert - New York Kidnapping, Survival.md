@@ -80,10 +80,16 @@ If they catch the six o'clock news, is that bad?
 Well, if they're catching the six o'clock news, then they're interested in what we're actually doing. But it's what we're actually doing that has me concerned, and it seems to me that they would rule out contact if they were a very if somehow they had made it by discovery of element 92, they had stopped their wars, they now have a peaceful society, 1 million years ahead of ours. They'd look at us and go. You know. If by one in a million they make it, we'll check back in a few years.
 
 [00:18:05] Caller 3:  
-Right? Yeah, that 1,000 years. Yeah, that's optimistic. I would go with that.
+Right. Yeah, that-
+
+[00:18:06] Art Bell:  
+A few thousand years.
+
+[00:18:07] Caller 3:  
+Yeah, that's optimistic. I would go with that. But presently-
 
 [00:18:11] Art Bell:  
-But presently, do you think, based on today's headlines, that we're going to make it?
+Do you think, based on today's headlines, that we're going to make it?
 
 [00:18:19] Caller 3:  
 I'll tell you, it looks doubtful, but I'm an optimist, so I think we will.

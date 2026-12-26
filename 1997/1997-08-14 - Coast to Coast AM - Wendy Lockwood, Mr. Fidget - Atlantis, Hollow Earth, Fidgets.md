@@ -1141,8 +1141,11 @@ Hello.
 [01:15:30] Art Bell:  
 Hello.
 
-[01:15:31] Caller 9:  
-Hello? Yes, Art?
+[01:15:31] Wendy Lockwood:  
+Hello?
+
+[01:15:32] Caller 9:  
+Yes, Art?
 
 [01:15:33] Art Bell:  
 Yes, where are you?
@@ -2478,16 +2481,28 @@ Well, what I'm saying is, how to judge somebody based on anything? You see, ever
 Oh, that's ridiculous.
 
 [02:18:10] Mr. Fidget:  
-Well, listen to me for just one second, okay? Sure. You got people making decisions, okay? The guy who breaks in the car and takes the stereo, it's a wrong action, okay? But somehow, in his twisted mind, he felt that that was the correct action. That is a central programming error that we need to help people change. Okay,
+Well, listen, listen to me for just one second, okay?
+
+[02:18:13] Caller 16 (Bill):  
+Sure.
+
+[02:18:13] Mr. Fidget:  
+You got, you got people making decisions, okay? The guy who breaks in the car and takes the stereo, it's a wrong action, okay? But somehow, in his twisted mind, he felt that that was the correct action. That is a central programming error that we need to help people change.
 
 [02:18:30] Caller 16 (Bill):  
+Okay, you're-
+
+[02:18:30] Mr. Fidget:  
+It's not just-
+
+[02:18:31] Caller 16 (Bill):  
 You're talking about Plato. That's basically what you're talking about.
 
 [02:18:34] Mr. Fidget:  
-Really, I've never read any Plato. I'm a tenth grade dropout. That's experience.
+Really, I've never read any Plato. I'm a tenth grade dropout. That's experience for me.
 
 [02:18:37] Caller 16 (Bill):  
-Well, that's me. But you're still, that's the philosophy of Plato.
+Well, that's- But you're still, that's the philosophy of Plato.
 
 [02:18:41] Mr. Fidget:  
 Okay, well, Plato probably was a hip dude.
@@ -2496,22 +2511,40 @@ Okay, well, Plato probably was a hip dude.
 Do you think Plato was a good dude? You know what Plato recommended?
 
 [02:18:48] Mr. Fidget:  
-I didn't say a good dude. I said a hip dude. Hip.
+I didn't say a good dude. I said a hip dude.
 
-[02:18:50] Caller 16 (Bill):  
-He said hip. Well, you know, Plato recommended that deformed babies upon birth be killed. In his book, The Republic. Did he? Yes, he did. Well, there's lots of wrong things going on in the world.
+[02:18:50] Art Bell:  
+Hip. He said hip. I heard-
 
-[02:19:03] Mr. Fidget:  
-I ask you, what did you do today to make a difference in your personal world?
+[02:18:51] Mr. Fidget:  
+A hip dude.
+
+[02:18:51] Caller 16 (Bill):  
+Well, you know, Plato recommended that deformed babies upon birth be killed. In his book, The Republic.
+
+[02:18:59] Art Bell:  
+Did he?
+
+[02:18:59] Caller 16 (Bill):  
+Yes, he did.
+
+[02:19:00] Art Bell:  
+Well, Hitler, Hitler did a lot of stuff like that.
+
+[02:19:01] Mr. Fidget:  
+Sir, there's lots of wrong things going on in the world. I ask you, what did you do today to make a difference in your personal world?
 
 [02:19:08] Caller 16 (Bill):  
-And do you know that?
+And do you know that Plato-
 
 [02:19:09] Art Bell:  
-Well, let me ask you a question now.
+Well, now he asked you a question now.
 
 [02:19:11] Caller 16 (Bill):  
-That Plato was required to read. Not German.
+That Plato was required reading in Nazi Germany?
+
+[02:19:12] Mr. Fidget:  
+Screw Plato, he's dead!
 
 [02:19:14] Art Bell:  
 Yeah, hold on, Plato. He asked you a question, fair one.

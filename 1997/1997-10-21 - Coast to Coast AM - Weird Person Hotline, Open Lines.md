@@ -1579,7 +1579,13 @@ Excuse me.
 You said you asked me a question and didn't get a straight answer. What was it?
 
 [01:33:56] Caller 15 (Dakota):  
-Well, what it was a couple years back. I was living in a small town in southern Colorado, and a preacher friend of mine. I was I wasn't too old anyway. He took a vacation out to Lake Powell. Yes. And was using was on one of those ferry boat rides.
+Well, what it was a couple years back. I was living in a small town in southern Colorado, and a preacher friend of mine. I was I wasn't too old anyway. He took a vacation out to Lake Powell.
+
+[01:34:09] Art Bell:  
+Yes.
+
+[01:34:09] Caller 15 (Dakota):  
+And was using was on one of those ferry boat rides.
 
 [01:34:13] Art Bell:  
 Yes.
@@ -1591,7 +1597,7 @@ And was using high speed photography just to take you know a picture of the scen
 A phantom craft.
 
 [01:34:39] Caller 15 (Dakota):  
-You got it. So what he did, he sent it to the Pentagon. He took a couple of you know proofs of it and kept them for himself and blew it up a little bit. He sent it to the Pentagon, and about two weeks later, the Pentagon sent back a letter. I have the letter that you know is a rough copy, just stating that you know it's probably fluke in your photography. It's nothing to worry about. But we'd like your negatives, right? Yeah, indeed. So he knew he had something right away.
+You got it. So what he did, he sent it to the Pentagon. He took a couple of you know proofs of it and kept them for himself and blew it up a little bit. He sent it to the Pentagon, and about two weeks later, the Pentagon sent back a letter. I have the letter that, you know, is a Xerox copy, just stating that you know it's probably fluke in your photography. It's nothing to worry about. But we'd like your negatives, right? Yeah, indeed. So he knew he had something right away. He knew something was up.
 
 [01:35:06] Art Bell:  
 Yeah, men in, men in black.
@@ -1603,7 +1609,7 @@ You got it. What he tried to do, and he contacted Time Magazine.
 Yes.
 
 [01:35:12] Caller 15 (Dakota):  
-And within two days, this must have put out a red light for him or something, because two days later, men in black came to his house.
+Right. And within two days, this must have put out a red light for him or something, because two days later, men in black came to his house.
 
 [01:35:20] Art Bell:  
 Here we go.
@@ -3169,7 +3175,19 @@ So I think I have the power to do it
 Because well, this is a hell of a year for you because there is El Nino. You know what that is?
 
 [02:33:58] Caller 26:  
-Yeah, you bet I do. Hey, hey, when I can go off the pier and catch tuna, and they get a marlin in Seattle. See, I live right up. Well, you know what Coos Bay is? Of course, that's where I rain up there. Yeah, I live there. And the thing is, is we're getting fresh tuna right off the bay here. And the thing is, is tuna are usually 250 miles out. Okay, so that gives you an example of what's going on. And guess what? I live at a good position here, and I've been able to. There was a hurricane, a class two hurricane came over here, and it did very little damage. And I
+Yeah, you bet I do. Hey, hey, when I can go off the pier and catch tuna, and they get a marlin in Seattle. See, I live right up. Well, if you know where Coos Bay is.
+
+[02:34:10] Art Bell:  
+Of co-
+
+[02:34:10] Caller 26:  
+That's where I live.
+
+[02:34:11] Art Bell:  
+Oh, you get a lot of rain up there.
+
+[02:34:12] Caller 26:  
+Yeah, I live there. And the thing is, is we're getting fresh tuna right off the bay here. And the thing is, is tuna are usually 250 miles out. Okay, so that gives you an example of what's going on. And guess what? I live at a good position here, and I've been able to. There was a hurricane, a class two hurricane came over here, and it did very little damage. And I
 
 [02:34:34] Art Bell:  
 And you take credit for that?

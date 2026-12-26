@@ -598,7 +598,13 @@ Well, sort of like you, Art. Remember Area 2000?
 Yes, very well.
 
 [01:20:11] George Knapp:  
-That goes back, what, '93? Sure, it was. It's sort of like with you. I mean, I stumbled onto a story about Area 51. I approached it the same way I'd approach any other story, and it pretty much changed my life. And I'm still a mainstream reporter. I don't do a lot of UFO stuff. There's no prohibition by my employers, but they prefer me to do other things. And I'm. I do a reasonable job at it here in my hometown. But I guess I'll always be known as a UFO reporter because of those stories we did back in 1989. May will mark 18 years since those first reports about Area 51. Sort of helped put it on the map. The whole Lazar stuff.
+That goes back, what, '93?
+
+[01:20:14] Art Bell:  
+Sure.
+
+[01:20:15] George Knapp:  
+It was. It's sort of like with you. I mean, I stumbled onto a story about Area 51. I approached it the same way I'd approach any other story, and it pretty much changed my life. And I'm still a mainstream reporter. I don't do a lot of UFO stuff. There's no prohibition by my employers, but they prefer me to do other things. And I'm. I do a reasonable job at it here in my hometown. But I guess I'll always be known as a UFO reporter because of those stories we did back in 1989. May will mark 18 years since those first reports about Area 51. Sort of helped put it on the map. The whole Lazar stuff.
 
 [01:20:52] Art Bell:  
 Well, of course, the whole nation owes you -
@@ -729,10 +735,22 @@ No. In fact, actually, quite the opposite. He's hard to get to come on the radio
 That's right. I had a chance to fill in for you, Art, when you were in the Philippines, and had Bob on the show, and it was like pulling teeth to get him to do it. But once you get him there and get him rolling, it's good stuff, and it's the same stuff that you heard well almost 18 years ago.
 
 [01:34:46] Art Bell:  
-Do you believe that they took element? What was it? I think 115, right? Out of Area 51. Do you think that that happened?
+Do you believe that they took element? What was it? I think 115, right?
+
+[01:34:54] George Knapp:  
+Right.
+
+[01:34:54] Art Bell:  
+Out of Area 51. Do you think that that happened?
 
 [01:34:58] George Knapp:  
-That Bob and/or cohorts did? Yeah, I do believe it. Yeah, because I saw it. I saw it in a well, it was in a leaden container that was at his house for a time period. I saw some experiments they did with what they call a cloud chamber. How this thing sort of bent light.
+That Bob and/or cohorts did? Yeah, I do believe it.
+
+[01:35:02] Art Bell:  
+Yes.
+
+[01:35:02] George Knapp:  
+Yeah, because I saw it. I saw it in a well, it was in a leaden container that was at his house for a time period. I saw some experiments they did with what they call a cloud chamber. How this thing sort of bent light.
 
 [01:35:15] Art Bell:  
 Oh, oh, oh! I had no idea you'd seen it.

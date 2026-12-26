@@ -1850,10 +1850,16 @@ Oh, thank you.
 Now that you're over the hill, you should be picking up speed. That wind will smack you in the face and keep you awake and all that.
 
 [01:54:50] Art Bell:  
-Yeah, right. I guess you need more wind the older you get,
+Yeah, right. I guess you need more wind the older you get, right?
 
 [01:54:53] Caller 23 (Jeff):  
-Right? Yeah, better oxygen flow that way. That's right. Also, congratulations on the book. I'm real pleased that you've decided to write that. That'll be on my list of things to get it, or the day it finally comes out.
+Yeah, better oxygen flow that way as you go down the hill.
+
+[01:54:56] Art Bell:  
+That's right.
+
+[01:54:57] Caller 23 (Jeff):  
+Also, congratulations on the book. I'm real pleased that you've decided to write that. That'll be on my list of things to get if- or the day it finally comes out.
 
 [01:55:04] Art Bell:  
 Well, since you've mentioned it, I'm going to say this, and it's going to terrorize a lot of people. But I, in my thinking of it, I decided if I'm going to do it, I'm really going to do it, and I'm going to tell it all. You know, I'm really going to tell it all. I'm going to. Otherwise, why do it? In other words, there are certain feet out there that are no doubt going to feel tread upon as a result of this.

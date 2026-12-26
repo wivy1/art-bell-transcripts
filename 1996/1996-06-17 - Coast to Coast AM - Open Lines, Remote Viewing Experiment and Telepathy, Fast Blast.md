@@ -998,10 +998,22 @@ We have like, how about we have we have long distance minutes.
 Long distance minutes.
 
 [00:53:18] Caller 12:  
-Yes, sir.
+Yes, sir. We've got long distance minutes.
 
 [00:53:19] Art Bell:  
-We've got. You mean like phone phone cards like that? Yes, sir. Uh huh. Well, that's the idea. Thank you. Long distance minutes, huh? I just thought it'd be cool. Somebody called up. Some guy called up and said, "Man, you never advertise anything for 20 bucks or less." And I thought, well, there'd be a good business. Call it twenty bucks or less, and do a whole lot of research and come up with a whole bunch of good stuff for 20 bucks or less. And so, you know, people are working on it. I'm getting a lot of email and faxes, and someone's going to make a lot of money. East of the Rockies, you're on the air. Hi. No, you're not. West of the Rockies, you're on the air. Good morning. Hello.
+You mean like phone phone cards like that?
+
+[00:53:21] Caller 12:  
+Yes, sir.
+
+[00:53:22] Art Bell:  
+Uh huh. Well, that's the-
+
+[00:53:23] Caller 12:  
+20 bucks or less.
+
+[00:53:24] Art Bell:  
+That's the idea. Thank you. Long distance minutes, huh? I just thought it'd be cool. Somebody called up. Some guy called up and said, "Man, you never advertise anything for 20 bucks or less." And I thought, well, there'd be a good business. Call it twenty bucks or less, and do a whole lot of research and come up with a whole bunch of good stuff for 20 bucks or less. And so, you know, people are working on it. I'm getting a lot of email and faxes, and someone's going to make a lot of money. East of the Rockies, you're on the air. Hi. No, you're not. West of the Rockies, you're on the air. Good morning. Hello.
 
 [00:54:00] Caller 13:  
 Hello.
@@ -1915,10 +1927,16 @@ Hello, Mike.
 Yes, you mentioned earlier in the program about why are there interstates in Hawaii that doesn't go anywhere.
 
 [01:36:52] Art Bell:  
-Well, why are there interstate highways and why? Yeah.
+Well, why are there interstate highways in Hawaii? Yeah.
 
 [01:36:55] Caller 28 (Mike):  
-Yeah. My dad used to work for the HDOT, and I grew up in Hawaii, and he had mentioned that the only way the state of Hawaii is to receive federal highway funds is to classify the interstates as interstates. Interstates, right.
+Yeah. My dad used to work for the HDOT, and I grew up in Hawaii, and he had mentioned that the only way the state of Hawaii is to receive federal highway funds is to classify the interstates as-
+
+[01:37:10] Art Bell:  
+Interstates.
+
+[01:37:11] Caller 28 (Mike):  
+Interstates, right.
 
 [01:37:11] Art Bell:  
 Still, it seems contradictory, wouldn't you say?
@@ -3204,7 +3222,13 @@ Hey, I was just thinking when that caller was asking about who God was talking t
 Yes.
 
 [02:22:54] Caller 82 (Matthew):  
-I was thinking, and then you said. first words you said was, "Let there be light." Right. I was thinking, time. There's no time without light. So as soon as he.
+I was thinking, and then you said, first words you said was, "Let there be light."
+
+[02:23:01] Art Bell:  
+Right.
+
+[02:23:02] Caller 82 (Matthew):  
+I was thinking, time. There's no time without light. So as soon as he- soon as he made light-
 
 [02:23:07] Art Bell:  
 As soon as there was light, that's correct. Exactly right. That's the point I was trying to make. He was probably referring to the Holy Spirit. Ah. But yes, isn't that? Yeah, that was a brainstorm.
