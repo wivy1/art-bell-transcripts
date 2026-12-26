@@ -439,16 +439,22 @@ I absolutely dare.
 You insultate me constantly, Mister Bell, and all I'm trying to do is bring love forth. I'm trying to bring forth.
 
 [00:35:52] Art Bell:  
-You're trying to bring love forth?
+You're trying to bring love forth? Love forth?
 
 [00:35:54] Caller 8 (J.C. Webster III):  
-Love forth? Yes. Because I'm trying to save America.
+Love, yes. Because I'm trying to save America.
 
 [00:35:58] Art Bell:  
 You are, huh?
 
 [00:35:59] Caller 8 (J.C. Webster III):  
-Yes. From the dirty pornographers, and you're talking about the food porn is just pouring out of the TV sets, and you got George Noory talking about his prostate problems. How's that helping people in America?
+Yes.
+
+[00:36:00] Art Bell:  
+From?
+
+[00:36:00] Caller 8 (J.C. Webster III):  
+From the dirty pornographers, and you're talking about the food porn is just pouring out of the TV sets, and you got George Noory talking about his prostate problems. How's that helping people in America?
 
 [00:36:12] Art Bell:  
 I don't know. I suppose that people with prostate problems are helped.

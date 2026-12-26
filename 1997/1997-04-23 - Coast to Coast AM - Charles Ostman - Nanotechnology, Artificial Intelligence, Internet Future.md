@@ -673,13 +673,19 @@ Suddenly you're going to engage yourself in the gravitational pull of that
 Event horizon of a black hole.
 
 [01:07:11] Charles Ostman:  
-Yes, but all things have a have an event horizon. Correct. The point being that if you could contrive that as an event, it would, in a sense, allow you to neutralize the gravitational field around you. You could float. In other words, it's one of several different implementations of an anti gravity device. And lots of folks have been talking about this, and supposedly these guys in Finland claim they have done it. But they're
+Yes, but all things have a have an event horizon.
+
+[01:07:15] Art Bell:  
+Correct.
+
+[01:07:15] Charles Ostman:  
+The point being that if you could contrive that as an event, it would, in a sense, allow you to neutralize the gravitational field around you. You could float. In other words, it's one of several different implementations of an anti gravity device. And lots of folks have been talking about this, and supposedly these guys in Finland claim they have done it. But they're
 
 [01:07:33] Art Bell:  
-They're talking about creating an artificial event horizon. Is that
+They're talking about creating an artificial event horizon. Is that-
 
 [01:07:39] Charles Ostman:  
-Sense? Yes. And and but the point I'm trying to get at is it's mostly theory now. I don't know if the folks in Finland really did this or not. It's kind of a mystery. But the point is, I've talked to lots of people that have, you know, just very elaborately worked out theories. If only we could have the materials by which to construct the device that would have the energy densities required to make this thing happen with nano technology. See, in today's world, engineering is confined to the materials and manufacturing processes currently available. In the nano world, you invert that process. You construct the molecules and or the materials with the properties to suit the design. The design drives the material, not the other way around. Therefore, I mean, chemical-based rockets and all that kind of stuff-totally ridiculous. That's like trying to, you know, walk across the continent or something. It's just not just absolutely impractical.
+In a sense, yes. And and but the point I'm trying to get at is it's mostly theory now. I don't know if the folks in Finland really did this or not. It's kind of a mystery. But the point is, I've talked to lots of people that have, you know, just very elaborately worked out theories. If only we could have the materials by which to construct the device that would have the energy densities required to make this thing happen with nano technology. See, in today's world, engineering is confined to the materials and manufacturing processes currently available. In the nano world, you invert that process. You construct the molecules and or the materials with the properties to suit the design. The design drives the material, not the other way around. Therefore, I mean, chemical-based rockets and all that kind of stuff-totally ridiculous. That's like trying to, you know, walk across the continent or something. It's just not just absolutely impractical.
 
 [01:08:35] Art Bell:  
 Blunderbuss.
@@ -1483,13 +1489,22 @@ Hector, where are you?
 I'm here in LAX.
 
 [01:54:40] Art Bell:  
-Oh, Los Angeles Airport, huh? Okay. If you're listening, do you have a question?
+Oh, Los Angeles Airport, huh?
+
+[01:54:43] Caller 10 (Hector):  
+Mm-hmm.
+
+[01:54:43] Art Bell:  
+Okay. If you're listening, do you have a question?
 
 [01:54:46] Caller 10 (Hector):  
 Yes, I well, I understand that what you are considering is new metaphors that take into consideration self-organization demands.
 
+[01:54:56] Art Bell:  
+Huh?
+
 [01:54:56] Charles Ostman:  
-My sense, what I'm hearing is a decentralization of standard centralized industrial manufacturing and distribution patterns. Is that kind of what you're saying?
+In a sense, what I'm hearing is a decentralization of standard centralized industrial manufacturing and distribution patterns. Is that kind of what you're saying?
 
 [01:55:05] Caller 10 (Hector):  
 And what I'm saying is metaphors that consider self-organization by itself, that self-produce.
@@ -2359,19 +2374,37 @@ Yes, sir.
 Yeah. I just want to ask you, Mr. Ostman, that has he ever read The Andromeda Strain or Sphere?
 
 [02:51:21] Charles Ostman:  
-Well, I've read The Andromeda Strain. I think I know where you're going with this. You're saying, my gosh, if we we hatch a quasi viral component for interstellar corrective chemistry, could the thing mutate and the end life would be? No. Sure. Those are the risks versus, and I'm not saying we should do that. I'm just saying, in the ruminations of theoretical considerations as to how things could be done, viruses do provide an interesting framework for Bush to build some kind of molecular scale machine that could perform tests, but has anyone done this yet?
+Well, I-
+
+[02:51:21] Caller 21 (Ken):  
+By Michael Crichton?
+
+[02:51:22] Charles Ostman:  
+I've read Andromeda Strain. I think I know where you're going with this. You're saying,
+
+[02:51:26] Art Bell:  
+Right.
+
+[02:51:26] Charles Ostman:  
+My gosh, if we we hatch a quasi viral component for intracellular corrective chemistry, could the thing mutate and suddenly end life as we know it? Sure. Those are the risks versus, and I'm not saying we should do that. I'm just saying, in the ruminations of theoretical considerations as to how things could be done, viruses do provide an interesting framework with which to build some kind of molecular scale machine that could perform tasks, but has anyone done this yet?
 
 [02:51:53] Art Bell:  
-Okay,
+Okay, but-
 
 [02:51:53] Charles Ostman:  
-But let me ask: Would we even want to try?
+No.
+
+[02:51:54] Art Bell:  
+Let me ask you-
+
+[02:51:54] Charles Ostman:  
+And would we even want to try?
 
 [02:51:56] Art Bell:  
-Probably
+Okay, but-
 
-[02:51:57] Charles Ostman:  
-Not.
+[02:51:56] Charles Ostman:  
+Probably not.
 
 [02:51:57] Art Bell:  
 Okay, but but suppose you were doing that kind of work, wouldn't you literally have to be in inside a level four type environment?

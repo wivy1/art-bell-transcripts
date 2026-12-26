@@ -452,7 +452,25 @@ All right, now that everybody understands the importance of this, these objects 
 Well, we have always thought it was humanoid. Humanoid. And I've worked with anthropologists and others who have compared it, you know, photometrically to other humanoid faces in the fossil record, primitive ancestors in the human family. Yes. Yes. You know, the numbers converge that in fact it may be our face. That's why I keep saying that this is not a trivial problem. We're not maybe looking at aliens. We're looking at an extension of human culture and civilization on a scale that is inconceivable to most mainstream anthropology.
 
 [00:27:52] Art Bell:  
-Put straight out, we might be looking at our own ancient ancestors, right? Yes. All right. Now, Dr. Van Flandern, the astronomer,
+Put straight out, we might be looking at our own
+
+[00:27:55] Richard C. Hoagland:  
+Ancestors.
+
+[00:27:55] Art Bell:  
+Ancient ancestors,
+
+[00:27:57] Richard C. Hoagland:  
+Yes.
+
+[00:27:57] Art Bell:  
+Right?
+
+[00:27:58] Richard C. Hoagland:  
+Yes.
+
+[00:27:58] Art Bell:  
+All right. Now, Dr. Van Flandern, the astronomer,
 
 [00:28:02] Richard C. Hoagland:  
 Yes,
@@ -1388,7 +1406,13 @@ I provided the same piece of video to David Oates.
 Yes.
 
 [01:54:04] Richard C. Hoagland:  
-To have him reverse it, and lo and behold, what I suspected was in this tape, in these statements by a variety of individuals regarding a certain highly public matter, turned out to be there in reverse, very clearly, including the potential perpetrator of the act that I was seeking to confirm. We're talking a murder, Art, okay? Okay. Of a very visible public figure, relatively recently.
+To have him reverse it, and lo and behold, what I suspected was in this tape, in these statements by a variety of individuals regarding a certain highly public matter, turned out to be there in reverse, very clearly, including the potential perpetrator of the act that I was seeking to confirm. We're talking a murder, Art, okay?
+
+[01:54:30] Art Bell:  
+Okay.
+
+[01:54:30] Richard C. Hoagland:  
+Of a very visible public figure, relatively recently.
 
 [01:54:35] Art Bell:  
 Yes, sir.

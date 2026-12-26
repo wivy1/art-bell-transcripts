@@ -39,7 +39,19 @@ Yeah. How are your winds at the moment?
 Gusts about sixty-five.
 
 [00:09:04] Art Bell:  
-Oh really? Yeah. Oh, that's honking. Yeah. That's kind of scary, and especially scary at night, isn't it?
+Oh really?
+
+[00:09:05] Caller 1:  
+Yeah.
+
+[00:09:05] Art Bell:  
+Oh, that's honking.
+
+[00:09:06] Caller 1:  
+Yeah.
+
+[00:09:07] Art Bell:  
+That's kind of scary, and especially scary at night, isn't it?
 
 [00:09:09] Caller 1:  
 Yeah, it always has to happen at night, you know.

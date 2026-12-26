@@ -1450,10 +1450,13 @@ I know, and we are scheduling the doctor on who I am told will back up her story
 Okay, thank you.
 
 [02:17:53] Art Bell:  
-Take care. Not by a long shot, am I done with- It comes closest to answering the question that I've been wanting to answer all my life. Now there are no doubt other similar cases, and actually, I think that it probably prompted the line that I wanted to do tonight-the stories that you're hearing. I know some people are not going to believe, but that's okay. East of the Rockies, you're on the air.
+Take care. Not by a long shot, am I done with- It comes closest to answering the question that I've been wanting to answer all my life. Now there are no doubt other similar cases, and actually, I think that it probably prompted the line that I wanted to do tonight-the stories that you're hearing. I know some people are not going to believe, but that's okay. East of the Rockies, you're on the air. Hi.
 
-[02:18:27] Caller 16 (Diana):  
-Hi. Hello. I don't know if he's at home.
+[02:18:27] Art Bell:  
+Hello?
+
+[02:18:28] Caller 16 (Diana):  
+I don't know if he's at home.
 
 [02:18:29] Art Bell:  
 Yes, hello. Going once.
@@ -1462,22 +1465,58 @@ Yes, hello. Going once.
 Okay.
 
 [02:18:32] Art Bell:  
-Going twice. Are you? Yes. Are you there?
+Going twice.
+
+[02:18:33] Caller 16 (Diana):  
+All right.
+
+[02:18:35] Art Bell:  
+Are you-
+
+[02:18:35] Caller 16 (Diana):  
+Hello?
+
+[02:18:36] Art Bell:  
+Yes. Are you there?
 
 [02:18:37] Caller 16 (Diana):  
-I'm East of the Rockies.
+I'm East of the- East of the Rockies.
 
 [02:18:40] Art Bell:  
 Yes, indeed, you are, dear, and you're also on the air.
 
 [02:18:43] Caller 16 (Diana):  
-Oh my goodness! I'm sorry. Sorry, I'm working.
+Oh my goodness!
+
+[02:18:44] Art Bell:  
+All right, I didn't mean-
+
+[02:18:44] Caller 16 (Diana):  
+I'm sorry, I'm working.
 
 [02:18:45] Art Bell:  
-Did you mean to interrupt the conversation there?
+Didn't mean to interrupt the conversation there, but-
 
 [02:18:47] Caller 16 (Diana):  
-No, I was working. I'm a security officer. Okay. I just wanted to say I'm the one that called last week, and you said to email, but I don't have an address. I mean, a computer to email you concerning when I told you I had been dead for forty some minutes when I had my son to Germany.
+No, I was working.
+
+[02:18:48] Art Bell:  
+I see.
+
+[02:18:48] Caller 16 (Diana):  
+I'm a security officer.
+
+[02:18:51] Art Bell:  
+Okay.
+
+[02:18:51] Caller 16 (Diana):  
+I just wanted to say I'm the one that called last week, and you said to email, but I don't have an address. I mean, a computer to email you concerning when I told you I had been dead for forty some minutes when I had my son
+
+[02:19:07] Art Bell:  
+Oh, oh!
+
+[02:19:07] Caller 16 (Diana):  
+In Germany.
 
 [02:19:08] Art Bell:  
 Oh yes, yes, yes.

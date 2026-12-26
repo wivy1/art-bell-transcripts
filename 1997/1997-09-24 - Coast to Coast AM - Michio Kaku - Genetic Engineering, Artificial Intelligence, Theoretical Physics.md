@@ -2099,13 +2099,25 @@ Yeah, and I talked to you once before because I told you that I used one of Rich
 Oh yes, I recall.
 
 [03:00:31] Caller 11:  
-You recall that? Yes. Well, I've been listening to the doctor since the first of this interview, doctor, and I am no brain, no nucleus. I'm smart, but I'm not one of these scientists people like you're talking about. But a lot of the ideas sound like something if I researched it even further, it might be something that my son could do this year. So good that we're starting all of this.
+You recall that?
+
+[03:00:32] Art Bell:  
+Yes.
+
+[03:00:32] Caller 11:  
+Well, I've been listening to the doctor since the first of this interview, doctor, and I am no brain, no nucleus. I'm smart, but I'm not one of these scientists people like you're talking about. But a lot of the ideas sound like something if I researched it even further, it might be something that my son could do this year. So good that we're starting early this year.
 
 [03:00:51] Art Bell:  
 As a science project.
 
 [03:00:53] Caller 11:  
-As a right, yeah. Like he, you know, originally talking about how the how things might grow on Europa, and how also crop circles had been made, and he gave and told me how to do it, and we did it.
+As a-
+
+[03:00:53] Michio Kaku:  
+Mm-hmm.
+
+[03:00:54] Caller 11:  
+Right, yeah. Like he, you know, originally talking about how the how things might grow on Europa, and how also crop circles had been made, and he gave and told me how to do it, and we did it.
 
 [03:01:05] Art Bell:  
 Yes.

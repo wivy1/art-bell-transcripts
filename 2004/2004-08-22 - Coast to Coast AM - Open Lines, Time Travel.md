@@ -1486,7 +1486,7 @@ Some, but not too much. But as far as I know, it wasn't a threatening experience
 Do you remember? Yes. Well, well, perhaps not. But that may be a memory inserted or something.
 
 [02:02:57] Caller 21:  
-Exactly.
+Exactly. Exactly.
 
 [02:02:59] Art Bell:  
 Yes. Yes. And you believe this has been going on for three generations.

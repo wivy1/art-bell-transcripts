@@ -992,13 +992,34 @@ Ah, yeah, no, I practice just-it's not white Wicca. It's just.
 All right. Well, then, thank you for the call. You're not even consistent with what you first said. On the special first-time caller line, you're on the air with Father Malachi Martin. Hello.
 
 [01:37:35] Caller 3:  
-Hello. Hello. Oh, okay. I'm on. Oh, these New Agers make my teeth hurt, aren't they? Uh-huh. I've been practicing Wicca for about 30 years plus, and Father Martin there sounded so in touch with everything. I was wondering if I could ask him a couple of questions.
+Hello?
+
+[01:37:36] Art Bell:  
+Hello.
+
+[01:37:37] Caller 3:  
+Oh, okay. I'm on. Oh, these New Agers make my teeth hurt, Art.
+
+[01:37:42] Malachi Martin:  
+Mm-hmm.
+
+[01:37:43] Caller 3:  
+I've been practicing Wicca for about 30 years plus, and Father Martin there sounded so in touch with everything. I was wondering if I could ask him a couple of questions.
 
 [01:37:56] Art Bell:  
 Go ahead.
 
+[01:37:57] Malachi Martin:  
+Go ahead, ma'am.
+
 [01:37:57] Caller 3:  
-Oh, yes, ma'am. All right, Father. Yes. Would you say that things have been going kind of crazy in the world since the Catholic Church broke with tradition?
+Okay. All right, Father.
+
+[01:38:00] Malachi Martin:  
+Yes.
+
+[01:38:00] Caller 3:  
+Would you say that things have been going kind of crazy in the world since the Catholic Church broke with tradition?
 
 [01:38:08] Malachi Martin:  
 Yes.

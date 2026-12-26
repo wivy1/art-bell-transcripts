@@ -414,7 +414,31 @@ Uh huh. And this hard evidence comes from YouTube.
 Yeah.
 
 [00:29:17] Art Bell:  
-And then now we're mixing. We're mixing movies. Yeah. Television shows. No, you're committed. I'm. I'm giving it to you, Ronald. Baby, you're committed. You're. You're picking your stuff up. You're packing it up, and you're leaving.
+And then now we're mixing.
+
+[00:29:17] Caller 5 (Ronald):  
+Yeah, YouTube-
+
+[00:29:18] Art Bell:  
+We're mixing-
+
+[00:29:18] Caller 5 (Ronald):  
+Actually movies.
+
+[00:29:19] Art Bell:  
+Yeah.
+
+[00:29:20] Caller 5 (Ronald):  
+Even TV shows.
+
+[00:29:21] Art Bell:  
+No, you're committed. I'm. I'm giving it to you, Ronald. Baby, you're committed.
+
+[00:29:24] Caller 5 (Ronald):  
+Okay.
+
+[00:29:24] Art Bell:  
+You're. You're picking your stuff up. You're packing it up, and you're leaving.
 
 [00:29:27] Caller 5 (Ronald):  
 Already? Yeah. Exactly.
@@ -429,7 +453,7 @@ We're leaving.
 Uh-huh.
 
 [00:29:30] Caller 5 (Ronald):  
-My wife and I had our packing list two days ago. We just went shopping yesterday and today. We've got all our supplies, and we're getting our tent ready. We're going to
+My wife and I made our packing list two days ago. We just went shopping yesterday and today. We've got all our supplies, and we're getting our tent ready. We're going to
 
 [00:29:38] Art Bell:  
 All right. All right. Oh yeah, Ronald. Ronald, hold on. Hold on. Do you think Michelle is safe over there in Japan?
@@ -444,13 +468,43 @@ Yeah,
 You know, I think everything's going to get flooded out. It's going to cause the
 
 [00:29:52] Art Bell:  
-Well. Japan Japan is an island, so you know.
+Well. Japan Japan is an island, so you know, I guess-
 
 [00:29:56] Caller 5 (Ronald):  
-I guess I don't think anybody's safe. anybody who's above ground, anybody who's less than one mile above ground.
+No, I don't think anybody's safe.
+
+[00:29:57] Art Bell:  
+No. Okay. Right.
+
+[00:29:57] Caller 5 (Ronald):  
+Anybody who's above ground,
+
+[00:29:58] Art Bell:  
+Yeah.
+
+[00:29:58] Caller 5 (Ronald):  
+Anybody who's
+
+[00:29:59] Art Bell:  
+Right.
+
+[00:29:59] Caller 5 (Ronald):  
+Less than one mile above ground.
 
 [00:30:02] Art Bell:  
-And Jade Helm, Jade Helm, right? Yeah, yeah. Jade Helm going to take control of all of us. All right, Michelle, you're back at it.
+And Jade Helm, Jade Helm, right?
+
+[00:30:05] Caller 5 (Ronald):  
+Yeah.
+
+[00:30:05] Art Bell:  
+Yeah. Jade-
+
+[00:30:06] Caller 5 (Ronald):  
+Jade Helm?
+
+[00:30:06] Art Bell:  
+Going to take control of all of us. All right, Michelle, you're back at it.
 
 [00:30:11] Caller 7 (Michelle):  
 Okay. During the break, I did a little bit of research on this because I don't actually know a whole lot about it, and the only thing that I could find that seems to be the source of this is a preacher named Efren Rodriguez, I think it said, who has started this whole thing, and then a lot of other people kind of jumped on it and tried looking for signs for it. So that means that this is, of course, a biblical prophecy. Now, in my view, of course, biblically, God says in the Bible that He would not destroy the earth by a flood ever again after the first one. And if you look at the way it goes up to the end times, there's no seems to be no mention of any time where humanity is just going to be killed off. It doesn't really say that. My personal belief is
@@ -2527,13 +2581,25 @@ Well, let's just start off here. Matt believes there is no God.
 Okay, me personally, if I could ask Matt, what do you believe in? If you believe, do you believe that there is no God, or do you not know if there is a God?
 
 [02:03:03] Caller 15 (Matt):  
-Well, I think that's a very fair question. I mean, atheism, in its sense, is the disbelief. You know, it's not necessarily disbelief in anything like that. It's just you might have doubt. And in reality, I have doubt with all the other religions. So what you know they've they've offered, and even the people who are like, "Hey, I'm spirit. I'm really spiritual," or they believe in something kooky like astrology, and that to me is just nonsense. Like I said before to the caller, I think two callers ago, I said I'm an atheist minute by minute. At this time, right now, there is no proof that's going to sway me into believing in any kind of religion or that there might be a god or there is a god.
+Well, I think that's a very fair question. I mean, atheism, in its sense, is the disbelief. You know, it's not necessarily disbelief in anything like that. It's just you might have doubt. And in reality, I have doubt with all the other religions. So what you know they've they've offered, and even the people who are like, "Hey, I'm spirit. I'm really spiritual," or they believe in something kooky like astrology, and that to me is just nonsense. Like I said before to the caller, I think two callers ago, I said I'm an atheist minute by minute. At this time, right now, there is no proof that's going to sway me into believing in any kind of religion or that there might be a god or
+
+[02:03:48] Art Bell:  
+Okay.
+
+[02:03:48] Caller 15 (Matt):  
+There is a god.
 
 [02:03:49] Art Bell:  
-All right, so no god. Okay,
+All right, so no god. Go ahead, caller.
 
-[02:03:52] Caller 30:  
-So you believe in no God? Okay. So what do you believe in? Do you believe in any concepts, such anything that you're striving for, so far as you personally achieving a goal, such as bringing more anything into the world, such as more beauty, more truth, more goodness?
+[02:03:51] Caller 30:  
+Okay. So you believe in no God?
+
+[02:03:54] Art Bell:  
+All right.
+
+[02:03:54] Caller 30:  
+Okay. So what do you believe in? Do you believe in any concepts, such anything that you're striving for, so far as you personally achieving a goal, such as bringing more anything into the world, such as more beauty, more truth, more goodness?
 
 [02:04:12] Art Bell:  
 Yeah, caller, you know I'm sorry. Listen, I'm not jumping on you, but he has laid this out to other callers.
@@ -2542,7 +2608,13 @@ Yeah, caller, you know I'm sorry. Listen, I'm not jumping on you, but he has lai
 Okay.
 
 [02:04:18] Art Bell:  
-You know, I'm sorry. Helping in soup lines and all that kind of stuff. The golden rule, I think we've heard most of it.
+You know,
+
+[02:04:19] Caller 30:  
+I'm sorry.
+
+[02:04:20] Art Bell:  
+Helping in soup lines and all that kind of stuff. The golden rule, I think we've heard most of it.
 
 [02:04:25] Caller 30:  
 Okay. Okay. Okay. Do you believe in a purely hedonist point of view, to where you just want to achieve pleasure in life?

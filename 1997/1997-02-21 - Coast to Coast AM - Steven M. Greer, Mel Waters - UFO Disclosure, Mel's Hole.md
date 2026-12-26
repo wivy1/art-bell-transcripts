@@ -827,7 +827,13 @@ All right, well, I think I've ripped my lip apart. God, I've got a caller sittin
 I sure am.
 
 [01:47:16] Art Bell:  
-Go ahead. Now you've got a tape, right? Right. You predicted that a hole would be found in the earth.
+Go ahead. Now you've got a tape, right?
+
+[01:47:19] Caller 6:  
+Right.
+
+[01:47:19] Art Bell:  
+You predicted that a hole would be found in the earth.
 
 [01:47:22] Caller 6:  
 Yes. The year prior. So what you're going to hear on tape is dovetailing from my first prediction from the year before.

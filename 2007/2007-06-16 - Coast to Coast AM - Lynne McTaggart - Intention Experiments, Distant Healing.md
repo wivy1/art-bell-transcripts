@@ -1329,16 +1329,46 @@ And can you describe that a bit more? What kind of focus?
 It's a mixed martial art. It involves boxing, kickboxing, and judo, and like wrestling, all in one event.
 
 [02:07:26] Art Bell:  
-No, she's asking what kind of focus you offensive
+No, she's asking what kind of focus you, you-
 
 [02:07:29] Caller 11 (Sam):  
-Mindset. An offensive mindset is like to where you're really pumping yourself up to bring your mental skills right up to where your athletic skills are within your sport itself.
+Offensive mindset.
+
+[02:07:30] Art Bell:  
+Yeah.
+
+[02:07:30] Caller 11 (Sam):  
+An offensive mindset is like to where you're really pumping yourself up to bring your mental skills right up to where your athletic skills are within your sport itself.
+
+[02:07:43] Lynne McTaggart:  
+Mm-hmm.
 
 [02:07:43] Art Bell:  
 Right.
 
+[02:07:44] Lynne McTaggart:  
+Mm-hmm.
+
 [02:07:44] Caller 11 (Sam):  
-You know what I'm saying? And and Ali, in my opinion, Ali could have played chess and he would have been the greatest at it. I mean, guys like that come along once every 50 years, as far as I'm concerned. And another question I had for you was: Are you aware of a study that was done on a village in Milan, Italy, about a genetic base about where they were so healthy and everything that they live longevity-wise? Yeah. They did tests on them and everything like that. I found it very interesting. I was.
+You see what I'm saying? And and Ali, in my opinion, Ali could have played chess and he would have been the greatest at it. I mean,
+
+[02:07:50] Art Bell:  
+Yeah.
+
+[02:07:50] Caller 11 (Sam):  
+Guys like that come along once every 50 years,
+
+[02:07:52] Lynne McTaggart:  
+Mm-hmm.
+
+[02:07:53] Caller 11 (Sam):  
+As far as I'm concerned. And another question I had for you was: Are you aware of a study that was done on a village in Milan, Italy, about a genetic base about where they were so healthy and everything that they live longevity-wise?
+
+[02:08:06] Art Bell:  
+Yeah.
+
+[02:08:06] Caller 11 (Sam):  
+And they did tests on them and everything like that. I found it very interesting. I was.
 
 [02:08:10] Art Bell:  
 I remember reading about that.

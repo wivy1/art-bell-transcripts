@@ -1740,7 +1740,13 @@ All right, Mike. Do you have your radio on?
 Yeah. Here, let me turn it off.
 
 [02:01:30] Art Bell:  
-Turn it off, please. That's very important. Turn your radio off, everybody. Sorry. Yeah, the close encounter we just had. Yes.
+Turn it off, please. That's very important. Turn your radio off, everybody.
+
+[02:01:33] Caller 12 (Mike):  
+Sorry.
+
+[02:01:33] Art Bell:  
+Yeah, the close encounter we just had. Yes.
 
 [02:01:36] Caller 12 (Mike):  
 Yes, sir. And the one that happened when they said that it knocked out the dinosaurs.
@@ -1748,8 +1754,17 @@ Yes, sir. And the one that happened when they said that it knocked out the dinos
 [02:01:41] Art Bell:  
 That was more than a close encounter.
 
+[02:01:43] William R. Alschuler:  
+Yes.
+
 [02:01:43] Caller 12 (Mike):  
-Yes. Right. Well, my question is, like, as far as it knocked out all dinosaurs, and what size would it take of that to happen to, like, knock out all? Right. And what would happen if one hit and it wasn't that big? But what kind of effects would it have?
+Right. Well, my question is, like, as far as it knocked out all dinosaurs, and what size would it take of that to happen to, like,
+
+[02:01:55] Art Bell:  
+Knock out all of us?
+
+[02:01:55] Caller 12 (Mike):  
+What would happen? Right. And what would happen if one hit and it wasn't that big? But what kind of effects would it have?
 
 [02:02:02] Art Bell:  
 All right.

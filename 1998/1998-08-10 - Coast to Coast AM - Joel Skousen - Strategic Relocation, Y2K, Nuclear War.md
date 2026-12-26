@@ -548,7 +548,16 @@ All right. Well, I'm sure that you're going to get a lot of reaction to what you
 Yes, Art.
 
 [00:51:28] Art Bell:  
-Okay, that's what we're going to talk about when we get back. Very interesting. I'm Art Bell. This is Coast to Coast AM. All right, Joel, I want to read this to you and see what you make of it. All right? Okay. All right. Again, this comes from the Electronic Telegraph, Monday, 8 December 1997. Clinton shift on nuclear warfare. President Clinton has jettisoned America's Cold War strategy of preparing to win a protracted nuclear war. In orders to military chiefs at the Pentagon last month, remember now this is '97. Mr. Clinton said the U.S. should instead have a nuclear policy based on deterrence, promising devastating retaliation in the event or threat of attack, the Presidential Decision Directive still allows the first use of nuclear weapons to defend American forces or those of its allies. It also allows nuclear strikes against military and civilian leadership it targets in Russia, which is still regarded as a threat despite the end of the Cold War. Mr. Clinton's alteration of a policy established by President Reagan 16 years ago, however, adds to the list of possible targets and allows missiles to be aimed at China. Officials confirmed a report in the Washington Post, which quoted Robert Bell, the director of defense policy at the National Security Council is saying, quote, "It would be a mistake to think that nuclear weapons no longer matter to this administration." End quote. That would seem to be, somewhat. In other words, if Mr. Clinton in '97 was saying this, why did he just now change all of that?
+Okay, that's what we're going to talk about when we get back. Very interesting. I'm Art Bell. This is Coast to Coast AM.
+
+[00:51:52] Art Bell:  
+All right, Joel, I want to read this to you and see what you make of it. All right?
+
+[00:51:56] Joel Skousen:  
+Okay.
+
+[00:51:57] Art Bell:  
+All right. Again, this comes from the Electronic Telegraph, Monday, 8 December 1997. Clinton shift on nuclear warfare. President Clinton has jettisoned America's Cold War strategy of preparing to win a protracted nuclear war. In orders to military chiefs at the Pentagon last month, remember now this is '97. Mr. Clinton said the U.S. should instead have a nuclear policy based on deterrence, promising devastating retaliation in the event or threat of attack, the Presidential Decision Directive still allows the first use of nuclear weapons to defend American forces or those of its allies. It also allows nuclear strikes against military and civilian leadership it targets in Russia, which is still regarded as a threat despite the end of the Cold War. Mr. Clinton's alteration of a policy established by President Reagan 16 years ago, however, adds to the list of possible targets and allows missiles to be aimed at China. Officials confirmed a report in the Washington Post, which quoted Robert Bell, the director of defense policy at the National Security Council is saying, quote, "It would be a mistake to think that nuclear weapons no longer matter to this administration." End quote. That would seem to be, somewhat. In other words, if Mr. Clinton in '97 was saying this, why did he just now change all of that?
 
 [00:53:41] Joel Skousen:  
 What that piece is a little bit of disinformation, Art. Those are responses to the criticism, which it does not mention. These were part of the verbiage that the administration was giving after the major outcry from military commanders when he first announced that he was.
@@ -833,13 +842,13 @@ Well, the weapon systems, like in the tactical fighters, how is that going to be
 A great deal of the actual tactical computer data interchange systems will be operational. The problem is the major date-oriented software that controls from AWACS airplanes and from the ground stations may put some glitches in it. It isn't that the total system is going to go down, but it only takes one or two major overhead systems to cause it to be inaccurate. It's very date sensitive in terms of the what's called real time data transfer.
 
 [01:09:07] Art Bell:  
-All right. East of the Rockies, you're on the air with Joel Skousen.
+All right. East of the Rockies, you're on the air with Joel Skousen. Hi.
 
 [01:09:11] Caller 4:  
-Hi. Hi. Good morning. I have no trouble believing all that he said about the new world order. What I want to know is that if the Russians have to delay till after the election presidential in 2000, and perhaps even after the presidential election in 2004, even if a conservative patriot Republican gets elected, does the new world order have their control behind the scenes forces in? Will they have their controlling forces to prevent such a president? Yeah. Good.
+Hi. Good morning. I have no trouble believing all that he said about the new world order. What I want to know is that if the Russians have to delay till after the election presidential in 2000, and perhaps even after the presidential election in 2004, even if a conservative patriot Republican gets elected, does the new world order have their control behind the scenes forces in? Will they have their controlling forces to prevent such a president from-
 
 [01:09:43] Art Bell:  
-Very good question. Actually, I suppose there is a big pendulum shift, and there's a very there's another virtual Ronald Reagan elected. Then what?
+Yeah, good, very good question. Actually, suppose there is a big pendulum shift, and there's a very there's another virtual Ronald Reagan elected. Then what?
 
 [01:09:52] Joel Skousen:  
 Well, Ronald Reagan. In fact, I was in Washington during Ronald Reagan's term, and he was a very manipulated president. Ronald Reagan's one of those people who probably thought he was in charge, but in fact wasn't in charge. And I don't think you'll ever see a true conservative of liberty elected president of the United States again. Newt Gingrich, for example, is the quintessential plant within the Republican Party.

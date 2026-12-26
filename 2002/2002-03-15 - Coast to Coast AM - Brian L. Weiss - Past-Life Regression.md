@@ -866,13 +866,25 @@ Yes, they are instructed, but people will 99% of people will remember everything
 But wouldn't a prior life or prior lives inevitably include prior deaths?
 
 [01:24:50] Brian L. Weiss:  
-The person in the CD, I give them the choice. If they want to experience it, they can. If they don't, they don't have to. If they want to just float above and detach and watch it without emotion from a distance, like watching a movie, they can do that.
+The person in the CD, I give them the choice. If they want to experience it, they can. If they don't, they don't have to. If they want to just float above and detach and watch it without emotion from a distance,
+
+[01:25:01] Art Bell:  
+They m-
+
+[01:25:01] Brian L. Weiss:  
+Like watching a movie,
+
+[01:25:02] Art Bell:  
+Really?
+
+[01:25:02] Brian L. Weiss:  
+They can do that.
 
 [01:25:03] Art Bell:  
 Really?
 
 [01:25:03] Brian L. Weiss:  
-Really? Mm-hmm. And this is one of my answers. Try it. Experience it for yourself, and then you'll know because experience is stronger than belief.
+Mm-hmm. And this is one of my answers. Try it. Experience it for yourself, and then you'll know because experience is stronger than belief.
 
 [01:25:12] Art Bell:  
 It's kind of scary, though. It's. I mean, the idea of trying it is kind of scary.

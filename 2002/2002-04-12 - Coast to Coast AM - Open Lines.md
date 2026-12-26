@@ -2690,7 +2690,7 @@ Hello.
 How you doing? Yeah. This is Jack from the Oregon coast. You've heard me before.
 
 [02:11:03] Art Bell:  
-I suppose I have.
+I suppose I have, Jack.
 
 [02:11:04] Caller 24 (Jack):  
 Oh yeah.
@@ -2702,10 +2702,10 @@ What's up?
 Okay. I was gonna just I have I want to talk a little bit about mirrors, but before that, you were wanting to know about stopping time. You thinking of a sci-fi program, and these futuristic folks had what they called a timeline generator. And what they did is they could speed up their time, and so it looked like if you looked at that, if you remember that it was a series program, what happened is everybody else seemed to be standing still that way.
 
 [02:11:33] Art Bell:  
-That would be the effect, actually. Yes. Yeah.
+That would be the effect, actually. Yes.
 
 [02:11:35] Caller 24 (Jack):  
-That was what happened. So this one caller, yours, he wasn't stopping time. What he was doing, he was moving ahead in time.
+Yeah, that was what happened. So this one caller, yours, he wasn't stopping time. What he was doing, he was moving ahead in time.
 
 [02:11:43] Art Bell:  
 Well, maybe his metabolic rate
@@ -2852,10 +2852,16 @@ Okay, so there was an actual physical collision then.
 Oh yeah.
 
 [02:19:45] Art Bell:  
-I thought I've had so many stories of people like going through. Just. Oh really? Yeah. Oh yeah, yeah, yeah.
+I thought I've had so many stories of people like going through. Just-
+
+[02:19:50] Caller 25 (Jimmy):  
+Oh really?
+
+[02:19:51] Art Bell:  
+Yeah. Oh yeah, yeah, yeah. So-
 
 [02:19:53] Caller 25 (Jimmy):  
-So yeah, we hit, and there's definitely a physical, you know, accident.
+Oh yeah, we hit, and there's definitely a physical, you know, accident.
 
 [02:19:56] Art Bell:  
 Okay, I got you.
