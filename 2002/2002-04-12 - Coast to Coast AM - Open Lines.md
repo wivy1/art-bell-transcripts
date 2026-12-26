@@ -374,7 +374,7 @@ But one time he claimed that during his career he had spent some time.
 I take it he only hunted with a camera.
 
 [00:34:44] Caller 5:  
-No, he led people on safaris, but he.
+No, he led people on safaris, but he-
 
 [00:34:46] Art Bell:  
 Oh, you mean and shot animals?

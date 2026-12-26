@@ -122,7 +122,7 @@ Okay.
 What did he say that knocked off your socks?
 
 [00:17:31] Caller 4:  
-He said that the planes basically, because they were all trying, the pilots were trying to figure out how could those planes do what they did, and he.
+He said that the planes basically, because they were all trying, the pilots were trying to figure out how could those planes do what they did, and he-
 
 [00:17:40] Art Bell:  
 What do you mean, fly into buildings?

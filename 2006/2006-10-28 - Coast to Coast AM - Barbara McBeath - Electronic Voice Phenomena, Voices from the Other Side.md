@@ -1596,7 +1596,7 @@ Okay, the question would be: My friend has a Nord Lead 2 keyboard, and it comes 
 I'm not sure I understand the nature of the question.
 
 [02:10:21] Barbara McBeath:  
-Actually, I'm not either. I don't understand what he.
+Actually, I'm not either. I don't understand what he-
 
 [02:10:25] Art Bell:  
 But there's nothing. These again are recorded on either a digital or a tape device, one of the two, mostly digital in the last year or two, and they come randomly. Although I must say that a lot of the ones we've had tonight appear to be direct responses, or you know, fairly direct responses. So I'm sorry, but I just didn't understand that question. Wildcard line, you're on the air with Barbara McBeath of the GIS.

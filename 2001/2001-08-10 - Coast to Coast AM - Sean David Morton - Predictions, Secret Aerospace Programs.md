@@ -209,7 +209,7 @@ Photographed by Apollo 11, and the nose plate. It's very interesting because the
 Holy smokes!
 
 [00:37:26] Sean David Morton:  
-Or find the old stories on it because they.
+Or find the old stories on it because they-
 
 [00:37:28] Art Bell:  
 No, no, be sure I've got this right. Block of ice in the shape of a Grumman orbiting the Earth.

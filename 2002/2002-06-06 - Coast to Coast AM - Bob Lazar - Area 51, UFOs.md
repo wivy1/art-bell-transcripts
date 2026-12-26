@@ -2120,7 +2120,7 @@ Yeah, and you know at that time they had stopped calling me out, and I kind of b
 Oh! And they all saw that. Oh!
 
 [01:52:50] Bob Lazar:  
-And in fact, you know, we got away with it the first night, and we got a little greedy and went a couple other times, and we finally got caught. And you know, they.
+And in fact, you know, we got away with it the first night, and we got a little greedy and went a couple other times, and we finally got caught. And you know, they-
 
 [01:53:02] Art Bell:  
 What? What? How many of you got caught, and what happened?

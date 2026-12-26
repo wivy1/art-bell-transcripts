@@ -707,7 +707,7 @@ Yes, I can tell you this: that what I do, I call it the practical application of
 No, I have not.
 
 [00:52:48] Aaron C. Donahue:  
-Very interesting, because here's a fellow that takes Hydergine to increase his IQ, his intelligence, and he.
+Very interesting, because here's a fellow that takes Hydergine to increase his IQ, his intelligence, and he-
 
 [00:52:56] Art Bell:  
 What is Hydergine?

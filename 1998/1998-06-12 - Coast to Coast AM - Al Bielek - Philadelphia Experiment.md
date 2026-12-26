@@ -98,7 +98,7 @@ At 8 o'clock at night,
 Our local time, of course, which is Eastern daylight.
 
 [00:07:54] Art Bell:  
-For people in Atlanta, they can go see you. All right, Al, it's been a long time since we.
+For people in Atlanta, they can go see you. All right, Al, it's been a long time since we-
 
 [00:08:01] Al Bielek:  
 Yes, it has.

@@ -1602,7 +1602,7 @@ The Prime Directive is an example of how mature we're trying to become.
 But we have, well, whether we talk it, we fine, we talk about it, and we have it on Star Trek, but we don't do it in real life. Every remote society that we've touched and found and infiltrated, we've more or less ruined, screwed up totally. So we don't follow the Prime Directive.
 
 [01:35:59] David Brin:  
-The prime directive is very primitive. It says don't touch, and the aliens certainly aren't living by that. Otherwise, we wouldn't know about them. There, on my website, people can click over to a very interesting thing that a guy named Allen Tough has done at the University of Toronto. He looked at the outline of possibilities, and among the things that I've written some stories people can download from davidbrin.com dealing with the notion that aliens might not come in person because the space between the stars is so huge that biological life forms aren't really suited for it. But they.
+The prime directive is very primitive. It says don't touch, and the aliens certainly aren't living by that. Otherwise, we wouldn't know about them. There, on my website, people can click over to a very interesting thing that a guy named Allen Tough has done at the University of Toronto. He looked at the outline of possibilities, and among the things that I've written some stories people can download from davidbrin.com dealing with the notion that aliens might not come in person because the space between the stars is so huge that biological life forms aren't really suited for it. But they-
 
 [01:36:38] Art Bell:  
 All right. All right. Listen, we're at the bottom there. Hold court right there, and we'll pick up on that point when we get back. Be right back.

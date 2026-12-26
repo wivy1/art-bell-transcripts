@@ -989,7 +989,7 @@ There's no credit in NASA for doing.
 All right, all right, fine. Forget it.
 
 [01:09:57] Richard C. Hoagland:  
-All credit lies with the American people, who demanded through their political constitutional process that government be accountable finally and give us what we.
+All credit lies with the American people, who demanded through their political constitutional process that government be accountable finally and give us what we-
 
 [01:10:06] Art Bell:  
 Okay, Richard, let's put that argument to bed. The credit really doesn't matter that much. The fact is, we've got it.

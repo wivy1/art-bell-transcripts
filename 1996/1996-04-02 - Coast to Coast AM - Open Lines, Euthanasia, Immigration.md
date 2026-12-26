@@ -1731,7 +1731,7 @@ Well,
 But no jury, no jury has agreed with you as yet.
 
 [01:58:47] Caller 22 (Dave):  
-Well, the facts are the facts, and I'm sure there's people that will agree that he.
+Well, the facts are the facts, and I'm sure there's people that will agree that he-
 
 [01:58:50] Caller 23 (John):  
 Well, I'm sure the juries have had the facts, have they not?

@@ -1175,7 +1175,7 @@ Okay. But this article is about the Earth changes, and I spend a lot of time in 
 Oh, you bet.
 
 [00:58:52] Alex Heard:  
-The hottest year and the bizarre weather all over the country and.
+The hottest year and the bizarre weather all over the country and-
 
 [00:58:57] Art Bell:  
 Oh, that one's a no-brainer. Hold on, we're at the bottom of the hour. Alex Heard from Wired Magazine is here. I'm Art Bell, and when I tell you, you've got to go see that ghost photograph on my website. I'm telling you, go see it.

@@ -1878,7 +1878,7 @@ Yeah. That made me a little bit crazy. It had been like at eighteen.
 Yeah. They're supposed like a 30% discount.
 
 [01:47:16] John A. Nolan:  
-Yeah, and then they.
+Yeah, and then they-
 
 [01:47:18] Art Bell:  
 What the hell?

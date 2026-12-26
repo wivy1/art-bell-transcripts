@@ -74,7 +74,7 @@ No, nobody did.
 So if the place burned, you got paid.
 
 [00:10:45] Jim Berkland:  
-Uh huh. They were pretty smart. And what really troubles me, though, is how all of the experts concealed the information for all of these years. I should think they would have had a deathbed confession or put it in a time capsule or something so that people could understand what happened. But they.
+Uh huh. They were pretty smart. And what really troubles me, though, is how all of the experts concealed the information for all of these years. I should think they would have had a deathbed confession or put it in a time capsule or something so that people could understand what happened. But they-
 
 [00:11:04] Art Bell:  
 Well, how big was that quake, Jim? How really? How- 8.3?

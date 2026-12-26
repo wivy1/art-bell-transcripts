@@ -3220,7 +3220,7 @@ It's both. It's an old Nikon that has an automatic setting, but also a manual ov
 Okay, and did you use that manual override when you?
 
 [03:57:32] Jonathan Reed:  
-Yes, I did because we.
+Yes, I did because we-
 
 [03:57:33] Caller 32 (Melissa):  
 Okay, and do you remember the shutter speed you had used?

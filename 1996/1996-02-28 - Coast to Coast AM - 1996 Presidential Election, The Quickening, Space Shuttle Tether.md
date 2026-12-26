@@ -2449,7 +2449,7 @@ How That?
 I've been staying away from it. I'm tired of it.
 
 [02:22:34] Caller 32 (Pete):  
-Yeah, I know. This morning I'm tired. This morning is more or less something that's been bothering me for a long time. That legislators, when they get elected, you'd think that you know the way they should have a little knowledge as to what they're getting into, and that they.
+Yeah, I know. This morning I'm tired. This morning is more or less something that's been bothering me for a long time. That legislators, when they get elected, you'd think that you know the way they should have a little knowledge as to what they're getting into, and that they-
 
 [02:22:57] Art Bell:  
 Well, they do.
@@ -3270,7 +3270,7 @@ I took a break at 4 o'clock.
 I see.
 
 [03:01:09] Caller 47 (Michael):  
-Okay, three questions. I think I'm doing a research paper on the effects of talk. Oh, by the way, this is Michael. I'm calling from Nuttall Hall at Snow College in a little place called Ephraim, Utah. I was listening to you on KOB and switched over to KVEG when they.
+Okay, three questions. I think I'm doing a research paper on the effects of talk. Oh, by the way, this is Michael. I'm calling from Nuttall Hall at Snow College in a little place called Ephraim, Utah. I was listening to you on KOB and switched over to KVEG when they-
 
 [03:01:29] Art Bell:  
 Yeah, I guess New Mexico comes really crashing into Utah, doesn't it?

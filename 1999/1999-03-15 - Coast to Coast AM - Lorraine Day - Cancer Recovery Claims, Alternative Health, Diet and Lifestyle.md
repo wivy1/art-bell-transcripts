@@ -500,7 +500,7 @@ Oh, he definitely is not out to lunch.
 Not out to lunch at all.
 
 [00:38:35] Caller 8 (Paul):  
-I'm saying that's what the it's called the New Times. In fact, they.
+I'm saying that's what the it's called the New Times. In fact, they-
 
 [00:38:39] Art Bell:  
 Well, maybe the New Times had an old story.

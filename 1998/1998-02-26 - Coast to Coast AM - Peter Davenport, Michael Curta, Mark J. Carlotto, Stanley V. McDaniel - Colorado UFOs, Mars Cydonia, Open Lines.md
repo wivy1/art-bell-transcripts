@@ -2438,7 +2438,7 @@ Also, actually, I was interested to hear from Michael Hemmingson because I was o
 Did he mention me then?
 
 [02:52:23] Caller 17 (Greg):  
-No, he didn't mention you then, and I was surprised that you were kind of taking umbrage at him because he.
+No, he didn't mention you then, and I was surprised that you were kind of taking umbrage at him because he-
 
 [02:52:28] Art Bell:  
 Well, did you read the article?

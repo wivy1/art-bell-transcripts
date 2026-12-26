@@ -668,7 +668,7 @@ Where we were. Okay. And we watched these vehicles from about well, from then ti
 On a real air show.
 
 [00:33:13] Caller 3:  
-They put exactly. They put on this air show, and I was even, you know, trying to communicate with them. I don't know if they, you know, I don't know, but they.
+They put exactly. They put on this air show, and I was even, you know, trying to communicate with them. I don't know if they, you know, I don't know, but they-
 
 [00:33:21] Art Bell:  
 Well, maybe you did. I mean, obviously, it has got to have occurred to you that during the time you were, quote, "asleep," end quote, that something happened to you.

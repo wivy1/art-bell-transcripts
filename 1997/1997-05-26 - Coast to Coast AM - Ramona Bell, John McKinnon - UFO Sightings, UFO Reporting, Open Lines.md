@@ -899,7 +899,7 @@ And left, and now they-they then they com then they confiscated all my tapes,
 Including the Elizabeth Clare Prophet interview.
 
 [01:00:34] John McKinnon:  
-The Elizabeth Clare Prophet tape, to the best of my knowledge, is at the police department right now. As we.
+The Elizabeth Clare Prophet tape, to the best of my knowledge, is at the police department right now. As we-
 
 [01:00:40] Art Bell:  
 What?

@@ -172,7 +172,7 @@ Yes.
 And now Laura Lee is going to take over that part.
 
 [00:24:54] Laura Lee Mistycah:  
-About what we, and this is in our book called *Got Ghosts*. We have definition of terminology and what we people would call a possession, we call a shove-in, where a spirit will literally shove into a body and take the microphone and they're in charge. And we.
+About what we, and this is in our book called *Got Ghosts*. We have definition of terminology and what we people would call a possession, we call a shove-in, where a spirit will literally shove into a body and take the microphone and they're in charge. And we-
 
 [00:25:18] Art Bell:  
 Oh no! You mean like a talk show host?

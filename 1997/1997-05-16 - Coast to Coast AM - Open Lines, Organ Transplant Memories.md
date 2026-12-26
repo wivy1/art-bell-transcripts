@@ -714,7 +714,7 @@ And they came out, and she was just engulfed in flames.
 You're kidding.
 
 [00:56:12] Caller 9 (Bob):  
-She did live till they got her to the hospital, but she never said anything, and they.
+She did live till they got her to the hospital, but she never said anything, and they-
 
 [00:56:18] Art Bell:  
 Well, what in the hell did the autopsy show?

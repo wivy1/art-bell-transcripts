@@ -2324,7 +2324,7 @@ Sir, I just like to confirm a report that a man called you up either last night 
 Well, another radio program, I believe. Yes, it was
 
 [02:43:21] Caller 19 (RTJ):  
-The Gil Gross show, and he did confirm that the lander was on Mars, and he.
+The Gil Gross show, and he did confirm that the lander was on Mars, and he-
 
 [02:43:27] Art Bell:  
 Well, the only problem with that is that I talked to Richard after that show.

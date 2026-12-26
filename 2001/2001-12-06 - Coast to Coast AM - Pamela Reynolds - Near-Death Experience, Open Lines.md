@@ -1328,7 +1328,7 @@ They, I bet they cover all that stuff up.
 Well, I think they probably put me out before they brought it out.
 
 [01:05:55] Art Bell:  
-I mean, you don't want to see a line of chainsaws as they.
+I mean, you don't want to see a line of chainsaws as they-
 
 [01:05:58] Pamela Reynolds:  
 No, no, no, no, no, no, no, no, Doctor Spetzler said that there was no way that I could have seen any of that equipment going in, and I certainly didn't see it coming out.

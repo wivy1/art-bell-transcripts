@@ -2603,7 +2603,7 @@ Right, and also I had another question, Doctor.
 No, it's not true. They do not suck the breath out of a child. No,
 
 [02:54:34] Caller 24:  
-Because I know. I mean, literally, the cat. But you know, you wake up in the morning, the cat's right in your face, and they.
+Because I know. I mean, literally, the cat. But you know, you wake up in the morning, the cat's right in your face, and they-
 
 [02:54:39] Art Bell:  
 Well, yeah, but they do that, so it doesn't. The answer is it's not true. Your next question.

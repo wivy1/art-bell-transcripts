@@ -239,7 +239,7 @@ Well, I just I don't know. I just think that it's not that I'm not up for a conf
 Well, all right, let's stop and I'll hold it. Let's stop and examine that. You said you're not up for a World War III event. Who is? Nobody. Nobody wants World War III. On the other hand, there are some things for which you have to. I mean, you just absolutely have to respond, dear sir. They killed. They killed thousands and thousands of Americans. They knocked down two big buildings, the biggest buildings in New York. They crashed into our Pentagon. It is as clear an act of war as ever has been perpetrated on any country in the world.
 
 [00:20:57] Caller 6 (David):  
-Well, I realize that, but they're saying, let's go get them, and I and they're not the ones having to go. They're not the ones getting loaded up in the helicopters and flying over there. I think they just need to stop before they.
+Well, I realize that, but they're saying, let's go get them, and I and they're not the ones having to go. They're not the ones getting loaded up in the helicopters and flying over there. I think they just need to stop before they-
 
 [00:21:08] Art Bell:  
 But that's why we have an armed services, sir. You know, to protect America and American interests, and this is clearly protecting America and American interests. Period. That's what you have an arm. You know, they're there as somebody said to kill people and break things. It's time to kill some people and break some things.

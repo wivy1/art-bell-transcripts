@@ -878,7 +878,7 @@ All right. Well, it's been a long time since I called you. First time. Let's see
 Well, good. Spit them out.
 
 [00:48:58] Caller 12:  
-First one. A couple months ago, you had a fellow on your show, and I can't remember his name. He had a time machine. And this time machine, he built in his backyard. And he told you about how he.
+First one. A couple months ago, you had a fellow on your show, and I can't remember his name. He had a time machine. And this time machine, he built in his backyard. And he told you about how he-
 
 [00:49:13] Art Bell:  
 Oh yes, yes, yes.
@@ -4077,7 +4077,7 @@ Well, you always never knew about George Bush.
 Oh, I did. I did. Always knew about him.
 
 [02:32:07] Art Bell:  
-He was. I liked him in the beginning, like everybody else. I mean, he.
+He was. I liked him in the beginning, like everybody else. I mean, he-
 
 [02:32:13] Caller 52 (Tootie):  
 Oh no! I'm sorry. Not everybody.

@@ -149,7 +149,7 @@ Oh yes, it's at the back of the city.
 Bonifacio, Bonifacio.
 
 [00:23:45] Caller 3 (Nena):  
-Yeah, it's yeah Fort Bonifacio. It's a fantastic, fantastic place. Okay. I'm really, really happy that you put Manila on the map, and.
+Yeah, it's yeah Fort Bonifacio. It's a fantastic, fantastic place. Okay. I'm really, really happy that you put Manila on the map, and-
 
 [00:23:54] Art Bell:  
 Oh well, listen here now. I'm not going to begin taking credit for that. Manila was on the map a long time before I got here.

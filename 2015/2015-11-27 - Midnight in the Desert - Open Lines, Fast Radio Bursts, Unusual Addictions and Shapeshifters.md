@@ -1806,7 +1806,7 @@ If I could leave you with anything, Art, in our brief conversation, is that the 
 Well, you know, this is a little bit of a false flag call because you don't really hate me. You just wanted to get in on this line to be able to say all that, right?
 
 [01:32:32] Caller 18:  
-Because I've heard so long now, people that, and if I may say so, there's a very famous book that was written almost 100 years ago called The Projection of the Astral Body. That was written in 1921. That goes over all the terminology that they diagnose for the projection of the astral body. Also, going into like where you could actually go into different times and.
+Because I've heard so long now, people that, and if I may say so, there's a very famous book that was written almost 100 years ago called The Projection of the Astral Body. That was written in 1921. That goes over all the terminology that they diagnose for the projection of the astral body. Also, going into like where you could actually go into different times and-
 
 [01:32:55] Art Bell:  
 All right. Well, look, I will. I will try what you have suggested. Thank you for the call, but really, you were sort of just abusing that line. Frankly, I'm sorry about that. Very quickly, let's go to Skype and say hello to Ryan.

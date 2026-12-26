@@ -2131,7 +2131,7 @@ Yeah, well, that was my first experience with one.
 Well, so did you shoot at it?
 
 [02:10:53] Caller 36:  
-No, no, no, no. We waited there a half a minute, and right after it was so bright you could read your watch. Anyhow, right after that, two F four Phantoms were coming up through Tejon Pass, and they really wanted him. They did a pop up mode. You know they.
+No, no, no, no. We waited there a half a minute, and right after it was so bright you could read your watch. Anyhow, right after that, two F four Phantoms were coming up through Tejon Pass, and they really wanted him. They did a pop up mode. You know they-
 
 [02:11:11] Art Bell:  
 Now, did they shoot at him?

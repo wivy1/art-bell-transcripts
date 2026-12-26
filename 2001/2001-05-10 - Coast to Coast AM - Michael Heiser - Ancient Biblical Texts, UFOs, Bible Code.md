@@ -2192,7 +2192,7 @@ So we have a Sasquatch and a Yeti in our house.
 I see.
 
 [03:08:29] Caller 19 (Lynn):  
-And it gets interesting at times, because the other cats get to fooling around and they all start playing and everything, and.
+And it gets interesting at times, because the other cats get to fooling around and they all start playing and everything, and-
 
 [03:08:36] Art Bell:  
 Oh, listen! You should see how interesting it's getting in our house right now. Listen, hold on for a moment. I'll get back to you after the break. Interesting is putting it mildly. When you have three cats who have all accepted each other, and there's a sort of hierarchy that's been built up in the home, and then you bring in a fourth cat. The dynamics of it are totally bizarre. I'm Art Bell. We'll be right back.

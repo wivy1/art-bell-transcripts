@@ -1302,7 +1302,7 @@ This is God's judgment on the United States for the sin that we've committed, th
 Yeah, which which one?
 
 [01:01:18] Caller 16 (Johnny):  
-Well, one is just turning away from God. I think this it starts with you know the current schools, you know stuff like that. And Jonathan makes the argument much better than I could. But but what he says is that you know we.
+Well, one is just turning away from God. I think this it starts with you know the current schools, you know stuff like that. And Jonathan makes the argument much better than I could. But but what he says is that you know we-
 
 [01:01:32] Art Bell:  
 How about marrying people of the same sex? That's probably right in there.

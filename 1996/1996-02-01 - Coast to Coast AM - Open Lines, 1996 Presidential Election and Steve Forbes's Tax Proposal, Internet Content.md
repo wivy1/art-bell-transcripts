@@ -2906,7 +2906,7 @@ Okay. How's that?
 A little better.
 
 [02:15:20] Caller 28 (Mark):  
-All right. There's a whole bunch of things I wanted to talk about. Charlie always gets me going every time he calls because he.
+All right. There's a whole bunch of things I wanted to talk about. Charlie always gets me going every time he calls because he-
 
 [02:15:29] Art Bell:  
 Well, I thought he sounded worried.

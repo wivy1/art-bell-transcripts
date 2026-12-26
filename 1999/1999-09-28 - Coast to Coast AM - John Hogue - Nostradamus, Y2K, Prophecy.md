@@ -301,7 +301,7 @@ Yeah.
 But. And item number two.
 
 [00:31:36] Caller 3 (James):  
-Have you heard a friend of mine who is ever the debunker of things that I come to him with after I've heard your show, actually brought something to me. Oh, there's this company called Jam. Well, yeah, it's called Jam Incorporated. They let you travel the subconscious of the person of your choice. I don't know how they.
+Have you heard a friend of mine who is ever the debunker of things that I come to him with after I've heard your show, actually brought something to me. Oh, there's this company called Jam. Well, yeah, it's called Jam Incorporated. They let you travel the subconscious of the person of your choice. I don't know how they-
 
 [00:31:58] Art Bell:  
 What?

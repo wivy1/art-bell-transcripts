@@ -794,7 +794,7 @@ Hello. Yes. Hey, I'm just wondering. I'm kind of still baffled. Why did they eve
 Why did they go after him?
 
 [00:40:34] Caller 19:  
-Wasn't the first thing they thought because of 9/11? They thought he was behind that. But then he.
+Wasn't the first thing they thought because of 9/11? They thought he was behind that. But then he-
 
 [00:40:38] Art Bell:  
 Well, no, I don't think they ever really, really thought that, to be honest.

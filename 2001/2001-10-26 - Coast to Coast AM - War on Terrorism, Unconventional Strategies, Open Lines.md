@@ -2206,7 +2206,7 @@ With disclosure.
 Oh.
 
 [01:47:08] Caller 31 (Eric):  
-Disclosure. It's something that we have the capacity to do. It. I think that we.
+Disclosure. It's something that we have the capacity to do. It. I think that we-
 
 [01:47:17] Art Bell:  
 You mean we could, and if necessary, we could actually fake an alien invasion.

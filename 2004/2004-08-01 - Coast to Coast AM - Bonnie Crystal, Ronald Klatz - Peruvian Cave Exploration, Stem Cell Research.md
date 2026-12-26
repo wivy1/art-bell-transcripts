@@ -676,7 +676,7 @@ Well, China has a dense population, and the population there lives very close an
 Yeah.
 
 [01:03:25] Ronald Klatz:  
-And there's a lot of cross contamination between people and animals. Not only do they have you know animals that are you know like chickens and cows and pigs and things like that, but they also have a rather diverse palate. They have meerkats and.
+And there's a lot of cross contamination between people and animals. Not only do they have you know animals that are you know like chickens and cows and pigs and things like that, but they also have a rather diverse palate. They have meerkats and-
 
 [01:03:45] Art Bell:  
 Okay, we're coming up on a quick break here. But with these emerging diseases, you still claim, as the physician you are, that we're winning that battle.

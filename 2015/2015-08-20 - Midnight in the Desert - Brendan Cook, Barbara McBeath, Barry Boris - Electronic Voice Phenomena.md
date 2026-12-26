@@ -715,7 +715,7 @@ They're scary to you.
 Yes, they are. I've got to be honest, Barbara. What I've heard so far, oh, the death gate. Yeah, that does it for me. You bet.
 
 [00:37:40] Barbara McBeath:  
-He even had kind of a when you had when you listened to that with headphones on, you could tell kind of a almost like a British accent. I mean, he.
+He even had kind of a when you had when you listened to that with headphones on, you could tell kind of a almost like a British accent. I mean, he-
 
 [00:37:54] Art Bell:  
 All right, I'm going to listen again. Here we go.

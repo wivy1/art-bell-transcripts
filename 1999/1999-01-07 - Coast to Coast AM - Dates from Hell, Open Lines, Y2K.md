@@ -622,7 +622,7 @@ Well, there'd be nowhere to hide. I mean, Big Brother would be everywhere. There
 I really don't understand the one world order. There would be. Well, I'm just experimenting with this idea intellectually here. There would be no more wars because you're not going to fight yourself, right?
 
 [00:38:04] Caller 7 (Vince):  
-Yeah, but you won't have any freedom. We'll all be slaves. We're going to have to listen to whatever they.
+Yeah, but you won't have any freedom. We'll all be slaves. We're going to have to listen to whatever they-
 
 [00:38:11] Art Bell:  
 But what if the new world order embraced U.S. constitutional rights and even perhaps going beyond that. Then what?

@@ -308,7 +308,7 @@ Hey, this is Wayne in San Antonio.
 Hello, Wayne.
 
 [00:28:15] Caller 7 (Wayne):  
-First of all, I do think that you and George put on a great, great show, and it's nice to have something out there that us insomniacs can be entertained with. And what I want to get to is, my friend and I are really avid lovers of conspiracies and of supernatural phenomena, and we both have a crux for the Jersey Devil, and we.
+First of all, I do think that you and George put on a great, great show, and it's nice to have something out there that us insomniacs can be entertained with. And what I want to get to is, my friend and I are really avid lovers of conspiracies and of supernatural phenomena, and we both have a crux for the Jersey Devil, and we-
 
 [00:28:36] Art Bell:  
 Oh, the Jersey Devil!

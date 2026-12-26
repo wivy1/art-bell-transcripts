@@ -343,7 +343,7 @@ Right
 Now, and and even strengthened after the war. So
 
 [01:08:55] Nicholas J. Begich:  
-There was, but there was a difference. There was a declaration of war against specific states. We're having a declaration against individuals who travel around the planet with no state affiliation whatsoever. True, we have never had a congressional declaration of war in this instance. In those situations where a war is truly declared by the Congress of the United States, not by the president, as is provided in the Constitution, at that point, then the suspension of civil liberties is understood. But when it's done under the guise of accelerating fear and stripping of civil liberties, it's really what is this war about? If it's not about maintaining the integrity and character of the Constitution, and then we.
+There was, but there was a difference. There was a declaration of war against specific states. We're having a declaration against individuals who travel around the planet with no state affiliation whatsoever. True, we have never had a congressional declaration of war in this instance. In those situations where a war is truly declared by the Congress of the United States, not by the president, as is provided in the Constitution, at that point, then the suspension of civil liberties is understood. But when it's done under the guise of accelerating fear and stripping of civil liberties, it's really what is this war about? If it's not about maintaining the integrity and character of the Constitution, and then we-
 
 [01:09:35] Art Bell:  
 I don't think we're ever going to have another declared war. Do you?

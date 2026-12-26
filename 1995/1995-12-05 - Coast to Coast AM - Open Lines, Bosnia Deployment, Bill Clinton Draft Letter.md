@@ -1239,7 +1239,7 @@ Yes, it could, because
 No, he's dead.
 
 [01:37:21] Caller 19:  
-Oh, okay. Well, all right. Let's say we put troops in there, okay? And we and we.
+Oh, okay. Well, all right. Let's say we put troops in there, okay? And we and we-
 
 [01:37:28] Art Bell:  
 No, let's not say it. They're already there.

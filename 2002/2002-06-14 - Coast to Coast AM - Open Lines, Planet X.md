@@ -2877,7 +2877,7 @@ That'll have to take a lot of hands.
 Well, Hands Across America, hands across the world. You are international.
 
 [02:35:20] Art Bell:  
-Well, what about and if the planet? Wait a minute, hold on. Wait about the poor people there in the Pacific and the Atlantic. They'd, they'd, they'd be gurgling down as they.
+Well, what about and if the planet? Wait a minute, hold on. Wait about the poor people there in the Pacific and the Atlantic. They'd, they'd, they'd be gurgling down as they-
 
 [02:35:31] Caller 37:  
 No, this is before Planet X. You said you know we'd have maybe three months' notice.

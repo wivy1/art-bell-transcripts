@@ -616,7 +616,7 @@ Ours.
 Yeah, of ours.
 
 [00:45:05] Art Bell:  
-Well, that makes him in the way, though. That makes him a missing link. I mean, they.
+Well, that makes him in the way, though. That makes him a missing link. I mean, they-
 
 [00:45:08] Loren Coleman:  
 But is the pygmy chimpanzee, which is closer to us than even the regular chimpanzee, is that a missing link? Because

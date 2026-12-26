@@ -1318,7 +1318,7 @@ No, no, no, no.
 According to you, I mean, what I'm saying is, if he's he said he was God, you say he's not God. Yet we have to follow Jesus.
 
 [02:19:39] Caller 21 (Ali):  
-That's misconception. That's a misinterpretation from your side, from your mind, because they.
+That's misconception. That's a misinterpretation from your side, from your mind, because they-
 
 [02:19:46] Michael Dimond:  
 No, it's quite clear.

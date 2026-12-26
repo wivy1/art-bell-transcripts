@@ -1505,7 +1505,7 @@ Hello. Hello. This is Robert.
 Right. Yes, Robert. Go ahead.
 
 [02:36:44] Caller 26 (Robert):  
-Oh, cool. Sorry. My question was regarding have you ever remote viewed Mars? When I was a kid, I kind of started doing stuff. I never really knew what to call it, and one day I just had a wild hair and I went to what I thought was Mars, but I felt there was like a life there that kind of scared me, and I come back and.
+Oh, cool. Sorry. My question was regarding have you ever remote viewed Mars? When I was a kid, I kind of started doing stuff. I never really knew what to call it, and one day I just had a wild hair and I went to what I thought was Mars, but I felt there was like a life there that kind of scared me, and I come back and-
 
 [02:37:01] Art Bell:  
 All right, what a wonderful final question. We're really out of time. He has, in fact, remote viewed Mars. Real quickly, Ed.

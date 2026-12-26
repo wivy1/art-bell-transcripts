@@ -1640,7 +1640,7 @@ You know the kind that you buy. You know, and we had a couple bags of that. So w
 1,500 feet?
 
 [01:05:13] Mel Waters:  
-Yeah, we had access to a nice winch and about that much. We only had 1,500 feet of line, and that's what we.
+Yeah, we had access to a nice winch and about that much. We only had 1,500 feet of line, and that's what we-
 
 [01:05:18] Art Bell:  
 What was the idea of lowering ice into it?

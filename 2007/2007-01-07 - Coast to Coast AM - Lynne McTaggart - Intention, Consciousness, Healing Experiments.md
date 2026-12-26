@@ -176,7 +176,7 @@ Right
 That has not that has not generated the kind of thing you're talking about. All of them do in America. America loves conspiracies.
 
 [00:17:05] Caller 2 (Matthew):  
-Right. I mean, I know you probably haven't had Alex Jones on. I heard the call last night, but we.
+Right. I mean, I know you probably haven't had Alex Jones on. I heard the call last night, but we-
 
 [00:17:10] Art Bell:  
 No, I have never had Alex Jones on.

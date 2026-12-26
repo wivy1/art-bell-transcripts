@@ -3637,7 +3637,7 @@ Oh, okay. Well, I really enjoy your program, all the program.
 What would you say if I were to tell you you're speaking with a 99th degree Freemason?
 
 [03:07:23] Caller 47:  
-I know nothing about Freemasonry. My dad was a Mason, and he.
+I know nothing about Freemasonry. My dad was a Mason, and he-
 
 [03:07:29] Art Bell:  
 I see. It's proof right there. I mean, you were the son of a Freemason, right? And you know nothing about it.

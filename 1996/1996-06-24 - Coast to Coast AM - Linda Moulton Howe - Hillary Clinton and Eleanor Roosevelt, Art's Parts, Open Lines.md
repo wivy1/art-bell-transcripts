@@ -1903,7 +1903,7 @@ Yeah,
 Invaders and stuff like that.
 
 [01:43:30] Caller 33 (Gloria):  
-We had to learn the names of all of our planes, and my son was doing this. And when he graduated from high school, he went into the Air Force, and I took over his post. And we had a little building on top of the old courthouse in Santa Rosa, California. And one day, while we were watching for planes and UFOs and whatever, we.
+We had to learn the names of all of our planes, and my son was doing this. And when he graduated from high school, he went into the Air Force, and I took over his post. And we had a little building on top of the old courthouse in Santa Rosa, California. And one day, while we were watching for planes and UFOs and whatever, we-
 
 [01:44:09] Art Bell:  
 You mean you just sat up there and?
