@@ -2624,10 +2624,10 @@ Anyway, Ed, how you doing?
 Hi, Joe.
 
 [03:29:04] Caller 9 (Joe):  
-I'm a blind person, and I'm having a hard time getting in touch with you and getting your tapes and stuff like that. Is there? I don't
+Ed, I'm a blind person, and I'm having a hard time getting in touch with you and getting your tapes and stuff like that. Is there any-
 
 [03:29:11] Ed Dames:  
-The tapes that I made with another company were very effective for very few people who really wanted to put in a lot of time and learn that.
+I don't- the tapes, the tapes that I made with another company were very effective for very few people who really wanted to put in a lot of time and learn that.
 
 [03:29:21] Caller 9 (Joe):  
 Okay.

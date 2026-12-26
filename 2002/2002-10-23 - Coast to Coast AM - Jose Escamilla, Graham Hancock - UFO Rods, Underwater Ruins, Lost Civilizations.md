@@ -143,10 +143,22 @@ What do you think that this cameraman in Albany thinks?
 Well, I spoke with Dan Bazile. He was the news guy that called me, and he says, man, this cameraman is freaked out, and it took an editor to find it, you know. And they said, "Look, it's not an insect." And they took it to a forensic guy, a guy named Barry Huff or Brian Huff.
 
 [00:33:54] Art Bell:  
-As a matter of fact, you're right. They frequently accuse you in your research of doing nothing but researching fast little flitting insects. But even in this film in Albany, they've ruled out the insect thing, haven't they? Sure.
+As a matter of fact, you're right. They frequently accuse you in your research of doing nothing but researching fast little flitting insects. But even in this film in Albany, they've ruled out the insect thing, haven't they?
 
 [00:34:07] Jose Escamilla:  
-Oh yeah, Brian, a gentleman named Brian Huff, who's a 3D forensics guy. He's the guy that you go to and say, "Well, what happened on the OJ case?" He'll show you what transpired. They look for things of this nature, and he's proven, as far as he's concerned with his research, that this object is genuine. It's definitely going in through the clouds, according to his research. And you know, forensic people don't - they don't mess around.
+Sure.
+
+[00:34:07] Art Bell:  
+Yeah.
+
+[00:34:07] Jose Escamilla:  
+Oh yeah.
+
+[00:34:08] Art Bell:  
+Yeah.
+
+[00:34:08] Jose Escamilla:  
+Brian, a gentleman named Brian Huff, who's a 3D forensics guy. He's the guy that you go to and say, "Well, what happened on the OJ case?" He'll show you what transpired. They look for things of this nature, and he's proven, as far as he's concerned with his research, that this object is genuine. It's definitely going in through the clouds, according to his research. And you know, forensic people don't - they don't mess around.
 
 [00:34:32] Art Bell:  
 Obviously, so yeah, they were able to observe it going in and out of the clouds. Well, that takes the "Gee whiz, it's got to be close to the lens and going very quickly by the lens"

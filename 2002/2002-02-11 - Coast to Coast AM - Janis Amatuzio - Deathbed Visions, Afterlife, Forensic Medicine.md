@@ -930,19 +930,25 @@ He said that he was made aware that he had to go back.
 Huh.
 
 [01:34:51] Janis Amatuzio:  
-And I.
+And I-
 
 [01:34:51] Art Bell:  
-Is it? Was it just an understanding? It was.
+Is it- was it just an understanding that-
 
-[01:34:54] Janis Amatuzio:  
-It was a knowing.
+[01:34:53] Janis Amatuzio:  
+It was, it was a knowing.
 
 [01:34:55] Art Bell:  
 A knowing.
 
 [01:34:55] Janis Amatuzio:  
-It was a knowing. All right. But he said when he got back, he said he was so overwhelmed with peacefulness. He said it was hard to be back in his body, and there was a lot of pain. But he said he was so overwhelmed that he didn't even speak of the experience for days, weeks. He said the first time that he mentioned it was to his doctor about a month later, and his doctor flat out didn't believe him. He said it must have been the medication. He said the nurses had to have told you.
+It was a knowing.
+
+[01:34:56] Art Bell:  
+All right.
+
+[01:34:57] Janis Amatuzio:  
+But he said when he got back, he said he was so overwhelmed with peacefulness. He said it was hard to be back in his body, and there was a lot of pain. But he said he was so overwhelmed that he didn't even speak of the experience for days, weeks. He said the first time that he mentioned it was to his doctor about a month later, and his doctor flat out didn't believe him. He said it must have been the medication. He said the nurses had to have told you.
 
 [01:35:33] Art Bell:  
 Isn't that what they always say? Must have been the medication.

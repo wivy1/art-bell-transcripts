@@ -1463,13 +1463,19 @@ Because, and I said this again over and over again, our model now, our political
 Some of my callers would implode.
 
 [01:44:12] Richard C. Hoagland:  
-Well, there's a huge contingent politically in the country, they supported Ronald Reagan. They're buying Jerry Falwell. Pat Robertson wants to stone people who believe in UFOs and ETs, which is a little bit.
+Well, there's a huge contingent politically in the country, they supported Ronald Reagan. They're buying Jerry Falwell. Pat Robertson wants to stone people who believe in UFOs and ETs, which is a little bit...
 
-[01:44:24] Art Bell:  
-I remember that was really annoying. Why would? Of course.
+[01:44:23] Art Bell:  
+Yeah, I remember that was really annoying. Why would-
+
+[01:44:25] Richard C. Hoagland:  
+Of course.
+
+[01:44:26] Art Bell:  
+Yeah.
 
 [01:44:26] Richard C. Hoagland:  
-Yeah. You know, he also thinks that Muslims are bad people. But you know, so we put Robertson where he belongs. The fact is that there is a large percentage of the body politic, which believes that this would be the worst thing ever for religious reasons. And I am coming to believe that the reason that we don't have quote disclosure, and the reason we don't have scientists sitting on a dais and saying, "Look at these amazing pictures. We've got to go there and find out what this really means," is because of the religious implications for the politically correct, that believe that if they were to put this out on the table, we would destroy ourselves. They really believe Brookings. I mean, look, you're kind of a liberal kind of guy when it comes to this stuff, and you believe Brookings.
+You know, he also thinks that Muslims are bad people. But you know, so we put Robertson where he belongs. The fact is that there is a large percentage of the body politic, which believes that this would be the worst thing ever for religious reasons. And I am coming to believe that the reason that we don't have quote disclosure, and the reason we don't have scientists sitting on a dais and saying, "Look at these amazing pictures. We've got to go there and find out what this really means," is because of the religious implications for the politically correct, that believe that if they were to put this out on the table, we would destroy ourselves. They really believe Brookings. I mean, look, you're kind of a liberal kind of guy when it comes to this stuff, and you believe Brookings.
 
 [01:45:12] Art Bell:  
 Well, I, Richard, you know, I believe what I hear. I listen to my callers, you know, so I believe what I hear.

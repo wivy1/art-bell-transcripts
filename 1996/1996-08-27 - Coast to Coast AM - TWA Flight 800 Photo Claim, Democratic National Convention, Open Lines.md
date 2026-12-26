@@ -508,13 +508,25 @@ I knew you would. Okay, I knew you would.
 We don't need to argue that.
 
 [01:06:09] Art Bell:  
-From now, from now, from now on, when parent when the child does something wrong, instead of saying, "When your dad gets home, we're going to be telling," I guess moms are going to start saying, "Go ahead, keep it up."
+From now, from now, from now on, when parent when the child does something wrong, instead of saying, "When your dad gets home, we're going to be telling," I guess moms are going to start saying, "Go ahead, keep it up. I'm telling Bill."
 
-[01:06:21] Caller 14:  
-I'm telling Bill. Hey, see, it's that sort of thing. You know, that isn't even worthy of my comment. Well, I can't help myself. You go down and can't you say something of substance on if you're going to attack Bill on this? Okay, it takes a president.
+[01:06:22] Caller 14:  
+Hey, see, it's that sort of thing. You know how- that isn't even worthy of my comment, you know.
+
+[01:06:27] Art Bell:  
+Well, I can't help myself. I-
+
+[01:06:28] Caller 14:  
+You go down and- can't you say something of substance on- if you're going to attack Bill on this? Okay, it takes a president.
 
 [01:06:36] Art Bell:  
-I mean, how can you address with substance something that has no substance? It does.
+I mean, how can you, how can you address with substance something that has no substance in the first place?
+
+[01:06:41] Caller 14:  
+It does. It-
+
+[01:06:42] Art Bell:  
+It is-
 
 [01:06:42] Caller 14:  
 The president has to do with raising children in this country. The Republicans passed this welfare reform. Clinton number one said to ameliorate it as much as he can. But
@@ -718,10 +730,16 @@ Or jiggles his back leg when you pet him. I mean, are there any obvious signs th
 Well, it makes a little chattering. I don't know. I explained it a little clicking noises. Not really a purr, but little clicking noises with its teeth. And it'll sit on your shoulder and nuzzle up against your neck.
 
 [01:17:25] Art Bell:  
-Really? Yeah.
+Really?
 
 [01:17:26] Caller 17:  
-Yeah. But yeah, I just want to share that with you. What are actually actually pretty good pets.
+Yeah. Yeah. But yeah, I just want to share that with you.
+
+[01:17:29] Art Bell:  
+What do you-
+
+[01:17:29] Caller 17:  
+They're actually, actually pretty good pets.
 
 [01:17:31] Art Bell:  
 What do you think about this man who's got? Are your rats the size of cats?
@@ -1054,13 +1072,19 @@ Right?
 And twice the answer was from the Clinton administration to correct their economic troubles was to cut their taxes across the board.
 
 [01:41:48] Art Bell:  
-So,
+Mm-hmm.
 
-[01:41:51] Caller 22 (Leonard):  
-On the other hand, he raised our taxes. You know, the highest tax increase ever.
+[01:41:49] Caller 22 (Leonard):  
+So, on the other hand, he raised our taxes. You know, the highest tax increase ever, so...
 
 [01:41:56] Art Bell:  
-So after he promised middle class tax break, remember? Yeah.
+After he promised middle class tax break, remember?
+
+[01:41:58] Caller 22 (Leonard):  
+Yeah.
+
+[01:41:59] Art Bell:  
+Yeah.
 
 [01:42:00] Caller 22 (Leonard):  
 But anyway, anybody that wants a government to tax them has got to be sick. That's all I can say. But this is the truth. This isn't anything I heard on Limbaugh or any of that other stuff. I'm a little nervous, but it's something that I heard with my own ears and saw on TV.

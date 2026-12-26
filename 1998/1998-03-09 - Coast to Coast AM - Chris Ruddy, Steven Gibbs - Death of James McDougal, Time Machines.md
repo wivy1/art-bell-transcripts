@@ -716,10 +716,10 @@ Okay. Now, there are two dials, one at the top, one at the bottom. What's the to
 Okay. Those are basically tuning dials for setting your time travel coordinates or for setting up your location rates in reference to healing.
 
 [00:48:39] Art Bell:  
-Well, let's stick with time. With time, how would you operate the dials? I mean, what? Okay.
+Well, let's stick with time. With time, how would you operate the dials? I mean, what-
 
-[00:48:46] Steven Gibbs:  
-Well, to begin with, you would first place. Okay, let's say, you know, we're just starting out, you know, learning how to operate this device. Okay, first of all, we place the time coils around our head, which would be basically a set of phone cords, which is designed to feed the third eye or the spiritual energy through the third eye region into the unit. Okay, after these time coils are positioned around your forehead, over the third eye region,
+[00:48:44] Steven Gibbs:  
+Okay, basically... Well, to begin with, you would first place. Okay, let's say, you know, we're just starting out, you know, learning how to operate this device. Okay, first of all, we place the time coils around our head, which would be basically a set of phone cords, which is designed to feed the third eye or the spiritual energy through the third eye region into the unit. Okay, after these time coils are positioned around your forehead, over the third eye region,
 
 [00:49:19] Art Bell:  
 Can imagine that

@@ -1863,16 +1863,25 @@ Yeah, but I don't think what you're saying represents proof of God.
 Yeah, I was going to say the same thing. Yes, it's logical that I would be wearing shoes. Probable I would be wearing shoes. The fact that I that you you asked me that question and I responded that I indeed was. What does that prove?
 
 [02:28:11] Caller 5:  
-Well, it just it
+Well, it just-
 
 [02:28:12] Art Bell:  
-Does it prove real order? No.
+It- does it prove real order? No.
 
 [02:28:16] Caller 5:  
-Well, it kind of does. Kind of does
+Well, it kind of does.
 
-[02:28:18] Matthew Alper:  
-Relative order between humans. We can communicate, yes, and we can understand one another. But again, does it presume that there's a conscious creator out there that made us that way? No.
+[02:28:17] Art Bell:  
+Kind of does?
+
+[02:28:17] Matthew Alper:  
+...Relative order between
+
+[02:28:19] Art Bell:  
+Relative.
+
+[02:28:19] Matthew Alper:  
+Humans. We can communicate, yes, and we can understand one another. But again, does it presume that there's a conscious creator out there that made us that way? No.
 
 [02:28:29] Caller 5:  
 Well, it presumes that we have intelligence, and by the fact that we are here, indeed,

@@ -1982,7 +1982,13 @@ I understand that, but my question is, is that if all those minds are focused on
 Well, another way of asking the question, perhaps, is if a inanimate electronic circuit appears to be affected by mass mind, then could a living system be influenced by mass mind, including the mind,
 
 [02:30:07] Art Bell:  
-Otherwise known as remote influencing in some circles? Yes.
+Otherwise known as remote influencing
+
+[02:30:10] Dean Radin:  
+Yeah.
+
+[02:30:10] Art Bell:  
+In some circles. Yes.
 
 [02:30:11] Dean Radin:  
 So could there be? I think the answer is conceivably yes.

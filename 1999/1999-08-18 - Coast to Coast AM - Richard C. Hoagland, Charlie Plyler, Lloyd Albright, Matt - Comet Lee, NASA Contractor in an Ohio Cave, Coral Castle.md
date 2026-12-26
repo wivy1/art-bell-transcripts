@@ -2323,10 +2323,10 @@ Well, but I have sources, and if we have the time, I would go into very specific
 Right.
 
 [02:17:27] Richard C. Hoagland:  
-We got the pictures of Mars,
+We got the pictures of Mars, right?
 
 [02:17:29] Art Bell:  
-Right? Right.
+Right.
 
 [02:17:29] Richard C. Hoagland:  
 Well, there's a little bit of a bigger motivator here, because I don't think it's practical for all of us to move to Ohio.

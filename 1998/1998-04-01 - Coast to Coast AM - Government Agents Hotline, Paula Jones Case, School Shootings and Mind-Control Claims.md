@@ -1546,10 +1546,22 @@ Oh well, I didn't hear that call because I'm not near a phone. In order to I'm n
 I understand. All right.
 
 [01:36:33] Caller 15 (Larry):  
-Okay, I got three quick things to tell you about. One, I saw one of those green fireballs, and it was near here. I was on my way to a place called Cache Creek, and it was in the middle of the night. And it was about the size of a full moon, with a long green. It looked like green fire, is what it looked like. Yep. Trailing behind it, right? That's correct.
+Okay, I got three quick things to tell you about. One, I saw one of those green fireballs, and it was near here. I was on my way to a place called Cache Creek, and it was in the middle of the night. And it was about the size of a full moon, with a long green- It looked like green fire, is what it looked like.
+
+[01:36:50] Art Bell:  
+Yep. Trailing
+
+[01:36:51] Caller 15 (Larry):  
+And-
+
+[01:36:51] Art Bell:  
+Behind it, right?
+
+[01:36:53] Caller 15 (Larry):  
+That's correct.
 
 [01:36:53] Art Bell:  
-Did you hear the?
+Did you hear the-
 
 [01:36:55] Caller 15 (Larry):  
 And it was traveling in a northeasterly direction.

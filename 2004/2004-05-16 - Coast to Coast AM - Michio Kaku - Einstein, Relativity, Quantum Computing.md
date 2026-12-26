@@ -1347,13 +1347,19 @@ All right, Doctor Mallove was just tragically murdered yesterday.
 Is that right?
 
 [02:40:24] Art Bell:  
-Doctor Kaku? Yes.
+Doctor Kaku, yes.
 
 [02:40:25] Michio Kaku:  
 I didn't realize. He was an acquaintance of mine. We're thinking of writing a book together.
 
 [02:40:29] Art Bell:  
-I'm very sorry to be giving you this news. He was bludgeoned to death in Connecticut, in what the police are calling an apparent robbery. But so I'm very sorry to be giving you that news.
+I'm very sorry to be giving you this news. He was bludgeoned to death in Connecticut, in what the police are calling an apparent robbery.
+
+[02:40:39] Michio Kaku:  
+Uh-huh.
+
+[02:40:40] Art Bell:  
+But... so I'm very sorry to be giving you that news.
 
 [02:40:44] Michio Kaku:  
 I see. Yeah, because I had corresponded with him and talked to him on many occasions. Well, about cold fusion, I had long, long talks with Eugene, and where we differed a little bit was on again the question of reproducibility. He said that he had devices that could produce energy from almost nothing. It appeared.

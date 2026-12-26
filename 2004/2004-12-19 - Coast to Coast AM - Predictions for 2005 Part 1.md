@@ -2867,7 +2867,7 @@ Really?
 I don't know why, but I think there's more to that cold fusion story from Salt Lake, and I think it's going to come back up again this coming year.
 
 [02:27:55] Art Bell:  
-All right, your prediction is going to be number 47. I thought that Pons and, is it Fleischmann, didn't they go to France, was it, or somewhere in Europe? Right.
+All right, your prediction is going to be number 47. I thought that Pons and, is it Fleischmann, didn't they go to France, was it, or somewhere in Europe, right?
 
 [02:28:06] Caller 51 (John):  
 Right. That's where they might have gone to, but some reason I get the feeling that it's going to be one of the former Soviet republics, northern republics, Latvia or Ukraine, something like that. I don't know why I have that feeling. It just that's what I'm getting a feeling for.

@@ -653,7 +653,7 @@ Yes, we had a you know a fun group of people for dinner every week, some of whom
 Okay, so you mean as guests?
 
 [00:48:41] Tess Gerritsen:  
-As guests, right? Right.
+As guests, right. Right. They would-
 
 [00:48:43] Art Bell:  
 That was sort of a joke.

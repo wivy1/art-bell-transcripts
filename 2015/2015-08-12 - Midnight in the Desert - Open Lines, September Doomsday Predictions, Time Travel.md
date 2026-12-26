@@ -1746,7 +1746,7 @@ Sure, I completely understand. So, I you know, I'm not sure myself about Seth. Y
 Yeah, and I respect him. I just wish that scientists and eyewitness folks, you know, everyone, I wish we would all just, you know, have more of an open mind to work together.
 
 [01:24:00] Art Bell:  
-Can't we all get along? Right.
+Can't we all get along? Right?
 
 [01:24:03] Caller 15 (Bob):  
 Yeah. That's what I meant about your show about being humble and open-minded because I just think that that's something that all of us, you know, it's a, I think it's a good exercise, and that's the reason I love your show so much. But, anyways, as to the guest, the topic suggestion, have you ever done a show on self-hypnosis?

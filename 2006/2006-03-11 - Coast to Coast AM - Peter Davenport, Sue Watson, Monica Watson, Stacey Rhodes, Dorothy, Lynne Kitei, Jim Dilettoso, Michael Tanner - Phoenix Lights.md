@@ -266,7 +266,13 @@ It was a lot of traffic jams, a lot of people wondering what that white stuff wa
 I'm sure when five consecutive flakes hit a highway in L.A., thirteen die.
 
 [00:26:26] Caller 4 (Edson):  
-Yeah, I'm afraid so. I want to talk about the 150th anniversary of Nikola Tesla this year.
+Yeah, I'm afraid so. I want to talk about the 150th birth anniversary of Nikola Tesla
+
+[00:26:34] Art Bell:  
+Huh.
+
+[00:26:34] Caller 4 (Edson):  
+This year.
 
 [00:26:35] Art Bell:  
 Tesla again? Yes.

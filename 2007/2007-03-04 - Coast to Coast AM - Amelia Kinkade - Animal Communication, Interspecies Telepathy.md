@@ -364,7 +364,13 @@ Okay.
 [00:43:48] Amelia Kinkade:  
 And she so completely blew my mind. This was Beatrice Lydecker, by the way. I didn't call her by name in my book, and I will in case she's listening. Beatrice Lydecker was one of Johnny Carson's favorite guests, and she actually made Ed McMahon cry when she spoke to his cats. And that was a couple of decades ago, so that was even more controversial than this is now. And she was one of the first people out there, really in front of the firing squad, saying, "Of course, these animals can think and feel. Of course, we can learn how to listen to them."
 
-And what Beatrice did in that moment - the first thing she- I put the cat down on this metal table, you know, at a vet's office where a cat would only, you know, jump down and hide and be terrified. Rodney looks up at this woman with a look on his face that I'll never forget, like as if to say, "What? What? What? What are you doing?"
+And what Beatrice did in that moment - the first thing she- I put the cat down on this metal table, you know, at a vet's office,
+
+[00:44:36] Art Bell:  
+Oh yes.
+
+[00:44:36] Amelia Kinkade:  
+Where a cat would normally, you know, jump down and hide and be terrified. Rodney looks up at this woman with a look on his face that I'll never forget, like as if to say, "What? What? What? What are you doing?"
 
 [00:44:52] Art Bell:  
 What? Yeah.

@@ -970,7 +970,13 @@ Well, Gary North talked a little bit about that, about, for example, skipping th
 Yeah.
 
 [00:57:27] Art Bell:  
-And that might solve some problems. He alluded to that possibility, but not many. And the problem with Y2K is that, you know, there are a lot for where they can't even do that. And all of this is written into code, which was compiled with compilers that don't even exist anymore. Oh yeah. It's going to turn over no matter what.
+And that might solve some problems. He alluded to that possibility, but not many. And the problem with Y2K is that, you know, there are a lot for where they can't even do that. And all of this is written into code, which was compiled with compilers that don't even exist anymore.
+
+[00:57:48] Caller 14:  
+Oh yeah, yeah.
+
+[00:57:48] Art Bell:  
+And it's, it's going to turn over no matter what.
 
 [00:57:51] Caller 14:  
 Yeah.
