@@ -2049,7 +2049,19 @@ Oh, I don't know.
 I see some challenges. I, I do. I wouldn't have done it. No chance. Thank you. Thank you very much. And please send that to me, mail, email, However, send me the story. You imagine that anything that can without effort toss a sheep at you deserves a lot of respect. West of the Rockies, you are on the air. Hello.
 
 [03:08:59] Caller 14 (Rick):  
-Yeah. Hi, Art. Hello. This is Rick, the AMer in Pueblo, Colorado. Yes, Rick. Yeah, I want to say that for a slop bucket operator, you do a damn good show. I'll tell you.
+Yeah. Hi, Art.
+
+[03:09:00] Art Bell:  
+Hello.
+
+[03:09:01] Caller 14 (Rick):  
+This is Rick, the AMer in Pueblo, Colorado.
+
+[03:09:04] Art Bell:  
+Yes, Rick.
+
+[03:09:05] Caller 14 (Rick):  
+Yeah, I want to say that for a slop bucket operator, you do a damn good show. I'll tell you.
 
 [03:09:11] Art Bell:  
 Well, I just sort of do five hours of whatever happens.
@@ -2091,7 +2103,13 @@ Yeah.
 All right. If you were to think back on your life, your entire life, and and and all the girls that you have known, sounds like something out of a song, huh? And all the girls that you have loved, I know that's in a song. And you were to become president tomorrow, and one third of all the girls that you have loved and known came forward and said that you touched them when they didn't want it. How many would that be? Be honest.
 
 [03:11:16] Caller 14 (Rick):  
-Oh, gee. Just a guess. Uh huh. Well, it'd be over twenty.
+Oh, gee.
+
+[03:11:17] Art Bell:  
+Just a guess.
+
+[03:11:19] Caller 14 (Rick):  
+Uh huh. Well, it'd be over twenty.
 
 [03:11:23] Art Bell:  
 Be over twenty. So you'd really be in-you'd be in more trouble than the sergeant. I rest my case, sir. Thank you very much for your call. East of the Rockies, you're on the air. Hello.

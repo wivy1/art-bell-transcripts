@@ -305,10 +305,22 @@ Well, I watched the movie and now I'm reading the book, so I'm doing.
 Oh, real backwards, yeah.
 
 [00:12:21] Art Bell:  
-Yeah. All right. Well, thank you very much. East of the Rockies, you're on the air.
+Yeah. All right. Well, thank you very much. East of the Rockies, you're on the air. Hello.
 
 [00:12:27] Caller 6 (Bill):  
-Hello. Yes. Hello. Hello, Art. That would be me. Yeah, my name's Bill. I'm in Central Texas.
+Yes. Hello.
+
+[00:12:28] Art Bell:  
+Hello.
+
+[00:12:29] Caller 6 (Bill):  
+Art?
+
+[00:12:30] Art Bell:  
+That would be me.
+
+[00:12:31] Caller 6 (Bill):  
+Yeah, my name's Bill. I'm in Central Texas.
 
 [00:12:34] Art Bell:  
 Hi, Bill.
@@ -329,7 +341,7 @@ Vaguely.
 I thought they might be tokamaks.
 
 [00:12:56] Art Bell:  
-It might be what?
+You- might be what?
 
 [00:12:57] Caller 6 (Bill):  
 Tokamaks. That's a fusion reactor. Massive magnets that they use to contain a fusion reaction.
@@ -338,7 +350,13 @@ Tokamaks. That's a fusion reactor. Massive magnets that they use to contain a fu
 Underground.
 
 [00:13:05] Caller 6 (Bill):  
-Yeah, it means whole previous civilization deep underground and then reburied them.
+Yeah.
+
+[00:13:06] Art Bell:  
+You mean some previous civilization?
+
+[00:13:06] Caller 6 (Bill):  
+Dug them up from deep underground and then reburied them.
 
 [00:13:10] Art Bell:  
 You mean some previous civilization?
@@ -350,7 +368,7 @@ Yeah, what it looked like maybe. They had strange hieroglyphics all over them. I
 Well,
 
 [00:13:22] Caller 6 (Bill):  
-I guess you didn't get a chance to ask him about it.
+I guess you didn't get a chance to ask him about it. I tried to get on.
 
 [00:13:24] Art Bell:  
 No, I did not. I'm sorry, I did not.

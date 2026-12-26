@@ -17,10 +17,16 @@ Yes, hi. Good morning, Art. This is Steve calling from Ann Arbor, Michigan. How 
 Just fine.
 
 [00:13:53] Caller 1 (Steve):  
-Good. Just going to let you know that Howard Stern rules. Wululu, cuckoo, lulu, Baba Booey, Baba Booey.
+Good. Just calling to let you know that Howard Stern rules. Wululu, cuckoo, lulu, Baba Booey, Baba Booey.
 
 [00:14:03] Art Bell:  
-That it? Howard's a man. Wululu, cuckoo, lulu. Is that language he understands?
+That it?
+
+[00:14:04] Caller 1 (Steve):  
+Howard's the man. Wululu, cuckoo, lulu.
+
+[00:14:09] Art Bell:  
+Is that language he understands?
 
 [00:14:11] Caller 1 (Steve):  
 It is. You know, you're lucky you're not on in the morning, or how he'd kick your ass.
@@ -41,10 +47,10 @@ Yeah.
 How do you think that would make the presidency any different than it is right now?
 
 [00:14:27] Caller 1 (Steve):  
-Probably not by much. I listen to Howard.
+Probably not by much, but-
 
-[00:14:34] Art Bell:  
-I know. I gotta go.
+[00:14:33] Art Bell:  
+Yeah. I listen to Howard. I know. I gotta go.
 
 [00:14:35] Caller 1 (Steve):  
 Yeah.
@@ -1475,10 +1481,22 @@ You can't. There's. It's like- it's like driving backwards and forwards at the s
 I understand.
 
 [01:36:49] Neil Slade:  
-You can't do it. It's impossible. We were talking about- we had a little discussion about why negative psychic powers might work or why they don't work. And. And I. I. I agree with you to a certain extent that they can be used for good or evil. But the problem is when you start to use these kinds of powers for evil purposes, there's this automatic shut off that happens. And I'll. I'll explain this to you. If a person were to use telepathy, for example, to harm another person, that same telepathy would ensure that the evil doer empathically feels the other person's pain. Ouch. Okay, you can't make a person feel bad telepathically without feeling the same thing that they're feeling. So it would be like putting your own finger in the fire. Gotcha.
+You can't do it. It's impossible. We were talking about- we had a little discussion about why negative psychic powers might work or why they don't work. And. And I. I. I agree with you to a certain extent that they can be used for good or evil. But the problem is when you start to use these kinds of powers for evil purposes, there's this automatic shut off that happens. And I'll. I'll explain this to you. If a person were to use telepathy, for example, to harm another person, that same telepathy would ensure that the evil doer empathically feels the other person's pain. Ouch. Okay, you can't make-
+
+[01:37:32] Art Bell:  
+Hmm.
+
+[01:37:32] Neil Slade:  
+A person feel bad telepathically without feeling the same thing that they're feeling.
+
+[01:37:38] Art Bell:  
+Gotcha.
+
+[01:37:38] Neil Slade:  
+So it would be like putting your own finger in the fire. Follow?
 
 [01:37:41] Art Bell:  
-Well, you know, a lot of people will say, "Look, if these powers are real, why don't you go out and win the lottery and prove it?" You know, that sort of thing. So it's the exact same thing. You really can't use these abilities when you're locked into that reptilian part of your brain.
+Gotcha. Well, you know, a lot of people will say, "Look, if these powers are real, why don't you go out and win the lottery and prove it?" You know, that sort of thing. So it's the exact same thing. You really can't use these abilities when you're locked into that reptilian part of your brain.
 
 [01:38:01] Neil Slade:  
 Yeah. If you're trying to see into the future, if you're trying to turn on your telepathy or precognition, what you're doing is you're leaving your ego behind and you're going into the big pot, and you're throwing yourself into the superconscious, and the superconsciousness is the combined consciousness of everyone out there.

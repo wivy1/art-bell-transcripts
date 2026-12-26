@@ -2847,10 +2847,16 @@ Have a great morning, sir.
 You do the same.
 
 [02:40:41] Art Bell:  
-Take care. East of the Rockies, you're on the air.
+Take care. East of the Rockies, you're on the air. Hello.
 
 [02:40:44] Caller 30:  
-Hello. Hi. Hi, Art. Hi. Lafayette, Indiana, WLS.
+Hi. Hi, Art.
+
+[02:40:46] Art Bell:  
+Hi.
+
+[02:40:46] Caller 30:  
+Lafayette, Indiana, WLS.
 
 [02:40:48] Art Bell:  
 Yes, sir. The mighty WLS.
@@ -2874,34 +2880,58 @@ Because Lucifer is described as being an incredibly beautiful, brilliant white l
 All right, but even if I buy what you're saying, the devil would project a white light. Okay, fine. But then why wouldn't God project a even brighter white light? Why would God have a dark be the dark choice? That doesn't make sense.
 
 [02:41:40] Caller 30:  
-Well, because God is described as being this incredibly powerful force who inspires you to fear and trembling.
+Well, because God is described as being this incredibly powerful force who inspires you to fear and trembling. So that's not what the NDEers are-
 
-[02:41:46] Art Bell:  
-So that's not what the end of the ears. Do you know how much damn trouble you're causing by this?
+[02:41:50] Art Bell:  
+Do you know how much damn trouble you're causing by this?
 
 [02:41:53] Caller 30:  
-Oh yeah, you want a lot. You want even more fun? You know, you keep asking about that ancient race that built all this stuff.
+Oh yeah.
+
+[02:41:54] Art Bell:  
+You do, huh?
+
+[02:41:54] Caller 30:  
+You want a lot. You want even more fun? You know, you keep asking about that ancient race that built all this stuff.
 
 [02:41:59] Art Bell:  
 Yes,
 
 [02:42:00] Caller 30:  
-They're called the Blue Rays.
+They're called the Blue Race.
 
 [02:42:02] Art Bell:  
 Are they?
 
 [02:42:03] Caller 30:  
-Yeah, and you can find out lots about them with the Wicca sources. They were one of the first four elements, and they were supposed to be true repeaters. You know, you know, they could actually remember their former lifetimes.
+Yeah, and you can find out lots about them with the Wicca sources. They were one of the first four elements, and they were supposed to be true repeaters, you know?
+
+[02:42:11] Art Bell:  
+Mm-hmm.
+
+[02:42:12] Caller 30:  
+You know, they could actually remember their former lifetimes.
 
 [02:42:15] Art Bell:  
-Mm-hmm. I, you know, I'm sorry, but I just can't buy that it's a trick, and you should go okay to the darkness. I just can't buy that. Think of this. God wouldn't trick you like that. I mean, God would.
+Mm-hmm. I, you know, I'm sorry, but I just can't buy that it's a trick, and you should go-
+
+[02:42:23] Caller 30:  
+Okay.
+
+[02:42:23] Art Bell:  
+To the darkness. I just can't buy that.
+
+[02:42:26] Caller 30:  
+Think of this.
+
+[02:42:26] Art Bell:  
+I can't buy it. God wouldn't trick you like that. I mean, God would know that-
 
 [02:42:29] Caller 30:  
 Yeah, but Lucifer would.
 
 [02:42:31] Art Bell:  
-That most well maybe he would, but God then would put a brighter light, so you'd know to go to the brighter light.
+That most- well, maybe he would, but God then would put a brighter light, so you'd know to go to the brighter light.
 
 [02:42:36] Caller 30:  
 Yeah, but the God may have been killed by the Titans, like the mythology says, and all you're left with is Lucifer.

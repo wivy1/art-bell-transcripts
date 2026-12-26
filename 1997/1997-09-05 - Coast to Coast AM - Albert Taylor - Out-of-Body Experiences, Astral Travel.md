@@ -1235,13 +1235,31 @@ Right.
 And so you are going to wake up in the middle of your sleep pattern.
 
 [02:05:11] Albert Taylor:  
-Yes.
+Yes. Yes.
 
 [02:05:12] Art Bell:  
-Okay. Wildcard line, one way. Yeah, wildcard line. You're on the air with Albert Taylor. Hello.
+Okay. Wildcard line-
+
+[02:05:13] Albert Taylor:  
+That is one way.
+
+[02:05:13] Art Bell:  
+Yeah, wildcard line. You're on the air with Albert Taylor. Hello.
 
 [02:05:17] Caller 2 (Dwight):  
-Hello. Hi. Hi, Art. Hi. First-time caller.
+Hello.
+
+[02:05:18] Art Bell:  
+Hi.
+
+[02:05:19] Caller 2 (Dwight):  
+Hi, Art.
+
+[02:05:19] Art Bell:  
+Hi.
+
+[02:05:20] Caller 2 (Dwight):  
+First-time caller.
 
 [02:05:21] Art Bell:  
 Okay, where are you?
@@ -1249,14 +1267,14 @@ Okay, where are you?
 [02:05:22] Caller 2 (Dwight):  
 I'm in San Bernardino, California. My name is Dwight.
 
-[02:05:26] Art Bell:  
+[02:05:25] Albert Taylor:  
 Hello, Lloyd.
 
-[02:05:26] Caller 2 (Dwight):  
-No, Dwight. Dwight.
+[02:05:26] Art Bell:  
+No, Dwight.
 
 [02:05:27] Albert Taylor:  
-Hello, Dwight.
+Dwight. Hello, Dwight.
 
 [02:05:27] Caller 2 (Dwight):  
 Yeah, Art, are you recovering?
@@ -1271,7 +1289,13 @@ Alcohol and drugs.
 No.
 
 [02:05:35] Caller 2 (Dwight):  
-No. Oh, I thought you were in a program.
+No?
+
+[02:05:36] Art Bell:  
+No.
+
+[02:05:36] Caller 2 (Dwight):  
+Oh, I thought you were in a program.
 
 [02:05:38] Art Bell:  
 No, why do you? Why would you say that?

@@ -1470,16 +1470,37 @@ Well, it seems to me though that after all you've done, I mean, if you were to, 
 No, no. In fact, you know, there was a lot of problems along the way. You know, as it relates to some of this, and you know, Tom Spencer, who chaired foreign affairs, you know, he was asked to you know not put these sections in, and the State Department had pressured him and committee members to you know withhold their support for it, and you know, and it didn't happen. Three days after the resolution passed, Tom Spencer's political career ended in a scandal in Great Britain. That you know, if not the most coincidental thing in the world, just the way it all unraveled.
 
 [02:38:21] Art Bell:  
-All right, a lot of people want to say something. So, let's go. First-time caller line, you're on the air with Dr. Begich. Hello. Yeah.
+All right, a lot of people want to say something. So-
+
+[02:38:25] Nicholas J. Begich:  
+Sure, let's go.
+
+[02:38:25] Art Bell:  
+First-time caller line, you're on the air with Dr. Begich. Hello.
 
 [02:38:28] Caller 8:  
-Good morning. Good morning, Art. Good morning, Nick. Yes. Yeah. Yeah. I wanted to know, Art, you were you asked him a question earlier about other governments and other countries having involvement with the HAARP program.
+Yeah, good morning, Art. Good morning, Nick.
+
+[02:38:30] Art Bell:  
+Good morning. Yes.
+
+[02:38:31] Nicholas J. Begich:  
+Yeah.
+
+[02:38:32] Caller 8:  
+Yeah. I wanted to know, Art, you were you asked him a question earlier about other governments and other countries-
 
 [02:38:39] Art Bell:  
 Yes.
 
+[02:38:39] Caller 8:  
+Having involvement with the HAARP program.
+
+[02:38:40] Art Bell:  
+Yes.
+
 [02:38:40] Caller 8:  
-And if we remember correctly, when we first sent our U.S. troops over to Iraq, there was that huge dust storm that kind of hindered them for caused a lot of problems.
+And if we remember correctly, when we first sent our U.S. troops over to Iraq, there was that huge dust storm that kind of hindered them for- caused a lot of problems for them.
 
 [02:38:50] Art Bell:  
 I recall. Yes.
@@ -1487,8 +1508,11 @@ I recall. Yes.
 [02:38:51] Nicholas J. Begich:  
 Right. Right.
 
+[02:38:53] Caller 8:  
+Yeah, I wonder, Nick, if you could-
+
 [02:38:53] Art Bell:  
-Yeah. So, did they cause that dust storm? Is that the question?
+All right. So, did they cause that dust storm? Is that the question?
 
 [02:38:56] Caller 8:  
 Yeah. Yeah. If there was any involvement.
