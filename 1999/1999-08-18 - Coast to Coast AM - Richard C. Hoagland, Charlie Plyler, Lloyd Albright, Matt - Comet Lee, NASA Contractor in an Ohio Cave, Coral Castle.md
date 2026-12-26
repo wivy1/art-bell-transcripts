@@ -2050,10 +2050,10 @@ Okay, Richard. So boiled down to its essence, because of time.
 The clues
 
 [01:59:17] Art Bell:  
-For anybody out there who thinks that Richard thieved the Abydos material, his response is on the website. And if you have said or believe that, it is incumbent upon you to read this and to dispute it if you're able to. Otherwise, go read what the real story is on Richard's website.
+For anybody out there who thinks that Richard thieved the Abydos material, his response is on the website. And if you have said or believe that, it is incumbent upon you to read this and to dispute it if you're able to. Otherwise, go read what the real story is on Richard's website. You get to-
 
 [01:59:37] Richard C. Hoagland:  
-But it's more than that because what I didn't want to just do a he said she said. I have gone beyond now and really shown that there is an extraordinary mystery at Abydos. This temple.
+Yeah, but it's more than that because what I didn't want to just do a he said she said. I have gone beyond now and really shown that there is an extraordinary mystery at Abydos. This temple.
 
 [01:59:46] Art Bell:  
 That's why I said it's incumbent on them to study the material.
@@ -2600,7 +2600,7 @@ Well, there's more. He said he was not in a cave. Remember?
 I know.
 
 [02:34:40] Art Bell:  
-That's not what the story says here. Now, this is talking about what the sheriff observed, and indeed, he was way in a cave, according to this.
+That's not what the story says here. Now, this is talking about what the sheriff observed, and indeed, not- he was way in a cave, according to this.
 
 [02:34:49] Richard C. Hoagland:  
 Yes.

@@ -1625,7 +1625,7 @@ Yes. Are you paranoid to be doing enough to be doing that?
 I'm paranoid enough to be using a PGP Whole Disk, which is a an encryption product. So my entire hard drive is encrypted.
 
 [02:00:21] Art Bell:  
-That so everything on your hard drive is
+That so everything on your hard drive is encrypted?
 
 [02:00:23] Kevin Mitnick:  
 Including the operating system, right?
@@ -1634,13 +1634,19 @@ Including the operating system, right?
 Is encrypted.
 
 [02:00:26] Kevin Mitnick:  
-Yes.
+Yes. And-
 
 [02:00:28] Art Bell:  
 Oh, you are paranoid.
 
 [02:00:30] Kevin Mitnick:  
-I go through airports a lot. Anybody could lift my laptop.
+Yeah.
+
+[02:00:30] Art Bell:  
+I guess-
+
+[02:00:30] Kevin Mitnick:  
+I go through airports a lot, Art. Anybody could lift my laptop.
 
 [02:00:33] Art Bell:  
 I guess you would be a target, wouldn't you? I mean, you're a big name in the hacking world, and so to get Kevin is probably like I don't know putting a notch in your mouse.

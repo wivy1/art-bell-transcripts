@@ -695,7 +695,7 @@ It was a White House staffer and a former CIA staffer.
 Great, and it stuck, and it has stuck to this day. All right, I'm going to read something, and then we'll come back to you, Ed. The following from the San Francisco Examiner, as the Pacific atmosphere throws temper tantrums, scientists are discovering secrets of its bad behavior. Secrets they say that could quote change the face of West Coast forecasting. End quote. On Wednesday, researchers reported that the causes of this winter's deluge, actually deluges, plural, included a new type of weather front, a new type of weather front, and unexpectedly fierce tornado-like winds within the jet stream seven miles above Earth. And they have found that the gales that shattered windows, trees, and rooftops from Southern California to the Oregon stemmed partly from a separate and surprisingly strong low-level jet stream plunging close to the ground. And I could go on. This is quite a significant story, but it was fully, I think, two years ago that Major Dames said, "I predict the jet stream will virtually come down on deck. We will begin getting unaccountably strong winds, and we will actually see the jet stream coming down on deck." Well, guess what? Score another one. The jet stream has come down on deck. It is happening now. You're aware of that, Ed?
 
 [01:23:59] Edward A. Dames:  
-I am. And as an adjunct to that, I mentioned that the tornadoes would be more horrific and much more frequent.
+Yes, I am. And as an adjunct to that, I mentioned that the tornadoes would be more horrific and much more frequent.
 
 [01:24:08] Art Bell:  
 And they are.
@@ -1100,7 +1100,7 @@ But, Ed,
 Inside and out, Art.
 
 [02:04:02] Art Bell:  
-Uh huh. Wow, I'm-I'll say it again. Wow, wow, wow! I'm looking at the outside of it right now, and I'm going wow. So, the first opportunity you have, you've got to take a look. I promise it. And if your vice president can get up there on another computer and print this out for you and bring it to you during the course of the show, even that would be great. All right, look, your company took a look at the remarkable goings on down in Mexico City. What did you
+Uh huh. Wow, I'm-I'll say it again. Wow, wow, wow! I'm looking at the outside of it right now, and I'm going wow. So, the first opportunity you have, you've got to take a look. I promise it. And if your vice president can get up there on another computer and print this out for you and bring it to you during the course of the show, even that would be great. All right, look, your company took a look at the remarkable goings on down in Mexico City. What did you find?
 
 [02:04:30] Edward A. Dames:  
 Well, what we did was we actually used the. I never saw the actual video, but we used a clip from your website of which I thought was rather spectacular. Of one of these, I think there were three or four clips that you had frames from this Mexico City UFO,

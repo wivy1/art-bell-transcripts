@@ -404,7 +404,7 @@ Yeah, yeah, just this device just hooks right up to an ordinary outlet.
 Wow. You know this so far this makes sense to me, as long as I'm able to stop you and find out what it means. So far, it actually does make sense to me. All right, so you've got an electromagnet acting in what way? In other words, influencing, putting a field around all of this, or what is the electromagnet acting on?
 
 [00:22:07] Steven Gibbs:  
-The electromagnet acts to transmit the soul energies, which are stepped up through the circuit, and then it is then, in other words, it transmits the energy then into your stomach chakra, which is done when you place the electromagnet over the stomach region.
+See, the electromagnet acts to transmit the soul energies, which are stepped up through the circuit, and then it is then, in other words, it transmits the energy then into your stomach chakra, which is done when you place the electromagnet over the stomach region.
 
 [00:22:36] Art Bell:  
 Oh, so you actually you take this machine and you place it near your stomach.
@@ -2242,7 +2242,16 @@ Hi, Art. This is Fred up in Tacoma.
 Yes, Fred.
 
 [01:47:29] Caller 10 (Fred):  
-Hey, I just have a question about this health thing going back in time and coming back.
+Hey, I just have a question about this health thing going back in time-
+
+[01:47:34] Art Bell:  
+Yeah.
+
+[01:47:34] Caller 10 (Fred):  
+And coming back.
+
+[01:47:34] Steven Gibbs:  
+Yeah.
 
 [01:47:34] Art Bell:  
 All right.
@@ -2887,7 +2896,7 @@ Oh, okay. Along the lines of the movie The Langoliers.
 Yes.
 
 [02:34:40] Caller 21 (Terry):  
-If you applied that to what Steve was talking about-
+If you applied that to what Steve was talking about tonight-
 
 [02:34:42] Art Bell:  
 That was such a great movie. I love The Langoliers. I watched it twice.
@@ -3439,7 +3448,7 @@ And it reappeared. Well, for me, that meant that the screw went into time, and t
 That could have been.
 
 [02:49:18] Caller 28:  
-Right now, he's afraid to go through this thing. Well, we were messing with some fiber optic bundles that were gee, good half inch square and three or four foot long, we had picked up at a show, but we could actually get optical pictures through this thing. Why don't you think about some kind of a fiber optic bundle to poke through there with video equipment on this end to see where it went?
+All right. Now, he's afraid to go through this thing. Well, we were messing with some fiber optic bundles that were gee, good half inch square and three or four foot long, we had picked up at a show, but we could actually get optical pictures through this thing. Why don't you think about some kind of a fiber optic bundle to poke through there with video equipment on this end to see where it went?
 
 [02:49:41] Art Bell:  
 Well, it's an idea, but this was his life. Now hold tight for a minute. It was his view that the gigantic electrical magnetic field that would be created. People said things like, "Get a long stick and put a video recorder and stick it through."

@@ -759,13 +759,13 @@ Yeah, well, so it would be nice to think that they're inoculating us for our own
 All right, first-time caller line. You're on the air with Terence McKenna. Hello.
 
 [01:47:46] Caller 3:  
-Is this me?
+Is this me, Art?
 
 [01:47:48] Art Bell:  
 Only you know that for certain, but it sounds like you.
 
 [01:47:50] Caller 3:  
-Well, thanks.
+Well, thanks, Art.
 
 [01:47:51] Art Bell:  
 Where are you?

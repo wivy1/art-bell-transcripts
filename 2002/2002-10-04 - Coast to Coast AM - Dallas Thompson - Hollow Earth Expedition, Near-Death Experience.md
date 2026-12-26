@@ -341,10 +341,16 @@ Masturbation is the greatest and most stingiest of all sins. It is the root of a
 No, the Soviet Union doesn't exist anymore.
 
 [00:31:16] Caller 3:  
-You see, you are a sucker, Mr. Bell, because you have been suckered. But you had a mouthpiece for the Soviet Union and the Red Canadian Alliance and the Canadian Alliance. You want to let me to have my say? You won't allow me to speak.
+You see, you are a sucker, Mr. Bell, because you have been suckered. But you had a mouthpiece for the Soviet Union and the Red Canadian Alliance and the Canadian Alliance. You want to let me to have my say?
+
+[00:31:29] Art Bell:  
+Are you-
+
+[00:31:29] Caller 3:  
+You won't allow me to speak.
 
 [00:31:30] Art Bell:  
-I will. Are you saying the Canadians are allied with the Soviets, who don't exist, against us now?
+Yes, I will. Are you saying the Canadians are allied with the Soviets, who don't exist, against us now?
 
 [00:31:35] Caller 3:  
 Look at the Canadian flag. What is on the Canadian flag?
@@ -881,7 +887,7 @@ Yes, exactly.
 I'm not sure I would call that a car anymore.
 
 [00:52:56] Dallas Thompson:  
-It's totaled. It was actually turned into a convertible, and it's not a convertible.
+Yeah, it's totaled. It was actually turned into a convertible, and it's not a convertible.
 
 [00:53:01] Art Bell:  
 Holy smokes, Dallas! You're telling me you went off a cliff in this thing doing 70 backwards, and then down 70 feet.
@@ -3797,13 +3803,25 @@ You said shift. You said shift. S-H-I-F-T.
 Yes. The pole shift. We're going to be seeing insects that we never seen before. They've always been there; they just were in a lower vibration frequency. We're going to see animal.
 
 [02:30:09] Art Bell:  
-How soon, Dallas? We already are. Wait a minute. How? Yeah, but how soon is the real shift going to hit the fan?
+How soon, Dallas?
+
+[02:30:12] Dallas Thompson:  
+We already are.
+
+[02:30:13] Art Bell:  
+Wait a minute. How? Yeah, but how soon is the real shift going to hit the fan?
 
 [02:30:16] Dallas Thompson:  
 We are in the real shift.
 
 [02:30:18] Art Bell:  
-We are now. Yeah.
+We are now.
+
+[02:30:18] Dallas Thompson:  
+Yeah.
+
+[02:30:19] Art Bell:  
+Uh-huh.
 
 [02:30:19] Dallas Thompson:  
 It's just it was started slow to kind of like a to so the people that are waking up.
@@ -3817,23 +3835,23 @@ We're just getting toward the turbulence.
 [02:30:33] Art Bell:  
 The fan.
 
-[02:30:34] Art Bell:  
+[02:30:34] Dallas Thompson:  
 Yes.
 
 [02:30:36] Dallas Thompson:  
 Exactly.
 
 [02:30:36] Art Bell:  
-All right. Anything else here?
+All right. Anything else, dear?
 
 [02:30:38] Caller 15 (Nikki):  
-No, that's all. I love you. I appreciate you.
+No, that's all. I love you. I appreciate the show-
 
 [02:30:40] Dallas Thompson:  
-Why don't you email me, and we'll keep in contact, and maybe we can work something on that.
+Hey, why don't you email me, and we'll keep in contact, and maybe we can work something on that.
 
 [02:30:45] Caller 15 (Nikki):  
-I'll try to do that.
+Okay, I'll try to do that.
 
 [02:30:46] Dallas Thompson:  
 All right, it's good talking to you.

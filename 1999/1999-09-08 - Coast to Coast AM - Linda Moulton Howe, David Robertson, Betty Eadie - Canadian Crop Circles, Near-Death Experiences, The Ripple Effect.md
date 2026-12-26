@@ -47,7 +47,13 @@ No, this has really surprised me. I never thought I'd ever see anything like thi
 And upon walking through and examining all of these physical complexities and the actual braiding and weaving and the repetitions in numbers, what kind of thought have you been left with about what intelligence made this?
 
 [00:12:59] Clynt King (recording):  
-A force that has a very high intelligence and skill, greater than anything a person would have, simply because the wheat wasn't broken. And I'm just struck with wonder. Besides, like, and how incredible, incredibly beautiful it looks, yet so simple. I'm just struck by that, you know, just to see wheat laying over in a field, one strand at a time, and then to look at them all together, to show such a stunning message, so simple yet so complex.
+A force that has a very high intelligence and skill, greater than anything a person would have, simply because the wheat wasn't broken. And I'm just struck with wonder. Besides, like, and how incredible, incredibly beautiful it looks, yet so simple. I'm just struck by that, you know, just to see wheat laying over in a field, one strand at a time, and then to look at them all together,
+
+[00:13:40] Linda Moulton Howe (recording):  
+Wow.
+
+[00:13:40] Clynt King (recording):  
+To show such a stunning message, so simple yet so complex.
 
 [00:13:45] Linda Moulton Howe (recording):  
 Do you think any human could have done that?
@@ -2338,7 +2344,7 @@ All right, that's a good answer. Wildcard line, you're on the air with Betty Ead
 Good morning, Art. I've got a couple of things. I wrote you an email just a minute ago. I was like, well, I'd like him to read it, but he'll probably never see it. So I was really surprised.
 
 [03:26:28] Art Bell:  
-I will see it. I will see it.
+I will see it. I will see it, sir.
 
 [03:26:30] Caller 11:  
 But I think this is something that you - that I should bring up because it's an interesting point. And I do have two other quick questions after that.
@@ -2476,7 +2482,13 @@ You see what you're saying is so absolutely true. And if you were to check your 
 Well, now that's very interesting.
 
 [03:35:55] Betty Eadie:  
-Oh yes, it is. I've done this, and so we do carry around cell memories of our relatives, and so this is very powerful. And an important thing for people that are where horrible things have happened to them, like women who have been raped as young children, they carry this pain within them. This is passed on, and on and on. And but those who understand cellular memory, you can stop that by not passing it on within your cells by actually doing the visualization and taking that and cleansing it from your body. It's a very interesting process, but it can be done.
+Oh yes, it is. I've done this, and so we do carry around cell memories of our relatives.
+
+[03:36:03] Art Bell:  
+Sure.
+
+[03:36:04] Betty Eadie:  
+And so this is very powerful. And an important thing for people that are where horrible things have happened to them, like women who have been raped as young children, they carry this pain within them. This is passed on, and on and on. And but those who understand cellular memory, you can stop that by not passing it on within your cells by actually doing the visualization and taking that and cleansing it from your body. It's a very interesting process, but it can be done.
 
 [03:36:40] Caller 12 (Dan):  
 Now, would you have to do that through a psychiatrist or someone like that?

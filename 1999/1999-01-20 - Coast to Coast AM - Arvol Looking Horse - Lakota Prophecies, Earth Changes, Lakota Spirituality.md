@@ -2071,7 +2071,13 @@ The only, Turn off your radio first of all.
 Okay.
 
 [02:39:44] Art Bell:  
-Listen, let me tell you. Several people responded to what you said, and they said, "Well, this has already been thought of, and the problem is that you would have to be so close to the source of the sun-the light, the heat-that nothing we know of now could withstand it."
+Listen, let me tell you. Several people responded to what you said-
+
+[02:39:48] Caller 24 (Greg):  
+Yeah.
+
+[02:39:49] Art Bell:  
+And they said, "Well, this has already been thought of, and the problem is that you would have to be so close to the source of the sun-the light, the heat-that nothing we know of now could withstand it."
 
 [02:40:02] Caller 24 (Greg):  
 So close to the sun?

@@ -605,7 +605,13 @@ It was too much even for Einstein. Here was Einstein who gave us matter, energy,
 No, I suppose if time travel is possible to the future, then the old question of where are the time travelers is therefore answered because you can't travel in the past, and we'll be around if it's announced. Oh, we've managed to get time travel into the future. We'll be there for that.
 
 [01:03:03] Michio Kaku:  
-Yeah, time travel into the future is allowed by Einstein's theory of 1905. So that's well established. With our space probes, our astronauts, by the way, every time we send an astronaut into outer space, we actually send them into the future a little bit, not by much, of course, a fraction of a second. But every time an astronaut goes up into outer space, he gets time slows down for him. So in other words, he is you know shot into the future. So in the future, when we get space probes that can reach stars and reach near the speed of light, we'll actually be sending them into the future. So future travel is a reality. We've tested it. You know, the GPS system that a lot of people use to locate their position on the planet Earth, the GPS system would fail without relativity. Pentagon generals have to be briefed on Einstein's theory of general and special relativity because it is so essential for very accurate timekeeping on the planet Earth.
+Yeah, time travel into the future is allowed by Einstein's theory of 1905. So that's well established. With our space probes, our astronauts, by the way, every time we send an astronaut into outer space, we actually send them into the future a little bit, not by much, of course, a fraction of a second. But every time an astronaut goes up into outer space, he gets time slows down for him. So in other words, he is you know shot into the future. So in the future, when we get space probes that can reach stars and reach near the speed of light, we'll actually be sending them into the future. So future travel is a reality. We've tested it. You know, the GPS system that a lot of people use to locate their position on the planet Earth-
+
+[01:03:42] Art Bell:  
+Sure.
+
+[01:03:43] Michio Kaku:  
+The GPS system would fail without relativity. Pentagon generals have to be briefed on Einstein's theory of general and special relativity because it is so essential for very accurate timekeeping on the planet Earth.
 
 [01:03:57] Art Bell:  
 All right, hold it right there, professor. We've got a break here at the bottom of the hour. We'll be right back. Professor Michio Kaku is my guest.

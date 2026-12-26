@@ -971,13 +971,25 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 Doctor Leonard Horowitz is my guest, and once again, with what Senator Patrick Leahy has said, and with the good doctor's testimony from the Senate Judiciary people, you've got to really sit down and listen, and that's what this program is all about: listening to different points of view, and then sitting out there like a bunch of adults that I hope you are, and making up your own mind. All right. Well, we just had another one of those. We lost all telephone lines. Now, this is very interesting. This occurred at about 45 Pacific Coast Time. Dr. Horowitz and everybody who was waiting to talk to him got dumped off the line. My apologies for that. This is something the phone company is apparently trying to deal with right now, and has happened now on two programs separated by quite some number of days. Very suspicious. The phone company has replaced some equipment in the line that they consider suspicious, but all of a sudden, just boom, everything goes away, and that just occurred again. Dr. Horowitz, thankfully, we've got you back again.
 
 [01:45:39] Leonard Horowitz:  
-Well, that's great, Art. Let me just make this a statement, Art. It was the Government Reform Committee before which I had the opportunity on April 18th to provide oral testimony.
+Well, that's great, Art. Let me just make this a statement, Art. It was the Government Reform Committee before which I had the opportunity on April 18th-
+
+[01:45:47] Art Bell:  
+All right. They say-
+
+[01:45:47] Leonard Horowitz:  
+To provide oral testimony.
 
 [01:45:49] Art Bell:  
-Then why do they say judiciary?
+Then why do they say judiciary here?
 
 [01:45:51] Leonard Horowitz:  
-Well, because that's Senator Leahy's committee, and his concerns stem from many sources of intelligence. Mine is simply one small one that is in the congressional record. He is very likely aware of my work in regarding the book Death in the Air because we've made we've sent about 1,000 free copies to legislators and libraries across the United States as a political effort to wake people up to the documentation such as you as such as Frank from Western Pennsylvania mentioned.
+Well, because that's Senator Leahy's committee,
+
+[01:45:54] Art Bell:  
+Oh, I see.
+
+[01:45:54] Leonard Horowitz:  
+And his concerns stem from many sources of intelligence. Mine is simply one small one that is in the congressional record. He is very likely aware of my work in regarding the book Death in the Air because we've made we've sent about 1,000 free copies to legislators and libraries across the United States as a political effort to wake people up to the documentation such as you as such as Frank from Western Pennsylvania mentioned.
 
 [01:46:22] Art Bell:  
 Good enough. Just before we dive back into the phones, and I'm ready to do that, I want to ask you this, in behalf of my listeners, what are your politics?

@@ -2075,7 +2075,16 @@ Okay. Here we go in the cemetery again, where they are so frequent.
 Sorry for walking over where you were planted.
 
 [02:36:27] Art Bell:  
-Why do that? That's exactly what it sounded like. Why do that? To me, why do that? And I guess as you listen to all voices, the phrasing is important. Why? Why do that? Why do that? It came just that way, didn't it? All right, here come the phone calls. First-time caller line, you're on the air with GIS. Good morning.
+Why do that? That's exactly what it sounded like. Why do that? To me, why do that? And I guess as you listen to all voices, the phrasing is important. Why? Why do that? Why do that? It came just that way, didn't it?
+
+[02:36:44] Barbara McBeath:  
+Yes.
+
+[02:36:44] Brendan Cook:  
+Yeah.
+
+[02:36:45] Art Bell:  
+Hmm. All right, here come the phone calls. First-time caller line, you're on the air with GIS. Good morning.
 
 [02:36:51] Caller 6 (Lace):  
 Yeah, this is Lace in Jonesboro.

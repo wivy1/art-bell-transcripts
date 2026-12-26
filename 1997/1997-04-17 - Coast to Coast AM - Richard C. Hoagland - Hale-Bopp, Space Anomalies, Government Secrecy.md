@@ -1208,7 +1208,13 @@ And only CNN and C-SPAN seem to care anymore. The American people are light year
 Yeah, you're exactly right.
 
 [01:52:58] Richard C. Hoagland:  
-He's not going to pay it back anyway. So the things are going to happen. So who cares? It's interesting that they put off the payback till after 2005. That's another whole show, all right. Where what they think is going to happen and when, all right. Did you notice a few months ago that we were absolutely on both sides, deadlocked over getting a balanced budget, and it had to be in seven years.
+Because he's not going to pay it back anyway. So the things are going to happen. So who cares? It's interesting that they put off the payback till after 2005. That's another whole show, all right. Where what they think is going to happen and when, all right. Did you notice a few months ago that we were absolutely on both sides, deadlocked over getting a balanced budget-
+
+[01:53:19] Art Bell:  
+Yes.
+
+[01:53:19] Richard C. Hoagland:  
+And it had to be in seven years.
 
 [01:53:23] Art Bell:  
 Yes.
@@ -2153,19 +2159,37 @@ Sir, I have a question. What's your opinion about the upcoming polar shift? Agai
 All right, Richard. Does a polar shift at any point seem part of the model if things continue in a direction that we hope they don't?
 
 [03:07:22] Richard C. Hoagland:  
-Well, we know there have been shifts in the past. The problem is the precision of predicting when they will occur in the future. It's very difficult to get precision in terms of times. All we can say is it happened before and they will happen again. The problem is pinning down when.
+Well, we know there have been shifts in the past. The problem is the precision of predicting when they will occur in the future.
+
+[03:07:29] Art Bell:  
+Sure.
+
+[03:07:31] Richard C. Hoagland:  
+It's very difficult to get precision in terms of times. All we can say is it happened before and they will happen again. The problem is pinning down when.
 
 [03:07:42] Art Bell:  
 All right. First time caller line. You're on the air with Richard C. Hoagland. Hi.
 
 [03:07:47] Caller 5:  
-Hello. Hello. Hey. Is this? Who is this?
+Hello.
+
+[03:07:48] Art Bell:  
+Hello.
+
+[03:07:48] Caller 5:  
+Hey. Is this? Who is this?
 
 [03:07:50] Art Bell:  
 Well, who are you calling?
 
 [03:07:51] Caller 5:  
-Oh, I'm calling you, but I'm totally shocked that I got through. Okay. Okay. Yeah. The radio's on, so I thought, and I didn't.
+Oh, I'm calling you, but I'm totally shocked that I got through.
+
+[03:07:55] Art Bell:  
+Okay.
+
+[03:07:55] Caller 5:  
+Okay. Yeah. The radio's on, so I thought, and I didn't.
 
 [03:07:59] Art Bell:  
 Turn it off.

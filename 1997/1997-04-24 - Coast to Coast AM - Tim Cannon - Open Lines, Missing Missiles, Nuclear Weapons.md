@@ -3876,7 +3876,7 @@ That's right. You know why else I quit?
 What?
 
 [02:27:20] Danielle:  
-Smoking hurts your spirit. It really does too, if you think about it.
+Because smoking hurts your spirit. It really does too, if you think about it.
 
 [02:27:24] Art Bell:  
 You think so?

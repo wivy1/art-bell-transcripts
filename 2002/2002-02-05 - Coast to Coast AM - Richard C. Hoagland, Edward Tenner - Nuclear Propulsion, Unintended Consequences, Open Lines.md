@@ -1324,14 +1324,23 @@ It's very important to make a car or something as complex as a car even more com
 [01:30:34] Caller 6 (Mike):  
 It is. It is. I just and I don't understand. Like really, you know, she would maybe try different things. She tried to bless it once. She was absolutely convinced it was trying to kill her, and we christened it. And when she hit it on the hood, she cracked the distributor cap or something like that. The next day it wouldn't work.
 
-[01:30:50] Art Bell:  
-That car-
-
 [01:30:54] Caller 6 (Mike):  
-Just had it in for.
+So, that car just had it in for her.
 
 [01:30:55] Art Bell:  
-I understand, sir. I appreciate the story. Take care. So a car so hated this poor girl that it tried to kill her on several occasions. Well, let's see. Do I believe that? I do believe that talking in an affectionate way to your car. I know this is going to sound really stupid, but we do. We both, my wife and myself, will occasionally. We love our little Geo Metro, for example, and we will frequently pat it. Good car, good car. And I know that sounds stupid, but it never has failed us, and it definitely has never tried to kill us. Now, could a car so dislike you, get such bad vibes? Sixties word inserted, that it would perhaps even try to kill you. Well, if anything could kill you, a car certainly could do it, couldn't it? When was the last time the hinges on your door failed and it fell off? West of the Rockies, you're on the air. Good morning.
+I understand, sir. I appreciate the story.
+
+[01:30:59] Caller 6 (Mike):  
+You're welcome.
+
+[01:31:00] Art Bell:  
+Yeah.
+
+[01:31:00] Caller 6 (Mike):  
+Bye.
+
+[01:31:00] Art Bell:  
+Take care. So a car so hated this poor girl that it tried to kill her on several occasions. Well, let's see. Do I believe that? I do believe that talking in an affectionate way to your car. I know this is going to sound really stupid, but we do. We both, my wife and myself, will occasionally. We love our little Geo Metro, for example, and we will frequently pat it. Good car, good car. And I know that sounds stupid, but it never has failed us, and it definitely has never tried to kill us. Now, could a car so dislike you, get such bad vibes? Sixties word inserted, that it would perhaps even try to kill you. Well, if anything could kill you, a car certainly could do it, couldn't it? When was the last time the hinges on your door failed and it fell off? West of the Rockies, you're on the air. Good morning.
 
 [01:32:09] Caller 7 (Dan):  
 Hi, Art. This is Dan in Idaho Falls.
@@ -1685,10 +1694,16 @@ Okay.
 Now, if you throw something down in it, would it come out the other side and stop and then try to fall back down, or would it neutralize somewhere in the middle?
 
 [01:50:16] Art Bell:  
-Is that a good question?
+God, is that a good question?
 
 [01:50:18] Caller 12 (Bob):  
-You know, we think in relative to when we were talking about when you were talking about gravity.
+You know-
+
+[01:50:19] Art Bell:  
+Well-
+
+[01:50:19] Caller 12 (Bob):  
+We think in relative to when we were talking about when you were talking about gravity.
 
 [01:50:23] Art Bell:  
 Yeah, you remember when I had the guest on and he said that it was his view that you'd get 200 to 300 miles down in the Earth, and gravity would begin to dissipate. He thought it was a function of the upper crustal areas of the Earth, and I don't dismiss that theory. It may well be that somewhere toward the center of the Earth, you would become weightless.
