@@ -445,7 +445,7 @@ Well, yeah, it's a lot of money, but I mean, you know, very frankly, we could tu
 Well, does he want to do that? No, he doesn't want to do that, Ed. He's he's in I think he's in Florida.
 
 [00:45:55] Edward A. Dames:  
-Well, his challenge is to prove the existence of any paranormal phenomenon, and of course he busted Uri Geller. Uri Geller did not have the psychokinetic effect on call, and evidently James Randi says he caught him fudging on an experiment. Well, we don't fudge. We were professionals in the military, and we're professionals now in the corporate world. And frankly, James Randi is going to meet his Waterloo if he gets his act together and tells and we coordinate our activities and this would this radio program would be a good forum to do that let's agree in the front of all of your listeners exactly what what we're going to do for this challenge and then allow your listeners and any other scientific board that is not associated with either PSI TECH or Mr. Randi's organization adjudicate and decide the outcome.
+Well, his challenge is to prove the existence of any paranormal phenomenon, and of course he busted Uri Geller. Uri Geller did not have the psychokinetic effect on call, and evidently James Randi says he caught him fudging on an experiment. Well, we don't fudge. We were professionals in the military, and we're professionals now in the corporate world. And frankly, James Randi is going to meet his Waterloo if he gets his act together and tells and we coordinate our activities and this would this radio program would be a good forum to do that let's agree in the front of all of your listeners exactly what we're going to do for this challenge and then allow your listeners and any other scientific board that is not associated with either PSI TECH or Mr. Randi's organization adjudicate and decide the outcome.
 
 [00:47:00] Art Bell:  
 All right, let me go further, Ed, and I don't think this is a good idea. He sent a follow-up email to me.
@@ -1264,7 +1264,7 @@ Absolutely not. It's-we're putting fire into the hands of people. What they do w
 Okay. Because I don't know. I think I might have a clue for you. If you're Remote View Rich and take a look up on his mirror. Thank you.
 
 [02:08:55] Art Bell:  
-You're welcome. So in other words, you're just turning this technology loose. That's correct, Ed. And what people do with it is what people will do with it. There are good and bad people out there. Are you at all concerned about what what may occur? I mean, that many people out there in the plane remote viewing. I think I asked you this earlier, but are there not possible consequences to that?
+You're welcome. So in other words, you're just turning this technology loose. That's correct, Ed. And what people do with it is what people will do with it. There are good and bad people out there. Are you at all concerned about what may occur? I mean, that many people out there in the plane remote viewing. I think I asked you this earlier, but are there not possible consequences to that?
 
 [02:09:29] Edward A. Dames:  
 I just I can only hark back. I can only look at my own experience and witness what this has done to and for me, and to and for others around me. And I think that it is 95% positive nominally and 5% negative.
@@ -1450,7 +1450,7 @@ Go ahead.
 Yeah, I want to know something with the 24 hours. Within 24 hours, you can tell us that would happen.
 
 [02:17:38] Art Bell:  
-That's what. No, I don't have to ask you that. I can tell you that the answer is no, and it goes back to a basic understanding of what what remote viewing is. People, Ed, come to you and they think you're a psychic.
+That's what. No, I don't have to ask you that. I can tell you that the answer is no, and it goes back to a basic understanding of what remote viewing is. People, Ed, come to you and they think you're a psychic.
 
 [02:17:50] Edward A. Dames:  
 Yeah, it's the crystal ball.

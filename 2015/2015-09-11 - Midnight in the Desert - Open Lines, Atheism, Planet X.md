@@ -1582,7 +1582,7 @@ Right in pure atheist fury. But you know, Art, I guess what I want to say again 
 Yeah, there's changing climate, all right. There's a lot of black guys cutting off heads. That you know that that'll get you rolling.
 
 [01:17:41] Caller 19 (Nathan):  
-Right. I mean, that kind of stuff is terrifying enough, you know. And we have enough to be. I mean, I don't. I also was interested to hear what what the whole Planet X thing is about. Because I mean, I've heard it mentioned, and I mean, to be honest, I haven't given it too.
+Right. I mean, that kind of stuff is terrifying enough, you know. And we have enough to be. I mean, I don't. I also was interested to hear what the whole Planet X thing is about. Because I mean, I've heard it mentioned, and I mean, to be honest, I haven't given it too.
 
 [01:17:55] Art Bell:  
 Well, it's Planet X coming and coming and coming. For all my adult years, I've been hearing about it, but Planet X looming out there never, ever gets us.

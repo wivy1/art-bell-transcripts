@@ -1206,7 +1206,7 @@ And so what they did was, because they couldn't get enough coverage there, they 
 Oh yeah, see, I imagine all that, and I imagine very high deals made and swaps of information made. And my imagination just virtually runs away with me, John. And I don't think I'm wrong.
 
 [01:12:44] John A. Nolan:  
-No, let's go to another piece of it, though that may be a little bit more close to home, that that you may even find of some interest, and it may have been what what Rod was talking about. As you know, my company, the whole reason for my book, and the whole reason for me being on with you tonight, is that I'm a former intelligence officer, and that now we do business intelligence work. Companies hire us to find out what their competitors are doing and to help protect them from their competitors.
+No, let's go to another piece of it, though that may be a little bit more close to home, that that you may even find of some interest, and it may have been what Rod was talking about. As you know, my company, the whole reason for my book, and the whole reason for me being on with you tonight, is that I'm a former intelligence officer, and that now we do business intelligence work. Companies hire us to find out what their competitors are doing and to help protect them from their competitors.
 
 [01:13:14] Art Bell:  
 Right. Right.

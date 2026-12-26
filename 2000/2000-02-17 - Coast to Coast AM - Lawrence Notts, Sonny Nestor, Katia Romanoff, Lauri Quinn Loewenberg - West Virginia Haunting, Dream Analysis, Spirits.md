@@ -749,7 +749,7 @@ Okay, Lawrence, I'm going to have to hold you over. Can you stay on the air with
 Yeah. Okay.
 
 [00:38:56] Art Bell:  
-All right then. We're going to delay our coming up guests, and we'll keep Lawrence on for a while. What you're hearing is obviously a real ghost story that's happening now in West Virginia. We'll get more of it when when we get back in a moment.
+All right then. We're going to delay our coming up guests, and we'll keep Lawrence on for a while. What you're hearing is obviously a real ghost story that's happening now in West Virginia. We'll get more of it when we get back in a moment.
 
 [00:41:42] Art Bell:  
 Good morning, everybody. We're in the middle of a ghost story, a real one. My guest is Lawrence Notts. He's in West Virginia. He's disabled. He built the house that he lives in. He recently, well, I guess actually three years ago now, allowed a timber company to come in and cut the timber on his land, land he owns, but land which was Native American land apparently at one time. And immediately following that, he began to get haunted. And when I say haunted, I mean what he's had to say has been incredible. He would lay his arm off the bed, and something unseen would grab it like a another arm or hand grabbing you, grab hold of him. He tried it again; it happened again. There's quite. I just can't encapsulate the entire thing, but it happened to his mother. She took off. It happened to his fiance. She took off. I had Sonny Nestor in West Virginia, who's a friend of Lawrence's, on the air last hour, and he verified what Lawrence is telling me. Lawrence has had his eyes gouged, like people sticking pins in your eyes. He's had his bed rise up off the floor. He's got videotapes of all of this. So, why is Lawrence there? Well, Lawrence built his house. It's his house. He's not going to leave. He had an exorcism performed. One spirit left the home, but two came back. Light seems to affect them. He's rigged up strobe lights. He's got flashlights. He had his mother using flashlights and his fiance, and finally they they, excuse the expression, gave up the ghost and left. So. We'll go back to Lawrence in West Virginia in a moment.
@@ -1097,7 +1097,7 @@ I'm sure one thing is, if you wondered whether the Bible was right or not, when 
 All right, my friend, listen. I'll tell you what. I'm going to give your number to somebody who can perhaps help you with your permission. I'll do that. All right. Okay. And you see about getting. Don't ever send me the original, but send me a copy of those videotapes. All right.
 
 [00:58:59] Lawrence Notts:  
-Okay. You have to pay attention to particular things on to get to know what what it is and when it's coming up and stuff.
+Okay. You have to pay attention to particular things on to get to know what it is and when it's coming up and stuff.
 
 [00:59:10] Art Bell:  
 That's fine. I can. Your friend said it was mostly boring until it happened. So.

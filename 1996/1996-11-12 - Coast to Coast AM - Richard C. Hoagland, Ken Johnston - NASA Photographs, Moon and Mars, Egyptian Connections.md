@@ -850,7 +850,7 @@ Hi, I'm in Amboy, Illinois.
 Yes, sir.
 
 [01:37:45] Caller 1:  
-Yes, I'd like to say to Richard, first of all, I'm a part of the Christian Coalition. I get the literature. We are not against any exploration or any new discovery whatsoever. As a Christian, I myself believe that I'm not the only one in the universe. There could be civilizations all over. Show us the proof. Don't sit here and use the argument that there's a conspiracy going on to try to thwart new discovery and that it's the Christians. You got Jesse Jackson out there who who is trying to defund NASA because we've spent billions going after something that we don't have yet. We don't have a return.
+Yes, I'd like to say to Richard, first of all, I'm a part of the Christian Coalition. I get the literature. We are not against any exploration or any new discovery whatsoever. As a Christian, I myself believe that I'm not the only one in the universe. There could be civilizations all over. Show us the proof. Don't sit here and use the argument that there's a conspiracy going on to try to thwart new discovery and that it's the Christians. You got Jesse Jackson out there who is trying to defund NASA because we've spent billions going after something that we don't have yet. We don't have a return.
 
 [01:38:27] Richard C. Hoagland:  
 I know. Hang on a second. Hang on. I never said the Christian Coalition.
@@ -1334,7 +1334,7 @@ All right, caller.
 Well, okay, I understand. But NASA's agenda is to conceal this world leader that is about to come on the world.
 
 [02:03:33] Richard C. Hoagland:  
-Again, again, there is a world leader, sir, sir, madam. I don't know what what NASA's agenda is. All I know is the pattern of what they have done, which is to conceal what they're concealing, I don't think is a person. I think it is a process and a set of discoveries and a knowledge base that, if we were to all know about it and implement it, would change things for the better.
+Again, again, there is a world leader, sir, sir, madam. I don't know what NASA's agenda is. All I know is the pattern of what they have done, which is to conceal what they're concealing, I don't think is a person. I think it is a process and a set of discoveries and a knowledge base that, if we were to all know about it and implement it, would change things for the better.
 
 [02:04:00] Art Bell:  
 All right. Well, that's where your difference is, and you can see where she's coming from with her perspective. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.

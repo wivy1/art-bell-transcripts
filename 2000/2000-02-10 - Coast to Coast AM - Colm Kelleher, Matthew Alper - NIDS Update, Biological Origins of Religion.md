@@ -2147,7 +2147,7 @@ Right. And in my view, in my paradigm, we're wired for that too. We're a biologi
 Who has wired-
 
 [02:40:25] Matthew Alper:  
-That we can cooperate with one another, and what what you're calling good and evil, these absolutes that come from a God, I'm suggesting, are just the ways we discern one another's behavior. We promote that which we call good, and we condemn that which we call bad. Every culture, from the beginning of our species, has broken all action into what they call either good or bad behavior, and in a spiritual context, what we call good or evil. And it's again the way we're wired
+That we can cooperate with one another, and what you're calling good and evil, these absolutes that come from a God, I'm suggesting, are just the ways we discern one another's behavior. We promote that which we call good, and we condemn that which we call bad. Every culture, from the beginning of our species, has broken all action into what they call either good or bad behavior, and in a spiritual context, what we call good or evil. And it's again the way we're wired
 
 [02:40:53] Art Bell:  
 For one of the most primal of all reasons, callers, survival.

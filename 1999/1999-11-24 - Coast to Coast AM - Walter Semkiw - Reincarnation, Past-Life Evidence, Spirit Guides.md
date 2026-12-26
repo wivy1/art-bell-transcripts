@@ -678,7 +678,7 @@ Well, I do work-related medicine, and for most of my career, 11 years, I was a m
 Sure. I have talked to a lot of emergency room physicians and other, you know, crisis-type medical people, and they have some pretty wild stories to tell about when people pass away. I've heard things that would curl your hair. I've heard from relatives who have this one will really get you. It's got me, you know, in the room with the monitoring equipment running and all the rest of it. They knew this person was about to pass away, and the relative was there, and she threw her arms, literally hugged the person who was about to pass away, and at the moment they were hugging, the person passed away, and she felt, she actually, fully claimed she felt this person's spirit move through her body. Do you hear stories of this kind in the medical world?
 
 [00:54:27] Walter Semkiw:  
-I don't so much. I don't deal so much in emergency medicine where where people are passing away. We try to prevent that sort of thing on my end, you know.
+I don't so much. I don't deal so much in emergency medicine where people are passing away. We try to prevent that sort of thing on my end, you know.
 
 [00:54:36] Art Bell:  
 Sure.
@@ -973,7 +973,7 @@ Desire-that's really an interesting line. Desire is a key tool of karma.
 Yeah, desire is what leads us to where we have to go.
 
 [01:25:40] Art Bell:  
-Ah, isn't that interesting? So, what what we attribute to raging hormones when we're young may actually be more attributable to something that we have to do in this lifetime with somebody.
+Ah, isn't that interesting? So, what we attribute to raging hormones when we're young may actually be more attributable to something that we have to do in this lifetime with somebody.
 
 [01:25:54] Art Bell:  
 Right. All right, hold on, doctor. Oh, they are special these women in our lives, aren't they?
@@ -1703,7 +1703,7 @@ Well, all this happened after the Bible. None, none of this is part of the Bible
 Okay.
 
 [02:23:38] Walter Semkiw:  
-I mean, what we're dealing with is church doctrine after the New Testament was written. Yes. Yeah. So it's basically, you know, the thing is, the way that I would think of it is that the church authorities are people just like you and me, you know, and they're like struggling to make sense of it all, and they want to promote, you know, what what was there before.
+I mean, what we're dealing with is church doctrine after the New Testament was written. Yes. Yeah. So it's basically, you know, the thing is, the way that I would think of it is that the church authorities are people just like you and me, you know, and they're like struggling to make sense of it all, and they want to promote, you know, what was there before.
 
 [02:24:09] Caller 9 (Steve):  
 Okay.
@@ -2300,7 +2300,7 @@ A couple of them, actually. First of all, I think we need a TG two to wise up an
 No, I never learned. I mean, it's a common thing. I I get down on people for it because it makes them sound confused. So I try to impress on them why it's important to have the radio down. But after all, you don't know that I'm going to answer the phone. I don't screen calls, so boom, you're just on the air and you're shocked, and so it doesn't occur to you. It's a human thing.
 
 [02:51:08] Caller 19 (Dave):  
-Yeah, I guess the other thing I was going to ask you is, how do you know which which line to pick up right away? Because I can't figure out the method to your madness when you do when you do that.
+Yeah, I guess the other thing I was going to ask you is, how do you know which line to pick up right away? Because I can't figure out the method to your madness when you do when you do that.
 
 [02:51:16] Art Bell:  
 Oh, there is no method to my madness. There's just madness. Usually, I try and follow a kind of a logical progression of what lines I pick up.

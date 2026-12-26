@@ -815,7 +815,7 @@ My understanding was that there really wasn't much in the way of oxidation of a 
 So that without the oxidation, you couldn't do that.
 
 [01:25:52] Linda Moulton Howe:  
-There's not a surface now. Aluminum usually does combine and with oxygen, and you get an aluminum oxide coating very often. But one of the interesting things has been how how shiny actually the surfaces of many of these pieces are.
+There's not a surface now. Aluminum usually does combine and with oxygen, and you get an aluminum oxide coating very often. But one of the interesting things has been how shiny actually the surfaces of many of these pieces are.
 
 [01:26:12] Art Bell:  
 Yes, yes, and it should have oxidized. So that's weird too, and that may-I wonder if that relates to the density problem in some way,

@@ -1428,7 +1428,7 @@ Yeah.
 Okay.
 
 [01:26:19] Caller 15 (Tim):  
-You can generate. You have a cold channel, a hot channel, and a neutral channel, three main channels that your energy can flow through. And I guess what what they were doing was channeling it obviously through their hot channel. So.
+You can generate. You have a cold channel, a hot channel, and a neutral channel, three main channels that your energy can flow through. And I guess what they were doing was channeling it obviously through their hot channel. So.
 
 [01:26:38] Art Bell:  
 All right. Well, I appreciate that. I don't have the slightest idea what could cause a human being to spontaneously combust. It's beyond me totally. And I guess everybody will just have to think what they think. Captain, we're about out of time. Anything you want to say as a final word to everybody out there?

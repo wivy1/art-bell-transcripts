@@ -1158,7 +1158,7 @@ Well, it's a hard science because there's a lot of physics and a lot of informat
 Okay. Well, let's see if we can make less terrifying what Gordon says is coming.
 
 [01:56:18] Charles Watson:  
-Well, this is what what Gordon and I talked about back in the winter last year. Is that deep earthquakes have a potential to occur almost anywhere. You take away the brittle surface tectonic model,
+Well, this is what Gordon and I talked about back in the winter last year. Is that deep earthquakes have a potential to occur almost anywhere. You take away the brittle surface tectonic model,
 
 [01:56:32] Art Bell:  
 Right?

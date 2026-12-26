@@ -1479,7 +1479,7 @@ No, nobody knows, but just what what I what I think happens.
 And what is it you think?
 
 [02:14:22] Caller 11:  
-Well, I think that after you die, you know, I guess it all depends on what what age you are and all that stuff, but.
+Well, I think that after you die, you know, I guess it all depends on what age you are and all that stuff, but.
 
 [02:14:31] Art Bell:  
 Why?

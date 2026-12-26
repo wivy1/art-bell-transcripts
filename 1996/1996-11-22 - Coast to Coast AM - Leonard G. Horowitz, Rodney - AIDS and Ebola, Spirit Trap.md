@@ -966,7 +966,7 @@ All right. That's what he's talking about.
 Yeah, I see that. I conclude that that's part of a mass propaganda campaign that is very clear if you look at it. It started. I mean, it was starting already before the bell curve. You remember the Rodney King beatings? Those people in L.A. would never have rioted had they not seen that thousands and thousands of times, over and over again in the television. You have it today with the O.J. Simpson case. It says never in the history has American racial relations been so bad. You have all of this is being drummed up by the media. The bell curve is another fraudulent type of program, you know, document.
 
 [01:19:19] Caller 1:  
-Can I ask you who who funded that research for that study?
+Can I ask you who funded that research for that study?
 
 [01:19:22] Leonard G. Horowitz:  
 That's a good question. I mean, all right, we're going to talk about the hot zone, and we're going to talk about that. And it's probably I haven't researched the bell curve, but that's a good point. I should, because when you come back down to who funded the hot zone, it's the population controlling people, it's the Rockefellers, it's the Sloan Foundation. Which now, let's talk about this for a second. Is that okay, Art?

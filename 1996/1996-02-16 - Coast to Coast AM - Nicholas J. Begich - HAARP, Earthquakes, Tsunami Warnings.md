@@ -119,7 +119,7 @@ Great.
 I spoke. I heard you a little earlier, right before the bottom of the hour. You used the word weapon. Now, when I had my conversation with John the other day, the John Heckscher, the HAARP program manager, he calls himself or his title, I guess he is. Yes. He absolutely bristled when I used the same word, a weapon. It is not a weapon, he said. This is simple research being done for the Air Force to determine ionospheric characteristics for furthering better satellite communications and ground communications and so forth. But bristled, absolutely bristled when I used that word, weapon. How would you substantiate the use of that word, or how would you justify the use of that word?
 
 [00:32:35] Nicholas J. Begich:  
-Well, I think a careful review of the patent materials themselves leave no other conclusion, quite frankly. And when you look at it from his perspective, okay, and you look at the way he structures his written materials, and we've got a pretty good volume of the written materials on the project, and what what they essentially do is they call this a proof of concept project where they're really just trying to prove certain things are true and work. But that is the precursor.
+Well, I think a careful review of the patent materials themselves leave no other conclusion, quite frankly. And when you look at it from his perspective, okay, and you look at the way he structures his written materials, and we've got a pretty good volume of the written materials on the project, and what they essentially do is they call this a proof of concept project where they're really just trying to prove certain things are true and work. But that is the precursor.
 
 [00:33:07] Art Bell:  
 And that what the atomic bomb was

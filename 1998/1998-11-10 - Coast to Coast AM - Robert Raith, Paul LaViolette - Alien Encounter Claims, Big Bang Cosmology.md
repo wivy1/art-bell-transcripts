@@ -1485,7 +1485,7 @@ Yeah, my view of existence is that there's infinite numbers of dimensions of bei
 Yes, I am.
 
 [02:38:02] Paul LaViolette:  
-And I think that that is probably one of the best movies that was ever made philosophically on existence. I think that's what what it's all about. It's creation going on in many levels, and it's something that is expressed not only in the creating of our physical universe, but there's infinite dimensions of creation going on. It's almost like one realm is created from another, and so on. And I think we're probably our minds might be creating worlds just like in the movie.
+And I think that that is probably one of the best movies that was ever made philosophically on existence. I think that's what it's all about. It's creation going on in many levels, and it's something that is expressed not only in the creating of our physical universe, but there's infinite dimensions of creation going on. It's almost like one realm is created from another, and so on. And I think we're probably our minds might be creating worlds just like in the movie.
 
 [02:38:43] Art Bell:  
 Indeed, wildcard line. You're on the air with Doctor LaViolette. Hi.

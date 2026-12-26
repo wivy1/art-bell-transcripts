@@ -1027,7 +1027,7 @@ Hi. Good evening, Arthur. This is Jim in St. Louis.
 Hello, Jim.
 
 [01:15:59] Caller 8 (Jim):  
-Professor Deardorff, thanks for doing the show. Most interesting discussion. My question for you was, I'd like for you to tell me what you know about the First Council of Nicaea and the editing process that the Bible went through, specifically regarding the Talmud's teachings of reincarnation and reincarnation and what is your opinion as to the reasons that these men might have chosen to cut these, cut certain things out of the Bible, whereas just take it at face value, take it for what what it originally was.
+Professor Deardorff, thanks for doing the show. Most interesting discussion. My question for you was, I'd like for you to tell me what you know about the First Council of Nicaea and the editing process that the Bible went through, specifically regarding the Talmud's teachings of reincarnation and reincarnation and what is your opinion as to the reasons that these men might have chosen to cut these, cut certain things out of the Bible, whereas just take it at face value, take it for what it originally was.
 
 [01:16:44] Art Bell:  
 All right. Thank you. That's an interesting question.

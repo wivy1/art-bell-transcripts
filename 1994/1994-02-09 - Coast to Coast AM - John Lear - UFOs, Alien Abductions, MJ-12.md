@@ -509,7 +509,7 @@ I remember the story. I remember the story, and at the time, you're exactly righ
 But what was ridiculous was a reporter with the Reno Gazette wrote a story backing up the government contention that it was rifle shots that killed him. He never visited the site. He was never out there. He never got closer than 100 miles to the site, and yet he won a Pulitzer Prize for his reporting. If you can imagine that.
 
 [00:50:43] Art Bell:  
-I think I recall some report of that as well. So, wow, there's there's got to be any any idea what what motivation there would be to be taking parts of animals.
+I think I recall some report of that as well. So, wow, there's there's got to be any any idea what motivation there would be to be taking parts of animals.
 
 [00:51:00] John Lear:  
 None, none at all. It's just pure speculation.

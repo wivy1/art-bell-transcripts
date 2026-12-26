@@ -148,7 +148,7 @@ Apparently, gravity, gravity waves are doing it. That gravity is changing. The g
 How much so?
 
 [00:23:26] Edward A. Dames:  
-Oh, in a way, it gives new meaning to the term discontinuity, and sometimes you don't want to see anymore. I let me put it subjectively. It's very hard for me to digest what the scientists have come up with in terms of why this is happening. Their science is solid, but nevertheless, I've never felt more like an ant before, just as small as small can be. After I've seen what what their conclusions are, it isn't that something is coming; it's that our solar system is approaching something, and that something produces a tremendous amount of. Gravity goes off the charts in terms of intensity. Gravity waves.
+Oh, in a way, it gives new meaning to the term discontinuity, and sometimes you don't want to see anymore. I let me put it subjectively. It's very hard for me to digest what the scientists have come up with in terms of why this is happening. Their science is solid, but nevertheless, I've never felt more like an ant before, just as small as small can be. After I've seen what their conclusions are, it isn't that something is coming; it's that our solar system is approaching something, and that something produces a tremendous amount of. Gravity goes off the charts in terms of intensity. Gravity waves.
 
 [00:24:18] Art Bell:  
 All right, all right. I've interviewed a number of physicists lately, theoretical physicists and so on. Very interesting chaps who talk about dark matter. And while we can't detect, that's the wrong word. We can't identify and put our fingers on this dark matter. We can measure its gravitational influence. So there's dark matter out there. Then there are black holes out there. I wonder if if we could if our solar system is approaching something of that magnitude, I
@@ -464,7 +464,7 @@ On this list, Mexico is number 17 between the Dominican Republic and Austria.
 Okay. Well, I don't know who's taking the survey and what kind of how they're how they're they're tabulating their data, but I can tell you firsthand that that people in the country in Mexico are much more happy than the people in the cities in Mexico, and it's the same way here in the United States.
 
 [01:06:56] Art Bell:  
-But what what is profoundly going wrong in our country that that that people people are willing to sacrifice their own life just to see how many other lives they can take before theirs ends?
+But what is profoundly going wrong in our country that that that people people are willing to sacrifice their own life just to see how many other lives they can take before theirs ends?
 
 [01:07:13] Caller 4 (Pablo):  
 Well,
@@ -882,7 +882,7 @@ Hello, Art. It's good to finally talk to you.
 Good to have you.
 
 [01:48:23] Caller 15 (Carl):  
-I want to thank you for you know for your great programs and what I wanted to discuss is I don't dispute the parts about some of the callers before they mentioned having the connection to the earth, but above the earth we have social engineering going on. We have, you know, people removal of you know Ten Commandments from buildings, which which are kind of rules which are not bad, and I don't see what what harm they do. But obviously bothers some people. But I
+I want to thank you for you know for your great programs and what I wanted to discuss is I don't dispute the parts about some of the callers before they mentioned having the connection to the earth, but above the earth we have social engineering going on. We have, you know, people removal of you know Ten Commandments from buildings, which which are kind of rules which are not bad, and I don't see what harm they do. But obviously bothers some people. But I
 
 [01:49:03] Art Bell:  
 It obviously does bother a lot of people. And there's a war. There's a literal war underway in the United States to separate completely and without any reservation, religion and government to have them so totally separate. And we've just gone too damn far with it. That's all there is to it. We've gone too far with it. And removing this much religion is beginning to have telling effects, and if it isn't that, then it's some other, it's something else that I've missed. It's the only thing you can really point to that's a possible answer for what's happening. I I don't, I'm at a loss here, buddy. How about you?
@@ -1161,7 +1161,7 @@ Hi, Art.
 Hi.
 
 [02:27:25] Caller 27 (Marianne):  
-I think it's the soul that you're trying to put your finger on. If we don't edify the soul, then the soul gets very sick, and we have our own individual souls that can be sick, but our countries and our nations have a soul too. So what what we do to edify our soul is what the state of our soul will be in. So, if people are edifying themselves with pornography and gambling and what have you, then they'll have a very sick soul.
+I think it's the soul that you're trying to put your finger on. If we don't edify the soul, then the soul gets very sick, and we have our own individual souls that can be sick, but our countries and our nations have a soul too. So what we do to edify our soul is what the state of our soul will be in. So, if people are edifying themselves with pornography and gambling and what have you, then they'll have a very sick soul.
 
 [02:28:03] Art Bell:  
 Well, Marianne, that could always be it. There's always been evil in the world. Look at the Nazis. But even though we didn't agree with it, they had some goal. They wanted to be the masters of the world, the master race. So wrong as the thinking was, at least they had some sort of motive that if you couldn't agree with, you could understand. They wanted to rule the world. Now, the things that we have going on with people just saying to themselves, "Well, I'm just going to go kill as many people as I can before I kill myself or the police kill me," and doing this on a regular basis, something is going radically wrong. Maybe it's the soul,

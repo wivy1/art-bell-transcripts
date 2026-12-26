@@ -544,7 +544,7 @@ Irresistible on their part.
 [00:40:20] Steven Schiff:  
 Right, but they don't tell anyone. It's on their part. They don't tell anyone that they're the ones that generate the story. I saw the movie and went on with my work. The idea of a story came when they called me.
 
-Anyway, this is what the film shows, and once again, it's like the GAO report. Our people, I think, will have access to it shortly and can make up their own minds. And I'm not trying to persuade anybody one way or the other. But in essence, the film appeared - purported to be an autopsy of an alien, and what what you saw were were I believe it was two people who appeared to be doctors. I think there may be a third one behind a glass door, and they were completely covered head to toe in protective garb. And of course, if there really was an alien, and you remember what smallpox did to the Native American population, that's exactly what they should do, so that an alien smallpox doesn't get loose here.
+Anyway, this is what the film shows, and once again, it's like the GAO report. Our people, I think, will have access to it shortly and can make up their own minds. And I'm not trying to persuade anybody one way or the other. But in essence, the film appeared - purported to be an autopsy of an alien, and what you saw were were I believe it was two people who appeared to be doctors. I think there may be a third one behind a glass door, and they were completely covered head to toe in protective garb. And of course, if there really was an alien, and you remember what smallpox did to the Native American population, that's exactly what they should do, so that an alien smallpox doesn't get loose here.
 
 [00:41:09] Art Bell:  
 Sure.
@@ -939,7 +939,7 @@ I- to answer your specific question, the GAO was unable to find any other record
 Seems to me there's some things we're never going to know about. I said the other day on the air if somebody today came up with a film showing a rifleman on the grassy knoll taking his shot at Kennedy, it would be just one more piece of evidence for people to doubt. It's like the Roswell film. Nearly anything can be done faked. It can turn up to be a fraud, and after a while, like with the Kennedy conspiracy, there becomes so much that if the absolute truth were presented by somebody such as yourself who stood up on the congressional floor, it would be just one more theory.
 
 [01:15:26] Steven Schiff:  
-Well, the Roswell incident now is getting near 50 years old, and it's hard to believe that this will be resolved to everyone's satisfaction. The GAO report shows what what they could come up with, which you've described accurately. It's one more piece of information that still leaves people, I think, pretty much believing what they believed before.
+Well, the Roswell incident now is getting near 50 years old, and it's hard to believe that this will be resolved to everyone's satisfaction. The GAO report shows what they could come up with, which you've described accurately. It's one more piece of information that still leaves people, I think, pretty much believing what they believed before.
 
 [01:15:45] Art Bell:  
 Exactly. East of the Rockies, You're on the air with Congressman Steve Schiff from New Mexico. Hi.
@@ -975,7 +975,7 @@ I was wondering, Congressman Schiff, if you saw the FBI agent today's testimony 
 Well, all right, that's quite a bit to handle right there. Let's hold it there. The testimony of the FBI agent who said he saw somebody lighting a fire.
 
 [01:16:51] Steven Schiff:  
-I may be, I may be, I may be misrecollecting. I don't, I don't remember being that absolute about it. But the testimony does appear to be that the fire started inside, and the most reasoned then conclusion is that it was it was it was deliberately set inside. I think that's the preponderance of the evidence. I just have not quite ruled out the possibility that since electricity was cut off and there are lanterns all over, and this massive assault started on the compound just a few minutes after one vehicle went forward, other another possibility. But I agree that's the that's where the majority of evidence certainly certainly lies. With respect to Roger Altman's memo, You raise a very good point about what what were the alternatives and what were the risks.
+I may be, I may be, I may be misrecollecting. I don't, I don't remember being that absolute about it. But the testimony does appear to be that the fire started inside, and the most reasoned then conclusion is that it was it was it was deliberately set inside. I think that's the preponderance of the evidence. I just have not quite ruled out the possibility that since electricity was cut off and there are lanterns all over, and this massive assault started on the compound just a few minutes after one vehicle went forward, other another possibility. But I agree that's the that's where the majority of evidence certainly certainly lies. With respect to Roger Altman's memo, You raise a very good point about what were the alternatives and what were the risks.
 
 I think that that frankly the attorney general had risks under any possible decision that were made. My point about the memo was when you get that, do you throw it away or do you put your number two person in your department, who started this whole situation - now, they're not just bystanders - into touch with the Justice Department? I'm saying that the Treasury Secretary of the Treasury should have passed on the memo to the Attorney General. If the Attorney General wanted to then discount it in her responsibility to make a decision here, then that I think she had the authority to do it, but to just stop it.
 
@@ -2372,7 +2372,7 @@ No, I didn't. I missed that.
 Oh, too bad. It was. It was. Anyway, go ahead.
 
 [02:50:05] Caller 24:  
-Nice. Yeah, it was 1978, about 20 miles west of Denver. I'm really nervous. Okay, so excuse me. I made a buddy mine. I was 13 years old. Basically, what what we'd done is we kind of snuck out of the house at night, you know.
+Nice. Yeah, it was 1978, about 20 miles west of Denver. I'm really nervous. Okay, so excuse me. I made a buddy mine. I was 13 years old. Basically, what we'd done is we kind of snuck out of the house at night, you know.
 
 [02:50:22] Art Bell:  
 I I did that my day.
@@ -2674,7 +2674,7 @@ Right?
 And there are a lot of people who've got some of that responsibility in Union, South Carolina.
 
 [03:12:00] Caller 29 (Brett):  
-Well, I agree. I agree with you as far as maybe a shared responsibility for her upbringing, but as far as what what the jury needed to decide, they were trying to decide actual punishment for the crime.
+Well, I agree. I agree with you as far as maybe a shared responsibility for her upbringing, but as far as what the jury needed to decide, they were trying to decide actual punishment for the crime.
 
 [03:12:12] Art Bell:  
 Correct.

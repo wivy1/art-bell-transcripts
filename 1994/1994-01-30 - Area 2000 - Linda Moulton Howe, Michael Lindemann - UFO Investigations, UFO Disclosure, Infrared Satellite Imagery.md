@@ -227,7 +227,7 @@ I don't know. I can't speak for the Bigelow Foundation. They are. I know that th
 
 I have a man who came to me three months ago, wanted me to participate in a program he's doing with remote viewers, in which he wanted me to supply whatever I wanted to from the phenomena, for example, those Glimpses of Other Realities, whether it was crop circles, animals, or something else. So I now have some photographs that no one knows but me what they are, unless they violated and opened up the sealed envelopes, and I'm going to get a report back from remote viewers on what they interpret.
 
-So I think what what this is coming down to is is that at the end of this century, right now, and Glimpses of Other Realities is just one indication that we are definitely living on a planet in a universe that seems to be more complicated and has parts to it that we have not been able, as a society, a global society, to discuss in a kind of open way. That the universe may be different than we were taught.
+So I think what this is coming down to is is that at the end of this century, right now, and Glimpses of Other Realities is just one indication that we are definitely living on a planet in a universe that seems to be more complicated and has parts to it that we have not been able, as a society, a global society, to discuss in a kind of open way. That the universe may be different than we were taught.
 
 I think we're in a revolution. We're not alone. There are other dimensions. Quantum physicists are saying that. And the next century, who knows? We may actually access some other dimensional reality.
 
@@ -463,7 +463,7 @@ Would you like to see an experiment of that sort?
 [00:37:47] Michael Lindemann:  
 Well, I think an experiment like that could be extremely valuable. My sense is that some studies, some covert studies, have been done. I have heard of studies, for example, that were done by the Battelle Memorial Institute back in the mid '50s, and they wanted to assess a number of different things. They wanted to assess, first of all, the reliability of UFO witnesses, and they were quite stunned to discover that UFO witnesses tend to be extremely reliable. If anything, they found out that was an alarm for them because they realized then that if there was a huge proliferation of UFO reports, the likelihood was there was a high degree of reliability there.
 
-But Battelle was also commissioned to do a number of more covert studies to assess how the society would react to some of these issues. And because those studies have been sequestered ever since, I don't know anyone who can authoritatively say what what was in them. But the assumption has been that that they were not at all pleased by the way people would react.
+But Battelle was also commissioned to do a number of more covert studies to assess how the society would react to some of these issues. And because those studies have been sequestered ever since, I don't know anyone who can authoritatively say what was in them. But the assumption has been that that they were not at all pleased by the way people would react.
 
 Now, the one model that is touted constantly is the one you've already mentioned, which we have the Orwell broadcast in Halloween of 1938, and it was, of course, it's hardly a scientific demonstration, but as a sort of a symbol of how people react, it was extremely impressive. People don't react well at all when the reality is suddenly challenged.
 
@@ -570,7 +570,7 @@ Practically, so it is interesting and very favorable that he's doing this. I wil
 But that would be, I thought, well, there's a way. They could begin opening up, sort of slowly, and say, "Well, yes, we're releasing some documents," or maybe Schiff manages to get hold of some documents, and it starts to look like Roswell really was something. That'd be a way to start releasing information.
 
 [00:49:08] Michael Lindemann:  
-Well, I agree. I think Roswell is the ideal venue to do this, and if anyone's going to do it, this is a good way to do it. I think we have to acknowledge where where the real problems lie.
+Well, I agree. I think Roswell is the ideal venue to do this, and if anyone's going to do it, this is a good way to do it. I think we have to acknowledge where the real problems lie.
 
 We live in a world today which is extremely shaky, and many many people are turning to very rigid belief systems to sort of protect themselves against the basic uncertainty of life, what we see above all is a split between sort of rationalism on the one side and religious fundamentalism on the other.
 

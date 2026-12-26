@@ -1323,7 +1323,7 @@ Let's try and cut through here. They are white supremacists.
 Right, it comes out, and they're all white. It comes down to that. They're all white.
 
 [01:20:17] Art Bell:  
-All right, sir. Thank you. So they are white supremacists with Christian principles. How does that work? Ah, white supremacists with Christian principles. Maybe some of you can help me out to understand how how Christian principles mix in together with white supremacy. I haven't I don't know that one worked out yet. First-time caller line, you're on the air.
+All right, sir. Thank you. So they are white supremacists with Christian principles. How does that work? Ah, white supremacists with Christian principles. Maybe some of you can help me out to understand how Christian principles mix in together with white supremacy. I haven't I don't know that one worked out yet. First-time caller line, you're on the air.
 
 [01:20:46] Caller 11:  
 Yeah, I'm calling about AOL 3.0 browser. Is that what you were talking about?

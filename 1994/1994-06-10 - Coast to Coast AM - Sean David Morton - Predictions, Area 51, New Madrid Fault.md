@@ -936,7 +936,7 @@ No,
 I didn't. No, I don't. I didn't have anything to do with Vance's predictions at all. I came along simply as a as an individual who thought the story was very interesting.
 
 [01:29:22] Sean David Morton:  
-Vance and I were getting very much the same things. Vance had some access to some very high level military information, which which I needed for some research that I was doing, and I wrote the book basically in an interview format with Vance.
+Vance and I were getting very much the same things. Vance had some access to some very high level military information, which I needed for some research that I was doing, and I wrote the book basically in an interview format with Vance.
 
 Now, as far as the 50 predictions that he's put out, they did predict a massive earthquake in Southern California in late 1993, and of course they well missed that prediction by 17 days, which is close enough for a spitting contest, as they say. They did back in 1990 predict the Gulf War. They did predict the that the major gun laws would be passed in 1994, so they've been. You know, I mean, they keep coming true one by one. And of course, the next thing that Vance was seeing, that I was seeing, a lot of other people are seeing, is the is a major eruption of Mount Rainier, as far as the New Madrid fault going. As I said, you have to watch as far as the New Madrid fault goes. I mean, let me give you a list of what I see happening, and this is a specifically since we're talking about these predictions.
 

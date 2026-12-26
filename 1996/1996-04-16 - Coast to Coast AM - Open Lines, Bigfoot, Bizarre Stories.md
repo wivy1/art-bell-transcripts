@@ -573,7 +573,7 @@ All right.
 And if it's going to be real thick, where he's going to crawl on his belly, his buddies out in the open from 50 yards, they're not going to be able to have that clear of a shot to shoot the you know other female in the head, I believe.
 
 [00:41:06] Art Bell:  
-Well, I don't know how how tall the thicket was because the female was very tall, so maybe what yeah. So maybe she stood up above it when she stood up. He said he shot, and she stood up at that point.
+Well, I don't know how tall the thicket was because the female was very tall, so maybe what yeah. So maybe she stood up above it when she stood up. He said he shot, and she stood up at that point.
 
 [00:41:22] Caller 10:  
 Okay, that that could be. We'll give him the benefit of the doubt. I was just. I don't know.
@@ -1092,7 +1092,7 @@ Hunters-
 About what they're shooting at.
 
 [01:11:34] Art Bell:  
-Yeah. Well, all of that aside, I mean that's fine. Not responsible, and maybe not. I don't know, but I would think that if you saw something that was fully hairy, that your presumption without clothes, your presumption certainly would be that it was not a human being. And I'm not going to sit here and defend the morality of taking a shot, or you know, of his taking the shot. Nor am I going to criticize it. What I wanted to get mostly now from y'all is a sense of the story. In other words, did you believe it? I happen to think it's true. I believe it. I think we've got somebody here who who took down a couple of Bigfoot, or something like a Bigfoot. First-time caller line, you're on the air. Hello.
+Yeah. Well, all of that aside, I mean that's fine. Not responsible, and maybe not. I don't know, but I would think that if you saw something that was fully hairy, that your presumption without clothes, your presumption certainly would be that it was not a human being. And I'm not going to sit here and defend the morality of taking a shot, or you know, of his taking the shot. Nor am I going to criticize it. What I wanted to get mostly now from y'all is a sense of the story. In other words, did you believe it? I happen to think it's true. I believe it. I think we've got somebody here who took down a couple of Bigfoot, or something like a Bigfoot. First-time caller line, you're on the air. Hello.
 
 [01:12:36] Caller 14:  
 Hi, Art.
@@ -3274,7 +3274,7 @@ I think they were very patient.
 Do you think just your best guess? Do you think there'll be repercussions this April 19th, this Friday?
 
 [03:12:23] Caller 50 (Charlie Liberal):  
-Yes, and I think some people are going to blame. I don't think you'll have anything as big as what happened in Oklahoma, but I think you'll have some small incidents, and I think it's terrible how how people blame that on the government. I'll tell you this though: if you have another Oklahoma, you are going to have a semi civil war in this country, and who you know who you have to blame it on? Blame it on the extremists because it's not the government's fault.
+Yes, and I think some people are going to blame. I don't think you'll have anything as big as what happened in Oklahoma, but I think you'll have some small incidents, and I think it's terrible how people blame that on the government. I'll tell you this though: if you have another Oklahoma, you are going to have a semi civil war in this country, and who you know who you have to blame it on? Blame it on the extremists because it's not the government's fault.
 
 [03:12:48] Art Bell:  
 All right, I agree with that last part. Another Oklahoma-sized incident, God help us, would bring about. He said a semi civil war. I don't know what it would bring. It would bring something awful. It would bring something awful. Is it possible? Yes. Oh, yeah. Is it probable? I don't know that I'd go that far. Possible, definitely. It's got to stop. The collision that I've been warning and talking about for so long is inevitable if we don't if we don't change our direction. I just see it coming, and I've described it as two freight trains coming at each other with unstoppable motion and inertia. And I've not yet seen anything that's going to get in the way or prevent the collision if we continue on this course.

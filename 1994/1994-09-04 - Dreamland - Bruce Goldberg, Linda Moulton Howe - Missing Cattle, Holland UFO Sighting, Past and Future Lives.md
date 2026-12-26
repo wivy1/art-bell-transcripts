@@ -499,7 +499,7 @@ In neurology or medicine, we refer to this as the alpha brainwave level, which h
 All right, I have a question about that. What is Kirlian photography actually taking a picture of? In other words, I can imagine that a human body would have an aura of a thermal energy around it, or even some kind of very weak electromagnetic energy. What is it photographing?
 
 [00:48:28] Bruce Goldberg:  
-What you're actually photographing is the actual soul, because what what goes on here is that the thermodynamic energy you're referring to, such as our 98.6 body temperature, would not emanate very far off the body.
+What you're actually photographing is the actual soul, because what goes on here is that the thermodynamic energy you're referring to, such as our 98.6 body temperature, would not emanate very far off the body.
 
 [00:48:39] Art Bell:  
 No, it does not.

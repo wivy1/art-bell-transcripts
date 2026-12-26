@@ -254,7 +254,7 @@ I speak from watching the news of what man is doing by the day, Doctor. And by t
 And it's not-it's not isolated, my God.
 
 [00:34:37] Art Bell:  
-I know it's not isolated politically, Doctor. I look around and I see no sense to what what is going on. We have lost our way.
+I know it's not isolated politically, Doctor. I look around and I see no sense to what is going on. We have lost our way.
 
 [00:34:46] Malachi Martin:  
 We have lost our way. There's no doubt about that.

@@ -1293,7 +1293,7 @@ Yeah.
 Very sad and very telling example of a failure sort. Okay, so evolutionary challenge.
 
 [01:37:13] Art Bell:  
-So we've established what what they're doing over there right now. They surely are not going to be particularly careful if they start. What's China doing with nanotechnology? Anything?
+So we've established what they're doing over there right now. They surely are not going to be particularly careful if they start. What's China doing with nanotechnology? Anything?
 
 [01:37:24] Charles Ostman:  
 They're doing a lot.

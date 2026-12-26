@@ -99,7 +99,7 @@ And so what we need is a comprehensive model that doesn't force us to deny our o
 I hope we can. Well, we definitely can. All right. Our own, our consciousness, as we generally describe it, depends on space and time having certain laws that are repeatable and scientific, and time being a linear thing that we can measure. We have clocks. We look at it. Time passes. We get old. We die, and so forth and so on. A linear time scale. But in the non-localized area of the mind, this same linear time isn't-it isn't the same, is it?
 
 [00:15:50] Larry Dossey:  
-No, it isn't. The experience of it is totally different. I suppose the commonest experience that people have of this non-linear, non-local aspect of space and time is during dreams. For example, during dreams, there's the sense that things take place. I mean, we have dream events, but there's no sense that time is going anywhere. This is completely unlike the sense of flowing time that dominates waking experience. And this is viewed, of course, as a kind of a bogus experience of time as not real and so on. But there are other areas of the world where where people dwell very comfortably with this non-local, non-linear, non-flowing sense of time. If you get past the Suez Canal, it's not difficult to, you know, traveling eastward to find culture after culture where they believe that that view of time is the real one, and that the one we experience in our waking life is the illusion.
+No, it isn't. The experience of it is totally different. I suppose the commonest experience that people have of this non-linear, non-local aspect of space and time is during dreams. For example, during dreams, there's the sense that things take place. I mean, we have dream events, but there's no sense that time is going anywhere. This is completely unlike the sense of flowing time that dominates waking experience. And this is viewed, of course, as a kind of a bogus experience of time as not real and so on. But there are other areas of the world where people dwell very comfortably with this non-local, non-linear, non-flowing sense of time. If you get past the Suez Canal, it's not difficult to, you know, traveling eastward to find culture after culture where they believe that that view of time is the real one, and that the one we experience in our waking life is the illusion.
 
 [00:16:52] Art Bell:  
 Which sort of is like the movie Matrix, right?
@@ -2207,7 +2207,7 @@ Okay. Well, I'm just going to make a comment. I've been in here on the redial, a
 Meditation. Meditation. In other words, prayer is a word. You could you know concentrate on something to have an effect on something, like healing somebody, without it being specifically prayer, as you know, your local preacher might understand prayer.
 
 [02:36:52] Caller 24 (Terry):  
-Well, okay. Do I have time to relate to your listeners what what my experience has been?
+Well, okay. Do I have time to relate to your listeners what my experience has been?
 
 [02:37:01] Art Bell:  
 If you can do it quickly,

@@ -3709,7 +3709,7 @@ You don't remember it?
 I mean, I remember it, but I don't remember what cuts were on it.
 
 [02:27:02] Leland Gregory:  
-Huh. So, you know, it's all edited, but I don't know exactly how how great it is.
+Huh. So, you know, it's all edited, but I don't know exactly how great it is.
 
 [02:27:07] Art Bell:  
 Actually, I can give you the titles.

@@ -1674,7 +1674,7 @@ No, no. I just wanted to allegorically stand at that point and look back in time
 Yes.
 
 [02:12:27] Edward A. Dames:  
-To discern what what will be my regrets, for instance. Obviously, at this point, I could only have regrets for let's at the age fifty, fifty years old now.
+To discern what will be my regrets, for instance. Obviously, at this point, I could only have regrets for let's at the age fifty, fifty years old now.
 
 [02:12:38] Art Bell:  
 Right.

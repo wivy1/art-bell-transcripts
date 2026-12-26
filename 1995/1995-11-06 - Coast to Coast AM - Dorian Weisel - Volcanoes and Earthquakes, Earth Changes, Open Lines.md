@@ -1602,7 +1602,7 @@ Nor am I.
 So I wouldn't know how to respond to it. I understand what I what I'm talking about.
 
 [02:01:45] Art Bell:  
-Let's ask this. Let's ask the caller what what it is. He learned it in school, so you tell us, sir. What is the theory of uniformity?
+Let's ask this. Let's ask the caller what it is. He learned it in school, so you tell us, sir. What is the theory of uniformity?
 
 [02:01:53] Caller 14:  
 Theory of uniformity is a geologic theory that states that processes that form the Earth are basically the processes that we see in action today.

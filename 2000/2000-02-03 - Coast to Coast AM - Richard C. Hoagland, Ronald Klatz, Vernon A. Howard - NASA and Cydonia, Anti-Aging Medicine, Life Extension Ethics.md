@@ -2128,7 +2128,7 @@ That's a very good question. It depends on how you look at it. I would not say t
 Yes.
 
 [03:05:07] Vernon A. Howard:  
-And I think that's what what is happening. It's been around for some time, but I think it's now becoming a public issue as people see the opportunities for taking control of their own, well, medical destiny, or at least greater control.
+And I think that's what is happening. It's been around for some time, but I think it's now becoming a public issue as people see the opportunities for taking control of their own, well, medical destiny, or at least greater control.
 
 [03:05:21] Art Bell:  
 All right. Well, and then that goes right back to the question. Here I am, 115 years old.

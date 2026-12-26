@@ -356,7 +356,7 @@ One that?
 Dan Rather, who reported it.
 
 [00:21:24] Stan Johnson:  
-I just caught just caught just a part of it, and I just seen it on the. Well, that's what I've been trying to do. That's what what we've been working on.
+I just caught just caught just a part of it, and I just seen it on the. Well, that's what I've been trying to do. That's what we've been working on.
 
 [00:21:34] Art Bell:  
 In other words, trying to get Bigfoot on the endangered.

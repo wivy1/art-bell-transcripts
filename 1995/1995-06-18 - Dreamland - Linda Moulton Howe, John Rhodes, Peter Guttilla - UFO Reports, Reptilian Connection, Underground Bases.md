@@ -453,7 +453,7 @@ Now again, here I am, my guest John Rhodes, the Human Reptilian Connection, and 
 Earthquake in the Sierra Nevada between Nevada and California of about 4.5. And before we continue with what we were doing, John, I want to ask you. This is just the latest in what has seemed like a worldwide swarm of earthquakes. I mean, it seems, John, they've been getting more frequent. Earthquakes are underground affairs. I just was-
 
 [00:42:12] John Rhodes:  
-That the low magnitude earthquakes between 1982 and 1993. Some of them, like I think it's from 2 to 3, 2 to 2.9, had increased over 8,000% frequency. So when you start looking at something laid out in a graphics form as as telling you how often these earthquakes are happening and how how much more they're happening every year, it tends to make one sit back and worry a little bit.
+That the low magnitude earthquakes between 1982 and 1993. Some of them, like I think it's from 2 to 3, 2 to 2.9, had increased over 8,000% frequency. So when you start looking at something laid out in a graphics form as as telling you how often these earthquakes are happening and how much more they're happening every year, it tends to make one sit back and worry a little bit.
 
 [00:42:40] Art Bell:  
 Yes, that's what I've been doing, and I've been doing, John, talk radio a long time now, and it is to the point now where I'm reporting one or two earthquakes a day most times. So you say there's an 8,000%?

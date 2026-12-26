@@ -2122,7 +2122,7 @@ Until I hear you now. Now I'm okay. You see, your program tells me I'm run on th
 Well, then we serve some purpose.
 
 [03:01:23] Caller 23 (Virginia):  
-Bless you. You can't know how how grateful I am. But then, of course, I'm still within the circle of people who have put me out of their circle and don't believe me. You know, because they don't listen to Art Bell at night.
+Bless you. You can't know how grateful I am. But then, of course, I'm still within the circle of people who have put me out of their circle and don't believe me. You know, because they don't listen to Art Bell at night.
 
 [03:01:37] Art Bell:  
 Yeah, well, look, to hell with ’em.

@@ -3302,7 +3302,7 @@ And as far as the you know the lady calling in that mentioned the genetics, you 
 It's possible, but it's not particularly believable that we would then bring the German scientists here or medicos who would then sort of continue Dr. Mengele's work in this country. I'm less inclined to believe that than I am that the film is genuine.
 
 [03:08:21] Caller 27:  
-Yeah. Well, the World Health Organization work has worked together for you know with one another from all the different countries for years, and all this germ warfare and all this. You know, we don't know what all they're doing, and we don't know what what things they have accomplished. They've kept many things from us.
+Yeah. Well, the World Health Organization work has worked together for you know with one another from all the different countries for years, and all this germ warfare and all this. You know, we don't know what all they're doing, and we don't know what things they have accomplished. They've kept many things from us.
 
 [03:08:40] Art Bell:  
 No, you're absolutely right. I'm trying to reserve judgment as best I can, but I must say, the did you hear the interview with Bob Shell?

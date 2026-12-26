@@ -2374,7 +2374,7 @@ I last time I called, I didn't really get the full aspect because I've only list
 It takes actually months to get full. Actually, there is no full aspect to this program because it's always different.
 
 [02:12:40] Caller 30:  
-Oh, I know, I know. That's what I mean. It just it freaked me out how how different it was from the last time. It sounded like a more of a formatted type show because I'm like a I guess you'd call an AM virgin, I guess or whatever.
+Oh, I know, I know. That's what I mean. It just it freaked me out how different it was from the last time. It sounded like a more of a formatted type show because I'm like a I guess you'd call an AM virgin, I guess or whatever.
 
 [02:12:53] Art Bell:  
 You're an AM virgin?

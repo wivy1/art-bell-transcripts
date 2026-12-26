@@ -376,7 +376,7 @@ Is is gas and not chemical.
 They never talk about biologicals.
 
 [00:37:51] Caller 6 (Derek):  
-Your mention of virus is exactly what what I'm afraid of. If they're covering it up, and they're not letting the people know, and it is it it is not money. The only other reason that I can think of besides liability is something was released that they don't want to let the public know because it's too late. If
+Your mention of virus is exactly what I'm afraid of. If they're covering it up, and they're not letting the people know, and it is it it is not money. The only other reason that I can think of besides liability is something was released that they don't want to let the public know because it's too late. If
 
 [00:38:09] Art Bell:  
 It's well, that too is a good point. I mean, once it's too late, it's too late. Particularly if they have nothing, they can do about it.

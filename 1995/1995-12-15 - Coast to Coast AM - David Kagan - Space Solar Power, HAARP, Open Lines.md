@@ -965,7 +965,7 @@ If it actually were to reach the water below it, it would in fact boil the water
 Yes, and produce far more heat.
 
 [01:16:46] Art Bell:  
-But what what blows me away, David, is that we are proceeding with these projects, whether it's this or whether it's somebody's immune system, and we do it without asking. I mean, the people don't debate these things; they just, you know, on high decide to do them.
+But what blows me away, David, is that we are proceeding with these projects, whether it's this or whether it's somebody's immune system, and we do it without asking. I mean, the people don't debate these things; they just, you know, on high decide to do them.
 
 [01:17:09] David Kagan:  
 That's that's exactly the state of affairs. It's unfortunate, as we said earlier, but what are we going to do about it, and as I did mention, the best thing is for us to arm ourselves with information, with raw data on these projects. Find out what they are, what's going on at this time with these state-of-the-art and cutting-edge projects that are sometimes beyond our capability to control. In these projects, in these biological experiments, in the HAARP project, in the solar power satellite project, they are basically beyond our control at this time. They are going on regardless of whether we want them or not. Our only recourse is during elections, you know, put it to our elected representatives if they don't play ball with us, if they don't want to tell us about it, well, then out they go. That's what we're basically limited to.
@@ -1412,7 +1412,7 @@ Well, they say it, heating the ionosphere.
 Yes, turning it into a plasma,
 
 [01:52:35] Art Bell:  
-Which is essentially what what this satellite would do as well, wouldn't it?
+Which is essentially what this satellite would do as well, wouldn't it?
 
 [01:52:40] David Kagan:  
 That's correct. The intensities involved would cause the atmospheric gases to be ionized. That is, it would strip away electrons from the atoms themselves composing our atmosphere, causing them to become charged and turn them into a hot gas, which is the classic definition of a plasma.

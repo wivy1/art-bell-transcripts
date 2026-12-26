@@ -995,7 +995,7 @@ This dog is like 99% on, and.
 So you were just you were fed up.
 
 [00:55:21] Sherry:  
-I was fed up. I just I wanted release from it, and I didn't care what what it took to get rid of it.
+I was fed up. I just I wanted release from it, and I didn't care what it took to get rid of it.
 
 [00:55:26] Art Bell:  
 You were going to dig it up.
@@ -2682,7 +2682,7 @@ In the containers along with forks and spoons and stuff like that. She was sitti
 This would slow you down, yeah. As a boyfriend,
 
 [02:24:19] Caller 13 (Shane):  
-Yeah. It got to the point where where nobody would date her because that was it. Sure, but you know this this went on and on. It didn't seem to bother her little brother. It didn't seem to bother her mother. You know, it was very focused around Janet, and you know it went on until we were you know well up in our teens. But it never, like I said, it wouldn't when I was in the house. If it did anything, it was mischievous things like hide things,
+Yeah. It got to the point where nobody would date her because that was it. Sure, but you know this this went on and on. It didn't seem to bother her little brother. It didn't seem to bother her mother. You know, it was very focused around Janet, and you know it went on until we were you know well up in our teens. But it never, like I said, it wouldn't when I was in the house. If it did anything, it was mischievous things like hide things,
 
 [02:24:48] Art Bell:  
 Right?

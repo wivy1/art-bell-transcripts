@@ -1300,7 +1300,7 @@ You know,
 as as but sir, as we have thought about using the Moon as a stepping stone to Mars, the exact opposite would certainly be true.
 
 [01:48:05] Caller 20 (Jeff):  
-Well, that's what I've been thinking, and with what what Richard C. Hoagland has been presenting, you know, within the last couple of years, it seems to make tremendous sense. I mean, you know, I would love to see if C-SPAN gets ahead and does the.
+Well, that's what I've been thinking, and with what Richard C. Hoagland has been presenting, you know, within the last couple of years, it seems to make tremendous sense. I mean, you know, I would love to see if C-SPAN gets ahead and does the.
 
 [01:48:21] Art Bell:  
 I find it astounding.

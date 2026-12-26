@@ -1700,7 +1700,7 @@ You want me to tackle that one, Clif?
 Go right ahead.
 
 [01:45:43] George Ure:  
-Oh, it's real simple. I don't think so. The psychic experience is usually an individual thing, at least when you have one of those things happen to you yourself. So so in terms of individuals and exploring their own consciousness, I don't think computers can replace it. On the other hand, there is this what seems to be a spread spectrum kind of thing, where where certain types of knowledge of the future appear to be dispersed broadly across the internet, if you know how to lay seven or eight layers of Prolog against language shift.
+Oh, it's real simple. I don't think so. The psychic experience is usually an individual thing, at least when you have one of those things happen to you yourself. So so in terms of individuals and exploring their own consciousness, I don't think computers can replace it. On the other hand, there is this what seems to be a spread spectrum kind of thing, where certain types of knowledge of the future appear to be dispersed broadly across the internet, if you know how to lay seven or eight layers of Prolog against language shift.
 
 [01:46:27] Art Bell:  
 Right.
@@ -2375,7 +2375,7 @@ We already have, I think.
 How so?
 
 [02:40:50] George Ure:  
-Well, I think what what we would like to do ultimately is find some government agency that we don't want to know who they are, anything. Sell sell them the here's how to go do it, protect the country with it, not get involved with secret clearances again, and so forth, and and just turn it over to them and say, hey.
+Well, I think what we would like to do ultimately is find some government agency that we don't want to know who they are, anything. Sell sell them the here's how to go do it, protect the country with it, not get involved with secret clearances again, and so forth, and and just turn it over to them and say, hey.
 
 [02:41:07] Clif High:  
 We recognize that we've taken it as far as we can that way, and and you need somebody with to mature it.

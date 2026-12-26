@@ -272,7 +272,7 @@ Certainly, some of the crop circles appear to be coming from Mother Earth hersel
 There have been sightings of UFOs or unidentified objects above or near the formation of crop circles, and what you seem to be suggesting is that it's not an external source like that, but the Earth itself.
 
 [00:30:42] Robert Morning Sky:  
-Well, actually, they're both actually. I some of the simpler ones, the round ones, the simpler shapes, do come from Mother Earth. However, the more complex ones are being, I believe, manipulated and created by... I'm not sure I want to go out and say discs, but from a slightly further distance, and I believe that these are beings who were in contact with us thousands and thousands of years ago, and are now trying to reawaken us to what what is going on, and hopefully ancient memories.
+Well, actually, they're both actually. I some of the simpler ones, the round ones, the simpler shapes, do come from Mother Earth. However, the more complex ones are being, I believe, manipulated and created by... I'm not sure I want to go out and say discs, but from a slightly further distance, and I believe that these are beings who were in contact with us thousands and thousands of years ago, and are now trying to reawaken us to what is going on, and hopefully ancient memories.
 
 As a matter of fact, I would suggest that, for example, the face on Mars and some of the monuments on the moon, which I don't know if they've been discovered or not. I'm going to suggest they too are intended much like the monolith in the movie 2001 to cause us to recall. I would say across the board that a lot of the phenomena that occurs now is basically a wake-up call. Do you remember?
 

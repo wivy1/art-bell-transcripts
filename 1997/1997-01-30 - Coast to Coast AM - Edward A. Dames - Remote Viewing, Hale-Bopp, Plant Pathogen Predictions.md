@@ -712,7 +712,7 @@ For a while and then you replant it. Well, in this case, I think that it's not j
 Well, help is on its way.
 
 [01:13:06] Ed Dames:  
-I did an interesting thing as a remote viewer. You know, I've mentioned before to you that I never, I've never looked at my death. I really don't want to do that, actually. But I've walked a fine line and stood right there at the edge, dimensionally speaking, where where death was right behind me, and I looked back so I could assess my life from that perspective in time, from the end of my life, to see if there's anything I'd like to do differently now, so to speak.
+I did an interesting thing as a remote viewer. You know, I've mentioned before to you that I never, I've never looked at my death. I really don't want to do that, actually. But I've walked a fine line and stood right there at the edge, dimensionally speaking, where death was right behind me, and I looked back so I could assess my life from that perspective in time, from the end of my life, to see if there's anything I'd like to do differently now, so to speak.
 
 [01:13:33] Art Bell:  
 Sure.
@@ -925,7 +925,7 @@ Oh, I know. Here's here's what the here's the deal, Art. People can talk about t
 All right, here's somebody who says, wouldn't Psi Tech have a whole lot to gain by discrediting the Farsight Institute, particularly with a brand new home study course product coming out. I could answer that one. I think that you discredit Farsight. Once this is out, it seems to me the remote viewing companies, institutes, people who have done it and taught people for you know it is thousands of dollars to go through the course. And again, again, you're in effect going to put yourself out of business fairly quickly.
 
 [01:33:25] Ed Dames:  
-They are not teaching a skill. Well, we're in another business after that. I'll mention in a moment. They're not teaching a skill. They're teaching a group experience, and they cannot go away armed with a skill from those other courses. That's different from these the training tapes that's I think putting on the streets, and it was very difficult to develop those protocols. But what what Psi Tech will be doing is we all of our in-house resources will be devoted, I'd say about 90% to working with very some of the world's best physicians and doctors on this on on medical problems. We want to save as many lives as possible, and we'll need to work with the experts on that.
+They are not teaching a skill. Well, we're in another business after that. I'll mention in a moment. They're not teaching a skill. They're teaching a group experience, and they cannot go away armed with a skill from those other courses. That's different from these the training tapes that's I think putting on the streets, and it was very difficult to develop those protocols. But what Psi Tech will be doing is we all of our in-house resources will be devoted, I'd say about 90% to working with very some of the world's best physicians and doctors on this on on medical problems. We want to save as many lives as possible, and we'll need to work with the experts on that.
 
 [01:34:06] Art Bell:  
 All right, dear Art, I'm sorry, but it seems to me that everyone, including you in this case, are confusing the issue about Courtney Brown and the fake photo. Ed Dames implies that all of the Courtney Brown remote viewing was false because the photo he received from the alleged professor was not was false rather, but the Courtney people were not remote viewing that photo. They were viewing the Ed, actually Chuck Shramek photo, which has not been shown to be a fake. Well, there's big argument about that, but it is true that what Courtney claimed to remote view was the Shramek photograph, not the one that he used as backup, that that has now been shown to be a fraud, but the Shramek photograph. Now, let me ask you this, in all fairness to Courtney, Ed, he did find something definitely anomalous and hollow. He said, following or near Hale-Bopp, you are describing a sphere, hollow.
@@ -1075,7 +1075,7 @@ About two and a half or three weeks ago.
 How much of a problem was it for your viewers to look at this? I mean, I just, you know, here you are offering a tape for people to be able to learn how to remote view, and that's got to be some kind of horrible thing to remote view. What's going to occur, even if somewhere down line, some year, it turns out to be okay for those who are left, it's got to be something horrible to see.
 
 [01:49:24] Ed Dames:  
-It is. It is very horrible to see. But wouldn't it be more horrible to deny the information to people so that and and and so they would not be able to survive, and be lacking that information. So in the there are many people out there who who of course consider this a bunch a a crock.
+It is. It is very horrible to see. But wouldn't it be more horrible to deny the information to people so that and and and so they would not be able to survive, and be lacking that information. So in the there are many people out there who of course consider this a bunch a a crock.
 
 [01:49:45] Art Bell:  
 I know.
@@ -2263,7 +2263,7 @@ And this is without any type of tissue sampling being done. This is without anyt
 All right, well let's hold it right there. Ed, has it begun this business with the milk and the babies?
 
 [02:55:30] Ed Dames:  
-Art, I personally think that if you eat meat, you're crazy. If it's meat and poultry, are pumped so full of it's not just the outside, the bacteria on the outside of meat, but what what is in the meat in terms of chemicals. If you care to look, you won't eat meat again.
+Art, I personally think that if you eat meat, you're crazy. If it's meat and poultry, are pumped so full of it's not just the outside, the bacteria on the outside of meat, but what is in the meat in terms of chemicals. If you care to look, you won't eat meat again.
 
 [02:55:51] Art Bell:  
 Well, she really is right. You know about the inspection process. For the most part, it's touch and smell, and that's it.
@@ -2425,7 +2425,7 @@ Right. That well, those are some of the most important questions that we have. N
 Technical remote viewing.
 
 [03:07:30] Caller 25:  
-Okay, why don't you technically remote view the inside of a extraterrestrial body so we can find out, you know, what what they're made of. I mean, that would seem to be some of the most important questions to pose to a technical remote viewer.
+Okay, why don't you technically remote view the inside of a extraterrestrial body so we can find out, you know, what they're made of. I mean, that would seem to be some of the most important questions to pose to a technical remote viewer.
 
 [03:07:47] Ed Dames:  
 Oh, that's an interesting question. What would you do with that information? You can't validate anything. Yeah,

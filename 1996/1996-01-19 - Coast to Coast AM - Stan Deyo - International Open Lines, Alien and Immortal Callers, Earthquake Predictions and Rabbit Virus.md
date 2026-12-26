@@ -310,7 +310,7 @@ Yeah, I can relate.
 But it's on and off. It's a struggle, I'll tell you.
 
 [00:37:53] Caller 4 (Rick):  
-I was curious to see what what brand name you did smoke, or can you announce that over the air?
+I was curious to see what brand name you did smoke, or can you announce that over the air?
 
 [00:37:58] Art Bell:  
 I, you know, I could. I, but I'm not gonna. I don't want to mention a brand name. But I'll tell you this: I believe they claim to have the lowest tar and nicotine of any brand made, a lot of people, you know. Sometimes I'll give them one of my cigarettes, and they puff on it and they give it back. They say this isn't even a cigarette.

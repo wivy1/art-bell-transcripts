@@ -756,7 +756,7 @@ Yeah, right. Let me just say that I wanted to thank that black college for keepi
 We're talking about a Supreme Court Justice of the United States.
 
 [01:30:12] Caller 8 (Charlie Liberal):  
-Well, he's a lowlife. Anyway, but I think what what black people understand in this country is that just because you're a Supreme Court Justice and just because you're black, you do not stand up for the principles that black people stand up for. Then they then you shouldn't speak at any of their functions. And I think that's what those black individuals were saying. They understand that that black people have advanced to the middle class stage that they are not because of conservatism, but because of liberalism. Because liberalism has opened doors for this,
+Well, he's a lowlife. Anyway, but I think what black people understand in this country is that just because you're a Supreme Court Justice and just because you're black, you do not stand up for the principles that black people stand up for. Then they then you shouldn't speak at any of their functions. And I think that's what those black individuals were saying. They understand that that black people have advanced to the middle class stage that they are not because of conservatism, but because of liberalism. Because liberalism has opened doors for this,
 
 [01:30:47] Art Bell:  
 Boy, are you wrong! Boy, is it the other way around! Boy, boy, are blacks across America beginning to realize what total damn frauds liberals are?

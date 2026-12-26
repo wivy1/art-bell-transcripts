@@ -2731,7 +2731,7 @@ I'm also up in the night, but I have a feeling that's where the difference begin
 Yes, I am, and I have just discovered it recently in the past few years.
 
 [02:30:50] Art Bell:  
-Really, what what chronological age are you? Physiological age, I guess. Actually, I should ask about.
+Really, what chronological age are you? Physiological age, I guess. Actually, I should ask about.
 
 [02:30:58] Caller 35:  
 Forty-one.

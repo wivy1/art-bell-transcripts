@@ -32,7 +32,7 @@ All right, we'll ask him that. Anyway, here he is on his way to his stove.
 He's on his on his way to his woodpile. He got no further than the front porch of his house, and to his amazement, there was an object standing, looking through his picture window, that caused him to react so violently that my understanding is he threw himself back through that front door, quickly slammed the door, locked it, locked all the doors and windows. Fortunately, whatever was there, and I'm going to let him tell that story, was gone by the time he mustered the courage to look back out through his picture window. But
 
 [00:07:22] Art Bell:  
-Well, I like his story already because that's what I would have done if I encountered what what I think I'm about to hear. I'd slam the damn door too. He doesn't have a phone, so he's out in the middle of the cold right now to tell us his story. Here he is. Let's bring him on the air. And hello there, Mr. Witness.
+Well, I like his story already because that's what I would have done if I encountered what I think I'm about to hear. I'd slam the damn door too. He doesn't have a phone, so he's out in the middle of the cold right now to tell us his story. Here he is. Let's bring him on the air. And hello there, Mr. Witness.
 
 [00:07:39] Witness X:  
 Howdy, Art.

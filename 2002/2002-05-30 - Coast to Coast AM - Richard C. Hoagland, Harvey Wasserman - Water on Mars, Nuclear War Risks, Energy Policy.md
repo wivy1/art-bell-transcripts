@@ -778,7 +778,7 @@ No.
 Okay. It is part of the Indian Vedic tradition. It's the most ancient legends and myths coming out of India after the invasion of the Aryans down and who pushed the original Tamalis down to their little islands off India like Sri Lanka. The Vedas talk about wars with flying machines, vimanas. They talk about wars with incredible weapons of blinding flashes, a thousand times brighter than the sun, where the soldiers then rushed to the river to wash their armor and their implements.
 
 [00:39:06] Art Bell:  
-May I ask you a quick question, Richard? Really important, I think. What is your best knowledge about how many nuclear weapons India and Pakistan have, and what what megatonnage and delivery systems? In other words, how capable are they? Well, they're
+May I ask you a quick question, Richard? Really important, I think. What is your best knowledge about how many nuclear weapons India and Pakistan have, and what megatonnage and delivery systems? In other words, how capable are they? Well, they're
 
 [00:39:22] Richard C. Hoagland:  
 Dirty bombs. They're equivalent to Hiroshima, Nagasaki. They're about 20 kilotons.
@@ -966,7 +966,7 @@ It's a theory. It's a myth. It won't happen. You can't define cleanup. You can't
 What is the current situation in Chernobyl?
 
 [00:51:05] Harvey Wasserman:  
-Well, they've got several hundred square miles of area around Chernobyl that people are not supposed to live in. Now you have had people drifting back in, and it's kind of a, you know, it's a Ridley Scott kind of science fiction nightmare where people are drinking radioactive milk and eating radioactive produce. There are a few hundred, maybe a couple thousand people in there, where where there were hundreds of thousands. But it's a dead zone. And how
+Well, they've got several hundred square miles of area around Chernobyl that people are not supposed to live in. Now you have had people drifting back in, and it's kind of a, you know, it's a Ridley Scott kind of science fiction nightmare where people are drinking radioactive milk and eating radioactive produce. There are a few hundred, maybe a couple thousand people in there, where there were hundreds of thousands. But it's a dead zone. And how
 
 [00:51:32] Art Bell:  
 Long how long is it going to remain a dead zone?

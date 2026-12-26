@@ -89,7 +89,7 @@ Oh, I know. I love those things. I've got some.
 Yeah. So we were sitting in the living room one night, and something just hit the side of the house. And I looked at my son. I said, "Did you hear that?" And he said, "Yeah." We grabbed the million candlelight and we running out the back door. And I had a beautiful German Shepherd with us, and she didn't show any aggressive signs, and so I didn't think anything was up. My son went to the front of the house. He said, "I'm gonna go check on my truck." Him and the dog went to the front. I stayed at the back, and I was leaning up against the pickup, looking towards the north. And just slowly, slowly, this creature just rose straight up, slowly, slowly, bigger, taller, taller, taller. And I'm standing there, and all I, I was, I was just scared to do or say anything. And I was talking. I said, "Oh my God." That’s all I could get out.
 
 [00:13:36] Art Bell:  
-Elaine, how how tall are you?
+Elaine, how tall are you?
 
 [00:13:39] Elaine:  
 I'm four eleven.
@@ -1115,7 +1115,7 @@ Sure. Yeah. Yeah. You find that stuff in the ditches and out in the brush all th
 Sure.
 
 [01:30:04] Caller 7 (Max):  
-You talked a lot about a lot of scat that you found, and you can tell by the health of the animal by the scat that you're finding. What would you kind of use to describe, you know those piles that you're finding? What does it look like? I mean, deer pellets, bears, you know, what what composition would you call it?
+You talked a lot about a lot of scat that you found, and you can tell by the health of the animal by the scat that you're finding. What would you kind of use to describe, you know those piles that you're finding? What does it look like? I mean, deer pellets, bears, you know, what composition would you call it?
 
 [01:30:25] Elaine:  
 Well, they're different, you know, according to the seasons. Like right now we're getting ready for harvest season, and there are a lot of persimmons down here, and of course what part of the country you're in too. But I've got pictures of all kinds scats. Matter of fact, I found some scats in the garage and baggies that I threw in the fire the other day, but I just take pictures of them still. But they're usually full of whatever's in season. I have acre, a couple acres of berries. They're kind of like loganberries, I guess, and there'll be a pile of scat that's just nothing but berry seeds, just solid berries.

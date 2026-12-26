@@ -424,7 +424,7 @@ Thank you. I wanted to ask you, Whitley, and also Art. First of all, I wanted to
 You're not alone in that. In two ways, a lot of people on Mount Shasta, and in the past year, many more people having conscious encounters than before.
 
 [00:24:01] Caller 2 (Meadow Sweet):  
-It's amazing how how difficult it has been for me to find like people to speak with about this that have had personal experiences themselves. So it's been a real personal growth, and I'm writing a book because I channel with them currently also, and I've seen them physically and felt them physically. I will be explaining everything in my book.
+It's amazing how difficult it has been for me to find like people to speak with about this that have had personal experiences themselves. So it's been a real personal growth, and I'm writing a book because I channel with them currently also, and I've seen them physically and felt them physically. I will be explaining everything in my book.
 
 [00:24:28] Art Bell:  
 All right. Well, we'll look forward to that. I guess a lot of people who have these kinds of experiences, as you did, Whitley, feel compelled to relate them. I mean, you yeah, you did it. You wrote a book.

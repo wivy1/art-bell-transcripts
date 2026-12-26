@@ -133,7 +133,7 @@ Good.
 Yeah, the reason I was calling in, I've been listening to you the past few nights talking about trying to quit smoking, and I started smoking when I was thirteen, and I quit this past May after about 23 years.
 
 [00:33:01] Caller 5 (Sean):  
-Now, you won't believe what it was that finally got me to quit. Because I had tried patches, gum, I spent hundreds of dollars on that stuff, and it never worked. Now, what what it was is back when I was around twenty, I had to go through radiation therapy because I had Hodgkin's disease, and it damaged my thyroid gland. And because of that, I ended up because of the damage to my thyroid, ended up developing depression. And the medicine that my doctor put me on for depression, after I had tried everything else, it wasn't. But about four or five days after I started taking that stuff, that it just completely killed the urge to smoke in me for some reason.
+Now, you won't believe what it was that finally got me to quit. Because I had tried patches, gum, I spent hundreds of dollars on that stuff, and it never worked. Now, what it was is back when I was around twenty, I had to go through radiation therapy because I had Hodgkin's disease, and it damaged my thyroid gland. And because of that, I ended up because of the damage to my thyroid, ended up developing depression. And the medicine that my doctor put me on for depression, after I had tried everything else, it wasn't. But about four or five days after I started taking that stuff, that it just completely killed the urge to smoke in me for some reason.
 
 [00:33:41] Art Bell:  
 Really?
@@ -691,7 +691,7 @@ Look at the United States in terms of the number of people we incarcerate. It's 
 Okay, not a lot of time. Let's go to the international line. It's Bill in British Columbia. On with Dr. Begich.
 
 [02:23:08] Caller 14 (Bill):  
-Hi, Art. Hey, good to hear from you again. And I'd like to ask you first of all how how did you make out with that latest typhoon?
+Hi, Art. Hey, good to hear from you again. And I'd like to ask you first of all how did you make out with that latest typhoon?
 
 [02:23:19] Art Bell:  
 Well, here we got not much more than rain in sheets, a lot of rain and wind. But in the Visayas area south of us, there are many dead. So

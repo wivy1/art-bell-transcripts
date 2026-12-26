@@ -2355,7 +2355,7 @@ Yeah, that's right. You're right. Yeah. And and
 Everybody's a constitutionalist.
 
 [02:11:10] Caller 34 (Mike):  
-Well, and I tell you, I've had a lot of spiritual growth myself in recent years, four years ago, my my 16-year-old son was killed in an accident. Sorry. And from that, though, I have gained so much knowledge of the other side, the spirit world, and what what true unconditional love is. And I think Brad Steiger was talking how there is more good in the world, which welcomes more evil and more hate. And I think as there is more love in the world, there's also more hatred in the world.
+Well, and I tell you, I've had a lot of spiritual growth myself in recent years, four years ago, my my 16-year-old son was killed in an accident. Sorry. And from that, though, I have gained so much knowledge of the other side, the spirit world, and what true unconditional love is. And I think Brad Steiger was talking how there is more good in the world, which welcomes more evil and more hate. And I think as there is more love in the world, there's also more hatred in the world.
 
 [02:11:49] Art Bell:  
 I believe there is. Thanks, Art. Thank Thank you, my friend. Take care. The amount of hatred in the world gives me actually. It gives me sorrow. I-that's all I can say. I'm sad about it. I won't even say I'm angry about it. The proper emotion is sadness. Just sad about it. Now, maybe on a different day, I'll feel a little better. I don't know, but listening to this just makes me sad. Doesn't even make me angry. It just makes me very, very sad because I know we're-we're going west of the Rockies. You're on the air. Hello.

@@ -2544,7 +2544,7 @@ And if no one's going to do it, we're going to do it. Furthermore, I mean, I mea
 Some of them, sir, were even relatives of people in there.
 
 [02:42:49] Caller 38 (Andrew):  
-Well, exactly. I mean, what what better jury are they going to get?
+Well, exactly. I mean, what better jury are they going to get?
 
 [02:42:54] Art Bell:  
 And then I took another precaution before I took a position on this one way or the other. In my job, I can only do what I can do. I mean, I do a talk show, right?

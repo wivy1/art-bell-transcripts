@@ -674,7 +674,7 @@ Yeah, that's AdAware.
 Yeah, AdAware or something like that. The bot stuff, whatever. You know, different removal programs. But man, there's a ton of it in there. So it's usually just what for advertising to figure out what you're interested in. Is it that, you know?
 
 [01:01:38] Kevin Mitnick:  
-Yeah, where you're going on the internet, basically, you know, looking at your cookies, or basically, you know, you've heard of double, DoubleClick, which is a which they a lot of these e commerce sites are affiliates, so basically through cookies they can kind of keep track to what what sites that you visit on the internet and report that data back so they could target you for marketing. You know, and you know, it's just like if you go to Amazon and you start clicking on like computer books, and Amazon remembers by storing a cookie of what your interests were, so when you go back on to their site and do some shopping, it's going
+Yeah, where you're going on the internet, basically, you know, looking at your cookies, or basically, you know, you've heard of double, DoubleClick, which is a which they a lot of these e commerce sites are affiliates, so basically through cookies they can kind of keep track to what sites that you visit on the internet and report that data back so they could target you for marketing. You know, and you know, it's just like if you go to Amazon and you start clicking on like computer books, and Amazon remembers by storing a cookie of what your interests were, so when you go back on to their site and do some shopping, it's going
 
 [01:02:18] Art Bell:  
 Ah. No kidding! It puts up ads that are relevant to you.

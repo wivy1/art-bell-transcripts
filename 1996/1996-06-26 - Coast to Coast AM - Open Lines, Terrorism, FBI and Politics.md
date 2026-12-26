@@ -771,7 +771,7 @@ I know.
 What do you figure he's up to?
 
 [01:00:09] Caller 12 (Mark):  
-Yeah, I haven't. Well, I mean, I know he's very involved with environmental issues. I know he's terribly interested in education issues, and I know when he was a in Tennessee or when he was a senator from Tennessee, that he was also very involved in those issues and a lot of what what some people would term wild and wacky projects going on, unusual concepts about the way the environment, you know, certain environmental issues should be.
+Yeah, I haven't. Well, I mean, I know he's very involved with environmental issues. I know he's terribly interested in education issues, and I know when he was a in Tennessee or when he was a senator from Tennessee, that he was also very involved in those issues and a lot of what some people would term wild and wacky projects going on, unusual concepts about the way the environment, you know, certain environmental issues should be.
 
 [01:00:37] Art Bell:  
 Well, I'll tell you, sir. Listen on the air. No, here's the way it runs. During the campaign, you hear a lot from the vice president, okay? But traditionally, and this is really steeped in great tradition, after a administration is ensconced and after the first 90 or 100 days, the vice president, by tradition, is supposed to step back and not be heard from. And Al Gore, in that great tradition, has stepped back, and we don't hear a thing from him, and I don't think we will until it's campaign time once again. East of the Rockies, you're on the air.
@@ -1949,7 +1949,7 @@ Well, that's correct,
 Brother. That's getting away with it. Believe me.
 
 [02:17:53] Caller 30:  
-I wanted to know what what is your fear of the religious right, and I bring this up because I have a I'm
+I wanted to know what is your fear of the religious right, and I bring this up because I have a I'm
 
 [02:18:01] Art Bell:  
 Well, all right. I'll answer it very clearly. All right, I hope. Okay. I, I respect anybody's right to have and believe anything they want.

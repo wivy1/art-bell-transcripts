@@ -455,7 +455,7 @@ This was 90 to 100 feet away where he fell, 90 to 100 feet from the road.
 Right.
 
 [00:24:39] Mike Rogers:  
-And so, you know, you couldn't have seen a depression from that distance. But we, you know, we... there was a slash pile, a pile of logging debris there in the middle of this clearing, which Travis had been standing next to when when he'd gotten hit, and so we used that as kind of a locating device, and he wasn't anywhere in that clearing that we could see.
+And so, you know, you couldn't have seen a depression from that distance. But we, you know, we... there was a slash pile, a pile of logging debris there in the middle of this clearing, which Travis had been standing next to when he'd gotten hit, and so we used that as kind of a locating device, and he wasn't anywhere in that clearing that we could see.
 
 [00:25:04] Art Bell:  
 Brother.
@@ -2910,7 +2910,7 @@ Yeah, there's quite a bit of physical evidence connected with this thing, which 
 Yeah, well, they just they just went, you know, they were like eight, ten, and up to twelve gauss, I believe it was, above background, above the surrounding area. This whole thing was gridded off, and measurements were taken.
 
 [03:04:23] Art Bell:  
-Okay, not all of us understand what what is average, and so how far above average that represents.
+Okay, not all of us understand what is average, and so how far above average that represents.
 
 [03:04:30] Travis Walton:  
 Well, all I know, you know, and I'm not familiar with this stuff either, is that they consider this to be whamming variations that dissipated to normal within a week or 10 days.

@@ -563,7 +563,7 @@ That's correct.
 This is not an amateur with a radio telescope. This is a professional.
 
 [00:59:23] Prudence Calabrese:  
-This is a professional, another Ph.D. in astrophysics who who does all sorts of radio astronomy, and he discovered on two different occasions a radio signal being transmitted from this exact object.
+This is a professional, another Ph.D. in astrophysics who does all sorts of radio astronomy, and he discovered on two different occasions a radio signal being transmitted from this exact object.
 
 [00:59:38] Art Bell:  
 From this exact object.
@@ -592,7 +592,7 @@ Yeah.
 They are presently working on decoding it.
 
 [01:00:24] Prudence Calabrese:  
-Right. They they they, last I heard several days ago, they really didn't have a clue as to what what it meant. It didn't fit into any mathematical formula that they thought of off the tops of their head.
+Right. They they they, last I heard several days ago, they really didn't have a clue as to what it meant. It didn't fit into any mathematical formula that they thought of off the tops of their head.
 
 [01:00:40] Art Bell:  
 Nevertheless, Prudence, my God, with these photographs and with a signal being received, which does not appear to be ambiguous at all, and with discussion going on at the top of the astronomical community quietly, privately, it is amazing to me that this has been kept quiet until now.
@@ -1252,7 +1252,7 @@ Absolutely. Most likely, the government already knows who this fellow is. It's n
 Exactly. And the audience needs to know, Prudence, that everybody involved-myself, yourself, Professor Brown, Whitley-we're all honoring, and we really must honor our word to this man to keep our mouths shut through, at least next week, while he talks to his family. There is a moral imperative, and I think that is the one.
 
 [01:46:43] Prudence Calabrese:  
-Absolutely, because we don't know, what what group would be interested in silencing him. We don't know who would try to discredit him or debunk him. So we need to leave it completely up to him whether or not he wants to go through what would be quite a grueling experience.
+Absolutely, because we don't know, what group would be interested in silencing him. We don't know who would try to discredit him or debunk him. So we need to leave it completely up to him whether or not he wants to go through what would be quite a grueling experience.
 
 [01:47:06] Art Bell:  
 Prudence of the time that we have been observing this companion, or or more accurately, people in major universes in major universities, have how long has it been observable? Can you tell us?

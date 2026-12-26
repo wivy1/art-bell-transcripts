@@ -2404,7 +2404,7 @@ with the police state apparatus.
 You got it.
 
 [03:12:36] Caller 23 (Mike):  
-But I just had a couple comments. I was, you know, as far as the smoking thing, I'm one of those. I think, well, you know, it's pretty bad, and you know, I think if they ban cigarettes, I guess it's time to quit. But what what really got me was the Bob Dole deficit proposal.
+But I just had a couple comments. I was, you know, as far as the smoking thing, I'm one of those. I think, well, you know, it's pretty bad, and you know, I think if they ban cigarettes, I guess it's time to quit. But what really got me was the Bob Dole deficit proposal.
 
 [03:12:56] Art Bell:  
 Oh, well, you mean his tax cut?

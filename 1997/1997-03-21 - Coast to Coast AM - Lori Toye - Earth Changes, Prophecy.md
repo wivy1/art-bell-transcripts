@@ -1256,7 +1256,7 @@ Well, you know, we've had people who've written our office who have seen the sam
 Oh, really?
 
 [01:35:29] Lori Toye:  
-So what what she is describing is not unusual at all. We do get letters along this line, people, you know, who not only see the changes but they also see the rebuilding of the planet, and they're often very beautiful.
+So what she is describing is not unusual at all. We do get letters along this line, people, you know, who not only see the changes but they also see the rebuilding of the planet, and they're often very beautiful.
 
 [01:35:43] Art Bell:  
 So many people are seeing these things, Lori, and I wonder if there's anybody keeping track. I've asked this before, sort of mass dreams of the future, prophecy. I think is not unique to people like yourself. I think

@@ -1243,7 +1243,7 @@ Really?
 Is this unusual?
 
 [01:30:26] Caller 16 (Michael):  
-No, it's coming off of a big storm off of south of New Zealand. So I'm wondering what what connection you're making between the seismic activity and the waves in Tahiti.
+No, it's coming off of a big storm off of south of New Zealand. So I'm wondering what connection you're making between the seismic activity and the waves in Tahiti.
 
 [01:30:37] Stan Deyo:  
 Sorry, you're saying that a storm in New Zealand is causing waves where you are?
@@ -1689,7 +1689,7 @@ At the exact same time.
 Oh my!
 
 [01:49:36] Stan Deyo:  
-This is unusual. Actually, a caller up in your area, even though the earthquake was not major, you know, by by I guess what what our standards would be, but there I noticed something on my thermal change maps, which indicates there's certainly a lot of thermoelectric energy changing hands all the way up from the Aleutians up into Alaska and inland, and I don't know why it's just there.
+This is unusual. Actually, a caller up in your area, even though the earthquake was not major, you know, by by I guess what our standards would be, but there I noticed something on my thermal change maps, which indicates there's certainly a lot of thermoelectric energy changing hands all the way up from the Aleutians up into Alaska and inland, and I don't know why it's just there.
 
 [01:49:59] Art Bell:  
 All right, well that that that news about lithium batteries going dead like that is fairly serious news, and we're going to have to follow up on that, Stan. All right,
@@ -2271,13 +2271,13 @@ Yeah, this is Wayne from Hawaii.
 Hello, Wayne.
 
 [02:17:10] Caller 34 (Wayne):  
-Yeah, I got a I got some a theory on how how UFOs can be propelled to the air?
+Yeah, I got a I got some a theory on how UFOs can be propelled to the air?
 
 [02:17:18] Art Bell:  
 How
 
 [02:17:18] Caller 34 (Wayne):  
-And well, I mean, I install sound equipment in cars and stuff, and what what that part does is it changes the polarity of the speaker, and
+And well, I mean, I install sound equipment in cars and stuff, and what that part does is it changes the polarity of the speaker, and
 
 [02:17:28] Art Bell:  
 Yeah,

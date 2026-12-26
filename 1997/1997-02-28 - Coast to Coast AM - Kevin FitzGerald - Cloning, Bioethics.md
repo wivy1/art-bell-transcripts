@@ -714,7 +714,7 @@ Premature aging.
 Oh, that's a good question. Yes. What is that, doctor?
 
 [01:23:44] Kevin FitzGerald:  
-Well, I mean, I'm let me see. I'm trying to remember how many of these diseases there are. There's one I know that's called Werner's syndrome, and it's a disease of premature and accelerated aging. And what what they have found is there's actually an area of the chromosome, a gene, but maybe more than just the gene region, in which you have a defect in an enzyme that is used to get access to the DNA, so the DNA can copy itself. And so, what you're having, what you're doing, actually, is the body cannot make, cannot multiply the cells as it should, and you get, in a sense, the premature aging that way because you get worn out much faster.
+Well, I mean, I'm let me see. I'm trying to remember how many of these diseases there are. There's one I know that's called Werner's syndrome, and it's a disease of premature and accelerated aging. And what they have found is there's actually an area of the chromosome, a gene, but maybe more than just the gene region, in which you have a defect in an enzyme that is used to get access to the DNA, so the DNA can copy itself. And so, what you're having, what you're doing, actually, is the body cannot make, cannot multiply the cells as it should, and you get, in a sense, the premature aging that way because you get worn out much faster.
 
 [01:24:35] Art Bell:  
 Is there then, in that, in an understanding, eventual understanding of that, also an application to slow or even stop the aging process? If we understand why somebody ages prematurely, and we can do something about that. Can we go the other direction?

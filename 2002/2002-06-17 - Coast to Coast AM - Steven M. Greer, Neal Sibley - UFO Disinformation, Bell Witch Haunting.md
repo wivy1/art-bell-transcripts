@@ -777,7 +777,7 @@ The documentation on it is what first just absolutely blew me away. Now, I've ne
 In what ways, Neal? I mean, were there extensive newspaper articles? Was it well? Was a lot of the documentation local? Obviously, it was a national story.
 
 [01:14:53] Neal Sibley:  
-Well, it was a national story, but evidently, over the years, for some reason, it is little known outside until recently, outside of the region, in Middle Tennessee, where where this haunting occurred. Now, I had never heard of this before I got involved in this, and it simply was by chance. It well, it literally came to me. The story did. I'm kind of avoiding your question, but I'm gonna come back to your question you asked. Hey, I came home one day and there was a book on my desk, a history book on Southern history, and for the first time, I read the story of the Bell Witch haunting.
+Well, it was a national story, but evidently, over the years, for some reason, it is little known outside until recently, outside of the region, in Middle Tennessee, where this haunting occurred. Now, I had never heard of this before I got involved in this, and it simply was by chance. It well, it literally came to me. The story did. I'm kind of avoiding your question, but I'm gonna come back to your question you asked. Hey, I came home one day and there was a book on my desk, a history book on Southern history, and for the first time, I read the story of the Bell Witch haunting.
 
 [01:15:33] Art Bell:  
 It's in Southern history books.

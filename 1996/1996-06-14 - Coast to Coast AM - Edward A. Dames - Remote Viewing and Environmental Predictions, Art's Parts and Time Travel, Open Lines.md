@@ -1188,7 +1188,7 @@ Mother's milk, guys, the way to go. And
 Otherwise, consider a move to a northern latitude.
 
 [01:56:54] Edward A. Dames:  
-I would northern latitude, or as communities start thinking about how how communities could build structures to weather these storms and to grow food.
+I would northern latitude, or as communities start thinking about how communities could build structures to weather these storms and to grow food.
 
 [01:57:07] Art Bell:  
 All right, Major, it has been a serious, seriously interesting night, and a lot of people are going to reflect very carefully on all you've said, and it's going to have scared a lot of people. But I guess you mean to do that, don't you?

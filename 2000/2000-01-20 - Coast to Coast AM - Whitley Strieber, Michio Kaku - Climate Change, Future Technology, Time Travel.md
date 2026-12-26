@@ -501,7 +501,7 @@ That's correct. Yeah, the internet is unpluggable because it's decentralized.
 Precisely. And wouldn't an intelligent machine put itself as soon as it could in the same sort of unpluggable position?
 
 [00:38:39] Michio Kaku:  
-Well, now we're talking 100 years in the future, right? At that point, when when robots will be self-aware to the point they may actually want to take over.
+Well, now we're talking 100 years in the future, right? At that point, when robots will be self-aware to the point they may actually want to take over.
 
 [00:38:47] Art Bell:  
 Yeah.

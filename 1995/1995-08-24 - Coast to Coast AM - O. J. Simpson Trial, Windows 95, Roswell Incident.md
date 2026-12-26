@@ -1267,7 +1267,7 @@ Maybe well, name a couple of things. I mean, they started out with the trying to
 Oh well, I didn't say the president wouldn't veto it. I said they have kept their promise and they have.
 
 [01:44:11] Caller 17 (Charlie):  
-No, well, that's what what they did is they passed a lot of stuff in the House. Then when it went to the Senate, it got all screwed around, which is exactly what a lot of Democrats were saying. But the Republicans are not a party of ideas.
+No, well, that's what they did is they passed a lot of stuff in the House. Then when it went to the Senate, it got all screwed around, which is exactly what a lot of Democrats were saying. But the Republicans are not a party of ideas.
 
 [01:44:23] Art Bell:  
 Sure, they are.

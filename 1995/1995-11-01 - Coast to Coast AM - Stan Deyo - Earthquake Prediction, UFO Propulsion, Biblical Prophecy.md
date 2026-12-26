@@ -1998,7 +1998,7 @@ All right. What is it you want to do?
 Oh, I guess I really haven't thought about it because this is the first time around for me. But right now I'm just spinning disc and and you know.
 
 [01:48:54] Art Bell:  
-Well, what what you've got to do first is figure out what direction you want to go in. If you had that, I could probably give you some advice.
+Well, what you've got to do first is figure out what direction you want to go in. If you had that, I could probably give you some advice.
 
 [01:49:02] Caller 23:  
 Okay.
@@ -2115,7 +2115,7 @@ But I wish that the newspapers would carry more radio information.
 You know, that's a very good point, and they carry a lot of television, and they're partial to television, and that doesn't seem very fair, does it?
 
 [01:53:10] Caller 24:  
-No, because the only way to find radio is to listen and keep listening and see what what happens. So I was glad to have discovered you.
+No, because the only way to find radio is to listen and keep listening and see what happens. So I was glad to have discovered you.
 
 [01:53:22] Art Bell:  
 Well, you will hear a lot of alternative kind of information on here.

@@ -383,7 +383,7 @@ Well, I think there's a lot of things going on that that we, as quote unquote th
 Lori, if there was a meteor headed this way and they knew it, they meaning the government or the authorities, I'm not even convinced, frankly, they would tell us.
 
 [00:29:05] Lori Toye:  
-Well, you know that's a pretty tricky answer there. I mean, and how to even deal with that in terms of the fear, the looting that could occur in that type of situation, you know how how control based a lot of our government is right now.
+Well, you know that's a pretty tricky answer there. I mean, and how to even deal with that in terms of the fear, the looting that could occur in that type of situation, you know how control based a lot of our government is right now.
 
 [00:29:26] Art Bell:  
 I do.
@@ -1773,7 +1773,7 @@ and when you look at the prophecies on the map, we've had many of the earthquake
 Now, the next event that we'd look for, if there's a timing and delivery of these prophecies, literally as they happen, would be some sort of earthquake activity in the Pacific Northwest.
 
 [01:48:31] Caller 19:  
-Well, when would you expect that to happen? In other words, for those of us who who are interested in the accuracy of your prophecies, when do you expect that to happen?
+Well, when would you expect that to happen? In other words, for those of us who are interested in the accuracy of your prophecies, when do you expect that to happen?
 
 [01:48:43] Art Bell:  
 I think he wants a date.

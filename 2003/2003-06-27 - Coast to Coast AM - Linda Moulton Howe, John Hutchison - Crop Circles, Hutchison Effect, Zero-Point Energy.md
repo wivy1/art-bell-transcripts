@@ -2814,7 +2814,7 @@ Well, this is not the first time I've heard John on this program. The last time 
 In what area?
 
 [02:40:49] Caller 8 (Michael):  
-Well, he had the tapes back then, and yet it sounds as though you've still not seen them. I'm proposing that there's a fundamental problem here for scientists of the category of John Hutchison, who who come on this program. They aren't able to find support, and I think we need something like a Coast to Coast AM Foundation, which will see to it that there is more progress done when people like this come forward in coordinating the information in raising funds.
+Well, he had the tapes back then, and yet it sounds as though you've still not seen them. I'm proposing that there's a fundamental problem here for scientists of the category of John Hutchison, who come on this program. They aren't able to find support, and I think we need something like a Coast to Coast AM Foundation, which will see to it that there is more progress done when people like this come forward in coordinating the information in raising funds.
 
 [02:41:26] Art Bell:  
 Okay, well you've been listening to John for some hours now, and you said an even earlier broadcast. So let me ask you a question: If somebody came to you and they laid all this out for you and said, "Would you pony up some of your own dollars to support this?" What would would you do it?

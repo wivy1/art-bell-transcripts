@@ -2043,7 +2043,7 @@ I have to respond to Charlie and Doc Democrat.
 Yes.
 
 [02:21:12] Caller 29 (Val):  
-I think the people that are brainwashed are the liberals who buy everything that the media has to tell them, everything their president says. What I want to answer to is the charges about the so called religious right because Charlie accused the Christians and the religious people of trying to take over the Republican Party. Well, he didn't say the Republican, but you know, of taking over a political party. We couldn't do that if we didn't have the numbers. I mean, one person, one vote is what what they fought for in South Africa. People died for that. People died for that here too.
+I think the people that are brainwashed are the liberals who buy everything that the media has to tell them, everything their president says. What I want to answer to is the charges about the so called religious right because Charlie accused the Christians and the religious people of trying to take over the Republican Party. Well, he didn't say the Republican, but you know, of taking over a political party. We couldn't do that if we didn't have the numbers. I mean, one person, one vote is what they fought for in South Africa. People died for that. People died for that here too.
 
 [02:21:41] Art Bell:  
 The religious right has every right to try and take over the Republican Party, and if it can do so, then it can have it.

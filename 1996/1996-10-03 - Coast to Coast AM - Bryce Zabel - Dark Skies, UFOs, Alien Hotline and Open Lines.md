@@ -2063,7 +2063,7 @@ Well, to see an object like that above a city as bright as Los Angeles, it tells
 Right.
 
 [02:00:24] Caller 19:  
-You know, I don't know what what you're hearing about green lights though, because this thing was a fireball.
+You know, I don't know what you're hearing about green lights though, because this thing was a fireball.
 
 [02:00:28] Art Bell:  
 Fireball, yeah, green fireballs. What a lot of people have said. Well, no, it may depend though. An

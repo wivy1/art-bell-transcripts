@@ -1521,7 +1521,7 @@ I'd just like to say, Dr. Baugh, is it?
 Yes, Baugh.
 
 [02:16:36] Caller 10:  
-Dr. Baugh, it sounds to me like what what you're saying here is running counter to the last 400 years of science. It's very actually similar to what Saint Augustine wrote in his book The City of God, whereby he suggested a creation date of about 5,000 BC. I mean, since that time, we've had so many breakthroughs in scientific discovery that have gotten us to the stage that we're at now. Just I have a few points that I wanted to bring up, and then I'll get off and listen to your answer. We have, first of all, you were saying that Earth is the center of the universe. Now that is simply because when we observe the universe, it seems relatively uniform in whatever direction we look. Therefore,
+Dr. Baugh, it sounds to me like what you're saying here is running counter to the last 400 years of science. It's very actually similar to what Saint Augustine wrote in his book The City of God, whereby he suggested a creation date of about 5,000 BC. I mean, since that time, we've had so many breakthroughs in scientific discovery that have gotten us to the stage that we're at now. Just I have a few points that I wanted to bring up, and then I'll get off and listen to your answer. We have, first of all, you were saying that Earth is the center of the universe. Now that is simply because when we observe the universe, it seems relatively uniform in whatever direction we look. Therefore,
 
 [02:17:25] Art Bell:  
 Because we can only see so far,

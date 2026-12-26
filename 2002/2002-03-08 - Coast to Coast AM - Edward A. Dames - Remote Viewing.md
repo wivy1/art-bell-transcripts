@@ -534,7 +534,7 @@ That's the truth.
 The truth.
 
 [00:46:38] Edward A. Dames:  
-I accept it. But much of what we do is not future related or predictive. We of course come from an arena where where predictive intelligence is so very important, and especially establishing a potential enemy's intent.
+I accept it. But much of what we do is not future related or predictive. We of course come from an arena where predictive intelligence is so very important, and especially establishing a potential enemy's intent.
 
 [00:46:53] Art Bell:  
 Of course.
@@ -1091,7 +1091,7 @@ Well, that one I was teaching at the remote viewing campus, just a couple minute
 Yes,
 
 [01:30:19] Edward A. Dames:  
-Homo sapiens. But anyway, the artifact it does look very much like a tooth, and according to the gentleman who who is in possession of this artifact, he says the dentists visually think it is a tooth, but it's not. It is simply a volcanic origin, and if dentist if if a qualitative analysis done is done on this particular artifact, and it has not been. It has to actually be scratched. It will be easy to see that it is simply volcanic rock, and it is not a tooth.
+Homo sapiens. But anyway, the artifact it does look very much like a tooth, and according to the gentleman who is in possession of this artifact, he says the dentists visually think it is a tooth, but it's not. It is simply a volcanic origin, and if dentist if if a qualitative analysis done is done on this particular artifact, and it has not been. It has to actually be scratched. It will be easy to see that it is simply volcanic rock, and it is not a tooth.
 
 [01:30:55] Art Bell:  
 Boy, it sure looks like a tooth.

@@ -1381,7 +1381,7 @@ Actually, it's a very good question because everybody chooses their own positivi
 That's absolutely incredible.
 
 [01:50:52] Bruce Goldberg:  
-Because if you're empowered, you won't choose to be a child who's sexually abused. You'll choose to be a child who grows up in somewhat of a Donna Reed lifestyle, you know, and not what what goes on today, where something like the predictions are 25% of women under 18 have been sexually molested. Which you know, I have a problem with those figures, but it's a lot, and it's way too
+Because if you're empowered, you won't choose to be a child who's sexually abused. You'll choose to be a child who grows up in somewhat of a Donna Reed lifestyle, you know, and not what goes on today, where something like the predictions are 25% of women under 18 have been sexually molested. Which you know, I have a problem with those figures, but it's a lot, and it's way too
 
 [01:51:09] Art Bell:  
 Much. So, the ones that have brought it on themselves,

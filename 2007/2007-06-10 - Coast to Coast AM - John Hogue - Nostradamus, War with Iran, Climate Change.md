@@ -671,7 +671,7 @@ It's still short term because then the next time that it comes again, these same
 So, how how sure, John, is this prophecy?
 
 [01:31:14] John Hogue:  
-It's an understandable question, but perhaps not the right question. The question is how how willfully are we to self fulfill this potential prophecy by not being aware of things we're doing to step into this abyss, and what is incumbent upon people who see the future to make us aware of how we're stepping into a place we don't need to go.
+It's an understandable question, but perhaps not the right question. The question is how willfully are we to self fulfill this potential prophecy by not being aware of things we're doing to step into this abyss, and what is incumbent upon people who see the future to make us aware of how we're stepping into a place we don't need to go.
 
 [01:31:40] Art Bell:  
 But I'm asking how sure prophecy is in general. I mean, even if you want to move away from this Iran question, how how sure is prophecy?

@@ -1021,7 +1021,7 @@ Fine.
 Yes, Marshall. I have two quick questions for you. A comment. Number one, what magnetic resonance field are you using?
 
 [01:15:45] Marshall Barnes:  
-Well, okay, now I'm working with that kind of material. I was only testing what what effects refraction would have on light and whether or not the refracted light would cause optical mirages like was described in the experiment. And it does. I have done that, but I didn't do it with electromagnetic field or anything.
+Well, okay, now I'm working with that kind of material. I was only testing what effects refraction would have on light and whether or not the refracted light would cause optical mirages like was described in the experiment. And it does. I have done that, but I didn't do it with electromagnetic field or anything.
 
 [01:16:03] Caller 13:  
 Okay, we found through research that by generating a electromagnetic field strong enough and what we call a hiker wave.

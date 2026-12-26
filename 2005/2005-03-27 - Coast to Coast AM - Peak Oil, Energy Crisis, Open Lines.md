@@ -1612,7 +1612,7 @@ Black Velvet, huh? New religion, like oil, drilling black gold. It might become 
 Remember the other day I had Willie Nelson on the show. Well, CNN headline. Bless their hearts. A week later, had, I don't know, a four or five minute piece on Willie. I wonder if you've seen that. They're running it currently on CNN Headline News, and I'm kind of proud of that because I think it probably sprang from what we did on the air the week previous. Now back to our extremely patient Canadian caller.
 
 [01:51:26] Caller 20:  
-You refer to me as patient, yet if you only knew how how fast I was pacing back and forth across the room.
+You refer to me as patient, yet if you only knew how fast I was pacing back and forth across the room.
 
 [01:51:32] Art Bell:  
 Were you pacing?
@@ -2157,7 +2157,7 @@ Fantastic topic, Art.
 It is, yes.
 
 [02:15:16] Caller 24 (Joe):  
-You know, one one thing that I think sometimes gets missed. You know, we could look at the problem differently. I remember as a kid, you get an electric train set or a racing car, slot car, and why why couldn't we change the transportation system so that we had an electric grid in the road, and then our cars could be electric and basically zip between L.A. and Vegas. We're trying to do it with fuel cells. We're hauling around thousands of pounds of batteries and so forth. Why not change the entire infrastructure?
+You know, one one thing that I think sometimes gets missed. You know, we could look at the problem differently. I remember as a kid, you get an electric train set or a racing car, slot car, and why couldn't we change the transportation system so that we had an electric grid in the road, and then our cars could be electric and basically zip between L.A. and Vegas. We're trying to do it with fuel cells. We're hauling around thousands of pounds of batteries and so forth. Why not change the entire infrastructure?
 
 [02:15:54] Art Bell:  
 Okay, I see where you're coming from, but still, you've got to propel car A, B, C, and D, millions of them, from here to there, and that's going to cost a lot of energy, right?

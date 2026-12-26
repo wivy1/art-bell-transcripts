@@ -653,7 +653,7 @@ Yes, set and setting, and that you use your imagination, essentially, to create 
 Sure, I understand.
 
 [00:55:43] Bruce Moen:  
-And then imagine or pretend that your grandfather sits down next to you, and begin what what in the beginning is a completely and entirely fabricated fantasy conversation with this grandfather, where you might say, you know, Hi, Gramps. My name is Art. You know, you died before I was born. Right. You might say you you make this conversation up.
+And then imagine or pretend that your grandfather sits down next to you, and begin what in the beginning is a completely and entirely fabricated fantasy conversation with this grandfather, where you might say, you know, Hi, Gramps. My name is Art. You know, you died before I was born. Right. You might say you you make this conversation up.
 
 [00:56:06] Art Bell:  
 Right.
@@ -1484,7 +1484,7 @@ And the brother dies, and now she's the wife of the other brother. And in the st
 Which brings us to Focus Twenty Seven, or maybe we could go at Area Twenty Seven. Sure, right. So Area Twenty Seven, what is that?
 
 [01:56:55] Bruce Moen:  
-It's the third major area of our afterlife existence, and it's an area I would describe as one in which all the people there are in free association with all the other people there. That no one's beliefs are forced on anyone else. No one's will is forced on anyone else. It's a place where where thoughts are things and anything you desire. I mean, art. Maybe you'd like to live in a huge house overlooking the ocean in the tropics. Focus 27 is a place where the act of imagining such a place creates it in a way that is so real to you that it's just like a physical reality. A place where there's really no need to work for a living. I mean, you want a steak, you want it done exactly the way you like it. Just imagine it, and it's as real as it is.
+It's the third major area of our afterlife existence, and it's an area I would describe as one in which all the people there are in free association with all the other people there. That no one's beliefs are forced on anyone else. No one's will is forced on anyone else. It's a place where thoughts are things and anything you desire. I mean, art. Maybe you'd like to live in a huge house overlooking the ocean in the tropics. Focus 27 is a place where the act of imagining such a place creates it in a way that is so real to you that it's just like a physical reality. A place where there's really no need to work for a living. I mean, you want a steak, you want it done exactly the way you like it. Just imagine it, and it's as real as it is.
 
 [01:57:49] Art Bell:  
 So then you certainly are telling me then that in the afterlife, there is physicality as we understand it here. I mean, you're talking steaks the way you want them, and beer and women and sex and all that, right?

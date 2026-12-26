@@ -1470,7 +1470,7 @@ Yeah,
 Is really pushing it. So we're all a bunch of convicts from elsewhere. Not all of us, I guess.
 
 [01:41:11] Robert D. Miles:  
-Not all of us, but a large number. And many, many people have memories and have experiences that you know from time to time flash in their minds or emerge in their life. And what what I've come to understand is that if those same principles were applied today to the wars and to the things that are going on in the world, if you know if we waged wars against leaders instead of populations, you know how short our wars would be. And of course, that isn't used at all.
+Not all of us, but a large number. And many, many people have memories and have experiences that you know from time to time flash in their minds or emerge in their life. And what I've come to understand is that if those same principles were applied today to the wars and to the things that are going on in the world, if you know if we waged wars against leaders instead of populations, you know how short our wars would be. And of course, that isn't used at all.
 
 [01:41:50] Art Bell:  
 Well, actually, we have a law against that.

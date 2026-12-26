@@ -556,7 +556,7 @@ Yeah, we're being cooked, and at the same time, we're strangling ourselves. We'r
 All right. Well, it would make some sense to me that if electrical fields can cause cancer, maybe maybe there is some manipulation of them that might cure it as well. Did he do any work in those areas?
 
 [00:48:33] J.W. McGinnis:  
-He developed resonant frequencies, and what what we find is that we can take a variety of different cancers, and they do have a resonant frequency. And how you deal with them is you deal with them with a more telec frequency, you put it the same frequency, you elevate it, you overpower it, and what happens is the cell itself is destroyed, leaving intact the subdermous tissue that connects with it.
+He developed resonant frequencies, and what we find is that we can take a variety of different cancers, and they do have a resonant frequency. And how you deal with them is you deal with them with a more telec frequency, you put it the same frequency, you elevate it, you overpower it, and what happens is the cell itself is destroyed, leaving intact the subdermous tissue that connects with it.
 
 [00:49:00] Art Bell:  
 So you're suggesting you can find the frequency, for example, of a tumor cellular material, and radiate that frequency and destroy the tumor while not destroying adjacent healthy tissue.

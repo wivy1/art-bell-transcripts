@@ -2254,7 +2254,7 @@ You know, I would. I'd like to know more about it. I'm not sure what you're talk
 Well, you know, in a lot of parts of the country, in fact, all over the world, there have been these really strange incidents of cattle mutilations that make absolutely no sense at all. And crop circles, well, those are these strange designs, Willie, that show up in the middle of farmers' fields, wheat fields, those kinds of things that appear to be nothing that a human being could do. You know, as though it came from somewhere else or something else, or whether it's a message or nobody really knows what the hell it is. But they're beautiful. They're intricate, and nobody knows what they are.
 
 [01:50:54] Willie Nelson:  
-I've heard of those and I've seen them, but I'm not sure what what the benefit is for?
+I've heard of those and I've seen them, but I'm not sure what the benefit is for?
 
 [01:51:01] Art Bell:  
 Well, he was kidding about that.

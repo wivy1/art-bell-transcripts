@@ -2627,7 +2627,7 @@ As her role of Lieutenant Uhura on Star Trek,
 Right,
 
 [02:51:26] Caller 43 (Greg):  
-To me, did more to improve race relations than you know anyone I can think of. Nearly, I hope that doesn't sound trite, and it's kind of silly that through the efforts of you know such people, you know who who have seriously tried to improve race relations, that it's been achieved through you know something of the sort of TV programs. But if you think about it, back in those days, you know Barney and Lieutenant Uhura, being black people extremely intelligent and people of great power, I can recall some of the older folks in my family having to draw you know jaws hit the floor, you know at the thought of such a thing. But it sure adjusted my attitude.
+To me, did more to improve race relations than you know anyone I can think of. Nearly, I hope that doesn't sound trite, and it's kind of silly that through the efforts of you know such people, you know who have seriously tried to improve race relations, that it's been achieved through you know something of the sort of TV programs. But if you think about it, back in those days, you know Barney and Lieutenant Uhura, being black people extremely intelligent and people of great power, I can recall some of the older folks in my family having to draw you know jaws hit the floor, you know at the thought of such a thing. But it sure adjusted my attitude.
 
 [02:52:02] Art Bell:  
 To me, the best way to improve race relations is not to dwell on them, and the people that hurt us most are the ones on the radio and elsewhere that do nothing but dwell on racism. Period. And at any turn of an argument, will accuse somebody of being a racist.

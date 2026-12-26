@@ -651,7 +651,7 @@ He says that this ship, the USS Eldridge, was transported inadvertently from 194
 Yes.
 
 [00:59:19] Marc Davenport:  
-In that story, and of course, this is a very bizarre, far-out story. But Bielek is not the only person who claims that it did happen that way. According to him, the reason that they had to go smash the equipment aboard this Eldridge is so that a wormhole that they had inadvertently created between 1943 and 1983 could be destroyed, so that wouldn't swallow everything up. They didn't know what what the consequences of this might be if they didn't stop it, nip it in the bud, so to speak.
+In that story, and of course, this is a very bizarre, far-out story. But Bielek is not the only person who claims that it did happen that way. According to him, the reason that they had to go smash the equipment aboard this Eldridge is so that a wormhole that they had inadvertently created between 1943 and 1983 could be destroyed, so that wouldn't swallow everything up. They didn't know what the consequences of this might be if they didn't stop it, nip it in the bud, so to speak.
 
 [00:59:52] Art Bell:  
 Do you have any view, by the way, on the credibility of all that?

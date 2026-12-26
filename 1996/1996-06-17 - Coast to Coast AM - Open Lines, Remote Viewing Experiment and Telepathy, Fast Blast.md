@@ -1274,7 +1274,7 @@ Interesting.
 There have been studies. You might since you're online, you might want to do like a Nexus search or that kind of thing because there is a journal called the Journal of Visual Impairment and there is another one called the Journal of Rehabilitation and Blindness.
 
 [01:02:17] Art Bell:  
-But let's try this angle. Forget the colors for a second. I might have a dream about a monster chasing me, right? But a sightless person, never having seen on television or through any other medium, even a photograph of what what is purported to be a monster, wouldn't understand the concept of a monster, much less a human being, other than by touch. So, what kind of monster would chase a sightless person?
+But let's try this angle. Forget the colors for a second. I might have a dream about a monster chasing me, right? But a sightless person, never having seen on television or through any other medium, even a photograph of what is purported to be a monster, wouldn't understand the concept of a monster, much less a human being, other than by touch. So, what kind of monster would chase a sightless person?
 
 [01:02:43] Caller 15:  
 The kind of monster that would chase you when you were very little and in bed, and it was completely dark, and you thought it was there, but you couldn't see it.

@@ -2526,7 +2526,7 @@ No, they're real fun.
 I live in Nevada where they've got fireworks, and we can't get those here.
 
 [02:17:47] Caller 36:  
-Well, I'm not going to tell you how you do it, but they're very, very beautiful people, and they know how how to have fun. And I have another thing to-
+Well, I'm not going to tell you how you do it, but they're very, very beautiful people, and they know how to have fun. And I have another thing to-
 
 [02:17:56] Art Bell:  
 The American Native, you mean?

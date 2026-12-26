@@ -107,7 +107,7 @@ Real good. I'm thinking about your thoughts on the quickening.
 Yes.
 
 [00:24:37] Caller 2 (Gib):  
-I'm trying to figure out what what might be a common denominator and where where it could be heading, especially with things like Bosnia and whatnot. Wondering if if the if the connection is moving towards a one world government, and what your thoughts are on a one world government.
+I'm trying to figure out what might be a common denominator and where it could be heading, especially with things like Bosnia and whatnot. Wondering if if the if the connection is moving towards a one world government, and what your thoughts are on a one world government.
 
 [00:24:59] Art Bell:  
 Well, as long as I'm part of the power structure, it would be all right.
@@ -1219,7 +1219,7 @@ Well, we're not, and that's part of the problem. Is that as Mr. Dames pointed ou
 Okay, the retired major didn't seem inclined to go much into the UFO aspect, and I understand that you are. Yeah, and your qualifications are very impressive. Your academic background very impressive. Dr. John Mack at Harvard has sort of been dragged across the bottom of the ship academically for his look see into these sorts of areas. Aren't you afraid of being barnacles?
 
 [01:55:15] Dr. Rod Lewis:  
-Well, no, not really, because I'm not really affiliated any longer with any academic institution, and I'm not in clinical practice, so I'm not sure you know what what they could do to me other than maybe criticize my sanity. But
+Well, no, not really, because I'm not really affiliated any longer with any academic institution, and I'm not in clinical practice, so I'm not sure you know what they could do to me other than maybe criticize my sanity. But
 
 [01:55:28] Art Bell:  
 No, well, colleagues colleagues can level some pretty vicious criticism.

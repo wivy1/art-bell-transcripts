@@ -290,7 +290,7 @@ Yeah.
 What were your father's qualifications? In other words, would he have known what he was saying?
 
 [00:17:12] Jesse Marcel Jr.:  
-Well, you know, he was a base intelligence officer, so I assume he would know what he was talking about. You know, now he was, you know, in on aircraft accidents investigations, and certainly flew enough during the war to know what what radar targets and things like that would have been. And as a matter of fact, he went to radar school to learn about different types of radar targets and kites and so forth. So he knew, you know, he had training to delineate the difference between what we saw and what the Air Force says we saw.
+Well, you know, he was a base intelligence officer, so I assume he would know what he was talking about. You know, now he was, you know, in on aircraft accidents investigations, and certainly flew enough during the war to know what radar targets and things like that would have been. And as a matter of fact, he went to radar school to learn about different types of radar targets and kites and so forth. So he knew, you know, he had training to delineate the difference between what we saw and what the Air Force says we saw.
 
 [00:17:45] Art Bell:  
 So that was a man who would have known exactly what he was seeing.

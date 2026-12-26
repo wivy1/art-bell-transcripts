@@ -125,7 +125,7 @@ That's true.
 But what did you find out about that cult?
 
 [00:20:10] Jim Marrs:  
-Well, let me tell you the thing that I think we need to focus on as to the Heaven's Gate suicides is not so much that they believed in UFOs and believed that they may be going to leaving their containers to go join their space brothers. I mean, you know, who who among us is capable of saying with any certainty that they didn't achieve what they set out to?
+Well, let me tell you the thing that I think we need to focus on as to the Heaven's Gate suicides is not so much that they believed in UFOs and believed that they may be going to leaving their containers to go join their space brothers. I mean, you know, who among us is capable of saying with any certainty that they didn't achieve what they set out to?
 
 [00:20:34] Art Bell:  
 Not me. That's right, not me.

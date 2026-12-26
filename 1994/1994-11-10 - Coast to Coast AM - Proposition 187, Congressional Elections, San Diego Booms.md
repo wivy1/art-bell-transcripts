@@ -2324,7 +2324,7 @@ Right.
 Number two, the president is still the president, and he would veto any anti-abortion legislation that came his way without question.
 
 [02:21:25] Caller 40 (Jason):  
-Well, what what scares me are things like reinstating the gag rule, and maybe you can give me a little-
+Well, what scares me are things like reinstating the gag rule, and maybe you can give me a little-
 
 [02:21:29] Art Bell:  
 That that's a different story.
@@ -2336,7 +2336,7 @@ Right. And it's just the idea of if we did get a Republican president in ’96,
 Mm-hmm.
 
 [02:21:36] Caller 40 (Jason):  
-That they would start to head that direction because that's what what Dornan was hinting at today. And from what-
+That they would start to head that direction because that's what Dornan was hinting at today. And from what-
 
 [02:21:44] Art Bell:  
 Well, look, if we get a Republican president, then you're darn right, we may head in that direction.

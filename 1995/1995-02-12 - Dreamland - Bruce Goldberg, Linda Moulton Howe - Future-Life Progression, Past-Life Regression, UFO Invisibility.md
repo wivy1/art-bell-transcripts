@@ -677,7 +677,7 @@ Okay. Now there is something about that dream that you did not deal with, or tha
 In my particular specialty, when people come to see me and have past life dreams, some of them are very violent endings. When we go through the experiences and when they learn to raise their soul's energy by what we call cleansing techniques, which they're also partially trained to use via tapes, then they no longer have the dreams. Just like Ivy in The Search for Grace, she no longer had the dreams of being murdered once she realized who Johnny was and once she was able to overcome that obsession and that attraction to him. So you need to deal with this, is what I'm saying.
 
 [01:02:42] Caller 2 (John):  
-But doctor, would this help be like in a regression sort of hypnosis to bring out what what this memory was?
+But doctor, would this help be like in a regression sort of hypnosis to bring out what this memory was?
 
 [01:02:50] Bruce Goldberg:  
 Sure. Absolutely, it would help you to find out what it is. But more importantly, interesting enough, that isn't even that important. What's important here is that this is a little complicated. But your soul's energy where you're functioning right now is compromised, which is why you're vulnerable to those dreams. Once you raise the soul's energy, you don't even have to understand the content. You'll automatically be able to rise above the issue, just like building up your immune system.
@@ -766,7 +766,7 @@ Yeah, that's lost in a dream. Dr. Bruce Goldberg is my guest, and you're on the 
 Hello. Hi. I like to know, like, I always have dreams about God talking to me, but when he stays, like, it's really God talking to me.
 
 [01:05:55] Bruce Goldberg:  
-So most likely, it's one of two things. We call this your higher self or your super superconscious mind, and the other is what what are called masters and guides. Those are the two most likely candidates. The problem is, is that when you have this higher energy or perfect being, if you will, communicate with you, most people will assume it's either God or Jesus or whatever their belief system is, and usually that's not the case.
+So most likely, it's one of two things. We call this your higher self or your super superconscious mind, and the other is what are called masters and guides. Those are the two most likely candidates. The problem is, is that when you have this higher energy or perfect being, if you will, communicate with you, most people will assume it's either God or Jesus or whatever their belief system is, and usually that's not the case.
 
 [01:06:19] Caller 4:  
 Is not?

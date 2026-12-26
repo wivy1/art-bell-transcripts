@@ -837,7 +837,7 @@ Well, it's the only thing that seems to be fitting for me, but I'm disenchanted 
 Yeah.
 
 [01:07:03] Caller 14:  
-Now I just see where where Dole is positioning himself too early, way too far right, to where that leaves a lot of room for Clinton to slide over in the middle and easily win the thing.
+Now I just see where Dole is positioning himself too early, way too far right, to where that leaves a lot of room for Clinton to slide over in the middle and easily win the thing.
 
 [01:07:14] Art Bell:  
 Well, that's a very good point. Thank you. What you have to do generally is, as you're headed toward the convention and the nomination, you do have to go either very far right or very far left, because those are generally the delegates and the people who attend the conventions. They're very, very much at the extreme. And then after that, when you get into the real campaign, you got to pull yourself back to the center.

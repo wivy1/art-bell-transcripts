@@ -586,7 +586,7 @@ Mm.
 Isn't that the same sort of thing? I know a lot of the religious people are going to argue and say no, it's not even close to the same. But in a way, were we not giving ourselves a suggestion that we would be protected while we slept?
 
 [01:07:09] Albert Taylor:  
-Well, yeah, I guess that you know when when I said that prayer in the past when I was a child, basically it was because of some kind of fearful thing about sleep. Because we say I pray the Lord my soul to take. You know, if I should die before I wake.
+Well, yeah, I guess that you know when I said that prayer in the past when I was a child, basically it was because of some kind of fearful thing about sleep. Because we say I pray the Lord my soul to take. You know, if I should die before I wake.
 
 [01:07:23] Art Bell:  
 Well, better he should get it than the other

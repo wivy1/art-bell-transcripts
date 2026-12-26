@@ -1124,7 +1124,7 @@ Yeah, there's quite a bit of physical evidence connected with this thing, which 
 Yeah. Well, they just they just went. You know, they were like eight, ten, and up to twelve gauss, I believe it was, above background, above the surrounding area. This whole thing was gridded off, and measurements were taken.
 
 [01:16:37] Art Bell:  
-Okay, not all of us understand what what is average, and so how far above average that represents.
+Okay, not all of us understand what is average, and so how far above average that represents.
 
 [01:16:43] Travis Walton:  
 Well, all all I know, you know, and I'm not familiar with this stuff either, is that they consider this to be whopping variations that dissipated to normal within a week or 10 days.

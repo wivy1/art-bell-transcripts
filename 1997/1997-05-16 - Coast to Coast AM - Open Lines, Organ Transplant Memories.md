@@ -490,7 +490,7 @@ Okay.
 But basically, from what a lot of these stuff that I've read, at least, and I am no expert, each of our cells basically is its own unit, has its own chemistry in a way, and what we eat, and particularly in the case of say, particularly powerful narcotics or drugs, and general alcohol included, by constantly having those in our body, they change the individual chemistry of those cells. And according to what these people claim, they claim that say, for example, a fasting, a juice fast, for example, by so thoroughly cleansing each cell of your body, as as you would do in say a ten or a ten day or fourteen day fast, you're changing the chemistry of each cell, and that because of that, your cravings, for example, say for it could be even for a food or it could be even say for a drug, particularly, is caused by those chemical imbalances. You're creating a chemical environment in which I guess I suppose that chemical becomes part of part of the actual process or the metabolizing process of that cell. I'm no scientist.
 
 [00:38:03] Art Bell:  
-No, what what you're saying generally sounds correct. Yeah, I believe it.
+No, what you're saying generally sounds correct. Yeah, I believe it.
 
 [00:38:06] Caller 6 (Wes):  
 Yeah, and I was just kind of I don't know I'm just not really I don't know if our heart and lungs could have it would be interesting if they did that would certainly be interesting, but that that would be my take on it.

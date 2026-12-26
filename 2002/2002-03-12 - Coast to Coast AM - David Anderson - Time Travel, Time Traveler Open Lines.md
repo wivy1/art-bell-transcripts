@@ -2540,7 +2540,7 @@ Exactly, and say like a solid object. Does the field say? Does it just affect on
 Good question.
 
 [02:20:46] David Anderson:  
-Okay, the answer is that it does not engulf the entire object. But moving things through a field is something that we learned that we don't do. First off, if it's a living organism moving through the field, you're passing it through the boundary layer where where all that time differential is being absorbed, including that Doppler effect. Which means we pass a living organism through the boundary layer of the field once it's set up, then that living organism is going to be destroyed, guaranteed. With regards to material objects, I mean non-living material objects, we have put objects in the field. We get some strange effects, but nothing that would would you know engulf that entire object in the field. It pretty much has no effect.
+Okay, the answer is that it does not engulf the entire object. But moving things through a field is something that we learned that we don't do. First off, if it's a living organism moving through the field, you're passing it through the boundary layer where all that time differential is being absorbed, including that Doppler effect. Which means we pass a living organism through the boundary layer of the field once it's set up, then that living organism is going to be destroyed, guaranteed. With regards to material objects, I mean non-living material objects, we have put objects in the field. We get some strange effects, but nothing that would would you know engulf that entire object in the field. It pretty much has no effect.
 
 [02:21:36] Caller 11:  
 I see.

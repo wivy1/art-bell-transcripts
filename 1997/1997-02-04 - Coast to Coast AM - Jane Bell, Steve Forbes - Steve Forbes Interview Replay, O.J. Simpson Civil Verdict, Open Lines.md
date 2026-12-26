@@ -2424,7 +2424,7 @@ Good morning, Mrs. Bell.
 Good morning.
 
 [01:46:14] Caller 37 (Don):  
-This is Don in near Nashville, Tennessee. And Mrs. Bell, a question I have for you: since you served in the military, the Marine Corps, I believe, what what thoughts have you had over the past year with all of the problems the army has been having concerning female recruits? And I know you served in the military in a much different time, but did you, from your personal experience, ever notice any degree of that same type of problem when you were in the service?
+This is Don in near Nashville, Tennessee. And Mrs. Bell, a question I have for you: since you served in the military, the Marine Corps, I believe, what thoughts have you had over the past year with all of the problems the army has been having concerning female recruits? And I know you served in the military in a much different time, but did you, from your personal experience, ever notice any degree of that same type of problem when you were in the service?
 
 [01:46:53] Art Bell:  
 You mean like sexual harassment, that kind of thing?

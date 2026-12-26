@@ -1586,7 +1586,7 @@ No, I think you're doing that.
 I'm kidding with them. All right. Well, I don't know if there's any way you can become involved, Doctor. Is there?
 
 [02:18:03] Sam Parnia:  
-It probably is very difficult. Depends on what what the gentleman can do. We're obviously looking at people in hospital settings whose heart stops for whatever different reasons. So at this point, that's really we would look for collaboration with people who are working in hospitals. But I think to answer your second question,
+It probably is very difficult. Depends on what the gentleman can do. We're obviously looking at people in hospital settings whose heart stops for whatever different reasons. So at this point, that's really we would look for collaboration with people who are working in hospitals. But I think to answer your second question,
 
 [02:18:24] Art Bell:  
 Yes,

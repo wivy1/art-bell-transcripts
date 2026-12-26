@@ -82,7 +82,7 @@ I think you know. Obviously, a photographic expert could date this. I'm not that
 If you could take a look at the ink though itself, you could do it yourself with a magnifying glass. Take a look at if it was a ballpoint pen, it would be kind of a long, smooth streak. If it was like one of the old quill type pens, you'll see a kind of jagged, dotted, almost pattern.
 
 [00:26:07] Art Bell:  
-Well, what what I'm going to hold out for, obviously, is some people who would go take a look at it on the web page, and before the night is over, you can be darn sure we're going to get some reports.
+Well, what I'm going to hold out for, obviously, is some people who would go take a look at it on the web page, and before the night is over, you can be darn sure we're going to get some reports.
 
 [00:26:17] Caller 1:  
 Yeah, I'll be kind of interested because basically you've got two things from this guy now. One of them, you know, your parts obviously are extremely difficult to determine what they are. This photograph could be the truth or trash of it all.

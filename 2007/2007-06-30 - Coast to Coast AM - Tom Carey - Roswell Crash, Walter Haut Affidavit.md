@@ -518,7 +518,7 @@ That's a good question, Art.
 It is.
 
 [01:01:10] Tom Carey:  
-When our book came out, I tried to interest our local media here in Philadelphia about the not only the 60th anniversary that was that's approaching, but also our book and the fact that there was a local angle, meaning me, that was involved in the case, and so far they've shown no interest. But apparently across the world, in Australia and Great Britain, they have a different attitude. Now, I think I'm guessing this is just speculation as to why it's breaking now. Is that last week, Bill Birnes from the from UFO, the publisher of UFO magazine, held a press conference in New York City, announcing the sealed statement of Walter Haut. And of course, he gave the source of the statement as our book. But the fact that he held it in New York City, perhaps there were other newsmen there from where. wherever, and the internet being what it is, you know how how word gets around much faster these days than when the first Roswell book came out. So I'm guessing that's how it that how it's happened.
+When our book came out, I tried to interest our local media here in Philadelphia about the not only the 60th anniversary that was that's approaching, but also our book and the fact that there was a local angle, meaning me, that was involved in the case, and so far they've shown no interest. But apparently across the world, in Australia and Great Britain, they have a different attitude. Now, I think I'm guessing this is just speculation as to why it's breaking now. Is that last week, Bill Birnes from the from UFO, the publisher of UFO magazine, held a press conference in New York City, announcing the sealed statement of Walter Haut. And of course, he gave the source of the statement as our book. But the fact that he held it in New York City, perhaps there were other newsmen there from where. wherever, and the internet being what it is, you know how word gets around much faster these days than when the first Roswell book came out. So I'm guessing that's how it that how it's happened.
 
 [01:02:30] Art Bell:  
 Well, this is only tangent. It's not really related, but you know, you remember the Phoenix Lights?
@@ -1064,7 +1064,7 @@ Yep.
 But the problem with any witness, of course, once you've caught him in a lie, you've got then all the material is suspect.
 
 [01:51:13] Tom Carey:  
-Yes, yes. But we knew this gentleman for years, and we at we're still debating what what his role was.
+Yes, yes. But we knew this gentleman for years, and we at we're still debating what his role was.
 
 [01:51:26] Art Bell:  
 And just to be very clear, we're absolutely not talking about Walter Haut here.

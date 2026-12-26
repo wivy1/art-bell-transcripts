@@ -920,7 +920,7 @@ Right.
 And so forth.
 
 [01:07:59] Art Bell:  
-All right. Again, what I want to understand is technically how this is done. In other words, what what actual process do you use on an object?
+All right. Again, what I want to understand is technically how this is done. In other words, what actual process do you use on an object?
 
 [01:08:10] Al Bielek:  
 All right. The basic theory, which was developed at that time, partly in accordance with Einstein's unified field theory, which does exist and is alive and well, and is never in the status of being incomplete, it was stated that way to the public and was completed about 1938 and given to the government. And we had access to it at the institute.

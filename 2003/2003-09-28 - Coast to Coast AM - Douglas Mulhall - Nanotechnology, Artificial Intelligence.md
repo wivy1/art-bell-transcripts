@@ -530,7 +530,7 @@ Right now, keep in mind, and we'll get into this later, the second part, that th
 Really?
 
 [00:53:48] Douglas Mulhall:  
-Yeah. And you know, you've got this material, and oddly, I mean, air is a really tenacious substance; it wants to get out. Yes. And you know, when it's getting squashed all the time by a tennis racket, you get these tremendous pressures developing, and the air actually leaks out, and that's why tennis balls, aside from also losing some of their surface material, lose their bounce. So, what what has been developed is this nano clay that is flexible enough to take all of the pounding that goes into a tennis ball, but still retains its air tightness. And this has given much longer life to tennis balls by preventing the air from escaping. So that's no a class example of how it's in in you know the life of people who are engaged in sports.
+Yeah. And you know, you've got this material, and oddly, I mean, air is a really tenacious substance; it wants to get out. Yes. And you know, when it's getting squashed all the time by a tennis racket, you get these tremendous pressures developing, and the air actually leaks out, and that's why tennis balls, aside from also losing some of their surface material, lose their bounce. So, what has been developed is this nano clay that is flexible enough to take all of the pounding that goes into a tennis ball, but still retains its air tightness. And this has given much longer life to tennis balls by preventing the air from escaping. So that's no a class example of how it's in in you know the life of people who are engaged in sports.
 
 [00:54:39] Art Bell:  
 Hey, Douglas, how widespread is the research into nanotechnology now. I mean, how hot a topic is it in science generally?
@@ -1013,7 +1013,7 @@ So if diamonds are plentiful and diamonds compute, away we go. Is what you're sa
 Yes. Diamondoid structures are going to replace silicon in computing when this price drop happens, which is already beginning to occur, and when they get into mass manufacturing with these technologies,
 
 [01:38:18] Art Bell:  
-Do you have any idea of, for example, what what they imagine a diamond type processor would do, speed wise, and and and computing?
+Do you have any idea of, for example, what they imagine a diamond type processor would do, speed wise, and and and computing?
 
 [01:38:29] Douglas Mulhall:  
 The estimates are 100 times faster than what we have today.

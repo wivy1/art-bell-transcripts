@@ -817,7 +817,7 @@ Again, we just don't-
 He was asking you about the possibility of another craft or a small-
 
 [01:03:11] Kevin Randle:  
-Yes, yes, I know, and the thing is, we just don't have enough information. We've got a field of metallic debris. We've got a an area, an impact site where where craft and bodies were found. We don't know what else we picked up there. We're basing it on the eyewitness testimony of the people who were involved, and until we can get better better data, it's very hard to guess exactly why we had such a large field of metallic debris.
+Yes, yes, I know, and the thing is, we just don't have enough information. We've got a field of metallic debris. We've got a an area, an impact site where craft and bodies were found. We don't know what else we picked up there. We're basing it on the eyewitness testimony of the people who were involved, and until we can get better better data, it's very hard to guess exactly why we had such a large field of metallic debris.
 
 [01:03:34] Unknown Speaker 6:  
 Mm-hmm.

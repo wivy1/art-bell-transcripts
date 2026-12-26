@@ -2326,7 +2326,7 @@ Oh, I understand that, but what I'm
 What I'm saying is so so. So to me, they you know arguing one isn't isn't doesn't make the other. I understand that in the sense they are both perhaps a prejudice on the part of some people. They may be similar in that sense, but otherwise they're completely different in my mind.
 
 [02:54:16] Caller 33:  
-Okay, and I guess what what I was just thinking is that if the government rules over you know gay marriage and they can pass that, that possibly they can get involved in further and say, well, you know, maybe a interracial marriage is repugnant to them, so let's.
+Okay, and I guess what I was just thinking is that if the government rules over you know gay marriage and they can pass that, that possibly they can get involved in further and say, well, you know, maybe a interracial marriage is repugnant to them, so let's.
 
 [02:54:33] Art Bell:  
 It's a good argument.

@@ -518,7 +518,7 @@ Sure. Here's another question for you, if you don't mind.
 Sure.
 
 [00:52:15] Art Bell:  
-Obviously, tonight, as people hear these voices, some of them-very few-are happy. Many are not happy. Many are hard to understand in terms of you know what what they're saying. In other words, as people listen to these, they're trying to discern what is the nature of the other side. What's it like after you die? And some of these that they're going to hear are not helpful in feeling warm and fuzzy about when that time comes.
+Obviously, tonight, as people hear these voices, some of them-very few-are happy. Many are not happy. Many are hard to understand in terms of you know what they're saying. In other words, as people listen to these, they're trying to discern what is the nature of the other side. What's it like after you die? And some of these that they're going to hear are not helpful in feeling warm and fuzzy about when that time comes.
 
 [00:52:49] Brendan Cook:  
 Yeah, no, and you're absolutely correct. I mean, the other side and doing this for as many years as we have, we got into this trying to figure out what the other side was.

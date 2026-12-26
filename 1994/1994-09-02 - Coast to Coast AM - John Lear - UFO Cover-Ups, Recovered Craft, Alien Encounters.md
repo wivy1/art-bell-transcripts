@@ -2574,7 +2574,7 @@ Supposedly every galaxy has its own black hole, and as far as wormholes, I don't
 Well, it has to do with the space-time continuum, and I listen to Thorne. Of course, Thorne's an old, an old, an old buddy of mine, and at first it's inconceivable. If you look at the space-time continuum, it is a viable concept. Yeah,
 
 [02:41:19] John Lear:  
-I think that what what he's trying to do is figure out how they can get from place to place without violating the speed of light. And and they and because they don't have access to the real information of how it works, they invent stuff like wormholes.
+I think that what he's trying to do is figure out how they can get from place to place without violating the speed of light. And and they and because they don't have access to the real information of how it works, they invent stuff like wormholes.
 
 But the way it works is called the instantaneous propagation of gravity. Science doesn't know it yet, but gravity is instantaneous, and there's two forms of it, A and B. And basically, to travel hundreds of times faster than the speed of light, what you do is generate a very powerful beam of gravity and pull space towards you.
 

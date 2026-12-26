@@ -2343,7 +2343,7 @@ Did you see a movie called Pump Up the Volume?
 Oh, sure. All right, every every broadcaster in America's seen it.
 
 [01:53:28] Art Bell:  
-All right. Well, look, a lot of what what went on with that movie and that pirate broadcasting there would make Howard Stern look like an angel.
+All right. Well, look, a lot of what went on with that movie and that pirate broadcasting there would make Howard Stern look like an angel.
 
 [01:53:35] Pat Murphy:  
 Sure.

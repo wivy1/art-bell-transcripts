@@ -71,7 +71,7 @@ You bet. Yeah.
 I do remember the scandal you talked about, and I remember the networks showing a photograph of one particularly incredibly, strikingly beautiful, a Russian woman.
 
 [00:11:05] Rodney Barker:  
-I believe her name was Violetta, and you know, I got to learn about Violetta and her background and what it was like to grow up in that society. I became very close with her mother and sister, she was very guarded and wary, and she had what what they look for when they are looking to recruit people to work for the security services over there, and it was described interestingly enough as Judas properties.
+I believe her name was Violetta, and you know, I got to learn about Violetta and her background and what it was like to grow up in that society. I became very close with her mother and sister, she was very guarded and wary, and she had what they look for when they are looking to recruit people to work for the security services over there, and it was described interestingly enough as Judas properties.
 
 [00:11:27] Art Bell:  
 Judas properties. That's appropriate, I guess. All right. So anyway.

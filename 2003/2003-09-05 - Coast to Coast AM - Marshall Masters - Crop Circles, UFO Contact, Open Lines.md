@@ -1351,7 +1351,7 @@ Yeah, and they pretty well know what we're doing, and if we're over here, they p
 Yes.
 
 [01:30:23] Caller 13 (Matt):  
-And that one was one. You know, I was like 12 years old or so, and so I had no idea what I was looking at, but it certainly wasn't the usual. And that's probably where I started getting interested in what what things are in the sky. That
+And that one was one. You know, I was like 12 years old or so, and so I had no idea what I was looking at, but it certainly wasn't the usual. And that's probably where I started getting interested in what things are in the sky. That
 
 [01:30:41] Art Bell:  
 How could you not? You know, how can you not? I mean, once you have seen, or even twice, you have seen something of that sort. If you're not interested, then your heart's not beaten.

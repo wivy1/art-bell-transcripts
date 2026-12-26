@@ -224,7 +224,7 @@ Yes,
 And it just came out, and you know he had a very severe set of psychological problems that he attributes, whether they were or not. Nonetheless, he attributes them to his remote viewing experiences.
 
 [00:38:17] Art Bell:  
-So, when when remote viewing then is used to advance the physical, it is in effect a sinful thing or a negative depending on how you want to look at it a negative thing for the soul itself.
+So, when remote viewing then is used to advance the physical, it is in effect a sinful thing or a negative depending on how you want to look at it a negative thing for the soul itself.
 
 [00:38:31] Courtney Brown:  
 Because you're using the soul for a parlor trick, you're using the soul to do something to advance something in the physical.

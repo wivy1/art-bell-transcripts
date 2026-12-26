@@ -845,7 +845,7 @@ In other words, we don't want any of those things over our city. We don't want t
 Well, I'm a little nervous about it being over the city. If they don't know what it is, and obviously nobody seems to want to check it out or even talk about it.
 
 [00:59:53] Art Bell:  
-Now, who who in this case would be our protectors? You would imagine it would be Luke Air Force Base, wouldn't you?
+Now, who in this case would be our protectors? You would imagine it would be Luke Air Force Base, wouldn't you?
 
 [00:59:59] Caller 3 (Scott):  
 Exactly.

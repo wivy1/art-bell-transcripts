@@ -277,7 +277,7 @@ All right. Many of the pilots simply will not talk to newsmen because newsmen ar
 Yes, I know. Believe me, I know.
 
 [00:27:35] Martin Caidin:  
-Well, we got that point out of the way immediately. So what happens is when when an event takes place and the pilots know what's happened to a great deal, and some of which they don't know. The newspapers come out with stories that all conflict with each other because everybody is grabbing in the dark, and that's why the newsmen stay away from these people. They don't trust them. They're incompetent. They make up their stories as they go along.
+Well, we got that point out of the way immediately. So what happens is when an event takes place and the pilots know what's happened to a great deal, and some of which they don't know. The newspapers come out with stories that all conflict with each other because everybody is grabbing in the dark, and that's why the newsmen stay away from these people. They don't trust them. They're incompetent. They make up their stories as they go along.
 
 [00:27:59] Art Bell:  
 I don't disagree, Martin. I've been interviewed and misquoted enough times to sink a ship. Besides that, it's proven, Martin, when there's a big news event and the newspeople have no news whatsoever, they finally will, in desperation, turn to interviewing and misquoting each other.
@@ -1351,7 +1351,7 @@ No, I've seen them too, Art. My point was, if the airliner was hit, there has to
 That's true.
 
 [02:01:16] Martin Caidin:  
-And there should be photographs showing what damage was sustained or not. And look, one of the things that always gets me about these reports, and I want to make it clear, I've chased what what I call UFOs in jet fighters and other planes, and in all the reports on UFOs, and they usually report these things go off the radar screen at 4,500 miles an hour, or can be seen being tracked. But not once, not one single time, has it ever been mentioned of a sonic boom of something doing 4,500 miles an hour at low altitude, and that is flat impossible.
+And there should be photographs showing what damage was sustained or not. And look, one of the things that always gets me about these reports, and I want to make it clear, I've chased what I call UFOs in jet fighters and other planes, and in all the reports on UFOs, and they usually report these things go off the radar screen at 4,500 miles an hour, or can be seen being tracked. But not once, not one single time, has it ever been mentioned of a sonic boom of something doing 4,500 miles an hour at low altitude, and that is flat impossible.
 
 [02:01:54] Art Bell:  
 Ought to be a big boom.

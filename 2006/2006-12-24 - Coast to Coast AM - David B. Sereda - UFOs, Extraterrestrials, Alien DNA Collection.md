@@ -539,7 +539,7 @@ Well, you saw a triangle hover right down over you.
 I certainly did.
 
 [01:16:13] David B. Sereda:  
-And how how big do you estimate that triangle was? That triangle UFO. Do you know?
+And how big do you estimate that triangle was? That triangle UFO. Do you know?
 
 [01:16:18] Art Bell:  
 Not as big as the one seen in Phoenix. In fact, this one, you know, it's tough to judge, but it wasn't that far above me, and I wouldn't say it was more than, I don't know, 150 feet from one point of the triangle to the next, but it's tough to judge. I mean, when something like that happens to you, David, you're in a state of shock.
@@ -745,10 +745,10 @@ Me, he's talking about Al Gore.
 Well, he's talking about you and Al Gore.
 
 [01:42:06] David B. Sereda:  
-Well, you know, there's people out there who who don't believe that any of this is happening. You know, they just want to. And you know, when you see now, look, James Woolsey. This is what I would say to him. Why would James Woolsey, the you know former head of the CIA, be so concerned about global warming that he would speak at an alternative energy vehicle conference in Santa Monica? Why would Terry Tamminen, the former head of the EPA, resign under Governor Schwarzenegger so he can tell the truth about you know the state of the world? I think the fact that Woolsey is coming forward to say this, I think, I mean, if you if you don't believe him, if you don't believe the former head of the CIA that we're at a critical juncture, then you know you have your head in the sand.
+Well, you know, there's people out there who don't believe that any of this is happening. You know, they just want to. And you know, when you see now, look, James Woolsey. This is what I would say to him. Why would James Woolsey, the you know former head of the CIA, be so concerned about global warming that he would speak at an alternative energy vehicle conference in Santa Monica? Why would Terry Tamminen, the former head of the EPA, resign under Governor Schwarzenegger so he can tell the truth about you know the state of the world? I think the fact that Woolsey is coming forward to say this, I think, I mean, if you if you don't believe him, if you don't believe the former head of the CIA that we're at a critical juncture, then you know you have your head in the sand.
 
 [01:42:49] Art Bell:  
-Yeah, I've got this feeling that when when people have on rubber boots that are up to their hips and the water has reached up to their knees and they're wading around, there'll still be people out there saying this is a bunch of meanwhile, you know.
+Yeah, I've got this feeling that when people have on rubber boots that are up to their hips and the water has reached up to their knees and they're wading around, there'll still be people out there saying this is a bunch of meanwhile, you know.
 
 [01:43:05] David B. Sereda:  
 Well, because they don't want to face it. I mean, we had Proposition eighty seven in California, the most progressive state in you know sustainable technologies. It failed, and why? Because the oil companies spent a fortune $150 million in commercials to fight it. And you know, if you gave me $150 million to invest in helium three fusion, you know, breakthroughs in solar panels and these sort of things, I mean, we could progress so rapidly.

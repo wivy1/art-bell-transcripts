@@ -1415,7 +1415,7 @@ Well, pretty good. Listen, I want to talk about this Unabomber thing in a kind o
 Yes. All right.
 
 [02:11:38] Caller 20:  
-All right. Now, what what I believe about it is that you really can't control where these species live or where they fly over or whatever. And I think the ecosystem is connected from one end of the country to the next. And we've only been in this continent for 200 years, and look what we've done to it. We've like
+All right. Now, what I believe about it is that you really can't control where these species live or where they fly over or whatever. And I think the ecosystem is connected from one end of the country to the next. And we've only been in this continent for 200 years, and look what we've done to it. We've like
 
 [02:11:57] Art Bell:  
 Well, did you hear the man who called yesterday and said he equated Mother Earth to a living organism that very shortly now is going to spit mankind out?

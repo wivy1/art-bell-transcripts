@@ -1532,7 +1532,7 @@ Yeah.
 Now I'm not sure.
 
 [01:57:01] Bill Hamilton:  
-That contradicts what what eyewitnesses say they are seeing.
+That contradicts what eyewitnesses say they are seeing.
 
 [01:57:05] Art Bell:  
 It also makes me a little angry. You mean if there was an invasion of our airspace in Arizona by an unknown object, they wouldn't send up an interceptor because it was nighttime?

@@ -920,7 +920,7 @@ And then I guess I'm not sure. Years later, if we received the message back, and
 Well, are you in the crop circle? Okay. What about that?
 
 [01:26:06] Charles Maxwell:  
-Well, you're referring to. Let me see. That's the data strip response, is what you're referring to, where where actually the little grey fellow was supposed to be silicon based.
+Well, you're referring to. Let me see. That's the data strip response, is what you're referring to, where actually the little grey fellow was supposed to be silicon based.
 
 [01:26:14] Art Bell:  
 That's right.

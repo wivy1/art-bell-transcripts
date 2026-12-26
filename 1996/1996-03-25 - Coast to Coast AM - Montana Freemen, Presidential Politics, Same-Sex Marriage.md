@@ -1690,7 +1690,7 @@ All right. I'm in a situation here as a divorced noncustodial parent, I'm here i
 Right.
 
 [01:51:40] Caller 20 (Scott):  
-You know, it's been funny listening to people who who talk a lot about God, but they don't really know God at all because they just don't believe in Christianity. And in the other half, they really do. And
+You know, it's been funny listening to people who talk a lot about God, but they don't really know God at all because they just don't believe in Christianity. And in the other half, they really do. And
 
 [01:51:51] Art Bell:  
 Well, I thought the last debate was interesting. The man, the man was making the case that Christianity is on its last legs. To survive, he said, it's going to have to embrace all that it does not embrace.
@@ -1726,7 +1726,7 @@ Attorneys here.
 I know.
 
 [01:53:36] Caller 20 (Scott):  
-And I'm going back to school to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in a situation like this. Most most women that I have met, most women who who call in to somebody like you, who get on the radio or get on the talk shows, their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
+And I'm going back to school to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in a situation like this. Most most women that I have met, most women who call in to somebody like you, who get on the radio or get on the talk shows, their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
 
 [01:54:16] Art Bell:  
 Well, look, she's probably manifesting her dislike, active dislike, even hatred for you, by punishing you by not allowing you to see the children. So I don't think you're going to get anywhere with her. You're doing the right thing. Get yourself a career going, afford a lawyer, hire one in Ohio, and go after her. That's all you can do.

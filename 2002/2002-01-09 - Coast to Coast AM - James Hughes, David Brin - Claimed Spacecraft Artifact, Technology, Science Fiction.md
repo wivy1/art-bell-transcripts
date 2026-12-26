@@ -352,7 +352,7 @@ And it's been running for how long?
 About three weeks.
 
 [00:22:46] Art Bell:  
-Three weeks. Will there come a time when when it'll have to be reduced more yet to stay in?
+Three weeks. Will there come a time when it'll have to be reduced more yet to stay in?
 
 [00:22:51] James Hughes:  
 No, well, not according to them. There will come a time when the offer stops. But they said that they said like yesterday or day before that they had no intention of dropping the offer at that present time.
@@ -1899,7 +1899,7 @@ Oh, it's awful. It's dreck. Lard. Lard is a euphemism for what I really mean. Lo
 Now, now, now, are you saying that based on your own reaction should there be contact, or based on what you really believe a society as a whole would do?
 
 [01:53:12] David Brin:  
-Of course. I grew up in California, and I know what what Californians would do if an alien spaceship landed in a parking mall. The closest alien, the closest science fiction story to depict what we would really do was a movie called Alien Nation, which portrayed a ship taken over by two hundred fifty thousand escaped alien slaves. They land in the Mojave Desert. They're put in camps. The ACLU gets them sprung, and they become the latest ethnic group in L.A.
+Of course. I grew up in California, and I know what Californians would do if an alien spaceship landed in a parking mall. The closest alien, the closest science fiction story to depict what we would really do was a movie called Alien Nation, which portrayed a ship taken over by two hundred fifty thousand escaped alien slaves. They land in the Mojave Desert. They're put in camps. The ACLU gets them sprung, and they become the latest ethnic group in L.A.
 
 [01:53:43] Art Bell:  
 That's

@@ -2960,7 +2960,7 @@ Okay. Okay. Well, that's who Martin had on his the show, I couldn't remember the
 Ah yes, ah yes.
 
 [03:18:52] Caller 37 (Katie):  
-Well, what what Martin is thinking is it's kind of like a time machine, type situation.
+Well, what Martin is thinking is it's kind of like a time machine, type situation.
 
 [03:19:00] Art Bell:  
 Well, I'll tell you what. Al Bielek's on the phone. I'll tell you what. I'll tell you what. If you listen while I go on vacation, we have pulled what I consider to be, and many people consider to be, the definitive interview ever done, ever with Al Bielek.
@@ -3098,7 +3098,7 @@ Kilos, kilos.
 Now here's a question for you. I'm talking on a VTech. What's the government going to do?
 
 [03:22:40] Art Bell:  
-Well, I'll tell you what I think they're going to do. Okay. Number one, just because you're on a VTech, what what it means is you're on that VTech, which by the way sounds very good. Thank you. Nobody, your neighbors can't monitor you. Right. Nobody could sit outside in a little car monitoring what you're saying. Okay. But that doesn't mean that they couldn't tap your phone at the central office. At the oh, okay. Well, and that doesn't mean you may be well be coming to me by satellite right now, and they can listen that away.
+Well, I'll tell you what I think they're going to do. Okay. Number one, just because you're on a VTech, what it means is you're on that VTech, which by the way sounds very good. Thank you. Nobody, your neighbors can't monitor you. Right. Nobody could sit outside in a little car monitoring what you're saying. Okay. But that doesn't mean that they couldn't tap your phone at the central office. At the oh, okay. Well, and that doesn't mean you may be well be coming to me by satellite right now, and they can listen that away.
 
 [03:23:10] Caller 39:  
 Oh, okay.

@@ -1897,7 +1897,7 @@ And for us to receive that, some other species would have to be in that kind of 
 And of course, we may well pass the need for that kind of communication radiation within another 100 years or so,
 
 [02:00:32] Alan Hale:  
-Doctor. Yeah, and there's no way to know that. And how how typical are we? We don't know that either.
+Doctor. Yeah, and there's no way to know that. And how typical are we? We don't know that either.
 
 [02:00:36] Art Bell:  
 Great, Doctor. It has been a pleasure, and I would like to have you back again and again as the comet does its thing over the next couple of months. So if you would agree to that, we'd love to have you back.

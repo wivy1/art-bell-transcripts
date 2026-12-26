@@ -2423,7 +2423,7 @@ No, I'm not questioning that. I'm just wondering if if you think about the whole
 Yes.
 
 [03:21:45] Caller 18:  
-And they do produce stories that that say that humans, not humans necessarily, but a humanoid type people have abducted them, right from other worlds, or not necessarily from other worlds. Maybe they're from ours and they've populated other places. But what what I'm saying is it's hard to imagine that if with all the diversity of life on Earth here, that humans or not humans, but a
+And they do produce stories that that say that humans, not humans necessarily, but a humanoid type people have abducted them, right from other worlds, or not necessarily from other worlds. Maybe they're from ours and they've populated other places. But what I'm saying is it's hard to imagine that if with all the diversity of life on Earth here, that humans or not humans, but a
 
 [03:22:20] Art Bell:  
 You're really confusing me. Try just say straight out what you're trying to say.

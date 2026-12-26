@@ -116,7 +116,7 @@ Well, Paul says, "God is not mocked; whatsoever a man soweth, that shall he also
 Oh,
 
 [00:13:27] Elizabeth Clare Prophet:  
-And they come to an end, and that's why John the Baptist went out into the wilderness and called them a generation of vipers. Who hath warned you, you know, to to come out here when you have done all these these evil wrongs? So John the Baptist was challenging them all the way. But what what the children of God have to become is sons of God, and to look for the empowerment of God to ultimately challenge these fallen ones who move in our midst to control the monies of our institutions of our countries and do manipulate society.
+And they come to an end, and that's why John the Baptist went out into the wilderness and called them a generation of vipers. Who hath warned you, you know, to to come out here when you have done all these these evil wrongs? So John the Baptist was challenging them all the way. But what the children of God have to become is sons of God, and to look for the empowerment of God to ultimately challenge these fallen ones who move in our midst to control the monies of our institutions of our countries and do manipulate society.
 
 [00:14:06] Art Bell:  
 Is there a war going on now?
@@ -131,7 +131,7 @@ No, I meant on a spiritual plane. In other words, you mentioned like Armageddon 
 No, just a very strong present conflict between what whatever it is that creates evil now on Earth and our Creator. It seems like there's a war going on, and I sometimes think the dark forces are winning.
 
 [00:14:46] Elizabeth Clare Prophet:  
-Well, the war has been going on a long time. Aliens arrived on planet Earth, according to Zechariah's vision, about half a million years ago. And there's a certain group of people in this world who who will never say die? They will always be engaged in some type of war, and also in the desire to amass wealth and territory.
+Well, the war has been going on a long time. Aliens arrived on planet Earth, according to Zechariah's vision, about half a million years ago. And there's a certain group of people in this world who will never say die? They will always be engaged in some type of war, and also in the desire to amass wealth and territory.
 
 [00:15:08] Art Bell:  
 And
@@ -212,7 +212,7 @@ Anyone can achieve union with God. Anyone can nurture the soul so that the soul 
 Yes,
 
 [00:28:00] Elizabeth Clare Prophet:  
-Then we don't hear what what the angels are saying to us from inner planes and from the heaven world.
+Then we don't hear what the angels are saying to us from inner planes and from the heaven world.
 
 [00:28:06] Art Bell:  
 Well, we have a lot of noise going on in this world of ours today. You believe there are many planes of existence, etheric, astral, mental.
@@ -509,7 +509,7 @@ And we don't fight for the rights of our children to be who and what they are. W
 Well, that's what ought to happen, but Elizabeth, that doesn't seem to me to be happening.
 
 [00:53:20] Elizabeth Clare Prophet:  
-It happens in many places where there is a wholeness, where there is the green shoot, where there is life. There are many communities around our nation and around the world where where people really do have a solid family core, and where they are not losing and going down the mudslide of civilization.
+It happens in many places where there is a wholeness, where there is the green shoot, where there is life. There are many communities around our nation and around the world where people really do have a solid family core, and where they are not losing and going down the mudslide of civilization.
 
 [00:53:40] Art Bell:  
 Is that why you established what you have established in Montana to be a green shoot in the middle of a bunch of brown weeds?

@@ -792,7 +792,7 @@ Yes.
 Mm-hmm. Well, judging from the people I'm hearing from, one has to be educated at what they're seeing, or they're going to they're really going to come up a very serious skeptic, if not critic. And and
 
 [01:01:53] Richard C. Hoagland:  
-So art art this is not anybody's fault. We our educational system is abysmal, in that we are not taught how to view the world. We are taught to accept other people's opinion of that world, and since this is not a matter of opinion, this is a matter of starting from basics. You know, this is what what babies do when they're crawling around the floor, and they come to a stairwell. Why do you think more babies aren't killed falling downstairs? It's because they have an intuitive understanding of geometry and vertical lines and gravity, and they know enough to stop most of them. All right, and those that don't learn how to stop, they wind up falling downstairs, and they're not with us anymore.
+So art art this is not anybody's fault. We our educational system is abysmal, in that we are not taught how to view the world. We are taught to accept other people's opinion of that world, and since this is not a matter of opinion, this is a matter of starting from basics. You know, this is what babies do when they're crawling around the floor, and they come to a stairwell. Why do you think more babies aren't killed falling downstairs? It's because they have an intuitive understanding of geometry and vertical lines and gravity, and they know enough to stop most of them. All right, and those that don't learn how to stop, they wind up falling downstairs, and they're not with us anymore.
 
 [01:02:33] Art Bell:  
 And so the gene pool is purified.

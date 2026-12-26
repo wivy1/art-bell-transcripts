@@ -1440,7 +1440,7 @@ Anyway, with all this talk, it was very interesting. By the way, listening to yo
 Oh, you're welcome.
 
 [02:07:35] Caller 5 (Juliet):  
-You and your guest. And what what brought this to mind for me was with the brotherhood, was that I was wondering if anybody, any of your viewers are out there, any of your lady
+You and your guest. And what brought this to mind for me was with the brotherhood, was that I was wondering if anybody, any of your viewers are out there, any of your lady
 
 [02:07:46] Art Bell:  
 listeners. I have listeners.
@@ -1685,7 +1685,7 @@ correct?
 Right. Twenty ten, yeah. Right. So, I see.
 
 [02:29:01] Caller 8 (Bob):  
-Anyway, that's my theory, and I just you know I wonder what what happened. It seems to me that life life exists only in this certain range that we have here.
+Anyway, that's my theory, and I just you know I wonder what happened. It seems to me that life life exists only in this certain range that we have here.
 
 [02:29:12] Art Bell:  
 Listen, sir, it's as good as anybody else's theory. I gotta I gotta run.

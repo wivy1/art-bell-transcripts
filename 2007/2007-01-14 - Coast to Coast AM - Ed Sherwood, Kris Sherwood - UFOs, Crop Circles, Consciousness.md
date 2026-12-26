@@ -286,7 +286,7 @@ Not our current Bush president, but yeah, Bill Clinton and Bush Senior, and they
 Have you been there?
 
 [00:35:55] Caller 8 (Tiffany):  
-No, I don't have the internet at my house. I haven't been able to get on it, but it's just they don't tell you what what they're wanting you to prepare for. It leaves you kind of hanging, you know. With and it's like a public service announcement by them.
+No, I don't have the internet at my house. I haven't been able to get on it, but it's just they don't tell you what they're wanting you to prepare for. It leaves you kind of hanging, you know. With and it's like a public service announcement by them.
 
 [00:36:13] Art Bell:  
 And you feel as though it's something catastrophic?

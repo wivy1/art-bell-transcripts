@@ -1187,7 +1187,7 @@ Well, we're you know a member of the union. We're not. I don't think the other s
 Yes.
 
 [01:36:23] Charles Duke:  
-I think the other states would rally to our defense. I'm hoping they would. I know that in the case of California and New Jersey, they're ready to stand with us, and I think other states might be willing to do that as well. I think they'd have a hard time putting any unreasonable pressure on Colorado. I think there will be pressure at some point, and we just have to hold firm on what what is our constitutional right.
+I think the other states would rally to our defense. I'm hoping they would. I know that in the case of California and New Jersey, they're ready to stand with us, and I think other states might be willing to do that as well. I think they'd have a hard time putting any unreasonable pressure on Colorado. I think there will be pressure at some point, and we just have to hold firm on what is our constitutional right.
 
 This is not something that we're claiming that is beyond. I think that's the one of the beauties of it. People say, "Gosh, isn't that confrontational?" But it is our Constitution, and we live under that, and it is the document that should be guiding all legislation from Washington to your state capitals. And so, you're really not claiming anything that doesn't belong to you.
 

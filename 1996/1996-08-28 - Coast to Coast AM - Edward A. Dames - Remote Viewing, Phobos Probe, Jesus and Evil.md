@@ -896,7 +896,7 @@ Couple items. I guess if he was born some time ago, he would have been burned at
 Sure.
 
 [01:19:08] Caller 9 (Kevin):  
-I've messed with this a few times, and it really scared me. I think the first time was the blackout in New York City, and I was shocked today to see a an ad for this Trigger Effect movie that's coming out. Seems to be a direct knockoff from James Burke back in the '70s. But a couple questions. One, in regards to the collective unconscious, do you use this as a vehicle, the matrices, or are you afraid of tainting what what it is you're seeing by your own, you know, collective unconscious, or what? And the second is, what's your opinion about other people focusing on what it is you and PSI TECH are doing, and do you focus on others in the same field and so on ad infinitum?
+I've messed with this a few times, and it really scared me. I think the first time was the blackout in New York City, and I was shocked today to see a an ad for this Trigger Effect movie that's coming out. Seems to be a direct knockoff from James Burke back in the '70s. But a couple questions. One, in regards to the collective unconscious, do you use this as a vehicle, the matrices, or are you afraid of tainting what it is you're seeing by your own, you know, collective unconscious, or what? And the second is, what's your opinion about other people focusing on what it is you and PSI TECH are doing, and do you focus on others in the same field and so on ad infinitum?
 
 [01:20:02] Art Bell:  
 All right, those good questions regarding the tainting. That's why the protocols are in place, right?

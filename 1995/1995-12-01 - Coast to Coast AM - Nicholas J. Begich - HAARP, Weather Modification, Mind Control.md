@@ -143,7 +143,7 @@ That's correct, and that's what we're going to get into next because I think tha
 Right.
 
 [00:23:31] Nicholas J. Begich:  
-And what what our research showed and what we found was a number of very compelling documents. We found some documents from the Air Force and International Red Cross. The ones from the Air Force deal with the development of radiofrequency weapons that can be pulsed at a low low frequency, like what we're talking about here, for use in debilitating mental functions of troops over a battlefield area.
+And what our research showed and what we found was a number of very compelling documents. We found some documents from the Air Force and International Red Cross. The ones from the Air Force deal with the development of radiofrequency weapons that can be pulsed at a low low frequency, like what we're talking about here, for use in debilitating mental functions of troops over a battlefield area.
 
 [00:23:57] Art Bell:  
 Oh boy!
@@ -375,7 +375,7 @@ I think we do know what it is. I mean, it will definitely disrupt mental functio
 All right. What have you got? Have you got confusion? What actually happens to a person subjected at what power levels, at these frequencies? What happens to that person?
 
 [00:48:27] Nicholas J. Begich:  
-At one fiftieth a power level that would naturally occur in the earth, which is, you know, that's the power level necessary to create, say, mood swings, to create a state where you just can't think clearly, things are confused. And what you're talking about is it has to be the right waveform, pulsed at the right frequency, and that frequency range is at 1 to 30 hertz. Now, if you think about, let me just kind of go through where where that's at. In the lower range, say one hertz to around four hertz, is a state that you're in when you're in very, very deep sleep. The next level, which is called theta, which is running from about four to say seven hertz, is a state that you're in, sort of in a semi-sleep state. You might even hit some of that when you're awake. Alpha state, next state up, is a good state for creative work, creative thinking. And then above that, above say 13 hertz, you get into beta, which is sort of an awake, alert state. But the higher you go, the more agitated you get. So as you hit 30 hertz as a predominant brainwave frequency, that's what you're doing when you're screaming at somebody at a very, very loud decibel,
+At one fiftieth a power level that would naturally occur in the earth, which is, you know, that's the power level necessary to create, say, mood swings, to create a state where you just can't think clearly, things are confused. And what you're talking about is it has to be the right waveform, pulsed at the right frequency, and that frequency range is at 1 to 30 hertz. Now, if you think about, let me just kind of go through where that's at. In the lower range, say one hertz to around four hertz, is a state that you're in when you're in very, very deep sleep. The next level, which is called theta, which is running from about four to say seven hertz, is a state that you're in, sort of in a semi-sleep state. You might even hit some of that when you're awake. Alpha state, next state up, is a good state for creative work, creative thinking. And then above that, above say 13 hertz, you get into beta, which is sort of an awake, alert state. But the higher you go, the more agitated you get. So as you hit 30 hertz as a predominant brainwave frequency, that's what you're doing when you're screaming at somebody at a very, very loud decibel,
 
 [00:49:38] Art Bell:  
 Or
@@ -575,7 +575,7 @@ Well, you know, these ionospheric heaters have been operating. I mean, they have
 Really.
 
 [01:12:26] Nicholas J. Begich:  
-And then you look at the five transmitters in the former Soviet Union. You look at there's antenna arrays scattered throughout the world, and the and in fact in the research it shows clearly that they can create what what amounts to an artificial magnetic storm. I mean that's exactly what they can create. Wow. The difference is it's controllable, so they can again for for knocking out communications deliberately only by being able to pump huge amounts of energy and being able to manipulate that energy in such a way that in fact they could shut down everyone's communication.
+And then you look at the five transmitters in the former Soviet Union. You look at there's antenna arrays scattered throughout the world, and the and in fact in the research it shows clearly that they can create what amounts to an artificial magnetic storm. I mean that's exactly what they can create. Wow. The difference is it's controllable, so they can again for for knocking out communications deliberately only by being able to pump huge amounts of energy and being able to manipulate that energy in such a way that in fact they could shut down everyone's communication.
 
 [01:13:04] Art Bell:  
 All right, so they can do that at the power levels they're playing with presently, but you're saying that when it gets to the higher power levels they can create an EMP, an electromagnetic pulse similar to that produced by the detonation of a nuclear device, without the detonation of a nuclear device, and that could literally destroy computers everywhere in the targeted area.
@@ -760,7 +760,7 @@ I see. Well, then we mentioned the Philadelphia experiment, and I sort of put th
 All right, we'll hold it there. That's a pretty wide one to jump through, but you Know,
 
 [01:36:24] Nicholas J. Begich:  
-The fact is, if you look at where they're located, you know, there there are anomalous occurrences there, which which again would indicate that you have an area on the planet that's already got some unique characteristics that are unusual, that are different from other places. So what happens when you add energy into a system like that?
+The fact is, if you look at where they're located, you know, there there are anomalous occurrences there, which again would indicate that you have an area on the planet that's already got some unique characteristics that are unusual, that are different from other places. So what happens when you add energy into a system like that?
 
 [01:36:44] Art Bell:  
 Good question.
@@ -793,7 +793,7 @@ Yes, there has. And when you speak about geophysical warfare, that's not a new c
 All right, try this one out. Here is a question from a 747 pilot, Doctor. What effect might HAARP have ELF EMP signals on sensitive electronic EFIS cockpit displays in aircraft like Boeing 737, 57, 67, 47s, MD11s, and so forth and so on? In other words, if they fly within the range of this, what would the influence be? The above-named aircraft, you see, rely on internal reference units to maintain aircraft attitude. In other words, level, upright flight.
 
 [01:41:13] Nicholas J. Begich:  
-I'm familiar with this concern because it has been explored here in Alaska. And what what the concern also involves is the more modern aircraft. Instead of cabling, linking the flaps, they're done by they're moved by radio signals, activating motors or what have you to cause those flaps to move, which actually make the planes go up and down. And so the concern is, well, will this interfere with those radio transmissions, or will it create?
+I'm familiar with this concern because it has been explored here in Alaska. And what the concern also involves is the more modern aircraft. Instead of cabling, linking the flaps, they're done by they're moved by radio signals, activating motors or what have you to cause those flaps to move, which actually make the planes go up and down. And so the concern is, well, will this interfere with those radio transmissions, or will it create?
 
 [01:41:41] Art Bell:  
 Yes.

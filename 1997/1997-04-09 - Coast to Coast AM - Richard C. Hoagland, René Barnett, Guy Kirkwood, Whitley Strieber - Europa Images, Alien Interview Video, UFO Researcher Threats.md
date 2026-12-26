@@ -1087,7 +1087,7 @@ And
 That gets to the possibility that the film may be a hoax.
 
 [01:13:30] Art Bell:  
-All right, and what what points did you see that would lead you to believe it might be a hoax?
+All right, and what points did you see that would lead you to believe it might be a hoax?
 
 [01:13:34] Whitley Strieber:  
 Well, there were a couple of things. The first one was the way the creature moved as it collapsed. Is Steve Neill, who is the was the special effects man who was there, said it looked like a badly controlled puppet. There was also around the creature's mouth a lack of I would say of a sense of life about the face, the part of the area around the mouth that would suggest that it was a rubber mask of some kind. On the contrary, the eyes were incredibly. They were riveted. They really looked incredible. I just extraordinary. The most telling things to suggest a hoax were actually the statements that were made by the anonymous individual who we saw in. René described as René described sort of saw him in shadow and heard his voice altered.

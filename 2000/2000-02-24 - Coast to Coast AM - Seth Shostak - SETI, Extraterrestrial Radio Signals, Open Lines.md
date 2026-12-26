@@ -1898,7 +1898,7 @@ You really you really thought you had something, or potentially had something.
 We did. I can tell you, we sat around the computers back there in California. Nobody went home. Nobody went to sleep.
 
 [02:11:35] Art Bell:  
-I was about to ask how how long does it take for a scientist of your stature and the ones you work with to really get excited. I mean, I know you guys are really cool, and you check this out and check that out, and but I mean, at some point the adrenaline pumps.
+I was about to ask how long does it take for a scientist of your stature and the ones you work with to really get excited. I mean, I know you guys are really cool, and you check this out and check that out, and but I mean, at some point the adrenaline pumps.
 
 [02:11:52] Seth Shostak:  
 Yeah, well, this was a once in several years kind of event, so it takes on the order of I don't know half an hour, an hour before the signal is so interesting that you're beginning to pay exclusive attention to what's going on, and you're not sitting in the chair anymore. Okay, but this went on much longer than that. This went on for almost a day.
