@@ -752,7 +752,7 @@ That we are heir to an extraordinary legacy. Yes. If they would let us know that
 Yes.
 
 [01:20:05] Richard C. Hoagland:  
-And they're desperately concerned that it may happen again. And the way to keep you fat, dumb, and happy, and the stock market going up to the nine thousand level is simply never let you know.
+And they're desperately concerned that it may happen again. And the way to keep you fat, dumb, and happy, and the stock market going up to the 9,000 level is simply never let you know.
 
 [01:20:14] Art Bell:  
 That's right.

@@ -74,16 +74,16 @@ Well, because these were classified immunizations, many of them. In fact, I did 
 Oh yes.
 
 [00:11:29] Joyce Riley:  
-Well, we now have seven hundred thousand missing shot records.
+Well, we now have 700,000 missing shot records.
 
 [00:11:33] Art Bell:  
-Seven hundred thousand.
+700,000.
 
 [00:11:35] Joyce Riley:  
 That's correct. Now that's according to Paul Rodriguez of the Washington Times, who stated that.
 
 [00:11:40] Art Bell:  
-That's unbelievable. Seven hundred thousand. That's more troops than we sent to the Gulf War.
+That's unbelievable. 700,000. That's more troops than we sent to the Gulf War.
 
 [00:11:48] Joyce Riley:  
 Well, we sent approximately that that amount, and over the remaining two years subsequent to that, we sent close to 1.1 million.
@@ -92,16 +92,16 @@ Well, we sent approximately that that amount, and over the remaining two years s
 Sure.
 
 [00:11:55] Joyce Riley:  
-But the issue is, if we have seven hundred thousand missing, if we have seventy thousand missing, We've got a problem. Mine are missing. I have never, I have talked to very, very few people who have a shot record left. So we have to look at either two things: one, the shot record had something in it they didn't want people to see, or the shot record didn't have something in there that they should have put in there.
+But the issue is, if we have 700,000 missing, if we have 70,000 missing, We've got a problem. Mine are missing. I have never, I have talked to very, very few people who have a shot record left. So we have to look at either two things: one, the shot record had something in it they didn't want people to see, or the shot record didn't have something in there that they should have put in there.
 
 [00:12:14] Art Bell:  
-That should be seven hundred thousand records.
+That should be 700,000 records.
 
 [00:12:17] Joyce Riley:  
 Yeah, that's according to Paul Rodriguez, the Washington Times.
 
 [00:12:19] Art Bell:  
-I mean, you could begin burning and not be done burning until the end of next month if you had a giant pile, seven hundred thousand. My lord.
+I mean, you could begin burning and not be done burning until the end of next month if you had a giant pile, 700,000. My lord.
 
 [00:12:28] Joyce Riley:  
 Well, there's 80% of the war logs missing also from General Schwarzkopf. Now, where does 80% of your war logs go? Give me a break. I mean, are they missing, or are they just unaccounted for, or are they being sequestered someplace? I don't know. But for shot records to be missing is highly unusual.

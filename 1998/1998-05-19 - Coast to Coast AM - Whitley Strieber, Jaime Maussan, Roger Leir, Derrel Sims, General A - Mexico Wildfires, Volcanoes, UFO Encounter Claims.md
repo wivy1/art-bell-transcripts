@@ -114,7 +114,7 @@ I mean, because that's-
 I don't think it's enough.
 
 [00:14:08] Whitley Strieber:  
-That's one person for every two thousand fires. It looks like.
+That's one person for every 2,000 fires. It looks like.
 
 [00:14:12] Art Bell:  
 All right, let me get in here for just one moment, Jaime. We hear about- First of all, our press, our American press, has almost not touched this story. They are just beginning to tell it a little bit. Some of our Weather Channel is telling a little bit about it, but for some reason, they are very much under-reporting this story. And then there is more. We understand

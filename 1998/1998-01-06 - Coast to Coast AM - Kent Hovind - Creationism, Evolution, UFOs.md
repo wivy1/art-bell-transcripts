@@ -416,7 +416,7 @@ There are indicators. If I told you that the radio station that you work from is
 Okay.
 
 [00:36:19] Kent Hovind:  
-Now I probably couldn't tell you exactly when it was built, but I could walk around most any building and give you a ballpark figure that would be fairly close, based upon, you know, limiting factors we call them. I could say, "Oh, this building has a certain synthetic fiber which wasn't invented until World War II, therefore it was built after World War II, etc." By looking at various scientific things, we can limit the age of the Earth down to, you know, certainly less than the billions that they claim. You're not going to get six thousand unless you just simply take the Bible at face value.
+Now I probably couldn't tell you exactly when it was built, but I could walk around most any building and give you a ballpark figure that would be fairly close, based upon, you know, limiting factors we call them. I could say, "Oh, this building has a certain synthetic fiber which wasn't invented until World War II, therefore it was built after World War II, etc." By looking at various scientific things, we can limit the age of the Earth down to, you know, certainly less than the billions that they claim. You're not going to get 6,000 unless you just simply take the Bible at face value.
 
 [00:36:49] Art Bell:  
 And you do?

@@ -191,10 +191,10 @@ Do we really?
 It's about 30,000 light years away. Very close. The other black holes were about 30 million light years away, and now we know that at the center of our own galaxy, that you can actually see at night, the Milky Way galaxy is this long swath of light that you see cutting across the night sky. That at the center of that Milky Way galaxy, there is in fact a black hole.
 
 [00:23:15] Art Bell:  
-Well, wait a minute. You said it wasn't very far away. You said thirty thousand light years.
+Well, wait a minute. You said it wasn't very far away. You said 30,000 light years.
 
 [00:23:18] Michio Kaku:  
-About thirty thousand light years away.
+About 30,000 light years away.
 
 [00:23:20] Art Bell:  
 All right. Well, we still don't know that we can travel faster than light. So that means that to get there would take something in excess of 30,000 years. Now that is not exactly a trip to 7-Eleven.

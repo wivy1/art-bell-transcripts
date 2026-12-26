@@ -335,7 +335,7 @@ That's right. Absolutely. And if my flow of phone calls between three and five p
 Is there a point at which it is too late when the advice changes? When the market has fallen so far that you have lost so much that you might as well hang on.
 
 [00:39:24] Andrew Gause:  
-At this point, I would put that number at two thousand points. Once you have a two thousand point drop at 6,200 Dow, I mean I think fair value there is between five and six thousand at current economic conditions. So and again, I'm not a stock expert. I'm a gold and silver coin expert.
+At this point, I would put that number at 2,000 points. Once you have a 2,000 point drop at 6,200 Dow, I mean I think fair value there is between five and six thousand at current economic conditions. So and again, I'm not a stock expert. I'm a gold and silver coin expert.
 
 [00:39:37] Art Bell:  
 Sure.
@@ -833,10 +833,10 @@ All right, here's a criticism or a question with regard to the recommendation to
 Well, because you still will have producers out there producing. Farmers will still be growing, and the need to conduct commerce will still exist. The difference will be that gold and silver will offer an alternative to a non-existent currency. You know, if folks lose their trust in the dollar or in the ability of the banking system to conduct transfers of dollar, then they'll be most amiable to a gold or silver backed barter exchange with their neighbor. You'll be able to take your gold coin to the farmer or to the person selling a house. I see. I don't believe that commerce will come grinding to a halt. Americans are very inventive, and they will just simply turn to a barter based economy, which is one of the reasons why I recommend what we affectionately call junk silver. These are quarters, dimes, and halves that have no collector value, but are merely bought and sold based on their silver content in quantities as little as a dime, which is, you know, point one ounces. Sure, you have a medium where you can actually go all the way down to a dime, and make change. You know, so I think it offers the perfect alternative to an electronic currency that doesn't exist. Folks will naturally turn to a barter economy, and gold and silver coins will provide that currency for them to conduct that business.
 
 [01:19:55] Art Bell:  
-So your best take on what's going to occur in the morning, despite the best efforts of the Fed, is going to be there's going to be more trouble, and you think this will go on for several more days, perhaps as much as two thousand points.
+So your best take on what's going to occur in the morning, despite the best efforts of the Fed, is going to be there's going to be more trouble, and you think this will go on for several more days, perhaps as much as 2,000 points.
 
 [01:20:10] Andrew Gause:  
-That's right. Yeah, I see a two thousand point drop, and I think that by lunchtime tomorrow we'll hit that breaker again. By lunchtime tomorrow, the markets will have hit 550 points down.
+That's right. Yeah, I see a 2,000 point drop, and I think that by lunchtime tomorrow we'll hit that breaker again. By lunchtime tomorrow, the markets will have hit 550 points down.
 
 [01:20:21] Art Bell:  
 How does the psychology on this work? At what point, or has it already occurred? Do people decide there is no real buy opportunity here? There really is no bargain because it's all going to be downside, and so everybody just, in effect, psychologically gives up, and I'm going to cut my losses. I'm getting the hell out of here now.

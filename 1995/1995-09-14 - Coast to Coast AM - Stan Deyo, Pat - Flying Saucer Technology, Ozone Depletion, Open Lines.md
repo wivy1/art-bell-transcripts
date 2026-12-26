@@ -2078,4 +2078,4 @@ All right. Well, listen. Time has evaporated. So tonight, you're the lucky one. 
 Goodnight, America, and I love you.
 
 [02:49:08] Art Bell:  
-That was nice. Now, see, there's a nice way to end it. Thank you all. It has been a pleasure. It was a pleasure being able to announce my book on the way. God, I'm so excited about that. One thousand. That's it. One thousand autographed versions. And so, from the high desert, goodnight, America.
+That was nice. Now, see, there's a nice way to end it. Thank you all. It has been a pleasure. It was a pleasure being able to announce my book on the way. God, I'm so excited about that. 1,000. That's it. 1,000 autographed versions. And so, from the high desert, goodnight, America.

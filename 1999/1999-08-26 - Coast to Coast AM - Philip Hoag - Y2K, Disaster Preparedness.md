@@ -643,7 +643,7 @@ All right, but
 I mean, I have my own personal underground facility. It's about 7,000 square feet, and it's got three diesel generators, a clinic, radio room.
 
 [00:49:13] Art Bell:  
-Say what? Now wait, just one moment. You have how many? Seven thousand square feet?
+Say what? Now wait, just one moment. You have how many? 7,000 square feet?
 
 [00:49:18] Philip Hoag:  
 Right.
