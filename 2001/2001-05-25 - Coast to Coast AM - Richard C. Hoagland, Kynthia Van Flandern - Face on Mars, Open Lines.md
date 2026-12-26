@@ -374,7 +374,7 @@ Well, it was not because I knew about the Mayans and the Olmecs.
 What was it?
 
 [00:37:06] Richard C. Hoagland:  
-All right, it was literally spending about at that point what ten years working on this, working with better enhancements from Mark Carlotto on 70A13, which is a high sun angle, and it just leaped out at me when as I was preparing for the UN thing. I began doing left-right halves because a friend of mine in Virginia was deeply into one of the Sufi mystics, and there had been some stuff in the Tibetans about duality. And I started looking at this one day, and I said, "Damn! If that right hand side doesn't look like it's feline."
+All right, it was literally spending about at that point what 10 years working on this, working with better enhancements from Mark Carlotto on 70A13, which is a high sun angle, and it just leaped out at me when as I was preparing for the UN thing. I began doing left-right halves because a friend of mine in Virginia was deeply into one of the Sufi mystics, and there had been some stuff in the Tibetans about duality. And I started looking at this one day, and I said, "Damn! If that right hand side doesn't look like it's feline."
 
 [00:37:48] Art Bell:  
 Uh-huh.

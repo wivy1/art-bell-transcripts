@@ -2027,7 +2027,7 @@ Exactly.
 Is that correct?
 
 [02:12:42] James Van Praagh:  
-Yes. What I want to say when I was saying this, the perspective of life has to change as far as what we believe that the timeline of death and life. Someone, many of us think that you have to live up to seventy, eighty, ninety years to be a fulfilled life. When really, on a soul level, that souls it's all about experience. That soul might be a child and just need those ten years or those five years. So it isn't really according to our clock; it's to that soul's clock, if you will.
+Yes. What I want to say when I was saying this, the perspective of life has to change as far as what we believe that the timeline of death and life. Someone, many of us think that you have to live up to 70, 80, 90 years to be a fulfilled life. When really, on a soul level, that souls it's all about experience. That soul might be a child and just need those ten years or those five years. So it isn't really according to our clock; it's to that soul's clock, if you will.
 
 [02:13:13] Caller 14 (Max):  
 Well, the question I have for you is, I am a believer. I do believe in God, so it's I'm not asking. But why is that? Why couldn't God have arranged it a different way? Why do people have to go through that suffering to learn that lesson? If He's God, why couldn't he make a more perfect way of? I mean, aren't there easier way to learn lessons? If you're God, couldn't you create it a different way?

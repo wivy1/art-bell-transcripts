@@ -1558,7 +1558,7 @@ What I did is I was out playing. I was in fourth grade, and I went underneath of
 That's remarkable. That's incredible. Well, I guess children do see things that we have somehow filtered out. You, for example, doctor, you're able to explain things in a way that people really can understand. Why do most physicists, most scientists that I would bring on the air, cause the eyes to glass over? They cannot speak in a language that people understand. Why is that?
 
 [01:58:28] Michio Kaku:  
-Yeah, it's a shame. You know, All of us scientists, when we were ten, eleven, twelve years old, we had that sense of wonder.
+Yeah, it's a shame. You know, All of us scientists, when we were 10, 11, 12 years old, we had that sense of wonder.
 
 [01:58:35] Caller 4 (Rob):  
 Right.

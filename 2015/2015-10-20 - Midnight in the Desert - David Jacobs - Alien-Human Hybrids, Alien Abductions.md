@@ -412,7 +412,7 @@ And they're moving in in apartments in twos, threes, and fours.
 Okay, got it. Got it. Got it. Got it. All right. So this is the reason abductees need to help them. They need to teach them about how to live every day, how to go to the supermarket, how to do a million different things that you have to do in modern life. Right.
 
 [00:59:29] David Jacobs:  
-Right. They've already been teaching them about what it's like to live on Earth when they were young on board, when they were five and six and ten years old on board.
+Right. They've already been teaching them about what it's like to live on Earth when they were young on board, when they were 5 and 6 and 10 years old on board.
 
 [00:59:38] Art Bell:  
 Right.

@@ -1800,7 +1800,7 @@ Well, let me. I doubt that you would agree with me on this, but let me try you o
 Okay.
 
 [02:27:12] Jack Anderson:  
-I have seen some scripture. It's not sanctified scripture. It's scripture by ancient prophets that's been found in the past thirty, forty years in the Holy Land. Enoch is one of them. Some other prophets, and I put together bits and pieces from their writings, and it begins to make sense. They believed that populated planets, without number, are linked in a vast celestial society, complete with interplanetary communications, transportation, and operations. But the reason that we here on Earth feel so alone, as we do on this little pinprick of the Earth, this pinprick of greenery.
+I have seen some scripture. It's not sanctified scripture. It's scripture by ancient prophets that's been found in the past 30, 40 years in the Holy Land. Enoch is one of them. Some other prophets, and I put together bits and pieces from their writings, and it begins to make sense. They believed that populated planets, without number, are linked in a vast celestial society, complete with interplanetary communications, transportation, and operations. But the reason that we here on Earth feel so alone, as we do on this little pinprick of the Earth, this pinprick of greenery.
 
 [02:28:10] Art Bell:  
 It's what we are.

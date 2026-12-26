@@ -2056,7 +2056,7 @@ Yeah, of course. And like I said, they were bigger than those big black horse fl
 And these things were circling?
 
 [02:21:13] Caller 19:  
-They were circling and going into the ground. Into the ground. In other words, they were the circle was kind of wide, and then they were there weren't millions of them. There were maybe thirty or forty of them that I could think of. But something like this happens to you, and you're trying to say, "Am I going nuts or what?" And it's got to be bumblebees because they nest in the ground. I keep telling myself that. And then by the time I get home, I said, "You know, I said I'm either cracking up or I've seen something horrible and evil, or whatever. What the what is this?" Now you had a guest on, an elderly man who wrote a book. I think the thing was only about $12, and he this was about eight or ten years ago. And he spoke of vortexes, and he said he used he and his wife used to go to it and through them and visit the yeti. And one of the things that surprised you when he mentioned that this was known by one of the president. Forget the president in 1924 was not Harding. It was Cool. I think Coolidge, and it surprised you. He said you Coolidge knows about the because somehow he tied it into UFOs. He said, and you said you know that Coolidge. You've heard that because it was evidently something that hadn't come out very much.
+They were circling and going into the ground. Into the ground. In other words, they were the circle was kind of wide, and then they were there weren't millions of them. There were maybe thirty or forty of them that I could think of. But something like this happens to you, and you're trying to say, "Am I going nuts or what?" And it's got to be bumblebees because they nest in the ground. I keep telling myself that. And then by the time I get home, I said, "You know, I said I'm either cracking up or I've seen something horrible and evil, or whatever. What the what is this?" Now you had a guest on, an elderly man who wrote a book. I think the thing was only about $12, and he this was about 8 or 10 years ago. And he spoke of vortexes, and he said he used he and his wife used to go to it and through them and visit the yeti. And one of the things that surprised you when he mentioned that this was known by one of the president. Forget the president in 1924 was not Harding. It was Cool. I think Coolidge, and it surprised you. He said you Coolidge knows about the because somehow he tied it into UFOs. He said, and you said you know that Coolidge. You've heard that because it was evidently something that hadn't come out very much.
 
 [02:22:35] Art Bell:  
 Okay.
@@ -2068,7 +2068,7 @@ And you knew about it, and you were surprised that this elderly man knew about i
 Well, you know what? I'm sorry to interrupt you, sir, but you know what? I don't remember the program you're talking about. So we may really be dealing with time travel here. I can't remember.
 
 [02:23:06] Caller 19:  
-That program was about eight to ten years ago, Art.
+That program was about 8 to 10 years ago, Art.
 
 [02:23:08] Art Bell:  
 Well, sure, I was doing them then, but but

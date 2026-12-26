@@ -716,7 +716,7 @@ Well, that's what I had always heard, and that's what I used to think, and that'
 Well, even in the bad old days, surgeons were occasionally able to remove a cancerous growth and get it all. I mean, they occasionally got lucky, didn't they, and removed essentially all the cancer without having a recurrence in five years or more.
 
 [00:57:20] Lorraine Day:  
-Well, certainly there are people who have had their cancers removed, and you know, for any, maybe even 20 years, they have not returned. Most of those people, not all, but many of those people have had chemotherapy and radiation. Now, I know of people who have had their tumors return, you know, eight, nine, ten years after that.
+Well, certainly there are people who have had their cancers removed, and you know, for any, maybe even 20 years, they have not returned. Most of those people, not all, but many of those people have had chemotherapy and radiation. Now, I know of people who have had their tumors return, you know, 8, 9, 10 years after that.
 
 [00:57:44] Art Bell:  
 Sure.

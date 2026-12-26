@@ -1868,13 +1868,13 @@ Monroe, Wisconsin.
 Wisconsin. Okay.
 
 [02:30:39] Caller 5:  
-Yeah. Back in '64, '66, I figure I was about eight to ten years old, and we lived on a farm between Darlington and Shullsburg, Wisconsin, kind of a hilly farmland with small woods here and there. And my father and uncle shared a driveway. We had farms on separate sides of the valley, and I figure I was maybe 1,000 yards from my uncle's hog house.
+Yeah. Back in '64, '66, I figure I was about 8 to 10 years old, and we lived on a farm between Darlington and Shullsburg, Wisconsin, kind of a hilly farmland with small woods here and there. And my father and uncle shared a driveway. We had farms on separate sides of the valley, and I figure I was maybe 1,000 yards from my uncle's hog house.
 
 [02:31:13] Art Bell:  
 Right.
 
 [02:31:14] Caller 5:  
-And one night I was out playing in the yard, like I say, eight to ten years old, and I could have swore what I saw was a man with wings, go down behind the fence on my uncle's hog house.
+And one night I was out playing in the yard, like I say, 8 to 10 years old, and I could have swore what I saw was a man with wings, go down behind the fence on my uncle's hog house.
 
 [02:31:27] Art Bell:  
 A man with wings.

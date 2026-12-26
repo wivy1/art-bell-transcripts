@@ -2517,7 +2517,7 @@ Oh, I'm fine, thank you.
 Where?
 
 [02:07:28] Caller 44:  
-This is the first time I've been able to talk to you in like eight, ten years.
+This is the first time I've been able to talk to you in like 8, 10 years.
 
 [02:07:31] Art Bell:  
 Wow.

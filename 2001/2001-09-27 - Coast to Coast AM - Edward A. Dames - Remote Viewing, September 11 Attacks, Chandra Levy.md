@@ -1847,7 +1847,7 @@ And I'm a disabled person. Had to go on Social Security early in life. I can't a
 I have my reasons, sir. This is a extremely widely heard radio program.
 
 [02:16:46] Caller 21 (Howard):  
-I've been listening to you nine, ten years now.
+I've been listening to you 9, 10 years now.
 
 [02:16:48] Art Bell:  
 Okay, then you know. And obviously, I don't want to release such provocative information and cause panic. People can instead go to his website and find it there.

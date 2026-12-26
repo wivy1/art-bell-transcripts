@@ -1043,7 +1043,7 @@ Well, the first modern experiment was done almost exactly 40 years ago by Frank 
 Oh sure.
 
 [01:14:42] Seth Shostak:  
-You put them all together and it wouldn't equal the power of what you got there now. Well, the same is true with SETI. The experiment we're running here is really you know it just blows away all the previous experiments put together. And five years from now, I'll be able to make the same statement that the experiment we're running there. Jen. Will will be better than all the previous ones. So, it keeps getting better in some sense. And within five, ten years, we hope to build a telescope that can be used 24 hours a day, seven days a week for this. That will look not at 1,000 nearby stars like we're trying to do now, but it'll look at 100,000 or maybe 1 million nearby stars.
+You put them all together and it wouldn't equal the power of what you got there now. Well, the same is true with SETI. The experiment we're running here is really you know it just blows away all the previous experiments put together. And five years from now, I'll be able to make the same statement that the experiment we're running there. Jen. Will will be better than all the previous ones. So, it keeps getting better in some sense. And within 5, 10 years, we hope to build a telescope that can be used 24 hours a day, seven days a week for this. That will look not at 1,000 nearby stars like we're trying to do now, but it'll look at 100,000 or maybe 1 million nearby stars.
 
 [01:15:20] Art Bell:  
 Wow.

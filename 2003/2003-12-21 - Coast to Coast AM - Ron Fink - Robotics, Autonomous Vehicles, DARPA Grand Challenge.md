@@ -2247,7 +2247,7 @@ And it's new because we just spearheaded getting that formed after Thanksgiving.
 All I'm curious, Ron, do you know offhand what large companies like Ford and Chevrolet they sponsor people? I understand like you, but are they in their own research labs going down these roads? Do you think themselves or what?
 
 [01:38:49] Ron Fink:  
-They would get there eventually, but eventually could be five or ten or even twenty years.
+They would get there eventually, but eventually could be 5 or 10 or even 20 years.
 
 [01:38:57] Art Bell:  
 They're not actively working on it now, do you know?

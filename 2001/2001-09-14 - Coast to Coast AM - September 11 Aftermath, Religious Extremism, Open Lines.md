@@ -2033,7 +2033,7 @@ Well, yeah. You're looking at anywhere from 43,000 to 45,000 pounds.
 Right. So if there are lots of people out there who are determined to, for example, give their own lives in whatever cause they think they're giving it for, it's going to be real hard to stop. Short of becoming, as that man said, an Israel. You know, with people with submachine guns walking around everywhere, and security tighter than I'd better not draw a parallel here. Tight, real tight. So unless we want to become that, we're going to have to figure out another way.
 
 [02:14:56] Caller 34:  
-And you know, there are one thing I noticed. Even my first year out, I've been driving for twelve, ten years now. And one thing I noticed my first year out were how many foreigners there are driving semis in the United States.
+And you know, there are one thing I noticed. Even my first year out, I've been driving for 12, 10 years now. And one thing I noticed my first year out were how many foreigners there are driving semis in the United States.
 
 [02:15:11] Art Bell:  
 Yes.

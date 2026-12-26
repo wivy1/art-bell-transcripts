@@ -311,7 +311,7 @@ Well, I agree with you, Art. There has to be one way or another a radical change
 Yes.
 
 [00:33:56] Barbara Marx Hubbard:  
-And about three thousand, two thousand years ago, there was a breakthrough in what he called cosmic consciousness, and that would be people like Buddha and Jesus and Muhammad. And then gradually an acceleration of numbers of people whose consciousness is at the next level. Now you have to imagine that when self consciousness came in the human world in the animal world, it was a breakthrough. I think there's a rise of a more holistic consciousness that's emerging out of evolution, and that's where the real hope lies.
+And about 3,000, 2,000 years ago, there was a breakthrough in what he called cosmic consciousness, and that would be people like Buddha and Jesus and Muhammad. And then gradually an acceleration of numbers of people whose consciousness is at the next level. Now you have to imagine that when self consciousness came in the human world in the animal world, it was a breakthrough. I think there's a rise of a more holistic consciousness that's emerging out of evolution, and that's where the real hope lies.
 
 [00:34:35] Art Bell:  
 You know, I your words are that they sound so good, but we're dealing with changes that how are these newly conscious people, for example, going to affect all the oil consortiums that are going to continue to pump oil and dig in coal until it's finally just about all gone?

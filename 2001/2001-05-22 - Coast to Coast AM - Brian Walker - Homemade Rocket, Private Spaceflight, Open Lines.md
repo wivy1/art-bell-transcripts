@@ -563,7 +563,7 @@ Well, that word gets so overused. I do okay.
 Okay, all right. Well, you've got enough money to be doing this. So, anyway, you made some money, I guess, selling children's toys or creating, inventing them, or what?
 
 [00:50:17] Brian Walker:  
-Yeah, I've always been an inventor, and I spent the earlier years, right out of high school, the first oh, ten years or so, working on some really serious major projects, like a little two-man submarine for recreational use, and those kinds of projects that that were huge undertakings and never got me anywhere. And then about 10 years ago, I focused my efforts on the toy industry because for an inventor that's prolific, the toy industry is great because they're constantly looking for new products, and so I started focusing my energies there. And about eight years ago, I sold my first toy, and I've got all about a dozen or so now on the market.
+Yeah, I've always been an inventor, and I spent the earlier years, right out of high school, the first oh, 10 years or so, working on some really serious major projects, like a little two-man submarine for recreational use, and those kinds of projects that that were huge undertakings and never got me anywhere. And then about 10 years ago, I focused my efforts on the toy industry because for an inventor that's prolific, the toy industry is great because they're constantly looking for new products, and so I started focusing my energies there. And about eight years ago, I sold my first toy, and I've got all about a dozen or so now on the market.
 
 [00:50:58] Art Bell:  
 So that's how you made your money.

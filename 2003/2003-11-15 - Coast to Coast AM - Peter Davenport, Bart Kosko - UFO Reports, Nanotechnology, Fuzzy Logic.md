@@ -710,7 +710,7 @@ There's a lot of them. The classic is soot. A Japanese researcher found some soo
 How economically feasible is the process to create the end result?
 
 [01:40:44] Bart Kosko:  
-You know, right now it's not real feasible, but it's a lot better than it was a year ago. And so, you know, in terms of looking five, ten years, unless something turns out that they're just too difficult to control and program, and they may be, but that doesn't seem to be the issue. Like you said, that one problem, aren't we? It's easy to make these things, but it's hard to often unmake them. An example is something called a nanotube tweezer. You can take two nanotubes,
+You know, right now it's not real feasible, but it's a lot better than it was a year ago. And so, you know, in terms of looking 5, 10 years, unless something turns out that they're just too difficult to control and program, and they may be, but that doesn't seem to be the issue. Like you said, that one problem, aren't we? It's easy to make these things, but it's hard to often unmake them. An example is something called a nanotube tweezer. You can take two nanotubes,
 
 [01:41:06] Art Bell:  
 Yes,
@@ -1058,7 +1058,7 @@ Well, my daughter grew up always hearing it from me. She thought it was quite na
 Are you really satisfied, intellectually, Professor, that being frozen in such manner would sufficiently preserve you-excuse the term-freezer burn, you know, and whatever all else might go on in that process-to actually have your consciousness revived intact? Do you really believe that, or what are the odds?
 
 [02:06:33] Bart Kosko:  
-The odds, maybe not at this moment, are very good. But the crucial point is that the tissue, once suspended, whatever damage it incurs through the icing process-they're always working to prove that-it doesn't decay, whether you have to wait five seconds or five centuries, when you're frozen, you can afford to do so, and so you're gambling against future science. Is it reasonable to assume that in ten, fifty, hundred, five hundred years, we'll be able to with a nanotech type technology resurrect you, a molecule at a time, a cell at a time? Today, absolutely not. But there's a non-trivial probability of that right now, and that is only going to grow in time. Unfortunately, the first ones frozen will probably be the last ones thawed and repaired. It'll be so hard to do it.
+The odds, maybe not at this moment, are very good. But the crucial point is that the tissue, once suspended, whatever damage it incurs through the icing process-they're always working to prove that-it doesn't decay, whether you have to wait five seconds or five centuries, when you're frozen, you can afford to do so, and so you're gambling against future science. Is it reasonable to assume that in 10, 50, 100, 500 years, we'll be able to with a nanotech type technology resurrect you, a molecule at a time, a cell at a time? Today, absolutely not. But there's a non-trivial probability of that right now, and that is only going to grow in time. Unfortunately, the first ones frozen will probably be the last ones thawed and repaired. It'll be so hard to do it.
 
 [02:07:19] Art Bell:  
 Sure.

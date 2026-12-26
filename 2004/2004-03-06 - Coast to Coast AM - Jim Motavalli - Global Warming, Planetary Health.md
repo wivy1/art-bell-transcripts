@@ -1451,7 +1451,7 @@ Yeah, in just France alone, 15,000 people died, and I think it was 19,000 people
 You know, they literally don't believe that. A lot of people don't believe that. That's a staggering statistic. That many thousands dead just from the heat.
 
 [02:00:28] Jim Motavalli:  
-Well, this was the warmest summer in 500 years in Europe. This was just reported in the journal Science, and this is part of a pattern for the last twenty or thirty years of increasingly warm summers in Europe. And again, you can have natural fluctuations. You have freak heat waves and warm summers throughout recorded history. That in itself is not new. But when you have a pattern that is so consistent, and that is what we're beginning to see, we keep having year after year the second warmest year on record, or or the third warmest.
+Well, this was the warmest summer in 500 years in Europe. This was just reported in the journal Science, and this is part of a pattern for the last 20 or 30 years of increasingly warm summers in Europe. And again, you can have natural fluctuations. You have freak heat waves and warm summers throughout recorded history. That in itself is not new. But when you have a pattern that is so consistent, and that is what we're beginning to see, we keep having year after year the second warmest year on record, or or the third warmest.
 
 [02:01:08] Art Bell:  
 I know. I think everybody's seen those headlines on CNN. They're there all the time,

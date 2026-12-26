@@ -1782,7 +1782,7 @@ I think they were.
 Okay.
 
 [01:29:48] Wayne Green:  
-Remember, this was what you know, twenty five, almost thirty years ago.
+Remember, this was what you know, 25, almost 30 years ago.
 
 [01:29:54] Caller 3 (Jay):  
 Yeah.

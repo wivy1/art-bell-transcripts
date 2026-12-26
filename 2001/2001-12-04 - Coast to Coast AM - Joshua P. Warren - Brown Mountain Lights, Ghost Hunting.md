@@ -164,7 +164,7 @@ And they were the first ones that did it. Judas Priest did it really strong with
 Listen, as long as I've got you, would you like to say anything about the time you worked at Area 51?
 
 [00:18:23] Caller 1:  
-Most of it, I'd said to Linda. I grew up in Farmington, New Mexico, which you know we saw the UFOs a couple different times in Farmington when I was like nine and eleven years old, and we saw them on the playground. I mean, there was a huge amount of them in formation, a triangular formation, and then they had the crash in Aztec between Farmington and Aztec, and it come out in the paper there. And my mom had read me this.
+Most of it, I'd said to Linda. I grew up in Farmington, New Mexico, which you know we saw the UFOs a couple different times in Farmington when I was like 9 and 11 years old, and we saw them on the playground. I mean, there was a huge amount of them in formation, a triangular formation, and then they had the crash in Aztec between Farmington and Aztec, and it come out in the paper there. And my mom had read me this.
 
 [00:18:52] Art Bell:  
 Listen, hold your story right there. Can you hold through the break?

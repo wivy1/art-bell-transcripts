@@ -1568,7 +1568,7 @@ The dust storm.
 Yeah, the dust storms. You know, I've heard from varying sources that dust storms of the magnitude they're having actually shouldn't be possible.
 
 [01:22:49] Richard C. Hoagland:  
-That's one theory. It's an interesting theory. I mean, we know they occur roughly every couple of years when Mars comes around closest to the sun, and we only really get to see them when we're closest to Mars, when it's closest to the sun, which happens roughly every seventeen or fifteen years.
+That's one theory. It's an interesting theory. I mean, we know they occur roughly every couple of years when Mars comes around closest to the sun, and we only really get to see them when we're closest to Mars, when it's closest to the sun, which happens roughly every 17 or 15 years.
 
 [01:23:06] Art Bell:  
 I mean, these are monstrous storms.

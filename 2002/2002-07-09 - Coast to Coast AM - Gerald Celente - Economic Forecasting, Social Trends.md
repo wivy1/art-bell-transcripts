@@ -2145,7 +2145,7 @@ My question is: if you made a statement earlier from a previous caller, what to 
 Oh yeah, you know they are the average. You're right. The things to do is to cut debt. That's your biggest thing. You know, stop going out and buying stuff that you don't need.
 
 [02:45:18] Art Bell:  
-We don't have more. Most of us have more than we need. Gerald, slow down. He said, "Look, I've got a mortgage. You know, I mean, it's like week to week." The guy makes his mortgage payments. He might have another ten, fifteen years to go on his mortgage. He's not really gonna get out of debt. It's not going to happen. Week to week. That's what he's talking about. What's going to happen to the people?
+We don't have more. Most of us have more than we need. Gerald, slow down. He said, "Look, I've got a mortgage. You know, I mean, it's like week to week." The guy makes his mortgage payments. He might have another 10, 15 years to go on his mortgage. He's not really gonna get out of debt. It's not going to happen. Week to week. That's what he's talking about. What's going to happen to the people?
 
 [02:45:39] Gerald Celente:  
 They're gonna they're gonna be hurting. You know, there's no question. You have your insurance bills, your medical payments. It's going to be tough, and unless this mentality turns around of where the government is going, as I said, people want to keep building the military. Knock yourself out, build it, but the money has to come from someplace. We're all going to suffer. The standard of living is going to continue to decline in this type of economy.

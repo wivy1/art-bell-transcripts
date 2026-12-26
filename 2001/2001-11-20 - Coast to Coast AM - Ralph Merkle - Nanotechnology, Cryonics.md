@@ -2131,7 +2131,7 @@ Hi. Good evening, gentlemen. This is Larry in Fort Lauderdale.
 Yes, Larry.
 
 [02:25:19] Caller 15 (Larry):  
-I had a couple quick questions. One, can you select your thaw out time? For example, let's say you don't want to opt out when your disease is first cured at the earliest time, but you want to go maybe another hundred or even five hundred years beyond that? Can you specify your thaw out time ahead of time?
+I had a couple quick questions. One, can you select your thaw out time? For example, let's say you don't want to opt out when your disease is first cured at the earliest time, but you want to go maybe another 100 or even 500 years beyond that? Can you specify your thaw out time ahead of time?
 
 [02:25:35] Art Bell:  
 Oh yeah, that's good.

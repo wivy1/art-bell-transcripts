@@ -566,7 +566,7 @@ No. They said, you know, if if you're convinced that you were you want to do thi
 So, going through town, people pointing guns. Yeah,
 
 [01:01:57] Craig Winn:  
-Some of them were just so bizarre because to have an adult point an automatic weapon at you is a strange feeling. But to have someone that is eight, nine, and ten years old in a group of three or four walk up to the window of your car and chamber a round in a pistol, nine or ten millimeter pistol, and point that at your head and let it scrape the window as it goes by.
+Some of them were just so bizarre because to have an adult point an automatic weapon at you is a strange feeling. But to have someone that is 8, 9, and 10 years old in a group of three or four walk up to the window of your car and chamber a round in a pistol, nine or ten millimeter pistol, and point that at your head and let it scrape the window as it goes by.
 
 [01:02:22] Craig Winn:  
 That's an entirely different experience. You know, the trigger doesn't know that that's a child holding it.

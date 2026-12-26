@@ -152,7 +152,7 @@ Well, this is a NASA production. You know, you're seeing not Touchstone, not Dis
 Yes, but NASA, which held its hands over its eyes for so long and spit and hissed, are the very ones that are going to consult on a movie that, oh my God, is about Cydonia.
 
 [00:10:42] Richard C. Hoagland:  
-Look, look, it's obvious what this game is. It is, as I said a few days ago on the show with Steve and and Peter and others. This is the year of disclosure. This is the year that we roll out the propaganda red carpet, and we get the official government slash NASA view of what's waiting for us on those Martian sands. And the last people they want in the party are people who will have a different point of view, perhaps a real point of view, because they've been doing the research as opposed to the propaganda we're going to be force fed on the wide screen at the tune of 120 million dollars.
+Look, look, it's obvious what this game is. It is, as I said a few days ago on the show with Steve and and Peter and others. This is the year of disclosure. This is the year that we roll out the propaganda red carpet, and we get the official government slash NASA view of what's waiting for us on those Martian sands. And the last people they want in the party are people who will have a different point of view, perhaps a real point of view, because they've been doing the research as opposed to the propaganda we're going to be force fed on the wide screen at the tune of $120 million.
 
 [00:11:17] Art Bell:  
 Well, when the people making this great big expensive motion picture went to NASA, and they were consulting with NASA, and they said they were going to make folks a movie on Cydonia, NASA should have to be consistent. Said Cydonia, that's nothing but a trick of light and shadow. Why would you want to do that? We'll take you over here, and you can do the story on the really interesting part of Mars. We know about that because we've got the mapper up there going round, round. We found this really interesting area, and you can do the story about that. But they're doing it about no Cydonia, where the face is.
@@ -1549,7 +1549,7 @@ Okay. Well, right now, you can take your risk for cancer and heart disease down 
 Wow!
 
 [02:08:24] Ronald Klatz:  
-That's for starters. Now that's if you prevent heart attacks, you're going to prevent stroke. If you beat cancer, stroke, and heart disease, you can add anywhere from eight to thirteen years to your expected lifespan. That's available right now.
+That's for starters. Now that's if you prevent heart attacks, you're going to prevent stroke. If you beat cancer, stroke, and heart disease, you can add anywhere from 8 to 13 years to your expected lifespan. That's available right now.
 
 [02:08:45] Art Bell:  
 You're saying that can be done now.

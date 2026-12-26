@@ -1448,7 +1448,7 @@ Yeah,
 Immediately to control the population. Well, a machine might come to the same conclusion about the available resources versus the number of consumers, and it could make a fairly radical, arbitrary decision. For I mean, if you were to instruct a machine to act in the best interests of human beings, it might decide the best interest of human beings would be that there weren't so many of them.
 
 [01:50:00] Kevin Warwick:  
-Oh, quite right. And we, as humans, I think we're driven along very much by short-term goals, often and often personal goals. And quite a few countries have problems with populations that are really exploding at the moment, and it's very difficult for them to apply any overall long-term goals and seeing where everything's going. I think we are very, very bad at looking at the long term and saying, in long term, even in terms of five, ten years, never mind next year or so on.
+Oh, quite right. And we, as humans, I think we're driven along very much by short-term goals, often and often personal goals. And quite a few countries have problems with populations that are really exploding at the moment, and it's very difficult for them to apply any overall long-term goals and seeing where everything's going. I think we are very, very bad at looking at the long term and saying, in long term, even in terms of 5, 10 years, never mind next year or so on.
 
 [01:50:34] Art Bell:  
 Well, we might not be really good at that, but machines might be really good at that.

@@ -1460,7 +1460,7 @@ Well, you know there are a lot of people in this world who are not vicious, they
 What if it? What if it's not been offered though? I mean, if they've never had the opportunity to even have it offered to them, if you know, I could take you even today into villages in Japan and all over Southeast Asia, Hal, where it's never even been considered, it's never even been offered.
 
 [03:09:18] Hal Lindsey:  
-Well, God says this, that every person comes to an awareness at some point in their life, somewhere around twelve, thirteen years old for sure, where God Himself shows that there must be one true God. Now, if this person desires to know God, He'll move heaven and earth to get the message to them, so that they will have the opportunity to receive the pardon that he purchased for them.
+Well, God says this, that every person comes to an awareness at some point in their life, somewhere around 12, 13 years old for sure, where God Himself shows that there must be one true God. Now, if this person desires to know God, He'll move heaven and earth to get the message to them, so that they will have the opportunity to receive the pardon that he purchased for them.
 
 [03:09:47] Art Bell:  
 All right. One last question I want to hit you with, if I can, and this is from Alan in Las Vegas. Good one too. I've had people on the air debating the Bible codes. These scholars who are claiming to find these incredible messages written in a secret code within the Bible that computers can find with mathematical probabilities and all the rest. How have you reacted to that whole controversy?

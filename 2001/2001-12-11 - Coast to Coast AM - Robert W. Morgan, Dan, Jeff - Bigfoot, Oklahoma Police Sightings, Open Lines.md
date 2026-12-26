@@ -53,7 +53,7 @@ I know.
 Well, yeah, I think there's a reason for all that. I think you're right.
 
 [00:25:06] Caller 1 (Julie):  
-I was just wondering if anybody else had noticed that. But mean, how long do you think it's going to take before that happens? Five, ten years?
+I was just wondering if anybody else had noticed that. But mean, how long do you think it's going to take before that happens? 5, 10 years?
 
 [00:25:12] Art Bell:  
 You mean before we get an official visit?

@@ -211,7 +211,7 @@ How are you, Art?
 I'm very well, sir.
 
 [00:32:42] Caller 4 (James):  
-Yeah, the story I was telling Tom was about when I was a probably about nine or ten years old. I lived in a house that was an old. I would say it from what I was told when I was younger. It was an army recovery hospital.
+Yeah, the story I was telling Tom was about when I was a probably about 9 or 10 years old. I lived in a house that was an old. I would say it from what I was told when I was younger. It was an army recovery hospital.
 
 [00:32:58] Art Bell:  
 Huh.

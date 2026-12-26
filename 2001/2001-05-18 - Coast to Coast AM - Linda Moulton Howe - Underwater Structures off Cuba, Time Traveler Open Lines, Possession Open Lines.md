@@ -2702,7 +2702,7 @@ Well, I come across the people I meet sane enough. It's just when I, you know, I
 Yes, you can tell me. Just whisper it into my ear.
 
 [02:22:06] Caller 17:  
-Well, in the year 2003, we figure out that the global warming and all that's taking place because of a pole shift that's happening. Pole shift has been happening for started twenty, thirty, forty years ago, I'd imagine, and is slowly taking place.
+Well, in the year 2003, we figure out that the global warming and all that's taking place because of a pole shift that's happening. Pole shift has been happening for started 20, 30, 40 years ago, I'd imagine, and is slowly taking place.
 
 [02:22:27] Art Bell:  
 Well, we have seen the magnet. We've seen magnetic north. There have been several times over the last several years that my listeners have called me and said magnetic north has moved actually as much as 12 degrees. Takes little temporary jaunts, and a lot of people think it's getting ready to take the big one.

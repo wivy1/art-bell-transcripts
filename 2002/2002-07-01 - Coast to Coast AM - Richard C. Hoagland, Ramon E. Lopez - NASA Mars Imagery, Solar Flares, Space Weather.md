@@ -1403,7 +1403,7 @@ So, you know, maybe maybe it's all bunk, maybe it's all baloney, but maybe also.
 I would say that there is no scientific basis in astrology. The motion of these heavenly bodies do not influence us in the way that astrology would argue. I would say that yes, there's a lot of cultural and psychological impact of things all around us in our environment, but cause and effect-that's a different story.
 
 [01:56:08] Art Bell:  
-Well, then, then okay, fine. Let's move on to the moon then, because there's something a little closer we can talk about now. I've been in talk radio all my adult life, thirty, forty years. What I don't even want to think about it right now. 35 years, God, long time. I can tell you that when there's a full moon, there's no question. I can plan on it, Doctor. I can plan on it if I want to do a wild, outrageous, open line show. All I've got to do is plan it around a full moon, and I do, and it works. And emergency rooms can tell you, and police forces, police, cops on the beat can tell you, dispatchers. I was one of those for a while. Can tell you. Anybody who deals with the public, in fact, can tell you when there's a full moon, people act differently. Now you're going to say there's no scientific basis for something like that, right?
+Well, then, then okay, fine. Let's move on to the moon then, because there's something a little closer we can talk about now. I've been in talk radio all my adult life, 30, 40 years. What I don't even want to think about it right now. 35 years, God, long time. I can tell you that when there's a full moon, there's no question. I can plan on it, Doctor. I can plan on it if I want to do a wild, outrageous, open line show. All I've got to do is plan it around a full moon, and I do, and it works. And emergency rooms can tell you, and police forces, police, cops on the beat can tell you, dispatchers. I was one of those for a while. Can tell you. Anybody who deals with the public, in fact, can tell you when there's a full moon, people act differently. Now you're going to say there's no scientific basis for something like that, right?
 
 [01:57:06] Ramon E. Lopez:  
 Not necessarily.
@@ -2033,7 +2033,7 @@ Well, at any time means at any time in geological history, and these reversals t
 How quickly is it weakening?
 
 [02:43:39] Ramon E. Lopez:  
-Oh, with some some small percentage or fraction of a percent per year. It's even if you extrapolate from the last fifty or hundred years of data and then draw a line, still a long ways away. It's not something that's going to happen in our lifetime or our grandchildren's lifetime. These the reversals are estimated to occur over the course of a few thousand years.
+Oh, with some some small percentage or fraction of a percent per year. It's even if you extrapolate from the last 50 or 100 years of data and then draw a line, still a long ways away. It's not something that's going to happen in our lifetime or our grandchildren's lifetime. These the reversals are estimated to occur over the course of a few thousand years.
 
 [02:44:06] Art Bell:  
 The geologic records somehow confirm. How do we know that?

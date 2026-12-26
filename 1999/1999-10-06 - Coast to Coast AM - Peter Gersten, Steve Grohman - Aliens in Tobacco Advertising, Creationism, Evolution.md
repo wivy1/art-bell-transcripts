@@ -1019,7 +1019,7 @@ Yes, repeatable.
 But you can't observe twelve hundred and fifty million years ago. To you can assume you've observed it, but you can't technically observe it.
 
 [01:14:12] Art Bell:  
-Look, I agree with you, but we can observe the decay rate within five or ten or twenty or thirty years, and then project from that. Now-
+Look, I agree with you, but we can observe the decay rate within 5 or 10 or 20 or 30 years, and then project from that. Now-
 
 [01:14:21] Steve Grohman:  
 Assuming that it's been steady.

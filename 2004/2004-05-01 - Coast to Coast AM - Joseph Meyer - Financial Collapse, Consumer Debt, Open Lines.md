@@ -776,7 +776,7 @@ Oh my God. All right. Well, anyway, let's talk. I mentioned to you what I had ob
 Well, Art, I can give you a couple of statistics that will now I think confirm what you've just said to your listening audience. Just on what China's consumed in the last year, they consume 40% of the world's cement, 31% of the world's global coal, 27% of all the world's steel produced, 25% of all the world's aluminum produced. And they use 7% of the world's total consumption of oil. They've now surpassed Japan as the number one importer of oil. That's how big China's economy has become.
 
 [01:08:27] Art Bell:  
-That's a big wow. I had no idea it had gone that quickly, and I suppose it would be possible, Joseph, to project as China industrializes, which they're now rapidly doing, what it'll look like five or ten or twenty years from now.
+That's a big wow. I had no idea it had gone that quickly, and I suppose it would be possible, Joseph, to project as China industrializes, which they're now rapidly doing, what it'll look like 5 or 10 or 20 years from now.
 
 [01:08:45] Joseph Meyer:  
 Well, you know, Art, just their consumption of oil has increased 30% in the last year, and I think that's probably one of the most basic underlying causes of why we've seen energy move up as significantly as it has.

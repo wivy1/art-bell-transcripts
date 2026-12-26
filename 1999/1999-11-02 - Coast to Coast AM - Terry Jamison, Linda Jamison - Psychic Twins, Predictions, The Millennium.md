@@ -1998,7 +1998,7 @@ I have not heard a thing about that. I psychically am feeling that that he won't
 Oh, really?
 
 [01:59:26] Unknown Speaker 47:  
-Six different human beings. Huh? Yeah, within the next say eighty, eighty-five years.
+Six different human beings. Huh? Yeah, within the next say 80, 85 years.
 
 [01:59:31] Caller 22 (Nadine):  
 Wow.

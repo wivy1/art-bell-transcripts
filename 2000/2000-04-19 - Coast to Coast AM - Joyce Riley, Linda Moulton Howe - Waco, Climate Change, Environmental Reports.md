@@ -216,7 +216,7 @@ Right.
 And I'm trying desperately to understand how the ocean at 1,000, at 10,000 feet or 1,000 feet down, 1,000 feet of ocean, could warm a half degree? What the hell could do that?
 
 [00:42:11] Linda Moulton Howe:  
-A lot of warm air temperature that is affecting the water in a much more dynamic system. That's what Sydney Levitus said. That's the word that the scientists are using in the computer models that they were using just oh ten years ago. They would only put the action, the sort of dynamic temperature change of the oceans, only in the very upper surface because the assumption was that this was such a gigantic body-
+A lot of warm air temperature that is affecting the water in a much more dynamic system. That's what Sydney Levitus said. That's the word that the scientists are using in the computer models that they were using just oh 10 years ago. They would only put the action, the sort of dynamic temperature change of the oceans, only in the very upper surface because the assumption was that this was such a gigantic body-
 
 [00:42:43] Art Bell:  
 That it couldn't heat that far down.

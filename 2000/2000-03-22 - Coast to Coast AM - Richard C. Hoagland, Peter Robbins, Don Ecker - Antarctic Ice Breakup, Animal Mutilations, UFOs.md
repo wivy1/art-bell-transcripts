@@ -107,7 +107,7 @@ Well, to the planet is a hiccup. To us, it's kind of a really, really bad hair d
 Ah, bad hair day. All right, now this is way out of your field, Richard. But are you sure? Yeah. Well, I am up in Oregon. They are really having a lot of extremely bizarre cattle mutilations, and I've been receiving some information. But there's a gag order in place. A gag order about what's going on up there.
 
 [00:06:31] Richard C. Hoagland:  
-This is pretty creepy. This is pretty interesting. I've been following the cattle mutilations for oh, I guess what twenty, maybe twenty-five years since the first ones were reported by the wire services back in the '70s.
+This is pretty creepy. This is pretty interesting. I've been following the cattle mutilations for oh, I guess what 20, maybe 25 years since the first ones were reported by the wire services back in the '70s.
 
 [00:06:44] Art Bell:  
 Right.

@@ -1455,7 +1455,7 @@ Have you ever heard of Doctor John Sarno?
 No.
 
 [01:40:16] Caller 10 (Bill):  
-Doctor Sarno is based in New York. He's a physician, not some kind of a weirdo. And oh, ten years or so ago, I heard about the doctor on Howard Stern's show.
+Doctor Sarno is based in New York. He's a physician, not some kind of a weirdo. And oh, 10 years or so ago, I heard about the doctor on Howard Stern's show.
 
 [01:40:26] Art Bell:  
 Howard? Huh. Yeah, I know Howard has back troubles.

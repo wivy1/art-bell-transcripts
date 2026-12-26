@@ -852,7 +852,7 @@ I took my honeymoon in Indonesia.
 I know, I know. You told us squarely again and again Y2K was not going to be the event, and it was not. We now know, surely we're far enough down line. We know it was not. So you were right. You were right, and you were calling that when everybody else was saying something else. So people better bear that in mind. You you said it again and again and again, but you also said and you also called the worsening storms in weather and biological attendant events with it. When do we get to the stage? I mean, we're right in the middle of the weather change now. When do we get to the stage where the biological aspect of it begins to get to be very serious, as the weather is now?
 
 [01:11:39] Edward A. Dames:  
-That it's already started. That that biological warfare attack has already started. It's there now. It's almost as if I noticed that President Clinton a couple weeks ago has asked for something like 340 million dollars to resurrect this nation's defensive biological warfare.
+That it's already started. That that biological warfare attack has already started. It's there now. It's almost as if I noticed that President Clinton a couple weeks ago has asked for something like $340 million to resurrect this nation's defensive biological warfare.
 
 [01:12:00] Art Bell:  
 He did,

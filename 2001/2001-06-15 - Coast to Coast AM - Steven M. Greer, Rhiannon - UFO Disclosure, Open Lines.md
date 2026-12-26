@@ -3068,7 +3068,7 @@ In two ways. Number one was that in his, he went into great extent about the aft
 Right.
 
 [03:27:35] Caller 35 (Jim):  
-And I always thought that just was very worthwhile, and everything that I've heard on the program, like over the last couple of years, has paralleled things that he said like twenty, thirty years ago.
+And I always thought that just was very worthwhile, and everything that I've heard on the program, like over the last couple of years, has paralleled things that he said like 20, 30 years ago.
 
 [03:27:45] Art Bell:  
 Well, I'm sure that people have probably thought these things or tended toward thinking there is an afterlife, and that it's a pretty good place for the most part, and hoped that as part of the human condition we are in a sense wired to believe and wired to worship. I believe that. I think Matthew Alper is really on something. That doesn't mean that what we are worshiping is not real. That does not mean there is not a creator, but I do think we're pretty much wired. You know, he's on to something there. I've always thought that pretty much wired to believe, and that's okay. Again, that doesn't mean that it's not real. It just means that we have a natural need to believe that we're not just here. Again, using the phrase "trolling about" on Earth for a short period of time, and then blink away we go, and that's all there is to it. Just doesn't seem reasonable, does it? West of the Rockies, you're on the air.

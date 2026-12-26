@@ -1545,7 +1545,7 @@ I don't have a great deal of concern because I think, as it stands right now, ou
 So then you're saying we're not close enough to worry about it?
 
 [02:17:45] Charles Shults III:  
-I don't think we're close enough to worry about it at this point. In five, ten years, then ask me again.
+I don't think we're close enough to worry about it at this point. In 5, 10 years, then ask me again.
 
 [02:17:51] Art Bell:  
 What do you imagine might be the key to that instant of artificial intelligence? Any thoughts on that?
