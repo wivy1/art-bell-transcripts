@@ -1316,7 +1316,7 @@ Okay. Quick question then for Charles, if I could.
 Sure.
 
 [02:16:18] Caller 15 (Randy):  
-Last year, in about October, following the DoD website, specifically to be more specific, the Navy, they had dropped down where they only had to come up with eight thousand recruits in a year, and then by the 1st of December it had jumped up to forty-eight thousand, when it had been declining. And then they put out a kind of an email, kind of a thing, saying that they wanted at least forty thousand prior service Navy to come back in, and they're still continuing to push quite heavily.
+Last year, in about October, following the DoD website, specifically to be more specific, the Navy, they had dropped down where they only had to come up with 8,000 recruits in a year, and then by the 1st of December it had jumped up to 48,000, when it had been declining. And then they put out a kind of an email, kind of a thing, saying that they wanted at least 40,000 prior service Navy to come back in, and they're still continuing to push quite heavily.
 
 [02:16:53] Art Bell:  
 And so the question is, real fast.

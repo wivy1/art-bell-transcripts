@@ -1023,7 +1023,7 @@ One of the things that that happened there was the bureau, of course, not being 
 Oh, you've got one of the best labs in the world. The reputation says.
 
 [01:42:56] Candice DeLong:  
-Yes, yes. We were getting a lot of information in the early days of the anthrax case. We were talking to PhD bio experts all over the world and getting information from them. We were asking them questions, and they were giving us answers. And we, if we had ten PhDs in a room with 30 years' experience with anthrax, we were getting oftentimes two different opinions: five in one camp and five in the other. So it was a problem in the beginning with wrong information.
+Yes, yes. We were getting a lot of information in the early days of the anthrax case. We were talking to PhD bio experts all over the world and getting information from them. We were asking them questions, and they were giving us answers. And we, if we had 10 PhDs in a room with 30 years' experience with anthrax, we were getting oftentimes two different opinions: 5 in one camp and 5 in the other. So it was a problem in the beginning with wrong information.
 
 [01:43:30] Art Bell:  
 Outside the FBI lab.

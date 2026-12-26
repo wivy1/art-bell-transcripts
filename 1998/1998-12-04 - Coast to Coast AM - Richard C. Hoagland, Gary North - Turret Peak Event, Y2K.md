@@ -1149,7 +1149,7 @@ I think it's going to happen sometime between April and June of '99. I think it'
 Sure.
 
 [01:09:10] Gary North:  
-Let's say you have two million listeners. I don't know what you got, but let's say tonight two million with the tapes and all net and so forth. Now two million people, if they really believed it, they could jam the system tomorrow. How many of them are college graduates? I don't know. Let's say a third of them, college graduates. How can they prove that? How can they prove they ever went to college? Maybe they have their old reports, but they probably don't. If they go to their colleges Monday and they say, "Hey, could you just send me my transcripts?"
+Let's say you have 2 million listeners. I don't know what you got, but let's say tonight 2 million with the tapes and all net and so forth. Now 2 million people, if they really believed it, they could jam the system tomorrow. How many of them are college graduates? I don't know. Let's say a third of them, college graduates. How can they prove that? How can they prove they ever went to college? Maybe they have their old reports, but they probably don't. If they go to their colleges Monday and they say, "Hey, could you just send me my transcripts?"
 
 [01:09:47] Art Bell:  
 Right,

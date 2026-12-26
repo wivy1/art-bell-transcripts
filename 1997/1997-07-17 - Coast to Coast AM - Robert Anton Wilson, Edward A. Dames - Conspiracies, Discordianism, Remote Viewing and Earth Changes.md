@@ -785,7 +785,7 @@ Ah, that's a very good question. In one sense, I think everything is a miracle. 
 Oh yes.
 
 [00:59:33] Robert Anton Wilson:  
-There were up to there were 30,000 witnesses on the scene for the last set of strange events, and there were about a hundred thousand more who saw some of them from a distance. And that involved things like UFOs, and the sun seemed to move closer to the Earth temporarily, and flower petals fell out of the sky. I wasn't there. I don't know what happened, but I just can't believe the dismissive view that all hundred thousand people were hallucinating. I don't know what was happening there, but I think it's very, very interesting. Whatever it was,
+There were up to there were 30,000 witnesses on the scene for the last set of strange events, and there were about 100,000 more who saw some of them from a distance. And that involved things like UFOs, and the sun seemed to move closer to the Earth temporarily, and flower petals fell out of the sky. I wasn't there. I don't know what happened, but I just can't believe the dismissive view that all 100,000 people were hallucinating. I don't know what was happening there, but I think it's very, very interesting. Whatever it was,
 
 [01:00:09] Art Bell:  
 Have you seen the image of Mary on the building down in Clearwater?

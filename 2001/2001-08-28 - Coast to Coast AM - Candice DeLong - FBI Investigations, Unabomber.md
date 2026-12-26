@@ -1091,7 +1091,7 @@ Oh, absolutely.
 And how were you trying to pursue the Unabomber? I mean, there were so few leads. I mean, what were you actually working on?
 
 [01:01:13] Candice DeLong:  
-Well, at that point, his brother David had put us onto him, and he was definitely the best suspect out of two thousand, I might add, that had been looked at over the years. He was the most viable suspect we ever had of the two thousand suspects in that case. We never had a single one that we could place in all three cities. Pardon me, where we knew a bomb had been placed in person by the bomber: Chicago, Salt Lake, and the Bay Area.
+Well, at that point, his brother David had put us onto him, and he was definitely the best suspect out of 2,000, I might add, that had been looked at over the years. He was the most viable suspect we ever had of the 2,000 suspects in that case. We never had a single one that we could place in all three cities. Pardon me, where we knew a bomb had been placed in person by the bomber: Chicago, Salt Lake, and the Bay Area.
 
 [01:01:42] Art Bell:  
 Until his brother came forward, you really didn't have a clue, did you?

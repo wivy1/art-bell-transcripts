@@ -1337,7 +1337,7 @@ I said, well, if we can't get to guys with a two-story building, what chance do 
 Yeah, that makes sense to me. Hold on, Chief. We'll be right back. From the high desert. I'm Art Bell, and this is Coast to Coast AM. You try and imagine. You close your eyes. You listen to this, and you try and imagine. Try and imagine.
 
 [01:49:14] Art Bell:  
-My guest, New York Fire Department Battalion Commander Richard Picciotto, and he's the last man down. Where did we leave off? Well, he was entombed. He and it turns out, thirteen others, I guess, total of fourteen, were entombed in what he certainly thought and had every right to think was an area, some little void, with hundreds, with you know, a hundred floors above him collapse on top of him, and that's entombed forever. It really is, and that's certainly what you would think. You'd have no reason to believe anything else at all. And if it was a lesser number of floors, if you imagine some collapsed outward, there would still be fifty, sixty floors collapsed on you. There would be no way out of that, and that's sort of where we will pick up here in a moment. Stay right where you are.
+My guest, New York Fire Department Battalion Commander Richard Picciotto, and he's the last man down. Where did we leave off? Well, he was entombed. He and it turns out, 13 others, I guess, total of 14, were entombed in what he certainly thought and had every right to think was an area, some little void, with hundreds, with you know, a hundred floors above him collapse on top of him, and that's entombed forever. It really is, and that's certainly what you would think. You'd have no reason to believe anything else at all. And if it was a lesser number of floors, if you imagine some collapsed outward, there would still be fifty, sixty floors collapsed on you. There would be no way out of that, and that's sort of where we will pick up here in a moment. Stay right where you are.
 
 [01:50:39] Art Bell:  
 You noticed there was an extra commercial in there. My, you're right. Absolutely correct. Good observation. My sleep deprived mind missed one a little bit earlier, so you did get an extra one there. All right. Well, so we're back in this building, in this void, in the black, in this impossible area, and you're just radioing another chief, you say, and you're in contact. He wants to know what building you're in. I presume you immediately tell him which building. But I can't imagine how did the communication go from there? I mean, you said it was a couple hours.
@@ -1565,7 +1565,7 @@ Yeah, we lost a couple guys that were crushed. They were alive. I was talking to
 Right. But the
 
 [02:01:39] Richard Picciotto:  
-When I talk about the fourteen of us, the twelve firemen, the civilian, and the cop that they're the ones that got out, that survived.
+When I talk about the 14 of us, the 12 firemen, the civilian, and the cop that they're the ones that got out, that survived.
 
 [02:01:53] Art Bell:  
 Ah. Then how did they? Did you? Once they finally got to you, I mean, after all this time, and they finally got to you, then how were you extracted?
