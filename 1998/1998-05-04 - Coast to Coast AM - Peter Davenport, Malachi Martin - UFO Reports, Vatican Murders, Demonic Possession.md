@@ -545,7 +545,7 @@ No. No. Oh, he might make a reference every Wednesday, as you know, when he's a 
 Are we to know? Will we know, Father Martin, when the Antichrist is with us?
 
 [00:50:32] Malachi Martin:  
-Yes, we will. We have been given three signs by the Scripture, and confirmed by all doctrine and teaching for almost 1900 years, it's very simple, Art. There's first of all the first sign. The major sign is this. In his day, I mean, when he's active, because he's he is here already, but he's not active. But when he is active, there will be problems, human problems, confronting us as a race, as a society of nations, problems we can't solve. Our best, the best and the brightest of our technocrats and scientists and theorists and leaders will not be able to solve them. He will. That's the first thing. He will produce the solutions for them, and people will be so overwhelmed with gratitude and with relief that somebody has the solution which works, they will say to him. And the second sign is this: you must be divine. And the third sign is he will say, kneel down and adore me. I am indeed your God. Then we have Antichrist.
+Yes, we will. We have been given three signs by the Scripture, and confirmed by all doctrine and teaching for almost 1,900 years, it's very simple, Art. There's first of all the first sign. The major sign is this. In his day, I mean, when he's active, because he's he is here already, but he's not active. But when he is active, there will be problems, human problems, confronting us as a race, as a society of nations, problems we can't solve. Our best, the best and the brightest of our technocrats and scientists and theorists and leaders will not be able to solve them. He will. That's the first thing. He will produce the solutions for them, and people will be so overwhelmed with gratitude and with relief that somebody has the solution which works, they will say to him. And the second sign is this: you must be divine. And the third sign is he will say, kneel down and adore me. I am indeed your God. Then we have Antichrist.
 
 [00:51:48] Art Bell:  
 You said he is here now. He is not yet active. I have heard this that he is alive. The Antichrist is now alive,
@@ -1097,7 +1097,7 @@ And I also believe this. I was wondering what your view on the rapture of the Ch
 All right, Father.
 
 [01:32:44] Malachi Martin:  
-Well, there's no in the Catholic tradition about the Bible. The rapture and all that is overshadowed by the normal belief of the Church for 1900 years that at one particular moment there's going to be a great assemblage in the presence of Christ of all men and women who have ever lived and are living, and there will be the general judgment and the particular judgment, and the condemnation of the wicked to hell, and the leading of the just to heaven forever.
+Well, there's no in the Catholic tradition about the Bible. The rapture and all that is overshadowed by the normal belief of the Church for 1,900 years that at one particular moment there's going to be a great assemblage in the presence of Christ of all men and women who have ever lived and are living, and there will be the general judgment and the particular judgment, and the condemnation of the wicked to hell, and the leading of the just to heaven forever.
 
 [01:33:22] Art Bell:  
 Father, on that note, hold on. We'll be right back. This is Coast to Coast AM. "Good morning, Art. Father Martin talked of persons perfectly possessed by the devil."

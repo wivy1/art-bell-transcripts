@@ -625,7 +625,7 @@ Yes, that would make a bunch of islands. That would be George Scallion's predict
 Boy, I'll tell you, this is true, Vance. Everybody who's making predictions and prophecy, or whatever name you want to attach to it, they're all-they all seem to be predicting big Earth changes prior to 2000 or right around 2000.
 
 [00:27:49] Vance Davis:  
-Yes, and I've done some scientific research. The thing is, the Earth has been very quiet for probably close to 2000 years, and we're hitting. Even scientists at University of Mexico say we're hitting a period of highly active Earth changes. You know, we just had another major earthquake in Belize, I believe,
+Yes, and I've done some scientific research. The thing is, the Earth has been very quiet for probably close to 2,000 years, and we're hitting. Even scientists at University of Mexico say we're hitting a period of highly active Earth changes. You know, we just had another major earthquake in Belize, I believe,
 
 [00:28:11] Art Bell:  
 7.5. Ah, that was it, Belize. I know it was somewhere near. I saw it on the map on CNN earlier. They were showing a map of Peru, so it's somewhere close.

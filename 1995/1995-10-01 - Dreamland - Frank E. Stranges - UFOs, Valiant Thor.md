@@ -1991,7 +1991,7 @@ That show pictures that were taken of the South Pole by our United States, uh, o
 Yes.
 
 [02:08:09] Frank E. Stranges:  
-The first time around, everything was clouded over. The second time around, 50% of the cloud covering was gone. And the third time around, there was a, there was an opening at the poles and they figured approximately 1500 miles across!
+The first time around, everything was clouded over. The second time around, 50% of the cloud covering was gone. And the third time around, there was a, there was an opening at the poles and they figured approximately 1,500 miles across!
 
 [02:08:32] Art Bell:  
 Uh huh!
