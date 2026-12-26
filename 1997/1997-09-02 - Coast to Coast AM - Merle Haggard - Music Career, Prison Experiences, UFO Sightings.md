@@ -893,7 +893,7 @@ Yeah, exactly right.
 I didn't like that, and I wanted when I went into the music business and started making records, I wanted my records to sound classy, and I wanted them to have style. And we've had a band for 32 years, and we've we stayed in the in American country music charts for 24 years.
 
 [01:35:56] Art Bell:  
-Twenty four years.
+24 years.
 
 [01:35:57] Merle Haggard:  
 With our own sound, and we're still together with we still have not they've not missed paychecks since 1965, and I'm really proud of the band. We have a great band, and we play everything. We play everything from blues to rock and roll to jazz and to uh country and pop. We play all sorts of music. We play Louisiana Cajun music. We call it pop Cajun. And we play reggae. We do it all, whatever is necessary.
@@ -1826,7 +1826,7 @@ What I'm saying is I think there's a lot of truth in it, and I think that it wou
 Sure. Yes, I know the part you're alluding to. What do you think in particular about the last fourth of the book? It's the part I like best, and it's the life and teachings of Jesus, where the missing years of his life. That's it.
 
 [02:41:17] Merle Haggard:  
-That's the part I find interesting. It's supposedly the only book containing the entire thirty-three years of Christ's life. Yes, and some of the things that he was that he did that is not recorded anywhere else claims to be in this book, and it makes it worth at least an opinion. You need to read and see if not some of the great philosophy found there is almost remarkable to the point of being from a Messiah's mouth.
+That's the part I find interesting. It's supposedly the only book containing the entire 33 years of Christ's life. Yes, and some of the things that he was that he did that is not recorded anywhere else claims to be in this book, and it makes it worth at least an opinion. You need to read and see if not some of the great philosophy found there is almost remarkable to the point of being from a Messiah's mouth.
 
 [02:41:57] Caller 7:  
 Yes, I find it also a beautiful rendition in English language, but I agree there's some problematic parts in other places of the book. But again, many different authors.

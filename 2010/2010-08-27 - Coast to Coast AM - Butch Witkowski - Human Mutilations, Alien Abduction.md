@@ -962,7 +962,7 @@ During the early year '94, I think it was around March, I was on a trip from Okl
 So in other words, you had a big hunk of missing time.
 
 [02:06:15] Caller 6 (Farley):  
-Three and a half hours of missing time, but I didn't. I wasn't familiar with the term missing time at the you know back then. And ten years later, two of my children, along with two of the neighbor children, saw a disc hovering near my house, and they all saw it. And I called MUFON. I got Sam Maranto, the state section director for Illinois MUFON, came and investigated that, and that's when I started finding out about all the different terminology and the missing time. I would love to try to go underneath some regression hypnotism or something to figure out what happened to me.
+Three and a half hours of missing time, but I didn't. I wasn't familiar with the term missing time at the you know back then. And 10 years later, two of my children, along with two of the neighbor children, saw a disc hovering near my house, and they all saw it. And I called MUFON. I got Sam Maranto, the state section director for Illinois MUFON, came and investigated that, and that's when I started finding out about all the different terminology and the missing time. I would love to try to go underneath some regression hypnotism or something to figure out what happened to me.
 
 [02:06:54] Butch Witkowski:  
 There's a group in California called OPUS O P U S, and if you give them a call, you can get their number right off the internet. They have a direct line. Give them a call and they'll set you up or get you to the right person to do a regression.

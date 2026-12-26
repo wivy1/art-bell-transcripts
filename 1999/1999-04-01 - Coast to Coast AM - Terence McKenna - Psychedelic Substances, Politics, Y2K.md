@@ -606,7 +606,7 @@ Well, that's what you tell the public relations office.
 So we're moving very rapidly toward all sorts of things that are going to require- Are we really up to making the proper moral decisions? Is all of this keeping up with technology?
 
 [01:29:00] Terence McKenna:  
-Well, this is the great question. You know, H. G. Wells a hundred years ago, he said, "History is a race between education and catastrophe."
+Well, this is the great question. You know, H. G. Wells 100 years ago, he said, "History is a race between education and catastrophe."
 
 [01:29:11] Art Bell:  
 God, you're a blast to talk to. All right, hold on, Terence. You've got a good break here. Assuming that our power lasts, when we come back, we will go to the lines. Terence McKenna's here. He's more or less unlike anybody you've ever heard. So, assuming that our power stays up, he'll be back, and we'll get you on the air with him if you would so desire. He kind of gave you a range of subjects that he enjoys. It's a wide range indeed. So, pick up that phone.

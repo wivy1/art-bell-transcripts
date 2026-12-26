@@ -1038,7 +1038,7 @@ Absolutely, and it depends upon our rapid response, our decisive response agains
 Right away. All right. While we're sending incredible amounts of force overseas right now, stationing them around Afghanistan, no doubt as best we can, got the planes, you know, all the best we have, and we're calling up the reserves and we're getting this massive, massive force ready for something. And the American people are probably going to expect something rather spectacular. Is that going to be in the picture? Are we going to turn those camps to dust?
 
 [01:42:48] David Hagberg:  
-Well, it's not going to be quite as easy as I always want to be able to give you these real neat, tidy answers like I have in my books. First of all, the Brits, the British government, fought in Afghanistan from about 1820 to maybe 1920, somewhere in that era, and there were massacres and stuff, and they left with the tail between their legs. The Russians, these are tough, battle-hardened soldiers who had no mercy. These guys were tough. They went in for ten years and a modern army and got chewed up by a little ragtag band. Yeah, lost about
+Well, it's not going to be quite as easy as I always want to be able to give you these real neat, tidy answers like I have in my books. First of all, the Brits, the British government, fought in Afghanistan from about 1820 to maybe 1920, somewhere in that era, and there were massacres and stuff, and they left with the tail between their legs. The Russians, these are tough, battle-hardened soldiers who had no mercy. These guys were tough. They went in for 10 years and a modern army and got chewed up by a little ragtag band. Yeah, lost about
 
 [01:43:24] Art Bell:  
 A hundred thousand, I guess.

@@ -608,7 +608,7 @@ Of the face,
 I recall. Actually, I recall the photos. Don't worry.
 
 [00:29:24] Richard C. Hoagland:  
-It's only because of that unique lighting that we have unequivocal proof. I mean, as you know and I know, we've discussed the need for what might be called the smoking gun shot for the last- God, how long have I been doing your show? Ten years?
+It's only because of that unique lighting that we have unequivocal proof. I mean, as you know and I know, we've discussed the need for what might be called the smoking gun shot for the last- God, how long have I been doing your show? 10 years?
 
 [00:29:38] Art Bell:  
 Long time. Yeah.

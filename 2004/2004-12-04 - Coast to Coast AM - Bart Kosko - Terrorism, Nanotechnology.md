@@ -1866,7 +1866,7 @@ Well, two things. First, there is a real risk of that happening, and there's a b
 Yes.
 
 [02:30:27] Bart Kosko:  
-Is if you look at a plot of how long it used to take the flu, for example, or bugs like that, to spread around the world. A hundred years ago, it could be 40 days or much longer. Now it's about one day. You're on the airplane. One effect of the global economy is a rapid diffusion of viral and bacterial agents.
+Is if you look at a plot of how long it used to take the flu, for example, or bugs like that, to spread around the world. 100 years ago, it could be 40 days or much longer. Now it's about one day. You're on the airplane. One effect of the global economy is a rapid diffusion of viral and bacterial agents.
 
 [02:30:46] Art Bell:  
 Huh. So-

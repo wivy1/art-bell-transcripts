@@ -3030,7 +3030,7 @@ Agreed.
 He fascinates me for that reason, I guess.
 
 [02:26:18] Caller 42 (Mike):  
-I'm in a Jeep club that that explores the desert, and ten years ago, we set out to visit a place called Barker Ranch in Death Valley.
+I'm in a Jeep club that that explores the desert, and 10 years ago, we set out to visit a place called Barker Ranch in Death Valley.
 
 [02:26:27] Art Bell:  
 Right.

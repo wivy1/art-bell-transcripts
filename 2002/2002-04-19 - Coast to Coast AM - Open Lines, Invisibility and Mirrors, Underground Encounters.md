@@ -1398,7 +1398,7 @@ In other words, everything was there as it should have been in the photograph: t
 Right.
 
 [01:37:34] Caller 19:  
-The only thing that that we thought it might have been is I collect antiques, and I had purchased a ring, and this ring is I got it from an archaeologist, and it's close to about two thousand years old, and it was dug up in Europe in a place called Moesia at one time. I don't. Somewhere in Europe, the ring has unusual symbols on it. It's bronze, and I don't know what these symbols are. We thought maybe it had something to do with the ring. We weren't sure.
+The only thing that that we thought it might have been is I collect antiques, and I had purchased a ring, and this ring is I got it from an archaeologist, and it's close to about 2,000 years old, and it was dug up in Europe in a place called Moesia at one time. I don't. Somewhere in Europe, the ring has unusual symbols on it. It's bronze, and I don't know what these symbols are. We thought maybe it had something to do with the ring. We weren't sure.
 
 [01:38:09] Art Bell:  
 Well, have you had any other experiences while wearing that ring?

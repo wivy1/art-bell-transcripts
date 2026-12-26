@@ -275,7 +275,7 @@ All right, sleepless, I'm sure in Seattle. Thank you.
 All right, there it was. How do you account for predictions like that?
 
 [00:16:12] Jim Berkland:  
-Twenty years ago, I'd have said, "Oh, that's just coincidence." But I have become a believer. There are such things as psychic people. I've seen a number of these psychic predictions come true, and okay, that was so close.
+20 years ago, I'd have said, "Oh, that's just coincidence." But I have become a believer. There are such things as psychic people. I've seen a number of these psychic predictions come true, and okay, that was so close.
 
 [00:16:26] Art Bell:  
 I know.

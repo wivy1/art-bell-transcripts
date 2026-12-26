@@ -338,7 +338,7 @@ Well, I said it in a silly way, but nevertheless.
 Yeah, I know, but you nevertheless said it, Bill. I don't want to know. I don't want to know that you're an atheist.
 
 [00:33:21] Caller 5 (Bill):  
-Okay, I don't care. I won't say it again. But let me get to my point. How can the two guests that you had on the other night about the Bible code honestly believe, without any data, that the Bible was inspired, quote unquote, by God? In other words, neither of them were there two thousand years ago or four thousand years ago to see someone say, "Oh, oh, I feel inspired. I have to write this. It's coming from God. I must write this." No one was there. They weren't there. Why can they? How can they believe it without with just blind faith?
+Okay, I don't care. I won't say it again. But let me get to my point. How can the two guests that you had on the other night about the Bible code honestly believe, without any data, that the Bible was inspired, quote unquote, by God? In other words, neither of them were there 2,000 years ago or 4,000 years ago to see someone say, "Oh, oh, I feel inspired. I have to write this. It's coming from God. I must write this." No one was there. They weren't there. Why can they? How can they believe it without with just blind faith?
 
 [00:33:49] Art Bell:  
 Well, I in essence asked the very same question, Bill. But hearing you ask it almost gives me faith.

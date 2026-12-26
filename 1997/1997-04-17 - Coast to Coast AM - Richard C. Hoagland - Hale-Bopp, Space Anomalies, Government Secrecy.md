@@ -1937,7 +1937,7 @@ It is a fresh Associated Press report. Maybe he can explain it. I sure can. Nine
 Their theory will be published Monday in the journal Physical Review Letters. Richard, what does that mean?
 
 [02:55:07] Richard C. Hoagland:  
-Well, you know that there's been a long discussion for the last ten years or so about so-called dark matter. All right. Yes. Dark matter, for those that don't know what we're talking about, is matter that's dark, it's invisible. Stars shine by internal energy sources,
+Well, you know that there's been a long discussion for the last 10 years or so about so-called dark matter. All right. Yes. Dark matter, for those that don't know what we're talking about, is matter that's dark, it's invisible. Stars shine by internal energy sources,
 
 [02:55:29] Art Bell:  
 Right?

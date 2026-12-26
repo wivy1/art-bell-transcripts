@@ -831,7 +831,7 @@ That's right.
 Yes.
 
 [00:52:35] Gary E. Schwartz:  
-In fact, what astrophysics claims is that photons going back to shortly after the quote Big Bang, if you believe that possibility, which are twelve billion years old, that those literal photons are present everywhere in the universe, including in your room where you're sitting, in my room where I'm sitting. We can measure those photons as what's called background radiation, and those photons are vibrating just as they were twelve billion years ago.
+In fact, what astrophysics claims is that photons going back to shortly after the quote Big Bang, if you believe that possibility, which are 12 billion years old, that those literal photons are present everywhere in the universe, including in your room where you're sitting, in my room where I'm sitting. We can measure those photons as what's called background radiation, and those photons are vibrating just as they were 12 billion years ago.
 
 [00:53:02] Art Bell:  
 In what scientific method do we understand that that is in fact what we are observing? That they are actually the remnant of the Big Bang. How do we really know that?

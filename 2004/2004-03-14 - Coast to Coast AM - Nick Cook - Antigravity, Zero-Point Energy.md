@@ -649,7 +649,7 @@ Well, I came at the whole zero-point energy story from a rather tangential direc
 Well, maybe I ought to stop you long enough to say what did you discover, please, about anti-gravity, and then we'll go on to zero-point. What is the anti? Is anti? Is there really anti-gravity per se? And if there is, please describe it.
 
 [00:55:12] Nick Cook:  
-Well, I published my findings of that ten-year search in a book called The Hunt for Zero Point, which to my mind proved beyond doubt that anti-gravity is possible.
+Well, I published my findings of that 10-year search in a book called The Hunt for Zero Point, which to my mind proved beyond doubt that anti-gravity is possible.
 
 [00:55:25] Art Bell:  
 Prove it to me.

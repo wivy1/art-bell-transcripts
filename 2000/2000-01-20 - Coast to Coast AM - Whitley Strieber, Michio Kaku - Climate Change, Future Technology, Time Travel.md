@@ -386,7 +386,7 @@ Mm-hmm.
 I mean, hopelessly out of date. And where is that going? Is that is can that continue, Doctor? Can they really keep doubling every 18 months, or where are they going to hit a brick wall, aren't they?
 
 [00:30:31] Michio Kaku:  
-That's right. By 2016, 2020, Silicon Valley could become a rust belt. In my book, Visions, I take science out to a hundred years, and by 2020, you may see homeless people and slums in Silicon Valley. In fact, your glasses may recognize a humble person selling pencils on the street with a tin cup, and your glasses will say, "My God, it's Bill Gates." 
+That's right. By 2016, 2020, Silicon Valley could become a rust belt. In my book, Visions, I take science out to 100 years, and by 2020, you may see homeless people and slums in Silicon Valley. In fact, your glasses may recognize a humble person selling pencils on the street with a tin cup, and your glasses will say, "My God, it's Bill Gates." 
 
 The point here is that Silicon cannot sustain these fantastic advances beyond about 2015, and the reason is that we'll be etching on molecules by that point. We're going to go to DNA computers, protein computers, molecular computers, quantum computers. A new generation of computers will be up for grabs.
 

@@ -918,7 +918,7 @@ Well, they've got several hundred square miles of area around Chernobyl that peo
 Long how long is it going to remain a dead zone?
 
 [00:51:34] Harvey Wasserman:  
-Well, hundreds of years until people forget. You know, somehow we'll lose track of it, and people will wander back in. But the reality is that it's too dangerous, too hot for people to live in. The water, the soil, the plant life. You know, they had a fire there a couple of years ago in '96, ten years after the accident. Yes. The fire burned lots of you know scrub and trees that had come back and sent lots more radiation into the atmosphere because they had that stuff had been taken up by the plants. And you know, how long was it before people go back into Hiroshima and Nagasaki? The bombs there did not hit the ground, by the way.
+Well, hundreds of years until people forget. You know, somehow we'll lose track of it, and people will wander back in. But the reality is that it's too dangerous, too hot for people to live in. The water, the soil, the plant life. You know, they had a fire there a couple of years ago in '96, 10 years after the accident. Yes. The fire burned lots of you know scrub and trees that had come back and sent lots more radiation into the atmosphere because they had that stuff had been taken up by the plants. And you know, how long was it before people go back into Hiroshima and Nagasaki? The bombs there did not hit the ground, by the way.
 
 [00:52:13] Art Bell:  
 Oh right, airburst. I know. So then, so then, if you look at what could potentially happen between India and Pakistan on a scale of looking at Nagasaki, Hiroshima, and or Chernobyl, where is this on the scale?

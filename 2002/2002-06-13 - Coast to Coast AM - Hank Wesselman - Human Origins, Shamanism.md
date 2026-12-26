@@ -1026,7 +1026,7 @@ Right. These are folks that believe in the existence of an underlying field of p
 The force is real, professor.
 
 [01:04:33] Hank Wesselman:  
-Yes, it is. It was actually a concept that was. It may have formed the threshold for all religious awareness. This was proposed almost a hundred years ago by an anthropologist named Marett. He called his belief animatism, the belief in an impersonal supernatural power or force.
+Yes, it is. It was actually a concept that was. It may have formed the threshold for all religious awareness. This was proposed almost 100 years ago by an anthropologist named Marett. He called his belief animatism, the belief in an impersonal supernatural power or force.
 
 [01:04:52] Art Bell:  
 I actually believe this force that you and I are talking about right now is stronger than nuclear power. It is the strongest force in the universe.
@@ -1651,7 +1651,7 @@ I lean toward the former. You know, genocide is an old custom.
 Yes, it is. Well, actually, practiced very recently over on another continent.
 
 [01:45:26] Hank Wesselman:  
-Yeah. Well, you know, we have evidence in the archaeological and fossil record for human remains with cut marks on them made by stone tools. One of the most dramatic is a skull from about six hundred thousand years ago from Ethiopia, from a site called Bodo, which has cut marks all over it. I mean, it was intentionally defleshed.
+Yeah. Well, you know, we have evidence in the archaeological and fossil record for human remains with cut marks on them made by stone tools. One of the most dramatic is a skull from about 600,000 years ago from Ethiopia, from a site called Bodo, which has cut marks all over it. I mean, it was intentionally defleshed.
 
 [01:45:46] Art Bell:  
 Yeah. Well, we still do that today. I mean, we take swords and machetes and lop off heads and do all kinds of stuff.

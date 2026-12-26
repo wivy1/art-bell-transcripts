@@ -1515,7 +1515,7 @@ Harold Puthoff has written, and Russell Targ both have written several papers ju
 Okay, you did conduct an ESP experiment, it is now known. What were the results of that experiment? What did you do?
 
 [01:43:40] Edgar Mitchell:  
-Well, the standard sort of test that had been done in the laboratory by J. B. Rhine and other people for thirty years or more. I just simply conducted it in that environment, and I can only quote the results statistically because that's the way it was set up. The probability that chance could have produced our results was one in three thousand.
+Well, the standard sort of test that had been done in the laboratory by J. B. Rhine and other people for 30 years or more. I just simply conducted it in that environment, and I can only quote the results statistically because that's the way it was set up. The probability that chance could have produced our results was one in three thousand.
 
 [01:44:01] Art Bell:  
 One in three thousand.

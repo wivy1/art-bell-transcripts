@@ -333,7 +333,7 @@ I was just asking different questions because I knew that past life therapy was 
 Sure.
 
 [00:31:15] Gregory Paxson:  
-The process. Look, the process of hypnotizing somebody is something a ten-year-old can read out of a book. The problem isn't how do you get somebody in trance. That's easy. The question is, what do you ask them to do once they're in trance? That's the hard part, and that is something most people don't understand.
+The process. Look, the process of hypnotizing somebody is something a 10-year-old can read out of a book. The problem isn't how do you get somebody in trance. That's easy. The question is, what do you ask them to do once they're in trance? That's the hard part, and that is something most people don't understand.
 
 [00:31:36] Art Bell:  
 I've never been able to be hypnotized, Gregory. So I don't. I don't know that it's easy for all. I know it's easy for some people. Some people are virtual, you know, setups for it. I mean, they're just ready.

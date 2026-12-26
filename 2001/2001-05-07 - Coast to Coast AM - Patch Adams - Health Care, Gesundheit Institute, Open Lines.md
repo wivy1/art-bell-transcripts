@@ -779,7 +779,7 @@ Well, they're trying to sue doctors because they said, "Well, the patient was su
 Oh.
 
 [00:58:39] Patch Adams:  
-Like somehow you can prevent a person from killing themselves. It's such a stupid, typical behavior. I mean, look. In order so that Jeffrey Dahmer could be served his papers, my favorite headline in my fifty-six years is the top two-inch headline: "Jeffrey Dahmer is sane." And they needed him to be sane in order to try him.
+Like somehow you can prevent a person from killing themselves. It's such a stupid, typical behavior. I mean, look. In order so that Jeffrey Dahmer could be served his papers, my favorite headline in my 56 years is the top two-inch headline: "Jeffrey Dahmer is sane." And they needed him to be sane in order to try him.
 
 [00:59:04] Art Bell:  
 Yeah, that's right.

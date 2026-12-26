@@ -1866,7 +1866,7 @@ You, you, you don't, you don't get it, Art. I'm on the committees. I, I would, I
 Oh, would you actually be on first on the committee to meet them? Do you think?
 
 [01:51:54] David Brin:  
-Oh no, I know I know the people who would be on the first on the committee. There's a former diplomat named Michael Michaud who's written in to show how open-minded our civilization is getting. Ten years ago, the Foreign Service Journal would never have published this article that it just published by my friend, a former Foreign Service officer, about the diplomatic implications of contact with alien life.
+Oh no, I know I know the people who would be on the first on the committee. There's a former diplomat named Michael Michaud who's written in to show how open-minded our civilization is getting. 10 years ago, the Foreign Service Journal would never have published this article that it just published by my friend, a former Foreign Service officer, about the diplomatic implications of contact with alien life.
 
 [01:52:18] Art Bell:  
 Mm-hmm.

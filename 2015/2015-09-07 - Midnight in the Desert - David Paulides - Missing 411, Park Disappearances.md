@@ -181,7 +181,7 @@ Well, they told me that they it would take a supervisor earning $65 an hour goin
 Boy, that's just incredible. But okay, okay. So, did you finally secure a list or the list?
 
 [00:16:11] David Paulides:  
-Well, it's a real slippery slope, Art, because after digging through the policies and procedures and how the national park handles missing people, after ten years, they have a category called missing presumed dead, which technically, after ten years, you're no longer missing.
+Well, it's a real slippery slope, Art, because after digging through the policies and procedures and how the national park handles missing people, after 10 years, they have a category called missing presumed dead, which technically, after 10 years, you're no longer missing.
 
 [00:16:32] Art Bell:  
 Right. Got it. Missing presumed dead. All right. So anyway, did we finally get a number of all categories missing presumed dead, whatever else?

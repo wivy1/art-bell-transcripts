@@ -891,7 +891,7 @@ And yet, as Mr. Hoagland is quick to point out, NASA goes out of its way to avoi
 There's only one explanation for that. You talk to people at JPL; anyone talking off the record will say the face has got to be studied further. The fact that they have not only have avoided studying it-it's-it's beyond belief. Two probes, I mean, three probes-the two Mars, the two Prometheus probes that Russia sent, and our the spacecraft, the recent orbiter that we sent-have all mysteriously been destroyed.
 
 [01:19:29] Whitley Strieber:  
-You know, you talk about a civilization five hundred thousand years in the past. When I saw Dick a couple weeks ago, I said, "Hell, I think Mars is still alive." I mean, I'm serious about that. The Russians, that they have video of an object approaching their probe just before it disappeared, as it was as it was on its way to analyze the moon probes.
+You know, you talk about a civilization 500,000 years in the past. When I saw Dick a couple weeks ago, I said, "Hell, I think Mars is still alive." I mean, I'm serious about that. The Russians, that they have video of an object approaching their probe just before it disappeared, as it was as it was on its way to analyze the moon probes.
 
 [01:19:53] Art Bell:  
 I've heard that.

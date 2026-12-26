@@ -50,7 +50,7 @@ Instead of selling some of the things that were sold here.
 All right, Michael. Let's - instead of reading, I've got sort of a bio on you here, but I thought I would let you tell us what you have done and how you have come to The Final Hour. In other words, what is your history? You were a journalist, right?
 
 [00:04:49] Michael H. Brown:  
-Well, I started. I was a newspaper journalist, local reporter in Niagara Falls, involved, like you said, in the exposure and breaking of the story of the Love Canal toxic waste dump, as well as the entire situation of hazardous waste across America. I wrote a book back in 1980 called Laying Waste that was - that kept me busy for ten years afterwards, traveling around warning about this danger, and I lived in New York City for much of my career.
+Well, I started. I was a newspaper journalist, local reporter in Niagara Falls, involved, like you said, in the exposure and breaking of the story of the Love Canal toxic waste dump, as well as the entire situation of hazardous waste across America. I wrote a book back in 1980 called Laying Waste that was - that kept me busy for 10 years afterwards, traveling around warning about this danger, and I lived in New York City for much of my career.
 
 I wrote a book on the Mafia. I wrote another book on the environment. I wrote a lot of science articles. I was - or books. I wrote a book called A Search for Eve, which was about a theory that through DNA they had tracked the first human being back their common ancestor of female ancestry in Africa and things of that nature. I was a contributing editor at Science Digest and so forth.
 

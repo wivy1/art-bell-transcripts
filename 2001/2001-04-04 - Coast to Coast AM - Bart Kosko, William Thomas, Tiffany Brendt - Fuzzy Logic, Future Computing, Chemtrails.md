@@ -1919,7 +1919,7 @@ Could be. Could be a constrained heaven in a chip. Could be a well managed, well
 It is. Do you imagine though a time given digital immortality that an entity would choose itself for any reason you can imagine to be terminated?
 
 [02:00:05] Bart Kosko:  
-Sure. And again, I'll cite the great Sir Arthur Clarke here. He has a famous novella called The City and the Stars. It takes place a billion years from now. We've been to the stars, come back. We're bored with that, and people basically are information patterns. They get tired of it and they go into the blue flames and, in effect, upload and wait for another time. That could happen. But this is what it ought to be. Death should be purely voluntary. No coercion. No duress. And we live under duress now. As you get older, it gets worse by the day.
+Sure. And again, I'll cite the great Sir Arthur Clarke here. He has a famous novella called The City and the Stars. It takes place 1 billion years from now. We've been to the stars, come back. We're bored with that, and people basically are information patterns. They get tired of it and they go into the blue flames and, in effect, upload and wait for another time. That could happen. But this is what it ought to be. Death should be purely voluntary. No coercion. No duress. And we live under duress now. As you get older, it gets worse by the day.
 
 [02:00:33] Art Bell:  
 But would there not be infinite knowledge to be sought after?

@@ -970,7 +970,7 @@ So you could be the father of anti-aging.
 Well, some people have called me that, Ennis. Okay.
 
 [01:30:31] Ronald Klatz:  
-But when I got started talking about life expectancies of a hundred years of age, got tomatoes thrown at me by my colleagues in medicine.
+But when I got started talking about life expectancies of 100 years of age, got tomatoes thrown at me by my colleagues in medicine.
 
 [01:30:42] Art Bell:  
 Okay.

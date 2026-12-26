@@ -185,7 +185,7 @@ As a construction worker, I wouldn't be too wild about that bamboo.
 Right.
 
 [00:17:07] Art Bell:  
-I looked at that. I went, "These people are out of their minds." And that's today. That's not a hundred years ago, folks. They're making the high rises out of bamboo today.
+I looked at that. I went, "These people are out of their minds." And that's today. That's not 100 years ago, folks. They're making the high rises out of bamboo today.
 
 [00:17:15] Jim Berkland:  
 See, in many of the South American and Central American cities, the very poor people do all right because they're in grass houses made of bamboo or rushes or whatever. And the wealthy people in the steel and concrete do all right. But the intermediate people in the Adobe houses and the brick, they are the ones that take the brunt of it.

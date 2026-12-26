@@ -484,7 +484,7 @@ Thank you.
 Your new book, by the way, is Magicians of the Gods, right?
 
 [01:04:08] Graham Hancock:  
-Yeah, Magicians of the Gods. Not published yet. It'll be published in the fall, and it is the sequel to Fingerprints of the Gods. And when I say a sequel, I am I'm not referring to an update of Fingerprints of the Gods. This is a completely new book. Twenty years have passed since I published Fingerprints of the Gods, and there have been enormous developments in the world since then, both in the field of archaeology and in the field of understanding what happened to the Earth between 12,800 and 11,600 years ago, which is the period I've always focused on.
+Yeah, Magicians of the Gods. Not published yet. It'll be published in the fall, and it is the sequel to Fingerprints of the Gods. And when I say a sequel, I am I'm not referring to an update of Fingerprints of the Gods. This is a completely new book. 20 years have passed since I published Fingerprints of the Gods, and there have been enormous developments in the world since then, both in the field of archaeology and in the field of understanding what happened to the Earth between 12,800 and 11,600 years ago, which is the period I've always focused on.
 
 [01:04:52] Art Bell:  
 In the book, I'm sorry to interrupt. In the book, you suggest that a giant comet may have hit the Earth about 12,800 years ago. Is that correct?

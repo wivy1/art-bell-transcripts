@@ -860,7 +860,7 @@ And I just want to say everything this lady says makes perfect sense. People ask
 On two feet. Right.
 
 [01:12:41] Caller 3 (John):  
-And when I came across the field to the other end, she realized that it wasn't a bear and it wasn't a man, and she said, "Did you see that thing running behind you? It was chasing a dirt bike and keeping up with me." And as a fourteen-year-old boy, I was clipping at a pretty good little pace across the dirt, you know, having fun.
+And when I came across the field to the other end, she realized that it wasn't a bear and it wasn't a man, and she said, "Did you see that thing running behind you? It was chasing a dirt bike and keeping up with me." And as a 14-year-old boy, I was clipping at a pretty good little pace across the dirt, you know, having fun.
 
 [01:12:58] Art Bell:  
 Well, that's the same thing. Elaine said that this thing covered an acre in just a few seconds, right?

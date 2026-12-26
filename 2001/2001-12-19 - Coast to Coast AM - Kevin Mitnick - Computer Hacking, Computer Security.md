@@ -194,7 +194,7 @@ Okay, his name's Dr. Daniel G. Amen, and he wrote at Amen Clinic over in Sacrame
 Images what?
 
 [00:26:42] Caller 3:  
-Images into the Mind. Okay. And I know for at least a decade, probably fifteen years, he's been researching a lot of this sort of thing by using what's called a single photon emitted computed tomography machine, and it literally tracks the electrical waves that travel through the brain, cell by cell, synapse by synapse, in real time, like moving pictures, as opposed to MRIs that take still pictures. Okay, and he's applied this in a lot of different unique ways, and he was for a long time, I think, considered experimental. But yeah,
+Images into the Mind. Okay. And I know for at least a decade, probably 15 years, he's been researching a lot of this sort of thing by using what's called a single photon emitted computed tomography machine, and it literally tracks the electrical waves that travel through the brain, cell by cell, synapse by synapse, in real time, like moving pictures, as opposed to MRIs that take still pictures. Okay, and he's applied this in a lot of different unique ways, and he was for a long time, I think, considered experimental. But yeah,
 
 [00:27:21] Art Bell:  
 But what's the bottom line? I mean,

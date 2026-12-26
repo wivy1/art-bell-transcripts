@@ -2618,7 +2618,7 @@ When I was growing up, my best friend was a girl named Janet, and I don't know, 
 Right.
 
 [02:21:30] Caller 13 (Shane):  
-And they played with Ouija board for several hours. Okay. This was a long time before the whole thing with Ouija boards come out. I had never even heard of a Ouija board back then. You know, we were just a bunch of kids, and she found it in her mom's closet and was playing with it. For the next probably, I'd say close to ten years after that, there we had all kinds of problems. Every time that she would get a boyfriend, it got really bad when she started dating. Things would happen. She would wake up in the middle of the night. She would see like a dark figure at the foot of her bed. She turned the light on. It would be gone. She would start to leave her room, and the door would slam her face.
+And they played with Ouija board for several hours. Okay. This was a long time before the whole thing with Ouija boards come out. I had never even heard of a Ouija board back then. You know, we were just a bunch of kids, and she found it in her mom's closet and was playing with it. For the next probably, I'd say close to 10 years after that, there we had all kinds of problems. Every time that she would get a boyfriend, it got really bad when she started dating. Things would happen. She would wake up in the middle of the night. She would see like a dark figure at the foot of her bed. She turned the light on. It would be gone. She would start to leave her room, and the door would slam her face.
 
 [02:22:12] Art Bell:  
 Oh,

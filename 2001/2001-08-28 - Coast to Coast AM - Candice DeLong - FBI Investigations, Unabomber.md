@@ -359,7 +359,7 @@ There was a, I believe I've even heard of an otter, like several otters killing 
 Lots of bear coming down, jumping in pools, swimming. I mean, there's all kinds of strange animal behavior going on right now, and it probably means something if we were smart enough to listen.
 
 [00:24:38] Caller 4:  
-And I mean, you know, a few years ago there was a film release called The Ghost and the Darkness, which many people may remember. That was a true story, which is basically about two lions in an area of Africa called Tsavo, about a hundred years or so ago. And the British were trying to build a bridge, basically, across this area of land.
+And I mean, you know, a few years ago there was a film release called The Ghost and the Darkness, which many people may remember. That was a true story, which is basically about two lions in an area of Africa called Tsavo, about 100 years or so ago. And the British were trying to build a bridge, basically, across this area of land.
 
 [00:24:57] Art Bell:  
 I saw the movie.

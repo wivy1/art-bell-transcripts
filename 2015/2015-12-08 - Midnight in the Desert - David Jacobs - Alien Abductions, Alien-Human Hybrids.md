@@ -582,7 +582,7 @@ That just happened to me last week, actually. So I have experienced the change.
 Yeah.
 
 [01:11:37] David Jacobs:  
-Then I asked them what "soon" meant, because with time means nothing. Soon might mean in ten thousand years, or it might mean in 10 minutes for all we know.
+Then I asked them what "soon" meant, because with time means nothing. Soon might mean in 10,000 years, or it might mean in 10 minutes for all we know.
 
 [01:11:45] Art Bell:  
 Right. Of course, yes.

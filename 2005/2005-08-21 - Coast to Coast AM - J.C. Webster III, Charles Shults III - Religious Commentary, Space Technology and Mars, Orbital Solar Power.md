@@ -1772,7 +1772,7 @@ Well, there are some volcanoes. They're very large volcanoes. In fact, the large
 So, is it fair to say Mars is a dead planet?
 
 [01:10:55] Charles Shults III:  
-Not entirely. You see, recently they discovered what appears to be a frozen sea on the equator of Mars. Big glaciers of ice, and they say that it was formed roughly five million years ago in what appears to have been a volcanic episode.
+Not entirely. You see, recently they discovered what appears to be a frozen sea on the equator of Mars. Big glaciers of ice, and they say that it was formed roughly 5 million years ago in what appears to have been a volcanic episode.
 
 [01:11:10] Art Bell:  
 Okay, why should we be interested in Mars, Sir Charles? Is it-

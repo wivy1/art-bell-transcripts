@@ -1079,7 +1079,7 @@ Well, you know that in these strict fundamentalist Islamic societies, men are se
 Oh yeah.
 
 [01:43:39] Howard Bloom:  
-If you offer a sixteen-year-old or a twenty-six-year-old who's never had access to women who can't even see their faces, seventy virgins on the spot and all of their glorious naked-
+If you offer a 16-year-old or a 26-year-old who's never had access to women who can't even see their faces, seventy virgins on the spot and all of their glorious naked-
 
 [01:43:50] Art Bell:  
 That's a big offer.

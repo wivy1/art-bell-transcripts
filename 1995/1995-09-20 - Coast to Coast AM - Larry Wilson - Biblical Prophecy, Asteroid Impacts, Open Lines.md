@@ -1606,7 +1606,7 @@ Okay, let's go back in history a little bit, maybe 10 years ago.
 No, no, no, please let's let's not. We don't have the time. Give me, tell me what this ranger said.
 
 [02:08:14] Caller 15 (Gary):  
-Okay, well, it's what he didn't say. Well, when I asked him, "Well, does this mean the mountain's going to blow?" and he he just he said absolutely nothing. And I said, "Have you had any earthquakes lately, or I mean, is there any indications it may blow because Mammoth Mountain is an ancient volcano?" He said, "Well, no, nothing out of the ordinary," and he was very reluctant to tell me anything. And ten years ago, KNX in L.A. Channel Two ran a story on how the earthquakes were becoming. The frequency was increasing around Mammoth, and the property values went down the next day. And so they're very careful what they say. But I've been hiking up there and fishing up there for you know 25 years, and I've never seen anything like this before.
+Okay, well, it's what he didn't say. Well, when I asked him, "Well, does this mean the mountain's going to blow?" and he he just he said absolutely nothing. And I said, "Have you had any earthquakes lately, or I mean, is there any indications it may blow because Mammoth Mountain is an ancient volcano?" He said, "Well, no, nothing out of the ordinary," and he was very reluctant to tell me anything. And 10 years ago, KNX in L.A. Channel Two ran a story on how the earthquakes were becoming. The frequency was increasing around Mammoth, and the property values went down the next day. And so they're very careful what they say. But I've been hiking up there and fishing up there for you know 25 years, and I've never seen anything like this before.
 
 [02:09:03] Art Bell:  
 I think we're being warned. You know what?

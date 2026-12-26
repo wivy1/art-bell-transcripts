@@ -1451,7 +1451,7 @@ You know, I have no apologies to make for that. You know, we talk about all the 
 Yeah, I don't think anybody would expect apologies for it, no matter what happens.
 
 [01:44:13] Kent Walker:  
-Well, the thing is, now having everything I said, I've said, she was a very fun mom to have. I had birthday parties that would be the envy of any kid. We share a story in the book where when I was 10 years old, I got beat up by a thirteen-year-old.
+Well, the thing is, now having everything I said, I've said, she was a very fun mom to have. I had birthday parties that would be the envy of any kid. We share a story in the book where when I was 10 years old, I got beat up by a 13-year-old.
 
 [01:44:29] Art Bell:  
 Uh huh.

@@ -38,10 +38,10 @@ And you know, after that, I immediately started researching for another book, an
 Murder in Brentwood is the book, and I'm sure we'll talk about it in detail. How long were you in the police force?
 
 [00:06:49] Mark Fuhrman:  
-Twenty years.
+20 years.
 
 [00:06:50] Art Bell:  
-Twenty years
+20 years
 
 [00:06:51] Mark Fuhrman:  
 To the day.

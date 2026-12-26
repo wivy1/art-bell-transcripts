@@ -291,7 +291,7 @@ Well, forever is a long time, but that's okay. I did watch on your advice. I nor
 Yes,
 
 [00:15:05] Caller 7:  
-And I was. I have been watching in the climate for years because my children, they're really old now, but they laugh at me and they say, "Mom, you and the weather." Well, I've been watching and talking about it for twenty years to them, and you are so right on. But I don't know what we can do.
+And I was. I have been watching in the climate for years because my children, they're really old now, but they laugh at me and they say, "Mom, you and the weather." Well, I've been watching and talking about it for 20 years to them, and you are so right on. But I don't know what we can do.
 
 [00:15:23] Art Bell:  
 Oh, I don't either.

@@ -827,7 +827,7 @@ Well, let me give you some gradations on that.
 All righty.
 
 [01:22:14] Andrew Karam:  
-Ten years after radioactive waste or after spent fuel rods come out of a reactor, I don't want to be close to them because, or at least not unless they're well shielded and well maintained because they're dangerous. If you know, like if you were to sit down at dinner with one of those at the dinner table, that would not be good, so that's a hundred years, a thousand years from now, the individual spent fuel rods are not going to be emitting that much radiation, but they're still going to be emitting some. So then maybe brief cohabitation with one would not be dangerous, but I don't know that I would want to bury it under my house and live with it for a lifetime.
+10 years after radioactive waste or after spent fuel rods come out of a reactor, I don't want to be close to them because, or at least not unless they're well shielded and well maintained because they're dangerous. If you know, like if you were to sit down at dinner with one of those at the dinner table, that would not be good, so that's 100 years, 1,000 years from now, the individual spent fuel rods are not going to be emitting that much radiation, but they're still going to be emitting some. So then maybe brief cohabitation with one would not be dangerous, but I don't know that I would want to bury it under my house and live with it for a lifetime.
 
 [01:22:50] Art Bell:  
 Not part of my definition of cohabitation, but okay.

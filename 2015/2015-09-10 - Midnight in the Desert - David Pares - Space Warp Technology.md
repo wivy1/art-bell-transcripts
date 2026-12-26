@@ -228,7 +228,7 @@ Well, the actual fractal arrays are they emulate what happens actually within a 
 Really?
 
 [00:25:23] David Pares:  
-We I've gone back, you know, over fourteen years of research of pilots' claims of being having a linear displacement, and which is they get involved into a thunderstorm, and they get popped out, and they're 100 to 300 miles downrange of where they were supposed to be.
+We I've gone back, you know, over 14 years of research of pilots' claims of being having a linear displacement, and which is they get involved into a thunderstorm, and they get popped out, and they're 100 to 300 miles downrange of where they were supposed to be.
 
 [00:25:43] Art Bell:  
 Really,

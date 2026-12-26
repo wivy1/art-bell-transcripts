@@ -2870,7 +2870,7 @@ How you doing? I would like. Well, okay. I have a series of questions. Okay, I w
 Yeah. Well, she named the Antichrist on her website.
 
 [02:27:19] Caller 37 (Joe):  
-Gog and Magog are going to take down the U.S. But I want to know about that. I want to know about the future of LA. And I also want to know that the Freemasons and along with the Templars have always tried to follow Jesus' divinity, and it goes back maybe a thousand years or so. I want to know more about how they're going to like, you know, defy Jesus' divinity. How they're going to like manipulate it or destroy it.
+Gog and Magog are going to take down the U.S. But I want to know about that. I want to know about the future of LA. And I also want to know that the Freemasons and along with the Templars have always tried to follow Jesus' divinity, and it goes back maybe 1,000 years or so. I want to know more about how they're going to like, you know, defy Jesus' divinity. How they're going to like manipulate it or destroy it.
 
 [02:27:43] Art Bell:  
 Kathleen, what you want cherry pick some from that? We don't have time.

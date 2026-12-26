@@ -428,7 +428,7 @@ Yes. Yes. Yes. And in fact, in some cases, they're doing it with the cooperation
 Right.
 
 [00:31:18] Lauren Weinstein:  
-Yahoo turned over information on a dissident. Yahoo says, "Well, I didn't know it was a dissident. You know, all we know was that it was a request from the Chinese government. We have to do what the Chinese government says if we're going to operate in China." This guy is in jail for ten years now.
+Yahoo turned over information on a dissident. Yahoo says, "Well, I didn't know it was a dissident. You know, all we know was that it was a request from the Chinese government. We have to do what the Chinese government says if we're going to operate in China." This guy is in jail for 10 years now.
 
 [00:31:32] Art Bell:  
 I guess that's the truth. China can say to Yahoo or any other big provider like that, either you live by our rules or you aren't in China.

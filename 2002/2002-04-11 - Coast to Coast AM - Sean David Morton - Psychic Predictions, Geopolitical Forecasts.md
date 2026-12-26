@@ -548,7 +548,7 @@ So on March 21st, I'm having dinner with this lady, who then says, "Look, I am i
 Yeah, well, you're high, you know, very high profile. So if the government's going to listen to anybody, yeah, sure, why not you? I would imagine that would be true. Oh, that's very interesting.
 
 [01:00:26] Sean David Morton:  
-This was one of the things that, in I mean, in my opinion, to get in touch with it. Well, I'll get there. But so she puts me on the phone with her, and I had a couple of very specific questions for her. My first question was, is that back in 1994, I did I guess what you would call instead of a past life regression, I guess it's a post-life progression. It was a technique that I learned when I was in Nepal. It was called a soul transference, and I went to approximately a hundred years from now. This was back in, as I said, '94, and I went to somewhere around the year 2096 or so.
+This was one of the things that, in I mean, in my opinion, to get in touch with it. Well, I'll get there. But so she puts me on the phone with her, and I had a couple of very specific questions for her. My first question was, is that back in 1994, I did I guess what you would call instead of a past life regression, I guess it's a post-life progression. It was a technique that I learned when I was in Nepal. It was called a soul transference, and I went to approximately 100 years from now. This was back in, as I said, '94, and I went to somewhere around the year 2096 or so.
 
 [01:00:59] Art Bell:  
 Really,
@@ -1352,13 +1352,13 @@ Right, right. Well, that's and that's what I'm saying is that's probably going t
 Right.
 
 [01:59:32] Sean David Morton:  
-Unfortunately, that does put big chunks of North and South Carolina, Florida, Louisiana, Mississippi. You know, leading back once again to predictions that I've made and others have made that the mouth of the Mississippi River would be about approximately 100 miles wide. That there would be land masses that would begin to rise off the coast of Cuba, and this is in the early 1990s where I was saying that the land masses off Cuba that eventually this whole chain would be called New Atlantis at some point in the future, and for example, if anybody wants to read about this adventure I had about a hundred years or so from now, it's on the website actually under the Vajra Chronicles. I believe it's under interviews.
+Unfortunately, that does put big chunks of North and South Carolina, Florida, Louisiana, Mississippi. You know, leading back once again to predictions that I've made and others have made that the mouth of the Mississippi River would be about approximately 100 miles wide. That there would be land masses that would begin to rise off the coast of Cuba, and this is in the early 1990s where I was saying that the land masses off Cuba that eventually this whole chain would be called New Atlantis at some point in the future, and for example, if anybody wants to read about this adventure I had about 100 years or so from now, it's on the website actually under the Vajra Chronicles. I believe it's under interviews.
 
 [02:00:16] Art Bell:  
 Okay.
 
 [02:00:17] Sean David Morton:  
-On the `delphiassociates.org` website for anybody that wants to read it, and I can just say a hundred years from now in his time that most of that section of the United States is in fact underwater. We lose more actually the East Coast just through rising water levels than we do the West Coast through gigantic earthquakes or anything like that. Specifically, what's going on I think weatherwise with the United States is we're also and this is all just basically stuff that science is talking about now. I mean, the El Nino is building up steam to return again. We've had these savage storms across the Midwest, specifically the New York, Michigan, Wisconsin area.
+On the `delphiassociates.org` website for anybody that wants to read it, and I can just say 100 years from now in his time that most of that section of the United States is in fact underwater. We lose more actually the East Coast just through rising water levels than we do the West Coast through gigantic earthquakes or anything like that. Specifically, what's going on I think weatherwise with the United States is we're also and this is all just basically stuff that science is talking about now. I mean, the El Nino is building up steam to return again. We've had these savage storms across the Midwest, specifically the New York, Michigan, Wisconsin area.
 
 [02:00:59] Art Bell:  
 Right.

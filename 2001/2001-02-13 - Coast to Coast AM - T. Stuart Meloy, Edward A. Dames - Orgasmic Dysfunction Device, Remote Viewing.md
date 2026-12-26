@@ -677,7 +677,7 @@ I can't do it on a bicycle.
 But that is the typical kind of question that people ask about remote viewing, and that's because they don't really understand remote viewing. They think it's some sort of instant psychic ability, and it is not, right?
 
 [00:49:59] Ed Dames:  
-It is not. It's a skill, and it takes. It's a skill like mathematics is a skill. It's the ability is innate, but you have to learn the syntax and the grammar for how unconscious the unconscious segment of our mind communicates to conscious awareness effectively, and that that is a skill. It was a discovery at first, which at $20 million or so of taxpayers' money and twenty years of research, but it is now a skill. I teach. I'm back in the classroom, Art, in Los Angeles and in Hong Kong now. I teach in both those places.
+It is not. It's a skill, and it takes. It's a skill like mathematics is a skill. It's the ability is innate, but you have to learn the syntax and the grammar for how unconscious the unconscious segment of our mind communicates to conscious awareness effectively, and that that is a skill. It was a discovery at first, which at $20 million or so of taxpayers' money and 20 years of research, but it is now a skill. I teach. I'm back in the classroom, Art, in Los Angeles and in Hong Kong now. I teach in both those places.
 
 [00:50:32] Art Bell:  
 Hong Kong,

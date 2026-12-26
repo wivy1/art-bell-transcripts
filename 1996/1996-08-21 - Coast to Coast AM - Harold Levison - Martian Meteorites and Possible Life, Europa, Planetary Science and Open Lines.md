@@ -2254,7 +2254,7 @@ You never know.
 Right?
 
 [02:54:14] Harold Levison:  
-A hundred years ago, a famous physicist said, "All we have to do is explain two small problems in physics, and all physics would be solved." And those two small problems have led us into the modern age of physics. And so you never know when a whole new area of physics is going to open up because of a small discovery,
+100 years ago, a famous physicist said, "All we have to do is explain two small problems in physics, and all physics would be solved." And those two small problems have led us into the modern age of physics. And so you never know when a whole new area of physics is going to open up because of a small discovery,
 
 [02:54:36] Art Bell:  
 Something like a meteorite, something like that. Doctor, it has been a great pleasure and honor to have you on the program.

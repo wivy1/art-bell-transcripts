@@ -1755,7 +1755,7 @@ In some aspects, they certainly are. But when somebody started installing a tele
 I'm thinking my iPhone is a big step up.
 
 [02:05:10] John Dvorak:  
-It's just sort of hard. We cannot choose the part of history we live in, so we're spectators to it. It's just really hard to figure out how people a hundred years from now are going to look back on us and say, "Well, they were immoral in this way, or what they were going to go on."
+It's just sort of hard. We cannot choose the part of history we live in, so we're spectators to it. It's just really hard to figure out how people 100 years from now are going to look back on us and say, "Well, they were immoral in this way, or what they were going to go on."
 
 [02:05:33] Art Bell:  
 Well, while we're on that subject, do you think that travel in time, forward, backward, any way at all, will ever be possible?

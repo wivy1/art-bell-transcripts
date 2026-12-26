@@ -1724,7 +1724,7 @@ Well, I don't know. You know, an interesting.
 But today, Art, it's different. I mean, you can, and anybody that has access and every library probably has them. The Nuclear Regulatory Commission reports you can get every detail of the operation of present-day reactors, and that's been true for some oh, twenty, twenty-five years. Probably.
 
 [02:35:28] Art Bell:  
-I see. Yes. Well, I'm going to be sixty years old this coming June, and I lived in a place called Blue Ridge Summit, Pennsylvania.
+I see. Yes. Well, I'm going to be 60 years old this coming June, and I lived in a place called Blue Ridge Summit, Pennsylvania.
 
 [02:35:37] Charles Till:  
 Uh huh.

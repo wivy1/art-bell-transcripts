@@ -1875,7 +1875,7 @@ One night we were really, I guess we were brave. I don't know, or so used to it 
 A machine-like noise.
 
 [02:03:23] Caller 9 (Kimberly):  
-Yeah, like a maybe mechanical. I don't know, but it you could feel it in your body, even like vibrating, and my ancestors had always said they'd see lights up in the sky sometimes, like not ships. I don't know, but they were dots of light. I mean, back then too, like a hundred years ago, you didn't think of things moving around. They just called them lights, you know, lights in space. Like, and they just it. I never saw those myself, but I have heard the noise. I've seen the dead animals.
+Yeah, like a maybe mechanical. I don't know, but it you could feel it in your body, even like vibrating, and my ancestors had always said they'd see lights up in the sky sometimes, like not ships. I don't know, but they were dots of light. I mean, back then too, like 100 years ago, you didn't think of things moving around. They just called them lights, you know, lights in space. Like, and they just it. I never saw those myself, but I have heard the noise. I've seen the dead animals.
 
 [02:04:00] Art Bell:  
 I have to ask this. Even a child, what would possess a child to sleep inside the no nature area or near the rim? Sounds like a rim, the way you described it, of this hole in the ground that had-

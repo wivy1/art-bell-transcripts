@@ -1088,7 +1088,7 @@ It would end everything as you know it, wouldn't it?
 If you, if you-
 
 [02:02:54] Harry Browne:  
-It would end your workers' paradise, which you've had for the last sixty years in this country.
+It would end your workers' paradise, which you've had for the last 60 years in this country.
 
 [02:02:59] Caller 10 (Socialist):  
 Government stopped communism. It stopped fascism. It ended extreme poverty. It's protected our old people. It's saved our farms. It's stopped soil erosion.

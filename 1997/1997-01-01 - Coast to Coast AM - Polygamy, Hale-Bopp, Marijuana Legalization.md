@@ -4090,7 +4090,7 @@ Yes, 1,000 comets. Yeah.
 God, what a great title for a book, Night of a Thousand Comets.
 
 [02:37:13] Caller 51:  
-We have been sending letters for over ten years to media personnel and government officials. Copies of which I'd be happy to send to you to post on your web page concerning such an event, such an eventuality, because it's not enough to depend upon a government that's able to act only after the fact with emergency funds. We need to embark upon a more preventive measure, and this people themselves will have to initiate.
+We have been sending letters for over 10 years to media personnel and government officials. Copies of which I'd be happy to send to you to post on your web page concerning such an event, such an eventuality, because it's not enough to depend upon a government that's able to act only after the fact with emergency funds. We need to embark upon a more preventive measure, and this people themselves will have to initiate.
 
 [02:37:42] Art Bell:  
 Sir, I guarantee you, if 1,000 comets hit the earth, FEMA couldn't help at all.

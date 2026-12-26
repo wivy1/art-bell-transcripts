@@ -463,7 +463,7 @@ I don't think you're going to see too many ads in the paper. Please sign up and 
 How many? Do you know how many individuals were involved in that study?
 
 [00:46:04] Bruce Goldberg:  
-I really don't. I read the original study years ago, about twenty years ago. But it was a study that was done. I believe it was done in Duke, but I'll have to double check. Anyway, it was a real bona fide study, and it can be searched.
+I really don't. I read the original study years ago, about 20 years ago. But it was a study that was done. I believe it was done in Duke, but I'll have to double check. Anyway, it was a real bona fide study, and it can be searched.
 
 [00:46:16] Art Bell:  
 That's incredible. All right, we're at the top of the hour, so I've got to pause here. Dr. Bruce Goldberg is my guest. Past lives, future lives-that incidentally, title of a book he's also written. We'll be back.

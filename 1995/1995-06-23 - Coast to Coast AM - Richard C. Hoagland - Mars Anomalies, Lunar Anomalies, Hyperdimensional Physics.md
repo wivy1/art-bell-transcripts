@@ -150,7 +150,7 @@ Let me let me set the scene.
 Sure.
 
 [00:12:31] Richard C. Hoagland:  
-In 1976, in the bicentennial of this nation, we embarked upon we embarked on a very bold unmanned set of missions to Mars called Viking. It was the culmination of about a hundred years of longing and hopes and dreams and speculation and all that about possible life on the red planet.
+In 1976, in the bicentennial of this nation, we embarked upon we embarked on a very bold unmanned set of missions to Mars called Viking. It was the culmination of about 100 years of longing and hopes and dreams and speculation and all that about possible life on the red planet.
 
 It was NASA's first and last official search for life on Mars. It came in the end of a century that began with Percival Lowell, not too far from you out there in the Southwest, up in Arizona, in Flagstaff, with his Lowell Observatory dedicated to looking for possible life on Mars at the turn of the century.
 

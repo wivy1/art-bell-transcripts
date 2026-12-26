@@ -1179,7 +1179,7 @@ I remember that, don't you?
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. Once again, here is Ann Druffel. Ann, welcome back. Maybe we went over it too quickly. You wrote an entire book on how we defend ourselves from alien abduction. Somebody writes, "Did Ann answer this?" Well, yes, in part. But what specific things would you recommend to people that they can do? You started to talk about being paralyzed and all the rest of that. What can be done to avoid this if it begins?
 
 [01:19:31] Ann Druffel:  
-Well, of course, this is a ten-year study in this book. It's only $12, and it's out by Random House. And this has all of the information in it. I can summarize it.
+Well, of course, this is a 10-year study in this book. It's only $12, and it's out by Random House. And this has all of the information in it. I can summarize it.
 
 [01:19:44] Art Bell:  
 If you would.

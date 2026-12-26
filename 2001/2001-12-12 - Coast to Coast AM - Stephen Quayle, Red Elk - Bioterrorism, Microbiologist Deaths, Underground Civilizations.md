@@ -485,7 +485,7 @@ It certainly is.
 But the inner Heyokas are called to kind of a higher thing, and I was in training for 41 years before I was called to do the work before I was allowed in.
 
 [00:45:23] Art Bell:  
-Forty-one years.
+41 years.
 
 [00:45:26] Red Elk:  
 Yes.

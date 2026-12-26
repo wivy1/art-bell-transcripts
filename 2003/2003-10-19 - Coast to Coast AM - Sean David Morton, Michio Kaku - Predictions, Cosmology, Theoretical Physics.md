@@ -602,7 +602,7 @@ And these are bubble universes. And Alan Guth, the physicist at MIT who proposed
 You physicists talk ten or eleven dimensions. Why ten or eleven? Why not five or a hundred?
 
 [01:08:46] Michio Kaku:  
-Well, because in five hundred or thirty dimensions, you have all sorts of mathematical anomalies, divergences, and things which kill you. It turns out that there are magic numbers in mathematics, and these are the magic numbers of string theory, in which all these divergences, all these anomalies, all these things that screw you up, cancel miraculously, and so in these dimensions you have a self-consistent mathematical universe. Now the man who figured out these magic numbers did that about a hundred years ago. He was an Indian mystic called Ramanujan, perhaps one of the greatest mathematicians of the last century, and his life was so fantastic they made a Hollywood movie about it, Good Will Hunting. Good Will Hunting with Matt Damon.
+Well, because in five hundred or thirty dimensions, you have all sorts of mathematical anomalies, divergences, and things which kill you. It turns out that there are magic numbers in mathematics, and these are the magic numbers of string theory, in which all these divergences, all these anomalies, all these things that screw you up, cancel miraculously, and so in these dimensions you have a self-consistent mathematical universe. Now the man who figured out these magic numbers did that about 100 years ago. He was an Indian mystic called Ramanujan, perhaps one of the greatest mathematicians of the last century, and his life was so fantastic they made a Hollywood movie about it, Good Will Hunting. Good Will Hunting with Matt Damon.
 
 [01:09:33] Art Bell:  
 Of course, yes.

@@ -1825,7 +1825,7 @@ Hello. Can you hear me?
 I hear you.
 
 [02:01:58] Caller 8:  
-Absolutely. Hey, I'm writing a script here. I'm a student film. I'm a film student in L.A. I'm writing a short film about a World War II veteran crippled who's frozen and wakes up a thousand years in the future, a severed head. And unfortunately, he is part of a terrible experiment. I wondered if you had any opinions on maybe the adverse effects, maybe waking up your mental being in a computer or something absolutely outrageous like that. Do you have any interesting opinions on that?
+Absolutely. Hey, I'm writing a script here. I'm a student film. I'm a film student in L.A. I'm writing a short film about a World War II veteran crippled who's frozen and wakes up 1,000 years in the future, a severed head. And unfortunately, he is part of a terrible experiment. I wondered if you had any opinions on maybe the adverse effects, maybe waking up your mental being in a computer or something absolutely outrageous like that. Do you have any interesting opinions on that?
 
 [02:02:24] Art Bell:  
 Interesting question. In other words, doctor, without necessarily a new biological body, but nevertheless maintained as a functioning brain. Certainly technologically possible. Kind of a horror show, though.

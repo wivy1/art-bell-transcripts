@@ -397,7 +397,7 @@ Yes, you're all right.
 I'm getting better.
 
 [00:26:26] Neil Slade:  
-Yeah, I swear. Now, you know, when you called me this evening, I didn't recognize your voice because you sounded like a person ten years younger. I swear, you must have been using more of your brain and clicking your amygdala forward since I talked to you last.
+Yeah, I swear. Now, you know, when you called me this evening, I didn't recognize your voice because you sounded like a person 10 years younger. I swear, you must have been using more of your brain and clicking your amygdala forward since I talked to you last.
 
 [00:26:45] Art Bell:  
 No, Neil. The truth should come out, and what I'm doing is I'm flying to a secret location where they're administering this new experimental youth serum.

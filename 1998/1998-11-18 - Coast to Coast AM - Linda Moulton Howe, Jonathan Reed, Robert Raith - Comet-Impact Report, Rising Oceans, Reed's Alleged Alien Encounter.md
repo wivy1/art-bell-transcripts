@@ -3561,7 +3561,7 @@ Right?
 And it should have been vetted at JPL and other astronomers before UPI and other news services ran with that story, and I am surprised that it was not balanced before it was even published.
 
 [04:46:42] Art Bell:  
-Well, and here's another comment for you, Linda. Think about this. Here's a fellow saying that Tuttle's going to smash into the Earth and possibly destroy all life. That was in the story, and because it's a hundred years from now, nobody called.
+Well, and here's another comment for you, Linda. Think about this. Here's a fellow saying that Tuttle's going to smash into the Earth and possibly destroy all life. That was in the story, and because it's 100 years from now, nobody called.
 
 [04:47:01] Linda Moulton Howe:  
 Well, yes.

@@ -1335,7 +1335,7 @@ It'll expand and eat up the Earth.
 Yes.
 
 [02:21:32] Michio Kaku:  
-So the Bible says, "From dust to dust, ashes to ashes." Physicists say, "From stardust we came, and stardust will go back." We're going to go back into the sun in about five billion years. So the Earth will end in fire rather than in ice. Now, however, I should also point out, and this was announced just a few weeks ago, the galaxy, the Milky Way galaxy, is on a collision course with Andromeda, our nearest neighbor.
+So the Bible says, "From dust to dust, ashes to ashes." Physicists say, "From stardust we came, and stardust will go back." We're going to go back into the sun in about 5 billion years. So the Earth will end in fire rather than in ice. Now, however, I should also point out, and this was announced just a few weeks ago, the galaxy, the Milky Way galaxy, is on a collision course with Andromeda, our nearest neighbor.
 
 [02:22:01] Art Bell:  
 Yes.
