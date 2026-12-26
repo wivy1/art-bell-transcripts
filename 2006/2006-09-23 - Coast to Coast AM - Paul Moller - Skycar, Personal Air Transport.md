@@ -1019,7 +1019,7 @@ Hey, I just wanted to. Well, first of all, I wanted to say I love you, man. You 
 Wow.
 
 [02:04:01] Caller 20:  
-And I would love to see you guys do some sort of like live show or something like that, maybe on the.
+And I would love to see you guys do some sort of like live show or something like that, maybe on the-
 
 [02:04:06] Art Bell:  
 Well, what do you think we're doing here? That's what we're doing. It's all live. It's all live radio. You know how much. Do you know how much live is left in the world? Almost everything is taped. There are very few live shows left of any kind on television or radio.
@@ -1324,7 +1324,7 @@ He interviewed. Let's see, December 1996, January 1997. Interviewed a Byron Wine
 You know, I seem to remember something about that.
 
 [02:26:01] Caller 29 (Sam):  
-Yeah, in the annual Fourth of July parade, and imagine a '72 Pontiac Catalina, 75 miles per gallon, a Mercedes '86 diesel, 162 miles per gallon, and a.
+Yeah, in the annual Fourth of July parade, and imagine a '72 Pontiac Catalina, 75 miles per gallon, a Mercedes '86 diesel, 162 miles per gallon, and a-
 
 [02:26:16] Art Bell:  
 Okay, well, the obvious question here is why aren't we all using it then?

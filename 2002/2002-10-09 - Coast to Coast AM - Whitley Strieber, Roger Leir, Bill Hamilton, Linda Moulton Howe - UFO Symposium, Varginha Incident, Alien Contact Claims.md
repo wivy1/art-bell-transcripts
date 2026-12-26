@@ -122,7 +122,7 @@ So here's the thing I think about. You know, the anti-gun.
 Wait a minute. Wait a minute. Wait a minute. South Central L.A. is a very specific geographic area, and so far this evil doer, this killer, has hit in the D.C. area, in Maryland, in Virginia. I mean, that's an awfully wide geographic area. In other words, I see where you're coming from. The technology sounds very interesting, but this is a much bigger geographic area than just South Central L.A.
 
 [00:28:46] Caller 2:  
-That's why a wireless mobile system could kind of follow him around, and of you know, the manpower would cost more than the.
+That's why a wireless mobile system could kind of follow him around, and of you know, the manpower would cost more than the-
 
 [00:28:53] Art Bell:  
 Yeah, but that that implies that you would know where he would be going, right?

@@ -786,7 +786,7 @@ It's in Southern history books.
 Yeah, it was in a Southern history book. I don't remember the title of the book, but what's really strange is I had gone to Natchez, Mississippi, to meet with my partner, and I had told him about this weird feeling I had for this movie about, you know, I'm a comedy writer, so this is really weird that I would be doing something like this.
 
 [01:15:51] Art Bell:  
-Yeah, it's really not at all in your.
+Yeah, it's really not at all in your-
 
 [01:15:54] Neal Sibley:  
 No, this is not my ball of wax. I've only seen two scary movies in my life: The Wizard of Oz and The Exorcist.

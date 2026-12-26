@@ -371,7 +371,7 @@ Well, that was prior to the flood. The patriarchs were living into their seven h
 Is there any actual scientific evidence to back that up?
 
 [00:49:44] Ronald Klatz:  
-Not a lot, at least not in the.
+Not a lot, at least not in the-
 
 [00:49:47] Art Bell:  
 How about anecdotal?

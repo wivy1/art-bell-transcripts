@@ -608,7 +608,7 @@ But how do you pin it on them?
 Well, it's first of all the surge. There again, you look at the initial information that came out. It came from Ottawa, and it came from that area. And they pretty much fried one of the nuclear reactors up there. My understanding, it was smoking. So they got a pretty heavy surge there. By the time it got down to our nine nuclear reactors on the northeast coast of the United States, the surge had dissipated all over the northeastern grid system. So I mean, it had moved all over the place, and very luckily, because if that surge current came down around the wires and into those reactors, it would go wherever it very well liked to go.
 
 [01:01:45] Art Bell:  
-Well, I, you know what, this could all be true, but I would find it hard to believe that they would do this to screw up the Northeast for whatever political reason they might have. I don't see that as a.
+Well, I, you know what, this could all be true, but I would find it hard to believe that they would do this to screw up the Northeast for whatever political reason they might have. I don't see that as a-
 
 [01:01:58] James McCanney:  
 I don't myself either, but there are people who
@@ -2005,7 +2005,7 @@ Yeah, I want to make a comment about the oil fields. That's a mis misnamed fact.
 All right, James, what about that as an alternative, you don't buy that, do you?
 
 [02:40:32] James McCanney:  
-No, no, I do not. The fact that, for example, we have coal deposits 3 miles underground soaked with oil tells you that Earth has gone undergone some tremendous changes, and this is the type of thing that led people like Ignatius Donnelly, who grew up in the coal fields of Pennsylvania, to consider alternative sources for both the coal and the.
+No, no, I do not. The fact that, for example, we have coal deposits 3 miles underground soaked with oil tells you that Earth has gone undergone some tremendous changes, and this is the type of thing that led people like Ignatius Donnelly, who grew up in the coal fields of Pennsylvania, to consider alternative sources for both the coal and the-
 
 [02:40:59] Art Bell:  
 All right, but here's the part I don't get. I heard your theory about how the oil got here. Okay, fine, but how does it get underground, pressurized, and all that? How does it get from a comet into our atmosphere and then underground?

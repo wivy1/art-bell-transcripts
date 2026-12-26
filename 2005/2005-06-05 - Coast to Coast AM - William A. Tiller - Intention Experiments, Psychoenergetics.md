@@ -1562,7 +1562,7 @@ All right, so let me just say that there, then, that there is a way to get into 
 And from our point of view, instant.
 
 [01:36:23] William A. Tiller:  
-In space-time, yes, it would appear that way. And so you have point A and point B, which may be many thousands of miles apart. You can enter it at A using one of these devices. You build the conjugate. The conjugate wants, if you've got the equipment, also at place B, it wants to build that the conjugate of itself, and so it starts to increase the coupling at that point, and lo and behold, you have information transfer between the two points. Anyway, that's what our.
+In space-time, yes, it would appear that way. And so you have point A and point B, which may be many thousands of miles apart. You can enter it at A using one of these devices. You build the conjugate. The conjugate wants, if you've got the equipment, also at place B, it wants to build that the conjugate of itself, and so it starts to increase the coupling at that point, and lo and behold, you have information transfer between the two points. Anyway, that's what our-
 
 [01:36:57] Art Bell:  
 But without any modern equipment capable of measuring, in actually how this is happening, or measuring it happening, would be another way to put it.

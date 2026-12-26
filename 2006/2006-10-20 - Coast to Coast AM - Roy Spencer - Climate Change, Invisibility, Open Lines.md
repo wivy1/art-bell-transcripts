@@ -1022,7 +1022,7 @@ Yes, yes,
 The homosexual capital of the world.
 
 [01:32:26] Caller 13 (Timothy):  
-Yeah, I'm a real queerer. Yeah, I'm a.
+Yeah, I'm a real queerer. Yeah, I'm a-
 
 [01:32:28] J.C.:  
 Yes, I can tell that. I can tell that you.
@@ -1859,7 +1859,7 @@ Well, I feel I'm safer here in case of a unnatural disaster.
 That's true. Do you have your entire family down there, or are you by yourself?
 
 [02:11:30] Caller 25 (Remo):  
-There's just my wife and myself. My children are grown. After they left home, we bought the.
+There's just my wife and myself. My children are grown. After they left home, we bought the-
 
 [02:11:37] Art Bell:  
 How do you - Out of curiosity, how do you present that idea to you know? "Hey, hon, listen. How about moving down into a coal mine?" I mean, how do you put that to your wife?

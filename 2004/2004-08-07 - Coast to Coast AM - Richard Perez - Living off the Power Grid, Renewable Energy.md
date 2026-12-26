@@ -2259,7 +2259,7 @@ I run a diesel. Are we allowed to mention brand names?
 No.
 
 [02:40:32] Caller 17:  
-Okay. Well, I have a.
+Okay. Well, I have a-
 
 [02:40:33] Art Bell:  
 I mean, we could, but I'm not letting you. I mean, what is your overall question, sir?

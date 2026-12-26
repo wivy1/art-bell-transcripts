@@ -2030,7 +2030,7 @@ That's right.
 And that would seem such a nonsensical, at least from our perspective, a nonsensical endless loop of contrary existences.
 
 [02:08:21] Bryan Jameison:  
-Well, that's what I've been looking for for 33 years: is some consistent patterns, and there are a few, but there's just as much mystery there as there was 32 years ago. I mean, for every answer I get, there are ten more questions. So it's a.
+Well, that's what I've been looking for for 33 years: is some consistent patterns, and there are a few, but there's just as much mystery there as there was 32 years ago. I mean, for every answer I get, there are ten more questions. So it's a-
 
 [02:08:37] Art Bell:  
 Well, I appreciate your honesty. West of the Rockies. You're on the air with Bryan Jameison. Hello. Hello there. Oh, that darn sticky button. West of the Rockies. Now you're on the air. Hello.

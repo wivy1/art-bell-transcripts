@@ -818,7 +818,7 @@ Yeah, the right side, the northeastern quadrant, anything from twelve o'clock to
 Uh huh.
 
 [01:17:09] Lyn Whitlake:  
-You follow what I'm saying? If you put a clock on the.
+You follow what I'm saying? If you put a clock on the-
 
 [01:17:12] Art Bell:  
 Of course I do. Yes.

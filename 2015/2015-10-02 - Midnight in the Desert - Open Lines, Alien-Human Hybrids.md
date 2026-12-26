@@ -2787,7 +2787,7 @@ Yeah, and then all of a sudden, when you least expect it, here comes that 1%.
 Yes. Well.
 
 [02:13:46] Art Bell:  
-Thank you. I'm going to have to go because you've got your.
+Thank you. I'm going to have to go because you've got your-
 
 [02:13:50] Caller 36 (Eric):  
 Okay. Thank you.

@@ -425,7 +425,7 @@ I did the best I could to make myself as attractive as possible.
 How did they come to interview you for this? I mean, did a couple of guys in suits show up and say, "Hey, listen, we'd like you to apply." I mean, how does that happen?
 
 [00:50:20] Bonnie Ramthun:  
-Yeah, well, the guys in suits showed up at my grade school teacher's door, and my.
+Yeah, well, the guys in suits showed up at my grade school teacher's door, and my-
 
 [00:50:24] Art Bell:  
 Oh, so you were really?
@@ -1073,7 +1073,7 @@ We don't want a piece of that. What the point of nuking back is not revenge. Tha
 Right.
 
 [01:29:15] Bonnie Ramthun:  
-So you don't nuke to kill people; you nuke their facilities. Our nuclear response against, let's say, Russia, even during the big bad days, was not to target their cities, their population centers, but to target their missile fields, to target their.
+So you don't nuke to kill people; you nuke their facilities. Our nuclear response against, let's say, Russia, even during the big bad days, was not to target their cities, their population centers, but to target their missile fields, to target their-
 
 [01:29:31] Art Bell:  
 Well, I remember. I remember the Russians saying they had every town and city over 50,000 targeted.

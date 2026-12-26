@@ -23,7 +23,7 @@ My name is Donald, and I'm calling from Burien, Washington.
 All right, Donald. Well, welcome to the program. KVI, yes.
 
 [00:06:01] Caller 1 (Donald):  
-Thank you. It's an honor, Art. I'd like to predict that the astronomers of the world, or whoever gets the information first, will find two huge bodies beyond Pluto. They will be able to verify the locations of Maldek, that has been previously known as Marduk, or the.
+Thank you. It's an honor, Art. I'd like to predict that the astronomers of the world, or whoever gets the information first, will find two huge bodies beyond Pluto. They will be able to verify the locations of Maldek, that has been previously known as Marduk, or the-
 
 [00:06:37] Art Bell:  
 All right. I have a question for you. Haven't they already? It's you know, I vaguely recall they found something or a couple of somethings beyond Pluto already haven't they?

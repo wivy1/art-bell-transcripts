@@ -1463,7 +1463,7 @@ But looking on the brighter side of it, I have a question here when I get done b
 Okay, well let's talk about that a little bit, Kevin. Let's talk about NASA for a second.
 
 [02:17:48] Kevin D. Randle:  
-NASA, I think there's been a number of attempts to get NASA to look at UFOs, and they just refuse to touch it. And I think I understand why, and it has it just is because it can be such a bottomless pit of, and you've got all kinds of information coming in, and I think it would take up an awful lot of their time and away from their.
+NASA, I think there's been a number of attempts to get NASA to look at UFOs, and they just refuse to touch it. And I think I understand why, and it has it just is because it can be such a bottomless pit of, and you've got all kinds of information coming in, and I think it would take up an awful lot of their time and away from their-
 
 [02:18:11] Art Bell:  
 Well, Kevin, there is this. They have cameras on the International Space Station, right?

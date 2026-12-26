@@ -1239,7 +1239,7 @@ Oh, you don't really have any illusions about DARPA, do you? And you know what t
 Their stated purpose is to you know provide medicines and supplies.
 
 [00:57:47] Art Bell:  
-Oh yes, yes, yes. Do you buy that, wholly? I mean, DARPA is a.
+Oh yes, yes, yes. Do you buy that, wholly? I mean, DARPA is a-
 
 [00:57:54] Ron Fink:  
 Yes, they are. They are a war machine. I understand that, but they're also the people who brought the internet.

@@ -701,7 +701,7 @@ Yeah. And the extrasolar planets are really exciting to find them, obviously. An
 Yes, well, indeed, and that is very exciting. You could perhaps take a human being, transport them to that planet, and they'd find temperatures in the mid seventies or so. They'd probably find running water, probably find foliage, and perhaps life at some level.
 
 [01:12:42] Richard Massey:  
-Yeah, who knows? What probably not? I don't know. I'm skeptical about the idea that there's going to be advanced life anywhere in the.
+Yeah, who knows? What probably not? I don't know. I'm skeptical about the idea that there's going to be advanced life anywhere in the-
 
 [01:12:50] Art Bell:  
 Oh, are you? Why?

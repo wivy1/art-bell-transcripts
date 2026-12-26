@@ -2608,7 +2608,7 @@ No, but their satellite imagery can do it if we point it in the right direction.
 Yeah, satellites have to know where to look.
 
 [02:40:41] Edward A. Dames:  
-Yeah, well, we can point them right there. I'm saying there's an engine and that part of a wing. The rest has fallen off into the.
+Yeah, well, we can point them right there. I'm saying there's an engine and that part of a wing. The rest has fallen off into the-
 
 [02:40:47] Art Bell:  
 But basically, you didn't go there, or you didn't do it because financing for that fell through. But you still maintain you know exactly where.

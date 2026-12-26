@@ -719,7 +719,7 @@ All right.
 So what I found in my research was that I could not use cameras to, you know, there's this. What I found basically was that if you're going to invade somebody's privacy, there has to be a huge perceived benefit. There has to be you're really doing something that's crucial, because nobody wants to give up their privacy for nothing, you know. And I totally agree and understand that. That's why, you know, that's why these people let my mom come into their house and ask how they're doing.
 
 [01:17:43] Art Bell:  
-Maybe if you were bedridden, completely bedridden, I you might make that level of decision to bring in a.
+Maybe if you were bedridden, completely bedridden, I you might make that level of decision to bring in a-
 
 [01:17:52] Daniel H. Wilson:  
 Well, you know, I mean, there are a lot of ways I think to depersonalize it. You could make the robot stay in certain areas. It wouldn't probably be one person controlling the robot. They would probably trade off in shifts so that the robot could be active 24 hours a day.

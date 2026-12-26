@@ -893,7 +893,7 @@ And that's the key point. I mean, you know, we would love to know nothing more t
 That's in the middle of a mausoleum, right?
 
 [01:10:48] Brendan Cook:  
-No, that was a.
+No, that was a-
 
 [01:10:49] Art Bell:  
 No, I'm sorry.

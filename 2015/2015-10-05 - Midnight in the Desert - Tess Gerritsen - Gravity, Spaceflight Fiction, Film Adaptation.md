@@ -398,7 +398,7 @@ There's the connection. Not only that, when Cuarón was attached to be the direc
 Oh wow!
 
 [00:34:23] Tess Gerritsen:  
-So now we have a.
+So now we have a-
 
 [00:34:25] Art Bell:  
 Oh my.

@@ -2305,7 +2305,7 @@ All you do is you fire back a signal with greater intensity than the profile wou
 However, your technology could be used to do the opposite, to make something very much more visible than it is. And if you can produce a three-dimensional image, for example, on a telephone, then you can project a three-dimensional image, for example, in the sky of something that would truly terrorize. Yes.
 
 [02:45:20] Ray Alden:  
-Well, we're not necessarily really doing projection here. I mean, this isn't like a.
+Well, we're not necessarily really doing projection here. I mean, this isn't like a-
 
 [02:45:25] Art Bell:  
 No, no, not truly projection, but you could still make something appear to be in the sky that was not really there.

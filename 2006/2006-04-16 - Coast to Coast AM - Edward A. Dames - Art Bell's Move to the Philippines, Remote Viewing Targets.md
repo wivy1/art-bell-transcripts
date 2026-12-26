@@ -1148,7 +1148,7 @@ Either that, or it's a miss on our part, which we don't.
 Oh, a miss? Could it be?
 
 [01:23:15] Edward A. Dames:  
-I don't think so. But that's what it would have to be - one or the other. We either have to miss it, or it's a.
+I don't think so. But that's what it would have to be - one or the other. We either have to miss it, or it's a-
 
 [01:23:21] Art Bell:  
 Yeah. Well, you got your neck pretty far out this morning.

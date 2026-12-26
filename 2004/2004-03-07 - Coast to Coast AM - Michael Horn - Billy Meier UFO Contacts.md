@@ -37,7 +37,7 @@ Yeah. Well, they were always living in a very rural area, a small village, and t
 Okay, you say this man
 
 [00:07:48] Michael Horn:  
-Whose name was Sfath. That may not help matters, but he was called Sfath. I believe that was spelled S-F-A-T-H. That's how it's kind of written and pronounced in the.
+Whose name was Sfath. That may not help matters, but he was called Sfath. I believe that was spelled S-F-A-T-H. That's how it's kind of written and pronounced in the-
 
 [00:07:59] Art Bell:  
 All right, but a man.

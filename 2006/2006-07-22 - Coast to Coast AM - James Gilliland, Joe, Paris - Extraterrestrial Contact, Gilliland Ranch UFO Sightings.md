@@ -586,7 +586,7 @@ No, I'm just a little bit away from it because I have a lot of people.
 Okay. Yeah. Stay close to the phone.
 
 [01:24:09] James Gilliland:  
-Everybody came running in to talk to you. The people doing the.
+Everybody came running in to talk to you. The people doing the-
 
 [01:24:13] Art Bell:  
 All right. We'll get them on in a second, but I would like to get that myself. What did she look like?

@@ -2269,7 +2269,7 @@ Yeah. This is Art, right?
 It is. Yes.
 
 [02:24:21] Caller 52 (Dave):  
-Yeah. No, you just mentioned about that a minute ago. About the.
+Yeah. No, you just mentioned about that a minute ago. About the-
 
 [02:24:23] Art Bell:  
 I know, but I'm expecting a prediction from you.

@@ -596,7 +596,7 @@ So you're saying when it hit, after it hit, the effects on man were we got small
 Yeah, we got smaller and dumber, and our lifespan shortened. We're poorer eyesight, poorer hearing.
 
 [01:02:02] Art Bell:  
-Describe man prior to the.
+Describe man prior to the-
 
 [01:02:05] John Cogan:  
 Oh, he was a great big guy, like the Cro-Magnons. He was over 6 feet tall on the average, and had a bigger head, bigger brain. Probably was smarter than we are.

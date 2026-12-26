@@ -352,7 +352,7 @@ Well, my friend John, he gave my dad a CD from one of your interviews with someo
 Really? Dallas Thompson flying a helicopter to the middle of the earth.
 
 [00:31:01] Caller 7 (Gus):  
-And he said there was a hole in, in the.
+And he said there was a hole in, in the-
 
 [00:31:05] Art Bell:  
 Well, I remember somebody who talked about a hole in the earth.

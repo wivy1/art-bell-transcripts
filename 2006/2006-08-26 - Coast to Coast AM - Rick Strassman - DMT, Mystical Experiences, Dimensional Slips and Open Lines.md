@@ -520,7 +520,7 @@ So those DMT studies that I was doing took place between 1990 and 1995, and I wa
 You said LSD was a 12-hour drug. How many hours of a drug is DMT?
 
 [00:59:18] Rick Strassman:  
-Oh, it's it starts off extremely quickly. We were giving it intravenously, so it begins within a heartbeat or two, and the and so the peak occurs within two minutes, and then people start coming down within three minutes or so, and they're pretty normal at the.
+Oh, it's it starts off extremely quickly. We were giving it intravenously, so it begins within a heartbeat or two, and the and so the peak occurs within two minutes, and then people start coming down within three minutes or so, and they're pretty normal at the-
 
 [00:59:35] Art Bell:  
 Wait a minute. The peak occurs in two minutes, and they start coming down in three minutes.
@@ -1062,7 +1062,7 @@ The experience I had was incredible because it relates to my daily life. I went 
 So you're saying you went to another lifetime?
 
 [01:46:48] Caller 20 (Laura):  
-Mm-hmm. And I don't have children in this lifetime. And this feeling came over me that I in each of my lifetimes either I lost a child or I never had a child. I felt myself get under the cover, feeling this baby in my hands and it's limp, and it died in this war that was going on with the.
+Mm-hmm. And I don't have children in this lifetime. And this feeling came over me that I in each of my lifetimes either I lost a child or I never had a child. I felt myself get under the cover, feeling this baby in my hands and it's limp, and it died in this war that was going on with the-
 
 [01:47:20] Art Bell:  
 Did you have any when this was all over? Was there any positive effect on you?

@@ -1053,7 +1053,7 @@ No, no, I'm not anticipating anything particular.
 Oh no, I know, I know you. Oh, Art, I know you aren't. You're you're the venue, and you're the man. But I'm just saying. I'm not arguing you. I'm just arguing.
 
 [02:08:05] Art Bell:  
-I don't even think that Ed Dames has said anything about 2012. He certainly said plenty about the.
+I don't even think that Ed Dames has said anything about 2012. He certainly said plenty about the-
 
 [02:08:09] Caller 20 (Ted):  
 Oh no, no, not no. I'm sorry, I was conflating the two. No, Ed Dames and the kill shot and 2012. I was just trying to voice my-

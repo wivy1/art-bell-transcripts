@@ -140,7 +140,7 @@ Give him any airtime.
 Yeah, but it's not the point.
 
 [00:16:03] Caller 3 (Phil):  
-Oh, I know. It's not right, but I think that's the main reason. You know, they're very conservative there. The other thing is, I have it on good authority that Edna is working in a strip bar in Vegas, doing favors in the back. And also, you talk about the environment, weather change here. Just another thing, real quick. 29 degrees the other morning here in Florida, I work overnight. I'm part of your.
+Oh, I know. It's not right, but I think that's the main reason. You know, they're very conservative there. The other thing is, I have it on good authority that Edna is working in a strip bar in Vegas, doing favors in the back. And also, you talk about the environment, weather change here. Just another thing, real quick. 29 degrees the other morning here in Florida, I work overnight. I'm part of your-
 
 [00:16:33] Art Bell:  
 Yeah, I heard there was a frost, but it didn't really damage any crops. Apparently,

@@ -2387,7 +2387,7 @@ Just like your words.
 Yeah, and it's been kind of an interesting, you know, having had those same type of abduction experiences that you've written about and that many other people have written that other people have had. You know, having to learn how to live with that and find a frame of reference to put it all into when there really is none. You know, it's a challenge to live your life that way, and to try to live in the real world at the same time. You know, do your job every day and all this other kind of thing, and then sometimes you'll maybe try and trust somebody enough to tell them that you've had the experience, and they'll look at you and get mad at you and say that's never happened to you before.
 
 [02:48:09] Whitley Strieber:  
-You know something, Art? That I just want to-we're getting ready. I think we're getting toward the.
+You know something, Art? That I just want to-we're getting ready. I think we're getting toward the-
 
 [02:48:17] Art Bell:  
 Oh, we are. We are.

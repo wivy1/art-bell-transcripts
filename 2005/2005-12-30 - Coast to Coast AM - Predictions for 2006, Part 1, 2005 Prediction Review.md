@@ -1516,7 +1516,7 @@ No, it's not. I'm actually a conservative Republican. Goldwater was the first pr
 All right, I might as well go ahead and ask you: What kind of cloud do you envision hanging over his head, causing him to run out the White House door?
 
 [01:12:56] Caller 29 (Ken):  
-I believe that he has already done something that may have been with the NSA or the.
+I believe that he has already done something that may have been with the NSA or the-
 
 [01:13:06] Art Bell:  
 Well, he's already admitted.

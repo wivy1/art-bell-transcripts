@@ -1265,7 +1265,7 @@ I don't know either.
 Certainly willing to consider what you're saying. I don't know myself, but I'm willing to consider it. It seems like you assign an awful lot to volcanic action, including you know what killed the dinosaurs and all the rest of it. So you're a very strong believer in this.
 
 [01:59:48] Robert Felix:  
-I am, and you know, I'm certainly not in the mainstream here. I'm alone, and yet I have quite a few scientists that do agree. There's a scientist. There's a.
+I am, and you know, I'm certainly not in the mainstream here. I'm alone, and yet I have quite a few scientists that do agree. There's a scientist. There's a-
 
 [02:00:01] Art Bell:  
 Well, okay, wait. Hold on. Let's go back to the reason why this is really important. Why, you know, your side of things regarding the building ice and what that means in the larger scheme of things is just virtually ignored compared to the melting that's going on. Why? I mean, that I just don't get that.

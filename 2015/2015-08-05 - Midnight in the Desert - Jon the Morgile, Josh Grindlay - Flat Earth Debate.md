@@ -968,7 +968,7 @@ That's right. But there now is an enormous big telescope in the state of Washing
 Gravity is a theoretical fantasy that was dreamed up by
 
 [00:58:30] Josh Grindlay:  
-Jon. I don't. I don't think that's what anybody else but you and your colleagues and your.
+Jon. I don't. I don't think that's what anybody else but you and your colleagues and your-
 
 [00:58:38] Jon the Morgile:  
 No, that is what it is. That's what gravity did.

@@ -58,7 +58,7 @@ Yes, and this is an informed argument based on Stephen King. We have insectoid.
 Why would you? Why would you quote Stephen King as the one. I mean, why not Zecharia Sitchin, or I don't know any any Stephen King is a fiction writer.
 
 [00:07:25] Caller 1:  
-Well, yes, we can't. We of course we can't talk about truth. You know, I mean the the.
+Well, yes, we can't. We of course we can't talk about truth. You know, I mean the the-
 
 [00:07:32] Art Bell:  
 What do you mean we can't talk about truth?

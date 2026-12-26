@@ -2576,7 +2576,7 @@ You know, it even could have been our sun. No, Richard. Oh yes, it could.
 Yes, it could have blown up. Not in this model.
 
 [02:36:14] Art Bell:  
-Well, maybe not in that model, but in another model, believe me, it could have been our sun that suddenly had a gigantic storm. There was a.
+Well, maybe not in that model, but in another model, believe me, it could have been our sun that suddenly had a gigantic storm. There was a-
 
 [02:36:22] Richard C. Hoagland:  
 Yeah, but then you have the problem of why is the earth still here?

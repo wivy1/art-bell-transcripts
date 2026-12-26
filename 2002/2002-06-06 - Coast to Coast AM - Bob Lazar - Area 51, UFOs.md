@@ -2447,7 +2447,7 @@ Yeah.
 And however, when it comes to duplicating it, if they wanted to make one, they couldn't even make the plastic fender on the thing because that material is just amazing to them. Right? I mean, you know, that's a polypropylene or something like that. They just look at it and go, "Wow, it's solid, but it bends and it melts." And you know, they couldn't even make a fender or a turn signal on the thing,
 
 [02:13:14] Art Bell:  
-Much less the engine or the.
+Much less the engine or the-
 
 [02:13:15] Bob Lazar:  
 Oh, forget about the working parts. But this is exactly where we're at. We got a really cool toy, and we've played around with it enough to where we know how it works, and we can make it move around. But when the fuel runs out, or something else happens to the craft, that's it.

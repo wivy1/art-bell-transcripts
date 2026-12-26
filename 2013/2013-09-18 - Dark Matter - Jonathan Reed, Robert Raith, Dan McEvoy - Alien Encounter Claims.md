@@ -1186,7 +1186,7 @@ So, at that moment, I decided that I guess I couldn't trust those who I had hope
 Smart, smart,
 
 [01:44:09] Jonathan Reed:  
-To keep for us, and thinking that what could be next, you know, somebody's going to break in here. Somebody's going to steal everything or something, and so we did that. And the next day, I had a friend who was a doctor going to come over and view the body, who was a orthopedist, orthopedic surgeon that I worked with in the.
+To keep for us, and thinking that what could be next, you know, somebody's going to break in here. Somebody's going to steal everything or something, and so we did that. And the next day, I had a friend who was a doctor going to come over and view the body, who was a orthopedist, orthopedic surgeon that I worked with in the-
 
 [01:44:36] Art Bell:  
 I don't blame you for mailing the evidence away, but you very you couldn't very well mail the body away.

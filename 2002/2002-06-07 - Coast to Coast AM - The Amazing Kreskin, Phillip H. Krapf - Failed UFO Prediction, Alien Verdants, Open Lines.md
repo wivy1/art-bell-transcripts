@@ -2093,7 +2093,7 @@ The pressure differential. Exactly.
 That's interesting.
 
 [02:08:12] Caller 18 (Gary):  
-Well, they've created a four-foot scale model by accident, and it was a.
+Well, they've created a four-foot scale model by accident, and it was a-
 
 [02:08:17] Art Bell:  
 But but how? Just before you get going too much, even in 1,500 feet, there can't be enough pressure, can there, really, to account for that much energy?

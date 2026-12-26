@@ -674,7 +674,7 @@ That is the $64,000 question.
 Well, yes, so but
 
 [00:37:54] Caller 16 (Louis):  
-At the beginning, I would probably you know I don't know this is hard to say, but you know Bush would can somehow take a page from maybe Tony Blair, and I really don't know how to express my.
+At the beginning, I would probably you know I don't know this is hard to say, but you know Bush would can somehow take a page from maybe Tony Blair, and I really don't know how to express my-
 
 [00:38:06] Art Bell:  
 Oh wait, he could pardon him.
@@ -1685,7 +1685,7 @@ Yeah. Good morning, Art.
 Good morning.
 
 [01:58:57] Caller 23:  
-And good morning to you, Harry. Good morning, Harry. I'd prefer not to give my call letters or my.
+And good morning to you, Harry. Good morning, Harry. I'd prefer not to give my call letters or my-
 
 [01:59:05] Art Bell:  
 Well, please don't. That's all right. Don't give us anything. Just go ahead.

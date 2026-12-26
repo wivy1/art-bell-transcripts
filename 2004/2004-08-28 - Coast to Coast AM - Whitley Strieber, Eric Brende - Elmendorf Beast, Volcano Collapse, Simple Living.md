@@ -46,7 +46,7 @@ It is major. It really means that there is a significant Arctic melt going on. Y
 I know.
 
 [00:06:29] Whitley Strieber:  
-It's just a.
+It's just a-
 
 [00:06:30] Art Bell:  
 I know, and Whitley, the Bush administration, as of today, actually has acknowledged that there is apparently some human element, or they now are beginning to believe there is some human element involved in global warming-that's like a gigantic step for the administration. So there's all kinds of breaking news about this. You're right. I look-we don't have a lot of time. We got a lot of ground we've got to cover. Any time there's a report of a beast, it's our kind of story here and your kind of story. And I understand it's number one right now in Unknown Country, right top of the hit list there.

@@ -649,7 +649,7 @@ Hi. How are you? Happy Halloween.
 I'm just fine.
 
 [00:50:02] Caller 12 (Rebecca):  
-Okay, this is my.
+Okay, this is my-
 
 [00:50:03] Art Bell:  
 Okay, turn your radio off first, dear.

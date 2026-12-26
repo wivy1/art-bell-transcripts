@@ -1514,7 +1514,7 @@ Our system can never be separated from theirs.
 Wait a minute. They're building in what that will facilitate a separation of the station.
 
 [01:40:44] Robert Zimmerman:  
-Well, you see, once again, this it's based upon what they learned with Mir. So it has a closed their system. Their stage part of the station has a closed water system. They take the urine from the crew. They separate out the.
+Well, you see, once again, this it's based upon what they learned with Mir. So it has a closed their system. Their stage part of the station has a closed water system. They take the urine from the crew. They separate out the-
 
 [01:40:55] Art Bell:  
 How could that be efficient for them? For each side to have its own environmental support system. Why is that?

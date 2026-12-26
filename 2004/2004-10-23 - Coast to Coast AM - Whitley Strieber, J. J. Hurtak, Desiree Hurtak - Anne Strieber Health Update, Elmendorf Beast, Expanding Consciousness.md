@@ -1130,7 +1130,7 @@ Yes.
 So, if, for example, we use the ocean just as an indication of like the level of extraordinary diversity that exists, and so I've always imagined that there's an extraordinary diversity of, I guess I'm going to call them non-terrestrial things. And my question is, if you can say, how many divisions, departments of the American government works on these issues? I guess including classified ones. And for that matter, does the UN have like an office for this? You know, like, and of those, which ones are most supportive of the doctor's work?
 
 [02:23:13] Art Bell:  
-That's a lot. That's a.
+That's a lot. That's a-
 
 [02:23:15] Caller 2:  
 I know that's a lot.

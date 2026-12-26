@@ -1931,7 +1931,7 @@ He was trying to wake himself up from a bad dream, and then the cop comes back o
 Yeah. Exactly. All right.
 
 [01:20:42] Leland Gregory:  
-I didn't send that. I don't. I guess it's not in with the.
+I didn't send that. I don't. I guess it's not in with the-
 
 [01:20:45] Art Bell:  
 Oh, you sent that maybe a year ago, Leland. But he did say a lot of things that we probably couldn't air. Leland Gregory is my guest. Stupid stuff is what we're covering this night as the pictures come sailing in from Mars.

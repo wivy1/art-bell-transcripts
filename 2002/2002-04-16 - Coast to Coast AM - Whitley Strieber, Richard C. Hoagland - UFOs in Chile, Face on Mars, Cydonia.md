@@ -323,7 +323,7 @@ Well, we certainly wouldn't report this because it's too unusual. American press
 Yeah.
 
 [00:19:21] Whitley Strieber:  
-And you know, we're going to be blindsided by this. I think I believe that the United States has really just lost its edge in this area, and it's a.
+And you know, we're going to be blindsided by this. I think I believe that the United States has really just lost its edge in this area, and it's a-
 
 [00:19:33] Art Bell:  
 Well, how do you imagine that might have happened? I mean, what I said a little while ago really still is, you know, I mean, if there was technology gain to be made, I just can't believe the United States would, in essence, drive them off. And I, what's just because they're scared of them, they don't understand them.

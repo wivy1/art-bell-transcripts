@@ -958,7 +958,7 @@ I yeah, who is we? I mean, you know, it's like trying to get school bus drivers 
 I mean, this is my question: Why is it presumed the United States would have to go in and clean it up? That's incredible.
 
 [00:50:46] Harvey Wasserman:  
-It's a theory. It's a myth. It won't happen. You can't define cleanup. You can't define decommissioning a nuclear plant. You can't define cleaning up the area around Chernobyl. They haven't cleaned up the area around Chernobyl. What are they supposed to do? Is cleaning up, you know, digging down to the.
+It's a theory. It's a myth. It won't happen. You can't define cleanup. You can't define decommissioning a nuclear plant. You can't define cleaning up the area around Chernobyl. They haven't cleaned up the area around Chernobyl. What are they supposed to do? Is cleaning up, you know, digging down to the-
 
 [00:51:03] Art Bell:  
 What is the current situation in Chernobyl?

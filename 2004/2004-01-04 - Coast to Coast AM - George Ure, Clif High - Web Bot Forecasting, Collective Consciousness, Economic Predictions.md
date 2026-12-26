@@ -206,7 +206,7 @@ Okay, dark energy. But I did know, and and I did know about, you know, the energ
 We have very little time here. Okay,
 
 [00:17:11] Caller 2 (Russ):  
-If if you if you if you're under water, all right, and if you go to the depths of water, what happens to a can? It gets crushed. Okay, now let's say space. Space is like that water. Earth is under the water, say, because of the massness of space. The, the.
+If if you if you if you're under water, all right, and if you go to the depths of water, what happens to a can? It gets crushed. Okay, now let's say space. Space is like that water. Earth is under the water, say, because of the massness of space. The, the-
 
 [00:17:31] Art Bell:  
 All right, you're not going to get anywhere fast enough for us.

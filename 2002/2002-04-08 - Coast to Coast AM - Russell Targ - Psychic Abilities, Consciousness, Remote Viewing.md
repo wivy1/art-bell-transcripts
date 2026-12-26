@@ -302,7 +302,7 @@ Okay. One is the you were talking about the shadow people.
 Yes.
 
 [00:37:27] Caller 7:  
-They're dimensional. People, creatures, entities, whatever you want to call them, they're from another dimension, the same as most of the alien craft that we see in our atmosphere and our.
+They're dimensional. People, creatures, entities, whatever you want to call them, they're from another dimension, the same as most of the alien craft that we see in our atmosphere and our-
 
 [00:37:43] Art Bell:  
 Well, while that is certainly possible, how do you say it like that as a definite statement?
@@ -1103,7 +1103,7 @@ It reduces the cortisol level, which is as it is to your health. It's one of the
 Is it a kind of self-healing?
 
 [01:50:37] Russell Targ:  
-Anything you do to stop the chatter and connect with the quiet part of your own being will be good for your health and good for your body and good for your.
+Anything you do to stop the chatter and connect with the quiet part of your own being will be good for your health and good for your body and good for your-
 
 [01:50:50] Art Bell:  
 But there's even an immediate. I mean, it's an immediate thing. You can do this in 30 seconds, a minute, and even less, and just sort of wash yourself over mentally with white light and push away everything that's negative, and it actually has an immediate effect. It's not like you have to wait for it and wonder; you can feel it right away. It's a daggone thing.

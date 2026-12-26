@@ -905,7 +905,7 @@ I've become a huge fan over the past couple years. I get the privilege of workin
 It's a way to pass time, huh?
 
 [01:10:02] Caller 13 (John):  
-Yeah, it is. It's great. One thing I haven't heard people talk about-maybe I've missed it-is there life on this planet X? You know, the.
+Yeah, it is. It's great. One thing I haven't heard people talk about-maybe I've missed it-is there life on this planet X? You know, the-
 
 [01:10:11] Art Bell:  
 Well, if you believe Sitchin, then yes.

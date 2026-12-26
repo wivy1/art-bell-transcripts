@@ -1718,7 +1718,7 @@ It isn't just that they're interesting for because they're interesting; they're 
 Okay.
 
 [02:14:31] Edward A. Dames:  
-It doesn't have a soul. Okay. It's an interference pattern. It's just a.
+It doesn't have a soul. Okay. It's an interference pattern. It's just a-
 
 [02:14:36] Art Bell:  
 Well, a ghost is not a soul.

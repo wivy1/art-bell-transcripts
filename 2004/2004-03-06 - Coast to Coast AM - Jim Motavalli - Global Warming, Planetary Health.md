@@ -697,7 +697,7 @@ Well, you can see the rise in temperature closely correlates with the rise in ca
 What publication could I view that in?
 
 [01:04:22] Jim Motavalli:  
-Well, you could see it in my publication, E Magazine, because I recently did a.
+Well, you could see it in my publication, E Magazine, because I recently did a-
 
 [01:04:26] Art Bell:  
 Yeah, I know, but that chart comes from where?

@@ -956,7 +956,7 @@ There'll be one more. As I said, the biggest damage from Jeanne right now is the
 Yeah,
 
 [01:08:10] Sean David Morton:  
-And that it's gonna it's all the junk it's gonna pick up in its wake is just gonna turn this thing into a.
+And that it's gonna it's all the junk it's gonna pick up in its wake is just gonna turn this thing into a-
 
 [01:08:15] Art Bell:  
 All right, but there's another one coming, and then next year, what do Floridians have to look forward to from a psychic point of view? Next year,

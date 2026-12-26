@@ -695,7 +695,7 @@ Art.
 Yes,
 
 [00:48:34] Caller 9:  
-Art. Well, I'm not sure what I can say, so I'll be cautious here. But okay, I actually have two things. I'm not sure if I'm doing this right or not. I sent you an email about some new fusion discovery, but in the meantime, you opened up the.
+Art. Well, I'm not sure what I can say, so I'll be cautious here. But okay, I actually have two things. I'm not sure if I'm doing this right or not. I sent you an email about some new fusion discovery, but in the meantime, you opened up the-
 
 [00:48:48] Art Bell:  
 Yes, if you're not calling about something you got away with scot-free, then you're on a wrong line.

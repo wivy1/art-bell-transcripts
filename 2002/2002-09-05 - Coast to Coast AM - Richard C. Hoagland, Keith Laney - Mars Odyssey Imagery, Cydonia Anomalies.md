@@ -371,7 +371,7 @@ So the more we looked at this, and if you look in detail at the images and you m
 My God.
 
 [00:19:08] Richard C. Hoagland:  
-And we, I started working the other night with Ron Nicks, who was our.
+And we, I started working the other night with Ron Nicks, who was our-
 
 [00:19:12] Art Bell:  
 Now I think I just understood why you want the night photographs. Because at night the surface cools. The differential between that which you're trying to see and the surface is much greater.

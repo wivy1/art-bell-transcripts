@@ -623,7 +623,7 @@ What word would you use?
 I was being detained upon further investigation of whatever they wanted.
 
 [00:53:44] Art Bell:  
-Yeah, but that's being detained with prejudice. You get shanked in the.
+Yeah, but that's being detained with prejudice. You get shanked in the-
 
 [00:53:48] Gabriel:  
 Well, that happened while I was inside. After I was inside.

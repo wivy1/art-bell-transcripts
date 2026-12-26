@@ -480,7 +480,7 @@ I'm in Glendale, Arizona. Listen to you on 550 KFYI.
 Yes, sir.
 
 [00:39:15] Caller 5 (Jeff):  
-Hey, I've got a very simple question concerning the TiVo and the.
+Hey, I've got a very simple question concerning the TiVo and the-
 
 [00:39:22] Art Bell:  
 Okay. Yes.

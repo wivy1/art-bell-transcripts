@@ -527,7 +527,7 @@ Yeah, and it's. I have a feeling that all it's going to take is one particularly
 I read this sort of joke thing about Somalia not very long ago. I don't know if you heard it, where there was like a cruise company that would guarantee what they do is they'd cruise by Somalia fully armed, you know, and you could get a gun, machine gun, or any kind of gun you wanted, and they would guarantee to cruise by the coast of Somalia as many times as it took to get some pirates to attack, and then you could shoot at them.
 
 [00:46:38] Caller 11 (Duke):  
-Yeah, I heard that too. I didn't realize it was a joke. I thought it was one of the.
+Yeah, I heard that too. I didn't realize it was a joke. I thought it was one of the-
 
 [00:46:41] Art Bell:  
 No, no, it's a joke. It's a joke.

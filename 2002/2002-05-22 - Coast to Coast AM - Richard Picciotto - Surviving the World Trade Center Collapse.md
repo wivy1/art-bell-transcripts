@@ -401,7 +401,7 @@ Absolutely. By the way, how does my evil cell phone sound right now?
 Well, it's a little evil. You know. What happened is they took this giant step backward. Cell phones actually used to sound better when they were analog. When they went digital, then it's people started to sound like they were underwater, and the cell phones sold us. Cell phone companies sold us a bill of goods that it's so much better.
 
 [00:40:38] Caller 7:  
-No, mine does both. Mine does both, the analog and the.
+No, mine does both. Mine does both, the analog and the-
 
 [00:40:42] Art Bell:  
 Yeah, but the nation is, you know, like 80% digital now, so it's mostly going to go digital.

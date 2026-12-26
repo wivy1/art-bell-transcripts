@@ -1017,7 +1017,7 @@ Some sort of a virus that cannot be treated by anything.
 Yeah, I'm a little worried that something like that is going to happen, and the reason I'm worried is the amount of population that we have. As you get an overbearing population, Mother Nature, Mother Nature doesn't get angry. Mother Nature gets even, and so to balance the scales, Mother Nature inevitably will come up with something that will thin the herd a bit.
 
 [00:51:36] Caller 20 (Sherry):  
-True. So, kind of on another angle from that, I do not like to take inoculations or anything like flu shots because I'm afraid of that. But maybe I should. So I'm like in the.
+True. So, kind of on another angle from that, I do not like to take inoculations or anything like flu shots because I'm afraid of that. But maybe I should. So I'm like in the-
 
 [00:51:57] Art Bell:  
 Well, did you get all the inoculations when you were young? Did your mom take you and get polio and all that?

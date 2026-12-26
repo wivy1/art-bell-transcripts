@@ -1324,7 +1324,7 @@ Think about how much good karma you produced for yourself, Art.
 Maybe. Yeah, all of that's possible, I suppose. All right. Well, I know that there have been a lot of interesting studies that I want to know about. For example, they've done studies in war zones, right?
 
 [01:25:00] Garland Landrith:  
-Yes. This is really fascinating. The I was going to bring up another study which was related to the other one I meant. I mentioned about the.
+Yes. This is really fascinating. The I was going to bring up another study which was related to the other one I meant. I mentioned about the-
 
 [01:25:11] Art Bell:  
 Well, yeah. Hold it right there. Actually, we're at the top of the hour, so we'll just hang everybody up here. But there have been some very interesting studies done in war zones. I guess about people knowing what's about to come down. So isn't that interesting? Just before an event, an MRI now can look at your brain, and before the event occurs, your brain lights up like a hundred-watt light bulb, just like that. Because your brain, even if you consciously are not aware of the fact that it's coming, your brain knows it's coming, and if you learned how to listen to that signal, well, well, what kind of?

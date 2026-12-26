@@ -842,7 +842,7 @@ Well, I drove. I saw the sign, and I thought, well, hell, that's probably a pret
 And so they successfully retrieved the bullet. You're alive, telling the story.
 
 [00:57:01] Caller 3 (Steve):  
-No, they left the bullet in. They said it would have done more damage if they'd have gone in and tried to get it out, but they were able to open me up and suture the.
+No, they left the bullet in. They said it would have done more damage if they'd have gone in and tried to get it out, but they were able to open me up and suture the-
 
 [00:57:11] Art Bell:  
 Okay, what about the masked man that shot you? Did they catch anybody?

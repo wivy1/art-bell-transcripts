@@ -1670,7 +1670,7 @@ I used to yacht out and swim, and you know, feeling very confident because like 
 Right.
 
 [02:26:31] Caller 5:  
-Planes are you know a plane could crash into it. It's got all kinds of shutdown systems and it has cooling systems and everyone's confident. I mean, I think that in a free world in a democratic society, right, that you know we have no problem or at least people that we can have faith in, right, to be able to govern such a.
+Planes are you know a plane could crash into it. It's got all kinds of shutdown systems and it has cooling systems and everyone's confident. I mean, I think that in a free world in a democratic society, right, that you know we have no problem or at least people that we can have faith in, right, to be able to govern such a-
 
 [02:26:52] Charles Till:  
 Right, I agree with you.
@@ -1979,7 +1979,7 @@ Well, it. Well, from what you're thinking of it, just ablating as it comes down 
 Uh-huh.
 
 [02:43:33] Charles Till:  
-This is an isotope of plutonium that is not particularly fissionable. It is very radioactive, so it is a good heat source. But its radioactivity again is alpha particles that don't go more than an inch or two away from the surface of the.
+This is an isotope of plutonium that is not particularly fissionable. It is very radioactive, so it is a good heat source. But its radioactivity again is alpha particles that don't go more than an inch or two away from the surface of the-
 
 [02:43:51] Art Bell:  
 I see. So should something like that get scattered in the atmosphere in the worst case scenario, it wouldn't be a problem.

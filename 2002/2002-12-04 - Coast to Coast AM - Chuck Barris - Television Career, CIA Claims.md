@@ -1103,7 +1103,7 @@ I'm to respond now, right?
 Yeah, if you can find a way to.
 
 [01:09:03] Chuck Barris:  
-Well, I, it's something I just don't talk about. That's all. I mean, I don't talk about the.
+Well, I, it's something I just don't talk about. That's all. I mean, I don't talk about the-
 
 [01:09:10] Art Bell:  
 Well, you did.

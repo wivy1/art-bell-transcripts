@@ -113,7 +113,7 @@ Well, yes, but if you don't go, then every time you go, you know, to Missouri, y
 Well, I'm really not that concerned about it. If I was concerned about having my name on a police blotter, I wouldn't have chosen to do the civil disobedience. And I'm you know if I had been around you know in early Boston, I'd have been there helping them throw tea overboard into the harbor.
 
 [00:13:47] Art Bell:  
-Well, before you got here, you know, I was just killing time. I was talking to the audience about the debates themselves. Now I understand you saw the first and quite obviously not the second, unless somebody had the.
+Well, before you got here, you know, I was just killing time. I was talking to the audience about the debates themselves. Now I understand you saw the first and quite obviously not the second, unless somebody had the-
 
 [00:13:59] Michael Badnarik:  
 Yeah, there was no TV inside the police van.
