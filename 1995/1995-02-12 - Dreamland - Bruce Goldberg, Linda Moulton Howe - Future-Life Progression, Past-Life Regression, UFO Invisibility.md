@@ -7,9 +7,9 @@
 [00:00:49] Art Bell:  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
-Sunday evening once again in Dreamland. Hi everybody, I'm Art Bell, and I think you're going to enjoy this evening, as in a way kind of a follow-up to what we've done with Gordon Michael Scallion and beyond, of course. But we'll follow up on a couple of those things as well, because our guest is going to be Dr. Bruce Goldberg, and his specialty is hypnosis, past life regression, future life progression. Wait a minute now, future life progression seems to me if we can look into the future, we can look into the future. So we'll ask him about some of what Gordon Michael Scallion said, predicted.
+Sunday evening once again in Dreamland. Hi everybody, I'm Art Bell, and I think you're going to enjoy this evening, as in a way kind of a follow-up to what we've done with Gordon-Michael Scallion and beyond, of course. But we'll follow up on a couple of those things as well, because our guest is going to be Dr. Bruce Goldberg, and his specialty is hypnosis, past life regression, future life progression. Wait a minute now, future life progression seems to me if we can look into the future, we can look into the future. So we'll ask him about some of what Gordon-Michael Scallion said, predicted.
 
-By the way, on that subject, our lines are just jammed with people trying to order that tape. And my recommendation to you is at continue to try if you're trying to get a tape of Gordon Michael Scallion. Begin tomorrow also during regular business hours. Repeat during regular business hours. You can continue to try tonight, or try tomorrow. And the number to call to get copies of Dreamland programs, to subscribe to our newsletter, or to order the tape of Mr. Scallion that so many are trying to get is 1-800-917-4278. 1-800-917-4278. 
+By the way, on that subject, our lines are just jammed with people trying to order that tape. And my recommendation to you is at continue to try if you're trying to get a tape of Gordon-Michael Scallion. Begin tomorrow also during regular business hours. Repeat during regular business hours. You can continue to try tonight, or try tomorrow. And the number to call to get copies of Dreamland programs, to subscribe to our newsletter, or to order the tape of Mr. Scallion that so many are trying to get is 1-800-917-4278. 1-800-917-4278. 
 
 In just one moment, Linda Howe will do an opening report for us, and I understand she's got a very interesting one.
 
@@ -82,7 +82,7 @@ Well, this is liable to get us a contact, all right? Either you or me or both of
 [00:11:39] Linda Moulton Howe:  
 Well, slowly by slowly, steps. I think at least Dreamland, I am becoming extremely convinced that we have a lot of listeners with a lot of solid information, and that they are learning that they can communicate anonymously, and we will protect that, but still share the information which we all need to know.
 
-And just another small follow-up: you have been talking with Gordon Michael Scallion about the future, and you will be doing more so tonight with your guest. Recently, in the last three or four weeks, I've been getting phone calls and letters from abductees that I have had files and dialogue with over the last few years, and they are reporting what they call these virtual reality dreams that seem more real than life itself. And what they claim that they are seeing in the dreams are volcanoes and earthquakes. It raises a question, which I know you're going to be discussing tonight: is there something coming up here in the future that is going to involve more earthquakes and more volcanoes?
+And just another small follow-up: you have been talking with Gordon-Michael Scallion about the future, and you will be doing more so tonight with your guest. Recently, in the last three or four weeks, I've been getting phone calls and letters from abductees that I have had files and dialogue with over the last few years, and they are reporting what they call these virtual reality dreams that seem more real than life itself. And what they claim that they are seeing in the dreams are volcanoes and earthquakes. It raises a question, which I know you're going to be discussing tonight: is there something coming up here in the future that is going to involve more earthquakes and more volcanoes?
 
 [00:12:51] Art Bell:  
 All right. Well, you're like another source. Then you have talked to a number of people who have said this, or what?
@@ -178,7 +178,7 @@ Mm-hmm. And the answer is, you can do it. The problem here is that you have some
 If you're not on that frequency, then the lottery number you get or the stock market reading you get is not going to be relevant to you. You have to be on the same frequency where that perception or progression is attained.
 
 [00:21:15] Art Bell:  
-All right, well let me tell you just one little bit about Gordon Michael Scallion. What he said about how his visions come, he said almost like a television screen that plays in front of you, but not just one, three. He said two of them will be fainter, one of them will be brighter in contrast and is the most probable future. But he agrees it could go, it could change, it could go another direction. He says he's learned to pick this brighter, more probable future.
+All right, well let me tell you just one little bit about Gordon-Michael Scallion. What he said about how his visions come, he said almost like a television screen that plays in front of you, but not just one, three. He said two of them will be fainter, one of them will be brighter in contrast and is the most probable future. But he agrees it could go, it could change, it could go another direction. He says he's learned to pick this brighter, more probable future.
 
 [00:21:47] Bruce Goldberg:  
 Okay.
@@ -975,7 +975,7 @@ And these possessions are simply entities trying to attach for various reasons, 
 I've got you. All right. East of the Rockies, you're on the air with Dr. Bruce Goldberg. Hi.
 
 [01:22:17] Caller 7:  
-Hello. I want to ask a question about Alpha Centauri and the light people, but first I want to find out, since listening to the program Gordon Michael Scallion the other night, how can you not think about earthquakes? It's like saying, you know, don't think about a purple elephant. It's true.
+Hello. I want to ask a question about Alpha Centauri and the light people, but first I want to find out, since listening to the program Gordon-Michael Scallion the other night, how can you not think about earthquakes? It's like saying, you know, don't think about a purple elephant. It's true.
 
 [01:22:31] Bruce Goldberg:  
 Well, you can think about it all you want to. I'm just telling you that my patients tell me. I'm not a psychic. I'm a therapist. I get information. I'm like a reporter.

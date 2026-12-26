@@ -323,7 +323,7 @@ Oh, boy!
 As far as actual warnings, I mean, I-
 
 [00:31:29] Art Bell:  
-Had, I had on the show not long ago Michael Scallion, Michael Gordon, Gordon Michael Scallion. I'm sure you know of him.
+Had, I had on the show not long ago Michael Scallion, Michael Gordon, Gordon-Michael Scallion. I'm sure you know of him.
 
 [00:31:36] Michael H. Brown:  
 I've heard of him.
@@ -844,7 +844,7 @@ And then, then his third great miracle, and then later on, she says that the the
 [01:17:07] Art Bell:  
 Well, I just know I feel it. I'm not a particularly religious person. I should tell you, Michael. I guess I'm agnostic, but I feel something, and a lot of other people in the audience feel something coming.
 
-And this seems to jive with what you're saying, jive with what Gordon Michael Scallion and others are saying. And as I listen to you talk about an event followed by another larger event, and recalling what Gordon Michael Scallion said, you're both walking down exactly the same path from different perspectives, and that sort of scares me a little.
+And this seems to jive with what you're saying, jive with what Gordon-Michael Scallion and others are saying. And as I listen to you talk about an event followed by another larger event, and recalling what Gordon-Michael Scallion said, you're both walking down exactly the same path from different perspectives, and that sort of scares me a little.
 
 Let's get back to the phones. We've got so many calls here. West of the Rockies, you're on the air with Michael Brown.
 
@@ -982,7 +982,7 @@ And right now we know what happened. It degenerated into a hideous conflict. Wel
 And so I'm especially interested in the fact that all of these apparitions in the Soviet Union began on the first anniversary of Chernobyl, and and the and I'm also interested in the fact, and this is a coincidence, that the word Chernobyl is a Ukrainian word for a bitter herb called that we would translate as being wormwood. And if you look in the Book of Revelation, wormwood has a lot of implications.
 
 [01:32:27] Art Bell:  
-Yes, it does. Wow. What again? What is striking to me, and you can't appreciate this because you did not. I had to send you the interview I had with Gordon Michael Scallion. You two are traveling down exactly the same roads, giving exactly the same warnings. It's just that you're coming from a Christian perspective, and he was coming from pure prophecy, if you will, not connected, at least in his mind. Well, maybe it was. You two, though, are going down such a similar road that it's frightening.
+Yes, it does. Wow. What again? What is striking to me, and you can't appreciate this because you did not. I had to send you the interview I had with Gordon-Michael Scallion. You two are traveling down exactly the same roads, giving exactly the same warnings. It's just that you're coming from a Christian perspective, and he was coming from pure prophecy, if you will, not connected, at least in his mind. Well, maybe it was. You two, though, are going down such a similar road that it's frightening.
 
 West of the Rockies, you're on the air with Michael Brown. Hi.
 
@@ -1301,7 +1301,7 @@ You take care too.
 Okay, that's Michael Brown, and I hope you enjoyed it. That was a good, solid three hours. We'll be right back with open line.
 
 [02:00:57] Art Bell:  
-Wasn't he, Michael Brown, nominated for a Pulitzer Prize? The man who broke the Love Canal story with three hours of, you know—you know what really got to me about the last three hours? If you were to take the tape of the program that we just did with Michael and compare it to the tape that we did with Gordon Michael Scallion, two great men coming from very different perspectives, it would stand the hair on the back of your head straight up. That was really something. That really was something. All right.
+Wasn't he, Michael Brown, nominated for a Pulitzer Prize? The man who broke the Love Canal story with three hours of, you know—you know what really got to me about the last three hours? If you were to take the tape of the program that we just did with Michael and compare it to the tape that we did with Gordon-Michael Scallion, two great men coming from very different perspectives, it would stand the hair on the back of your head straight up. That was really something. That really was something. All right.
 
 [02:01:55] Art Bell:  
 There is a new medical breakthrough, they say, eliminating one of the last childhood diseases that we have—chickenpox. You'll be able to get a chickenpox vaccination in six to eight weeks at about $40 a shot. It'll be 70 to 90% effective, but it is controversial because they don't know for how long it will work, and there are a number of reputable scientists who argue vehemently that natural immunity from childhood is much better than any shot you could get. And you've got to wonder if we're not fooling a bit with Mother Nature, or maybe fooling one too too many times with Mother Nature. And I wonder if your inclination is to let your children get chickenpox naturally, instead of trying for this vaccination. A lot of controversy about vaccinations.
@@ -1681,7 +1681,7 @@ Oh, he was something.
 He was excellent. What I find is fascinating is that many of the prediction he has made, many of the predictions Hal Lindsey has made, they're found in two books. One is Deuteronomy, and one is Revelations. In there, they're different in scope and aspect, but they come together.
 
 [02:34:13] Art Bell:  
-Well, what startled me was the similarity to what Gordon Michael Scallion said regarding a smaller event, yet we'll think of it as large, followed by a gigantic event. There were so many similarities in what the two men said, and yet they come from such dissimilar points of view.
+Well, what startled me was the similarity to what Gordon-Michael Scallion said regarding a smaller event, yet we'll think of it as large, followed by a gigantic event. There were so many similarities in what the two men said, and yet they come from such dissimilar points of view.
 
 [02:34:34] Caller 18 (Bill):  
 It is amazing, and if you read and you understand the Bible, much most of what he said is is quite understandable. The Virgin Mary appearing all over the place, making predictions that are going to come true.

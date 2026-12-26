@@ -2225,7 +2225,7 @@ Well. Anyway, about
 George Michael Scallion's prediction.
 
 [02:27:16] Art Bell:  
-That would be Gordon Michael Scallion. Oh,
+That would be Gordon-Michael Scallion. Oh,
 
 [02:27:18] Caller 33 (Dan):  
 I'm sorry, Gordon. I'm a little nervous here. The Phobos it coming towards the Earth.

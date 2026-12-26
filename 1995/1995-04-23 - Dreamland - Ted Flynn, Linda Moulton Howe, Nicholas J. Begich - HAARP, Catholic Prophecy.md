@@ -219,7 +219,7 @@ You know, I hate to agree with that, but I do. They wouldn't tell us.
 No.
 
 [00:22:38] Art Bell:  
-All right, Ted. We've had people like Gordon Michael Scallion on this program. I don't know whether you're familiar with that name or not.
+All right, Ted. We've had people like Gordon-Michael Scallion on this program. I don't know whether you're familiar with that name or not.
 
 [00:22:47] Ted Flynn:  
 Yes, I am, as a matter of fact.

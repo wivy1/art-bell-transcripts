@@ -1241,7 +1241,7 @@ Fine. I've been enjoying your program tonight. Do you know that a friend of your
 No, I did not know that.
 
 [02:17:02] Caller 18 (Dora):  
-And I believe every word he said and any thing you want to know in the minutest detail, he has explained. Gordon Michael Scallion.
+And I believe every word he said and any thing you want to know in the minutest detail, he has explained. Gordon-Michael Scallion.
 
 [02:17:13] Art Bell:  
 Oh yes. Oh yes. Oh yes. Thank you. That's why I have the article. Did you fax that article to me?
@@ -1250,7 +1250,7 @@ Oh yes. Oh yes. Oh yes. Thank you. That's why I have the article. Did you fax th
 No, I didn't. But millions of other people want to know all these things that you keep talking about on the air, the answers to them, like who built the pyramids?
 
 [02:17:28] Art Bell:  
-And I have a long article, thank you, on Gordon Michael Scallion and what he has seen with regard to the Sphinx and the chambers and the pyramids. I have a long article, and I appreciate your commenting on that. And it might be a good reason to bring Gordon back. I need to contact Gordon again. First-time caller line, you're on the air. Hello.
+And I have a long article, thank you, on Gordon-Michael Scallion and what he has seen with regard to the Sphinx and the chambers and the pyramids. I have a long article, and I appreciate your commenting on that. And it might be a good reason to bring Gordon back. I need to contact Gordon again. First-time caller line, you're on the air. Hello.
 
 [02:17:57] Caller 19 (Chris):  
 Hello.

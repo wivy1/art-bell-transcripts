@@ -1734,7 +1734,7 @@ Yeah. Hi. First of all, where's Sean born?
 Santa Monica.
 
 [03:06:57] Caller 5:  
-Santa Monica, close to Los Angeles, so you can fit into that fifth chakra region. Art has had numerous modern day prophets on there, from Courtney Brown to Ed Dames to Gordon Michael Scallion, and everybody has their own vision of what's to come. And I'd like to really sort of put you to test here, Sean.
+Santa Monica, close to Los Angeles, so you can fit into that fifth chakra region. Art has had numerous modern day prophets on there, from Courtney Brown to Ed Dames to Gordon-Michael Scallion, and everybody has their own vision of what's to come. And I'd like to really sort of put you to test here, Sean.
 
 [03:07:20] Sean David Morton:  
 Okay.

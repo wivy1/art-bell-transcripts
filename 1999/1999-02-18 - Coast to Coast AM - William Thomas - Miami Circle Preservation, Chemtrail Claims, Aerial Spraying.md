@@ -260,7 +260,7 @@ Sure.
 And we're standing there being reflective and watching the sunset and watching the bay and watching the circle, you know, glide into dusk on that tem and he turned to me and he says, "You know Richard, I believe this is the first time in the State of Florida that Eminent Domain has been used to preserve an historical site."
 
 [00:20:50] Art Bell:  
-By the way, Gordon Michael Scallion on my program last night, I don't know whether you know or not.
+By the way, Gordon-Michael Scallion on my program last night, I don't know whether you know or not.
 
 [00:20:58] Richard C. Hoagland:  
 I heard a report just before we came on the air.

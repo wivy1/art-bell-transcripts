@@ -551,13 +551,13 @@ Yes, yeah.
 I was just curious if either one of the ladies tried to find, besides, get answers in regards to some of the things that future things that might happen. You know what? We know what we're talking about.
 
 [00:41:44] Art Bell:  
-All right. Yeah. Sure. I can even amplify on that one, ladies. I've had, I have a good friend whose name is Gordon Michael Scallion. Either one of you know the name?
+All right. Yeah. Sure. I can even amplify on that one, ladies. I've had, I have a good friend whose name is Gordon-Michael Scallion. Either one of you know the name?
 
 [00:41:54] JoAnn Parks:  
 I know the name.
 
 [00:41:55] Art Bell:  
-You both do. All right. Gordon Michael Scallion has made some incredible predictions. Has Max given anybody the ability to, or has Max caused anybody to look into the future? And if so, what has been told?
+You both do. All right. Gordon-Michael Scallion has made some incredible predictions. Has Max given anybody the ability to, or has Max caused anybody to look into the future? And if so, what has been told?
 
 [00:42:13] JoAnn Parks:  
 To me, no, I don't believe that Max, for myself, is used as like a crystal ball. I do believe he's mainly for a person's spiritual side and their heart and their body and their mind as a whole. Now, several people have said that Max has said that we have to clean up our acts. That he's here for a definite purpose to help mankind and to help them to move along their own path. But you know, Star, I can answer a little bit elaborate on that, son.

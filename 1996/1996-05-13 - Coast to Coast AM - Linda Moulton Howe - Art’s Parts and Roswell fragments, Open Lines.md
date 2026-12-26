@@ -1951,7 +1951,7 @@ Hello.
 Isabel. Yes, that's me.
 
 [02:13:19] Caller 42:  
-Oh hi. Listen, I was calling about Gordon Michael Scallion's new map.
+Oh hi. Listen, I was calling about Gordon-Michael Scallion's new map.
 
 [02:13:25] Art Bell:  
 His oh new map, the world map, yes.
@@ -1966,7 +1966,7 @@ I presume it is available from Gordon now.
 Oh, okay. Do I just get it through the web page?
 
 [02:13:39] Art Bell:  
-No, no. You would have to contact Gordon Michael Scallion.
+No, no. You would have to contact Gordon-Michael Scallion.
 
 [02:13:45] Caller 42:  
 Oh, okay.

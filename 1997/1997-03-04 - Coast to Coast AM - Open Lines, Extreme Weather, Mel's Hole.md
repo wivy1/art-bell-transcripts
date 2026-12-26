@@ -1122,7 +1122,7 @@ Yes, I do recall. Uh huh.
 Possibly they were having UFO visits, that sort of thing. I was remembering this brought it back to me when I was.
 
 [00:51:17] Art Bell:  
-No, these were not said to be crafts. These were, for example, Dannion Brinkley and Gordon Michael Scallion and others who saw geometric shapes. Right. Yes, but it had nothing to do with UFOs.
+No, these were not said to be crafts. These were, for example, Dannion Brinkley and Gordon-Michael Scallion and others who saw geometric shapes. Right. Yes, but it had nothing to do with UFOs.
 
 [00:51:33] Caller 15 (Tom):  
 Oh, okay. Well, when I was very young, five or eight or nine years old, maybe, I remember just going to sleep and having these visions in my eyes of these shapes.
@@ -1134,7 +1134,7 @@ Yes.
 And this really brought it all back to me. And I wondered, I'd like to hear some more people talk about that. Have some more people
 
 [00:51:56] Art Bell:  
-Call in. Have more input. All right. Well, yes, it was Dannion Brinkley and Gordon Michael Scallion, and it wasn't geographic, but geometric shapes they saw. And this was during a time of wakefulness, certainly for Gordon Michael Scallion, not not dreaming. East of the Rockies, you're on the air. Hello.
+Call in. Have more input. All right. Well, yes, it was Dannion Brinkley and Gordon-Michael Scallion, and it wasn't geographic, but geometric shapes they saw. And this was during a time of wakefulness, certainly for Gordon-Michael Scallion, not not dreaming. East of the Rockies, you're on the air. Hello.
 
 [00:52:19] Caller 16 (Mark):  
 Hello, Art. Yes. This is Mark from Illinois on Tedcom.

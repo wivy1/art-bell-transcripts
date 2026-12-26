@@ -1580,7 +1580,7 @@ Right,
 It takes a moment for the momentum to catch up with the shell, and then the shell starts spinning like that.
 
 [02:05:27] Art Bell:  
-That's just like something that Gordon Michael Scallion said when he described something that was going to occur to the Earth.
+That's just like something that Gordon-Michael Scallion said when he described something that was going to occur to the Earth.
 
 [02:05:33] Ed Dames:  
 So these two things, and yes, I've said there's going to be a war in the Korean Peninsula. I stand by that, but there's going to be a lot of war. But these two things, these this milk problem and this particular geophysical event are very big things that that can that can change infrastructures and make us rethink and rearrange you know our cultural socioeconomic positions. They have impact, big impact, global impact, right away.

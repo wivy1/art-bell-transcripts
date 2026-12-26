@@ -1005,7 +1005,7 @@ You mean in your mind's eye, psychically? How do you?
 Psychically, yeah, psychically, I know that they're coming.
 
 [01:08:45] Art Bell:  
-Gordon Michael Scallion predicted the worst hurricane season ever. In fact, I believe it was an exact tie with the world's worst recorded hurricane season ever. He predicted Vesuvius and Etna would erupt. They did.
+Gordon-Michael Scallion predicted the worst hurricane season ever. In fact, I believe it was an exact tie with the world's worst recorded hurricane season ever. He predicted Vesuvius and Etna would erupt. They did.
 
 [01:08:59] Krsanna Duran:  
 Yes.

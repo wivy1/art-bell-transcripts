@@ -1124,7 +1124,7 @@ All right, hold it right there. That's it. And from St. Paul, Minnesota, Lynn wo
 I don't think I've read that one. No.
 
 [01:23:20] Art Bell:  
-Because he discusses it. You might want to. He discusses the same sort of geometric patterns that you've been talking about. Okay. So here it is. It's just a flood of information. You say it. Gordon Michael Scallion says it, and all of a sudden we're flooded. Yeah. Let's try a quick call. See if we have time. West of the Rockies. You're on the air with Brad Steiger. Good evening.
+Because he discusses it. You might want to. He discusses the same sort of geometric patterns that you've been talking about. Okay. So here it is. It's just a flood of information. You say it. Gordon-Michael Scallion says it, and all of a sudden we're flooded. Yeah. Let's try a quick call. See if we have time. West of the Rockies. You're on the air with Brad Steiger. Good evening.
 
 [01:23:43] Caller 3:  
 Hi, Art. Hi, Brad. Hi. I'm calling from California.

@@ -944,7 +944,7 @@ Okay, right. That was that's interesting because I have not mentioned that usual
 Okay, mine started after I was in a horrific boating accident 3 years ago that I should have I and three other people should have been killed instantly. Okay, some reason I was spared, and it got me thinking. Why am I here? I don't know the purpose, but I knew I was here for a purpose. Whether you are raise me or raise my children, I don't know what.
 
 [01:29:48] Art Bell:  
-All right, well that's the same thing that Gordon Michael Scallion said about the geometric patterns. Though he might not be able to relate it now, at the time that he saw them, he understood it all.
+All right, well that's the same thing that Gordon-Michael Scallion said about the geometric patterns. Though he might not be able to relate it now, at the time that he saw them, he understood it all.
 
 [01:30:01] Brad Steiger:  
 Now he mentioned the music, Art. I don't think I have ever mentioned that before, but there was the music, and I still, from time to time, hear the music, but I have not seen those symbols again.
@@ -1357,7 +1357,7 @@ All right, Brad. Hold on. It's a
 Mystery, another mystery.
 
 [01:58:11] Art Bell:  
-I know there is a we have a world full of mysteries, don't we? Well, listen, we're going to break here at the top of the hour. Brad Steiger is my guest, and you can see the range of subjects is all over the map, and we'll keep it that way for the final hour. I'm Art Bell from the High Desert, reminding you, tell your friends tomorrow night, Gordon Michael Scallion.
+I know there is a we have a world full of mysteries, don't we? Well, listen, we're going to break here at the top of the hour. Brad Steiger is my guest, and you can see the range of subjects is all over the map, and we'll keep it that way for the final hour. I'm Art Bell from the High Desert, reminding you, tell your friends tomorrow night, Gordon-Michael Scallion.
 
 [01:59:09] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -1549,10 +1549,10 @@ Yes, my name is Nicholas in Los Angeles. Good evening, Art. Good evening, Brad.
 Good evening, Nicholas.
 
 [02:18:09] Caller 11 (Nicholas):  
-I think early on in the program you took a rather pessimistic view about the likelihood of our avoiding upcoming Earth changes. Mm-hmm. And I have what I believe is good reason to be optimistic that we will, in fact, avoid all of them. And the reason I feel optimistic about this is because I have good reason to believe that people travel out of the body in spirit and heal the planet, and this is how Gordon Michael Scallion's predictions in late '95 failed to come to pass.
+I think early on in the program you took a rather pessimistic view about the likelihood of our avoiding upcoming Earth changes. Mm-hmm. And I have what I believe is good reason to be optimistic that we will, in fact, avoid all of them. And the reason I feel optimistic about this is because I have good reason to believe that people travel out of the body in spirit and heal the planet, and this is how Gordon-Michael Scallion's predictions in late '95 failed to come to pass.
 
 [02:18:52] Art Bell:  
-Well, no, no. He said, if you recall carefully, he said if the following events complete themselves, it will occur. And if the cycle of four earthquakes does not complete, then the following will not occur. Now, unfortunately, you might want to listen tomorrow night to Gordon Michael Scallion. He's coming on the air for a very specific reason, and he seems to feel that now they are going to complete. Without going into a lot of detail, I don't want to tell you what he's going to say tomorrow night, or put words in his mouth, but he now feels they're going to complete, and so do the others that I'm speaking with. Now, thank you very much for the call. But in a way, that's the kind of person that you were talking about earlier, isn't it, Brad?
+Well, no, no. He said, if you recall carefully, he said if the following events complete themselves, it will occur. And if the cycle of four earthquakes does not complete, then the following will not occur. Now, unfortunately, you might want to listen tomorrow night to Gordon-Michael Scallion. He's coming on the air for a very specific reason, and he seems to feel that now they are going to complete. Without going into a lot of detail, I don't want to tell you what he's going to say tomorrow night, or put words in his mouth, but he now feels they're going to complete, and so do the others that I'm speaking with. Now, thank you very much for the call. But in a way, that's the kind of person that you were talking about earlier, isn't it, Brad?
 
 [02:19:46] Brad Steiger:  
 Well, yeah, and I certainly think there is some truth, but and there is truth in everyone's vision. I think again we need to prepare ourselves spiritually. I think that's what he's advocating. I think, and I pray for healing the planet every night, and I think there are those of us in spirit who are doing that, and I think in our own way, as Goethe said, if you want to clean up the world, start with your own doorstep. Yep. And I think that's what we must do. We must be certain that our corner is secure, and then hopefully there will be a marvelous domino effect in the whole world. And I think there are those of us of goodwill and spirit who are working for that. But that still, in my opinion, does not change the fact that certain of these earth changes are occurring because of some great cosmic calendar, not because we need to heal, not because we've been evil, not because we're being punished, but simply because, as I said before, in the analogy, winter has come, so we must prepare so that we survive the winter.
@@ -1846,4 +1846,4 @@ Take care, my friend.
 You too.
 
 [02:35:42] Art Bell:  
-Till next time. That's Brad Steiger, folks. There's nobody else like him. All right, tomorrow night, please inform your friends and family. Gordon Michael Scallion. Very rare appearances by Gordon. He wants to be here tomorrow night because he has something to say to you from the High Desert. Good night.
+Till next time. That's Brad Steiger, folks. There's nobody else like him. All right, tomorrow night, please inform your friends and family. Gordon-Michael Scallion. Very rare appearances by Gordon. He wants to be here tomorrow night because he has something to say to you from the High Desert. Good night.

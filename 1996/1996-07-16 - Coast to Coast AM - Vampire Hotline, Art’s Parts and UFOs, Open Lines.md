@@ -3208,7 +3208,7 @@ Great. I'm otherwise known as Adam One on the undernet.
 Okay.
 
 [02:47:15] Caller 39 (Adam):  
-I called last night. I've got a few questions for you from the group here. I've been trying to call in on that. I'll try and make it quick. Okay. Do you know when Gordon Michael Scallion will be on again?
+I called last night. I've got a few questions for you from the group here. I've been trying to call in on that. I'll try and make it quick. Okay. Do you know when Gordon-Michael Scallion will be on again?
 
 [02:47:26] Art Bell:  
 No, I don't. He will be on again. When? No, the answer is no. I don't know.

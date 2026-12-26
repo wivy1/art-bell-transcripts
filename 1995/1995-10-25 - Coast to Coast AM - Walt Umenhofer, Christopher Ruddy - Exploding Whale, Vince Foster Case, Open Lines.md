@@ -1363,7 +1363,7 @@ You know what bothered me more than anything else?
 What?
 
 [01:48:00] Art Bell:  
-The letter I got yesterday saying that Gordon Michael Scallion is not selling anything more than one-year editions to Earth Changes Report.
+The letter I got yesterday saying that Gordon-Michael Scallion is not selling anything more than one-year editions to Earth Changes Report.
 
 [01:48:09] Caller 13 (Jeff):  
 Well.
@@ -1375,7 +1375,7 @@ Or did you not hear that?
 I didn't hear that. I'm a regular listener to your show.
 
 [01:48:15] Art Bell:  
-Then, then hear it now. According to Gordon Michael Scallion, he feels it would be dishonest to sell multiple-year subscriptions.
+Then, then hear it now. According to Gordon-Michael Scallion, he feels it would be dishonest to sell multiple-year subscriptions.
 
 [01:48:27] Caller 13 (Jeff):  
 Perhaps.

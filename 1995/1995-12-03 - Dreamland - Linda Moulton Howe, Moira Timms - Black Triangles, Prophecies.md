@@ -185,7 +185,7 @@ You'd see that there's just a labyrinth underneath the ocean depths of trenches 
 Huh, to the Kamchatka Peninsula, and then it goes across to Alaska. So this is just slightly northwest of the major area where, as Edgar Cayce said, would be the most turmoil, and you have to watch that area for changes. Well, all part of the scheme of things, and we can't say we're surprised really. Although, you know, the idea of loss of life is always upsetting.
 
 [00:25:45] Art Bell:  
-Well, it is. Fortunately, of course, this is an area where there is not a lot of life to begin with. The problem is that it may be, as one of my facters suggested, the beginning of Gordon Michael Scallion's predicted four quake scenario in the eight point range. Now, I understand before the announcement of the quake today and earlier today, you spoke with Gordon Michael Scallion.
+Well, it is. Fortunately, of course, this is an area where there is not a lot of life to begin with. The problem is that it may be, as one of my facters suggested, the beginning of Gordon-Michael Scallion's predicted four quake scenario in the eight point range. Now, I understand before the announcement of the quake today and earlier today, you spoke with Gordon-Michael Scallion.
 
 [00:26:08] Moira Timms:  
 I spoke to him two days ago.
@@ -401,7 +401,7 @@ Oh, gasping!
 I'm
 
 [00:47:16] Art Bell:  
-Your English accent is to me every now and then. Gasping. Gordon Michael Scallion said the things that will be discovered in Egypt in 1996 will leave people gasping.
+Your English accent is to me every now and then. Gasping. Gordon-Michael Scallion said the things that will be discovered in Egypt in 1996 will leave people gasping.
 
 [00:47:27] Moira Timms:  
 Yes.
@@ -488,7 +488,7 @@ You know.
 But when I said that, I meant in our lifetimes, in our children's lifetimes. In other words,
 
 [00:51:42] Moira Timms:  
-If you go by the prophecies, Art, Edgar Cayce said they would be discovered. Now, it is a fact that people in the Department of Antiquities have been sympathetic to Gordon Michael Scallion's approach to things, and the man who I have a personal friend who is friends with the director of the Antiquities. And although I know there's a lot of professional jealousy that goes on in high circles where this kind of professionalism is involved, they want themselves to be the ones to release this stuff or to be the discoverers. They don't want lay people with a lot of chutzpah cracking the code for them. They don't want those people to get the credit for what they later do. So I think that there's enough people expecting and feeling deeply that there is something there that it would be very hard at this time, especially given the revelation of these tunnels, to sit on the rest.
+If you go by the prophecies, Art, Edgar Cayce said they would be discovered. Now, it is a fact that people in the Department of Antiquities have been sympathetic to Gordon-Michael Scallion's approach to things, and the man who I have a personal friend who is friends with the director of the Antiquities. And although I know there's a lot of professional jealousy that goes on in high circles where this kind of professionalism is involved, they want themselves to be the ones to release this stuff or to be the discoverers. They don't want lay people with a lot of chutzpah cracking the code for them. They don't want those people to get the credit for what they later do. So I think that there's enough people expecting and feeling deeply that there is something there that it would be very hard at this time, especially given the revelation of these tunnels, to sit on the rest.
 
 [00:52:34] Art Bell:  
 All right, Moira.
@@ -893,7 +893,7 @@ Sure.
 I would just add, it is very clear that what was being prophesied, because they said it would happen within the lifetime of disciples, was the destruction of Jerusalem in 70 A.D. But because this is an archetypal prophecy, it is good for all time, for all people, and it repeats itself in different ways. So it wouldn't invalidate it in any way. The fact that something that was a fulfillment of that prophecy happened in 70 A.D. The same prophecy is still valid now, just on a larger scale, you see?
 
 [01:23:51] Art Bell:  
-Okay, Moira, what is your view, your personal take on Gordon Michael Scallion?
+Okay, Moira, what is your view, your personal take on Gordon-Michael Scallion?
 
 [01:23:57] Moira Timms:  
 I think Gordon is extremely sincere. I believe he really does it. Home. He's very honest about his track record and how he arrived at his visions. He has batteries of people working for him to ground the information with the scientific record. You know, like he had a vision about crust slippage somewhere or tectonic upheaval.
@@ -1034,7 +1034,7 @@ Yes.
 I've been very interested in that, and there was a couple of things I was wondering, and I wanted to touch on. First of all, I wanted to know if there was any way, you know, you could tell me how I could follow that. Where would I go to get information on that?
 
 [01:35:00] Art Bell:  
-Okay. The answer. Okay. The answer is simple. Listen to my program. It's all here, all the time. And to repeat what Moira said, she talked with Gordon Michael Scallion in about two days ago, and Moira, you check me if I'm wrong, but he told you that the message was that what will be revealed in Egypt over the next year will cause people to gasp.
+Okay. The answer. Okay. The answer is simple. Listen to my program. It's all here, all the time. And to repeat what Moira said, she talked with Gordon-Michael Scallion in about two days ago, and Moira, you check me if I'm wrong, but he told you that the message was that what will be revealed in Egypt over the next year will cause people to gasp.
 
 [01:35:21] Moira Timms:  
 Yes, I didn't mean to say that there were tombs underneath the Sphinx, but just canals. And but there has been a workman's village excavated in the area where there are tombs. I am taking a group of people to Egypt in March, the spring equinox next year.

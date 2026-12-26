@@ -773,7 +773,7 @@ Ben Rose, California.
 Anyway, your question is? Yeah.
 
 [02:13:51] Caller 4 (Irish):  
-The question is, why do you, people like you and Scallion and Michael Gordon, Gordon Michael Scallion, ignore Hawaii and Alaska like we're redheaded stepchildren? You never fit us into the prophecies. I'm financially trapped here since my husband's death, and I can't move back to the mainland where I can move with the flow. And I'm terrified now. My husband and I both used to work for the government. He worked for the government up until he had his heart attack, and I don't know the new codes because he changed them on the computer of how to access his stuff because he was tracking terrorism here in Hawaii.
+The question is, why do you, people like you and Scallion and Michael Gordon, Gordon-Michael Scallion, ignore Hawaii and Alaska like we're redheaded stepchildren? You never fit us into the prophecies. I'm financially trapped here since my husband's death, and I can't move back to the mainland where I can move with the flow. And I'm terrified now. My husband and I both used to work for the government. He worked for the government up until he had his heart attack, and I don't know the new codes because he changed them on the computer of how to access his stuff because he was tracking terrorism here in Hawaii.
 
 [02:14:33] Art Bell:  
 All right, well, listen, hon. With some of the prophecy that's been going on for all the rest of us, I wouldn't be too anxious to be included. But John, why not? I suppose Alaska and Hawaii are forgotten in so much of what we talk about. Is there anything she should be watching out for in Hawaii?

@@ -3135,7 +3135,7 @@ Yep, and if you look at the Zond 3 photo, you'll see that you're seeing a three-
 Sure. Okay, and you know, lastly, is the Phobos moon of Mars in a solid orbit.
 
 [03:07:30] Art Bell:  
-Oh, that's a good question. There was a strange prediction made by Gordon Michael Scallion regarding Phobos recently.
+Oh, that's a good question. There was a strange prediction made by Gordon-Michael Scallion regarding Phobos recently.
 
 [03:07:37] Richard C. Hoagland:  
 Oh, really?

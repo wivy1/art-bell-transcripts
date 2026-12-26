@@ -1556,7 +1556,7 @@ Right.
 Well, that's like the Earth. The inner core is fluid, so it's fairly fluid, relatively speaking, and the mantle is stiff, so it's like the raw egg. And that when the magnetic field shifts 12.5 degrees, when the core shifts 12.5 degrees, and what looks like a big clump of molten something moves from one place to another, so there's some type of a shift in this globular mass like that. Think of the egg yolk turning 12.5 degrees. That inertia is translated eventually into the Earth's mantle, causes a great deal of volcanic activity and as well as these high winds because the Earth precesses. I've talked to scientists know about this.
 
 [01:58:59] Art Bell:  
-You know what you have just said is exactly what Gordon Michael Scallion has said is coming. I've got him booked in a week or so. Gordon Michael Scallion has said exactly what you're saying now about the center of the Earth, the liquid.
+You know what you have just said is exactly what Gordon-Michael Scallion has said is coming. I've got him booked in a week or so. Gordon-Michael Scallion has said exactly what you're saying now about the center of the Earth, the liquid.
 
 [01:59:12] Edward A. Dames:  
 I have no timelines on this, by the way, Art. None. I have no idea how far out this is, but we know it's there. It's just like we can see it in the distance, allegorically speaking, like the mountain I mentioned. But we can't tell how far it is. We can see it clearly, but we can't tell how far. In time.

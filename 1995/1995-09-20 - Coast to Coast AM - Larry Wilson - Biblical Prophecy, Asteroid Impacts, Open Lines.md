@@ -83,13 +83,13 @@ All right. Daystar. That's interesting.
 Kind of ironic, isn't it?
 
 [00:12:27] Art Bell:  
-Well, I've had a lot of people on, Larry, of varying cuts. One of them, the one that has impressed me the most to date, was Gordon Michael Scallion.
+Well, I've had a lot of people on, Larry, of varying cuts. One of them, the one that has impressed me the most to date, was Gordon-Michael Scallion.
 
 [00:12:37] Larry Wilson:  
 Yes, I'm acquainted with some of his work.
 
 [00:12:40] Art Bell:  
-I can imagine. And what chills me is when I have people on like him or you now, saying it seems to me virtually the same thing, but coming at it from a different perspective. Now, when you have Gordon Michael Scallion on, the people who have who are religious will call in extremely angry, even though his he's got an 87% accuracy rating or whatever, and I've been tracking them as a matter of fact. They call in angry and they say, look, even if he was as good as 99%, you know, the Bible says he is a false prophet, and all who make predictions are false prophets.
+I can imagine. And what chills me is when I have people on like him or you now, saying it seems to me virtually the same thing, but coming at it from a different perspective. Now, when you have Gordon-Michael Scallion on, the people who have who are religious will call in extremely angry, even though his he's got an 87% accuracy rating or whatever, and I've been tracking them as a matter of fact. They call in angry and they say, look, even if he was as good as 99%, you know, the Bible says he is a false prophet, and all who make predictions are false prophets.
 
 [00:13:29] Larry Wilson:  
 Well, Art, I've been called a false prophet for a long time, so I'm in good company.
@@ -488,7 +488,7 @@ I see. 300 years is a lot longer, from my point of view as a mere mortal, than s
 Yes.
 
 [00:41:01] Art Bell:  
-All right, Larry. What I'm going to do is let some of the audience at you if you want to stay around. All right, stay around then, Larry. Larry Wilson, going in the same direction as Gordon Michael Scallion, starting in a different place, but the destination sounds an awful lot like what Mr. Scallion is predicting. We'll be right back.
+All right, Larry. What I'm going to do is let some of the audience at you if you want to stay around. All right, stay around then, Larry. Larry Wilson, going in the same direction as Gordon-Michael Scallion, starting in a different place, but the destination sounds an awful lot like what Mr. Scallion is predicting. We'll be right back.
 
 [00:42:22] Art Bell:  
 From the Great American High Desert here in the Southwest. Good morning, I'm Art Bell. This is Coast to Coast AM. My guest is Larry Wilson, and I've tried to approach this from all angles. Larry Wilson is a student of the Bible. Larry Wilson is a student of science. Based on both, he believes two comets are about to plow into Earth, and I'm going to let you ask him questions in a moment.
@@ -739,7 +739,7 @@ Okay, you know that is the name of the Creator, right?
 I know that's what the Jews called him. Yes.
 
 [00:53:38] Caller 3:  
-Well, it's just not the Jews. That's just yeah. That just happens to be his name. I'm a person that calls upon the name of Yahweh, and I study the scriptures. I'm a student as yourself, and I've basically reached the same conclusions as you and Gordon Michael Scallion. And my second question is, in my studies of the Book of Revelation, Revelation 13 specifically, there are two beasts mentioned. I'd like to get your opinion. The first beast, in my opinion, is the world government, which I think is the United Nations. And the second beast that gives power and causes all to worship the first beast, I think, is the United States government. And I was curious what your opinion on that was.
+Well, it's just not the Jews. That's just yeah. That just happens to be his name. I'm a person that calls upon the name of Yahweh, and I study the scriptures. I'm a student as yourself, and I've basically reached the same conclusions as you and Gordon-Michael Scallion. And my second question is, in my studies of the Book of Revelation, Revelation 13 specifically, there are two beasts mentioned. I'd like to get your opinion. The first beast, in my opinion, is the world government, which I think is the United Nations. And the second beast that gives power and causes all to worship the first beast, I think, is the United States government. And I was curious what your opinion on that was.
 
 [00:54:19] Art Bell:  
 Well, I would say our government is somewhat beastly. Do you follow all that? The UN, the one world order, all that, Larry.
@@ -904,7 +904,7 @@ All right, we'll pick up on that in just a moment. We're at the bottom of the ho
 Wilson.
 
 [01:02:47] Art Bell:  
-I call it the quickening. Gordon Michael Scallion calls it intuitiveness. Larry Wilson calls it biblical prophecy. Others just call it science. But all of these seem to be pointing in the same direction. In a moment, more of Larry Wilson.
+I call it the quickening. Gordon-Michael Scallion calls it intuitiveness. Larry Wilson calls it biblical prophecy. Others just call it science. But all of these seem to be pointing in the same direction. In a moment, more of Larry Wilson.
 
 [01:03:35] Art Bell:  
 All right, Larry has written a book. He's done a lot of research into what he's talking about this morning. It's called "Warning: Revelation Is About to Be Fulfilled" by Larry Wilson, and it's a 140-page book. It's fairly substantial, and he's offering to give it to you. I don't think he knows what he's in for, but he's offering to give it to you, and he's got a number. And I guess all you do is call it Larry and ask for a copy of the book.
@@ -1510,7 +1510,7 @@ Pretty good. Do you remember three weeks ago I said there was going to be a big 
 Yes, sir.
 
 [02:04:35] Caller 14 (Italian Stallion):  
-Yeah, that means I'm the next next Gordon Michael Scallion, right?
+Yeah, that means I'm the next next Gordon-Michael Scallion, right?
 
 [02:04:39] Art Bell:  
 Oh, I don't know. If you say so.
@@ -1732,7 +1732,7 @@ Yes, sir.
 Well, I think that going back to what somebody earlier was talking about, I do believe in prophecy. However, I do not necessarily believe that this means that the religion of this or that particular prophet is necessarily true.
 
 [02:22:44] Art Bell:  
-Well, you know, I'm with you there, and I reserve. No matter what people may conclude about me on the air, sir, I reserve judgment, and I'm very agnostic when it comes to not just religion itself, but to prophecy. Even that of Gordon Michael Scallion, who I very much respect. You know, but it seems to me like they're all sort of saying about the same thing.
+Well, you know, I'm with you there, and I reserve. No matter what people may conclude about me on the air, sir, I reserve judgment, and I'm very agnostic when it comes to not just religion itself, but to prophecy. Even that of Gordon-Michael Scallion, who I very much respect. You know, but it seems to me like they're all sort of saying about the same thing.
 
 [02:23:10] Caller 17 (Rittmeister Gerhard):  
 Yeah, if there really was a God, I seem to think that it well there is. It's the earth underneath our feet. Let me let me try. I would say that.

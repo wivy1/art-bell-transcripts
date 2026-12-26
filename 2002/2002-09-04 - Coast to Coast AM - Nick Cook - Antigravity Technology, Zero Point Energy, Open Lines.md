@@ -74,7 +74,7 @@ Oh.
 And it's just the most amazing thing you've ever seen, and it was going on, and I've seen it in red, blue, green, purples. I've seen all kinds of cool colors in it, but to see it at all in any form is awe inspiring.
 
 [00:32:52] Caller 1 (Reba):  
-Now the other question I have is, you know, considering what must be going on with the sun and everything, I was wondering if you might be having Gordon Michael Scallion on soon.
+Now the other question I have is, you know, considering what must be going on with the sun and everything, I was wondering if you might be having Gordon-Michael Scallion on soon.
 
 [00:33:03] Art Bell:  
 What we're having is a lot of full halo coronal discharges from the sun, and that's what's causing what you're seeing. It's awesome. Would I have Gordon on again? Inevitably, I will have Gordon on again, of course.

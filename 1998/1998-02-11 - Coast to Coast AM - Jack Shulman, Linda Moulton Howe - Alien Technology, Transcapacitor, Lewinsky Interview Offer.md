@@ -185,7 +185,7 @@ I was going to tell you, I finally got to finish your book, The Quickening.
 Good.
 
 [00:27:47] Caller 3 (Gary):  
-Enjoyed it. And I got you a new fan. One of my cousins. I found out she's a very good fan of Gordon Michael Scallion.
+Enjoyed it. And I got you a new fan. One of my cousins. I found out she's a very good fan of Gordon-Michael Scallion.
 
 [00:27:57] Art Bell:  
 Oh yes.

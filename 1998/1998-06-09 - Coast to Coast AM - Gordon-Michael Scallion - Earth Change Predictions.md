@@ -1191,7 +1191,7 @@ Good morning to you. Yeah, I'm calling from Phoenix.
 Yes, sir.
 
 [02:20:01] Caller 10 (Larry):  
-I have a couple of things to comment. First of all, that's the first time I've heard Gordon Michael Scallion. And to have a comment about that, actually about that, not only about that, but have Ed Dames on, you had a caller yesterday. I know I'm kind of jumping around here, but I want to get this first. You had a caller yesterday asking Brad Steiger if he knew where to get Wilhelm Reich books and what the address might be.
+I have a couple of things to comment. First of all, that's the first time I've heard Gordon-Michael Scallion. And to have a comment about that, actually about that, not only about that, but have Ed Dames on, you had a caller yesterday. I know I'm kind of jumping around here, but I want to get this first. You had a caller yesterday asking Brad Steiger if he knew where to get Wilhelm Reich books and what the address might be.
 
 [02:20:29] Art Bell:  
 Yes.
