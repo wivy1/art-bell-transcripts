@@ -1383,7 +1383,7 @@ Yes. Hi, Art. Thank you. Thank you. Thank you. Kudos to your guest, and Art. Tha
 Right.
 
 [02:41:51] Caller 9:  
-It doesn't take a stupid person to understand or a smart person to understand that that thing went in like a bullet. And where in hell is Barbara Olson? Is she just floating out there somewhere? I mean, these people are crazy, Art.
+It doesn't take a stupid person to understand or a smart person to understand that that thing went in like a bullet. And where in the H-E-double-L is Barbara Olson? Is she just floating out there somewhere? I mean, these people are crazy, Art.
 
 [02:42:06] Art Bell:  
 I- Okay.

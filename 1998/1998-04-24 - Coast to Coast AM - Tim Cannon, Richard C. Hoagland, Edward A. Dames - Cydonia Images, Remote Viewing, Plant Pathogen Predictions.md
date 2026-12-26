@@ -467,9 +467,12 @@ Very soon, and Africa first, and then in the Caribbean and Latin America, becaus
 As you have always said, Ed. Hold on, we're at the bottom of the hour. We will be right back. This is Coast to Coast AM.
 
 [00:53:06] Unknown Speaker 2 (recording):  
-Broadcasting to twenty states and five Canadian provinces with fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis. Leaping. This is Art Bell live on AM 1500 KSTP.
+Broadcasting to twenty states and five Canadian provinces with fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis.
 
-[00:53:26] Ross Mitchell (recording):  
+[00:53:20] Art Bell (recording):  
+Leaping. This is Art Bell live on AM 1500 KSTP.
+
+[00:53:47] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. Now here again is Art.
 
 [00:54:03] Art Bell:  
@@ -869,10 +872,13 @@ Because there's a lot of talent out there that beats even what we had access to 
 All right, hold tight. We're at the bottom of the hour. Major Ed Dames is my guest. This, of course, is Coast to Coast AM.
 
 [01:35:59] Unknown Speaker 2 (recording):  
-Listening Broadcasting to 20 states and 5 Canadian provinces with 50,000 watts of wind in each radio. You're listening to AM1500 KSTP, St. Paul, Minneapolis. AM1500 KSTP
+Broadcasting to 20 states and 5 Canadian provinces with 50,000 watts of Twin Cities radio. You're listening to AM1500 KSTP, St. Paul, Minneapolis.
 
-[01:36:44] Ross Mitchell:  
-A fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
+[01:36:13] Art Bell (recording):  
+AM 1500 KSTP.
+
+[01:36:44] Ross Mitchell (recording):  
+If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [01:37:08] Art Bell:  
 Once again, here I am, Major Ed Dames. PSI TECH's Ed Dames is my guest, and we'll get back to him in a moment.  All right. If I don't ask Major Ed Dames about this, I would be strung up. A million people have sent me faxes, Ed, wanting to know you made a sort of passing As you know, we're getting remarkable images now from the Cydonia region of Mars that would suggest that there is an ancient civilization that was on that planet one time. Remarkably old structures, difficult to see, but generally the geologists are seeing it. The astronomers are seeing it. They're saying it's unambiguous. Yes, indeed, there was life on Mars. And you, during one of our programs, said something in Mars or on Mars or in Mars is waking up, and a million people want to know what it is. What you meant by that?

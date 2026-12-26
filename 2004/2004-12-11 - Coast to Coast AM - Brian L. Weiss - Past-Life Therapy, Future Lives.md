@@ -1576,7 +1576,19 @@ It sure is.
 Mm-hmm. And it's important, I think, to know that. And I've studied these mediums. That's what I was talking about earlier. I wanted to know how could they do this? How does consciousness work? And it seems that the time to reincarnate varies tremendously. It may be very brief, very short, or it may be longer than a century, or even longer, depending on the needs of the soul and the people with whom they will come back. For example, your son. We know that he's still there. He's still around. You may be getting signs, even if he does reincarnate. You can still communicate with him on the other side, because the part of our soul or spirit that's in the body is only the tiniest fraction. We're much, much greater than the physical body. So whether he's reincarnated or not, they can still communicate with him on the other side. This is like a higher mind.
 
 [02:40:47] Art Bell:  
-Boy, that's a tough one to get your mind around. It really is. In other words, you're reincarnated, but you're also part of the whole, still part of the bigger picture, and you can be communicated with.
+Boy, that's a tough one to get your mind around.
+
+[02:40:50] Brian L. Weiss:  
+It really is.
+
+[02:40:51] Art Bell:  
+In other words, you're reincarnated.
+
+[02:40:53] Brian L. Weiss:  
+Mm-hmm.
+
+[02:40:54] Art Bell:  
+But you're also part of the whole, still part of the bigger picture, and you can be communicated with.
 
 [02:41:02] Brian L. Weiss:  
 Exactly. You're really. It's possible to tap into all consciousness. I think this is what Carl Jung, the psychoanalyst, meant by the collective unconscious. Even though you're in a physical body, you can tap into all wisdom and all knowledge, and you can communicate with the other side. It's a complicated concept, but it just means that we're much greater than the physical body. We're far greater than our brains.
