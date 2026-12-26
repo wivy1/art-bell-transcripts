@@ -1673,7 +1673,25 @@ Yes, and the executive secretary of the Oregon Education Association.
 I see.
 
 [01:57:58] Caller 9 (Pete):  
-And he, as a labor union leader, is is obviously a socialist. He's the one who tutored me at the age of three and four in algebra and mathematics and phonetics because I was reading the Dick, Jane and Spot stuff. Yeah. Because I was having trouble in school. Yeah. He's the one who told me that American education was woefully inadequate compared with European education. He grew up in Germany.
+And he, as a labor union leader, is is obviously a socialist. He's the one who tutored me at the age of three and four in algebra and mathematics and phonetics because I was reading the Dick, Jane and Spot stuff.
+
+[01:58:13] Emmanuel McLittle:  
+Yeah.
+
+[01:58:13] Caller 9 (Pete):  
+Because I was having trouble in school.
+
+[01:58:15] Emmanuel McLittle:  
+Yeah.
+
+[01:58:15] Caller 9 (Pete):  
+He's the one who told me that American education was woefully inadequate compared with European education.
+
+[01:58:22] Emmanuel McLittle:  
+Yeah.
+
+[01:58:22] Caller 9 (Pete):  
+He grew up in Germany.
 
 [01:58:23] Emmanuel McLittle:  
 Yes.

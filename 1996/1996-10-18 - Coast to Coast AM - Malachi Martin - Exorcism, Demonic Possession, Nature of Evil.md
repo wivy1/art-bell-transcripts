@@ -864,13 +864,13 @@ Has that happened to you?
 [01:48:36] Malachi Martin:  
 Yes, it has happened to me. It has happened to me, and it's very distressing. And then I've been asked to go to see people who are possessed by their husband or their wife or their brother or sister, and come away empty-handed. Somebody told me to go to hell.
 
+[01:48:57] Malachi Martin:  
+Literally.
+
 [01:48:58] Art Bell:  
 Literally.
 
 [01:48:59] Malachi Martin:  
-Literally.
-
-[01:48:59] Unknown Speaker 1:  
 Literally.
 
 [01:49:00] Art Bell:  
@@ -1030,22 +1030,43 @@ My concern is for my grown, married children.
 Oh boy!
 
 [02:10:56] Caller 1 (Eva):  
-And my grandchildren. I, I'm afraid, to people people that I become attached to or involved with, and that does include my family.
+And
 
-[02:11:13] Unknown Speaker 2:  
-Yeah.
+[02:10:57] Malachi Martin:  
+Oh boy!
+
+[02:10:57] Caller 1 (Eva):  
+My grandchildren. I, I'm afraid, to people people that I become attached to or involved with, and that does include my family.
+
+[02:11:13] Malachi Martin:  
+Yes.
 
 [02:11:14] Caller 1 (Eva):  
 Bad things happen, and I'm really afraid to be around people. I mean, I'm thinking of a few deaths in particular, and and
 
 [02:11:28] Malachi Martin:  
-I know, I know, stuff happens.
+I know, I know.
 
-[02:11:31] Malachi Martin:  
-Eva, I know exactly what you're talking. Yeah, I know exactly what you're talking about, and my heart goes out to you.
+[02:11:32] Caller 1 (Eva):  
+Stuff happens.
+
+[02:11:33] Malachi Martin:  
+Eva, I know exactly what you're talking about.
+
+[02:11:35] Caller 1 (Eva):  
+Yeah.
+
+[02:11:36] Malachi Martin:  
+I know exactly what you're talking about, and my heart goes out to you.
 
 [02:11:40] Art Bell:  
-What does... What can she do, Doctor?
+What can-
+
+[02:11:40] Malachi Martin:  
+It really does.
+
+[02:11:40] Art Bell:  
+What can she do, Doctor?
 
 [02:11:42] Malachi Martin:  
 She must find a good priest.
@@ -1168,13 +1189,19 @@ Yeah, a priest. A priest is also a man with faults, with guilt, with all the thi
 That's right. They can. They can shame him, and they can weaken him. And for that reason, he needs to be virtuous. He needs not to have sin on his soul. He needs to have cleansed his soul in confession. He needs to be clean. If he's not clean, the demon will know it.
 
 [02:17:56] Art Bell:  
-Is it possible, as in that movie, The Exorcist, that the demon can move from the possessed to the exorcist. Yes.
+Is it possible, as in that movie, The Exorcist, that
 
-[02:18:04] Unknown Speaker 3:  
+[02:17:59] Malachi Martin:  
 Yes.
 
-[02:18:06] Malachi Martin:  
-Yes. Yes. Yes. Yes. That's the danger. That if you can't, you can't have any truck with this unless you're in control.
+[02:17:59] Art Bell:  
+The demon can move from the possessed to the exorcist?
+
+[02:18:03] Malachi Martin:  
+Yes.
+
+[02:18:05] Malachi Martin:  
+Yes. Yes. Yes. Yes. Yes. Yes. That's the danger. That if you can't, you can't have any truck with this unless you're in control.
 
 [02:18:17] Art Bell:  
 Do you remember doing exorcisms in which you weakened?

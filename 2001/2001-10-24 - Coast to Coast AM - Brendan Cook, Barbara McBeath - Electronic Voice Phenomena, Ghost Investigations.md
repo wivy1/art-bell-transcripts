@@ -2083,20 +2083,14 @@ Yes.
 [01:56:34] Art Bell:  
 Here we go. Listen for then she comes back.
 
-[01:56:36] Unknown Speaker 2 (recording):  
-Yes.
-
 [01:56:36] Jenny Nielsen (recording):  
-Right, right there.
+See it? Right, right there.
 
 [01:56:45] Art Bell:  
 Oh, that's at first I had a hard time hearing it, but then one more time.
 
-[01:56:52] Unknown Speaker 2 (recording):  
-Yes.
-
 [01:56:52] Jenny Nielsen (recording):  
-Right, right there.
+See it? Right, right there.
 
 [01:56:56] Art Bell:  
 Well, that's really clear, isn't it?
@@ -2795,12 +2789,12 @@ Would you all travel for an opportunity like that?
 You know, it just might be worth that. What you could do, I don't know. Do you have a an email address?
 
 [02:39:03] Caller 17:  
-I don't right now. I
+I don't right now. I do not.
 
 [02:39:04] Art Bell:  
 Let's let's try it the other way around. I know you guys have an email address, right?
 
-[02:39:08] Unknown Speaker 3:  
+[02:39:08] Barbara McBeath:  
 Yes.
 
 [02:39:08] Art Bell:  
@@ -2869,11 +2863,17 @@ Yeah. Well, it was because I was probably referred to in cute, maybe cute talk p
 [02:40:49] Art Bell:  
 All right, uh…
 
-[02:40:56] Brendan Cook:  
-That's—that's eerie. That—that does make a lot of sense now that you brought that up.
+[02:40:56] Caller 17:  
+That's—that's eerie.
 
-[02:40:58] Unknown Speaker 4:  
+[02:40:57] Brendan Cook:  
+That—
+
+[02:40:58] Caller 17:  
 Haunting.
+
+[02:40:58] Brendan Cook:  
+That does make a lot of sense now that you brought that up.
 
 [02:41:01] Caller 17:  
 Right.
@@ -2894,7 +2894,19 @@ Yeah, Art.
 Yes.
 
 [02:41:13] Caller 18:  
-Yeah. Well, thank you for taking my call. Also, hello, Barbara and Brandon. Hello. A couple of comments here when you played that one about I believe it was Holly. My cats. I was sitting back here in the ham shack, and one of the cats sitting on the receiver jumped up and arched up his back, and he's got a big fluffy tail. And boy, that thing bloomed up.
+Yeah. Well, thank you for taking my call.
+
+[02:41:15] Art Bell:  
+Sure.
+
+[02:41:15] Caller 18:  
+Also, hello, Barbara and Brandon.
+
+[02:41:18] Barbara McBeath:  
+Hello.
+
+[02:41:19] Caller 18:  
+A couple of comments here when you played that one about I believe it was Holly. My cats. I was sitting back here in the ham shack, and one of the cats sitting on the receiver jumped up and arched up his back, and he's got a big fluffy tail. And boy, that thing bloomed up.
 
 [02:41:33] Art Bell:  
 I'm trying to listen. I've got a hundred...
@@ -2912,13 +2924,16 @@ It was incredible. It made the hair on the back of my neck stand on end.
 Amazing. As a matter of fact, arm yourselves, folks. Here it is. There you go.
 
 [02:41:58] Caller 18:  
-Just something.
+Yeah. Just something.
 
-[02:42:00] Unknown Speaker 5:  
+[02:42:00] Barbara McBeath:  
 That's interesting that so many people's animals are reacting that way.
 
+[02:42:04] Art Bell:  
+Yes. Yes.
+
 [02:42:04] Caller 18:  
-Yes. Yes. Well, secondary to that is we were talking about shadow people earlier on in the week,
+Well, secondary to that is we were talking about shadow people earlier on in the week,
 
 [02:42:10] Art Bell:  
 right?

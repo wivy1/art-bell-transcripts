@@ -7,9 +7,6 @@
 [00:00:11] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in all 24 time zones covered by this program, which is Coast to Coast AM. I'm Art Bell, glad to be here. In a moment, we're going to have a guest from a town even smaller than the little town of Pahrump that I live in, a place called Searchlight, Nevada. And he is none other than Assistant Democratic Leader in Senate. He's Senator Harry Reid. Coming right up. Stay right where you are.
 
-[00:00:44] Unknown Speaker 1:  
-Harry Harry Reid;
-
 [00:03:41] Art Bell:  
 Now, Senator Harry Reid actually does come from a smaller town than I do, Searchlight, Nevada. From humble beginnings in the tiny town of Searchlight, to the second highest-ranking Democrat in the U.S. Senate, Harry Reid, has distinguished himself as a fighter for Nevadans and all American families in the corridors of power in Washington D.C. Recognizing his trajectory in public service, the Las Vegas Sun said that Reid, quote, "has gone from underdog to the Senate's top dog." End quote. Parade magazine, the nation's largest weekly, identified Senator Reid as one of a handful of leaders in Washington who possesses, quote, "integrity and guts." End quote. Nevadans first elected him to the Senate in 1986. and he has developed a reputation as a consensus builder and a very, very accomplished legislator. He is my senator in Washington. And here's something, just a partial statement. I won't read it all because really he can tell you about it. But this was a statement by Senator Reid, Friday, February 15th. Quote: Today, President Bush has betrayed our trust and endangered the American public by deciding to ship 77,000 tons of nuclear waste across the entire country and store it at Yucca Mountain, Nevada. As a candidate for president, George W. Bush declared, quote, "I believe sound science, not politics, must prevail in Washington. Must prevail in the designation of any high-level nuclear waste repository, and Washington as well. As president, I would not sign legislation that would send nuclear waste to any proposed site unless it's been deemed scientifically safe." End quote. He said this while campaigning in Nevada in May of 2000. You know, he was here in Nevada. Said that. Didn't ask us to read his lips, but asked us to believe him. Nevadans did. George W. Bush would not be president without having received Nevada's votes in the electoral college. You remember that debacle of an election that we had. Well, without Nevada, it would not have been President Bush, and without that promise, I doubt that he would have had Nevada here. From I'm not sure exactly where. Maybe at home in Searchlight is Senator Harry Reid. Senator,
 
@@ -85,7 +82,7 @@ And and you know they're trying to ship this. One of the proposals is to ship fr
 [00:13:04] Art Bell:  
 Holy mackerel, 43 states.
 
-[00:13:07] Unknown Speaker 2:  
+[00:13:07] Harry Reid:  
 Yep.
 
 [00:13:08] Harry Reid:  
@@ -823,11 +820,8 @@ And I think it's interesting how we have made this incredible discovery that som
 [01:11:44] Art Bell:  
 Hold it right there. We'll be right back. I'm Art Bell.
 
-[01:11:50] Unknown Speaker 3:  
-Yeah.
-
-[01:11:54] Art Bell:  
-What? Brad, the graves of the giants in Minnesota. Have any of them been dug up?
+[01:11:57] Art Bell:  
+Brad, the graves of the giants in Minnesota. Have any of them been dug up?
 
 [01:12:06] Brad Steiger:  
 Yes, I'm going to get used to that thunder. I'm going to have to carry a little recording around if I enter a room or something.

@@ -298,16 +298,22 @@ Oh.
 And yeah, in fact, all you have to do is read Ben Rich's book, Skunk Works. The whole thing's in there. In fact, that's where I found out about the U-2 spy plane radar signature reduction program being called Project Rainbow as well. In fact, all you have to do is look up in the in the and at the end where they have the listing of the different terms and all that kind of stuff, and Project Rainbow is listed in there, and so basically what happens is that the stealth fighter plane project and stealth bomber project, and then all these other things that it's all about different kinds of invisibility, radar invisibility. In fact, I've heard stories now that the B-2 bomber can go optically invisible, and so can some of these what they call unmanned flying vehicles. I can't remember the actual acronym for them all is.
 
 [00:31:55] Art Bell:  
-Well, I've had a lot of reports of you know they come in as UFO reports, but people will say objects blinking in and blinking out. Right now,
+Well, I've had a lot of reports of you know they come in as UFO reports, but people will say objects blinking in and blinking out. Literally disappearing.
 
 [00:32:04] Marshall Barnes:  
-I actually saw one of these myself. It was I don't believe it was a UFO. I believe it was a top secret plane that they were testing because usually when they fly these top secret planes, as doing you know, the flight test, they'll be escorted by two regular planes. Okay, and what I saw was an object that I believe I was looking at from the rear, which is why it had a kind of a saucer kind of shape too, but not exactly a saucer. But you know, I'm I was really trying to you know pay attention where I was seeing and not just jump to conclusions.
+Right. Now, I actually saw one of these myself. It was I don't believe it was a UFO. I believe it was a top secret plane that they were testing because usually when they fly these top secret planes, as doing you know, the flight test, they'll be escorted by two regular planes. Okay, and what I saw was an object that I believe I was looking at from the rear, which is why it had a kind of a saucer kind of shape too, but not exactly a saucer. But you know, I'm I was really trying to you know pay attention where I was seeing and not just jump to conclusions.
 
 [00:32:37] Art Bell:  
-And
+Mm-hmm.
 
 [00:32:37] Marshall Barnes:  
-So, but this thing that I saw was kind of glowing, and then it would like just blink out all together. And this is in broad daylight. This is not a nighttime sighting. This is broad daylight, and this thing was being escorted by I think it was two F-16s or two F-15s. The interesting thing about that was this was near Wright-Patterson Air Force Base in Ohio, and of course Wright-Patterson Air Force Base is you know famous you know for you know, having various kinds of top secret technology and alien bodies and all kinds of
+And so, but this thing that I saw was kind of glowing, and then it would like just blink out all together. And this is in broad daylight. This is not a nighttime sighting. This is broad daylight, and this thing was being escorted by I think it was two F-16s or two F-15s. The interesting thing about that was this was near Wright-Patterson Air Force Base in Ohio,
+
+[00:32:56] Art Bell:  
+Mm-hmm.
+
+[00:32:56] Marshall Barnes:  
+And of course Wright-Patterson Air Force Base is you know famous you know for you know, having various kinds of top secret technology and alien bodies and all kinds of
 
 [00:33:06] Unknown Speaker 2:  
 Stuff like that. Sure. Sure.
@@ -346,16 +352,16 @@ Well, my my my threshold my threshold is pretty high, but Al Bielek at times los
 Right now, and that's the problem. See, and because I know both these guys, you know, and I've hung out with Preston Nichols on a number of occasions, and but from being an objective researcher, where I have to deal with facts, and see, I'll even risk my life to get facts because I'm on both. Do work as a special civilian investigator, and you know, I'm out there most of the time doing the you know the Fox Mulder thing, you know, which is a whole nother shit, probably. But the thing about it is, I'm interested in verifiable facts that I can deal with, because otherwise you're left with nothing. And the interesting thing, the reason why I got into the Montauk Project story to begin with is because you had these guys who were claiming that certain things were going on, and they didn't seem to understand why they were happening, what the special significance was. And I knew already; I had been already working on and studying the concepts that come from what they call the new physics, the idea of between the link of reality and consciousness, and parallel universes, and all that stuff. And this is what the Montauk Project sounded like. But it didn't sound like to me that you know Preston Nichols, at least the way it was written out in the book, understood the significance of some of the things that he was describing. That what he was describing jives with all the other weird projects that I've been running into that allegedly dealt with the same kind of material. But he was totally ignorant.
 
 [00:38:12] Art Bell:  
-Well, to be fair though, he may not have known what
+Well, to be fair though, he may not have known what a lot of it meant.
 
 [00:38:15] Marshall Barnes:  
-All of the evidence. Well, no, he didn't. That's my whole point. My point is, if it was a hoax, if he was just making it up, then why leave out all this other stuff and make the story sound more credible?
+Well, no, he didn't. That's my whole point. My point is, if it was a hoax, if he was just making it up, then why leave out all this other stuff and make the story sound more credible?
 
 [00:38:24] Unknown Speaker 2:  
 Sure.
 
 [00:38:24] Marshall Barnes:  
-You know, that's the thing about it, and that's why I do believe that there's something to it. Until, and in fact, the very basis of the Montauk Project, which is the idea that you have a psychic and especially Bill Cher that took up the exotic technology that allows the psychic to actually make a physical connection between his location and some location elsewhere. I mean, that is the. I mean, you're talking about the idea of consciousness creating reality.
+You know, that's the thing about it, and that's why I do believe that there's something to it. Until, and in fact, the very basis of the Montauk Project, which is the idea that you have a psychic in a specially built chair that's hooked up to exotic technology that allows the psychic to actually make a physical connection between his location and some location elsewhere. I mean, that is the. I mean, you're talking about the idea of consciousness creating reality.
 
 [00:38:52] Art Bell:  
 In fact, we know this work has been going on in the U.S. military. We know that the CIA funded a bunch of it. They've already admitted or well, they you're
@@ -478,10 +484,10 @@ How are you doing? Uh...
 Where are you, sir?
 
 [00:45:39] Caller 2:  
-I'm in Pasadena, California. In fact, I'm in the military base that Einstein used to work out
+I'm in Pasadena, California. In fact, I'm in the military base that Einstein used to work out of.
 
 [00:45:45] Art Bell:  
-Oh no, kidding.
+Oh, no kidding.
 
 [00:45:45] Caller 2:  
 Yes, it's a naval ordnance center on Foothill Boulevard in Pasadena, and they made rockets and torpedoes here during World War II.
@@ -493,13 +499,25 @@ Right.
 And rumor over here is they were making nuclear torpedoes, which they tested in Port Chicago. Do you know anything about that?
 
 [00:46:02] Marshall Barnes:  
-No, the closest thing to that that I've heard is that they there was some kind of a nuclear accident that happened in Philadelphia, but that happened after the Philadelphia experiment supposedly happened. But the other thing I want to mention is the fact that Einstein-he may have visited the base that you're at, but his real base of operation was Princeton. That's what he and he would go from like that area over to Philadelphia, but he may have also been at where you are too. I don't know. It's funny you say that because he used to teach at Caltech, which is right down the street. Why? Well, he he was his actual base of operations was Princeton.
+No, the closest thing to that that I've heard is that they there was some kind of a nuclear accident that happened in Philadelphia, but that happened after the Philadelphia experiment supposedly happened. But the other thing I want to mention is the fact that Einstein-he may have visited the base that you're at, but his real base of operation was Princeton. That's what he and he would go from like that area over to Philadelphia, but he may have also been at where you are too. I don't know.
+
+[00:46:30] Caller 2:  
+Well,
+
+[00:46:31] Marshall Barnes:  
+But, you know-
+
+[00:46:31] Caller 2:  
+It's funny you say that because he used to teach at Caltech, which is right down the street.
+
+[00:46:36] Marshall Barnes:  
+Right. Well, he he was his actual base of operations was Princeton.
 
 [00:46:39] Art Bell:  
 All right.
 
 [00:46:39] Marshall Barnes:  
-He had gone to Caltech. I mean, I can say, I mean, because I'm, you know, I can see him going back and forth. But I do know that his actual base of operations was in Princeton.
+He may have gone to Caltech. I mean, I can say, I mean, because I'm, you know, I can see him going back and forth. But I do know that his actual base of operations was in Princeton.
 
 [00:46:49] Art Bell:  
 All right. It was said that there were dire warnings given by Tesla as this experiment continued. Do you believe that to be true?
@@ -814,16 +832,40 @@ Now, see, that's that that is an outgrowth of what allegedly they were trying to
 Right?
 
 [01:09:59] Marshall Barnes:  
-And we ended up with some of the best radar stuff because we had the British help us out, and they're the ones that made most advances on radar, at least initially. The Germans were in the game too, but the British beat them out. I mean they were just better at it, right? So, but what you're describing is an outgrowth of what the Philadelphia experiment was trying to do, one part of it at least,
+And we ended up with some of the best radar stuff because we had the British help us out, and they're the ones that made most advances on radar, at least initially. The Germans were in the game too, but the British beat them out. I mean they were just better at it.
+
+[01:10:12] Caller 10 (Brian):  
+Right.
+
+[01:10:12] Marshall Barnes:  
+So, but what you're describing is an outgrowth of what the Philadelphia experiment was trying to do, one part of it at least,
 
 [01:10:20] Caller 10 (Brian):  
-Right? And then they do they do optical stuff too, like they had a couple cranes they kept on the boats. They move out in the middle of the deck, so if it saw optically, it appeared as though it had cranes on the deck, like a cargo ship, or something like that, from a from an optical point of view, but
+Right? And then they do they do optical stuff too, like they had a couple cranes they kept on the boats. They move out in the middle of the deck, so
+
+[01:10:26] Marshall Barnes:  
+Mm-hmm.
+
+[01:10:26] Caller 10 (Brian):  
+If it saw optically, it appeared as though it had cranes on the deck, like a cargo ship, or
+
+[01:10:31] Marshall Barnes:  
+Right.
+
+[01:10:31] Caller 10 (Brian):  
+Something like that, from a from an optical point of view, but
 
 [01:10:33] Unknown Speaker 8:  
 Right.
 
 [01:10:34] Marshall Barnes:  
-And the Germans used to do similar kind of things. Well, they would take. They actually had phony smokestacks that they would burn oil in, so that it would make like a destroyer look like it was some other kind of a ship. Right. So, oh yeah, I mean, the whole camouflage and like you know fooling people about what you really are thing. I mean, they were they they were that's that's been around, and and that's why the Philadelphia experiment as an optical thing was just the next logical step. They already done everything else you could think of.
+And the Germans used to do similar kind of things. Well, they would take. They actually had phony smokestacks that they would burn oil in, so that it would make like a destroyer look like it was some other kind of a ship.
+
+[01:10:46] Caller 10 (Brian):  
+Right.
+
+[01:10:46] Marshall Barnes:  
+So, oh yeah, I mean, the whole camouflage and like you know fooling people about what you really are thing. I mean, they were they they were that's that's been around, and and that's why the Philadelphia experiment as an optical thing was just the next logical step. They already done everything else you could think of.
 
 [01:11:01] Art Bell:  
 All right, I I appreciate that. That's exactly right. I mean, I think you lay out a very good case that they had proprietary interest in taking this as far as they could take it, and if they didn't take it this far, then they were being neglectful, and something's wrong. So they had to have. So I agree with you. I'm sure they're lying about it.
@@ -2722,10 +2764,16 @@ No, we're rebooting. We're gonna crash. It's so complicated.
 Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows 95, upgrading soon near you.
 
 [02:43:57] Art Bell:  
-West of the Rockies, you're on the air. Hello. Yes,
+West of the Rockies, you're on the air. Hello.
 
 [02:43:58] Caller 39 (Paul):  
-Hello, Art. Hi. This is Paul from West Los Angeles.
+Yes, hello, Art.
+
+[02:43:59] Art Bell:  
+Hi.
+
+[02:43:59] Caller 39 (Paul):  
+This is Paul from West Los Angeles.
 
 [02:44:02] Art Bell:  
 Yes, Paul.
