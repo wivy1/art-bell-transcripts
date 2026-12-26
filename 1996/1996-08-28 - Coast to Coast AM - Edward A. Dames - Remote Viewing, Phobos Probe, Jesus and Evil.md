@@ -389,13 +389,13 @@ Those things are primal. Yes, those are our trainees are taught to do that in da
 All right, Major, hold tight, relax. We'll be right back to you. Major Ed Dames is my guest. This is CBC.
 
 [00:38:33] Ross Mitchell (recording):  
-CBC Radio Network.
+This is the CBC Radio Network.
 
 [00:38:39] Art Bell:  
 All right, let's do it. Back now to Major Ed Dames. Major, if I came to PSI TECH, if I was somebody or another in the government, and I realized what had been going on with the probe sent to Mars, and I said, "Look, Major, we're about to launch so and so, and we would like PSI TECH to ride herd on it and prevent anything from occurring. could you do that, or would you have to sit and watch what occurred?
 
 [00:39:03] Edward A. Dames:  
-I'm not certainly follow you.
+I'm not certain I follow you.
 
 [00:39:06] Art Bell:  
 In other words, I'm asking whether your company can be proactive in preventing something from occurring. In other words, I'm coming to you. I've got the probe. I'm launching it. It's going to Mars. I want it protected in some way.
@@ -824,9 +824,9 @@ So this food problem produced by a weather problem is a fairly near term event.
 That's correct, and you'll notice what happened to the wheat crop in the United States for the first time in history this year.
 
 [01:13:47] Art Bell:  
-It's true, and all through the Midwest, of course, the wheat it's been devastated. All right, Major, hold on, we'll be right back to you. My guest is Major Ed Dames, and we are talking about things that have been, are now, and may yet be. I
+It's true, and all through the Midwest, of course, the wheat it's been devastated. All right, Major, hold on, we'll be right back to you. My guest is Major Ed Dames, and we are talking about things that have been, are now, and may yet be.
 
-[01:15:07] Ross Mitchell:  
+[01:15:07] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [01:15:13] Art Bell:  
@@ -940,20 +940,20 @@ All right. Well, let me be more specific in this area. On a previous show, the m
 [01:23:19] Edward A. Dames:  
 Well, Area 51 are no ETs. I've talked about what's there and at great length. It's some very sexy technology, and it belongs to the U.S. government. The Air Force loves it, by the way.
 
-[01:23:32] Unknown Speaker 1:  
-ETs,
+[01:23:32] Art Bell:  
+Mm.
 
 [01:23:33] Edward A. Dames:  
-There. The Grays appear to be real, and they appear to be probably, I'd say, nominally 100,000 years, or possibly 100 million years, in advance of us. They can do virtually anything they want, and they do. In fact, we'll have more to say about what they do when we publish our report on the website on the Chupacabra and related incident events.
+ETs. There- the Grays appear to be real, and they appear to be probably, I'd say, nominally 100,000 years, or possibly 100 million years, in advance of us. They can do virtually anything they want, and they do. In fact, we'll have more to say about what they do when we publish our report on the website on the Chupacabra and related incident events.
 
 [01:23:58] Art Bell:  
-You're publishing a report on the Chupacabra. Chupacabra.
+You're publishing a report on the Chupacabra?
 
 [01:24:00] Edward A. Dames:  
 That's our PSI TECH high demand. On our website, we have a category of reports that we do for the most popular things that where the public gets to choose what PSI TECH does.
 
 [01:24:11] Art Bell:  
-Oh no, kidding!
+Oh, no kidding!
 
 [01:24:12] Edward A. Dames:  
 Yeah, the Chupacabra is an on-demand project that we get from the public.
@@ -1010,7 +1010,7 @@ We do not have a theory. We have working hypotheses. We have models that we've b
 All right. This could you please ask the major if, in his work, he has ever discovered that the soul exists as many probable selves which exist simultaneously. Let's make it more simple and ask you about the nature of the soul first.
 
 [01:27:28] Edward A. Dames:  
-I think that the subject was broached on an earlier program. Also,
+I think that the subject was broached on an earlier program also.
 
 [01:27:31] Art Bell:  
 I'm sure.
@@ -1018,11 +1018,17 @@ I'm sure.
 [01:27:32] Edward A. Dames:  
 And again, the area, in common parlance, in present day parlance, the buzzword is continuity of consciousness.
 
-[01:27:41] Unknown Speaker 2:  
+[01:27:41] Art Bell:  
 Yes.
 
 [01:27:41] Edward A. Dames:  
-And and that area subsumed under that are studies on the soul. For our company, this is the most difficult, perplexing, complex area that we know of. It's our most difficult study, and as I've said before, the jury's out in house here at PSI TECH as to what we're dealing with-whether we have oversouls or fractal souls or whatever. We're convinced that that there is something that personality is, as of course many savants have said through the ages, personality persists after death. Whether or not what it is before death, we don't have a clear handle on.
+And and that area subsumed under that are studies on the soul. For our company, this is the most difficult, perplexing, complex area that we know of. It's our most difficult study, and as I've said before, the jury's out in house here at PSI TECH as to what we're dealing with-whether we have oversouls or fractal souls or whatever. We're convinced that that there is something that personality is, as of course many savants have said through the ages, personality persists after death.
+
+[01:28:16] Art Bell:  
+Mm.
+
+[01:28:16] Edward A. Dames:  
+Whether or not- what it is before death, we don't have a clear handle on.
 
 [01:28:19] Art Bell:  
 Major, are there some things that even with remote viewing capability, this may be an example of one of those things that simply will not be known?
