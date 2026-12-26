@@ -900,7 +900,7 @@ Okay, well, the three men should have been issued an ultimatum. You can come out
 Would you believe our federal government after the Oklahoma bombing?
 
 [01:11:49] Caller 9 (Steve):  
-Yeah, but if they're allowed to just stay in there and help the rest of the United States, then I don't think that our federal organizations are controlling us either. You've got to have a two way street.
+Yeah, but if they're allowed to just stay in there and help the rest of the United States, then I don't think that our federal organizations are controlling us either. You've got to have a two-way street.
 
 [01:12:01] Caller 8 (Bob):  
 You know what? If somebody showed up at your house in a ninja outfit, a machine gun, and said, "Hey, I'm from the government. I'm here to help you," would you believe him?

@@ -2618,7 +2618,7 @@ Well, it was close to Halloween. We tried to pick out the best.
 I see. Well, you did very, very well indeed. What percentage of your time? Be honest here with your answer. Do you spend in cemeteries and/or other places? Oh, death.
 
 [02:27:36] Brendan Cook:  
-It's an extremely large percent of our time. We easily spend probably as much time as we would spend working a full time job. Either doing this or reviewing stuff that we've already done.
+It's an extremely large percent of our time. We easily spend probably as much time as we would spend working a full-time job. Either doing this or reviewing stuff that we've already done.
 
 [02:27:54] Art Bell:  
 How many times do you ever get in trouble with caretakers and that sort of thing?

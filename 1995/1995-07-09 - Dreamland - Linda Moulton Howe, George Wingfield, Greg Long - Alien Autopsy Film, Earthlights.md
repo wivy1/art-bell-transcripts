@@ -338,7 +338,7 @@ All right, so from the original 47 sightings to the Indian reservation to more i
 [00:44:07] Greg Long:  
 Well, the activity on the reservation that was recorded by Bill Vogel and his fire lookout and others was very, very intense during the 1970s, starting in late 1960s and picking up and increasing through 1972, 1975, 76. UFOs became almost a nightly affair on the reservation.
 
-The-the amount of documentation that Bill Vogel has, which was substantial, doesn't come to reflect the number of sightings that were there. When I went up to the reservation studying this year after year, I had so many leads to follow I could never possibly pursue all of them. In fact, I once thought what I really needed was about a half a dozen researchers and a few full time secretaries to keep track of it.
+The-the amount of documentation that Bill Vogel has, which was substantial, doesn't come to reflect the number of sightings that were there. When I went up to the reservation studying this year after year, I had so many leads to follow I could never possibly pursue all of them. In fact, I once thought what I really needed was about a half a dozen researchers and a few full-time secretaries to keep track of it.
 
 There's something very unique, something very special about this place in Washington State, the connection between Arnold's sighting and these sightings, I'm not certain what it is beyond the fact that they were both very close in geographic space, but where we are today is activity still continues to go on there. I'm in contact with an investigator there now who's looking into some current sightings, but it's not as intense as it was. Now the question is why was it so intense and why has it tapered off?
 

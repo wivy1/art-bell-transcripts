@@ -167,7 +167,7 @@ Well, I wouldn't want to specify. Anyway, I have a friend there, and he tells me
 Yeah, it's goodbye job.
 
 [00:17:34] Art Bell:  
-The people at HAARP have been approaching them desperately, seeking to get high altitude launches of, I forget what he said, barium or some cocktail mixture, something that will
+The people at HAARP have been approaching them desperately, seeking to get high-altitude launches of, I forget what he said, barium or some cocktail mixture, something that will
 
 [00:17:46] Nicholas J. Begich:  
 Barium laden, so they can map the magnetic lines.

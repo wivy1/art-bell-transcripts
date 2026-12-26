@@ -383,7 +383,7 @@ Are we useful idiots for the cover-up? In a way, I wonder about that myself. In 
 [00:32:22] George Knapp:  
 Exactly. You know, it's almost UFO overload these days. You've got shows like Sightings and Encounters and Unsolved Mysteries. You've got The X-Files. You've got the tabloid shows that do it. You've got a lot of radio shows, yours being the preeminent one that discusses these topics. And it and there's so much going on in the field, you can't possibly keep up with it.
 
-Even somebody like Linda or myself, who do it almost on a full time basis, in that sense, it allows the government to stay off the hook. And I worry that the public, which the general public, gets so much of this stuff that they look at it like the movie of the week. "Well, that was interesting. Now let's see what Letterman is doing." You know, switch the channel.
+Even somebody like Linda or myself, who do it almost on a full-time basis, in that sense, it allows the government to stay off the hook. And I worry that the public, which the general public, gets so much of this stuff that they look at it like the movie of the week. "Well, that was interesting. Now let's see what Letterman is doing." You know, switch the channel.
 
 [00:33:03] Art Bell:  
 Or if finally NBC one night comes on and there's a big story about a landing, you know, something really substantial. Maybe people won't even be all that- I mean, of course, it would be a big story, but not the story it once was. It's as though we're almost ready for it, isn't it?

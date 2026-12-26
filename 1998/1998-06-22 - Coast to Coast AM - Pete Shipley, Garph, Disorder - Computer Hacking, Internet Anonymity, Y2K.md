@@ -2390,7 +2390,7 @@ Oh yeah. I wish I knew what all this meant.
 Well, we're still running FTP, SSH, SMTP, web server, POP, and off. As far as the lower ports, we're running Apache 1.2.5, which one of our friends says upgrade.
 
 [02:35:07] Keith Rowland:  
-Yeah. Well, yeah. There's everything has got new versions coming out every day, and it's it is almost a full time job just monitoring all the stuff that's
+Yeah. Well, yeah. There's everything has got new versions coming out every day, and it's it is almost a full-time job just monitoring all the stuff that's
 
 [02:35:15] Art Bell:  
 Have a question. Hold it, everybody. Hold it. Hold. Stop that. Hold it, everybody. Hold it. Hold. I have a question. How do they know all these things about us, Keith?

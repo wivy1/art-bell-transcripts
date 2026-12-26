@@ -2365,7 +2365,7 @@ That's correct.
 Humans, I would say, at least a hundred. Throughout the course of my life, I am now 31 years old. Animals in the thousands. I could, I couldn't even begin to fathom how many animals I have, quote unquote, sacrificed in the name of men.
 
 [03:00:44] Art Bell:  
-That much killing is a full time job.
+That much killing is a full-time job.
 
 [03:00:49] Caller 22:  
 Not necessarily, sir. I am provided with particular instruments. That that is not from this origin of Earth.

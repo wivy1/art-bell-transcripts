@@ -1899,7 +1899,7 @@ Well, I would say it's a necessary part of the process, and you know, I go back 
 It's just that it's so damn interpretive.
 
 [02:15:11] William Henry:  
-Well, it is. It's incredibly subjective. You know, the times you talk about. You know, for me, it's a full time job. Sixteen years, a couple of thousand books worth of research, and it was only within the past couple of years that I was able to kind of feel myself getting up to the level where I understood what some of these stories were talking about. And it was primarily through the lens of Zecharia Sitchin that opened it up that to the possibility that there was an original pre-flood advanced civilization that had this sort of technology.
+Well, it is. It's incredibly subjective. You know, the times you talk about. You know, for me, it's a full-time job. Sixteen years, a couple of thousand books worth of research, and it was only within the past couple of years that I was able to kind of feel myself getting up to the level where I understood what some of these stories were talking about. And it was primarily through the lens of Zecharia Sitchin that opened it up that to the possibility that there was an original pre-flood advanced civilization that had this sort of technology.
 
 [02:15:41] Art Bell:  
 Sure, sure.

@@ -302,7 +302,7 @@ I'm not sure either. Everybody would say, "Oh, Photoshop."
 Yeah, I mean, people are so you know desensitized to some of the things that you know from what we see every day. So I think people are looking for disclosure with a little d, which is to say there will be this preponderance of evidence that will get stronger and stronger, harder and harder to refute, and then finally you'll have a generation of people growing up just from the very beginning believing that oh yeah, absolutely, we're being visited by metal craft for sure.
 
 [00:54:32] Art Bell:  
-Okay. All right. Now we're going to switch gears because we're kind of short on time. In a way, we are, and we're not. And that is to say, we've got somebody yet to bring on. I want to talk to you a little about the paranormal, and I know that you come from a background as an engineer with AT&T, and then turned into a full time researcher in the paranormal, and that's pretty crazy. How do you go from engineer to researcher in the paranormal? It's unlikely.
+Okay. All right. Now we're going to switch gears because we're kind of short on time. In a way, we are, and we're not. And that is to say, we've got somebody yet to bring on. I want to talk to you a little about the paranormal, and I know that you come from a background as an engineer with AT&T, and then turned into a full-time researcher in the paranormal, and that's pretty crazy. How do you go from engineer to researcher in the paranormal? It's unlikely.
 
 [00:55:02] Tobias McGriff:  
 Well, I actually went from being extremely interested in the paranormal to having to pay my bills, and so that's why I ended up an engineer. So

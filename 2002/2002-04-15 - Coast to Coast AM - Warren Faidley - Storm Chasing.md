@@ -1106,7 +1106,7 @@ Blink of an eye.
 Absolutely crazy. I did the same thing, Warren. I was an amateur. I was stationed at Amarillo Air Force Base in Texas, up in the Panhandle of Texas. That's in the middle of Tornado Alley, and I have a very good friend who has become a meteorologist. He does has done so for a television station down in Lake Charles, Louisiana, named Lyn Whitlake. And Lyn and I used to take off from the Air Force base and chase these thunderheads, these roll clouds. We chased a few right on up into Oklahoma in a stupid little Volkswagen, taking footage to sell to local TV stations, and how I came out of that alive, I have no idea. Now I didn't go on to be the weather nut that my friend did, and obviously you've gone well beyond that. But what possesses a person to put themselves in the way of danger like this? I mean, severe, life-threatening type danger.
 
 [01:10:09] Warren Faidley:  
-Well, for me, it's a journalistic pursuit. It started off that way. I started out as a newspaper magazine journalist and wanted to do something different. I mean, I had friends who specialized in news or fashion or sports, and I thought, well, you know, no one's doing weather. There's no photojournalist out shooting weather exclusively. So at the time, it was just really accidental. I fell into something that no one else was doing, and there was a vacuum for those kinds of images. And what at first I thought was going to be a serious hobby or sideline turned into a full time business.
+Well, for me, it's a journalistic pursuit. It started off that way. I started out as a newspaper magazine journalist and wanted to do something different. I mean, I had friends who specialized in news or fashion or sports, and I thought, well, you know, no one's doing weather. There's no photojournalist out shooting weather exclusively. So at the time, it was just really accidental. I fell into something that no one else was doing, and there was a vacuum for those kinds of images. And what at first I thought was going to be a serious hobby or sideline turned into a full-time business.
 
 [01:10:42] Art Bell:  
 So, in other words, when you know that weather is going to hit or is very likely to hit, what do you do? Start driving? Get on an airplane? What? In other words, how does a photojournalist interested in covering weather disasters? How does he get around?
@@ -1841,7 +1841,7 @@ Oh, that's an interesting term.
 So they're learning. I mean, for example, they've found out that a lot of the tornadoes are the result of boundaries left over from other storms. Matter of fact, if I remember right, on this day, I believe there were some existing on the Oklahoma day in 1999. There were some boundaries from previous precipitation earlier in the day.
 
 [02:22:42] Art Bell:  
-Just as a matter of interest, since you do this as a full time profession, when things are totally calm and it's a beautiful day and the birds are singing and there's no bad weather anywhere, do you sit around and pout or what?
+Just as a matter of interest, since you do this as a full-time profession, when things are totally calm and it's a beautiful day and the birds are singing and there's no bad weather anywhere, do you sit around and pout or what?
 
 [02:22:57] Warren Faidley:  
 No, you know I enjoy that.

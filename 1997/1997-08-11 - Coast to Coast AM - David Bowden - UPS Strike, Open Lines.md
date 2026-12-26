@@ -29,7 +29,7 @@ I'm a management personnel.
 Management. What is it that you feel? Where are we right now with this strike?
 
 [00:21:09] Caller 1:  
-Well, basically, I think the two sticking points are the pension plan and the part time. And I believe the press has unfairly brought UPS in the part time issue in this area right here, where we offer great benefits for our part time employees. For example, when someone is hired as a part time employee, they are never told that they will go full time. Also, once they reach their seniority, they receive full benefits and a raise according to the contract. And basically, anywhere from 50 to 20% of the part timers that work at UPS are mainly college students or people who are just looking for a little extra cash.
+Well, basically, I think the two sticking points are the pension plan and the part time. And I believe the press has unfairly brought UPS in the part-time issue in this area right here, where we offer great benefits for our part-time employees. For example, when someone is hired as a part-time employee, they are never told that they will go full time. Also, once they reach their seniority, they receive full benefits and a raise according to the contract. And basically, anywhere from 50 to 20% of the part timers that work at UPS are mainly college students or people who are just looking for a little extra cash.
 
 [00:21:48] Art Bell:  
 All right, I saw a CNN program earlier, I think yesterday, in which the Teamsters representative claimed that the part-timers were getting virtually no benefits at all-zero.
@@ -182,7 +182,7 @@ As a part timer.
 Oh yeah.
 
 [00:28:16] Art Bell:  
-Then what in the world is the union talking about when they say the fight is over this part time business and what percentage of people have part time jobs if they're getting these kinds of benefits? What is the union talking about?
+Then what in the world is the union talking about when they say the fight is over this part time business and what percentage of people have part-time jobs if they're getting these kinds of benefits? What is the union talking about?
 
 [00:28:30] Caller 2 (Jeff):  
 I don't know because I'm kept in the dark. You know, it's very frustrating. It's all being done, it seems, behind closed doors in Washington, and you know, we're left out in the dark. We have a hotline that we can call periodically, you know, for an update, approximately every 12 hours, and it's just general information that's just given out. We don't really know what's going on.
@@ -401,7 +401,7 @@ Well, you don't start part time as a driver. It's not possible.
 Okay.
 
 [00:42:10] Caller 4:  
-And the other thing that I think is really significant that has been glossed over is the fact that part time workers have not had a raise in 15 years.
+And the other thing that I think is really significant that has been glossed over is the fact that part-time workers have not had a raise in 15 years.
 
 [00:42:17] Art Bell:  
 So you support the strike?
@@ -575,7 +575,7 @@ They start at $8 an hour.
 Eight bucks an hour.
 
 [00:47:39] Caller 6:  
-8 bucks an hour. That's correct. And then they work their way up. They have to go through a progression. In, I think we have a few drivers that are pre-loaders that also drive air routes, and they're working. I mean, we have five of them, and they work an average of 41 hours a week, and they're part time, and they're drawing part time benefits. And also, there's a few things on this contract that I think a lot of people don't realize on this new contract that they're offering.
+8 bucks an hour. That's correct. And then they work their way up. They have to go through a progression. In, I think we have a few drivers that are pre-loaders that also drive air routes, and they're working. I mean, we have five of them, and they work an average of 41 hours a week, and they're part time, and they're drawing part-time benefits. And also, there's a few things on this contract that I think a lot of people don't realize on this new contract that they're offering.
 
 [00:48:10] Art Bell:  
 Yes.
@@ -1043,13 +1043,13 @@ Good morning. In South Florida.
 South Florida. Okay. What do you do there, sir?
 
 [01:07:43] Caller 11:  
-I'm a full time driver.
+I'm a full-time driver.
 
 [01:07:44] Art Bell:  
 Oh, full time. All right.
 
 [01:07:46] Caller 11:  
-Yes. And a lot of those issues, some of the people that were on before, some of the employees that were on before, headed on the head. I think one of the big issues is the part time thing, as far as part timers working 40 or more hours a week, and I mean consistently. This is not covering extra work. This is consistently week to week. I know a part timer has been working over 40 hours a week for over two years, and they're still classified as part time. They still get part time benefits, and if they go to full time, they have to start all over on the seniority. They lose all their seniority as a part timer, and they're considered new hires as far as seniority goes. So I mean, the company, in my opinion, is trying to dilute the full time ranks with part timers, and I think that's a major problem, and I think that's wrong.
+Yes. And a lot of those issues, some of the people that were on before, some of the employees that were on before, headed on the head. I think one of the big issues is the part-time thing, as far as part timers working 40 or more hours a week, and I mean consistently. This is not covering extra work. This is consistently week to week. I know a part timer has been working over 40 hours a week for over two years, and they're still classified as part time. They still get part-time benefits, and if they go to full time, they have to start all over on the seniority. They lose all their seniority as a part timer, and they're considered new hires as far as seniority goes. So I mean, the company, in my opinion, is trying to dilute the full-time ranks with part timers, and I think that's a major problem, and I think that's wrong.
 
 [01:08:35] Art Bell:  
 So you're willing to stand and stay on strike?
@@ -1109,7 +1109,7 @@ And I just wanted to make a few points. A couple people were mistaken on certain
 Go ahead.
 
 [01:10:23] Caller 12:  
-The part timers when they get hired to a full time position they basically cut their time in half, okay? Because I've basically only been working half the time. For instance, if you worked there for four years as a part timer, when you became a full time driver, then you had two years seniority, okay? And that's how it works. Now, the other guy said that you have to start all over again, and that's not correct. Because I just got hired full time not too long ago.
+The part timers when they get hired to a full-time position they basically cut their time in half, okay? Because I've basically only been working half the time. For instance, if you worked there for four years as a part timer, when you became a full-time driver, then you had two years seniority, okay? And that's how it works. Now, the other guy said that you have to start all over again, and that's not correct. Because I just got hired full time not too long ago.
 
 [01:10:47] Art Bell:  
 Byron, which is it?
@@ -1166,13 +1166,13 @@ However,
 What about the ones that have been there five years? It's still the UPS won't let them drive.
 
 [01:11:49] Caller 12:  
-There's only so many full time jobs available. Okay, now, okay, let me give you an example. Okay,
+There's only so many full-time jobs available. Okay, now, okay, let me give you an example. Okay,
 
 [01:11:54] Caller 8 (Byron P. Moore):  
 Okay,
 
 [01:11:54] Caller 12:  
-Let's say you're a preloader in the morning. You go in from what do they start? Two in the morning, three in the morning, and they work till about eight. Okay, now if they're going to make the guys full time, that means they'd have to have that guy go home for about eight hours and have him come back in the p.m. and work the sort. That doesn't make any sense. You know, if the if that's the only way they can convert those part time jobs into full time jobs, and that's just not feasible for UPS. Now I'm all for more full time jobs, but you got to admit, with the in the last two years, and my I don't know about your center, but in my center, they've hired about 15 new drivers in about a year and a half, full time drivers.
+Let's say you're a preloader in the morning. You go in from what do they start? Two in the morning, three in the morning, and they work till about eight. Okay, now if they're going to make the guys full time, that means they'd have to have that guy go home for about eight hours and have him come back in the p.m. and work the sort. That doesn't make any sense. You know, if the if that's the only way they can convert those part-time jobs into full-time jobs, and that's just not feasible for UPS. Now I'm all for more full-time jobs, but you got to admit, with the in the last two years, and my I don't know about your center, but in my center, they've hired about 15 new drivers in about a year and a half, full time drivers.
 
 [01:12:32] Caller 8 (Byron P. Moore):  
 Now, okay, there's the problem. My center is different from yours. They haven't hired anybody in the last two months.
@@ -1193,7 +1193,7 @@ And see, you've been lucky because you've only worked there for three years and 
 Yeah, but it's a small center too.
 
 [01:12:54] Caller 8 (Byron P. Moore):  
-There's only five thirty drivers. See, ours is a bigger center. See, ours is the largest part in the Rocky Mountain region. And see, they there's people that have been waiting there for seven years that haven't been you know become full time drivers.
+There's only five thirty drivers. See, ours is a bigger center. See, ours is the largest part in the Rocky Mountain region. And see, they there's people that have been waiting there for seven years that haven't been you know become full-time drivers.
 
 [01:13:08] Caller 12:  
 Well,
@@ -1379,7 +1379,7 @@ Well, I think it's a matter of bad business sense on the part of Mr. Kelly, and 
 All right, David, what would you say to an employee? And a lot of them have called already, and I can summarize what they've said. They've said, "Look, I can't take it. I'm out a week. Going into the second week, the strike support funds are about to end. I've got a family. I'm going to resign the union and go to work." What do you say to that group?
 
 [01:31:21] David Bowden:  
-Well, I would say to them that they need to look within themselves. Collective bargaining and unionism is not about one person and one person's needs-it's about it's a community effort, and it's about what's good for everyone involved, not just myself. Everybody looks in the mirror every morning and thinks of me, me, me. Look at what your children and your grandchildren. What are you? What's the legacy you're going to leave for them? That's what we're fighting for. We're fighting for full time jobs. Unions have always stood for middle class America, and UPS is at the top of the pile on setting the standards on pay issues and with health and safety issues. And that is what we're fighting for. And if people want to take the easy buyout, and I don't know what do you do to put a little steel in people's backbone? Who knows? I guess it depends on how you're raised.
+Well, I would say to them that they need to look within themselves. Collective bargaining and unionism is not about one person and one person's needs-it's about it's a community effort, and it's about what's good for everyone involved, not just myself. Everybody looks in the mirror every morning and thinks of me, me, me. Look at what your children and your grandchildren. What are you? What's the legacy you're going to leave for them? That's what we're fighting for. We're fighting for full-time jobs. Unions have always stood for middle class America, and UPS is at the top of the pile on setting the standards on pay issues and with health and safety issues. And that is what we're fighting for. And if people want to take the easy buyout, and I don't know what do you do to put a little steel in people's backbone? Who knows? I guess it depends on how you're raised.
 
 [01:32:16] Art Bell:  
 All right, let's bring a couple of them on. They may well be on your side. I would think the majority will be first-time caller line. You're on the air with Art Bell and David Bowden.
@@ -1409,7 +1409,7 @@ Yes, I'm part-timer. I'm sorta. I've been there for three years, and I'll probab
 So, so in other words, if you had an opportunity to vote tomorrow, you'd vote go back to work.
 
 [01:33:17] Caller 13:  
-I might vote to go back to work, not necessarily to end negotiations, because a lot of part timers are disgusted with the way they've been treated, you know, over the past few years. Because for part timers, a lot of the concerns is not pension or full time jobs, because they don't want to work full time. Part time is fine for them. The main concerns for us is the wage increases, and in letters that they've sent to all the UPS employees, they had said it would cost them twice their annual profits to have a jointly run pension plan and a dollar raise per year, which I don't think that's true.
+I might vote to go back to work, not necessarily to end negotiations, because a lot of part timers are disgusted with the way they've been treated, you know, over the past few years. Because for part timers, a lot of the concerns is not pension or full-time jobs, because they don't want to work full time. Part time is fine for them. The main concerns for us is the wage increases, and in letters that they've sent to all the UPS employees, they had said it would cost them twice their annual profits to have a jointly run pension plan and a dollar raise per year, which I don't think that's true.
 
 [01:34:04] Art Bell:  
 All right, David. There are thank you. There are a lot of people like that young lady, David, who say, "Look, I've been there a couple of years. I'm not going to be there more than a couple more years. I really don't care about all of this. And if I could vote tomorrow, I'd vote to go back to work. Is that why the union probably doesn't want a vote right now?
@@ -1421,7 +1421,7 @@ No. I well, let me just say this. You know, I was saying the same thing 20 years
 Right.
 
 [01:35:03] David Bowden:  
-The unemployment rate in the Nashville area is something like 1% or less than 1%. They bring these kids in here. They stick them in a 40-foot trailer. They say we want you to unload this trailer in one hour. We want, and then on down the line, you got they got a guaranteed three hours. They guarantee them three hours. So they, you know, nine out of ten of the people that they bring through the gate and higher end, they walk out because they say I can go down to McDonald's and make seven and a half and not have to pick up anything heavier than a French fry basket. The pay issue is something for the part times. We're not opposed to part time jobs. We want there to be if someone wants to work part time, we definitely encourage that, and we're not opposed to part time jobs. What we are opposed to is the continual attrition of full time jobs and the company not replacing them. They came up with this hocus pocus. We're going to create ten thousand jobs in the next four years, but what they're not telling the public is they're going to lose that many through attrition. And so what we have is a flat line. The company's growing, the profits are bigger, the opportunities greater, but yet everything is stagnated on the full time level. And I personally speaking as a business representative, have many, many employees that work forty five, fifty, sixty hours a week, year after year, and are part time, and have part time benefits, and they can't schedule anything. They don't know whether to buy a house because
+The unemployment rate in the Nashville area is something like 1% or less than 1%. They bring these kids in here. They stick them in a 40-foot trailer. They say we want you to unload this trailer in one hour. We want, and then on down the line, you got they got a guaranteed three hours. They guarantee them three hours. So they, you know, nine out of ten of the people that they bring through the gate and higher end, they walk out because they say I can go down to McDonald's and make seven and a half and not have to pick up anything heavier than a French fry basket. The pay issue is something for the part times. We're not opposed to part-time jobs. We want there to be if someone wants to work part time, we definitely encourage that, and we're not opposed to part-time jobs. What we are opposed to is the continual attrition of full-time jobs and the company not replacing them. They came up with this hocus pocus. We're going to create ten thousand jobs in the next four years, but what they're not telling the public is they're going to lose that many through attrition. And so what we have is a flat line. The company's growing, the profits are bigger, the opportunities greater, but yet everything is stagnated on the full-time level. And I personally speaking as a business representative, have many, many employees that work forty five, fifty, sixty hours a week, year after year, and are part time, and have part-time benefits, and they can't schedule anything. They don't know whether to buy a house because
 
 [01:36:39] Art Bell:  
 Sure,
@@ -1925,7 +1925,7 @@ Well, when they talk about the part time wage, though,
 That was an average, right?
 
 [02:16:11] Caller 20 (Sean):  
-And well, the main focus of this strike is for more part time jobs. It's for the part time to be converted to full time. I'm sorry, and you've got guys out there that are driving the brown trucks around the country, and they're driving it for half the time that the full timers do, and they're getting half the wage for doing the same job.
+And well, the main focus of this strike is for more part-time jobs. It's for the part time to be converted to full time. I'm sorry, and you've got guys out there that are driving the brown trucks around the country, and they're driving it for half the time that the full timers do, and they're getting half the wage for doing the same job.
 
 [02:16:32] Art Bell:  
 Right.
@@ -1973,7 +1973,7 @@ I don't want to see that. I would like to go to back to work.
 Okay, when does an issue become so critical for the nation that you have to step in? I'm not saying step in and take away whatever it is you feel coming. I'm just saying step in and make the parties negotiate, or worst case, step in and bring an arbitrator.
 
 [02:18:30] Caller 20 (Sean):  
-I can't answer that because I don't know, but I do know that we do need to fight for more full time jobs.
+I can't answer that because I don't know, but I do know that we do need to fight for more full-time jobs.
 
 [02:18:37] Art Bell:  
 All right, I've got it. Thank you.

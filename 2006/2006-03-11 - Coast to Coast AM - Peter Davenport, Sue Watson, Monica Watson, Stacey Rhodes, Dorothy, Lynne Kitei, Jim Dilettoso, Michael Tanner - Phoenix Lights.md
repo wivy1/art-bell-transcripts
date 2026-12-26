@@ -1640,7 +1640,7 @@ Yeah.
 Yes.
 
 [01:53:44] Michael Tanner:  
-And it really began to develop into such an extraordinary, compelling picture that it required full time work for a number of months, and then continuing, ongoing updating as new information came in. But really, I would like the listeners and for all to understand. I approached this as pretty much every man on the street meet with people eye to eye and see their vantage point, what they saw when. That's why I selected the close encounter cases and those witnesses who had specific reasons to know exactly what time they witnessed what they did, where they were exactly, and -
+And it really began to develop into such an extraordinary, compelling picture that it required full-time work for a number of months, and then continuing, ongoing updating as new information came in. But really, I would like the listeners and for all to understand. I approached this as pretty much every man on the street meet with people eye to eye and see their vantage point, what they saw when. That's why I selected the close encounter cases and those witnesses who had specific reasons to know exactly what time they witnessed what they did, where they were exactly, and -
 
 [01:54:31] Art Bell:  
 How much? How much agreement in all of these witnesses was there in what was seen?

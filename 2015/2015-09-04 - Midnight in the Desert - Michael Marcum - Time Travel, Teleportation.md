@@ -1665,7 +1665,7 @@ Okay, a couple of things for you. I'm a skeptic. I love your time travel talk. I
 Are you a skeptic of what Mike did?
 
 [01:48:58] Caller 2:  
-Well, not necessarily. The proof is in the pudding, naturally. Okay. The thing that bothers me on a situation like this: you travel in time, you lose track of two years. Person can go into a coma. Okay. My thing is a two way travel. You go forward, you come back. You go back, you come forward.
+Well, not necessarily. The proof is in the pudding, naturally. Okay. The thing that bothers me on a situation like this: you travel in time, you lose track of two years. Person can go into a coma. Okay. My thing is a two-way travel. You go forward, you come back. You go back, you come forward.
 
 [01:49:21] Art Bell:  
 Well, that would be ideal.

@@ -1790,7 +1790,7 @@ Just one quick comment. I know a lot of people are going to think I'm crazy for 
 Marty has an interesting point in that when all of this comes down, Gary, isn't there going to be kind of a witch hunt? In other words, aren't there going to be some real evil, bad people out there, and don't we face possibility of almost old west justice? In other words, the people who've been into computers, the people that have caused this problem, everybody's going to want to blame somebody.
 
 [02:26:35] Gary North:  
-Yeah, the amassing of blame is going to be a full time industry if you don't have a complete breakdown. And as I've said, the lawyers are going to be at the front of the line. The basic point, in a sense, is correct, and that is that's why I call it the Alzheimer's economy. We have substituted the machines for the knowledge and skills the generations of managers had and workers had,
+Yeah, the amassing of blame is going to be a full-time industry if you don't have a complete breakdown. And as I've said, the lawyers are going to be at the front of the line. The basic point, in a sense, is correct, and that is that's why I call it the Alzheimer's economy. We have substituted the machines for the knowledge and skills the generations of managers had and workers had,
 
 [02:27:04] Art Bell:  
 Yes,

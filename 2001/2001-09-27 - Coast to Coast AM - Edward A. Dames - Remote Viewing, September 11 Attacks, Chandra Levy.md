@@ -791,7 +791,7 @@ All right, then your present company, Ed. You know, he wrote this. At any rate, 
 I disagree with the premise that that's the number one priority. As far as I'm concerned, and I made the decision, the priority is to find. It. We are our resources are very limited. What we want to do is preempt another attack in the continental United States. We do not have the assets to provide strategic intelligence to armed forces.
 
 [00:57:41] Art Bell:  
-That would take a full time program, working 24 hours a day, I guess.
+That would take a full-time program, working 24 hours a day, I guess.
 
 [00:57:45] Edward A. Dames:  
 We would need another six months to train and team another more team members to do that. Right now, what we want to do is to prevent another World Trade Center disaster, and that's what we're attempting to do now. You know, to locate attackers who are planning a major attack in the continental United States, on in the mainland USA.

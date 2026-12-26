@@ -1203,7 +1203,7 @@ Okay. Well, I just know that he said they wanted to do an autopsy on this woman'
 That's a good question.
 
 [01:57:34] Brian Shock:  
-We're a fairly small organization. Right now, we have about seven full time employees.
+We're a fairly small organization. Right now, we have about seven full-time employees.
 
 [01:57:40] Art Bell:  
 Okay.

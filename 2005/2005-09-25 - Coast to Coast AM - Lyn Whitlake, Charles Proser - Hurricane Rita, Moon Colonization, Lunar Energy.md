@@ -1235,7 +1235,7 @@ Okay, if I'm the president of the United States, Chip,
 I wish you were,
 
 [01:40:30] Art Bell:  
-but I'm not. Were I, however, yes. And you were trying to talk me, especially when I have domestic expenditures and I have a war going on. I've got a lot of very expensive things going on, actually, Chip. And you're going to come to me and try to talk me into the kind of money it's going to take to go to the moon and perhaps even establish a full time presence on the moon. How are you going to convince me? Because I've got my jaw locked pretty hard right now in terms of the money I've got to spend for all this stuff we've got going wrong, you know, wrong around here.
+but I'm not. Were I, however, yes. And you were trying to talk me, especially when I have domestic expenditures and I have a war going on. I've got a lot of very expensive things going on, actually, Chip. And you're going to come to me and try to talk me into the kind of money it's going to take to go to the moon and perhaps even establish a full-time presence on the moon. How are you going to convince me? Because I've got my jaw locked pretty hard right now in terms of the money I've got to spend for all this stuff we've got going wrong, you know, wrong around here.
 
 [01:41:06] Charles Proser:  
 Right. I would say you're spending the money in the wrong place right now. We're spending $100 billion a year protecting our oil, shall we say, or grabbing oil from other areas and bringing it back home.

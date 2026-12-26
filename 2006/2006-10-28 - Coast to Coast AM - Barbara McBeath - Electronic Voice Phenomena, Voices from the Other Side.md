@@ -1122,7 +1122,7 @@ It is, and we never allow children with us. If people have contacted us to do an
 Then you don't do it. Yeah. Listen, you obviously, since you have to pony up the money to go to these locations yourself, you can't go traipsing around the country. Do you get a lot of requests from across the country, if not across the world, to be investigating, and then what do you do?
 
 [01:40:34] Barbara McBeath:  
-Well, you know, there when we plan a trip to go at any distance, I mean, it's like a year long planning, saving. I would love to be able to conduct investigations for every request we've had, but you know, every one of us have a full time job to put food on the table and a roof over the head.
+Well, you know, there when we plan a trip to go at any distance, I mean, it's like a year long planning, saving. I would love to be able to conduct investigations for every request we've had, but you know, every one of us have a full-time job to put food on the table and a roof over the head.
 
 [01:40:58] Art Bell:  
 Sure,

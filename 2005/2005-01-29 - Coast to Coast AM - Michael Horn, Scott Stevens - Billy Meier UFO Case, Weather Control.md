@@ -431,10 +431,10 @@ Maybe four minutes.
 Maybe four minutes.
 
 [00:48:29] Art Bell:  
-That's not a lot of on camera time. How much time is required? I mean, is it like a full time job?
+That's not a lot of on camera time. How much time is required? I mean, is it like a full-time job?
 
 [00:48:35] Scott Stevens:  
-Oh, it's definitely a full time job because what you need to do is spread out across the course of the day, and thank you for the internet and the ability to access so much information from home, you can go to work essentially prepared for the days, the day's tasks, and you finalize and the last minute data comes in, you know in the hour well in the two to three hours prior to showtime, but essentially you've got a very good handle on what's happening during the course of the day. Now there are surprises as we're well aware of, but you know 80% of the work is done before you even go in.
+Oh, it's definitely a full-time job because what you need to do is spread out across the course of the day, and thank you for the internet and the ability to access so much information from home, you can go to work essentially prepared for the days, the day's tasks, and you finalize and the last minute data comes in, you know in the hour well in the two to three hours prior to showtime, but essentially you've got a very good handle on what's happening during the course of the day. Now there are surprises as we're well aware of, but you know 80% of the work is done before you even go in.
 
 [00:49:10] Art Bell:  
 What is your as a weatherman? I mean all weathermen across the country, I'm sure, have similar batting averages. They're mostly working from the National Weather Service information and so forth and so on. So it's not an exact science. We all know that. What is what do you think is your rough accuracy?

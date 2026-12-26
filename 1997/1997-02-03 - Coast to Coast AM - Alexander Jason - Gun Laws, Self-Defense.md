@@ -1552,7 +1552,7 @@ I don't know to give you a specific answer to that specific question. It depends
 Sure, sure,
 
 [02:08:00] Alexander Jason:  
-That's one thing. If it's your ex wife's boyfriend, whoever it was, it's going to look like they're going to look to make sure this is not some kind of a jealousy dispute or a three way triangle kind of thing. So it's going to be looked at very differently. So that's what I meant. If it's a clean situation in terms of you're minding your own business, you're at home, someone breaks into your house has no right to be there for criminal intent. That will be much easier to explain to the police and have them accept than if it's someone who is related to you. So if you shot that person, yeah, there'd be you'd be going downtown for discussion.
+That's one thing. If it's your ex wife's boyfriend, whoever it was, it's going to look like they're going to look to make sure this is not some kind of a jealousy dispute or a three-way triangle kind of thing. So it's going to be looked at very differently. So that's what I meant. If it's a clean situation in terms of you're minding your own business, you're at home, someone breaks into your house has no right to be there for criminal intent. That will be much easier to explain to the police and have them accept than if it's someone who is related to you. So if you shot that person, yeah, there'd be you'd be going downtown for discussion.
 
 [02:08:37] Art Bell:  
 All right. Well, what about the classic? You come home, you walk in the house, and there is your wife with another man in bed, and you pull out a gun and shoot him.

@@ -1418,7 +1418,7 @@ What Dr. Lawrence did was to take. He did some original experiments with plants.
 Now, now let me be straight. You're talking about communication with plants.
 
 [01:50:27] Michael Theroux:  
-Well, yes. This he gets into that later on. He quits working for the defense industry and or the aerospace industry and goes into his own research on a full time basis. And what he was doing initially was showing that plants communicate over great distances. That he could set up some form of communication between the cells of plants from one point to the next point. And from his calculations, he was looking at something that was faster than the speed of light.
+Well, yes. This he gets into that later on. He quits working for the defense industry and or the aerospace industry and goes into his own research on a full-time basis. And what he was doing initially was showing that plants communicate over great distances. That he could set up some form of communication between the cells of plants from one point to the next point. And from his calculations, he was looking at something that was faster than the speed of light.
 
 [01:51:00] Art Bell:  
 Would anybody care to account? Would you like to try to even guess how that could be?

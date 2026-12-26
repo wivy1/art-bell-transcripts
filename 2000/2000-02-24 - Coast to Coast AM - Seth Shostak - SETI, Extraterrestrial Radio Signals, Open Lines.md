@@ -503,7 +503,7 @@ Yeah, it works real well. I called a few weeks back and talked to Barbara Simpso
 How old are you now?
 
 [00:36:08] Caller 5 (Wally):  
-I'm forty three, and I'm married now, and I have two stepchildren. I have a full time job, and I'm celebrating four years sober in AA Sunday.
+I'm forty three, and I'm married now, and I have two stepchildren. I have a full-time job, and I'm celebrating four years sober in AA Sunday.
 
 [00:36:20] Art Bell:  
 Well, congratulations! As I'll tell you, as difficult a time as modern medicine has with paranoid schizophrenia in terms of treating it, if you are doing anything at all that's working, then you're doing something that medical science is not having a lot of luck with otherwise.

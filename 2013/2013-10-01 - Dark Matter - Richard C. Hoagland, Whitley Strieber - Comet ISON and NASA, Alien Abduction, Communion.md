@@ -305,7 +305,7 @@ All right. Let's assume that Bill is right, and that this is an artifact left ov
 All right. I'm pretty sure that would have been an American secret program. Yeah.
 
 [00:31:01] Richard C. Hoagland:  
-And it would be nice and shiny because there's no oxygen, there's no corrosion, no rusting in a brief period of time on Mars of 50 years. So if this thing is really, really old, which the data says it is, it's got to be much older than anything humans have done in the last 100 years, or the last 1,000 years, or maybe the last 10,000 or 12,000 years. It could be. Here's another possibility: an artifact from a human mission from Earth during the last time there was an ancient high tech civilization on this planet.
+And it would be nice and shiny because there's no oxygen, there's no corrosion, no rusting in a brief period of time on Mars of 50 years. So if this thing is really, really old, which the data says it is, it's got to be much older than anything humans have done in the last 100 years, or the last 1,000 years, or maybe the last 10,000 or 12,000 years. It could be. Here's another possibility: an artifact from a human mission from Earth during the last time there was an ancient high-tech civilization on this planet.
 
 [00:31:43] Art Bell:  
 Well, my guest last night would be all over you for that.

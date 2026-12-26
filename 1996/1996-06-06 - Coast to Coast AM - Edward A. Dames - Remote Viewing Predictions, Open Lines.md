@@ -3020,7 +3020,7 @@ Well, yeah, but it's also a product that sells at a competitive price when you'r
 Right.
 
 [02:41:22] Art Bell:  
-So it's a you know it's a two way street. Listen, my program would appear to be over.
+So it's a you know it's a two-way street. Listen, my program would appear to be over.
 
 [02:41:27] Caller 42 (Harbinger of Hope):  
 Hmm.

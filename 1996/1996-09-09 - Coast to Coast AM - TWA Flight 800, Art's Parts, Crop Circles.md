@@ -2827,7 +2827,7 @@ Talk about family values. Sheesh.
 Mister Bell, and my debater here. The Democratic Party backed the Family Leave Act, Medical Leave Act. The Republicans and the right wingers they're against that. Now you go tell me which party is backing family values. Look at Head Start. Look at nutrition. I'm live out here in the real world. I take my paycheck. I can't afford to buy the. I don't get food stamps by the way, and I can't afford to buy the vegetables and fruit my children should have. You know, we go to the grocery store and well, we'll get hot dogs and potato chips this time. You know, because you know that day, that particular day, maybe we only have $5 to spend or $10 to spend. You know,
 
 [02:34:37] Caller 33 (Ben):  
-You think that's anything spectacular? I've been going to college for six years. I've had a whole a full time job the whole time, and I've been going full time college. I've been working my butt off and going to college, and I don't get any government assistance. I don't get any federal grants. I don't get any federal.
+You think that's anything spectacular? I've been going to college for six years. I've had a whole a full-time job the whole time, and I've been going full time college. I've been working my butt off and going to college, and I don't get any government assistance. I don't get any federal grants. I don't get any federal.
 
 [02:34:53] Caller 32 (Socialist from Kansas City):  
 Okay, so I suppose that you think you put in all this study time and all this, and then you're going to go get a job. It's your money, right? You don't have to earn any. You don't have to give any of it to taxes.

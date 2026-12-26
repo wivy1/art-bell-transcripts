@@ -587,7 +587,7 @@ That's quite true. So local broadcast facilities probably will go away. I would 
 Yes. Uh huh. Well, actually, I started in television here many years ago, and then the guy who owned the TV station sold it and bought a radio station. Actually, we're actually a part of a group in Cumulus, and KAOK is one of the radio stations I broadcast on. Actually, the mother flagship station is KYKZ.
 
 [00:59:16] Art Bell:  
-Well, a lot of TV stations, of course, have weathermen, but you're actually the only radio weather guy, and that is your full time job, right?
+Well, a lot of TV stations, of course, have weathermen, but you're actually the only radio weather guy, and that is your full-time job, right?
 
 [00:59:23] Lyn Whitlake:  
 Yes, it is. There are not many of us, you know, and I'm kind of like you. I work out of my house here. That's where the weather center is set up.

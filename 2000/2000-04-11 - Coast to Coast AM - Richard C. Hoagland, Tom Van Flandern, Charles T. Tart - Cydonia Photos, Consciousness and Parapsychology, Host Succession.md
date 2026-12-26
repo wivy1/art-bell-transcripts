@@ -440,7 +440,7 @@ These things do happen. It's just bad luck that it happened on the one that was 
 All right, let us address what we do have now. I must admit, when I look at these photographs, particularly the one of the entrance, I see. Oh, I don't know, Tom. I see what Richard's talking about a little bit. It almost looks like ruins within the entrance, but it may not be. I mean, it could just be holes and crags and rocks, and it's hard to tell. But it does look kind of interesting.
 
 [00:24:27] Tom Van Flandern:  
-Well, I think you said put your finger right on it right there. If you look over all these images, you don't see any one thing that jumps right out at you and says this couldn't possibly be natural. It has to be artificial. Right. But we're looking at very large scale things, much, much larger than buildings. They are hundreds of meters to kilometers in size.
+Well, I think you said put your finger right on it right there. If you look over all these images, you don't see any one thing that jumps right out at you and says this couldn't possibly be natural. It has to be artificial. Right. But we're looking at very large-scale things, much, much larger than buildings. They are hundreds of meters to kilometers in size.
 
 [00:24:52] Art Bell:  
 Okay. Just as an example, the entrance that I'm looking at that is interesting. How big is that?

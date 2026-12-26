@@ -686,7 +686,7 @@ But at times I do see them, and in this Bridgeport case they were rather gauzy. 
 Amazing stuff, Paul. Hold hold on tight. We're at the top of the hour. Just absolutely incredible stuff. Paul Eno is my guest. I'm Art Bell. Parasites. Paul Eno is describing these as parasites. Maybe that's a good description. Maybe maybe to manifest themselves and do physical things in our universe, they have to take energy from our universe. After all, our universe operates on a certain set of physics that apparently, apparently, they can only manipulate when they take something from us. Fascinating stuff. Paul Eno's here. He'll be right back. Well, all right, Paul. You've described them, the Bridgeport stuff, as gauzy when you saw them, and with an electromagnetic aspect to them, and that makes sense to me. And again, I'm sure to manipulate things in our with our laws of physics. You've got to draw some sort of energy, and I and so parasites seems like a correct word for them. I what I'm wondering is, toward the end of your investigations, or at any point in your investigations, did you bring either any video equipment, audio equipment, or electromagnetic detectors of any kind?
 
 [01:20:30] Paul F. Eno:  
-Well, I don't rely. Maybe it's because I'm an old time seat of the pants ghost hunter, if you want to say. But I don't rely a lot on high tech stuff. However, cameras, recording equipment, and a gauss meter.
+Well, I don't rely. Maybe it's because I'm an old time seat of the pants ghost hunter, if you want to say. But I don't rely a lot on high-tech stuff. However, cameras, recording equipment, and a gauss meter.
 
 [01:20:41] Art Bell:  
 Right.

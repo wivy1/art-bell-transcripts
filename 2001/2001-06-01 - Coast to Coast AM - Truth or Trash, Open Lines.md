@@ -5533,7 +5533,7 @@ No. No. No. No.
 Well, I'll give you an email about it.
 
 [03:30:08] Art Bell:  
-All right. Send me an email. Yes, I'm sure many things are said about Robert Bigelow. You cannot be that high profile without believe me. I know, without having a lot of things said about you. Most of them. Utter trash. That's just the way it is, and you learn to accept that. If you're a high profile person, of any sort, you learn to accept 99.9% of what is said about you, and you sort of just let it roll away, because it's not going to stop. That's just the way it goes. When you're a public person, people say things about you. West of the Rockies, you're on the air. Hello.
+All right. Send me an email. Yes, I'm sure many things are said about Robert Bigelow. You cannot be that high profile without believe me. I know, without having a lot of things said about you. Most of them. Utter trash. That's just the way it is, and you learn to accept that. If you're a high-profile person, of any sort, you learn to accept 99.9% of what is said about you, and you sort of just let it roll away, because it's not going to stop. That's just the way it goes. When you're a public person, people say things about you. West of the Rockies, you're on the air. Hello.
 
 [03:30:50] Caller 103 (John):  
 Good evening, Art Bell.

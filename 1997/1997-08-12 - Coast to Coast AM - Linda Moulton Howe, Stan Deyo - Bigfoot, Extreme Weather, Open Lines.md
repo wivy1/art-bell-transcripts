@@ -3521,7 +3521,7 @@ Even non-union people are going to take cuts.
 Well, that that may or may not be. I think though that if the strike goes on, everybody's going to get hurt. Everybody.
 
 [03:22:57] Caller 30:  
-Right. And another one last comment I wanted to make was, it's a good it's a tactic of companies to build up their part time workers, especially ones that do not plan to stay there, because they are not going. They're not the ones that are going to fight.
+Right. And another one last comment I wanted to make was, it's a good it's a tactic of companies to build up their part-time workers, especially ones that do not plan to stay there, because they are not going. They're not the ones that are going to fight.
 
 [03:23:12] Art Bell:  
 I know. I don't. I don't disagree with you, sir, and I understand what the issues are, particularly with regard to the pension and all the rest of it. But anyway, on my international line, you're on the air. Hello.

@@ -2801,7 +2801,7 @@ Well, you have proposed a very reasonable idea here.
 Well, that someone wants your butt and that they're setting you up. Sure, it is.
 
 [01:57:26] Richard C. Hoagland:  
-Of course, it is. If people want to help us get to the bottom, give us some money so we can, in fact, afford to hire the best high tech investigators on the internet to get to the bottom of this. And all you do is send us a check to Enterprise Mission at PO Box 3550, Edgewood, New Mexico 87015, and we can use the help. We are at the end of what we can do with the resources we have. We had major security problems in Enterprise last week. We had huge amounts of attacks. We need something like $6,000 worth of equipment just to maintain Enterprise in a secure way, so we can present the data which we give to the country for free. We don't charge for anything, Art.
+Of course, it is. If people want to help us get to the bottom, give us some money so we can, in fact, afford to hire the best high-tech investigators on the internet to get to the bottom of this. And all you do is send us a check to Enterprise Mission at PO Box 3550, Edgewood, New Mexico 87015, and we can use the help. We are at the end of what we can do with the resources we have. We had major security problems in Enterprise last week. We had huge amounts of attacks. We need something like $6,000 worth of equipment just to maintain Enterprise in a secure way, so we can present the data which we give to the country for free. We don't charge for anything, Art.
 
 [01:58:08] Art Bell:  
 After they would give this to you, Richard, the eternal they. Why would they then bother to attack you? Cyber attacks of various sorts. Why bother?

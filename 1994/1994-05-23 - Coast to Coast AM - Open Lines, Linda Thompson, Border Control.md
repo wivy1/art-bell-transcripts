@@ -342,7 +342,7 @@ Those are big differences.
 Right.
 
 [00:15:26] Art Bell:  
-All right. Thank you very much for the call. Big, big differences. But even given that, I am surprised and continue to be surprised at the level of grief everywhere over Jacqueline Kennedy. It is nothing short of it was nothing short of a full state funeral, one that you would have for a president of the United States. I mean, there's no question about it. A lot of the networks. CNN has been damn near in full time coverage. It has been an amazing spectacle. Toll-free line, you're on the air. Good morning.
+All right. Thank you very much for the call. Big, big differences. But even given that, I am surprised and continue to be surprised at the level of grief everywhere over Jacqueline Kennedy. It is nothing short of it was nothing short of a full state funeral, one that you would have for a president of the United States. I mean, there's no question about it. A lot of the networks. CNN has been damn near in full-time coverage. It has been an amazing spectacle. Toll-free line, you're on the air. Good morning.
 
 [00:17:58] Caller 6:  
 Good morning. Is this Art Bell?

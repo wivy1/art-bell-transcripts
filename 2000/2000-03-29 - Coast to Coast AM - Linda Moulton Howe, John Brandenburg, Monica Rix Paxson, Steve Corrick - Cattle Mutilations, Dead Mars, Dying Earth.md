@@ -662,7 +662,7 @@ I was very glad to be a part of that. And you know, his hypotheses differ from o
 You mean the cat box?
 
 [00:59:10] John Brandenburg:  
-Yeah, the cat box. And they, what they did is, in fact, they even listed this as image processing. They applied what's called a high pass filter. This just this gets rid of all of the large scale shadings and makes everything look and concentrates on the speckle. It enhances the speckle and subdues all of the large scale structures. So it essentially made it look like it they rolled over it with a steamroller.
+Yeah, the cat box. And they, what they did is, in fact, they even listed this as image processing. They applied what's called a high pass filter. This just this gets rid of all of the large-scale shadings and makes everything look and concentrates on the speckle. It enhances the speckle and subdues all of the large-scale structures. So it essentially made it look like it they rolled over it with a steamroller.
 
 [00:59:36] Art Bell:  
 That's what it looked like. All right, you two. However, hold on, because we're at the bottom of the hour. We'll be right. We'll be right back. I'm Art Bell. This is Coast to Coast AM.

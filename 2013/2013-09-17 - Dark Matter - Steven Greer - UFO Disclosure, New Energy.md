@@ -1345,7 +1345,7 @@ God knows it's good to have you back.
 Thank you.
 
 [03:11:02] Caller 12:  
-I want to talk to you maybe a little bit about what's going on in your life now. Are you a full time resident in Pahrump or back and forth still?
+I want to talk to you maybe a little bit about what's going on in your life now. Are you a full-time resident in Pahrump or back and forth still?
 
 [03:11:13] Art Bell:  
 Well, good question. Full time in Pahrump because my daughter is in school now, so that kind of, you know, settles you in a little bit. But we'll still go to the Philippines every now and then.

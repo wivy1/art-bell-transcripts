@@ -147,7 +147,7 @@ When, Chad, did the whole crop circle phenomenon begin? I mean, has it been goin
 [00:28:37] Chad Deetken:  
 Well, it's very, very difficult to trace it back throughout history. Although we do find occasional references to a phenomenon that appears to be similar to crop circles, but it really came into public prominence in the late '70s and early '80s. And the reason for that is because they started appearing in numbers in one particular area of the world, and that is in South Central England, in an area of Stonehenge, Avebury, Silbury megalithic monuments dating back to pre-druid times.
 
-During those during the early '80s, the numbers were quite minor. There were maybe three, four, five, half a dozen per year, and progressively each year we saw more and more. And Colin Andrews and Pat Delgado were one of the first researchers that started investigating this on a full time basis.
+During those during the early '80s, the numbers were quite minor. There were maybe three, four, five, half a dozen per year, and progressively each year we saw more and more. And Colin Andrews and Pat Delgado were one of the first researchers that started investigating this on a full-time basis.
 
 [00:29:37] Art Bell:  
 But at that point, it was apparently confined to Great Britain.

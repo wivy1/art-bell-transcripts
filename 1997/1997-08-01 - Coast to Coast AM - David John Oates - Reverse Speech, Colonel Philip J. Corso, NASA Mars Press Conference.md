@@ -772,7 +772,7 @@ I see a learning curve with all new students I train. For the first three months
 I would like to ask you a question. You teach. You have students. You have classes. You have sessions. Yeah. When your students graduate, David, what use do most of them generally go and make of this new acquire newly acquired skill?
 
 [00:56:57] David John Oates:  
-Okay. Well, I've got two analysts in San Diego now who have set up, who have set themselves up in full time practice in therapy, which is the majority of my work. They're doing exceptionally well. I've got another one of my students who's actually gone over to Germany to start reverse speech over there, and she's lecturing and doing seminars and workshops, doing amazingly well. I've got one of my.
+Okay. Well, I've got two analysts in San Diego now who have set up, who have set themselves up in full-time practice in therapy, which is the majority of my work. They're doing exceptionally well. I've got another one of my students who's actually gone over to Germany to start reverse speech over there, and she's lecturing and doing seminars and workshops, doing amazingly well. I've got one of my.
 
 [00:57:26] Art Bell:  
 So in other words, let me stop you. Most of this is done and used for therapy, for bringing things out that help people deal with their own problems.

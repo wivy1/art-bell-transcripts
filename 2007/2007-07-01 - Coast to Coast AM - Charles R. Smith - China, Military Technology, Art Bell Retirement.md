@@ -995,7 +995,7 @@ Yes, and they're actually at the moment they're probably operating unmanned vehi
 How much are we actually moving from manned to unmanned aircraft anyway?
 
 [01:43:53] Charles R. Smith:  
-The current manned aircraft are literally being considered the last generation. The F-35 will probably be the last manned fighter. We may very well have manned aircraft that follow on, but they're more likely to be unmanned. The U.S. Navy will have an unmanned combat aircraft flying. I believe the original prototype, the I believe it's the X-47B, should be in the air in November. So you're looking at, in essence, very stealthy, very long range platforms. The reasoning behind this: a person flying in an airplane, your limitation is how long can you go without eating, sleeping, or going to the bathroom.
+The current manned aircraft are literally being considered the last generation. The F-35 will probably be the last manned fighter. We may very well have manned aircraft that follow on, but they're more likely to be unmanned. The U.S. Navy will have an unmanned combat aircraft flying. I believe the original prototype, the I believe it's the X-47B, should be in the air in November. So you're looking at, in essence, very stealthy, very long-range platforms. The reasoning behind this: a person flying in an airplane, your limitation is how long can you go without eating, sleeping, or going to the bathroom.
 
 [01:44:41] Art Bell:  
 That's right.

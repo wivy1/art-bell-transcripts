@@ -2663,7 +2663,7 @@ We want commercials. We have to pay the overhead.
 Fine.
 
 [02:09:18] Rodger Skinner:  
-I plan on applying for a station, and if I get it, I plan on being able to support my family with this station as my full time job.
+I plan on applying for a station, and if I get it, I plan on being able to support my family with this station as my full-time job.
 
 [02:09:28] Art Bell:  
 That's a wonderful concept, but here comes the tough, hard to answer question. Let's say that the FCC allows such a thing, and low power commercial stations begin to pop up all over the place. Then let's say I'm a guy with money, and I come to you and a lot of other people, and I start buying your stations. Now, would there be some rule in this that would not allow you to sell the station so that the very consolidation that you're so concerned about now would not occur at your level?

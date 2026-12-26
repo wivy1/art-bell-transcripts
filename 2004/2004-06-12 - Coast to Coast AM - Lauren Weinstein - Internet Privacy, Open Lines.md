@@ -1970,7 +1970,7 @@ I've subscribed to your newsletter for quite some time now. This poor lady. I me
 They just disappeared into the-
 
 [02:46:40] Caller 14:  
-I know they're using so many different IP numbers. My question is on a very basic level, and that is the 800-pound gorilla that nobody has talked about: the dial ups, the high speed modems that neuter your operating system and your and DSL and they do.
+I know they're using so many different IP numbers. My question is on a very basic level, and that is the 800-pound gorilla that nobody has talked about: the dial ups, the high-speed modems that neuter your operating system and your and DSL and they do.
 
 [02:47:11] Art Bell:  
 Well, what do you mean neuter your operating system?

@@ -1715,7 +1715,7 @@ Yeah, that's right. That's correct.
 Seven a month sounds kind of off the wall to me.
 
 [01:43:54] Art Bell:  
-Well, it isn't like he does this as a full time job.
+Well, it isn't like he does this as a full-time job.
 
 [01:43:56] Caller 1 (Britt):  
 It sounds like he sure should be.

@@ -1191,7 +1191,7 @@ So
 And so, your answer is you obviously have to be looking into them because it meets up with what you're talking about.
 
 [01:36:21] Dean Radin:  
-Well, I look into them in the sense that I'm aware of the literature and I know people who know much more about this than I do. But we tend to do experiments, and it is possible to do experiments with NDEs, as Sam Parnia is doing. But that's a full time job, and we can only do so much. So I let the experts in the NDE studies do what they do best, and I pay attention. But we're not actively pursuing that area.
+Well, I look into them in the sense that I'm aware of the literature and I know people who know much more about this than I do. But we tend to do experiments, and it is possible to do experiments with NDEs, as Sam Parnia is doing. But that's a full-time job, and we can only do so much. So I let the experts in the NDE studies do what they do best, and I pay attention. But we're not actively pursuing that area.
 
 [01:36:50] Art Bell:  
 You've got enough to work on. All right, let me try this experiment again. It's got to work.

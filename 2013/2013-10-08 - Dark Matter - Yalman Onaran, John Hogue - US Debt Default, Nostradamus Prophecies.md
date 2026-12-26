@@ -802,7 +802,7 @@ Yeah.
 Oh, all right. Yeah, the last pope, the decline and fall of the Church of Rome. Yes.
 
 [02:12:15] Caller 1:  
-Yeah. The question that I have for you, John, is not so much who's going to. It's an American political question, and that's: Do you think we're going to see when we this election cycle? Well, not the midterms. When we get to the presidential, are we going to have two parties, or are we going to have three? Are the Republicans going to throw the Tea Party out, and we have three parties, or are the Republicans going to be able to swallow and manage this Tea Party problem, and we're going to have our regular binary choice, or is it going to be a three way choice?
+Yeah. The question that I have for you, John, is not so much who's going to. It's an American political question, and that's: Do you think we're going to see when we this election cycle? Well, not the midterms. When we get to the presidential, are we going to have two parties, or are we going to have three? Are the Republicans going to throw the Tea Party out, and we have three parties, or are the Republicans going to be able to swallow and manage this Tea Party problem, and we're going to have our regular binary choice, or is it going to be a three-way choice?
 
 [02:12:59] Art Bell:  
 Oh no, I think that's a great question, John.

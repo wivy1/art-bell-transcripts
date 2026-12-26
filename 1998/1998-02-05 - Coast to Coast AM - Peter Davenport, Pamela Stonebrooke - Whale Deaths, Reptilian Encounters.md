@@ -1751,7 +1751,7 @@ There's a lot of people having these same encounters, and I'm glad that she come
 Well, thank you. I appreciate that. I just finished the proposal. I've got the first three chapters and the introduction in the hands of an agent in New York as we speak, and hopefully I'll be able to get an advance and finish it.
 
 [01:52:20] Art Bell:  
-You mentioned Pamela. I presume that you could then afford to quit your job and pay full time attention to your book.
+You mentioned Pamela. I presume that you could then afford to quit your job and pay full-time attention to your book.
 
 [01:52:27] Pamela Stonebrooke:  
 Oh yeah, that's what I'd really love to do.
