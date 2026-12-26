@@ -346,7 +346,7 @@ And now coming backwards, "a man will spacewalk" at three speeds.
 [00:24:49] Neil Armstrong (reversed recording):  
 Man will spacewalk. Man will spacewalk. Man will spacewalk.
 
-[00:25:01] Unknown Speaker 1:  
+[00:25:01] Art Bell:  
 Yeah.
 
 [00:25:02] David John Oates:  
@@ -505,7 +505,7 @@ Damn, damn your lust. Never see lovers.
 [00:31:37] Art Bell:  
 All right. Now give me the reverse playback of that again.
 
-[00:31:42] Unknown Speaker 2:  
+[00:31:41] David John Oates:  
 Okay.
 
 [00:31:53] Art Bell:  
@@ -527,16 +527,28 @@ And backwards, he says, "Where are we? Damn it! You you see men. I give snow." I
 Okay, now so damn it! You...
 
 [00:32:36] David John Oates:  
-Saying, Damn it! You see men. I give snow. Is snow a street name for cocaine? Damn it! You see men.
+Saying, Damn it! You see men. I give snow. Is snow a street name for cocaine?
 
-[00:32:45] Unknown Speaker 2:  
-I give snow.
+[00:32:42] O. J. Simpson (reversed recording):  
+Damn it! You see men. I give snow.
 
-[00:32:48] Art Bell:  
-Damn
+[00:32:45] O. J. Simpson (reversed recording):  
+Damn it! You see men. I give snow.
 
-[00:32:48] David John Oates:  
-It! You see men. I give snow. And there we go. We'll just do that in one more speed again. Damn it! You see men. I give snow. In the next. There we go.
+[00:32:49] David John Oates:  
+And there we go, and
+
+[00:32:49] Art Bell:  
+Yes, indeed.
+
+[00:32:50] David John Oates:  
+We'll just do that in one more speed again.
+
+[00:32:53] O. J. Simpson (reversed recording):  
+Damn it! You see men. I give snow.
+
+[00:32:56] David John Oates:  
+In the next. There we go.
 
 [00:32:58] Art Bell:  
 Okay, I heard that. Not as clearly, perhaps, as some of the others, but it was discernible.
@@ -617,46 +629,55 @@ Yeah.
 All right.
 
 [00:36:54] David John Oates:  
-All right. So let's look at. We'll just look at a couple. First of all, let's look at the live commentary of the President Kennedy assassination in Dallas, Texas. This is a fascinating example because, like the Neil Armstrong, it's live and on the spot. So this is actually catching his actual thoughts as the shooting was occurring. All right. See here we have it forwards
+All right. So let's look at. We'll just look at a couple. First of all, let's look at the live commentary of the President Kennedy assassination in Dallas, Texas. This is a fascinating example because, like the Neil Armstrong, it's live and on the spot. So this is actually catching his actual thoughts as the shooting was occurring.
 
-[00:37:18] Unknown Speaker 3:  
-First. Boston Hospital. There has been a shooting. Boston Hospital has been advised to stand by for a severe gunshot wound. The
+[00:37:14] Art Bell:  
+All right.
 
-[00:37:25] Unknown Speaker 1:  
-President's car is now going past me.
+[00:37:14] David John Oates:  
+And see here we have it forwards first.
+
+[00:37:18] Unknown Speaker 1 (recording):  
+Parkland Hospital. There has been a shooting. Parkland Hospital has been advised to stand by for a severe gunshot wound. The President's car is now going past me.
 
 [00:37:28] David John Oates:  
-Okay. And one more session of this backwards says he's shot bad. Hold, hold it. Try and look up. He's shot bad. Hold it. Try and look out. Wow. He shot bad. Hold
+Okay. And one small section of this backwards says he's shot bad. Hold, hold it. Try and look up. He's shot bad. Hold it. Try and look up.
 
-[00:37:41] Art Bell:  
-It.
+[00:37:38] Art Bell:  
+Wow.
 
-[00:37:41] David John Oates:  
-Look out.
+[00:37:39] Unknown Speaker 1 (reversed recording):  
+He shot bad. Hold it. Look out.
 
 [00:37:41] Art Bell:  
 Well, it sure does.
 
-[00:37:42] Unknown Speaker 1:  
-He shot bad.
+[00:37:42] Unknown Speaker 1 (reversed recording):  
+He shot bad. Hold it. Look out.
 
-[00:37:45] Unknown Speaker 4:  
-Hold it. Look
+[00:37:45] Unknown Speaker 1 (reversed recording):  
+He shot bad. Hold it. Look out.
 
 [00:37:50] David John Oates:  
-Out. He shot bad. Hold it. Look out. And that is his immediate logical thought that
+And that is his immediate logical thought at
 
 [00:37:52] Art Bell:  
-The
+Wow.
 
 [00:37:53] David John Oates:  
-Time to stop everything, look around, what can you see?
+the time. Stop everything, look around, what can you see?
 
 [00:37:57] Art Bell:  
 Yes, that was quite clear.
 
 [00:37:58] David John Oates:  
-Yeah, that one's quite clear. Well, see, see, that one was live and on the spot too, you know. And some of the trouble with the O.J. Simpson ones is that he's on TV, and you know he's like most people who are on the media. They tend to be a little bit nervous, and they switch into left, to left brain. Here is Lee Harvey Oswald, and here he is being interviewed on radio two weeks prior to the JFK assassination. Now this is actually quite a fascinating example. So let's, and then I've got one on him just after the assassination. All right. So here he is two weeks prior. First of all,
+Yeah, that one's quite clear. Well, see, see, that one was live and on the spot too, you know. And some of the trouble with the O.J. Simpson ones is that he's on TV, and you know he's like most people who are on the media. They tend to be a little bit nervous, and they switch into left, to left brain. Here is Lee Harvey Oswald, and here he is being interviewed on radio two weeks prior to the JFK assassination. Now this is actually quite a fascinating example. So let's, and then I've got one on him just after the assassination.
+
+[00:38:34] Art Bell:  
+All right.
+
+[00:38:34] David John Oates:  
+So here he is two weeks prior. First of all,
 
 [00:38:37] Lee Harvey Oswald (recording):  
 The fact that I did live for a time in the Soviet Union gives me excellent qualifications to repudiate charges that Cuba and the Fair Play for Cuba Committee is communist controlled. The Fair Play for Cuba Committee, as the name implies, is concerned primarily with Cuban-American relations.
@@ -671,27 +692,48 @@ Sorry. I really?
 Yeah, Yeah, that that was hard to understand. Forward, that was a that was a poor audio clip, I guess.
 
 [00:39:05] David John Oates:  
-Huh? Yeah, sounds quite clear here. It could be the phone lines. Well, look, well, let's play the reversal and see if and see if you can hear it anyway. We've got two reversals on this section, and one of them says, "Hear them wish to kill president," and the other one says, "Oswald ang ang angry." So you'll hear both of them together. Hear them wish to kill president Oswald angry. Was that clear or
+Huh? Yeah, sounds quite clear here. It could be the phone lines. Well, look, well, let's play the reversal and see if and see if you can hear it anyway. We've got two reversals on this section, and one of them says, "Hear them wish to kill president," and the other one says, "Oswald ang ang angry." So you'll hear both of them together.
+
+[00:39:24] Art Bell:  
+All right.
+
+[00:39:24] David John Oates:  
+Hear them wish to kill president Oswald angry. Was that clear or not?
 
 [00:39:43] Art Bell:  
-Not? It was it was as clear as the forward. Right.
+It was it was as clear as the forward was.
 
-[00:39:47] David John Oates:  
-Okay. Let's try one more on him, and if this doesn't work, we'll move on to someone else. We've actually done quite an extensive study on the Kennedy assassination reversals on most of the key players. So, here he is being interviewed just after the assassination.
+[00:39:46] David John Oates:  
+Right. Okay. Let's try one more on him, and if this doesn't work, we'll move on to someone else. So
 
-[00:40:06] Unknown Speaker 1:  
-Right. These people have given me a hearing without legal representation or anything. I didn't shoot anybody, not you.
+[00:39:53] Art Bell:  
+All right.
+
+[00:39:53] David John Oates:  
+We've actually done quite an extensive study on the Kennedy assassination reversals on most of the key players. So, here he is being interviewed just after the assassination.
+
+[00:40:06] Lee Harvey Oswald (recording):  
+Right. These people have given me a hearing without legal representation or anything.
+
+[00:40:10] Unknown Speaker 2 (recording):  
+Did you shoot the president?
+
+[00:40:11] Lee Harvey Oswald (recording):  
+I didn't shoot anybody, no, sir.
 
 [00:40:14] David John Oates:  
 Right. Okay. We'll try this backwards. He says the killer was careful.
 
-[00:40:19] Unknown Speaker 1:  
-Yes. Yes. Yes. Yes. Yes.
-
-[00:40:25] Unknown Speaker 5:  
+[00:40:20] Lee Harvey Oswald (reversed recording):  
 Yes.
 
-[00:40:26] David John Oates:  
+[00:40:23] Lee Harvey Oswald (reversed recording):  
+Yes.
+
+[00:40:26] Lee Harvey Oswald (reversed recording):  
+Yes.
+
+[00:40:28] David John Oates:  
 Was that clear or not?
 
 [00:40:29] Art Bell:  
@@ -893,9 +935,15 @@ Reverse speech goes straight to it. I mean, you know exactly what they're thinki
 All right, what have you got in good celebrities?
 
 [00:56:54] David John Oates:  
-Oh, goodly, I got some great ones. Let's go to Whoopi Goldberg first. Here she is. I'm just going to cue this one. Here she is talking about her latest movie, and she's asked why. Anyway, so let's play. This is just coming online now. Yeah, I tend not to get into celebrities and politicians all that much, quite frankly, because most of my work is spent in my practice, and I normally have the TV going in the background. And if some interesting sound clip comes on, I whack it on. So here's Whoopi Goldberg.
+Oh, goodly, I got some great ones. Let's go to Whoopi Goldberg first. Here she is. I'm just going to cue this one. Here she is talking about her latest movie, and she's asked why. Anyway, so let's play. This is just coming online now. Yeah, I tend not to get into celebrities and politicians all that much, quite frankly, because most of my work is spent in my practice, and I normally have the TV going in the background. And if some interesting sound clip
 
-[00:57:32] Unknown Speaker 6 (recording):  
+[00:57:29] Art Bell:  
+Sure.
+
+[00:57:29] David John Oates:  
+Comes on, I whack it on. So here's Whoopi Goldberg.
+
+[00:57:32] Unknown Speaker 3 (recording):  
 How much fun was this film then to do?
 
 [00:57:35] Whoopi Goldberg (recording):  
@@ -1009,13 +1057,13 @@ So
 [01:02:46] David John Oates (recording):  
 How long have you been smoking?
 
-[01:02:47] Unknown Speaker 7 (recording):  
+[01:02:47] Unknown Speaker 4 (recording):  
 Since I was 17.
 
 [01:02:49] David John Oates (recording):  
 And you're?
 
-[01:02:50] Unknown Speaker 7 (recording):  
+[01:02:50] Unknown Speaker 4 (recording):  
 I'm 47.
 
 [01:02:52] David John Oates:  
@@ -1040,9 +1088,9 @@ That's fine. Go ahead.
 Yeah.
 
 [01:03:33] David John Oates (recording):  
-How old? How old are you?
+How long have you been smoking?
 
-[01:03:34] Unknown Speaker 7 (recording):  
+[01:03:34] Unknown Speaker 4 (recording):  
 Since I was 17.
 
 [01:03:35] David John Oates (recording):  
@@ -1051,7 +1099,7 @@ And you're.
 [01:03:37] David John Oates (reversed recording):  
 Ah, older.
 
-[01:03:38] Unknown Speaker 7 (recording):  
+[01:03:38] Unknown Speaker 4 (recording):  
 I'm 47.
 
 [01:03:41] David John Oates:  
@@ -1246,7 +1294,7 @@ That's quite clear.
 [01:15:55] David John Oates:  
 Yes, that one's quite clear. Now, okay. Now listen to what the reporter says. This is now the reporter hears that and then responds forward.
 
-[01:16:03] Unknown Speaker 8 (recording):  
+[01:16:03] Unknown Speaker 5 (recording):  
 If a Republican Congress sent you legislation cracking down on abortion, would you sign it?
 
 [01:16:08] David John Oates:  
@@ -1255,7 +1303,7 @@ And backwards he says, "I now see you will show them." So what he so what happen
 [01:16:31] Art Bell:  
 I've got you.
 
-[01:16:33] Unknown Speaker 8 (reversed recording):  
+[01:16:33] Unknown Speaker 5 (reversed recording):  
 And I'll see doing the showman. And I'll see doing the showman. And I'll see doing the showman.
 
 [01:16:41] Art Bell:  
@@ -1297,8 +1345,14 @@ Yeah.
 [01:18:24] David John Oates:  
 Here we are.
 
-[01:18:26] Unknown Speaker 9 (recording):  
+[01:18:26] Unknown Speaker 6 (recording):  
 What's your celebration plan?
+
+[01:18:26] Bob Hawke (recording):  
+Beg your pardon?
+
+[01:18:27] Unknown Speaker 6 (recording):  
+What's your celebration plan now?
 
 [01:18:28] Bob Hawke (recording):  
 Oh, several cups of tea.
@@ -1339,7 +1393,7 @@ But on the other hand, don't really hold back either. I mean, if you've
 [01:19:41] David John Oates:  
 Okay, listen, listen, look, here's a man. How many times have you has people out there gone into business with someone and they've been completely ripped off? Okay, wouldn't you love to know what your potential partner is thinking? Okay, now here's a man I was going to go into business with in Australia, and so here's a small section of our business discussion. Right.
 
-[01:20:09] Unknown Speaker 1 (recording):  
+[01:20:09] Unknown Speaker 7 (recording):  
 Yes, I agree with you. I agree. That way, if we contain sole rights to the books, they're channelled through us.
 
 [01:20:16] David John Oates (recording):  
@@ -1736,7 +1790,13 @@ Okay.
 So even the congenital liar has no sway over what he says in reverse.
 
 [01:52:58] Caller 3 (Bennett):  
-Okay, I had tried to catch almost all of the program, and I you know I may well have missed a few minutes here than there. Yeah. So I wasn't a hundred percent sure.
+Okay, I had tried to catch almost all of the program, and I you know I may well have missed a few minutes here than there.
+
+[01:53:05] Art Bell:  
+Yeah.
+
+[01:53:05] Caller 3 (Bennett):  
+So I wasn't a hundred percent sure.
 
 [01:53:07] Art Bell:  
 Yeah, that's the whole idea. If you tell the truth in forward speech, according to my guest,
@@ -1844,16 +1904,19 @@ Yeah.
 You poor thing, you.
 
 [01:56:24] Caller 5 (Alan):  
-Oh, it's great. In Honolulu.
+Oh, it's great.
 
-[01:56:25] Unknown Speaker 10:  
+[01:56:24] Art Bell:  
+In Honolulu.
+
+[01:56:25] Caller 5 (Alan):  
 What is?
 
 [01:56:26] Art Bell:  
-Yeah,
+Yeah.
 
 [01:56:26] Caller 5 (Alan):  
-In Honolulu.
+Yeah, in Honolulu.
 
 [01:56:28] Art Bell:  
 In a sailboat. Yeah, rough.
@@ -2921,16 +2984,16 @@ Interesting.
 And then one other comment about the reverse speech when I think it was a fax. They said, "Did he ever study animals?" Yes. I have a parrot that talks, and since he said that the reverse speech was in metaphors, didn't he say that?
 
 [02:51:56] Art Bell:  
-Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and we heard examples of both. You ought to record your parrot.
+Yes, he did. Well, sometimes it is in metaphors.
+
+[02:51:57] Caller 19 (Jane):  
+Yeah.
+
+[02:51:58] Art Bell:  
+Sometimes it's quite clear, and we heard examples of both. You ought to record your parrot.
 
 [02:52:02] Caller 19 (Jane):  
-Yeah, that'd be fun.
-
-[02:52:03] Unknown Speaker 11:  
-Okay,
-
-[02:52:04] Caller 19 (Jane):  
-That's all I had this morning, and it was a really good show. Maybe you could have him again.
+Yeah, that'd be fun. Okay, that's all I had this morning, and it was a really good show. Maybe you could have him again.
 
 [02:52:08] Art Bell:  
 Ah, no doubt. Yeah, "Polly wanna cracker" really means, "Dumb, stupid human. I'm hungry." East of the Rockies, you're on the air.

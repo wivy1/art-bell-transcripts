@@ -369,9 +369,6 @@ Good night.
 [00:16:19] Art Bell:  
 Good night. All right. That's Stephanie from New York. Yeah, you know, after hearing all of that, and obviously there was more we didn't hear. That's a case I think of. I can only consider two possibilities. But you know who the hell am I? I can only consider that she has allowed something in that is still with her and may always be with her. It echoes last night's program about the Bell Witch, or it's coming from her. You know, young teenage girls, boy, again and again and again, you hear about these stories. But here it is, still with her. Here's something that I would like to help you have you all follow up on for me. It comes from a listener in Toledo, Ohio, Maggie. Maggie, Art, I heard a news story this morning at 8:30 or 9 o'clock on Clear Channel WSPD in Toledo, Ohio. About a bottomless pothole in the middle of the street. Firefighters put a 1,000 foot line down that hole and didn't hit bottom. I only heard part of the story and think they said it was in a place called Washington or Washington Township. Anyway, think this may be another of the bottomless holes like Mel's. Let's do a real quick break. Well, I almost did it again. I get so involved in what I'm doing that I blow right through breaks. I do it all the time. Things on my mind. You. My back is, by the way, threatening to ruin my vacation. My back is really giving me fits right now, and it may steal my vacation from me. I, I hope not. So I'm doing a little back. Get better. Knocks on the wood. All right, listen. We're going to take the regular network break now, and we'll be back shortly with a couple of more items. Boy, there's an awful lot going on out there. Can you believe an earthquake on the New Madrid Fault? Gordon Michael said, "Watch for it." I'm Art Bell, and this from the Left Coast is Coast.
 
-[00:18:44] Unknown Speaker 1:  
-Had to give, why did it have
-
 [00:19:55] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
@@ -450,8 +447,8 @@ Yep.
 [00:23:52] Art Bell:  
 All right, thank you.
 
-[00:23:53] Unknown Speaker 1:  
-Huh.
+[00:23:53] Caller 1:  
+Uh-huh.
 
 [00:23:54] Art Bell:  
 Take care. Yeah. What is it about the state of Washington and these holes, anyway. The middle of the street. Boy, I'll tell you, we live-we live in a time of weird news, don't we? Again, the CNN-the story I have talking about this fault line, the Evansville earthquake, actually the Midwest earthquake, you ought to call it really. It says Johnston from the U.S. Geological Survey said it was an arm of the New Madrid fault zone. And then it goes on here to talk about the New Madrid fault. And this is from `CNN.com`, for what it's worth. East of the Rockies, you're on the air. Hello.
@@ -780,7 +777,7 @@ Thank you.
 [00:36:11] Caller 7:  
 I couldn't get through last night to tell you. Ah, finally got to check out your website. Ah, I checked out that American Antigravity that you had on the website. That's a pretty neat little deal there.
 
-[00:36:26] Unknown Speaker 1:  
+[00:36:26] Art Bell:  
 Yeah.
 
 [00:36:27] Caller 7:  
@@ -863,12 +860,6 @@ You got it. Gotta go.
 
 [00:39:56] Art Bell:  
 I recently had a conversation in my Firebird. I've got a Firebird Trans Am. I barely ever drive it. We drive the Geo Metro. But now, come to think of it, it's been acting a little strangely. I wonder what it wants. I wonder what it's going to do. I wonder what it's going to take. There's an incredible debate coming up directly ahead.
-
-[00:40:29] Unknown Speaker 1:  
-Up
-
-[00:41:12] Unknown Speaker 2:  
-From falling
 
 [00:41:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1765,8 +1756,8 @@ Well, if this government that you both admit lies like a bandit and watches us a
 [01:57:51] H. Paul Shuch:  
 Well, that's the beauty of amateur radio. Many of our members are hams. Have you ever tried to stop a ham radio signal from propagating around the world? It can't be done.
 
-[01:57:59] Unknown Speaker 3:  
-Well,
+[01:57:59] Art Bell:  
+Well...
 
 [01:58:00] Stanton Friedman:  
 Now if we could only get one of these hams to find a crashed saucer. As a matter of fact, Jesse Marcel was a ham radio operator.
@@ -1876,8 +1867,8 @@ Right.
 [02:02:24] H. Paul Shuch:  
 Our SETI League tech manual gives you a lot of this information, and there's detailed construction information in my new hypertext book, *Tune In The Universe!*, which is available through the non-profit SETI League and also linked from the Art Bell website.
 
-[02:02:40] Unknown Speaker 4:  
-Huh.
+[02:02:40] Art Bell:  
+Uh-huh.
 
 [02:02:41] H. Paul Shuch:  
 *Tune In The Universe!* is a hypertext book on CD-ROM. You read it on your computer using your web browser software. It's compatible with Windows, Unix, and Macintosh systems, and it leads you step by step through the process of constructing your own radio telescope. It also tells you how to do the search. It gives you an overview of the history of SETI, some of the technology.
@@ -2080,14 +2071,17 @@ George George Bush.
 [02:20:45] Stanton Friedman:  
 I don't think the planet looks upon George Bush as the spokesman for planet Earth.
 
-[02:20:52] H. Paul Shuch:  
-Or even the son of a bush.
+[02:20:51] H. Paul Shuch:  
+Or...
 
-[02:20:53] Unknown Speaker 5:  
-Well,
+[02:20:51] Art Bell:  
+Well, I, I...
+
+[02:20:52] H. Paul Shuch:  
+Even, or even the son of a bush.
 
 [02:20:53] Art Bell:  
-I didn't say they did, but George Bush may feel that way about it. In other words, whoever's running the biggest organization in the country is the one that's probably going to end up running things if everything unites. And so I'm not really. It could be any American president. I mean, America right now is the last standing superpower. So whether it's President Bush or it would have been any other president or will be any other president. That's what I'm asking. Do you believe that that that something could be staged for that express purpose for fattening the contractors for building space weapons for uniting the world, whatever?
+Well, I, I... I didn't say they did, but George Bush may feel that way about it. In other words, whoever's running the biggest organization in the country is the one that's probably going to end up running things if everything unites. And so I'm not really. It could be any American president. I mean, America right now is the last standing superpower. So whether it's President Bush or it would have been any other president or will be any other president. That's what I'm asking. Do you believe that that that something could be staged for that express purpose for fattening the contractors for building space weapons for uniting the world, whatever?
 
 [02:21:37] H. Paul Shuch:  
 Well, it wouldn't be the first time that opportunists have taken advantage of an outside event to line their own pockets. And I think Steven Greer is is right to the extent that we have the capacity for staging whatever event we wish. Now, whether he has inside information or not is another matter altogether. I think again, it falls into the area of interesting speculation.
@@ -2296,11 +2290,17 @@ Or, or conversely, He could decide not to create life, but in one place.
 [02:38:50] H. Paul Shuch:  
 Well, I wasn't given the choice. The fact is, if we have an all-powerful Supreme Being, and I believe we do, then we should find a universe teeming with life. I mean, my wife and I have been given the capacity to create life, and between us, we've created seven children.
 
-[02:39:07] Unknown Speaker 1:  
-Oh,
+[02:39:07] Art Bell:  
+Oh!
 
 [02:39:07] H. Paul Shuch:  
-Very prolific. The fact is, some of my friends have more, some have fewer. Some of my friends have chosen to have no children at all.
+Uh, well...
+
+[02:39:08] Art Bell:  
+Very prolific.
+
+[02:39:08] H. Paul Shuch:  
+The fact is, some of my friends have more, some have fewer. Some of my friends have chosen to have no children at all.
 
 [02:39:15] Art Bell:  
 Well, how in the world do you ever find the time to listen to anything?

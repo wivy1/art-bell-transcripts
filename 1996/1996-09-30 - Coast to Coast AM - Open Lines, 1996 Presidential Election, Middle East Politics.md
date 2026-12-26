@@ -2397,7 +2397,25 @@ All right?
 Okay.
 
 [02:24:57] Art Bell:  
-All right. You won't hear anything. Don't let that bother you. It cost me a fortune. No, it isn't. It's costing us a fortune. It's a free call for you. No, it's not. Yes, it is. How did they that? Believe me, it's a free call. We'll be right back.
+All right. You won't hear anything. Don't let that bother you.
+
+[02:25:00] Caller 35:  
+It cost me a fortune.
+
+[02:25:01] Art Bell:  
+No, it isn't. It's costing us a fortune. It's a free call for you.
+
+[02:25:05] Caller 35:  
+No, it's not.
+
+[02:25:06] Art Bell:  
+Yes, it is!
+
+[02:25:07] Caller 35:  
+How did you do that?
+
+[02:25:09] Art Bell:  
+Believe me, it's a free call. We'll be right back.
 
 [02:25:53] Art Bell:  
 Good morning, everybody. I'm Art Bell. Back now to Queensland, Australia, and you're back on the air again, sir.

@@ -698,10 +698,25 @@ No, no, I can imagine what you're talking about, and I have trouble taking it se
 Well, hang on a second, and I'll tell you. Six months ago, I would have agreed with you that our world is a globe spinning around the sun, and if you would have mentioned the word flat Earth, I would have laughed and gone about my business.
 
 [00:45:21] Art Bell:  
-Okay, do you have an accident? Did something happen?
+Okay, is there- Do you have an accident?
+
+[00:45:22] Josh Grindlay:  
+Okay.
+
+[00:45:22] Art Bell:  
+Did something happen?
 
 [00:45:24] Jon the Morgile:  
-Did something happen? Yes. I looked at the evidence and I scrutinized it in both models, and I found that the only one logical, correct answer
+Did something happen?
+
+[00:45:24] Josh Grindlay:  
+Yeah, I-
+
+[00:45:25] Art Bell:  
+Yes.
+
+[00:45:25] Jon the Morgile:  
+Yeah, I looked at the evidence and I scrutinized it in both models, and I found that the only one logical, correct answer
 
 [00:45:32] Josh Grindlay:  
 Yeah.

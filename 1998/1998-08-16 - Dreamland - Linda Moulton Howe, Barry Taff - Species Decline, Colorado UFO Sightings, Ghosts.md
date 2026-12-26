@@ -122,7 +122,13 @@ Right.
 Which people have described in other sightings as well.
 
 [00:20:20] Nona (recording):  
-It was the slow, like you know, a lava lamp. No lava lamp. Well, it was so brilliant, and it just kind of looked like that, but it was quick. It was thick. I don't know how.
+It was the slow, like you know, a lava lamp.
+
+[00:20:23] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:20:24] Nona (recording):  
+No lava lamp. Well, it was so brilliant, and it just kind of looked like that, but it was quick. It was thick. I don't know how.
 
 [00:20:32] Linda Moulton Howe (recording):  
 Mhm.
