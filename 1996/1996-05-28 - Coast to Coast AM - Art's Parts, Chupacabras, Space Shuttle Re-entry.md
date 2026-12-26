@@ -2394,18 +2394,18 @@ Mm-hmm.
 Yikes.
 
 [02:05:19] Caller 38:  
-Yeah. So. Well,
+Yeah. So.
 
 [02:05:21] Art Bell:  
-I guess it's no. It's
+Well, I guess it's an ill-
 
 [02:05:22] Caller 38:  
-Not for everybody.
+No, it's not for everybody.
 
 [02:05:23] Art Bell:  
-I no no I understand I believe me I do thank you it's an ill wind that doesn't blow some talk show host some good that'd be me I guess here all night long with live talk radio because this station cares enough to have it on for you you got to thank them I'm Art Bell
+I- No, no, I understand. I- Believe me, I do. Thank you. It's an ill wind that doesn't blow some talk show host some good. That'd be me, I guess. Here all night long with live talk radio because this station cares enough to have it on for you. You ought to thank them. I'm Art Bell.
 
-[02:05:42] Ross Mitchell:  
+[02:05:42] Art Bell:  
 This is CBC.
 
 [02:06:16] Ross Mitchell:  
@@ -2676,10 +2676,10 @@ Yes.
 You can just see the stress in her face, though. That's kind of odd. But I thought I gave you that piece of information.
 
 [02:20:33] Art Bell:  
-Oh, it's a
+Oh, it's a-
 
 [02:20:34] Caller 42:  
-Program.
+You got a good program.
 
 [02:20:35] Art Bell:  
 Ah, it's a very serious matter.

@@ -52,22 +52,34 @@ Okay.
 Yeah. No, it's true.
 
 [00:22:46] Caller 1 (Harold):  
-And we, the people of the United States, all we want is a fair shake. I mean, a lot of people really don't agree with what these people are doing up there, but the bottom line is they're doing something very smart right now, and they're giving the government an opportunity to take this and turn it into a good thing. But you know that's not going to happen. I doubt it very much. But on the other hand, going back to the Unabomber, the Unabomber admitted to being the Unabomber, and he admitted to basically saying, "Hey, I'm the man you're looking for. This is these are my demands." But he actually incriminated himself by saying, "These are my demands. I'm the man you're looking for. I'm the guy who's been blowing people up and murdering people." Yes, yes. The people in Montana right now are standing on for what they believe in, and what they believe in is I'm sure they're
+And we, the people of the United States, all we want is a fair shake. I mean, a lot of people really don't agree with what these people are doing up there, but the bottom line is they're doing something very smart right now, and they're giving the government an opportunity to take this and turn it into a good thing. But you know that's not going to happen. I doubt it very much. But on the other hand, going back to the Unabomber, the Unabomber admitted to being the Unabomber, and he admitted to basically saying, "Hey, I'm the man you're looking for. This is these are my demands." But he actually incriminated himself by saying, "These are my demands. I'm the man you're looking for. I'm the guy who's been blowing people up and murdering people."
+
+[00:23:29] Art Bell:  
+Yes, yes.
+
+[00:23:30] Caller 1 (Harold):  
+The people in Montana right now are standing on for what they believe in, and what they believe in is- I'm sure they're not-
 
 [00:23:38] Art Bell:  
-Not okay. That that certainly is true, sir. But again, they're demanding this be done on threat of gunfire.
+Okay. That that certainly is true, sir. But again, they're demanding this be done on threat of gunfire.
 
 [00:23:46] Caller 1 (Harold):  
 No,
 
 [00:23:46] Art Bell:  
-The federal
+In other words-
 
 [00:23:47] Caller 1 (Harold):  
-Government is threatening the gunfire there, and they're threatening to arrest
+The federal government is threatening the gunfire there,
+
+[00:23:48] Art Bell:  
+Mm-hmm.
+
+[00:23:49] Caller 1 (Harold):  
+And they're threatening to defend themselves.
 
 [00:23:51] Art Bell:  
-Them. All right, all right, all right. Look, if federal officers
+All right, all right, all right. Look, if federal officers
 
 [00:23:55] Caller 1 (Harold):  
 Came to my house,
@@ -316,13 +328,13 @@ I'm calling from Houston.
 Houston, yes, Ma'am.
 
 [00:34:22] Caller 7:  
-Yes. Well, I tried to get through all last night because I heard this very same report that you reported on earlier that was faxed in, and
+Yes. Well, I tried to get through all last night because I heard this very same report that you reported on earlier that was faxed in, and I just think-
 
 [00:34:29] Art Bell:  
-Which one are we talking
+Which one are we talking about?
 
 [00:34:31] Caller 7:  
-About? The Freeman.
+The Freeman.
 
 [00:34:32] Art Bell:  
 Oh yes.
@@ -421,16 +433,22 @@ And the place to prove that, or disprove it, is court.
 No, I agree.
 
 [00:47:23] Caller 9:  
-And think about the danger of having law enforcement interpreting or ruling on laws-things
+And think about the danger of having law enforcement interpreting or ruling on laws.
 
 [00:47:32] Art Bell:  
-The court ought to be ruling on. Exactly. Well, the Justice Department can give opinions; it can't rule as a court would rule. But even, even, you know, demanding opinions-they're-they're
+Things the court ought to be ruling on.
+
+[00:47:34] Caller 9:  
+Exactly.
+
+[00:47:35] Art Bell:  
+Well, the Justice Department can give opinions; it can't rule as a court would rule. But even, even, you know, demanding opinions-
 
 [00:47:47] Caller 9:  
-Turning the system upside
+They're-they're turning the system upside down.
 
 [00:47:49] Art Bell:  
-Down. Yeah, that-that's correct, and it's a horrible a precedent to establish. So I'm not-I don't think I'm for it. But then the other side of the coin is if that would end it peacefully, instead of a bunch of cops and FBI and BATF getting killed, along with a bunch of people inside getting killed, it's a weighty item to think about.
+Yeah, that-that's correct, and it's a horrible a precedent to establish. So I'm not-I don't think I'm for it. But then the other side of the coin is if that would end it peacefully, instead of a bunch of cops and FBI and BATF getting killed, along with a bunch of people inside getting killed, it's a weighty item to think about.
 
 [00:48:18] Caller 9:  
 Oh, that it is, and they should just wait. They have to come out eventually.
@@ -637,10 +655,10 @@ The that that is the number of the beast, is it not?
 Well, no, nobody's proven it.
 
 [00:58:12] Art Bell:  
-Well, I know, but that-that is a
+Well, I know, but that-that is-
 
 [00:58:13] Caller 13:  
-Bunch of religious people say.
+That's what a bunch of religious people say.
 
 [00:58:15] Art Bell:  
 A bunch of religious people, huh?
@@ -649,7 +667,13 @@ A bunch of religious people, huh?
 Yeah.
 
 [00:58:18] Art Bell:  
-So, so in taking the chip, I would not then see. I knew exactly what he was talking about.
+Uh-huh. So-
+
+[00:58:18] Caller 13:  
+And-
+
+[00:58:19] Art Bell:  
+So in taking the chip, I would not then- See, I knew exactly what he was talking about.
 
 [00:58:23] Caller 13:  
 Mm-hmm.
@@ -739,13 +763,13 @@ But they didn't at first.
 No, I'm just asking that as a general question. Why should they have more of a right once an arrest warrant is issued to have a forum than you would or I would under the law?
 
 [01:02:10] Caller 13:  
-Under whose law? Under
+Under whose law?
 
 [01:02:13] Art Bell:  
-Under the
+Under, under the same-
 
 [01:02:14] Caller 13:  
-Same. Okay, okay. Now I know you don't like this, but why did George Washington and all of our forefathers have the right to tell King George to go fly a kite when they were supposed to be obeying his rules? But they didn't like his rules.
+Okay, okay. Now I know you don't like this, but why did George Washington and all of our forefathers have the right to tell King George to go fly a kite when they were supposed to be obeying his rules? But they didn't like his rules.
 
 [01:02:30] Art Bell:  
 Well, all right, all right. Do you think then...
@@ -1299,16 +1323,22 @@ Yes.
 I remember back before I was born.
 
 [01:37:38] Art Bell:  
-You you do.
+You, you do?
 
 [01:37:39] Caller 22 (Joe):  
 Yes.
 
 [01:37:39] Art Bell:  
-What do you remember? I'm very curious about that. I
+What do you remember? I'm very curious about that.
 
 [01:37:42] Caller 22 (Joe):  
-Remember going to a dance with Dad and coming home with Mom.
+I remember going to a dance with Dad
+
+[01:37:44] Art Bell:  
+Yes.
+
+[01:37:45] Caller 22 (Joe):  
+And coming home with Mom.
 
 [01:37:47] Art Bell:  
 You do?
@@ -1487,13 +1517,13 @@ Well, what makes you think the criterion has not been met?
 Well, that's just it. I haven't seen the warrant, so I don't know.
 
 [01:50:29] Art Bell:  
-Well, I'm just
+Well, I would-
 
 [01:50:30] Caller 25 (Mark):  
-Guessing that may be their argument.
+But I'm just guessing that may be their argument.
 
 [01:50:32] Art Bell:  
-Well, I thank you. I would presume that the FBI has their ducks in a row with regard to the warrant, wouldn't you? I would presume that, as opposed to the other way around, that it is not a legitimate warrant. I would think that they would have definitely had their ducks in a row and have a legitimate warrant that is serviceable. And right now we have a situation where it cannot be served under threat of being shot. I mean, if an FBI guy tries to go in and serve it, they're going to shoot him. That's all there is to it. And you couldn't get away with that. I certainly could not get away with that. And I think that they need to pay homage to the, you know the present system of law and courts, as we would have to do. Now, is there something special, or different, about this group? Something that that raises them other than their guns above the law. The word, the letter of the law. Not that I am aware of, and the only thing that seems to be doing that is their threat of actual violence. So then you're in a situation where you're going to make a concession based on somebody's a power of the gun, threat of violence. It's not an easy choice. First-time caller line, you're on the air.
+Well, I- Thank you. I would presume that the FBI has their ducks in a row with regard to the warrant, wouldn't you? I would presume that, as opposed to the other way around, that it is not a legitimate warrant. I would think that they would have definitely had their ducks in a row and have a legitimate warrant that is serviceable. And right now we have a situation where it cannot be served under threat of being shot. I mean, if an FBI guy tries to go in and serve it, they're going to shoot him. That's all there is to it. And you couldn't get away with that. I certainly could not get away with that. And I think that they need to pay homage to the, you know the present system of law and courts, as we would have to do. Now, is there something special, or different, about this group? Something that that raises them other than their guns above the law. The word, the letter of the law. Not that I am aware of, and the only thing that seems to be doing that is their threat of actual violence. So then you're in a situation where you're going to make a concession based on somebody's a power of the gun, threat of violence. It's not an easy choice. First-time caller line, you're on the air.
 
 [01:52:11] Caller 26:  
 How you doing, Art?
@@ -2575,19 +2605,25 @@ And I believe that's very true. I've seen homeless people in preparation for the
 No, wait a minute. When did the police surround and shoot down homeless people?
 
 [03:06:54] Caller 43:  
-It was by the railroad tracks. The guy was pretty flipped out, but they could have overpowered him easy. But they just did it with their guns, and there was a memorial service for him by
+It was by the railroad tracks. The guy was pretty flipped out, but they could have overpowered him easy. But they just did it with their guns, and there was a memorial service for him by other homeless.
 
 [03:07:05] Art Bell:  
-Other colleagues. Did he, sir? Did he? Did he have a weapon?
+Did he- Sir?
+
+[03:07:07] Caller 43:  
+Yeah.
+
+[03:07:07] Art Bell:  
+Did he- Did he have a weapon?
 
 [03:07:10] Caller 43:  
-A little knife or
+A little knife or something.
 
 [03:07:11] Art Bell:  
-Something. He had a knife. A
+He had a knife. Uh-huh.
 
 [03:07:13] Caller 43:  
-Little knife, but it's-it's no contest. And-and there's like the laws, everything are very complicated, and it's happening. What Danyan said is right.
+A little knife, but it's-it's no contest. And-and there's like the laws, everything are very complicated, and it's happening. What Danyan said is right.
 
 [03:07:23] Art Bell:  
 All right, I appreciate your call, but without being familiar with the case, it's really hard to comment on. Now, look, one thing that you cannot do is you cannot take a lethal weapon, gun or knife, and threaten a police officer with it. You can't do that. And you said he was flipped out, with a knife. Well, if you do that, you're. It's a good possibility you're going to get shot. There's no question about it. There's a good possibility you're going to get shot. It's something you just can't do. Now that's a long leap from the police are getting together in shooting parties and randomly shooting down homeless people so they won't be around for the convention. That's quite a reach, sir. East of the Rockies, you're on the air.

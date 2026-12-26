@@ -254,10 +254,10 @@ Yes, basically.
 Senator Art Bell. Arizona Senator Art Bell. Oh, boy, that has a ring to it.
 
 [00:10:34] Caller 2 (Robert):  
-Yes, it yes, it does. Definitely does. Basically, what happened in my dimension, the South won the Civil War. The South.
+Yes, it yes, it does. Definitely does. Basically, what happened in my dimension, the South won the Civil War. And I am from-
 
 [00:10:44] Art Bell:  
-The South won the Civil War.
+The South. The South won the Civil War.
 
 [00:10:46] Caller 2 (Robert):  
 Yes, at the first Battle of Bull Run. Basically, that's where the Civil War ended. And I am from, in an alternate dimension, the Confederate States of America.
@@ -269,16 +269,31 @@ Wow. Now, were they? If the South won the Civil War, all states would be Confede
 Well, no. Actually, the original Mason-Dixon line holds. There is the United States of America, which runs
 
 [00:11:11] Art Bell:  
-At the Pennsylvania Maryland border, roughly.
+At the Pennsylvania Maryland border, roughly? Which is- That's where it is now.
 
 [00:11:14] Caller 2 (Robert):  
-That's where it Pennsylvania, Maryland border, and also up into Canada, in the Confederate state.
+Well, Pennsylvania, Maryland border, and also up into Canada.
+
+[00:11:19] Art Bell:  
+Uh-huh.
+
+[00:11:20] Caller 2 (Robert):  
+In the Confederate states.
+
+[00:11:20] Art Bell:  
+Oh, into Canada? Really?
 
 [00:11:21] Caller 2 (Robert):  
-Yes. Shortly after that, basically Lincoln resigned. I was loved watching your Civil War a couple of years ago. You had the PBS special, and it was a big hit in our dimension because it was something that you know it didn't. We never thought that had been possible. But
+Yes. Shortly after that, basically Lincoln resigned. I was loved watching your Civil War a couple of years ago. You had the PBS special, and it was a big hit in our dimension because it was something that you know it didn't. We never thought that had been possible. But-
 
 [00:11:41] Art Bell:  
-So, so that special appeared in your dimension as well.
+So-
+
+[00:11:42] Caller 2 (Robert):  
+Yes.
+
+[00:11:42] Art Bell:  
+So that special appeared in your dimension as well.
 
 [00:11:46] Caller 2 (Robert):  
 Well, it didn't appear in my dimension. We just basically brought it back. We've been able to.
@@ -359,7 +374,7 @@ That we've explored. There are a lot more. We and we didn't find. Basically, we 
 We're very curious about Europa in this dimension, thinking it might have some form of life, but probably fairly primitive.
 
 [00:15:31] Caller 2 (Robert):  
-Well, this is. I don't know quite how to explain it. This dimension, this dimension's probably it's fairly dangerous to go to. The
+Well, this is. I don't know quite how to explain it. This dimension, this dimension's probably it's fairly dangerous to go to.
 
 [00:15:40] Art Bell:  
 The one we're in. You're talking about the one—
@@ -404,25 +419,46 @@ Oh, we are so conspiratorial.
 It is
 
 [00:16:37] Art Bell:  
-Even my listeners. Believe me, my listeners are so conspiratorial. Yes, I am. I am too. I am too. Now that I think about it, but what? Why are you here?
+Even my listeners. Believe me, my listeners are so conspiratorial.
+
+[00:16:43] Caller 2 (Robert):  
+Yes.
+
+[00:16:43] Art Bell:  
+Course, I am. I am too. I am too. Now that I think about it, but what? Why are you here?
 
 [00:16:51] Caller 2 (Robert):  
 Basically, like I said, I'm here to basically to scout out different areas to determine whether or not to actually present ourselves to governments. That's one of the things I do.
 
 [00:17:04] Art Bell:  
-Do you think that's a good idea, or do you think that's a danger? No, not such a good idea.
+Do you think that's a good idea, or do you think that's a danger-
+
+[00:17:06] Caller 2 (Robert):  
+No.
+
+[00:17:07] Art Bell:  
+No, not such a good idea.
 
 [00:17:08] Caller 2 (Robert):  
-It's a very dangerous idea. Here we've to basically say that I'm from the Confederate States of America.
+No, it's a very dangerous idea. Here we've to basically say that I'm from the Confederate States of America.
 
-[00:17:08] Art Bell:  
-That's going to get you in trouble right away.
+[00:17:16] Art Bell:  
+Mm-hmm. That's going to get you in trouble right away.
+
+[00:17:17] Caller 2 (Robert):  
+First of all-
 
 [00:17:18] Caller 2 (Robert):  
 It's going to get me in trouble. We did settle the slavery issue when Robert E. Lee was president.
 
 [00:17:23] Art Bell:  
-So you're saying then that the Confederate States did not maintain slavery? No, perhaps a longer period of time, but not.
+So you're saying then that the Confederate States did not maintain slavery?
+
+[00:17:27] Caller 2 (Robert):  
+No.
+
+[00:17:28] Art Bell:  
+Perhaps a longer period of time, but not.
 
 [00:17:30] Caller 2 (Robert):  
 It it basically it went away. He had what was called the Lafurgee Plan, which slaves were able to buy their freedom, and they had a choice of going back to Liberia or staying here. And if they stayed here, they had to basically move out of the state that they were originally enslaved in. And at that time, we were basically we were annexed Mexico, and there was a lot of land down there.
@@ -503,13 +539,25 @@ From the moon. Basically,
 You know, I would entertain that option if it were given to me. Listen, there's somebody who would like to ask you a quick question on my international line. Where are you calling from?
 
 [00:21:27] Caller 3 (Larry):  
-Hi, my name is Larry. I'm calling from Sudbury, Ontario, 300 miles north of Toronto.
+Hi, my name is Larry. I'm calling from Sudbury, Ontario.
+
+[00:21:30] Art Bell:  
+Sudbury.
+
+[00:21:30] Caller 3 (Larry):  
+300 miles north of Toronto.
 
 [00:21:32] Art Bell:  
 Actually, territory that isn't even actually Canada.
 
-[00:21:36] Caller 2 (Robert):  
-That's right. To my present, there is there is an Ontario. It's just another flag in the United States.
+[00:21:36] Caller 3 (Larry):  
+That's right.
+
+[00:21:37] Art Bell:  
+To my present-
+
+[00:21:37] Caller 2 (Robert):  
+Well, there is there is an Ontario. It's just another flag in the United States.
 
 [00:21:42] Caller 3 (Larry):  
 All right. Call. It's Robert, is it?
@@ -517,8 +565,17 @@ All right. Call. It's Robert, is it?
 [00:21:45] Caller 2 (Robert):  
 Yes.
 
+[00:21:45] Art Bell:  
+Yeah.
+
 [00:21:45] Caller 3 (Larry):  
-Yes. I have a question. What are the cars like there? Are there Chevys, Fords? Do they drive differently? Same kind of transmissions? Some of the names of the cars.
+Yes. I have a question.
+
+[00:21:48] Caller 2 (Robert):  
+Sure.
+
+[00:21:48] Caller 3 (Larry):  
+What are the cars like there? Are there Chevys, Fords? Do they drive differently? Same kind of transmissions? Some of the names of the cars.
 
 [00:21:56] Art Bell:  
 Really good questions. Yeah.
@@ -571,15 +628,31 @@ Do you have gasoline at all?
 [00:23:12] Art Bell:  
 Yeah. Do you?
 
-[00:23:16] Caller 3 (Larry):  
+[00:23:16] Art Bell:  
 What?
 
-[00:23:16] Art Bell:  
+[00:23:16] Caller 3 (Larry):  
 Hello?
 
 [00:23:17] Art Bell:  
-We we lost him. We lost him. He's gone. He's gone. We lost him. Out of gas. Well, he said he only had 10 minutes, and I guess that's true.
+We we lost him. We lost him. He's gone.
 
+[00:23:20] Caller 3 (Larry):  
+Uh-oh.
+
+[00:23:21] Art Bell:  
+He's gone. We lost him.
+
+[00:23:22] Caller 3 (Larry):  
+He's out of gas.
+
+[00:23:23] Art Bell:  
+He said. Well, he said- Out of gas. Well, he said he only had 10 minutes, and I guess his-
+
+[00:23:28] Caller 3 (Larry):  
+That's true.
+
+[00:23:29] Art Bell:  
 His 10 minutes are up.
 
 [00:23:30] Caller 3 (Larry):  
@@ -604,10 +677,10 @@ That's right.
 We're at the same time, Canada and the United States are both very different.
 
 [00:23:59] Art Bell:  
-So you wouldn't have that medical.
+So you wouldn't have that medical system.
 
 [00:24:00] Caller 3 (Larry):  
-Not very much the same.
+But very much the same.
 
 [00:24:02] Art Bell:  
 You wouldn't have that medical system up there. You wouldn't have, but you would have.
@@ -616,16 +689,22 @@ You wouldn't have that medical system up there. You wouldn't have, but you would
 Well, that medical system is on shaky legs right now. There's a lot of controversy.
 
 [00:24:09] Art Bell:  
-Yeah, I've heard that. Yeah. All right. Well, listen. Thank you very much.
+Yeah, I've heard that. Yeah.
+
+[00:24:11] Caller 3 (Larry):  
+Yeah.
+
+[00:24:11] Art Bell:  
+All right. Well, listen. Thank you very much.
 
 [00:24:13] Caller 3 (Larry):  
 Thank you.
 
 [00:24:13] Art Bell:  
-You take care. Caller from Canada. Well, in this dimension. A first-time caller line. You are on the air. Hello.
+And you take care. Caller from Canada. Well, in this dimension. A first-time caller line. You are on the air. Hello.
 
 [00:24:22] Caller 4:  
-Who Art?
+Hello, Art?
 
 [00:24:23] Art Bell:  
 Yes.
@@ -655,10 +734,16 @@ Well, yes. Something happened to me because of your show.
 What?
 
 [00:24:39] Caller 4:  
-Well, first of all, it goes back to 1995. I'm located up here on the Russian River in Santa Rosa, on KSRO country, and we were flooded. Our house was like basically cut in half. I was forced then to work many days in a row. I'm a truck driver. I've listened to you for years over the night, like like you
+Well, first of all, it goes back to 1995. I'm located up here on the Russian River in Santa Rosa, on KSRO country, and we were flooded. Our house was like basically cut in half. I was forced then to work many days in a row. I'm a truck driver. I've listened to you for years
+
+[00:24:59] Art Bell:  
+Yeah.
+
+[00:24:59] Caller 4:  
+Over the night, like like you have mentioned.
 
 [00:25:01] Art Bell:  
-Have. Yes, yes. The time travel part.
+Yes, yes. The time travel part.
 
 [00:25:03] Caller 4:  
 Well, the time travel part goes like this. I was working so many days that I caught one of your shows and I listened to Malachi Martin.
@@ -751,10 +836,10 @@ It happened in a moment.
 No, I understand that. But but look, there would be critics who would say, "You said you were driving illegal. You were doing a million hours. You shouldn't have done it. You had a brain spasm."
 
 [00:27:44] Caller 4:  
-No, it wasn't a brain spasm.
+No, it wasn't a brain spasm. No,
 
 [00:27:46] Art Bell:  
-No, a trucker's brain spasm.
+A trucker's brain spasm.
 
 [00:27:49] Caller 4:  
 What?
@@ -778,10 +863,10 @@ Hello.
 I've been doing some dimensional traveling.
 
 [00:29:06] Art Bell:  
-Yourself?
+Yourself, huh?
 
 [00:29:08] Caller 5:  
-Huh. Yeah.
+Yeah.
 
 [00:29:10] Art Bell:  
 So again, well, okay, then let me ask you like I did the first caller, who apparently had a prepaid phone card that ran out. Is time linear in every dimension, as he suggested?
@@ -997,10 +1082,10 @@ Well, see, it's like sometime in the future, when I'm 60 or 70 years old, I some
 Obviously you will go back, right?
 
 [00:34:35] Caller 6 (Bob):  
-Yeah, I get access to a time machine or some kind of astral projection or something, and
+Yeah, I get access to a time machine or some kind of astral projection or something, and I-
 
 [00:34:40] Art Bell:  
-Whatever it is, you will go back and meet yourself at six years of age or whatever.
+And you- Whatever it is, you will go back and meet yourself at six years of age or whatever.
 
 [00:34:45] Caller 6 (Bob):  
 Well, I think it was closer to eight or nine.
@@ -1009,7 +1094,13 @@ Well, I think it was closer to eight or nine.
 Eight, eight or nine, whatever.
 
 [00:34:49] Caller 6 (Bob):  
-And I got it. I wish I could tell you some information. I wish I had given me a few hints of like like things that happened in the future that I could tell your audience.
+And, yeah.
+
+[00:34:51] Art Bell:  
+I've got it. Wow.
+
+[00:34:52] Caller 6 (Bob):  
+I wish I could tell you some information. I wish I had given me a few hints of like like things that happened in the future that I could tell your audience.
 
 [00:34:59] Art Bell:  
 But most of the questions that you had, I mean, obviously I understand they'd be personal.

@@ -32,13 +32,19 @@ That's just my normal way of doing things. Remote viewing is a mental procedure,
 100,
 
 [00:14:01] Courtney Brown:  
-Very close because you're using many remote viewers. You're getting all the basic information. You're doing the analysis now for espionage purposes. When the DIA, which originally funded this program that developed these procedures. That would
+Very close because you're using many remote viewers. You're getting all the basic information. You're doing the analysis now for espionage purposes. When the DIA, which originally funded this program that developed these procedures.
 
 [00:14:18] Art Bell:  
-Be the Defense
+That would be the Defense Intelligence Agency.
 
 [00:14:19] Courtney Brown:  
-Intelligence Agency. That's the Defense Intelligence Agency, not the CIA. Everyone thinks the CIA is the spies. Every governmental agency has their own spies. Even the IRS has their own spies. The DIA, the Defense Intelligence Agency, they funded remote viewing research at Stanford Research Institute, now called, formerly part of Stanford University, now now called SRI International. It broke off from Stanford University, and during the Vietnam War days, and for $20 million, they developed remote viewing procedures that were used for espionage purposes. Now, when you have a regular physical spy, only certain percent of the information that obtained by the U.S. military is accurate from physical spies because physical spies get discovered, and when you catch a physical spy, you don't kill the person, you leave the person alone and feed that person disinformation. So, a certain percentage of information that's coming across from physical spies is inaccurate. Now, remote viewing, with a better than 85% accuracy rate, as it was developed at Stanford Research Institute, that was spectacular. That was very, very good. Now, scientific remote viewing is the modernized version that we teach here at the Farsight, F-A-R-S-I-G-H-T, Institute here in Atlanta, and it's a full-fledged institute with facilities, staff. We've got nine teachers, a director of instruction, myself, full-time secretary manager, the whole thing, offices, and we teach for the public, for scholars, lots of medical doctors, PhDs, regular ordinary people from truck drivers to everyone else. Take our course and learn how to do this literally this scientific remote viewing, which is the modernized version. For those people who want to get more background on it, on this procedure, the procedures that we use, what we talk about, we have a website which is one of the most modern advanced websites anywhere. And
+That's the Defense Intelligence Agency, not the CIA.
+
+[00:14:23] Art Bell:  
+Right.
+
+[00:14:23] Courtney Brown:  
+Everyone thinks the CIA is the spies. Every governmental agency has their own spies. Even the IRS has their own spies. The DIA, the Defense Intelligence Agency, they funded remote viewing research at Stanford Research Institute, now called, formerly part of Stanford University, now now called SRI International. It broke off from Stanford University, and during the Vietnam War days, and for $20 million, they developed remote viewing procedures that were used for espionage purposes. Now, when you have a regular physical spy, only certain percent of the information that obtained by the U.S. military is accurate from physical spies because physical spies get discovered, and when you catch a physical spy, you don't kill the person, you leave the person alone and feed that person disinformation. So, a certain percentage of information that's coming across from physical spies is inaccurate. Now, remote viewing, with a better than 85% accuracy rate, as it was developed at Stanford Research Institute, that was spectacular. That was very, very good. Now, scientific remote viewing is the modernized version that we teach here at the Farsight, F-A-R-S-I-G-H-T, Institute here in Atlanta, and it's a full-fledged institute with facilities, staff. We've got nine teachers, a director of instruction, myself, full-time secretary manager, the whole thing, offices, and we teach for the public, for scholars, lots of medical doctors, PhDs, regular ordinary people from truck drivers to everyone else. Take our course and learn how to do this literally this scientific remote viewing, which is the modernized version. For those people who want to get more background on it, on this procedure, the procedures that we use, what we talk about, we have a website which is one of the most modern advanced websites anywhere. And
 
 [00:16:24] Art Bell:  
 Doctor, let me just stop you long enough to say that we have your link right up on top on our webpage. So anybody who's used to going, they're going to be headed up there to get the picture of Hale-Bopp and so forth tonight by the zillions. So all right, right at the very top, you will see a link to the good doctor's website. Otherwise, the website address is
@@ -101,10 +107,10 @@ Well, there was more than one set of protocols. There was a couple. Actually, th
 I ask? Yes, indeed. May I ask this? With the change in protocols, have you been able to document increased accuracy?
 
 [00:24:19] Courtney Brown:  
-Yeah, we've been able to. Well, what we've noticed is that the teaching is easier, and it's easier to get. It's easier to get average people up to a higher level of accuracy quicker. So we've documented that, and I should say that no one really has to believe anything I say about this. We're putting everything up on the web page; you can see for yourself. The internet is becoming the mode of communication of detailed information, and in our website we have free of charge for anyone to see. We have all this information that we're doing. I should also say that we're in the final stages of working through our nonprofit status for the Farsight Institute. And as you know, a nonprofit organization is not owned by anyone. I have never taken a salary from the Farsight Institute. All the money goes back into the institute. And when our final nonprofit status is completed, it'll be a nonprofit educational institute like any other educational institute. No
+Yeah, we've been able to. Well, what we've noticed is that the teaching is easier, and it's easier to get. It's easier to get average people up to a higher level of accuracy quicker. So we've documented that, and I should say that no one really has to believe anything I say about this. We're putting everything up on the web page; you can see for yourself. The internet is becoming the mode of communication of detailed information, and in our website we have free of charge for anyone to see. We have all this information that we're doing. I should also say that we're in the final stages of working through our nonprofit status for the Farsight Institute. And as you know, a nonprofit organization is not owned by anyone. I have never taken a salary from the Farsight Institute. All the money goes back into the institute. And when our final nonprofit status is completed, it'll be a nonprofit educational institute like any other educational institute.
 
 [00:25:24] Art Bell:  
-Kidding.
+No kidding.
 
 [00:25:25] Courtney Brown:  
 In the tradition of the types that I do, and our course fees are very comparable to those of any private university or college,
@@ -638,10 +644,16 @@ The structure is the structure we're looking at up in space.
 Yes.
 
 [01:05:58] Courtney Brown:  
-And it's got some information. It's trying to. Its whole purpose is to convey to us some information, and we have to decode it. It's our process, our educational process, to understand what it's trying to say. And most of what it's trying to say has to deal with not just the physical, but the subspace realm of life. Now, going on with the session, some people think the object and devices are to be weapons, but the purpose is not as a weapon. And he and he then he clearly deducts that the government and secrecy is involved in all of this. Actually, then then there also is some potential for harm right now due to the lack of faith in the leaders, and that is probably and that is almost certainly. a result of people getting upset because of this thing and not going into the again. Let
+And it's got some information. It's trying to. Its whole purpose is to convey to us some information, and we have to decode it. It's our process, our educational process, to understand what it's trying to say. And most of what it's trying to say has to deal with not just the physical, but the subspace realm of life. Now, going on with the session, some people think the object and devices are to be weapons, but the purpose is not as a weapon. And he and he then he clearly deducts that the government and secrecy is involved in all of this. Actually, then then there also is some potential for harm right now due to the lack of faith in the leaders, and that is probably and that is almost certainly a result of people getting upset because of this-
+
+[01:06:49] Art Bell:  
+All right, well, look-
+
+[01:06:50] Courtney Brown:  
+Of this thing and not going into the-
 
 [01:06:51] Art Bell:  
-Me talk very briefly. Very briefly, something this massive, this unknown, is going to produce fear. It is going to be viewed by our government, and it is the way governments react to these kinds of things as a national security threat. And if we respond to it incorrectly or fail to receive the message, then I assume there is danger.
+Again, let me stop you very, very briefly. Something this massive, this unknown, is going to produce fear. It is going to be viewed by our government, and it is the way governments react to these kinds of things as a national security threat. And if we respond to it incorrectly or fail to receive the message, then I assume there is danger.
 
 [01:07:14] Courtney Brown:  
 Yes, because people will panic and they can get out of hand. But now, look-you are actually bringing up the very next page. The viewer is picking up the concept that there's going to be there's an event that there are events that are coming. Military and the government and power is being used. And then he says, "They are not seeing what they think they are. They have not properly decoded the messages. And then the viewer was given a movement exercise to move to the target object and describe. And it is holistic, he says, in a multi-dimensional sense. The purpose must be discovered by those who intend to or have used it. The object is not made by materials known by us, and he actually went on to say that it is sentient to the origination, somehow aware of itself with regard to its point of origin. Now, the guidance system of the object. Now, remember, this person, this viewer, was never told anything but a couple random numbers, and now he's immediately picking up that there was a that the that there's a guidance system for this object. It's a composite of materials and organic material, of minerals. I'm sorry. The guidance system for this object is a composite of minerals and organic material in a matrix of thought. It is intended as a device for vibrational instruction. Some have looked at it and not decoded the unlocking or keying mechanism properly. When he keeps, and it can be a danger to those as a result, probably because of the
@@ -746,10 +758,10 @@ Doctor. Hold tight. We're at the top of the hour and we've got a break. I'm sorr
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:18:48] Art Bell:  
-It is, and what we are discussing this morning is so startling that I want you please to exercise caution. If there are children in the room, please get them out. If you are easily freaked out, then turn it off yourself, please. We'll get back to my guest, Dr. Courtney Brown, and an update from Houston. Those who just joined us this hour, and there are many stations that have, we are really in the middle of it here, and I'm going to explain all of this in a moment. I'd like to welcome KYKN AM in Salem, Oregon, joining us tonight. I'd like to welcome WNDB in Daytona Beach, Florida, joining us tonight. I'd like to welcome WCHB AM, our new affiliate in Detroit, Michigan, 25,000 big watts on 1200. That's a big one in Detroit, folks. WCHB. welcome to live talk radio, and you might call WCHB, and thank them for picking the program up there in Detroit. Also, we are switching affiliates in Salt Lake City. We are moving to KTKK beginning tomorrow night. KTKK, in Salt Lake City, Utah, they are 630 on the AM dial there. So if you're in Salt Lake, beginning tomorrow night, you will find us there. Now, what are we talking about? I'm going to have to retrench a little bit. I got a fax earlier tonight from Chuck Shramek in Houston. He works for the FM side of my affiliate in Houston, KTRH, and it says the following: Urgent, strange object sighted near Hale-Bopp. Art, I have just taken some amazing pictures of Hale-Bopp. They show a Saturn-like object near the comet. This thing, if it's solid and near the comet, would be four times the size of the Earth. I've called Hoagland, meaning Richard Hoagland. He says there have been other calls about this strange thing that just showed up tonight. To see it, and then he gives his website address. Well, we, because we knew the traffic would be astoundingly large, and it is large, we've put it up on my webpage, and I thank Chuck for that. And I'm sitting here looking at the photograph right now. It is a gigantic object, and it seems to have just appeared. And we're talking with Professor Courtney Brown, and we'll get back to the professor in a moment. But once again, for the sake of the audience, who probably is saying to themselves, "What the hell is he talking about?" I want to bring back Chuck, who took the photograph, an amateur astronomer in Houston, Texas. oh, I think I just did something I shouldn't have done. Chuck, are you there? I'm
+It is, and what we are discussing this morning is so startling that I want you please to exercise caution. If there are children in the room, please get them out. If you are easily freaked out, then turn it off yourself, please. We'll get back to my guest, Dr. Courtney Brown, and an update from Houston. Those who just joined us this hour, and there are many stations that have, we are really in the middle of it here, and I'm going to explain all of this in a moment. I'd like to welcome KYKN AM in Salem, Oregon, joining us tonight. I'd like to welcome WNDB in Daytona Beach, Florida, joining us tonight. I'd like to welcome WCHB AM, our new affiliate in Detroit, Michigan, 25,000 big watts on 1200. That's a big one in Detroit, folks. WCHB. welcome to live talk radio, and you might call WCHB, and thank them for picking the program up there in Detroit. Also, we are switching affiliates in Salt Lake City. We are moving to KTKK beginning tomorrow night. KTKK, in Salt Lake City, Utah, they are 630 on the AM dial there. So if you're in Salt Lake, beginning tomorrow night, you will find us there. Now, what are we talking about? I'm going to have to retrench a little bit. I got a fax earlier tonight from Chuck Shramek in Houston. He works for the FM side of my affiliate in Houston, KTRH, and it says the following: Urgent, strange object sighted near Hale-Bopp. Art, I have just taken some amazing pictures of Hale-Bopp. They show a Saturn-like object near the comet. This thing, if it's solid and near the comet, would be four times the size of the Earth. I've called Hoagland, meaning Richard Hoagland. He says there have been other calls about this strange thing that just showed up tonight. To see it, and then he gives his website address. Well, we, because we knew the traffic would be astoundingly large, and it is large, we've put it up on my webpage, and I thank Chuck for that. And I'm sitting here looking at the photograph right now. It is a gigantic object, and it seems to have just appeared. And we're talking with Professor Courtney Brown, and we'll get back to the professor in a moment. But once again, for the sake of the audience, who probably is saying to themselves, "What the hell is he talking about?" I want to bring back Chuck, who took the photograph, an amateur astronomer in Houston, Texas. Uh-oh, I think I just did something I shouldn't have done. Chuck, are you there?
 
 [01:22:16] Chuck Shramek:  
-Here, Art.
+I'm here, Art.
 
 [01:22:16] Art Bell:  
 All right, good. Chuck, once again, please describe to everybody to get me out of the middle of this. When you took it, what you've got, what you think it might be.
@@ -929,10 +941,16 @@ We sent three professionals to that to this target under totally blind condition
 All right, look, I've got a fax here from somebody in Santa Rosa. This is just typical. I've got zillions of them. This one says, "Art, this talk about Hale-Bopp and E.T.s scares the poop out of me. Is this real or is it modern War of the Worlds broadcast?" Michael in Santa Rosa.
 
 [01:32:49] Courtney Brown:  
-Okay, Art, this one is real. Look, I've been talking about this for the longest time. I want to say something. This is very important. In the events that are going to be coming over the next months, I want you to understand that my role is the same as all of those here who are at the Farsight Institute, and that is educational, informational, removal of fear by teaching. This is something that should have been done long, long ago. But I want you to know that we will always play a supportive role to the government, to the planet, to the species. We are not out to try to rattle people. We're trying to get them over a hump. We should not be in this situation, but we have been dealing with planetary governments that have been using secrecy for decades now with regard to the ET, with regard to the ET phenomena, and the ETs are finally pulling the cards, saying you just can't continue this realm of secrecy anymore. How
+Okay, Art, this one is real. Look, I've been talking about this for the longest time. I want to say something. This is very important. In the events that are going to be coming over the next months, I want you to understand that my role is the same as all of those here who are at the Farsight Institute, and that is educational, informational, removal of fear by teaching. This is something that should have been done long, long ago. But I want you to know that we will always play a supportive role to the government, to the planet, to the species. We are not out to try to rattle people. We're trying to get them over a hump. We should not be in this situation, but we have been dealing with planetary governments that have been using secrecy for decades now with regard to the ET, with regard to the ET phenomena, and the ETs are finally pulling the cards, saying you just can't continue this realm of secrecy anymore.
 
 [01:33:45] Art Bell:  
-Much do you think our government and for how long has our government known that something was different with Hale-Bopp?
+How much do you-
+
+[01:33:45] Courtney Brown:  
+Something's gotta go.
+
+[01:33:46] Art Bell:  
+How much do you think our government and for how long has our government known that something was different with Hale-Bopp?
 
 [01:33:54] Courtney Brown:  
 Actually, a good indication is with what Mr. Shramek said is that the Hubble Space Telescope pictures started to be removed in May.
@@ -1202,10 +1220,16 @@ Of course, they're not invading or in any sense. They're trying to wake us up, a
 It's a point. It's a point. It's a point. They did wait. It's right after the election.
 
 [02:11:47] Courtney Brown:  
-They could, if they were, if they came before it, the message would have been, ah, these silly humans having their political process. It doesn't matter. Let's let's do it anyway. But they waited. That means they have respect for us. That means that they want something from us. They don't want to consume. Well, they
+They could, if they were, if they came before it, the message would have been, ah, these silly humans having their political process. It doesn't matter. Let's let's do it anyway. But they waited. That means they have respect for us. That means that they want something from us. They don't want to consume-
 
 [02:12:02] Art Bell:  
-Have more respect. They have more respect for our political process than I do. That could be, Doctor. You've got a second remote viewer now. Everybody needs to understand these remote viewers are given these targets independently. So what you're going to hear now from this second report is what and was compiled hours ago, independent of the first. So what is in the second report, Doctor?
+Well, they have more respect. They have more respect for our political process than I do. Doc-
+
+[02:12:06] Courtney Brown:  
+That could be.
+
+[02:12:07] Art Bell:  
+Yeah, Doctor, you've got a second remote viewer now. Everybody needs to understand these remote viewers are given these targets independently. So what you're going to hear now from this second report is and was compiled hours ago, independent of the first. So what is in the second report, Doctor?
 
 [02:12:28] Courtney Brown:  
 Yeah. Now these remote viewers never talk to each other. They never have any idea they're in different locations of the country.
@@ -1553,10 +1577,10 @@ A normal planet or asteroid or a comet simply reflects sunlight, but this object
 All right. All right.
 
 [02:45:15] Courtney Brown:  
-Okay. Now the viewer immediately figured out that this thing, whatever this target was, and remember he was just given a number, that that he knew nothing about what that number meant, and when he did the remote viewing technology, the remote viewing procedures on that number, he immediately figured out that this was both that the thing was both fast and spurting. Interesting, because all of the stuff, the comet coming out, and it was funnel shaped, spread out and billowing. It's great. All right. He also figured out in the emotions, in the emotions column of the matrix, he has emotions of dread, concentration, fear, and then the physical sky, beings, and buildings, people looking up, feeling fearful, things like that, and some some other type of thing of trying to push through, and then in the concepts column he has this thing has to do with education, something dealing with destruction but not physical destruction, and the concept of political and construction was coming through, like a building site having to knock something down first before you put up a new building, he's not talking about a physical thing, he's talking about interpretation as an analyst I would say he's talking about the destruction of one paradigm, and and bringing up of others, of another. Anyway, in the emotions, he's picking up things of frantic, and caution. He is picking up a structure. It's technological, and he says it's really big, and it's outdoors. Of course, we in the beginning he doesn't know where this thing was, so he doesn't know if it. But he did figure out that it's not inside a building, like it's not a small thing. It's outdoors, and it's connected with something like bridging a gap. And he says like a school, and then he says it's a vehicle. This is great. It
+Okay. Now the viewer immediately figured out that this thing, whatever this target was, and remember he was just given a number, that that he knew nothing about what that number meant, and when he did the remote viewing technology, the remote viewing procedures on that number, he immediately figured out that this was both that the thing was both fast and spurting. Interesting, because all of the stuff, the comet coming out, and it was funnel shaped, spread out and billowing. It's great. All right. He also figured out in the emotions, in the emotions column of the matrix, he has emotions of dread, concentration, fear, and then the physical sky, beings, and buildings, people looking up, feeling fearful, things like that, and some some other type of thing of trying to push through, and then in the concepts column he has this thing has to do with education, something dealing with destruction but not physical destruction, and the concept of political and construction was coming through, like a building site having to knock something down first before you put up a new building, he's not talking about a physical thing, he's talking about interpretation as an analyst I would say he's talking about the destruction of one paradigm, and and bringing up of others, of another. Anyway, in the emotions, he's picking up things of frantic, and caution. He is picking up a structure. It's technological, and he says it's really big, and it's outdoors. Of course, we in the beginning he doesn't know where this thing was, so he doesn't know if it. But he did figure out that it's not inside a building, like it's not a small thing. It's outdoors, and it's connected with something like bridging a gap. And he says like a school, and then he says it's a vehicle. This is great.
 
 [02:47:01] Art Bell:  
-Is. It's remarkable. It's astounding.
+It is. It's remarkable. It's astounding.
 
 [02:47:04] Courtney Brown:  
 Yeah, and okay, as it's going on, he's picking up that it's both hollow, cylindrical, and large. Which is great. And he has a wonderful picture of it. It's like a tornado type of a thing, but he has a good picture of it. Anyway, there's intense concentration at the site, at the target site. It's a very big structure. It's the structure is involved with communication.
@@ -1648,10 +1672,10 @@ We'll do that after the bottom of the hour. Are you up for that?
 Oh, of course, Art.
 
 [02:52:38] Art Bell:  
-All right, Doctor. Stay right where you are. My
+All right, Doctor. Stay right where you are.
 
 [02:52:39] Courtney Brown:  
-Middle name.
+It's my middle name.
 
 [02:52:40] Art Bell:  
 All right. It's time to get a little reaction. Again, order copies of this program when you're able to get through. It's 1-800-917-4278, and we will be right back.

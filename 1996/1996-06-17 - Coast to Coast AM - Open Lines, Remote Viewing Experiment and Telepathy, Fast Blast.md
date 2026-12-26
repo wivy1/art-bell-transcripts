@@ -498,16 +498,16 @@ I well, nobody on this earth is perfect, and you are just making this life on th
 Yeah, you're absolutely right. Of course.
 
 [00:36:33] Caller 6 (Gale):  
-Yeah, but anyway, so you're
+Yeah, but anyway. So, you're-
 
 [00:36:36] Art Bell:  
-So I'm in
+So I'm-
 
 [00:36:37] Caller 6 (Gale):  
-Your forties.
+In your forties?
 
 [00:36:38] Art Bell:  
-In my forties.
+In my forties?
 
 [00:36:39] Caller 6 (Gale):  
 Are you?
@@ -516,7 +516,13 @@ Are you?
 No.
 
 [00:36:40] Caller 6 (Gale):  
-Ah, thirties. Fifty.
+Ah, thirties?
+
+[00:36:43] Art Bell:  
+No.
+
+[00:36:43] Caller 6 (Gale):  
+Fifties?
 
 [00:36:43] Art Bell:  
 Yeah. I'm fifty-one.
@@ -1019,16 +1025,22 @@ No, I don't screen calls.
 Oh, well, it just didn't sound like you on this cell phone. Let's put it that way.
 
 [00:54:15] Art Bell:  
-Well, that's your fault. You're now you're
+Well, that's your fault. You're on the cell phone.
 
 [00:54:17] Caller 13:  
-Starting to sound like you now.
+No, you're start- It's starting to sound like you now.
 
 [00:54:19] Art Bell:  
 Well, I'm glad glad it does.
 
 [00:54:22] Caller 13:  
-I'm writing a book called Dreams, Visions, and Nightmares, and I haven't heard Dreamland on the last two or three Sundays. Mm-hmm. And I was wondering if you could help me out by having people that have special dreams that I want to enter them into my book, and I want to screen them.
+I'm writing a book called Dreams, Visions, and Nightmares, and I haven't heard Dreamland on the last two or three Sundays.
+
+[00:54:29] Art Bell:  
+Mm-hmm.
+
+[00:54:30] Caller 13:  
+And I was wondering if you could help me out by having people that have special dreams that I want to enter them into my book, and I want to screen them.
 
 [00:54:41] Art Bell:  
 You're going to screen dreams?
@@ -2197,10 +2209,10 @@ Well, I had read the book Web about chronic fatigue,
 Oh,
 
 [01:45:32] Caller 34:  
-And how the government had tried to hide that. Chronic
+And how the government had tried to hide that.
 
 [01:45:35] Art Bell:  
-Fatigue.
+Chronic fatigue?
 
 [01:45:36] Caller 34:  
 Uh huh. Well, tried to hide the cause.
@@ -2644,13 +2656,13 @@ All right, there you are, cooking along, President, all the perks, the airplane,
 And it's Hillary. And do I love her? Am I in love with her or not?
 
 [02:01:25] Art Bell:  
-I don't know. You'd have to ask the people at 60 Minutes. If
+I don't know. You'd have to ask the people at 60 Minutes.
 
 [02:01:30] Caller 39 (Dan):  
-I loved her, I'd probably. I don't know. I don't
+If I loved her, I'd probably- I don't know. I don't know.
 
 [02:01:37] Art Bell:  
-Know. I mean, would you issue a pardon?
+I mean, would you issue a pardon?
 
 [02:01:41] Caller 39 (Dan):  
 Oh man, Art, don't ask me this. I mean, you know, he's such an illegitimate president. I mean, okay, I'll make it easy. I just cut her loose. How's that? That's the easiest answer.
@@ -2772,10 +2784,10 @@ Yeah, their answer was, suppose it missed, then the people would owe us all that
 Yeah, I don't want to monopolize time on the phone here, but remote viewing is that Ed, Ed Dames? Is that something he invented or something he trains or what is that exactly?
 
 [02:07:39] Art Bell:  
-A sort of yes to both. In other words, he was in the military program. He says that initiated all this. Yeah, I
+A sort of yes to both. In other words, he was in the military program. He says that initiated all this.
 
 [02:07:45] Caller 41 (Joe):  
-Heard that.
+Yeah, I heard that.
 
 [02:07:46] Art Bell:  
 So did he invent it? I don't know. He trains in it. So a sort of yes.
@@ -2838,10 +2850,10 @@ No. Please don't. Just tell me why.
 Well, the first time in a couple of centuries, they don't say why, but they do have. This is from the Space Environmental Laboratory.
 
 [02:09:25] Art Bell:  
-Probably the old jet stream coming down to the deck. All right, listen. We're running out of time anyway. I'm going to the news here. It's on
+Probably the old jet stream coming down to the deck. All right, listen. We're running out of time anyway. I'm going to the news here.
 
 [02:09:31] Caller 42 (Terry):  
-The World Wide Web. If you want to put me on hold, I can give you the information.
+It's on the World Wide Web. If you want to put me on hold, I can give you the information.
 
 [02:09:35] Art Bell:  
 Just tell me what the object is.
