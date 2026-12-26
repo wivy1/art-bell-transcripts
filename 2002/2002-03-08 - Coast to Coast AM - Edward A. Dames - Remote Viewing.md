@@ -966,7 +966,7 @@ Except for one man. One man. One man. His trajectory was put him in terms of a v
 Well, how old or what age range are the people that you look at whose trajectory was common?
 
 [01:19:08] Edward A. Dames:  
-Anywhere from twenty-one years old to I'd say sixty-five.
+Anywhere from 21 years old to I'd say 65.
 
 [01:19:16] Art Bell:  
 Oh, gee, Ed.

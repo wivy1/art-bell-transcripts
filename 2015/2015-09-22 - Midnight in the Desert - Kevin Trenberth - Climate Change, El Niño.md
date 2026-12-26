@@ -533,7 +533,7 @@ Yes. So this relates to methane hydrate. It's also called clathrates, and under 
 Mm-hmm. If there was a sudden release of methane, the result of that, I'm sure, would be evident in one of your models, and you probably have looked at that, right?
 
 [01:36:58] Kevin Trenberth:  
-We could look at that kind of thing, yes. You know, the Japanese and some others are actually mining some of these and using them as a form of fuel, so it contributes in general to the changes in the composition of the atmosphere. Now, methane is when it's burned, it ends up as carbon dioxide. Methane itself has a lifetime in the atmosphere of the order of a decade, maybe ten, maybe as much as twelve years, or something of that, and then it gets oxidized and it ends up as carbon dioxide. So it contributes to the overall problem.
+We could look at that kind of thing, yes. You know, the Japanese and some others are actually mining some of these and using them as a form of fuel, so it contributes in general to the changes in the composition of the atmosphere. Now, methane is when it's burned, it ends up as carbon dioxide. Methane itself has a lifetime in the atmosphere of the order of a decade, maybe 10, maybe as much as 12 years, or something of that, and then it gets oxidized and it ends up as carbon dioxide. So it contributes to the overall problem.
 
 [01:37:39] Art Bell:  
 All right. So, go Japanese. On Skype. You're on the air. Hi.

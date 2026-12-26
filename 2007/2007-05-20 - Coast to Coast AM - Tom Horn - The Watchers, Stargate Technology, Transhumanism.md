@@ -602,7 +602,7 @@ No, I never did make it.
 He found the Fountain of Youth. He thinks. I think you've been in it. You look great.
 
 [00:38:11] Art Bell:  
-Oh well, thank you. Yeah, I did put my picture about five minutes, ten minutes or so before airtime, maybe twenty.
+Oh well, thank you. Yeah, I did put my picture about 5 minutes, 10 minutes or so before airtime, maybe 20.
 
 [00:38:18] Caller 12 (Sue):  
 Right, I saw it, and you look very good. You look 30 years younger.

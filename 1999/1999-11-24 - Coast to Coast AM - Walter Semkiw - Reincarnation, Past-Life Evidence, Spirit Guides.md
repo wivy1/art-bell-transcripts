@@ -149,7 +149,7 @@ Well, before you proceed, I can tell you how cool it is up there. Have you ever 
 Ah, yes.
 
 [00:29:25] Art Bell:  
-Okay. Well, then on modern airplanes on the seven forty sevens, like when you go to Europe or Africa or Asia or whatever, they have on the screen where you are in your trip. You know, because it takes about fifteen hours, in fact twenty four hours to get to South Africa when I went, and you get to a pretty good altitude, and the outside temperature goes to like sixty, seventy. I even saw 80 degrees below zero.
+Okay. Well, then on modern airplanes on the seven forty sevens, like when you go to Europe or Africa or Asia or whatever, they have on the screen where you are in your trip. You know, because it takes about 15 hours, in fact 24 hours to get to South Africa when I went, and you get to a pretty good altitude, and the outside temperature goes to like sixty, seventy. I even saw 80 degrees below zero.
 
 [00:29:52] Caller 2 (Ron):  
 Magnificent! I wish I could have seen that. Well, anyway, I'll get to what I was talking about. I saw some contrails just about two months ago. I tried to get through to you, but I couldn't at the time.

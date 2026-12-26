@@ -3476,7 +3476,7 @@ No, you're right. This has been. You know, for most of my life, I wasn't working
 Sure.
 
 [03:21:00] Brian Walker:  
-In the whole aerospace and technology fields, and I guess maybe for most of my life, I never really thought that I was ever really going to do it. It was a childhood dream that I had, and over the course of time between you know ten and what, thirty six years old, it never seemed a really attainable dream. And when I got to a point of realizing I was going to be in a position of maybe doing something kind of grand, this kind of just came back to me.
+In the whole aerospace and technology fields, and I guess maybe for most of my life, I never really thought that I was ever really going to do it. It was a childhood dream that I had, and over the course of time between you know 10 and what, 36 years old, it never seemed a really attainable dream. And when I got to a point of realizing I was going to be in a position of maybe doing something kind of grand, this kind of just came back to me.
 
 [03:21:30] Caller 20 (Isometria):  
 Having the money,

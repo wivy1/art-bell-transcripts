@@ -683,7 +683,7 @@ I believe it's fifty. Yes, I'm hoping not to be fifty-one, but it's okay because
 Uh-huh. I've sure heard a lot of disclaimers in this first hour or so. Not even been an hour yet. A lot of disclaimers. Are you concerned, Doctor, about what you say tonight and how your colleagues might react to it?
 
 [01:12:37] Ronald Klatz:  
-Oh, absolutely, absolutely, Art. It's a scary world, and it shouldn't be a scary world. The world should be getting to be a better place-a you know a more peaceful and a more open and honest place. A place, you know, we live in a world of abundance. There are miracles happening every day, but in the last ten years or eight years or whatever, things have been taking a very strange turn.
+Oh, absolutely, absolutely, Art. It's a scary world, and it shouldn't be a scary world. The world should be getting to be a better place-a you know a more peaceful and a more open and honest place. A place, you know, we live in a world of abundance. There are miracles happening every day, but in the last 10 years or 8 years or whatever, things have been taking a very strange turn.
 
 [01:13:05] Art Bell:  
 Ominous.

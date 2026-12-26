@@ -993,7 +993,7 @@ Well, I'm the guy who sent you the audio on your or video on your dream.
 Oh, oh! You're the one who put that together. That is so cool. It is so cool, Michael. And anybody who has not seen it, Keith, back up to the top of the site with it, please. Keith will know what I'm talking about. Put it back up to the top of the site. This is Michael who put together the animation of my dream of encountering an alien saucer while I was in a bus. It's the doggoneest thing you've ever seen, Michael. How you're very talented. How do you do that?
 
 [00:55:15] Caller 13 (Mike Gingrich):  
-Well, I've been doing 3D animation. It's just a hobby for about three years or for about ten years, and I always listen to your programs, and I heard your story about the dream, and I thought I'm going to make an animation about that.
+Well, I've been doing 3D animation. It's just a hobby for about 3 years or for about 10 years, and I always listen to your programs, and I heard your story about the dream, and I thought I'm going to make an animation about that.
 
 [00:55:36] Art Bell:  
 Man.

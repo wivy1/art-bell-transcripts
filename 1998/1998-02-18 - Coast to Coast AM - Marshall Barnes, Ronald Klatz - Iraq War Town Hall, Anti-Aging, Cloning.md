@@ -1127,7 +1127,7 @@ Yes. As a matter of fact, it's not unusual at all from a biochemical point of vi
 Right.
 
 [01:53:58] Ronald Klatz:  
-But we can, from a biochemical point of view, make you optimize your metabolism, optimize your health, and actually make you look and feel younger than you were when you started. As a matter of fact, it's quite common in anti-aging clinical practice to de-age someone or biologically optimize someone by five, ten years, in some cases fifteen years.
+But we can, from a biochemical point of view, make you optimize your metabolism, optimize your health, and actually make you look and feel younger than you were when you started. As a matter of fact, it's quite common in anti-aging clinical practice to de-age someone or biologically optimize someone by 5, 10 years, in some cases 15 years.
 
 [01:54:21] Art Bell:  
 I would imagine that people in Hollywood, these types, are taking advantage of this technology now.

@@ -158,7 +158,7 @@ And you know, the they weren't even able to go into those cities for quite a few
 All summer.
 
 [00:23:34] Steven Starr:  
-Yeah, all year, every single day of the year, and then it'll stay cold for so long that will eliminate growing seasons for at least ten years, maybe twenty.
+Yeah, all year, every single day of the year, and then it'll stay cold for so long that will eliminate growing seasons for at least 10 years, maybe 20.
 
 [00:23:44] Art Bell:  
 All right, let's back up just a little bit. You said if both arsenals were used, let's say we just surprised Russia and decapitated them only, and they didn't have an opportunity really to strike back at us. What have you? What have you got then? Do we still have? Because you were describing nuclear winter, right?

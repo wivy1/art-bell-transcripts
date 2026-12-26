@@ -1883,7 +1883,7 @@ That was in 1974.
 Seventy four,
 
 [02:14:31] Seth Shostak:  
-So it's going to take twenty one thousand years minus what twenty four years to get there.
+So it's going to take 21,000 years minus what 24 years to get there.
 
 [02:14:37] Art Bell:  
 Darn.

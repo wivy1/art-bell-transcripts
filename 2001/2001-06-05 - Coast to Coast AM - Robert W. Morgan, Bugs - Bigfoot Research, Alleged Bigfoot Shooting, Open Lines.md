@@ -1291,7 +1291,7 @@ Oh, tell me about it. Dead body is the heaviest thing on earth.
 Somebody else says, and maybe this isn't true, or maybe it certainly is. The only thing missing is the grief that he hides. Bet he has nightmares of killing the female.
 
 [01:31:40] Bugs:  
-Yeah, I did for a long time, Art. Did for a long time. I have woke up at night again in that position, firing my weapon. I mean, I went through some hairy things in Vietnam. I was with the 1st Marine Recon in Vietnam. Good Lord, did a lot of LRRPs, twenty-one days, twelve days. I know what it's all about. That don't bother me. This thing with her bothers me worst of all of them because that's the closest I've ever come to death.
+Yeah, I did for a long time, Art. Did for a long time. I have woke up at night again in that position, firing my weapon. I mean, I went through some hairy things in Vietnam. I was with the 1st Marine Recon in Vietnam. Good Lord, did a lot of LRRPs, 21 days, 12 days. I know what it's all about. That don't bother me. This thing with her bothers me worst of all of them because that's the closest I've ever come to death.
 
 [01:32:21] Art Bell:  
 Yeah, I hear you. You described the fact that the- of the feet seemed like a human footprint. Was it bigger than a usual human footprint? By judging by the weight, I would think it would be.

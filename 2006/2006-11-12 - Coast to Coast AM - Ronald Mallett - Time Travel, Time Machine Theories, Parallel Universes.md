@@ -996,7 +996,7 @@ Well, as a matter of fact, you would. I mean, as I said, I don't think it's some
 Professor. Would there theoretically be a way to calibrate it carefully enough so that you could pick the time?
 
 [02:23:53] Ronald Mallett:  
-Oh yes, I mean you could actually pick the time that you're going back, but because you're moving in space as well as moving in time, and so you can actually calibrate. As I said, if you turn the device on for 10 years, you could decide whether you want to come back two years, five years, eight years, up to ten years. So yes, that can be done.
+Oh yes, I mean you could actually pick the time that you're going back, but because you're moving in space as well as moving in time, and so you can actually calibrate. As I said, if you turn the device on for 10 years, you could decide whether you want to come back 2 years, 5 years, 8 years, up to 10 years. So yes, that can be done.
 
 [02:24:14] Art Bell:  
 Got it. East of the Rockies, Joan in Washington D.C. You're on the air with the professor.

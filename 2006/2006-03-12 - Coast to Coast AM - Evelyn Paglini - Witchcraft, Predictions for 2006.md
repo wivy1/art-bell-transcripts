@@ -1295,7 +1295,7 @@ You are going to get the law of either threefold or if another practitioner find
 All right, I hear that a lot: threefold, tenfold. Meaning, it comes back to you three times stronger, that kind of thing.
 
 [01:18:01] Evelyn Paglini:  
-That's right, or ten times stronger. And normally, what I will do is put a length of time on it, like five years, ten years.
+That's right, or ten times stronger. And normally, what I will do is put a length of time on it, like 5 years, 10 years.
 
 [01:18:10] Art Bell:  
 Huh. That's a long time.
