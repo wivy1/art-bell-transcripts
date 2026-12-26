@@ -494,13 +494,19 @@ No. No. Yeah. Then I will. You know. But I mean, you know, for the time being, n
 I understand. All right. East of the Rockies, you're on the air with Mel.
 
 [00:17:54] Mel Waters:  
-What if the rope broke? Yeah.
+What if the rope broke?
+
+[00:17:56] Caller 4:  
+Yeah.
 
 [00:17:56] Art Bell:  
 Well, that's true.
 
 [00:17:57] Caller 4:  
-Mel. Mel and I.
+Mel? Mel and I...
+
+[00:17:58] Mel Waters:  
+Yeah, hi.
 
 [00:17:59] Art Bell:  
 Where are you calling from, sir?

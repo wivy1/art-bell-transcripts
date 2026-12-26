@@ -1912,7 +1912,13 @@ All right, as the technology presently exists.
 That is correct.
 
 [01:49:20] Art Bell:  
-Okay, but all right, then let's reduce it down to a smaller acceleration. If I were sitting inside the field, not cooking to death, okay, and I was able to see outside the field. What would I see? Would I see you moving very slowly, or would I see you moving very fast?
+Okay, but all right, then let's reduce it down to a smaller acceleration. If I were sitting inside the field, not cooking to death,
+
+[01:49:28] David Anderson:  
+Okay.
+
+[01:49:29] Art Bell:  
+And I was able to see outside the field. What would I see? Would I see you moving very slowly, or would I see you moving very fast?
 
 [01:49:42] David Anderson:  
 Okay, if if it depends on which way we accelerate the field, but in one case, yes, you would see the motion outside of the field being slower, like when we do the mechanical clock with the dropping metallic balls.

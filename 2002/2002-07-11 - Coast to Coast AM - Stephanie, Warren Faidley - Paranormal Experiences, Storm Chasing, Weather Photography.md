@@ -2072,7 +2072,13 @@ Right?
 Absolutely.
 
 [01:53:10] Art Bell:  
-So when you go to your insurance company and you go to get insurance and you tell them, I mean, usually they ask what you do for a living, right? Absolutely. How wild are they about giving you insurance?
+So when you go to your insurance company and you go to get insurance and you tell them, I mean, usually they ask what you do for a living, right?
+
+[01:53:17] Warren Faidley:  
+Absolutely.
+
+[01:53:20] Art Bell:  
+How wild are they about giving you insurance?
 
 [01:53:22] Warren Faidley:  
 Well, I actually have commercial insurance, which covers normal driving. I pay the extra and go the full commercial route for the vehicle. As far as that kind of damage goes, I self-insure myself. I, as much as people might not like insurance companies, I don't. I would not take the advantage of that of going out through my own decision and damage something. And just like that storm, we I think it ended up doing $700 or $800 damage just to the windows, the couple windows it took out. But that's all self-insured. I pay for that. I don't. I don't claim that because that is part of, in my opinion, part of business operations. And now, of course, if someone slams into the back of me when I'm driving home from chasing, that's a whole different issue or something you know that's in the normal course of business.

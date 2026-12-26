@@ -818,7 +818,13 @@ Yes, it is.
 In other words, that's how the national debt is financed. We've got to start for many people from the beginning. There are a lot of people out there who don't know the difference between the deficit and the debt, and how the debt is financed. And I will have people call up on talk shows, and they will say that the whole debt is a mirage. We don't really owe anybody anything. Why don't we just declare it persona non grata and say it's now zero? Well, we really can't do that, can we?
 
 [01:27:30] Andrew Gause:  
-Well, that's right. Because what has happened is, over the years, the government of the United States has convinced we the people, through various maneuvers, to establish different trust funds. Now, there's some 170 different trust funds that we've established, as we the people, for various things from fixing our roads to building new airports to our Medicaid trust fund and our Social Security trust funds and our government employees' retirement funds, you have almost $3 trillion of hard-earned money. I'm not talking about pie-in-the-sky money because each week, when you see those deductions come out of your paycheck, that's current money that you just earned, and it's remitted right into a big bucket, effectively because it's not segregated into the trust funds. What happens is the government takes all the money that comes into the trust fund every day, and they replace it with IOUs, Treasury bonds. So $3 trillion of the national debt is owed to trust funds that are earmarked for various things. Now, if you look, for example, at the highway trust fund, first of all, the condition of our roads is deplorable. But
+Well, that's right. Because what has happened is, over the years, the government of the United States has convinced we the people, through various maneuvers, to establish different trust funds. Now, there's some 170 different trust funds that we've established, as we the people, for various things from fixing our roads to building new airports to our Medicaid trust fund and our Social Security trust funds and our government employees' retirement funds, you have almost $3 trillion of hard-earned money. I'm not talking about pie-in-the-sky money because each week, when you see those deductions come out of your paycheck, that's current money that you just earned, and it's remitted right into a big bucket, effectively because it's not segregated into the trust funds. What happens is the government takes all the money that comes into the trust fund every day,
+
+[01:28:20] Art Bell:  
+Mm-hmm.
+
+[01:28:21] Andrew Gause:  
+And they replace it with IOUs, Treasury bonds. So $3 trillion of the national debt is owed to trust funds that are earmarked for various things. Now, if you look, for example, at the highway trust fund, first of all, the condition of our roads is deplorable. But
 
 [01:28:36] Art Bell:  
 Yes, it is.

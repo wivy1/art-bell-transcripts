@@ -461,13 +461,19 @@ No, no, yeah, and then I will, you know. But I mean, for the time being, no.
 I understand. All right, east of the Rockies, you're on the air with Mel.
 
 [00:18:36] Mel Waters:  
-What if the rope broke? Yeah.
+What if the rope broke?
+
+[00:18:37] Caller 4:  
+Yeah.
 
 [00:18:37] Art Bell:  
 Well, that's true.
 
 [00:18:38] Caller 4:  
-Mel? Mel, hi.
+Mel? Mel and...
+
+[00:18:39] Mel Waters:  
+Yeah, hi.
 
 [00:18:40] Art Bell:  
 Where are you calling from, sir?
@@ -707,10 +713,10 @@ As far as I know, there's no newspaper accounts of it. You know, not in the Dail
 Well, there will be now. There will be now.
 
 [00:23:49] Caller 6 (Barry):  
-Well, as usual, you heard your first folks on our bill.
+Well, as usual, you've heard here first, folks, on Art Bell.
 
 [00:23:53] Art Bell:  
-That's right.
+That's right. That's right.
 
 [00:23:54] Caller 6 (Barry):  
 Before I get serious, I just wanted to kind of lighten things up here and ask if you'd consider making a contract with the refuse collection department from Yakima County. You could probably make a killing on that.

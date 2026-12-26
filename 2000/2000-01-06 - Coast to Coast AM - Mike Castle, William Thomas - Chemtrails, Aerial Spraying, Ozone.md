@@ -1272,7 +1272,13 @@ Hello, Art. How's it going? It's Robert from North Hollywood.
 Yes, sir.
 
 [01:57:41] Caller 9 (Robert):  
-Hi. I have my radio turned down. Notice that. I've talked to you before. Anyway, the guy had a pretty good comment about the cars. I seem all of us seem to see, seem to know that about the cars and the pollutants.
+Hi. I have my radio turned down. Notice that?
+
+[01:57:44] Art Bell:  
+Excellent.
+
+[01:57:46] Caller 9 (Robert):  
+I've talked to you before. Anyway, the guy had a pretty good comment about the cars. I seem all of us seem to see, seem to know that about the cars and the pollutants.
 
 [01:57:56] Art Bell:  
 Sure.
