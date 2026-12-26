@@ -1006,7 +1006,7 @@ What's that?
 I said Bo Gritz said this.
 
 [00:58:03] Caller 14 (John):  
-I don't recall who it was, but.
+I don't recall who it was, but-
 
 [00:58:07] Art Bell:  
 All right, here's the fax I got from Baton Rouge. It says, "Art, CBS News top of the hour is quoting Bo Gritz as saying four leaders, the Freemen, are forcing people to stay at the compound against their will, including women and children."

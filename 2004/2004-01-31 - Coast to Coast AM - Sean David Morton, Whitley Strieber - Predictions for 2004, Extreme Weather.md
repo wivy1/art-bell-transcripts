@@ -1221,7 +1221,7 @@ He's supposedly living in New York. He's underground, and he was on the run from
 And it could be, it could be. You were that impressed with the interview. I mean, you really thought he could have been on the level.
 
 [02:05:38] Sean David Morton:  
-Yeah, well, because when you read the entire story, there are just things that he knew about, and I got in a lot of trouble actually because.
+Yeah, well, because when you read the entire story, there are just things that he knew about, and I got in a lot of trouble actually because-
 
 [02:05:46] Art Bell:  
 But wouldn't their efficiency, if they're really what he thought they were, have him dead long ago? If they, you know, if he really had been violating the tenets of the runners of the world, come on, he'd be-

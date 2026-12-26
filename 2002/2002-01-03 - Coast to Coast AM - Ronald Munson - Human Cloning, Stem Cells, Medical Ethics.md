@@ -1976,7 +1976,7 @@ Hi, Art. Hi, Professor.
 Hello.
 
 [02:42:58] Caller 12:  
-They want to use my wife as a donor for peripheral stem cell harvesting from her bone marrow for transplant for her brother who has multiple myeloma. And I'd like to know what the effects on the donor with this procedure is, and if it even works. We have great concern, and it's really just torn the family apart because.
+They want to use my wife as a donor for peripheral stem cell harvesting from her bone marrow for transplant for her brother who has multiple myeloma. And I'd like to know what the effects on the donor with this procedure is, and if it even works. We have great concern, and it's really just torn the family apart because-
 
 [02:43:23] Art Bell:  
 All right. So I understand it. They want to do what now? Please, again.

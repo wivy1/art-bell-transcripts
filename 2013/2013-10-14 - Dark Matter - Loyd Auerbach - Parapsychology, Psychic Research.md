@@ -364,7 +364,7 @@ Yeah, that's about the size of it.
 All right, so you've kind of been on all sides of this. In other words, you've been connected to paranormal television shows, I guess, in some way. Hopefully, as
 
 [00:39:54] Loyd Auerbach:  
-Not the more recent ones, not the more recent ones, with only a couple of exceptions. I really am not involved with most of the ghost hunting shows because.
+Not the more recent ones, not the more recent ones, with only a couple of exceptions. I really am not involved with most of the ghost hunting shows because-
 
 [00:40:02] Art Bell:  
 Oh, you didn't do the Walking Dead?

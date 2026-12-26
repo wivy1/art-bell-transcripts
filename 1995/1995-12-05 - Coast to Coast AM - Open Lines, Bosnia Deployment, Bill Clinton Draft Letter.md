@@ -523,7 +523,7 @@ Yeah, I mean, he was the guy is the Commander in Chief. So if you were in there,
 Was in there, I would follow his orders. I would have no choice, sir. I would follow his orders. When you're in the military, and I joined the Air Force, I followed orders, and that's what you do when you join. So that's the answer to your question. But I'm not in the military right now. I'm doing a talk show, and I have an opinion, and I don't like Bill Clinton.
 
 [00:52:04] Caller 8:  
-Well, there's some things that I voted for him. I'd rather vote for him than Bush, but some now I don't regret it, but sometimes I guess sometimes I do. I mean, the guy there's a lot of flaws, but.
+Well, there's some things that I voted for him. I'd rather vote for him than Bush, but some now I don't regret it, but sometimes I guess sometimes I do. I mean, the guy there's a lot of flaws, but-
 
 [00:52:15] Art Bell:  
 Did you hear the letter?

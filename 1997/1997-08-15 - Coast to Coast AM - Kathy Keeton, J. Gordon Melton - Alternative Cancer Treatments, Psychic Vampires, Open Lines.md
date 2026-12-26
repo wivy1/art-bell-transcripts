@@ -4312,7 +4312,7 @@ I wouldn't call myself a victim. Well, I wouldn't consider myself someone who de
 Well, it's defeat, actually. Now, yes. So, how many vampires do you think? I mean, it shocks me that I open a vampire line and I get so many vampires. Now that indicates to me that the good doctor, the minister who was on earlier talking about vampirism, mainly in Hollywood and then psychic vampirism, may be wrong. And there really are a lot of vampires out there. Are there a lot of vampires?
 
 [03:07:30] Caller 37:  
-There are few, but.
+There are few, but-
 
 [03:07:33] Art Bell:  
 Well, how could I possibly run into so many tonight?

@@ -669,7 +669,7 @@ She works through me. It's almost a vampiric relationship. Almost I know it's so
 That was your mistake. You must be careful what you wish for. And you see, there it happened.
 
 [01:00:51] Caller 8 (David):  
-And honestly, this is a wish that I am extremely glad has come true because.
+And honestly, this is a wish that I am extremely glad has come true because-
 
 [01:00:57] Art Bell:  
 Well, sir, if you're happy and she's happy, that's all that counts. Happy dreams, and they do sound happy. They sound, although I was only reading it between the words, it all sounded fairly sexual to me. I have a feeling those were the details. There wouldn't be enough time to go into, but that's what it sounded like. Good enough. East of the Rockies, you're on the air. Hello.

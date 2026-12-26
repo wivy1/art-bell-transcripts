@@ -1009,7 +1009,7 @@ One race.
 Well, you mean everybody would be like exactly the same color?
 
 [01:21:58] Caller 19:  
-Everyone would be the same race. Yes, everyone would have. There wouldn't be white people or black people or Indians or.
+Everyone would be the same race. Yes, everyone would have. There wouldn't be white people or black people or Indians or-
 
 [01:22:05] Art Bell:  
 Well, what would there be?

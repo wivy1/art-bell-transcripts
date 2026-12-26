@@ -179,7 +179,7 @@ And we start to proceed. As we do so, when I missed like the mailbox turns and a
 Bob Lazar was recognized and allowed to proceed.
 
 [00:09:45] Caller 1 (Paulette):  
-Yes, sir. I was really scared then because.
+Yes, sir. I was really scared then because-
 
 [00:09:49] Art Bell:  
 Would you like to give us your first name?

@@ -259,7 +259,7 @@ Yeah.
 Yeah.
 
 [00:31:12] Caller 2 (Mike):  
-Well, I believe that there is a God because He works miracles, and the one thing that the one thing why I believe that He works miracles is because.
+Well, I believe that there is a God because He works miracles, and the one thing that the one thing why I believe that He works miracles is because-
 
 [00:31:22] Art Bell:  
 Okay, I understand that, and I understand you probably have a good reason for thinking He works miracles, and sometimes it seems like He does, but He also works. mysteriously. We'll see. That's you know. Let me get as dramatic on my side as you're getting. Let's face it. You know, millions of Jews. You know, went into gas chambers. I mean, horrible, horrible things happen. And you know, is it the same hand?

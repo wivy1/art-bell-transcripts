@@ -675,7 +675,7 @@ Would that affect the de-aging or age reversal process?
 Oh, I see. To saying there might be something in the blood that would help.
 
 [01:22:48] Caller 2 (Steve):  
-I'm talking about like vasopressin or growth hormone or.
+I'm talking about like vasopressin or growth hormone or-
 
 [01:22:53] Art Bell:  
 Yeah, I think we've got it. In other words, some agent in the blood.

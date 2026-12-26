@@ -700,7 +700,7 @@ But for the most part, okay.
 Again, although my generalized question really was.
 
 [00:52:14] Penelope Smith:  
-But I can give you some varied answers from various animals that will give you a sort of a broad spectrum. I can't give you one answer because.
+But I can give you some varied answers from various animals that will give you a sort of a broad spectrum. I can't give you one answer because-
 
 [00:52:21] Art Bell:  
 I mean, I guess I'm asking. Let me try it like this. Would you say that there are a lot of goats or koalas or some other sort of species out there that's sort of saying to itself, you know, damn it, what's with this dog and cat thing? We'd be really good with humans, you know. We'd be good with humans, and we're just rejected.

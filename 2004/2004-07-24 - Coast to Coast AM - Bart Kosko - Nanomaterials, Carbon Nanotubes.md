@@ -1172,7 +1172,7 @@ At some point, you've got to come clean, and if you can't do it, it's not enough
 Well, yes, but there is some basis of reason for faith in our in Christianity, for example, there are things to tie yourself to, like the Bible, for example.
 
 [02:02:27] Bart Kosko:  
-Well, I don't have to tie myself too closely to that book. I mean, if you look at its authorship, it's the product of at least a thousand or two years of editorship and rewriting and absorption of many cultures, different kind of beliefs. Editing, then after that, the selection in 325 A.D. at the Council of Nicaea. These books shall be in the Bible, and these books shall not. That was really a political decision. Rewritten several times since then, they are not historically accurate in many cases. You know, we have some evidence that Jesus lived, not very good evidence, for example, absolutely no real evidence of alleged miracles or.
+Well, I don't have to tie myself too closely to that book. I mean, if you look at its authorship, it's the product of at least a thousand or two years of editorship and rewriting and absorption of many cultures, different kind of beliefs. Editing, then after that, the selection in 325 A.D. at the Council of Nicaea. These books shall be in the Bible, and these books shall not. That was really a political decision. Rewritten several times since then, they are not historically accurate in many cases. You know, we have some evidence that Jesus lived, not very good evidence, for example, absolutely no real evidence of alleged miracles or-
 
 [02:03:04] Art Bell:  
 But there was some evidence that that man walked on earth.

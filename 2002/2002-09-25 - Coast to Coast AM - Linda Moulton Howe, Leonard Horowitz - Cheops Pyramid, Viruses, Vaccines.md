@@ -284,7 +284,7 @@ Toll-free number is 888-508-4787. Especially for the people who disbelieve, the 
 When did you write this?
 
 [00:45:05] Leonard Horowitz:  
-The book about almost three years ago. It came out three months before September 11th, so it's not a Johnny Come Lately project. And you know, honestly, for the 50% of the population that can't believe this, you know, the reason why they can't is because.
+The book about almost three years ago. It came out three months before September 11th, so it's not a Johnny Come Lately project. And you know, honestly, for the 50% of the population that can't believe this, you know, the reason why they can't is because-
 
 [00:45:18] Art Bell:  
 All right, I might be one of them. I mean, let me lay it out for you, Doctor, and then you can work around me the way you want to try to work around me. I have to show you. Here it is. Here it is. Look, I'm an American. You're an American. We fought wars. We've done a lot of things in America, but you know, I still believe in America. And while I'm not a big Bush fan, I don't think President Bush is a person who would intentionally poison his own people. I, you know, or, for that matter, most others in the government. There's always bad people out there. But as a policy, as a conspiracy, as a an intent from the administration to poison its own people, to create scares that will create draconian law that will give them more power. I have a hard time believing that, Doctor.

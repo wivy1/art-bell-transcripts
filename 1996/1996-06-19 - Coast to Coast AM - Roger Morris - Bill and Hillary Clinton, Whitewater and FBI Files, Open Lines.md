@@ -2512,7 +2512,7 @@ Yeah, Jesus was.
 I know the dead sh- I know...
 
 [02:32:18] Caller 36 (Mitch, the Magic Christian):  
-He called himself the firstborn among many brethren, and he showed his glorified body. It was an unusual body, in that he could walk through walls, and yet he still could say to doubting Thomas, "Here, feel the the the hole in my hand and the hole in my side from the wounds." So you've got, or he also it also said that he wasn't recognized by some people, so he had the power to you know, either cloud men's minds or.
+He called himself the firstborn among many brethren, and he showed his glorified body. It was an unusual body, in that he could walk through walls, and yet he still could say to doubting Thomas, "Here, feel the the the hole in my hand and the hole in my side from the wounds." So you've got, or he also it also said that he wasn't recognized by some people, so he had the power to you know, either cloud men's minds or-
 
 [02:32:50] Art Bell:  
 Well, I don't want to be around when they come up. That's all I've got to say. East of the Rockies, you're on the air. Hello.

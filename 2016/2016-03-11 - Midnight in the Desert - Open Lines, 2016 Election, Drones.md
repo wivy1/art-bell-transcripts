@@ -1585,7 +1585,7 @@ Yes, yes, yes. People live now. Now people live longer. But if you were to take 
 Oh, sir, the reason the money isn't there is because they stole it. Come on, be real.
 
 [01:51:37] Caller 22:  
-No, the reason we have problems is because people do not want to ever either pay more taxes or cut spending. They want to the same people who would say they want a smaller government. If you ask them on specific programs, it would be Social Security or.
+No, the reason we have problems is because people do not want to ever either pay more taxes or cut spending. They want to the same people who would say they want a smaller government. If you ask them on specific programs, it would be Social Security or-
 
 [01:51:50] Art Bell:  
 All right, listen. The one place, the one place that I think you and I agree is that to make progress, there's going to be pain, right?

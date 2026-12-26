@@ -512,7 +512,7 @@ Well, I listened,
 But you never know.
 
 [00:35:35] Caller 8:  
-I listened to the show last night, and I would, you know, it would. I mean, I'm not giving free advice because.
+I listened to the show last night, and I would, you know, it would. I mean, I'm not giving free advice because-
 
 [00:35:40] Art Bell:  
 Oh no, you can give Mel advice if you want.

@@ -3693,7 +3693,7 @@ It is very sad. I agree, but I don't. I don't know. It's very hard to see those 
 Well, it would certainly be more apparent to you than it would to me. I've had a short span to look at it.
 
 [03:04:13] Caller 32 (Gabriella):  
-Yes, it's very apparent to me, and I feel that I've been put here for some reason to-I don't know-to aid that or to stop it. I hope it's revealed to me whoever did this to me. I don't know if it's a god or or what, but.
+Yes, it's very apparent to me, and I feel that I've been put here for some reason to-I don't know-to aid that or to stop it. I hope it's revealed to me whoever did this to me. I don't know if it's a god or or what, but-
 
 [03:04:29] Art Bell:  
 Do you have a first name you would like to give us?

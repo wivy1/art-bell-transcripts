@@ -1311,7 +1311,7 @@ Yes. We're gonna. Yeah. Oh, and some very old coins. My husband just reminded me
 Huh.
 
 [01:39:35] Caller 15 (Stella):  
-It was a little disturbing because.
+It was a little disturbing because-
 
 [01:39:39] Art Bell:  
 No, that's not a little disturbing, hon. That's really, really disturbing. And you know, once I'm digging in my backyard and I start finding bones, that's it. I stop. I call the police. But you found once again. How many bones, please?

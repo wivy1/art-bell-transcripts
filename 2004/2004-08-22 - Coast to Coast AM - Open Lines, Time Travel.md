@@ -1468,7 +1468,7 @@ Yes.
 Why do you think you've been abducted?
 
 [02:01:52] Caller 21:  
-Well, I had an experience where I remembered being abducted, but it was in the past, long ago, and you didn't talk about things like that. And in fact, that's why I didn't give you my name because.
+Well, I had an experience where I remembered being abducted, but it was in the past, long ago, and you didn't talk about things like that. And in fact, that's why I didn't give you my name because-
 
 [02:02:04] Art Bell:  
 How distinct are your memories of the abduction?

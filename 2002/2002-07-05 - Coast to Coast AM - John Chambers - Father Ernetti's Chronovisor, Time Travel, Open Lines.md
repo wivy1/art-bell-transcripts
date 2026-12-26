@@ -1146,7 +1146,7 @@ And I literally wake up from a sound sleep to the bed shaking violently, and I'v
 Well, let me ask you this. Let me ask you this. When you wake up, number one, are you sure you're awake?
 
 [01:38:34] Caller 9:  
-Yeah. My wife asked me that same question. I'm absolutely positive because.
+Yeah. My wife asked me that same question. I'm absolutely positive because-
 
 [01:38:38] Art Bell:  
 All right. And so then you're also absolutely positive that your bed actually, physically, when you say shaking, you mean just like shaking or.

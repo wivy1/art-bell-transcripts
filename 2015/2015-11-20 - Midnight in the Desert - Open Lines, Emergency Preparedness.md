@@ -325,7 +325,7 @@ But you've got some. You've got some guns, right?
 Actually, as a kid, so I haven't kept guns in the house, but I do have a couple slingshots in there for hunting purposes.
 
 [00:33:00] Art Bell:  
-Well, I hate to flash back to the show the other night, but I, you know, I watched The Walking Dead, and people who are out just wandering around and don't have guns-well, except for the one lady with the sword-they die real quickly because.
+Well, I hate to flash back to the show the other night, but I, you know, I watched The Walking Dead, and people who are out just wandering around and don't have guns-well, except for the one lady with the sword-they die real quickly because-
 
 [00:33:15] Caller 4:  
 But the key is, don't be a fighter, be a hider, be able to hide well enough that you aren't going to be found by the people that have the guns. The thing is, I figure if you can survive the first two weeks,

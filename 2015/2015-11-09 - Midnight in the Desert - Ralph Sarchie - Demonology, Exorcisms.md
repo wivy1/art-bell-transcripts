@@ -386,7 +386,7 @@ I crave that. I really do crave that. I crave that for this world. I'm not going
 And that is what you do. You certainly believe that possession is real. That a person can be possessed. Obviously, we've talked about that now, and we've also talked about the signs of a legitimate possession, as in talking in a language you couldn't possibly know. Another thing that Father Martin talked about that never will leave me for the rest of my life is the perfect possession discussion. Father Martin said he could walk by somebody on the streets of New York, and he could just look at them in the eyes, and he could tell that they were perfectly possessed, that they had made their deal for whatever with the devil, essentially, and whether it was for a woman, a man, a job, fame, fortune, whatever it is they wanted, they made that deal, and there they are walking along the street, perfectly possessed, right?
 
 [00:51:15] Ralph Sarchie:  
-Well, you know, I can't do that. That's why I laugh when you say that I'm replacing him because.
+Well, you know, I can't do that. That's why I laugh when you say that I'm replacing him because-
 
 [00:51:21] Art Bell:  
 Oh, I didn't say you were replacing him.

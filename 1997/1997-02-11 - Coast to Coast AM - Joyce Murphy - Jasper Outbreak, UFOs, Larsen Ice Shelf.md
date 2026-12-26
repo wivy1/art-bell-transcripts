@@ -3568,7 +3568,7 @@ Who's in the show? You mean?
 No. You said you taped it.
 
 [02:57:49] Caller 41:  
-Oh, I'm sort of watching it now. I just turned it down, but.
+Oh, I'm sort of watching it now. I just turned it down, but-
 
 [02:57:52] Art Bell:  
 No, no, no, no. You taped it off of what?

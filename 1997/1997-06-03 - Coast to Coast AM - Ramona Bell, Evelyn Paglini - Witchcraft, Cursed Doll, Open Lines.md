@@ -821,7 +821,7 @@ Really, she.
 I do. There are people like that. I mean, there really are. They write to me. They must listen because they write to me to tell me they don't listen.
 
 [01:24:25] Caller 7 (Mike):  
-Well, you know, she has her views. She thinks I'm wasting my time listening, but.
+Well, you know, she has her views. She thinks I'm wasting my time listening, but-
 
 [01:24:31] Art Bell:  
 Well, you might be.

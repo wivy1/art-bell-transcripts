@@ -169,7 +169,7 @@ Yes, Art.
 Yes, sir.
 
 [00:21:07] Caller 3:  
-I'm sorry to hear about your second moon, but.
+I'm sorry to hear about your second moon, but-
 
 [00:21:11] Art Bell:  
 No, no, no, not my second moon. Your second moon too.

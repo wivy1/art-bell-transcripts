@@ -2240,7 +2240,7 @@ I have no doubt about that. Your show is very entertaining. It gives food for th
 Right,
 
 [03:10:40] Caller 21:  
-I don't I don't feel like that. I have had one experience in my life that that I know to be true. I used to I mean I guess I could entertain the thought of being different dimensions or possibility of spirits or demons or something like that or.
+I don't I don't feel like that. I have had one experience in my life that that I know to be true. I used to I mean I guess I could entertain the thought of being different dimensions or possibility of spirits or demons or something like that or-
 
 [03:11:03] Art Bell:  
 Well, let's stick with what happened. What happened to you?

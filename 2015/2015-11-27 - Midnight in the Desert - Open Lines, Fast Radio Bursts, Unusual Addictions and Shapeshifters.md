@@ -1620,7 +1620,7 @@ If I concentrate hard enough, because I was adopted by these real, real mean peo
 You're actually more dog than person.
 
 [01:24:09] Caller 16:  
-Yeah. Okay. And I'm trying to find answers because.
+Yeah. Okay. And I'm trying to find answers because-
 
 [01:24:12] Art Bell:  
 Okay. Well, one thing that everybody would want to know, and we all wonder what a dog's life is like.

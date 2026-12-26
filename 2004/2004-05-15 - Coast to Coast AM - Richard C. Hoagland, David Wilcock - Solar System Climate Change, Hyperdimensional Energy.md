@@ -1355,7 +1355,7 @@ Okay, what's the most massive catastrophe you can imagine on Earth?
 Bigger than an unaltered, continued course that we're on right now.
 
 [01:59:42] Richard C. Hoagland:  
-Okay, I'm not talking human-generated. I'm not talking social devolution or people fighting over resources or.
+Okay, I'm not talking human-generated. I'm not talking social devolution or people fighting over resources or-
 
 [01:59:47] Art Bell:  
 Well, I'm not sure it's not all mixed up together.

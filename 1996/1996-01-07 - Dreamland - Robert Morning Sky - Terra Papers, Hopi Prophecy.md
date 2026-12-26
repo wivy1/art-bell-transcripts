@@ -21,7 +21,7 @@ Yes, Art, I'm here, and I wish you a happy New Year.
 Thank you.
 
 [00:02:28] Linda Moulton Howe:  
-The storm has really been something, but.
+The storm has really been something, but-
 
 [00:02:31] Art Bell:  
 Well, what is it like where you are? I guess it's a little heavier further north, but Philadelphia-that might be right in the. What's going on?

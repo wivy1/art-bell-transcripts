@@ -488,7 +488,7 @@ A couple of feet.
 It might not matter. I mean, if there's microbial life on Mars, then probably it's common. If it's common, then you're going to find some bit of it just about anywhere.
 
 [00:33:08] Richard C. Hoagland:  
-Well, that's the theory, and that's a very good good idea. In other words, once you start, once you find life there, presuming it's not contamination and brought it with you know, then everything is wide open because.
+Well, that's the theory, and that's a very good good idea. In other words, once you start, once you find life there, presuming it's not contamination and brought it with you know, then everything is wide open because-
 
 [00:33:20] Art Bell:  
 But by your own words, there you have it, Richard. If there's microbial life confirmed on Mars, then Pandora's box begins. The lid starts to come open. Yeah.
@@ -1190,7 +1190,7 @@ Yeah, they're all roughly the same height. Things at Cydonia are very shallow.
 So there's no way in hell we should be getting this additional reflectivity unless there was a greater altitude involved in those objects.
 
 [01:11:27] Richard C. Hoagland:  
-Well, it's not greater altitude; it's greater reflectivity because.
+Well, it's not greater altitude; it's greater reflectivity because-
 
 [01:11:30] Art Bell:  
 I understand, but no, I meant altitude in terms of actually seeing over the horizon.

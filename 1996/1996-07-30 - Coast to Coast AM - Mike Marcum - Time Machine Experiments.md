@@ -1653,7 +1653,7 @@ Right. Well, that's true. Or he could make a radio because radio waves are never
 Yeah, I know, but we can't recapture it. So once transmitted, it keeps on trucking. It's not like we can go catch it.
 
 [00:58:40] Caller 2 (Rick):  
-Yeah, but if you could figure out a way to recapture it, if you could, if you could transmit on tachyon beams or.
+Yeah, but if you could figure out a way to recapture it, if you could, if you could transmit on tachyon beams or-
 
 [00:58:45] Art Bell:  
 Oh well, now see, now we're getting way out there.

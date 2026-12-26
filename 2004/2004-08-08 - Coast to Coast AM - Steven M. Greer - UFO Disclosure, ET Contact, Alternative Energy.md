@@ -377,7 +377,7 @@ Roughly, I'm pretty good at distance here, and the height was about six telephon
 A-you mean like a saucer?
 
 [00:20:38] Caller 4 (Desert Chad):  
-It was. Yeah. This is the part of the story I don't tell too many people because.
+It was. Yeah. This is the part of the story I don't tell too many people because-
 
 [00:20:43] Art Bell:  
 All right, real quick.

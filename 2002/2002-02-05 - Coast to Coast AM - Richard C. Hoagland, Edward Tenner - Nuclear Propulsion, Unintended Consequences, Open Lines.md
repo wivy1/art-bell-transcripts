@@ -20,7 +20,7 @@ You know, the Chinese have this curse about living in interesting times.
 Yes, and we're really.
 
 [00:07:59] Richard C. Hoagland:  
-Oh, are we cursed? You know, I wouldn't want to be alive at any other moment than right now, because it's like the pit and the pendulum. We've got this incredible set of opportunities, and we also have this really nasty set of problems. And it's like a huge decision. Which way are we going to go, up or down? And tonight I'm going to talk about the up part because.
+Oh, are we cursed? You know, I wouldn't want to be alive at any other moment than right now, because it's like the pit and the pendulum. We've got this incredible set of opportunities, and we also have this really nasty set of problems. And it's like a huge decision. Which way are we going to go, up or down? And tonight I'm going to talk about the up part because-
 
 [00:08:22] Art Bell:  
 All right, I'm hearing something a little weird on your phone, Richard. Yeah. A very high pitched weirdness.

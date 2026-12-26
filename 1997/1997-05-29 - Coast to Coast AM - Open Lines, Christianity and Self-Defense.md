@@ -1272,7 +1272,7 @@ Oh, they're on Dreamland.
 Right now, Levitron's running on Dreamland, but Levitron is still absolutely available.
 
 [01:26:22] Caller 19:  
-Oh yeah, I got one, and it took me a while to get it going, but.
+Oh yeah, I got one, and it took me a while to get it going, but-
 
 [01:26:25] Art Bell:  
 How much frustration did you experience?

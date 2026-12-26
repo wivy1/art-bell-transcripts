@@ -992,7 +992,7 @@ It is pressure. It's a lot of pressure, and that's one of the reasons that I was
 What kind of ugly? I mean, did they call you a lunatic or?
 
 [01:26:47] Brian Walker:  
-You know, well, worse than that. I mean, I had some people that are just. I think they're just angry because for some reason I don't know. I, you know, like I said, fortunately they're very, very few and far between. I get some people that originally would say, well, you know, you're nuts or whatever, and I can deal with that because.
+You know, well, worse than that. I mean, I had some people that are just. I think they're just angry because for some reason I don't know. I, you know, like I said, fortunately they're very, very few and far between. I get some people that originally would say, well, you know, you're nuts or whatever, and I can deal with that because-
 
 [01:27:04] Art Bell:  
 But you said anger. That's interesting. There's always anger. Angry, I did a program last night and I knew it was coming, and I just knew it was coming. The kind of subject material we dealt with last night, just reams of angry email, and so I'm used to that. Any anybody in my position is. But what kind of angry? I mean, what appeared to motivate the anger in those few that you did get?

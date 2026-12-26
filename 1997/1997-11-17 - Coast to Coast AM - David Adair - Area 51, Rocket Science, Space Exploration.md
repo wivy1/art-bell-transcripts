@@ -1502,7 +1502,7 @@ Mm-hmm.
 And this is what that sounds like.
 
 [01:37:55] David Adair:  
-Yeah, I saw Independence Day, and from what I saw in Independence Day, it was close. There was a lot. There were some changes that was different, but.
+Yeah, I saw Independence Day, and from what I saw in Independence Day, it was close. There was a lot. There were some changes that was different, but-
 
 [01:38:05] Art Bell:  
 Do you think that they had technical advice from somebody who knew?

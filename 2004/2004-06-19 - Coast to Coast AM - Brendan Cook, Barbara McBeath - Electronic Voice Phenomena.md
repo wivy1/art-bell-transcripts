@@ -1833,7 +1833,7 @@ No, but
 Nor is it delivered in a friendly manner. I mean, there was attitude with that.
 
 [02:07:29] Barbara McBeath:  
-Yeah, a lot of them have attitude. You've heard many that have had an attitude, but there's nothing ever threatening or.
+Yeah, a lot of them have attitude. You've heard many that have had an attitude, but there's nothing ever threatening or-
 
 [02:07:38] Art Bell:  
 I know, but usually you're in a graveyard or a mausoleum or someplace like that where you can get out and go home. This is in your home.

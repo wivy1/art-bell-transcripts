@@ -670,7 +670,7 @@ Well, what you would call a werewolf.
 Well, that's fine. I mean, we play with words here. You're a werewolf. What does that? What does that boil down to meaning? I mean, what do you? What do you do as a werewolf?
 
 [00:57:11] Caller 10 (Maja):  
-Well, it's not much different than anybody else. It's just a cultural kind of thing. There's there is a little bit a physical difference between us and most humans, but.
+Well, it's not much different than anybody else. It's just a cultural kind of thing. There's there is a little bit a physical difference between us and most humans, but-
 
 [00:57:23] Art Bell:  
 Well, what is a werewolf? What's a typical day for a werewolf?

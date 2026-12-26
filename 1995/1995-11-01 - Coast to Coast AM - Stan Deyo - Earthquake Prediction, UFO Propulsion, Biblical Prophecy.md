@@ -688,7 +688,7 @@ Yeah.
 I mean, isn't there any career or any following that catches your fancy?
 
 [00:46:16] Caller 8 (Charlotte):  
-Yeah, I really love animals, and I don't know, maybe, I don't know, I'm veterinarian or something. I just don't think I could give the shots and things, you know. I cry every time an animal died, but.
+Yeah, I really love animals, and I don't know, maybe, I don't know, I'm veterinarian or something. I just don't think I could give the shots and things, you know. I cry every time an animal died, but-
 
 [00:46:28] Art Bell:  
 Oh, you mean to put them to sleep?

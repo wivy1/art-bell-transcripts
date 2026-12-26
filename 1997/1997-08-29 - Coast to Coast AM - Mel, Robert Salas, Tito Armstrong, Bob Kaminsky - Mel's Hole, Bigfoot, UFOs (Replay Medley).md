@@ -575,7 +575,7 @@ With a light and show us everything as it.
 Yeah, I've got a pretty adventurous nature to me anyway. So this plus I have a very appealing draw to the supernatural for some reason anyway, just naturally in my personality.
 
 [00:20:04] Art Bell:  
-Well, nobody's saying there's anything supernatural about this, but.
+Well, nobody's saying there's anything supernatural about this, but-
 
 [00:20:07] Caller 4:  
 Well, the dog story would indicate something supernatural.

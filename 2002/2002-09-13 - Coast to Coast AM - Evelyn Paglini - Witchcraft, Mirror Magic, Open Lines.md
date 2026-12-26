@@ -353,7 +353,7 @@ I somehow stepped into that mirror.
 And here we go.
 
 [00:38:06] Caller 7 (Darlene):  
-Yeah, it was really strange because.
+Yeah, it was really strange because-
 
 [00:38:08] Art Bell:  
 Well, you stepped into the mirror. Do you recall the sensations or the effect or I mean?

@@ -2972,7 +2972,7 @@ Well, it's going to be about a week altogether, I think, unless I can't get back
 True. And another question is, you said Art was pretty tall. How tall is Art?
 
 [02:38:37] Jane Bell:  
-Well, I think he's about six two or.
+Well, I think he's about six two or-
 
 [02:38:40] Art Bell:  
 No, not that tall. About six one, maybe.

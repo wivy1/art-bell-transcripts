@@ -2366,7 +2366,7 @@ And I wanted to ask Sylvia how she feels because this is what I'm going to do wi
 Good, good, up here. Fine, it's a good straight out question.
 
 [02:41:31] Sylvia Browne:  
-I'm not, you know, I don't think it's wrong, but I always have felt that it's never been for us. I've always felt because if that was the case, we'd all go and win the lottery and all that. If you're going to do it that way, then make sure that you give that you parcel it out to other people because.
+I'm not, you know, I don't think it's wrong, but I always have felt that it's never been for us. I've always felt because if that was the case, we'd all go and win the lottery and all that. If you're going to do it that way, then make sure that you give that you parcel it out to other people because-
 
 [02:41:49] Art Bell:  
 Well, how do we know that some of the people win the lottery haven't done it that way?

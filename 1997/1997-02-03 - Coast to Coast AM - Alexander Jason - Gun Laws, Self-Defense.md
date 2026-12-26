@@ -791,7 +791,7 @@ Are you a burglar? Are are you a burglar? or a salesman?
 Oh no, I'm a process server.
 
 [01:12:48] Alexander Jason:  
-Okay, well you probably know the law pretty well. If someone inside, now you're an odd category because you have this special authority which I never quite understand. I mean I'm all for it, but.
+Okay, well you probably know the law pretty well. If someone inside, now you're an odd category because you have this special authority which I never quite understand. I mean I'm all for it, but-
 
 [01:12:58] Art Bell:  
 I don't understand you. What authority does he have?
