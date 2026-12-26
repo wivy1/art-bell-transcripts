@@ -410,16 +410,40 @@ Good morning, everybody. My guest is Richard C. Hoagland, and we are at a critic
 Well, I mean, let me start with the obvious. Has anybody asked the question? Normally, when you find thirty nine dead people, the first question that the police are supposed to ask is, did these people voluntarily walk off the plank, or did they have assistance? Of course. And if they did, you know, how deeply do you probe to find out if, in fact, they were murdered? So it would like suicide. Now the problem with the investigation, as I've been watching it from this coast, is that because these people were kooks, because they believed something that was so outrageous compared to the norms of San Diego or Rancho Santa Fe, sure. Because it was so out of bounds, immediately the normal procedure to be curious and skeptical and ask hard questions, be it detectives or whatever, seemed to go by the board. And we heard something from the coroner who seemed, frankly, more excited to be on television than he seemed to be interested in solving a problem. And nowhere did we hear one leading question about how we know for certain these people actually committed suicide, despite the blatant and repeated contradictions to what we thought we saw on television, and I could go through. I've just done the entire program going through the contradictions. That's what I do for a living these days: is look at contradiction between what we are told and what the facts really are.
 
 [00:59:37] Art Bell:  
-Well, touch on a few.
+Well, touch on a few. In other words-
 
 [00:59:39] Richard C. Hoagland:  
-I'm extremely disturbed that no one is asking any questions. For example, everyone had a backpack, right? And if you looked at the literature on the website, if you delved into these people through Brad Steiger's book, for instance, you ever read on the show?
+Well, I'm extremely disturbed that no one is asking any questions. For example, everyone had a bag packed, right? And if you looked at the literature on the website, if you delved into these people through Brad Steiger's book, for instance,
+
+[00:59:58] Art Bell:  
+Right.
+
+[00:59:58] Richard C. Hoagland:  
+You ever read on the show?
 
 [00:59:59] Art Bell:  
 I did.
 
 [01:00:01] Richard C. Hoagland:  
-When when you know Doe was Bo and T was Peeble, right? Right. You know these people had a consistent philosophical position and some considered perspective in exactly how they were going to transcend their fellow human relationships, and it had to do with a physical. I repeat, a physical transition, a la a spacecraft. All right, and nothing in their literature, nothing in the 20 years that I've been able to find, nothing in the dialogues or reportage or personal statements and recollections of the various former members, like Dick Josselyn, who was on Larry King a couple of times, right? Contradict that. Everyone, to a person who was a former member, has expressed surprise that these people committed suicide, and no one has picked up on it. No one in authority has said, "Hey, wait a minute, maybe there's a problem here." You know, because they're kooks. Because we've written them off as less, not more than human, less than human, because they have a different belief system. And you know, I'm working from the advantage of having who called me early on as this thing was unfolding, unfolding, and who frankly told me that they had been approached 20 some years ago by Doe, who was calling himself Bo at that time, Applegate. And the reason this individual did not get involved is because these two people, Bo and Peep, were government agents.
+When, you know, Doe was Bo and T was Peep and all that,
+
+[01:00:04] Art Bell:  
+Right. Right.
+
+[01:00:06] Richard C. Hoagland:  
+You know these people had a consistent philosophical position and some considered perspective in exactly how they were going to transcend their fellow human relationships, and it had to do with a physical. I repeat, a physical transition, a la a spacecraft. All right, and nothing in their literature, nothing in the 20 years that I've been able to find, nothing in the dialogues or reportage or personal statements and recollections of the various former members, like Dick Josselyn, who was on Larry King a couple of times,
+
+[01:00:54] Art Bell:  
+Right.
+
+[01:00:56] Richard C. Hoagland:  
+Contradict that. Everyone, to a person who was a former member, has expressed surprise that these people committed suicide, and no one has picked up on it. No one in authority has said, "Hey, wait a minute, maybe there's a problem here." You know, because they're kooks. Because we've written them off as less, not more than human, less than human, because they have a different belief system. And you know, I'm working from the advantage of having a source who called me early on as this thing was unfolded,
+
+[01:01:33] Art Bell:  
+Mm-hmm.
+
+[01:01:33] Richard C. Hoagland:  
+Unfolding, and who frankly told me that they had been approached 20 some years ago by Doe, who was calling himself Bo at that time, Applegate. And the reason this individual did not get involved is because these two people, Bo and Peep, were government agents.
 
 [01:01:53] Art Bell:  
 Really?
@@ -983,7 +1007,31 @@ Okay. And when he zooms back out, it goes back to blink, blink, blink. In other 
 All right. What do you estimate or imagine these objects to be, Richard?
 
 [01:42:54] Richard C. Hoagland:  
-Well, they're obviously spacecraft. The big question you asked it correctly is, are they ours or someone else's? And my rigorous answer is, I don't know. Dot dot dot. Yet, I strongly suspect that some of them are ours. The reason I suspect this is because a we know there's a physics that makes this possible. I had a fax earlier tonight asking me if the events taking place over Phoenix, the so-called UFOs, oh yes, that appeared over Phoenix, which by the way looked remarkably like these things, and there were seven of them, and they were in a cometary arc, and according to some information, they hung over the horizon at 19.5 degrees. God, is that a familiar number? Yes. Anyway, their motive power is yes, hyperdimensional. That's the physics of moving through space without rockets. All right, that's we're all on the same page. Now, we know from tracking the papers and the studies and whatever that that 30, 40 years ago, our guys were looking into this physics in terms of technology. It went underground. It went black. It went secret. And I would not be at all surprised. In fact, I really believe it's probably deriguer that after 30 or 40 years under wraps, this technology is now mature and some of what we're seeing cavorting around is our stuff, our guys, our hyper-dimensional spacecraft, as I said.
+Well, they're obviously spacecraft. The big question you asked it correctly is, are they ours or someone else's?
+
+[01:43:01] Art Bell:  
+Mm-hmm.
+
+[01:43:01] Richard C. Hoagland:  
+And my rigorous answer is, I don't know. Dot dot dot. Yet, I strongly suspect that some of them are ours. The reason I suspect this is because a we know there's a physics that makes this possible. I had a fax earlier tonight asking me if the events taking place over Phoenix, the so-called UFOs,
+
+[01:43:23] Art Bell:  
+Oh yes.
+
+[01:43:23] Richard C. Hoagland:  
+That appeared over Phoenix,
+
+[01:43:24] Art Bell:  
+Yes.
+
+[01:43:24] Richard C. Hoagland:  
+Which by the way looked remarkably like these things, and there were seven of them, and they were in a cometary arc, and according to some information, they hung over the horizon at 19.5 degrees. God, is that a familiar number?
+
+[01:43:39] Art Bell:  
+Yes.
+
+[01:43:39] Richard C. Hoagland:  
+Anyway, their motive power is yes, hyperdimensional. That's the physics of moving through space without rockets. All right, that's we're all on the same page. Now, we know from tracking the papers and the studies and whatever that that 30, 40 years ago, our guys were looking into this physics in terms of technology. It went underground. It went black. It went secret. And I would not be at all surprised. In fact, I really believe it's probably deriguer that after 30 or 40 years under wraps, this technology is now mature and some of what we're seeing cavorting around is our stuff, our guys, our hyper-dimensional spacecraft, as I said.
 
 [01:44:22] Art Bell:  
 Some of, but not necessarily all of.
@@ -2128,11 +2176,17 @@ Yes.
 [03:08:08] Caller 5:  
 Okay. There's a super mall here that has the Old Navy store here.
 
-[03:08:18] Unknown Speaker 12:  
-Okay. Okay.
+[03:08:18] Richard C. Hoagland:  
+Okay.
 
-[03:08:21] Caller 5:  
-Now this is really pissing me off because I can't remember the I think it was a star with a circle around it. There was a thing above the sign that was in the mall.
+[03:08:19] Caller 5:  
+Okay. Now this is really pissing me off because I can't remember the I think it was a star with a circle around it.
+
+[03:08:27] Richard C. Hoagland:  
+Yeah.
+
+[03:08:27] Caller 5:  
+There was a thing above the sign that was in the mall.
 
 [03:08:31] Richard C. Hoagland:  
 Can you go and photograph it?
@@ -2144,15 +2198,27 @@ Absolutely.
 Send me the picture.
 
 [03:08:35] Caller 5:  
-Oh yeah, but I wait. I have a. I have. After I have to tell you because it's very very interesting. I walked in there and because I heard what you said about it before. We tried to call that number, you know, and it said that there weren't any stores in our area. So because we were in Bellingham then. Right. We were in Bellingham because we were staying up with some friends. We heard your program. We just called it and instantly said blah blah. You know, there's no stores in this area. But So I went to the mall the other day. I walked in there, and there was a woman with She looked like she had headphones on, and plus she had like a hip pack on, like black stuff. I don't know. Like it looked like maybe there was a battery holder and stuff for her headpiece or something. But she was like decked head, just weird. And she never looked up at me or anything. But I asked her. She was like really rude, you know. And I thought that's really strange that she would be standing right in the doorway because, you know, if you know anything about like selling stuff, you know that that kind of a look would scare people away.
+Oh yeah, but I wait. I have a. I have. After I have to tell you because it's very very interesting. I walked in there and because I heard what you said about it before. We tried to call that number, you know, and it said that there weren't any stores in our area. So because we were in Bellingham then. Right. We were in Bellingham because we were staying up with some friends. We heard your program. We just called it and instantly said blah blah. You know, there's no stores in this area. But So I went to the mall the other day. I walked in there, and there was a woman with She looked like she had headphones on, and plus she had like a hip pack on, like black stuff. I don't know. Like it looked like maybe there was a battery holder and stuff for her headpiece or something. But she was like decked head, just weird. And she never looked up at me or anything. But I asked her. She was like really rude, you know. And I thought that's really strange that she would be standing right in the doorway because, you know, if you know anything about like selling stuff, you know that that kind of a look
+
+[03:09:34] Richard C. Hoagland:  
+Uh-huh.
+
+[03:09:34] Caller 5:  
+Would scare people away.
 
 [03:09:36] Richard C. Hoagland:  
 Exactly.
 
 [03:09:37] Caller 5:  
-You know what I'm talking about? Yeah. You know, and so it was just weird because I went in. She never looked up at me once, not even once. No eye contact. But I, I just decided to leave. But I, I said, well, can you tell me where the nearest bathroom is? Because I'm four months along, pregnant, you know, first I had to go to the bathroom at the wrong time. But she goes, yes. She goes, the closest one is right outside the doorway, down the hall, and to the right. So before, which is stupid, what I did is I did exactly what she said. But I went down this hallway in the mall, thinking you know it's just a hallway in the mall, never looking up to see what the hallway sign said above where I was going, right? I went down this hallway. I swear to you, this is a hundred percent true story. I have no reason to lie. I went down this hallway, which had cameras, you know, like cameras when you see in the malls, in the hallways. But then I took a left because then it did say down there that there was a bathroom, and I saw two huge rooms with cast iron like steel doors, and they said that there was there showers, shower rooms which I don't know why they have in the mall, but I'm just trying to everything I saw down there. Then I saw someone opening a door. I was a man dressed like she was, but it was a man. I mean he had this head set on too.
+You know what I'm talking about?
 
-[03:10:52] Unknown Speaker 12:  
+[03:09:38] Richard C. Hoagland:  
+Yeah.
+
+[03:09:39] Caller 5:  
+You know, and so it was just weird because I went in. She never looked up at me once, not even once. No eye contact. But I, I just decided to leave. But I, I said, well, can you tell me where the nearest bathroom is? Because I'm four months along, pregnant, you know, first I had to go to the bathroom at the wrong time. But she goes, yes. She goes, the closest one is right outside the doorway, down the hall, and to the right. So before, which is stupid, what I did is I did exactly what she said. But I went down this hallway in the mall, thinking you know it's just a hallway in the mall, never looking up to see what the hallway sign said above where I was going, right? I went down this hallway. I swear to you, this is a hundred percent true story. I have no reason to lie. I went down this hallway, which had cameras, you know, like cameras when you see in the malls, in the hallways. But then I took a left because then it did say down there that there was a bathroom, and I saw two huge rooms with cast iron like steel doors, and they said that there was there showers, shower rooms which I don't know why they have in the mall, but I'm just trying to everything I saw down there. Then I saw someone opening a door. I was a man dressed like she was, but it was a man. I mean he had this head set on too.
+
+[03:10:52] Richard C. Hoagland:  
 Mm-hmm.
 
 [03:10:53] Caller 5:  
@@ -2162,7 +2228,13 @@ And there was a whole bunch of men in there. I didn't see any women. I don't kno
 What were they doing?
 
 [03:11:04] Caller 5:  
-I have no idea. I can only tell you that I saw one. Are you not? Hello.
+I have no idea. I can only tell you that I saw one.
+
+[03:11:06] Richard C. Hoagland:  
+Were they sitting- were they sitting at desks?
+
+[03:11:07] Caller 5:  
+The reason I- Hello?
 
 [03:11:09] Richard C. Hoagland:  
 Were they sitting at desks or consoles?

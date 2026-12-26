@@ -1010,7 +1010,13 @@ Ah, you talked about systemic memory, and of course, the big question for all hu
 Right.
 
 [01:16:10] Art Bell:  
-Right? In other words, so are we- sure, I believe the energy continues, but does it continue in a form that we would call consciousness? Right. That's a big question.
+Right? In other words, so are we- sure, I believe the energy continues, but does it continue in a form that we would call consciousness?
+
+[01:16:20] Gary E. Schwartz:  
+Right.
+
+[01:16:20] Art Bell:  
+That's a big question.
 
 [01:16:22] Gary E. Schwartz:  
 Big question. In fact, the very- when Linda and I in 1993, when I took that walk with Linda, which was actually on the beach, and I told her this theory, her number one question to me was, "Was my father's energy, quote, dead?"
@@ -1289,7 +1295,19 @@ But we don't know which picture is associated with which person.
 Mm-hmm.
 
 [01:38:53] Gary E. Schwartz:  
-Right. So we're kept blind to that. Sure. But we see the pictures. Now, our task, first of all, is to see whether we can guess just by our own intuitions and our own knowledge of the people, which picture we think was drawn by each person. And by the way, the probability of getting guessing this by chance is going to be one in five or 20%. Sure. Right? Okay. Then part two, what we did is that each of us independently used the color and form information provided by Laurie during her mediumship sessions to see if we could guess which picture was drawn by which person.
+Right. So we're kept blind to that.
+
+[01:38:54] Art Bell:  
+Sure.
+
+[01:38:55] Gary E. Schwartz:  
+But we see the pictures. Now, our task, first of all, is to see whether we can guess just by our own intuitions and our own knowledge of the people, which picture we think was drawn by each person. And by the way, the probability of getting guessing this by chance is going to be one in five or 20%.
+
+[01:39:11] Art Bell:  
+Sure.
+
+[01:39:12] Gary E. Schwartz:  
+Right? Okay. Then part two, what we did is that each of us independently used the color and form information provided by Laurie during her mediumship sessions to see if we could guess which picture was drawn by which person.
 
 [01:39:29] Art Bell:  
 Right.
@@ -1418,7 +1436,13 @@ That is very interesting. Yes.
 And one of the claims of us often been that what happens is that our people's loved ones on the Earth hold their relatives back from going on to other places. But what we typically don't think about is that also the dead people have choices too. They don't necessarily have to be held here. What holds them here is actually love. That's what all the mediums say, that this is all based on love. So what happens is, if you're a deceased husband, for example, and father, and you really love your family, you're not just going to run off and explore the universe. You're going to want to be here and take care of them, just like you did when you were on the earth. It's a priority for you, and so therefore you're going to choose to remain being here. What's more interesting is that some people care about the planet. They care. They experience themselves as part of one big family. That's what Jesus Christ did, for example, and a lot of people, and a lot of scientists, for example, and healthcare professionals, and people from all walks of life, they care about the earth above and beyond their own personal lives, and therefore just because they died, if they had the option, it's not that going to go up and explore Pleiades and go to the other side of the universe. They might still want to be able to give at least some of their attention to caring about the planet that gave them so many gifts. So the idea of altruism on the other side, okay, compassion, so on, is absolutely plausible, and that becomes extremely interesting when you start thinking about the fact that gee, maybe there really are a whole group of deceased physicians and scientists and lawyers and artists and everything else who are here with us. It's just right now we're invisible. You know, they're invisible to us. Now, by the way, the motto of our laboratory, which is called the Human Energy Systems Laboratory, is one of the models is making the invisible visible. And much of science has been doing that. You know, we used to, you know, we used to think that the only energy was that which we could see with our eyes.
 
 [01:57:06] Art Bell:  
-Do you believe that eventually there will be a way through science, or perhaps not through science, to virtually break down, to really break down the barrier? Yes. Or will that always be a barrier?
+Do you believe that eventually there will be a way through science, or perhaps not through science, to virtually break down, to really break down the barrier?
+
+[01:57:17] Gary E. Schwartz:  
+Yes.
+
+[01:57:17] Art Bell:  
+Or will that always be a barrier?
 
 [01:57:20] Gary E. Schwartz:  
 Well, I think it will always be a barrier in the sense that it will require development, if you understand what I'm saying. But once the development is made, particularly with technology, I think that the barrier will be broken. And let me give you the reason why. And this is the way we describe it in our book. We say, you know, a hundred years ago, there were no airplanes, and if you asked people to imagine a hundred years ago, imagine that there would be these huge machines. They would be flying all around the earth. They could go to virtually any city. That you could just make a phone call or on your computer and get a ticket to go anywhere that you wanted. That you could learn how to fly one of these yourself, make yourself a career. In this, and even for a few thousand dollars, you could actually buy one of these things yourself. And here's the most amazing thing. And not only that, you would take it all for granted. You take it all for granted. A hundred years ago, people would have said, "Are you nuts?" Okay.
@@ -2246,7 +2270,19 @@ Yeah, Dr. Schwartz, I'm very interested in what you're saying because it's very 
 Yes.
 
 [02:57:04] Caller 8 (Joy):  
-But it's the one place where I could actually come to grips and understanding. And when I attended the first program back in 1989, I realized that all of the things that you're saying, he actually put together in programs. And you were saying about what do we do about therapy for people that cross over? Right. That's actually addressed in Lifeline. In any case, a lot of different things have occurred to me, and I understand what you're saying because in actuality, I have constant communication with them, and they help me through daily events and they help me with decisions. But as little things go on, I always am saying, "Well, you know, help me to decide on where I should go in the life and what I should be doing." And ironically, I'm in radiology in the field of MRI and different radiologic fields. And I was just wanting to know. I've noticed something technically that when I am actually in an MRI unit, and you were talking about array system and phased and unphased and things like that. Well, my group brought that subject to me long before I ever got into the mechanics of MRI, and I started thinking, "Well, what do they mean about phased array and unphased array?" And then, of course, when I got to studying MRI, I recognized that it had a lot to do with magnetic forces. Well, when I was in there with quite a few patients, I recognized that I could see other beings. Of course, you don't go around to your other tech saying, "Oh, guess what? I see other people."
+But it's the one place where I could actually come to grips and understanding. And when I attended the first program back in 1989, I realized that all of the things that you're saying, he actually put together in programs. And you were saying about what do we do about therapy for people that cross over?
+
+[02:57:26] Gary E. Schwartz:  
+Right.
+
+[02:57:27] Caller 8 (Joy):  
+That's actually addressed in Lifelines. In any case, a lot of different things have occurred to me, and I understand what you're saying because in actuality, I have constant communication with them, and they help me through daily events and they help me with decisions. But as little things go on, I always am saying, "Well, you know, help me to decide on where I should go in the life and what I should be doing." And ironically, I'm in radiology in the field of MRI and different radiologic fields. And I was just wanting to know. I've noticed something technically that when I am actually in an MRI unit, and you were talking about array system and phased and unphased and things like that. Well, my group brought that subject to me long before I ever got into the mechanics of MRI,
+
+[02:58:19] Gary E. Schwartz:  
+Right.
+
+[02:58:20] Caller 8 (Joy):  
+And I started thinking, "Well, what do they mean about phased array and unphased array?" And then, of course, when I got to studying MRI, I recognized that it had a lot to do with magnetic forces. Well, when I was in there with quite a few patients, I recognized that I could see other beings. Of course, you don't go around to your other tech saying, "Oh, guess what? I see other people in here."
 
 [02:58:41] Art Bell:  
 No, I wouldn't do that. But this is really interesting. Do you realize the size of the electromagnetic field around an MRI machine?
@@ -2621,7 +2657,19 @@ And first of all, I want to say this is an incredibly beautiful show.
 Thank you.
 
 [03:21:27] Caller 12 (Joy):  
-And so good to have you back. Anyway, I have a question for Mr. or Dr. Schwartz. You've been talking about the concept of everything being conscious at one level of or the other, right? Right. Now I have been in my own life following a path that the planet herself is a conscious being, and that we are all part of her consciousness.
+And so good to have you back. Anyway, I have a question for Mr. or Dr. Schwartz. You've been talking about the concept of everything being conscious
+
+[03:21:40] Gary E. Schwartz:  
+Mm-hmm.
+
+[03:21:40] Caller 12 (Joy):  
+At one level of- or the other, right?
+
+[03:21:42] Gary E. Schwartz:  
+Right.
+
+[03:21:44] Caller 12 (Joy):  
+Now I have been in my own life following a path that the planet herself is a conscious being, and that we are all part of her consciousness.
 
 [03:21:56] Gary E. Schwartz:  
 Okay.

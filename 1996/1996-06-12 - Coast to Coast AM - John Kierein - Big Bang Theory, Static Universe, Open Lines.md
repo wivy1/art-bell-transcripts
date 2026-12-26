@@ -293,10 +293,10 @@ Well, it's pretty pretty wild thinking, and it's quite controversial.
 Well, there's another question: How do your colleagues generally accept this?
 
 [00:42:34] John Kierein:  
-Well, you know, it it is it's very foreign to a lot of them. Even though you know there are people like Compton, who's a Nobel Prize winner, who says that the Compton effect red shift was was what caused the red shift on the sun,
+Well, you know, it it is it's very foreign to a lot of them. Even though you know there are people like Compton, who's a Nobel Prize winner, who says that the Compton effect red shift was was what caused the red shift on the sun, and-
 
-[00:42:49] Unknown Speaker 1:  
-Right?
+[00:42:49] Art Bell:  
+Right.
 
 [00:42:49] John Kierein:  
 And people wouldn't even listen to Hubble, who discovered the redshift, and he said it wasn't Doppler, and it's a very difficult hurdle to overcome.
@@ -304,16 +304,25 @@ And people wouldn't even listen to Hubble, who discovered the redshift, and he s
 One of the main objections that they have is that they think that the Compton effect should cause the galaxies to be blurred. You know,
 
 [00:43:06] Art Bell:  
-John. John, hold on. We're at the top of the hour. We'll be right back, John Kierein. Right back.
+John. John, hold on. We're at the top of the hour.
 
-[00:43:22] Unknown Speaker 2:  
-Kierein.
+[00:43:09] John Kierein:  
+Good.
+
+[00:43:09] Art Bell:  
+We'll be right back, John Kierein. Right back.
 
 [00:44:37] Art Bell:  
 You've got to get up to my web page. We've got a major report for you there on what's been come to known and been come to known as Art’s Parts or whatever you want to call it. Allegedly, crashed pieces from a saucer at Roswell, and the report is a good one. It is the scientists' report, complete with electronic electron scanning microscope photographs, with the graphs of the spectrography done, and an explanation of what these things are. Not not so much what they are, because they don't know what they are, but what they are composed of. So if you want to take a look at that, it's all up there. There's also a second entry for a chupacabra photograph. I make no warranty there. It comes to me anonymously, but it is very ugly. It's all now on the web page, and that is `www.artbell.com`. `www.artbell.com`. And as some of you have absorbed this information, I would appreciate a fax with a comment from you on it. It is a rather extensive presentation of the science that's being done, so you might know. All right, we'll get back to my guest. I do have a guest. If you're just joining us, John Kierein is his name. He is a physicist. His degree in physics comes from Notre Dame. He also has a second BA from the University of Indiana. He says our universe is static. That we did not all begin with a great big bang. That everything is here and pretty much has always been here is not moving away from us. The redshift Doppler theory is wrong, and I would like you to be able to talk with him, and you're going to be able to do that in a moment.
 
 [00:48:59] Art Bell:  
-A bit of a challenge from Sean in Yucca Valley for you. Welcome back, John. Okay. Listen to this. Art, the discovery of the cosmic microwave background radiation and confirmation of the blackbody nature of its spectrum, have presented overwhelming evidence for an initial hot and dense phase of the universe. Cosmologies that do not include the Big Bang have not produced any plausible alternative interpretation of the background radiation. Does John also believe in a flat Earth or that the moon is made of green cheese? Is he currently working on a prototype for a water-powered car or a perpetual motion machine? I bet if you dig deeper, Art, you will find an anti-evolutionary, fundamentalist Christian motivation for John's pseudoscience. Pretty rough.
+A bit of a challenge from Sean in Yucca Valley for you. Welcome back, John.
+
+[00:49:05] John Kierein:  
+Okay.
+
+[00:49:06] Art Bell:  
+Listen to this. Art, the discovery of the cosmic microwave background radiation and confirmation of the blackbody nature of its spectrum, have presented overwhelming evidence for an initial hot and dense phase of the universe. Cosmologies that do not include the Big Bang have not produced any plausible alternative interpretation of the background radiation. Does John also believe in a flat Earth or that the moon is made of green cheese? Is he currently working on a prototype for a water-powered car or a perpetual motion machine? I bet if you dig deeper, Art, you will find an anti-evolutionary, fundamentalist Christian motivation for John's pseudoscience. Pretty rough.
 
 [00:49:55] John Kierein:  
 Well, you know, he He's a big bang creationist, as far as I'm concerned. You talk about the Christian beliefs and that sort of stuff. I guess you know these creationist people who think that the universe was created in a big bang, or they treat it as a religion, and they won't really look at the facts. If you know the 3 degree Kelvin background, when you extend it out to these long wavelengths that Reber's been measuring, is not 3 degrees at all, but it's 50,000,000 degrees. And I don't know how he explains that. He only wants to look in a very narrow part of the spectrum, in the in the mic in the microwave centimeter wavelengths.
@@ -569,10 +578,10 @@ Back now to John Kierein in Arizona. John, are you there?
 I'm here.
 
 [01:07:21] Art Bell:  
-All right, we've got a lot of people who want to talk to you, so let's move through some calls. East of the Rockies, you're on the air with John Kierein. Hi. Hi.
+All right, we've got a lot of people who want to talk to you, so let's move through some calls. East of the Rockies, you're on the air with John Kierein. Hi.
 
 [01:07:30] Caller 7 (Carlson):  
-This is Carlson, Minneapolis.
+Hi. This is Carlson, Minneapolis.
 
 [01:07:31] Art Bell:  
 Yes.
@@ -580,7 +589,7 @@ Yes.
 [01:07:33] Caller 7 (Carlson):  
 I have a couple quick questions for you, John.
 
-[01:07:36] Unknown Speaker 3:  
+[01:07:36] John Kierein:  
 Okay.
 
 [01:07:37] Caller 7 (Carlson):  
@@ -1279,13 +1288,10 @@ Hi. First, I was wondering if you got that tape on that NBC thing I talked to yo
 I'm sorry, I don't immediately recall what you're talking about.
 
 [02:05:05] Caller 21 (Russell):  
-Remember, it was a truth or trash, and it was my friend, and it was the Panama invasion, and he was basically.
+Remember, it was a truth or trash, and it was my friend, and it was the Panama invasion, and he was basically-
 
-[02:05:11] Unknown Speaker 4:  
-Oh
-
-[02:05:12] Art Bell:  
-Yes, yes, yes, yes. That story is apparently absolutely true.
+[02:05:11] Art Bell:  
+Oh yes, yes, yes, yes. That story is apparently absolutely true.
 
 [02:05:18] Caller 21 (Russell):  
 Yeah. Did you get a chance to look at the tape?
@@ -1294,13 +1300,13 @@ Yeah. Did you get a chance to look at the tape?
 Yes, I did.
 
 [02:05:23] Caller 21 (Russell):  
-How'd you like it?
+How'd you like it? Pretty funny, huh?
 
 [02:05:24] Art Bell:  
-Very hot. Extremely interesting. Yeah. Yeah.
+Very. Extremely interesting. Yeah.
 
 [02:05:27] Caller 21 (Russell):  
-Anyway, what I wanted to talk about was the black churches, and this whole thing about Christianity and white separatism, and it's yeah, it just doesn't line up at all. In fact, if you look at a little bit of church history, especially in this country, probably the greatest spiritual movement of the 20th century was something called the Azusa Street Revival in Los Angeles, and it was started by a black man and a couple other people, and it was it was pretty tremendous, and the whole modern Pentecostal movement came out of that.
+Yeah. Anyway, what I wanted to talk about was the black churches, and this whole thing about Christianity and white separatism, and it's yeah, it just doesn't line up at all. In fact, if you look at a little bit of church history, especially in this country, probably the greatest spiritual movement of the 20th century was something called the Azusa Street Revival in Los Angeles, and it was started by a black man and a couple other people, and it was it was pretty tremendous, and the whole modern Pentecostal movement came out of that.
 
 [02:06:02] Art Bell:  
 Well, if you look at
@@ -1435,25 +1441,28 @@ Well,
 Well, well, there is a big difference.
 
 [02:10:17] Caller 23 (Sam):  
-There is a big difference.
+There is a big difference?
 
 [02:10:18] Art Bell:  
-Yes, sir. What
+Yes, sir, there is.
 
-[02:10:18] Unknown Speaker 5:  
-Is
-
-[02:10:19] Caller 23 (Sam):  
-The distinction?
+[02:10:18] Caller 23 (Sam):  
+What is the distinction there?
 
 [02:10:20] Art Bell:  
-The Distinction is people who are white supremacists believe that white people are better than other people of other colors and cuts.
+The distinction is people who are white supremacists believe that white people are better than other people of other colors and cuts.
 
 [02:10:29] Caller 23 (Sam):  
 Yeah.
 
 [02:10:30] Art Bell:  
-White separatists simply choose to isolate themselves, but don't necessarily believe themselves to be superior. That's the difference.
+White separatists simply choose to isolate themselves, but don't necessarily believe themselves to be superior.
+
+[02:10:39] Caller 23 (Sam):  
+Uh-huh.
+
+[02:10:39] Art Bell:  
+That's the difference.
 
 [02:10:40] Caller 23 (Sam):  
 Well, okay. Even given that, a lot of the people that attended that function were white supremacists. I don't, I don't make that big a distinction with it. But in any event, I'm wondering now with the Fourth of July coming up, if we couldn't have some sort of take an American to lunch or something. I mean, I really, you know, you know, we've lost this community spirit, and and how do we promote love? How do we promote community? How do we promote acceptance and respect of each other? I mean, there is, you know, you hear on your program, you know, it's a delight to know that the majority of Americans, I believe, aren't bigoted and they want to do the right thing and everything. But like I just said, I just came home, and you know, when you're traveling on the streets, you look at somebody, you don't know whether you know they're going to think you're looking at them cross-eyed.
@@ -1945,19 +1954,19 @@ The reason you wanted a crystal ball is because you were a magician.
 Oh, I don't know about that, but I do have a crystal ball.
 
 [02:30:59] Caller 31:  
-I Know,
-
-[02:31:00] Unknown Speaker 6:  
-and the
+I know, and the reason you're craving it-
 
 [02:31:00] Art Bell:  
-Reason you have me. A real, a real crystal ball.
+A real, a real crystal ball.
 
 [02:31:03] Caller 31:  
 I know. I'm jealous. I'm insanely jealous. You said it cost about $400.
 
 [02:31:07] Art Bell:  
 And I can't even. Yeah, it was really funny. Bob bought it for me. Bob Crane,
+
+[02:31:13] Caller 31:  
+Mm-hmm.
 
 [02:31:13] Art Bell:  
 And he thought he got his currency all wrong.
@@ -2389,31 +2398,49 @@ And he's already said he's not going to do that.
 Yeah, and and he can't do that because people view that as mudslinging, even if it's true, they view it as mudslinging and think of it negatively, even if it is true.
 
 [02:51:54] Art Bell:  
-And
+Mm-hmm.
 
 [02:51:55] Caller 36 (Eric):  
-So it's kind of a catch twenty two. He really doesn't have anything to fight
+And so it's kind of a catch twenty two. He really doesn't have anything to fight
 
 [02:51:58] Art Bell:  
-Yep
+Yep.
 
 [02:51:58] Caller 36 (Eric):  
-With. You're right. Yep. So I agree with you on that. And also this guy that called up earlier about the he was all his big bang paradigm was all all threatened by your guest earlier.
+With.
+
+[02:51:59] Art Bell:  
+That's right.
+
+[02:51:59] Caller 36 (Eric):  
+You're right.
+
+[02:52:00] Art Bell:  
+Yep.
+
+[02:52:01] Caller 36 (Eric):  
+So I agree with you on that. And also this guy that called up earlier about the he was all his big bang paradigm was all all threatened by your guest earlier.
 
 [02:52:12] Art Bell:  
 Yes,
 
 [02:52:12] Caller 36 (Eric):  
-I think it's hilarious that these guys they can say that about Christianity or something else, but when it comes to their paradigm being confused or challenged in any way, they're as religious, if not more than any Christian or any, you know. It's absolutely true.
+I think it's hilarious that these guys they can say that about Christianity or something else, but when it comes to their paradigm being confused or challenged in any way, they're as religious, if not more so, than any Christian or any, you know, I mean,
 
 [02:52:29] Art Bell:  
+It's absolutely true.
+
+[02:52:30] Caller 36 (Eric):  
+Fundamentalist.
+
+[02:52:31] Art Bell:  
 No, it's true.
 
-[02:52:32] Unknown Speaker 7:  
-So
+[02:52:32] Caller 36 (Eric):  
+So-
 
 [02:52:32] Art Bell:  
-Absolutely correct.
+It's absolutely correct.
 
 [02:52:33] Caller 36 (Eric):  
 Well, nice talking to you, Art.
@@ -2443,16 +2470,25 @@ Wait a minute! Wait a minute! Wait a minute! Bob Dole the other day said that, a
 Isn't that a shame?
 
 [02:53:40] Art Bell:  
-Now that's disgusting. Now there, there, Mister Confusing Meister, is a real thing to think about. There's a real difference for you, huh?
+Now, there-
+
+[02:53:41] Caller 37 (Gerhardt):  
+That's disgusting.
+
+[02:53:42] Art Bell:  
+Now there, there, Mister Confusing Meister, is a real thing to think about. There's a real difference for you, huh?
 
 [02:53:47] Caller 37 (Gerhardt):  
-Well, that's why Rittmeister here voted for Pat Buchanan
+Well, that's why Rittmeister here voted for Pat Buchanan because Pat Buchanan-
 
 [02:53:51] Art Bell:  
-Because no, no, you, you, you have, you're not going to be able to vote for Pat Buchanan. I know.
+No, no, no, you, you, you have, you're not going to be able to vote for Pat Buchanan.
 
-[02:53:55] Unknown Speaker 8:  
-Be
+[02:53:55] Caller 37 (Gerhardt):  
+I know.
+
+[02:53:55] Art Bell:  
+He's not going to be the nominee.
 
 [02:53:56] Caller 37 (Gerhardt):  
 But at least I'm going to be able to pounce on the incumbent. Now, is that not correct?
@@ -2673,10 +2709,7 @@ Well, thank you.
 Take good care.
 
 [03:09:00] Art Bell:  
-You take care. People never like where they are. It was an epidemic disease in military service. I used to laugh at it. I loved where I was. I loved even Amarillo. I loved Amarillo Air Force Base, man. I had a blast. I had fun on Okinawa. I always found a reason to enjoy where I was, and there are so many people that never ever like where they are, never, and it never occurs to them that the grass really is not greener, and so they jump, and and then they discover, well, gee, I thought Reno was boring, or I thought Las Vegas was boring. These are not boring towns. They really aren't. It's all a matter of perspective, and there's a lot to do, believe me. I don't know a lot about Reno, but I know a lot about Las Vegas. And let me tell you, there is a lot to do. First time caller line, you're on the air.
-
-[03:10:02] Art Bell:  
-Hi.
+You take care. People never like where they are. It was an epidemic disease in military service. I used to laugh at it. I loved where I was. I loved even Amarillo. I loved Amarillo Air Force Base, man. I had a blast. I had fun on Okinawa. I always found a reason to enjoy where I was, and there are so many people that never ever like where they are, never, and it never occurs to them that the grass really is not greener, and so they jump, and and then they discover, well, gee, I thought Reno was boring, or I thought Las Vegas was boring. These are not boring towns. They really aren't. It's all a matter of perspective, and there's a lot to do, believe me. I don't know a lot about Reno, but I know a lot about Las Vegas. And let me tell you, there is a lot to do. First time caller line, you're on the air. Hi.
 
 [03:10:04] Caller 42:  
 Hi, Art.
@@ -2684,7 +2717,7 @@ Hi, Art.
 [03:10:05] Art Bell:  
 Hi.
 
-[03:10:05] Unknown Speaker 9:  
+[03:10:05] Caller 42:  
 Hi.
 
 [03:10:05] Art Bell:  
@@ -2700,31 +2733,34 @@ No, I said that I didn't want people quoting verse.
 Scripture. Yeah. Well, there is a gentleman called Chuck Mess, who I've been listening to recently, who has an interesting perspective that kind of comes along with Richard Hoagland. A lot of them, but he it it goes along with Genesis, and it's fascinating. He talks about the hyperdimensional physics and everything, and how modern science is now finally catching up with some of the old Hebrew texts and what they talk about, which is physics and things like that. And he is, I mean, some of the things I was listening to tapes, and I thought, my gosh, this is some of the stuff that Hoagland's been talking about, but he's bringing it out of the Bible perspective. And I thought you might be interested in, in since he doesn't preach and things like that. But his, you know, you have so many people that call in that that you know, talk about the Bible and have biblical knowledge.
 
 [03:11:24] Art Bell:  
-Yeah,
+Yeah, I have no problem with that.
 
-[03:11:24] Caller 42:  
-I
+[03:11:26] Caller 42:  
+Oh.
 
-[03:11:24] Art Bell:  
-Have no problem with that. We probably talk about religion more than anybody else. Yeah,
+[03:11:26] Art Bell:  
+We probably talk about religion more than anybody else.
 
 [03:11:31] Caller 42:  
-You do. One other, a couple of comments I wanted to make to you is, you know, the lady that called in and talked about the fact that, oh, God had separated the races and everything, and a lot of people. Oh, you
+Yeah, you do. One other, a couple of comments I wanted to make to you is, you know, the lady that called in and talked about the fact that, oh, God had separated the races and everything, and a lot of people have that-
 
-[03:11:43] Unknown Speaker 10:  
-Mean
-
-[03:11:44] Art Bell:  
-The purity of God's garden caller?
+[03:11:43] Art Bell:  
+Oh, you mean the purity of God's garden caller?
 
 [03:11:46] Caller 42:  
-Right. Yeah, and she said she was a preacher. Well, I get a kick out of so many of these people who really, you know, they, if they, they, I guess they think that they really understand and they read between the lines of the Bible, but God never, never calls for purity of races. He calls for purity of not worshiping foreign gods.
+Right. Yeah, and she said she was a preacher. Well, I get a kick out of so many of these people who really, you know, they, if they, they, I guess they think that they really understand and they read between the lines of the Bible, but God never, never calls for purity of races. He calls for
+
+[03:12:03] Art Bell:  
+I know.
+
+[03:12:04] Caller 42:  
+Purity of not worshiping foreign gods.
 
 [03:12:05] Art Bell:  
-I know, I know. And
+I know, I know, dear.
 
 [03:12:07] Caller 42:  
-She went back and read the whole book of Ruth. You find out that Christ, his genealogy.
+And if she went back and read the whole book of Ruth, she'd find out that Christ, his genealogy is-
 
 [03:12:13] Art Bell:  
 Listen, you need not, dear, argue this. Thank you. Believe me, you need not argue this. It was so ridiculous on the face of it. That was some call. The lady claimed to be a pastor, and she called up and she did okay for a minute or so. And it was your typical sort of preachy call about God and the goodness and the devil. And then she started talking about the purity of God's garden, how God intended for whites to be pure and blacks to be pure, browns and yellows to be pure, and they should not mix. And when you mix, you're violating God's law. Boy, how'd you like to hear that one coming at you on a Sunday?
@@ -2928,13 +2964,19 @@ Is it? Did he? Did he say where? Whereabouts in the country that it was?
 We will specifically inquire about that. No, he didn't say exactly where. But I have a feeling it's probably going to be the farm belt.
 
 [03:20:45] Caller 46 (Dan):  
-Yeah, yeah. My mom was telling me it looked like they're going to have another dust bowl, like the '30s or
+Yeah, yeah. My mom was telling me it looked like they're going to have another dust bowl, like
+
+[03:20:49] Art Bell:  
+Mm-hmm.
+
+[03:20:49] Caller 46 (Dan):  
+The '30s or something.
 
 [03:20:50] Art Bell:  
-Something. ABC did a big story on it. Said it's turning
+ABC did a big story on it. Said it's turning to desert.
 
 [03:20:54] Caller 46 (Dan):  
-To desert. Yeah. Well, they may. They haven't been always right.
+Yeah. Well, they may. They haven't been always right.
 
 [03:20:58] Art Bell:  
 No.
@@ -2946,10 +2988,10 @@ No. Is Mr. Scallion going to come back soon, or do you know?
 I don't know.
 
 [03:21:04] Caller 46 (Dan):  
-Yeah. Well, I'm glad that he missed a few on the. The.
+Yeah. Well, I'm glad that he missed a few on the, the-
 
-[03:21:07] Unknown Speaker 11:  
-Didn't.
+[03:21:07] Art Bell:  
+He didn't.
 
 [03:21:08] Caller 46 (Dan):  
 The windows.
@@ -2957,11 +2999,26 @@ The windows.
 [03:21:09] Art Bell:  
 Well, he didn't.
 
+[03:21:10] Caller 46 (Dan):  
+Well-
+
 [03:21:10] Art Bell:  
-That's the whole point of Windows.
+That's the whole point of windows.
 
 [03:21:13] Art Bell:  
-He said, "If you listen carefully, sir, that his prediction would only be valid for North America if the cycle of four quakes occurred, and they they have not yet."
+He said, if you listen carefully, sir,
+
+[03:21:15] Caller 46 (Dan):  
+Mm-hmm.
+
+[03:21:16] Art Bell:  
+That his prediction would only be valid for North America if the cycle of four quakes occurred, and they-
+
+[03:21:23] Caller 46 (Dan):  
+Yeah.
+
+[03:21:23] Art Bell:  
+They have not yet.
 
 [03:21:25] Caller 46 (Dan):  
 Yeah, feel sorry for those folks up in the Aleutians.
@@ -2970,10 +3027,10 @@ Yeah, feel sorry for those folks up in the Aleutians.
 Yes.
 
 [03:21:28] Caller 46 (Dan):  
-Yes, and
+Last week when they had that big one.
 
 [03:21:29] Art Bell:  
-Then there was a big one off the coast of the Philippines as well.
+Yes, and then there was a big one off the coast of the Philippines as well.
 
 [03:21:36] Caller 46 (Dan):  
 The Ring of Fire thing.
