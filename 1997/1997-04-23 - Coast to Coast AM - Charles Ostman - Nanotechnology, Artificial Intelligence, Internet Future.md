@@ -373,7 +373,7 @@ Yes.
 cultural diversity, that could be where that note occurs.
 
 [00:38:20] Art Bell:  
-Oh, I would think that Michael Crichton's model could occur significantly before the dangers that you're talking about. When you really get this this this surrendering of one's belief system, then at that point you have more than Michael Crichton was talking about. You have, you have the beginning of the Borg.
+Oh, I would think that Michael Crichton's model could occur significantly before the dangers that you're talking about. When you really get this surrendering of one's belief system, then at that point you have more than Michael Crichton was talking about. You have, you have the beginning of the Borg.
 
 [00:38:45] Charles Ostman:  
 Possibly. But this is an evolutionary test. The fact that these things will collate together into a common fabric of functionality is unavoidable. How the fabric is woven, I think, this has been played out, like I said, in many different worlds out there in the universe.

@@ -280,7 +280,7 @@ Yeah. Well, no, George Bush Senior.
 Oh, I see.
 
 [00:35:37] Caller 8 (Tiffany):  
-Not our current Bush president, but yeah, Bill Clinton and Bush Senior, and they do these these these ads, and they're just that says prepare, get make sure your family is prepared, and they tell you to go to a website called `ready.gov`.
+Not our current Bush president, but yeah, Bill Clinton and Bush Senior, and they do these ads, and they're just that says prepare, get make sure your family is prepared, and they tell you to go to a website called `ready.gov`.
 
 [00:35:53] Art Bell:  
 Have you been there?

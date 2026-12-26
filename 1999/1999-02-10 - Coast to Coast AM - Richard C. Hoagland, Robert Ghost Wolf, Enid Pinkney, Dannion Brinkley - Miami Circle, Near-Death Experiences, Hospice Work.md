@@ -2175,7 +2175,7 @@ May eighth through the sixteenth.
 May eighth through the sixteenth.
 
 [02:35:47] Dannion Brinkley:  
-Anybody who's interested in watching and being a part of the unfoldment of this and to take part in this this this great debate to see once and for all, and to have it happen while you're on the plateau. It's a once of a lifetime. I'm not going to miss it. And you know, Art and I had talked about it because I didn't think that I felt like going, but I'm going to rest and I'm gonna make sure that I go because this is the end of a millennium, and to be on that plateau next to it and to listen to everyone fight it out like we saw them fight it out. And the funny thing is, think about this: when Zahi said he was going to put this gold capstone back on the pyramid, Art.
+Anybody who's interested in watching and being a part of the unfoldment of this and to take part in this great debate to see once and for all, and to have it happen while you're on the plateau. It's a once of a lifetime. I'm not going to miss it. And you know, Art and I had talked about it because I didn't think that I felt like going, but I'm going to rest and I'm gonna make sure that I go because this is the end of a millennium, and to be on that plateau next to it and to listen to everyone fight it out like we saw them fight it out. And the funny thing is, think about this: when Zahi said he was going to put this gold capstone back on the pyramid, Art.
 
 [02:36:26] Art Bell:  
 Yes, sir.

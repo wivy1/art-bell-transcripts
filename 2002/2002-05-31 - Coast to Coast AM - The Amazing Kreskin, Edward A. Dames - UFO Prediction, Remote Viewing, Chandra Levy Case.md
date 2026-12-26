@@ -467,7 +467,7 @@ Uh huh.
 And we found out that those ear candles are kind of fakes, because you can take one and hold your fingertip under the end of it and burn it, and you'll still get the same amount of wax inside it.
 
 [00:35:40] Art Bell:  
-You know, I didn't. I, I, a million people told me what you're telling me, and so I tried it, and there, there, there were certainly some leavings in it, but not the same as when I originally ear candled. No, nowhere close.
+You know, I didn't. I, I, a million people told me what you're telling me, and so I tried it, and there were certainly some leavings in it, but not the same as when I originally ear candled. No, nowhere close.
 
 [00:35:54] Caller 6:  
 Okay.
@@ -1570,7 +1570,7 @@ That there's there's two there's two parts to this. There's something going on o
 I had Ingo on very recently. And incidentally, Ed, let me try this one out on you. If I were to go to any of the other remote viewers or all of them, everyone I could get my hands on, and ask them if they'd seen any of this, what do you think they would say?
 
 [01:53:07] Edward A. Dames:  
-I don't think that they would say anything about the future, but all of them would say that there's something going on on Mars. That there is not only a civilization there, but at least in the case of Paul Smith, because he and I virtually said the same thing that there there there are robots operating on Mars.
+I don't think that they would say anything about the future, but all of them would say that there's something going on on Mars. That there is not only a civilization there, but at least in the case of Paul Smith, because he and I virtually said the same thing that there are robots operating on Mars.
 
 [01:53:28] Art Bell:  
 Tell you something interesting, Ed, and we'll get back to the robots on Mars and something below the surface Mars, which you also said, I believe,

@@ -416,7 +416,7 @@ They are. They are gone. They did have a millennium of use of that technology in
 So in a way, they survive.
 
 [01:01:32] Gordon-Michael Scallion:  
-Rome. Everybody goes through this this this point. I mean, our nation is a relatively really young nation, and looking at television tonight, the satellite coverage around the world, you know, even with my technological background, I'm in awe of it.
+Rome. Everybody goes through this point. I mean, our nation is a relatively really young nation, and looking at television tonight, the satellite coverage around the world, you know, even with my technological background, I'm in awe of it.
 
 [01:01:47] Art Bell:  
 It's amazing.

@@ -1598,7 +1598,7 @@ Would you make sure you had a gun with you?
 Absolutely.
 
 [01:37:28] Art Bell:  
-Uh huh. I appreciate the call, sir. Thank you. Absolutely. Isn't that interesting? People now know, and and and people are saying here one after another, if nine out of ten people died, never would there be a more important time to have a gun. I mean, let's think about the logic of that for a second. Nine out of ten people just died, and there would be never an important, more important time to have guns. So you could kill those who would be left, and trying to take what you had left. That'd be a pretty bad place. All in all, everybody'd have guns. Maybe to be a polite society. Who knows? Wildcard line, you're on the air. Hello.
+Uh huh. I appreciate the call, sir. Thank you. Absolutely. Isn't that interesting? People now know, and people are saying here one after another, if nine out of ten people died, never would there be a more important time to have a gun. I mean, let's think about the logic of that for a second. Nine out of ten people just died, and there would be never an important, more important time to have guns. So you could kill those who would be left, and trying to take what you had left. That'd be a pretty bad place. All in all, everybody'd have guns. Maybe to be a polite society. Who knows? Wildcard line, you're on the air. Hello.
 
 [01:38:09] Caller 24 (David):  
 Hello, Art.

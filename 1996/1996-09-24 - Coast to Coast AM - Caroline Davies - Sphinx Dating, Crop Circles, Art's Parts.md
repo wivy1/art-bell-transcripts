@@ -3452,7 +3452,7 @@ You take care. Thank you very much. I mean, to me, it's just sick. If we take aw
 Yes, sir. The cause of the breakdown in society is solely due to the female species. Thank you.
 
 [03:09:27] Art Bell:  
-Cowardly, very cowardly. It's not solely due to the female species. There, there, there is a participation by both sexes, nearly equally. Sometimes it's reactions. Sometimes it's an action. Sometimes it's a reaction. But both sexes carry responsibility. East of the Rockies, you're on the air. Good morning.
+Cowardly, very cowardly. It's not solely due to the female species. There is a participation by both sexes, nearly equally. Sometimes it's reactions. Sometimes it's an action. Sometimes it's a reaction. But both sexes carry responsibility. East of the Rockies, you're on the air. Good morning.
 
 [03:09:56] Caller 53 (Dan):  
 Hey, Art Bell.

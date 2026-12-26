@@ -945,7 +945,7 @@ Not discouraged. So no, no, it's early days, early days. This project, which is 
 Right?
 
 [01:24:01] Seth Shostak:  
-You know, with a lot of sensitivity. I mean, these are checked out as carefully as we can these days. But 600 stars isn't very many. There, there, there may be a few hundred thousand million stars in the galaxy. So, you know, looking at 600 stars isn't very much. Now, I have to say that this experiment has probably collected far more data than all the previous experiments put together.
+You know, with a lot of sensitivity. I mean, these are checked out as carefully as we can these days. But 600 stars isn't very many. There may be a few hundred thousand million stars in the galaxy. So, you know, looking at 600 stars isn't very much. Now, I have to say that this experiment has probably collected far more data than all the previous experiments put together.
 
 [01:24:25] Art Bell:  
 Okay,

@@ -569,7 +569,7 @@ It can indeed. In fact, I listened to part of one of your programs on Art Show, 
 Of course, that that would be a very interesting collaboration, Ed. It really would, a marvelous collaboration. It really would. Well, itself, objectively, just without considering anything else, because there are other implications also. But anyway, the Penetration Club should go on, please.
 
 [00:48:12] Edward A. Dames:  
-No, I don't have your experience in these matters, but I do have experience in discerning and shining a light on these these these dark agencies, and they hate the light. They are very. They do. They do. What I have found is, in fact, many masquerade as angelic beings
+No, I don't have your experience in these matters, but I do have experience in discerning and shining a light on these dark agencies, and they hate the light. They are very. They do. They do. What I have found is, in fact, many masquerade as angelic beings
 
 [00:48:31] Malachi Martin:  
 Or angels of light,

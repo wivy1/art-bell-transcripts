@@ -967,7 +967,7 @@ I was one of the very first. As a matter of fact, I coined the term anti-aging m
 Okay.
 
 [01:30:23] Ronald Klatz:  
-So I was early on into this this this thing.
+So I was early on into this thing.
 
 [01:30:26] Art Bell:  
 So you could be the father of anti-aging.

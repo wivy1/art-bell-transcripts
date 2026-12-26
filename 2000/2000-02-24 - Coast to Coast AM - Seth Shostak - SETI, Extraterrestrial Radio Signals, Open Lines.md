@@ -1277,7 +1277,7 @@ No, no. Of course, there are stars, you know, sort of along the path. It maybe i
 Yes.
 
 [01:31:14] Seth Shostak:  
-Who he got quite upset by this because he thought sending this message was a diplomatic act, and after all, you know, maybe it's not a good thing to shout in the jungle, which he considered this was, and and and you know, aliens might pick it up and come down here and take all our chlorophyll or something, abduct our women. So, he tried to get the International Astronomical Union to forbid this kind of transmission.
+Who he got quite upset by this because he thought sending this message was a diplomatic act, and after all, you know, maybe it's not a good thing to shout in the jungle, which he considered this was, and you know, aliens might pick it up and come down here and take all our chlorophyll or something, abduct our women. So, he tried to get the International Astronomical Union to forbid this kind of transmission.
 
 [01:31:41] Art Bell:  
 Oh.
