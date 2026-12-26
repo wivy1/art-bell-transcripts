@@ -2108,8 +2108,8 @@ Oh, I don't know. One of these days.
 [02:23:18] Caller 22 (James):  
 I know.
 
-[02:23:19] Art Bell:  
-Do the wild thing. It's seven o two seven two seven one two nine five.
+[02:23:19] Unknown Speaker 5 (recording):  
+Do the wild thing. It's 702-727-1295.
 
 [02:23:25] Caller 22 (James):  
 Is Tracy?
@@ -2362,10 +2362,13 @@ Try cantaloupe.
 You're kidding.
 
 [02:32:50] Caller 26:  
-No, wouldn't lie to you. Anyways, I wanted to comment on one of your callers that was concerned about the discrimination case-
+No, wouldn't lie to you. Anyways, I wanted to comment on one of your callers that was concerned about the discrimination case and he couldn't get on with his-
 
-[02:33:02] Art Bell:  
-Toll free at 1-800-618-8255. I'd rather not have you name the store.
+[02:33:02] Unknown Speaker 5 (recording):  
+Call us toll free at 1-800-618-8255.
+
+[02:33:07] Art Bell:  
+I'd rather not have you name the store.
 
 [02:33:10] Caller 26:  
 Oh, okay.
@@ -2602,13 +2605,16 @@ That's not something you should bring into school. I mean, you should know. I me
 Right?
 
 [02:39:50] Caller 29 (Lance):  
-They try to say it was something from you know North African villages from a long time ago. Well, I'm sorry, but how many you know people do you know that can even speak African? More or less a derivative of an African language, you know? Not at all.
+They try to say it was something from you know North African villages from a long time ago. Well, I'm sorry, but how many you know people do you know that can even speak African? More or less a derivative of an African language, you know?
 
-[02:40:04] Art Bell:  
-First time callers, area 702-727-1222. Okay,
+[02:40:03] Art Bell:  
+Not at all.
+
+[02:40:04] Unknown Speaker 5 (recording):  
+First-time callers, area 702-727-1222.
 
 [02:40:10] Art Bell:  
-Please don't hit touch tones.
+Okay, please don't hit touch tones.
 
 [02:40:12] Caller 29 (Lance):  
 Sorry. Sorry about that. Yeah, I know how that goes in radio.

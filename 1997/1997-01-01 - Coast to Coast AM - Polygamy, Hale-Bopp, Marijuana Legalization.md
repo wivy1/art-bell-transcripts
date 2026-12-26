@@ -1920,7 +1920,7 @@ Yes.
 [01:33:18] Caller 30 (Val):  
 And I'm hearing you on 1500 KSTP in Saint Paul, Minneapolis, Minnesota.
 
-[01:33:25] Art Bell (recording):  
+[01:33:25] Unknown Speaker 1 (recording):  
 Do the wild thing. It's 702-727-1295.
 
 [01:33:30] Art Bell:  
@@ -3586,7 +3586,16 @@ Hello there.
 Let me turn my radio off.
 
 [02:18:21] Art Bell:  
-Okay. Turning off his radio. First time callers, area 702-727-1222. Tony. Tony.
+Okay. Turning off his radio.
+
+[02:18:27] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
+
+[02:18:32] Caller 45 (Tony):  
+Tony.
+
+[02:18:33] Art Bell:  
+Tony.
 
 [02:18:33] Caller 45 (Tony):  
 And I'm in Austin, Texas.
