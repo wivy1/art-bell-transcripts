@@ -289,7 +289,7 @@ You know that I've heard the same speculation, and it's possible. It would take 
 Yes, sir.
 
 [00:42:50] Nicholas J. Begich:  
-There's been four, or actually three, magnetic shifts in the last say 80,000 years. You know, at one point the the magnetic north was sitting somewhere in the Yukon about 80,000 years ago.
+There's been four, or actually three, magnetic shifts in the last say 80,000 years. You know, at one point the magnetic north was sitting somewhere in the Yukon about 80,000 years ago.
 
 It shifted out to just off the coast of Norway, and then 50,000 years ago it shifted to the Hudson Bay area, and then 15,000 years ago, approximately, it shifted to its current location. How what all caused that is, you know, subject to some speculation. Okay, I was
 
@@ -996,7 +996,7 @@ Good morning, Art. Quick comment. Incidentally, I guess you knew that Secretary 
 Yes.
 
 [02:00:58] Caller 7:  
-You know, going back a few years, in this resonances were noted in geophysical magnetic measurements, gravitational measurements, and this sort of thing. And people wonder how you know a little bit of power, and of course, even a gigawatt, many gigawatts are relatively small compared to nature's forces. But still, when you're exciting resonances. and people could do this by holding down a piano string an octave away and slamming, slamming, you know, a string either side. You will find that the the resonance of that string is affected. But there there was a book written called The Body Electric by Robert Becker, and a chapter called Maxwell's Silver Hammer might be of interest to people. And I suggest that they get the book.
+You know, going back a few years, in this resonances were noted in geophysical magnetic measurements, gravitational measurements, and this sort of thing. And people wonder how you know a little bit of power, and of course, even a gigawatt, many gigawatts are relatively small compared to nature's forces. But still, when you're exciting resonances. and people could do this by holding down a piano string an octave away and slamming, slamming, you know, a string either side. You will find that the resonance of that string is affected. But there there was a book written called The Body Electric by Robert Becker, and a chapter called Maxwell's Silver Hammer might be of interest to people. And I suggest that they get the book.
 
 [02:01:49] Nicholas J. Begich:  
 We quote Becker extensively in our text. We quote his book Cross Currents in particular, and you know all of what you're saying is correct. And it's the idea of small input, large output, and if it's at the right frequency in the right way, you can create profound effects.

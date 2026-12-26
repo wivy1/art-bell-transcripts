@@ -417,7 +417,7 @@ Listen, sir, I'd like to interject a note of caution from the cultural mecca of 
 Oh well, thank you.
 
 [00:47:45] Caller 7:  
-All right. Anyway, listen, I had an experience with a Ouija board, and just a note that the you know biblically, I don't know how you feel about Christianity, but the scriptures do tell us that ghosts, you know, the spirits of the dead do not come back to haunt the living. fact, they're demons taking manifestations in order to fool the relatives of those who've already passed on.
+All right. Anyway, listen, I had an experience with a Ouija board, and just a note that the you know biblically, I don't know how you feel about Christianity, but the scriptures do tell us that ghosts, you know, the spirits of the dead do not come back to haunt the living. Fact, they're demons taking manifestations in order to fool the relatives of those who've already passed on.
 
 [00:48:07] Art Bell:  
 So how then, if that's the case, do you account for some of the stories like we've heard this morning-the lady with the car and no brakes, spirits that seem to be those of departed loved ones that are here to help?

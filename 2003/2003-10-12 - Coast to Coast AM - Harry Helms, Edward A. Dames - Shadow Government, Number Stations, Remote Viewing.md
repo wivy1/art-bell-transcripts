@@ -2236,7 +2236,7 @@ There is last time it happened. There's no scientist that I know of that's able 
 Oh, they don't want to. They don't want to talk about it because of its implications.
 
 [02:42:50] Art Bell:  
-Well, yes. If it can happen once, it can. If I mean, after all, it may be that these are great cycles that continue to repeat themselves. And the the part they don't talk about is when it might repeat again.
+Well, yes. If it can happen once, it can. If I mean, after all, it may be that these are great cycles that continue to repeat themselves. And the part they don't talk about is when it might repeat again.
 
 [02:43:03] Edward A. Dames:  
 It's just. It's. I think nobody thinks it's going to happen on their watch because the vast spans of time between these kinds of global catastrophes are so great.

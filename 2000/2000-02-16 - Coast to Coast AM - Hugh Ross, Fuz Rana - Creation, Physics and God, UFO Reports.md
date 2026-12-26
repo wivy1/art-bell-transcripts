@@ -363,7 +363,7 @@ Now, and through a number of unrelated events, ultimately became came to the poi
 Well, I was going to ask about that, and I was going to ask how do you account for the dating and the fossil record that would seem to indicate hundreds of thousands, millions of years of mankind, as opposed to the much shorter amount that you believe.
 
 [00:37:57] Hugh Ross:  
-Well, there's no problem with millions of years for primitive life up through birds and mammals. The Bible would simply say that humanity is recent, and so there's certainly no problem with life being abundant on the planet for the past 4 billion years. fact, Fuz and I see that as supportive of a testable creation model.
+Well, there's no problem with millions of years for primitive life up through birds and mammals. The Bible would simply say that humanity is recent, and so there's certainly no problem with life being abundant on the planet for the past 4 billion years. Fact, Fuz and I see that as supportive of a testable creation model.
 
 [00:38:20] Art Bell:  
 But not, but not, not man as we even remotely know him. Is that correct?

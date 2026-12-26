@@ -1548,7 +1548,7 @@ Or what they're ordered to do?
 Yeah,
 
 [01:34:15] John A. Nolan:  
-Yeah. They will either undertake orders. They will undertake to fulfill illegal orders. There will always be those people, and it'll be a very, very small minority, whether they're in the military or whether the intelligence community or wherever they are in government or in business. there are people who will always do whatever it is that the boss wants them to do, in the interest of career enhancement. That's that's a that's got to be a given across every aspect of human endeavor. But I would
+Yeah. They will either undertake orders. They will undertake to fulfill illegal orders. There will always be those people, and it'll be a very, very small minority, whether they're in the military or whether the intelligence community or wherever they are in government or in business. There are people who will always do whatever it is that the boss wants them to do, in the interest of career enhancement. That's that's a that's got to be a given across every aspect of human endeavor. But I would
 
 [01:34:43] Art Bell:  
 Okay. So your book, anyway, your book. Back to that for a second. Will instruct what companies and individuals in ways to regain some of what obviously we've already discussed. It is already lost.

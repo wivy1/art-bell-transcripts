@@ -861,7 +861,7 @@ Yeah, absolutely. I think it happens all the time.
 Wow.
 
 [01:15:39] Whitley Strieber:  
-I think that it's that it that that gradually. Right now, we probably live about 95%, 90% on this level. But at some time in the future, we'll be living on this level, like 5% and 90% in other levels. There's also another interesting thing about this I referred to earlier in the interview: the the relationship between this and the near-death experience.
+I think that it's that it that that gradually. Right now, we probably live about 95%, 90% on this level. But at some time in the future, we'll be living on this level, like 5% and 90% in other levels. There's also another interesting thing about this I referred to earlier in the interview: the relationship between this and the near-death experience.
 
 [01:16:04] Art Bell:  
 Yes.

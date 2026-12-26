@@ -2381,7 +2381,7 @@ Well, a couple things actually. Have you thought about having reverse speech don
 Well, it's public domain stuff. I mean, Ed Dames' interviews have gone for hours and hours and hours on this program, so you could get a tape and do it easily.
 
 [02:01:08] Caller 34 (Tracy):  
-Right. I'm not sure how to how I would set up the the tape recorder, though. I was wondering if you had. What's the gentleman's name who studies the reverse speech?
+Right. I'm not sure how to how I would set up the tape recorder, though. I was wondering if you had. What's the gentleman's name who studies the reverse speech?
 
 [02:01:16] Art Bell:  
 David.

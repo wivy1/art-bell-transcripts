@@ -403,7 +403,7 @@ Well, what it basically involves around involved is his work with the, I guess, 
 Right.
 
 [00:34:54] Caller 6 (Wes):  
-And anyway, I've read two in particular, which really seem to talk talk about that. And one is the Keys of This Blood, and the the last one is Windswept House, his latest book.
+And anyway, I've read two in particular, which really seem to talk talk about that. And one is the Keys of This Blood, and the last one is Windswept House, his latest book.
 
 [00:35:06] Art Bell:  
 Yes.

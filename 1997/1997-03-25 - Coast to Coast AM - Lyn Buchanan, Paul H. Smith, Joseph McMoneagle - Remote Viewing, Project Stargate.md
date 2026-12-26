@@ -257,7 +257,7 @@ Well, Paul here. Just like any unit or any organization that's in flux with peop
 All right. Even given what you said about the politics of remote viewing, and you know, religious paradigms and all the rest of it being challenged in the nature of the military people, Fact is, if you guys really were able to do what you say you were able to do, you would be such a national asset that it's almost impossible for me to believe that the government would just say, "Okay, that's it. We quit. We're not going to do it anymore. We don't care what what Muammar Gaddafi is doing, or at least care to find out this way what he's doing, or any other bad hot spot in the world. We give up. Goodbye." It's hard to believe. I mean, it's just not like our government. They're hard bitten or pragmatic, but you all should know that.
 
 [00:35:50] Joseph McMoneagle:  
-This is Joe. I'd like to respond to that directly. It that's true. That's one that's one perception that that one might have about the government. however, a lot of the politics involved the managerial responsibilities for these for this program, and as the media has you know blatantly shown since the November '95 exposure of the project, the giggle factor goes up when someone starts talking about psychics.
+This is Joe. I'd like to respond to that directly. It that's true. That's one that's one perception that that one might have about the government. However, a lot of the politics involved the managerial responsibilities for these for this program, and as the media has you know blatantly shown since the November '95 exposure of the project, the giggle factor goes up when someone starts talking about psychics.
 
 [00:36:24] Art Bell:  
 Sure.
@@ -1028,7 +1028,7 @@ Yeah, I'd like to kind of weigh in a little bit on Ed's defense here. I think tr
 Oh, let me ask you something. Do you know of any country in the world that doesn't have a open source literature office? I mean, San Marino has a little guy that sits in the building. You know.
 
 [01:55:28] Paul H. Smith:  
-Right. And and your and and the point I made was once you've said it, you don't know who's going to hear it. But intent is part of the the definition of treason. If you intend to release information to a known enemy, that's treason. If you're just spewing it out, maybe that's stupidity or maybe that's lack of care or something else, but it's not treason.
+Right. And and your and and the point I made was once you've said it, you don't know who's going to hear it. But intent is part of the definition of treason. If you intend to release information to a known enemy, that's treason. If you're just spewing it out, maybe that's stupidity or maybe that's lack of care or something else, but it's not treason.
 
 [01:55:50] Art Bell:  
 All right. And to be clear, none of you used the word treason. Treason was the word used in the fax. Perhaps a reasonable interpretation or not reasonable of of the allegation of release of classified materials. So we'll leave that there. On with this now, Art. Please ask Paul Smith if he's ever RV'd to find out where the 116 lost pages went. For your information, it's a Mormon thing. Yeah, that's from Ron in Birmingham, Alabama.

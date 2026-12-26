@@ -986,7 +986,7 @@ Iowa.
 All right. Yattahey. Robert. Thinking about twins. You mentioned the White Buffalo calf, and are you aware of the other one, May of '96, on the Pine Ridge?
 
 [02:15:30] Robert Morning Sky:  
-Yes, I am, and I'll tell you something that that is again, it is a secret that I think has now been revealed to the public. one of the the proofs, so to speak, or the confirmations that an event is significant and that it participates in prophecy is that it always appears in pairs. For example, the beginning of the procession it is necessarily a pair. It needs to be twins. Many of the elders did not speak of the fact that once that first white buffalo calf was born and it was a female, it was absolutely significant. But it was only the first one. In order that the prophecies be confirmed, it was absolutely necessary that a second one be born.
+Yes, I am, and I'll tell you something that that is again, it is a secret that I think has now been revealed to the public. one of the proofs, so to speak, or the confirmations that an event is significant and that it participates in prophecy is that it always appears in pairs. For example, the beginning of the procession it is necessarily a pair. It needs to be twins. Many of the elders did not speak of the fact that once that first white buffalo calf was born and it was a female, it was absolutely significant. But it was only the first one. In order that the prophecies be confirmed, it was absolutely necessary that a second one be born.
 
 And when the second one was born in was it '96?
 

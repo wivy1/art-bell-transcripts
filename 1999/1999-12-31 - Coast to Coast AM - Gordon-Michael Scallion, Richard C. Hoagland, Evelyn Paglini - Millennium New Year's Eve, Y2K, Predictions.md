@@ -3214,7 +3214,7 @@ Oh, you do, huh? Well, apparently, apparently Seattle thought so too, because of
 Yeah, and I'm from the San Francisco Bay Area originally, and I'm kind of glad I'm not there as well.
 
 [04:11:55] Art Bell:  
-San Francisco. Yeah. The the thing about terrorism is, thank God we haven't had it yet, but it can happen anywhere. You know, the last place that anybody thought that a building would blow up would be in Oklahoma, and that's where it happened. So I don't know. I wouldn't say anywhere is safe.
+San Francisco. Yeah. The thing about terrorism is, thank God we haven't had it yet, but it can happen anywhere. You know, the last place that anybody thought that a building would blow up would be in Oklahoma, and that's where it happened. So I don't know. I wouldn't say anywhere is safe.
 
 [04:12:15] Caller 24:  
 Well, I I was
@@ -6343,7 +6343,7 @@ Yeah,
 I know to go, but I just haven't had time to go up there and take the darn test.
 
 [06:10:21] Art Bell:  
-A lot of older hams are going to really raise hell about that. Yeah, I know. You know what? They're wrong. They're wrong, and I appreciate your calls, sir. What the commission has done is to reduce the code requirement for all classes of license, including the the highest, to five words per minute, which is very very slow and very easy to obtain. And I'm glad they've done it. It will increase the number of hams, and I don't think the fear of the quality of the people obtaining licenses will be justified. I think that you'll find that we'll still get a good group of people, and the technical test is still there, so they've got to know what they're doing. Once to the Rockies, you're on the air, huh?
+A lot of older hams are going to really raise hell about that. Yeah, I know. You know what? They're wrong. They're wrong, and I appreciate your calls, sir. What the commission has done is to reduce the code requirement for all classes of license, including the highest, to five words per minute, which is very very slow and very easy to obtain. And I'm glad they've done it. It will increase the number of hams, and I don't think the fear of the quality of the people obtaining licenses will be justified. I think that you'll find that we'll still get a good group of people, and the technical test is still there, so they've got to know what they're doing. Once to the Rockies, you're on the air, huh?
 
 [06:11:19] Caller 57 (Olan):  
 Hi there, this is Olan in Culver City.

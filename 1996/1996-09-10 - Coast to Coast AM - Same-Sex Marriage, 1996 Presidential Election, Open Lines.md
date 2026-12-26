@@ -121,7 +121,7 @@ Yeah, you know, I don't understand who anointed them to make the decision as to 
 Probably the two major parties.
 
 [00:28:20] Caller 1 (Stu):  
-Yeah, well, you know, I was reading the the letter that they sent that outlined the eleven criterion.
+Yeah, well, you know, I was reading the letter that they sent that outlined the eleven criterion.
 
 [00:28:29] Art Bell:  
 Yeah.

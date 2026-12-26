@@ -2110,7 +2110,7 @@ Well, I certainly hope not.
 All right. All right. We'll hold it right there. We'll be right back. Do you have to die to be with God? Hammer might be the only way to go.
 
 [03:03:15] Art Bell:  
-My guests are Dr. Ronald Klatz, the world's leading authority on anti-aging, and Dr. Vernon A. Howard, who has just impeccable credentials to be discussing. He's actually co-founder and co-director at Harvard's Philosophy of Education Research Center in 1983, and is, I guess, tackling the philosophical end of this as best he can, and the the impossibly difficult ethical, moral questions that arise from human beings just living on and on. We'll get back to it in your calls in a moment.
+My guests are Dr. Ronald Klatz, the world's leading authority on anti-aging, and Dr. Vernon A. Howard, who has just impeccable credentials to be discussing. He's actually co-founder and co-director at Harvard's Philosophy of Education Research Center in 1983, and is, I guess, tackling the philosophical end of this as best he can, and the impossibly difficult ethical, moral questions that arise from human beings just living on and on. We'll get back to it in your calls in a moment.
 
 [03:03:59] Art Bell:  
 All right, once again, back to our guests. And Dr. Howard is either in Cambridge right now, I think, in Massachusetts, or or somewhere up in New Brunswick, Canada. Which is it?

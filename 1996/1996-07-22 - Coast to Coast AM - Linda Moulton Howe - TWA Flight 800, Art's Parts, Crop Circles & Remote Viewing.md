@@ -3234,7 +3234,7 @@ It's just a lousy election year, and the two-party system is beginning to disill
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:36:59] Art Bell:  
-Diane in L.A. This one's for you. You're right. There's really nothing like the Pointer Sisters. I love them. love this thing. I have got some more bumper music on the way. Some stuff I have ordered, dredged from my memory. But there's one song that somebody out there could help me out with because we can't seem to find it. You know what it is? Right back where we started from by Maxine Nightingale. Anybody remember that? I'm searching for it. I was trying to drag this out till I get up to the piano part because I love the piano.
+Diane in L.A. This one's for you. You're right. There's really nothing like the Pointer Sisters. I love them. Love this thing. I have got some more bumper music on the way. Some stuff I have ordered, dredged from my memory. But there's one song that somebody out there could help me out with because we can't seem to find it. You know what it is? Right back where we started from by Maxine Nightingale. Anybody remember that? I'm searching for it. I was trying to drag this out till I get up to the piano part because I love the piano.
 
 [02:38:20] Art Bell:  
 I gotta see him. I think they're coming back to Caesars Palace and they're gonna do another performance, and that's one thing that will cause me to drag my butt into Las Vegas. I gotta see him. Here we go. Now listen to this.

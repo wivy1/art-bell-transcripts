@@ -1149,7 +1149,7 @@ Yes, sir.
 Hello, sir.
 
 [02:26:06] Caller 14 (J.R.):  
-I got ran over when I was six years old by a truck. My boy was chasing me across the street. truck backed up and he caught me and he drugged me. And the first thing that I remember in the hospital was leaving my body. And I don't know if it was near-death or an out-of-body experience because I was looking down at my body and there was like a bench and I was sitting on this bench in the in my room looking down on my body and it looked like a woman in a habit, you know, like a nun.
+I got ran over when I was six years old by a truck. My boy was chasing me across the street. Truck backed up and he caught me and he drugged me. And the first thing that I remember in the hospital was leaving my body. And I don't know if it was near-death or an out-of-body experience because I was looking down at my body and there was like a bench and I was sitting on this bench in the in my room looking down on my body and it looked like a woman in a habit, you know, like a nun.
 
 [02:26:50] Art Bell:  
 Yes.
@@ -1499,7 +1499,7 @@ Drowning in cold water, or if the person is frozen in a snowbank, then these app
 Maybe you would be willing to comment on those people who wish to be cryogenically preserved. you know. Since we know that slowing down the metabolic rate allows us a little extra time, perhaps being frozen would not be so scientifically crazy a thing to do at death, or even just prior to death. Or people have actually gone to courts and tried to get permission to be frozen while they're still actually alive.
 
 [02:50:44] Raymond Moody:  
-You know, Art. I'm thinking. I wonder if maybe technology won't someday, maybe even soon, supersede that. With all of the amazing things they're doing now with the genetic engineering and the stem cells and all this other stuff and the the maybe maybe that sort of complicated arrangement won't even be necessary one day. I mean, in the New York Times Sunday Magazine today, there's a really fascinating article, for example, about stem cells and the the way that they can now create sort of hybrid entities that have human cells and cells of various animal species.
+You know, Art. I'm thinking. I wonder if maybe technology won't someday, maybe even soon, supersede that. With all of the amazing things they're doing now with the genetic engineering and the stem cells and all this other stuff and the the maybe maybe that sort of complicated arrangement won't even be necessary one day. I mean, in the New York Times Sunday Magazine today, there's a really fascinating article, for example, about stem cells and the way that they can now create sort of hybrid entities that have human cells and cells of various animal species.
 
 [02:51:36] Art Bell:  
 Yes, I'm a little uncomfortable with that.

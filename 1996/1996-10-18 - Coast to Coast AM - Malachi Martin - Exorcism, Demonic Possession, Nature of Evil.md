@@ -1873,7 +1873,7 @@ I recall. I believe a woman called in and said she heard a female voice in the b
 Yes,
 
 [03:13:43] Caller 6 (Bill):  
-But nonetheless, Doctor Martin, my question for you is just very simply: what is the the role of a séance in the act of demonic possession? And...
+But nonetheless, Doctor Martin, my question for you is just very simply: what is the role of a séance in the act of demonic possession? And...
 
 [03:13:52] Malachi Martin:  
 The role of the séance is chiefly this: it lays you open to invasion, because the essence of a séance is the sitting or standing or lying down. It depends on what physical posture they take, and trying to commune, to communicate, and to commune with the spirits, and that means opening the channels of your mind and will. And if you do that, you're sitting duck.

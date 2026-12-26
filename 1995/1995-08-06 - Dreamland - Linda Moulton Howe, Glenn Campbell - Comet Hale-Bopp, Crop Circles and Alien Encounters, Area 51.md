@@ -840,7 +840,7 @@ It would, but what makes me skeptical of this is if we're talking about solely h
 While we're on the subject of budgets and very expensive aircraft, the report on the B-2 the other day was pretty pathetic from the GAO. It said the B-2 failed tests regarding whether it would be shot down, failed tests regarding whether it was even stealth. In other words, it can be seen on radar, and general generally failed most of its tests according to the GAO.
 
 [01:08:52] Glenn Campbell:  
-This is an indictment of how our black budget aircraft development works. It is the sort of thing that, all UFOs aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding to make sure that the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of exactly the the sort of thing that we're trying to change here to get more accountability.
+This is an indictment of how our black budget aircraft development works. It is the sort of thing that, all UFOs aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding to make sure that the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of exactly the sort of thing that we're trying to change here to get more accountability.
 
 [01:09:21] Art Bell:  
 Of course, on the other hand, the F-117 is generally considered to be a big success.

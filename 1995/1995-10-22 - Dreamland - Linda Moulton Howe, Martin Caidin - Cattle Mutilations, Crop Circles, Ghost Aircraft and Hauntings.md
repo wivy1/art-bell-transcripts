@@ -259,7 +259,7 @@ I know the case. Yes.
 What can you tell us about that?
 
 [00:25:55] Martin Caidin:  
-The thing would be dismissed completely out of hand and immediately, except for one thing: there are too many witnesses to the the haunting events or the spirits that take place in the airplane, and one that can't be put aside is that a new stewardess was aboard the airplane. Same kind of a 747, and she was down in the lower lobe galley. That's where they do the preparation of food for that type of aircraft.
+The thing would be dismissed completely out of hand and immediately, except for one thing: there are too many witnesses to the haunting events or the spirits that take place in the airplane, and one that can't be put aside is that a new stewardess was aboard the airplane. Same kind of a 747, and she was down in the lower lobe galley. That's where they do the preparation of food for that type of aircraft.
 
 [00:26:23] Art Bell:  
 Right.

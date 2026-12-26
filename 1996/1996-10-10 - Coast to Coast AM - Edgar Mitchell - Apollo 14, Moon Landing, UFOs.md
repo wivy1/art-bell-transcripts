@@ -698,7 +698,7 @@ Yeah, there's been some interesting stuff taking place there, and I don't really
 Do you think the United States is covertly experimenting with microwave technology from space?
 
 [00:59:50] Edgar Mitchell:  
-Well, I wouldn't be surprised. I mean, microwave technology is just extension of what we do every day here. don't know all the details of the experiments that are going on that either the military or certainly even in NASA circles, as far as microwave technology is concerned. But
+Well, I wouldn't be surprised. I mean, microwave technology is just extension of what we do every day here. Don't know all the details of the experiments that are going on that either the military or certainly even in NASA circles, as far as microwave technology is concerned. But
 
 [01:00:13] Art Bell:  
 There was a science fiction book written called Sunstroke. It I don't know if you ever had a chance to read it. It was simple. It theorized gathering energy in space, in Earth orbit, in geosynchronous Earth orbit from the sun, converting that energy to electricity, and then transmitting it to Earth via microwave. It's an entirely reasonable a scenario.

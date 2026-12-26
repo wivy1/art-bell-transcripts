@@ -1051,7 +1051,7 @@ Yes, I do.
 Well, that rushes things right along. You're on the air with Robert Ghost Wolf.
 
 [01:36:00] Caller 8 (Dave):  
-Hello. Yeah, Robert, this is Dave in Poulsbo. I was going to ask you a question about the the Hopi dancing star. Is that the one that we're talking about, where we're getting the the four different stars at once?
+Hello. Yeah, Robert, this is Dave in Poulsbo. I was going to ask you a question about the the Hopi dancing star. Is that the one that we're talking about, where we're getting the four different stars at once?
 
 [01:36:13] Robert Ghost Wolf:  
 No, that's not the one we're talking about.

@@ -2540,7 +2540,7 @@ I would love it.
 The guy's got some brass kahunas, no doubt about it. Who do you think he would choose for his running mate?
 
 [02:45:40] Art Bell:  
-I'll tell you who the the best person would be: Colin Powell.
+I'll tell you who the best person would be: Colin Powell.
 
 [02:45:45] Caller 43 (Anthony):  
 You think so?

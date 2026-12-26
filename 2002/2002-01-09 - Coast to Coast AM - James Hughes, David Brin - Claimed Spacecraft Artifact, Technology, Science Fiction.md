@@ -580,7 +580,7 @@ Yeah. Actually, what I'll do is I'll send you a link too. That because last last
 Even that'd be all right. If you fire me a link, I'll get that up.
 
 [00:28:34] Paul:  
-Yeah, the link that I'm talking about has to do with indium antimonide, and one one of the uses that I looked up yesterday on the internet talks about using it for semiconductors. But the the article that I was reading about today talks about using it in layers, and that's what caught my attention in the article was that they're talking about nanotechnology and layering to such a degree that so so micro so micro that that it's like four four atoms wide.
+Yeah, the link that I'm talking about has to do with indium antimonide, and one one of the uses that I looked up yesterday on the internet talks about using it for semiconductors. But the article that I was reading about today talks about using it in layers, and that's what caught my attention in the article was that they're talking about nanotechnology and layering to such a degree that so so micro so micro that that it's like four four atoms wide.
 
 [00:29:10] Art Bell:  
 You know, I have a very similar piece, is very very interesting, and I've had that for years. It is also a layered piece, and it's a whole other story. Anyway, I if you could get me some JPEGs and get me that link, we'll get up the information on all of this.

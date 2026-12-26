@@ -1484,7 +1484,7 @@ Okay.
 "Witness to Roswell." Well, that'll help people in looking it up. "Witness to Roswell: Unmasking the 60-Year Cover-Up." That's quite a correction. All right, thank you. But aside from that, Tom, anything else that we should be getting on the air tonight that you wanted to get on that we haven't?
 
 [02:18:43] Tom Carey:  
-The reason we wrote the book, Art, was to put out most of the not most but many new witnesses to the case. Everybody knows the the original witnesses, but we've been uncovering, prying loose, whatever you want to term it, new witnesses since we teamed up in 1998. And we wanted to give them a voice. We wanted to tell their story in their own words. It's not our interpretation of what they said. So that was the purpose in writing the book to get their stories out.
+The reason we wrote the book, Art, was to put out most of the not most but many new witnesses to the case. Everybody knows the original witnesses, but we've been uncovering, prying loose, whatever you want to term it, new witnesses since we teamed up in 1998. And we wanted to give them a voice. We wanted to tell their story in their own words. It's not our interpretation of what they said. So that was the purpose in writing the book to get their stories out.
 
 [02:19:27] Art Bell:  
 Okay, so people can read the witness testimony and decide for themselves.

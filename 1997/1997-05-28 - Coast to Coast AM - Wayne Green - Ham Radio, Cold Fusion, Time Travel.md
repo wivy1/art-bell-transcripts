@@ -2069,7 +2069,7 @@ All right, sir, we're going to
 transformer action.
 
 [02:00:23] Art Bell:  
-All right, we've got the idea. I fully understand the idea, and I appreciate your call. everybody off the power grid, their own little machine. Everybody with a little machine, feeding all the power they need to their house. Likely in our lifetimes, Wayne.
+All right, we've got the idea. I fully understand the idea, and I appreciate your call. Everybody off the power grid, their own little machine. Everybody with a little machine, feeding all the power they need to their house. Likely in our lifetimes, Wayne.
 
 [02:00:39] Wayne Green:  
 You bet. I, if it doesn't happen within 25 years, I'm going to be surprised. Of course, that's after 2012, which we may not be here.

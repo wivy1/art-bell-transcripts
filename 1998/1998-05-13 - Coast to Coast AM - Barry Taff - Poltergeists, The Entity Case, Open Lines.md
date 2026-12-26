@@ -2054,7 +2054,7 @@ Yes, sir.
 I have a proposition for you. From a couple weeks ago, you had some guests on, and they asked the question, "How can we determine whether or not the UFOs are real?" And it occurred to me, what we need to do is to establish a a localized SETI network.
 
 [03:06:53] Art Bell:  
-A localized SETI network. you mean a private SETI? Actually, is sort of private in a way. Well, no, no, but
+A localized SETI network. You mean a private SETI? Actually, is sort of private in a way. Well, no, no, but
 
 [03:07:00] Caller 20 (Steve):  
 SETI, SETI, you think about it. The microwave dishes are pointed out there, billions of years, light years away, right?

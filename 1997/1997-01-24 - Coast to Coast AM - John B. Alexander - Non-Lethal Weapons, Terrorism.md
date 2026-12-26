@@ -351,7 +351,7 @@ And that cannot be neglected. Having said that, the whole area of peace support 
 So what do you do?
 
 [00:40:49] John B. Alexander:  
-Well, this is one where you can use a wide range of things: rubber bullets, if you have to apply force. There's a host of low-level electrical systems, as you see in law enforcement agencies. In some cases, sound is being developed. We can create sonic barriers that can then be removed. Others include simple things like smells, goo guns. and a system that was used in Somalia successfully was a laser. But that might be something we want to talk about next hour because I think it will be a bit of a discussion.
+Well, this is one where you can use a wide range of things: rubber bullets, if you have to apply force. There's a host of low-level electrical systems, as you see in law enforcement agencies. In some cases, sound is being developed. We can create sonic barriers that can then be removed. Others include simple things like smells, goo guns. And a system that was used in Somalia successfully was a laser. But that might be something we want to talk about next hour because I think it will be a bit of a discussion.
 
 [00:41:32] Art Bell:  
 I am very, very interested in lasers, and I'm also very interested in whether they have application from space yet, or whether you think they will, or whether our atmosphere will so diffuse the power of a laser as to make it useless from orbit. That's a point of fascination for me. So we will talk about that when we come back. All right, Doctor, stand by. My guest is generally known as the father of non-lethal weapons. He is Doctor John Alexander. He's in Las Vegas, not far from where I am, here in the high desert. I'm Art Bell.

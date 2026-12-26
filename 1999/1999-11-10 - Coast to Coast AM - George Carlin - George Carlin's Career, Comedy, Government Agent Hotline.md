@@ -3078,7 +3078,7 @@ Well, FM is really cool. It's so cool that when the band is right, you can be ta
 God.
 
 [03:25:55] Art Bell:  
-Full quieting FM. Every bit as good as a two meter contact across town. It's absolutely amazing, and the the band is opening up on ten just about every day now. So oh,
+Full quieting FM. Every bit as good as a two meter contact across town. It's absolutely amazing, and the band is opening up on ten just about every day now. So oh,
 
 [03:26:05] Caller 17:  
 I know

@@ -1062,7 +1062,7 @@ And so you know, it's changed for me.
 Well, maybe some are meant or supposed to go through that, and maybe others are not, or are not prepared for it in this life.
 
 [01:33:28] Joel Rothschild:  
-Well, I think we all suffer. I think everybody, every human being suffers. I don't think we suffer equally, but I think we all suffer. And you know, maybe there is a, you know, maybe maybe suffering functions. If we're all collected, we're all connected in this collective body of God. Perhaps suffering is like the liver in a body, you know it cleanses. I don't. I don't understand the the meaning and the purpose in suffering. But one of the things that Albert said to me the night that he died was that there is meaning and purpose in the suffering, and it's something that I profoundly believe. It was one of the biggest changes throughout this.
+Well, I think we all suffer. I think everybody, every human being suffers. I don't think we suffer equally, but I think we all suffer. And you know, maybe there is a, you know, maybe maybe suffering functions. If we're all collected, we're all connected in this collective body of God. Perhaps suffering is like the liver in a body, you know it cleanses. I don't. I don't understand the meaning and the purpose in suffering. But one of the things that Albert said to me the night that he died was that there is meaning and purpose in the suffering, and it's something that I profoundly believe. It was one of the biggest changes throughout this.
 
 [01:34:10] Art Bell:  
 There's meaning in in the suffering.

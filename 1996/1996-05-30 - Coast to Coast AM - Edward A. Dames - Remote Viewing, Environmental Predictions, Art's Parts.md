@@ -408,7 +408,7 @@ Yeah. Well, the answer is no, they're not. No. And so we've got something weird 
 For sure.
 
 [00:40:10] Art Bell:  
-Hey, what do you think of the the letter I got from this guy about this plant?
+Hey, what do you think of the letter I got from this guy about this plant?
 
 [00:40:15] Caller 5:  
 Well, it's really strange. You know, it's funny. Suppose like this, these seeds actually also did come from another planet. Suppose somehow he found it, and I think we on the Earth are a little bit spoiled. If if all these plants were nice and benign, you know, and all of a sudden from another planet, this seed is is definitely

@@ -1175,7 +1175,7 @@ Well, yeah. Well, he did. I mean, Gingrich could have tried to stop it, but the 
 Yeah, probably. But he didn't even really make an attempt, did he?
 
 [01:38:37] Art Bell:  
-Well, look. It was going to be done, Gingrich, Dole, or anybody over everybody's objections, and that is the way it was done. In fact, thank you. And I'm not. That doesn't condone it. That just says I know exactly how it was done. So did the rest of you. It was done by the president. Boom. Signature. Done. Done. Deal. Stupid, but done. Ineffective, but done. don't hear much about it now. Mexico is still in terrible economic trouble, and our money did not rescue them. It was obvious at the time, and it's obvious now. West of the Rockies, you're on the air.
+Well, look. It was going to be done, Gingrich, Dole, or anybody over everybody's objections, and that is the way it was done. In fact, thank you. And I'm not. That doesn't condone it. That just says I know exactly how it was done. So did the rest of you. It was done by the president. Boom. Signature. Done. Done. Deal. Stupid, but done. Ineffective, but done. Don't hear much about it now. Mexico is still in terrible economic trouble, and our money did not rescue them. It was obvious at the time, and it's obvious now. West of the Rockies, you're on the air.
 
 [01:39:16] Art Bell:  
 Hi.

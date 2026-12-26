@@ -785,7 +785,7 @@ Well, I'll tell you one thing. They've always had roots and herbs and barks and 
 And in what way would that protect your home?
 
 [01:07:27] Evelyn Paglini:  
-Because it is a protectant. sets up a shield. It sets up a barrier, and so therefore, those people that would let's say want to come in and wish you ill will or wish you harm, that would be absorbed by those herbs. Also, they would be uncomfortable and not want to stay.
+Because it is a protectant. Sets up a shield. It sets up a barrier, and so therefore, those people that would let's say want to come in and wish you ill will or wish you harm, that would be absorbed by those herbs. Also, they would be uncomfortable and not want to stay.
 
 [01:07:48] Evelyn Paglini:  
 And that's only one way. Of course, you use herbs magically too.

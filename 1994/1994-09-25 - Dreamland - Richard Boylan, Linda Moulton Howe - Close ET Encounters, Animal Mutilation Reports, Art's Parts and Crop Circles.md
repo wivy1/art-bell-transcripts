@@ -44,7 +44,7 @@ All right.
 Wow.
 
 [00:05:08] Larry Gardea:  
-And I went up into the mountain because I was hunting bears. I was walking through the canyon, and it's about oh, I'd say half a mile away from the house. And when I came upon that cow, when I saw it, it had that hole, and it kind of freaked me out. And it kept on getting closer. I saw another cow, but it didn't have a hole. It didn't have the the mouth, you know, inlaid or anything. And I was just looking at it, and all of a sudden, I heard that noise. And-
+And I went up into the mountain because I was hunting bears. I was walking through the canyon, and it's about oh, I'd say half a mile away from the house. And when I came upon that cow, when I saw it, it had that hole, and it kind of freaked me out. And it kept on getting closer. I saw another cow, but it didn't have a hole. It didn't have the mouth, you know, inlaid or anything. And I was just looking at it, and all of a sudden, I heard that noise. And-
 
 [00:05:43] Linda Moulton Howe:  
 Can you describe-

@@ -617,7 +617,7 @@ All right. What are you seeing on the one screen, Gordon?
 The screen shows a series of changes to the United States that begin with the West Coast. In our original map that we published, we stated that the first phase is three quakes that would occur northeast of Los Angeles, and we forecasted that those things would occur in April of '92, and then again in June of '92.
 
 [00:56:00] Gordon-Michael Scallion:  
-And the magnitudes would be six and seven, and and those things did come to pass. And then the the third one has not occurred yet. I felt for a while that Northridge, we knew and we had forecast that a quake was going to occur in January, but it did not occur in the epicenter area that I had forecast.
+And the magnitudes would be six and seven, and and those things did come to pass. And then the third one has not occurred yet. I felt for a while that Northridge, we knew and we had forecast that a quake was going to occur in January, but it did not occur in the epicenter area that I had forecast.
 
 Which which the next major quake I see is in California in the Palm Springs area. Originally was about a hundred mile radius, and I now feel it a little tighter. I see it about a 50 mile radius of Palm Springs.
 
@@ -728,7 +728,7 @@ Yeah, and so it is. It while this is not, it doesn't fulfill the prediction beca
 Let us discuss then when the major cycle quakes of seven plus begin. What then will come when it comes around and gets to the fourth event in California?
 
 [01:08:53] Gordon-Michael Scallion:  
-If if it completes itself, if all four aspects of the quake, let's say that there is a quake in the next 60 days in Japan that is greater than seven, and it completes itself, and then it comes to the west coast. Then in Southern California is where I see the the event occurring, and when it does occur, it would be a a major quake. In fact, the quake would be it would be it would be reported as the big one that everybody's been waiting for.
+If if it completes itself, if all four aspects of the quake, let's say that there is a quake in the next 60 days in Japan that is greater than seven, and it completes itself, and then it comes to the west coast. Then in Southern California is where I see the event occurring, and when it does occur, it would be a a major quake. In fact, the quake would be it would be it would be reported as the big one that everybody's been waiting for.
 
 [01:09:23] Art Bell:  
 And you have narrowed that area now. Again, repeat, please. A
@@ -1023,7 +1023,7 @@ And the operators are probably not standing by; they're no doubt sitting there, 
 All right, Gordon. I'm going to bring you forward now to a couple of contemporary events that demand your attention. One is the horrible bombing in Oklahoma City. I mean, it was a major, catastrophic, horrible event that now, because it apparently was done internally by people in this country, is beginning to socially tear at a very important fabric. And socially, there seems to be more division, more hatred, more of all of this than I've ever seen in my life. I worry, Gordon. There may be a civil war. Do you see anything in these areas?
 
 [01:37:55] Gordon-Michael Scallion:  
-I've seen an extensive series of visions dealing with the the infrastructure and the social climate of the United States. And what several of the things that we have talked about is that terrorist activities in in the United States beginning in '95, and has begun.
+I've seen an extensive series of visions dealing with the infrastructure and the social climate of the United States. And what several of the things that we have talked about is that terrorist activities in in the United States beginning in '95, and has begun.
 
 [01:38:16] Art Bell:  
 Yes, it's right down here.

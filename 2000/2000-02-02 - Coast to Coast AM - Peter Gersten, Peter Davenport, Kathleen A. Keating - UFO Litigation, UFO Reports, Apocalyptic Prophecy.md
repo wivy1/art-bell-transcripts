@@ -2035,7 +2035,7 @@ Right,
 Wouldn't he be immediately, nearly immediately, in the modern way crucified? I mean, the world the world is waiting and expecting the Antichrist.
 
 [02:03:40] Kathleen A. Keating:  
-Right, but don't we crucify Jesus every day by our actions? Doesn't he get re crucified? You know, we think that God doesn't feel because with Jesus was crucified, he died and resurrected, and he's supposedly immune to all the pain, and the sin that's on earth, but he's not. He continues to feel that, and the pain that the the eternal Father feels is to see Jesus suffer again and again with the abominations throughout the Christian Church. Is it isn't just the Catholic Church, that is throwing God away?
+Right, but don't we crucify Jesus every day by our actions? Doesn't he get re crucified? You know, we think that God doesn't feel because with Jesus was crucified, he died and resurrected, and he's supposedly immune to all the pain, and the sin that's on earth, but he's not. He continues to feel that, and the pain that the eternal Father feels is to see Jesus suffer again and again with the abominations throughout the Christian Church. Is it isn't just the Catholic Church, that is throwing God away?
 
 [02:04:12] Art Bell:  
 Will it be clear enough that we will understand? We really won't, will we? In other words, we will think that Christ has returned. That that'll be the nature of the Antichrist.

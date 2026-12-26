@@ -2206,7 +2206,7 @@ You know, there's a lot of things that are done in the name of morality, and it'
 Oh, is that what it's about? In other words, certain certain words or phrases you can't say or or you can't write about in a song. I'm
 
 [01:48:17] Willie Nelson:  
-Sure I'm sure that's the origin of it. That's the origin of the the law that I'm talking about, and I'm not sure about this other thing.
+Sure I'm sure that's the origin of it. That's the origin of the law that I'm talking about, and I'm not sure about this other thing.
 
 [01:48:23] Art Bell:  
 Ah, well, all right then. What about all this crazy music that's out there right now? The rap stuff, the stuff -
@@ -2263,7 +2263,7 @@ Well, he was kidding about that.
 Oh,
 
 [01:51:04] Art Bell:  
-He was kidding about that. But I mean, you know, the question about the crop circles really is interesting. It's like somebody's trying to tell us something, unfortunately, somewhat cryptically. and there have been some amazing examples, like Stonehenge in England, with 191 circles joined together, some looking like DNA strands, and all these strange things going on that we simply don't understand. But right in the middle of farmers' fields.
+He was kidding about that. But I mean, you know, the question about the crop circles really is interesting. It's like somebody's trying to tell us something, unfortunately, somewhat cryptically. And there have been some amazing examples, like Stonehenge in England, with 191 circles joined together, some looking like DNA strands, and all these strange things going on that we simply don't understand. But right in the middle of farmers' fields.
 
 [01:51:36] Willie Nelson:  
 Yeah. Well, maybe you're right. They're trying to communicate in some way.

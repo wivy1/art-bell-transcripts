@@ -986,7 +986,7 @@ It must be difficult to be. We're kind of stuck in a certain crooks place where 
 Well, you know, there's quite a bit of information indicate that our military actually shoots at UFOs. Now, you've got to think about that. Really, I mean, how good of an how good an idea is it to be you know, lighting one off toward one of them?
 
 [01:11:08] Caller 7:  
-Yeah, there's no telling what the end result could be about that. You know. well, I don't want to go. I recently, though, the last guy that called, or actually the guy that called three three back, he was talking about his contact experience and everything.
+Yeah, there's no telling what the end result could be about that. You know. Well, I don't want to go. I recently, though, the last guy that called, or actually the guy that called three three back, he was talking about his contact experience and everything.
 
 [01:11:28] Art Bell:  
 Yes.

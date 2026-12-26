@@ -2686,7 +2686,7 @@ All right. Listen, Captain. I actually would like to ask you about this myself.
 Sure, what's that?
 
 [01:52:26] Art Bell:  
-Now, we are really in a terrible age. bombings here, bombings there, airplanes, this, the land, the whole business. You know, the militia groups and all the rest of it. And the government is now obviously with its new terrorism bill. The press is on again, and the president wants this and that. How do you feel about that? Is it going to be a horrible intrusion on our privacy, or is this awful stuff going on? In your opinion, does it justify what they're getting ready to do?
+Now, we are really in a terrible age. Bombings here, bombings there, airplanes, this, the land, the whole business. You know, the militia groups and all the rest of it. And the government is now obviously with its new terrorism bill. The press is on again, and the president wants this and that. How do you feel about that? Is it going to be a horrible intrusion on our privacy, or is this awful stuff going on? In your opinion, does it justify what they're getting ready to do?
 
 [01:53:01] John Draper:  
 Well-

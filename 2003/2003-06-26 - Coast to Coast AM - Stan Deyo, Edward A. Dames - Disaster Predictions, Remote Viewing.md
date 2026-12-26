@@ -2040,7 +2040,7 @@ Say. Okay,
 Let's say it.
 
 [02:45:15] Edward A. Dames:  
-But unfortunately, you erased the last 2.5 billion years of ozone layer development. When you do that, you screw around with that. So, in a matter of six to eight years' time, you're monkeying with something that took 2.5 billion years to achieve homeostasis and equilibrium. That's not good. So, in the short term, you know you accomplished your objective, but you may have done it in spite of yourself. that's a hypothetical situation.
+But unfortunately, you erased the last 2.5 billion years of ozone layer development. When you do that, you screw around with that. So, in a matter of six to eight years' time, you're monkeying with something that took 2.5 billion years to achieve homeostasis and equilibrium. That's not good. So, in the short term, you know you accomplished your objective, but you may have done it in spite of yourself. That's a hypothetical situation.
 
 [02:45:48] Art Bell:  
 Hypothetical, yes. So we are indeed trying to toy about with Mother Nature and try and change weather conditions.

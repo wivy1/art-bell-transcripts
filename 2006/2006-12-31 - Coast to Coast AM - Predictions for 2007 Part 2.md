@@ -1029,7 +1029,7 @@ That's true. That's true.
 My prediction is under the new Mexican leadership that the guy taking it over after Fox, I think the lawlessness is going to break out. There's going to be a chain reaction, and it's going to cause the illegal immigration to double from 12 million to 24 million.
 
 [01:10:16] Art Bell:  
-Oh my God. illegal immigration doubles from Mexico.
+Oh my God. Illegal immigration doubles from Mexico.
 
 [01:10:22] Caller 24 (John):  
 Yes. Which causes that you know they send back 265 billion a year to their families. If if it doubles and they help and they hold the money. Some of the money here, maybe, so that money would stay in the United States.
@@ -1699,7 +1699,7 @@ Okay. My prediction is this: that President Bush will appoint his brother Jeb Bu
 Why? Why do you think he would do that?
 
 [01:55:14] Caller 42 (John):  
-Well, first of all, it seems like we need more goodwill towards our neighbors there in Latin America, and Jeb Bush would seem like a logical choice. He speaks Spanish. wife is of Mexican origin. He's developed contacts with a lot of the governments there in South America, being governor of Florida. And it would seem like that would be a good appointment and good for the country. And I just have a strong feeling about this.
+Well, first of all, it seems like we need more goodwill towards our neighbors there in Latin America, and Jeb Bush would seem like a logical choice. He speaks Spanish. Wife is of Mexican origin. He's developed contacts with a lot of the governments there in South America, being governor of Florida. And it would seem like that would be a good appointment and good for the country. And I just have a strong feeling about this.
 
 [01:55:51] Art Bell:  
 All right. Well, it is now recorded officially as number ninety four.

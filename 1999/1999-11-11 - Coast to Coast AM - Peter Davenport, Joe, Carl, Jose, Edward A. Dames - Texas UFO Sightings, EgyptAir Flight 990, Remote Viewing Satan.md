@@ -1946,7 +1946,7 @@ No. And on your show a year and a half ago, I told you what the or the genesis o
 Repeat it.
 
 [02:32:40] Edward A. Dames:  
-Pyridostigmine bromide tablets. Pyridostigmine bromide was supposed to be a prophylaxis for a chemical soup that Saddam Hussein might deliver mustard agent, nerve gas, something that would ameliorate or mitigate used as a prophylaxis against those kinds of things. If someone did not don protective gear immediately, this would save their lives theoretically. Instead, that is, it caused a unprecedented, unpredicted, terrible tragedy amongst many people. It's called Gulf War Syndrome, and that is essentially the the real genesis of that syndrome. These pyridostigmine bromine tablets that our soldiers and sailors and airmen were forced to take.
+Pyridostigmine bromide tablets. Pyridostigmine bromide was supposed to be a prophylaxis for a chemical soup that Saddam Hussein might deliver mustard agent, nerve gas, something that would ameliorate or mitigate used as a prophylaxis against those kinds of things. If someone did not don protective gear immediately, this would save their lives theoretically. Instead, that is, it caused a unprecedented, unpredicted, terrible tragedy amongst many people. It's called Gulf War Syndrome, and that is essentially the real genesis of that syndrome. These pyridostigmine bromine tablets that our soldiers and sailors and airmen were forced to take.
 
 [02:33:35] Art Bell:  
 So it's real.
@@ -2221,7 +2221,7 @@ Yes, we're looking at. In fact, the ocean levels are rising now, as you know. Th
 Right.
 
 [02:53:57] Edward A. Dames:  
-They're losing two of their atolls now. population has actually had to move off the atolls. The atolls are being inundated, literally. They they're three they're three to six feet above the waterline, and they're about to become submerged. They're becoming submerged. So the water levels are rising faster. They will not be islands. They'll be hazards to shipping.
+They're losing two of their atolls now. Population has actually had to move off the atolls. The atolls are being inundated, literally. They they're three they're three to six feet above the waterline, and they're about to become submerged. They're becoming submerged. So the water levels are rising faster. They will not be islands. They'll be hazards to shipping.
 
 [02:54:20] Edward A. Dames:  
 Yes. Speed bumps.

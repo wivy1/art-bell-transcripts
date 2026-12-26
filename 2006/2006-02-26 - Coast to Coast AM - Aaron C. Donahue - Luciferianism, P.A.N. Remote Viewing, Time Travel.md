@@ -728,7 +728,7 @@ They totally do. Yes.
 Yes, but those of us who have seen and experienced UFO, we can't explain it.
 
 [01:01:57] Art Bell:  
-Well, look, I'll say this: there was a guy out here in Pahrump, Nevada. He ultimately went into Las Vegas and he claimed that he could produce UFOs just by going out and I don't know, thinking about it or drawing them in. He and let me tell you something: he went into one of the the main three network channels in Las Vegas. I can't recall which one. It might have been 13 ABC, and they went out with a camera, and by God, this guy brought down a UFO.
+Well, look, I'll say this: there was a guy out here in Pahrump, Nevada. He ultimately went into Las Vegas and he claimed that he could produce UFOs just by going out and I don't know, thinking about it or drawing them in. He and let me tell you something: he went into one of the main three network channels in Las Vegas. I can't recall which one. It might have been 13 ABC, and they went out with a camera, and by God, this guy brought down a UFO.
 
 [01:02:29] Aaron C. Donahue:  
 I panned it. I looked at it. Channel thirteen. His name was Prophet. Oh, da da da. Prophet Yahweh. Yeah, yeah, yeah. Prophet Yahweh. It was a hoax. He didn't know it. It was played on Prophet Yahweh. He didn't know it. It was a hoax played on him.
@@ -1448,7 +1448,7 @@ Yes.
 There's more than just one source for this. That's one source, and I've been talking about the migrating birds being the first road sign of human carnage and death. 1997. This is documented. There was a my father did a news story where I made this prediction 1997, and I saw a virus successfully mutating and becoming something that affects humans, and it begins in migrating birds here in the West. This is the road sign here in the West. So when you start seeing that this spring and in this fall, you get clobbered twice with this organism, and it starts affecting our poultry in the United States. Right. When you start seeing that, you need to be prepared for 2008 because you're going to get clobbered. After that point, you might have a few deaths here and there.
 
 [01:51:37] Art Bell:  
-All right. So you're saying the the mutation is going to occur in 2008.
+All right. So you're saying the mutation is going to occur in 2008.
 
 [01:51:41] Aaron C. Donahue:  
 In 2008, yes, it will occur then. That's when your highest probability is that the mutation will occur because I see people dying in large numbers after 2008.

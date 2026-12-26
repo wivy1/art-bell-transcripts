@@ -724,7 +724,7 @@ Right. All
 Right. Well, the Bay Area is online now, so let's repeat the basic window information. What the special time is we're in right now, why we're in it, and what you predict to occur within it.
 
 [00:44:55] Jim Berkland:  
-Okay, this is what I call a seismic window, and it's the the clearest one of the year, with the greatest probability of earthquakes in every seismic area. Well, most seismic areas in the world. There are a few exceptional areas that have their own time periods, but for most of the world, the window is wide open now, and will stay open through the 6th of July. And the reason it's open is that it's the day before the full moon, the second full moon in a single month, and so that will make it a blue moon. And the color doesn't really matter, but the fact that the moon is very close to us at this time makes that full moon when it rises on the thirtieth it'll look huge, and the tides.
+Okay, this is what I call a seismic window, and it's the clearest one of the year, with the greatest probability of earthquakes in every seismic area. Well, most seismic areas in the world. There are a few exceptional areas that have their own time periods, but for most of the world, the window is wide open now, and will stay open through the 6th of July. And the reason it's open is that it's the day before the full moon, the second full moon in a single month, and so that will make it a blue moon. And the color doesn't really matter, but the fact that the moon is very close to us at this time makes that full moon when it rises on the thirtieth it'll look huge, and the tides.
 
 [00:45:38] Art Bell:  
 In other words, it's going to be a lot closer. It's going to look huge because
@@ -3239,7 +3239,7 @@ Oh yes, no tsunami. If there were that problem, open sea is the best place to be
 So, if you were going to look for signs that they knew something we didn't know, and they were getting ready for something big, what would you most look for?
 
 [03:12:03] Jim Berkland:  
-Well, the reports from the wives of the workers, the word gets out in their coffee klatches and so forth. But a lot of times, you know, where I've had these reports, they have just been rumors, and that's one of the the worst things to deal with. The rumors. It was. I had two little old ladies call me separately after Loma Prieta.
+Well, the reports from the wives of the workers, the word gets out in their coffee klatches and so forth. But a lot of times, you know, where I've had these reports, they have just been rumors, and that's one of the worst things to deal with. The rumors. It was. I had two little old ladies call me separately after Loma Prieta.
 
 [03:12:25] Art Bell:  
 Yes.

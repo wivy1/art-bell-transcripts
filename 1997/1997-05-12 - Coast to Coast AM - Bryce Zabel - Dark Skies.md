@@ -134,7 +134,7 @@ If you show the commitment to buy a 32¢ stamp and to write a letter, that will 
 Well, believe me, we can. If I know where to go and get it, I would be glad to post it.
 
 [00:13:33] Bryce Zabel:  
-Well, you and I will make that arrangement later, and and I would think that then, it's really boiled down to the addresses now. There are certain key players that need to get snail mail, real letters in the the very near future, to raise their consciousness that there are people out there that actually wanted to see the show, and would like to see it on their network next year. And once that happens, Sony goes out to those various people and says, "We'll make you a deal," and then we'll be back.
+Well, you and I will make that arrangement later, and and I would think that then, it's really boiled down to the addresses now. There are certain key players that need to get snail mail, real letters in the very near future, to raise their consciousness that there are people out there that actually wanted to see the show, and would like to see it on their network next year. And once that happens, Sony goes out to those various people and says, "We'll make you a deal," and then we'll be back.
 
 [00:14:03] Art Bell:  
 All right. I'm sure that we can get it. As a matter of fact, we've got something up there right now. I'm trying to figure out what it is.

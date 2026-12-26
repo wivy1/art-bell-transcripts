@@ -1928,7 +1928,7 @@ True. Think
 Hard about that, right? So things have changed.
 
 [02:30:41] Caller 12:  
-That's very true. The comment I wanted to make: Have you seen the the new trailers out for the movie Independence Day? That's going to be released.
+That's very true. The comment I wanted to make: Have you seen the new trailers out for the movie Independence Day? That's going to be released.
 
 [02:30:51] Art Bell:  
 No.

@@ -1539,7 +1539,7 @@ Yeah, he exists, all right. And I think that his data is probably really pretty 
 So number one, you know who the astronomer is. You know the university at which he teaches,
 
 [02:10:25] Whitley Strieber:  
-And he's among a group of people. There's more than one person. fact, I think that a lot of people in this community of astronomers and astrophysicists are aware of this data, and it's beginning to sort of filter through the community. They're beginning to realize that this is data that ought to be looked at. That this is not data that's. I think the initial reaction was just to ignore it because it was too strange.
+And he's among a group of people. There's more than one person. Fact, I think that a lot of people in this community of astronomers and astrophysicists are aware of this data, and it's beginning to sort of filter through the community. They're beginning to realize that this is data that ought to be looked at. That this is not data that's. I think the initial reaction was just to ignore it because it was too strange.
 
 [02:10:49] Art Bell:  
 All right, you have a copy of the photographs, right?
@@ -2040,7 +2040,7 @@ I got about ten thousand things running through my head right now.
 Well, we've only got time for a couple, so pick out the important ones.
 
 [03:06:55] Caller 14 (Andy):  
-I'll do my best. starting first, there's a whole bunch of stuff preparing to happen. I think you know it just as well as everybody else listening here does. And I myself, I'm kind of fearful about what modern society is going to do when they get a hold of all this information and it starts being known and broadcasted around most of the major forms of media. I was hoping that maybe somehow through you and your ability to transmit over the airways, could come up with a, I don't know, maybe a guiding force, you know, some place where people could contact each other and come up with a plan on what to do when this all hits the fan.
+I'll do my best. Starting first, there's a whole bunch of stuff preparing to happen. I think you know it just as well as everybody else listening here does. And I myself, I'm kind of fearful about what modern society is going to do when they get a hold of all this information and it starts being known and broadcasted around most of the major forms of media. I was hoping that maybe somehow through you and your ability to transmit over the airways, could come up with a, I don't know, maybe a guiding force, you know, some place where people could contact each other and come up with a plan on what to do when this all hits the fan.
 
 [03:07:33] Art Bell:  
 Well, you know, I don't know what's going to happen now. It may well be that Whitley, myself, Professor Brown, Prudence may all be strung up publicly, and I'm

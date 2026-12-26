@@ -1233,7 +1233,7 @@ Right. Yeah.
 Because I was about six months, you know, six to nine months after I had the shot that I come down with it.
 
 [01:35:27] Leonard G. Horowitz:  
-Yeah, and my sister-in-law's case, I think the the liability exposure period ended in three years. I think you have to have to file suit within three years, but that's part of their game. I mean, it's just a horrifying reality. Now, now, get this. This is worse. Let me tell you. Let me. All
+Yeah, and my sister-in-law's case, I think the liability exposure period ended in three years. I think you have to have to file suit within three years, but that's part of their game. I mean, it's just a horrifying reality. Now, now, get this. This is worse. Let me tell you. Let me. All
 
 [01:35:47] Art Bell:  
 Right. Let me interrupt you before we leave this because it relates, Doctor. This is by fax. Please ask the doctor about the big push to have all emergency care providers inoculated for hepatitis B beginning about four years ago. I was one who fell for it. Ask his if he's ever heard of unspecific symptoms like muscle aches, degeneration, and so forth.

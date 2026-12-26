@@ -2900,7 +2900,7 @@ How many steak knife murders do you think there were? Versus, say, blunt instrum
 Right.
 
 [02:58:07] Art Bell:  
-All right, sir. Thank you very much for the call. I don't know where we're going with all that. I just know that I have not heard anybody, not one person yet, dispute Pat Buchanan's statement, which is what launched us into a couple of days' discussion with regard to all of that. Well, all the lines, of course, are ringing. I'd like to be able to find Doc again. like to be able to find someone to debate him. So if I do, we'll still try and do that. Wildcard line, you're on the air. Hello.
+All right, sir. Thank you very much for the call. I don't know where we're going with all that. I just know that I have not heard anybody, not one person yet, dispute Pat Buchanan's statement, which is what launched us into a couple of days' discussion with regard to all of that. Well, all the lines, of course, are ringing. I'd like to be able to find Doc again. Like to be able to find someone to debate him. So if I do, we'll still try and do that. Wildcard line, you're on the air. Hello.
 
 [02:58:38] Caller 44:  
 Good morning. If you find Doc, I'd like to debate him.

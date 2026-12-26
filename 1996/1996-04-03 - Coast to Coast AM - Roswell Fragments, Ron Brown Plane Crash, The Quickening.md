@@ -1173,7 +1173,7 @@ And he was referring to a group called the State. I don't know if you've heard o
 I see,
 
 [01:33:48] Caller 18 (Charles):  
-And it's an all-white group, and they he recommended to them apparently. It's an article about the the group and details in the article. You recommended to them that they get a black member for ratings, and they asked him why, and he he said, "Well, it's important to the late night demographic because there's three reasons why why black people is important to late night demographic. The first would be that black people have nowhere to go in the in the morning, so they can stay up late watching something like this. The second would be that, that CBS - that CBS is, it's free."
+And it's an all-white group, and they he recommended to them apparently. It's an article about the group and details in the article. You recommended to them that they get a black member for ratings, and they asked him why, and he he said, "Well, it's important to the late night demographic because there's three reasons why why black people is important to late night demographic. The first would be that black people have nowhere to go in the in the morning, so they can stay up late watching something like this. The second would be that, that CBS - that CBS is, it's free."
 
 [01:34:33] Art Bell:  
 Why isn't that just? Why isn't that just as true of white people?
@@ -1748,7 +1748,7 @@ Well, you know, first off, I just caught some of the comments you were saying ab
 Sure,
 
 [02:11:50] Caller 22 (Mike):  
-I understand it completely. I could not do this job. You know, as a musician, I sell guitars during the day. It's the only job I could find myself doing. I couldn't dig ditches all day because I'd probably just fall into it, and that'd be it, you know. But beyond all that, you know, I just wanted to register one little thing about the the two cops down here that did what they did and all that. Yes. They did go way too far. A lot of people are really uptight about down here about all that, and it's I think that you know like you were saying before, at some point, let's wait until the whole thing weighs in and see what the whole thing's about before anybody goes pointing fingers at those you know the two policemen, and it's you know it's just it's a very very touchy subject here. I don't know. It's like, but everyone's like taken to an extreme now. It's like,
+I understand it completely. I could not do this job. You know, as a musician, I sell guitars during the day. It's the only job I could find myself doing. I couldn't dig ditches all day because I'd probably just fall into it, and that'd be it, you know. But beyond all that, you know, I just wanted to register one little thing about the two cops down here that did what they did and all that. Yes. They did go way too far. A lot of people are really uptight about down here about all that, and it's I think that you know like you were saying before, at some point, let's wait until the whole thing weighs in and see what the whole thing's about before anybody goes pointing fingers at those you know the two policemen, and it's you know it's just it's a very very touchy subject here. I don't know. It's like, but everyone's like taken to an extreme now. It's like,
 
 [02:12:50] Art Bell:  
 Well, it's a lot of things, but I don't think it's racial.

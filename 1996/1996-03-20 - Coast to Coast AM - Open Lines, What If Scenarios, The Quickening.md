@@ -1718,7 +1718,7 @@ It is. All right.
 Okay. Thank you, sir.
 
 [02:10:14] Art Bell:  
-You're welcome. I recommend everybody that you build some basic computer literacy for yourself. And if you don't do it for yourself, then do it for your children. Go and get them a computer. They'll learn. They're pliable. Their little minds will grasp it quickly, and it will help them through life. I want to repeat this morning. I've got Vidian on, and Vidian is almost too cool. It is an opportunity for you to call. You can go get on my web page or call my bulletin board and get a copy of the software. Load it into your computer, and then call and see me sitting here doing my show, and not only see me but hear me in full color. And by the way, I want to advise people: you will notice a gigantic difference if you put your color in, put your computer in at least 16K of color. You, it'll work if you put it in there at 640x480 times 256. It will appear in color, but it'll be very dithered. If you go to 16K color, at least or higher, oh, you get a beautiful color picture. There really is a big difference. line, you're on the air. Hi.
+You're welcome. I recommend everybody that you build some basic computer literacy for yourself. And if you don't do it for yourself, then do it for your children. Go and get them a computer. They'll learn. They're pliable. Their little minds will grasp it quickly, and it will help them through life. I want to repeat this morning. I've got Vidian on, and Vidian is almost too cool. It is an opportunity for you to call. You can go get on my web page or call my bulletin board and get a copy of the software. Load it into your computer, and then call and see me sitting here doing my show, and not only see me but hear me in full color. And by the way, I want to advise people: you will notice a gigantic difference if you put your color in, put your computer in at least 16K of color. You, it'll work if you put it in there at 640x480 times 256. It will appear in color, but it'll be very dithered. If you go to 16K color, at least or higher, oh, you get a beautiful color picture. There really is a big difference. Line, you're on the air. Hi.
 
 [02:11:36] Caller 26:  
 Hello, Art.
@@ -2398,7 +2398,7 @@ Well, whatever.
 Jitong Euc, Mernan is south, Peipai is north.
 
 [02:43:41] Art Bell:  
-All right. Well, I appreciate the lesson, thank you. But you missed my point. It's from America. You can get to China by going either east or west. Or if you really want to get down to it, get a globe and the shortest route actually would be, I believe, up near the pole. That's how airplanes get there. That's why a lot of them fly the polar route. lot shorter. First time caller line, you're on the air.
+All right. Well, I appreciate the lesson, thank you. But you missed my point. It's from America. You can get to China by going either east or west. Or if you really want to get down to it, get a globe and the shortest route actually would be, I believe, up near the pole. That's how airplanes get there. That's why a lot of them fly the polar route. Lot shorter. First time caller line, you're on the air.
 
 [02:44:17] Caller 38:  
 Hello.

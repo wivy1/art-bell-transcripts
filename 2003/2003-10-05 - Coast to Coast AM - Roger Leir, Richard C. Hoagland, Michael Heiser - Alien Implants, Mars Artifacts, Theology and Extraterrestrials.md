@@ -2767,7 +2767,7 @@ If all of this is true, then Brookings was wrong then and is wrong now. Because 
 It's a matter of degree. I mean, Brooky, it's not an either or. This is the either or fallacy. Either Brookings is right or it's wrong. Why can't the answer be yes? Okay, yeah, there are people who would react the way Brookings does. I mean, that is a no brainer. I mean, it's just they're going to be that way.
 
 [02:40:29] Richard C. Hoagland:  
-All right. question is how much. If the world hasn't changed since 1950, what the heck are we doing here?
+All right. Question is how much. If the world hasn't changed since 1950, what the heck are we doing here?
 
 [02:40:36] Art Bell:  
 If you're, if you are our government, or you know, it's hard to be that. But if you're somebody very high up in government, and you're reading the Brookings report, and you're considering what your policy is going to be, or in fact, maybe is

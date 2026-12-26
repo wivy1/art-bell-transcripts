@@ -797,7 +797,7 @@ Oh, you're you look. We promote the heck out of your book because your book real
 Yes.
 
 [00:57:37] James R. Lewis:  
-Well, I don't. A lot of the the little accoutrements of magic vary across from one culture to another. I mean, I don't think that those things are what's effective. Like some people believe that if you take a certain kind of a substance from the earth and a certain, say, a certain verbal formula, that that's effective. I think that to the extent that there is a that there is magic, I think it in terms of the will of the individual magician.
+Well, I don't. A lot of the little accoutrements of magic vary across from one culture to another. I mean, I don't think that those things are what's effective. Like some people believe that if you take a certain kind of a substance from the earth and a certain, say, a certain verbal formula, that that's effective. I think that to the extent that there is a that there is magic, I think it in terms of the will of the individual magician.
 
 [00:58:22] Art Bell:  
 Okay, okay, we're at a break point. We've got a break here, and that's where we'll pick up because that provokes a wonderful question. We'll be back. This is Dreamland.

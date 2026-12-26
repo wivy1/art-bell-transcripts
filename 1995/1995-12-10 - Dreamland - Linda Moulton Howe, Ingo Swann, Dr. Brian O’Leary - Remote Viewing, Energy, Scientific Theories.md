@@ -717,7 +717,7 @@ Doctor, do you recall back in September '89 there was a tremendous UFO landing i
 I read the news reports. I haven't done any detailed investigation of that incident.
 
 [01:14:29] Caller 5 (Fritz):  
-And of course, the the whole Eastern Bloc of UFO researchers went over there to check it out. And when the media asked the researchers how they can be so certain it was a UFO landing, the answer was, "Yes, we did it with biolocation. So biolocation-that's the Russian word for remote viewing-and they were way ahead of our time.
+And of course, the whole Eastern Bloc of UFO researchers went over there to check it out. And when the media asked the researchers how they can be so certain it was a UFO landing, the answer was, "Yes, we did it with biolocation. So biolocation-that's the Russian word for remote viewing-and they were way ahead of our time.
 
 [01:14:50] Dr. Brian O'Leary:  
 Yeah, that's a very good point, and I noticed that in the news clipping. And indeed, yes, the the Eastern Bloc countries have been doing research on these kinds of things for a lot longer. On the other hand, there's so much leapfrogging going on in research in general in the areas of consciousness, not not only remote viewing, but but things like oh, the power of prayer or of being able to amplify mind over matter effects such as the Bob Jahn discovered at Princeton to be much larger. There was a group called Bendrift that came up with some results that were very great. Let me in other words, the ultimate technology from all of this is being able to create our own material reality. Now, Doctor,

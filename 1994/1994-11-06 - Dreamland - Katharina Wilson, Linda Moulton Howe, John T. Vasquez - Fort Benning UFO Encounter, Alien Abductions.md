@@ -540,7 +540,7 @@ Well, what what I found out- and I didn't run any statistics on this. This is fr
 Well, I know that you've researched about a hundred cases of abduction, haven't you?
 
 [00:50:29] Katharina Wilson:  
-Actually, my- I think the- where the hundred- the number comes in is my book covers over 119 of my own abduction experiences over a 32-year time period. As far as other abductees, I would say that the the number is closer to maybe 60.
+Actually, my- I think the- where the hundred- the number comes in is my book covers over 119 of my own abduction experiences over a 32-year time period. As far as other abductees, I would say that the number is closer to maybe 60.
 
 [00:50:49] Art Bell:  
 Okay. All right. Well, that's fine.

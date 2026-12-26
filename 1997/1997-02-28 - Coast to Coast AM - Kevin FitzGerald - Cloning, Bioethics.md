@@ -29,7 +29,7 @@ The genetics came first. That's what I studied: undergraduate genetics at Cornel
 Was there anything in the hard science of genetics that led you toward a spiritual path?
 
 [00:07:54] Kevin FitzGerald:  
-Well, I guess for myself, you might say that the two were always combined. I always was fascinated by nature, you know, by creation, if we want to put it in theological terms, and because I, you know, I believe that they're in nature. I mean, the awe and the wonder that, for me at any rate, I get when I investigate that is, in one sense, part of I suppose the awe and the wonder that I have experienced in many ways throughout my life, and the the two sort of naturally went together.
+Well, I guess for myself, you might say that the two were always combined. I always was fascinated by nature, you know, by creation, if we want to put it in theological terms, and because I, you know, I believe that they're in nature. I mean, the awe and the wonder that, for me at any rate, I get when I investigate that is, in one sense, part of I suppose the awe and the wonder that I have experienced in many ways throughout my life, and the two sort of naturally went together.
 
 [00:08:38] Art Bell:  
 All right. And I'm sure we'll come back to that. Now, the other day when this story broke, the world seemed to go into sort of a state of catatonic shock, and you know, the news was everywhere. I'm sure you heard it, and I wonder what your reaction was when you first heard this.
@@ -77,7 +77,7 @@ I would not be surprised if in private labs somewhere in the world it hasn't bee
 Assuming that somebody wanted to clone me, and the technique worked. What was what would they need from me to do that cloning? In other words, what exactly would have to be extracted from me, or peeled from me, or whatever? Great.
 
 [00:15:56] Kevin FitzGerald:  
-Well, that's actually a very good question because one of the the questions that's going to have to be answered now is: Are all your cells, I mean, all your living cells, possible targets for cloning? Because what they did is they took a mammary cell, cell from a sheep mammary gland, out of a pregnant sheep to use. It was an adult sheep, a pregnant adult sheep to use in the cloning. Now the thing is, since the sheep was pregnant, that area obviously was under some rapid changing. It was under some growth pressure as the sheep is getting ready to nurse. And so, the question is: Were those particular characteristics important in this cloning, or could they have used, you know, a cell, say, from the kidney or from the lung or the skin or something?
+Well, that's actually a very good question because one of the questions that's going to have to be answered now is: Are all your cells, I mean, all your living cells, possible targets for cloning? Because what they did is they took a mammary cell, cell from a sheep mammary gland, out of a pregnant sheep to use. It was an adult sheep, a pregnant adult sheep to use in the cloning. Now the thing is, since the sheep was pregnant, that area obviously was under some rapid changing. It was under some growth pressure as the sheep is getting ready to nurse. And so, the question is: Were those particular characteristics important in this cloning, or could they have used, you know, a cell, say, from the kidney or from the lung or the skin or something?
 
 [00:16:53] Art Bell:  
 Right.

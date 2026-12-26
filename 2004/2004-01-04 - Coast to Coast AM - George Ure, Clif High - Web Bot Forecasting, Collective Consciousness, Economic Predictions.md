@@ -944,7 +944,7 @@ I think of it more as a worm, Clif.
 Okay, our program is the is is rather instead of being a database where it stores the information. Once it's found the pages it's looking for, it merely takes, if you will, a sample, a small biopsy of that page. Biopsy. Discards the rest of the page and throws back that information to us.
 
 [00:50:28] Art Bell:  
-Well, all right. Specifically, when you've got your little worm in there doing its thing, I guess "worm" is an unfair term to use, but it seems like it's kind of like a worm, sort of. And for you, it's spiders, and for George, bot. but I want to know what it's really looking for when it goes out there.
+Well, all right. Specifically, when you've got your little worm in there doing its thing, I guess "worm" is an unfair term to use, but it seems like it's kind of like a worm, sort of. And for you, it's spiders, and for George, bot. But I want to know what it's really looking for when it goes out there.
 
 [00:50:50] Clif High:  
 Well, it's actually it's very complex, and I don't really need to get into the details and throw everybody off into the programming. But basically, what happens is we have a series of set URLs to go to,

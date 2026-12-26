@@ -816,7 +816,7 @@ My first question was about, like, say if weed was legalized and like they sold 
 Oh, that's a good question. There's all this big argument about nicotine levels being manipulated by tobacco companies. What about THC levels in a legal environment?
 
 [01:28:22] Chris Conrad:  
-Actually, that's a very good question. During the 1970s, there was a lot of speculation that the federal government would authorize certain lower THC kinds of cannabis to be available and and keep higher THC forms off the market. And of course, they didn't do that at all. They kept with a blanket approach. A lot of the modern thinking that we're hearing, though, is that the higher THC is probably better because you don't want people to smoke so much. You know, it's actually the smoke is where the the inherent risk of cannabis is.
+Actually, that's a very good question. During the 1970s, there was a lot of speculation that the federal government would authorize certain lower THC kinds of cannabis to be available and and keep higher THC forms off the market. And of course, they didn't do that at all. They kept with a blanket approach. A lot of the modern thinking that we're hearing, though, is that the higher THC is probably better because you don't want people to smoke so much. You know, it's actually the smoke is where the inherent risk of cannabis is.
 
 [01:28:53] Art Bell:  
 So in other words, if they get high by taking one puff or two puffs, they're not doing very much damage to their lungs, but they're achieving the blissful results of marijuana.
