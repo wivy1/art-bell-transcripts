@@ -125,7 +125,7 @@ Absolutely, and this paradigm now has brought along with it a picture of our uni
 Right.
 
 [00:07:08] Earl Crockett:  
-Something that had a beginning, and is now having a middle, and will someday have an end. In other words, that all we see was created from nothing, ex nihilo, somewhere between ten to fifteen billion years ago, and-
+Something that had a beginning, and is now having a middle, and will someday have an end. In other words, that all we see was created from nothing, ex nihilo, somewhere between 10 to 15 billion years ago, and-
 
 [00:07:26] Art Bell:  
 Something smaller than a quark suddenly and mysteriously became everything we now know and see.

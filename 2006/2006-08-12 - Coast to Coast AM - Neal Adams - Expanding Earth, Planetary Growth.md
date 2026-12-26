@@ -1158,7 +1158,7 @@ You expatriate, you. Good to talk to you. Listen to me.
 Good to talk to you, sir. What's up?
 
 [02:33:44] Caller 14:  
-I'm so happy you have somebody talking about dinosaurs. Okay, now dinosaurs. We have evidence that the dinosaurs in Antarctica hibernated during the winter. Dinosaurs, in my opinion, were the crown of creation. If they had another five to seven million years, they already had a binocular vision, opposable thumbs. They would be having their iPods and stuff today.
+I'm so happy you have somebody talking about dinosaurs. Okay, now dinosaurs. We have evidence that the dinosaurs in Antarctica hibernated during the winter. Dinosaurs, in my opinion, were the crown of creation. If they had another 5 to 7 million years, they already had a binocular vision, opposable thumbs. They would be having their iPods and stuff today.
 
 [02:34:14] Neal Adams:  
 I think you're probably right.

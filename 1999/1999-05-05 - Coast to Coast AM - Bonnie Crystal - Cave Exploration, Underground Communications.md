@@ -192,7 +192,7 @@ Yeah.
 When was the very last time that scientists estimate that the Antarctic land, the actual land itself, was free of ice?
 
 [00:20:25] Ted Scambos (recording):  
-Well, now that's an interesting question. Basically, there are several epochs, major epochs in geology. They have these names that are associated with either the climate or the geologic events that were occurring during them. The Pleistocene has been the most recent epoch just prior to the current one, and that's been characterized by ice ages. Now, particularly in the East Antarctic, which is quite cold, this is where the South Pole is located and where some of the Russian bases that have the coldest recorded temperatures ever are located. With the East Antarctic, chances are it's been covered by ice for the last few million years, with some retreats in the past, but probably never completely ice-free in the last two or three million years. In the Pliocene, which is the epoch before that, when the Earth was quite a bit warmer, apparently there have been beech tree forests in the Antarctic continent along the area around McMurdo, which is the main base in the Antarctic, a little south of McMurdo.
+Well, now that's an interesting question. Basically, there are several epochs, major epochs in geology. They have these names that are associated with either the climate or the geologic events that were occurring during them. The Pleistocene has been the most recent epoch just prior to the current one, and that's been characterized by ice ages. Now, particularly in the East Antarctic, which is quite cold, this is where the South Pole is located and where some of the Russian bases that have the coldest recorded temperatures ever are located. With the East Antarctic, chances are it's been covered by ice for the last few million years, with some retreats in the past, but probably never completely ice-free in the last 2 or 3 million years. In the Pliocene, which is the epoch before that, when the Earth was quite a bit warmer, apparently there have been beech tree forests in the Antarctic continent along the area around McMurdo, which is the main base in the Antarctic, a little south of McMurdo.
 
 [00:21:36] Linda Moulton Howe (recording):  
 Meaning that when you say beach, you mean things like palm trees?
@@ -207,7 +207,7 @@ Oh, I see. They've actually found evidence of beech trees in the Antarctic.
 Yes. We found fossilized leaves in recent sediments in the Antarctic indicating that a few million years ago there were actually forests along the hillsides on a relatively ice-free Antarctic continent, which is, well, quite remarkable. It implies a whole world of different climate.
 
 [00:22:17] Linda Moulton Howe (recording):  
-Only three or four million years ago?
+Only 3 or 4 million years ago?
 
 [00:22:19] Ted Scambos (recording):  
 Yes, it's true.

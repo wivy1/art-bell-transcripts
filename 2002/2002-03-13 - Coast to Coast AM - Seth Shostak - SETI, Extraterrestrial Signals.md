@@ -1686,7 +1686,7 @@ I mean, to know that you're the only kid on the block is simultaneously indeed d
 Well, the Big Bang occurred conservatively. How long ago?
 
 [02:22:30] Seth Shostak:  
-Oh, fourteen or fifteen billion years ago.
+Oh, 14 or 15 billion years ago.
 
 [02:22:35] Seth Shostak:  
 So we're the new kids.

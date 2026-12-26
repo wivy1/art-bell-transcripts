@@ -753,7 +753,7 @@ Well, it wouldn't because it's a particular isotope of argon, argon forty, which
 All right. So what did the guy on the airplane say to you? I mean, he got he got. Hold on, sorry, holding that in his hand. What did he say?
 
 [00:49:13] Hank Wesselman:  
-Well, he got progressively agitated, and once I began to describe the kind of work I've been doing for the last 30 years or so, and the kind of fossils I've been working with, and the kinds of humans we're actually finding in this range of time between four and five million years ago, he actually became very disturbed. Well,
+Well, he got progressively agitated, and once I began to describe the kind of work I've been doing for the last 30 years or so, and the kind of fossils I've been working with, and the kinds of humans we're actually finding in this range of time between 4 and 5 million years ago, he actually became very disturbed. Well,
 
 [00:49:33] Art Bell:  
 Of course.

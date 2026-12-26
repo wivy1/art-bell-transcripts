@@ -1784,7 +1784,7 @@ Well, they just discovered it was in the papers today. Found a galaxy that's abo
 Oh my gosh! And you're estimating that to be what? About 15 billion years.
 
 [02:05:27] Seth Shostak:  
-That's a good number. Yeah, somewhere between ten and fifteen billion years. So this is 95% of the way back to that.
+That's a good number. Yeah, somewhere between 10 and 15 billion years. So this is 95% of the way back to that.
 
 [02:05:32] Art Bell:  
 And if we could look past that Big Bang point, which someday I presume we'll be able to, I'll hold that one till we get back. Stay right there. I'm Art Bell, and this, of course, is Coast to Coast AM.
